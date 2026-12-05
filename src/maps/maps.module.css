@@ -1,0 +1,182 @@
+/* Map colours follow the theme: neutral land, one accent for the selected country. */
+.world,
+.outline {
+  --map-sea: color-mix(in srgb, var(--accent-soft) 45%, var(--surface));
+  --map-land: color-mix(in srgb, var(--text) 9%, var(--surface));
+  --map-border: color-mix(in srgb, var(--text) 22%, var(--surface));
+  --map-near: color-mix(in srgb, var(--accent) 32%, var(--surface));
+  margin: 0;
+  position: relative;
+}
+
+.world svg {
+  display: block;
+  width: 100%;
+  height: auto;
+  background: var(--map-sea);
+  border-radius: var(--radius);
+  aspect-ratio: 1000 / 470;
+}
+
+.compact svg {
+  border-radius: var(--radius-sm);
+}
+
+.zoomLayer {
+  transition: transform 700ms var(--ease);
+}
+
+.land,
+.neighbour,
+.selected {
+  vector-effect: non-scaling-stroke;
+  stroke-linejoin: round;
+}
+
+.land {
+  fill: var(--map-land);
+  stroke: var(--map-border);
+  stroke-width: 0.5;
+}
+
+.neighbour {
+  fill: var(--map-near);
+  stroke: var(--map-border);
+  stroke-width: 0.6;
+}
+
+.selected {
+  fill: var(--accent);
+  stroke: var(--accent);
+  stroke-width: 0.6;
+}
+
+.marker {
+  fill: none;
+  stroke: var(--accent);
+  stroke-width: 2;
+  vector-effect: non-scaling-stroke;
+}
+
+.toggle {
+  position: absolute;
+  right: 10px;
+  bottom: 10px;
+  min-height: 40px;
+  padding: 0 14px;
+  border: 0;
+  border-radius: 999px;
+  background: color-mix(in srgb, var(--surface) 92%, transparent);
+  box-shadow: var(--shadow);
+  font-size: 0.86rem;
+  font-weight: 500;
+  cursor: pointer;
+}
+
+.toggle[aria-pressed='true'] {
+  background: var(--accent);
+  color: var(--on-accent);
+}
+
+/* ---------- Country outline ---------- */
+
+.outline {
+  margin-bottom: 22px;
+}
+
+.outline svg {
+  display: block;
+  width: 100%;
+  height: auto;
+  max-height: 72vh;
+  background: var(--surface);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+}
+
+.outlineLoading {
+  aspect-ratio: 3 / 4;
+  max-height: 60vh;
+  border-radius: var(--radius);
+  background: var(--surface-2);
+  margin-bottom: 22px;
+}
+
+.countryShape {
+  fill: color-mix(in srgb, var(--accent) 12%, var(--surface));
+  stroke: color-mix(in srgb, var(--accent) 55%, var(--surface));
+  stroke-width: 1.5;
+  stroke-linejoin: round;
+}
+
+.islandRing {
+  fill: none;
+  stroke: color-mix(in srgb, var(--accent) 55%, var(--surface));
+  stroke-width: 1.5;
+}
+
+.city,
+.pin {
+  cursor: pointer;
+  outline: none;
+}
+
+.capital {
+  fill: var(--accent);
+  stroke: var(--surface);
+  stroke-width: 2;
+}
+
+.cityDot {
+  fill: var(--surface);
+  stroke: var(--accent);
+  stroke-width: 3.5;
+}
+
+.cityLabel,
+.capitalLabel {
+  font-family: var(--font-sans);
+  font-size: 19px;
+  fill: var(--text);
+  paint-order: stroke;
+  stroke: var(--surface);
+  stroke-width: 5px;
+  stroke-linejoin: round;
+}
+
+.capitalLabel {
+  font-weight: 600;
+}
+
+.leader {
+  stroke: color-mix(in srgb, var(--text) 45%, var(--surface));
+  stroke-width: 1.2;
+}
+
+.pinCircle {
+  fill: var(--accent);
+  stroke: var(--surface);
+  stroke-width: 2.5;
+}
+
+.pinSpot {
+  fill: var(--accent);
+}
+
+.pinNumber {
+  font-family: var(--font-sans);
+  font-size: 16px;
+  font-weight: 600;
+  fill: var(--on-accent);
+  pointer-events: none;
+}
+
+.hit {
+  fill: transparent;
+}
+
+.city:focus-visible .cityDot,
+.city:focus-visible .capital,
+.pin:focus-visible .pinCircle {
+  stroke: var(--text);
+}

@@ -21,6 +21,7 @@ const router = createHashRouter([
       { path: 'preview/:iso3', element: <Navigate to="../country/FIN" replace /> },
     ],
   },
+  ...(import.meta.env.DEV ? [{ path: '/dev/maps', lazy: async () => ({ Component: (await import('../dev/MapTest')).MapTest }) }] : []),
   { path: '*', element: <Navigate to="/" replace /> },
 ])
 

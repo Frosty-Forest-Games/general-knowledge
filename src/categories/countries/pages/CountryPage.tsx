@@ -6,6 +6,8 @@ import { Link, useParams } from 'react-router'
 import { useSetting } from '../../../app/settings'
 import { countryIndex, loadCountry, mediaUrl } from '../data'
 import type { Country, Media, Native } from '../schema'
+import { WorldMap } from '../../../maps/WorldMap'
+import { CountryOutline } from '../../../maps/CountryOutline'
 import styles from './CountryPage.module.css'
 
 const fmt = (n: number) => n.toLocaleString('en-GB')
@@ -40,6 +42,9 @@ export function CountryPage() {
       <header className={styles.glance}>
         <h1 className={styles.name}>{c.names.en}</h1>
         <p className={styles.alt}>{[...others.map((n) => n.script), c.names.ru].join(' · ')}</p>
+        <div className={styles.miniMap}>
+          <WorldMap iso3={c.iso3} mapBounds={c.mapBounds} compact label={`${c.names.en} on the world map`} />
+        </div>
         <p className={styles.hook}>{c.hook}</p>
         <dl className={styles.quick}>
           <Quick label="Capital" value={c.capital.name} />
@@ -173,7 +178,15 @@ const TOPICS: Topic[] = [
     id: 'map',
     label: 'Map',
     title: 'On the map',
-    render: (c) => <MapPlaceholder text={`World map with ${c.names.en} highlighted, and a “Show neighbours” view.`} />,
+    render: (c) => (
+      <WorldMap
+        iso3={c.iso3}
+        neighbours={c.borders}
+        mapBounds={c.mapBounds}
+        toggle
+        label={`${c.names.en} on the world map`}
+      />
+    ),
   },
   {
     id: 'cities',
@@ -181,9 +194,15 @@ const TOPICS: Topic[] = [
     title: 'Capital & biggest cities',
     render: (c) => (
       <>
-        <MapPlaceholder text={`Outline of ${c.names.en} with the capital ★ and the biggest cities.`} />
+        <CountryOutline
+          iso3={c.iso3}
+          mapBounds={c.mapBounds}
+          cities={[c.capital, ...c.largestCities].map(({ name, lat, lon }, i) => ({ name, lat, lon, capital: i === 0 }))}
+          onSelect={(i) => reveal(`city-${i}`)}
+          label={`Map of ${c.names.en} with its capital and biggest cities`}
+        />
         {[c.capital, ...c.largestCities].map((city, i) => (
-          <div key={city.name} className={styles.item}>
+          <div key={city.name} id={`city-${i}`} className={styles.item}>
             <Pictures media={city.media} />
             <h3>
               {i === 0 && <span className={styles.star}>★ </span>}
@@ -206,6 +225,9 @@ const TOPICS: Topic[] = [
     title: 'Borders',
     render: (c) => (
       <>
+        <div className={styles.bordersMap}>
+          <WorldMap iso3={c.iso3} neighbours={c.borders} mapBounds={c.mapBounds} initialZoom label={`${c.names.en} and its neighbours`} />
+        </div>
         <p>
           <span className={styles.muted}>Land: </span>
           <CountryLinks codes={c.borders} />
@@ -425,9 +447,15 @@ const TOPICS: Topic[] = [
     title: `10 wonders`,
     render: (c) => (
       <>
-        <MapPlaceholder text={`Outline of ${c.names.en} with the ${c.wonders.length} wonders as numbered pins.`} />
+        <CountryOutline
+          iso3={c.iso3}
+          mapBounds={c.mapBounds}
+          pins={c.wonders.map((w) => ({ n: w.rank, lat: w.lat, lon: w.lon, label: w.name }))}
+          onSelect={(i) => reveal(`wonder-${i + 1}`)}
+          label={`Map of the wonders of ${c.names.en}`}
+        />
         {c.wonders.map((w) => (
-          <div key={w.rank} className={styles.item}>
+          <div key={w.rank} id={`wonder-${w.rank}`} className={styles.item}>
             <Pictures media={w.media} />
             <h3>
               <span className={styles.rank}>{w.rank}</span>
@@ -562,16 +590,14 @@ function CountryLinks({ codes }: { codes: string[] }) {
   )
 }
 
-function MapPlaceholder({ text }: { text: string }) {
-  return (
-    <div className={styles.mapPlaceholder}>
-      <svg viewBox="0 0 24 24" aria-hidden>
-        <path d="M9 4 3 6.5v13.5l6-2.5 6 2.5 6-2.5V4l-6 2.5L9 4Zm0 0v13.5m6-11v13.5" />
-      </svg>
-      <p>{text}</p>
-      <small>Maps arrive in phase 3 (next)</small>
-    </div>
-  )
+/** Scroll to an item on the page and briefly highlight it. */
+function reveal(id: string) {
+  const el = document.getElementById(id)
+  if (!el) return
+  el.scrollIntoView({ behavior: 'smooth', block: 'start' })
+  el.classList.remove(styles.flash)
+  void el.offsetWidth
+  el.classList.add(styles.flash)
 }
 
 function Facts({ rows }: { rows: [string, string][] }) {

@@ -212,6 +212,8 @@ export const IndexEntry = z.object({
   ru: z.string(),
   native: z.string(),
   region: z.enum(REGIONS),
+  lat: z.number(), // a central point, for markers on maps
+  lon: z.number(),
   status: z.enum(['un', 'observer', 'partial']),
   hasData: z.boolean(),
 })

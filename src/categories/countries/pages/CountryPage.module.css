@@ -36,6 +36,35 @@
   color: var(--text-muted);
 }
 
+.miniMap {
+  margin-top: 16px;
+}
+
+.bordersMap {
+  margin-bottom: 14px;
+}
+
+.flash {
+  animation: flash 1.6s var(--ease);
+}
+
+@keyframes flash {
+  0%,
+  40% {
+    background: var(--accent-soft);
+    box-shadow: 0 0 0 10px var(--accent-soft);
+  }
+  100% {
+    background: transparent;
+    box-shadow: 0 0 0 10px transparent;
+  }
+}
+
+.item {
+  scroll-margin-top: calc(var(--safe-top) + 52px + 66px);
+  border-radius: 6px;
+}
+
 .hook {
   font-family: var(--font-serif);
   font-style: italic;
@@ -307,36 +336,6 @@
 .link {
   color: var(--accent);
   font-weight: 500;
-}
-
-.mapPlaceholder {
-  display: grid;
-  justify-items: center;
-  text-align: center;
-  gap: 6px;
-  padding: 26px 20px;
-  margin-bottom: 22px;
-  border: 1px dashed var(--line);
-  border-radius: var(--radius);
-  color: var(--text-muted);
-}
-
-.mapPlaceholder svg {
-  width: 34px;
-  height: 34px;
-  fill: none;
-  stroke: var(--accent);
-  stroke-width: 1.5;
-  stroke-linejoin: round;
-}
-
-.mapPlaceholder p {
-  font-size: 0.95rem;
-  max-width: 30ch;
-}
-
-.mapPlaceholder small {
-  font-size: 0.78rem;
 }
 
 /* ---------- Pictures ---------- */

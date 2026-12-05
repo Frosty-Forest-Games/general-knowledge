@@ -74,6 +74,8 @@ for (const [code, region] of regionOf) {
     ru: full?.names.ru ?? c.translations?.rus?.common ?? c.name.common,
     native: full?.names.native[0].script ?? nativeNames[0]?.common ?? c.name.common,
     region,
+    lat: c.latlng[0],
+    lon: c.latlng[1],
     status: PARTIAL.has(code) ? 'partial' : OBSERVERS.has(code) ? 'observer' : 'un',
     hasData: full !== null,
   })

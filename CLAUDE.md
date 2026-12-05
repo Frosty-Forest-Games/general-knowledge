@@ -25,6 +25,12 @@ Finding pictures: Wikidata's main image (P18) for an item is usually a good, fre
 - Routing uses hash URLs (`#/countries/read`) so reloads work on GitHub Pages.
 - Country page: `#/countries/country/{ISO3}`. Two layouts the owner can switch between (remembered on the device): one long page with a sticky jump bar, or tabs showing one topic at a time. This replaces the spec's accordion for layer 2.
 
+## Maps (src/maps/)
+
+- Natural Earth via `world-atlas`: 110m for the world view, 50m for zoomed views; `src/maps/small-10m.json` holds detailed outlines for the 50 smallest countries (made by `node scripts/build-maps.ts`; broken shapes are replaced from `scripts/map-overrides/*.json`, e.g. the Vatican from OpenStreetMap).
+- `mainPart()` drops far-away territories automatically (French Guiana). Where that guesses wrong, set `mapBounds` in the country file. Known: the USA needs `mapBounds` to include Alaska and drop Hawaii.
+- `#/dev/maps` (dev server only) shows awkward countries side by side for checking.
+
 ## Owner's content rules (override the spec)
 
 - Under the country name: original-language name(s) first, then Russian. Never repeat the English name (skip a native name spelled like the English one).
