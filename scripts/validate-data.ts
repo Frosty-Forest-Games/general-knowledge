@@ -1,0 +1,119 @@
+// Checks every country file. Run: node scripts/validate-data.ts
+// Errors (✗) must be fixed; warnings (!) are worth a look.
+import { readFileSync, readdirSync, existsSync } from 'node:fs'
+import { Country, IndexEntry, FREE_LICENSES, PUBLIC_DOMAIN } from '../src/categories/countries/schema.ts'
+
+const DATA_DIR = new URL('../src/categories/countries/data/', import.meta.url)
+const MEDIA_DIR = new URL('../public/media/countries/', import.meta.url)
+
+const index = IndexEntry.array().parse(JSON.parse(readFileSync(new URL('index.json', DATA_DIR), 'utf8')))
+const known = new Set(index.map((e) => e.iso3))
+const files = readdirSync(DATA_DIR).filter((f) => /^[A-Z]{3}\.json$/.test(f))
+
+let errors = 0
+let warnings = 0
+const err = (iso: string, msg: string) => (errors++, console.log(`  ✗ ${iso}: ${msg}`))
+const warn = (iso: string, msg: string) => (warnings++, console.log(`  ! ${iso}: ${msg}`))
+const words = (s: string) => s.split(/\s+/).filter(Boolean).length
+
+const countries = new Map<string, Country>()
+for (const f of files) {
+  const iso = f.slice(0, 3)
+  const raw = JSON.parse(readFileSync(new URL(f, DATA_DIR), 'utf8'))
+  const parsed = Country.safeParse(raw)
+  if (!parsed.success) {
+    for (const issue of parsed.error.issues) err(iso, `${issue.path.join('.') || '(file)'} — ${issue.message}`)
+    continue
+  }
+  countries.set(iso, parsed.data)
+}
+
+for (const [iso, c] of countries) {
+  if (c.iso3 !== iso) err(iso, `file name doesn't match iso3 "${c.iso3}"`)
+  const entry = index.find((e) => e.iso3 === iso)
+  if (!entry) err(iso, 'not in index.json')
+  else {
+    if (!entry.hasData) warn(iso, 'index.json says hasData: false — run node scripts/build-index.ts')
+    if (entry.region !== c.region) err(iso, `region "${c.region}" differs from index.json "${entry.region}"`)
+  }
+
+  // Borders point back to each other.
+  for (const b of [...c.borders, ...c.seaNeighbours]) if (!known.has(b)) err(iso, `unknown neighbour code ${b}`)
+  for (const b of c.borders) {
+    const other = countries.get(b)
+    if (other && !other.borders.includes(iso)) err(iso, `borders ${b}, but ${b} doesn't border ${iso}`)
+  }
+  for (const b of c.seaNeighbours) {
+    const other = countries.get(b)
+    if (other && !other.seaNeighbours.includes(iso)) warn(iso, `sea neighbour ${b} doesn't list ${iso} back`)
+  }
+
+  // Cities.
+  for (const city of [c.capital, ...c.largestCities]) {
+    if (!city.lat && !city.lon) err(iso, `city ${city.name} has no coordinates`)
+    if (words(city.about) > 120) warn(iso, `city ${city.name}: "about" is ${words(city.about)} words (max ~120)`)
+    if (!city.media.length) warn(iso, `city ${city.name} has no photo`)
+  }
+  if (c.largestCities.some((x) => x.name === c.capital.name)) err(iso, 'capital is repeated in largestCities')
+
+  // Pronunciation: stress must be marked.
+  for (const n of c.names.native) {
+    if (!/[A-Z]{2,}|^[A-Z][a-z]*$/.test(n.simpleEn) || n.simpleEn === n.simpleEn.toLowerCase())
+      err(iso, `${n.lang}: simpleEn "${n.simpleEn}" has no CAPS stressed syllable`)
+    if (!n.simpleRu.includes('́')) err(iso, `${n.lang}: simpleRu "${n.simpleRu}" has no stress mark (́)`)
+    if (!n.ipa.includes('ˈ') && n.ipa.split(/[.\s]/).length > 1) warn(iso, `${n.lang}: IPA "${n.ipa}" has no stress mark`)
+  }
+
+  // Numbers.
+  const religionTotal = c.religion.reduce((s, r) => s + r.percent, 0)
+  if (religionTotal > 100.5 || religionTotal < 90) warn(iso, `religion adds up to ${religionTotal}%`)
+  if (c.population.year < 2020) warn(iso, `population figure is from ${c.population.year}`)
+
+  // Wonders.
+  c.wonders.forEach((w, i) => {
+    if (w.rank !== i + 1) err(iso, `wonder "${w.name}" has rank ${w.rank}, expected ${i + 1}`)
+    if (!w.natural && !w.built) warn(iso, `wonder "${w.name}" is man-made but has no "built"`)
+    if (w.natural && !w.keyFact) warn(iso, `wonder "${w.name}" is natural but has no keyFact`)
+    if (w.unesco.listed && !w.unesco.year) err(iso, `wonder "${w.name}" is UNESCO-listed without a year`)
+    if (words(w.about) > 120) warn(iso, `wonder "${w.name}": "about" is ${words(w.about)} words`)
+    if (!w.media.length) warn(iso, `wonder "${w.name}" has no photo`)
+  })
+
+  // People.
+  for (const [group, list] of Object.entries(c.people)) {
+    if (list.length !== 3) warn(iso, `${group}: ${list.length} people (expected 3)`)
+    for (const p of list) {
+      if (words(p.about) > 120) warn(iso, `${p.name}: "about" is ${words(p.about)} words`)
+      if (!p.portrait) warn(iso, `${p.name} has no portrait (initials will be shown)`)
+    }
+  }
+
+  // Media: downloaded, licensed, and public domain where required.
+  const check = (m: any, where: string, mustBePD = false) => {
+    if (!m) return
+    if (!m.file) return err(iso, `${where}: not downloaded yet — run node scripts/fetch-media.ts ${iso}`)
+    if (!existsSync(new URL(m.file, MEDIA_DIR))) err(iso, `${where}: file missing (${m.file})`)
+    if (m.commons === null) return // supplied by the owner for personal use
+    if (!m.license || !m.source) return err(iso, `${where}: no licence or source`)
+    if (/^https?:\/\//.test(m.author ?? '')) warn(iso, `${where}: author is a web address — write the real name by hand`)
+    if (!FREE_LICENSES.test(m.license)) err(iso, `${where}: licence "${m.license}" is not a free licence`)
+    else if (mustBePD && !PUBLIC_DOMAIN.test(m.license)) err(iso, `${where}: must be public domain, is "${m.license}"`)
+  }
+  check(c.coatOfArms.image, 'coat of arms')
+  check(c.anthem.audio, 'anthem audio', true)
+  c.currency.media.forEach((m, i) => check(m, `currency media ${i + 1}`))
+  for (const city of [c.capital, ...c.largestCities]) city.media.forEach((m) => check(m, `city ${city.name}`))
+  for (const [group, list] of Object.entries(c.people))
+    for (const p of list) {
+      check(p.portrait, `${p.name} portrait`)
+      p.media.forEach((m) => check(m, `${p.name}: ${m.title ?? 'media'}`, group === 'artists' || m.type === 'audio'))
+    }
+  c.wonders.forEach((w) => w.media.forEach((m) => check(m, `wonder ${w.name}`)))
+  const n = c.nature
+  for (const [k, item] of Object.entries({ highestPeak: n.highestPeak, longestRiver: n.longestRiver, largestLake: n.largestLake }))
+    check(item?.image, `nature ${k}`)
+  check(c.extras.nationalDish.image, 'national dish')
+}
+
+console.log(`\nChecked ${countries.size} of ${index.length} countries: ${errors} errors, ${warnings} warnings.`)
+if (errors) process.exit(1)

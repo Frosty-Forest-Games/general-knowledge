@@ -33,6 +33,7 @@ export default defineConfig({
       workbox: {
         // Offline: the app itself, its data, maps and flags are stored on install.
         globPatterns: ['**/*.{js,css,html,svg,png,ico,woff2,json}'],
+        globIgnores: ['media/**'],
         // Photos and other pictures are saved the first time they are viewed.
         runtimeCaching: [
           {

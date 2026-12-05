@@ -7,22 +7,29 @@
     "dev": "vite",
     "build": "tsc -b && vite build",
     "preview": "vite preview",
-    "icons": "pwa-assets-generator"
+    "icons": "pwa-assets-generator",
+    "data:index": "node scripts/build-index.ts",
+    "data:media": "node scripts/fetch-media.ts",
+    "data:check": "node scripts/validate-data.ts"
   },
   "dependencies": {
     "@fontsource-variable/inter": "^5.3.0",
     "@fontsource-variable/literata": "^5.3.0",
     "react": "^19.3.1",
     "react-dom": "^19.3.1",
-    "react-router": "^8.5.3"
+    "react-router": "^8.5.3",
+    "zod": "^4.6.7"
   },
   "devDependencies": {
+    "@types/node": "^26.6.11",
     "@types/react": "^19.3.3",
     "@types/react-dom": "^19.3.0",
     "@vite-pwa/assets-generator": "^2.0.0",
     "@vitejs/plugin-react": "^6.3.1",
+    "sharp": "^0.35.6",
     "typescript": "^7.0.2",
     "vite": "^8.4.1",
-    "vite-plugin-pwa": "^2.0.0"
+    "vite-plugin-pwa": "^2.0.0",
+    "world-countries": "^5.1.0"
   }
 }

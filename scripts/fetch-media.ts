@@ -1,0 +1,161 @@
+// Downloads every picture referenced in the country files and records its licence.
+// Run: node scripts/fetch-media.ts [ISO3 ...]
+//
+// In a data file, a picture is written by hand as just { "commons": "File:Name.jpg" }.
+// This script looks the file up on Wikimedia Commons, saves a large WebP and a small
+// thumbnail into public/media/countries/{ISO3}/, and fills in file, thumb, width, height,
+// license, licenseUrl, author and source. Files that are already downloaded are skipped.
+// SVGs (coats of arms) are saved as they are.
+import { readFileSync, writeFileSync, existsSync, mkdirSync, readdirSync } from 'node:fs'
+import { createHash } from 'node:crypto'
+import sharp from 'sharp'
+
+const DATA_DIR = new URL('../src/categories/countries/data/', import.meta.url)
+const MEDIA_DIR = new URL('../public/media/countries/', import.meta.url)
+const UA = 'GeneralKnowledgeApp/0.1 (personal non-commercial learning app; media fetcher)'
+
+const LARGE = 1280 // longest side of the full-screen version
+const THUMB = 400 // longest side of the list/row version
+const PORTRAIT = 640
+
+const only = process.argv.slice(2).map((s) => s.toUpperCase())
+const files = readdirSync(DATA_DIR).filter((f) => /^[A-Z]{3}\.json$/.test(f) && (!only.length || only.includes(f.slice(0, 3))))
+
+const sleep = (ms: number) => new Promise((r) => setTimeout(r, ms))
+
+/** Wait longer after each refusal; Wikimedia limits how fast automated tools may ask. */
+const backoff = (res: Response, attempt: number) =>
+  Math.max(Number(res.headers.get('retry-after') ?? 0) * 1000, 5000 * 2 ** attempt)
+
+async function getJson(url: string) {
+  for (let attempt = 0; ; attempt++) {
+    const res = await fetch(url, { headers: { 'User-Agent': UA } })
+    if (res.ok) return res.json()
+    if (attempt >= 6) throw new Error(`${res.status} for ${url}`)
+    await sleep(backoff(res, attempt))
+  }
+}
+
+async function getBytes(url: string) {
+  for (let attempt = 0; ; attempt++) {
+    const res = await fetch(url, { headers: { 'User-Agent': UA } })
+    if (res.ok) return Buffer.from(await res.arrayBuffer())
+    if (attempt >= 6) throw new Error(`${res.status} for ${url}`)
+    await sleep(backoff(res, attempt))
+  }
+}
+
+const stripHtml = (s = '') =>
+  s
+    .replace(/<[^>]*>/g, '')
+    .replace(/&amp;/g, '&')
+    .replace(/&quot;/g, '"')
+    .replace(/&#0?39;/g, "'")
+    .replace(/&nbsp;/g, ' ')
+    .replace(/\s+/g, ' ')
+    .trim()
+
+function slug(commons: string) {
+  const base = commons
+    .replace(/^File:/, '')
+    .replace(/\.[a-z0-9]+$/i, '')
+    .normalize('NFKD')
+    .replace(/[̀-ͯ]/g, '')
+    .toLowerCase()
+    .replace(/[^a-z0-9]+/g, '-')
+    .replace(/^-|-$/g, '')
+    .slice(0, 50)
+  const hash = createHash('sha1').update(commons).digest('hex').slice(0, 6)
+  return `${base || 'file'}-${hash}`
+}
+
+/** Walk any JSON value and yield every media object (has a `commons` key) with its path. */
+function* mediaObjects(node: any, path: string[] = []): Generator<{ m: any; path: string[] }> {
+  if (Array.isArray(node)) {
+    for (let i = 0; i < node.length; i++) yield* mediaObjects(node[i], [...path, String(i)])
+  } else if (node && typeof node === 'object') {
+    if ('commons' in node) yield { m: node, path }
+    else for (const [k, v] of Object.entries(node)) yield* mediaObjects(v, [...path, k])
+  }
+}
+
+async function fetchOne(iso3: string, m: any, path: string[]) {
+  const title = m.commons.startsWith('File:') ? m.commons : `File:${m.commons}`
+  const isPortrait = path.includes('portrait')
+  const longest = isPortrait ? PORTRAIT : LARGE
+  const api =
+    'https://commons.wikimedia.org/w/api.php?action=query&format=json&prop=imageinfo' +
+    '&iiprop=url|size|mime|extmetadata&iiurlwidth=1920&titles=' +
+    encodeURIComponent(title)
+  const page: any = Object.values((await getJson(api)).query.pages)[0]
+  if (!page.imageinfo) throw new Error(`Not found on Commons: ${title}`)
+  const info = page.imageinfo[0]
+  const meta = info.extmetadata ?? {}
+
+  const dir = new URL(`${iso3}/`, MEDIA_DIR)
+  mkdirSync(dir, { recursive: true })
+  const name = slug(title)
+
+  if (info.mime === 'image/svg+xml') {
+    const svg = await getBytes(info.url)
+    writeFileSync(new URL(`${name}.svg`, dir), svg)
+    m.file = `${iso3}/${name}.svg`
+    m.thumb = m.file
+  } else if (info.mime.startsWith('audio/') || info.mime === 'application/ogg') {
+    const ext = new URL(info.url).pathname.split('.').pop()
+    writeFileSync(new URL(`${name}.${ext}`, dir), await getBytes(info.url))
+    m.type = 'audio'
+    m.file = `${iso3}/${name}.${ext}`
+  } else {
+    const src = await getBytes(info.thumburl && info.width > 1920 ? info.thumburl : info.url)
+    const img = sharp(src, { failOn: 'none' }).rotate()
+    const large = await img
+      .clone()
+      .resize(longest, longest, { fit: 'inside', withoutEnlargement: true })
+      .webp({ quality: 70, effort: 6 })
+      .toBuffer({ resolveWithObject: true })
+    const thumb = await img
+      .clone()
+      .resize(THUMB, THUMB, { fit: 'inside', withoutEnlargement: true })
+      .webp({ quality: 66, effort: 6 })
+      .toBuffer()
+    writeFileSync(new URL(`${name}.webp`, dir), large.data)
+    writeFileSync(new URL(`${name}-thumb.webp`, dir), thumb)
+    m.file = `${iso3}/${name}.webp`
+    m.thumb = `${iso3}/${name}-thumb.webp`
+    m.width = large.info.width
+    m.height = large.info.height
+  }
+
+  m.commons = title
+  m.license = stripHtml(meta.LicenseShortName?.value) || 'Unknown'
+  m.licenseUrl = meta.LicenseUrl?.value ?? undefined
+  // A hand-written author wins (Commons sometimes only has a URL here).
+  const found = stripHtml(meta.Artist?.value) || stripHtml(meta.Credit?.value)
+  m.author ||= found && !/^https?:\/\//.test(found) ? found : 'Unknown (see source)'
+  m.source = info.descriptionurl
+}
+
+let fetched = 0
+let failed = 0
+for (const f of files) {
+  const iso3 = f.slice(0, 3)
+  const url = new URL(f, DATA_DIR)
+  const data = JSON.parse(readFileSync(url, 'utf8'))
+  for (const { m, path } of mediaObjects(data)) {
+    if (!m.commons) continue // supplied by the owner
+    if (m.file && existsSync(new URL(m.file, MEDIA_DIR))) continue
+    try {
+      await fetchOne(iso3, m, path)
+      fetched++
+      console.log(`✓ ${iso3} ${path.join('.')} — ${m.license}`)
+      writeFileSync(url, JSON.stringify(data, null, 2) + '\n') // save progress as we go
+      await sleep(1000)
+    } catch (e) {
+      failed++
+      console.error(`✗ ${iso3} ${path.join('.')} — ${(e as Error).message}`)
+    }
+  }
+}
+console.log(`\nDownloaded ${fetched}, failed ${failed}.`)
+if (failed) process.exit(1)

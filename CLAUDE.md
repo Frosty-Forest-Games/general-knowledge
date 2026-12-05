@@ -6,6 +6,16 @@ The full build spec is [dev/General-Knowledge-App-Spec.md](dev/General-Knowledge
 - Live app: https://frosty-forest-games.github.io/general-knowledge/ (each push to `main` deploys via `.github/workflows/deploy.yml`).
 - Commands: `npm run dev` (local), `npm run build`, `npm run icons` (regenerate icons from `public/icon.svg`).
 
+## Country data workflow
+
+1. Write `src/categories/countries/data/{ISO3}.json` following `src/categories/countries/schema.ts` (the single source of truth for the format). For each picture write only `{ "commons": "File:…" }` (+ `title`/`year` for artworks).
+2. `npm run data:media -- ISO3`: downloads pictures from Wikimedia Commons into `public/media/countries/{ISO3}/` (1280px WebP + 400px thumb) and fills in licence, author and source. Hand-written `author` is kept.
+3. `npm run data:index`: rebuilds `data/index.json` (all 197 countries; regions are assigned in `scripts/build-index.ts`).
+4. `npm run data:check`: the validator. Must report 0 errors.
+5. Look at every downloaded picture before publishing, and add uncertain facts to `CONTENT-NOTES.md`.
+
+Finding pictures: Wikidata's main image (P18) for an item is usually a good, free choice; check its licence. Wikimedia rate-limits requests, so keep a pause between calls. A country's pictures are ~5 MB; GitHub Pages allows 1 GB per site, so watch the total during Phase 8.
+
 ## Decisions made with the owner
 
 - Hosting: GitHub Pages; the repo was made public for this.
@@ -13,3 +23,4 @@ The full build spec is [dev/General-Knowledge-App-Spec.md](dev/General-Knowledge
 - Pictures: the owner can supply images (e.g. banknotes) when no free-licence one exists. The app is personal and non-commercial.
 - Fonts: Inter (interface) + Literata (headings); Literata was chosen over Newsreader because it has Cyrillic for Russian names.
 - Routing uses hash URLs (`#/countries/read`) so reloads work on GitHub Pages.
+- `#/countries/preview/{ISO3}` is a temporary data-review screen for Phase 2; remove it when the real country page exists (Phase 4).

@@ -1,0 +1,202 @@
+// The shape of one country's data file (data/{ISO3}.json).
+// The validator (scripts/validate-data.ts) checks every file against this, and the
+// app's TypeScript types are derived from it, so this file is the single source of truth.
+import { z } from 'zod'
+
+export const REGIONS = [
+  'Northern Europe',
+  'Western Europe',
+  'Southern Europe',
+  'Eastern Europe',
+  'Caucasus',
+  'Central Asia',
+  'Middle East',
+  'South Asia',
+  'East Asia',
+  'Southeast Asia',
+  'Oceania',
+  'North Africa',
+  'West Africa',
+  'Central Africa',
+  'East Africa',
+  'Southern Africa',
+  'North America',
+  'Central America & Caribbean',
+  'South America',
+] as const
+
+export const CONTINENTS = ['Europe', 'Asia', 'Africa', 'North America', 'South America', 'Oceania'] as const
+
+/** Licences we accept. Paintings, portraits of the dead and music must be public domain. */
+export const FREE_LICENSES = /^(Public domain|PD|CC0|CC BY(-SA)? \d\.\d|CC BY(-SA)? \d\.\d [A-Za-z]+|CC BY(-SA)?)/i
+export const PUBLIC_DOMAIN = /^(Public domain|PD|CC0)/i
+
+/**
+ * A picture (or sound) stored in the project.
+ * Only `commons` (+ optional title/year) is written by hand; scripts/fetch-media.ts
+ * downloads the file and fills in file, license, author, source, width and height
+ * from Wikimedia Commons. `commons: null` means the owner supplied the file themselves.
+ */
+export const Media = z.object({
+  type: z.enum(['image', 'audio']).optional(), // default: image
+  commons: z.string().nullable(),
+  title: z.string().optional(),
+  year: z.union([z.number(), z.string()]).optional(),
+  file: z.string().optional(), // path under public/media/countries/
+  thumb: z.string().optional(), // small version for lists and rows
+  width: z.number().optional(),
+  height: z.number().optional(),
+  license: z.string().optional(),
+  licenseUrl: z.string().optional(),
+  author: z.string().optional(),
+  source: z.string().optional(),
+})
+
+const Pronunciation = z.object({
+  lang: z.string(), // ISO 639-1 code, e.g. "fi"
+  language: z.string(), // "Finnish"
+  script: z.string(), // the name in its own script
+  latin: z.string(), // Latin transliteration (same as script for Latin alphabets)
+  ipa: z.string(),
+  simpleEn: z.string(), // stressed syllable in CAPS: "SWOH-mee"
+  simpleRu: z.string(), // stress marked with an acute accent: "СУ́О-ми"
+  audioFile: z.string().nullable(),
+})
+
+const City = z.object({
+  name: z.string(),
+  nativeName: z.string(),
+  lat: z.number(),
+  lon: z.number(),
+  population: z.number(),
+  year: z.number(),
+  location: z.string(),
+  about: z.string(),
+  founded: z.string().optional(),
+  media: z.array(Media),
+})
+
+const Person = z.object({
+  name: z.string(),
+  nativeName: z.string().optional(),
+  years: z.string(),
+  knownFor: z.string(),
+  about: z.string(),
+  portrait: Media.nullable(),
+  works: z.array(z.object({ title: z.string(), year: z.union([z.number(), z.string()]).optional() })),
+  media: z.array(Media),
+})
+
+export const WONDER_TYPES = ['castle', 'religious', 'monument', 'ancient', 'oldtown', 'mountain', 'water', 'nature'] as const
+
+const Wonder = z.object({
+  rank: z.number(),
+  name: z.string(),
+  nativeName: z.string(),
+  type: z.enum(WONDER_TYPES),
+  natural: z.boolean(),
+  lat: z.number(),
+  lon: z.number(),
+  location: z.string(),
+  about: z.string(),
+  built: z.string().nullable(),
+  builtBy: z.string().nullable(),
+  keyFact: z.string().nullable(),
+  unesco: z.object({ listed: z.boolean(), year: z.number().nullable() }),
+  media: z.array(Media),
+})
+
+const NatureItem = z.object({
+  name: z.string(),
+  nativeName: z.string().optional(),
+  fact: z.string(), // "1,324 m", "550 km", "4,400 km²"
+  note: z.string().optional(),
+  image: Media.nullable(),
+})
+
+export const Country = z.object({
+  iso2: z.string().length(2),
+  iso3: z.string().length(3),
+  numericCode: z.string().length(3),
+  names: z.object({
+    en: z.string(),
+    official: z.string().optional(),
+    ru: z.string(),
+    native: z.array(Pronunciation).min(1),
+  }),
+  region: z.enum(REGIONS),
+  continent: z.enum(CONTINENTS),
+  hook: z.string(),
+  capital: City,
+  largestCities: z.array(City),
+  population: z.object({ value: z.number(), year: z.number(), source: z.string() }),
+  areaKm2: z.number(),
+  borders: z.array(z.string().length(3)),
+  seaNeighbours: z.array(z.string().length(3)),
+  timeline: z.array(z.object({ date: z.string(), event: z.string() })).min(2).max(5),
+  nationalDay: z.string(),
+  flag: z.object({ meaning: z.string(), adopted: z.string().optional() }),
+  coatOfArms: z.object({ meaning: z.string(), image: Media.nullable() }),
+  anthem: z.object({ native: z.string(), en: z.string(), note: z.string().optional(), audio: Media.nullable() }),
+  currency: z.object({
+    name: z.string(),
+    nativeName: z.string(),
+    code: z.string().length(3),
+    symbol: z.string(),
+    subunit: z.string(),
+    notesFeature: z.string().nullable(),
+    media: z.array(Media),
+  }),
+  languages: z.array(z.string()).min(1),
+  timeZones: z.array(z.string()).min(1),
+  callingCode: z.string(),
+  tld: z.string(),
+  drivingSide: z.enum(['left', 'right']),
+  exports: z.array(z.object({ item: z.string(), icon: z.string() })).min(3).max(5),
+  economySummary: z.string(),
+  religion: z.array(z.object({ name: z.string(), percent: z.number() })).min(1),
+  religionYear: z.number(),
+  ethnicGroups: z.array(z.string()).min(1).max(3),
+  nature: z.object({
+    highestPeak: NatureItem,
+    longestRiver: NatureItem,
+    largestLake: NatureItem.nullable(),
+    climate: z.string(),
+  }),
+  people: z.object({
+    artists: z.array(Person),
+    writers: z.array(Person),
+    composers: z.array(Person),
+    historical: z.array(Person),
+  }),
+  wonders: z.array(Wonder).max(10),
+  extras: z.object({
+    nationalDish: z.object({ name: z.string(), nativeName: z.string(), about: z.string(), image: Media.nullable() }),
+    sport: z.string(),
+    contribution: z.string(),
+  }),
+  /** Map override so overseas territories don't wreck the zoom: [[west, south], [east, north]]. */
+  mapBounds: z
+    .tuple([z.tuple([z.number(), z.number()]), z.tuple([z.number(), z.number()])])
+    .optional(),
+  /** Where facts came from, for the accuracy check. */
+  sources: z.array(z.string()),
+})
+
+export type Country = z.infer<typeof Country>
+export type Media = z.infer<typeof Media>
+export type Region = (typeof REGIONS)[number]
+
+/** One row of data/index.json: enough to draw lists, search and maps without loading every file. */
+export const IndexEntry = z.object({
+  iso3: z.string().length(3),
+  iso2: z.string().length(2),
+  numericCode: z.string(),
+  en: z.string(),
+  ru: z.string(),
+  native: z.string(),
+  region: z.enum(REGIONS),
+  status: z.enum(['un', 'observer', 'partial']),
+  hasData: z.boolean(),
+})
+export type IndexEntry = z.infer<typeof IndexEntry>
