@@ -54,6 +54,7 @@ const stripHtml = (s = '') =>
     .replace(/&nbsp;/g, ' ')
     .replace(/\s+/g, ' ')
     .trim()
+    .replace(/^(.+?)\s*\1$/, '$1') // Commons sometimes repeats it: "Unknown authorUnknown author"
 
 function slug(commons: string) {
   const base = commons

@@ -32,8 +32,9 @@ export function placeLabels(
   size: number,
   obstacles: Box[] = [],
 ): Placed[] {
-  const taken: Box[] = [...obstacles, ...points.map((p) => ({ x: p.x - p.r, y: p.y - p.r, w: p.r * 2, h: p.r * 2 }))]
-  return points.map((p) => {
+  const taken: Box[] = [...obstacles]
+  const markers: Box[] = points.map((p) => ({ x: p.x - p.r, y: p.y - p.r, w: p.r * 2, h: p.r * 2 }))
+  return points.map((p, i) => {
     const w = textWidth(p.text, size)
     const h = size * 1.1
     let best: Placed | null = null
@@ -47,6 +48,8 @@ export function placeLabels(
         const box = { x: bx, y: by, w, h }
         if (box.x < 2 || box.y < 2 || box.x + w > frame.w - 2 || box.y + h > frame.h - 2) continue
         if (taken.some((t) => overlaps(t, box))) continue
+        // Keep well clear of other places' markers, so a name can't be read as theirs.
+        if (markers.some((m, j) => overlaps(m, box, j === i ? 3 : 14))) continue
         const far = dist > p.r + 10
         best = {
           x: ax,

@@ -229,13 +229,21 @@ const TOPICS: Topic[] = [
           <WorldMap iso3={c.iso3} neighbours={c.borders} mapBounds={c.mapBounds} initialZoom label={`${c.names.en} and its neighbours`} />
         </div>
         <p>
-          <span className={styles.muted}>Land: </span>
-          <CountryLinks codes={c.borders} />
+          {c.borders.length ? (
+            <>
+              <span className={styles.muted}>Land: </span>
+              <CountryLinks codes={c.borders} />
+            </>
+          ) : (
+            <span className={styles.muted}>No land borders – an island country</span>
+          )}
         </p>
-        <p>
-          <span className={styles.muted}>Sea: </span>
-          {c.seaNeighbours.length ? <CountryLinks codes={c.seaNeighbours} /> : 'none'}
-        </p>
+        {c.seaNeighbours.length > 0 && (
+          <p>
+            <span className={styles.muted}>Across the sea: </span>
+            <CountryLinks codes={c.seaNeighbours} />
+          </p>
+        )}
       </>
     ),
   },
@@ -540,15 +548,35 @@ function Quick({ label, value, note }: { label: string; value: string; note?: st
 
 /** The original-language name (only if spelled differently from the English), then its sounds. */
 function NativeLine({ n, en }: { n: Native; en: string }) {
-  const same = n.text === en
+  const same = alike(n.text, en, 0)
+  // Owner's rule: never repeat the English name, so a transliteration that is only a
+  // spelling variant of it (Tōkyō, Davit Kakabadze) is left out.
+  const showLatin = n.latin && !alike(n.latin, en, 2)
   return (
     <p className={styles.native}>
       {!same && <span className={styles.nativeText}>{n.text}</span>}
-      {!same && n.latin && <span className={styles.muted}> ({n.latin})</span>}
+      {!same && showLatin && <span className={styles.muted}> ({n.latin})</span>}
       {!same && ' · '}
       <Sounds n={n} />
     </p>
   )
+}
+
+/** Same word, ignoring case, accents, punctuation and up to `typos` letter differences. */
+function alike(a: string, b: string, typos: number) {
+  const norm = (s: string) => s.normalize('NFD').replace(/[^\p{L}\p{N}]/gu, '').toLowerCase()
+  const x = norm(a)
+  const y = norm(b)
+  if (x === y) return true
+  if (!typos || Math.abs(x.length - y.length) > typos) return false
+  // Edit distance, small strings only.
+  let prev = Array.from({ length: y.length + 1 }, (_, j) => j)
+  for (let i = 1; i <= x.length; i++) {
+    const cur = [i]
+    for (let j = 1; j <= y.length; j++) cur[j] = Math.min(prev[j] + 1, cur[j - 1] + 1, prev[j - 1] + (x[i - 1] === y[j - 1] ? 0 : 1))
+    prev = cur
+  }
+  return prev[y.length] <= typos
 }
 
 function Phonetics({ n }: { n: Native }) {

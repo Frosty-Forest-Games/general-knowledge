@@ -110,6 +110,8 @@ for (const [iso, c] of countries) {
     if (m.commons === null) return // supplied by the owner for personal use
     if (!m.license || !m.source) return err(iso, `${where}: no licence or source`)
     if (/^https?:\/\//.test(m.author ?? '')) warn(iso, `${where}: author is a web address — write the real name by hand`)
+    else if ((m.author ?? '').length > 80 || /^(.+?)\s*\1$/.test(m.author ?? ''))
+      warn(iso, `${where}: author looks messy ("${(m.author ?? '').slice(0, 40)}…") — write the real name by hand`)
     if (!FREE_LICENSES.test(m.license)) err(iso, `${where}: licence "${m.license}" is not a free licence`)
     else if (mustBePD && !PUBLIC_DOMAIN.test(m.license)) err(iso, `${where}: must be public domain, is "${m.license}"`)
   }

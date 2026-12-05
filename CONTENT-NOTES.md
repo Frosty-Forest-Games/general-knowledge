@@ -20,3 +20,35 @@ Things worth a second look, collected after each batch (spec section 10).
 - **Film directors:** Aki Kaurismäki, Edvin Laine and Pirjo Honkasalo, following the spec's advice to include women where possible. Renny Harlin (Die Hard 2, Cliffhanger) is better known abroad and would be the obvious swap.
 - **Dishes:** Karelian pasty, salmon soup and sautéed reindeer. Rye bread (ruisleipä) was voted Finland's national food in 2017 and is an alternative.
 - **Phonetics:** Finnish stress is always on the first syllable. Swedish-speaking names (Schjerfbeck, Jansson) follow Finland-Swedish pronunciation. For Sibelius, the usual Finnish pronunciation stresses the second syllable (si-BAY-lee-oos).
+
+## Georgia (Phase 2 sample)
+
+- **Population:** 3,929,581 from the 2024 census (Geostat, final results published June 2026). It doesn't include Abkhazia and South Ossetia, which Georgia doesn't control. The area (69,700 km²) does include them.
+- **Cities:** Tbilisi (1,331,485) and Batumi (235,668) come from Geostat's census report. Kutaisi (160,971) and Rustavi (132,047) are the 2024 census figures as given on Wikidata; the Geostat summary only gives their growth rates.
+- **Continent:** set to Asia, following the UN's grouping. Georgia is often counted as European (Council of Europe, EU candidate). The app's own region is "Caucasus" either way.
+- **Phonetics:** Georgian stress is weak and usually falls on the first syllable. The phonetics follow the usual Russian forms (Тбили́си, Бату́ми, Кутаи́си) because those are what the owner will hear.
+- **Longest river:** the Mtkvari (Kura) is the longest river flowing through Georgia (about 1,360 km in total, about 350 km in Georgia). The Alazani (351 km) and the Rioni (327 km, entirely in Georgia) are the alternatives if "longest river within the country" is wanted.
+- **Shkhara:** 5,193 m (some sources say 5,201 m).
+- **Wonders:** Mount Kazbek appears in the Gergeti photo instead of having its own entry. The Colchic rainforests (UNESCO 2021), Sighnaghi and Ananuri were left out.
+- **Banknotes:** the lari notes on Commons are marked public domain (Georgian law does not protect official state symbols and money).
+- **Artists:** Lado Gudiashvili and Elene Akhvlediani are better known than Gabashvili, but their paintings are still under copyright (they died in 1980 and 1975).
+- **Film directors:** Abuladze, Iosseliani and Lana Gogoberidze, following the spec's advice to include women where possible. Georgiy Daneliya (Mimino, Kin-dza-dza!) is Georgian-born and much loved by Russian speakers, so he is the obvious swap.
+- **Historical figures:** Saint Nino's dates (c. 296–335) are traditional.
+- **Religion and ethnic groups:** 2024 census. "Other or none" is calculated as the remainder.
+
+## Japan (Phase 2 sample)
+
+- **Population:** 122,972,528 from the 2025 census (the preliminary count was 123.05 million).
+- **City populations:**
+  - All four are 2025 census figures.
+  - Osaka (2,805,371) and Nagoya (2,345,186) are final counts from the cities' own reports.
+  - Tokyo (14,246,219) and Yokohama (3,754,840) are preliminary, so they may change slightly.
+  - Tokyo means the whole of Tokyo Metropolis; the 23 central wards alone have about 9.8 million people.
+- **Area:** 377,973 km² (Wikidata; the official figure varies slightly by year as land is reclaimed).
+- **Phonetics:** Japanese has no stress, only pitch, and syllables are spoken evenly. CAPS mark the syllable that is pitched higher where known, otherwise the usual English stress. The Russian phonetics use ши/дзи/дзё for し/じ/じょ, which is closer to the real sound than the traditional Polivanov spelling (Токио, суси).
+- **Map:** the outline drops Okinawa and the Ryukyu Islands, because they lie far from the main islands. A `mapBounds` setting can add them if wanted.
+- **Religion:** survey figures (ISSP 2018). Most Japanese take part in both Shinto and Buddhist customs without calling themselves religious; official membership counts add up to more than the population.
+- **Currency pictures:** none. Japanese banknote designs are not free to reuse, so the app shows a symbol card.
+- **Hokusai, Hiroshige and Shōen:** all public domain. Uemura Shōen's 1934 painting is public domain in Japan and is hosted on Commons as such.
+- **Film directors:** Kurosawa, Ozu and Miyazaki. Naomi Kawase is the woman director to consider.
+- **Writers:** Murasaki Shikibu, Bashō and Murakami. Natsume Sōseki, Kawabata (Nobel 1968) and Mishima were left out.
