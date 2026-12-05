@@ -19,11 +19,11 @@ export function ReadPage() {
     />
     {ready.length > 0 && (
       <p style={{ marginTop: 24 }}>
-        Sample data to check:{' '}
+        Sample countries:{' '}
         {ready.map((e, i) => (
           <span key={e.iso3}>
             {i > 0 && ' · '}
-            <Link to={`../preview/${e.iso3}`} style={{ color: 'var(--accent)', fontWeight: 500 }}>
+            <Link to={`../country/${e.iso3}`} style={{ color: 'var(--accent)', fontWeight: 500 }}>
               {e.en} →
             </Link>
           </span>

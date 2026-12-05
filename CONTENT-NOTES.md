@@ -5,8 +5,8 @@ Things worth a second look, collected after each batch (spec section 10).
 ## Finland (Phase 2 sample)
 
 - **Area:** 338,478 km² = land + fresh water (Statistics Finland, via Wikidata). Other sources say 338,455 or 338,440 km².
-- **City populations:** Helsinki and Espoo are end-2025 figures; Tampere's newest figure in Wikidata is February 2024 (255,333).
-- **Biggest cities:** Helsinki is itself the largest city, so the top three are Helsinki, Espoo and Tampere. Vantaa (4th) is not shown.
+- **City populations:** all end-2025 figures from Statistics Finland (table 11ra).
+- **Biggest cities:** the three biggest besides Helsinki are Espoo, Tampere and Vantaa. Oulu (217,469) is fifth.
 - **Halti:** 1,324 m is the highest point on the Finnish side. The summit is in Norway; its height is given as 1,361–1,365 m depending on the source, so no number is shown.
 - **Swedish pronunciation:** Finland-Swedish /ˈfɪnland/, without the Sweden-Swedish pitch accent.
 - **Wonders:** the Kvarken Archipelago (a UNESCO natural site) was left out in favour of Pallas–Yllästunturi in Lapland, which more visitors would expect. Verla mill, Sammallahdenmäki and the Struve Arc are also UNESCO sites but minor.
@@ -17,3 +17,6 @@ Things worth a second look, collected after each batch (spec section 10).
 - **Portraits:** no portrait of Mikael Agricola from his lifetime exists; the drawing is by Albert Edelfelt (19th century). Aleksis Kivi's is a posthumous engraving.
 - **Currency pictures:** none. Euro coin and banknote designs are copyrighted, so a symbol card will be shown unless the owner supplies pictures.
 - **Music:** Sibelius's works stay in copyright in the EU until the end of 2027, so no recording is included. The anthem recording (US Navy Band) is public domain.
+- **Film directors:** Aki Kaurismäki, Edvin Laine and Pirjo Honkasalo, following the spec's advice to include women where possible. Renny Harlin (Die Hard 2, Cliffhanger) is better known abroad and would be the obvious swap.
+- **Dishes:** Karelian pasty, salmon soup and sautéed reindeer. Rye bread (ruisleipä) was voted Finland's national food in 2017 and is an alternative.
+- **Phonetics:** Finnish stress is always on the first syllable. Swedish-speaking names (Schjerfbeck, Jansson) follow Finland-Swedish pronunciation. For Sibelius, the usual Finnish pronunciation stresses the second syllable (si-BAY-lee-oos).

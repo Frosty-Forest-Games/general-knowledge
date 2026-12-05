@@ -54,9 +54,23 @@ for (const [iso, c] of countries) {
     if (words(city.about) > 120) warn(iso, `city ${city.name}: "about" is ${words(city.about)} words (max ~120)`)
     if (!city.media.length) warn(iso, `city ${city.name} has no photo`)
   }
-  if (c.largestCities.some((x) => x.name === c.capital.name)) err(iso, 'capital is repeated in largestCities')
+  if (c.largestCities.some((x) => x.name === c.capital.name)) err(iso, 'capital is repeated in largestCities (list the 3 biggest besides it)')
+  if (c.largestCities.length < 3) warn(iso, `only ${c.largestCities.length} cities besides the capital (expected 3)`)
 
-  // Pronunciation: stress must be marked.
+  // Pronunciation: stress must be marked, in the country name and in every native word.
+  const natives: { where: string; n: { text: string; simpleEn: string; simpleRu: string } }[] = []
+  const collect = (node: any, path: string) => {
+    if (Array.isArray(node)) node.forEach((v, i) => collect(v, `${path}.${i}`))
+    else if (node && typeof node === 'object') {
+      if ('simpleEn' in node && 'simpleRu' in node && 'text' in node) natives.push({ where: path, n: node })
+      else for (const [k, v] of Object.entries(node)) collect(v, path ? `${path}.${k}` : k)
+    }
+  }
+  collect(c, '')
+  for (const { where, n } of natives) {
+    if (n.simpleEn === n.simpleEn.toLowerCase()) err(iso, `${where}: "${n.simpleEn}" has no CAPS stressed syllable`)
+    if (!n.simpleRu.includes('\u0301')) err(iso, `${where}: "${n.simpleRu}" has no stress mark (́)`)
+  }
   for (const n of c.names.native) {
     if (!/[A-Z]{2,}|^[A-Z][a-z]*$/.test(n.simpleEn) || n.simpleEn === n.simpleEn.toLowerCase())
       err(iso, `${n.lang}: simpleEn "${n.simpleEn}" has no CAPS stressed syllable`)
@@ -112,7 +126,7 @@ for (const [iso, c] of countries) {
   const n = c.nature
   for (const [k, item] of Object.entries({ highestPeak: n.highestPeak, longestRiver: n.longestRiver, largestLake: n.largestLake }))
     check(item?.image, `nature ${k}`)
-  check(c.extras.nationalDish.image, 'national dish')
+  c.dishes.forEach((d) => check(d.image, `dish ${d.name}`))
 }
 
 console.log(`\nChecked ${countries.size} of ${index.length} countries: ${errors} errors, ${warnings} warnings.`)

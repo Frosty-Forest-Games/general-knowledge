@@ -34,7 +34,11 @@
   "hook": "Land of 188,000 lakes – and around three million saunas",
   "capital": {
     "name": "Helsinki",
-    "nativeName": "Helsinki · Helsingfors",
+    "native": {
+      "text": "Helsinki",
+      "simpleEn": "HEL-sing-kee",
+      "simpleRu": "ХЕ́ЛЬ-син-ки"
+    },
     "lat": 60.1708,
     "lon": 24.9375,
     "population": 694392,
@@ -59,7 +63,11 @@
   "largestCities": [
     {
       "name": "Espoo",
-      "nativeName": "Espoo · Esbo",
+      "native": {
+        "text": "Espoo",
+        "simpleEn": "ES-poh",
+        "simpleRu": "Э́С-поо"
+      },
       "lat": 60.2056,
       "lon": 24.6556,
       "population": 325716,
@@ -83,11 +91,15 @@
     },
     {
       "name": "Tampere",
-      "nativeName": "Tampere · Tammerfors",
+      "native": {
+        "text": "Tampere",
+        "simpleEn": "TAHM-peh-reh",
+        "simpleRu": "ТА́М-пе-ре"
+      },
       "lat": 61.4981,
       "lon": 23.76,
-      "population": 255333,
-      "year": 2024,
+      "population": 263337,
+      "year": 2025,
       "location": "inland, between lakes Näsijärvi and Pyhäjärvi",
       "founded": "1779",
       "about": "Tampere was founded in 1779 by King Gustav III of Sweden beside the Tammerkoski rapids, which link two large lakes. The rapids powered textile mills such as Finlayson, earning it the nickname 'the Manchester of Finland'. Today the old red-brick factories hold museums, cafés and studios, and it is the largest inland city in the Nordic countries.",
@@ -102,6 +114,34 @@
           "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
           "author": "Tiia Monto",
           "source": "https://commons.wikimedia.org/wiki/File:Tammerkoski_2021.jpg"
+        }
+      ]
+    },
+    {
+      "name": "Vantaa",
+      "native": {
+        "text": "Vantaa",
+        "simpleEn": "VAHN-tah",
+        "simpleRu": "ВА́Н-таа"
+      },
+      "lat": 60.2944,
+      "lon": 25.0403,
+      "population": 252956,
+      "year": 2025,
+      "location": "just north of Helsinki",
+      "founded": "city since 1974",
+      "about": "Vantaa wraps around the northern edge of Helsinki and grew from a rural parish into a city in the 1970s. Helsinki Airport, Finland's main gateway to the world, lies within its borders. It is also home to the Heureka science centre and the 15th-century stone Church of St Lawrence, one of the oldest buildings in the Helsinki area.",
+      "media": [
+        {
+          "commons": "File:Church of St. Lawrence from west in Helsingin Pitäjän Kirkonkylä, Vantaa, Finland, 2021 July.jpg",
+          "file": "FIN/church-of-st-lawrence-from-west-in-helsingin-pitaj-e3aad8.webp",
+          "thumb": "FIN/church-of-st-lawrence-from-west-in-helsingin-pitaj-e3aad8-thumb.webp",
+          "width": 1280,
+          "height": 797,
+          "license": "CC BY 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+          "author": "Ximonic (Simo Räsänen)",
+          "source": "https://commons.wikimedia.org/wiki/File:Church_of_St._Lawrence_from_west_in_Helsingin_Pit%C3%A4j%C3%A4n_Kirkonkyl%C3%A4,_Vantaa,_Finland,_2021_July.jpg"
         }
       ]
     }
@@ -156,9 +196,13 @@
     }
   },
   "anthem": {
-    "native": "Maamme · Vårt land",
+    "native": {
+      "text": "Maamme",
+      "simpleEn": "MAHM-meh",
+      "simpleRu": "МА́АМ-ме"
+    },
     "en": "Our Land",
-    "note": "Music by Fredrik Pacius (1848), words by J. L. Runeberg",
+    "note": "Music by Fredrik Pacius (1848), words by J. L. Runeberg. In Swedish: Vårt land",
     "audio": {
       "type": "audio",
       "commons": "File:United States Navy Band - Maamme.ogg",
@@ -171,7 +215,11 @@
   },
   "currency": {
     "name": "Euro",
-    "nativeName": "euro",
+    "native": {
+      "text": "euro",
+      "simpleEn": "EH-oo-roh",
+      "simpleRu": "Э́-у-ро"
+    },
     "code": "EUR",
     "symbol": "€",
     "subunit": "1 euro = 100 cents (sentti)",
@@ -238,7 +286,11 @@
   "nature": {
     "highestPeak": {
       "name": "Halti",
-      "nativeName": "Haltitunturi",
+      "native": {
+        "text": "Haltitunturi",
+        "simpleEn": "HAHL-tee-toon-too-ree",
+        "simpleRu": "ХА́Л-ти-тун-ту-ри"
+      },
       "fact": "1,324 m",
       "note": "Finland's highest point is on the slope of Halti; the summit itself is just across the border in Norway.",
       "image": {
@@ -255,7 +307,11 @@
     },
     "longestRiver": {
       "name": "Kemijoki",
-      "nativeName": "Kemijoki",
+      "native": {
+        "text": "Kemijoki",
+        "simpleEn": "KEH-mee-yoh-kee",
+        "simpleRu": "КЕ́-ми-йо-ки"
+      },
       "fact": "550 km",
       "note": "Flows from eastern Lapland through Rovaniemi to the Gulf of Bothnia.",
       "image": {
@@ -272,7 +328,11 @@
     },
     "largestLake": {
       "name": "Saimaa",
-      "nativeName": "Saimaa",
+      "native": {
+        "text": "Saimaa",
+        "simpleEn": "SIGH-mah",
+        "simpleRu": "СА́Й-маа"
+      },
       "fact": "about 4,400 km²",
       "note": "The fourth-largest natural lake in Europe.",
       "image": {
@@ -293,6 +353,11 @@
     "artists": [
       {
         "name": "Akseli Gallen-Kallela",
+        "native": {
+          "text": "Akseli Gallen-Kallela",
+          "simpleEn": "AHK-seh-lee GAHL-len-KAHL-leh-lah",
+          "simpleRu": "А́К-се-ли ГА́Л-лен-КА́Л-ле-ла"
+        },
         "years": "1865–1931",
         "knownFor": "Painted the heroes of the Kalevala, Finland's national epic",
         "about": "Born Axel Gallén, he trained in Paris and returned to paint Finnish country life in a bold realist style. In the 1890s he turned to the Kalevala, creating dramatic, flat-coloured scenes such as The Defence of the Sampo. His work shaped how Finns pictured their own myths during the struggle for a national identity. He also designed textiles and furniture, and painted the frescoes of Finland's pavilion at the 1900 Paris World Fair.",
@@ -372,6 +437,11 @@
       },
       {
         "name": "Helene Schjerfbeck",
+        "native": {
+          "text": "Helene Schjerfbeck",
+          "simpleEn": "heh-LAY-neh SHERF-bek",
+          "simpleRu": "хе-ЛЕ́-не ШЕ́РФ-бек"
+        },
         "years": "1862–1946",
         "knownFor": "Modernist painter famous for her searching self-portraits",
         "about": "A childhood hip injury kept her out of school, but at 11 she was accepted at the Finnish Art Society's drawing school. Her early painting The Convalescent won a bronze medal at the 1889 Paris World Fair. She then spent decades painting quietly in the small town of Hyvinkää. Her style grew ever simpler and bolder, and her self-portraits, painted over some sixty years, are among the most moving in modern art.",
@@ -452,6 +522,11 @@
       },
       {
         "name": "Albert Edelfelt",
+        "native": {
+          "text": "Albert Edelfelt",
+          "simpleEn": "AHL-bert AY-del-felt",
+          "simpleRu": "А́Л-берт Э́-дель-фельт"
+        },
         "years": "1854–1905",
         "knownFor": "Finland's first internationally famous painter",
         "about": "Edelfelt made his name in Paris, where his history paintings and light-filled outdoor scenes were shown at the Salon. His portrait of Louis Pasteur in his laboratory became one of the best-known images of science. At home he painted Finnish country people with warmth and illustrated Runeberg's Tales of Ensign Stål. He opened the doors of Paris to the young Finnish artists who followed him.",
@@ -533,6 +608,11 @@
     "writers": [
       {
         "name": "Aleksis Kivi",
+        "native": {
+          "text": "Aleksis Kivi",
+          "simpleEn": "AH-lek-sis KEE-vee",
+          "simpleRu": "А́-лек-сис КИ́-ви"
+        },
         "years": "1834–1872",
         "knownFor": "Wrote Seven Brothers, the first great novel in Finnish",
         "about": "The son of a village tailor, Kivi wrote in Finnish at a time when the educated classes spoke Swedish. His novel Seven Brothers, about seven unruly brothers who flee to the forest rather than learn to read, is funny, wild and deeply humane. Critics dismissed it at first, and Kivi died poor at 38. He is now Finland's national writer, and 10 October, his birthday, is the Day of Finnish Literature.",
@@ -564,6 +644,11 @@
       },
       {
         "name": "Minna Canth",
+        "native": {
+          "text": "Minna Canth",
+          "simpleEn": "MIN-nah KAHNT",
+          "simpleRu": "МИ́Н-на КА́НТ"
+        },
         "years": "1844–1897",
         "knownFor": "Playwright who fought for women's rights",
         "about": "Widowed at 35 with seven children, Canth ran the family drapery shop in Kuopio while writing plays and stories. Works such as The Worker's Wife showed how the law left married women without rights over their own money, and helped change it. Her home in Kuopio became a meeting place for writers and reformers. She was the first woman honoured with a Finnish flag day, on her birthday, 19 March.",
@@ -595,6 +680,11 @@
       },
       {
         "name": "Tove Jansson",
+        "native": {
+          "text": "Tove Jansson",
+          "simpleEn": "TOO-veh YAHN-son",
+          "simpleRu": "ТУ́-ве Я́Н-сон"
+        },
         "years": "1914–2001",
         "knownFor": "Created the Moomins",
         "about": "Jansson grew up in a family of artists in Helsinki and trained as a painter. During the Second World War she began writing, in Swedish, about the Moomins, gentle troll-like creatures who live in Moominvalley. The books, comic strips and later films made them loved around the world. She also wrote acclaimed novels for adults, such as The Summer Book, inspired by summers on a small island in the Gulf of Finland.",
@@ -628,6 +718,11 @@
     "composers": [
       {
         "name": "Jean Sibelius",
+        "native": {
+          "text": "Jean Sibelius",
+          "simpleEn": "ZHAHN si-BAY-lee-oos",
+          "simpleRu": "ЖА́Н си-БЕ́-ли-ус"
+        },
         "years": "1865–1957",
         "knownFor": "Wrote Finlandia and seven symphonies",
         "about": "Sibelius became the musical voice of Finland's national awakening, drawing on the Kalevala and the northern landscape. His tone poem Finlandia, written in 1899 in protest against Russian censorship, became an anthem of independence. He wrote seven symphonies and a famous violin concerto, then fell almost silent for his last thirty years at his home, Ainola, near Lake Tuusula.",
@@ -663,6 +758,11 @@
       },
       {
         "name": "Einojuhani Rautavaara",
+        "native": {
+          "text": "Einojuhani Rautavaara",
+          "simpleEn": "AY-noh-yoo-hah-nee ROW-tah-vah-rah",
+          "simpleRu": "Э́Й-но-ю-ха-ни РА́У-та-ваа-ра"
+        },
         "years": "1928–2016",
         "knownFor": "Wrote Cantus Arcticus, a concerto for birds and orchestra",
         "about": "Sibelius himself recommended the young Rautavaara for a scholarship to study in the United States. His style moved from strict modernism to a dreamy, mystical romanticism. His best-loved piece, Cantus Arcticus, combines the orchestra with recorded songs of Arctic birds. He wrote eight symphonies and several operas, and was one of the most performed living composers of his time.",
@@ -694,6 +794,11 @@
       },
       {
         "name": "Kaija Saariaho",
+        "native": {
+          "text": "Kaija Saariaho",
+          "simpleEn": "KYE-yah SAH-ree-ah-hoh",
+          "simpleRu": "КА́Й-я СА́А-ри-а-хо"
+        },
         "years": "1952–2023",
         "knownFor": "Composer of shimmering, colourful sound worlds",
         "about": "Saariaho studied in Helsinki and Freiburg before settling in Paris, where she combined live instruments with electronics at the IRCAM studios. Her music is known for slowly changing textures and luminous colour. Her opera L'Amour de loin won the Grawemeyer Award, and in 2016 it became only the second opera by a woman ever staged at New York's Metropolitan Opera.",
@@ -728,6 +833,11 @@
     "historical": [
       {
         "name": "Mikael Agricola",
+        "native": {
+          "text": "Mikael Agricola",
+          "simpleEn": "MEE-kah-el AH-gree-koh-lah",
+          "simpleRu": "МИ́-ка-эль А́-гри-ко-ла"
+        },
         "years": "c. 1510–1557",
         "knownFor": "Father of written Finnish",
         "about": "A student of Martin Luther in Wittenberg, Agricola brought the Reformation to Finland. He published the first book in Finnish, an ABC primer, around 1543, and translated the New Testament in 1548, creating the spelling of written Finnish as he went. He became Bishop of Turku and died on his way home from peace talks in Moscow. 9 April, the day of his death, is the Day of the Finnish Language.",
@@ -746,6 +856,11 @@
       },
       {
         "name": "Elias Lönnrot",
+        "native": {
+          "text": "Elias Lönnrot",
+          "simpleEn": "EH-lee-ahs LURN-root",
+          "simpleRu": "Э́-ли-ас ЛЁ́Н-рут"
+        },
         "years": "1802–1884",
         "knownFor": "Compiled the Kalevala, Finland's national epic",
         "about": "A country doctor in Kajaani, Lönnrot made long journeys on foot through Karelia to collect old songs from rune singers. He wove the poems into the Kalevala, published in 1835 and expanded in 1849. The epic gave Finns pride in their own language and culture, and inspired artists such as Gallen-Kallela and Sibelius. 28 February, the date of his preface, is celebrated as Kalevala Day.",
@@ -764,6 +879,11 @@
       },
       {
         "name": "Carl Gustaf Emil Mannerheim",
+        "native": {
+          "text": "Carl Gustaf Emil Mannerheim",
+          "simpleEn": "KARL GOOS-tahv AY-mil MAHN-ner-haym",
+          "simpleRu": "КА́РЛ ГУ́С-тав Э́-миль МА́Н-нер-хейм"
+        },
         "years": "1867–1951",
         "knownFor": "Marshal who led Finland through its wars, then became President",
         "about": "Mannerheim served thirty years as an officer in the Russian imperial army before returning to newly independent Finland. He commanded the White forces in the Civil War of 1918 and led the army against the Soviet Union in the Winter War and the Continuation War of 1939–44. As President from 1944 to 1946, he guided Finland out of the war. In 2004 Finns voted him the greatest Finn of all time.",
@@ -780,13 +900,133 @@
         "works": [],
         "media": []
       }
+    ],
+    "directors": [
+      {
+        "name": "Aki Kaurismäki",
+        "native": {
+          "text": "Aki Kaurismäki",
+          "simpleEn": "AH-kee KOW-ris-ma-kee",
+          "simpleRu": "А́-ки КА́У-рис-мя-ки"
+        },
+        "years": "born 1957",
+        "knownFor": "Deadpan, melancholy comedies about working-class outsiders",
+        "about": "Finland's best-known director makes dry, melancholy comedies about workers and drifters, full of rock'n'roll, old cars and very few words. The Man Without a Past won the Grand Prix at Cannes in 2002, and Fallen Leaves won the Jury Prize there in 2023. With his brother Mika he founded the Midnight Sun Film Festival in Lapland, where films are shown around the clock.",
+        "portrait": {
+          "commons": "File:Aki Kaurismäki at Berlinale 2017.jpg",
+          "file": "FIN/aki-kaurismaki-at-berlinale-2017-61f8d1.webp",
+          "thumb": "FIN/aki-kaurismaki-at-berlinale-2017-61f8d1-thumb.webp",
+          "width": 525,
+          "height": 640,
+          "license": "CC BY 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+          "author": "Elena Ringo",
+          "source": "https://commons.wikimedia.org/wiki/File:Aki_Kaurism%C3%A4ki_at_Berlinale_2017.jpg"
+        },
+        "works": [
+          {
+            "title": "Leningrad Cowboys Go America",
+            "year": 1989
+          },
+          {
+            "title": "The Man Without a Past",
+            "year": 2002
+          },
+          {
+            "title": "Le Havre",
+            "year": 2011
+          },
+          {
+            "title": "Fallen Leaves",
+            "year": 2023
+          }
+        ],
+        "media": []
+      },
+      {
+        "name": "Edvin Laine",
+        "native": {
+          "text": "Edvin Laine",
+          "simpleEn": "ED-vin LYE-neh",
+          "simpleRu": "Э́Д-вин ЛА́Й-не"
+        },
+        "years": "1905–1989",
+        "knownFor": "Directed The Unknown Soldier, Finland's best-loved film",
+        "about": "Laine made the most cherished films in Finnish history. The Unknown Soldier (1955), based on Väinö Linna's novel about ordinary soldiers in the Continuation War, is still shown on television every Independence Day. He followed it with Here, Beneath the North Star, a two-part adaptation of Linna's trilogy about a family of crofters. He was also a leading stage actor and theatre director.",
+        "portrait": {
+          "commons": "File:Edvin Laine.jpg",
+          "file": "FIN/edvin-laine-b3b922.webp",
+          "thumb": "FIN/edvin-laine-b3b922-thumb.webp",
+          "width": 499,
+          "height": 571,
+          "license": "Public domain",
+          "author": "Unknown authorUnknown author",
+          "source": "https://commons.wikimedia.org/wiki/File:Edvin_Laine.jpg"
+        },
+        "works": [
+          {
+            "title": "The Unknown Soldier",
+            "year": 1955
+          },
+          {
+            "title": "Here, Beneath the North Star",
+            "year": 1968
+          },
+          {
+            "title": "Akseli and Elina",
+            "year": 1970
+          }
+        ],
+        "media": []
+      },
+      {
+        "name": "Pirjo Honkasalo",
+        "native": {
+          "text": "Pirjo Honkasalo",
+          "simpleEn": "PEER-yoh HON-kah-sah-loh",
+          "simpleRu": "ПИ́Р-ьо ХО́Н-ка-са-ло"
+        },
+        "years": "born 1947",
+        "knownFor": "Poetic documentaries and dramas, among Finland's most acclaimed films",
+        "about": "Honkasalo began as a cinematographer and made her name with poetic, searching documentaries. Her Trilogy of the Sacred and the Satanic took her to Russia, Nepal and India. The 3 Rooms of Melancholia, about children caught up in the war in Chechnya, won prizes at the Venice Film Festival, and her black-and-white drama Concrete Night swept the Finnish film awards in 2014.",
+        "portrait": {
+          "commons": "File:Pirjo Honkasalo.jpg",
+          "file": "FIN/pirjo-honkasalo-a5bd6e.webp",
+          "thumb": "FIN/pirjo-honkasalo-a5bd6e-thumb.webp",
+          "width": 640,
+          "height": 511,
+          "license": "CC BY 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+          "author": "Teemu Rajala",
+          "source": "https://commons.wikimedia.org/wiki/File:Pirjo_Honkasalo.jpg"
+        },
+        "works": [
+          {
+            "title": "Mysterion",
+            "year": 1991
+          },
+          {
+            "title": "The 3 Rooms of Melancholia",
+            "year": 2004
+          },
+          {
+            "title": "Concrete Night",
+            "year": 2013
+          }
+        ],
+        "media": []
+      }
     ]
   },
   "wonders": [
     {
       "rank": 1,
       "name": "Suomenlinna",
-      "nativeName": "Suomenlinna · Sveaborg",
+      "native": {
+        "text": "Suomenlinna",
+        "simpleEn": "SWOH-men-lin-nah",
+        "simpleRu": "СУ́О-мен-лин-на"
+      },
       "type": "castle",
       "natural": false,
       "lat": 60.1436,
@@ -817,7 +1057,11 @@
     {
       "rank": 2,
       "name": "Helsinki Cathedral",
-      "nativeName": "Helsingin tuomiokirkko",
+      "native": {
+        "text": "Helsingin tuomiokirkko",
+        "simpleEn": "HEL-sing-in TWOH-mee-oh-keerk-koh",
+        "simpleRu": "ХЕ́ЛЬ-син-гин ТУ́О-ми-о-кирк-ко"
+      },
       "type": "religious",
       "natural": false,
       "lat": 60.1704,
@@ -848,7 +1092,11 @@
     {
       "rank": 3,
       "name": "Lake Saimaa",
-      "nativeName": "Saimaa",
+      "native": {
+        "text": "Saimaa",
+        "simpleEn": "SIGH-mah",
+        "simpleRu": "СА́Й-маа"
+      },
       "type": "water",
       "natural": true,
       "lat": 61.25,
@@ -879,7 +1127,11 @@
     {
       "rank": 4,
       "name": "Olavinlinna Castle",
-      "nativeName": "Olavinlinna · Olofsborg",
+      "native": {
+        "text": "Olavinlinna",
+        "simpleEn": "OH-lah-vin-lin-nah",
+        "simpleRu": "О́-ла-вин-лин-на"
+      },
       "type": "castle",
       "natural": false,
       "lat": 61.8637,
@@ -910,7 +1162,11 @@
     {
       "rank": 5,
       "name": "Old Rauma",
-      "nativeName": "Vanha Rauma",
+      "native": {
+        "text": "Vanha Rauma",
+        "simpleEn": "VAHN-hah ROW-mah",
+        "simpleRu": "ВА́Н-ха РА́У-ма"
+      },
       "type": "oldtown",
       "natural": false,
       "lat": 61.1283,
@@ -941,7 +1197,11 @@
     {
       "rank": 6,
       "name": "Temppeliaukio Church",
-      "nativeName": "Temppeliaukion kirkko",
+      "native": {
+        "text": "Temppeliaukion kirkko",
+        "simpleEn": "TEMP-peh-lee-ow-kee-on KEERK-koh",
+        "simpleRu": "ТЕ́МП-пе-ли-ау-ки-он КИ́РК-ко"
+      },
       "type": "religious",
       "natural": false,
       "lat": 60.173,
@@ -972,7 +1232,11 @@
     {
       "rank": 7,
       "name": "Koli National Park",
-      "nativeName": "Kolin kansallispuisto",
+      "native": {
+        "text": "Kolin kansallispuisto",
+        "simpleEn": "KOH-lin KAHN-sahl-lis-pwees-toh",
+        "simpleRu": "КО́-лин КА́Н-сал-лис-пуйс-то"
+      },
       "type": "mountain",
       "natural": true,
       "lat": 63.0575,
@@ -1003,7 +1267,11 @@
     {
       "rank": 8,
       "name": "Turku Castle",
-      "nativeName": "Turun linna · Åbo slott",
+      "native": {
+        "text": "Turun linna",
+        "simpleEn": "TOO-roon LIN-nah",
+        "simpleRu": "ТУ́-рун ЛИ́Н-на"
+      },
       "type": "castle",
       "natural": false,
       "lat": 60.4353,
@@ -1034,7 +1302,11 @@
     {
       "rank": 9,
       "name": "Pallas–Yllästunturi National Park",
-      "nativeName": "Pallas-Yllästunturin kansallispuisto",
+      "native": {
+        "text": "Pallas-Yllästunturin kansallispuisto",
+        "simpleEn": "PAHL-lahs ÜL-las-toon-too-rin KAHN-sahl-lis-pwees-toh",
+        "simpleRu": "ПА́Л-лас Ю́Л-ляс-тун-ту-рин КА́Н-сал-лис-пуйс-то"
+      },
       "type": "mountain",
       "natural": true,
       "lat": 68.0931,
@@ -1065,7 +1337,11 @@
     {
       "rank": 10,
       "name": "Petäjävesi Old Church",
-      "nativeName": "Petäjäveden vanha kirkko",
+      "native": {
+        "text": "Petäjäveden vanha kirkko",
+        "simpleEn": "PEH-ta-ya-veh-den VAHN-hah KEERK-koh",
+        "simpleRu": "ПЕ́-тя-я-ве-ден ВА́Н-ха КИ́РК-ко"
+      },
       "type": "religious",
       "natural": false,
       "lat": 62.2501,
@@ -1094,10 +1370,14 @@
       ]
     }
   ],
-  "extras": {
-    "nationalDish": {
+  "dishes": [
+    {
       "name": "Karelian pasty",
-      "nativeName": "karjalanpiirakka",
+      "native": {
+        "text": "karjalanpiirakka",
+        "simpleEn": "KAR-yah-lahn-pee-rahk-kah",
+        "simpleRu": "КА́Р-я-лан-пии-рак-ка"
+      },
       "about": "A thin rye crust folded around creamy rice porridge, usually eaten warm with egg butter.",
       "image": {
         "commons": "File:Karjalanpiirakka.png",
@@ -1111,11 +1391,52 @@
         "source": "https://commons.wikimedia.org/wiki/File:Karjalanpiirakka.png"
       }
     },
+    {
+      "name": "Salmon soup",
+      "native": {
+        "text": "lohikeitto",
+        "simpleEn": "LOH-hee-kayt-toh",
+        "simpleRu": "ЛО́-хи-кейт-то"
+      },
+      "about": "A creamy soup of salmon, potatoes, leeks and plenty of dill.",
+      "image": {
+        "commons": "File:Lohikeitto.jpg",
+        "file": "FIN/lohikeitto-908402.webp",
+        "thumb": "FIN/lohikeitto-908402-thumb.webp",
+        "width": 1280,
+        "height": 960,
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "author": "Tuijasal",
+        "source": "https://commons.wikimedia.org/wiki/File:Lohikeitto.jpg"
+      }
+    },
+    {
+      "name": "Sautéed reindeer",
+      "native": {
+        "text": "poronkäristys",
+        "simpleEn": "POH-ron-ka-ris-tus",
+        "simpleRu": "ПО́-рон-кя-рис-тюс"
+      },
+      "about": "Thin slices of reindeer fried in butter, served with mashed potatoes and lingonberries: the classic dish of Lapland.",
+      "image": {
+        "commons": "File:Poronkäristys.jpg",
+        "file": "FIN/poronkaristys-d73955.webp",
+        "thumb": "FIN/poronkaristys-d73955-thumb.webp",
+        "width": 1000,
+        "height": 800,
+        "license": "Public domain",
+        "author": "Htm",
+        "source": "https://commons.wikimedia.org/wiki/File:Poronk%C3%A4ristys.jpg"
+      }
+    }
+  ],
+  "extras": {
     "sport": "Ice hockey; the national sport is pesäpallo, a Finnish form of baseball",
     "contribution": "Linux: Linus Torvalds began writing the free operating system as a Helsinki student in 1991"
   },
   "sources": [
-    "Statistics Finland (population 31 Dec 2025, cities, land and water area) via Wikidata",
+    "Statistics Finland, table 11ra (population 31 Dec 2025 for the country and cities); land and water area via Wikidata",
     "Evangelical Lutheran Church of Finland membership 2024 (Wikipedia: Religion in Finland)",
     "Wikidata (coordinates, inception dates, picture choices)",
     "Wikipedia (cross-checking)"

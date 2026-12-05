@@ -63,9 +63,22 @@ const Pronunciation = z.object({
   audioFile: z.string().nullable(),
 })
 
+/**
+ * A word in the country's own language, with simple phonetics (owner's rule: every
+ * foreign word gets simplified English and Russian pronunciation).
+ * If `text` is spelled the same as the English name, the app shows only the phonetics.
+ */
+export const Native = z.object({
+  text: z.string(), // in its own script: "Suomenlinna", "თბილისი", "東京"
+  latin: z.string().optional(), // transliteration, only for non-Latin scripts
+  simpleEn: z.string(), // stressed syllable in CAPS: "SWOH-men-lin-nah"
+  simpleRu: z.string(), // stress marked with an acute accent: "СУ́О-мен-лин-на"
+})
+export type Native = z.infer<typeof Native>
+
 const City = z.object({
   name: z.string(),
-  nativeName: z.string(),
+  native: Native,
   lat: z.number(),
   lon: z.number(),
   population: z.number(),
@@ -78,7 +91,7 @@ const City = z.object({
 
 const Person = z.object({
   name: z.string(),
-  nativeName: z.string().optional(),
+  native: Native, // the name in its own language/script, with phonetics
   years: z.string(),
   knownFor: z.string(),
   about: z.string(),
@@ -92,7 +105,7 @@ export const WONDER_TYPES = ['castle', 'religious', 'monument', 'ancient', 'oldt
 const Wonder = z.object({
   rank: z.number(),
   name: z.string(),
-  nativeName: z.string(),
+  native: Native,
   type: z.enum(WONDER_TYPES),
   natural: z.boolean(),
   lat: z.number(),
@@ -108,7 +121,7 @@ const Wonder = z.object({
 
 const NatureItem = z.object({
   name: z.string(),
-  nativeName: z.string().optional(),
+  native: Native,
   fact: z.string(), // "1,324 m", "550 km", "4,400 km²"
   note: z.string().optional(),
   image: Media.nullable(),
@@ -128,7 +141,8 @@ export const Country = z.object({
   continent: z.enum(CONTINENTS),
   hook: z.string(),
   capital: City,
-  largestCities: z.array(City),
+  /** The 3 biggest cities NOT counting the capital (owner's rule). */
+  largestCities: z.array(City).max(3),
   population: z.object({ value: z.number(), year: z.number(), source: z.string() }),
   areaKm2: z.number(),
   borders: z.array(z.string().length(3)),
@@ -137,10 +151,10 @@ export const Country = z.object({
   nationalDay: z.string(),
   flag: z.object({ meaning: z.string(), adopted: z.string().optional() }),
   coatOfArms: z.object({ meaning: z.string(), image: Media.nullable() }),
-  anthem: z.object({ native: z.string(), en: z.string(), note: z.string().optional(), audio: Media.nullable() }),
+  anthem: z.object({ native: Native, en: z.string(), note: z.string().optional(), audio: Media.nullable() }),
   currency: z.object({
     name: z.string(),
-    nativeName: z.string(),
+    native: Native,
     code: z.string().length(3),
     symbol: z.string(),
     subunit: z.string(),
@@ -168,10 +182,12 @@ export const Country = z.object({
     writers: z.array(Person),
     composers: z.array(Person),
     historical: z.array(Person),
+    directors: z.array(Person), // film directors
   }),
   wonders: z.array(Wonder).max(10),
+  /** Three national dishes. */
+  dishes: z.array(z.object({ name: z.string(), native: Native, about: z.string(), image: Media.nullable() })).length(3),
   extras: z.object({
-    nationalDish: z.object({ name: z.string(), nativeName: z.string(), about: z.string(), image: Media.nullable() }),
     sport: z.string(),
     contribution: z.string(),
   }),

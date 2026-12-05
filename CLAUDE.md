@@ -23,4 +23,11 @@ Finding pictures: Wikidata's main image (P18) for an item is usually a good, fre
 - Pictures: the owner can supply images (e.g. banknotes) when no free-licence one exists. The app is personal and non-commercial.
 - Fonts: Inter (interface) + Literata (headings); Literata was chosen over Newsreader because it has Cyrillic for Russian names.
 - Routing uses hash URLs (`#/countries/read`) so reloads work on GitHub Pages.
-- `#/countries/preview/{ISO3}` is a temporary data-review screen for Phase 2; remove it when the real country page exists (Phase 4).
+- Country page: `#/countries/country/{ISO3}`. Two layouts the owner can switch between (remembered on the device): one long page with a sticky jump bar, or tabs showing one topic at a time. This replaces the spec's accordion for layer 2.
+
+## Owner's content rules (override the spec)
+
+- Under the country name: original-language name(s) first, then Russian. Never repeat the English name (skip a native name spelled like the English one).
+- Every foreign word (cities, wonders, dishes, people, nature, anthem, currency) gets simple English + Russian phonetics (`Native` in the schema). Show the native text only when it differs from the English.
+- Cities: the capital plus the 3 biggest cities NOT counting the capital. Label numbers as "Population".
+- Three national dishes, not one. Culture includes film directors (3).

@@ -4,7 +4,7 @@ import { CountriesLayout } from '../categories/countries/CountriesLayout'
 import { ReadPage } from '../categories/countries/pages/ReadPage'
 import { WorldMapPage } from '../categories/countries/pages/WorldMapPage'
 import { QuizPage } from '../categories/countries/pages/QuizPage'
-import { DataPreview } from '../categories/countries/pages/DataPreview'
+import { CountryPage } from '../categories/countries/pages/CountryPage'
 
 // Hash-based addresses (…/#/countries/read) so reloading any screen works on GitHub Pages.
 const router = createHashRouter([
@@ -17,7 +17,8 @@ const router = createHashRouter([
       { path: 'read', element: <ReadPage /> },
       { path: 'map', element: <WorldMapPage /> },
       { path: 'quiz', element: <QuizPage /> },
-      { path: 'preview/:iso3', element: <DataPreview /> },
+      { path: 'country/:iso3', element: <CountryPage /> },
+      { path: 'preview/:iso3', element: <Navigate to="../country/FIN" replace /> },
     ],
   },
   { path: '*', element: <Navigate to="/" replace /> },
