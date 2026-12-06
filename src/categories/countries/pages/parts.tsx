@@ -2,7 +2,7 @@
 import { createContext, useContext } from 'react'
 import { Link } from 'react-router'
 import { countryIndex, mediaUrl } from '../data'
-import type { Media, Native, WONDER_TYPES } from '../schema'
+import type { Country, Media, Native, WONDER_TYPES } from '../schema'
 import { Speak } from '../../../components/Speak'
 import { useViewer, type ViewerItem } from '../../../components/Viewer'
 import styles from './CountryPage.module.css'
@@ -37,6 +37,14 @@ export function initials(name: string) {
     .slice(0, 2)
     .join('')
 }
+
+/** The capital(s) first, then the biggest cities. Panel links use the index in this list. */
+export function citiesOf(c: Country) {
+  return [...c.capitals.map((city) => ({ city, capital: true })), ...c.largestCities.map((city) => ({ city, capital: false }))]
+}
+
+/** The tag next to a capital: "Capital", or its role when a country has several ("Seat of government"). */
+export const capitalTag = (role?: string) => (role ? role[0].toUpperCase() + role.slice(1) : 'Capital')
 
 /** Same word, ignoring case, accents, punctuation and up to `typos` letter differences. */
 export function alike(a: string, b: string, typos: number) {

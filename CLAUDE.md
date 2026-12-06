@@ -44,4 +44,5 @@ Finding pictures: Wikidata's main image (P18) for an item is usually a good, fre
 - Under the country name: original-language name(s) first, then Russian. Never repeat the English name (skip a native name spelled like the English one).
 - Every foreign word (cities, wonders, dishes, people, nature, anthem, currency) gets simple English + Russian phonetics (`Native` in the schema). Show the native text only when it differs from the English.
 - Cities: the capital plus the 3 biggest cities NOT counting the capital. Label numbers as "Population".
+- Several capitals (South Africa, Bolivia, Netherlands…): show all of them, never pick one. Country files have `capitals: City[]` with a `role` on each when there are several; the index and `scripts/capitals.json` hold lists too.
 - Three national dishes, not one. Culture includes film directors (3).

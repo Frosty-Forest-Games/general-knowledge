@@ -49,12 +49,14 @@ for (const [iso, c] of countries) {
   }
 
   // Cities.
-  for (const city of [c.capital, ...c.largestCities]) {
+  for (const city of [...c.capitals, ...c.largestCities]) {
     if (!city.lat && !city.lon) err(iso, `city ${city.name} has no coordinates`)
     if (words(city.about) > 120) warn(iso, `city ${city.name}: "about" is ${words(city.about)} words (max ~120)`)
     if (!city.media.length) warn(iso, `city ${city.name} has no photo`)
   }
-  if (c.largestCities.some((x) => x.name === c.capital.name)) err(iso, 'capital is repeated in largestCities (list the 3 biggest besides it)')
+  if (c.largestCities.some((x) => c.capitals.some((cap) => cap.name === x.name)))
+    err(iso, 'a capital is repeated in largestCities (list the 3 biggest besides it)')
+  if (c.capitals.length > 1 && c.capitals.some((cap) => !cap.role)) err(iso, 'with several capitals, each needs a "role"')
   if (c.largestCities.length < 3) warn(iso, `only ${c.largestCities.length} cities besides the capital (expected 3)`)
 
   // Pronunciation: stress must be marked, in the country name and in every native word.
@@ -118,7 +120,7 @@ for (const [iso, c] of countries) {
   check(c.coatOfArms.image, 'coat of arms')
   check(c.anthem.audio, 'anthem audio', true)
   c.currency.media.forEach((m, i) => check(m, `currency media ${i + 1}`))
-  for (const city of [c.capital, ...c.largestCities]) city.media.forEach((m) => check(m, `city ${city.name}`))
+  for (const city of [...c.capitals, ...c.largestCities]) city.media.forEach((m) => check(m, `city ${city.name}`))
   for (const [group, list] of Object.entries(c.people))
     for (const p of list) {
       check(p.portrait, `${p.name} portrait`)

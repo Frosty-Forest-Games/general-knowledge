@@ -21,35 +21,37 @@
   "region": "Caucasus",
   "continent": "Asia",
   "hook": "Where wine began 8,000 years ago – with an alphabet all its own",
-  "capital": {
-    "name": "Tbilisi",
-    "native": {
-      "text": "თბილისი",
-      "latin": "Tbilisi",
-      "simpleEn": "tbee-LEE-see",
-      "simpleRu": "тби-ЛИ́-си"
-    },
-    "lat": 41.7225,
-    "lon": 44.7925,
-    "population": 1331485,
-    "year": 2024,
-    "location": "in the east, on both banks of the Mtkvari river",
-    "founded": "5th century",
-    "about": "Legend says King Vakhtang Gorgasali founded Tbilisi in the 5th century after his falcon fell into a hot spring; the name means 'warm place'. For 1,500 years it sat on the trade routes between Europe and Asia, and was captured by Persians, Arabs, Mongols and Turks. The Old Town has sulphur baths with brick domes, wooden balconies and churches below the Narikala fortress. Today a third of all Georgians live here.",
-    "media": [
-      {
-        "commons": "File:View of Tbilisi from Tabori Church 2023-10-08-2.jpg",
-        "file": "GEO/view-of-tbilisi-from-tabori-church-2023-10-08-2-88ebc5.webp",
-        "thumb": "GEO/view-of-tbilisi-from-tabori-church-2023-10-08-2-88ebc5-thumb.webp",
-        "width": 960,
-        "height": 640,
-        "license": "CC BY-SA 4.0",
-        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-        "author": "Alexey Komarov",
-        "source": "https://commons.wikimedia.org/wiki/File:View_of_Tbilisi_from_Tabori_Church_2023-10-08-2.jpg"
-      }
-    ]
-  },
+  "capitals": [
+    {
+      "name": "Tbilisi",
+      "native": {
+        "text": "თბილისი",
+        "latin": "Tbilisi",
+        "simpleEn": "tbee-LEE-see",
+        "simpleRu": "тби-ЛИ́-си"
+      },
+      "lat": 41.7225,
+      "lon": 44.7925,
+      "population": 1331485,
+      "year": 2024,
+      "location": "in the east, on both banks of the Mtkvari river",
+      "founded": "5th century",
+      "about": "Legend says King Vakhtang Gorgasali founded Tbilisi in the 5th century after his falcon fell into a hot spring; the name means 'warm place'. For 1,500 years it sat on the trade routes between Europe and Asia, and was captured by Persians, Arabs, Mongols and Turks. The Old Town has sulphur baths with brick domes, wooden balconies and churches below the Narikala fortress. Today a third of all Georgians live here.",
+      "media": [
+        {
+          "commons": "File:View of Tbilisi from Tabori Church 2023-10-08-2.jpg",
+          "file": "GEO/view-of-tbilisi-from-tabori-church-2023-10-08-2-88ebc5.webp",
+          "thumb": "GEO/view-of-tbilisi-from-tabori-church-2023-10-08-2-88ebc5-thumb.webp",
+          "width": 960,
+          "height": 640,
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "author": "Alexey Komarov",
+          "source": "https://commons.wikimedia.org/wiki/File:View_of_Tbilisi_from_Tabori_Church_2023-10-08-2.jpg"
+        }
+      ]
+    }
+  ],
   "largestCities": [
     {
       "name": "Batumi",

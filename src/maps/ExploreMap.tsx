@@ -18,7 +18,7 @@ interface View {
 export interface Picked {
   iso3?: string // undefined for land that isn't a country in our list (Greenland, Antarctica)
   name: string
-  capital?: boolean
+  capital?: number // which of the country's capitals was tapped (most have one; South Africa has three)
 }
 
 interface Props {
@@ -85,21 +85,21 @@ export function ExploreMap({ showNames, showCapitals, focus, picked, onPick, onA
     const path = geoPath(projection)
     const info = new Map<
       string,
-      { entry: IndexEntry; anchor: [number, number]; box: [[number, number], [number, number]]; size: number; cap: [number, number] }
+      { entry: IndexEntry; anchor: [number, number]; box: [[number, number], [number, number]]; size: number; caps: [number, number][] }
     >()
     for (const entry of countryIndex) {
       const shape = small.get(entry.iso3) ?? a50?.byIso.get(entry.iso3) ?? a110.byIso.get(entry.iso3)
-      const cap = projection([entry.capital.lon, entry.capital.lat]) ?? [0, 0]
+      const caps = entry.capitals.map((c) => projection([c.lon, c.lat]) ?? ([0, 0] as [number, number]))
       if (shape) {
         const main = mainPart(shape)
         const box = path.bounds(main)
         const wide = box[1][0] - box[0][0] > WORLD_W / 2 // wraps round the date line (Fiji, Kiribati)
-        const anchor = wide ? (projection([entry.lon, entry.lat]) ?? cap) : (path.centroid(main) as [number, number])
+        const anchor = wide ? (projection([entry.lon, entry.lat]) ?? caps[0]) : (path.centroid(main) as [number, number])
         const b: [[number, number], [number, number]] = wide ? [anchor, anchor] : box
-        info.set(entry.iso3, { entry, anchor, box: b, size: Math.max(b[1][0] - b[0][0], b[1][1] - b[0][1]), cap })
+        info.set(entry.iso3, { entry, anchor, box: b, size: Math.max(b[1][0] - b[0][0], b[1][1] - b[0][1]), caps })
       } else {
         const p = projection([entry.lon, entry.lat]) ?? [0, 0]
-        info.set(entry.iso3, { entry, anchor: p, box: [p, p], size: 0, cap })
+        info.set(entry.iso3, { entry, anchor: p, box: [p, p], size: 0, caps })
       }
     }
     const smallPaths = new Map([...small].map(([iso, s]) => [iso, path(s) ?? '']))
@@ -111,7 +111,7 @@ export function ExploreMap({ showNames, showCapitals, focus, picked, onPick, onA
     if (!picked?.iso3 || !geo) return onAnchor(null)
     const i = geo.info.get(picked.iso3)
     if (!i) return onAnchor(null)
-    const [ax, ay] = picked.capital ? i.cap : i.anchor
+    const [ax, ay] = picked.capital !== undefined ? (i.caps[picked.capital] ?? i.anchor) : i.anchor
     const v = view.current
     onAnchor([ax * v.k + v.x, ay * v.k + v.y])
   }, [picked, geo, onAnchor])
@@ -280,7 +280,7 @@ export function ExploreMap({ showNames, showCapitals, focus, picked, onPick, onA
   const hit = (cx: number, cy: number): Picked | null => {
     const el = document.elementFromPoint(cx, cy) as SVGElement | null
     const cap = el?.getAttribute('data-cap')
-    if (cap) return { iso3: cap, name: geo!.info.get(cap)!.entry.en, capital: true }
+    if (cap) return { iso3: cap, name: geo!.info.get(cap)!.entry.en, capital: Number(el!.getAttribute('data-cap-index')) }
     const iso = el?.getAttribute('data-iso')
     if (iso && geo?.info.has(iso)) return { iso3: iso, name: geo.info.get(iso)!.entry.en }
     const other = el?.getAttribute('data-name')
@@ -371,12 +371,14 @@ export function ExploreMap({ showNames, showCapitals, focus, picked, onPick, onA
               geo &&
               [...geo.info.values()]
                 .filter((i) => i.size * k >= TINY_PX)
-                .map((i) => (
-                  <g key={`c${i.entry.iso3}`}>
-                    <circle cx={i.cap[0]} cy={i.cap[1]} r={2.6 / k} className={styles.exCapital} />
-                    <circle cx={i.cap[0]} cy={i.cap[1]} r={9 / k} className={styles.exHit} data-cap={i.entry.iso3} />
-                  </g>
-                ))}
+                .flatMap((i) =>
+                  i.caps.map((c, n) => (
+                    <g key={`c${i.entry.iso3}${n}`}>
+                      <circle cx={c[0]} cy={c[1]} r={2.6 / k} className={styles.exCapital} />
+                      <circle cx={c[0]} cy={c[1]} r={9 / k} className={styles.exHit} data-cap={i.entry.iso3} data-cap-index={n} />
+                    </g>
+                  )),
+                )}
 
             {tiny.map((i) => (
               <g key={i.entry.iso3}>

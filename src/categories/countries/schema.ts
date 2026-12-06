@@ -78,6 +78,8 @@ export type Native = z.infer<typeof Native>
 
 const City = z.object({
   name: z.string(),
+  /** Only for countries with several capitals: "seat of government", "judicial capital"… */
+  role: z.string().optional(),
   native: Native,
   lat: z.number(),
   lon: z.number(),
@@ -140,8 +142,9 @@ export const Country = z.object({
   region: z.enum(REGIONS),
   continent: z.enum(CONTINENTS),
   hook: z.string(),
-  capital: City,
-  /** The 3 biggest cities NOT counting the capital (owner's rule). */
+  /** Usually one. Countries with several capitals list all of them, each with its `role` (owner's rule). */
+  capitals: z.array(City).min(1),
+  /** The 3 biggest cities NOT counting the capital(s) (owner's rule). */
   largestCities: z.array(City).max(3),
   population: z.object({ value: z.number(), year: z.number(), source: z.string() }),
   areaKm2: z.number(),
@@ -214,7 +217,7 @@ export const IndexEntry = z.object({
   region: z.enum(REGIONS),
   lat: z.number(), // a central point, for markers on maps
   lon: z.number(),
-  capital: z.object({ en: z.string(), ru: z.string(), lat: z.number(), lon: z.number() }),
+  capitals: z.array(z.object({ en: z.string(), ru: z.string(), lat: z.number(), lon: z.number(), role: z.string().optional() })).min(1),
   status: z.enum(['un', 'observer', 'partial']),
   hasData: z.boolean(),
 })

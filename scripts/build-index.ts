@@ -12,9 +12,10 @@ const worldCountries: any[] = require('world-countries')
 
 const DATA_DIR = new URL('../src/categories/countries/data/', import.meta.url)
 
-// Capitals with their position, from Wikidata (CC0), with one answer chosen where a
-// country has several (see CONTENT-NOTES.md). A full country file's capital wins.
-const capitals: Record<string, { en: string; ru: string; lat: number; lon: number }> = JSON.parse(
+// Capitals with their position, from Wikidata (CC0). Countries with several capitals list
+// all of them, each with its role (see CONTENT-NOTES.md). A full country file's capitals win.
+type Capital = IndexEntry['capitals'][number]
+const capitals: Record<string, Capital[]> = JSON.parse(
   readFileSync(new URL('capitals.json', import.meta.url), 'utf8'),
 )
 
@@ -82,8 +83,14 @@ for (const [code, region] of regionOf) {
     region,
     lat: c.latlng[0],
     lon: c.latlng[1],
-    capital: full
-      ? { en: full.capital.name, ru: capitals[iso3].ru, lat: full.capital.lat, lon: full.capital.lon }
+    capitals: full
+      ? full.capitals.map((c: any, i: number) => ({
+          en: c.name,
+          ru: capitals[iso3].find((x) => x.en === c.name)?.ru ?? capitals[iso3][i]?.ru ?? c.name,
+          lat: c.lat,
+          lon: c.lon,
+          ...(c.role ? { role: c.role } : {}),
+        }))
       : capitals[iso3],
     status: PARTIAL.has(code) ? 'partial' : OBSERVERS.has(code) ? 'observer' : 'un',
     hasData: full !== null,

@@ -178,6 +178,21 @@
   font-weight: 500;
 }
 
+.capLine {
+  display: block;
+}
+
+.capLine + .capLine {
+  margin-top: 4px;
+}
+
+.capLine small {
+  display: block;
+  font-size: 0.8rem;
+  font-weight: 400;
+  color: var(--text-muted);
+}
+
 .year {
   font-size: 0.78em;
   font-weight: 400;

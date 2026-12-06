@@ -21,35 +21,37 @@
   "region": "East Asia",
   "continent": "Asia",
   "hook": "Over 14,000 islands, where ancient shrines stand beside bullet trains",
-  "capital": {
-    "name": "Tokyo",
-    "native": {
-      "text": "東京",
-      "latin": "Tōkyō",
-      "simpleEn": "TOH-kyoh",
-      "simpleRu": "ТО́-кё"
-    },
-    "lat": 35.6894,
-    "lon": 139.6917,
-    "population": 14246219,
-    "year": 2025,
-    "location": "on Tokyo Bay, on the Pacific coast of Honshu",
-    "founded": "1457 (Edo Castle)",
-    "about": "Tokyo began as Edo, a fishing village where a castle was built in 1457. From 1603 it was the seat of the Tokugawa shoguns, and by 1700 it was one of the largest cities in the world. In 1868 the emperor moved here from Kyoto and the city was renamed Tokyo, 'eastern capital'. Rebuilt after the 1923 earthquake and the bombing of 1945, it is the heart of the world's largest urban area, home to about 37 million people.",
-    "media": [
-      {
-        "commons": "File:Skyscrapers of Shinjuku 2009 January (revised).jpg",
-        "file": "JPN/skyscrapers-of-shinjuku-2009-january-revised-e88c91.webp",
-        "thumb": "JPN/skyscrapers-of-shinjuku-2009-january-revised-e88c91-thumb.webp",
-        "width": 960,
-        "height": 524,
-        "license": "CC BY-SA 3.0",
-        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-        "author": "Morio",
-        "source": "https://commons.wikimedia.org/wiki/File:Skyscrapers_of_Shinjuku_2009_January_(revised).jpg"
-      }
-    ]
-  },
+  "capitals": [
+    {
+      "name": "Tokyo",
+      "native": {
+        "text": "東京",
+        "latin": "Tōkyō",
+        "simpleEn": "TOH-kyoh",
+        "simpleRu": "ТО́-кё"
+      },
+      "lat": 35.6894,
+      "lon": 139.6917,
+      "population": 14246219,
+      "year": 2025,
+      "location": "on Tokyo Bay, on the Pacific coast of Honshu",
+      "founded": "1457 (Edo Castle)",
+      "about": "Tokyo began as Edo, a fishing village where a castle was built in 1457. From 1603 it was the seat of the Tokugawa shoguns, and by 1700 it was one of the largest cities in the world. In 1868 the emperor moved here from Kyoto and the city was renamed Tokyo, 'eastern capital'. Rebuilt after the 1923 earthquake and the bombing of 1945, it is the heart of the world's largest urban area, home to about 37 million people.",
+      "media": [
+        {
+          "commons": "File:Skyscrapers of Shinjuku 2009 January (revised).jpg",
+          "file": "JPN/skyscrapers-of-shinjuku-2009-january-revised-e88c91.webp",
+          "thumb": "JPN/skyscrapers-of-shinjuku-2009-january-revised-e88c91-thumb.webp",
+          "width": 960,
+          "height": 524,
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+          "author": "Morio",
+          "source": "https://commons.wikimedia.org/wiki/File:Skyscrapers_of_Shinjuku_2009_January_(revised).jpg"
+        }
+      ]
+    }
+  ],
   "largestCities": [
     {
       "name": "Yokohama",

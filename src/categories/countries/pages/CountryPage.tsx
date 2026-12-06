@@ -18,6 +18,8 @@ import { useViewer } from '../../../components/Viewer'
 import { PEOPLE } from './DetailSheet'
 import {
   alike,
+  capitalTag,
+  citiesOf,
   CountryLinks,
   Credit,
   Facts,
@@ -40,7 +42,7 @@ type OpenDetail = (path: string) => void
 interface Topic {
   id: string
   label: string
-  title: string
+  title: string | ((c: Country) => string)
   render: (c: Country, open: OpenDetail) => ReactNode
 }
 
@@ -111,7 +113,7 @@ function FullPage({ c, mode, setMode }: { c: Country; mode: ViewMode; setMode: (
         </div>
         <p className={styles.hook}>{c.hook}</p>
         <dl className={styles.quick}>
-          <Quick label="Capital" value={c.capital.name} />
+          <Quick label={c.capitals.length > 1 ? 'Capitals' : 'Capital'} value={<Capitals list={c.capitals.map((x) => ({ name: x.name }))} />} />
           <Quick label="Population" value={humanNumber(c.population.value)} note={String(c.population.year)} />
           <Quick label="Area" value={`${fmt(c.areaKm2)} km²`} />
           <Quick label="Region" value={c.region} />
@@ -142,6 +144,7 @@ function ShortPage({ e }: { e: IndexEntry }) {
         <WorldMap iso3={e.iso3} compact label={`${e.en} on the world map`} />
       </div>
       <dl className={`${styles.quick} ${styles.quickOne}`}>
+        <Quick label={e.capitals.length > 1 ? 'Capitals' : 'Capital'} value={<Capitals list={e.capitals.map((x) => ({ name: x.en, role: x.role }))} />} />
         <Quick label="Region" value={e.region} />
         {STATUS[e.status] && <Quick label="Status" value={STATUS[e.status]!} />}
       </dl>
@@ -303,7 +306,7 @@ function Topics({ country, mode, setMode }: { country: Country; mode: ViewMode; 
           }}
           className={`${styles.section} ${mode === 'tabs' ? 'page-enter' : ''}`}
         >
-          <h2>{t.title}</h2>
+          <h2>{typeof t.title === 'string' ? t.title : t.title(country)}</h2>
           {t.render(country, openDetail)}
         </section>
       ))}
@@ -347,22 +350,22 @@ const TOPICS: Topic[] = [
   {
     id: 'cities',
     label: 'Cities',
-    title: 'Capital & biggest cities',
+    title: (c) => (c.capitals.length > 1 ? 'Capitals & biggest cities' : 'Capital & biggest cities'),
     render: (c, open) => (
       <>
         <CountryOutline
           iso3={c.iso3}
           mapBounds={c.mapBounds}
-          cities={[c.capital, ...c.largestCities].map(({ name, lat, lon }, i) => ({ name, lat, lon, capital: i === 0 }))}
+          cities={citiesOf(c).map(({ city: { name, lat, lon }, capital }) => ({ name, lat, lon, capital }))}
           onSelect={(i) => open(`city/${i}`)}
-          label={`Map of ${c.names.en} with its capital and biggest cities`}
+          label={`Map of ${c.names.en} with its ${c.capitals.length > 1 ? 'capitals' : 'capital'} and biggest cities`}
         />
-        {[c.capital, ...c.largestCities].map((city, i) => (
+        {citiesOf(c).map(({ city, capital }, i) => (
           <Row key={city.name} to={`city/${i}`} label={`Read about ${city.name}`} thumb={mediaUrl(city.media[0], 'thumb')}>
             <h3>
-              {i === 0 && <span className={styles.star}>★ </span>}
+              {capital && <span className={styles.star}>★ </span>}
               {city.name}
-              {i === 0 && <span className={styles.tag}>Capital</span>}
+              {capital && <span className={styles.tag}>{capitalTag(city.role)}</span>}
             </h3>
             <NativeLine n={city.native} en={city.name} />
             <p className={styles.muted}>
@@ -669,7 +672,18 @@ const TOPICS: Topic[] = [
 // ---------------------------------------------------------------------------
 // Small building blocks.
 
-function Quick({ label, value, note }: { label: string; value: string; note?: string }) {
+/** One capital per line; on the short page also its role (the full page has them under Cities). */
+function Capitals({ list }: { list: { name: string; role?: string }[] }) {
+  if (list.length === 1) return list[0].name
+  return list.map((x) => (
+    <span key={x.name} className={styles.capLine}>
+      {x.name}
+      {x.role && <small>{x.role}</small>}
+    </span>
+  ))
+}
+
+function Quick({ label, value, note }: { label: string; value: ReactNode; note?: string }) {
   return (
     <div>
       <dt>{label}</dt>

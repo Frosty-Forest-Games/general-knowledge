@@ -123,3 +123,16 @@
   color: var(--accent);
   margin-top: 2px;
 }
+
+/* With several capitals, the one that was tapped is bold. */
+.cardText .capitalOn {
+  font-weight: 600;
+}
+
+.role {
+  display: block;
+  padding-left: 1.05em;
+  font-size: 0.76rem;
+  color: var(--text-muted);
+  font-weight: 400;
+}

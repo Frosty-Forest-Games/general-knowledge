@@ -55,14 +55,22 @@ Things worth a second look, collected after each batch (spec section 10).
 
 ## Capitals (all countries, `scripts/capitals.json`)
 
-Positions and Russian names come from Wikidata (capital, P36). Where a country has more than one capital, the app shows the one most often given as "the capital":
+Positions and Russian names come from Wikidata (capital, P36). Owner's rule: when a country has several capitals, the app shows **all of them**, each with its role, in the order below (the first is the one usually given as "the capital"). The World Map draws a dot for each one.
 
-- Bolivia: **Sucre** (constitutional capital); La Paz is the seat of government.
-- South Africa: **Pretoria** (executive); Cape Town (legislative) and Bloemfontein (judicial).
-- Sri Lanka: **Sri Jayawardenepura Kotte** (official); Colombo is the largest city and commercial capital.
-- Eswatini: **Mbabane** (administrative); Lobamba is the royal and legislative capital.
-- Equatorial Guinea: **Malabo**; the new capital Ciudad de la Paz is not finished.
-- Palestine: **Ramallah** (seat of government); East Jerusalem is the proclaimed capital.
-- Yemen: **Sanaa** (constitutional capital); the internationally recognised government sits in Aden.
-- Kosovo: **Pristina** (added by hand).
-- Netherlands: Amsterdam (constitutional capital); the government sits in The Hague.
+- Benin: Porto-Novo (official capital), Cotonou (seat of government).
+- Bolivia: Sucre (constitutional capital), La Paz (seat of government).
+- Burundi: Gitega (political capital), Bujumbura (economic capital).
+- Côte d'Ivoire: Yamoussoukro (official capital), Abidjan (seat of government in practice).
+- Eswatini: Mbabane (administrative capital), Lobamba (royal and legislative capital).
+- Malaysia: Kuala Lumpur (official capital, parliament), Putrajaya (seat of government).
+- Montenegro: Podgorica (capital, seat of government), Cetinje (old royal capital).
+- Netherlands: Amsterdam (constitutional capital), The Hague (seat of government).
+- South Africa: Pretoria (executive), Cape Town (legislative), Bloemfontein (judicial capital).
+- Sri Lanka: Sri Jayawardenepura Kotte (official capital, parliament), Colombo (executive and commercial capital).
+- Tanzania: Dodoma (official capital), Dar es Salaam (former capital, many government offices).
+- Yemen: Sanaa (constitutional capital), Aden (temporary seat of the recognised government).
+- Palestine: East Jerusalem (proclaimed capital), Ramallah (seat of government).
+- Equatorial Guinea: Malabo (current capital), Ciudad de la Paz (new capital, being built).
+- Kosovo: Pristina (added by hand).
+- Not counted as having two capitals, though some lists mention them: Chile (Congress meets in Valparaíso), Georgia (Kutaisi held parliament 2012–2019) and Czechia (top courts in Brno). Each has one capital in law.
+- Sources: [Wikipedia – List of countries with multiple capitals](https://en.wikipedia.org/wiki/List_of_countries_with_multiple_capitals), [WorldAtlas – countries with two or more capital cities](https://www.worldatlas.com/articles/which-countries-have-two-or-more-capital-cities.html).

@@ -83,11 +83,13 @@ export function WorldMapPage() {
               <span className={styles.cardText}>
                 <b>{entry.en}</b>
                 <small>{[alike(entry.native, entry.en, 0) ? null : entry.native, entry.ru].filter(Boolean).join(' · ')}</small>
-                {(picked.capital || capitals === 'on') && (
-                  <small className={styles.capital}>
-                    ★ {entry.capital.en} · {entry.capital.ru}
-                  </small>
-                )}
+                {(picked.capital !== undefined || capitals === 'on') &&
+                  entry.capitals.map((c, n) => (
+                    <small key={c.en} className={`${styles.capital} ${picked.capital === n && entry.capitals.length > 1 ? styles.capitalOn : ''}`}>
+                      ★ {c.en} · {c.ru}
+                      {c.role && <span className={styles.role}>{c.role}</span>}
+                    </small>
+                  ))}
               </span>
               <span className={styles.chevron} aria-hidden>
                 ›

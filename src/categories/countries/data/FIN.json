@@ -32,34 +32,36 @@
   "region": "Northern Europe",
   "continent": "Europe",
   "hook": "Land of 188,000 lakes – and around three million saunas",
-  "capital": {
-    "name": "Helsinki",
-    "native": {
-      "text": "Helsinki",
-      "simpleEn": "HEL-sing-kee",
-      "simpleRu": "ХЕ́ЛЬ-син-ки"
-    },
-    "lat": 60.1708,
-    "lon": 24.9375,
-    "population": 694392,
-    "year": 2025,
-    "location": "south coast, on the Gulf of Finland",
-    "founded": "1550",
-    "about": "Founded in 1550 by King Gustav I of Sweden as a trading rival to Tallinn, Helsinki became the capital in 1812, when Finland was a grand duchy of the Russian Empire. Carl Ludvig Engel's white neoclassical centre around Senate Square dates from that time. Today the city is known for its design, its saunas and its seaside setting, with the island fortress of Suomenlinna a short ferry ride away.",
-    "media": [
-      {
-        "commons": "File:Helsinki Lutheran Cathedral (panoraamanäköala)-2 (säätö).jpg",
-        "file": "FIN/helsinki-lutheran-cathedral-panoraamanakoala-2-saa-801e19.webp",
-        "thumb": "FIN/helsinki-lutheran-cathedral-panoraamanakoala-2-saa-801e19-thumb.webp",
-        "width": 960,
-        "height": 630,
-        "license": "CC BY-SA 4.0",
-        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-        "author": "Old Pionear",
-        "source": "https://commons.wikimedia.org/wiki/File:Helsinki_Lutheran_Cathedral_(panoraaman%C3%A4k%C3%B6ala)-2_(s%C3%A4%C3%A4t%C3%B6).jpg"
-      }
-    ]
-  },
+  "capitals": [
+    {
+      "name": "Helsinki",
+      "native": {
+        "text": "Helsinki",
+        "simpleEn": "HEL-sing-kee",
+        "simpleRu": "ХЕ́ЛЬ-син-ки"
+      },
+      "lat": 60.1708,
+      "lon": 24.9375,
+      "population": 694392,
+      "year": 2025,
+      "location": "south coast, on the Gulf of Finland",
+      "founded": "1550",
+      "about": "Founded in 1550 by King Gustav I of Sweden as a trading rival to Tallinn, Helsinki became the capital in 1812, when Finland was a grand duchy of the Russian Empire. Carl Ludvig Engel's white neoclassical centre around Senate Square dates from that time. Today the city is known for its design, its saunas and its seaside setting, with the island fortress of Suomenlinna a short ferry ride away.",
+      "media": [
+        {
+          "commons": "File:Helsinki Lutheran Cathedral (panoraamanäköala)-2 (säätö).jpg",
+          "file": "FIN/helsinki-lutheran-cathedral-panoraamanakoala-2-saa-801e19.webp",
+          "thumb": "FIN/helsinki-lutheran-cathedral-panoraamanakoala-2-saa-801e19-thumb.webp",
+          "width": 960,
+          "height": 630,
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "author": "Old Pionear",
+          "source": "https://commons.wikimedia.org/wiki/File:Helsinki_Lutheran_Cathedral_(panoraaman%C3%A4k%C3%B6ala)-2_(s%C3%A4%C3%A4t%C3%B6).jpg"
+        }
+      ]
+    }
+  ],
   "largestCities": [
     {
       "name": "Espoo",

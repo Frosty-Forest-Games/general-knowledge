@@ -8,7 +8,7 @@ import type { Country } from '../schema'
 import { mediaUrl } from '../data'
 import { CountryOutline } from '../../../maps/CountryOutline'
 import { useViewer } from '../../../components/Viewer'
-import { Credit, Facts, fmt, initials, NativeLine, Pictures, toViewer, WONDER_ICONS } from './parts'
+import { capitalTag, citiesOf, Credit, Facts, fmt, initials, NativeLine, Pictures, toViewer, WONDER_ICONS } from './parts'
 import styles from './DetailSheet.module.css'
 import page from './CountryPage.module.css'
 
@@ -119,19 +119,18 @@ export function DetailSheet() {
 
 function entries(c: Country, kind: string): { label: string; list: Entry[] } {
   if (kind === 'city') {
-    const cities = [c.capital, ...c.largestCities]
     return {
       label: 'Cities',
-      list: cities.map((city, i) => ({
+      list: citiesOf(c).map(({ city, capital }, i) => ({
         id: String(i),
         name: city.name,
         body: (
           <>
             <Pictures media={city.media} look="gallery" name={city.name} />
             <h1 className={styles.title}>
-              {i === 0 && <span className={page.star}>★ </span>}
+              {capital && <span className={page.star}>★ </span>}
               {city.name}
-              {i === 0 && <span className={page.tag}>Capital</span>}
+              {capital && <span className={page.tag}>{capitalTag(city.role)}</span>}
             </h1>
             <NativeLine n={city.native} en={city.name} />
             <p className={styles.lead}>{city.about}</p>
@@ -145,23 +144,10 @@ function entries(c: Country, kind: string): { label: string; list: Entry[] } {
             <CountryOutline
               iso3={c.iso3}
               mapBounds={c.mapBounds}
+              // This city, plus the capital(s) for orientation.
               cities={[
-                {
-                  name: city.name,
-                  lat: city.lat,
-                  lon: city.lon,
-                  capital: i === 0,
-                },
-                ...(i === 0
-                  ? []
-                  : [
-                      {
-                        name: c.capital.name,
-                        lat: c.capital.lat,
-                        lon: c.capital.lon,
-                        capital: true,
-                      },
-                    ]),
+                { name: city.name, lat: city.lat, lon: city.lon, capital },
+                ...c.capitals.filter((x) => x !== city).map((x) => ({ name: x.name, lat: x.lat, lon: x.lon, capital: true })),
               ]}
               label={`Where ${city.name} is in ${c.names.en}`}
             />
