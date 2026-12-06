@@ -6,6 +6,7 @@
 import { readFileSync, writeFileSync, existsSync } from 'node:fs'
 import { createRequire } from 'node:module'
 import { REGIONS, type IndexEntry, type Region } from '../src/categories/countries/schema.ts'
+import { quizCounts } from '../src/categories/countries/quizItems.ts'
 
 const require = createRequire(import.meta.url)
 const worldCountries: any[] = require('world-countries')
@@ -94,6 +95,7 @@ for (const [code, region] of regionOf) {
       : capitals[iso3],
     status: PARTIAL.has(code) ? 'partial' : OBSERVERS.has(code) ? 'observer' : 'un',
     hasData: full !== null,
+    ...(full ? { quiz: quizCounts(full) } : {}),
   })
 }
 

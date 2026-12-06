@@ -5,6 +5,7 @@ import { ReadPage } from '../categories/countries/pages/ReadPage'
 import { ListPage } from '../categories/countries/pages/ListPage'
 import { WorldMapPage } from '../categories/countries/pages/WorldMapPage'
 import { QuizPage } from '../categories/countries/pages/QuizPage'
+import { QuizDeckPage } from '../categories/countries/pages/QuizDeckPage'
 import { CountryPage } from '../categories/countries/pages/CountryPage'
 import { DetailSheet } from '../categories/countries/pages/DetailSheet'
 
@@ -20,6 +21,8 @@ const router = createHashRouter([
       { path: 'read/list', element: <ListPage /> },
       { path: 'map', element: <WorldMapPage /> },
       { path: 'quiz', element: <QuizPage /> },
+      // One deck: …/quiz/capital?in=Caucasus, …/quiz/mixed, …/quiz/gallery?of=coat
+      { path: 'quiz/:type', element: <QuizDeckPage /> },
       {
         path: 'country/:iso3',
         element: <CountryPage />,

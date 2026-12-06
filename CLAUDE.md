@@ -39,6 +39,15 @@ Finding pictures: Wikidata's main image (P18) for an item is usually a good, fre
 - World Map tab: `src/maps/ExploreMap.tsx` (own pan/zoom; 110m → 50m at 3× zoom; tiny countries get dots with a 30px tap area). Capitals for every country are in `scripts/capitals.json` (Wikidata), merged into `index.json` by `npm run data:index`.
 - `#/dev/maps` (dev server only) shows awkward countries side by side for checking.
 
+## Quiz Yourself (Phase 7)
+
+- Engine: `src/quiz/QuizDeck.tsx` (flip or Flag-Gallery "reveal" cards, swipe, Next/Previous, end screen). It knows nothing about countries: a category passes `DeckItem`s (`id` + `load()` → `QuizCard`).
+- Countries' 15 question types: `src/categories/countries/quiz.tsx` (`QUIZ_TYPES`: `count(entry)` and `card(entry, country, i)`). Types marked `full` use written country files; the rest work for all 197 from `index.json`.
+- Cards load their country file only when about to be shown. `index.json` holds per-country picture counts (`quiz`, from `quizItems.ts`, filled by `npm run data:index`), so decks are counted and shuffled without loading files.
+- Routes: `#/countries/quiz` (picker; scope World / region / favourites, setting `quizScope`), `#/countries/quiz/{type|mixed|gallery}?in={scope}` (`&of=coat` for the gallery). Mixed takes turns between types.
+- No repeats until a deck has been fully shown: seen card ids per deck in localStorage (`gk.quizSeen.{type}.{scope}`).
+- `mainPart()` keeps any piece of a country that holds a shown city or pin (Malaysia: Kuala Lumpur is off Borneo).
+
 ## Owner's content rules (override the spec)
 
 - Under the country name: original-language name(s) first, then Russian. Never repeat the English name (skip a native name spelled like the English one).

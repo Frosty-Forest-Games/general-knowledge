@@ -2,7 +2,7 @@
 // 110m = simple outlines for the whole world; 50m = detailed outlines for zoomed views.
 // Everything here is computed once and cached.
 import { feature } from 'topojson-client'
-import { geoArea, geoBounds, geoCentroid, geoNaturalEarth1, geoPath, type GeoProjection } from 'd3-geo'
+import { geoArea, geoBounds, geoCentroid, geoContains, geoDistance, geoNaturalEarth1, geoPath, type GeoProjection } from 'd3-geo'
 import type { Feature, FeatureCollection, MultiPolygon, Polygon } from 'geojson'
 import type { Topology } from 'topojson-specification'
 import { countryIndex } from '../categories/countries/data'
@@ -56,7 +56,8 @@ function buildAtlas(topology: Topology): Atlas {
  * (France → mainland + Corsica, not French Guiana). With `override` bounds, keeps the
  * polygons whose centre lies inside them; otherwise keeps polygons near the largest one.
  */
-export function mainPart(shape: Shape, override?: Bounds): Shape {
+/** `places` (cities, pins) keep the pieces they lie on, even far from the main one (Kuala Lumpur, off Borneo). */
+export function mainPart(shape: Shape, override?: Bounds, places: [number, number][] = []): Shape {
   if (shape.geometry.type !== 'MultiPolygon') return shape
   const polys = shape.geometry.coordinates.map((coordinates) => ({ type: 'Polygon' as const, coordinates }))
   let keep: typeof polys
@@ -76,6 +77,11 @@ export function mainPart(shape: Shape, override?: Bounds): Shape {
       return lon >= w - padLon && lon <= e + padLon && lat >= s - padLat && lat <= n + padLat
     })
   }
+  if (!override)
+    for (const point of places) {
+      const home = polys.find((p) => geoContains(p, point)) ?? polys.reduce((a, b) => (geoDistance(geoCentroid(b), point) < geoDistance(geoCentroid(a), point) ? b : a))
+      if (!keep.includes(home)) keep.push(home)
+    }
   if (!keep.length) return shape
   return { ...shape, geometry: { type: 'MultiPolygon', coordinates: keep.map((p) => p.coordinates) } }
 }

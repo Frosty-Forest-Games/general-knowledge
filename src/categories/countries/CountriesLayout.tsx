@@ -15,7 +15,9 @@ export function CountriesLayout() {
   // The three tab screens go back to Home; deeper screens (list, a country) go back
   // one step. An installed iPhone app has no Back button of its own.
   const atTab = /^\/countries\/(read|map|quiz)$/.test(pathname)
-  const back = () => ((window.history.state?.idx ?? 0) > 0 ? navigate(-1) : navigate('/countries/read'))
+  // Opened straight from a link (no history yet): a quiz deck goes to the quiz picker, the rest to Read.
+  const back = () =>
+    (window.history.state?.idx ?? 0) > 0 ? navigate(-1) : navigate(pathname.startsWith('/countries/quiz') ? '/countries/quiz' : '/countries/read')
   // One screen per tab or country: a "read more" panel (…/country/JPN/wonder/3) opens
   // on top of its country page instead of replacing it.
   const screen = pathname.split('/').slice(0, 4).join('/')

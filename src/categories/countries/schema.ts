@@ -220,5 +220,7 @@ export const IndexEntry = z.object({
   capitals: z.array(z.object({ en: z.string(), ru: z.string(), lat: z.number(), lon: z.number(), role: z.string().optional() })).min(1),
   status: z.enum(['un', 'observer', 'partial']),
   hasData: z.boolean(),
+  /** For countries with a full file: how many quiz cards of each picture kind it gives (quizItems.ts). */
+  quiz: z.object({ coat: z.number(), cities: z.number(), portraits: z.number(), paintings: z.number(), wonders: z.number(), pins: z.number() }).optional(),
 })
 export type IndexEntry = z.infer<typeof IndexEntry>

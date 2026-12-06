@@ -13,7 +13,7 @@ export interface MapCity {
   capital?: boolean
 }
 export interface MapPin {
-  n: number
+  n: number | string
   lat: number
   lon: number
   label: string
@@ -26,6 +26,8 @@ interface Props {
   pins?: MapPin[]
   onSelect?: (index: number) => void
   label?: string
+  /** Quiz: dots without their names. */
+  hideLabels?: boolean
 }
 
 const W = 600
@@ -33,7 +35,7 @@ const PAD = 46
 const FONT = 19
 const PIN_R = 15
 
-export function CountryOutline({ iso3, mapBounds, cities = [], pins = [], onSelect, label }: Props) {
+export function CountryOutline({ iso3, mapBounds, cities = [], pins = [], onSelect, label, hideLabels = false }: Props) {
   const [shape, setShape] = useState<Shape | null | undefined>(undefined)
   useEffect(() => {
     loadBestShape(iso3).then(setShape)
@@ -41,7 +43,7 @@ export function CountryOutline({ iso3, mapBounds, cities = [], pins = [], onSele
 
   const view = useMemo(() => {
     if (!shape) return null
-    const main = mainPart(shape, mapBounds)
+    const main = mainPart(shape, mapBounds, [...cities, ...pins].map((p) => [p.lon, p.lat] as [number, number]))
     const [lon, lat] = geoCentroid(main)
     // An equal-area projection centred on the country keeps its true shape.
     const projection = geoAzimuthalEqualArea().rotate([-lon, -lat])
@@ -126,15 +128,17 @@ export function CountryOutline({ iso3, mapBounds, cities = [], pins = [], onSele
           const l = view.labels[i]
           return (
             <g key={c.text} className={styles.city} onClick={() => onSelect?.(i)} role="button" tabIndex={0}>
-              {l.leader && <line x1={l.leader[0]} y1={l.leader[1]} x2={l.leader[2]} y2={l.leader[3]} className={styles.leader} />}
+              {l.leader && !hideLabels && <line x1={l.leader[0]} y1={l.leader[1]} x2={l.leader[2]} y2={l.leader[3]} className={styles.leader} />}
               {c.capital ? (
                 <path d={star(c.x, c.y, c.r, c.r * 0.45)} className={styles.capital} />
               ) : (
                 <circle cx={c.x} cy={c.y} r={c.r} className={styles.cityDot} />
               )}
-              <text x={l.x} y={l.y} textAnchor={l.anchor} className={c.capital ? styles.capitalLabel : styles.cityLabel}>
-                {c.text}
-              </text>
+              {!hideLabels && (
+                <text x={l.x} y={l.y} textAnchor={l.anchor} className={c.capital ? styles.capitalLabel : styles.cityLabel}>
+                  {c.text}
+                </text>
+              )}
               <circle cx={c.x} cy={c.y} r={24} className={styles.hit} />
             </g>
           )
