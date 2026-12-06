@@ -180,3 +180,23 @@
 .pin:focus-visible .pinCircle {
   stroke: var(--text);
 }
+
+/* ---------- Region map (country list headers) ---------- */
+
+.regionMap {
+  display: block;
+  width: 60px;
+  height: 42px;
+  flex: none;
+  border-radius: 8px;
+  background: color-mix(in srgb, var(--accent-soft) 45%, var(--surface));
+}
+
+.regionLand {
+  fill: color-mix(in srgb, var(--text) 10%, var(--surface));
+}
+
+.regionOwn,
+.regionDot {
+  fill: var(--accent);
+}

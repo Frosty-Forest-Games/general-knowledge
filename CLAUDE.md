@@ -27,6 +27,8 @@ Finding pictures: Wikidata's main image (P18) for an item is usually a good, fre
 - Layer 3 ("read more") is a panel that slides over the country page (`DetailSheet.tsx`, a child route `…/{ISO3}/{city|artists|writers|composers|directors|historical|wonder}/{id}`), so Back returns to the same scroll spot and tab. Cities, people and wonders are short rows on the page; dishes and nature stay inline.
 - Full-screen picture viewer (`src/components/Viewer.tsx`): pinch/double-tap zoom, swipe, Back closes it (it adds a history step via router state).
 - Speaker buttons use the browser's speech in the country's main language (`names.native[0].lang`); hidden when the device has no such voice (Georgian). A `Pronunciation.audioFile` recording takes priority.
+- Read: start screen `#/countries/read` (list, random, search), list `#/countries/read/list` (by region / A–Z). A country page's `?from=region|az|random` decides what swipe and Previous/Next do (`lists.ts`). Countries without a data file get a short page (flag, names, map). Favourites and other lists live in localStorage (`useStoredList`).
+- Anything `position: fixed` inside a page must be portalled to `document.body` (the page fade-in would otherwise trap it).
 - Flags: `flag-icons` 4x3 SVGs, kept as separate files (`?no-inline`) and precached.
 - Code style: `.prettierrc.json` (no semicolons, single quotes, 160 wide). Only format files you change.
 

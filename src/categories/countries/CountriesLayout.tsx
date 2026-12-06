@@ -1,5 +1,5 @@
 import { useEffect } from 'react'
-import { Link, NavLink, Outlet, useLocation } from 'react-router'
+import { Link, NavLink, Outlet, useLocation, useNavigate } from 'react-router'
 import { ViewerProvider } from '../../components/Viewer'
 import styles from './CountriesLayout.module.css'
 
@@ -11,6 +11,11 @@ const tabs = [
 
 export function CountriesLayout() {
   const { pathname } = useLocation()
+  const navigate = useNavigate()
+  // The three tab screens go back to Home; deeper screens (list, a country) go back
+  // one step. An installed iPhone app has no Back button of its own.
+  const atTab = /^\/countries\/(read|map|quiz)$/.test(pathname)
+  const back = () => ((window.history.state?.idx ?? 0) > 0 ? navigate(-1) : navigate('/countries/read'))
   // One screen per tab or country: a "read more" panel (…/country/JPN/wonder/3) opens
   // on top of its country page instead of replacing it.
   const screen = pathname.split('/').slice(0, 4).join('/')
@@ -23,9 +28,15 @@ export function CountriesLayout() {
     <ViewerProvider>
       <div className={styles.shell}>
         <header className={styles.topbar}>
-          <Link to="/" className={styles.back} aria-label="Back to Home">
-            <span aria-hidden>‹</span> Home
-          </Link>
+          {atTab ? (
+            <Link to="/" className={styles.back} aria-label="Back to Home">
+              <span aria-hidden>‹</span> Home
+            </Link>
+          ) : (
+            <button type="button" className={styles.back} onClick={back}>
+              <span aria-hidden>‹</span> Back
+            </button>
+          )}
           <span className={styles.category}>Countries</span>
         </header>
 
@@ -36,7 +47,11 @@ export function CountriesLayout() {
 
         <nav className={styles.tabbar} aria-label="Countries sections">
           {tabs.map((t) => (
-            <NavLink key={t.to} to={t.to} className={({ isActive }) => `${styles.tab} ${isActive ? styles.active : ''}`}>
+            <NavLink
+              key={t.to}
+              to={t.to}
+              className={({ isActive }) => `${styles.tab} ${isActive || (t.to === 'read' && pathname.startsWith('/countries/country')) ? styles.active : ''}`}
+            >
               {t.icon}
               <span>{t.label}</span>
             </NavLink>

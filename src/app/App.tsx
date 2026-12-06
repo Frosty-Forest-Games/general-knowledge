@@ -2,6 +2,7 @@ import { createHashRouter, Navigate, RouterProvider } from 'react-router'
 import { Home } from './Home'
 import { CountriesLayout } from '../categories/countries/CountriesLayout'
 import { ReadPage } from '../categories/countries/pages/ReadPage'
+import { ListPage } from '../categories/countries/pages/ListPage'
 import { WorldMapPage } from '../categories/countries/pages/WorldMapPage'
 import { QuizPage } from '../categories/countries/pages/QuizPage'
 import { CountryPage } from '../categories/countries/pages/CountryPage'
@@ -16,6 +17,7 @@ const router = createHashRouter([
     children: [
       { index: true, element: <Navigate to="read" replace /> },
       { path: 'read', element: <ReadPage /> },
+      { path: 'read/list', element: <ListPage /> },
       { path: 'map', element: <WorldMapPage /> },
       { path: 'quiz', element: <QuizPage /> },
       {

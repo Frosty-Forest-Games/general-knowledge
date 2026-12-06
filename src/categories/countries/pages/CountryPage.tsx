@@ -1,18 +1,37 @@
 // The country page: a glance header, then every topic either as one long scroll
 // (with a jump bar) or as tabs (one topic at a time). Cities, people and wonders are
 // short rows here; tapping one opens its "read more" panel (DetailSheet) on top.
+// Swipe sideways (or use Previous / Next at the bottom) to move through the list the
+// page was opened from; a random country gets "Another" instead.
 import { useEffect, useRef, useState, type ReactNode } from 'react'
-import { Link, Outlet, useNavigate, useParams } from 'react-router'
-import { useSetting } from '../../../app/settings'
-import { countryIndex, loadCountry, mediaUrl } from '../data'
-import type { Country } from '../schema'
+import { createPortal } from 'react-dom'
+import { Outlet, useNavigate, useParams, useSearchParams } from 'react-router'
+import { useSetting, useStoredList } from '../../../app/settings'
+import { loadCountry, mediaUrl } from '../data'
+import { entryOf, randomCountry, stepFrom, type From } from '../lists'
+import type { Country, IndexEntry, Region } from '../schema'
 import { WorldMap } from '../../../maps/WorldMap'
 import { CountryOutline } from '../../../maps/CountryOutline'
 import { Flag } from '../../../components/Flag'
 import { Speak } from '../../../components/Speak'
 import { useViewer } from '../../../components/Viewer'
 import { PEOPLE } from './DetailSheet'
-import { CountryLinks, Credit, Facts, fmt, humanNumber, initials, LangContext, NativeLine, Phonetics, Pictures, Row, toViewer, WONDER_ICONS } from './parts'
+import {
+  alike,
+  CountryLinks,
+  Credit,
+  Facts,
+  fmt,
+  humanNumber,
+  initials,
+  LangContext,
+  NativeLine,
+  Phonetics,
+  Pictures,
+  Row,
+  toViewer,
+  WONDER_ICONS,
+} from './parts'
 import styles from './CountryPage.module.css'
 
 type ViewMode = 'scroll' | 'tabs'
@@ -26,56 +45,177 @@ interface Topic {
 }
 
 export function CountryPage() {
-  const { iso3 = '' } = useParams()
+  const { iso3: raw = '' } = useParams()
+  const iso3 = raw.toUpperCase()
+  const [params] = useSearchParams()
+  const fromParam = params.get('from')
+  const from: From = fromParam === 'az' || fromParam === 'random' ? fromParam : 'region'
   const [c, setC] = useState<Country | null | undefined>(undefined)
   const [mode, setMode] = useSetting<ViewMode>('countryView', 'scroll')
+  const [randomFrom] = useSetting<Region | 'World'>('randomFrom', 'World')
+  const navigate = useNavigate()
 
   useEffect(() => {
     setC(undefined)
     loadCountry(iso3).then(setC)
   }, [iso3])
 
-  if (c === undefined) return <p className={styles.muted}>Loading…</p>
-  if (c === null) return <p>No data for {iso3} yet.</p>
+  // Next / previous country. "replace", so Back still returns to the list.
+  const go = (step: 1 | -1) => {
+    const e = from === 'random' ? randomCountry(randomFrom, iso3) : stepFrom(iso3, from, step)
+    if (e) navigate(`/countries/country/${e.iso3}?from=${from}`, { replace: true })
+  }
+  const swipe = useSwipe(go)
 
-  const others = c.names.native.filter((n) => n.script !== c.names.en)
+  const entry = entryOf(iso3)
+  if (!entry) return <p>There is no country with the code {iso3}.</p>
+  if (c === undefined) return <p className={styles.muted}>Loading…</p>
 
   return (
+    <article {...swipe}>
+      {c ? <FullPage c={c} mode={mode} setMode={setMode} /> : <ShortPage e={entry} />}
+      <Pager iso3={iso3} from={from} go={go} />
+      {from === 'random' &&
+        createPortal(
+          <button type="button" className={styles.another} onClick={() => go(1)}>
+            🎲 Another
+          </button>,
+          document.body,
+        )}
+    </article>
+  )
+}
+
+function FullPage({ c, mode, setMode }: { c: Country; mode: ViewMode; setMode: (m: ViewMode) => void }) {
+  const others = c.names.native.filter((n) => n.script !== c.names.en)
+  return (
     <LangContext.Provider value={c.names.native[0].lang}>
-      <article>
-        <SampleSwitcher current={c.iso3} />
-
-        <header className={styles.glance}>
+      <header className={styles.glance}>
+        <div className={styles.glanceTop}>
           <Flag iso2={c.iso2} size="medium" alt={`Flag of ${c.names.en}`} />
-          <h1 className={styles.name}>{c.names.en}</h1>
-          <p className={styles.alt}>
-            {others.map((n) => (
-              <span key={n.lang}>
-                {n.script}
-                <Speak text={n.script} lang={n.lang} audio={n.audioFile ? mediaUrl({ commons: null, file: n.audioFile }) : null} />
-                {' · '}
-              </span>
-            ))}
-            {c.names.ru}
-          </p>
-          <div className={styles.miniMap}>
-            <WorldMap iso3={c.iso3} mapBounds={c.mapBounds} compact label={`${c.names.en} on the world map`} />
-          </div>
-          <p className={styles.hook}>{c.hook}</p>
-          <dl className={styles.quick}>
-            <Quick label="Capital" value={c.capital.name} />
-            <Quick label="Population" value={humanNumber(c.population.value)} note={String(c.population.year)} />
-            <Quick label="Area" value={`${fmt(c.areaKm2)} km²`} />
-            <Quick label="Region" value={c.region} />
-          </dl>
-        </header>
+          <FavouriteButton iso3={c.iso3} name={c.names.en} />
+        </div>
+        <h1 className={styles.name}>{c.names.en}</h1>
+        <p className={styles.alt}>
+          {others.map((n) => (
+            <span key={n.lang}>
+              {n.script}
+              <Speak text={n.script} lang={n.lang} audio={n.audioFile ? mediaUrl({ commons: null, file: n.audioFile }) : null} />
+              {' · '}
+            </span>
+          ))}
+          {c.names.ru}
+        </p>
+        <div className={styles.miniMap}>
+          <WorldMap iso3={c.iso3} mapBounds={c.mapBounds} compact label={`${c.names.en} on the world map`} />
+        </div>
+        <p className={styles.hook}>{c.hook}</p>
+        <dl className={styles.quick}>
+          <Quick label="Capital" value={c.capital.name} />
+          <Quick label="Population" value={humanNumber(c.population.value)} note={String(c.population.year)} />
+          <Quick label="Area" value={`${fmt(c.areaKm2)} km²`} />
+          <Quick label="Region" value={c.region} />
+        </dl>
+      </header>
 
-        <Topics country={c} mode={mode} setMode={setMode} />
-        {/* The "read more" panel, when one is open. */}
-        <Outlet context={c} />
-      </article>
+      <Topics country={c} mode={mode} setMode={setMode} />
+      {/* The "read more" panel, when one is open. */}
+      <Outlet context={c} />
     </LangContext.Provider>
   )
+}
+
+const STATUS = { observer: 'UN observer state', partial: 'Partly recognised', un: null } as const
+
+/** A country whose full page hasn't been written yet: flag, names, map and region. */
+function ShortPage({ e }: { e: IndexEntry }) {
+  const native = alike(e.native, e.en, 0) ? null : e.native
+  return (
+    <header className={styles.glance}>
+      <div className={styles.glanceTop}>
+        <Flag iso2={e.iso2} size="medium" alt={`Flag of ${e.en}`} />
+        <FavouriteButton iso3={e.iso3} name={e.en} />
+      </div>
+      <h1 className={styles.name}>{e.en}</h1>
+      <p className={styles.alt}>{[native, e.ru].filter(Boolean).join(' · ')}</p>
+      <div className={styles.miniMap}>
+        <WorldMap iso3={e.iso3} compact label={`${e.en} on the world map`} />
+      </div>
+      <dl className={`${styles.quick} ${styles.quickOne}`}>
+        <Quick label="Region" value={e.region} />
+        {STATUS[e.status] && <Quick label="Status" value={STATUS[e.status]!} />}
+      </dl>
+      <p className={styles.soon}>The full page for {e.en} hasn’t been written yet: capital and cities, history, flag, people, wonders and food will follow.</p>
+    </header>
+  )
+}
+
+function FavouriteButton({ iso3, name }: { iso3: string; name: string }) {
+  const [favourites, toggle] = useStoredList('favourites')
+  const on = favourites.includes(iso3)
+  return (
+    <button
+      type="button"
+      className={`${styles.fav} ${on ? styles.favOn : ''}`}
+      aria-pressed={on}
+      aria-label={on ? `Remove ${name} from favourites` : `Add ${name} to favourites`}
+      onClick={() => toggle(iso3)}
+    >
+      <span aria-hidden>{on ? '★' : '☆'}</span> Favourite
+    </button>
+  )
+}
+
+function Pager({ iso3, from, go }: { iso3: string; from: From; go: (step: 1 | -1) => void }) {
+  if (from === 'random') return <p className={styles.swipeHint}>Swipe sideways, or tap 🎲 Another, for the next random country.</p>
+  const prev = stepFrom(iso3, from, -1)
+  const next = stepFrom(iso3, from, 1)
+  return (
+    <>
+      <nav className={styles.pager} aria-label="Other countries">
+        <button type="button" onClick={() => go(-1)}>
+          <small>‹ Previous</small>
+          {prev.en}
+        </button>
+        <button type="button" onClick={() => go(1)}>
+          <small>Next ›</small>
+          {next.en}
+        </button>
+      </nav>
+      <p className={styles.swipeHint}>{from === 'az' ? 'In A–Z order' : 'In list order, by region'} · you can also swipe sideways</p>
+    </>
+  )
+}
+
+/**
+ * A quick sideways swipe on the page calls onSwipe(1) (to the left: next) or onSwipe(-1).
+ * Ignored on things that scroll sideways themselves (picture strips, the topic bar)
+ * and inside the "read more" panel.
+ */
+function useSwipe(onSwipe: (step: 1 | -1) => void) {
+  const start = useRef<{ x: number; y: number; t: number } | null>(null)
+  return {
+    onTouchStart: (e: React.TouchEvent) => {
+      start.current = e.touches.length === 1 && canSwipe(e.target as Element) ? { x: e.touches[0].clientX, y: e.touches[0].clientY, t: Date.now() } : null
+    },
+    onTouchEnd: (e: React.TouchEvent) => {
+      const s = start.current
+      start.current = null
+      if (!s) return
+      const dx = e.changedTouches[0].clientX - s.x
+      const dy = e.changedTouches[0].clientY - s.y
+      if (Math.abs(dx) > 70 && Math.abs(dx) > 2 * Math.abs(dy) && Date.now() - s.t < 700) onSwipe(dx < 0 ? 1 : -1)
+    },
+  }
+}
+
+function canSwipe(target: Element) {
+  if (target.closest('[role=dialog], input, select, audio')) return false
+  for (let n: Element | null = target; n && n !== document.body; n = n.parentElement) {
+    const x = getComputedStyle(n).overflowX
+    if ((x === 'auto' || x === 'scroll') && n.scrollWidth > n.clientWidth + 1) return false
+  }
+  return true
 }
 
 function Topics({ country, mode, setMode }: { country: Country; mode: ViewMode; setMode: (m: ViewMode) => void }) {
@@ -528,20 +668,6 @@ const TOPICS: Topic[] = [
 
 // ---------------------------------------------------------------------------
 // Small building blocks.
-
-function SampleSwitcher({ current }: { current: string }) {
-  const ready = countryIndex.filter((e) => e.hasData)
-  if (ready.length < 2) return null
-  return (
-    <nav className={styles.switcher}>
-      {ready.map((e) => (
-        <Link key={e.iso3} to={`../country/${e.iso3}`} className={e.iso3 === current ? styles.on : ''}>
-          {e.en}
-        </Link>
-      ))}
-    </nav>
-  )
-}
 
 function Quick({ label, value, note }: { label: string; value: string; note?: string }) {
   return (

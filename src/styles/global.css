@@ -102,7 +102,8 @@ button {
 
 /* Gentle fade-in for every new screen. */
 .page-enter {
-  animation: page-enter 320ms var(--ease) both;
+  /* "backwards", not "both": a lingering transform would trap position: fixed children. */
+  animation: page-enter 320ms var(--ease) backwards;
 }
 
 @keyframes page-enter {
