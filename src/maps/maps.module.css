@@ -1,6 +1,7 @@
 /* Map colours follow the theme: neutral land, one accent for the selected country. */
 .world,
-.outline {
+.outline,
+.explore {
   --map-sea: color-mix(in srgb, var(--accent-soft) 45%, var(--surface));
   --map-land: color-mix(in srgb, var(--text) 9%, var(--surface));
   --map-border: color-mix(in srgb, var(--text) 22%, var(--surface));
@@ -199,4 +200,84 @@
 .regionOwn,
 .regionDot {
   fill: var(--accent);
+}
+
+/* ---------- World Map tab ---------- */
+
+.explore {
+  position: absolute;
+  inset: 0;
+  background: var(--map-sea);
+  touch-action: none;
+  user-select: none;
+  -webkit-user-select: none;
+  cursor: grab;
+}
+
+.explore svg {
+  display: block;
+}
+
+.exLand,
+.exPicked {
+  vector-effect: non-scaling-stroke;
+  stroke-linejoin: round;
+}
+
+.exLand {
+  fill: var(--map-land);
+  stroke: var(--map-border);
+  stroke-width: 0.6;
+}
+
+.exPicked {
+  fill: var(--accent);
+  stroke: var(--accent);
+  stroke-width: 0.8;
+}
+
+.exDot {
+  fill: color-mix(in srgb, var(--text) 35%, var(--surface));
+}
+
+.exDotOn {
+  fill: var(--accent);
+}
+
+.exHit {
+  fill: transparent;
+}
+
+.exCapital {
+  fill: var(--surface);
+  stroke: var(--text);
+  stroke-width: 1.2;
+  vector-effect: non-scaling-stroke;
+}
+
+.exName {
+  font-family: var(--font-sans);
+  fill: var(--text);
+  text-anchor: middle;
+  dominant-baseline: middle;
+  paint-order: stroke;
+  stroke: var(--map-sea);
+  stroke-linejoin: round;
+  pointer-events: none;
+}
+
+.exReset {
+  position: absolute;
+  right: calc(var(--safe-right) + 12px);
+  bottom: 14px;
+  min-height: 40px;
+  padding: 0 16px;
+  border: 0;
+  border-radius: 999px;
+  background: var(--surface);
+  box-shadow: var(--shadow);
+  color: var(--text);
+  font: inherit;
+  font-size: 0.88rem;
+  cursor: pointer;
 }

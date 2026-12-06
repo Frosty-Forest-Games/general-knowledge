@@ -12,6 +12,12 @@ const worldCountries: any[] = require('world-countries')
 
 const DATA_DIR = new URL('../src/categories/countries/data/', import.meta.url)
 
+// Capitals with their position, from Wikidata (CC0), with one answer chosen where a
+// country has several (see CONTENT-NOTES.md). A full country file's capital wins.
+const capitals: Record<string, { en: string; ru: string; lat: number; lon: number }> = JSON.parse(
+  readFileSync(new URL('capitals.json', import.meta.url), 'utf8'),
+)
+
 // Our own regions (spec section 2). Every UN member + VAT + PSE + TWN + Kosovo appears exactly once.
 const regionMembers: Record<Region, string[]> = {
   'Northern Europe': ['DNK', 'EST', 'FIN', 'ISL', 'IRL', 'LVA', 'LTU', 'NOR', 'SWE', 'GBR'],
@@ -76,6 +82,9 @@ for (const [code, region] of regionOf) {
     region,
     lat: c.latlng[0],
     lon: c.latlng[1],
+    capital: full
+      ? { en: full.capital.name, ru: capitals[iso3].ru, lat: full.capital.lat, lon: full.capital.lon }
+      : capitals[iso3],
     status: PARTIAL.has(code) ? 'partial' : OBSERVERS.has(code) ? 'observer' : 'un',
     hasData: full !== null,
   })

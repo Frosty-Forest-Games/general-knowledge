@@ -1,17 +1,109 @@
-import { ComingSoon } from '../../../components/ComingSoon'
+// World Map tab: the blank map fills the screen; small switches at the top for region,
+// names and capitals; a label with flag and names appears on the country you tap.
+import { useCallback, useRef, useState } from 'react'
+import { createPortal } from 'react-dom'
+import { Link } from 'react-router'
+import { useSetting } from '../../../app/settings'
+import { ExploreMap, type Picked } from '../../../maps/ExploreMap'
+import { Flag } from '../../../components/Flag'
+import { byRegion, entryOf } from '../lists'
+import { REGIONS, type Region } from '../schema'
+import { alike } from './parts'
+import styles from './WorldMapPage.module.css'
+
+// Kept while visiting a country page and coming back.
+let lastRegion: Region | 'World' = 'World'
+let lastPicked: Picked | null = null
 
 export function WorldMapPage() {
-  return (
-    <ComingSoon
-      title="World Map"
-      lead="A blank map of the world. Zoom in, tap a country, and its name appears."
-      items={[
-        'Pinch to zoom, drag to move',
-        'Tap a country to see its flag and name',
-        'Dots for tiny countries and islands',
-        'Jump to a region, show all names, show capitals',
-      ]}
-      phase={6}
-    />
+  const [names, setNames] = useSetting<'on' | 'off'>('mapNames', 'off')
+  const [capitals, setCapitals] = useSetting<'on' | 'off'>('mapCapitals', 'off')
+  const [region, setRegion] = useState(lastRegion)
+  const [focus, setFocus] = useState<{ isos: string[] | null; tick: number }>({ isos: null, tick: 0 })
+  const [picked, setPickedState] = useState<Picked | null>(lastPicked)
+  const cardRef = useRef<HTMLDivElement>(null)
+
+  const setPicked = (p: Picked | null) => {
+    lastPicked = p
+    setPickedState(p)
+  }
+
+  const chooseRegion = (r: Region | 'World') => {
+    lastRegion = r
+    setRegion(r)
+    setFocus((f) => ({ isos: r === 'World' ? null : byRegion.find((g) => g.region === r)!.countries.map((e) => e.iso3), tick: f.tick + 1 }))
+  }
+
+  // Moves the label to the country as the map moves (no re-render: it happens every frame).
+  const onAnchor = useCallback((xy: [number, number] | null) => {
+    const card = cardRef.current
+    if (!card) return
+    if (!xy) return void (card.style.visibility = 'hidden')
+    const stage = card.parentElement!
+    const w = card.offsetWidth
+    const h = card.offsetHeight
+    const left = Math.min(stage.clientWidth - w - 8, Math.max(8, xy[0] - w / 2))
+    let top = xy[1] - h - 18
+    if (top < 64) top = xy[1] + 18
+    card.style.transform = `translate(${left}px, ${top}px)`
+    card.style.visibility = xy[0] < -20 || xy[1] < -20 || xy[0] > stage.clientWidth + 20 || xy[1] > stage.clientHeight + 20 ? 'hidden' : 'visible'
+  }, [])
+
+  const entry = picked?.iso3 ? entryOf(picked.iso3) : undefined
+
+  return createPortal(
+    <div className={styles.stage}>
+      <ExploreMap showNames={names === 'on'} showCapitals={capitals === 'on'} focus={focus} picked={picked} onPick={setPicked} onAnchor={onAnchor} />
+
+      <div className={styles.tools}>
+        <label className={styles.region}>
+          <span className={styles.srOnly}>Zoom to a region</span>
+          <select value={region} onChange={(e) => chooseRegion(e.target.value as Region | 'World')}>
+            <option value="World">🌍 Whole world</option>
+            {REGIONS.map((r) => (
+              <option key={r} value={r}>
+                {r}
+              </option>
+            ))}
+          </select>
+        </label>
+        <button type="button" aria-pressed={names === 'on'} onClick={() => setNames(names === 'on' ? 'off' : 'on')}>
+          Names
+        </button>
+        <button type="button" aria-pressed={capitals === 'on'} onClick={() => setCapitals(capitals === 'on' ? 'off' : 'on')}>
+          Capitals
+        </button>
+      </div>
+
+      {picked && (
+        <div ref={cardRef} className={styles.card} style={{ visibility: 'hidden' }}>
+          {entry ? (
+            <Link to={`/countries/country/${entry.iso3}`} className={styles.cardLink}>
+              <Flag iso2={entry.iso2} />
+              <span className={styles.cardText}>
+                <b>{entry.en}</b>
+                <small>{[alike(entry.native, entry.en, 0) ? null : entry.native, entry.ru].filter(Boolean).join(' · ')}</small>
+                {(picked.capital || capitals === 'on') && (
+                  <small className={styles.capital}>
+                    ★ {entry.capital.en} · {entry.capital.ru}
+                  </small>
+                )}
+              </span>
+              <span className={styles.chevron} aria-hidden>
+                ›
+              </span>
+            </Link>
+          ) : (
+            <div className={styles.cardLink}>
+              <span className={styles.cardText}>
+                <b>{picked.name}</b>
+                <small>Not one of the 197 countries</small>
+              </span>
+            </div>
+          )}
+        </div>
+      )}
+    </div>,
+    document.body,
   )
 }

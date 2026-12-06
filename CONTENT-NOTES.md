@@ -52,3 +52,17 @@ Things worth a second look, collected after each batch (spec section 10).
 - **Hokusai, Hiroshige and Shōen:** all public domain. Uemura Shōen's 1934 painting is public domain in Japan and is hosted on Commons as such.
 - **Film directors:** Kurosawa, Ozu and Miyazaki. Naomi Kawase is the woman director to consider.
 - **Writers:** Murasaki Shikibu, Bashō and Murakami. Natsume Sōseki, Kawabata (Nobel 1968) and Mishima were left out.
+
+## Capitals (all countries, `scripts/capitals.json`)
+
+Positions and Russian names come from Wikidata (capital, P36). Where a country has more than one capital, the app shows the one most often given as "the capital":
+
+- Bolivia: **Sucre** (constitutional capital); La Paz is the seat of government.
+- South Africa: **Pretoria** (executive); Cape Town (legislative) and Bloemfontein (judicial).
+- Sri Lanka: **Sri Jayawardenepura Kotte** (official); Colombo is the largest city and commercial capital.
+- Eswatini: **Mbabane** (administrative); Lobamba is the royal and legislative capital.
+- Equatorial Guinea: **Malabo**; the new capital Ciudad de la Paz is not finished.
+- Palestine: **Ramallah** (seat of government); East Jerusalem is the proclaimed capital.
+- Yemen: **Sanaa** (constitutional capital); the internationally recognised government sits in Aden.
+- Kosovo: **Pristina** (added by hand).
+- Netherlands: Amsterdam (constitutional capital); the government sits in The Hague.

@@ -36,6 +36,7 @@ Finding pictures: Wikidata's main image (P18) for an item is usually a good, fre
 
 - Natural Earth via `world-atlas`: 110m for the world view, 50m for zoomed views; `src/maps/small-10m.json` holds detailed outlines for the 50 smallest countries (made by `node scripts/build-maps.ts`; broken shapes are replaced from `scripts/map-overrides/*.json`, e.g. the Vatican from OpenStreetMap).
 - `mainPart()` drops far-away territories automatically (French Guiana). Where that guesses wrong, set `mapBounds` in the country file. Known: the USA needs `mapBounds` to include Alaska and drop Hawaii.
+- World Map tab: `src/maps/ExploreMap.tsx` (own pan/zoom; 110m → 50m at 3× zoom; tiny countries get dots with a 30px tap area). Capitals for every country are in `scripts/capitals.json` (Wikidata), merged into `index.json` by `npm run data:index`.
 - `#/dev/maps` (dev server only) shows awkward countries side by side for checking.
 
 ## Owner's content rules (override the spec)

@@ -1,0 +1,409 @@
+// The World Map tab: a blank map to learn where countries are. Pinch or scroll to zoom,
+// drag to move, double-tap to zoom in, tap a country to see its name. Tiny countries get
+// dots (with a 30px tap area) until they are big enough to tap. Detailed outlines are
+// used once zoomed in. The view is kept while the user visits a country page.
+import { useCallback, useEffect, useLayoutEffect, useMemo, useRef, useState } from 'react'
+import { geoPath } from 'd3-geo'
+import { countryIndex } from '../categories/countries/data'
+import type { IndexEntry } from '../categories/countries/schema'
+import { getWorldProjection, loadAtlas, loadSmallShapes, mainPart, worldPaths, WORLD_H, WORLD_W, type Atlas, type Shape } from './geo'
+import styles from './maps.module.css'
+
+interface View {
+  k: number // map units → screen pixels
+  x: number
+  y: number
+}
+
+export interface Picked {
+  iso3?: string // undefined for land that isn't a country in our list (Greenland, Antarctica)
+  name: string
+  capital?: boolean
+}
+
+interface Props {
+  showNames: boolean
+  showCapitals: boolean
+  /** Zoom to these countries (a region); null zooms out to the world. `tick` repeats it. */
+  focus: { isos: string[] | null; tick: number }
+  picked: Picked | null
+  onPick: (p: Picked | null) => void
+  /** Where the picked country's label goes, in pixels inside the map. */
+  onAnchor: (xy: [number, number] | null) => void
+}
+
+const DETAIL_FROM = 3 // switch to detailed outlines at 3× zoom
+const TINY_PX = 7 // smaller than this on screen: show a dot instead
+const MAX_ZOOM = 160
+
+let savedView: View | null = null
+
+export function ExploreMap({ showNames, showCapitals, focus, picked, onPick, onAnchor }: Props) {
+  const boxRef = useRef<HTMLDivElement>(null)
+  const gRef = useRef<SVGGElement>(null)
+  const [size, setSize] = useState<[number, number] | null>(null)
+  const [a110, setA110] = useState<Atlas | null>(null)
+  const [a50, setA50] = useState<Atlas | null>(null)
+  const [small, setSmall] = useState<Map<string, Shape> | null>(null)
+  const view = useRef<View>({ k: 1, x: 0, y: 0 })
+  const [shown, setShown] = useState<View>(view.current) // the view React last drew (dot sizes, names)
+
+  useEffect(() => {
+    loadAtlas('110m').then(setA110)
+    loadAtlas('50m').then(setA50)
+    loadSmallShapes().then(setSmall)
+  }, [])
+
+  // Map size follows the screen.
+  useLayoutEffect(() => {
+    const el = boxRef.current!
+    const ro = new ResizeObserver(() => setSize([el.clientWidth, el.clientHeight]))
+    ro.observe(el)
+    return () => ro.disconnect()
+  }, [])
+
+  // The whole world fitted inside the screen.
+  const fitAll = useCallback((): View => {
+    const [cw, ch] = size ?? [WORLD_W, WORLD_H]
+    const k = Math.min(cw / WORLD_W, ch / WORLD_H)
+    return { k, x: (cw - WORLD_W * k) / 2, y: (ch - WORLD_H * k) / 2 }
+  }, [size])
+
+  // The starting view. On a tall phone screen the whole world would be a thin strip, so
+  // it fills more of the height, centred on Europe and Africa; pinching out shows it all.
+  const worldView = useCallback((): View => {
+    const [cw, ch] = size ?? [WORLD_W, WORLD_H]
+    const k = Math.max(fitAll().k, (ch / WORLD_H) * 0.6)
+    const cx = Math.min(WORLD_W - cw / 2 / k, Math.max(cw / 2 / k, WORLD_W * 0.54))
+    return { k, x: cw / 2 - cx * k, y: (ch - WORLD_H * k) / 2 }
+  }, [size, fitAll])
+
+  // ---- Geometry, built once ----
+  const geo = useMemo(() => {
+    if (!a110 || !small) return null
+    const projection = getWorldProjection(a110)
+    const path = geoPath(projection)
+    const info = new Map<
+      string,
+      { entry: IndexEntry; anchor: [number, number]; box: [[number, number], [number, number]]; size: number; cap: [number, number] }
+    >()
+    for (const entry of countryIndex) {
+      const shape = small.get(entry.iso3) ?? a50?.byIso.get(entry.iso3) ?? a110.byIso.get(entry.iso3)
+      const cap = projection([entry.capital.lon, entry.capital.lat]) ?? [0, 0]
+      if (shape) {
+        const main = mainPart(shape)
+        const box = path.bounds(main)
+        const wide = box[1][0] - box[0][0] > WORLD_W / 2 // wraps round the date line (Fiji, Kiribati)
+        const anchor = wide ? (projection([entry.lon, entry.lat]) ?? cap) : (path.centroid(main) as [number, number])
+        const b: [[number, number], [number, number]] = wide ? [anchor, anchor] : box
+        info.set(entry.iso3, { entry, anchor, box: b, size: Math.max(b[1][0] - b[0][0], b[1][1] - b[0][1]), cap })
+      } else {
+        const p = projection([entry.lon, entry.lat]) ?? [0, 0]
+        info.set(entry.iso3, { entry, anchor: p, box: [p, p], size: 0, cap })
+      }
+    }
+    const smallPaths = new Map([...small].map(([iso, s]) => [iso, path(s) ?? '']))
+    return { projection, path, info, smallPaths }
+  }, [a110, a50, small])
+
+  // ---- Drawing the current transform without React ----
+  const placeAnchor = useCallback(() => {
+    if (!picked?.iso3 || !geo) return onAnchor(null)
+    const i = geo.info.get(picked.iso3)
+    if (!i) return onAnchor(null)
+    const [ax, ay] = picked.capital ? i.cap : i.anchor
+    const v = view.current
+    onAnchor([ax * v.k + v.x, ay * v.k + v.y])
+  }, [picked, geo, onAnchor])
+
+  const apply = useCallback(() => {
+    const v = view.current
+    gRef.current?.setAttribute('transform', `translate(${v.x} ${v.y}) scale(${v.k})`)
+    placeAnchor()
+  }, [placeAnchor])
+
+  const clamp = (v: View): View => {
+    const [cw, ch] = size ?? [WORLD_W, WORLD_H]
+    const min = fitAll().k * 0.9
+    const k = Math.min(min * MAX_ZOOM, Math.max(min, v.k))
+    // Keep some of the world in the middle of the screen.
+    const x = Math.min(cw / 2, Math.max(cw / 2 - WORLD_W * k, v.x))
+    const y = Math.min(ch / 2, Math.max(ch / 2 - WORLD_H * k, v.y))
+    return { k, x, y }
+  }
+
+  const settle = () => setShown({ ...view.current })
+
+  const anim = useRef(0)
+  const animateTo = (target: View, ms = 480) => {
+    cancelAnimationFrame(anim.current)
+    const from = { ...view.current }
+    const to = clamp(target)
+    const t0 = performance.now()
+    const step = (now: number) => {
+      const t = Math.min(1, (now - t0) / ms)
+      const e = 1 - Math.pow(1 - t, 3)
+      // Zoom changes evenly on a log scale, and the point under the centre moves smoothly.
+      const k = Math.exp(Math.log(from.k) + (Math.log(to.k) - Math.log(from.k)) * e)
+      const [cw, ch] = size ?? [WORLD_W, WORLD_H]
+      const fc = [(cw / 2 - from.x) / from.k, (ch / 2 - from.y) / from.k]
+      const tc = [(cw / 2 - to.x) / to.k, (ch / 2 - to.y) / to.k]
+      const c = [fc[0] + (tc[0] - fc[0]) * e, fc[1] + (tc[1] - fc[1]) * e]
+      view.current = { k, x: cw / 2 - c[0] * k, y: ch / 2 - c[1] * k }
+      apply()
+      if (t < 1) anim.current = requestAnimationFrame(step)
+      else settle()
+    }
+    anim.current = requestAnimationFrame(step)
+  }
+
+  // First size: restore the last view, or show the whole world.
+  const started = useRef(false)
+  useEffect(() => {
+    if (!size) return
+    view.current = clamp(started.current || !savedView ? worldView() : savedView)
+    started.current = true
+    apply()
+    settle()
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [size])
+
+  useEffect(() => {
+    apply()
+  }, [apply, shown])
+
+  useEffect(() => () => void (started.current && (savedView = { ...view.current })), [])
+
+  // Region focus.
+  const firstFocus = useRef(true)
+  useEffect(() => {
+    if (firstFocus.current) return void (firstFocus.current = false)
+    if (!geo || !size) return
+    if (!focus.isos) return animateTo(worldView())
+    const boxes = focus.isos.map((iso) => geo.info.get(iso)?.box).filter((b) => !!b)
+    if (!boxes.length) return
+    const x0 = Math.min(...boxes.map((b) => b![0][0]))
+    const y0 = Math.min(...boxes.map((b) => b![0][1]))
+    const x1 = Math.max(...boxes.map((b) => b![1][0]))
+    const y1 = Math.max(...boxes.map((b) => b![1][1]))
+    const [cw, ch] = size
+    const k = Math.min((cw * 0.86) / Math.max(x1 - x0, 1), (ch * 0.8) / Math.max(y1 - y0, 1))
+    animateTo({ k, x: cw / 2 - ((x0 + x1) / 2) * k, y: ch / 2 - ((y0 + y1) / 2) * k })
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [focus.tick])
+
+  // ---- Gestures ----
+  const g = useRef({
+    pointers: new Map<number, { x: number; y: number }>(),
+    mode: 'none' as 'none' | 'pan' | 'pinch',
+    p0: { x: 0, y: 0 },
+    v0: view.current,
+    d0: 1,
+    moved: false,
+    lastTap: 0,
+  }).current
+
+  const local = (e: { clientX: number; clientY: number }) => {
+    const r = boxRef.current!.getBoundingClientRect()
+    return { x: e.clientX - r.left, y: e.clientY - r.top }
+  }
+
+  const down = (e: React.PointerEvent) => {
+    cancelAnimationFrame(anim.current)
+    boxRef.current!.setPointerCapture(e.pointerId)
+    g.pointers.set(e.pointerId, local(e))
+    const pts = [...g.pointers.values()]
+    g.v0 = { ...view.current }
+    if (pts.length === 2) {
+      g.mode = 'pinch'
+      g.d0 = Math.hypot(pts[0].x - pts[1].x, pts[0].y - pts[1].y) || 1
+      g.p0 = { x: (pts[0].x + pts[1].x) / 2, y: (pts[0].y + pts[1].y) / 2 }
+      g.moved = true
+    } else if (pts.length === 1) {
+      g.mode = 'pan'
+      g.p0 = pts[0]
+      g.moved = false
+    }
+  }
+
+  const move = (e: React.PointerEvent) => {
+    if (!g.pointers.has(e.pointerId)) return
+    g.pointers.set(e.pointerId, local(e))
+    const pts = [...g.pointers.values()]
+    if (g.mode === 'pinch' && pts.length === 2) {
+      const d = Math.hypot(pts[0].x - pts[1].x, pts[0].y - pts[1].y)
+      const mid = { x: (pts[0].x + pts[1].x) / 2, y: (pts[0].y + pts[1].y) / 2 }
+      const k = (g.v0.k * d) / g.d0
+      const mx = (g.p0.x - g.v0.x) / g.v0.k
+      const my = (g.p0.y - g.v0.y) / g.v0.k
+      view.current = clamp({ k, x: mid.x - mx * k, y: mid.y - my * k })
+      apply()
+    } else if (g.mode === 'pan' && pts.length === 1) {
+      const dx = pts[0].x - g.p0.x
+      const dy = pts[0].y - g.p0.y
+      if (Math.hypot(dx, dy) > 6) g.moved = true
+      if (g.moved) {
+        view.current = clamp({ ...g.v0, x: g.v0.x + dx, y: g.v0.y + dy })
+        apply()
+      }
+    }
+  }
+
+  const up = (e: React.PointerEvent) => {
+    if (!g.pointers.has(e.pointerId)) return
+    const p = g.pointers.get(e.pointerId)!
+    g.pointers.delete(e.pointerId)
+    if (g.mode === 'pinch' && g.pointers.size === 1) {
+      g.mode = 'pan'
+      g.p0 = [...g.pointers.values()][0]
+      g.v0 = { ...view.current }
+      return
+    }
+    if (g.pointers.size) return
+    const wasTap = !g.moved
+    g.mode = 'none'
+    if (!wasTap) return settle()
+
+    const now = performance.now()
+    if (now - g.lastTap < 320) {
+      // Double tap: zoom in around that point.
+      g.lastTap = 0
+      const v = view.current
+      const k = v.k * 2.5
+      animateTo({ k, x: p.x - ((p.x - v.x) / v.k) * k, y: p.y - ((p.y - v.y) / v.k) * k })
+      return
+    }
+    g.lastTap = now
+    onPick(hit(e.clientX, e.clientY))
+  }
+
+  const hit = (cx: number, cy: number): Picked | null => {
+    const el = document.elementFromPoint(cx, cy) as SVGElement | null
+    const cap = el?.getAttribute('data-cap')
+    if (cap) return { iso3: cap, name: geo!.info.get(cap)!.entry.en, capital: true }
+    const iso = el?.getAttribute('data-iso')
+    if (iso && geo?.info.has(iso)) return { iso3: iso, name: geo.info.get(iso)!.entry.en }
+    const other = el?.getAttribute('data-name')
+    if (other) return { name: other }
+    return null
+  }
+
+  const wheel = (e: React.WheelEvent) => {
+    cancelAnimationFrame(anim.current)
+    const p = local(e)
+    const v = view.current
+    const k = v.k * Math.exp(-e.deltaY * 0.002)
+    view.current = clamp({ k, x: p.x - ((p.x - v.x) / v.k) * k, y: p.y - ((p.y - v.y) / v.k) * k })
+    apply()
+    window.clearTimeout(wheelTimer.current)
+    wheelTimer.current = window.setTimeout(settle, 150)
+  }
+  const wheelTimer = useRef(0)
+
+  // ---- What to draw at the current zoom ----
+  const zoom = shown.k / fitAll().k
+  const home = worldView()
+  const away = Math.abs(shown.k / home.k - 1) > 0.08 || Math.hypot(shown.x - home.x, shown.y - home.y) > 30
+  const atlas = zoom >= DETAIL_FROM && a50 ? a50 : a110
+  const res = atlas === a50 ? '50m' : '110m'
+  const paths = useMemo(() => (atlas && geo ? worldPaths(res, atlas, geo.projection) : null), [atlas, res, geo])
+
+  const tiny = useMemo(() => (geo ? [...geo.info.values()].filter((i) => i.size * shown.k < TINY_PX) : []), [geo, shown.k])
+
+  const names = useMemo(() => {
+    if (!showNames || !geo || !size) return []
+    const [cw, ch] = size
+    const placed: [number, number, number, number][] = []
+    const out: { iso: string; text: string; x: number; y: number }[] = []
+    const list = [...geo.info.values()].sort((a, b) => b.size - a.size)
+    for (const i of list) {
+      const sx = i.anchor[0] * shown.k + shown.x
+      const sy = i.anchor[1] * shown.k + shown.y
+      if (sx < -50 || sy < -20 || sx > cw + 50 || sy > ch + 20) continue
+      const w = i.entry.en.length * 6.2 + 6
+      const box: [number, number, number, number] = [sx - w / 2, sy - 8, sx + w / 2, sy + 8]
+      if (placed.some((b) => b[0] < box[2] && box[0] < b[2] && b[1] < box[3] && box[1] < b[3])) continue
+      placed.push(box)
+      out.push({ iso: i.entry.iso3, text: i.entry.en, x: i.anchor[0], y: i.anchor[1] })
+    }
+    return out
+  }, [showNames, geo, size, shown])
+
+  const k = shown.k
+  const pickedShape = picked?.iso3 ? (small?.get(picked.iso3) ?? a50?.byIso.get(picked.iso3) ?? a110?.byIso.get(picked.iso3)) : null
+
+  return (
+    <div
+      ref={boxRef}
+      className={styles.explore}
+      onPointerDown={down}
+      onPointerMove={move}
+      onPointerUp={up}
+      onPointerCancel={up}
+      onWheel={wheel}
+      role="application"
+      aria-label="World map. Tap a country to see its name."
+    >
+      {size && (
+        <svg width={size[0]} height={size[1]} viewBox={`0 0 ${size[0]} ${size[1]}`}>
+          <g ref={gRef}>
+            {atlas &&
+              paths &&
+              atlas.all.map((s, i) => {
+                const iso = atlas.isoOf.get(s)
+                const known = iso && geo?.info.has(iso)
+                return (
+                  <path
+                    key={i}
+                    d={paths.get(s)}
+                    className={styles.exLand}
+                    data-iso={known ? iso : undefined}
+                    data-name={known ? undefined : s.properties?.name}
+                  />
+                )
+              })}
+            {/* Small countries missing from the coarse outlines. */}
+            {geo && [...geo.smallPaths].map(([iso, d]) => (atlas?.byIso.has(iso) ? null : <path key={iso} d={d} className={styles.exLand} data-iso={iso} />))}
+            {pickedShape && <path d={geoPath(geo!.projection)(pickedShape) ?? ''} className={styles.exPicked} data-iso={picked!.iso3} />}
+
+            {/* Capitals first, so a tiny country's dot (drawn on top) wins the tap. */}
+            {showCapitals &&
+              geo &&
+              [...geo.info.values()]
+                .filter((i) => i.size * k >= TINY_PX)
+                .map((i) => (
+                  <g key={`c${i.entry.iso3}`}>
+                    <circle cx={i.cap[0]} cy={i.cap[1]} r={2.6 / k} className={styles.exCapital} />
+                    <circle cx={i.cap[0]} cy={i.cap[1]} r={9 / k} className={styles.exHit} data-cap={i.entry.iso3} />
+                  </g>
+                ))}
+
+            {tiny.map((i) => (
+              <g key={i.entry.iso3}>
+                <circle cx={i.anchor[0]} cy={i.anchor[1]} r={3.2 / k} className={picked?.iso3 === i.entry.iso3 ? styles.exDotOn : styles.exDot} />
+                <circle cx={i.anchor[0]} cy={i.anchor[1]} r={15 / k} className={styles.exHit} data-iso={i.entry.iso3} />
+              </g>
+            ))}
+
+            {names.map((n) => (
+              <text key={n.iso} x={n.x} y={n.y} fontSize={11 / k} strokeWidth={3 / k} className={styles.exName}>
+                {n.text}
+              </text>
+            ))}
+          </g>
+        </svg>
+      )}
+      {away && (
+        <button
+          type="button"
+          className={styles.exReset}
+          onPointerDown={(e) => e.stopPropagation()}
+          onPointerUp={(e) => e.stopPropagation()}
+          onClick={() => animateTo(worldView())}
+        >
+          🌍 Whole world
+        </button>
+      )}
+    </div>
+  )
+}
