@@ -5,7 +5,7 @@
 // This script looks the file up on Wikimedia Commons, saves a large WebP and a small
 // thumbnail into public/media/countries/{ISO3}/, and fills in file, thumb, width, height,
 // license, licenseUrl, author and source. Files that are already downloaded are skipped.
-// SVGs (coats of arms) are saved as they are; sound is converted to small .m4a files
+// SVGs (coats of arms) are saved as they are (very large ones become WebP pictures); sound is converted to small .m4a files
 // (needs ffmpeg), which every phone can play.
 //
 // Sizes are kept small on purpose: the whole site must stay under GitHub Pages' 1 GB,
@@ -24,6 +24,7 @@ const UA = 'GeneralKnowledgeApp/0.1 (personal non-commercial learning app; media
 const LARGE = 960 // longest side of the full-screen version
 const THUMB = 320 // longest side of the list/row version
 const PORTRAIT = 640
+const SVG_MAX = 150_000 // bytes; larger drawings are turned into WebP
 const QUALITY = 58 // WebP quality of the large version
 const THUMB_QUALITY = 60
 
@@ -106,15 +107,30 @@ async function fetchOne(iso3: string, m: any, path: string[]) {
   mkdirSync(dir, { recursive: true })
   const name = slug(title)
 
-  if (info.mime === 'image/svg+xml') {
-    const svg = await getBytes(info.url)
+  const svg = info.mime === 'image/svg+xml' ? await getBytes(info.url) : null
+  if (svg && svg.length <= SVG_MAX) {
     writeFileSync(new URL(`${name}.svg`, dir), svg)
     m.file = `${iso3}/${name}.svg`
     m.thumb = m.file
+  } else if (svg) {
+    // A very detailed drawing (some coats of arms are close to 1 MB): a sharp transparent picture is far smaller.
+    const img = sharp(svg, { density: 300 })
+    const large = await img
+      .clone()
+      .resize(PORTRAIT, PORTRAIT, { fit: 'inside' })
+      .webp({ quality: 90, alphaQuality: 90, effort: 6 })
+      .toBuffer({ resolveWithObject: true })
+    const thumb = await img.clone().resize(THUMB, THUMB, { fit: 'inside' }).webp({ quality: 85, effort: 6 }).toBuffer()
+    writeFileSync(new URL(`${name}.webp`, dir), large.data)
+    writeFileSync(new URL(`${name}-thumb.webp`, dir), thumb)
+    m.file = `${iso3}/${name}.webp`
+    m.thumb = `${iso3}/${name}-thumb.webp`
+    m.width = large.info.width
+    m.height = large.info.height
   } else if (info.mime.startsWith('audio/') || info.mime === 'application/ogg') {
     const tmp = join(tmpdir(), `gk-${name}`)
     writeFileSync(tmp, await getBytes(info.url))
-    execFileSync('ffmpeg', ['-v', 'error', '-y', '-i', tmp, '-vn', '-c:a', 'aac', '-b:a', '64k', new URL(`${name}.m4a`, dir).pathname])
+    execFileSync('ffmpeg', ['-v', 'error', '-y', '-i', tmp, '-vn', '-c:a', 'aac', '-ac', '1', '-b:a', '48k', new URL(`${name}.m4a`, dir).pathname])
     rmSync(tmp)
     m.type = 'audio'
     m.file = `${iso3}/${name}.m4a`

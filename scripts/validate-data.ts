@@ -123,8 +123,12 @@ for (const [iso, c] of countries) {
   for (const city of [...c.capitals, ...c.largestCities]) city.media.forEach((m) => check(m, `city ${city.name}`))
   for (const [group, list] of Object.entries(c.people))
     for (const p of list) {
+      // An artist's work is free once they died 70+ years ago; then a freely licensed photo of it
+      // (a sculpture, a building) is fine. Otherwise the picture itself must be public domain.
+      const died = Number(p.years.match(/(\d{4})\D*$/)?.[1] ?? NaN)
+      const workIsFree = died + 70 < new Date().getFullYear()
       check(p.portrait, `${p.name} portrait`)
-      p.media.forEach((m) => check(m, `${p.name}: ${m.title ?? 'media'}`, group === 'artists' || m.type === 'audio'))
+      p.media.forEach((m) => check(m, `${p.name}: ${m.title ?? 'media'}`, (group === 'artists' && !workIsFree) || m.type === 'audio'))
     }
   c.wonders.forEach((w) => w.media.forEach((m) => check(m, `wonder ${w.name}`)))
   const n = c.nature

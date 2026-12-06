@@ -28,7 +28,7 @@ export const REGIONS = [
 export const CONTINENTS = ['Europe', 'Asia', 'Africa', 'North America', 'South America', 'Oceania'] as const
 
 /** Licences we accept. Paintings, portraits of the dead and music must be public domain. */
-export const FREE_LICENSES = /^(Public domain|PD|CC0|CC BY(-SA)? \d\.\d|CC BY(-SA)? \d\.\d [A-Za-z]+|CC BY(-SA)?)/i
+export const FREE_LICENSES = /^(Public domain|PD|CC0|No restrictions|CC BY(-SA)? \d\.\d|CC BY(-SA)? \d\.\d [A-Za-z]+|CC BY(-SA)?)/i
 export const PUBLIC_DOMAIN = /^(Public domain|PD|CC0)/i
 
 /**

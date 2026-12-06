@@ -35,12 +35,15 @@ Everything the schema asks for, as in FIN.json. The owner's rules, in short:
 In the file, write a picture only as `{ "commons": "File:…" }` (plus `title`/`year` for artworks). Don't write `file`, `license` or the other fields: the media script fills them in. To replace a picture, replace the whole object with a new `{ "commons": … }`.
 
 - Find pictures with `npm run -s data:lookup -- "Tivoli Gardens" Q1748 "File:X.jpg" "Category:Paintings by Y"`. Wikidata's main image (P18) is usually a good choice. **Check every file's licence before using it.**
-- Paintings, music and portraits of people who died long ago: public domain only. Photos (places, cities, nature, dishes, modern people): CC0, CC BY or CC BY-SA. No portrait with a free licence → `portrait: null` (the app shows initials).
+- Paintings, music and portraits of people who died long ago: public domain only. Exception: for an artist who died more than 70 years ago (their work is free), a CC photo of a sculpture or building by them is fine, and the validator allows it. Photos (places, cities, nature, dishes, modern people): CC0, CC BY or CC BY-SA. No portrait with a free licence → `portrait: null` (the app shows initials).
 - Coats of arms and some photos come with long licence text as the "author": write the real author (or "Government of X") by hand in `author`.
 - Avoid pictures with watermarks or text over them, and maps or diagrams where a photo is wanted. Choose clear, attractive, typical views.
 - Wikimedia limits automated requests; the tools wait between calls. Don't run several lookups or downloads in parallel.
 
 ## Steps
+
+Keep every temp file (drafts, sheets, lookups) in your own folder, `<scratchpad>/{iso3 in lower case}/`. Other helpers share the scratchpad, and same-named files have overwritten each other.
+
 
 1. Research and write the file.
 2. `npm run data:media -- {ISO3}`: downloads every picture into `public/media/countries/{ISO3}/` and fills in licence and author. Re-run it after any change (unused files are deleted automatically).

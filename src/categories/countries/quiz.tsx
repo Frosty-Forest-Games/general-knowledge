@@ -96,7 +96,12 @@ export const QUIZ_TYPES: QuestionType[] = [
           photo(pic, caps[0].en)
         ) : (
           <MapBox>
-            <CountryOutline iso3={e.iso3} cities={caps.map((x) => ({ name: x.en, lat: x.lat, lon: x.lon, capital: true }))} label={`Map of ${e.en}`} />
+            <CountryOutline
+              iso3={e.iso3}
+              mapBounds={c?.mapBounds}
+              cities={caps.map((x) => ({ name: x.en, lat: x.lat, lon: x.lon, capital: true }))}
+              label={`Map of ${e.en}`}
+            />
           </MapBox>
         ),
         extra: (

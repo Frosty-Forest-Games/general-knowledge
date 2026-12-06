@@ -9,7 +9,7 @@ The full build spec is [dev/General-Knowledge-App-Spec.md](dev/General-Knowledge
 ## Country data workflow
 
 1. Write `src/categories/countries/data/{ISO3}.json` following `src/categories/countries/schema.ts` (the single source of truth for the format). For each picture write only `{ "commons": "File:…" }` (+ `title`/`year` for artworks).
-2. `npm run data:media -- ISO3`: downloads pictures from Wikimedia Commons into `public/media/countries/{ISO3}/` (960px WebP + 320px thumb, 640px for portraits; sound becomes 64k .m4a via ffmpeg) and fills in licence, author and source. Hand-written `author` is kept.
+2. `npm run data:media -- ISO3`: downloads pictures from Wikimedia Commons into `public/media/countries/{ISO3}/` (960px WebP + 320px thumb, 640px for portraits; sound becomes 48k mono .m4a via ffmpeg; SVGs over 150 KB become WebP) and fills in licence, author and source. Hand-written `author` is kept.
 3. `npm run data:index`: rebuilds `data/index.json` (all 197 countries; regions are assigned in `scripts/build-index.ts`).
 4. `npm run data:check`: the validator. Must report 0 errors.
 5. Look at every downloaded picture before publishing (`npm run data:sheet -- ISO3 out.png` draws them all in one numbered grid), and add uncertain facts to `CONTENT-NOTES.md`.
