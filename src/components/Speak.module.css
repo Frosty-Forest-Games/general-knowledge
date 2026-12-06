@@ -1,0 +1,67 @@
+.speak {
+  display: inline-grid;
+  place-items: center;
+  width: 30px;
+  height: 30px;
+  margin: -6px 0 -6px 2px;
+  padding: 0;
+  border: 0;
+  border-radius: 50%;
+  background: transparent;
+  color: var(--accent);
+  vertical-align: middle;
+  cursor: pointer;
+  position: relative;
+  z-index: 1; /* above a row's link */
+  -webkit-tap-highlight-color: transparent;
+}
+
+/* A bigger invisible touch area than the icon. */
+.speak::after {
+  content: '';
+  position: absolute;
+  inset: -6px;
+}
+
+.speak svg {
+  width: 19px;
+  height: 19px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.8;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.speak svg path:first-child {
+  fill: currentColor;
+}
+
+.large {
+  width: 40px;
+  height: 40px;
+  background: var(--accent-soft);
+}
+
+.large svg {
+  width: 22px;
+  height: 22px;
+}
+
+.on {
+  background: var(--accent-soft);
+}
+
+.on .wave {
+  animation: pulse 0.9s ease-in-out infinite;
+}
+
+.on .wave2 {
+  animation: pulse 0.9s ease-in-out 0.2s infinite;
+}
+
+@keyframes pulse {
+  50% {
+    opacity: 0.2;
+  }
+}

@@ -25,6 +25,10 @@
   margin: 18px 0 8px;
 }
 
+.glance > img {
+  margin-bottom: 14px;
+}
+
 .name {
   font-size: 2.6rem;
   letter-spacing: -0.02em;
@@ -42,22 +46,6 @@
 
 .bordersMap {
   margin-bottom: 14px;
-}
-
-.flash {
-  animation: flash 1.6s var(--ease);
-}
-
-@keyframes flash {
-  0%,
-  40% {
-    background: var(--accent-soft);
-    box-shadow: 0 0 0 10px var(--accent-soft);
-  }
-  100% {
-    background: transparent;
-    box-shadow: 0 0 0 10px transparent;
-  }
 }
 
 .item {
@@ -340,17 +328,29 @@
 
 /* ---------- Pictures ---------- */
 
-.pictures {
+.stack {
   display: grid;
   gap: 8px;
 }
 
-.pictures figure,
-.strip figure {
+.stack figure,
+.strip figure,
+.gallery figure {
   margin: 0;
 }
 
-.pictures img {
+.pictureButton {
+  display: block;
+  width: 100%;
+  padding: 0;
+  border: 0;
+  background: none;
+  cursor: zoom-in;
+  border-radius: var(--radius-sm);
+}
+
+.stack img,
+.gallery img {
   width: 100%;
   aspect-ratio: 3 / 2;
   object-fit: cover;
@@ -371,6 +371,32 @@
   flex: none;
   width: 150px;
   scroll-snap-align: start;
+}
+
+/* Large pictures that swipe sideways, the next one peeking in. */
+.gallery {
+  display: flex;
+  gap: 10px;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  scrollbar-width: none;
+  margin: 0 calc(-1 * var(--page-pad));
+  padding: 0 var(--page-pad);
+  scroll-padding: 0 var(--page-pad);
+}
+
+.gallery::-webkit-scrollbar {
+  display: none;
+}
+
+.gallery figure {
+  flex: none;
+  width: 100%;
+  scroll-snap-align: start;
+}
+
+.gallery figure:not(:only-child) {
+  width: 88%;
 }
 
 .strip img {
@@ -409,9 +435,14 @@ figcaption {
   margin: 18px 0;
 }
 
-.coa img {
+.coa .pictureButton {
   width: 96px;
   flex: none;
+}
+
+.coa img {
+  width: 100%;
+  display: block;
 }
 
 .audio {
@@ -548,24 +579,57 @@ figcaption {
   margin-top: 26px !important;
 }
 
-.person {
-  margin: 14px 0 26px;
+
+.knownFor {
+  font-size: 0.9rem;
+  color: var(--text-muted);
+  line-height: 1.4;
+  margin-top: 2px;
 }
 
-.personHead {
+/* ---------- Rows that open a "read more" panel ---------- */
+
+.row {
+  position: relative;
   display: flex;
-  gap: 14px;
   align-items: center;
-  margin-bottom: 8px;
+  gap: 14px;
+  padding: 12px 0;
+  border-bottom: 1px solid var(--line);
 }
 
-.portrait {
-  width: 64px;
-  height: 64px;
-  border-radius: 50%;
-  object-fit: cover;
-  object-position: top;
+.row:last-child,
+.person .row {
+  border-bottom: 0;
+}
+
+.row h3 {
+  margin-top: 0;
+}
+
+.rowLink {
+  position: absolute;
+  inset: 0;
+  border-radius: var(--radius-sm);
+  -webkit-tap-highlight-color: transparent;
+}
+
+.rowLink:active {
+  background: color-mix(in srgb, var(--accent) 8%, transparent);
+}
+
+.rowLink:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+
+.rowThumb {
+  position: relative;
   flex: none;
+  width: 76px;
+  height: 76px;
+  border-radius: var(--radius-sm);
+  overflow: hidden;
   background: var(--accent-soft);
   color: var(--accent);
   display: grid;
@@ -574,15 +638,96 @@ figcaption {
   font-size: 1.3rem;
 }
 
-.knownFor {
-  font-size: 0.92rem;
+.rowThumb img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.round {
+  width: 64px;
+  height: 64px;
+  border-radius: 50%;
+}
+
+.round img {
+  object-position: top;
+}
+
+.thumbRank {
+  position: absolute;
+  top: 5px;
+  left: 5px;
+  display: grid;
+  place-items: center;
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  background: var(--accent);
+  color: var(--on-accent);
+  font-family: var(--font-sans);
+  font-size: 0.78rem;
+  font-weight: 600;
+  box-shadow: 0 0 0 2px var(--surface);
+}
+
+.rowText {
+  flex: 1;
+  min-width: 0;
+}
+
+.rowText p + p {
+  margin-top: 1px;
+}
+
+.chevron {
+  flex: none;
   color: var(--text-muted);
-  line-height: 1.4;
-  margin-top: 2px;
+  font-size: 1.5rem;
+  line-height: 1;
+  opacity: 0.6;
+}
+
+.years {
+  font-weight: 400;
+  font-size: 0.86rem;
+  color: var(--text-muted);
+  white-space: nowrap;
+}
+
+.person {
+  border-bottom: 1px solid var(--line);
+}
+
+.person:last-child {
+  border-bottom: 0;
+}
+
+.person .strip {
+  padding: 0 0 14px 78px;
+  margin-top: -4px;
+}
+
+.person .strip figure,
+.person .strip img {
+  width: 92px;
+}
+
+.person .strip img {
+  height: 92px;
+}
+
+.bigFlag {
+  margin-bottom: 14px;
 }
 
 .sources {
   padding-left: 18px;
   font-size: 0.85rem;
   color: var(--text-muted);
+}
+
+/* In the list the paintings are just a taste; titles are in the panel and viewer. */
+.person .strip figcaption {
+  display: none;
 }

@@ -1,0 +1,165 @@
+.viewer {
+  position: fixed;
+  inset: 0;
+  z-index: 100;
+  color: #f2efe9;
+  animation: appear 220ms var(--ease);
+}
+
+@keyframes appear {
+  from {
+    opacity: 0;
+  }
+}
+
+.stage {
+  --fade: 1;
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+  touch-action: none;
+  user-select: none;
+  -webkit-user-select: none;
+  background: rgb(12 12 11 / var(--fade));
+}
+
+.track {
+  position: absolute;
+  inset: 0;
+}
+
+.slide {
+  position: absolute;
+  top: 0;
+  width: 100%;
+  height: 100%;
+}
+
+.slide img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  transform-origin: 0 0;
+  -webkit-user-drag: none;
+}
+
+.top {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: calc(var(--safe-top) + 8px) calc(var(--safe-right) + 8px) 8px calc(var(--safe-left) + 18px);
+  background: linear-gradient(rgb(0 0 0 / 0.45), transparent);
+  pointer-events: none;
+}
+
+.count {
+  font-size: 0.9rem;
+  font-variant-numeric: tabular-nums;
+  opacity: 0.85;
+}
+
+.close {
+  pointer-events: auto;
+  width: 44px;
+  height: 44px;
+  display: grid;
+  place-items: center;
+  border: 0;
+  border-radius: 50%;
+  background: rgb(255 255 255 / 0.12);
+  color: inherit;
+  cursor: pointer;
+}
+
+.close svg {
+  width: 22px;
+  height: 22px;
+  stroke: currentColor;
+  stroke-width: 2;
+  stroke-linecap: round;
+}
+
+.arrow {
+  position: absolute;
+  top: 50%;
+  width: 44px;
+  height: 64px;
+  margin-top: -32px;
+  border: 0;
+  border-radius: 12px;
+  background: rgb(255 255 255 / 0.1);
+  color: inherit;
+  font-size: 2rem;
+  line-height: 1;
+  cursor: pointer;
+}
+
+.arrow:disabled {
+  opacity: 0;
+  pointer-events: none;
+}
+
+.prev {
+  left: calc(var(--safe-left) + 8px);
+}
+
+.next {
+  right: calc(var(--safe-right) + 8px);
+}
+
+/* On phones, swiping is enough: keep the arrows for mouse users. */
+@media (hover: none) {
+  .arrow {
+    display: none;
+  }
+}
+
+.bottom {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  padding: 36px calc(var(--safe-right) + 20px) calc(var(--safe-bottom) + 16px) calc(var(--safe-left) + 20px);
+  background: linear-gradient(transparent, rgb(0 0 0 / 0.6));
+  pointer-events: none;
+}
+
+.caption {
+  font-family: var(--font-serif);
+  font-size: 1.02rem;
+  line-height: 1.35;
+}
+
+.credit {
+  margin-top: 4px;
+  font-size: 0.74rem;
+  opacity: 0.75;
+  line-height: 1.35;
+}
+
+.credit a {
+  pointer-events: auto;
+  text-decoration: underline;
+}
+
+.hidden {
+  opacity: 0;
+  pointer-events: none !important;
+  transition: opacity 200ms var(--ease);
+}
+
+.top,
+.bottom,
+.arrow {
+  transition: opacity 200ms var(--ease);
+}
+
+.hidden * {
+  pointer-events: none !important;
+}

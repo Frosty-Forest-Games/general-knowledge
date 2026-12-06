@@ -1,23 +1,28 @@
 // The country page: a glance header, then every topic either as one long scroll
-// (with a jump bar) or as tabs (one topic at a time). Maps arrive in Phase 3;
-// the full-screen picture viewer, pronunciation audio and polish in Phase 4.
+// (with a jump bar) or as tabs (one topic at a time). Cities, people and wonders are
+// short rows here; tapping one opens its "read more" panel (DetailSheet) on top.
 import { useEffect, useRef, useState, type ReactNode } from 'react'
-import { Link, useParams } from 'react-router'
+import { Link, Outlet, useNavigate, useParams } from 'react-router'
 import { useSetting } from '../../../app/settings'
 import { countryIndex, loadCountry, mediaUrl } from '../data'
-import type { Country, Media, Native } from '../schema'
+import type { Country } from '../schema'
 import { WorldMap } from '../../../maps/WorldMap'
 import { CountryOutline } from '../../../maps/CountryOutline'
+import { Flag } from '../../../components/Flag'
+import { Speak } from '../../../components/Speak'
+import { useViewer } from '../../../components/Viewer'
+import { PEOPLE } from './DetailSheet'
+import { CountryLinks, Credit, Facts, fmt, humanNumber, initials, LangContext, NativeLine, Phonetics, Pictures, Row, toViewer, WONDER_ICONS } from './parts'
 import styles from './CountryPage.module.css'
 
-const fmt = (n: number) => n.toLocaleString('en-GB')
-
 type ViewMode = 'scroll' | 'tabs'
+/** Opens a "read more" panel, e.g. open('wonder/3'). */
+type OpenDetail = (path: string) => void
 interface Topic {
   id: string
   label: string
   title: string
-  render: (c: Country) => ReactNode
+  render: (c: Country, open: OpenDetail) => ReactNode
 }
 
 export function CountryPage() {
@@ -36,31 +41,50 @@ export function CountryPage() {
   const others = c.names.native.filter((n) => n.script !== c.names.en)
 
   return (
-    <article>
-      <SampleSwitcher current={c.iso3} />
+    <LangContext.Provider value={c.names.native[0].lang}>
+      <article>
+        <SampleSwitcher current={c.iso3} />
 
-      <header className={styles.glance}>
-        <h1 className={styles.name}>{c.names.en}</h1>
-        <p className={styles.alt}>{[...others.map((n) => n.script), c.names.ru].join(' · ')}</p>
-        <div className={styles.miniMap}>
-          <WorldMap iso3={c.iso3} mapBounds={c.mapBounds} compact label={`${c.names.en} on the world map`} />
-        </div>
-        <p className={styles.hook}>{c.hook}</p>
-        <dl className={styles.quick}>
-          <Quick label="Capital" value={c.capital.name} />
-          <Quick label="Population" value={humanNumber(c.population.value)} note={String(c.population.year)} />
-          <Quick label="Area" value={`${fmt(c.areaKm2)} km²`} />
-          <Quick label="Region" value={c.region} />
-        </dl>
-      </header>
+        <header className={styles.glance}>
+          <Flag iso2={c.iso2} size="medium" alt={`Flag of ${c.names.en}`} />
+          <h1 className={styles.name}>{c.names.en}</h1>
+          <p className={styles.alt}>
+            {others.map((n) => (
+              <span key={n.lang}>
+                {n.script}
+                <Speak text={n.script} lang={n.lang} audio={n.audioFile ? mediaUrl({ commons: null, file: n.audioFile }) : null} />
+                {' · '}
+              </span>
+            ))}
+            {c.names.ru}
+          </p>
+          <div className={styles.miniMap}>
+            <WorldMap iso3={c.iso3} mapBounds={c.mapBounds} compact label={`${c.names.en} on the world map`} />
+          </div>
+          <p className={styles.hook}>{c.hook}</p>
+          <dl className={styles.quick}>
+            <Quick label="Capital" value={c.capital.name} />
+            <Quick label="Population" value={humanNumber(c.population.value)} note={String(c.population.year)} />
+            <Quick label="Area" value={`${fmt(c.areaKm2)} km²`} />
+            <Quick label="Region" value={c.region} />
+          </dl>
+        </header>
 
-      <Topics country={c} mode={mode} setMode={setMode} />
-    </article>
+        <Topics country={c} mode={mode} setMode={setMode} />
+        {/* The "read more" panel, when one is open. */}
+        <Outlet context={c} />
+      </article>
+    </LangContext.Provider>
   )
 }
 
 function Topics({ country, mode, setMode }: { country: Country; mode: ViewMode; setMode: (m: ViewMode) => void }) {
   const [active, setActive] = useState(TOPICS[0].id)
+  const navigate = useNavigate()
+  const openDetail: OpenDetail = (path) =>
+    navigate(`/countries/country/${country.iso3}/${path}`, {
+      state: { fromPage: true },
+    })
   const barRef = useRef<HTMLDivElement>(null)
   const sectionRefs = useRef(new Map<string, HTMLElement>())
 
@@ -80,9 +104,11 @@ function Topics({ country, mode, setMode }: { country: Country; mode: ViewMode; 
     return () => io.disconnect()
   }, [mode, country.iso3])
 
-  // Keep the active chip visible in the bar.
+  // Keep the active chip visible in the bar (sideways only: never move the page).
   useEffect(() => {
-    barRef.current?.querySelector<HTMLElement>(`[data-chip="${active}"]`)?.scrollIntoView({ block: 'nearest', inline: 'center', behavior: 'smooth' })
+    const bar = barRef.current
+    const chip = bar?.querySelector<HTMLElement>(`[data-chip="${active}"]`)
+    if (bar && chip) bar.scrollTo({ left: chip.offsetLeft - (bar.clientWidth - chip.clientWidth) / 2, behavior: 'smooth' })
   }, [active])
 
   const go = (id: string) => {
@@ -93,7 +119,10 @@ function Topics({ country, mode, setMode }: { country: Country; mode: ViewMode; 
       // Bring the start of the topic into view if we're scrolled past it.
       const bar = barRef.current
       if (bar && bar.getBoundingClientRect().top <= parseFloat(getComputedStyle(bar).top) + 1)
-        window.scrollTo({ top: window.scrollY + bar.parentElement!.getBoundingClientRect().top - 60, behavior: 'smooth' })
+        window.scrollTo({
+          top: window.scrollY + bar.parentElement!.getBoundingClientRect().top - 60,
+          behavior: 'smooth',
+        })
     }
   }
 
@@ -103,13 +132,7 @@ function Topics({ country, mode, setMode }: { country: Country; mode: ViewMode; 
     <div className={styles.topics}>
       <div className={styles.viewToggle} role="radiogroup" aria-label="Page layout">
         {(['scroll', 'tabs'] as const).map((m) => (
-          <button
-            key={m}
-            role="radio"
-            aria-checked={mode === m}
-            className={mode === m ? styles.toggleOn : ''}
-            onClick={() => setMode(m)}
-          >
+          <button key={m} role="radio" aria-checked={mode === m} className={mode === m ? styles.toggleOn : ''} onClick={() => setMode(m)}>
             {m === 'scroll' ? '☰  One page' : '▤  Tabs'}
           </button>
         ))}
@@ -141,7 +164,7 @@ function Topics({ country, mode, setMode }: { country: Country; mode: ViewMode; 
           className={`${styles.section} ${mode === 'tabs' ? 'page-enter' : ''}`}
         >
           <h2>{t.title}</h2>
-          {t.render(country)}
+          {t.render(country, openDetail)}
         </section>
       ))}
     </div>
@@ -162,7 +185,8 @@ const TOPICS: Topic[] = [
           <p className={styles.cardLabel}>{n.language}</p>
           <p className={styles.bigNative}>
             {n.script}
-            {n.latin !== n.script && <span className={styles.muted}> ({n.latin})</span>}
+            {n.latin !== n.script && <span className={styles.muted}> ({n.latin})</span>}{' '}
+            <Speak text={n.script} lang={n.lang} size="large" audio={n.audioFile ? mediaUrl({ commons: null, file: n.audioFile }) : null} />
           </p>
           <Facts
             rows={[
@@ -178,32 +202,23 @@ const TOPICS: Topic[] = [
     id: 'map',
     label: 'Map',
     title: 'On the map',
-    render: (c) => (
-      <WorldMap
-        iso3={c.iso3}
-        neighbours={c.borders}
-        mapBounds={c.mapBounds}
-        toggle
-        label={`${c.names.en} on the world map`}
-      />
-    ),
+    render: (c) => <WorldMap iso3={c.iso3} neighbours={c.borders} mapBounds={c.mapBounds} toggle label={`${c.names.en} on the world map`} />,
   },
   {
     id: 'cities',
     label: 'Cities',
     title: 'Capital & biggest cities',
-    render: (c) => (
+    render: (c, open) => (
       <>
         <CountryOutline
           iso3={c.iso3}
           mapBounds={c.mapBounds}
           cities={[c.capital, ...c.largestCities].map(({ name, lat, lon }, i) => ({ name, lat, lon, capital: i === 0 }))}
-          onSelect={(i) => reveal(`city-${i}`)}
+          onSelect={(i) => open(`city/${i}`)}
           label={`Map of ${c.names.en} with its capital and biggest cities`}
         />
         {[c.capital, ...c.largestCities].map((city, i) => (
-          <div key={city.name} id={`city-${i}`} className={styles.item}>
-            <Pictures media={city.media} />
+          <Row key={city.name} to={`city/${i}`} label={`Read about ${city.name}`} thumb={mediaUrl(city.media[0], 'thumb')}>
             <h3>
               {i === 0 && <span className={styles.star}>★ </span>}
               {city.name}
@@ -211,10 +226,9 @@ const TOPICS: Topic[] = [
             </h3>
             <NativeLine n={city.native} en={city.name} />
             <p className={styles.muted}>
-              Population {fmt(city.population)} <span className={styles.year}>({city.year})</span> · {city.location}
+              Population {fmt(city.population)} <span className={styles.year}>({city.year})</span>
             </p>
-            <p>{city.about}</p>
-          </div>
+          </Row>
         ))}
       </>
     ),
@@ -271,12 +285,12 @@ const TOPICS: Topic[] = [
     title: 'Flag & coat of arms',
     render: (c) => (
       <>
+        <div className={styles.bigFlag}>
+          <Flag iso2={c.iso2} size="large" alt={`Flag of ${c.names.en}`} />
+        </div>
         <p>{c.flag.meaning}</p>
         {c.flag.adopted && <p className={styles.muted}>Adopted {c.flag.adopted}</p>}
-        <div className={styles.coa}>
-          {c.coatOfArms.image && <img src={mediaUrl(c.coatOfArms.image)} alt="Coat of arms" />}
-          <p>{c.coatOfArms.meaning}</p>
-        </div>
+        <CoatOfArms c={c} />
         <h3>Anthem</h3>
         <p>
           <b>{c.anthem.native.text}</b> · “{c.anthem.en}”
@@ -295,7 +309,7 @@ const TOPICS: Topic[] = [
     render: (c) => (
       <>
         {c.currency.media.length ? (
-          <Pictures media={c.currency.media} />
+          <Pictures media={c.currency.media} name={c.currency.name} />
         ) : (
           <div className={styles.symbolCard}>
             <span>{c.currency.symbol}</span>
@@ -388,7 +402,7 @@ const TOPICS: Topic[] = [
           ([label, n]) =>
             n && (
               <div key={label} className={styles.item}>
-                <Pictures media={n.image ? [n.image] : []} />
+                <Pictures media={n.image ? [n.image] : []} name={n.name} />
                 <p className={styles.cardLabel}>{label}</p>
                 <h3>
                   {n.name} <span className={styles.fact}>{n.fact}</span>
@@ -410,40 +424,25 @@ const TOPICS: Topic[] = [
     label: 'Culture',
     title: 'Culture & people to know',
     render: (c) =>
-      (
-        [
-          ['Artists', c.people.artists],
-          ['Writers', c.people.writers],
-          ['Composers', c.people.composers],
-          ['Film directors', c.people.directors],
-          ['Historical figures', c.people.historical],
-        ] as const
-      ).map(([label, list]) => (
-        <div key={label}>
-          <h3 className={styles.group}>{label}</h3>
-          {list.map((p) => (
+      (['artists', 'writers', 'composers', 'directors', 'historical'] as const).map((kind) => (
+        <div key={kind}>
+          <h3 className={styles.group}>{PEOPLE[kind].many}</h3>
+          {c.people[kind].map((p, i) => (
             <div key={p.name} className={styles.person}>
-              <div className={styles.personHead}>
-                {p.portrait ? (
-                  <img className={styles.portrait} src={mediaUrl(p.portrait, 'thumb')} alt="" loading="lazy" />
-                ) : (
-                  <span className={styles.portrait}>{initials(p.name)}</span>
-                )}
-                <div>
-                  <b>{p.name}</b> <span className={styles.muted}>{p.years}</span>
-                  <NativeLine n={p.native} en={p.name} />
-                  <p className={styles.knownFor}>{p.knownFor}</p>
-                </div>
-              </div>
-              <p>{p.about}</p>
-              {p.works.length > 0 && (
-                <p className={styles.muted}>
-                  {label === 'Film directors' ? 'Films: ' : 'Works: '}
-                  {p.works.map((w) => `${w.title} (${w.year})`).join(' · ')}
-                </p>
-              )}
-              <Pictures media={p.media} strip />
-              <Credit m={p.portrait} label="Portrait" />
+              <Row
+                to={`${kind}/${i}`}
+                label={`Read about ${p.name}`}
+                thumb={mediaUrl(p.portrait, 'thumb')}
+                round
+                badge={p.portrait ? null : <span>{initials(p.name)}</span>}
+              >
+                <h3>
+                  {p.name} <span className={styles.years}>{p.years}</span>
+                </h3>
+                <NativeLine n={p.native} en={p.name} />
+                <p className={styles.knownFor}>{p.knownFor}</p>
+              </Row>
+              {kind === 'artists' && <Pictures media={p.media} look="strip" name={p.name} />}
             </div>
           ))}
         </div>
@@ -453,28 +452,37 @@ const TOPICS: Topic[] = [
     id: 'wonders',
     label: 'Wonders',
     title: `10 wonders`,
-    render: (c) => (
+    render: (c, open) => (
       <>
         <CountryOutline
           iso3={c.iso3}
           mapBounds={c.mapBounds}
-          pins={c.wonders.map((w) => ({ n: w.rank, lat: w.lat, lon: w.lon, label: w.name }))}
-          onSelect={(i) => reveal(`wonder-${i + 1}`)}
+          pins={c.wonders.map((w) => ({
+            n: w.rank,
+            lat: w.lat,
+            lon: w.lon,
+            label: w.name,
+          }))}
+          onSelect={(i) => open(`wonder/${c.wonders[i].rank}`)}
           label={`Map of the wonders of ${c.names.en}`}
         />
         {c.wonders.map((w) => (
-          <div key={w.rank} id={`wonder-${w.rank}`} className={styles.item}>
-            <Pictures media={w.media} />
+          <Row
+            key={w.rank}
+            to={`wonder/${w.rank}`}
+            label={`Read about ${w.name}`}
+            thumb={mediaUrl(w.media[0], 'thumb')}
+            badge={<span className={styles.thumbRank}>{w.rank}</span>}
+          >
             <h3>
-              <span className={styles.rank}>{w.rank}</span>
               {w.name}
-              {w.unesco.listed && <span className={styles.tag}>UNESCO {w.unesco.year}</span>}
+              {w.unesco.listed && <span className={styles.tag}>UNESCO</span>}
             </h3>
             <NativeLine n={w.native} en={w.name} />
-            <p className={styles.muted}>{w.location}</p>
-            <p>{w.about}</p>
-            <p className={styles.muted}>{w.natural ? w.keyFact : `Built ${w.built} · ${w.builtBy}`}</p>
-          </div>
+            <p className={styles.muted}>
+              {WONDER_ICONS[w.type]} {w.location}
+            </p>
+          </Row>
         ))}
       </>
     ),
@@ -486,7 +494,7 @@ const TOPICS: Topic[] = [
     render: (c) =>
       c.dishes.map((d) => (
         <div key={d.name} className={styles.item}>
-          <Pictures media={d.image ? [d.image] : []} />
+          <Pictures media={d.image ? [d.image] : []} name={d.name} />
           <h3>{d.name}</h3>
           <NativeLine n={d.native} en={d.name} />
           <p>{d.about}</p>
@@ -546,148 +554,25 @@ function Quick({ label, value, note }: { label: string; value: string; note?: st
   )
 }
 
-/** The original-language name (only if spelled differently from the English), then its sounds. */
-function NativeLine({ n, en }: { n: Native; en: string }) {
-  const same = alike(n.text, en, 0)
-  // Owner's rule: never repeat the English name, so a transliteration that is only a
-  // spelling variant of it (Tōkyō, Davit Kakabadze) is left out.
-  const showLatin = n.latin && !alike(n.latin, en, 2)
-  return (
-    <p className={styles.native}>
-      {!same && <span className={styles.nativeText}>{n.text}</span>}
-      {!same && showLatin && <span className={styles.muted}> ({n.latin})</span>}
-      {!same && ' · '}
-      <Sounds n={n} />
-    </p>
-  )
-}
-
-/** Same word, ignoring case, accents, punctuation and up to `typos` letter differences. */
-function alike(a: string, b: string, typos: number) {
-  const norm = (s: string) => s.normalize('NFD').replace(/[^\p{L}\p{N}]/gu, '').toLowerCase()
-  const x = norm(a)
-  const y = norm(b)
-  if (x === y) return true
-  if (!typos || Math.abs(x.length - y.length) > typos) return false
-  // Edit distance, small strings only.
-  let prev = Array.from({ length: y.length + 1 }, (_, j) => j)
-  for (let i = 1; i <= x.length; i++) {
-    const cur = [i]
-    for (let j = 1; j <= y.length; j++) cur[j] = Math.min(prev[j] + 1, cur[j - 1] + 1, prev[j - 1] + (x[i - 1] === y[j - 1] ? 0 : 1))
-    prev = cur
-  }
-  return prev[y.length] <= typos
-}
-
-function Phonetics({ n }: { n: Native }) {
-  return (
-    <p className={styles.native}>
-      <Sounds n={n} />
-    </p>
-  )
-}
-
-function Sounds({ n }: { n: Native }) {
-  return (
-    <span className={styles.sounds}>
-      {n.simpleEn} <span className={styles.dot}>·</span> {n.simpleRu}
-    </span>
-  )
-}
-
-function CountryLinks({ codes }: { codes: string[] }) {
+function CoatOfArms({ c }: { c: Country }) {
+  const open = useViewer()
+  const img = c.coatOfArms.image
   return (
     <>
-      {codes.map((code, i) => {
-        const e = countryIndex.find((x) => x.iso3 === code)
-        const name = e?.en ?? code
-        return (
-          <span key={code}>
-            {i > 0 && ', '}
-            {e?.hasData ? (
-              <Link className={styles.link} to={`../country/${code}`}>
-                {name}
-              </Link>
-            ) : (
-              name
-            )}
-          </span>
-        )
-      })}
+      <div className={styles.coa}>
+        {img && (
+          <button
+            type="button"
+            className={styles.pictureButton}
+            onClick={() => open(toViewer([img], 'Coat of arms'))}
+            aria-label="View the coat of arms full-screen"
+          >
+            <img src={mediaUrl(img)} alt="Coat of arms" />
+          </button>
+        )}
+        <p>{c.coatOfArms.meaning}</p>
+      </div>
+      <Credit m={img} label="Coat of arms" />
     </>
   )
 }
-
-/** Scroll to an item on the page and briefly highlight it. */
-function reveal(id: string) {
-  const el = document.getElementById(id)
-  if (!el) return
-  el.scrollIntoView({ behavior: 'smooth', block: 'start' })
-  el.classList.remove(styles.flash)
-  void el.offsetWidth
-  el.classList.add(styles.flash)
-}
-
-function Facts({ rows }: { rows: [string, string][] }) {
-  return (
-    <dl className={styles.facts}>
-      {rows.map(([k, v]) => (
-        <div key={k}>
-          <dt>{k}</dt>
-          <dd>{v}</dd>
-        </div>
-      ))}
-    </dl>
-  )
-}
-
-function Pictures({ media, strip = false }: { media: Media[]; strip?: boolean }) {
-  if (!media.length) return null
-  return (
-    <div className={strip ? styles.strip : styles.pictures}>
-      {media.map((m) => (
-        <figure key={m.file}>
-          <a href={mediaUrl(m)} target="_blank" rel="noreferrer">
-            <img src={mediaUrl(m, strip ? 'thumb' : 'large')} alt={m.title ?? ''} loading="lazy" />
-          </a>
-          {m.title && (
-            <figcaption>
-              {m.title}
-              {m.year ? `, ${m.year}` : ''}
-            </figcaption>
-          )}
-          {!strip && <Credit m={m} />}
-        </figure>
-      ))}
-    </div>
-  )
-}
-
-function Credit({ m, label }: { m: Media | null | undefined; label?: string }) {
-  if (!m?.license) return null
-  return (
-    <p className={styles.credit}>
-      {label ? `${label}: ` : ''}
-      {m.author} ·{' '}
-      <a href={m.source} target="_blank" rel="noreferrer">
-        {m.license}
-      </a>
-    </p>
-  )
-}
-
-function humanNumber(n: number) {
-  if (n >= 1e9) return `${(n / 1e9).toFixed(1).replace(/\.0$/, '')} billion`
-  if (n >= 1e6) return `${(n / 1e6).toFixed(1).replace(/\.0$/, '')} million`
-  return fmt(n)
-}
-
-function initials(name: string) {
-  return name
-    .split(/\s+/)
-    .filter(Boolean)
-    .map((w) => w[0])
-    .slice(0, 2)
-    .join('')
-}
-

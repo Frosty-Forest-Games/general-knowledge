@@ -1,4 +1,6 @@
+import { useEffect } from 'react'
 import { Link, NavLink, Outlet, useLocation } from 'react-router'
+import { ViewerProvider } from '../../components/Viewer'
 import styles from './CountriesLayout.module.css'
 
 const tabs = [
@@ -9,30 +11,39 @@ const tabs = [
 
 export function CountriesLayout() {
   const { pathname } = useLocation()
+  // One screen per tab or country: a "read more" panel (…/country/JPN/wonder/3) opens
+  // on top of its country page instead of replacing it.
+  const screen = pathname.split('/').slice(0, 4).join('/')
+
+  useEffect(() => {
+    window.scrollTo(0, 0)
+  }, [screen])
 
   return (
-    <div className={styles.shell}>
-      <header className={styles.topbar}>
-        <Link to="/" className={styles.back} aria-label="Back to Home">
-          <span aria-hidden>‹</span> Home
-        </Link>
-        <span className={styles.category}>Countries</span>
-      </header>
+    <ViewerProvider>
+      <div className={styles.shell}>
+        <header className={styles.topbar}>
+          <Link to="/" className={styles.back} aria-label="Back to Home">
+            <span aria-hidden>‹</span> Home
+          </Link>
+          <span className={styles.category}>Countries</span>
+        </header>
 
-      {/* key: replay the fade-in each time the tab changes */}
-      <main key={pathname} className={`${styles.content} page-enter`}>
-        <Outlet />
-      </main>
+        {/* key: replay the fade-in each time the tab changes */}
+        <main key={screen} className={`${styles.content} page-enter`}>
+          <Outlet />
+        </main>
 
-      <nav className={styles.tabbar} aria-label="Countries sections">
-        {tabs.map((t) => (
-          <NavLink key={t.to} to={t.to} className={({ isActive }) => `${styles.tab} ${isActive ? styles.active : ''}`}>
-            {t.icon}
-            <span>{t.label}</span>
-          </NavLink>
-        ))}
-      </nav>
-    </div>
+        <nav className={styles.tabbar} aria-label="Countries sections">
+          {tabs.map((t) => (
+            <NavLink key={t.to} to={t.to} className={({ isActive }) => `${styles.tab} ${isActive ? styles.active : ''}`}>
+              {t.icon}
+              <span>{t.label}</span>
+            </NavLink>
+          ))}
+        </nav>
+      </div>
+    </ViewerProvider>
   )
 }
 

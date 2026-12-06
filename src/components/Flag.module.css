@@ -1,0 +1,26 @@
+.flag {
+  display: block;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  border-radius: 6px;
+  /* A hairline so white flags (Japan, Finland) stand out from the page. */
+  box-shadow:
+    0 0 0 1px color-mix(in srgb, var(--text) 12%, transparent),
+    0 4px 14px rgb(40 35 25 / 0.1);
+  background: var(--surface);
+}
+
+.small {
+  width: 28px;
+  border-radius: 3px;
+}
+
+.medium {
+  width: 88px;
+}
+
+.large {
+  width: 100%;
+  max-width: 340px;
+  border-radius: 10px;
+}

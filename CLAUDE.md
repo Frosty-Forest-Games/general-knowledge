@@ -24,6 +24,11 @@ Finding pictures: Wikidata's main image (P18) for an item is usually a good, fre
 - Fonts: Inter (interface) + Literata (headings); Literata was chosen over Newsreader because it has Cyrillic for Russian names.
 - Routing uses hash URLs (`#/countries/read`) so reloads work on GitHub Pages.
 - Country page: `#/countries/country/{ISO3}`. Two layouts the owner can switch between (remembered on the device): one long page with a sticky jump bar, or tabs showing one topic at a time. This replaces the spec's accordion for layer 2.
+- Layer 3 ("read more") is a panel that slides over the country page (`DetailSheet.tsx`, a child route `…/{ISO3}/{city|artists|writers|composers|directors|historical|wonder}/{id}`), so Back returns to the same scroll spot and tab. Cities, people and wonders are short rows on the page; dishes and nature stay inline.
+- Full-screen picture viewer (`src/components/Viewer.tsx`): pinch/double-tap zoom, swipe, Back closes it (it adds a history step via router state).
+- Speaker buttons use the browser's speech in the country's main language (`names.native[0].lang`); hidden when the device has no such voice (Georgian). A `Pronunciation.audioFile` recording takes priority.
+- Flags: `flag-icons` 4x3 SVGs, kept as separate files (`?no-inline`) and precached.
+- Code style: `.prettierrc.json` (no semicolons, single quotes, 160 wide). Only format files you change.
 
 ## Maps (src/maps/)
 
