@@ -1,0 +1,60 @@
+# How to write one country (Phase 8)
+
+You are writing the full data file for **one country** of a personal, non-commercial general-knowledge app (a PWA). The owner reads English and Russian and is not a programmer; accuracy and calm, plain writing matter more than anything. Other helpers are writing other countries at the same time, so touch only your own country's files.
+
+## Read first
+
+1. `CLAUDE.md`: especially "Country data workflow" and "Owner's content rules" (they override the spec).
+2. `dev/General-Knowledge-App-Spec.md` sections 3 (the three layers of a country page), 4 (data format) and 10 (accuracy rules).
+3. `src/categories/countries/schema.ts`: the exact format. It is the single source of truth.
+4. `src/categories/countries/data/FIN.json` in full: the model to follow for depth, length and tone. `GEO.json` shows a non-Latin script; `JPN.json` shows several writing systems.
+5. The Finland, Georgia and Japan sections of `CONTENT-NOTES.md`: the kind of uncertainty worth noting.
+6. Your country's entries in `scripts/native-names.json` (own-language names, checked by hand) and `scripts/capitals.json` (capital(s) with Russian names). Stay consistent with them; if you believe one is wrong, say so in your report rather than editing those files.
+
+## What to write: `src/categories/countries/data/{ISO3}.json`
+
+Everything the schema asks for, as in FIN.json. The owner's rules, in short:
+
+- **Names:** `names.native` lists the own-language name(s), main one first, each with standard dictionary IPA, simple English syllables with the stressed syllable in CAPS ("SWOH-mee") and simple Russian syllables with an acute accent on the stressed vowel ("СУ́О-ми"). `names.ru` is the usual Russian name.
+- **Stress marks:** the validator needs the combining acute accent (U+0301) in every Russian syllable string, even where ё already shows the stress ("МЁ́НС"), and CAPS for the stressed syllable in every English one.
+- **Every foreign word** (cities, wonders, dishes, people, nature, anthem, currency) gets a `Native` object with the same simple English + Russian phonetics. Write `text` in its own script; add `latin` only for non-Latin scripts.
+- **Cities:** `capitals` (usually one; several only where `capitals.json` lists several, each with its `role`) plus `largestCities`: the **3 biggest cities not counting the capital(s)**, by city-proper population from the national statistics office, with the year.
+- **Numbers:** every changing number has a `year`. Population: UN or the national statistics office, recent (2023 or later). Area: national statistics or CIA World Factbook. Prefer the most recent official figure; note disagreements.
+- **People:** 3 each of `artists` (painters or sculptors), `writers`, `composers`, `historical` figures and film `directors`: the names most commonly considered nationally important, with a mix of eras and women where the list honestly allows. Each artist gets up to 5 of their best-known **public-domain** paintings as `media` (with `title` and `year`).
+- **Wonders:** up to 10 sites a well-travelled, educated person would most expect, mixing natural and man-made where the country has both, ranked. Never pad with minor sites; a small country may have fewer.
+- **Dishes:** exactly 3 national dishes, each with a photo.
+- **Anthem:** a public-domain recording if Commons has one (US Navy Band and similar US-government recordings are public domain), otherwise `audio: null`.
+- **Currency:** pictures only where the licence is clearly free (euro banknote and coin designs are not: no pictures for euro countries, as for Finland). Most banknote designs are copyrighted; if unsure, leave `media` empty.
+- **Neutral wording** for disputed borders and territories ("claimed by…", "administered by…").
+- **Lengths:** "about" texts at most ~120 words (the validator warns); short items at most 3 lines. Same calm, factual tone as FIN.json.
+- **mapBounds:** leave it out unless you know the country has far-away territories that would wreck its map; mention them in your report instead (the lead checks maps).
+- **sources:** the URLs you actually used.
+
+## Pictures
+
+In the file, write a picture only as `{ "commons": "File:…" }` (plus `title`/`year` for artworks). Don't write `file`, `license` or the other fields: the media script fills them in. To replace a picture, replace the whole object with a new `{ "commons": … }`.
+
+- Find pictures with `npm run -s data:lookup -- "Tivoli Gardens" Q1748 "File:X.jpg" "Category:Paintings by Y"`. Wikidata's main image (P18) is usually a good choice. **Check every file's licence before using it.**
+- Paintings, music and portraits of people who died long ago: public domain only. Photos (places, cities, nature, dishes, modern people): CC0, CC BY or CC BY-SA. No portrait with a free licence → `portrait: null` (the app shows initials).
+- Coats of arms and some photos come with long licence text as the "author": write the real author (or "Government of X") by hand in `author`.
+- Avoid pictures with watermarks or text over them, and maps or diagrams where a photo is wanted. Choose clear, attractive, typical views.
+- Wikimedia limits automated requests; the tools wait between calls. Don't run several lookups or downloads in parallel.
+
+## Steps
+
+1. Research and write the file.
+2. `npm run data:media -- {ISO3}`: downloads every picture into `public/media/countries/{ISO3}/` and fills in licence and author. Re-run it after any change (unused files are deleted automatically).
+3. `npm run data:check`: fix **every error for your country** (ignore other countries' lines; "not in index.json / hasData" warnings are expected, because the lead rebuilds the index). Warnings about lengths, messy authors (write the real name by hand in `author`) and missing photos should be fixed too, where possible.
+4. `npm run -s data:sheet -- {ISO3} <your scratchpad>/sheet.png`, then **look at the sheet** (Read the PNG). Check every picture shows what the legend says: the right person, the right painting, the right place, a real dish. Replace any that are wrong, poor or misleading, and repeat steps 2–4.
+5. `du -sh public/media/countries/{ISO3}`: aim for about 3.5 MB, and at most about 5 MB.
+6. Write `dev/batch-notes/{ISO3}.md`: bullet points in the style of `CONTENT-NOTES.md` (a bold topic, then the doubt), for anything uncertain: disagreeing sources, close calls in the lists, pronunciations you are less sure of, pictures that are not ideal.
+
+## Don't
+
+- Edit any other file: no scripts, no `index.json` (don't run `data:index`), no other country, no `CONTENT-NOTES.md`, no `native-names.json`/`capitals.json`.
+- Commit, push, or start a dev server.
+- Guess. If you can't verify a fact, leave it out or note it.
+
+## Report back (short)
+
+Validator result for your country, media size, number of pictures, anything you couldn't find (e.g. no free portrait), suggested changes to `native-names.json`/`capitals.json`, map remarks, and the notes file path.

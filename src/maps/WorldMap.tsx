@@ -107,7 +107,8 @@ export function WorldMap({ iso3, neighbours = [], mapBounds, initialZoom = false
       selected: shape ? path(shape) : null,
       cx,
       cy,
-      tiny,
+      // Zoomed in, the circle is only needed if the country is still too small to see.
+      tiny: tiny && (!zoomed || largestPart * k < TINY_PX * 2),
       spread,
       k: zoomed ? k : 1,
       transform,

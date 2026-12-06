@@ -168,6 +168,16 @@ for (const f of files) {
       console.error(`✗ ${iso3} ${path.join('.')} — ${(e as Error).message}`)
     }
   }
+  // Pictures no longer used by the file (replaced by another) are deleted, so they aren't published.
+  const used = new Set<string>()
+  for (const { m } of mediaObjects(data)) for (const k of ['file', 'thumb']) if (typeof m[k] === 'string') used.add(m[k])
+  const dir = new URL(`${iso3}/`, MEDIA_DIR)
+  if (existsSync(dir))
+    for (const name of readdirSync(dir))
+      if (!used.has(`${iso3}/${name}`)) {
+        rmSync(new URL(name, dir))
+        console.log(`– ${iso3}/${name} (no longer used, deleted)`)
+      }
 }
 console.log(`\nDownloaded ${fetched}, failed ${failed}.`)
 if (failed) process.exit(1)

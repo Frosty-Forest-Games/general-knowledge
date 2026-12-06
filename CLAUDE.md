@@ -12,7 +12,9 @@ The full build spec is [dev/General-Knowledge-App-Spec.md](dev/General-Knowledge
 2. `npm run data:media -- ISO3`: downloads pictures from Wikimedia Commons into `public/media/countries/{ISO3}/` (960px WebP + 320px thumb, 640px for portraits; sound becomes 64k .m4a via ffmpeg) and fills in licence, author and source. Hand-written `author` is kept.
 3. `npm run data:index`: rebuilds `data/index.json` (all 197 countries; regions are assigned in `scripts/build-index.ts`).
 4. `npm run data:check`: the validator. Must report 0 errors.
-5. Look at every downloaded picture before publishing, and add uncertain facts to `CONTENT-NOTES.md`.
+5. Look at every downloaded picture before publishing (`npm run data:sheet -- ISO3 out.png` draws them all in one numbered grid), and add uncertain facts to `CONTENT-NOTES.md`.
+
+Research helper: `npm run data:lookup -- "Tivoli Gardens" Q1748 "File:X.jpg" "Category:Paintings by Y"` (Wikidata picture/place/population, a Commons file's licence, a category's files). `data:media` deletes downloads a file no longer uses. Phase 8 helpers follow `dev/COUNTRY-BRIEF.md` (one country each) and leave notes in `dev/batch-notes/{ISO3}.md`, merged into `CONTENT-NOTES.md` per batch. `#/dev/maps?c=NOR,DNK` shows any countries' maps.
 
 Finding pictures: Wikidata's main image (P18) for an item is usually a good, free choice; check its licence. Wikimedia rate-limits requests, so keep a pause between calls. A country's media is ~3.5 MB (the owner chose small pictures to fit all 197 countries in GitHub Pages' 1 GB); watch the total during Phase 8.
 
