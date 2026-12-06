@@ -5,18 +5,27 @@
 // This script looks the file up on Wikimedia Commons, saves a large WebP and a small
 // thumbnail into public/media/countries/{ISO3}/, and fills in file, thumb, width, height,
 // license, licenseUrl, author and source. Files that are already downloaded are skipped.
-// SVGs (coats of arms) are saved as they are.
-import { readFileSync, writeFileSync, existsSync, mkdirSync, readdirSync } from 'node:fs'
+// SVGs (coats of arms) are saved as they are; sound is converted to small .m4a files
+// (needs ffmpeg), which every phone can play.
+//
+// Sizes are kept small on purpose: the whole site must stay under GitHub Pages' 1 GB,
+// and a phone screen does not need more (about 3 MB per country).
+import { readFileSync, writeFileSync, existsSync, mkdirSync, readdirSync, rmSync } from 'node:fs'
 import { createHash } from 'node:crypto'
+import { execFileSync } from 'node:child_process'
+import { tmpdir } from 'node:os'
+import { join } from 'node:path'
 import sharp from 'sharp'
 
 const DATA_DIR = new URL('../src/categories/countries/data/', import.meta.url)
 const MEDIA_DIR = new URL('../public/media/countries/', import.meta.url)
 const UA = 'GeneralKnowledgeApp/0.1 (personal non-commercial learning app; media fetcher)'
 
-const LARGE = 1280 // longest side of the full-screen version
-const THUMB = 400 // longest side of the list/row version
+const LARGE = 960 // longest side of the full-screen version
+const THUMB = 320 // longest side of the list/row version
 const PORTRAIT = 640
+const QUALITY = 58 // WebP quality of the large version
+const THUMB_QUALITY = 60
 
 const only = process.argv.slice(2).map((s) => s.toUpperCase())
 const files = readdirSync(DATA_DIR).filter((f) => /^[A-Z]{3}\.json$/.test(f) && (!only.length || only.includes(f.slice(0, 3))))
@@ -103,22 +112,24 @@ async function fetchOne(iso3: string, m: any, path: string[]) {
     m.file = `${iso3}/${name}.svg`
     m.thumb = m.file
   } else if (info.mime.startsWith('audio/') || info.mime === 'application/ogg') {
-    const ext = new URL(info.url).pathname.split('.').pop()
-    writeFileSync(new URL(`${name}.${ext}`, dir), await getBytes(info.url))
+    const tmp = join(tmpdir(), `gk-${name}`)
+    writeFileSync(tmp, await getBytes(info.url))
+    execFileSync('ffmpeg', ['-v', 'error', '-y', '-i', tmp, '-vn', '-c:a', 'aac', '-b:a', '64k', new URL(`${name}.m4a`, dir).pathname])
+    rmSync(tmp)
     m.type = 'audio'
-    m.file = `${iso3}/${name}.${ext}`
+    m.file = `${iso3}/${name}.m4a`
   } else {
     const src = await getBytes(info.thumburl && info.width > 1920 ? info.thumburl : info.url)
     const img = sharp(src, { failOn: 'none' }).rotate()
     const large = await img
       .clone()
       .resize(longest, longest, { fit: 'inside', withoutEnlargement: true })
-      .webp({ quality: 70, effort: 6 })
+      .webp({ quality: QUALITY, effort: 6 })
       .toBuffer({ resolveWithObject: true })
     const thumb = await img
       .clone()
       .resize(THUMB, THUMB, { fit: 'inside', withoutEnlargement: true })
-      .webp({ quality: 66, effort: 6 })
+      .webp({ quality: THUMB_QUALITY, effort: 6 })
       .toBuffer()
     writeFileSync(new URL(`${name}.webp`, dir), large.data)
     writeFileSync(new URL(`${name}-thumb.webp`, dir), thumb)

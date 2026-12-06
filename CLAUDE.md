@@ -9,12 +9,12 @@ The full build spec is [dev/General-Knowledge-App-Spec.md](dev/General-Knowledge
 ## Country data workflow
 
 1. Write `src/categories/countries/data/{ISO3}.json` following `src/categories/countries/schema.ts` (the single source of truth for the format). For each picture write only `{ "commons": "File:…" }` (+ `title`/`year` for artworks).
-2. `npm run data:media -- ISO3`: downloads pictures from Wikimedia Commons into `public/media/countries/{ISO3}/` (1280px WebP + 400px thumb) and fills in licence, author and source. Hand-written `author` is kept.
+2. `npm run data:media -- ISO3`: downloads pictures from Wikimedia Commons into `public/media/countries/{ISO3}/` (960px WebP + 320px thumb, 640px for portraits; sound becomes 64k .m4a via ffmpeg) and fills in licence, author and source. Hand-written `author` is kept.
 3. `npm run data:index`: rebuilds `data/index.json` (all 197 countries; regions are assigned in `scripts/build-index.ts`).
 4. `npm run data:check`: the validator. Must report 0 errors.
 5. Look at every downloaded picture before publishing, and add uncertain facts to `CONTENT-NOTES.md`.
 
-Finding pictures: Wikidata's main image (P18) for an item is usually a good, free choice; check its licence. Wikimedia rate-limits requests, so keep a pause between calls. A country's pictures are ~5 MB; GitHub Pages allows 1 GB per site, so watch the total during Phase 8.
+Finding pictures: Wikidata's main image (P18) for an item is usually a good, free choice; check its licence. Wikimedia rate-limits requests, so keep a pause between calls. A country's media is ~3.5 MB (the owner chose small pictures to fit all 197 countries in GitHub Pages' 1 GB); watch the total during Phase 8.
 
 ## Decisions made with the owner
 
