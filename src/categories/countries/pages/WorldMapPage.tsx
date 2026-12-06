@@ -82,7 +82,7 @@ export function WorldMapPage() {
               <Flag iso2={entry.iso2} />
               <span className={styles.cardText}>
                 <b>{entry.en}</b>
-                <small>{[alike(entry.native, entry.en, 0) ? null : entry.native, entry.ru].filter(Boolean).join(' · ')}</small>
+                <small>{[...entry.natives.filter((n) => !alike(n.text, entry.en, 0) && n.text !== entry.ru).map((n) => n.text), entry.ru].join(' · ')}</small>
                 {(picked.capital !== undefined || capitals === 'on') &&
                   entry.capitals.map((c, n) => (
                     <small key={c.en} className={`${styles.capital} ${picked.capital === n && entry.capitals.length > 1 ? styles.capitalOn : ''}`}>

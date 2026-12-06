@@ -74,3 +74,14 @@ Positions and Russian names come from Wikidata (capital, P36). Owner's rule: whe
 - Kosovo: Pristina (added by hand).
 - Not counted as having two capitals, though some lists mention them: Chile (Congress meets in Valparaíso), Georgia (Kutaisi held parliament 2012–2019) and Czechia (top courts in Brno). Each has one capital in law.
 - Sources: [Wikipedia – List of countries with multiple capitals](https://en.wikipedia.org/wiki/List_of_countries_with_multiple_capitals), [WorldAtlas – countries with two or more capital cities](https://www.worldatlas.com/articles/which-countries-have-two-or-more-capital-cities.html).
+
+## Own-language country names (all countries, `scripts/native-names.json`)
+
+Written by hand for all 197 countries, main name first, each with its language (for the speaker button) and a Latin spelling for other scripts. Checked against Wikidata (native label, P1705) and the world-countries package. The package's "first" name had been used before, which picked a language by alphabetical code: Russian for Uzbekistan, Tajikistan and Turkmenistan, English for India, Aymara for Bolivia, Quechua for Peru, Arabic for Israel and Chad. A full country file's `names.native` replaces this list.
+
+- Everyday short names, not the long official forms ("España", not "Reino de España").
+- Countries with several official languages list them all: Belgium, Switzerland, Luxembourg, Singapore, Equatorial Guinea, Comoros, Djibouti…
+- Uzbekistan: Oʻzbekiston (Latin, official) and Ўзбекистон (Cyrillic, still common). Montenegro: Crna Gora and Црна Гора. Kazakhstan: Қазақстан (Latin spelling Qazaqstan; the switch to a Latin alphabet is under way).
+- Not official, but the name people use, added: Nigeria (Hausa Nijeriya, Yoruba Nàìjíríà), Namibia (Afrikaans Namibië), Niger (Hausa Nijar), Senegal (Wolof Senegaal).
+- Less certain, to check in Phase 8: Kurdish name of Iraq (عێراق, Êraq), Tetum name of Timor-Leste (Timór Lorosaʼe), Tamazight name of Morocco (ⵍⵎⵖⵔⵉⴱ), Arabic spelling of Eritrea (إرتريا).
+- Left out: Sámi names for Norway, Sweden and Finland, Welsh and Scottish Gaelic names for the United Kingdom.

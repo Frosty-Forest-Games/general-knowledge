@@ -131,7 +131,8 @@ const STATUS = { observer: 'UN observer state', partial: 'Partly recognised', un
 
 /** A country whose full page hasn't been written yet: flag, names, map and region. */
 function ShortPage({ e }: { e: IndexEntry }) {
-  const native = alike(e.native, e.en, 0) ? null : e.native
+  // Owner's rule: own-language names first, then Russian; never repeat the English name.
+  const natives = e.natives.filter((n) => !alike(n.text, e.en, 0) && n.text !== e.ru)
   return (
     <header className={styles.glance}>
       <div className={styles.glanceTop}>
@@ -139,7 +140,17 @@ function ShortPage({ e }: { e: IndexEntry }) {
         <FavouriteButton iso3={e.iso3} name={e.en} />
       </div>
       <h1 className={styles.name}>{e.en}</h1>
-      <p className={styles.alt}>{[native, e.ru].filter(Boolean).join(' · ')}</p>
+      <p className={styles.alt}>
+        {natives.map((n) => (
+          <span key={n.text}>
+            {n.text}
+            {n.latin && <span className={styles.latin}> ({n.latin})</span>}
+            <Speak text={n.text} lang={n.lang} />
+            {' · '}
+          </span>
+        ))}
+        {e.ru}
+      </p>
       <div className={styles.miniMap}>
         <WorldMap iso3={e.iso3} compact label={`${e.en} on the world map`} />
       </div>

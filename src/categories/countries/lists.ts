@@ -29,7 +29,7 @@ export function norm(s: string) {
   return s
     .normalize('NFD')
     .replace(/[̀-ͯ]/g, '')
-    .replace(/[^\p{L}\p{N} ]/gu, '')
+    .replace(/[^\p{L}\p{N} ]|\p{Lm}/gu, '') // \p{Lm}: letter-like marks such as the ʻ in Oʻzbekiston
     .toLowerCase()
     .replace(/ё/g, 'е')
 }
@@ -40,7 +40,7 @@ export function searchCountries(query: string): IndexEntry[] {
   if (!q) return []
   const scored: [number, IndexEntry][] = []
   for (const e of byName) {
-    const names = [e.en, e.ru, e.native].map(norm)
+    const names = [e.en, e.ru, ...e.natives.flatMap((n) => [n.text, n.latin ?? ''])].filter(Boolean).map(norm)
     let best = 9
     for (const n of names) {
       if (n === q) best = Math.min(best, 0)

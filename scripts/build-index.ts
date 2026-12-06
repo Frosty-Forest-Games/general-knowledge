@@ -20,6 +20,10 @@ const capitals: Record<string, Capital[]> = JSON.parse(
   readFileSync(new URL('capitals.json', import.meta.url), 'utf8'),
 )
 
+// Own-language names, written by hand (the package lists them by language code, so its
+// "first" name was often the wrong one: Russian for Uzbekistan, English for India).
+const nativeNames: Record<string, [string, string, string?][]> = JSON.parse(readFileSync(new URL('native-names.json', import.meta.url), 'utf8'))
+
 // Our own regions (spec section 2). Every UN member + VAT + PSE + TWN + Kosovo appears exactly once.
 const regionMembers: Record<Region, string[]> = {
   'Northern Europe': ['DNK', 'EST', 'FIN', 'ISL', 'IRL', 'LVA', 'LTU', 'NOR', 'SWE', 'GBR'],
@@ -73,14 +77,19 @@ for (const [code, region] of regionOf) {
   const iso3 = ISO3_OUT[code] ?? code
   const file = new URL(`${iso3}.json`, DATA_DIR)
   const full = existsSync(file) ? JSON.parse(readFileSync(file, 'utf8')) : null
-  const nativeNames = Object.values(c.name.native ?? {}) as { common: string }[]
+  const natives: IndexEntry['natives'] = full
+    ? full.names.native.map((n: any) => ({ text: n.script, lang: n.lang, ...(n.latin !== n.script ? { latin: n.latin } : {}) }))
+    : (nativeNames[iso3] ?? []).map(([text, lang, latin]) => ({ text, lang, ...(latin ? { latin } : {}) }))
+  if (!natives.length) throw new Error(`${iso3}: no own-language name in scripts/native-names.json`)
+  const en = full?.names.en ?? c.name.common
   entries.push({
     iso3,
     iso2: c.cca2,
     numericCode: c.ccn3 || '',
-    en: full?.names.en ?? c.name.common,
+    en,
     ru: full?.names.ru ?? c.translations?.rus?.common ?? c.name.common,
-    native: full?.names.native[0].script ?? nativeNames[0]?.common ?? c.name.common,
+    native: natives[0].text,
+    natives,
     region,
     lat: c.latlng[0],
     lon: c.latlng[1],

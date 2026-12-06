@@ -39,10 +39,11 @@ const MapBox = ({ children }: { children: ReactNode }) => <div className={s.mapB
 
 const Ask = ({ children }: { children: ReactNode }) => <small className={s.ask}>{children}</small>
 
-/** Under a country name: its own name (if spelled differently) and the Russian name. */
-const Names = ({ e }: { e: IndexEntry }) => (
-  <p className={s.names}>{[alike(e.native, e.en, 0) || e.native === e.ru ? null : e.native, e.ru].filter(Boolean).join(' · ')}</p>
-)
+/** Own-language names that differ from the English and the Russian one (owner's rule: never repeat the English name). */
+const ownNames = (e: IndexEntry) => e.natives.filter((n) => !alike(n.text, e.en, 0) && n.text !== e.ru)
+
+/** Under a country name: its own-language names, then the Russian name. */
+const Names = ({ e }: { e: IndexEntry }) => <p className={s.names}>{[...ownNames(e).map((n) => n.text), e.ru].join(' · ')}</p>
 
 /** A small flag and the country's name, for answers about people, paintings and places. */
 const From = ({ e }: { e: IndexEntry }) => (
@@ -62,7 +63,7 @@ function spoken(c: Country) {
   }))
 }
 
-const hasOwnName = (e: IndexEntry) => (alike(e.native, e.en, 0) ? 0 : 1)
+const hasOwnName = (e: IndexEntry) => (ownNames(e).length ? 1 : 0)
 
 // ---------- The question types ----------
 
@@ -205,27 +206,28 @@ export const QUIZ_TYPES: QuestionType[] = [
     hint: 'Native name → country',
     count: hasOwnName,
     card: (e, c) => {
-      const first = c ? spoken(c)[0] : null
+      const own = ownNames(e)[0]
+      const said = c && spoken(c).find((x) => x.n.script === own.text)
       return {
         kind: 'In its own language',
         prompt: (
           <>
             <span className={s.nativeBig}>
-              {e.native}
-              {first && <Speak text={first.n.script} lang={first.n.lang} audio={first.audio} />}
+              {own.text}
+              <Speak text={own.text} lang={own.lang} audio={said?.audio} />
             </span>
-            {first?.native.latin && !alike(first.native.latin, e.en, 2) && <small className={s.role}>{first.native.latin}</small>}
+            {own.latin && !alike(own.latin, e.en, 2) && <small className={s.role}>{own.latin}</small>}
             <Ask>Which country calls itself this?</Ask>
           </>
         ),
         answer: e.en,
         answerImage: <BigFlag e={e} />,
-        extra: first ? (
+        extra: said ? (
           <p>
-            {e.native}: <Sounds n={first.native} />
+            {own.text}: <Sounds n={said.native} />
           </p>
         ) : (
-          <p>{e.ru}</p>
+          <Names e={e} />
         ),
       }
     },
@@ -236,33 +238,38 @@ export const QUIZ_TYPES: QuestionType[] = [
     label: 'Say it their way',
     hint: 'Country → native name',
     count: hasOwnName,
-    card: (e, c) => ({
-      kind: 'In its own language',
-      promptImage: <BigFlag e={e} />,
-      prompt: (
-        <>
-          {e.en}
-          <Ask>Its name in its own language?</Ask>
-        </>
-      ),
-      answer: c
-        ? spoken(c).map(({ n, audio }) => (
-            <span key={n.lang} className={s.line}>
-              {n.script}
-              <Speak text={n.script} lang={n.lang} audio={audio} />
-              <small>{n.language}</small>
+    card: (e, c) => {
+      const said = c ? spoken(c) : []
+      return {
+        kind: 'In its own language',
+        promptImage: <BigFlag e={e} />,
+        prompt: (
+          <>
+            {e.en}
+            <Ask>Its name in its own language?</Ask>
+          </>
+        ),
+        answer: ownNames(e).map((n) => {
+          const full = said.find((x) => x.n.script === n.text)
+          return (
+            <span key={n.text} className={s.line}>
+              {n.text}
+              <Speak text={n.text} lang={n.lang} audio={full?.audio} />
+              {(full?.n.language || (n.latin && !alike(n.latin, e.en, 2))) && (
+                <small>{[n.latin && !alike(n.latin, e.en, 2) ? n.latin : null, full?.n.language].filter(Boolean).join(' · ')}</small>
+              )}
             </span>
-          ))
-        : e.native,
-      extra: c
-        ? spoken(c).map(({ n, native }) => (
-            <p key={n.lang}>
-              {native.latin && <>{native.latin} · </>}
-              <Sounds n={native} />
+          )
+        }),
+        extra: said
+          .filter((x) => !alike(x.n.script, e.en, 0))
+          .map(({ n, native }) => (
+            <p key={n.script}>
+              {n.script}: <Sounds n={native} />
             </p>
-          ))
-        : null,
-    }),
+          )),
+      }
+    },
   },
   {
     id: 'neighbours',

@@ -6,6 +6,12 @@
   "en": "Denmark",
   "ru": "Дания",
   "native": "Danmark",
+  "natives": [
+   {
+    "text": "Danmark",
+    "lang": "da"
+   }
+  ],
   "region": "Northern Europe",
   "lat": 56,
   "lon": 10,
@@ -27,6 +33,12 @@
   "en": "Estonia",
   "ru": "Эстония",
   "native": "Eesti",
+  "natives": [
+   {
+    "text": "Eesti",
+    "lang": "et"
+   }
+  ],
   "region": "Northern Europe",
   "lat": 59,
   "lon": 26,
@@ -48,6 +60,16 @@
   "en": "Finland",
   "ru": "Финляндия",
   "native": "Suomi",
+  "natives": [
+   {
+    "text": "Suomi",
+    "lang": "fi"
+   },
+   {
+    "text": "Finland",
+    "lang": "sv"
+   }
+  ],
   "region": "Northern Europe",
   "lat": 64,
   "lon": 26,
@@ -77,6 +99,12 @@
   "en": "Iceland",
   "ru": "Исландия",
   "native": "Ísland",
+  "natives": [
+   {
+    "text": "Ísland",
+    "lang": "is"
+   }
+  ],
   "region": "Northern Europe",
   "lat": 65,
   "lon": -18,
@@ -97,7 +125,17 @@
   "numericCode": "372",
   "en": "Ireland",
   "ru": "Ирландия",
-  "native": "Ireland",
+  "native": "Éire",
+  "natives": [
+   {
+    "text": "Éire",
+    "lang": "ga"
+   },
+   {
+    "text": "Ireland",
+    "lang": "en"
+   }
+  ],
   "region": "Northern Europe",
   "lat": 53,
   "lon": -8,
@@ -119,6 +157,12 @@
   "en": "Latvia",
   "ru": "Латвия",
   "native": "Latvija",
+  "natives": [
+   {
+    "text": "Latvija",
+    "lang": "lv"
+   }
+  ],
   "region": "Northern Europe",
   "lat": 57,
   "lon": 25,
@@ -140,6 +184,12 @@
   "en": "Lithuania",
   "ru": "Литва",
   "native": "Lietuva",
+  "natives": [
+   {
+    "text": "Lietuva",
+    "lang": "lt"
+   }
+  ],
   "region": "Northern Europe",
   "lat": 56,
   "lon": 24,
@@ -160,7 +210,17 @@
   "numericCode": "578",
   "en": "Norway",
   "ru": "Норвегия",
-  "native": "Noreg",
+  "native": "Norge",
+  "natives": [
+   {
+    "text": "Norge",
+    "lang": "nb"
+   },
+   {
+    "text": "Noreg",
+    "lang": "nn"
+   }
+  ],
   "region": "Northern Europe",
   "lat": 62,
   "lon": 10,
@@ -182,6 +242,12 @@
   "en": "Sweden",
   "ru": "Швеция",
   "native": "Sverige",
+  "natives": [
+   {
+    "text": "Sverige",
+    "lang": "sv"
+   }
+  ],
   "region": "Northern Europe",
   "lat": 62,
   "lon": 15,
@@ -203,6 +269,12 @@
   "en": "United Kingdom",
   "ru": "Великобритания",
   "native": "United Kingdom",
+  "natives": [
+   {
+    "text": "United Kingdom",
+    "lang": "en"
+   }
+  ],
   "region": "Northern Europe",
   "lat": 54,
   "lon": -2,
@@ -224,6 +296,12 @@
   "en": "Austria",
   "ru": "Австрия",
   "native": "Österreich",
+  "natives": [
+   {
+    "text": "Österreich",
+    "lang": "de"
+   }
+  ],
   "region": "Western Europe",
   "lat": 47.33333333,
   "lon": 13.33333333,
@@ -244,7 +322,21 @@
   "numericCode": "056",
   "en": "Belgium",
   "ru": "Бельгия",
-  "native": "Belgien",
+  "native": "België",
+  "natives": [
+   {
+    "text": "België",
+    "lang": "nl"
+   },
+   {
+    "text": "Belgique",
+    "lang": "fr"
+   },
+   {
+    "text": "Belgien",
+    "lang": "de"
+   }
+  ],
   "region": "Western Europe",
   "lat": 50.83333333,
   "lon": 4,
@@ -266,6 +358,12 @@
   "en": "France",
   "ru": "Франция",
   "native": "France",
+  "natives": [
+   {
+    "text": "France",
+    "lang": "fr"
+   }
+  ],
   "region": "Western Europe",
   "lat": 46,
   "lon": 2,
@@ -287,6 +385,12 @@
   "en": "Germany",
   "ru": "Германия",
   "native": "Deutschland",
+  "natives": [
+   {
+    "text": "Deutschland",
+    "lang": "de"
+   }
+  ],
   "region": "Western Europe",
   "lat": 51,
   "lon": 9,
@@ -308,6 +412,12 @@
   "en": "Liechtenstein",
   "ru": "Лихтенштейн",
   "native": "Liechtenstein",
+  "natives": [
+   {
+    "text": "Liechtenstein",
+    "lang": "de"
+   }
+  ],
   "region": "Western Europe",
   "lat": 47.26666666,
   "lon": 9.53333333,
@@ -328,7 +438,21 @@
   "numericCode": "442",
   "en": "Luxembourg",
   "ru": "Люксембург",
-  "native": "Luxemburg",
+  "native": "Lëtzebuerg",
+  "natives": [
+   {
+    "text": "Lëtzebuerg",
+    "lang": "lb"
+   },
+   {
+    "text": "Luxembourg",
+    "lang": "fr"
+   },
+   {
+    "text": "Luxemburg",
+    "lang": "de"
+   }
+  ],
   "region": "Western Europe",
   "lat": 49.75,
   "lon": 6.16666666,
@@ -350,6 +474,12 @@
   "en": "Monaco",
   "ru": "Монако",
   "native": "Monaco",
+  "natives": [
+   {
+    "text": "Monaco",
+    "lang": "fr"
+   }
+  ],
   "region": "Western Europe",
   "lat": 43.73333333,
   "lon": 7.4,
@@ -371,6 +501,12 @@
   "en": "Netherlands",
   "ru": "Нидерланды",
   "native": "Nederland",
+  "natives": [
+   {
+    "text": "Nederland",
+    "lang": "nl"
+   }
+  ],
   "region": "Western Europe",
   "lat": 52.5,
   "lon": 5.75,
@@ -399,7 +535,25 @@
   "numericCode": "756",
   "en": "Switzerland",
   "ru": "Швейцария",
-  "native": "Suisse",
+  "native": "Schweiz",
+  "natives": [
+   {
+    "text": "Schweiz",
+    "lang": "de"
+   },
+   {
+    "text": "Suisse",
+    "lang": "fr"
+   },
+   {
+    "text": "Svizzera",
+    "lang": "it"
+   },
+   {
+    "text": "Svizra",
+    "lang": "rm"
+   }
+  ],
   "region": "Western Europe",
   "lat": 47,
   "lon": 8,
@@ -421,6 +575,12 @@
   "en": "Albania",
   "ru": "Албания",
   "native": "Shqipëria",
+  "natives": [
+   {
+    "text": "Shqipëria",
+    "lang": "sq"
+   }
+  ],
   "region": "Southern Europe",
   "lat": 41,
   "lon": 20,
@@ -442,6 +602,12 @@
   "en": "Andorra",
   "ru": "Андорра",
   "native": "Andorra",
+  "natives": [
+   {
+    "text": "Andorra",
+    "lang": "ca"
+   }
+  ],
   "region": "Southern Europe",
   "lat": 42.5,
   "lon": 1.5,
@@ -463,6 +629,16 @@
   "en": "Bosnia and Herzegovina",
   "ru": "Босния и Герцеговина",
   "native": "Bosna i Hercegovina",
+  "natives": [
+   {
+    "text": "Bosna i Hercegovina",
+    "lang": "bs"
+   },
+   {
+    "text": "Босна и Херцеговина",
+    "lang": "sr"
+   }
+  ],
   "region": "Southern Europe",
   "lat": 44,
   "lon": 18,
@@ -484,6 +660,12 @@
   "en": "Croatia",
   "ru": "Хорватия",
   "native": "Hrvatska",
+  "natives": [
+   {
+    "text": "Hrvatska",
+    "lang": "hr"
+   }
+  ],
   "region": "Southern Europe",
   "lat": 45.16666666,
   "lon": 15.5,
@@ -505,6 +687,17 @@
   "en": "Cyprus",
   "ru": "Кипр",
   "native": "Κύπρος",
+  "natives": [
+   {
+    "text": "Κύπρος",
+    "lang": "el",
+    "latin": "Kýpros"
+   },
+   {
+    "text": "Kıbrıs",
+    "lang": "tr"
+   }
+  ],
   "region": "Southern Europe",
   "lat": 35,
   "lon": 33,
@@ -526,6 +719,13 @@
   "en": "Greece",
   "ru": "Греция",
   "native": "Ελλάδα",
+  "natives": [
+   {
+    "text": "Ελλάδα",
+    "lang": "el",
+    "latin": "Elláda"
+   }
+  ],
   "region": "Southern Europe",
   "lat": 39,
   "lon": 22,
@@ -547,6 +747,12 @@
   "en": "Italy",
   "ru": "Италия",
   "native": "Italia",
+  "natives": [
+   {
+    "text": "Italia",
+    "lang": "it"
+   }
+  ],
   "region": "Southern Europe",
   "lat": 42.83333333,
   "lon": 12.83333333,
@@ -568,6 +774,17 @@
   "en": "Kosovo",
   "ru": "Республика Косово",
   "native": "Kosova",
+  "natives": [
+   {
+    "text": "Kosova",
+    "lang": "sq"
+   },
+   {
+    "text": "Косово",
+    "lang": "sr",
+    "latin": "Kosovo"
+   }
+  ],
   "region": "Southern Europe",
   "lat": 42.666667,
   "lon": 21.166667,
@@ -589,6 +806,12 @@
   "en": "Malta",
   "ru": "Мальта",
   "native": "Malta",
+  "natives": [
+   {
+    "text": "Malta",
+    "lang": "mt"
+   }
+  ],
   "region": "Southern Europe",
   "lat": 35.83333333,
   "lon": 14.58333333,
@@ -609,7 +832,17 @@
   "numericCode": "499",
   "en": "Montenegro",
   "ru": "Черногория",
-  "native": "Црна Гора",
+  "native": "Crna Gora",
+  "natives": [
+   {
+    "text": "Crna Gora",
+    "lang": "sr"
+   },
+   {
+    "text": "Црна Гора",
+    "lang": "sr"
+   }
+  ],
   "region": "Southern Europe",
   "lat": 42.5,
   "lon": 19.3,
@@ -638,7 +871,14 @@
   "numericCode": "807",
   "en": "North Macedonia",
   "ru": "Северная Македония",
-  "native": "Македонија",
+  "native": "Северна Македонија",
+  "natives": [
+   {
+    "text": "Северна Македонија",
+    "lang": "mk",
+    "latin": "Severna Makedonija"
+   }
+  ],
   "region": "Southern Europe",
   "lat": 41.83333333,
   "lon": 22,
@@ -660,6 +900,12 @@
   "en": "Portugal",
   "ru": "Португалия",
   "native": "Portugal",
+  "natives": [
+   {
+    "text": "Portugal",
+    "lang": "pt"
+   }
+  ],
   "region": "Southern Europe",
   "lat": 39.5,
   "lon": -8,
@@ -681,6 +927,12 @@
   "en": "San Marino",
   "ru": "Сан-Марино",
   "native": "San Marino",
+  "natives": [
+   {
+    "text": "San Marino",
+    "lang": "it"
+   }
+  ],
   "region": "Southern Europe",
   "lat": 43.76666666,
   "lon": 12.41666666,
@@ -702,6 +954,13 @@
   "en": "Serbia",
   "ru": "Сербия",
   "native": "Србија",
+  "natives": [
+   {
+    "text": "Србија",
+    "lang": "sr",
+    "latin": "Srbija"
+   }
+  ],
   "region": "Southern Europe",
   "lat": 44,
   "lon": 21,
@@ -723,6 +982,12 @@
   "en": "Slovenia",
   "ru": "Словения",
   "native": "Slovenija",
+  "natives": [
+   {
+    "text": "Slovenija",
+    "lang": "sl"
+   }
+  ],
   "region": "Southern Europe",
   "lat": 46.11666666,
   "lon": 14.81666666,
@@ -744,6 +1009,12 @@
   "en": "Spain",
   "ru": "Испания",
   "native": "España",
+  "natives": [
+   {
+    "text": "España",
+    "lang": "es"
+   }
+  ],
   "region": "Southern Europe",
   "lat": 40,
   "lon": -4,
@@ -764,7 +1035,17 @@
   "numericCode": "336",
   "en": "Vatican City",
   "ru": "Ватикан",
-  "native": "Vaticano",
+  "native": "Città del Vaticano",
+  "natives": [
+   {
+    "text": "Città del Vaticano",
+    "lang": "it"
+   },
+   {
+    "text": "Civitas Vaticana",
+    "lang": "la"
+   }
+  ],
   "region": "Southern Europe",
   "lat": 41.9,
   "lon": 12.45,
@@ -785,7 +1066,14 @@
   "numericCode": "112",
   "en": "Belarus",
   "ru": "Беларусь",
-  "native": "Белару́сь",
+  "native": "Беларусь",
+  "natives": [
+   {
+    "text": "Беларусь",
+    "lang": "be",
+    "latin": "Bielaruś"
+   }
+  ],
   "region": "Eastern Europe",
   "lat": 53,
   "lon": 28,
@@ -807,6 +1095,13 @@
   "en": "Bulgaria",
   "ru": "Болгария",
   "native": "България",
+  "natives": [
+   {
+    "text": "България",
+    "lang": "bg",
+    "latin": "Balgariya"
+   }
+  ],
   "region": "Eastern Europe",
   "lat": 43,
   "lon": 25,
@@ -828,6 +1123,12 @@
   "en": "Czechia",
   "ru": "Чехия",
   "native": "Česko",
+  "natives": [
+   {
+    "text": "Česko",
+    "lang": "cs"
+   }
+  ],
   "region": "Eastern Europe",
   "lat": 49.75,
   "lon": 15.5,
@@ -849,6 +1150,12 @@
   "en": "Hungary",
   "ru": "Венгрия",
   "native": "Magyarország",
+  "natives": [
+   {
+    "text": "Magyarország",
+    "lang": "hu"
+   }
+  ],
   "region": "Eastern Europe",
   "lat": 47,
   "lon": 20,
@@ -870,6 +1177,12 @@
   "en": "Moldova",
   "ru": "Молдавия",
   "native": "Moldova",
+  "natives": [
+   {
+    "text": "Moldova",
+    "lang": "ro"
+   }
+  ],
   "region": "Eastern Europe",
   "lat": 47,
   "lon": 29,
@@ -891,6 +1204,12 @@
   "en": "Poland",
   "ru": "Польша",
   "native": "Polska",
+  "natives": [
+   {
+    "text": "Polska",
+    "lang": "pl"
+   }
+  ],
   "region": "Eastern Europe",
   "lat": 52,
   "lon": 20,
@@ -912,6 +1231,12 @@
   "en": "Romania",
   "ru": "Румыния",
   "native": "România",
+  "natives": [
+   {
+    "text": "România",
+    "lang": "ro"
+   }
+  ],
   "region": "Eastern Europe",
   "lat": 46,
   "lon": 25,
@@ -933,6 +1258,13 @@
   "en": "Russia",
   "ru": "Россия",
   "native": "Россия",
+  "natives": [
+   {
+    "text": "Россия",
+    "lang": "ru",
+    "latin": "Rossiya"
+   }
+  ],
   "region": "Eastern Europe",
   "lat": 60,
   "lon": 100,
@@ -954,6 +1286,12 @@
   "en": "Slovakia",
   "ru": "Словакия",
   "native": "Slovensko",
+  "natives": [
+   {
+    "text": "Slovensko",
+    "lang": "sk"
+   }
+  ],
   "region": "Eastern Europe",
   "lat": 48.66666666,
   "lon": 19.5,
@@ -975,6 +1313,13 @@
   "en": "Ukraine",
   "ru": "Украина",
   "native": "Україна",
+  "natives": [
+   {
+    "text": "Україна",
+    "lang": "uk",
+    "latin": "Ukraina"
+   }
+  ],
   "region": "Eastern Europe",
   "lat": 49,
   "lon": 32,
@@ -996,6 +1341,13 @@
   "en": "Armenia",
   "ru": "Армения",
   "native": "Հայաստան",
+  "natives": [
+   {
+    "text": "Հայաստան",
+    "lang": "hy",
+    "latin": "Hayastan"
+   }
+  ],
   "region": "Caucasus",
   "lat": 40,
   "lon": 45,
@@ -1017,6 +1369,12 @@
   "en": "Azerbaijan",
   "ru": "Азербайджан",
   "native": "Azərbaycan",
+  "natives": [
+   {
+    "text": "Azərbaycan",
+    "lang": "az"
+   }
+  ],
   "region": "Caucasus",
   "lat": 40.5,
   "lon": 47.5,
@@ -1038,6 +1396,13 @@
   "en": "Georgia",
   "ru": "Грузия",
   "native": "საქართველო",
+  "natives": [
+   {
+    "text": "საქართველო",
+    "lang": "ka",
+    "latin": "Sakartvelo"
+   }
+  ],
   "region": "Caucasus",
   "lat": 42,
   "lon": 43.5,
@@ -1067,6 +1432,13 @@
   "en": "Kazakhstan",
   "ru": "Казахстан",
   "native": "Қазақстан",
+  "natives": [
+   {
+    "text": "Қазақстан",
+    "lang": "kk",
+    "latin": "Qazaqstan"
+   }
+  ],
   "region": "Central Asia",
   "lat": 48,
   "lon": 68,
@@ -1088,6 +1460,13 @@
   "en": "Kyrgyzstan",
   "ru": "Киргизия",
   "native": "Кыргызстан",
+  "natives": [
+   {
+    "text": "Кыргызстан",
+    "lang": "ky",
+    "latin": "Kyrgyzstan"
+   }
+  ],
   "region": "Central Asia",
   "lat": 41,
   "lon": 75,
@@ -1108,7 +1487,14 @@
   "numericCode": "762",
   "en": "Tajikistan",
   "ru": "Таджикистан",
-  "native": "Таджикистан",
+  "native": "Тоҷикистон",
+  "natives": [
+   {
+    "text": "Тоҷикистон",
+    "lang": "tg",
+    "latin": "Tojikiston"
+   }
+  ],
   "region": "Central Asia",
   "lat": 39,
   "lon": 71,
@@ -1129,7 +1515,13 @@
   "numericCode": "795",
   "en": "Turkmenistan",
   "ru": "Туркмения",
-  "native": "Туркмения",
+  "native": "Türkmenistan",
+  "natives": [
+   {
+    "text": "Türkmenistan",
+    "lang": "tk"
+   }
+  ],
   "region": "Central Asia",
   "lat": 40,
   "lon": 60,
@@ -1150,7 +1542,17 @@
   "numericCode": "860",
   "en": "Uzbekistan",
   "ru": "Узбекистан",
-  "native": "Узбекистан",
+  "native": "Oʻzbekiston",
+  "natives": [
+   {
+    "text": "Oʻzbekiston",
+    "lang": "uz"
+   },
+   {
+    "text": "Ўзбекистон",
+    "lang": "uz"
+   }
+  ],
   "region": "Central Asia",
   "lat": 41,
   "lon": 64,
@@ -1172,6 +1574,13 @@
   "en": "Bahrain",
   "ru": "Бахрейн",
   "native": "البحرين",
+  "natives": [
+   {
+    "text": "البحرين",
+    "lang": "ar",
+    "latin": "al-Baḥrayn"
+   }
+  ],
   "region": "Middle East",
   "lat": 26,
   "lon": 50.55,
@@ -1193,6 +1602,13 @@
   "en": "Iran",
   "ru": "Иран",
   "native": "ایران",
+  "natives": [
+   {
+    "text": "ایران",
+    "lang": "fa",
+    "latin": "Īrān"
+   }
+  ],
   "region": "Middle East",
   "lat": 32,
   "lon": 53,
@@ -1214,6 +1630,18 @@
   "en": "Iraq",
   "ru": "Ирак",
   "native": "العراق",
+  "natives": [
+   {
+    "text": "العراق",
+    "lang": "ar",
+    "latin": "al-ʿIrāq"
+   },
+   {
+    "text": "عێراق",
+    "lang": "ckb",
+    "latin": "Êraq"
+   }
+  ],
   "region": "Middle East",
   "lat": 33,
   "lon": 44,
@@ -1234,7 +1662,19 @@
   "numericCode": "376",
   "en": "Israel",
   "ru": "Израиль",
-  "native": "إسرائيل",
+  "native": "ישראל",
+  "natives": [
+   {
+    "text": "ישראל",
+    "lang": "he",
+    "latin": "Yisraʼel"
+   },
+   {
+    "text": "إسرائيل",
+    "lang": "ar",
+    "latin": "Isrāʼīl"
+   }
+  ],
   "region": "Middle East",
   "lat": 31.47,
   "lon": 35.13,
@@ -1256,6 +1696,13 @@
   "en": "Jordan",
   "ru": "Иордания",
   "native": "الأردن",
+  "natives": [
+   {
+    "text": "الأردن",
+    "lang": "ar",
+    "latin": "al-Urdun"
+   }
+  ],
   "region": "Middle East",
   "lat": 31,
   "lon": 36,
@@ -1277,6 +1724,13 @@
   "en": "Kuwait",
   "ru": "Кувейт",
   "native": "الكويت",
+  "natives": [
+   {
+    "text": "الكويت",
+    "lang": "ar",
+    "latin": "al-Kuwayt"
+   }
+  ],
   "region": "Middle East",
   "lat": 29.5,
   "lon": 45.75,
@@ -1298,6 +1752,13 @@
   "en": "Lebanon",
   "ru": "Ливан",
   "native": "لبنان",
+  "natives": [
+   {
+    "text": "لبنان",
+    "lang": "ar",
+    "latin": "Lubnān"
+   }
+  ],
   "region": "Middle East",
   "lat": 33.83333333,
   "lon": 35.83333333,
@@ -1318,7 +1779,14 @@
   "numericCode": "512",
   "en": "Oman",
   "ru": "Оман",
-  "native": "عمان",
+  "native": "عُمان",
+  "natives": [
+   {
+    "text": "عُمان",
+    "lang": "ar",
+    "latin": "ʿUmān"
+   }
+  ],
   "region": "Middle East",
   "lat": 21,
   "lon": 57,
@@ -1340,6 +1808,13 @@
   "en": "Palestine",
   "ru": "Палестина",
   "native": "فلسطين",
+  "natives": [
+   {
+    "text": "فلسطين",
+    "lang": "ar",
+    "latin": "Filasṭīn"
+   }
+  ],
   "region": "Middle East",
   "lat": 31.9,
   "lon": 35.2,
@@ -1369,6 +1844,13 @@
   "en": "Qatar",
   "ru": "Катар",
   "native": "قطر",
+  "natives": [
+   {
+    "text": "قطر",
+    "lang": "ar",
+    "latin": "Qaṭar"
+   }
+  ],
   "region": "Middle East",
   "lat": 25.5,
   "lon": 51.25,
@@ -1390,6 +1872,13 @@
   "en": "Saudi Arabia",
   "ru": "Саудовская Аравия",
   "native": "السعودية",
+  "natives": [
+   {
+    "text": "السعودية",
+    "lang": "ar",
+    "latin": "as-Saʿūdiyya"
+   }
+  ],
   "region": "Middle East",
   "lat": 25,
   "lon": 45,
@@ -1411,6 +1900,13 @@
   "en": "Syria",
   "ru": "Сирия",
   "native": "سوريا",
+  "natives": [
+   {
+    "text": "سوريا",
+    "lang": "ar",
+    "latin": "Sūriyā"
+   }
+  ],
   "region": "Middle East",
   "lat": 35,
   "lon": 38,
@@ -1432,6 +1928,12 @@
   "en": "Türkiye",
   "ru": "Турция",
   "native": "Türkiye",
+  "natives": [
+   {
+    "text": "Türkiye",
+    "lang": "tr"
+   }
+  ],
   "region": "Middle East",
   "lat": 39,
   "lon": 35,
@@ -1453,6 +1955,13 @@
   "en": "United Arab Emirates",
   "ru": "Объединённые Арабские Эмираты",
   "native": "الإمارات",
+  "natives": [
+   {
+    "text": "الإمارات",
+    "lang": "ar",
+    "latin": "al-Imārāt"
+   }
+  ],
   "region": "Middle East",
   "lat": 24,
   "lon": 54,
@@ -1474,6 +1983,13 @@
   "en": "Yemen",
   "ru": "Йемен",
   "native": "اليمن",
+  "natives": [
+   {
+    "text": "اليمن",
+    "lang": "ar",
+    "latin": "al-Yaman"
+   }
+  ],
   "region": "Middle East",
   "lat": 15,
   "lon": 48,
@@ -1503,6 +2019,13 @@
   "en": "Afghanistan",
   "ru": "Афганистан",
   "native": "افغانستان",
+  "natives": [
+   {
+    "text": "افغانستان",
+    "lang": "fa",
+    "latin": "Afghānistān"
+   }
+  ],
   "region": "South Asia",
   "lat": 33,
   "lon": 65,
@@ -1524,6 +2047,13 @@
   "en": "Bangladesh",
   "ru": "Бангладеш",
   "native": "বাংলাদেশ",
+  "natives": [
+   {
+    "text": "বাংলাদেশ",
+    "lang": "bn",
+    "latin": "Bangladesh"
+   }
+  ],
   "region": "South Asia",
   "lat": 24,
   "lon": 90,
@@ -1544,7 +2074,14 @@
   "numericCode": "064",
   "en": "Bhutan",
   "ru": "Бутан",
-  "native": "འབྲུག་ཡུལ་",
+  "native": "འབྲུག་ཡུལ",
+  "natives": [
+   {
+    "text": "འབྲུག་ཡུལ",
+    "lang": "dz",
+    "latin": "Druk Yul"
+   }
+  ],
   "region": "South Asia",
   "lat": 27.5,
   "lon": 90.5,
@@ -1565,7 +2102,14 @@
   "numericCode": "356",
   "en": "India",
   "ru": "Индия",
-  "native": "India",
+  "native": "भारत",
+  "natives": [
+   {
+    "text": "भारत",
+    "lang": "hi",
+    "latin": "Bhārat"
+   }
+  ],
   "region": "South Asia",
   "lat": 20,
   "lon": 77,
@@ -1586,7 +2130,14 @@
   "numericCode": "462",
   "en": "Maldives",
   "ru": "Мальдивы",
-  "native": "ދިވެހިރާއްޖޭގެ",
+  "native": "ދިވެހިރާއްޖެ",
+  "natives": [
+   {
+    "text": "ދިވެހިރާއްޖެ",
+    "lang": "dv",
+    "latin": "Dhivehi Raajje"
+   }
+  ],
   "region": "South Asia",
   "lat": 3.25,
   "lon": 73,
@@ -1608,6 +2159,13 @@
   "en": "Nepal",
   "ru": "Непал",
   "native": "नेपाल",
+  "natives": [
+   {
+    "text": "नेपाल",
+    "lang": "ne",
+    "latin": "Nepāl"
+   }
+  ],
   "region": "South Asia",
   "lat": 28,
   "lon": 84,
@@ -1628,7 +2186,14 @@
   "numericCode": "586",
   "en": "Pakistan",
   "ru": "Пакистан",
-  "native": "Pakistan",
+  "native": "پاکستان",
+  "natives": [
+   {
+    "text": "پاکستان",
+    "lang": "ur",
+    "latin": "Pākistān"
+   }
+  ],
   "region": "South Asia",
   "lat": 30,
   "lon": 70,
@@ -1650,6 +2215,18 @@
   "en": "Sri Lanka",
   "ru": "Шри-Ланка",
   "native": "ශ්‍රී ලංකාව",
+  "natives": [
+   {
+    "text": "ශ්‍රී ලංකාව",
+    "lang": "si",
+    "latin": "Shrī Lankāva"
+   },
+   {
+    "text": "இலங்கை",
+    "lang": "ta",
+    "latin": "Ilaṅkai"
+   }
+  ],
   "region": "South Asia",
   "lat": 7,
   "lon": 81,
@@ -1679,6 +2256,13 @@
   "en": "China",
   "ru": "Китай",
   "native": "中国",
+  "natives": [
+   {
+    "text": "中国",
+    "lang": "zh",
+    "latin": "Zhōngguó"
+   }
+  ],
   "region": "East Asia",
   "lat": 35,
   "lon": 105,
@@ -1700,6 +2284,13 @@
   "en": "Japan",
   "ru": "Япония",
   "native": "日本",
+  "natives": [
+   {
+    "text": "日本",
+    "lang": "ja",
+    "latin": "Nihon (also Nippon)"
+   }
+  ],
   "region": "East Asia",
   "lat": 36,
   "lon": 138,
@@ -1728,7 +2319,14 @@
   "numericCode": "496",
   "en": "Mongolia",
   "ru": "Монголия",
-  "native": "Монгол улс",
+  "native": "Монгол Улс",
+  "natives": [
+   {
+    "text": "Монгол Улс",
+    "lang": "mn",
+    "latin": "Mongol Uls"
+   }
+  ],
   "region": "East Asia",
   "lat": 46,
   "lon": 105,
@@ -1750,6 +2348,13 @@
   "en": "North Korea",
   "ru": "Северная Корея",
   "native": "조선",
+  "natives": [
+   {
+    "text": "조선",
+    "lang": "ko",
+    "latin": "Chosŏn"
+   }
+  ],
   "region": "East Asia",
   "lat": 40,
   "lon": 127,
@@ -1771,6 +2376,13 @@
   "en": "South Korea",
   "ru": "Южная Корея",
   "native": "한국",
+  "natives": [
+   {
+    "text": "한국",
+    "lang": "ko",
+    "latin": "Hanguk"
+   }
+  ],
   "region": "East Asia",
   "lat": 37,
   "lon": 127.5,
@@ -1792,6 +2404,13 @@
   "en": "Taiwan",
   "ru": "Тайвань",
   "native": "台灣",
+  "natives": [
+   {
+    "text": "台灣",
+    "lang": "zh-TW",
+    "latin": "Táiwān"
+   }
+  ],
   "region": "East Asia",
   "lat": 23.5,
   "lon": 121,
@@ -1812,7 +2431,13 @@
   "numericCode": "096",
   "en": "Brunei",
   "ru": "Бруней",
-  "native": "Negara Brunei Darussalam",
+  "native": "Brunei Darussalam",
+  "natives": [
+   {
+    "text": "Brunei Darussalam",
+    "lang": "ms"
+   }
+  ],
   "region": "Southeast Asia",
   "lat": 4.5,
   "lon": 114.66666666,
@@ -1833,7 +2458,14 @@
   "numericCode": "116",
   "en": "Cambodia",
   "ru": "Камбоджа",
-  "native": "Kâmpŭchéa",
+  "native": "កម្ពុជា",
+  "natives": [
+   {
+    "text": "កម្ពុជា",
+    "lang": "km",
+    "latin": "Kâmpŭchéa"
+   }
+  ],
   "region": "Southeast Asia",
   "lat": 13,
   "lon": 105,
@@ -1855,6 +2487,12 @@
   "en": "Indonesia",
   "ru": "Индонезия",
   "native": "Indonesia",
+  "natives": [
+   {
+    "text": "Indonesia",
+    "lang": "id"
+   }
+  ],
   "region": "Southeast Asia",
   "lat": -5,
   "lon": 120,
@@ -1875,7 +2513,14 @@
   "numericCode": "418",
   "en": "Laos",
   "ru": "Лаос",
-  "native": "ສປປລາວ",
+  "native": "ລາວ",
+  "natives": [
+   {
+    "text": "ລາວ",
+    "lang": "lo",
+    "latin": "Lao"
+   }
+  ],
   "region": "Southeast Asia",
   "lat": 18,
   "lon": 105,
@@ -1897,6 +2542,12 @@
   "en": "Malaysia",
   "ru": "Малайзия",
   "native": "Malaysia",
+  "natives": [
+   {
+    "text": "Malaysia",
+    "lang": "ms"
+   }
+  ],
   "region": "Southeast Asia",
   "lat": 2.5,
   "lon": 112.5,
@@ -1926,6 +2577,13 @@
   "en": "Myanmar",
   "ru": "Мьянма",
   "native": "မြန်မာ",
+  "natives": [
+   {
+    "text": "မြန်မာ",
+    "lang": "my",
+    "latin": "Myanma"
+   }
+  ],
   "region": "Southeast Asia",
   "lat": 22,
   "lon": 98,
@@ -1946,7 +2604,13 @@
   "numericCode": "608",
   "en": "Philippines",
   "ru": "Филиппины",
-  "native": "Philippines",
+  "native": "Pilipinas",
+  "natives": [
+   {
+    "text": "Pilipinas",
+    "lang": "fil"
+   }
+  ],
   "region": "Southeast Asia",
   "lat": 13,
   "lon": 122,
@@ -1967,7 +2631,23 @@
   "numericCode": "702",
   "en": "Singapore",
   "ru": "Сингапур",
-  "native": "Singapore",
+  "native": "Singapura",
+  "natives": [
+   {
+    "text": "Singapura",
+    "lang": "ms"
+   },
+   {
+    "text": "新加坡",
+    "lang": "zh",
+    "latin": "Xīnjiāpō"
+   },
+   {
+    "text": "சிங்கப்பூர்",
+    "lang": "ta",
+    "latin": "Ciṅkappūr"
+   }
+  ],
   "region": "Southeast Asia",
   "lat": 1.36666666,
   "lon": 103.8,
@@ -1989,6 +2669,13 @@
   "en": "Thailand",
   "ru": "Таиланд",
   "native": "ประเทศไทย",
+  "natives": [
+   {
+    "text": "ประเทศไทย",
+    "lang": "th",
+    "latin": "Prathet Thai"
+   }
+  ],
   "region": "Southeast Asia",
   "lat": 15,
   "lon": 100,
@@ -2010,6 +2697,16 @@
   "en": "Timor-Leste",
   "ru": "Восточный Тимор",
   "native": "Timor-Leste",
+  "natives": [
+   {
+    "text": "Timor-Leste",
+    "lang": "pt"
+   },
+   {
+    "text": "Timór Lorosaʼe",
+    "lang": "tet"
+   }
+  ],
   "region": "Southeast Asia",
   "lat": -8.83333333,
   "lon": 125.91666666,
@@ -2031,6 +2728,12 @@
   "en": "Vietnam",
   "ru": "Вьетнам",
   "native": "Việt Nam",
+  "natives": [
+   {
+    "text": "Việt Nam",
+    "lang": "vi"
+   }
+  ],
   "region": "Southeast Asia",
   "lat": 16.16666666,
   "lon": 107.83333333,
@@ -2052,6 +2755,12 @@
   "en": "Australia",
   "ru": "Австралия",
   "native": "Australia",
+  "natives": [
+   {
+    "text": "Australia",
+    "lang": "en"
+   }
+  ],
   "region": "Oceania",
   "lat": -27,
   "lon": 133,
@@ -2072,7 +2781,13 @@
   "numericCode": "242",
   "en": "Fiji",
   "ru": "Фиджи",
-  "native": "Fiji",
+  "native": "Viti",
+  "natives": [
+   {
+    "text": "Viti",
+    "lang": "fj"
+   }
+  ],
   "region": "Oceania",
   "lat": -18,
   "lon": 175,
@@ -2094,6 +2809,12 @@
   "en": "Kiribati",
   "ru": "Кирибати",
   "native": "Kiribati",
+  "natives": [
+   {
+    "text": "Kiribati",
+    "lang": "gil"
+   }
+  ],
   "region": "Oceania",
   "lat": 1.41666666,
   "lon": 173,
@@ -2114,7 +2835,13 @@
   "numericCode": "584",
   "en": "Marshall Islands",
   "ru": "Маршалловы Острова",
-  "native": "Marshall Islands",
+  "native": "Aorōkin M̧ajeļ",
+  "natives": [
+   {
+    "text": "Aorōkin M̧ajeļ",
+    "lang": "mh"
+   }
+  ],
   "region": "Oceania",
   "lat": 9,
   "lon": 168,
@@ -2136,6 +2863,12 @@
   "en": "Micronesia",
   "ru": "Федеративные Штаты Микронезии",
   "native": "Micronesia",
+  "natives": [
+   {
+    "text": "Micronesia",
+    "lang": "en"
+   }
+  ],
   "region": "Oceania",
   "lat": 6.91666666,
   "lon": 158.25,
@@ -2156,7 +2889,13 @@
   "numericCode": "520",
   "en": "Nauru",
   "ru": "Науру",
-  "native": "Nauru",
+  "native": "Naoero",
+  "natives": [
+   {
+    "text": "Naoero",
+    "lang": "na"
+   }
+  ],
   "region": "Oceania",
   "lat": -0.53333333,
   "lon": 166.91666666,
@@ -2177,7 +2916,13 @@
   "numericCode": "554",
   "en": "New Zealand",
   "ru": "Новая Зеландия",
-  "native": "New Zealand",
+  "native": "Aotearoa",
+  "natives": [
+   {
+    "text": "Aotearoa",
+    "lang": "mi"
+   }
+  ],
   "region": "Oceania",
   "lat": -41,
   "lon": 174,
@@ -2198,7 +2943,13 @@
   "numericCode": "585",
   "en": "Palau",
   "ru": "Палау",
-  "native": "Palau",
+  "native": "Belau",
+  "natives": [
+   {
+    "text": "Belau",
+    "lang": "pau"
+   }
+  ],
   "region": "Oceania",
   "lat": 7.5,
   "lon": 134.5,
@@ -2219,7 +2970,13 @@
   "numericCode": "598",
   "en": "Papua New Guinea",
   "ru": "Папуа — Новая Гвинея",
-  "native": "Papua New Guinea",
+  "native": "Papua Niugini",
+  "natives": [
+   {
+    "text": "Papua Niugini",
+    "lang": "tpi"
+   }
+  ],
   "region": "Oceania",
   "lat": -6,
   "lon": 147,
@@ -2240,7 +2997,13 @@
   "numericCode": "882",
   "en": "Samoa",
   "ru": "Самоа",
-  "native": "Samoa",
+  "native": "Sāmoa",
+  "natives": [
+   {
+    "text": "Sāmoa",
+    "lang": "sm"
+   }
+  ],
   "region": "Oceania",
   "lat": -13.58333333,
   "lon": -172.33333333,
@@ -2262,6 +3025,12 @@
   "en": "Solomon Islands",
   "ru": "Соломоновы Острова",
   "native": "Solomon Islands",
+  "natives": [
+   {
+    "text": "Solomon Islands",
+    "lang": "en"
+   }
+  ],
   "region": "Oceania",
   "lat": -8,
   "lon": 159,
@@ -2283,6 +3052,12 @@
   "en": "Tonga",
   "ru": "Тонга",
   "native": "Tonga",
+  "natives": [
+   {
+    "text": "Tonga",
+    "lang": "to"
+   }
+  ],
   "region": "Oceania",
   "lat": -20,
   "lon": -175,
@@ -2304,6 +3079,12 @@
   "en": "Tuvalu",
   "ru": "Тувалу",
   "native": "Tuvalu",
+  "natives": [
+   {
+    "text": "Tuvalu",
+    "lang": "tvl"
+   }
+  ],
   "region": "Oceania",
   "lat": -8,
   "lon": 178,
@@ -2325,6 +3106,12 @@
   "en": "Vanuatu",
   "ru": "Вануату",
   "native": "Vanuatu",
+  "natives": [
+   {
+    "text": "Vanuatu",
+    "lang": "bi"
+   }
+  ],
   "region": "Oceania",
   "lat": -16,
   "lon": 167,
@@ -2346,6 +3133,13 @@
   "en": "Algeria",
   "ru": "Алжир",
   "native": "الجزائر",
+  "natives": [
+   {
+    "text": "الجزائر",
+    "lang": "ar",
+    "latin": "al-Jazāʼir"
+   }
+  ],
   "region": "North Africa",
   "lat": 28,
   "lon": 3,
@@ -2367,6 +3161,13 @@
   "en": "Egypt",
   "ru": "Египет",
   "native": "مصر",
+  "natives": [
+   {
+    "text": "مصر",
+    "lang": "ar",
+    "latin": "Miṣr"
+   }
+  ],
   "region": "North Africa",
   "lat": 27,
   "lon": 30,
@@ -2388,6 +3189,13 @@
   "en": "Libya",
   "ru": "Ливия",
   "native": "ليبيا",
+  "natives": [
+   {
+    "text": "ليبيا",
+    "lang": "ar",
+    "latin": "Lībiyā"
+   }
+  ],
   "region": "North Africa",
   "lat": 25,
   "lon": 17,
@@ -2409,6 +3217,18 @@
   "en": "Morocco",
   "ru": "Марокко",
   "native": "المغرب",
+  "natives": [
+   {
+    "text": "المغرب",
+    "lang": "ar",
+    "latin": "al-Maghrib"
+   },
+   {
+    "text": "ⵍⵎⵖⵔⵉⴱ",
+    "lang": "zgh",
+    "latin": "Lmeɣrib"
+   }
+  ],
   "region": "North Africa",
   "lat": 32,
   "lon": -5,
@@ -2430,6 +3250,13 @@
   "en": "Sudan",
   "ru": "Судан",
   "native": "السودان",
+  "natives": [
+   {
+    "text": "السودان",
+    "lang": "ar",
+    "latin": "as-Sūdān"
+   }
+  ],
   "region": "North Africa",
   "lat": 15,
   "lon": 30,
@@ -2451,6 +3278,13 @@
   "en": "Tunisia",
   "ru": "Тунис",
   "native": "تونس",
+  "natives": [
+   {
+    "text": "تونس",
+    "lang": "ar",
+    "latin": "Tūnis"
+   }
+  ],
   "region": "North Africa",
   "lat": 34,
   "lon": 9,
@@ -2472,6 +3306,12 @@
   "en": "Benin",
   "ru": "Бенин",
   "native": "Bénin",
+  "natives": [
+   {
+    "text": "Bénin",
+    "lang": "fr"
+   }
+  ],
   "region": "West Africa",
   "lat": 9.5,
   "lon": 2.25,
@@ -2501,6 +3341,12 @@
   "en": "Burkina Faso",
   "ru": "Буркина-Фасо",
   "native": "Burkina Faso",
+  "natives": [
+   {
+    "text": "Burkina Faso",
+    "lang": "fr"
+   }
+  ],
   "region": "West Africa",
   "lat": 13,
   "lon": -2,
@@ -2522,6 +3368,12 @@
   "en": "Cape Verde",
   "ru": "Кабо-Верде",
   "native": "Cabo Verde",
+  "natives": [
+   {
+    "text": "Cabo Verde",
+    "lang": "pt"
+   }
+  ],
   "region": "West Africa",
   "lat": 16,
   "lon": -24,
@@ -2543,6 +3395,12 @@
   "en": "Gambia",
   "ru": "Гамбия",
   "native": "Gambia",
+  "natives": [
+   {
+    "text": "Gambia",
+    "lang": "en"
+   }
+  ],
   "region": "West Africa",
   "lat": 13.46666666,
   "lon": -16.56666666,
@@ -2564,6 +3422,12 @@
   "en": "Ghana",
   "ru": "Гана",
   "native": "Ghana",
+  "natives": [
+   {
+    "text": "Ghana",
+    "lang": "en"
+   }
+  ],
   "region": "West Africa",
   "lat": 8,
   "lon": -2,
@@ -2585,6 +3449,12 @@
   "en": "Guinea",
   "ru": "Гвинея",
   "native": "Guinée",
+  "natives": [
+   {
+    "text": "Guinée",
+    "lang": "fr"
+   }
+  ],
   "region": "West Africa",
   "lat": 11,
   "lon": -10,
@@ -2606,6 +3476,12 @@
   "en": "Guinea-Bissau",
   "ru": "Гвинея-Бисау",
   "native": "Guiné-Bissau",
+  "natives": [
+   {
+    "text": "Guiné-Bissau",
+    "lang": "pt"
+   }
+  ],
   "region": "West Africa",
   "lat": 12,
   "lon": -15,
@@ -2627,6 +3503,12 @@
   "en": "Ivory Coast",
   "ru": "Кот-д’Ивуар",
   "native": "Côte d'Ivoire",
+  "natives": [
+   {
+    "text": "Côte d'Ivoire",
+    "lang": "fr"
+   }
+  ],
   "region": "West Africa",
   "lat": 8,
   "lon": -5,
@@ -2656,6 +3538,12 @@
   "en": "Liberia",
   "ru": "Либерия",
   "native": "Liberia",
+  "natives": [
+   {
+    "text": "Liberia",
+    "lang": "en"
+   }
+  ],
   "region": "West Africa",
   "lat": 6.5,
   "lon": -9.5,
@@ -2677,6 +3565,12 @@
   "en": "Mali",
   "ru": "Мали",
   "native": "Mali",
+  "natives": [
+   {
+    "text": "Mali",
+    "lang": "fr"
+   }
+  ],
   "region": "West Africa",
   "lat": 17,
   "lon": -4,
@@ -2698,6 +3592,13 @@
   "en": "Mauritania",
   "ru": "Мавритания",
   "native": "موريتانيا",
+  "natives": [
+   {
+    "text": "موريتانيا",
+    "lang": "ar",
+    "latin": "Mūrītāniyā"
+   }
+  ],
   "region": "West Africa",
   "lat": 20,
   "lon": -12,
@@ -2719,6 +3620,16 @@
   "en": "Niger",
   "ru": "Нигер",
   "native": "Niger",
+  "natives": [
+   {
+    "text": "Niger",
+    "lang": "fr"
+   },
+   {
+    "text": "Nijar",
+    "lang": "ha"
+   }
+  ],
   "region": "West Africa",
   "lat": 16,
   "lon": 8,
@@ -2740,6 +3651,20 @@
   "en": "Nigeria",
   "ru": "Нигерия",
   "native": "Nigeria",
+  "natives": [
+   {
+    "text": "Nigeria",
+    "lang": "en"
+   },
+   {
+    "text": "Nijeriya",
+    "lang": "ha"
+   },
+   {
+    "text": "Nàìjíríà",
+    "lang": "yo"
+   }
+  ],
   "region": "West Africa",
   "lat": 10,
   "lon": 8,
@@ -2761,6 +3686,16 @@
   "en": "Senegal",
   "ru": "Сенегал",
   "native": "Sénégal",
+  "natives": [
+   {
+    "text": "Sénégal",
+    "lang": "fr"
+   },
+   {
+    "text": "Senegaal",
+    "lang": "wo"
+   }
+  ],
   "region": "West Africa",
   "lat": 14,
   "lon": -14,
@@ -2782,6 +3717,12 @@
   "en": "Sierra Leone",
   "ru": "Сьерра-Леоне",
   "native": "Sierra Leone",
+  "natives": [
+   {
+    "text": "Sierra Leone",
+    "lang": "en"
+   }
+  ],
   "region": "West Africa",
   "lat": 8.5,
   "lon": -11.5,
@@ -2803,6 +3744,12 @@
   "en": "Togo",
   "ru": "Того",
   "native": "Togo",
+  "natives": [
+   {
+    "text": "Togo",
+    "lang": "fr"
+   }
+  ],
   "region": "West Africa",
   "lat": 8,
   "lon": 1.16666666,
@@ -2824,6 +3771,12 @@
   "en": "Angola",
   "ru": "Ангола",
   "native": "Angola",
+  "natives": [
+   {
+    "text": "Angola",
+    "lang": "pt"
+   }
+  ],
   "region": "Central Africa",
   "lat": -12.5,
   "lon": 18.5,
@@ -2844,7 +3797,17 @@
   "numericCode": "120",
   "en": "Cameroon",
   "ru": "Камерун",
-  "native": "Cameroon",
+  "native": "Cameroun",
+  "natives": [
+   {
+    "text": "Cameroun",
+    "lang": "fr"
+   },
+   {
+    "text": "Cameroon",
+    "lang": "en"
+   }
+  ],
   "region": "Central Africa",
   "lat": 6,
   "lon": 12,
@@ -2865,7 +3828,17 @@
   "numericCode": "140",
   "en": "Central African Republic",
   "ru": "Центральноафриканская Республика",
-  "native": "République centrafricaine",
+  "native": "Centrafrique",
+  "natives": [
+   {
+    "text": "Centrafrique",
+    "lang": "fr"
+   },
+   {
+    "text": "Bêafrîka",
+    "lang": "sg"
+   }
+  ],
   "region": "Central Africa",
   "lat": 7,
   "lon": 21,
@@ -2886,7 +3859,18 @@
   "numericCode": "148",
   "en": "Chad",
   "ru": "Чад",
-  "native": "تشاد",
+  "native": "Tchad",
+  "natives": [
+   {
+    "text": "Tchad",
+    "lang": "fr"
+   },
+   {
+    "text": "تشاد",
+    "lang": "ar",
+    "latin": "Tshād"
+   }
+  ],
   "region": "Central Africa",
   "lat": 15,
   "lon": 19,
@@ -2908,6 +3892,12 @@
   "en": "DR Congo",
   "ru": "Демократическая Республика Конго",
   "native": "RD Congo",
+  "natives": [
+   {
+    "text": "RD Congo",
+    "lang": "fr"
+   }
+  ],
   "region": "Central Africa",
   "lat": 0,
   "lon": 25,
@@ -2928,7 +3918,21 @@
   "numericCode": "226",
   "en": "Equatorial Guinea",
   "ru": "Экваториальная Гвинея",
-  "native": "Guinée équatoriale",
+  "native": "Guinea Ecuatorial",
+  "natives": [
+   {
+    "text": "Guinea Ecuatorial",
+    "lang": "es"
+   },
+   {
+    "text": "Guinée équatoriale",
+    "lang": "fr"
+   },
+   {
+    "text": "Guiné Equatorial",
+    "lang": "pt"
+   }
+  ],
   "region": "Central Africa",
   "lat": 2,
   "lon": 10,
@@ -2958,6 +3962,12 @@
   "en": "Gabon",
   "ru": "Габон",
   "native": "Gabon",
+  "natives": [
+   {
+    "text": "Gabon",
+    "lang": "fr"
+   }
+  ],
   "region": "Central Africa",
   "lat": -1,
   "lon": 11.75,
@@ -2979,6 +3989,12 @@
   "en": "Republic of the Congo",
   "ru": "Республика Конго",
   "native": "République du Congo",
+  "natives": [
+   {
+    "text": "République du Congo",
+    "lang": "fr"
+   }
+  ],
   "region": "Central Africa",
   "lat": -1,
   "lon": 15,
@@ -3000,6 +4016,12 @@
   "en": "São Tomé and Príncipe",
   "ru": "Сан-Томе и Принсипи",
   "native": "São Tomé e Príncipe",
+  "natives": [
+   {
+    "text": "São Tomé e Príncipe",
+    "lang": "pt"
+   }
+  ],
   "region": "Central Africa",
   "lat": 1,
   "lon": 7,
@@ -3020,7 +4042,17 @@
   "numericCode": "108",
   "en": "Burundi",
   "ru": "Бурунди",
-  "native": "Burundi",
+  "native": "Uburundi",
+  "natives": [
+   {
+    "text": "Uburundi",
+    "lang": "rn"
+   },
+   {
+    "text": "Burundi",
+    "lang": "fr"
+   }
+  ],
   "region": "East Africa",
   "lat": -3.5,
   "lon": 30,
@@ -3049,7 +4081,22 @@
   "numericCode": "174",
   "en": "Comoros",
   "ru": "Коморы",
-  "native": "جزر القمر",
+  "native": "Komori",
+  "natives": [
+   {
+    "text": "Komori",
+    "lang": "zdj"
+   },
+   {
+    "text": "Comores",
+    "lang": "fr"
+   },
+   {
+    "text": "جزر القمر",
+    "lang": "ar",
+    "latin": "Juzur al-Qamar"
+   }
+  ],
   "region": "East Africa",
   "lat": -12.16666666,
   "lon": 44.25,
@@ -3070,7 +4117,22 @@
   "numericCode": "262",
   "en": "Djibouti",
   "ru": "Джибути",
-  "native": "جيبوتي",
+  "native": "Djibouti",
+  "natives": [
+   {
+    "text": "Djibouti",
+    "lang": "fr"
+   },
+   {
+    "text": "جيبوتي",
+    "lang": "ar",
+    "latin": "Jībūtī"
+   },
+   {
+    "text": "Jabuuti",
+    "lang": "so"
+   }
+  ],
   "region": "East Africa",
   "lat": 11.5,
   "lon": 43,
@@ -3091,7 +4153,19 @@
   "numericCode": "232",
   "en": "Eritrea",
   "ru": "Эритрея",
-  "native": "إريتريا",
+  "native": "ኤርትራ",
+  "natives": [
+   {
+    "text": "ኤርትራ",
+    "lang": "ti",
+    "latin": "Ertra"
+   },
+   {
+    "text": "إرتريا",
+    "lang": "ar",
+    "latin": "Iritriyā"
+   }
+  ],
   "region": "East Africa",
   "lat": 15,
   "lon": 39,
@@ -3113,6 +4187,13 @@
   "en": "Ethiopia",
   "ru": "Эфиопия",
   "native": "ኢትዮጵያ",
+  "natives": [
+   {
+    "text": "ኢትዮጵያ",
+    "lang": "am",
+    "latin": "Ītyōṗṗyā"
+   }
+  ],
   "region": "East Africa",
   "lat": 8,
   "lon": 38,
@@ -3134,6 +4215,12 @@
   "en": "Kenya",
   "ru": "Кения",
   "native": "Kenya",
+  "natives": [
+   {
+    "text": "Kenya",
+    "lang": "sw"
+   }
+  ],
   "region": "East Africa",
   "lat": 1,
   "lon": 38,
@@ -3154,7 +4241,17 @@
   "numericCode": "450",
   "en": "Madagascar",
   "ru": "Мадагаскар",
-  "native": "Madagascar",
+  "native": "Madagasikara",
+  "natives": [
+   {
+    "text": "Madagasikara",
+    "lang": "mg"
+   },
+   {
+    "text": "Madagascar",
+    "lang": "fr"
+   }
+  ],
   "region": "East Africa",
   "lat": -20,
   "lon": 47,
@@ -3175,7 +4272,17 @@
   "numericCode": "480",
   "en": "Mauritius",
   "ru": "Маврикий",
-  "native": "Mauritius",
+  "native": "Maurice",
+  "natives": [
+   {
+    "text": "Maurice",
+    "lang": "fr"
+   },
+   {
+    "text": "Moris",
+    "lang": "mfe"
+   }
+  ],
   "region": "East Africa",
   "lat": -20.28333333,
   "lon": 57.55,
@@ -3197,6 +4304,12 @@
   "en": "Rwanda",
   "ru": "Руанда",
   "native": "Rwanda",
+  "natives": [
+   {
+    "text": "Rwanda",
+    "lang": "rw"
+   }
+  ],
   "region": "East Africa",
   "lat": -2,
   "lon": 30,
@@ -3218,6 +4331,16 @@
   "en": "Seychelles",
   "ru": "Сейшельские Острова",
   "native": "Sesel",
+  "natives": [
+   {
+    "text": "Sesel",
+    "lang": "crs"
+   },
+   {
+    "text": "Seychelles",
+    "lang": "fr"
+   }
+  ],
   "region": "East Africa",
   "lat": -4.58333333,
   "lon": 55.66666666,
@@ -3238,7 +4361,18 @@
   "numericCode": "706",
   "en": "Somalia",
   "ru": "Сомали",
-  "native": "الصومال",
+  "native": "Soomaaliya",
+  "natives": [
+   {
+    "text": "Soomaaliya",
+    "lang": "so"
+   },
+   {
+    "text": "الصومال",
+    "lang": "ar",
+    "latin": "aṣ-Ṣūmāl"
+   }
+  ],
   "region": "East Africa",
   "lat": 10,
   "lon": 49,
@@ -3260,6 +4394,12 @@
   "en": "South Sudan",
   "ru": "Южный Судан",
   "native": "South Sudan",
+  "natives": [
+   {
+    "text": "South Sudan",
+    "lang": "en"
+   }
+  ],
   "region": "East Africa",
   "lat": 7,
   "lon": 30,
@@ -3281,6 +4421,12 @@
   "en": "Tanzania",
   "ru": "Танзания",
   "native": "Tanzania",
+  "natives": [
+   {
+    "text": "Tanzania",
+    "lang": "sw"
+   }
+  ],
   "region": "East Africa",
   "lat": -6,
   "lon": 35,
@@ -3310,6 +4456,12 @@
   "en": "Uganda",
   "ru": "Уганда",
   "native": "Uganda",
+  "natives": [
+   {
+    "text": "Uganda",
+    "lang": "sw"
+   }
+  ],
   "region": "East Africa",
   "lat": 1,
   "lon": 32,
@@ -3331,6 +4483,12 @@
   "en": "Botswana",
   "ru": "Ботсвана",
   "native": "Botswana",
+  "natives": [
+   {
+    "text": "Botswana",
+    "lang": "tn"
+   }
+  ],
   "region": "Southern Africa",
   "lat": -22,
   "lon": 24,
@@ -3351,7 +4509,13 @@
   "numericCode": "748",
   "en": "Eswatini",
   "ru": "Свазиленд",
-  "native": "Eswatini",
+  "native": "eSwatini",
+  "natives": [
+   {
+    "text": "eSwatini",
+    "lang": "ss"
+   }
+  ],
   "region": "Southern Africa",
   "lat": -26.5,
   "lon": 31.5,
@@ -3381,6 +4545,12 @@
   "en": "Lesotho",
   "ru": "Лесото",
   "native": "Lesotho",
+  "natives": [
+   {
+    "text": "Lesotho",
+    "lang": "st"
+   }
+  ],
   "region": "Southern Africa",
   "lat": -29.5,
   "lon": 28.5,
@@ -3401,7 +4571,13 @@
   "numericCode": "454",
   "en": "Malawi",
   "ru": "Малави",
-  "native": "Malawi",
+  "native": "Malaŵi",
+  "natives": [
+   {
+    "text": "Malaŵi",
+    "lang": "ny"
+   }
+  ],
   "region": "Southern Africa",
   "lat": -13.5,
   "lon": 34,
@@ -3423,6 +4599,12 @@
   "en": "Mozambique",
   "ru": "Мозамбик",
   "native": "Moçambique",
+  "natives": [
+   {
+    "text": "Moçambique",
+    "lang": "pt"
+   }
+  ],
   "region": "Southern Africa",
   "lat": -18.25,
   "lon": 35,
@@ -3443,7 +4625,17 @@
   "numericCode": "516",
   "en": "Namibia",
   "ru": "Намибия",
-  "native": "Namibië",
+  "native": "Namibia",
+  "natives": [
+   {
+    "text": "Namibia",
+    "lang": "en"
+   },
+   {
+    "text": "Namibië",
+    "lang": "af"
+   }
+  ],
   "region": "Southern Africa",
   "lat": -22,
   "lon": 17,
@@ -3464,7 +4656,21 @@
   "numericCode": "710",
   "en": "South Africa",
   "ru": "Южно-Африканская Республика",
-  "native": "South Africa",
+  "native": "Suid-Afrika",
+  "natives": [
+   {
+    "text": "Suid-Afrika",
+    "lang": "af"
+   },
+   {
+    "text": "iNingizimu Afrika",
+    "lang": "zu"
+   },
+   {
+    "text": "uMzantsi Afrika",
+    "lang": "xh"
+   }
+  ],
   "region": "Southern Africa",
   "lat": -29,
   "lon": 24,
@@ -3501,6 +4707,12 @@
   "en": "Zambia",
   "ru": "Замбия",
   "native": "Zambia",
+  "natives": [
+   {
+    "text": "Zambia",
+    "lang": "en"
+   }
+  ],
   "region": "Southern Africa",
   "lat": -15,
   "lon": 30,
@@ -3522,6 +4734,12 @@
   "en": "Zimbabwe",
   "ru": "Зимбабве",
   "native": "Zimbabwe",
+  "natives": [
+   {
+    "text": "Zimbabwe",
+    "lang": "sn"
+   }
+  ],
   "region": "Southern Africa",
   "lat": -20,
   "lon": 30,
@@ -3543,6 +4761,16 @@
   "en": "Canada",
   "ru": "Канада",
   "native": "Canada",
+  "natives": [
+   {
+    "text": "Canada",
+    "lang": "en"
+   },
+   {
+    "text": "Canada",
+    "lang": "fr"
+   }
+  ],
   "region": "North America",
   "lat": 60,
   "lon": -95,
@@ -3564,6 +4792,12 @@
   "en": "Mexico",
   "ru": "Мексика",
   "native": "México",
+  "natives": [
+   {
+    "text": "México",
+    "lang": "es"
+   }
+  ],
   "region": "North America",
   "lat": 23,
   "lon": -102,
@@ -3585,6 +4819,12 @@
   "en": "United States",
   "ru": "Соединённые Штаты Америки",
   "native": "United States",
+  "natives": [
+   {
+    "text": "United States",
+    "lang": "en"
+   }
+  ],
   "region": "North America",
   "lat": 38,
   "lon": -97,
@@ -3606,6 +4846,12 @@
   "en": "Antigua and Barbuda",
   "ru": "Антигуа и Барбуда",
   "native": "Antigua and Barbuda",
+  "natives": [
+   {
+    "text": "Antigua and Barbuda",
+    "lang": "en"
+   }
+  ],
   "region": "Central America & Caribbean",
   "lat": 17.05,
   "lon": -61.8,
@@ -3627,6 +4873,12 @@
   "en": "Bahamas",
   "ru": "Багамские Острова",
   "native": "Bahamas",
+  "natives": [
+   {
+    "text": "Bahamas",
+    "lang": "en"
+   }
+  ],
   "region": "Central America & Caribbean",
   "lat": 24.25,
   "lon": -76,
@@ -3648,6 +4900,12 @@
   "en": "Barbados",
   "ru": "Барбадос",
   "native": "Barbados",
+  "natives": [
+   {
+    "text": "Barbados",
+    "lang": "en"
+   }
+  ],
   "region": "Central America & Caribbean",
   "lat": 13.16666666,
   "lon": -59.53333333,
@@ -3669,6 +4927,12 @@
   "en": "Belize",
   "ru": "Белиз",
   "native": "Belize",
+  "natives": [
+   {
+    "text": "Belize",
+    "lang": "en"
+   }
+  ],
   "region": "Central America & Caribbean",
   "lat": 17.25,
   "lon": -88.75,
@@ -3690,6 +4954,12 @@
   "en": "Costa Rica",
   "ru": "Коста-Рика",
   "native": "Costa Rica",
+  "natives": [
+   {
+    "text": "Costa Rica",
+    "lang": "es"
+   }
+  ],
   "region": "Central America & Caribbean",
   "lat": 10,
   "lon": -84,
@@ -3711,6 +4981,12 @@
   "en": "Cuba",
   "ru": "Куба",
   "native": "Cuba",
+  "natives": [
+   {
+    "text": "Cuba",
+    "lang": "es"
+   }
+  ],
   "region": "Central America & Caribbean",
   "lat": 21.5,
   "lon": -80,
@@ -3732,6 +5008,12 @@
   "en": "Dominica",
   "ru": "Доминика",
   "native": "Dominica",
+  "natives": [
+   {
+    "text": "Dominica",
+    "lang": "en"
+   }
+  ],
   "region": "Central America & Caribbean",
   "lat": 15.41666666,
   "lon": -61.33333333,
@@ -3753,6 +5035,12 @@
   "en": "Dominican Republic",
   "ru": "Доминиканская Республика",
   "native": "República Dominicana",
+  "natives": [
+   {
+    "text": "República Dominicana",
+    "lang": "es"
+   }
+  ],
   "region": "Central America & Caribbean",
   "lat": 19,
   "lon": -70.66666666,
@@ -3774,6 +5062,12 @@
   "en": "El Salvador",
   "ru": "Сальвадор",
   "native": "El Salvador",
+  "natives": [
+   {
+    "text": "El Salvador",
+    "lang": "es"
+   }
+  ],
   "region": "Central America & Caribbean",
   "lat": 13.83333333,
   "lon": -88.91666666,
@@ -3795,6 +5089,12 @@
   "en": "Grenada",
   "ru": "Гренада",
   "native": "Grenada",
+  "natives": [
+   {
+    "text": "Grenada",
+    "lang": "en"
+   }
+  ],
   "region": "Central America & Caribbean",
   "lat": 12.11666666,
   "lon": -61.66666666,
@@ -3816,6 +5116,12 @@
   "en": "Guatemala",
   "ru": "Гватемала",
   "native": "Guatemala",
+  "natives": [
+   {
+    "text": "Guatemala",
+    "lang": "es"
+   }
+  ],
   "region": "Central America & Caribbean",
   "lat": 15.5,
   "lon": -90.25,
@@ -3837,6 +5143,16 @@
   "en": "Haiti",
   "ru": "Гаити",
   "native": "Haïti",
+  "natives": [
+   {
+    "text": "Haïti",
+    "lang": "fr"
+   },
+   {
+    "text": "Ayiti",
+    "lang": "ht"
+   }
+  ],
   "region": "Central America & Caribbean",
   "lat": 19,
   "lon": -72.41666666,
@@ -3858,6 +5174,12 @@
   "en": "Honduras",
   "ru": "Гондурас",
   "native": "Honduras",
+  "natives": [
+   {
+    "text": "Honduras",
+    "lang": "es"
+   }
+  ],
   "region": "Central America & Caribbean",
   "lat": 15,
   "lon": -86.5,
@@ -3879,6 +5201,12 @@
   "en": "Jamaica",
   "ru": "Ямайка",
   "native": "Jamaica",
+  "natives": [
+   {
+    "text": "Jamaica",
+    "lang": "en"
+   }
+  ],
   "region": "Central America & Caribbean",
   "lat": 18.25,
   "lon": -77.5,
@@ -3900,6 +5228,12 @@
   "en": "Nicaragua",
   "ru": "Никарагуа",
   "native": "Nicaragua",
+  "natives": [
+   {
+    "text": "Nicaragua",
+    "lang": "es"
+   }
+  ],
   "region": "Central America & Caribbean",
   "lat": 13,
   "lon": -85,
@@ -3921,6 +5255,12 @@
   "en": "Panama",
   "ru": "Панама",
   "native": "Panamá",
+  "natives": [
+   {
+    "text": "Panamá",
+    "lang": "es"
+   }
+  ],
   "region": "Central America & Caribbean",
   "lat": 9,
   "lon": -80,
@@ -3942,6 +5282,12 @@
   "en": "Saint Kitts and Nevis",
   "ru": "Сент-Китс и Невис",
   "native": "Saint Kitts and Nevis",
+  "natives": [
+   {
+    "text": "Saint Kitts and Nevis",
+    "lang": "en"
+   }
+  ],
   "region": "Central America & Caribbean",
   "lat": 17.33333333,
   "lon": -62.75,
@@ -3963,6 +5309,12 @@
   "en": "Saint Lucia",
   "ru": "Сент-Люсия",
   "native": "Saint Lucia",
+  "natives": [
+   {
+    "text": "Saint Lucia",
+    "lang": "en"
+   }
+  ],
   "region": "Central America & Caribbean",
   "lat": 13.88333333,
   "lon": -60.96666666,
@@ -3984,6 +5336,12 @@
   "en": "Saint Vincent and the Grenadines",
   "ru": "Сент-Винсент и Гренадины",
   "native": "Saint Vincent and the Grenadines",
+  "natives": [
+   {
+    "text": "Saint Vincent and the Grenadines",
+    "lang": "en"
+   }
+  ],
   "region": "Central America & Caribbean",
   "lat": 13.25,
   "lon": -61.2,
@@ -4005,6 +5363,12 @@
   "en": "Trinidad and Tobago",
   "ru": "Тринидад и Тобаго",
   "native": "Trinidad and Tobago",
+  "natives": [
+   {
+    "text": "Trinidad and Tobago",
+    "lang": "en"
+   }
+  ],
   "region": "Central America & Caribbean",
   "lat": 11,
   "lon": -61,
@@ -4026,6 +5390,12 @@
   "en": "Argentina",
   "ru": "Аргентина",
   "native": "Argentina",
+  "natives": [
+   {
+    "text": "Argentina",
+    "lang": "es"
+   }
+  ],
   "region": "South America",
   "lat": -34,
   "lon": -64,
@@ -4046,7 +5416,21 @@
   "numericCode": "068",
   "en": "Bolivia",
   "ru": "Боливия",
-  "native": "Wuliwya",
+  "native": "Bolivia",
+  "natives": [
+   {
+    "text": "Bolivia",
+    "lang": "es"
+   },
+   {
+    "text": "Wuliwya",
+    "lang": "ay"
+   },
+   {
+    "text": "Buliwya",
+    "lang": "qu"
+   }
+  ],
   "region": "South America",
   "lat": -17,
   "lon": -65,
@@ -4076,6 +5460,12 @@
   "en": "Brazil",
   "ru": "Бразилия",
   "native": "Brasil",
+  "natives": [
+   {
+    "text": "Brasil",
+    "lang": "pt"
+   }
+  ],
   "region": "South America",
   "lat": -10,
   "lon": -55,
@@ -4097,6 +5487,12 @@
   "en": "Chile",
   "ru": "Чили",
   "native": "Chile",
+  "natives": [
+   {
+    "text": "Chile",
+    "lang": "es"
+   }
+  ],
   "region": "South America",
   "lat": -30,
   "lon": -71,
@@ -4118,6 +5514,12 @@
   "en": "Colombia",
   "ru": "Колумбия",
   "native": "Colombia",
+  "natives": [
+   {
+    "text": "Colombia",
+    "lang": "es"
+   }
+  ],
   "region": "South America",
   "lat": 4,
   "lon": -72,
@@ -4139,6 +5541,12 @@
   "en": "Ecuador",
   "ru": "Эквадор",
   "native": "Ecuador",
+  "natives": [
+   {
+    "text": "Ecuador",
+    "lang": "es"
+   }
+  ],
   "region": "South America",
   "lat": -2,
   "lon": -77.5,
@@ -4160,6 +5568,12 @@
   "en": "Guyana",
   "ru": "Гайана",
   "native": "Guyana",
+  "natives": [
+   {
+    "text": "Guyana",
+    "lang": "en"
+   }
+  ],
   "region": "South America",
   "lat": 5,
   "lon": -59,
@@ -4180,7 +5594,17 @@
   "numericCode": "600",
   "en": "Paraguay",
   "ru": "Парагвай",
-  "native": "Paraguái",
+  "native": "Paraguay",
+  "natives": [
+   {
+    "text": "Paraguay",
+    "lang": "es"
+   },
+   {
+    "text": "Paraguái",
+    "lang": "gn"
+   }
+  ],
   "region": "South America",
   "lat": -23,
   "lon": -58,
@@ -4201,7 +5625,17 @@
   "numericCode": "604",
   "en": "Peru",
   "ru": "Перу",
-  "native": "Piruw",
+  "native": "Perú",
+  "natives": [
+   {
+    "text": "Perú",
+    "lang": "es"
+   },
+   {
+    "text": "Piruw",
+    "lang": "qu"
+   }
+  ],
   "region": "South America",
   "lat": -10,
   "lon": -76,
@@ -4223,6 +5657,12 @@
   "en": "Suriname",
   "ru": "Суринам",
   "native": "Suriname",
+  "natives": [
+   {
+    "text": "Suriname",
+    "lang": "nl"
+   }
+  ],
   "region": "South America",
   "lat": 4,
   "lon": -56,
@@ -4244,6 +5684,12 @@
   "en": "Uruguay",
   "ru": "Уругвай",
   "native": "Uruguay",
+  "natives": [
+   {
+    "text": "Uruguay",
+    "lang": "es"
+   }
+  ],
   "region": "South America",
   "lat": -33,
   "lon": -56,
@@ -4265,6 +5711,12 @@
   "en": "Venezuela",
   "ru": "Венесуэла",
   "native": "Venezuela",
+  "natives": [
+   {
+    "text": "Venezuela",
+    "lang": "es"
+   }
+  ],
   "region": "South America",
   "lat": 8,
   "lon": -66,

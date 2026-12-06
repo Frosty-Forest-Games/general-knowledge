@@ -128,6 +128,11 @@
   color: var(--text-muted);
 }
 
+.latin {
+  font-size: 0.85em;
+  opacity: 0.85;
+}
+
 .miniMap {
   margin-top: 16px;
 }
