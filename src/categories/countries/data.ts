@@ -1,5 +1,5 @@
 // Loading country data. Each country file becomes its own small chunk, loaded on demand.
-import type { Country, Government, IndexEntry, Media } from './schema'
+import type { Country, Government, IndexEntry, Media, OfficialName } from './schema'
 import indexJson from './data/index.json'
 
 export const countryIndex = indexJson as IndexEntry[]
@@ -11,6 +11,14 @@ const govLoaders = import.meta.glob<{ default: Government }>('./data/gov/[A-Z][A
 /** The country's government and office holders, or null if not written yet. */
 export async function loadGovernment(iso3: string): Promise<Government | null> {
   const load = govLoaders[`./data/gov/${iso3.toUpperCase()}.json`]
+  return load ? (await load()).default : null
+}
+
+const officialLoaders = import.meta.glob<{ default: OfficialName }>('./data/official/[A-Z][A-Z][A-Z].json')
+
+/** The country's official (long) name, or null. */
+export async function loadOfficialName(iso3: string): Promise<OfficialName | null> {
+  const load = officialLoaders[`./data/official/${iso3.toUpperCase()}.json`]
   return load ? (await load()).default : null
 }
 

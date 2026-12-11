@@ -266,3 +266,15 @@ export const Government = z.object({
   sources: z.array(z.string()).min(1),
 })
 export type Government = z.infer<typeof Government>
+
+/**
+ * Official (formal) name, one small file per country (data/official/{ISO3}.json): "Kingdom of Sweden",
+ * "Королевство Швеция", "Konungariket Sverige". `en`/`ru` are null when the official name is just the short one.
+ */
+export const OfficialName = z.object({
+  iso3: z.string().length(3),
+  en: z.string().nullable(),
+  ru: z.string().nullable(),
+  native: z.array(Native.extend({ lang: z.string() })),
+})
+export type OfficialName = z.infer<typeof OfficialName>

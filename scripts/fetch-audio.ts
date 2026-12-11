@@ -17,6 +17,7 @@ import { join } from 'node:path'
 
 const DATA_DIR = new URL('../src/categories/countries/data/', import.meta.url)
 const GOV_DIR = new URL('gov/', DATA_DIR)
+const OFFICIAL_DIR = new URL('official/', DATA_DIR)
 const MEDIA_DIR = new URL('../public/media/countries/', import.meta.url)
 const UA = 'GeneralKnowledgeApp/0.1 (personal non-commercial learning app; audio fetcher)'
 const COMPUTER = 'Computer voice (Microsoft)'
@@ -342,7 +343,7 @@ let recorded = 0
 let skipped = 0
 for (const iso3 of isoList) {
   const main = index.find((e) => e.iso3 === iso3)?.natives[0]?.lang ?? 'en'
-  const docs = [new URL(`${iso3}.json`, DATA_DIR), new URL(`${iso3}.json`, GOV_DIR)]
+  const docs = [new URL(`${iso3}.json`, DATA_DIR), new URL(`${iso3}.json`, GOV_DIR), new URL(`${iso3}.json`, OFFICIAL_DIR)]
     .filter((url) => existsSync(url))
     .map((url) => ({ url, data: JSON.parse(readFileSync(url, 'utf8')) }))
   // All the country's words that still need a sound, looked up on Commons together.

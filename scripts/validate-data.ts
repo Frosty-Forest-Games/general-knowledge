@@ -1,7 +1,7 @@
 // Checks every country file. Run: node scripts/validate-data.ts
 // Errors (✗) must be fixed; warnings (!) are worth a look.
 import { readFileSync, readdirSync, existsSync } from 'node:fs'
-import { Country, Government, IndexEntry, FREE_LICENSES, PUBLIC_DOMAIN } from '../src/categories/countries/schema.ts'
+import { Country, Government, OfficialName, IndexEntry, FREE_LICENSES, PUBLIC_DOMAIN } from '../src/categories/countries/schema.ts'
 
 const DATA_DIR = new URL('../src/categories/countries/data/', import.meta.url)
 const MEDIA_DIR = new URL('../public/media/countries/', import.meta.url)
@@ -171,6 +171,28 @@ for (const f of existsSync(GOV_DIR) ? readdirSync(GOV_DIR).filter((f) => /^[A-Z]
     if (l.native) checkSound(iso, l.native, `gov: ${l.name}`, index.find((e) => e.iso3 === iso)?.natives[0]?.lang ?? 'en')
   }
 }
+
+// Official names: format, phonetics, sound files.
+const OFFICIAL_DIR = new URL('official/', DATA_DIR)
+let officials = 0
+for (const f of existsSync(OFFICIAL_DIR) ? readdirSync(OFFICIAL_DIR).filter((f) => /^[A-Z]{3}\.json$/.test(f)) : []) {
+  const iso = f.slice(0, 3)
+  const parsed = OfficialName.safeParse(JSON.parse(readFileSync(new URL(f, OFFICIAL_DIR), 'utf8')))
+  if (!parsed.success) {
+    for (const issue of parsed.error.issues) err(iso, `official: ${issue.path.join('.') || '(file)'} — ${issue.message}`)
+    continue
+  }
+  officials++
+  const o = parsed.data
+  if (o.iso3 !== iso || !known.has(iso)) err(iso, `official: iso3 "${o.iso3}" doesn't match the file or isn't a known country`)
+  for (const n of o.native) {
+    if (!/\u0301/.test(n.simpleRu)) err(iso, `official: ${n.text}: Russian phonetics need a stress mark`)
+    if (!/[A-Z]{2}/.test(n.simpleEn)) err(iso, `official: ${n.text}: English phonetics need the stressed syllable in CAPS`)
+    if (/[^\p{Script=Latin}\p{M}\p{Lm}\p{P}\p{Z}\d]/u.test(n.text) && !n.latin) err(iso, `official: ${n.text}: needs a Latin spelling`)
+    checkSound(iso, n, `official: ${n.text}`, n.lang)
+  }
+}
+if (officials < index.length) warn('ALL', `official names: ${officials} of ${index.length} countries have a file`)
 
 console.log(`\nChecked ${countries.size} of ${index.length} countries: ${errors} errors, ${warnings} warnings.`)
 if (errors) process.exit(1)

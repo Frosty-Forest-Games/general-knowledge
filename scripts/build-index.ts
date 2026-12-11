@@ -71,6 +71,9 @@ if (problems.length) {
   process.exit(1)
 }
 
+// Where the world-countries package has an outdated Russian name.
+const RU_NAME: Record<string, string> = { SWZ: 'Эсватини' }
+
 const entries: IndexEntry[] = []
 for (const [code, region] of regionOf) {
   const c = byCode.get(code)!
@@ -87,7 +90,7 @@ for (const [code, region] of regionOf) {
     iso2: c.cca2,
     numericCode: c.ccn3 || '',
     en,
-    ru: full?.names.ru ?? c.translations?.rus?.common ?? c.name.common,
+    ru: full?.names.ru ?? RU_NAME[iso3] ?? c.translations?.rus?.common ?? c.name.common,
     native: natives[0].text,
     natives,
     region,

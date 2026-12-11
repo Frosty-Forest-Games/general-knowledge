@@ -771,3 +771,15 @@ Written by hand for all 197 countries, main name first, each with its language (
 - Not official, but the name people use, added: Nigeria (Hausa Nijeriya, Yoruba Nàìjíríà), Namibia (Afrikaans Namibië), Niger (Hausa Nijar), Senegal (Wolof Senegaal).
 - Less certain, to check in Phase 8: Kurdish name of Iraq (عێراق, Êraq), Tetum name of Timor-Leste (Timór Lorosaʼe), Tamazight name of Morocco (ⵍⵎⵖⵔⵉⴱ), Arabic spelling of Eritrea (إرتريا).
 - Left out: Sámi names for Norway, Sweden and Finland, Welsh and Scottish Gaelic names for the United Kingdom.
+
+## Official names (all countries, `data/official/{ISO3}.json`, December 2026)
+
+Each country's official long name in English (UN / CIA World Factbook form), in Russian (as the Russian Foreign Ministry writes it) and in each own language, with English and Russian sound-spellings and a sound file. Drafted by helpers from Wikidata's official names (P1448) and their knowledge, then reviewed; not every own-language form was checked on the web.
+
+- No long form (the official name is the short one), so only the short name shows: Canada, Ireland ("Éire / Ireland" in the constitution), Hungary, Romania, Ukraine, Georgia, Bosnia and Herzegovina, Montenegro, Jamaica, New Zealand, Malaysia, Mongolia, Turkmenistan, Burkina Faso and several Caribbean and Pacific states. Japan, the UAE and the Central African Republic have no English long form but do have one in their own language (日本国 Nippon-koku…).
+- Afghanistan: "Islamic Emirate of Afghanistan", the name the Taliban government uses (Russia recognised it in 2025); the UN seat is still held under "Islamic Republic of Afghanistan". To revisit if the owner prefers the UN form.
+- Taiwan: "Republic of China" (中華民國), the name the state itself uses. Kosovo: "Republic of Kosovo".
+- Czechia: "Czech Republic" is the official long form; Czechia is the short name.
+- Eswatini: the index's short Russian name was the old "Свазиленд"; now Эсватини (`scripts/build-index.ts`).
+- Checked by the lead and corrected: Fiji (Matanitu Tugalala o Viti), Lesotho (Muso oa Lesotho), South Africa Xhosa (iRiphabliki yoMzantsi Afrika).
+- Least certain (from memory, to check): Hausa name of Nigeria (Jamhuriyar Tarayyar Najeriya), Wolof name of Senegal (Réewum Senegaal), Comorian name of the Comoros (Udzima wa Komori), Marshallese, Palauan, Kiribati, Nauruan and Tok Pisin forms, Dzongkha, Dhivehi, Sinhala and Tamil (Sri Lanka) forms; Bolivia's and Peru's Aymara/Quechua forms were left out. Sound-spellings in rare languages are approximate.

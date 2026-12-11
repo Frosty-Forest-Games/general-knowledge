@@ -850,3 +850,35 @@ figcaption {
   font-size: 0.75rem;
   color: var(--text-muted);
 }
+
+.official {
+  margin-top: 10px;
+  line-height: 1.35;
+}
+
+.officialLabel {
+  font-size: 0.72rem;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--text-muted);
+}
+
+.officialEn {
+  font-family: var(--font-serif);
+  font-size: 1.1rem;
+}
+
+.officialNative {
+  font-size: 1rem;
+}
+
+.officialSounds {
+  display: block;
+  font-size: 0.8rem;
+  color: var(--text-muted);
+}
+
+.officialRu {
+  font-size: 0.95rem;
+  color: var(--text-muted);
+}

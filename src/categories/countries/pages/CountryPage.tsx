@@ -7,9 +7,9 @@ import { useEffect, useRef, useState, type ReactNode } from 'react'
 import { createPortal } from 'react-dom'
 import { Outlet, useNavigate, useParams, useSearchParams } from 'react-router'
 import { useSetting, useStoredList } from '../../../app/settings'
-import { loadCountry, mediaUrl } from '../data'
+import { loadCountry, loadOfficialName, mediaUrl } from '../data'
 import { entryOf, randomCountry, stepFrom, type From } from '../lists'
-import type { Country, IndexEntry, Region } from '../schema'
+import type { Country, IndexEntry, OfficialName, Region } from '../schema'
 import { WorldMap } from '../../../maps/WorldMap'
 import { CountryOutline } from '../../../maps/CountryOutline'
 import { Flag } from '../../../components/Flag'
@@ -115,6 +115,7 @@ function FullPage({ c, mode, setMode }: { c: Country; mode: ViewMode; setMode: (
           ))}
           {c.names.ru}
         </p>
+        <Official iso3={c.iso3} />
         <div className={styles.miniMap}>
           <WorldMap
             iso3={c.iso3}
@@ -167,6 +168,7 @@ function ShortPage({ e }: { e: IndexEntry }) {
         ))}
         {e.ru}
       </p>
+      <Official iso3={e.iso3} />
       <div className={styles.miniMap}>
         <WorldMap iso3={e.iso3} zoom="area" choices={['area', 'world']} onExpand={openMap} compact label={`${e.en} on the world map`} />
       </div>
@@ -184,6 +186,38 @@ function ShortPage({ e }: { e: IndexEntry }) {
       )}
       <p className={styles.soon}>The full page for {e.en} hasn’t been written yet: capital and cities, history, flag, people, wonders and food will follow.</p>
     </header>
+  )
+}
+
+/** The official (long) name under the country's name: English, own language(s) with sounds and phonetics, Russian. */
+function Official({ iso3 }: { iso3: string }) {
+  const [o, setO] = useState<OfficialName | null>(null)
+  useEffect(() => {
+    let live = true
+    setO(null)
+    loadOfficialName(iso3).then((x) => live && setO(x))
+    return () => {
+      live = false
+    }
+  }, [iso3])
+  if (!o || (!o.en && !o.ru && !o.native.length)) return null
+  return (
+    <div className={styles.official}>
+      <p className={styles.officialLabel}>Official name</p>
+      {o.en && <p className={styles.officialEn}>{o.en}</p>}
+      {o.native.map((n) => (
+        <p key={n.text} className={styles.officialNative}>
+          {n.text}
+          {n.latin && <span className={styles.latin}> ({n.latin})</span>}
+          <Speak text={n.say ?? n.text} lang={n.lang} audio={n.audio ? mediaUrl({ commons: null, file: n.audio }) : null} />
+          <span className={styles.officialSounds}>
+            {n.simpleEn}
+            {n.lang !== 'ru' && ` · ${n.simpleRu}`}
+          </span>
+        </p>
+      ))}
+      {o.ru && !o.native.some((n) => n.text === o.ru) && <p className={styles.officialRu}>{o.ru}</p>}
+    </div>
   )
 }
 
