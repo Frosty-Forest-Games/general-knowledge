@@ -439,6 +439,12 @@ const TOPICS: Topic[] = [
     render: (c) => <TerritoriesSection iso3={c.iso3} />,
   },
   {
+    id: 'government',
+    label: 'Government',
+    title: 'Government',
+    render: (c) => <GovernmentSection iso3={c.iso3} />,
+  },
+  {
     id: 'history',
     label: 'History',
     title: 'Birth of the country',
@@ -455,12 +461,6 @@ const TOPICS: Topic[] = [
         <p className={styles.muted}>National day: {c.nationalDay}</p>
       </>
     ),
-  },
-  {
-    id: 'government',
-    label: 'Government',
-    title: 'Government',
-    render: (c) => <GovernmentSection iso3={c.iso3} />,
   },
   {
     id: 'symbols',

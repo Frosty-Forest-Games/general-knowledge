@@ -6,7 +6,8 @@ import { useCallback, useRef, useState } from 'react'
 import { createPortal } from 'react-dom'
 import { Link, useLocation, useNavigate } from 'react-router'
 import { useSetting } from '../../../app/settings'
-import { ExploreMap, type Picked } from '../../../maps/ExploreMap'
+import { ExploreMap, territoryPick, type Picked } from '../../../maps/ExploreMap'
+import { TERRITORIES } from '../../../maps/territories'
 import { Flag } from '../../../components/Flag'
 import { byRegion, entryOf } from '../lists'
 import { REGIONS, type Region } from '../schema'
@@ -18,26 +19,34 @@ let lastRegion: Region | 'World' = 'World'
 let lastPicked: Picked | null = null
 
 /** Opens the full-screen map on the current page (see `CountryMap`). */
+/** Opens the full-screen map on the current page, centred on the country or one of its territories. */
 export function useOpenMap() {
   const location = useLocation()
   const navigate = useNavigate()
-  return () => navigate(location.pathname + location.search, { state: { ...(location.state ?? {}), map: true } })
+  return (territory?: string) =>
+    navigate(location.pathname + location.search, {
+      state: { ...(location.state ?? {}), map: true, territory: typeof territory === 'string' ? territory : undefined },
+    })
 }
 
 /** The full-screen map for a country page, shown while the history step says so. */
 export function CountryMap({ iso3 }: { iso3: string }) {
   const location = useLocation()
   const navigate = useNavigate()
-  if (!(location.state as { map?: boolean } | null)?.map) return null
-  return <WorldMapPage start={iso3} onClose={() => navigate(-1)} />
+  const state = location.state as { map?: boolean; territory?: string } | null
+  if (!state?.map) return null
+  return <WorldMapPage start={iso3} territory={state.territory} onClose={() => navigate(-1)} />
 }
 
-export function WorldMapPage({ start, onClose }: { start?: string; onClose?: () => void }) {
+export function WorldMapPage({ start, territory, onClose }: { start?: string; territory?: string; onClose?: () => void }) {
+  const startTerritory = TERRITORIES.find((t) => t.en === territory)
   const [names, setNames] = useSetting<'on' | 'off'>('mapNames', 'off')
   const [capitals, setCapitals] = useSetting<'on' | 'off'>('mapCapitals', 'off')
   const [region, setRegion] = useState(lastRegion)
   const [focus, setFocus] = useState<{ isos: string[] | null; tick: number }>({ isos: null, tick: 0 })
-  const [picked, setPickedState] = useState<Picked | null>(start ? { iso3: start, name: entryOf(start)?.en ?? start } : lastPicked)
+  const [picked, setPickedState] = useState<Picked | null>(
+    startTerritory ? territoryPick(startTerritory) : start ? { iso3: start, name: entryOf(start)?.en ?? start } : lastPicked,
+  )
   const cardRef = useRef<HTMLDivElement>(null)
 
   const setPicked = (p: Picked | null) => {

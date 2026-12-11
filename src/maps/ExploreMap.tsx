@@ -25,7 +25,7 @@ export interface Picked {
 
 // A tapped territory keeps its country picked (the whole group stays coloured), except a
 // disputed one, which is picked alone.
-const territoryPick = (t: Territory): Picked => ({ iso3: t.kind === 'disputed' ? undefined : t.owner, name: t.en, territory: t })
+export const territoryPick = (t: Territory): Picked => ({ iso3: t.kind === 'disputed' ? undefined : t.owner, name: t.en, territory: t })
 
 const inBox = ([lon, lat]: [number, number], [[w, s], [e, n]]: Bounds) => lon >= w && lon <= e && lat >= s && lat <= n
 
@@ -129,6 +129,27 @@ export function ExploreMap({ showNames, showCapitals, focus, picked, onPick, onA
         if (polys.length)
           shape = { type: 'Feature', properties: { name: t.en }, geometry: { type: 'MultiPolygon', coordinates: polys.map((p) => p.coordinates) } }
       }
+      // Too small for the outlines (Gibraltar): a speck at its position, so it gets a dot.
+      if (!shape && t.at) {
+        const [lon, lat] = t.at
+        const d = 0.02
+        shape = {
+          type: 'Feature',
+          properties: { name: t.en },
+          geometry: {
+            type: 'Polygon',
+            coordinates: [
+              [
+                [lon - d, lat - d],
+                [lon - d, lat + d],
+                [lon + d, lat + d],
+                [lon + d, lat - d],
+                [lon - d, lat - d],
+              ],
+            ],
+          },
+        }
+      }
       if (!shape) continue
       const main = mainPart(shape)
       const [[x0, y0], [x1, y1]] = geo.path.bounds(main)
@@ -213,11 +234,15 @@ export function ExploreMap({ showNames, showCapitals, focus, picked, onPick, onA
   // with a few thousand kilometres around it, so it is clear where it is. Pinch for more.
   useEffect(() => {
     if (!start || !size || !geo || started.current) return
-    const i = geo.info.get(start)
+    // Opened on one of its territories (from the Territories section): centre on that.
+    const want = picked?.territory
+    if (want && !a50) return // territory outlines come with the detailed map
+    const t = want && terr.find((x) => x.t === want)
+    const box = t ? geo.path.bounds(t.shape) : geo.info.get(start)?.box
     const [cw, ch] = size
     let v = worldView()
-    if (i) {
-      const [[x0, y0], [x1, y1]] = i.box
+    if (box) {
+      const [[x0, y0], [x1, y1]] = box
       const k = Math.max(v.k, Math.min((cw * 0.22) / Math.max(x1 - x0, 0.01), (ch * 0.22) / Math.max(y1 - y0, 0.01), cw / 90))
       v = { k, x: cw / 2 - ((x0 + x1) / 2) * k, y: ch / 2 - ((y0 + y1) / 2) * k }
     }
@@ -226,7 +251,7 @@ export function ExploreMap({ showNames, showCapitals, focus, picked, onPick, onA
     apply()
     settle()
     // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [start, size, geo])
+  }, [start, size, geo, terr])
 
   // The World Map tab keeps its own view; a map opened from a country page doesn't change it.
   useEffect(() => () => void (started.current && !start && (savedView = { ...view.current })), [start])

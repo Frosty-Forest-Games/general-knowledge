@@ -15,6 +15,8 @@ export interface Territory {
   owner?: string
   feature?: string
   box?: Bounds
+  /** [lon, lat] for one too small for the map's outlines: it gets a dot there. */
+  at?: [number, number]
   /** Filled in below. */
   kind?: TerritoryKind
   /** For the country page: how it relates to the country, in a sentence or two. */
@@ -284,9 +286,15 @@ export const TERRITORIES: Territory[] = [
   { en: 'Siachen Glacier', ru: 'Ледник Сиачен', status: 'Disputed: administered by India, claimed by Pakistan', feature: 'Siachen Glacier' },
 
   // Too small for the map's outlines: listed on the country page only.
-  { en: 'Gibraltar', ru: 'Гибралтар', status: 'British overseas territory, claimed by Spain', owner: 'GBR' },
-  { en: 'Akrotiri and Dhekelia', ru: 'Акротири и Декелия', status: 'British military base areas on Cyprus', owner: 'GBR' },
-  { en: 'Clipperton Island', ru: 'Остров Клиппертон', status: 'French island under the direct rule of the French government', owner: 'FRA' },
+  { en: 'Gibraltar', ru: 'Гибралтар', status: 'British overseas territory, claimed by Spain', owner: 'GBR', at: [-5.35, 36.14] },
+  { en: 'Akrotiri and Dhekelia', ru: 'Акротири и Декелия', status: 'British military base areas on Cyprus', owner: 'GBR', at: [33.3, 34.75] },
+  {
+    en: 'Clipperton Island',
+    ru: 'Остров Клиппертон',
+    status: 'French island under the direct rule of the French government',
+    owner: 'FRA',
+    at: [-109.22, 10.3],
+  },
 ]
 
 // How each relates to its country (written for the country page).

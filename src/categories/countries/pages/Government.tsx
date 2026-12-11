@@ -85,11 +85,14 @@ export function TerritoriesSection({ iso3 }: { iso3: string }) {
               <p className={styles.ru}>{t.ru}</p>
               <p className={styles.status}>{t.status}</p>
               {t.about && <p className={styles.power}>{t.about}</p>}
+              <button type="button" className={styles.mapLink} onClick={() => openMap(t.en)}>
+                🗺 See it on the map
+              </button>
             </div>
           )),
       )}
-      <button type="button" className={styles.mapButton} onClick={openMap}>
-        🗺 See them on the map
+      <button type="button" className={styles.mapButton} onClick={() => openMap()}>
+        🗺 See them all on the map
       </button>
     </>
   )
