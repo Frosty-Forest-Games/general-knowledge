@@ -199,7 +199,7 @@ export const Country = z.object({
   ethnicGroups: z.array(z.string()).min(1).max(3),
   nature: z.object({
     highestPeak: NatureItem,
-    longestRiver: NatureItem,
+    longestRiver: NatureItem.nullable(),
     largestLake: NatureItem.nullable(),
     climate: z.string(),
   }),

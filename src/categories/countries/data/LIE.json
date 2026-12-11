@@ -1,0 +1,976 @@
+{
+  "type": "country",
+  "iso2": "LI",
+  "iso3": "LIE",
+  "numericCode": "438",
+  "names": {
+    "en": "Liechtenstein",
+    "official": "Principality of Liechtenstein",
+    "ru": "Лихтенштейн",
+    "native": [
+      {
+        "lang": "de",
+        "language": "German",
+        "script": "Liechtenstein",
+        "latin": "Liechtenstein",
+        "ipa": "ˈlɪçtn̩ʃtaɪn",
+        "simpleEn": "LIKH-ten-shtine",
+        "simpleRu": "ЛИ́Х-тен-штайн",
+        "audioFile": "LIE/audio/liechtenstein-ca58e7.m4a",
+        "audioBy": "Hedwig von Ebbel (Wikimedia Commons), CC BY 3.0"
+      }
+    ]
+  },
+  "region": "Western Europe",
+  "continent": "Europe",
+  "hook": "A tiny Alpine principality ruled by a prince, and one of only two doubly landlocked countries on Earth",
+  "capitals": [
+    {
+      "name": "Vaduz",
+      "native": {
+        "text": "Vaduz",
+        "simpleEn": "fah-DOOTS",
+        "simpleRu": "фа-ДУ́Ц",
+        "audio": "LIE/audio/vaduz-15698a.m4a",
+        "audioBy": "Jeuwre (Wikimedia Commons), CC BY-SA 4.0"
+      },
+      "lat": 47.1406,
+      "lon": 9.5222,
+      "population": 6109,
+      "year": 2025,
+      "location": "Rhine valley, on the Swiss border, below the castle",
+      "about": "Vaduz is the seat of the parliament (Landtag) and of the princely family, whose castle stands on the cliff above the town. The first records of Vaduz date from the Middle Ages, and it became the capital when the Principality was formed in 1719. It is a small, quiet town of about 6,000 people with a pedestrian main street (Städtle), the Kunstmuseum Liechtenstein, the National Museum and many banks and offices. Schaan is slightly larger.",
+      "media": [
+        {
+          "commons": "File:View of Vaduz.jpg",
+          "file": "LIE/view-of-vaduz-311530.webp",
+          "thumb": "LIE/view-of-vaduz-311530-thumb.webp",
+          "width": 960,
+          "height": 640,
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "author": "Lucas Kendall",
+          "source": "https://commons.wikimedia.org/wiki/File:View_of_Vaduz.jpg"
+        }
+      ]
+    }
+  ],
+  "largestCities": [
+    {
+      "name": "Schaan",
+      "native": {
+        "text": "Schaan",
+        "simpleEn": "SHAHN",
+        "simpleRu": "ША́Н",
+        "audio": "LIE/audio/schaan-77b3e7.m4a",
+        "audioBy": "Jeuwre (Wikimedia Commons), CC BY-SA 4.0"
+      },
+      "lat": 47.1667,
+      "lon": 9.5167,
+      "population": 6297,
+      "year": 2025,
+      "location": "Rhine valley, just north of Vaduz",
+      "about": "Schaan is the largest municipality in Liechtenstein, a little bigger than the capital. People have lived here for thousands of years, and the Romans built a fort on the site. Today it is the country's main traffic and business hub, with a railway station on the Feldkirch-Buchs line and the headquarters of Hilti, the world-famous maker of construction tools. The parish church of St Laurentius stands in the town centre.",
+      "media": [
+        {
+          "commons": "File:2018-10-05 Liechtenstein, Schaan, St. Laurentius (KPFC) 01.jpg",
+          "file": "LIE/2018-10-05-liechtenstein-schaan-st-laurentius-kpfc-369775.webp",
+          "thumb": "LIE/2018-10-05-liechtenstein-schaan-st-laurentius-kpfc-369775-thumb.webp",
+          "width": 960,
+          "height": 682,
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+          "author": "Rafael P. D. Suppmann",
+          "source": "https://commons.wikimedia.org/wiki/File:2018-10-05_Liechtenstein,_Schaan,_St._Laurentius_(KPFC)_01.jpg"
+        }
+      ]
+    },
+    {
+      "name": "Triesen",
+      "native": {
+        "text": "Triesen",
+        "simpleEn": "TREE-zen",
+        "simpleRu": "ТРИ́-зен",
+        "audio": "LIE/audio/triesen-041b44.m4a",
+        "audioBy": "Jeuwre (Wikimedia Commons), CC BY-SA 4.0"
+      },
+      "lat": 47.1,
+      "lon": 9.5167,
+      "population": 5786,
+      "year": 2025,
+      "location": "southern Rhine valley, between Vaduz and Balzers",
+      "about": "Triesen lies at the foot of the mountain slope that rises to Triesenberg. Its sights include the St Mamerta chapel, said to be the oldest chapel in the country, and the church of St Gallus. A weaving mill from 1863 and the workers' houses of 1873 recall the first industry in the valley. The municipality reaches up through alpine pastures to the Grauspitz, Liechtenstein's highest mountain.",
+      "media": [
+        {
+          "commons": "File:View of Triesen.jpg",
+          "file": "LIE/view-of-triesen-f286c1.webp",
+          "thumb": "LIE/view-of-triesen-f286c1-thumb.webp",
+          "width": 960,
+          "height": 640,
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "author": "Lucas Kendall",
+          "source": "https://commons.wikimedia.org/wiki/File:View_of_Triesen.jpg"
+        }
+      ]
+    },
+    {
+      "name": "Balzers",
+      "native": {
+        "text": "Balzers",
+        "simpleEn": "BAHL-tsers",
+        "simpleRu": "БА́ЛЬ-церс",
+        "audio": "LIE/audio/balzers-db24da.m4a",
+        "audioBy": "Jeuwre (Wikimedia Commons), CC BY-SA 4.0"
+      },
+      "lat": 47.0667,
+      "lon": 9.5,
+      "population": 4836,
+      "year": 2025,
+      "location": "southernmost municipality, on the Rhine near the Swiss border",
+      "about": "Balzers is the southernmost village in Liechtenstein. It is dominated by the hill of Gutenberg Castle, which rises right in the middle of the settlement, and by the parish church of St Nicholas at its foot. The village was first recorded in the 9th century, which makes it one of the oldest settlements in the country. Close to the Swiss border, it looks out across the Rhine valley to the Swiss mountains.",
+      "media": [
+        {
+          "commons": "File:Pfarrkirche St. Nikolaus und Burg Gutenberg in Balzers, Liechtenstein.jpg",
+          "file": "LIE/pfarrkirche-st-nikolaus-und-burg-gutenberg-in-balz-4b99df.webp",
+          "thumb": "LIE/pfarrkirche-st-nikolaus-und-burg-gutenberg-in-balz-4b99df-thumb.webp",
+          "width": 866,
+          "height": 960,
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "author": "JoachimKohler-HB",
+          "source": "https://commons.wikimedia.org/wiki/File:Pfarrkirche_St._Nikolaus_und_Burg_Gutenberg_in_Balzers,_Liechtenstein.jpg"
+        }
+      ]
+    }
+  ],
+  "population": {
+    "value": 41237,
+    "year": 2025,
+    "source": "Amt für Statistik Liechtenstein (preliminary figure, 31 December 2025)"
+  },
+  "areaKm2": 160.5,
+  "borders": [
+    "AUT",
+    "CHE"
+  ],
+  "seaNeighbours": [],
+  "timeline": [
+    {
+      "date": "1719",
+      "event": "Vaduz and Schellenberg are united and made the Principality of Liechtenstein within the Holy Roman Empire"
+    },
+    {
+      "date": "1806",
+      "event": "Joins the Confederation of the Rhine and becomes a sovereign state"
+    },
+    {
+      "date": "1866",
+      "event": "Fully independent after the German Confederation is dissolved"
+    },
+    {
+      "date": "1921",
+      "event": "New constitution: a hereditary monarchy with a parliament, resting on both the prince and the people"
+    },
+    {
+      "date": "1990",
+      "event": "Joins the United Nations"
+    }
+  ],
+  "nationalDay": "15 August (Staatsfeiertag)",
+  "flag": {
+    "meaning": "Blue for the sky, red for the evening fires burning in the homes. The golden crown stands for the prince and the people together. It was added in 1937 after the country found at the 1936 Olympic Games that its flag was identical to the civil flag of Haiti.",
+    "adopted": "1937"
+  },
+  "coatOfArms": {
+    "meaning": "The shield of the princely house, crowned with the princely hat. Its fields recall the territories once held by the family, such as Silesia (the black eagle), Kuenring, Troppau, Jägerndorf, Rietberg and East Frisia. In the centre is the family's own gold-and-red shield.",
+    "image": {
+      "commons": "File:Staatswappen-Liechtensteins.svg",
+      "author": "Added ramos",
+      "file": "LIE/staatswappen-liechtensteins-93d171.webp",
+      "thumb": "LIE/staatswappen-liechtensteins-93d171-thumb.webp",
+      "width": 575,
+      "height": 640,
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Staatswappen-Liechtensteins.svg"
+    }
+  },
+  "anthem": {
+    "native": {
+      "text": "Oben am jungen Rhein",
+      "simpleEn": "OH-ben ahm YUNG-en RINE",
+      "simpleRu": "О́-бен ам Ю́НГ-ен РА́ЙН",
+      "audio": "LIE/audio/oben-am-jungen-rhein-630faf.m4a",
+      "audioBy": "Computer voice (Microsoft)"
+    },
+    "en": "High above the young Rhine",
+    "note": "Words by Jakob Josef Jauch (1850), sung to the same tune as the British 'God Save the King'. Official since 1920; the text was shortened in 1963.",
+    "audio": {
+      "type": "audio",
+      "commons": "File:Oben am jungen Rhein, by the U.S. Navy Band.ogg",
+      "title": "Instrumental, United States Navy Band",
+      "file": "LIE/oben-am-jungen-rhein-by-the-u-s-navy-band-f674df.m4a",
+      "license": "Public domain",
+      "author": "Unknown (see source)",
+      "source": "https://commons.wikimedia.org/wiki/File:Oben_am_jungen_Rhein,_by_the_U.S._Navy_Band.ogg"
+    }
+  },
+  "currency": {
+    "name": "Swiss franc",
+    "native": {
+      "text": "Franken",
+      "simpleEn": "FRAHNG-ken",
+      "simpleRu": "ФРА́НК-кен",
+      "audio": "LIE/audio/franken-42fe1a.m4a",
+      "audioBy": "Mathieu Kappler (Lingua Libre), CC BY-SA 4.0"
+    },
+    "code": "CHF",
+    "symbol": "Fr.",
+    "subunit": "1 franc = 100 rappen",
+    "notesFeature": "Liechtenstein has used the Swiss franc since 1920, in a currency union with Switzerland. The notes and coins are Swiss, and the Swiss National Bank issues them. Liechtenstein issues only a few commemorative coins of its own.",
+    "media": []
+  },
+  "languages": [
+    "German"
+  ],
+  "timeZones": [
+    "UTC+1 (summer UTC+2)"
+  ],
+  "callingCode": "+423",
+  "tld": ".li",
+  "drivingSide": "right",
+  "exports": [
+    {
+      "item": "Machinery & tools",
+      "icon": "🔧"
+    },
+    {
+      "item": "Dental products",
+      "icon": "🦷"
+    },
+    {
+      "item": "Precision metal parts",
+      "icon": "⚙️"
+    },
+    {
+      "item": "Medical & building technology",
+      "icon": "🏗️"
+    },
+    {
+      "item": "Food products",
+      "icon": "🧀"
+    }
+  ],
+  "economySummary": "One of the richest countries in the world per person. A strong industry of tools and dental and medical products works alongside a large finance sector, and the country is in a customs union with Switzerland and in the European Economic Area, but not in the EU.",
+  "religion": [
+    {
+      "name": "Roman Catholic",
+      "percent": 70
+    },
+    {
+      "name": "Protestant",
+      "percent": 8
+    },
+    {
+      "name": "Muslim",
+      "percent": 6
+    },
+    {
+      "name": "No religion",
+      "percent": 10
+    },
+    {
+      "name": "Other",
+      "percent": 6
+    }
+  ],
+  "religionYear": 2020,
+  "ethnicGroups": [
+    "Liechtenstein citizens (about two thirds)",
+    "Swiss",
+    "Austrians"
+  ],
+  "nature": {
+    "highestPeak": {
+      "name": "Grauspitz",
+      "native": {
+        "text": "Grauspitz",
+        "simpleEn": "GROW-shpits",
+        "simpleRu": "ГРА́У-шпиц",
+        "audio": "LIE/audio/grauspitz-72e23f.m4a",
+        "audioBy": "Computer voice (Microsoft)"
+      },
+      "fact": "2,599 m",
+      "note": "On the Swiss border, in the Rätikon range, above Triesen. The Naafkopf, at the triple border with Austria and Switzerland, is a few metres lower.",
+      "image": {
+        "commons": "File:Grauspitz.jpg",
+        "file": "LIE/grauspitz-647585.webp",
+        "thumb": "LIE/grauspitz-647585-thumb.webp",
+        "width": 960,
+        "height": 720,
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "author": "Dingoa",
+        "source": "https://commons.wikimedia.org/wiki/File:Grauspitz.jpg"
+      }
+    },
+    "longestRiver": {
+      "name": "Rhine",
+      "native": {
+        "text": "Rhein",
+        "simpleEn": "RINE",
+        "simpleRu": "РА́ЙН",
+        "audio": "LIE/audio/rhein-431bee.m4a",
+        "audioBy": "Dinock90 (Wikimedia Commons), CC BY-SA 4.0"
+      },
+      "fact": "about 27 km along the border",
+      "note": "The Alpine Rhine forms the whole western border with Switzerland. Liechtenstein has no longer river of its own.",
+      "image": {
+        "commons": "File:Alpine Rhine in Vaduz, Liechtenstein, 20250502 1328 8610.jpg",
+        "file": "LIE/alpine-rhine-in-vaduz-liechtenstein-20250502-1328--57c805.webp",
+        "thumb": "LIE/alpine-rhine-in-vaduz-liechtenstein-20250502-1328--57c805-thumb.webp",
+        "width": 960,
+        "height": 641,
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+        "author": "Jakub Hałun",
+        "source": "https://commons.wikimedia.org/wiki/File:Alpine_Rhine_in_Vaduz,_Liechtenstein,_20250502_1328_8610.jpg"
+      }
+    },
+    "largestLake": null,
+    "climate": "A mild, moist Alpine climate. The Rhine valley is sheltered and often warm in summer, with the warm Foehn wind in spring and autumn; the mountains above get a lot of snow in winter."
+  },
+  "people": {
+    "artists": [
+      {
+        "name": "Ferdinand Nigg",
+        "native": {
+          "text": "Ferdinand Nigg",
+          "simpleEn": "FAIR-dee-nahnt NIK",
+          "simpleRu": "ФЕ́Р-ди-нант НИК",
+          "audio": "LIE/audio/ferdinand-nigg-cda967.m4a",
+          "audioBy": "Computer voice (Microsoft)"
+        },
+        "years": "1865–1949",
+        "knownFor": "Painter and textile artist whose religious works were shaped by Expressionism",
+        "about": "Born in Vaduz, Nigg trained as a lithographer in Zurich and studied further in Munich. He worked in Berlin as a graphic artist and painter, then taught in Magdeburg and, from 1912 to 1931, in Cologne. He is best known for his tapestries and church textiles on religious themes, in a style influenced by Expressionism. After he retired in 1931 he returned to Vaduz, where he created his late work. The Kunstmuseum Liechtenstein held an exhibition for his 150th birthday in 2015.",
+        "portrait": null,
+        "works": [
+          {
+            "title": "Tapestries and church textiles"
+          },
+          {
+            "title": "Fairy-tale illustrations",
+            "year": "1898–99"
+          }
+        ],
+        "media": [
+          {
+            "commons": "File:Nigg Nightmare.jpg",
+            "title": "Illustration for the fairy tale Sleeping Beauty (Nightmare)",
+            "year": "1898–99",
+            "file": "LIE/nigg-nightmare-f77a12.webp",
+            "thumb": "LIE/nigg-nightmare-f77a12-thumb.webp",
+            "width": 718,
+            "height": 960,
+            "license": "Public domain",
+            "author": "Ferdinand Nigg",
+            "source": "https://commons.wikimedia.org/wiki/File:Nigg_Nightmare.jpg"
+          },
+          {
+            "commons": "File:Nigg Rope and ghost.jpg",
+            "title": "Rope and ghost, illustration",
+            "year": 1899,
+            "file": "LIE/nigg-rope-and-ghost-c9b8c9.webp",
+            "thumb": "LIE/nigg-rope-and-ghost-c9b8c9-thumb.webp",
+            "width": 714,
+            "height": 960,
+            "license": "Public domain",
+            "author": "Ferdinand Nigg",
+            "source": "https://commons.wikimedia.org/wiki/File:Nigg_Rope_and_ghost.jpg"
+          }
+        ]
+      },
+      {
+        "name": "Georg Malin",
+        "native": {
+          "text": "Georg Malin",
+          "simpleEn": "GAY-ork MAH-lin",
+          "simpleRu": "ГЕ́-орг МА́-лин",
+          "audio": "LIE/audio/georg-malin-eba63d.m4a",
+          "audioBy": "Computer voice (Microsoft)"
+        },
+        "years": "born 1926",
+        "knownFor": "Sculptor of abstract and constructivist works, and a co-founder of the country's art museum",
+        "about": "Born in Mauren, Malin trained as a sculptor in Zurich in the late 1940s and became one of the most important artists in Liechtenstein after the war. His steel and stone works, often built on the cube, stand in public spaces in Vaduz and other places, and he designed church interiors in Liechtenstein, Switzerland and Austria. He also earned a doctorate in history, was the first curator of the Kunstmuseum Liechtenstein and later served as a government minister for culture.",
+        "portrait": {
+          "commons": "File:Georg Malin 2016 (cropped).jpg",
+          "file": "LIE/georg-malin-2016-cropped-b0b3a7.webp",
+          "thumb": "LIE/georg-malin-2016-cropped-b0b3a7-thumb.webp",
+          "width": 277,
+          "height": 400,
+          "license": "Attribution",
+          "author": "Brigitt Risch, Information und Kommunikation der Regierung, Vaduz",
+          "source": "https://commons.wikimedia.org/wiki/File:Georg_Malin_2016_(cropped).jpg"
+        },
+        "works": [
+          {
+            "title": "Disentis Cube (bronze)",
+            "year": "1984–86"
+          },
+          {
+            "title": "Church interiors in Liechtenstein, Switzerland and Austria"
+          }
+        ],
+        "media": []
+      },
+      {
+        "name": "Eugen Zotow (Ivan Myasoyedov)",
+        "native": {
+          "text": "Иван Мясоедов",
+          "latin": "Ivan Myasoyedov",
+          "lang": "ru",
+          "simpleEn": "ee-VAHN mya-so-YEH-dof",
+          "simpleRu": "Ива́н Мясое́дов",
+          "audio": "LIE/audio/word-bb77bf.m4a",
+          "audioBy": "Computer voice (Microsoft)"
+        },
+        "years": "1881–1953",
+        "knownFor": "Russian-born painter who became a Liechtensteiner and designed its stamps",
+        "about": "Born in Kharkiv, the son of the painter Grigory Myasoyedov, he studied at the St Petersburg Academy of Arts. After the Russian Revolution he emigrated and worked in Berlin. In 1938 he settled in Liechtenstein, took its citizenship and lived in Vaduz under the name Eugen Zotow, one of the country's first self-employed artists. He painted Liechtenstein landscapes and designed twelve of its postage stamps. He is buried in Vaduz.",
+        "portrait": {
+          "commons": "File:Eugen-zotow-um-1911.jpg",
+          "file": "LIE/eugen-zotow-um-1911-b4966e.webp",
+          "thumb": "LIE/eugen-zotow-um-1911-b4966e-thumb.webp",
+          "width": 276,
+          "height": 400,
+          "license": "Public domain",
+          "author": "Self-portrait",
+          "source": "https://commons.wikimedia.org/wiki/File:Eugen-zotow-um-1911.jpg"
+        },
+        "works": [
+          {
+            "title": "The Campaign of the Minyans",
+            "year": 1908
+          },
+          {
+            "title": "Silum",
+            "year": 1945
+          }
+        ],
+        "media": [
+          {
+            "commons": "File:0630Fc. Myasoedov I.G. Campaign of the Minyans.jpg",
+            "title": "The Campaign of the Minyans",
+            "year": 1908,
+            "file": "LIE/0630fc-myasoedov-i-g-campaign-of-the-minyans-a97bfa.webp",
+            "thumb": "LIE/0630fc-myasoedov-i-g-campaign-of-the-minyans-a97bfa-thumb.webp",
+            "width": 960,
+            "height": 481,
+            "license": "Public domain",
+            "author": "Ivan Myasoedov",
+            "source": "https://commons.wikimedia.org/wiki/File:0630Fc._Myasoedov_I.G._Campaign_of_the_Minyans.jpg"
+          },
+          {
+            "commons": "File:Церковный купол.jpg",
+            "title": "Church Dome (Gurzuf)",
+            "year": 1910,
+            "file": "LIE/file-072e3e.webp",
+            "thumb": "LIE/file-072e3e-thumb.webp",
+            "width": 572,
+            "height": 960,
+            "license": "Public domain",
+            "author": "Ivan Myasoedov",
+            "source": "https://commons.wikimedia.org/wiki/File:%D0%A6%D0%B5%D1%80%D0%BA%D0%BE%D0%B2%D0%BD%D1%8B%D0%B9_%D0%BA%D1%83%D0%BF%D0%BE%D0%BB.jpg"
+          }
+        ]
+      }
+    ],
+    "writers": [
+      {
+        "name": "Peter Kaiser",
+        "native": {
+          "text": "Peter Kaiser",
+          "simpleEn": "PAY-ter KYE-zer",
+          "simpleRu": "ПЕ́-тер КА́Й-зер",
+          "audio": "LIE/audio/peter-kaiser-68dab8.m4a",
+          "audioBy": "Computer voice (Microsoft)"
+        },
+        "years": "1793–1864",
+        "knownFor": "Historian and teacher who wrote the first history of Liechtenstein",
+        "about": "Born in Mauren, Kaiser worked as a teacher and school director in Switzerland. His Geschichte des Fürstenthums Liechtenstein (1847) was the first full history of the country, and it is still a basic work. He also took part in the revolution of 1848 as a leader of the liberal movement at home, and represented Liechtenstein in the Frankfurt parliament. He died in Chur.",
+        "portrait": {
+          "commons": "File:Peter Kaiser Liechtenstein Politiker.jpg",
+          "file": "LIE/peter-kaiser-liechtenstein-politiker-94d5c9.webp",
+          "thumb": "LIE/peter-kaiser-liechtenstein-politiker-94d5c9-thumb.webp",
+          "width": 305,
+          "height": 400,
+          "license": "Public domain",
+          "author": "autor nieznany, pochodzi z archiwum Bildarchiv LLM",
+          "source": "https://commons.wikimedia.org/wiki/File:Peter_Kaiser_Liechtenstein_Politiker.jpg"
+        },
+        "works": [
+          {
+            "title": "Geschichte des Fürstenthums Liechtenstein",
+            "year": 1847
+          }
+        ],
+        "media": []
+      },
+      {
+        "name": "Hermine Rheinberger",
+        "native": {
+          "text": "Hermine Rheinberger",
+          "simpleEn": "hair-MEE-neh RINE-berg-er",
+          "simpleRu": "хер-МИ́-не РА́ЙН-бер-гер",
+          "audio": "LIE/audio/hermine-rheinberger-4d9064.m4a",
+          "audioBy": "Computer voice (Microsoft)"
+        },
+        "years": "1864–1932",
+        "knownFor": "The country's first woman author, writer of poems and a historical novel",
+        "about": "A niece of the composer Josef Rheinberger, she began by writing poems in praise of nature and of her home country. In 1897 she published the historical novel Gutenberg-Schalun, which made her the first woman author from Liechtenstein. She also wrote stories and poems in later years.",
+        "portrait": {
+          "commons": "File:Rheinberger, Hermine.png",
+          "file": "LIE/rheinberger-hermine-464b3b.webp",
+          "thumb": "LIE/rheinberger-hermine-464b3b-thumb.webp",
+          "width": 265,
+          "height": 400,
+          "license": "Public domain",
+          "author": "unknown and in 1890",
+          "source": "https://commons.wikimedia.org/wiki/File:Rheinberger,_Hermine.png"
+        },
+        "works": [
+          {
+            "title": "Gutenberg-Schalun",
+            "year": 1897
+          }
+        ],
+        "media": []
+      },
+      {
+        "name": "Ida Ospelt-Amann",
+        "native": {
+          "text": "Ida Ospelt-Amann",
+          "simpleEn": "EE-dah OS-pelt AH-mahn",
+          "simpleRu": "И́-да О́С-пельт А́-ман",
+          "audio": "LIE/audio/ida-ospelt-amann-329674.m4a",
+          "audioBy": "Computer voice (Microsoft)"
+        },
+        "years": "1899–1996",
+        "knownFor": "Poet who wrote in the local Alemannic dialect",
+        "about": "Born in Vaduz, she wrote poems and short texts in the Alemannic dialect of the Vaduz area. Her subjects are village life and the old Vaduz as it changed over her lifetime. Her book S'Loob-Bett (1965) is her best-known work.",
+        "portrait": null,
+        "works": [
+          {
+            "title": "S'Loob-Bett",
+            "year": 1965
+          }
+        ],
+        "media": []
+      }
+    ],
+    "composers": [
+      {
+        "name": "Josef Rheinberger",
+        "native": {
+          "text": "Josef Rheinberger",
+          "simpleEn": "YOH-zef RINE-berg-er",
+          "simpleRu": "ЙО́-зеф РА́ЙН-бер-гер",
+          "audio": "LIE/audio/josef-rheinberger-0fbd01.m4a",
+          "audioBy": "Computer voice (Microsoft)"
+        },
+        "years": "1839–1901",
+        "knownFor": "Organist and composer, a famous teacher in Munich",
+        "about": "Born in Vaduz, Rheinberger moved to Munich as a boy of twelve and spent the rest of his life there. As professor at the conservatory and court music director, he taught generations of composers, among them Engelbert Humperdinck and Wilhelm Furtwängler. His 20 organ sonatas and his church music are still performed, and he is Liechtenstein's most famous composer. He is buried in Vaduz.",
+        "portrait": {
+          "commons": "File:Hanfstaengl-Rheinberger.jpg",
+          "file": "LIE/hanfstaengl-rheinberger-a40ef6.webp",
+          "thumb": "LIE/hanfstaengl-rheinberger-a40ef6-thumb.webp",
+          "width": 284,
+          "height": 400,
+          "license": "Public domain",
+          "author": "Kunstverlag Franz Hanfstaengl",
+          "source": "https://commons.wikimedia.org/wiki/File:Hanfstaengl-Rheinberger.jpg"
+        },
+        "works": [
+          {
+            "title": "Organ Sonatas (20)"
+          },
+          {
+            "title": "Der Stern von Bethlehem",
+            "year": 1890
+          },
+          {
+            "title": "Mass in C"
+          }
+        ],
+        "media": []
+      }
+    ],
+    "historical": [
+      {
+        "name": "Johann I Joseph",
+        "native": {
+          "text": "Johann I. Josef von Liechtenstein",
+          "simpleEn": "YOH-hahn ERS-ter YOH-zef fon LIKH-ten-shtine",
+          "simpleRu": "ЙО́-ган Э́Р-стер ЙО́-зеф фон ЛИ́Х-тен-штайн",
+          "audio": "LIE/audio/johann-i-josef-von-liechtenstein-fc25f6.m4a",
+          "audioBy": "Computer voice (Microsoft)"
+        },
+        "years": "1760–1836",
+        "knownFor": "Prince who made Liechtenstein a sovereign state in 1806",
+        "about": "An Austrian field marshal who commanded troops against Napoleon and later took part in the peace talks, Johann I became prince in 1805. When the Holy Roman Empire was breaking up in 1806, Liechtenstein joined Napoleon's Confederation of the Rhine, and with that step it became a fully sovereign principality.",
+        "portrait": {
+          "commons": "File:Johann Josef I von Liechtenstein.jpg",
+          "file": "LIE/johann-josef-i-von-liechtenstein-e92a68.webp",
+          "thumb": "LIE/johann-josef-i-von-liechtenstein-e92a68-thumb.webp",
+          "width": 318,
+          "height": 400,
+          "license": "Public domain",
+          "author": "Johann Baptist von Lampi the Elder",
+          "source": "https://commons.wikimedia.org/wiki/File:Johann_Josef_I_von_Liechtenstein.jpg"
+        },
+        "works": [],
+        "media": []
+      },
+      {
+        "name": "Johann II the Good",
+        "native": {
+          "text": "Johann II. von Liechtenstein",
+          "simpleEn": "YOH-hahn TSVYE-ter fon LIKH-ten-shtine",
+          "simpleRu": "ЙО́-ган ЦВА́Й-тер фон ЛИ́Х-тен-штайн",
+          "audio": "LIE/audio/johann-ii-von-liechtenstein-d5f759.m4a",
+          "audioBy": "Computer voice (Microsoft)"
+        },
+        "years": "1840–1929",
+        "knownFor": "Reigned for 70 years and gave the country a constitution and new roads and schools",
+        "about": "Johann II became prince in 1858 and ruled until 1929, one of the longest reigns in European history. Under him Liechtenstein got its first constitution in 1862, its army was abolished in 1868, and the country built roads, schools and Rhine flood defences. In 1921 he approved the constitution that is still in force today. He lived mostly in Vienna and was known as 'the Good'.",
+        "portrait": {
+          "commons": "File:Johann II portrait (3x4 cropped).jpg",
+          "file": "LIE/johann-ii-portrait-3x4-cropped-eed5ae.webp",
+          "thumb": "LIE/johann-ii-portrait-3x4-cropped-eed5ae-thumb.webp",
+          "width": 305,
+          "height": 400,
+          "license": "Public domain",
+          "author": "Hermann Clemens Kosel",
+          "source": "https://commons.wikimedia.org/wiki/File:Johann_II_portrait_(3x4_cropped).jpg"
+        },
+        "works": [],
+        "media": []
+      },
+      {
+        "name": "Franz Josef II",
+        "native": {
+          "text": "Franz Josef II. von Liechtenstein",
+          "simpleEn": "FRAHNTS YOH-zef TSVYE-ter fon LIKH-ten-shtine",
+          "simpleRu": "ФРА́НЦ ЙО́-зеф ЦВА́Й-тер фон ЛИ́Х-тен-штайн",
+          "audio": "LIE/audio/franz-josef-ii-von-liechtenstein-475c0d.m4a",
+          "audioBy": "Computer voice (Microsoft)"
+        },
+        "years": "1906–1989",
+        "knownFor": "The first prince to live in Liechtenstein, who guided it from a poor farming land to a rich country",
+        "about": "Franz Josef II became prince in 1938 and moved into Vaduz Castle the same year, the first ruler of the family to live permanently in the country. He kept Liechtenstein neutral through the Second World War. Under his reign it changed from a poor farming country to a wealthy industrial and financial centre. In 1984 he handed the daily running of the state to his son Hans-Adam.",
+        "portrait": {
+          "commons": "File:Fürst Franz Josef II..jpg",
+          "file": "LIE/furst-franz-josef-ii-5e04a0.webp",
+          "thumb": "LIE/furst-franz-josef-ii-5e04a0-thumb.webp",
+          "width": 309,
+          "height": 400,
+          "license": "Attribution",
+          "author": "Presse- und Informationsamt, Vaduz",
+          "source": "https://commons.wikimedia.org/wiki/File:F%C3%BCrst_Franz_Josef_II..jpg"
+        },
+        "works": [],
+        "media": []
+      }
+    ],
+    "directors": [
+      {
+        "name": "Arno Oehri",
+        "native": {
+          "text": "Arno Oehri",
+          "simpleEn": "AR-noh UR-ee",
+          "simpleRu": "А́Р-но Ё́-ри",
+          "audio": "LIE/audio/arno-oehri-69787a.m4a",
+          "audioBy": "Computer voice (Microsoft)"
+        },
+        "years": "born 1962",
+        "knownFor": "Filmmaker and multimedia artist, one of the few feature and documentary directors from Liechtenstein",
+        "about": "Born in Liechtenstein in 1962 and based in Ruggell, Oehri has worked as a film director since 1994. His documentaries include El Dorado Liechtenstein (2006) and Open Land, a portrait of the jazz guitarist John Abercrombie (2017). His first feature film, Der Eidechsenkönig (2019), was shown at festivals abroad. Liechtenstein has no real film industry, so he is the only credible choice here.",
+        "portrait": null,
+        "works": [
+          {
+            "title": "El Dorado Liechtenstein",
+            "year": 2006
+          },
+          {
+            "title": "Open Land - Meeting John Abercrombie",
+            "year": 2017
+          },
+          {
+            "title": "Der Eidechsenkönig",
+            "year": 2019
+          }
+        ],
+        "media": []
+      }
+    ]
+  },
+  "wonders": [
+    {
+      "rank": 1,
+      "name": "Vaduz Castle",
+      "native": {
+        "text": "Schloss Vaduz",
+        "simpleEn": "SHLOSS fah-DOOTS",
+        "simpleRu": "ШЛО́СС фа-ДУ́Ц",
+        "audio": "LIE/audio/schloss-vaduz-58b469.m4a",
+        "audioBy": "Computer voice (Microsoft)"
+      },
+      "type": "castle",
+      "natural": false,
+      "lat": 47.1394,
+      "lon": 9.5236,
+      "location": "on a cliff above Vaduz",
+      "about": "The medieval castle stands on a steep terrace high above the capital and is the symbol of the country. It dates from the Middle Ages, and the princely family bought it with the county in 1712. In the early 20th century it was rebuilt, and since 1938 it has been the home of the prince and his family. It is not open to visitors.",
+      "built": "12th–13th century",
+      "builtBy": null,
+      "keyFact": "The prince's home since 1938",
+      "unesco": {
+        "listed": false,
+        "year": null
+      },
+      "media": [
+        {
+          "commons": "File:Château de Vaduz - 2022.jpg",
+          "file": "LIE/chateau-de-vaduz-2022-2e276c.webp",
+          "thumb": "LIE/chateau-de-vaduz-2022-2e276c-thumb.webp",
+          "width": 960,
+          "height": 665,
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "author": "Christian David",
+          "source": "https://commons.wikimedia.org/wiki/File:Ch%C3%A2teau_de_Vaduz_-_2022.jpg"
+        }
+      ]
+    },
+    {
+      "rank": 2,
+      "name": "Gutenberg Castle",
+      "native": {
+        "text": "Burg Gutenberg",
+        "simpleEn": "BOORK GOO-ten-berk",
+        "simpleRu": "БУ́РК ГУ́-тен-берк",
+        "audio": "LIE/audio/burg-gutenberg-47776a.m4a",
+        "audioBy": "Computer voice (Microsoft)"
+      },
+      "type": "castle",
+      "natural": false,
+      "lat": 47.0644,
+      "lon": 9.5019,
+      "location": "on a rock in the middle of Balzers",
+      "about": "A medieval hill castle that rises above the village of Balzers. It fell into ruin and was used as a quarry, until the sculptor Egon Rheinberger bought it in 1905 and rebuilt it in a romantic style. The Principality has owned it since 1979, and concerts and exhibitions are held in the courtyard. It is one of the best-preserved castles in the country.",
+      "built": "Middle Ages",
+      "builtBy": null,
+      "keyFact": null,
+      "unesco": {
+        "listed": false,
+        "year": null
+      },
+      "media": [
+        {
+          "commons": "File:Burg Gutenberg in Balzers, Liechtenstein. Ansicht von Nordost.jpg",
+          "file": "LIE/burg-gutenberg-in-balzers-liechtenstein-ansicht-vo-8c0267.webp",
+          "thumb": "LIE/burg-gutenberg-in-balzers-liechtenstein-ansicht-vo-8c0267-thumb.webp",
+          "width": 960,
+          "height": 640,
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "author": "JoachimKohler-HB",
+          "source": "https://commons.wikimedia.org/wiki/File:Burg_Gutenberg_in_Balzers,_Liechtenstein._Ansicht_von_Nordost.jpg"
+        }
+      ]
+    },
+    {
+      "rank": 3,
+      "name": "St Florin Cathedral",
+      "native": {
+        "text": "Kathedrale St. Florin",
+        "simpleEn": "kah-teh-DRAH-leh ZAHNKT floh-REEN",
+        "simpleRu": "ка-те-ДРА́-ле занкт фло-РИ́Н",
+        "audio": "LIE/audio/kathedrale-st-florin-2a906b.m4a",
+        "audioBy": "Computer voice (Microsoft)"
+      },
+      "type": "religious",
+      "natural": false,
+      "lat": 47.1409,
+      "lon": 9.5226,
+      "location": "in the centre of Vaduz",
+      "about": "The neo-Gothic parish church of Vaduz was built in the 1870s, and it became a cathedral in 1997 when Liechtenstein got its own archdiocese. It stands on the main street. The princely family has a burial vault here.",
+      "built": "1869–1873",
+      "builtBy": "Friedrich von Schmidt (architect)",
+      "keyFact": null,
+      "unesco": {
+        "listed": false,
+        "year": null
+      },
+      "media": [
+        {
+          "commons": "File:Vaduz-Church St Florin-02ASD.jpg",
+          "file": "LIE/vaduz-church-st-florin-02asd-073207.webp",
+          "thumb": "LIE/vaduz-church-st-florin-02asd-073207-thumb.webp",
+          "width": 832,
+          "height": 960,
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "author": "Asurnipal",
+          "source": "https://commons.wikimedia.org/wiki/File:Vaduz-Church_St_Florin-02ASD.jpg"
+        }
+      ]
+    },
+    {
+      "rank": 4,
+      "name": "Malbun and the Saminatal",
+      "native": {
+        "text": "Malbun",
+        "simpleEn": "MAHL-boon",
+        "simpleRu": "МА́ЛЬ-бун",
+        "audio": "LIE/audio/malbun-fb5fa5.m4a",
+        "audioBy": "Computer voice (Microsoft)"
+      },
+      "type": "mountain",
+      "natural": true,
+      "lat": 47.1055,
+      "lon": 9.6094,
+      "location": "high valley in the east, above Triesenberg",
+      "about": "Malbun is the country's winter-sports resort, in a bowl of peaks at 1,600 m at the end of the Saminatal valley. Its ski slopes run up to the Augstenberg and Sareiserjoch, and in summer it is a base for hikes through alpine pastures.",
+      "built": null,
+      "builtBy": null,
+      "keyFact": "The country's only ski resort",
+      "unesco": {
+        "listed": false,
+        "year": null
+      },
+      "media": [
+        {
+          "commons": "File:Malbun von Augstenberg.jpg",
+          "file": "LIE/malbun-von-augstenberg-712855.webp",
+          "thumb": "LIE/malbun-von-augstenberg-712855-thumb.webp",
+          "width": 960,
+          "height": 540,
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "author": "32-Fuß-Freak",
+          "source": "https://commons.wikimedia.org/wiki/File:Malbun_von_Augstenberg.jpg"
+        }
+      ]
+    },
+    {
+      "rank": 5,
+      "name": "Triesenberg",
+      "native": {
+        "text": "Triesenberg",
+        "simpleEn": "TREE-zen-berk",
+        "simpleRu": "ТРИ́-зен-берк",
+        "audio": "LIE/audio/triesenberg-49b153.m4a",
+        "audioBy": "Jeuwre (Wikimedia Commons), CC BY-SA 4.0"
+      },
+      "type": "oldtown",
+      "natural": false,
+      "lat": 47.1167,
+      "lon": 9.5333,
+      "location": "on a terrace on the mountain slope above the Rhine valley",
+      "about": "Triesenberg is a village on a sunny terrace high above the Rhine, settled in the 13th century by Walser, German-speaking mountain farmers from the Valais in Switzerland. Their old dialect and customs live on in the village, and the Walser museum tells their story. From the terrace there is a wide view of the valley.",
+      "built": "Settled c. 1300",
+      "builtBy": "Walser settlers",
+      "keyFact": "Settled by Walser farmers from Valais",
+      "unesco": {
+        "listed": false,
+        "year": null
+      },
+      "media": [
+        {
+          "commons": "File:2018-10-05 Liechtenstein, Triesenberg, Bergstrasse (KPFC) 03.jpg",
+          "file": "LIE/2018-10-05-liechtenstein-triesenberg-bergstrasse-k-334550.webp",
+          "thumb": "LIE/2018-10-05-liechtenstein-triesenberg-bergstrasse-k-334550-thumb.webp",
+          "width": 960,
+          "height": 640,
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "author": "Rafael P. D. Suppmann",
+          "source": "https://commons.wikimedia.org/wiki/File:2018-10-05_Liechtenstein,_Triesenberg,_Bergstrasse_(KPFC)_03.jpg"
+        }
+      ]
+    }
+  ],
+  "dishes": [
+    {
+      "name": "Cheese dumplings",
+      "native": {
+        "text": "Käsknöpfle",
+        "simpleEn": "KAYS-knurp-fleh",
+        "simpleRu": "КЕ́С-кнёпф-ле",
+        "audio": "LIE/audio/kasknopfle-7e243a.m4a",
+        "audioBy": "Computer voice (Microsoft)"
+      },
+      "about": "Small soft dumplings layered with grated mountain cheese and topped with fried onions. Usually served with apple sauce and a green salad. It is the dish most often called the country's national dish.",
+      "image": {
+        "commons": "File:Berggasthof Haldenhof - Käsknöpfle (1).jpg",
+        "file": "LIE/berggasthof-haldenhof-kasknopfle-1-c050f6.webp",
+        "thumb": "LIE/berggasthof-haldenhof-kasknopfle-1-c050f6-thumb.webp",
+        "width": 960,
+        "height": 720,
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "author": "© 1971markus",
+        "source": "https://commons.wikimedia.org/wiki/File:Berggasthof_Haldenhof_-_K%C3%A4skn%C3%B6pfle_(1).jpg"
+      }
+    },
+    {
+      "name": "Riebel",
+      "native": {
+        "text": "Ribel",
+        "simpleEn": "REE-bel",
+        "simpleRu": "РИ́-бель",
+        "audio": "LIE/audio/ribel-d9a694.m4a",
+        "audioBy": "Computer voice (Microsoft)"
+      },
+      "about": "Coarse cornmeal cooked in water or milk and then fried until crumbly. A farmers' staple of the Rhine valley, eaten with milk coffee, stewed fruit or apple purée.",
+      "image": {
+        "commons": "File:Riebel mit Apelmus.jpg",
+        "file": "LIE/riebel-mit-apelmus-5d806e.webp",
+        "thumb": "LIE/riebel-mit-apelmus-5d806e-thumb.webp",
+        "width": 960,
+        "height": 720,
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+        "author": "Giacomo1970",
+        "source": "https://commons.wikimedia.org/wiki/File:Riebel_mit_Apelmus.jpg"
+      }
+    },
+    {
+      "name": "Hafalaab soup",
+      "native": {
+        "text": "Hafalaab",
+        "simpleEn": "HAH-fah-lahp",
+        "simpleRu": "ХА́-фа-лаб",
+        "audio": "LIE/audio/hafalaab-5d1554.m4a",
+        "audioBy": "Computer voice (Microsoft)"
+      },
+      "about": "A hearty traditional soup with smoked ham or bacon and small cornmeal dumplings.",
+      "image": null
+    }
+  ],
+  "extras": {
+    "sport": "Alpine skiing: nearly all of the country's Olympic medals came in skiing, among them two gold medals won by Hanni Wenzel in 1980",
+    "contribution": "Hilti, the maker of drills and building tools used on construction sites all over the world, was founded in Schaan in 1941"
+  },
+  "sources": [
+    "Amt für Statistik Liechtenstein (statistikportal.li): population 31 Dec 2025 (preliminary) and 2020 census religion; municipal figures via citypopulation.de, which quotes the Amt für Statistik",
+    "Historisches Lexikon des Fürstentums Liechtenstein and Historisches Lexikon der Schweiz (people, castles)",
+    "Wikipedia and Wikidata (cross-checking, coordinates, picture choices)",
+    "Britannica and FOTW (flag history)",
+    "tourismus.li (dishes, sights)"
+  ]
+}

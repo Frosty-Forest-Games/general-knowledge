@@ -1,0 +1,820 @@
+{
+  "type": "country",
+  "iso2": "MC",
+  "iso3": "MCO",
+  "numericCode": "492",
+  "names": {
+    "en": "Monaco",
+    "official": "Principality of Monaco",
+    "ru": "Монако",
+    "native": [
+      {
+        "lang": "fr",
+        "language": "French",
+        "script": "Monaco",
+        "latin": "Monaco",
+        "ipa": "mɔnaˈko",
+        "simpleEn": "moh-nah-KOH",
+        "simpleRu": "мо-на-ко́",
+        "audioFile": "MCO/audio/monaco-89122a.m4a",
+        "audioBy": "Laszlo Cárdenas (Lingua Libre), CC BY-SA 4.0"
+      }
+    ]
+  },
+  "region": "Western Europe",
+  "continent": "Europe",
+  "hook": "A whole country smaller than New York's Central Park – and the most crowded on Earth",
+  "capitals": [
+    {
+      "name": "Monaco",
+      "native": {
+        "text": "Monaco",
+        "simpleEn": "moh-nah-KOH",
+        "simpleRu": "мо-на-ко́",
+        "audio": "MCO/audio/monaco-89122a.m4a",
+        "audioBy": "Laszlo Cárdenas (Lingua Libre), CC BY-SA 4.0"
+      },
+      "lat": 43.7311,
+      "lon": 7.42,
+      "population": 38857,
+      "year": 2025,
+      "location": "on the Mediterranean coast of the French Riviera, a few kilometres from the Italian border",
+      "founded": "fortress 1215; Grimaldi rule from 1297",
+      "about": "Monaco is a city-state: the whole country is one built-up city on a steep hillside above the sea. Monaco-Ville, 'the Rock', holds the palace, cathedral and old town. La Condamine surrounds the harbour, and Monte-Carlo, named for Prince Charles III, has the casino and grand hotels. Fontvieille and the new Mareterra district, opened in 2024, were built on land reclaimed from the sea. There is no other city, so Monaco has no list of larger cities.",
+      "media": [
+        {
+          "commons": "File:Monaco city and harbour.jpeg",
+          "file": "MCO/monaco-city-and-harbour-8955c8.webp",
+          "thumb": "MCO/monaco-city-and-harbour-8955c8-thumb.webp",
+          "width": 960,
+          "height": 720,
+          "license": "Public domain",
+          "author": "Filip Maljkovic",
+          "source": "https://commons.wikimedia.org/wiki/File:Monaco_city_and_harbour.jpeg"
+        }
+      ]
+    }
+  ],
+  "largestCities": [],
+  "population": {
+    "value": 38857,
+    "year": 2025,
+    "source": "IMSEE (Monaco Statistics), 2025 census"
+  },
+  "areaKm2": 2.08,
+  "borders": [
+    "FRA"
+  ],
+  "seaNeighbours": [],
+  "timeline": [
+    {
+      "date": "1191–1215",
+      "event": "Genoa builds a fortress on the Rock of Monaco"
+    },
+    {
+      "date": "8 Jan 1297",
+      "event": "Francesco Grimaldi, by tradition disguised as a monk, takes the fortress; the Grimaldi family has ruled ever since, apart from short breaks"
+    },
+    {
+      "date": "1861",
+      "event": "France recognises Monaco's independence and buys Menton and Roquebrune"
+    },
+    {
+      "date": "1911",
+      "event": "First constitution ends the Prince's absolute rule"
+    },
+    {
+      "date": "1993",
+      "event": "Monaco joins the United Nations"
+    }
+  ],
+  "nationalDay": "19 November (National Day)",
+  "flag": {
+    "meaning": "Red and white are the colours of the House of Grimaldi, used since at least the 14th century. The flag looks almost like Indonesia's, but is taller (4:5 against 2:3) and a slightly different red.",
+    "adopted": "1881"
+  },
+  "coatOfArms": {
+    "meaning": "The red-and-white diamonds (lozenges) are the Grimaldi arms. Two monks with swords hold the shield, recalling the legend of 1297, and the motto reads 'Deo Juvante' ('With God's help').",
+    "image": {
+      "commons": "File:Coat of arms of Monaco.svg",
+      "author": "Wikimedia Commons heraldic drawing",
+      "file": "MCO/coat-of-arms-of-monaco-d18e12.webp",
+      "thumb": "MCO/coat-of-arms-of-monaco-d18e12-thumb.webp",
+      "width": 640,
+      "height": 615,
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Coat_of_arms_of_Monaco.svg"
+    }
+  },
+  "anthem": {
+    "native": {
+      "text": "Hymne monégasque",
+      "simpleEn": "EEMN moh-nay-GAHSK",
+      "simpleRu": "и́мн мо-не-га́ск",
+      "audio": "MCO/audio/hymne-monegasque-b3968b.m4a",
+      "audioBy": "Computer voice (Microsoft)"
+    },
+    "en": "Monégasque Anthem",
+    "note": "Music by Charles Albrecht; the French words are by Théophile Bellando de Castro (19th century). The words usually sung, in the Monégasque language, were written by Louis Notari in 1931. Sources disagree about who composed and arranged the melody.",
+    "audio": {
+      "type": "audio",
+      "commons": "File:Monaco National Anthem.ogg",
+      "title": "Instrumental, United States Navy Band",
+      "file": "MCO/monaco-national-anthem-d0133b.m4a",
+      "license": "Public domain",
+      "author": "Unknown (see source)",
+      "source": "https://commons.wikimedia.org/wiki/File:Monaco_National_Anthem.ogg"
+    }
+  },
+  "currency": {
+    "name": "Euro",
+    "native": {
+      "text": "euro",
+      "simpleEn": "uh-ROH",
+      "simpleRu": "ё-ро́",
+      "audio": "MCO/audio/euro-98bd1f.m4a",
+      "audioBy": "Sartus85 (Lingua Libre), CC BY-SA 4.0"
+    },
+    "code": "EUR",
+    "symbol": "€",
+    "subunit": "1 euro = 100 cents (centimes)",
+    "notesFeature": "Monaco has its own euro coins, minted in small numbers and prized by collectors. Since 2025 the €1 and €2 show Prince Albert II, the 10, 20 and 50 cent coins his monogram and the 1, 2 and 5 cent coins the Grimaldi arms. The euro replaced the French franc in 2002.",
+    "media": []
+  },
+  "languages": [
+    "French",
+    "Monégasque",
+    "Italian",
+    "English"
+  ],
+  "timeZones": [
+    "UTC+1 (summer UTC+2)"
+  ],
+  "callingCode": "+377",
+  "tld": ".mc",
+  "drivingSide": "right",
+  "exports": [
+    {
+      "item": "Jewellery & fashion",
+      "icon": "💎"
+    },
+    {
+      "item": "Perfume & cosmetics",
+      "icon": "🧴"
+    },
+    {
+      "item": "Pharmaceuticals",
+      "icon": "💊"
+    },
+    {
+      "item": "Plastic goods",
+      "icon": "🧪"
+    }
+  ],
+  "economySummary": "A services economy built on finance, real estate, tourism, luxury shopping and events. Most residents pay no personal income tax. Monaco shares a customs union and the euro with France.",
+  "religion": [
+    {
+      "name": "Roman Catholic",
+      "percent": 90
+    },
+    {
+      "name": "Protestant",
+      "percent": 2
+    },
+    {
+      "name": "Other or none",
+      "percent": 8
+    }
+  ],
+  "religionYear": 2016,
+  "ethnicGroups": [
+    "Monégasques",
+    "French",
+    "Italians"
+  ],
+  "nature": {
+    "highestPeak": {
+      "name": "Chemin des Révoires",
+      "native": {
+        "text": "Chemin des Révoires",
+        "simpleEn": "shuh-MAN day ray-VWAR",
+        "simpleRu": "шме́н де ревуа́р",
+        "audio": "MCO/audio/chemin-des-revoires-348285.m4a",
+        "audioBy": "Computer voice (Microsoft)"
+      },
+      "fact": "about 162 m",
+      "note": "Monaco's highest point is a footpath on the lower slope of Mont Agel, whose summit lies in France. Sources give 161 to 164 m.",
+      "image": {
+        "commons": "File:MonacoLibreDeDroits.jpg",
+        "file": "MCO/monacolibrededroits-c1968b.webp",
+        "thumb": "MCO/monacolibrededroits-c1968b-thumb.webp",
+        "width": 800,
+        "height": 600,
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+        "author": "Unknown (see source)",
+        "source": "https://commons.wikimedia.org/wiki/File:MonacoLibreDeDroits.jpg"
+      }
+    },
+    "longestRiver": null,
+    "largestLake": null,
+    "climate": "Mediterranean: mild, damp winters and hot, dry, sunny summers, softened by the sea and sheltered by the mountains behind. The country has no rivers or lakes, only a few short streams that run after rain."
+  },
+  "people": {
+    "artists": [
+      {
+        "name": "François Joseph Bosio",
+        "native": {
+          "text": "François Joseph Bosio",
+          "simpleEn": "fran-SWAH zho-ZEF boh-ZYOH",
+          "simpleRu": "франсуа́ жозе́ф бозьо́",
+          "audio": "MCO/audio/francois-joseph-bosio-5a9f7e.m4a",
+          "audioBy": "Computer voice (Microsoft)"
+        },
+        "years": "1768–1845",
+        "knownFor": "Monaco-born sculptor of Paris monuments",
+        "about": "Born in Monaco, Bosio went to Paris and became the leading sculptor of the Restoration under Louis XVIII and Charles X. He made the bronze four-horse chariot on top of the Arc de Triomphe du Carrousel and the equestrian Louis XIV in Place des Victoires. His graceful nudes, such as Hyacinth and Salmacis, are in the Louvre. He was made a baron in 1825 and died in Paris.",
+        "portrait": {
+          "commons": "File:François-Joseph Bosio (1768-1845).jpg",
+          "file": "MCO/francois-joseph-bosio-1768-1845-906bd2.webp",
+          "thumb": "MCO/francois-joseph-bosio-1768-1845-906bd2-thumb.webp",
+          "width": 279,
+          "height": 400,
+          "license": "Public domain",
+          "author": "P. Degobert",
+          "source": "https://commons.wikimedia.org/wiki/File:Fran%C3%A7ois-Joseph_Bosio_(1768-1845).jpg"
+        },
+        "works": [],
+        "media": [
+          {
+            "commons": "File:Peace riding in a triumphal chariot Bosio Carrousel - 2012-05-28.jpg",
+            "title": "Peace Riding in a Triumphal Chariot",
+            "year": 1828,
+            "file": "MCO/peace-riding-in-a-triumphal-chariot-bosio-carrouse-c6a67c.webp",
+            "thumb": "MCO/peace-riding-in-a-triumphal-chariot-bosio-carrouse-c6a67c-thumb.webp",
+            "width": 960,
+            "height": 422,
+            "license": "CC BY 3.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+            "author": "PierreSelim",
+            "source": "https://commons.wikimedia.org/wiki/File:Peace_riding_in_a_triumphal_chariot_Bosio_Carrousel_-_2012-05-28.jpg"
+          },
+          {
+            "commons": "File:2023 F.-J. Bosio Hyazinth.jpg",
+            "title": "Hyacinth",
+            "year": 1817,
+            "file": "MCO/2023-f-j-bosio-hyazinth-fc6b34.webp",
+            "thumb": "MCO/2023-f-j-bosio-hyazinth-fc6b34-thumb.webp",
+            "width": 960,
+            "height": 640,
+            "license": "Public domain",
+            "author": "François-Joseph Bosio",
+            "source": "https://commons.wikimedia.org/wiki/File:2023_F.-J._Bosio_Hyazinth.jpg"
+          },
+          {
+            "commons": "File:François Joseph Bosio - Henry IV as a Child.jpg",
+            "title": "Henry IV as a Child",
+            "year": 1822,
+            "file": "MCO/francois-joseph-bosio-henry-iv-as-a-child-b7b8f6.webp",
+            "thumb": "MCO/francois-joseph-bosio-henry-iv-as-a-child-b7b8f6-thumb.webp",
+            "width": 448,
+            "height": 960,
+            "license": "Public domain",
+            "author": "François Joseph Bosio (1768-1845)",
+            "source": "https://commons.wikimedia.org/wiki/File:Fran%C3%A7ois_Joseph_Bosio_-_Henry_IV_as_a_Child.jpg"
+          },
+          {
+            "commons": "File:Heracles and Achelous by François-Joseph Bosio, Louvre Museum, Paris 27 April 2013.jpg",
+            "title": "Hercules Fighting Achelous",
+            "year": 1824,
+            "file": "MCO/heracles-and-achelous-by-francois-joseph-bosio-lou-6f4602.webp",
+            "thumb": "MCO/heracles-and-achelous-by-francois-joseph-bosio-lou-6f4602-thumb.webp",
+            "width": 960,
+            "height": 641,
+            "license": "CC BY 2.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+            "author": "Jon Westra from Adelaide , Australia",
+            "source": "https://commons.wikimedia.org/wiki/File:Heracles_and_Achelous_by_Fran%C3%A7ois-Joseph_Bosio,_Louvre_Museum,_Paris_27_April_2013.jpg"
+          },
+          {
+            "commons": "File:Louvre - La nymphe Salmacis.jpg",
+            "title": "The Nymph Salmacis",
+            "year": 1826,
+            "file": "MCO/louvre-la-nymphe-salmacis-f5b579.webp",
+            "thumb": "MCO/louvre-la-nymphe-salmacis-f5b579-thumb.webp",
+            "width": 638,
+            "height": 960,
+            "license": "Public domain",
+            "author": "François Joseph Bosio",
+            "source": "https://commons.wikimedia.org/wiki/File:Louvre_-_La_nymphe_Salmacis.jpg"
+          }
+        ]
+      }
+    ],
+    "writers": [
+      {
+        "name": "Louis Notari",
+        "native": {
+          "text": "Louis Notari",
+          "simpleEn": "loo-EE noh-tah-REE",
+          "simpleRu": "луи́ но-та-ри́",
+          "audio": "MCO/audio/louis-notari-fbf9ac.m4a",
+          "audioBy": "Computer voice (Microsoft)"
+        },
+        "years": "1879–1961",
+        "knownFor": "First great writer in the Monégasque language",
+        "about": "Notari wrote in French and in Monégasque, at a time when the local language was almost only spoken. His legend of Saint Devota (1927) is the best-known text in it, and in 1931 he wrote the Monégasque words of the national anthem. He also worked as an engineer and helped build the Exotic Garden. Monaco's national library is named after him.",
+        "portrait": null,
+        "works": [
+          {
+            "title": "A legenda de Santa Devota",
+            "year": 1927
+          },
+          {
+            "title": "Bülüghe munegasche",
+            "year": 1941
+          },
+          {
+            "title": "Quelques notes sur les traditions de Monaco",
+            "year": 1960
+          }
+        ],
+        "media": []
+      }
+    ],
+    "composers": [
+      {
+        "name": "Léo Ferré",
+        "native": {
+          "text": "Léo Ferré",
+          "simpleEn": "lay-OH feh-RAY",
+          "simpleRu": "ле-о́ фе-ре́",
+          "audio": "MCO/audio/leo-ferre-c34d34.m4a",
+          "audioBy": "Computer voice (Microsoft)"
+        },
+        "years": "1916–1993",
+        "knownFor": "Poet and singer-songwriter of French chanson",
+        "about": "Born in Monaco, Ferré became one of the major voices of French chanson. He set poems by Baudelaire, Verlaine and Aragon to music, and wrote his own, often defiant songs, with a rough, passionate delivery. 'Avec le temps' (1970) is among the best-loved French songs. He also wrote orchestral works and conducted them himself. He spent his last years in Tuscany.",
+        "portrait": {
+          "commons": "File:Léo Ferré.jpg",
+          "file": "MCO/leo-ferre-c9d6d7.webp",
+          "thumb": "MCO/leo-ferre-c9d6d7-thumb.webp",
+          "width": 300,
+          "height": 400,
+          "license": "Public domain",
+          "author": "Paul kiujcom",
+          "source": "https://commons.wikimedia.org/wiki/File:L%C3%A9o_Ferr%C3%A9.jpg"
+        },
+        "works": [
+          {
+            "title": "Les Fleurs du mal",
+            "year": 1957
+          },
+          {
+            "title": "Léo Ferré chante Aragon",
+            "year": 1961
+          },
+          {
+            "title": "Avec le temps",
+            "year": 1970
+          }
+        ],
+        "media": []
+      },
+      {
+        "name": "Charles Albrecht",
+        "native": {
+          "text": "Charles Albrecht",
+          "simpleEn": "SHARL al-BREKT",
+          "simpleRu": "ша́рль альбре́кт",
+          "audio": "MCO/audio/charles-albrecht-0266f5.m4a",
+          "audioBy": "Computer voice (Microsoft)"
+        },
+        "years": "1817–1895",
+        "knownFor": "Composer of the music of the national anthem",
+        "about": "A Monégasque musician who conducted the orchestra of the Cercle des Étrangers, the Monte-Carlo society's club. He is credited with the music of the 'Hymne monégasque'. His piano arrangement was published in Paris in 1896 as the 'Air national de Monaco'. Few details of his life survive.",
+        "portrait": null,
+        "works": [
+          {
+            "title": "Hymne monégasque"
+          }
+        ],
+        "media": []
+      }
+    ],
+    "historical": [
+      {
+        "name": "Francesco Grimaldi",
+        "native": {
+          "text": "Francesco Grimaldi",
+          "simpleEn": "fran-CHES-koh gree-MAHL-dee",
+          "simpleRu": "франче́ско грима́льди",
+          "lang": "it",
+          "audio": "MCO/audio/francesco-grimaldi-4b47ca.m4a",
+          "audioBy": "Computer voice (Microsoft)"
+        },
+        "years": "active 1297",
+        "knownFor": "Founder of the Grimaldi rule over Monaco",
+        "about": "A noble from Genoa, nicknamed 'Malizia' (the Cunning). According to tradition he took the fortress on the Rock on 8 January 1297, disguised as a Franciscan monk, and the family has ruled Monaco, with short breaks, ever since. Some historians doubt the details of the story, but the monks on the coat of arms remember it. His statue stands in front of the palace.",
+        "portrait": null,
+        "works": [],
+        "media": []
+      },
+      {
+        "name": "Albert I",
+        "native": {
+          "text": "Albert Ier",
+          "simpleEn": "al-BAIR pruh-MYAY",
+          "simpleRu": "альбе́р премье́",
+          "audio": "MCO/audio/albert-ier-7672c9.m4a",
+          "audioBy": "Computer voice (Microsoft)"
+        },
+        "years": "1848–1922",
+        "knownFor": "The Prince who became a pioneer of oceanography",
+        "about": "Prince from 1889, Albert sailed on his own research yachts for years, studying ocean currents and deep-sea life. He founded the Oceanographic Institute and opened the Oceanographic Museum in 1910, and also supported research on prehistory. In 1911 he gave Monaco its first constitution, ending the Prince's absolute rule.",
+        "portrait": {
+          "commons": "File:Albert I of Monaco by Léon Bonnat.jpg",
+          "file": "MCO/albert-i-of-monaco-by-leon-bonnat-62b073.webp",
+          "thumb": "MCO/albert-i-of-monaco-by-leon-bonnat-62b073-thumb.webp",
+          "width": 301,
+          "height": 400,
+          "license": "Public domain",
+          "author": "Léon Bonnat",
+          "source": "https://commons.wikimedia.org/wiki/File:Albert_I_of_Monaco_by_L%C3%A9on_Bonnat.jpg"
+        },
+        "works": [],
+        "media": []
+      },
+      {
+        "name": "Rainier III",
+        "native": {
+          "text": "Rainier III",
+          "simpleEn": "reh-NYAY TRWAH",
+          "simpleRu": "рене́ труа́",
+          "audio": "MCO/audio/rainier-iii-ad7895.m4a",
+          "audioBy": "Computer voice (Microsoft)"
+        },
+        "years": "1923–2005",
+        "knownFor": "Prince for 56 years, who built the modern Monaco",
+        "about": "Prince from 1949 to 2005, Rainier III turned a sleepy casino state into a modern one. He widened the economy beyond gambling, reclaimed land from the sea at Fontvieille, and gave the country a new constitution in 1962. Monaco joined the United Nations in 1993. His 1956 wedding to the American film star Grace Kelly made headlines around the world.",
+        "portrait": {
+          "commons": "File:Rainier III (JFKWHP-KN-C17888, cropped).jpg",
+          "file": "MCO/rainier-iii-jfkwhp-kn-c17888-cropped-229acf.webp",
+          "thumb": "MCO/rainier-iii-jfkwhp-kn-c17888-cropped-229acf-thumb.webp",
+          "width": 308,
+          "height": 400,
+          "license": "Public domain",
+          "author": "Robert LeRoy Knudsen",
+          "source": "https://commons.wikimedia.org/wiki/File:Rainier_III_(JFKWHP-KN-C17888,_cropped).jpg"
+        },
+        "works": [],
+        "media": []
+      },
+      {
+        "name": "Grace Kelly",
+        "native": {
+          "text": "Grace Kelly",
+          "simpleEn": "GRAYS KEL-ee",
+          "simpleRu": "гре́йс ке́лли",
+          "lang": "en",
+          "audio": "MCO/audio/grace-kelly-c3a372.m4a",
+          "audioBy": "Computer voice (Microsoft)"
+        },
+        "years": "1929–1982",
+        "knownFor": "Hollywood star who became Princess of Monaco",
+        "about": "Born in Philadelphia, Grace Kelly starred in High Noon, Rear Window and To Catch a Thief, and won the Best Actress Oscar for The Country Girl. She married Prince Rainier in 1956 and left cinema to become Princess Grace. She supported the arts and children's causes. She died after a car accident near Monaco in 1982, and is buried in the cathedral.",
+        "portrait": {
+          "commons": "File:Gracia van Monaco (1972).jpg",
+          "file": "MCO/gracia-van-monaco-1972-a238bb.webp",
+          "thumb": "MCO/gracia-van-monaco-1972-a238bb-thumb.webp",
+          "width": 299,
+          "height": 400,
+          "license": "CC0",
+          "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+          "author": "Hans Peters for Anefo",
+          "source": "https://commons.wikimedia.org/wiki/File:Gracia_van_Monaco_(1972).jpg"
+        },
+        "works": [
+          {
+            "title": "High Noon",
+            "year": 1952
+          },
+          {
+            "title": "Rear Window",
+            "year": 1954
+          },
+          {
+            "title": "To Catch a Thief",
+            "year": 1955
+          }
+        ],
+        "media": []
+      }
+    ],
+    "directors": []
+  },
+  "wonders": [
+    {
+      "rank": 1,
+      "name": "Prince's Palace",
+      "native": {
+        "text": "Palais Princier",
+        "simpleEn": "pah-LAY pran-SYAY",
+        "simpleRu": "пале́ пренсье́",
+        "audio": "MCO/audio/palais-princier-5a6606.m4a",
+        "audioBy": "Computer voice (Microsoft)"
+      },
+      "type": "castle",
+      "natural": false,
+      "lat": 43.7314,
+      "lon": 7.4203,
+      "location": "on the Rock of Monaco, above the harbour",
+      "about": "The home of the Grimaldi family on the cliff-top Rock. It began as a Genoese fortress in 1191, and the Grimaldis have held it since 1297. Its Renaissance and Baroque rooms are open in summer, and the changing of the guard at the gate draws crowds every day. Prince Albert II still lives and works here.",
+      "built": "from 1191",
+      "builtBy": "Genoese; enlarged by the Grimaldi princes",
+      "keyFact": null,
+      "unesco": {
+        "listed": false,
+        "year": null
+      },
+      "media": [
+        {
+          "commons": "File:Palais Princier de Monaco.jpg",
+          "file": "MCO/palais-princier-de-monaco-6e12c8.webp",
+          "thumb": "MCO/palais-princier-de-monaco-6e12c8-thumb.webp",
+          "width": 960,
+          "height": 540,
+          "license": "CC BY 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+          "author": "Jorge Franganillo",
+          "source": "https://commons.wikimedia.org/wiki/File:Palais_Princier_de_Monaco.jpg"
+        }
+      ]
+    },
+    {
+      "rank": 2,
+      "name": "Monte Carlo Casino",
+      "native": {
+        "text": "Casino de Monte-Carlo",
+        "simpleEn": "kah-zee-NOH duh mon-tay-kar-LOH",
+        "simpleRu": "ка-зи-но́ де мон-те-кар-ло́",
+        "audio": "MCO/audio/casino-de-monte-carlo-e12e22.m4a",
+        "audioBy": "Computer voice (Microsoft)"
+      },
+      "type": "monument",
+      "natural": false,
+      "lat": 43.7392,
+      "lon": 7.428,
+      "location": "in the Monte-Carlo district, on Place du Casino",
+      "about": "The casino built in the 1860s to save the Grimaldi family's finances, and the reason the district is called Monte-Carlo. The Paris Opera architect Charles Garnier redesigned it in 1878–79 in a lavish Belle Époque style, with an opera hall that has staged famous premieres. Monégasque citizens are not allowed into its gaming rooms.",
+      "built": "1863; enlarged 1878–79",
+      "builtBy": "Charles Garnier (extension)",
+      "keyFact": "Monégasque citizens may not gamble here",
+      "unesco": {
+        "listed": false,
+        "year": null
+      },
+      "media": [
+        {
+          "commons": "File:Le casino de Monte-Carlo.JPG",
+          "file": "MCO/le-casino-de-monte-carlo-5bbd59.webp",
+          "thumb": "MCO/le-casino-de-monte-carlo-5bbd59-thumb.webp",
+          "width": 960,
+          "height": 640,
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "author": "Fruitpunchline",
+          "source": "https://commons.wikimedia.org/wiki/File:Le_casino_de_Monte-Carlo.JPG"
+        }
+      ]
+    },
+    {
+      "rank": 3,
+      "name": "Oceanographic Museum",
+      "native": {
+        "text": "Musée océanographique",
+        "simpleEn": "mew-ZAY oh-say-ah-noh-grah-FEEK",
+        "simpleRu": "мю-зе́ о-се-а-но-гра-фи́к",
+        "audio": "MCO/audio/musee-oceanographique-55a66f.m4a",
+        "audioBy": "Computer voice (Microsoft)"
+      },
+      "type": "monument",
+      "natural": false,
+      "lat": 43.7308,
+      "lon": 7.4253,
+      "location": "on the cliff face of the Rock, above the sea",
+      "about": "A white stone building set into the sheer sea cliff, opened in 1910 by Prince Albert I to show his scientific collections. Its aquarium holds Mediterranean and tropical fish, and the halls display skeletons, models and research ships. The French explorer Jacques Cousteau directed it from 1957 to 1988.",
+      "built": "1910",
+      "builtBy": "Prince Albert I",
+      "keyFact": "Façade rises about 85 m above the water",
+      "unesco": {
+        "listed": false,
+        "year": null
+      },
+      "media": [
+        {
+          "commons": "File:Monaco BW 2011-06-07 17-50-43.jpg",
+          "file": "MCO/monaco-bw-2011-06-07-17-50-43-005ab8.webp",
+          "thumb": "MCO/monaco-bw-2011-06-07-17-50-43-005ab8-thumb.webp",
+          "width": 960,
+          "height": 582,
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+          "author": "Berthold Werner",
+          "source": "https://commons.wikimedia.org/wiki/File:Monaco_BW_2011-06-07_17-50-43.jpg"
+        }
+      ]
+    },
+    {
+      "rank": 4,
+      "name": "Monaco Cathedral",
+      "native": {
+        "text": "Cathédrale Notre-Dame-Immaculée",
+        "simpleEn": "kah-tay-DRAL noh-truh-DAM ee-mah-kew-LAY",
+        "simpleRu": "ка-те-дра́ль но́-тр-дам и-ма-кю-ле́",
+        "audio": "MCO/audio/cathedrale-notre-dame-immaculee-10e3b1.m4a",
+        "audioBy": "Computer voice (Microsoft)"
+      },
+      "type": "religious",
+      "natural": false,
+      "lat": 43.7302,
+      "lon": 7.4227,
+      "location": "in Monaco-Ville, near the Prince's Palace",
+      "about": "A white Romanesque Revival church built between 1875 and 1903 and consecrated in 1911. It stands on the site of an older church of Saint Nicholas. It is the burial place of the Grimaldi princes, including Rainier III and Princess Grace. The cathedral holds a late-15th-century altarpiece of Saint Nicholas by Ludovico Brea.",
+      "built": "1875–1903",
+      "builtBy": null,
+      "keyFact": null,
+      "unesco": {
+        "listed": false,
+        "year": null
+      },
+      "media": [
+        {
+          "commons": "File:Monaco BW 2011-06-07 16-07-20.jpg",
+          "file": "MCO/monaco-bw-2011-06-07-16-07-20-f7d4b4.webp",
+          "thumb": "MCO/monaco-bw-2011-06-07-16-07-20-f7d4b4-thumb.webp",
+          "width": 953,
+          "height": 960,
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+          "author": "User:Berthold Werner",
+          "source": "https://commons.wikimedia.org/wiki/File:Monaco_BW_2011-06-07_16-07-20.jpg"
+        }
+      ]
+    },
+    {
+      "rank": 5,
+      "name": "Port Hercule",
+      "native": {
+        "text": "Port Hercule",
+        "simpleEn": "por ehr-KEWL",
+        "simpleRu": "по́р эркю́ль",
+        "audio": "MCO/audio/port-hercule-db051d.m4a",
+        "audioBy": "Computer voice (Microsoft)"
+      },
+      "type": "water",
+      "natural": false,
+      "lat": 43.7352,
+      "lon": 7.4267,
+      "location": "in La Condamine, the harbour at the foot of the Rock",
+      "about": "Monaco's natural deep-water harbour, filled with superyachts and overlooked by the Rock and the hills of Monte-Carlo. Every year, usually in late May or early June, the Monaco Grand Prix is run on the narrow streets around it, past the casino and through a tunnel, on a course used since 1929. The name recalls Hercules, who by legend passed this coast.",
+      "built": "ancient harbour",
+      "builtBy": null,
+      "keyFact": null,
+      "unesco": {
+        "listed": false,
+        "year": null
+      },
+      "media": [
+        {
+          "commons": "File:Monaco IMG 0997.jpg",
+          "file": "MCO/monaco-img-0997-ec97de.webp",
+          "thumb": "MCO/monaco-img-0997-ec97de-thumb.webp",
+          "width": 960,
+          "height": 640,
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "author": "Alexander Migl",
+          "source": "https://commons.wikimedia.org/wiki/File:Monaco_IMG_0997.jpg"
+        }
+      ]
+    },
+    {
+      "rank": 6,
+      "name": "Exotic Garden",
+      "native": {
+        "text": "Jardin Exotique",
+        "simpleEn": "zhar-DAN eg-zoh-TEEK",
+        "simpleRu": "жар-де́н эг-зо-ти́к",
+        "audio": "MCO/audio/jardin-exotique-153926.m4a",
+        "audioBy": "Computer voice (Microsoft)"
+      },
+      "type": "nature",
+      "natural": false,
+      "lat": 43.7315,
+      "lon": 7.4138,
+      "location": "on the cliff above Moneghetti, west of the Rock",
+      "about": "A garden clinging to a steep cliff, famous for its collection of cacti and other succulents from desert regions, with more than a thousand species. Visitors walk along terraces and bridges with sea views, then descend into a prehistoric cave in the rock. Prince Albert I bought the site; the garden opened in the early 1930s.",
+      "built": "opened 1933",
+      "builtBy": "Prince Albert I, with Louis Notari",
+      "keyFact": null,
+      "unesco": {
+        "listed": false,
+        "year": null
+      },
+      "media": [
+        {
+          "commons": "File:Exotic garden seen from Monaco-Ville.jpg",
+          "file": "MCO/exotic-garden-seen-from-monaco-ville-33a963.webp",
+          "thumb": "MCO/exotic-garden-seen-from-monaco-ville-33a963-thumb.webp",
+          "width": 720,
+          "height": 960,
+          "license": "Public domain",
+          "author": "Tangopaso",
+          "source": "https://commons.wikimedia.org/wiki/File:Exotic_garden_seen_from_Monaco-Ville.jpg"
+        }
+      ]
+    }
+  ],
+  "dishes": [
+    {
+      "name": "Barbajuan",
+      "native": {
+        "text": "barbajuan",
+        "simpleEn": "bar-bah-ZHWAHN",
+        "simpleRu": "бар-ба-жюа́н",
+        "audio": "MCO/audio/barbajuan-7ae1fb.m4a",
+        "audioBy": "Computer voice (Microsoft)"
+      },
+      "about": "A small fried pastry filled with Swiss chard, ricotta and herbs, traditionally eaten on National Day and at any family feast.",
+      "image": {
+        "commons": "File:Farandole monégasque 5.jpg",
+        "file": "MCO/farandole-monegasque-5-9d9493.webp",
+        "thumb": "MCO/farandole-monegasque-5-9d9493-thumb.webp",
+        "width": 960,
+        "height": 557,
+        "license": "CC0",
+        "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "author": "Mx. Granger",
+        "source": "https://commons.wikimedia.org/wiki/File:Farandole_mon%C3%A9gasque_5.jpg"
+      }
+    },
+    {
+      "name": "Stocafi",
+      "native": {
+        "text": "stocafi",
+        "simpleEn": "stoh-kah-FEE",
+        "simpleRu": "сто-ка-фи́",
+        "audio": "MCO/audio/stocafi-29066a.m4a",
+        "audioBy": "Computer voice (Microsoft)"
+      },
+      "about": "Dried cod (stockfish) stewed slowly with tomatoes, onions, peppers, olives and potatoes, often served with rice or pasta. A Sunday classic.",
+      "image": {
+        "commons": "File:Stocafiss.jpg",
+        "file": "MCO/stocafiss-51ef53.webp",
+        "thumb": "MCO/stocafiss-51ef53-thumb.webp",
+        "width": 800,
+        "height": 600,
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "author": "Gabgui02",
+        "source": "https://commons.wikimedia.org/wiki/File:Stocafiss.jpg"
+      }
+    },
+    {
+      "name": "Pissaladière",
+      "native": {
+        "text": "pissaladière",
+        "simpleEn": "pee-sah-lah-DYAIR",
+        "simpleRu": "пи-са-ла-дье́р",
+        "audio": "MCO/audio/pissaladiere-38c66f.m4a",
+        "audioBy": "Ltrlg (Lingua Libre), CC BY-SA 4.0"
+      },
+      "about": "A soft bread base topped with slowly cooked sweet onions, anchovies and black olives. It is shared with Nice and Liguria, and appears on every Monégasque platter.",
+      "image": {
+        "commons": "File:Farandole monégasque 3.jpg",
+        "file": "MCO/farandole-monegasque-3-7d58df.webp",
+        "thumb": "MCO/farandole-monegasque-3-7d58df-thumb.webp",
+        "width": 960,
+        "height": 563,
+        "license": "CC0",
+        "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "author": "Mx. Granger",
+        "source": "https://commons.wikimedia.org/wiki/File:Farandole_mon%C3%A9gasque_3.jpg"
+      }
+    }
+  ],
+  "extras": {
+    "sport": "Motor racing: the Monaco Grand Prix, a Formula One race held on the city's streets since 1929; AS Monaco is the football club",
+    "contribution": "Modern oceanography: Prince Albert I led many research voyages around 1900 and founded the Oceanographic Institute and Museum"
+  },
+  "sources": [
+    "IMSEE / Monaco Statistics: 2025 census (population) and geography page (area 208 ha)",
+    "Gouvernement Princier (gouv.mc): Minister of State and institutions",
+    "European Central Bank / European Commission: Monégasque euro coin designs",
+    "Wikipedia and Wikidata (history, coordinates, dates, picture choices)",
+    "US State Department religious freedom reports (Catholic share, archdiocese estimate)",
+    "IMSEE Foreign Trade Observatory 2024 (export categories)"
+  ]
+}

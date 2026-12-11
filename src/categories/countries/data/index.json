@@ -534,7 +534,15 @@
    }
   ],
   "status": "un",
-  "hasData": false
+  "hasData": true,
+  "quiz": {
+   "coat": 1,
+   "cities": 4,
+   "portraits": 8,
+   "paintings": 4,
+   "wonders": 5,
+   "pins": 5
+  }
  },
  {
   "iso3": "LUX",
@@ -562,14 +570,22 @@
   "lon": 6.16666666,
   "capitals": [
    {
-    "en": "Luxembourg",
+    "en": "Luxembourg City",
     "ru": "Люксембург",
     "lat": 49.6114,
     "lon": 6.13
    }
   ],
   "status": "un",
-  "hasData": false
+  "hasData": true,
+  "quiz": {
+   "coat": 1,
+   "cities": 4,
+   "portraits": 13,
+   "paintings": 13,
+   "wonders": 7,
+   "pins": 7
+  }
  },
  {
   "iso3": "MCO",
@@ -596,7 +612,15 @@
    }
   ],
   "status": "un",
-  "hasData": false
+  "hasData": true,
+  "quiz": {
+   "coat": 1,
+   "cities": 1,
+   "portraits": 5,
+   "paintings": 5,
+   "wonders": 6,
+   "pins": 6
+  }
  },
  {
   "iso3": "NLD",
