@@ -1,8 +1,10 @@
 // World Map tab: the blank map fills the screen; small switches at the top for region,
 // names and capitals; a label with flag and names appears on the country you tap.
+// The same map opens full screen from a country page (`start`), centred on that country.
+// Back (or ✕) closes it: opening it adds a history step, as the picture viewer does.
 import { useCallback, useRef, useState } from 'react'
 import { createPortal } from 'react-dom'
-import { Link } from 'react-router'
+import { Link, useLocation, useNavigate } from 'react-router'
 import { useSetting } from '../../../app/settings'
 import { ExploreMap, type Picked } from '../../../maps/ExploreMap'
 import { Flag } from '../../../components/Flag'
@@ -15,16 +17,31 @@ import styles from './WorldMapPage.module.css'
 let lastRegion: Region | 'World' = 'World'
 let lastPicked: Picked | null = null
 
-export function WorldMapPage() {
+/** Opens the full-screen map on the current page (see `CountryMap`). */
+export function useOpenMap() {
+  const location = useLocation()
+  const navigate = useNavigate()
+  return () => navigate(location.pathname + location.search, { state: { ...(location.state ?? {}), map: true } })
+}
+
+/** The full-screen map for a country page, shown while the history step says so. */
+export function CountryMap({ iso3 }: { iso3: string }) {
+  const location = useLocation()
+  const navigate = useNavigate()
+  if (!(location.state as { map?: boolean } | null)?.map) return null
+  return <WorldMapPage start={iso3} onClose={() => navigate(-1)} />
+}
+
+export function WorldMapPage({ start, onClose }: { start?: string; onClose?: () => void }) {
   const [names, setNames] = useSetting<'on' | 'off'>('mapNames', 'off')
   const [capitals, setCapitals] = useSetting<'on' | 'off'>('mapCapitals', 'off')
   const [region, setRegion] = useState(lastRegion)
   const [focus, setFocus] = useState<{ isos: string[] | null; tick: number }>({ isos: null, tick: 0 })
-  const [picked, setPickedState] = useState<Picked | null>(lastPicked)
+  const [picked, setPickedState] = useState<Picked | null>(start ? { iso3: start, name: entryOf(start)?.en ?? start } : lastPicked)
   const cardRef = useRef<HTMLDivElement>(null)
 
   const setPicked = (p: Picked | null) => {
-    lastPicked = p
+    if (!start) lastPicked = p
     setPickedState(p)
   }
 
@@ -52,21 +69,36 @@ export function WorldMapPage() {
   const entry = picked?.iso3 ? entryOf(picked.iso3) : undefined
 
   return createPortal(
-    <div className={styles.stage}>
-      <ExploreMap showNames={names === 'on'} showCapitals={capitals === 'on'} focus={focus} picked={picked} onPick={setPicked} onAnchor={onAnchor} />
+    <div className={`${styles.stage} ${start ? styles.full : ''}`} {...(start ? { role: 'dialog', 'aria-label': 'Map' } : {})}>
+      <ExploreMap
+        showNames={names === 'on'}
+        showCapitals={capitals === 'on'}
+        focus={focus}
+        picked={picked}
+        onPick={setPicked}
+        onAnchor={onAnchor}
+        start={start}
+      />
 
       <div className={styles.tools}>
-        <label className={styles.region}>
-          <span className={styles.srOnly}>Zoom to a region</span>
-          <select value={region} onChange={(e) => chooseRegion(e.target.value as Region | 'World')}>
-            <option value="World">🌍 Whole world</option>
-            {REGIONS.map((r) => (
-              <option key={r} value={r}>
-                {r}
-              </option>
-            ))}
-          </select>
-        </label>
+        {start && (
+          <button type="button" className={styles.close} onClick={onClose} aria-label="Close the map">
+            ✕
+          </button>
+        )}
+        {!start && (
+          <label className={styles.region}>
+            <span className={styles.srOnly}>Zoom to a region</span>
+            <select value={region} onChange={(e) => chooseRegion(e.target.value as Region | 'World')}>
+              <option value="World">🌍 Whole world</option>
+              {REGIONS.map((r) => (
+                <option key={r} value={r}>
+                  {r}
+                </option>
+              ))}
+            </select>
+          </label>
+        )}
         <button type="button" aria-pressed={names === 'on'} onClick={() => setNames(names === 'on' ? 'off' : 'on')}>
           Names
         </button>
@@ -78,7 +110,17 @@ export function WorldMapPage() {
       {picked && (
         <div ref={cardRef} className={styles.card} style={{ visibility: 'hidden' }}>
           {entry ? (
-            <Link to={`/countries/country/${entry.iso3}`} className={styles.cardLink}>
+            <Link
+              to={`/countries/country/${entry.iso3}`}
+              className={styles.cardLink}
+              // The country this map was opened from: just go back to its page.
+              onClick={(ev) => {
+                if (entry.iso3 === start) {
+                  ev.preventDefault()
+                  onClose?.()
+                }
+              }}
+            >
               <Flag iso2={entry.iso2} />
               <span className={styles.cardText}>
                 <b>{entry.en}</b>

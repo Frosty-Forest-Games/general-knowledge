@@ -31,13 +31,15 @@ interface Props {
   choices?: MapZoom[]
   compact?: boolean
   label?: string
+  /** Show a "full screen" button (and make the map tappable) that opens a map you can zoom. */
+  onExpand?: () => void
 }
 
 const CHOICE_LABEL: Record<MapZoom, string> = { world: '🌍  World', area: '🔍  Zoom in', near: 'Neighbours' }
 
 const TINY_PX = 9 // below this size on screen (in map units), a country gets a circle
 
-export function WorldMap({ iso3, neighbours = [], mapBounds, zoom = 'world', choices = [], compact = false, label }: Props) {
+export function WorldMap({ iso3, neighbours = [], mapBounds, zoom = 'world', choices = [], compact = false, label, onExpand }: Props) {
   const [a110, setA110] = useState<Atlas | null>(null)
   const [a50, setA50] = useState<Atlas | null>(null)
   const [level, setLevel] = useState<MapZoom>(zoom)
@@ -142,7 +144,13 @@ export function WorldMap({ iso3, neighbours = [], mapBounds, zoom = 'world', cho
 
   return (
     <figure className={`${styles.world} ${compact ? styles.compact : ''}`}>
-      <svg viewBox={`0 0 ${WORLD_W} ${WORLD_H}`} role="img" aria-label={label ?? 'World map'}>
+      <svg
+        viewBox={`0 0 ${WORLD_W} ${WORLD_H}`}
+        role="img"
+        aria-label={label ?? 'World map'}
+        onClick={onExpand}
+        style={onExpand ? { cursor: 'zoom-in' } : undefined}
+      >
         {view && (
           <g className={styles.zoomLayer} style={{ transform: view.transform }}>
             {view.base.map((d, i) => (
@@ -156,6 +164,11 @@ export function WorldMap({ iso3, neighbours = [], mapBounds, zoom = 'world', cho
           </g>
         )}
       </svg>
+      {onExpand && (
+        <button className={styles.expand} onClick={onExpand} aria-label="Open a map you can zoom">
+          ⤢
+        </button>
+      )}
       {shown.length === 2 && (
         // Two views: one button that switches to the other one.
         <button className={styles.toggle} onClick={() => setLevel(level === shown[0] ? shown[1] : shown[0])}>

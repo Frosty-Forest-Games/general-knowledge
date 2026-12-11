@@ -9,6 +9,24 @@
   overflow: hidden;
 }
 
+/* Opened from a country page: the whole screen, above the bars. */
+.full {
+  top: 0;
+  bottom: 0;
+  z-index: 90;
+  background: var(--bg);
+}
+
+.full .tools {
+  top: calc(var(--safe-top) + 10px);
+}
+
+.close {
+  width: 38px;
+  padding: 0 !important;
+  font-size: 1rem !important;
+}
+
 .tools {
   position: absolute;
   top: 10px;

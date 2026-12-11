@@ -16,6 +16,7 @@ import { Flag } from '../../../components/Flag'
 import { Speak } from '../../../components/Speak'
 import { useViewer } from '../../../components/Viewer'
 import { PEOPLE } from './DetailSheet'
+import { CountryMap, useOpenMap } from './WorldMapPage'
 import {
   alike,
   capitalTag,
@@ -77,6 +78,7 @@ export function CountryPage() {
     <article {...swipe}>
       {c ? <FullPage c={c} mode={mode} setMode={setMode} /> : <ShortPage e={entry} />}
       <Pager iso3={iso3} from={from} go={go} />
+      <CountryMap iso3={iso3} />
       {from === 'random' &&
         createPortal(
           <button type="button" className={styles.another} onClick={() => go(1)}>
@@ -89,6 +91,7 @@ export function CountryPage() {
 }
 
 function FullPage({ c, mode, setMode }: { c: Country; mode: ViewMode; setMode: (m: ViewMode) => void }) {
+  const openMap = useOpenMap()
   const others = c.names.native.filter((n) => n.script !== c.names.en)
   return (
     <LangContext.Provider value={c.names.native[0].lang}>
@@ -109,7 +112,15 @@ function FullPage({ c, mode, setMode }: { c: Country; mode: ViewMode; setMode: (
           {c.names.ru}
         </p>
         <div className={styles.miniMap}>
-          <WorldMap iso3={c.iso3} mapBounds={c.mapBounds} zoom="area" choices={['area', 'world']} compact label={`${c.names.en} on the world map`} />
+          <WorldMap
+            iso3={c.iso3}
+            mapBounds={c.mapBounds}
+            zoom="area"
+            choices={['area', 'world']}
+            onExpand={openMap}
+            compact
+            label={`${c.names.en} on the world map`}
+          />
         </div>
         <p className={styles.hook}>{c.hook}</p>
         <dl className={styles.quick}>
@@ -131,6 +142,7 @@ const STATUS = { observer: 'UN observer state', partial: 'Partly recognised', un
 
 /** A country whose full page hasn't been written yet: flag, names, map and region. */
 function ShortPage({ e }: { e: IndexEntry }) {
+  const openMap = useOpenMap()
   // Owner's rule: own-language names first, then Russian; never repeat the English name.
   const natives = e.natives.filter((n) => !alike(n.text, e.en, 0) && n.text !== e.ru)
   return (
@@ -152,7 +164,7 @@ function ShortPage({ e }: { e: IndexEntry }) {
         {e.ru}
       </p>
       <div className={styles.miniMap}>
-        <WorldMap iso3={e.iso3} zoom="area" choices={['area', 'world']} compact label={`${e.en} on the world map`} />
+        <WorldMap iso3={e.iso3} zoom="area" choices={['area', 'world']} onExpand={openMap} compact label={`${e.en} on the world map`} />
       </div>
       <dl className={`${styles.quick} ${styles.quickOne}`}>
         <Quick label={e.capitals.length > 1 ? 'Capitals' : 'Capital'} value={<Capitals list={e.capitals.map((x) => ({ name: x.en, role: x.role }))} />} />
@@ -356,16 +368,7 @@ const TOPICS: Topic[] = [
     id: 'map',
     label: 'Map',
     title: 'On the map',
-    render: (c) => (
-      <WorldMap
-        iso3={c.iso3}
-        neighbours={c.borders}
-        mapBounds={c.mapBounds}
-        zoom="area"
-        choices={['world', 'area', 'near']}
-        label={`${c.names.en} on the world map`}
-      />
-    ),
+    render: (c) => <MapTopic c={c} />,
   },
   {
     id: 'cities',
@@ -693,6 +696,21 @@ const TOPICS: Topic[] = [
 // Small building blocks.
 
 /** One capital per line; on the short page also its role (the full page has them under Cities). */
+function MapTopic({ c }: { c: Country }) {
+  const openMap = useOpenMap()
+  return (
+    <WorldMap
+      iso3={c.iso3}
+      neighbours={c.borders}
+      mapBounds={c.mapBounds}
+      zoom="area"
+      choices={['world', 'area', 'near']}
+      label={`${c.names.en} on the world map`}
+      onExpand={openMap}
+    />
+  )
+}
+
 function Capitals({ list }: { list: { name: string; role?: string }[] }) {
   if (list.length === 1) return list[0].name
   return list.map((x) => (

@@ -30,6 +30,8 @@ interface Props {
   onPick: (p: Picked | null) => void
   /** Where the picked country's label goes, in pixels inside the map. */
   onAnchor: (xy: [number, number] | null) => void
+  /** Open on this country (from a country page) instead of the last World Map view. */
+  start?: string
 }
 
 const DETAIL_FROM = 3 // switch to detailed outlines at 3× zoom
@@ -38,7 +40,7 @@ const MAX_ZOOM = 160
 
 let savedView: View | null = null
 
-export function ExploreMap({ showNames, showCapitals, focus, picked, onPick, onAnchor }: Props) {
+export function ExploreMap({ showNames, showCapitals, focus, picked, onPick, onAnchor, start }: Props) {
   const boxRef = useRef<HTMLDivElement>(null)
   const gRef = useRef<SVGGElement>(null)
   const [size, setSize] = useState<[number, number] | null>(null)
@@ -160,7 +162,7 @@ export function ExploreMap({ showNames, showCapitals, focus, picked, onPick, onA
   // First size: restore the last view, or show the whole world.
   const started = useRef(false)
   useEffect(() => {
-    if (!size) return
+    if (!size || start) return
     view.current = clamp(started.current || !savedView ? worldView() : savedView)
     started.current = true
     apply()
@@ -172,7 +174,27 @@ export function ExploreMap({ showNames, showCapitals, focus, picked, onPick, onA
     apply()
   }, [apply, shown])
 
-  useEffect(() => () => void (started.current && (savedView = { ...view.current })), [])
+  // Opened on a country: it fills about a fifth of the screen, and a small country is shown
+  // with a few thousand kilometres around it, so it is clear where it is. Pinch for more.
+  useEffect(() => {
+    if (!start || !size || !geo || started.current) return
+    const i = geo.info.get(start)
+    const [cw, ch] = size
+    let v = worldView()
+    if (i) {
+      const [[x0, y0], [x1, y1]] = i.box
+      const k = Math.max(v.k, Math.min((cw * 0.22) / Math.max(x1 - x0, 0.01), (ch * 0.22) / Math.max(y1 - y0, 0.01), cw / 90))
+      v = { k, x: cw / 2 - ((x0 + x1) / 2) * k, y: ch / 2 - ((y0 + y1) / 2) * k }
+    }
+    view.current = clamp(v)
+    started.current = true
+    apply()
+    settle()
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [start, size, geo])
+
+  // The World Map tab keeps its own view; a map opened from a country page doesn't change it.
+  useEffect(() => () => void (started.current && !start && (savedView = { ...view.current })), [start])
 
   // Region focus.
   const firstFocus = useRef(true)

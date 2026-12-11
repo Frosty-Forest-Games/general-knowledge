@@ -87,6 +87,23 @@
   font-size: 0.8rem;
 }
 
+/* Opens the full-screen map you can pinch and drag. */
+.expand {
+  position: absolute;
+  top: 8px;
+  right: 8px;
+  width: 36px;
+  height: 36px;
+  border: 0;
+  border-radius: 50%;
+  background: color-mix(in srgb, var(--surface) 92%, transparent);
+  box-shadow: var(--shadow);
+  color: var(--text);
+  font-size: 1.15rem;
+  line-height: 1;
+  cursor: pointer;
+}
+
 /* World · Zoom in · Neighbours, under the map. */
 .choices {
   display: flex;
