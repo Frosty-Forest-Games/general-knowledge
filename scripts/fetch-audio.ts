@@ -364,7 +364,10 @@ for (const iso3 of isoList) {
       if (upgrade) {
         const ls: string[] = (w.lang ?? main).split('/')
         const parts: string[] = (own ? w.script : w.text).split(' / ')
-        if (!parts.some((p, i) => found.get(`${ls[Math.min(i, ls.length - 1)]}|${p}`))) continue // no real recording exists
+        const real = parts.filter((p, i) => found.get(`${ls[Math.min(i, ls.length - 1)]}|${p}`)).length
+        if (!real) continue // no real recording exists
+        // Pairs ("A / B") where only some parts have a recording: done once those parts use it.
+        if ((w.audioBy ?? '').split('; ').filter((x: string) => x !== COMPUTER).length >= real) continue
       }
       if (!needed(w, own)) continue
       const text: string = own ? w.script : w.text
