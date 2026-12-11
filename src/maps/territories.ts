@@ -17,6 +17,8 @@ export interface Territory {
   box?: Bounds
   /** Filled in below. */
   kind?: TerritoryKind
+  /** For the country page: how it relates to the country, in a sentence or two. */
+  about?: string
 }
 
 /**
@@ -216,7 +218,13 @@ export const TERRITORIES: Territory[] = [
     owner: 'GBR',
     feature: 'S. Geo. and the Is.',
   },
-  { en: 'Saint Helena', ru: 'Остров Святой Елены', status: UK_BOT, owner: 'GBR', feature: 'Saint Helena' },
+  {
+    en: 'Saint Helena, Ascension and Tristan da Cunha',
+    ru: 'Острова Святой Елены, Вознесения и Тристан-да-Кунья',
+    status: UK_BOT,
+    owner: 'GBR',
+    feature: 'Saint Helena',
+  },
   { en: 'Pitcairn Islands', ru: 'Острова Питкэрн', status: UK_BOT, owner: 'GBR', feature: 'Pitcairn Is.' },
   {
     en: 'Chagos Islands',
@@ -274,7 +282,60 @@ export const TERRITORIES: Territory[] = [
     feature: 'Somaliland',
   },
   { en: 'Siachen Glacier', ru: 'Ледник Сиачен', status: 'Disputed: administered by India, claimed by Pakistan', feature: 'Siachen Glacier' },
+
+  // Too small for the map's outlines: listed on the country page only.
+  { en: 'Gibraltar', ru: 'Гибралтар', status: 'British overseas territory, claimed by Spain', owner: 'GBR' },
+  { en: 'Akrotiri and Dhekelia', ru: 'Акротири и Декелия', status: 'British military base areas on Cyprus', owner: 'GBR' },
+  { en: 'Clipperton Island', ru: 'Остров Клиппертон', status: 'French island under the direct rule of the French government', owner: 'FRA' },
 ]
+
+// How each relates to its country (written for the country page).
+const BOT = 'Has its own elected government for local affairs; a governor appointed by the King represents the UK, which handles defence and foreign affairs.'
+const ABOUT: Record<string, string> = {
+  'French Guiana':
+    "On the north coast of South America. Governed like any French region: its people are French citizens, it is part of the EU and uses the euro. Europe's spaceport is at Kourou.",
+  Guadeloupe: 'Caribbean islands governed as a French region; part of the EU, with the euro.',
+  Martinique: 'A Caribbean island governed as a French region; part of the EU, with the euro.',
+  Réunion: 'An Indian Ocean island east of Madagascar, governed as a French region; part of the EU, with the euro.',
+  Mayotte: 'An island of the Comoros archipelago that voted to stay French; a French department since 2011 and part of the EU. The Comoros still claims it.',
+  'Saint Martin':
+    'The northern half of a Caribbean island shared with Sint Maarten (Netherlands). Its own elected council runs taxes and local affairs; part of the EU, with the euro.',
+  'Saint Barthélemy': 'A small Caribbean island with its own council and tax rules. It uses the euro but left the EU in 2012.',
+  'Saint Pierre and Miquelon':
+    "Small islands off Newfoundland, Canada: the last piece of France's old North American empire. Its own council sets taxes; it uses the euro but is not in the EU.",
+  'Wallis and Futuna':
+    'Pacific islands where three traditional kings still have a role, alongside an elected assembly and an administrator sent by France. Uses the CFP franc; not in the EU.',
+  'French Polynesia':
+    'About 120 South Pacific islands, including Tahiti. It has its own president, government and assembly for most home affairs; France keeps defence, justice and foreign policy. Uses the CFP franc.',
+  'New Caledonia':
+    'Pacific islands with a special status: its own government, congress and many of its own laws. Three referendums (2018–2021) chose to stay French, though pro-independence parties boycotted the last; its future status is still being negotiated.',
+  'French Southern and Antarctic Lands':
+    "Remote islands in the southern Indian Ocean, plus France's claim in Antarctica (Adélie Land), which the Antarctic Treaty puts on hold. No permanent population: only scientists and military staff.",
+  'Clipperton Island': 'An uninhabited coral atoll in the Pacific off Mexico, run directly by the French government.',
+  Jersey:
+    'An island near the French coast. Not part of the UK but a Crown dependency: it has its own parliament, laws and taxes; the UK handles defence and foreign affairs.',
+  Guernsey:
+    'Channel Islands near France (Guernsey, Alderney, Sark). Not part of the UK but a Crown dependency, with its own parliament, laws and taxes; the UK handles defence and foreign affairs.',
+  'Isle of Man':
+    'An island in the Irish Sea. Not part of the UK but a Crown dependency; its parliament, Tynwald, has met for over a thousand years. The UK handles defence and foreign affairs.',
+  Bermuda: `Atlantic islands settled by the English in the early 1600s. ${BOT}`,
+  'Cayman Islands': `Caribbean islands and a major financial centre. ${BOT}`,
+  'Turks and Caicos Islands': `Caribbean islands south-east of the Bahamas. ${BOT}`,
+  'British Virgin Islands': `Caribbean islands next to the U.S. Virgin Islands; they use the US dollar. ${BOT}`,
+  Anguilla: `A small Caribbean island that chose British rule over joining St Kitts and Nevis (formally separated in 1980). ${BOT}`,
+  Montserrat: `A Caribbean island whose volcano buried the capital, Plymouth, in 1997; much of the island is still closed. ${BOT}`,
+  'Falkland Islands':
+    'South Atlantic islands, also claimed by Argentina (as the Islas Malvinas). Argentina invaded in 1982 and Britain retook them. They have their own elected government; in a 2013 referendum 99.8% voted to stay British.',
+  'South Georgia and the South Sandwich Islands':
+    'Remote islands near Antarctica, also claimed by Argentina. No permanent population: only scientists and officials.',
+  'Saint Helena, Ascension and Tristan da Cunha': `Remote South Atlantic islands. Napoleon was exiled to Saint Helena and died there; Tristan da Cunha is one of the most remote inhabited islands on Earth. ${BOT}`,
+  'Pitcairn Islands': 'Pacific islands settled in 1790 by the mutineers of HMS Bounty; only a few dozen people live there, with a small island council.',
+  'Chagos Islands':
+    'Indian Ocean islands with the US–UK military base on Diego Garcia. The islanders were removed in 1967–73. In 2025 the UK agreed to hand sovereignty to Mauritius while keeping the base on a long lease.',
+  Gibraltar: `A rocky peninsula at the southern tip of Spain, British since 1713 and claimed by Spain. ${BOT}`,
+  'Akrotiri and Dhekelia': 'Two British military bases on Cyprus, kept when Cyprus became independent in 1960. Run by the military; they use the euro.',
+}
+for (const t of TERRITORIES) t.about = ABOUT[t.en]
 
 const ASSOCIATED = new Set(['Greenland', 'Faroe Islands', 'Aruba', 'Curaçao', 'Sint Maarten', 'Cook Islands', 'Niue'])
 const DISPUTED = new Set(['Western Sahara', 'Northern Cyprus', 'Somaliland', 'Siachen Glacier'])

@@ -34,6 +34,8 @@ Finding pictures: Wikidata's main image (P18) for an item is usually a good, fre
 - Flags: `flag-icons` 4x3 SVGs, kept as separate files (`?no-inline`) and precached.
 - Code style: `.prettierrc.json` (no semicolons, single quotes, 160 wide). Only format files you change.
 
+- Government: `data/gov/{ISO3}.json` (schema `Government`), separate from country files so every country can have it and office holders can be re-checked together; `checked` says when. Leader portraits are one 240×300 WebP (`data:media` handles gov files too). Territories section on the country page comes from `src/maps/territories.ts` (`about` per territory).
+
 ## Maps (src/maps/)
 
 - Natural Earth via `world-atlas`: 110m for the world view, 50m for zoomed views; `src/maps/small-10m.json` holds detailed outlines for the 50 smallest countries (made by `node scripts/build-maps.ts`; broken shapes are replaced from `scripts/map-overrides/*.json`, e.g. the Vatican from OpenStreetMap).

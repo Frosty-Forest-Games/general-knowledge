@@ -24,18 +24,22 @@ const UA = 'GeneralKnowledgeApp/0.1 (personal non-commercial learning app; media
 const LARGE = 960 // longest side of the full-screen version
 const THUMB = 320 // longest side of the list/row version
 const PORTRAIT = 640
+const LEADER: [number, number] = [240, 300] // leaders' portraits: one small picture, cropped to the face
 const SVG_MAX = 150_000 // bytes; larger drawings are turned into WebP
 const QUALITY = 58 // WebP quality of the large version
 const THUMB_QUALITY = 60
 
 const only = process.argv.slice(2).map((s) => s.toUpperCase())
-const files = readdirSync(DATA_DIR).filter((f) => /^[A-Z]{3}\.json$/.test(f) && (!only.length || only.includes(f.slice(0, 3))))
+const GOV_DIR = new URL('gov/', DATA_DIR)
+const govFiles = existsSync(GOV_DIR) ? readdirSync(GOV_DIR) : []
+const isoList = [...new Set([...readdirSync(DATA_DIR), ...govFiles].filter((f) => /^[A-Z]{3}\.json$/.test(f)).map((f) => f.slice(0, 3)))].filter(
+  (iso) => !only.length || only.includes(iso),
+)
 
 const sleep = (ms: number) => new Promise((r) => setTimeout(r, ms))
 
 /** Wait longer after each refusal; Wikimedia limits how fast automated tools may ask. */
-const backoff = (res: Response, attempt: number) =>
-  Math.max(Number(res.headers.get('retry-after') ?? 0) * 1000, 5000 * 2 ** attempt)
+const backoff = (res: Response, attempt: number) => Math.max(Number(res.headers.get('retry-after') ?? 0) * 1000, 5000 * 2 ** attempt)
 
 async function getJson(url: string) {
   for (let attempt = 0; ; attempt++) {
@@ -134,6 +138,18 @@ async function fetchOne(iso3: string, m: any, path: string[]) {
     rmSync(tmp)
     m.type = 'audio'
     m.file = `${iso3}/${name}.m4a`
+  } else if (path.includes('leaders')) {
+    // A current leader: one small picture, cut to head and shoulders (sharp finds the face).
+    const src = await getBytes(info.thumburl && info.width > 1920 ? info.thumburl : info.url)
+    const one = await sharp(src, { failOn: 'none' })
+      .rotate()
+      .resize(LEADER[0], LEADER[1], { fit: 'cover', position: sharp.strategy.attention })
+      .webp({ quality: 70, effort: 6 })
+      .toBuffer({ resolveWithObject: true })
+    writeFileSync(new URL(`${name}.webp`, dir), one.data)
+    m.file = m.thumb = `${iso3}/${name}.webp`
+    m.width = one.info.width
+    m.height = one.info.height
   } else {
     const src = await getBytes(info.thumburl && info.width > 1920 ? info.thumburl : info.url)
     const img = sharp(src, { failOn: 'none' }).rotate()
@@ -142,11 +158,7 @@ async function fetchOne(iso3: string, m: any, path: string[]) {
       .resize(longest, longest, { fit: 'inside', withoutEnlargement: true })
       .webp({ quality: QUALITY, effort: 6 })
       .toBuffer({ resolveWithObject: true })
-    const thumb = await img
-      .clone()
-      .resize(THUMB, THUMB, { fit: 'inside', withoutEnlargement: true })
-      .webp({ quality: THUMB_QUALITY, effort: 6 })
-      .toBuffer()
+    const thumb = await img.clone().resize(THUMB, THUMB, { fit: 'inside', withoutEnlargement: true }).webp({ quality: THUMB_QUALITY, effort: 6 }).toBuffer()
     writeFileSync(new URL(`${name}.webp`, dir), large.data)
     writeFileSync(new URL(`${name}-thumb.webp`, dir), thumb)
     m.file = `${iso3}/${name}.webp`
@@ -166,27 +178,29 @@ async function fetchOne(iso3: string, m: any, path: string[]) {
 
 let fetched = 0
 let failed = 0
-for (const f of files) {
-  const iso3 = f.slice(0, 3)
-  const url = new URL(f, DATA_DIR)
-  const data = JSON.parse(readFileSync(url, 'utf8'))
-  for (const { m, path } of mediaObjects(data)) {
-    if (!m.commons) continue // supplied by the owner
-    if (m.file && existsSync(new URL(m.file, MEDIA_DIR))) continue
-    try {
-      await fetchOne(iso3, m, path)
-      fetched++
-      console.log(`✓ ${iso3} ${path.join('.')} — ${m.license}`)
-      writeFileSync(url, JSON.stringify(data, null, 2) + '\n') // save progress as we go
-      await sleep(1000)
-    } catch (e) {
-      failed++
-      console.error(`✗ ${iso3} ${path.join('.')} — ${(e as Error).message}`)
+for (const iso3 of isoList) {
+  // The country file and the government file share the country's picture folder.
+  const docs = [new URL(`${iso3}.json`, DATA_DIR), new URL(`${iso3}.json`, GOV_DIR)]
+    .filter((url) => existsSync(url))
+    .map((url) => ({ url, data: JSON.parse(readFileSync(url, 'utf8')) }))
+  for (const { url, data } of docs)
+    for (const { m, path } of mediaObjects(data)) {
+      if (!m.commons) continue // supplied by the owner
+      if (m.file && existsSync(new URL(m.file, MEDIA_DIR))) continue
+      try {
+        await fetchOne(iso3, m, path)
+        fetched++
+        console.log(`✓ ${iso3} ${path.join('.')} — ${m.license}`)
+        writeFileSync(url, JSON.stringify(data, null, 2) + '\n') // save progress as we go
+        await sleep(1000)
+      } catch (e) {
+        failed++
+        console.error(`✗ ${iso3} ${path.join('.')} — ${(e as Error).message}`)
+      }
     }
-  }
   // Pictures no longer used by the file (replaced by another) are deleted, so they aren't published.
   const used = new Set<string>()
-  for (const { m } of mediaObjects(data)) for (const k of ['file', 'thumb']) if (typeof m[k] === 'string') used.add(m[k])
+  for (const { data } of docs) for (const { m } of mediaObjects(data)) for (const k of ['file', 'thumb']) if (typeof m[k] === 'string') used.add(m[k])
   const dir = new URL(`${iso3}/`, MEDIA_DIR)
   if (existsSync(dir))
     for (const name of readdirSync(dir))

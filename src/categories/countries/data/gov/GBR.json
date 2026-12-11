@@ -1,0 +1,50 @@
+{
+  "iso3": "GBR",
+  "system": "Constitutional monarchy with a parliamentary democracy",
+  "summary": "The King is head of state, but his role is ceremonial: by long-standing convention he acts on the advice of his ministers and stays out of politics. Real power lies with the Prime Minister, the leader of the party that has a majority in the House of Commons, and with Parliament.",
+  "leaders": [
+    {
+      "role": "King",
+      "name": "Charles III",
+      "ru": "Карл III",
+      "since": "September 2022",
+      "headOf": "state",
+      "power": "Head of state. Opens Parliament, signs laws and appoints the Prime Minister, always as convention requires.",
+      "portrait": {
+        "commons": "File:King Charles III (July 2023).jpg",
+        "thumb": "GBR/king-charles-iii-july-2023-7c95fd.webp",
+        "file": "GBR/king-charles-iii-july-2023-7c95fd.webp",
+        "width": 240,
+        "height": 300,
+        "license": "Public domain",
+        "author": "White House",
+        "source": "https://commons.wikimedia.org/wiki/File:King_Charles_III_(July_2023).jpg"
+      }
+    },
+    {
+      "role": "Prime Minister",
+      "name": "Andy Burnham",
+      "ru": "Энди Бёрнем",
+      "since": "July 2026",
+      "headOf": "government",
+      "main": true,
+      "power": "Head of government. Leads the Cabinet, sets policy and must keep the support of the House of Commons.",
+      "portrait": {
+        "commons": "File:Prime Minister Andy Burnham portrait (cropped).jpg",
+        "thumb": "GBR/prime-minister-andy-burnham-portrait-cropped-e0d939.webp",
+        "file": "GBR/prime-minister-andy-burnham-portrait-cropped-e0d939.webp",
+        "width": 240,
+        "height": 300,
+        "license": "OGL 3",
+        "licenseUrl": "http://www.nationalarchives.gov.uk/doc/open-government-licence/version/3",
+        "author": "Prime Minister's Office",
+        "source": "https://commons.wikimedia.org/wiki/File:Prime_Minister_Andy_Burnham_portrait_(cropped).jpg"
+      }
+    }
+  ],
+  "checked": "December 2026",
+  "sources": [
+    "https://www.royal.uk/the-role-of-the-monarchy",
+    "https://www.gov.uk/government/ministers/prime-minister"
+  ]
+}

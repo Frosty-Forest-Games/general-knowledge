@@ -1,0 +1,118 @@
+.system {
+  font-family: var(--font-serif);
+  font-size: 1.12rem;
+  margin-bottom: 6px;
+}
+
+.leader {
+  display: flex;
+  gap: 14px;
+  align-items: flex-start;
+  padding: 14px 0;
+  border-top: 1px solid var(--line);
+}
+
+.leader:first-of-type {
+  margin-top: 12px;
+}
+
+.photo {
+  flex: none;
+  width: 72px;
+  height: 90px;
+  padding: 0;
+  border: 0;
+  border-radius: 12px;
+  overflow: hidden;
+  background: color-mix(in srgb, var(--accent) 14%, var(--surface));
+  color: var(--accent);
+  font-weight: 600;
+  font-size: 1.1rem;
+  cursor: zoom-in;
+}
+
+.photo:disabled {
+  cursor: default;
+}
+
+.photo img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.text {
+  min-width: 0;
+}
+
+.text h3 {
+  margin: 2px 0 0;
+}
+
+.role {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px;
+  font-size: 0.82rem;
+  color: var(--text-muted);
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+
+.tag {
+  display: inline-block;
+  padding: 1px 8px;
+  border-radius: 999px;
+  background: color-mix(in srgb, var(--text) 7%, var(--surface));
+  color: var(--text-muted);
+  font-size: 0.74rem;
+  font-weight: 500;
+  letter-spacing: 0;
+  text-transform: none;
+  vertical-align: middle;
+}
+
+.main {
+  background: var(--accent);
+  color: var(--on-accent);
+}
+
+.ru,
+.since,
+.status {
+  color: var(--text-muted);
+  font-size: 0.9rem;
+}
+
+.power {
+  margin-top: 6px;
+}
+
+.territory {
+  padding: 12px 0;
+  border-top: 1px solid var(--line);
+}
+
+.territory:first-child {
+  border-top: 0;
+  padding-top: 0;
+}
+
+.territory h3 {
+  margin: 0;
+}
+
+.mapButton {
+  margin-top: 8px;
+  min-height: 42px;
+  padding: 0 16px;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  background: var(--surface);
+  color: var(--text);
+  font: inherit;
+  font-size: 0.9rem;
+  cursor: pointer;
+}

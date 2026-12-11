@@ -1,7 +1,7 @@
 // Checks every country file. Run: node scripts/validate-data.ts
 // Errors (✗) must be fixed; warnings (!) are worth a look.
 import { readFileSync, readdirSync, existsSync } from 'node:fs'
-import { Country, IndexEntry, FREE_LICENSES, PUBLIC_DOMAIN } from '../src/categories/countries/schema.ts'
+import { Country, Government, IndexEntry, FREE_LICENSES, PUBLIC_DOMAIN } from '../src/categories/countries/schema.ts'
 
 const DATA_DIR = new URL('../src/categories/countries/data/', import.meta.url)
 const MEDIA_DIR = new URL('../public/media/countries/', import.meta.url)
@@ -15,6 +15,20 @@ let warnings = 0
 const err = (iso: string, msg: string) => (errors++, console.log(`  ✗ ${iso}: ${msg}`))
 const warn = (iso: string, msg: string) => (warnings++, console.log(`  ! ${iso}: ${msg}`))
 const words = (s: string) => s.split(/\s+/).filter(Boolean).length
+
+// Media: downloaded, licensed, and public domain where required.
+function checkMedia(iso: string, m: any, where: string, mustBePD = false) {
+  if (!m) return
+  if (!m.file) return err(iso, `${where}: not downloaded yet — run node scripts/fetch-media.ts ${iso}`)
+  if (!existsSync(new URL(m.file, MEDIA_DIR))) err(iso, `${where}: file missing (${m.file})`)
+  if (m.commons === null) return // supplied by the owner for personal use
+  if (!m.license || !m.source) return err(iso, `${where}: no licence or source`)
+  if (/^https?:\/\//.test(m.author ?? '')) warn(iso, `${where}: author is a web address — write the real name by hand`)
+  else if ((m.author ?? '').length > 80 || /^(.+?)\s*\1$/.test(m.author ?? ''))
+    warn(iso, `${where}: author looks messy ("${(m.author ?? '').slice(0, 40)}…") — write the real name by hand`)
+  if (!FREE_LICENSES.test(m.license)) err(iso, `${where}: licence "${m.license}" is not a free licence`)
+  else if (mustBePD && !PUBLIC_DOMAIN.test(m.license)) err(iso, `${where}: must be public domain, is "${m.license}"`)
+}
 
 const countries = new Map<string, Country>()
 for (const f of files) {
@@ -104,19 +118,7 @@ for (const [iso, c] of countries) {
     }
   }
 
-  // Media: downloaded, licensed, and public domain where required.
-  const check = (m: any, where: string, mustBePD = false) => {
-    if (!m) return
-    if (!m.file) return err(iso, `${where}: not downloaded yet — run node scripts/fetch-media.ts ${iso}`)
-    if (!existsSync(new URL(m.file, MEDIA_DIR))) err(iso, `${where}: file missing (${m.file})`)
-    if (m.commons === null) return // supplied by the owner for personal use
-    if (!m.license || !m.source) return err(iso, `${where}: no licence or source`)
-    if (/^https?:\/\//.test(m.author ?? '')) warn(iso, `${where}: author is a web address — write the real name by hand`)
-    else if ((m.author ?? '').length > 80 || /^(.+?)\s*\1$/.test(m.author ?? ''))
-      warn(iso, `${where}: author looks messy ("${(m.author ?? '').slice(0, 40)}…") — write the real name by hand`)
-    if (!FREE_LICENSES.test(m.license)) err(iso, `${where}: licence "${m.license}" is not a free licence`)
-    else if (mustBePD && !PUBLIC_DOMAIN.test(m.license)) err(iso, `${where}: must be public domain, is "${m.license}"`)
-  }
+  const check = (m: any, where: string, mustBePD = false) => checkMedia(iso, m, where, mustBePD)
   check(c.coatOfArms.image, 'coat of arms')
   check(c.anthem.audio, 'anthem audio', true)
   c.currency.media.forEach((m, i) => check(m, `currency media ${i + 1}`))
@@ -135,6 +137,26 @@ for (const [iso, c] of countries) {
   for (const [k, item] of Object.entries({ highestPeak: n.highestPeak, longestRiver: n.longestRiver, largestLake: n.largestLake }))
     check(item?.image, `nature ${k}`)
   c.dishes.forEach((d) => check(d.image, `dish ${d.name}`))
+}
+
+// Government files: format, a known country, and freely licensed portraits.
+const GOV_DIR = new URL('gov/', DATA_DIR)
+let govs = 0
+for (const f of existsSync(GOV_DIR) ? readdirSync(GOV_DIR).filter((f) => /^[A-Z]{3}\.json$/.test(f)) : []) {
+  const iso = f.slice(0, 3)
+  const parsed = Government.safeParse(JSON.parse(readFileSync(new URL(f, GOV_DIR), 'utf8')))
+  if (!parsed.success) {
+    for (const issue of parsed.error.issues) err(iso, `gov: ${issue.path.join('.') || '(file)'} — ${issue.message}`)
+    continue
+  }
+  govs++
+  const g = parsed.data
+  if (g.iso3 !== iso || !known.has(iso)) err(iso, `gov: iso3 "${g.iso3}" doesn't match the file or isn't a known country`)
+  if (words(g.summary) > 80) warn(iso, `gov: summary is ${words(g.summary)} words (aim for 2–3 sentences)`)
+  for (const l of g.leaders) {
+    checkMedia(iso, l.portrait, `gov: ${l.name} portrait`)
+    if (l.native && !/\u0301/.test(l.native.simpleRu)) err(iso, `gov: ${l.name}: Russian phonetics need a stress mark`)
+  }
 }
 
 console.log(`\nChecked ${countries.size} of ${index.length} countries: ${errors} errors, ${warnings} warnings.`)

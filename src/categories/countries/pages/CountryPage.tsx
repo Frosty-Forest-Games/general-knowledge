@@ -17,6 +17,7 @@ import { Speak } from '../../../components/Speak'
 import { useViewer } from '../../../components/Viewer'
 import { PEOPLE } from './DetailSheet'
 import { CountryMap, useOpenMap } from './WorldMapPage'
+import { GovernmentSection, TerritoriesSection, territoriesOf } from './Government'
 import {
   alike,
   capitalTag,
@@ -45,6 +46,8 @@ interface Topic {
   label: string
   title: string | ((c: Country) => string)
   render: (c: Country, open: OpenDetail) => ReactNode
+  /** Only for some countries (Territories). */
+  show?: (c: Country) => boolean
 }
 
 export function CountryPage() {
@@ -245,7 +248,8 @@ function canSwipe(target: Element) {
 }
 
 function Topics({ country, mode, setMode }: { country: Country; mode: ViewMode; setMode: (m: ViewMode) => void }) {
-  const [active, setActive] = useState(TOPICS[0].id)
+  const topics = TOPICS.filter((t) => !t.show || t.show(country))
+  const [active, setActive] = useState(topics[0].id)
   const navigate = useNavigate()
   const openDetail: OpenDetail = (path) =>
     navigate(`/countries/country/${country.iso3}/${path}`, {
@@ -261,7 +265,7 @@ function Topics({ country, mode, setMode }: { country: Country; mode: ViewMode; 
     const io = new IntersectionObserver(
       (entries) => {
         for (const e of entries) visible.set((e.target as HTMLElement).dataset.topic!, e.isIntersecting)
-        const first = TOPICS.find((t) => visible.get(t.id))
+        const first = topics.find((t) => visible.get(t.id))
         if (first) setActive(first.id)
       },
       { rootMargin: '-140px 0px -55% 0px' },
@@ -292,7 +296,7 @@ function Topics({ country, mode, setMode }: { country: Country; mode: ViewMode; 
     }
   }
 
-  const shown = mode === 'scroll' ? TOPICS : TOPICS.filter((t) => t.id === active)
+  const shown = mode === 'scroll' ? topics : topics.filter((t) => t.id === active)
 
   return (
     <div className={styles.topics}>
@@ -305,7 +309,7 @@ function Topics({ country, mode, setMode }: { country: Country; mode: ViewMode; 
       </div>
 
       <div ref={barRef} className={styles.jumpBar} role="tablist" aria-label="Topics">
-        {TOPICS.map((t) => (
+        {topics.map((t) => (
           <button
             key={t.id}
             data-chip={t.id}
@@ -428,6 +432,13 @@ const TOPICS: Topic[] = [
     ),
   },
   {
+    id: 'territories',
+    label: 'Territories',
+    title: 'Territories',
+    show: (c) => territoriesOf(c.iso3).length > 0,
+    render: (c) => <TerritoriesSection iso3={c.iso3} />,
+  },
+  {
     id: 'history',
     label: 'History',
     title: 'Birth of the country',
@@ -444,6 +455,12 @@ const TOPICS: Topic[] = [
         <p className={styles.muted}>National day: {c.nationalDay}</p>
       </>
     ),
+  },
+  {
+    id: 'government',
+    label: 'Government',
+    title: 'Government',
+    render: (c) => <GovernmentSection iso3={c.iso3} />,
   },
   {
     id: 'symbols',

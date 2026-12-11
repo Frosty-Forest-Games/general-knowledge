@@ -28,7 +28,7 @@ export const REGIONS = [
 export const CONTINENTS = ['Europe', 'Asia', 'Africa', 'North America', 'South America', 'Oceania'] as const
 
 /** Licences we accept. Paintings, portraits of the dead and music must be public domain. */
-export const FREE_LICENSES = /^(Public domain|PD|CC0|No restrictions|FAL|Free Art|CC BY(-SA)? \d\.\d|CC BY(-SA)? \d\.\d [A-Za-z]+|CC BY(-SA)?)/i
+export const FREE_LICENSES = /^(Public domain|PD|CC0|No restrictions|FAL|Free Art|OGL|CC BY(-SA)? \d\.\d|CC BY(-SA)? \d\.\d [A-Za-z]+|CC BY(-SA)?)/i
 export const PUBLIC_DOMAIN = /^(Public domain|PD|CC0)/i
 
 /**
@@ -150,7 +150,10 @@ export const Country = z.object({
   areaKm2: z.number(),
   borders: z.array(z.string().length(3)),
   seaNeighbours: z.array(z.string().length(3)),
-  timeline: z.array(z.object({ date: z.string(), event: z.string() })).min(2).max(5),
+  timeline: z
+    .array(z.object({ date: z.string(), event: z.string() }))
+    .min(2)
+    .max(5),
   nationalDay: z.string(),
   flag: z.object({ meaning: z.string(), adopted: z.string().optional() }),
   coatOfArms: z.object({ meaning: z.string(), image: Media.nullable() }),
@@ -169,7 +172,10 @@ export const Country = z.object({
   callingCode: z.string(),
   tld: z.string(),
   drivingSide: z.enum(['left', 'right']),
-  exports: z.array(z.object({ item: z.string(), icon: z.string() })).min(3).max(5),
+  exports: z
+    .array(z.object({ item: z.string(), icon: z.string() }))
+    .min(3)
+    .max(5),
   economySummary: z.string(),
   religion: z.array(z.object({ name: z.string(), percent: z.number() })).min(1),
   religionYear: z.number(),
@@ -195,9 +201,7 @@ export const Country = z.object({
     contribution: z.string(),
   }),
   /** Map override so overseas territories don't wreck the zoom: [[west, south], [east, north]]. */
-  mapBounds: z
-    .tuple([z.tuple([z.number(), z.number()]), z.tuple([z.number(), z.number()])])
-    .optional(),
+  mapBounds: z.tuple([z.tuple([z.number(), z.number()]), z.tuple([z.number(), z.number()])]).optional(),
   /** Where facts came from, for the accuracy check. */
   sources: z.array(z.string()),
 })
@@ -227,3 +231,28 @@ export const IndexEntry = z.object({
   quiz: z.object({ coat: z.number(), cities: z.number(), portraits: z.number(), paintings: z.number(), wonders: z.number(), pins: z.number() }).optional(),
 })
 export type IndexEntry = z.infer<typeof IndexEntry>
+
+/**
+ * Government: one small file per country (data/gov/{ISO3}.json), kept apart from the country
+ * files so every country has it (short pages too) and office holders can be re-checked in one go.
+ */
+const Leader = z.object({
+  role: z.string(), // "King", "President", "Prime Minister"
+  name: z.string(),
+  ru: z.string(), // the name as it is written in Russian
+  native: Native.optional(), // the name in its own language, with phonetics (not for English names)
+  since: z.string(), // "September 2022"
+  headOf: z.enum(['state', 'government', 'both']).optional(),
+  main: z.boolean().optional(), // holds the most power
+  power: z.string(), // one or two short sentences: what the office really does
+  portrait: Media.nullable(),
+})
+export const Government = z.object({
+  iso3: z.string().length(3),
+  system: z.string(), // "Semi-presidential republic"
+  summary: z.string(), // 2–3 sentences: who really holds power
+  leaders: z.array(Leader).min(1).max(3),
+  checked: z.string(), // "December 2026": when the office holders were last checked
+  sources: z.array(z.string()).min(1),
+})
+export type Government = z.infer<typeof Government>

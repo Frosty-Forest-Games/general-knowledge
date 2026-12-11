@@ -1,0 +1,96 @@
+// Two country-page sections that work for every country, written or not:
+// Government (from data/gov/{ISO3}.json) and Territories (from src/maps/territories.ts).
+import { useEffect, useState } from 'react'
+import { loadGovernment, mediaUrl } from '../data'
+import type { Government } from '../schema'
+import { useViewer } from '../../../components/Viewer'
+import { TERRITORIES, type TerritoryKind } from '../../../maps/territories'
+import { entryOf } from '../lists'
+import { Credit, initials, NativeLine, toViewer } from './parts'
+import { useOpenMap } from './WorldMapPage'
+import page from './CountryPage.module.css'
+import styles from './Government.module.css'
+
+const HEAD_OF = { state: 'Head of state', government: 'Head of government', both: 'Head of state and government' }
+
+export function GovernmentSection({ iso3 }: { iso3: string }) {
+  const [g, setG] = useState<Government | null | undefined>(undefined)
+  const open = useViewer()
+  useEffect(() => {
+    setG(undefined)
+    loadGovernment(iso3).then(setG)
+  }, [iso3])
+  if (g === undefined) return null
+  if (!g) return <p className={page.muted}>Not written yet.</p>
+  return (
+    <>
+      <p className={styles.system}>{g.system}</p>
+      <p>{g.summary}</p>
+      {g.leaders.map((l) => (
+        <div key={l.name} className={styles.leader}>
+          <button
+            type="button"
+            className={styles.photo}
+            disabled={!l.portrait}
+            onClick={() => l.portrait && open(toViewer([l.portrait], `${l.role} ${l.name}`))}
+            aria-label={l.portrait ? `View the portrait of ${l.name}` : undefined}
+          >
+            {l.portrait ? <img src={mediaUrl(l.portrait)} alt="" loading="lazy" /> : <span>{initials(l.name)}</span>}
+          </button>
+          <div className={styles.text}>
+            <p className={styles.role}>
+              {l.role}
+              {l.headOf && <span className={styles.tag}>{HEAD_OF[l.headOf]}</span>}
+              {l.main && <span className={`${styles.tag} ${styles.main}`}>Holds most power</span>}
+            </p>
+            <h3>{l.name}</h3>
+            <p className={styles.ru}>{l.ru}</p>
+            {l.native && <NativeLine n={l.native} en={l.name} />}
+            <p className={styles.since}>Since {l.since}</p>
+            <p className={styles.power}>{l.power}</p>
+            <Credit m={l.portrait} label="Photo" />
+          </div>
+        </div>
+      ))}
+      <p className={page.muted}>Office holders as of {g.checked}.</p>
+    </>
+  )
+}
+
+const KIND_LABEL: Record<TerritoryKind, (owner: string) => string> = {
+  part: (o) => `Part of ${o}`,
+  dependency: () => 'Territory',
+  associated: () => 'Self-governing',
+  disputed: () => 'Disputed',
+}
+
+export const territoriesOf = (iso3: string) => TERRITORIES.filter((t) => t.owner === iso3 && t.kind !== 'disputed')
+
+export function TerritoriesSection({ iso3 }: { iso3: string }) {
+  const openMap = useOpenMap()
+  const list = territoriesOf(iso3)
+  const owner = entryOf(iso3)?.en ?? iso3
+  // Parts of the country first, then the lands that run their own affairs.
+  const order: TerritoryKind[] = ['part', 'associated', 'dependency']
+  return (
+    <>
+      {order.flatMap((k) =>
+        list
+          .filter((t) => t.kind === k)
+          .map((t) => (
+            <div key={t.en} className={styles.territory}>
+              <h3>
+                {t.en} <span className={styles.tag}>{KIND_LABEL[k](owner)}</span>
+              </h3>
+              <p className={styles.ru}>{t.ru}</p>
+              <p className={styles.status}>{t.status}</p>
+              {t.about && <p className={styles.power}>{t.about}</p>}
+            </div>
+          )),
+      )}
+      <button type="button" className={styles.mapButton} onClick={openMap}>
+        🗺 See them on the map
+      </button>
+    </>
+  )
+}
