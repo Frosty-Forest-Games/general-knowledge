@@ -140,6 +140,13 @@ const NatureItem = z.object({
 })
 
 export const Country = z.object({
+  /** "territory" is for later: overseas territories as full pages in the same format. */
+  type: z.enum(['country', 'territory']),
+  /** Territories only (unused for now): the owner country's code ("FRA"), a one-line legal status, and
+   *  the same kind the map uses for territory shades (src/maps/territories.ts TerritoryKind). */
+  parent: z.string().length(3).optional(),
+  status: z.string().optional(),
+  relationshipType: z.enum(['part', 'dependency', 'associated', 'disputed']).optional(),
   iso2: z.string().length(2),
   iso3: z.string().length(3),
   numericCode: z.string().length(3),

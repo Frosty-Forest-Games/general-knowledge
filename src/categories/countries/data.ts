@@ -8,6 +8,9 @@ const loaders = import.meta.glob<{ default: Country }>('./data/[A-Z][A-Z][A-Z].j
 
 const govLoaders = import.meta.glob<{ default: Government }>('./data/gov/[A-Z][A-Z][A-Z].json')
 
+/** Whether a government file exists (no loading needed). */
+export const hasGovernment = (iso3: string) => `./data/gov/${iso3.toUpperCase()}.json` in govLoaders
+
 /** The country's government and office holders, or null if not written yet. */
 export async function loadGovernment(iso3: string): Promise<Government | null> {
   const load = govLoaders[`./data/gov/${iso3.toUpperCase()}.json`]

@@ -54,9 +54,14 @@ for (const f of files) {
 
 for (const [iso, c] of countries) {
   if (c.iso3 !== iso) err(iso, `file name doesn't match iso3 "${c.iso3}"`)
+  if (c.parent && !known.has(c.parent)) err(iso, `parent "${c.parent}" is not a known country`)
+  if (c.type === 'country' && c.parent) err(iso, 'a country has no parent (only territories do)')
+  if (c.type === 'territory' && !c.parent) err(iso, 'a territory needs a parent country')
   const entry = index.find((e) => e.iso3 === iso)
-  if (!entry) err(iso, 'not in index.json')
-  else {
+  // Territories aren't among the 197, so they aren't in index.json.
+  if (!entry) {
+    if (c.type !== 'territory') err(iso, 'not in index.json')
+  } else {
     if (!entry.hasData) warn(iso, 'index.json says hasData: false — run node scripts/build-index.ts')
     if (entry.region !== c.region) err(iso, `region "${c.region}" differs from index.json "${entry.region}"`)
   }

@@ -6,7 +6,7 @@ You are writing the full data file for **one country** of a personal, non-commer
 
 1. `CLAUDE.md`: especially "Country data workflow" and "Owner's content rules" (they override the spec).
 2. `dev/General-Knowledge-App-Spec.md` sections 3 (the three layers of a country page), 4 (data format) and 10 (accuracy rules).
-3. `src/categories/countries/schema.ts`: the exact format. It is the single source of truth.
+3. `src/categories/countries/schema.ts`: the exact format. It is the single source of truth. Start the file with `"type": "country"`.
 4. `src/categories/countries/data/FIN.json` in full: the model to follow for depth, length and tone. `GEO.json` shows a non-Latin script; `JPN.json` shows several writing systems.
 5. The Finland, Georgia and Japan sections of `CONTENT-NOTES.md`: the kind of uncertainty worth noting.
 6. Your country's entries in `scripts/native-names.json` (own-language names, checked by hand) and `scripts/capitals.json` (capital(s) with Russian names). Stay consistent with them; if you believe one is wrong, say so in your report rather than editing those files.

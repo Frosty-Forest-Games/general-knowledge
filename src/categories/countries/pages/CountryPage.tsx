@@ -7,7 +7,7 @@ import { useEffect, useRef, useState, type ReactNode } from 'react'
 import { createPortal } from 'react-dom'
 import { Outlet, useNavigate, useParams, useSearchParams } from 'react-router'
 import { useSetting, useStoredList } from '../../../app/settings'
-import { loadCountry, loadOfficialName, mediaUrl } from '../data'
+import { hasGovernment, loadCountry, loadOfficialName, mediaUrl } from '../data'
 import { entryOf, randomCountry, stepFrom, type From } from '../lists'
 import type { Country, IndexEntry, OfficialName, Region } from '../schema'
 import { WorldMap } from '../../../maps/WorldMap'
@@ -74,14 +74,15 @@ export function CountryPage() {
   }
   const swipe = useSwipe(go)
 
+  // Territories (later) have a data file but aren't in the index of 197 countries.
   const entry = entryOf(iso3)
-  if (!entry) return <p>There is no country with the code {iso3}.</p>
   if (c === undefined) return <p className={styles.muted}>Loading…</p>
+  if (!entry && !c) return <p>There is no country with the code {iso3}.</p>
 
   return (
     <article {...swipe}>
-      {c ? <FullPage c={c} mode={mode} setMode={setMode} /> : <ShortPage e={entry} />}
-      <Pager iso3={iso3} from={from} go={go} />
+      {c ? <FullPage c={c} mode={mode} setMode={setMode} /> : <ShortPage e={entry!} />}
+      {entry && <Pager iso3={iso3} from={from} go={go} />}
       <CountryMap iso3={iso3} />
       {from === 'random' &&
         createPortal(
@@ -449,6 +450,7 @@ const TOPICS: Topic[] = [
     id: 'borders',
     label: 'Borders',
     title: 'Borders',
+    show: (c) => c.borders.length + c.seaNeighbours.length > 0,
     render: (c) => (
       <>
         <div className={styles.bordersMap}>
@@ -484,6 +486,7 @@ const TOPICS: Topic[] = [
     id: 'government',
     label: 'Government',
     title: 'Government',
+    show: (c) => hasGovernment(c.iso3),
     render: (c) => <GovernmentSection iso3={c.iso3} />,
   },
   {
@@ -648,35 +651,39 @@ const TOPICS: Topic[] = [
     id: 'culture',
     label: 'Culture',
     title: 'Culture & people to know',
+    show: (c) => Object.values(c.people).some((list) => list.length > 0),
     render: (c) =>
-      (['artists', 'writers', 'composers', 'directors', 'historical'] as const).map((kind) => (
-        <div key={kind}>
-          <h3 className={styles.group}>{PEOPLE[kind].many}</h3>
-          {c.people[kind].map((p, i) => (
-            <div key={p.name} className={styles.person}>
-              <Row
-                to={`${kind}/${i}`}
-                label={`Read about ${p.name}`}
-                thumb={mediaUrl(p.portrait, 'thumb')}
-                round
-                badge={p.portrait ? null : <span>{initials(p.name)}</span>}
-              >
-                <h3>
-                  {p.name} <span className={styles.years}>{p.years}</span>
-                </h3>
-                <NativeLine n={p.native} en={p.name} />
-                <p className={styles.knownFor}>{p.knownFor}</p>
-              </Row>
-              {kind === 'artists' && <Pictures media={p.media} look="strip" name={p.name} />}
-            </div>
-          ))}
-        </div>
-      )),
+      (['artists', 'writers', 'composers', 'directors', 'historical'] as const)
+        .filter((kind) => c.people[kind].length > 0)
+        .map((kind) => (
+          <div key={kind}>
+            <h3 className={styles.group}>{PEOPLE[kind].many}</h3>
+            {c.people[kind].map((p, i) => (
+              <div key={p.name} className={styles.person}>
+                <Row
+                  to={`${kind}/${i}`}
+                  label={`Read about ${p.name}`}
+                  thumb={mediaUrl(p.portrait, 'thumb')}
+                  round
+                  badge={p.portrait ? null : <span>{initials(p.name)}</span>}
+                >
+                  <h3>
+                    {p.name} <span className={styles.years}>{p.years}</span>
+                  </h3>
+                  <NativeLine n={p.native} en={p.name} />
+                  <p className={styles.knownFor}>{p.knownFor}</p>
+                </Row>
+                {kind === 'artists' && <Pictures media={p.media} look="strip" name={p.name} />}
+              </div>
+            ))}
+          </div>
+        )),
   },
   {
     id: 'wonders',
     label: 'Wonders',
     title: `10 wonders`,
+    show: (c) => c.wonders.length > 0,
     render: (c, open) => (
       <>
         <CountryOutline
