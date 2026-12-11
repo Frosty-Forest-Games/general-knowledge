@@ -319,6 +319,12 @@
   pointer-events: none;
 }
 
+/* Territories (French Guiana, Greenland): named like countries, but in italics. */
+.exTerr {
+  font-style: italic;
+  fill: var(--text-muted);
+}
+
 .exReset {
   position: absolute;
   right: calc(var(--safe-right) + 12px);

@@ -3,10 +3,11 @@
 // dots (with a 30px tap area) until they are big enough to tap. Detailed outlines are
 // used once zoomed in. The view is kept while the user visits a country page.
 import { useCallback, useEffect, useLayoutEffect, useMemo, useRef, useState } from 'react'
-import { geoPath } from 'd3-geo'
+import { geoCentroid, geoPath } from 'd3-geo'
 import { countryIndex } from '../categories/countries/data'
 import type { IndexEntry } from '../categories/countries/schema'
-import { getWorldProjection, loadAtlas, loadSmallShapes, mainPart, worldPaths, WORLD_H, WORLD_W, type Atlas, type Shape } from './geo'
+import { getWorldProjection, loadAtlas, loadSmallShapes, mainPart, polygonsOf, worldPaths, WORLD_H, WORLD_W, type Atlas, type Bounds, type Shape } from './geo'
+import { TERRITORIES, territoryByFeature, type Territory } from './territories'
 import styles from './maps.module.css'
 
 interface View {
@@ -19,7 +20,10 @@ export interface Picked {
   iso3?: string // undefined for land that isn't a country in our list (Greenland, Antarctica)
   name: string
   capital?: number // which of the country's capitals was tapped (most have one; South Africa has three)
+  territory?: Territory // a territory with its own name (French Guiana, Greenland), not a country
 }
+
+const inBox = ([lon, lat]: [number, number], [[w, s], [e, n]]: Bounds) => lon >= w && lon <= e && lat >= s && lat <= n
 
 interface Props {
   showNames: boolean
@@ -108,15 +112,42 @@ export function ExploreMap({ showNames, showCapitals, focus, picked, onPick, onA
     return { projection, path, info, smallPaths }
   }, [a110, a50, small])
 
+  // Territories with their own name: their shape (cut out of the owner's outline where it is
+  // part of it, as French Guiana is of France), where their label goes, and their size.
+  const terr = useMemo(() => {
+    if (!geo || !a50) return []
+    const out: { t: Territory; shape: Shape; anchor: [number, number]; size: number }[] = []
+    for (const t of TERRITORIES) {
+      let shape = t.feature ? a50.all.find((s) => s.properties?.name === t.feature) : undefined
+      const owner = t.box && t.owner ? a50.byIso.get(t.owner) : undefined
+      if (owner) {
+        const polys = polygonsOf(owner).filter((p) => inBox(geoCentroid(p), t.box!))
+        if (polys.length)
+          shape = { type: 'Feature', properties: { name: t.en }, geometry: { type: 'MultiPolygon', coordinates: polys.map((p) => p.coordinates) } }
+      }
+      if (!shape) continue
+      const main = mainPart(shape)
+      const [[x0, y0], [x1, y1]] = geo.path.bounds(main)
+      if (x1 - x0 > WORLD_W / 2) continue // wraps round the date line
+      out.push({ t, shape, anchor: geo.path.centroid(main) as [number, number], size: Math.max(x1 - x0, y1 - y0) })
+    }
+    return out.sort((a, b) => b.size - a.size)
+  }, [geo, a50])
+
   // ---- Drawing the current transform without React ----
   const placeAnchor = useCallback(() => {
+    if (picked?.territory) {
+      const a = terr.find((x) => x.t === picked.territory)?.anchor
+      const v = view.current
+      return onAnchor(a ? [a[0] * v.k + v.x, a[1] * v.k + v.y] : null)
+    }
     if (!picked?.iso3 || !geo) return onAnchor(null)
     const i = geo.info.get(picked.iso3)
     if (!i) return onAnchor(null)
     const [ax, ay] = picked.capital !== undefined ? (i.caps[picked.capital] ?? i.anchor) : i.anchor
     const v = view.current
     onAnchor([ax * v.k + v.x, ay * v.k + v.y])
-  }, [picked, geo, onAnchor])
+  }, [picked, geo, terr, onAnchor])
 
   const apply = useCallback(() => {
     const v = view.current
@@ -304,8 +335,18 @@ export function ExploreMap({ showNames, showCapitals, focus, picked, onPick, onA
     const cap = el?.getAttribute('data-cap')
     if (cap) return { iso3: cap, name: geo!.info.get(cap)!.entry.en, capital: Number(el!.getAttribute('data-cap-index')) }
     const iso = el?.getAttribute('data-iso')
-    if (iso && geo?.info.has(iso)) return { iso3: iso, name: geo.info.get(iso)!.entry.en }
+    if (iso && geo?.info.has(iso)) {
+      // A territory that is part of the country's outline (French Guiana in France)?
+      const r = boxRef.current!.getBoundingClientRect()
+      const v = view.current
+      const ll = geo.projection.invert?.([(cx - r.left - v.x) / v.k, (cy - r.top - v.y) / v.k])
+      const t = ll && TERRITORIES.find((t) => t.owner === iso && t.box && inBox(ll, t.box))
+      if (t) return { name: t.en, territory: t }
+      return { iso3: iso, name: geo.info.get(iso)!.entry.en }
+    }
     const other = el?.getAttribute('data-name')
+    const t = other ? territoryByFeature.get(other) : undefined
+    if (t) return { name: t.en, territory: t }
     if (other) return { name: other }
     return null
   }
@@ -332,27 +373,38 @@ export function ExploreMap({ showNames, showCapitals, focus, picked, onPick, onA
 
   const tiny = useMemo(() => (geo ? [...geo.info.values()].filter((i) => i.size * shown.k < TINY_PX) : []), [geo, shown.k])
 
+  // Names: countries first (largest first), then territories, wherever there is room.
+  // The picked country's territories come first (even with names off),
+  // so French Guiana isn't taken for France; zoomed out, ones that would overlap wait for room.
   const names = useMemo(() => {
-    if (!showNames || !geo || !size) return []
+    if (!geo || !size) return []
     const [cw, ch] = size
     const placed: [number, number, number, number][] = []
-    const out: { iso: string; text: string; x: number; y: number }[] = []
-    const list = [...geo.info.values()].sort((a, b) => b.size - a.size)
-    for (const i of list) {
-      const sx = i.anchor[0] * shown.k + shown.x
-      const sy = i.anchor[1] * shown.k + shown.y
-      if (sx < -50 || sy < -20 || sx > cw + 50 || sy > ch + 20) continue
-      const w = i.entry.en.length * 6.2 + 6
+    const out: { key: string; text: string; x: number; y: number; terr?: boolean }[] = []
+    const place = (key: string, text: string, [ax, ay]: [number, number], terr: boolean) => {
+      const sx = ax * shown.k + shown.x
+      const sy = ay * shown.k + shown.y
+      if (sx < -50 || sy < -20 || sx > cw + 50 || sy > ch + 20) return
+      const w = text.length * 6.2 + 6
       const box: [number, number, number, number] = [sx - w / 2, sy - 8, sx + w / 2, sy + 8]
-      if (placed.some((b) => b[0] < box[2] && box[0] < b[2] && b[1] < box[3] && box[1] < b[3])) continue
+      if (placed.some((b) => b[0] < box[2] && box[0] < b[2] && b[1] < box[3] && box[1] < b[3])) return
       placed.push(box)
-      out.push({ iso: i.entry.iso3, text: i.entry.en, x: i.anchor[0], y: i.anchor[1] })
+      out.push({ key, text, x: ax, y: ay, terr })
+    }
+    for (const x of terr) if (picked?.iso3 && x.t.owner === picked.iso3) place(x.t.en, x.t.en, x.anchor, true)
+    if (showNames) {
+      for (const i of [...geo.info.values()].sort((a, b) => b.size - a.size)) place(i.entry.iso3, i.entry.en, i.anchor, false)
+      for (const x of terr) if (x.size * shown.k >= 3 && !out.some((o) => o.key === x.t.en)) place(x.t.en, x.t.en, x.anchor, true)
     }
     return out
-  }, [showNames, geo, size, shown])
+  }, [showNames, geo, size, shown, terr, picked])
 
   const k = shown.k
-  const pickedShape = picked?.iso3 ? (small?.get(picked.iso3) ?? a50?.byIso.get(picked.iso3) ?? a110?.byIso.get(picked.iso3)) : null
+  const pickedShape = picked?.territory
+    ? terr.find((x) => x.t === picked.territory)?.shape
+    : picked?.iso3
+      ? (small?.get(picked.iso3) ?? a50?.byIso.get(picked.iso3) ?? a110?.byIso.get(picked.iso3))
+      : null
 
   return (
     <div
@@ -386,7 +438,15 @@ export function ExploreMap({ showNames, showCapitals, focus, picked, onPick, onA
               })}
             {/* Small countries missing from the coarse outlines. */}
             {geo && [...geo.smallPaths].map(([iso, d]) => (atlas?.byIso.has(iso) ? null : <path key={iso} d={d} className={styles.exLand} data-iso={iso} />))}
-            {pickedShape && <path d={geoPath(geo!.projection)(pickedShape) ?? ''} className={styles.exPicked} data-iso={picked!.iso3} />}
+            {pickedShape && (
+              <path
+                d={geoPath(geo!.projection)(pickedShape) ?? ''}
+                className={styles.exPicked}
+                // A tap on the highlighted territory picks it again.
+                data-iso={picked!.iso3 ?? (picked!.territory?.box ? picked!.territory.owner : undefined)}
+                data-name={picked!.territory?.feature}
+              />
+            )}
 
             {/* Capitals first, so a tiny country's dot (drawn on top) wins the tap. */}
             {showCapitals &&
@@ -410,7 +470,14 @@ export function ExploreMap({ showNames, showCapitals, focus, picked, onPick, onA
             ))}
 
             {names.map((n) => (
-              <text key={n.iso} x={n.x} y={n.y} fontSize={11 / k} strokeWidth={3 / k} className={styles.exName}>
+              <text
+                key={n.key}
+                x={n.x}
+                y={n.y}
+                fontSize={(n.terr ? 10 : 11) / k}
+                strokeWidth={3 / k}
+                className={`${styles.exName} ${n.terr ? styles.exTerr : ''}`}
+              >
                 {n.text}
               </text>
             ))}

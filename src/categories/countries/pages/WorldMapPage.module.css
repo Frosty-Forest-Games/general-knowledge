@@ -154,3 +154,9 @@
   color: var(--text-muted);
   font-weight: 400;
 }
+
+/* What a territory is ("Overseas region of France"). */
+.cardText .status {
+  margin-top: 2px;
+  line-height: 1.25;
+}

@@ -109,7 +109,31 @@ export function WorldMapPage({ start, onClose }: { start?: string; onClose?: () 
 
       {picked && (
         <div ref={cardRef} className={styles.card} style={{ visibility: 'hidden' }}>
-          {entry ? (
+          {picked.territory ? (
+            // A territory: its names, what it is, and a link to the country it belongs to.
+            (() => {
+              const t = picked.territory
+              const owner = t.owner ? entryOf(t.owner) : undefined
+              const text = (
+                <span className={styles.cardText}>
+                  <b>{t.en}</b>
+                  <small>{t.ru}</small>
+                  <small className={styles.status}>{t.status}</small>
+                </span>
+              )
+              return owner ? (
+                <Link to={`/countries/country/${owner.iso3}`} className={styles.cardLink} aria-label={`${t.en}: ${t.status}. Open ${owner.en}`}>
+                  <Flag iso2={owner.iso2} />
+                  {text}
+                  <span className={styles.chevron} aria-hidden>
+                    ›
+                  </span>
+                </Link>
+              ) : (
+                <div className={styles.cardLink}>{text}</div>
+              )
+            })()
+          ) : entry ? (
             <Link
               to={`/countries/country/${entry.iso3}`}
               className={styles.cardLink}
