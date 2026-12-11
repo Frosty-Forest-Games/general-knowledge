@@ -23,6 +23,10 @@ export interface Picked {
   territory?: Territory // a territory with its own name (French Guiana, Greenland), not a country
 }
 
+// A tapped territory keeps its country picked (the whole group stays coloured), except a
+// disputed one, which is picked alone.
+const territoryPick = (t: Territory): Picked => ({ iso3: t.kind === 'disputed' ? undefined : t.owner, name: t.en, territory: t })
+
 const inBox = ([lon, lat]: [number, number], [[w, s], [e, n]]: Bounds) => lon >= w && lon <= e && lat >= s && lat <= n
 
 interface Props {
@@ -332,6 +336,8 @@ export function ExploreMap({ showNames, showCapitals, focus, picked, onPick, onA
 
   const hit = (cx: number, cy: number): Picked | null => {
     const el = document.elementFromPoint(cx, cy) as SVGElement | null
+    const named = el?.getAttribute('data-terr') // a territory's name or dot
+    if (named && TERRITORIES[+named]) return territoryPick(TERRITORIES[+named])
     const cap = el?.getAttribute('data-cap')
     if (cap) return { iso3: cap, name: geo!.info.get(cap)!.entry.en, capital: Number(el!.getAttribute('data-cap-index')) }
     const iso = el?.getAttribute('data-iso')
@@ -341,12 +347,12 @@ export function ExploreMap({ showNames, showCapitals, focus, picked, onPick, onA
       const v = view.current
       const ll = geo.projection.invert?.([(cx - r.left - v.x) / v.k, (cy - r.top - v.y) / v.k])
       const t = ll && TERRITORIES.find((t) => t.owner === iso && t.box && inBox(ll, t.box))
-      if (t) return { name: t.en, territory: t }
+      if (t) return territoryPick(t)
       return { iso3: iso, name: geo.info.get(iso)!.entry.en }
     }
     const other = el?.getAttribute('data-name')
     const t = other ? territoryByFeature.get(other) : undefined
-    if (t) return { name: t.en, territory: t }
+    if (t) return territoryPick(t)
     if (other) return { name: other }
     return null
   }
@@ -391,20 +397,36 @@ export function ExploreMap({ showNames, showCapitals, focus, picked, onPick, onA
       placed.push(box)
       out.push({ key, text, x: ax, y: ay, terr })
     }
-    for (const x of terr) if (picked?.iso3 && x.t.owner === picked.iso3) place(x.t.en, x.t.en, x.anchor, true)
+    // A territory too small to see gets a dot, with its name just below it.
+    const below = (x: (typeof terr)[number]): [number, number] => (x.size * shown.k < TINY_PX ? [x.anchor[0], x.anchor[1] + 11 / shown.k] : x.anchor)
+    for (const x of terr) if (picked?.iso3 && x.t.owner === picked.iso3) place(x.t.en, x.t.en, below(x), true)
     if (showNames) {
       for (const i of [...geo.info.values()].sort((a, b) => b.size - a.size)) place(i.entry.iso3, i.entry.en, i.anchor, false)
-      for (const x of terr) if (x.size * shown.k >= 3 && !out.some((o) => o.key === x.t.en)) place(x.t.en, x.t.en, x.anchor, true)
+      for (const x of terr) if (x.size * shown.k >= 3 && !out.some((o) => o.key === x.t.en)) place(x.t.en, x.t.en, below(x), true)
     }
     return out
   }, [showNames, geo, size, shown, terr, picked])
 
   const k = shown.k
-  const pickedShape = picked?.territory
-    ? terr.find((x) => x.t === picked.territory)?.shape
-    : picked?.iso3
-      ? (small?.get(picked.iso3) ?? a50?.byIso.get(picked.iso3) ?? a110?.byIso.get(picked.iso3))
-      : null
+  // What is coloured: the picked country with all its lands, as one group. Its own regions
+  // (French Guiana) in full colour, lands that run their own affairs (New Caledonia,
+  // Greenland) in a lighter shade. A disputed place is coloured alone.
+  const highlight = useMemo(() => {
+    const out: { d: string; soft: boolean; iso?: string; name?: string }[] = []
+    if (!geo) return out
+    const iso = picked?.iso3
+    if (iso) {
+      const own = small?.get(iso) ?? a50?.byIso.get(iso) ?? a110?.byIso.get(iso)
+      if (own) out.push({ d: geo.path(own) ?? '', soft: false, iso })
+      for (const x of terr)
+        if (x.t.owner === iso && x.t.kind !== 'disputed' && (x.t.feature || x.t.kind !== 'part'))
+          out.push({ d: geo.path(x.shape) ?? '', soft: x.t.kind !== 'part', iso: x.t.box ? iso : undefined, name: x.t.feature })
+    } else if (picked?.territory) {
+      const x = terr.find((x) => x.t === picked.territory)
+      if (x) out.push({ d: geo.path(x.shape) ?? '', soft: false, name: x.t.feature })
+    }
+    return out
+  }, [geo, picked, terr, small, a50, a110])
 
   return (
     <div
@@ -438,15 +460,10 @@ export function ExploreMap({ showNames, showCapitals, focus, picked, onPick, onA
               })}
             {/* Small countries missing from the coarse outlines. */}
             {geo && [...geo.smallPaths].map(([iso, d]) => (atlas?.byIso.has(iso) ? null : <path key={iso} d={d} className={styles.exLand} data-iso={iso} />))}
-            {pickedShape && (
-              <path
-                d={geoPath(geo!.projection)(pickedShape) ?? ''}
-                className={styles.exPicked}
-                // A tap on the highlighted territory picks it again.
-                data-iso={picked!.iso3 ?? (picked!.territory?.box ? picked!.territory.owner : undefined)}
-                data-name={picked!.territory?.feature}
-              />
-            )}
+            {highlight.map((h, i) => (
+              // data-iso / data-name: a tap on a coloured land picks it as it would uncoloured.
+              <path key={`h${i}`} d={h.d} className={h.soft ? styles.exPickedSoft : styles.exPicked} data-iso={h.iso} data-name={h.name} />
+            ))}
 
             {/* Capitals first, so a tiny country's dot (drawn on top) wins the tap. */}
             {showCapitals &&
@@ -469,9 +486,23 @@ export function ExploreMap({ showNames, showCapitals, focus, picked, onPick, onA
               </g>
             ))}
 
+            {/* The picked country's territories too small to see: a dot in its colour. */}
+            {picked?.iso3 &&
+              terr
+                .filter((x) => x.t.owner === picked.iso3 && x.t.kind !== 'disputed' && x.size * k < TINY_PX)
+                .map((x) => (
+                  <g key={`t${x.t.en}`}>
+                    <circle cx={x.anchor[0]} cy={x.anchor[1]} r={3.2 / k} className={x.t.kind === 'part' ? styles.exDotOn : styles.exDotSoft} />
+                    <circle cx={x.anchor[0]} cy={x.anchor[1]} r={15 / k} className={styles.exHit} data-terr={TERRITORIES.indexOf(x.t)} />
+                  </g>
+                ))}
+
             {names.map((n) => (
               <text
                 key={n.key}
+                // A territory's name can be tapped, as small islands are hard to hit.
+                data-terr={n.terr ? TERRITORIES.findIndex((t) => t.en === n.key) : undefined}
+                style={n.terr ? { pointerEvents: 'auto', cursor: 'pointer' } : undefined}
                 x={n.x}
                 y={n.y}
                 fontSize={(n.terr ? 10 : 11) / k}

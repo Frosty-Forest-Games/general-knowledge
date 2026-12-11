@@ -15,7 +15,17 @@ export interface Territory {
   owner?: string
   feature?: string
   box?: Bounds
+  /** Filled in below. */
+  kind?: TerritoryKind
 }
+
+/**
+ * part: governed as a normal part of the country, however far away (French Guiana, Hawaii).
+ * dependency: belongs to it but runs its own affairs, with its own local government or laws.
+ * associated: almost a country, with its own constitution and government (Greenland, Cook Islands).
+ * disputed: not coloured with any country on the map, so the map takes no side.
+ */
+export type TerritoryKind = 'part' | 'dependency' | 'associated' | 'disputed'
 
 const FR_REGION = 'Overseas region of France'
 const FR_COLL = 'Overseas collectivity of France'
@@ -265,5 +275,11 @@ export const TERRITORIES: Territory[] = [
   },
   { en: 'Siachen Glacier', ru: 'Ледник Сиачен', status: 'Disputed: administered by India, claimed by Pakistan', feature: 'Siachen Glacier' },
 ]
+
+const ASSOCIATED = new Set(['Greenland', 'Faroe Islands', 'Aruba', 'Curaçao', 'Sint Maarten', 'Cook Islands', 'Niue'])
+const DISPUTED = new Set(['Western Sahara', 'Northern Cyprus', 'Somaliland', 'Siachen Glacier'])
+const PART = new Set(['Åland'])
+for (const t of TERRITORIES)
+  t.kind = DISPUTED.has(t.en) ? 'disputed' : ASSOCIATED.has(t.en) ? 'associated' : PART.has(t.en) || (t.box && t.en !== 'Tokelau') ? 'part' : 'dependency'
 
 export const territoryByFeature = new Map(TERRITORIES.filter((t) => t.feature).map((t) => [t.feature!, t]))

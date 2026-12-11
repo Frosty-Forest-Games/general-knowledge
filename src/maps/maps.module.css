@@ -283,6 +283,14 @@
   stroke-width: 0.6;
 }
 
+.exPickedSoft {
+  fill: color-mix(in srgb, var(--accent) 45%, var(--surface));
+  stroke: var(--accent);
+  stroke-width: 0.8;
+  vector-effect: non-scaling-stroke;
+  stroke-linejoin: round;
+}
+
 .exPicked {
   fill: var(--accent);
   stroke: var(--accent);
@@ -291,6 +299,13 @@
 
 .exDot {
   fill: color-mix(in srgb, var(--text) 35%, var(--surface));
+}
+
+.exDotSoft {
+  fill: color-mix(in srgb, var(--accent) 50%, var(--surface));
+  stroke: var(--accent);
+  stroke-width: 1;
+  vector-effect: non-scaling-stroke;
 }
 
 .exDotOn {

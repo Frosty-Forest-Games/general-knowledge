@@ -40,7 +40,7 @@ Finding pictures: Wikidata's main image (P18) for an item is usually a good, fre
 - `mainPart()` drops far-away territories automatically (French Guiana). Where that guesses wrong, set `mapBounds` in the country file. Known: the USA needs `mapBounds` to include Alaska and drop Hawaii.
 - World Map tab: `src/maps/ExploreMap.tsx` (own pan/zoom; 110m → 50m at 3× zoom; tiny countries get dots with a 30px tap area). Capitals for every country are in `scripts/capitals.json` (Wikidata), merged into `index.json` by `npm run data:index`.
 - Country page maps (`WorldMap`) open zoomed on the country's part of the world (World / Zoom in / Neighbours). ⤢ or a tap opens the World Map's `ExploreMap` full screen, centred on the country (`CountryMap` in `WorldMapPage.tsx`, a history step like the picture viewer).
-- Territories with their own name (French Guiana, Greenland, Hong Kong…; not among the 197) are listed in `src/maps/territories.ts` with Russian name, status and owner; the zoomable map names them (italic) and shows a card linking to the owner. Ones drawn inside the owner's outline are cut out by a lon/lat `box`.
+- Territories with their own name (French Guiana, Greenland, Hong Kong…; not among the 197) are listed in `src/maps/territories.ts` with Russian name, status and owner; the zoomable map names them (italic) and shows a card linking to the owner. Ones drawn inside the owner's outline are cut out by a lon/lat `box`. Kinds: part (coloured with the country), dependency / associated (lighter shade), disputed (never coloured with a country). Picking a country colours all its lands; tapping a territory keeps the group.
 - `#/dev/maps` (dev server only) shows awkward countries side by side for checking.
 
 ## Quiz Yourself (Phase 7)
