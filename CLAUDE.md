@@ -28,13 +28,14 @@ Finding pictures: Wikidata's main image (P18) for an item is usually a good, fre
 - Country page: `#/countries/country/{ISO3}`. Two layouts the owner can switch between (remembered on the device): one long page with a sticky jump bar, or tabs showing one topic at a time. This replaces the spec's accordion for layer 2.
 - Layer 3 ("read more") is a panel that slides over the country page (`DetailSheet.tsx`, a child route `…/{ISO3}/{city|artists|writers|composers|directors|historical|wonder}/{id}`), so Back returns to the same scroll spot and tab. Cities, people and wonders are short rows on the page; dishes and nature stay inline.
 - Full-screen picture viewer (`src/components/Viewer.tsx`): pinch/double-tap zoom, swipe, Back closes it (it adds a history step via router state).
+- Japanese kanji have several readings, so every Japanese `Native` gets `say` in kana (徳仁 → なるひと); speakers read `say` when present.
 - Speaker buttons use the browser's speech in the country's main language (`names.native[0].lang`); hidden when the device has no such voice (Georgian). A `Pronunciation.audioFile` recording takes priority.
 - Read: start screen `#/countries/read` (list, random, search), list `#/countries/read/list` (by region / A–Z). A country page's `?from=region|az|random` decides what swipe and Previous/Next do (`lists.ts`). Countries without a data file get a short page (flag, names, map). Favourites and other lists live in localStorage (`useStoredList`).
 - Anything `position: fixed` inside a page must be portalled to `document.body` (the page fade-in would otherwise trap it).
 - Flags: `flag-icons` 4x3 SVGs, kept as separate files (`?no-inline`) and precached.
 - Code style: `.prettierrc.json` (no semicolons, single quotes, 160 wide). Only format files you change.
 
-- Government: `data/gov/{ISO3}.json` (schema `Government`), separate from country files so every country can have it and office holders can be re-checked together; `checked` says when. Leader portraits are one 240×300 WebP (`data:media` handles gov files too). Territories section on the country page comes from `src/maps/territories.ts` (`about` per territory).
+- Government: `data/gov/{ISO3}.json` (schema `Government`), separate from country files so every country can have it and office holders can be re-checked together; `checked` says when. Leader portraits are one 240×300 WebP (`data:media` handles gov files too). `npm run data:gov-prefill -- out.json` gives a Wikidata starting list (always re-check office holders on the web). Territories section on the country page comes from `src/maps/territories.ts` (`about` per territory).
 
 ## Maps (src/maps/)
 

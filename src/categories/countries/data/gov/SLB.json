@@ -1,0 +1,59 @@
+{
+  "iso3": "SLB",
+  "system": "Constitutional monarchy with a parliamentary democracy",
+  "summary": "King Charles III is head of state, represented by the Governor-General. The Prime Minister, elected by Parliament, holds real power. Governments rely on shifting coalitions, and Matthew Wale replaced Jeremiah Manele after a no-confidence vote in May 2026.",
+  "leaders": [
+    {
+      "role": "King",
+      "name": "Charles III",
+      "ru": "Карл III",
+      "since": "September 2022",
+      "headOf": "state",
+      "power": "Head of state, shared with the UK and 14 other countries. Represented locally by the Governor-General, he acts on the advice of ministers.",
+      "portrait": {
+        "commons": "File:King Charles III (July 2023).jpg",
+        "thumb": "SLB/king-charles-iii-july-2023-7c95fd.webp",
+        "file": "SLB/king-charles-iii-july-2023-7c95fd.webp",
+        "width": 240,
+        "height": 300,
+        "license": "Public domain",
+        "author": "White House",
+        "source": "https://commons.wikimedia.org/wiki/File:King_Charles_III_(July_2023).jpg"
+      }
+    },
+    {
+      "role": "Prime Minister",
+      "name": "Matthew Wale",
+      "ru": "Мэттью Уэйл",
+      "since": "May 2026",
+      "headOf": "government",
+      "main": true,
+      "power": "Head of government. Elected by Parliament 26 votes to 22. A no-confidence motion against him was filed in August 2026 and later withdrawn.",
+      "portrait": {
+        "commons": "File:Matthew Wale in 2026 (cropped).jpg",
+        "thumb": "SLB/matthew-wale-in-2026-cropped-0d33c2.webp",
+        "file": "SLB/matthew-wale-in-2026-cropped-0d33c2.webp",
+        "width": 240,
+        "height": 300,
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+        "author": "Cabinet Public Relations Office of the Cabinet Secretariat",
+        "source": "https://commons.wikimedia.org/wiki/File:Matthew_Wale_in_2026_(cropped).jpg"
+      }
+    },
+    {
+      "role": "Governor-General",
+      "name": "David Tiva Kapu",
+      "ru": "Дэвид Тива Капу",
+      "since": "July 2024",
+      "headOf": "state",
+      "power": "Represents the King and carries out ceremonial duties, including appointing the Prime Minister the parliament supports.",
+      "portrait": null
+    }
+  ],
+  "checked": "December 2026",
+  "sources": [
+    "https://nit.com.au/15-05-2026/24297/solomon-islands-parliament-elects-new-prime-minister",
+    "https://rfa.org/english/pacific/2026/09/08/no-confidence-withdrawn-solomon-islands/"
+  ]
+}

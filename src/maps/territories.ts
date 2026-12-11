@@ -286,6 +286,10 @@ export const TERRITORIES: Territory[] = [
   { en: 'Siachen Glacier', ru: 'Ледник Сиачен', status: 'Disputed: administered by India, claimed by Pakistan', feature: 'Siachen Glacier' },
 
   // Too small for the map's outlines: listed on the country page only.
+  { en: 'Ceuta', ru: 'Сеута', status: 'Autonomous city of Spain', owner: 'ESP', at: [-5.32, 35.89] },
+  { en: 'Melilla', ru: 'Мелилья', status: 'Autonomous city of Spain', owner: 'ESP', at: [-2.94, 35.29] },
+  { en: 'Jan Mayen', ru: 'Ян-Майен', status: 'Arctic island, part of Norway', owner: 'NOR', at: [-8.5, 71] },
+  { en: 'Bouvet Island', ru: 'Остров Буве', status: 'Dependency of Norway', owner: 'NOR', at: [3.4, -54.43] },
   { en: 'Gibraltar', ru: 'Гибралтар', status: 'British overseas territory, claimed by Spain', owner: 'GBR', at: [-5.35, 36.14] },
   { en: 'Akrotiri and Dhekelia', ru: 'Акротири и Декелия', status: 'British military base areas on Cyprus', owner: 'GBR', at: [33.3, 34.75] },
   {
@@ -340,6 +344,52 @@ const ABOUT: Record<string, string> = {
   'Pitcairn Islands': 'Pacific islands settled in 1790 by the mutineers of HMS Bounty; only a few dozen people live there, with a small island council.',
   'Chagos Islands':
     'Indian Ocean islands with the US–UK military base on Diego Garcia. The islanders were removed in 1967–73. In 2025 the UK agreed to hand sovereignty to Mauritius while keeping the base on a long lease.',
+  Svalbard:
+    'Arctic islands, fully part of Norway. Under the 1920 Svalbard Treaty, citizens of the signing countries may live and work there on equal terms, and the islands are demilitarised.',
+  'Jan Mayen': 'A volcanic Arctic island, part of Norway; only the staff of a weather and radio station live there.',
+  'Bouvet Island': 'An uninhabited, ice-covered island in the South Atlantic, one of the most remote on Earth; a Norwegian dependency.',
+  Aruba:
+    'A Caribbean island that is a self-governing country within the Kingdom of the Netherlands, with its own parliament, government and currency; the Kingdom handles defence and foreign affairs.',
+  Curaçao:
+    'A Caribbean island that is a self-governing country within the Kingdom of the Netherlands, with its own parliament, government and currency; the Kingdom handles defence and foreign affairs.',
+  'Sint Maarten': 'The southern half of a Caribbean island shared with French Saint Martin; a self-governing country within the Kingdom of the Netherlands.',
+  Bonaire: 'A Caribbean island governed as a special municipality of the Netherlands since 2010; it uses the US dollar.',
+  Saba: 'A small Caribbean island governed as a special municipality of the Netherlands since 2010; it uses the US dollar.',
+  'Sint Eustatius': 'A small Caribbean island governed as a special municipality of the Netherlands since 2010; it uses the US dollar.',
+  Greenland:
+    "The world's largest island. Its own parliament and government run almost everything except defence and foreign policy, and under its 2009 self-government law it may choose independence. Not in the EU.",
+  'Faroe Islands':
+    'North Atlantic islands with their own parliament and government, which run most affairs; Denmark handles defence and foreign policy. Not in the EU.',
+  Åland:
+    'Swedish-speaking islands between Finland and Sweden, with their own parliament and government; demilitarised under international agreements. In the EU, but outside its tax area.',
+  'Canary Islands':
+    "Atlantic islands off north-west Africa: one of Spain's 17 autonomous communities, with their own parliament and government; part of the EU.",
+  Ceuta: "A Spanish city on the north coast of Africa, bordering Morocco, which claims it. One of Spain's two autonomous cities; part of the EU.",
+  Melilla: "A Spanish city on the north coast of Africa, bordering Morocco, which claims it. One of Spain's two autonomous cities; part of the EU.",
+  Azores: 'Mid-Atlantic islands: an autonomous region of Portugal with its own parliament and government; part of the EU.',
+  Madeira: 'Atlantic islands off Morocco: an autonomous region of Portugal with its own parliament and government; part of the EU.',
+  Hawaii: 'Pacific islands that became the 50th US state in 1959; an independent kingdom until 1893.',
+  'Puerto Rico':
+    'A Caribbean island with its own constitution, governor and legislature. Its people are US citizens but cannot vote for president and have no voting member of Congress.',
+  'U.S. Virgin Islands':
+    'Caribbean islands bought from Denmark in 1917; residents are US citizens with their own elected governor, but cannot vote for president.',
+  Guam: 'A Pacific island with major US military bases; residents are US citizens with their own elected governor, but cannot vote for president.',
+  'Northern Mariana Islands': 'Pacific islands in a commonwealth with the United States; residents are US citizens with their own governor and legislature.',
+  'American Samoa':
+    'South Pacific islands with their own governor; people born there are US nationals but not US citizens, and traditional chiefs keep an important role.',
+  'Easter Island': 'A remote Pacific island famous for its moai statues; part of Chile, with a special status.',
+  Tokelau:
+    'Three small Pacific atolls governed by New Zealand, with their own council. In 2006 and 2007 votes on self-government narrowly failed to reach the two-thirds needed.',
+  'Cook Islands':
+    'Pacific islands with their own constitution, parliament and government, in free association with New Zealand: their people are New Zealand citizens, and they run their own foreign relations.',
+  Niue: 'One of the largest coral islands in the world, self-governing in free association with New Zealand; most Niueans live in New Zealand, whose citizenship they hold.',
+  'Norfolk Island':
+    'A Pacific island first settled as a British penal colony. Its own parliament was abolished in 2015, and it is now governed directly by Australia.',
+  'Christmas and Cocos Islands': 'Two small groups of Indian Ocean islands governed directly by Australia, each with a local council.',
+  'Heard and McDonald Islands': 'Uninhabited sub-Antarctic volcanic islands, a UNESCO World Heritage Site.',
+  'Hong Kong':
+    "A British colony until 1997, now part of China under 'one country, two systems', with its own laws, currency and border. Beijing has tightened its control since a national security law in 2020.",
+  Macao: "A Portuguese colony until 1999, now part of China under 'one country, two systems', with its own laws and currency; known for its casinos.",
   Gibraltar: `A rocky peninsula at the southern tip of Spain, British since 1713 and claimed by Spain. ${BOT}`,
   'Akrotiri and Dhekelia': 'Two British military bases on Cyprus, kept when Cyprus became independent in 1960. Run by the military; they use the euro.',
 }
@@ -347,7 +397,7 @@ for (const t of TERRITORIES) t.about = ABOUT[t.en]
 
 const ASSOCIATED = new Set(['Greenland', 'Faroe Islands', 'Aruba', 'Curaçao', 'Sint Maarten', 'Cook Islands', 'Niue'])
 const DISPUTED = new Set(['Western Sahara', 'Northern Cyprus', 'Somaliland', 'Siachen Glacier'])
-const PART = new Set(['Åland'])
+const PART = new Set(['Åland', 'Ceuta', 'Melilla', 'Jan Mayen'])
 for (const t of TERRITORIES)
   t.kind = DISPUTED.has(t.en) ? 'disputed' : ASSOCIATED.has(t.en) ? 'associated' : PART.has(t.en) || (t.box && t.en !== 'Tokelau') ? 'part' : 'dependency'
 

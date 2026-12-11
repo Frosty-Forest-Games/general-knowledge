@@ -28,7 +28,8 @@ export const REGIONS = [
 export const CONTINENTS = ['Europe', 'Asia', 'Africa', 'North America', 'South America', 'Oceania'] as const
 
 /** Licences we accept. Paintings, portraits of the dead and music must be public domain. */
-export const FREE_LICENSES = /^(Public domain|PD|CC0|No restrictions|FAL|Free Art|OGL|CC BY(-SA)? \d\.\d|CC BY(-SA)? \d\.\d [A-Za-z]+|CC BY(-SA)?)/i
+export const FREE_LICENSES =
+  /^(Public domain|PD|CC0|No restrictions|FAL|Free Art|OGL|GODL|European Parliament|Attribution$|CC BY(-SA)? \d\.\d|CC BY(-SA)? \d\.\d [A-Za-z]+|CC BY(-SA)?)/i
 export const PUBLIC_DOMAIN = /^(Public domain|PD|CC0)/i
 
 /**
@@ -71,6 +72,8 @@ const Pronunciation = z.object({
 export const Native = z.object({
   text: z.string(), // in its own script: "Suomenlinna", "თბილისი", "東京"
   latin: z.string().optional(), // transliteration, only for non-Latin scripts
+  /** What the speaker reads aloud when `text` is ambiguous: kana for Japanese kanji (徳仁 → なるひと). */
+  say: z.string().optional(),
   simpleEn: z.string(), // stressed syllable in CAPS: "SWOH-men-lin-nah"
   simpleRu: z.string(), // stress marked with an acute accent: "СУ́О-мен-лин-на"
 })

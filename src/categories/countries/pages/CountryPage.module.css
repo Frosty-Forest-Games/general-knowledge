@@ -839,3 +839,8 @@ figcaption {
 .person .strip figcaption {
   display: none;
 }
+
+/* Section headings on a short page (no topic bar). */
+.shortHeading {
+  margin: 28px 0 10px;
+}

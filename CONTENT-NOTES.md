@@ -548,6 +548,197 @@ Things worth a second look, collected after each batch (spec section 10).
 - **Pictures:** 54 pictures plus the anthem; 3.9 MB in all. The two banknotes (10 and 50 francs, current series) are the Swiss National Bank's official images and carry a large "SPECIMEN" overprint; there are no clean free images of the current notes. Sophie Taeuber-Arp's portrait (c. 1903) shows her seated in a room, so she looks small in a round crop; no better free portrait was found. Ernest Bloch's portrait (1924, Los Angeles Times archive at UCLA) is CC BY 4.0 rather than public domain. William Tell's "portrait" is Hodler's painting of him (1897). Zwingli's is Hans Asper's posthumous portrait (1531). The Dada Head photo (Taeuber-Arp) is a CC BY 3.0 photo of a public-domain sculpture. The Dufourspitze photo is taken from the Liskamm, with the summit on the left. The Rhine photo shows the Ruinaulta gorge; the Abbey of St Gall is shown by the Baroque library hall. Three first choices (Basel, Chapel Bridge, St Gall) were under the Free Art License, which the validator does not accept, and were replaced.
 - **Map:** no far-away territories; no `mapBounds` needed. The German exclave Büsingen and the Italian exclave Campione d'Italia lie inside or next to Swiss territory but belong to their own countries.
 
+## Government (data/gov, checked December 2026)
+- **Re-check in January 2027 (in the middle of a change on 11 Dec 2026):** Spain (new government after the 29 Nov election), Serbia (presidential election due; new government after the October election), New Zealand (coalition talks after the 7 Nov election), Dominica (election 16 Dec), Indonesia (MPR vote on a new vice president, 11 Dec), Gambia and Cape Verde (December re-elections, provisional), Israel (Eisenkot government sworn in 10 Dec), Venezuela (acting president since January; nothing newer than April found), Belgium (De Wever offered to resign in November), São Tomé and Príncipe (court challenge to the PM's reappointment).
+- **Lead's own checks** (web search, 11 Dec 2026): UK Burnham; Paraguay Alliana; Hungary Magyar/Baka; Ukraine Koretskyi; Romania Niculescu; Russia, China, Qatar, Bahrain, UAE, USA, Brunei unchanged; Israel Eisenkot; Iran Mojtaba Khamenei; Morocco El Mansouri; Iraq Amedi/al-Zaidi; Norway King Haakon VIII (Harald V died 28 Aug 2026); Bangladesh Alamgir/Tarique Rahman; Vietnam To Lam/Le Minh Hung; Benin Wadagni; Senegal Lo.
+- **Portraits:** GODL-India and European Parliament licences are accepted (Commons hosts only free files). Russian spellings and phonetics of many leaders' names were written by Sonnet helpers without a native check; the doubtful ones are listed per batch below.
+
+### africa-west-central
+
+- BEN: Romuald Wadagni sworn in 24 May 2026 (replaced Patrice Talon). No prime minister; Wikidata still listed Talon.
+- BFA: Wikidata's PM (Tambèla) was dismissed in December 2024; Jean Emmanuel Ouédraogo is PM (some sources call him "interim"). Russian "Ибрагим Траоре" used instead of Wikidata's "Ибраим".
+- CPV: PAICV won May 2026 election; Francisco Carvalho PM since June 2026. Neves re-elected 15 Nov 2026 (provisional results; inauguration date not found, "since" kept at November 2021).
+- GMB: Barrow re-elected 5 Dec 2026 (provisional results, controversial third term).
+- GHA: Wikidata's head of government (Akufo-Addo) is out of date; Mahama is head of both.
+- GIN: Doumbouya "since September 2021" (coup); elected December 2025. Russian name for Bah Oury unsure ("Амаду Ури Ба" from Wikidata).
+- GNB: Military took power Nov 2025. Name spelling varies (Horta Inta-A / N'Tam / Na Man); Russian "Орта Инта-А" is my transliteration. Elections postponed to Nov 2028 (AP, late Nov 2026). No portrait found for Inta-A (Commons category empty).
+- CIV: Mambé reappointed Jan 2026; Vice President Koné and Vice PM Téné Birahima Ouattara not listed (3-leader limit).
+- MLI: Wikidata's PM start (2022) was wrong; Abdoulaye Maïga PM since November 2024. Defence minister Sadio Camara reportedly killed April 2026; Goïta took defence in May 2026. Not independently verified beyond news reports.
+- MRT: PM Moctar Ould Djay resigned and was reappointed 9 Oct 2026.
+- NER: Wikidata's Russian "Омар Чиани" is wrong; used "Абдурахман Тчиани". English spelling Tiani vs Tchiani varies. Zeine portrait is from Oct 2024.
+- SEN: Faye sacked Sonko 22 May 2026; PM Ahmadou Al Aminou Lo. Portrait of Lo dates from 2020 (only one found). Russian spelling unsure. Searches ran only to early June 2026 for this; later changes not checked.
+- SLE: Wikidata's "head of government" David Sengeh is the Chief Minister (coordinator), not a PM; left out.
+- TGO: Wikidata shows Savi de Tové as state and Gnassingbé as government, which matches; Gnassingbé marked as main. Savi de Tové portrait is CC BY-SA 3.0 de and shows him in 2020-era consulate setting; check visually.
+- AGO: Vice President Esperança da Costa mentioned in summary only.
+- CMR: No new government named since Biya's October 2025 re-election (as of Oct 2026 reports); Ngute still PM. Vice president office created but unfilled.
+- CAF: Wikidata listed Bozizé as a second head of state (wrong); removed.
+- TCD: Halina's start date uncertain (I used May 2025 from memory; a December 2025 article shows a reappointment). No portrait found.
+- COD: Suminwa's latest confirmation is November 2026. No portrait found. Russian "Жюдит Суминва Тулука" unsure.
+- GNQ: Osa Nsue Nsua start "August 2024" from Wikidata; unconfirmed month. VP Teodorin not listed.
+- GAB: Immongault portrait is from Kremlin.ru (CC BY 4.0, Oct 2026). Russian "Эрман Иммонго" unsure.
+- COG: Sassou Nguesso re-elected 15 March 2026; Makosso reappointed April 2026.
+- STP: Américo Ramos' reappointment (12 Nov 2026) was challenged in the Constitutional Court; outcome not found. No portrait for Ramos (not looked up).
+- Phonetic respellings (simpleEn/simpleRu) are my own and worth a native-ear check, especially for Gabonese, Congolese and Chadian names.
+
+### asia-south-se
+
+- General: Wikidata was out of date for many. Fresh searches in Dec 2026 changed Bangladesh (new PM and President), Nepal (PM Balendra Shah, not Dahal), Thailand (PM Anutin, not Phumtham/Paetongtarn), Myanmar (Min Aung Hlaing is now President), Vietnam (new PM Le Minh Hung; To Lam is also President), Laos (PM Saleumxay Kommasith since Oct 2026), Indonesia (Vice President vacant).
+- BRN: NO fresh search was possible (search budget ran out). Sultan Hassanal Bolkiah as Sultan and PM comes from memory/Wikidata; the source URL (pmo.gov.bn) was not opened. Please recheck.
+- IND: search confirmed Modi (PM, Dec 2026) and VP Radhakrishnan; President Murmu only confirmed from a Feb 2026 item. Modi's "third term from June 2024" is from memory.
+- IDN: Vice President Gibran resigned 12 Nov 2026; MPR vote on a successor (Amran Sulaiman or Sugiono) was scheduled for 11 Dec 2026, result not found. Summary mentions this; update once known.
+- AFG: Hasan Akhund is called "acting" by CIA listings; Wikipedia says made permanent Aug 2025. Text hedges. Hibatullah has no free portrait (null).
+- PAK: real weight of army chief Asim Munir (Chief of Defence Forces since Dec 2025) noted only in the summary, not as a leader.
+- MMR: only one leader listed; the opposition NUG disputes the government. Wording kept neutral.
+- LAO: PM Sonexay Siphandone was re-elected in March 2026, then replaced by Saleumxay in Oct 2026 (Sonexay became Assembly President). Russian "Салумсай Коммасит" is a guess; Thongloun "since March 2021" is as President.
+- KHM: Hun Sen (Senate President, very influential) mentioned only in the summary. Hun Manet "August 2023".
+- BTN: King's accession date given as December 2006 (coronation 2008). No free portrait (Wikidata one is GODL-India): null.
+- Portraits set to null because licence is not free (GODL-India): IND Murmu and Modi, LKA Dissanayake, KHM Sihamoni, BTN King; none found for Hibatullah.
+- SGP: Tharman's picture is a .tif file; check data:media handles it.
+- Russian spellings to double-check: Ибрагим Искандар (MYS king), Анутин Чарнвиракул, Ле Минь Хынг, Тарман Шанмугаратнам, Балендра Шах, Мирза Фахрул Ислам Аламгир (not in Wikidata).
+- Phonetic stress marks and native-script names were written by me without a native check (Dzongkha, Sinhala, Khmer, Lao, Thai, Burmese spellings especially).
+- Portraits: Balendra Shah uses a 2024 picture (CC BY 3.0, as mayor); Anutin picture is PD, 2026, but may be a crop from a summit photo: check by eye.
+
+### caribbean-camerica
+
+- Haiti: the Transitional Presidential Council ended on 7 Feb 2026 and PM Fils-Aimé holds executive power alone (Al Jazeera, others). No president found; I could not find news later than the cabinet reshuffle, so check again before release.
+- Nicaragua: Ortega and Murillo are co-presidents since the 2025 reform; `main` left off on purpose. One outlet (Rio Times) reports a Sept 2026 change moving the election to Nov 2028; unconfirmed, not included.
+- Cuba: no sign of change in Díaz-Canel or Marrero up to Oct 2026 news. Díaz-Canel's party role (First Secretary since 2021) is from my own knowledge.
+- Wikidata start dates were wrong for Grenada (Mitchell is June 2022) and St Kitts and Nevis (Drew is August 2022); corrected. Missing dates filled from my own knowledge (Browne, Holness, Skerrit, Briceño).
+- Portraits: Bostic's picture is from 2021 (CC BY 3.0), older than ideal. Murillo's is a 2025 crop (CC BY 4.0). Jamaica and others use Wikidata's file as given; licences were not rechecked except those two.
+- Russian spellings I am less sure of: Бостик, Мурильо, Фис-Эме, Тзалам not used. Check Росарио Мурильо and Джеффри Бостик.
+
+- Second pass: every country now has a web search. All office holders confirmed. Changes: Saint Vincent's Governor-General is now Stanley John (since Jan 2026, replacing Susan Dougan); added the Antigua (Apr 2026), Grenada (Nov 2026) and Saint Vincent election context; Dominica notes the 16 Dec 2026 general election (re-check right after); El Salvador notes the lifted term limits and Feb 2027 candidacy.
+- Saint Kitts and Nevis: a Sept 2026 report says PM Drew went to an overseas medical institution; no later update found, so check whether he is back at work. Not mentioned in the file.
+- Governor-Generals still in office per searches: Williams (ATG), Tzalam (BLZ), La Grenade (GRD), Allen (JAM, mostly 2025-early 2026 sources), Liburd (KNA, March 2026), John (VCT). The Bahamas' Cynthia Pratt and Saint Lucia's Errol Charles were from the first pass (Charles confirmed Dec 2025); Pratt not re-checked.
+- Costa Rica: outgoing president Chaves is Fernández's minister of the Presidency and of Finance; not mentioned in the file.
+
+### eafrica-samerica
+
+All 26 countries done. VEN: still only confirmed to April 2026 (acting president Delcy Rodriguez); a second search found nothing newer, so re-check. DJI: PM Abdoulkader Kamil Mohamed reconfirmed by decree of 14 May 2026 and active in July 2026.
+
+- SOM: President's mandate ended May 2026; Supreme Court ruled the extension unlawful in November 2026. PM Hamza Abdi Barre confirmed only to mid-2026.
+- SSD: Kiir dissolved the unity government 22 Sept 2026; elections set for 22 Dec 2026, may slip. Latest news found is from late October.
+- MDG: Randrianirina took power October 2025 (called a coup by critics). Russian "Рандрианирина" and "Раджаонаризон" and their phonetics are my own guesses; the PM's portrait is CC BY-SA.
+- PRY: Peña removed/resigned 5-6 Nov 2026 (sources differ: resignation vs impeachment); Alliana sworn in 6 Nov. Wikidata still lists Peña as PM-like entry.
+- PER: Prime Minister Luis Galarreta; no portrait found (null). Russian spelling "Галарета" is my own.
+- COL: portrait is a candidate photo (CC0), not an official one.
+- BOL: Vice President Edmand Lara is openly opposed to President Paz and in November 2026 called himself acting president while Paz was abroad. Only Paz is listed.
+- MUS: Wikidata is out of date (lists Jugnauth); PM is Navin Ramgoolam. No free portrait (Ramgoolam and Gokhool images are GODL-India), so null. Russian "Дхарам Гокхул" unchecked.
+- RWA: Russian spelling "Жюстен Нсенгиюмва" is my own (no Wikidata name).
+- BDI: Wikidata lists Ndirakobuca as PM; it is Nestor Ntahontuye since August 2025. No portrait found (null).
+- TZA: PM Mwigulu Nchemba, no portrait found (null). Newest report seen is September 2026.
+- UGA: Nabbanja kept as PM in May 2026 cabinet.
+- GUY: Wikidata wrongly names Hugo Chavez as head of government; PM is Mark Phillips.
+- BRA: Lula won the 26 Oct 2026 run-off; new term starts 5 Jan 2027. His opponent contests the result.
+- SUR: Vice President Gregory Rusland is mentioned in the text only.
+- ETH: President Taye Atske Selassie confirmed from one source (October 2026).
+- KEN, SYC, ETH, UGA, RWA, BDI, TZA phonetics are my own; please spot-check.
+
+- ARG: latest dated report found is June 2026 (Milei in office). Portrait file is a photo cropped from one with Mattarella; check it shows Milei alone.
+- ECU: Noboa took leave 12-27 Nov 2026 (VP Pinto acted); back in office. COM: Azali's succession (son) is disputed in reports; not mentioned in the text. ERI/CHL/URY phonetics are my own.
+
+### europe-east-asia
+
+- RUS and CHN: the web-search limit ran out before I could search them. Office holders (Putin/Mishustin, Xi/Li Qiang) come from the starting list (Wikidata, with 2026 Commons pictures) and my own knowledge; `sources` for them are Wikidata pages only. Please re-check with a fresh search.
+- HUN: Sulyok was removed in July 2026 and András Baka elected on 11 Aug 2026 (took office 19 Aug); Fidesz boycotted the vote and does not recognise the removal. Wording is neutral. Magyar portrait: none free found (Commons category has no photos), so initials.
+- BGR: Radev resigned the presidency in January 2026, Iotova took over, Radev became PM on 8 May 2026.
+- ROU: no leader marked `main` (power genuinely shared between President and PM).
+- UKR: Zelenskyy marked `main`; elections postponed under martial law.
+- KAZ: new constitution (March 2026 referendum, in force 1 July 2026) created a Vice President; Karin appointed 31 Aug 2026. Karin portrait: none found. Sources gave inconsistent vote counts, not used.
+- TKM: Gurbanguly Berdimuhamedow listed as second leader (Halk Maslahaty chair, "National Leader") though his real powers are unclear; "since March 2022" for the chair is from an official release dated 2022. No portrait found for him.
+- TJK: Rahmon "since November 1994" is the date he became President (he led the state from 1992); not re-verified by search.
+- PRK: official English title for Kim ("President of State Affairs" vs "Chairman of the State Affairs Commission") varies between sources; no free portrait showing him alone was checked, so initials. Choe Ryong-hae (Presidium of the Supreme People's Assembly) not listed.
+- KGZ: system written "Presidential republic" although Wikidata says parliamentary; practice and the constitution favour the President. Kasymaliev still PM per an October 2026 news item.
+- MDA: Russian "Василе Тофан" is my spelling (Wikidata has "Тофан, Василий"); unsure which Russian media prefer.
+- UZB: Wikidata wrongly lists Mirziyoyev as head of government; PM is Abdulla Aripov (Oripov in Uzbek). "since December 2016" for both is approximate.
+- CZE: the latest source seen is from March 2026; Babiš government assumed still in office. SVK latest source June 2026, POL November 2026, BLR mid-2026.
+- Missing portraits (initials): HUN Magyar, POL Nawrocki, KAZ Karin, TKM Gurbanguly, PRK Kim Jong Un.
+- TWN: written as "Taiwan" with neutral wording; no mention of status disputes in the text.
+- Russian phonetics are my best stress placement; worth a native check for Mongolian, Kazakh, Tajik and Chinese names.
+
+### europe-nw
+
+- Web-search budget ran out before USA, Mexico and Canada could each get their own search. USA (Trump) was NOT freshly checked (relies on Wikidata); Mexico and Canada were confirmed only by a Nov 2026 APEC article (Carney and Sheinbaum meeting) and the Governor General by installation news. Sources for USA is a generic whitehouse.gov URL, not opened. Please re-check USA.
+- Norway: King Harald V died 28 Aug 2026; Haakon VIII is king (Russian spelling Хокон VIII assumed, like Хокон VII).
+- Latvia: Kulbergs' first cabinet approved 28 May 2026; confirmed again 17 Nov 2026 after the Oct election (one OSW source says 18 May for the first vote; ignored).
+- Sweden: Kristersson re-elected PM by Riksdag on 30 Nov 2026 after the Sept election; "since October 2022" kept (continuous tenure). 
+- Denmark: Frederiksen's third government formed June 2026 after the March election.
+- Belgium: De Wever offered resignation 2 Nov 2026; King declined 6 Nov and asked him to resume budget talks (report due 16 Nov). Outcome after that not found; he is shown as PM.
+- Estonia: Madise became president 12 Oct 2026; Michal's coalition lost its majority in Aug 2026 (minority government). Russian: Мадисе (Wikidata had Мадизе).
+- Luxembourg: Frieden portrait null (Wikidata photo is licensed "European Parliament", not free). Guillaume V Russian: Гийом V (Wikidata had Вильгельм V; unsure).
+- Netherlands: Jetten portrait null (EP licence not free).
+- Liechtenstein: Hans-Adam II is formally head of state, but Hereditary Prince Alois acts for him since 2004; Alois portrait null (none found). Haas Russian: Хаас (Wikidata Хас).
+- Switzerland: collective Federal Council; listed President Parmelin and Vice President Cassis, no `main`. Other five members not listed (max 3).
+- Canada: Governor General Louise Arbour installed 8 June 2026 (replaced Mary Simon).
+- Iceland, Ireland: Russian spellings (Халла Томасдоттир, Криструн Фростадоуттир, Михал Мартин) are from Wikidata/guesses; unsure.
+- Monaco: Mirmand Russian spelling is my own (no Wikidata value).
+- Mexico: Sheinbaum shown as `both` (president is head of state and government).
+- Finland, Iceland, Ireland, Austria, Germany, Monaco: no December 2026 items found; latest confirmations are Oct-Nov 2026 (Finland, Ireland), Aug 2026 (Iceland), Mar 2026 (Austria), Apr 2026 (Germany), 2026 (Monaco).
+
+### europe-south
+
+Method note: every country except SRB and ESP (left to the lead) now has a fresh web search or opened page. Searches for CYP, MKD, AZE, HRV, MNE, GEO, ITA, GRC, AND, VAT found no December 2026 report that contradicts the file, but also few December items; they confirm only that no change was reported up to mid/late 2026. Greece has a 4 Dec 2026 article naming both office holders.
+
+- SRB: Vučić resigned 27 Sep 2026; Student List won the Oct election; Speaker Aleksandar Čupić (elected 19 Nov) is acting president; presidential election 27 Dec 2026. Macut is shown as PM because no new government is confirmed yet; the Student List named a PM candidate on 9 Dec (reported only by Wikipedia, surname Gašić). Whether Macut is formally "caretaker" is unconfirmed. Recheck after 27 Dec.
+- ESP: election 29 Nov 2026 won by PP; Sánchez acting PM; Cortes meets 23 Dec; investiture likely January. Recheck soon.
+- XKX: Osmani's term ended April 2026; Justina Shiroka Pula elected 7 Oct 2026 (81 votes). Kurti: sources conflict on the date of his latest government (Feb 2026 vs 13 Sep 2026 after a June snap vote); "September 2026" used. Portrait of Kurti not found (null).
+- BIH: new Presidency took office Nov 2026 (Bećirović, Cvijanović as chair, Filipović). Start dates "November 2022" for the first two are from memory of their first terms. Filipović portrait not found (null). Krišto (Chairwoman of the Council of Ministers) only in the summary.
+- SMR: Captains Regent Giovagnoli and Casali from 1 Oct 2026 (official Reggenza page). No free portraits checked (null).
+- MLT: President's portrait null (Wikidata licence "European Parliament" is not on the free list).
+- AND: Serrano Pentinat start corrected to May 2025 (Wikipedia: since 31 May 2025); a DFAT page still showed his predecessor in some listings.
+- GEO: summary mentions Ivanishvili holds no state office; wording kept neutral. Start dates from Wikidata.
+- GRC: Mitsotakis start set to July 2019 (Wikidata said June 2019; he was sworn in in July). AZE: Asadov start set to October 2019 (Wikidata said 2018).
+- VAT: Pope Leo XIV has no native entry (English name). Petrini's role wording ("Franciscan sister") is from memory.
+- Russian spellings to double-check: Юстина Широка-Пула, Дарияна Филипович, Джерардо Джованьоли, Уильям Казали, Ильхам Алиев (draft used patronymic forms), Яков Милатович.
+- Portraits are the starting list's files, not re-checked for licence or content except Kosovo's Pula (PD, checked). Čupić's file is dated 2026-12 per the list.
+- The brief lists 19 countries but names 20 codes; all 20 were written.
+- GEO: the President's legitimacy is disputed by the opposition and the European Parliament (Zourabichvili says she remains legitimate); the file only says the 2024 election is disputed.
+- HRV: Milanović first took office February 2020 (one Wikipedia table says 2021); kept 2020.
+
+### mideast-nafrica
+
+- Web search budget ran out before BHR, OMN, QAT, ARE could be searched. Their office holders come from Wikidata only (no recent change expected, but not re-checked); their `sources` are Wikidata pages. Please re-check these four.
+- ISR: Gadi Eisenkot won the Knesset confidence vote on 10 Dec 2026 (58-50, minority coalition), replacing Netanyahu. Very new; may change.
+- IRN: Mojtaba Khamenei chosen March 2026 after Ali Khamenei's death; reports say he has not appeared in public, only written statements. Power of the IRGC stated only lightly.
+- IRQ: Wikidata was out of date. President Nizar Amidi since April 2026 (not 2022); PM Ali al-Zaidi since May 2026 (confirmed by Al Jazeera). Cabinet was only partly filled in May.
+- MAR: PM Fatima Ezzahra El Mansouri appointed 29 Sept 2026; I did not confirm when her full cabinet was approved.
+- LBN: parliamentary election (May 2026) reportedly postponed two years; one search result suggested a new Salam cabinet in May 2026, unconfirmed. Salam is still PM per 7 Dec 2026 report.
+- KWT: PM is Ahmad Abdullah Al-Ahmad Al-Sabah (since May 2024, per Kuwait Times Dec 2026); Wikidata's Sabah Al-Khalid is outdated. Some Amiri Diwan items name an "Acting PM" (Fahad Yousef), probably a stand-in while the PM is away. Emir photo is from 2023 (CC BY 3.0); no portrait for the PM.
+- SAU: no source from December 2026; King Salman last confirmed in office 30 Sept 2026. MBS has no portrait (none found).
+- SYR: no Prime Minister post found; al-Sharaa heads government. Wikidata lists none.
+- PSE: Abbas reported recovering from a head injury (Dec 2026). Hussein al-Sheikh is Vice President (sources disagree on start date); mentioned in the summary only.
+- YEM: PM Shaya al-Zindani since January 2026 (Wikidata still had bin Braik). No portrait: only a two-person photo was found. PLC size "eight-member" is from memory; Aidarous al-Zubaidi was reported removed from it in 2026, so the number may now be seven.
+- LBY: Reports of a US-backed plan to replace Menfi with Saddam Haftar are unconfirmed; the Tripoli summit dispute is unresolved. Text stays neutral.
+- SDN: Wikidata still listed Hamdok as PM; PM is Kamil Idris (since May 2025). Idris portrait is tiny (172x206). Burhan "since April 2019" is the Sovereignty Council start; his chairmanship was re-formed after the October 2021 coup.
+- TUR: Cevdet Yılmaz has no portrait (not looked up). Russian spelling "Реджеп Тайип Эрдоган" is the usual form; Wikidata had "Таййип".
+- Russian spellings I am unsure of: Sifi Ghrieb (Сифи Гриеб), Sarra Zaafrani Zenzri (Сара Заафрани Занзри), Kamil Idris (Камиль Идрис), Shaya al-Zindani (Шая аз-Зиндани), Ali al-Zaidi (Али аз-Зайди).
+- Portrait files taken from the starting list without a licence re-check: all except those I looked up (Zaidi, Idris, Kuwait emir). OMN's licence is "OGL-om 1.0"; JOR's is OGL 3. Lebanon's Aoun photo is a crop from a meeting, check it shows him alone.
+
+### oceania-safrica
+
+All 23 countries were searched fresh in December 2026. The web-search budget ran out before a second South Africa search, so ZAF rests on the Presidency website only.
+
+- ZAF: Ramaphosa confirmed only by thepresidency.gov.za (undated); no 2026 news found. Deputy President not checked (not listed).
+- NZL: election held 7 Nov 2026 with no clear winner; National-led bloc one seat short, talks with the Opportunity Party. Luxon is still PM; no new government found by 27 Nov. Re-check.
+- SLB: Manele lost a no-confidence vote on 7 May 2026; Matthew Wale PM since 15 May. A motion against Wale (filed 29 Aug) was withdrawn in September. Governor-General Sir David Tiva Kapu (July 2024) is from memory, not searched; verify.
+- TUV: new Governor-General Temukisa Auina Penehuro Hauma sworn in 30 Sept 2026 (one source, PINA). Russian spelling of her name is a guess. No portrait.
+- WSM: PM is La'auli Leuatea Schmidt since Sept 2025 (Wikidata still showed Fiame/Tuilaepa). Russian spelling "Лаули Леуатеа Шмидт" is unsure. Head of state Va'aletoa's term (5 years from 2017, renewed 2022) ends around mid-2027.
+- FJI: President is Naiqama Lalabalavu (since Nov 2024), Wikidata had Katonivere. Rabuka's draft photo was GODL-India (not free); used a Japanese Cabinet Secretariat photo (CC BY 4.0, file "(cropped 2)") that I did not view: check it shows Rabuka alone.
+- NRU: country reportedly renamed itself "Naoero" in Aug 2026 (news reports); the app still uses Nauru. Adeang "since October 2023" (re-elected Oct 2025). Wikidata's head-of-government list was a mess.
+- VUT: a search snippet mentioned Sato Kilman elected PM, undated, probably old; official 2026 releases show Jotham Napat. Vurobaravu portrait is a crop from a ceremony picture: check it is him alone.
+- SWZ: Wikidata name "Edeupa Yerimin" is wrong; PM is Russell Mmiso Dlamini.
+- LSO: one undated July 2026 item hinted at a new PM-to-be; later (Oct-Nov 2026) sources show Matekane still PM. Low risk but unconfirmed.
+- MWI: Mutharika (since Oct 2025); Chakwera is no longer president. Portrait is a 2014 photo.
+- ZMB: Hichilema sworn in for a second term on 1 Sept 2026 after a disputed election; "since August 2021" is his first start.
+- ZWE: July 2026 law extends Mnangagwa's term to 2030; opposition says a referendum is needed. Summary states both neutrally.
+- TON: King holds notable real powers; no one marked `main`.
+- PNG: Governor-General Bob Dadae "since February 2017" (reappointed 2023); not re-verified for December.
+- NAM: Wikidata listed Ngurare as head of government without a Russian name; Russian spelling of Ngurare is a guess. President's portrait is GODL-India (not free), so none. A Dec 2026 caption still shows Ngurare as PM.
+- MOZ: PM Levy has no portrait found (none free in the draft list).
+- Governor-General portraits not found/not looked up: AUS (Mostyn), NZL (Kiro), PNG (Dadae), SLB (Kapu), TUV (Hauma): initials shown.
+- KIR: a Wikipedia page mentioned the Vice President's death (unverified); not used.
+- Phonetics for Pacific and African names (Fijian, Samoan, Tongan, Tswana, Sesotho, Swazi, Chewa, Oshiwambo) are approximate.
+
 ## Capitals (all countries, `scripts/capitals.json`)
 
 Positions and Russian names come from Wikidata (capital, P36). Owner's rule: when a country has several capitals, the app shows **all of them**, each with its role, in the order below (the first is the one usually given as "the capital"). The World Map draws a dot for each one.

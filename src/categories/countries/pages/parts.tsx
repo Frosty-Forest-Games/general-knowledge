@@ -80,7 +80,7 @@ export function NativeLine({ n, en }: { n: Native; en: string }) {
       {!same && showLatin && <span className={styles.muted}> ({n.latin})</span>}
       {!same && ' · '}
       <Sounds n={n} />
-      <Speak text={n.text} lang={lang} />
+      <Speak text={n.say ?? n.text} lang={lang} />
     </p>
   )
 }
@@ -90,7 +90,7 @@ export function Phonetics({ n }: { n: Native }) {
   return (
     <p className={styles.native}>
       <Sounds n={n} />
-      <Speak text={n.text} lang={lang} />
+      <Speak text={n.say ?? n.text} lang={lang} />
     </p>
   )
 }

@@ -27,6 +27,7 @@
       "native": {
         "text": "東京",
         "latin": "Tōkyō",
+        "say": "とうきょう",
         "simpleEn": "TOH-kyoh",
         "simpleRu": "ТО́-кё"
       },
@@ -58,6 +59,7 @@
       "native": {
         "text": "横浜",
         "latin": "Yokohama",
+        "say": "よこはま",
         "simpleEn": "yoh-koh-HAH-mah",
         "simpleRu": "ё-ко-ХА́-ма"
       },
@@ -87,6 +89,7 @@
       "native": {
         "text": "大阪",
         "latin": "Ōsaka",
+        "say": "おおさか",
         "simpleEn": "OH-sah-kah",
         "simpleRu": "О́-са-ка"
       },
@@ -116,6 +119,7 @@
       "native": {
         "text": "名古屋",
         "latin": "Nagoya",
+        "say": "なごや",
         "simpleEn": "nah-GOH-yah",
         "simpleRu": "на-ГО́-я"
       },
@@ -199,6 +203,7 @@
     "native": {
       "text": "君が代",
       "latin": "Kimigayo",
+      "say": "きみがよ",
       "simpleEn": "kee-MEE-gah-yoh",
       "simpleRu": "ки-МИ́-га-ё"
     },
@@ -219,6 +224,7 @@
     "native": {
       "text": "円",
       "latin": "en",
+      "say": "えん",
       "simpleEn": "EN",
       "simpleRu": "Э́Н"
     },
@@ -294,6 +300,7 @@
       "native": {
         "text": "富士山",
         "latin": "Fujisan",
+        "say": "ふじさん",
         "simpleEn": "FOO-jee-sahn",
         "simpleRu": "ФУ́-дзи-сан"
       },
@@ -316,6 +323,7 @@
       "native": {
         "text": "信濃川",
         "latin": "Shinano-gawa",
+        "say": "しなのがわ",
         "simpleEn": "shee-NAH-noh-gah-wah",
         "simpleRu": "ши-НА́-но-га-ва"
       },
@@ -338,6 +346,7 @@
       "native": {
         "text": "琵琶湖",
         "latin": "Biwako",
+        "say": "びわこ",
         "simpleEn": "bee-WAH-koh",
         "simpleRu": "би-ВА́-ко"
       },
@@ -363,6 +372,7 @@
         "name": "Katsushika Hokusai",
         "native": {
           "text": "葛飾北斎",
+          "say": "かつしか ほくさい",
           "simpleEn": "kah-TSOO-shee-kah HOH-koo-sigh",
           "simpleRu": "ка-ЦУ́-ши-ка ХО́-ку-сай"
         },
@@ -448,6 +458,7 @@
         "name": "Utagawa Hiroshige",
         "native": {
           "text": "歌川広重",
+          "say": "うたがわ ひろしげ",
           "simpleEn": "oo-TAH-gah-wah hee-ROH-shee-geh",
           "simpleRu": "у-ТА́-га-ва хи-РО́-ши-гэ"
         },
@@ -533,6 +544,7 @@
         "name": "Uemura Shōen",
         "native": {
           "text": "上村松園",
+          "say": "うえむら しょうえん",
           "simpleEn": "oo-EH-moo-rah SHOH-en",
           "simpleRu": "у-Э́-му-ра СЁ́-эн"
         },
@@ -618,6 +630,7 @@
         "name": "Murasaki Shikibu",
         "native": {
           "text": "紫式部",
+          "say": "むらさき しきぶ",
           "simpleEn": "moo-RAH-sah-kee SHEE-kee-boo",
           "simpleRu": "му-РА́-са-ки ШИ́-ки-бу"
         },
@@ -650,6 +663,7 @@
         "name": "Matsuo Bashō",
         "native": {
           "text": "松尾芭蕉",
+          "say": "まつお ばしょう",
           "simpleEn": "mah-TSOO-oh BAH-shoh",
           "simpleRu": "ма-ЦУ́-о БА́-сё"
         },
@@ -686,6 +700,7 @@
         "name": "Haruki Murakami",
         "native": {
           "text": "村上春樹",
+          "say": "むらかみ はるき",
           "simpleEn": "moo-rah-KAH-mee hah-ROO-kee",
           "simpleRu": "му-ра-КА́-ми ха-РУ́-ки"
         },
@@ -728,6 +743,7 @@
         "name": "Tōru Takemitsu",
         "native": {
           "text": "武満徹",
+          "say": "たけみつ とおる",
           "simpleEn": "tah-keh-MEE-tsoo TOH-roo",
           "simpleRu": "та-кэ-МИ́-цу ТО́-ру"
         },
@@ -764,6 +780,7 @@
         "name": "Ryuichi Sakamoto",
         "native": {
           "text": "坂本龍一",
+          "say": "さかもと りゅういち",
           "simpleEn": "sah-KAH-moh-toh RYOO-ee-chee",
           "simpleRu": "са-КА́-мо-то РЮ́-и-чи"
         },
@@ -801,6 +818,7 @@
         "name": "Joe Hisaishi",
         "native": {
           "text": "久石譲",
+          "say": "ひさいし じょう",
           "simpleEn": "hee-sah-EE-shee JOH",
           "simpleRu": "хи-са-И́-ши ДЗЁ́"
         },
@@ -845,6 +863,7 @@
         "native": {
           "text": "聖徳太子",
           "latin": "Shōtoku Taishi",
+          "say": "しょうとく たいし",
           "simpleEn": "SHOH-toh-koo TIGH-shee",
           "simpleRu": "СЁ́-то-ку ТА́Й-ши"
         },
@@ -868,6 +887,7 @@
         "name": "Tokugawa Ieyasu",
         "native": {
           "text": "徳川家康",
+          "say": "とくがわ いえやす",
           "simpleEn": "toh-KOO-gah-wah ee-eh-YAH-soo",
           "simpleRu": "то-КУ́-га-ва и-э-Я́-су"
         },
@@ -892,6 +912,7 @@
         "native": {
           "text": "明治天皇",
           "latin": "Meiji Tennō",
+          "say": "めいじ てんのう",
           "simpleEn": "MAY-jee TEN-noh",
           "simpleRu": "МЭ́Й-дзи ТЭ́Н-но"
         },
@@ -917,6 +938,7 @@
         "name": "Akira Kurosawa",
         "native": {
           "text": "黒澤明",
+          "say": "くろさわ あきら",
           "simpleEn": "koo-ROH-sah-wah ah-KEE-rah",
           "simpleRu": "ку-РО́-са-ва а-КИ́-ра"
         },
@@ -957,6 +979,7 @@
         "name": "Yasujirō Ozu",
         "native": {
           "text": "小津安二郎",
+          "say": "おづ やすじろう",
           "simpleEn": "OH-zoo yah-soo-JEE-roh",
           "simpleRu": "О́-дзу я-су-ДЗИ́-ро"
         },
@@ -997,6 +1020,7 @@
         "name": "Hayao Miyazaki",
         "native": {
           "text": "宮崎駿",
+          "say": "みやざき はやお",
           "simpleEn": "mee-YAH-zah-kee hah-YAH-oh",
           "simpleRu": "ми-Я́-дза-ки ха-Я́-о"
         },
@@ -1043,6 +1067,7 @@
       "native": {
         "text": "富士山",
         "latin": "Fujisan",
+        "say": "ふじさん",
         "simpleEn": "FOO-jee-sahn",
         "simpleRu": "ФУ́-дзи-сан"
       },
@@ -1079,6 +1104,7 @@
       "native": {
         "text": "伏見稲荷大社",
         "latin": "Fushimi Inari Taisha",
+        "say": "ふしみ いなり たいしゃ",
         "simpleEn": "foo-SHEE-mee ee-NAH-ree TIGH-shah",
         "simpleRu": "фу-ШИ́-ми и-НА́-ри ТА́Й-ша"
       },
@@ -1115,6 +1141,7 @@
       "native": {
         "text": "金閣寺",
         "latin": "Kinkakuji",
+        "say": "きんかくじ",
         "simpleEn": "keen-KAH-koo-jee",
         "simpleRu": "кин-КА́-ку-дзи"
       },
@@ -1151,6 +1178,7 @@
       "native": {
         "text": "姫路城",
         "latin": "Himeji-jō",
+        "say": "ひめじじょう",
         "simpleEn": "hee-MEH-jee-joh",
         "simpleRu": "хи-МЭ́-дзи-дзё"
       },
@@ -1187,6 +1215,7 @@
       "native": {
         "text": "厳島神社",
         "latin": "Itsukushima-jinja",
+        "say": "いつくしま じんじゃ",
         "simpleEn": "ee-tsoo-koo-SHEE-mah JEEN-jah",
         "simpleRu": "и-цу-ку-ШИ́-ма ДЖИ́Н-джа"
       },
@@ -1223,6 +1252,7 @@
       "native": {
         "text": "東大寺",
         "latin": "Tōdaiji",
+        "say": "とうだいじ",
         "simpleEn": "TOH-dye-jee",
         "simpleRu": "ТО́-дай-дзи"
       },
@@ -1259,6 +1289,7 @@
       "native": {
         "text": "原爆ドーム",
         "latin": "Genbaku Dōmu",
+        "say": "げんばく ドーム",
         "simpleEn": "gen-BAH-koo DOH-moo",
         "simpleRu": "гэм-БА́-ку ДО́-му"
       },
@@ -1295,6 +1326,7 @@
       "native": {
         "text": "白川郷",
         "latin": "Shirakawa-gō",
+        "say": "しらかわごう",
         "simpleEn": "shee-RAH-kah-wah-goh",
         "simpleRu": "ши-РА́-ка-ва-го"
       },
@@ -1331,6 +1363,7 @@
       "native": {
         "text": "日光東照宮",
         "latin": "Nikkō Tōshōgū",
+        "say": "にっこう とうしょうぐう",
         "simpleEn": "NEEK-koh TOH-shoh-goo",
         "simpleRu": "НИ́К-ко ТО́-сё-гу"
       },
@@ -1367,6 +1400,7 @@
       "native": {
         "text": "屋久島",
         "latin": "Yakushima",
+        "say": "やくしま",
         "simpleEn": "yah-KOO-shee-mah",
         "simpleRu": "я-КУ́-ши-ма"
       },
@@ -1404,6 +1438,7 @@
       "native": {
         "text": "寿司",
         "latin": "sushi",
+        "say": "すし",
         "simpleEn": "SOO-shee",
         "simpleRu": "СУ́-ши"
       },
@@ -1446,6 +1481,7 @@
       "native": {
         "text": "天ぷら",
         "latin": "tenpura",
+        "say": "てんぷら",
         "simpleEn": "TEM-poo-rah",
         "simpleRu": "ТЭ́М-пу-ра"
       },

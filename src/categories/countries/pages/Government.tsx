@@ -13,7 +13,8 @@ import styles from './Government.module.css'
 
 const HEAD_OF = { state: 'Head of state', government: 'Head of government', both: 'Head of state and government' }
 
-export function GovernmentSection({ iso3 }: { iso3: string }) {
+/** `heading`: for short pages, which have no topic sections; nothing is shown until the file exists. */
+export function GovernmentSection({ iso3, heading }: { iso3: string; heading?: boolean }) {
   const [g, setG] = useState<Government | null | undefined>(undefined)
   const open = useViewer()
   useEffect(() => {
@@ -21,9 +22,10 @@ export function GovernmentSection({ iso3 }: { iso3: string }) {
     loadGovernment(iso3).then(setG)
   }, [iso3])
   if (g === undefined) return null
-  if (!g) return <p className={page.muted}>Not written yet.</p>
+  if (!g) return heading ? null : <p className={page.muted}>Not written yet.</p>
   return (
     <>
+      {heading && <h2 className={styles.heading}>Government</h2>}
       <p className={styles.system}>{g.system}</p>
       <p>{g.summary}</p>
       {g.leaders.map((l) => (

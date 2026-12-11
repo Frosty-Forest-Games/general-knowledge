@@ -174,6 +174,13 @@ function ShortPage({ e }: { e: IndexEntry }) {
         <Quick label="Region" value={e.region} />
         {STATUS[e.status] && <Quick label="Status" value={STATUS[e.status]!} />}
       </dl>
+      <GovernmentSection iso3={e.iso3} heading />
+      {territoriesOf(e.iso3).length > 0 && (
+        <>
+          <h2 className={styles.shortHeading}>Territories</h2>
+          <TerritoriesSection iso3={e.iso3} />
+        </>
+      )}
       <p className={styles.soon}>The full page for {e.en} hasn’t been written yet: capital and cities, history, flag, people, wonders and food will follow.</p>
     </header>
   )
