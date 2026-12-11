@@ -14,6 +14,7 @@ import { execFileSync } from 'node:child_process'
 import { createHash } from 'node:crypto'
 import { tmpdir } from 'node:os'
 import { join } from 'node:path'
+import { SOUND } from './media-rules.ts'
 
 const DATA_DIR = new URL('../src/categories/countries/data/', import.meta.url)
 const GOV_DIR = new URL('gov/', DATA_DIR)
@@ -298,12 +299,12 @@ async function makeAudio(iso3: string, text: string, langs: string[], say?: stri
   mkdirSync(new URL(`${iso3}/audio/`, MEDIA_DIR), { recursive: true })
   const inputs = wavs.flatMap((w) => ['-i', w])
   const out = new URL(name, MEDIA_DIR).pathname
-  if (wavs.length === 1) execFileSync('ffmpeg', ['-v', 'error', '-y', ...inputs, '-c:a', 'aac', '-b:a', '40k', out])
+  if (wavs.length === 1) execFileSync('ffmpeg', ['-v', 'error', '-y', ...inputs, '-c:a', 'aac', '-b:a', SOUND.speech, out])
   else {
     // a half-second pause between the two languages
     const pads = wavs.map((_, i) => `[${i}:a]apad=pad_dur=${i < wavs.length - 1 ? 0.5 : 0}[p${i}]`).join(';')
     const concat = wavs.map((_, i) => `[p${i}]`).join('') + `concat=n=${wavs.length}:v=0:a=1[out]`
-    execFileSync('ffmpeg', ['-v', 'error', '-y', ...inputs, '-filter_complex', `${pads};${concat}`, '-map', '[out]', '-c:a', 'aac', '-b:a', '40k', out])
+    execFileSync('ffmpeg', ['-v', 'error', '-y', ...inputs, '-filter_complex', `${pads};${concat}`, '-map', '[out]', '-c:a', 'aac', '-b:a', SOUND.speech, out])
   }
   rmSync(tmp, { recursive: true, force: true })
   return { file: name, by: by.join('; ') }

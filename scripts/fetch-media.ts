@@ -16,18 +16,15 @@ import { execFileSync } from 'node:child_process'
 import { tmpdir } from 'node:os'
 import { join } from 'node:path'
 import sharp from 'sharp'
+import { RULES, SOUND, SVG_MAX_BYTES, ruleFor } from './media-rules.ts'
+import { shrink } from './shrink-media.ts'
 
 const DATA_DIR = new URL('../src/categories/countries/data/', import.meta.url)
 const MEDIA_DIR = new URL('../public/media/countries/', import.meta.url)
 const UA = 'GeneralKnowledgeApp/0.1 (personal non-commercial learning app; media fetcher)'
 
-const LARGE = 960 // longest side of the full-screen version
-const THUMB = 320 // longest side of the list/row version
-const PORTRAIT = 640
-const LEADER: [number, number] = [240, 300] // leaders' portraits: one small picture, cropped to the face
-const SVG_MAX = 150_000 // bytes; larger drawings are turned into WebP
-const QUALITY = 58 // WebP quality of the large version
-const THUMB_QUALITY = 60
+// All sizes and qualities come from media-rules.ts.
+const { thumb: THUMB, arms: ARMS, leader: LEADER } = RULES
 
 const only = process.argv.slice(2).map((s) => s.toUpperCase())
 const GOV_DIR = new URL('gov/', DATA_DIR)
@@ -96,8 +93,7 @@ function* mediaObjects(node: any, path: string[] = []): Generator<{ m: any; path
 
 async function fetchOne(iso3: string, m: any, path: string[]) {
   const title = m.commons.startsWith('File:') ? m.commons : `File:${m.commons}`
-  const isPortrait = path.includes('portrait')
-  const longest = isPortrait ? PORTRAIT : LARGE
+  const rule = ruleFor(path)
   const api =
     'https://commons.wikimedia.org/w/api.php?action=query&format=json&prop=imageinfo' +
     '&iiprop=url|size|mime|extmetadata&iiurlwidth=1920&titles=' +
@@ -112,7 +108,7 @@ async function fetchOne(iso3: string, m: any, path: string[]) {
   const name = slug(title)
 
   const svg = info.mime === 'image/svg+xml' ? await getBytes(info.url) : null
-  if (svg && svg.length <= SVG_MAX) {
+  if (svg && svg.length <= SVG_MAX_BYTES) {
     writeFileSync(new URL(`${name}.svg`, dir), svg)
     m.file = `${iso3}/${name}.svg`
     m.thumb = m.file
@@ -121,10 +117,10 @@ async function fetchOne(iso3: string, m: any, path: string[]) {
     const img = sharp(svg, { density: 300 })
     const large = await img
       .clone()
-      .resize(PORTRAIT, PORTRAIT, { fit: 'inside' })
-      .webp({ quality: 90, alphaQuality: 90, effort: 6 })
+      .resize(ARMS.px, ARMS.px, { fit: 'inside' })
+      .webp({ quality: ARMS.quality, alphaQuality: 90, effort: 6 })
       .toBuffer({ resolveWithObject: true })
-    const thumb = await img.clone().resize(THUMB, THUMB, { fit: 'inside' }).webp({ quality: 85, effort: 6 }).toBuffer()
+    const thumb = await img.clone().resize(THUMB.px, THUMB.px, { fit: 'inside' }).webp({ quality: 85, effort: 6 }).toBuffer()
     writeFileSync(new URL(`${name}.webp`, dir), large.data)
     writeFileSync(new URL(`${name}-thumb.webp`, dir), thumb)
     m.file = `${iso3}/${name}.webp`
@@ -134,7 +130,7 @@ async function fetchOne(iso3: string, m: any, path: string[]) {
   } else if (info.mime.startsWith('audio/') || info.mime === 'application/ogg') {
     const tmp = join(tmpdir(), `gk-${name}`)
     writeFileSync(tmp, await getBytes(info.url))
-    execFileSync('ffmpeg', ['-v', 'error', '-y', '-i', tmp, '-vn', '-c:a', 'aac', '-ac', '1', '-b:a', '48k', new URL(`${name}.m4a`, dir).pathname])
+    execFileSync('ffmpeg', ['-v', 'error', '-y', '-i', tmp, '-vn', '-c:a', 'aac', '-ac', '1', '-b:a', SOUND.music, new URL(`${name}.m4a`, dir).pathname])
     rmSync(tmp)
     m.type = 'audio'
     m.file = `${iso3}/${name}.m4a`
@@ -143,8 +139,8 @@ async function fetchOne(iso3: string, m: any, path: string[]) {
     const src = await getBytes(info.thumburl && info.width > 1920 ? info.thumburl : info.url)
     const one = await sharp(src, { failOn: 'none' })
       .rotate()
-      .resize(LEADER[0], LEADER[1], { fit: 'cover', position: sharp.strategy.attention })
-      .webp({ quality: 70, effort: 6 })
+      .resize(LEADER.width, LEADER.height, { fit: 'cover', position: sharp.strategy.attention })
+      .webp({ quality: LEADER.quality, effort: 6 })
       .toBuffer({ resolveWithObject: true })
     writeFileSync(new URL(`${name}.webp`, dir), one.data)
     m.file = m.thumb = `${iso3}/${name}.webp`
@@ -155,10 +151,10 @@ async function fetchOne(iso3: string, m: any, path: string[]) {
     const img = sharp(src, { failOn: 'none' }).rotate()
     const large = await img
       .clone()
-      .resize(longest, longest, { fit: 'inside', withoutEnlargement: true })
-      .webp({ quality: QUALITY, effort: 6 })
+      .resize(rule.px, rule.px, { fit: 'inside', withoutEnlargement: true })
+      .webp({ quality: rule.quality, effort: 6 })
       .toBuffer({ resolveWithObject: true })
-    const thumb = await img.clone().resize(THUMB, THUMB, { fit: 'inside', withoutEnlargement: true }).webp({ quality: THUMB_QUALITY, effort: 6 }).toBuffer()
+    const thumb = await img.clone().resize(THUMB.px, THUMB.px, { fit: 'inside', withoutEnlargement: true }).webp({ quality: THUMB.quality, effort: 6 }).toBuffer()
     writeFileSync(new URL(`${name}.webp`, dir), large.data)
     writeFileSync(new URL(`${name}-thumb.webp`, dir), thumb)
     m.file = `${iso3}/${name}.webp`
@@ -209,5 +205,7 @@ for (const iso3 of isoList) {
         console.log(`– ${iso3}/${name} (no longer used, deleted)`)
       }
 }
-console.log(`\nDownloaded ${fetched}, failed ${failed}.`)
+// Size rules (media-rules.ts) for everything these countries use, old downloads included.
+const saved = await shrink(isoList)
+console.log(`\nDownloaded ${fetched}, failed ${failed}.${saved ? ` Made oversized pictures smaller: ${(saved / 1e6).toFixed(1)} MB saved.` : ''}`)
 if (failed) process.exit(1)

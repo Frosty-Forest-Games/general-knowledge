@@ -1,6 +1,8 @@
 // Checks every country file. Run: node scripts/validate-data.ts
 // Errors (✗) must be fixed; warnings (!) are worth a look.
-import { readFileSync, readdirSync, existsSync } from 'node:fs'
+import { readFileSync, readdirSync, existsSync, statSync } from 'node:fs'
+import sharp from 'sharp'
+import { RULES, SOUND, ruleFor } from './media-rules.ts'
 import { Country, Government, OfficialName, IndexEntry, FREE_LICENSES, PUBLIC_DOMAIN } from '../src/categories/countries/schema.ts'
 
 const DATA_DIR = new URL('../src/categories/countries/data/', import.meta.url)
@@ -198,6 +200,46 @@ for (const f of existsSync(OFFICIAL_DIR) ? readdirSync(OFFICIAL_DIR).filter((f) 
   }
 }
 if (officials < index.length) warn('ALL', `official names: ${officials} of ${index.length} countries have a file`)
+
+// Size rules (scripts/media-rules.ts): warn about any picture or sound over its limit.
+function* mediaIn(node: any, path: string[] = []): Generator<{ m: any; path: string[] }> {
+  if (Array.isArray(node)) for (let i = 0; i < node.length; i++) yield* mediaIn(node[i], [...path, String(i)])
+  else if (node && typeof node === 'object') {
+    if ('commons' in node && typeof node.file === 'string') yield { m: node, path }
+    for (const [k, v] of Object.entries(node)) yield* mediaIn(v, [...path, k])
+  }
+}
+const docsWithMedia = [
+  ...readdirSync(DATA_DIR).filter((f) => /^[A-Z]{3}\.json$/.test(f)),
+  ...readdirSync(GOV_DIR)
+    .filter((f) => /^[A-Z]{3}\.json$/.test(f))
+    .map((f) => `gov/${f}`),
+  ...readdirSync(OFFICIAL_DIR)
+    .filter((f) => /^[A-Z]{3}\.json$/.test(f))
+    .map((f) => `official/${f}`),
+]
+for (const f of docsWithMedia) {
+  const iso = f.slice(-8, -5)
+  const data = JSON.parse(readFileSync(new URL(f, DATA_DIR), 'utf8'))
+  for (const { m, path } of mediaIn(data)) {
+    const checks: [string, number][] = []
+    if (m.file.endsWith('.webp')) checks.push([m.file, ruleFor(path).px])
+    if (m.thumb && m.thumb !== m.file && m.thumb.endsWith('.webp')) checks.push([m.thumb, RULES.thumb.px])
+    for (const [file, px] of checks) {
+      const url = new URL(file, MEDIA_DIR)
+      if (!existsSync(url)) continue
+      const { width = 0, height = 0 } = await sharp(url.pathname).metadata()
+      if (Math.max(width, height) > px) warn(iso, `${file} is ${width}×${height}, over its ${px}px limit (npm run data:shrink -- ${iso})`)
+    }
+    if (m.file.endsWith('.m4a') && existsSync(new URL(m.file, MEDIA_DIR)) && statSync(new URL(m.file, MEDIA_DIR)).size > SOUND.maxMusicBytes)
+      warn(iso, `${m.file} is over ${SOUND.maxMusicBytes / 1e6} MB`)
+  }
+  // Word sounds (data:audio).
+  for (const n of JSON.stringify(data).matchAll(/"audio(?:File)?":"([^"]+\.m4a)"/g)) {
+    const url = new URL(n[1], MEDIA_DIR)
+    if (existsSync(url) && statSync(url).size > SOUND.maxSpeechBytes) warn(iso, `${n[1]} is over ${SOUND.maxSpeechBytes / 1000} KB for one word`)
+  }
+}
 
 console.log(`\nChecked ${countries.size} of ${index.length} countries: ${errors} errors, ${warnings} warnings.`)
 if (errors) process.exit(1)

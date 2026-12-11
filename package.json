@@ -15,7 +15,8 @@
     "data:sheet": "node scripts/contact-sheet.ts",
     "data:prefill": "node scripts/prefill.ts",
     "data:gov-prefill": "node scripts/gov-prefill.ts",
-    "data:audio": "node scripts/fetch-audio.ts"
+    "data:audio": "node scripts/fetch-audio.ts",
+    "data:shrink": "node scripts/shrink-media.ts"
   },
   "dependencies": {
     "@fontsource-variable/inter": "^5.3.0",
