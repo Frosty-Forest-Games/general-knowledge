@@ -15,7 +15,7 @@ export function MapTest() {
           <h2>{iso}</h2>
           <WorldMap iso3={iso} compact />
           <div style={{ height: 8 }} />
-          <WorldMap iso3={iso} initialZoom />
+          <WorldMap iso3={iso} zoom="near" />
           <div style={{ width: 220 }}>
             <CountryOutline iso3={iso} />
           </div>

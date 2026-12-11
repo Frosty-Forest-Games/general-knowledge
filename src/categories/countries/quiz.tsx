@@ -195,7 +195,7 @@ export const QUIZ_TYPES: QuestionType[] = [
       kind: 'On the map',
       promptImage: (
         <MapBox>
-          <WorldMap iso3={e.iso3} mapBounds={c?.mapBounds} initialZoom toggle label="A country on the map" />
+          <WorldMap iso3={e.iso3} mapBounds={c?.mapBounds} zoom="near" choices={['world', 'near']} label="A country on the map" />
         </MapBox>
       ),
       prompt: <Ask>Which country is this?</Ask>,
@@ -309,7 +309,7 @@ export const QUIZ_TYPES: QuestionType[] = [
         ),
         answerImage: (
           <MapBox>
-            <WorldMap iso3={e.iso3} neighbours={c!.borders} mapBounds={c!.mapBounds} initialZoom label={`${e.en} and its neighbours`} />
+            <WorldMap iso3={e.iso3} neighbours={c!.borders} mapBounds={c!.mapBounds} zoom="near" label={`${e.en} and its neighbours`} />
           </MapBox>
         ),
         extra: sea.length > 0 && <p>Across the sea: {sea.map((x) => x.en).join(', ')}</p>,

@@ -109,7 +109,7 @@ function FullPage({ c, mode, setMode }: { c: Country; mode: ViewMode; setMode: (
           {c.names.ru}
         </p>
         <div className={styles.miniMap}>
-          <WorldMap iso3={c.iso3} mapBounds={c.mapBounds} compact label={`${c.names.en} on the world map`} />
+          <WorldMap iso3={c.iso3} mapBounds={c.mapBounds} zoom="area" choices={['area', 'world']} compact label={`${c.names.en} on the world map`} />
         </div>
         <p className={styles.hook}>{c.hook}</p>
         <dl className={styles.quick}>
@@ -152,7 +152,7 @@ function ShortPage({ e }: { e: IndexEntry }) {
         {e.ru}
       </p>
       <div className={styles.miniMap}>
-        <WorldMap iso3={e.iso3} compact label={`${e.en} on the world map`} />
+        <WorldMap iso3={e.iso3} zoom="area" choices={['area', 'world']} compact label={`${e.en} on the world map`} />
       </div>
       <dl className={`${styles.quick} ${styles.quickOne}`}>
         <Quick label={e.capitals.length > 1 ? 'Capitals' : 'Capital'} value={<Capitals list={e.capitals.map((x) => ({ name: x.en, role: x.role }))} />} />
@@ -356,7 +356,16 @@ const TOPICS: Topic[] = [
     id: 'map',
     label: 'Map',
     title: 'On the map',
-    render: (c) => <WorldMap iso3={c.iso3} neighbours={c.borders} mapBounds={c.mapBounds} toggle label={`${c.names.en} on the world map`} />,
+    render: (c) => (
+      <WorldMap
+        iso3={c.iso3}
+        neighbours={c.borders}
+        mapBounds={c.mapBounds}
+        zoom="area"
+        choices={['world', 'area', 'near']}
+        label={`${c.names.en} on the world map`}
+      />
+    ),
   },
   {
     id: 'cities',
@@ -394,7 +403,7 @@ const TOPICS: Topic[] = [
     render: (c) => (
       <>
         <div className={styles.bordersMap}>
-          <WorldMap iso3={c.iso3} neighbours={c.borders} mapBounds={c.mapBounds} initialZoom label={`${c.names.en} and its neighbours`} />
+          <WorldMap iso3={c.iso3} neighbours={c.borders} mapBounds={c.mapBounds} zoom="near" label={`${c.names.en} and its neighbours`} />
         </div>
         <p>
           {c.borders.length ? (
