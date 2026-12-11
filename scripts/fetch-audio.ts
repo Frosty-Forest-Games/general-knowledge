@@ -174,7 +174,9 @@ async function llList(l3: string): Promise<string[] | null> {
 }
 
 /** Finds recordings on Commons for many words at once: exactly that word, in that language. */
-const found = new Map<string, { url: string; by: string } | null>()
+// Results are remembered between runs (an --upgrade run then only downloads).
+const FOUND = new URL('found.json', CACHE)
+const found = new Map<string, { url: string; by: string } | null>(existsSync(FOUND) ? JSON.parse(readFileSync(FOUND, 'utf8')) : [])
 async function lookUp(pairs: { word: string; lang: string }[]) {
   const todo = pairs.filter((p) => !found.has(`${p.lang}|${p.word}`))
   const candidates = new Map<string, string[]>()
@@ -222,6 +224,8 @@ async function lookUp(pairs: { word: string; lang: string }[]) {
       break
     }
   }
+  mkdirSync(CACHE, { recursive: true })
+  writeFileSync(FOUND, JSON.stringify([...found]))
 }
 
 let blockedUntil = 0
@@ -356,13 +360,18 @@ for (const iso3 of isoList) {
       const own = typeof w.script === 'string' // the country's own name: Pronunciation
       const key = own ? 'audioFile' : 'audio'
       if (w.say && upgrade) continue
+      if (upgrade) {
+        const ls: string[] = (w.lang ?? main).split('/')
+        const parts: string[] = (own ? w.script : w.text).split(' / ')
+        if (!parts.some((p, i) => found.get(`${ls[Math.min(i, ls.length - 1)]}|${p}`))) continue // no real recording exists
+      }
       if (!needed(w, own)) continue
       const text: string = own ? w.script : w.text
       const langs: string[] = (w.lang ?? main).split('/')
       try {
         const a = await makeAudio(iso3, text, langs, w.say)
         if (!a) {
-          skipped++
+          if (!upgrade) skipped++
           continue
         }
         w[key] = a.file
