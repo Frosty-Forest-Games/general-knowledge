@@ -203,7 +203,7 @@ for (const iso3 of isoList) {
   for (const { data } of docs) for (const { m } of mediaObjects(data)) for (const k of ['file', 'thumb']) if (typeof m[k] === 'string') used.add(m[k])
   const dir = new URL(`${iso3}/`, MEDIA_DIR)
   if (existsSync(dir))
-    for (const name of readdirSync(dir))
+    for (const name of readdirSync(dir, { withFileTypes: true }).flatMap((d) => (d.isFile() ? [d.name] : []))) // audio/ is fetch-audio's
       if (!used.has(`${iso3}/${name}`)) {
         rmSync(new URL(name, dir))
         console.log(`– ${iso3}/${name} (no longer used, deleted)`)

@@ -30,6 +30,7 @@ import {
   initials,
   LangContext,
   NativeLine,
+  SoundCredits,
   Phonetics,
   Pictures,
   Row,
@@ -108,7 +109,7 @@ function FullPage({ c, mode, setMode }: { c: Country; mode: ViewMode; setMode: (
           {others.map((n) => (
             <span key={n.lang}>
               {n.script}
-              <Speak text={n.script} lang={n.lang} audio={n.audioFile ? mediaUrl({ commons: null, file: n.audioFile }) : null} />
+              <Speak text={n.say ?? n.script} lang={n.lang} audio={n.audioFile ? mediaUrl({ commons: null, file: n.audioFile }) : null} />
               {' · '}
             </span>
           ))}
@@ -363,7 +364,7 @@ const TOPICS: Topic[] = [
           <p className={styles.bigNative}>
             {n.script}
             {n.latin !== n.script && <span className={styles.muted}> ({n.latin})</span>}{' '}
-            <Speak text={n.script} lang={n.lang} size="large" audio={n.audioFile ? mediaUrl({ commons: null, file: n.audioFile }) : null} />
+            <Speak text={n.say ?? n.script} lang={n.lang} size="large" audio={n.audioFile ? mediaUrl({ commons: null, file: n.audioFile }) : null} />
           </p>
           <Facts
             rows={[
@@ -711,6 +712,7 @@ const TOPICS: Topic[] = [
             <li key={s}>{s}</li>
           ))}
         </ul>
+        <SoundCredits data={c} />
       </>
     ),
   },

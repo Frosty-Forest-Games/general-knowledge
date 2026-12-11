@@ -72,10 +72,13 @@ export function Speak({ text, lang, audio, label, size = 'small' }: Props) {
     playing?.pause()
     synth?.cancel()
     if (audio) {
+      // Played straight from the tap (iPhones refuse sound started later). A separate whole-file
+      // fetch puts it in the offline cache, which then also answers the player's range requests.
       playing = new Audio(audio)
       setSpeaking(true)
       playing.onended = playing.onerror = () => setSpeaking(false)
-      void playing.play()
+      playing.play().catch(() => setSpeaking(false))
+      fetch(audio).catch(() => {})
       return
     }
     const u = new SpeechSynthesisUtterance(text)

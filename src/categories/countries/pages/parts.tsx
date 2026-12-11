@@ -80,7 +80,7 @@ export function NativeLine({ n, en }: { n: Native; en: string }) {
       {!same && showLatin && <span className={styles.muted}> ({n.latin})</span>}
       {!same && ' · '}
       <Sounds n={n} />
-      <Speak text={n.say ?? n.text} lang={lang} />
+      <Speak text={n.say ?? n.text} lang={n.lang?.split('/')[0] ?? lang} audio={n.audio ? mediaUrl({ commons: null, file: n.audio }) : null} />
     </p>
   )
 }
@@ -90,7 +90,7 @@ export function Phonetics({ n }: { n: Native }) {
   return (
     <p className={styles.native}>
       <Sounds n={n} />
-      <Speak text={n.say ?? n.text} lang={lang} />
+      <Speak text={n.say ?? n.text} lang={n.lang?.split('/')[0] ?? lang} audio={n.audio ? mediaUrl({ commons: null, file: n.audio }) : null} />
     </p>
   )
 }
@@ -223,5 +223,30 @@ export function Row({
       </span>
       <Link to={to} state={{ fromPage: true }} className={styles.rowLink} aria-label={label} />
     </div>
+  )
+}
+
+/** Who recorded the words' sounds (data:audio): real people from Wikimedia Commons need their credit. */
+export function SoundCredits({ data }: { data: unknown }) {
+  const people = new Set<string>()
+  let computer = false
+  const walk = (o: unknown): void => {
+    if (Array.isArray(o)) o.forEach(walk)
+    else if (o && typeof o === 'object') {
+      const by = (o as { audioBy?: unknown }).audioBy
+      if (typeof by === 'string')
+        for (const b of by.split('; '))
+          if (b.startsWith('Computer voice')) computer = true
+          else people.add(b)
+      Object.values(o).forEach(walk)
+    }
+  }
+  walk(data)
+  if (!people.size && !computer) return null
+  return (
+    <p className={styles.soundCredits}>
+      Sounds: {people.size ? `recordings by ${[...people].join(', ')}` : ''}
+      {people.size && computer ? '; other words by a computer voice (Microsoft).' : computer ? 'computer voice (Microsoft).' : '.'}
+    </p>
   )
 }

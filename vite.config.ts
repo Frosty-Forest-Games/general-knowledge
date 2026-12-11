@@ -44,6 +44,17 @@ export default defineConfig({
               expiration: { maxEntries: 3000, purgeOnQuotaError: true },
             },
           },
+          {
+            // Words' sound files (data:audio), fetched whole by the speaker button.
+            urlPattern: ({ url }) => url.pathname.includes('/audio/') && url.pathname.endsWith('.m4a'),
+            handler: 'CacheFirst',
+            options: {
+              cacheName: 'sounds',
+              expiration: { maxEntries: 5000, purgeOnQuotaError: true },
+              cacheableResponse: { statuses: [200] },
+              rangeRequests: true,
+            },
+          },
         ],
       },
     }),

@@ -6,7 +6,7 @@ import type { Government } from '../schema'
 import { useViewer } from '../../../components/Viewer'
 import { TERRITORIES, type TerritoryKind } from '../../../maps/territories'
 import { entryOf } from '../lists'
-import { Credit, initials, NativeLine, toViewer } from './parts'
+import { Credit, initials, LangContext, NativeLine, SoundCredits, toViewer } from './parts'
 import { useOpenMap } from './WorldMapPage'
 import page from './CountryPage.module.css'
 import styles from './Government.module.css'
@@ -24,7 +24,7 @@ export function GovernmentSection({ iso3, heading }: { iso3: string; heading?: b
   if (g === undefined) return null
   if (!g) return heading ? null : <p className={page.muted}>Not written yet.</p>
   return (
-    <>
+    <LangContext.Provider value={entryOf(iso3)?.natives[0]?.lang ?? 'en'}>
       {heading && <h2 className={styles.heading}>Government</h2>}
       <p className={styles.system}>{g.system}</p>
       <p>{g.summary}</p>
@@ -55,7 +55,8 @@ export function GovernmentSection({ iso3, heading }: { iso3: string; heading?: b
         </div>
       ))}
       <p className={page.muted}>Office holders as of {g.checked}.</p>
-    </>
+      <SoundCredits data={g} />
+    </LangContext.Provider>
   )
 }
 

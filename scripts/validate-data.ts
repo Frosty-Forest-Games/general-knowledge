@@ -17,6 +17,16 @@ const warn = (iso: string, msg: string) => (warnings++, console.log(`  ! ${iso}:
 const words = (s: string) => s.split(/\s+/).filter(Boolean).length
 
 // Media: downloaded, licensed, and public domain where required.
+/** Words' sound files (data:audio): the file exists; "A / B" has one language per part; Japanese kanji have a kana reading. */
+function checkSound(iso: string, n: any, where: string, mainLang: string) {
+  const langs = (n.lang ?? mainLang).split('/')
+  if (n.lang && langs.length > 1 && langs.length !== n.text.split(' / ').length)
+    err(iso, `${where}: lang "${n.lang}" needs one language per part of "${n.text}"`)
+  if (langs[0] === 'ja' && /[\u4e00-\u9fff]/.test(n.text) && !n.say) err(iso, `${where}: "${n.text}" needs \`say\` in kana (kanji have several readings)`)
+  if (n.audio && !existsSync(new URL(n.audio, MEDIA_DIR))) err(iso, `${where}: sound file ${n.audio} is missing (run npm run data:audio -- ${iso})`)
+  if (!n.audio) warn(iso, `${where}: "${n.text}" has no sound file yet (npm run data:audio -- ${iso})`)
+}
+
 function checkMedia(iso: string, m: any, where: string, mustBePD = false) {
   if (!m) return
   if (!m.file) return err(iso, `${where}: not downloaded yet — run node scripts/fetch-media.ts ${iso}`)
@@ -86,7 +96,9 @@ for (const [iso, c] of countries) {
   for (const { where, n } of natives) {
     if (n.simpleEn === n.simpleEn.toLowerCase()) err(iso, `${where}: "${n.simpleEn}" has no CAPS stressed syllable`)
     if (!n.simpleRu.includes('\u0301')) err(iso, `${where}: "${n.simpleRu}" has no stress mark (́)`)
+    checkSound(iso, n, where, c.names.native[0].lang)
   }
+  for (const n of c.names.native) checkSound(iso, { text: n.script, say: n.say, audio: n.audioFile ?? undefined }, `names.native ${n.lang}`, n.lang)
   for (const n of c.names.native) {
     if (!/[A-Z]{2,}|^[A-Z][a-z]*$/.test(n.simpleEn) || n.simpleEn === n.simpleEn.toLowerCase())
       err(iso, `${n.lang}: simpleEn "${n.simpleEn}" has no CAPS stressed syllable`)
@@ -156,6 +168,7 @@ for (const f of existsSync(GOV_DIR) ? readdirSync(GOV_DIR).filter((f) => /^[A-Z]
   for (const l of g.leaders) {
     checkMedia(iso, l.portrait, `gov: ${l.name} portrait`)
     if (l.native && !/\u0301/.test(l.native.simpleRu)) err(iso, `gov: ${l.name}: Russian phonetics need a stress mark`)
+    if (l.native) checkSound(iso, l.native, `gov: ${l.name}`, index.find((e) => e.iso3 === iso)?.natives[0]?.lang ?? 'en')
   }
 }
 

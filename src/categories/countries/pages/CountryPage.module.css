@@ -844,3 +844,9 @@ figcaption {
 .shortHeading {
   margin: 28px 0 10px;
 }
+
+.soundCredits {
+  margin-top: 8px;
+  font-size: 0.75rem;
+  color: var(--text-muted);
+}

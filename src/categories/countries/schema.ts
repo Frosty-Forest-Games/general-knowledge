@@ -58,10 +58,12 @@ const Pronunciation = z.object({
   language: z.string(), // "Finnish"
   script: z.string(), // the name in its own script
   latin: z.string(), // Latin transliteration (same as script for Latin alphabets)
+  say: z.string().optional(), // what the speaker reads when the script is ambiguous (kana for Japanese)
   ipa: z.string(),
   simpleEn: z.string(), // stressed syllable in CAPS: "SWOH-mee"
   simpleRu: z.string(), // stress marked with an acute accent: "СУ́О-ми"
   audioFile: z.string().nullable(),
+  audioBy: z.string().optional(),
 })
 
 /**
@@ -74,6 +76,11 @@ export const Native = z.object({
   latin: z.string().optional(), // transliteration, only for non-Latin scripts
   /** What the speaker reads aloud when `text` is ambiguous: kana for Japanese kanji (徳仁 → なるひと). */
   say: z.string().optional(),
+  /** Only when it isn't the country's main language: "fr", or "fr/nl" for "Bruxelles / Brussel" (one per part). */
+  lang: z.string().optional(),
+  /** Sound file made by `npm run data:audio`, and who recorded it ("Computer voice (Microsoft)" or the speaker). */
+  audio: z.string().optional(),
+  audioBy: z.string().optional(),
   simpleEn: z.string(), // stressed syllable in CAPS: "SWOH-men-lin-nah"
   simpleRu: z.string(), // stress marked with an acute accent: "СУ́О-мен-лин-на"
 })

@@ -10,9 +10,10 @@ The full build spec is [dev/General-Knowledge-App-Spec.md](dev/General-Knowledge
 
 1. Write `src/categories/countries/data/{ISO3}.json` following `src/categories/countries/schema.ts` (the single source of truth for the format). For each picture write only `{ "commons": "File:…" }` (+ `title`/`year` for artworks).
 2. `npm run data:media -- ISO3`: downloads pictures from Wikimedia Commons into `public/media/countries/{ISO3}/` (960px WebP + 320px thumb, 640px for portraits; sound becomes 48k mono .m4a via ffmpeg; SVGs over 150 KB become WebP) and fills in licence, author and source. Hand-written `author` is kept.
-3. `npm run data:index`: rebuilds `data/index.json` (all 197 countries; regions are assigned in `scripts/build-index.ts`).
-4. `npm run data:check`: the validator. Must report 0 errors.
-5. Look at every downloaded picture before publishing (`npm run data:sheet -- ISO3 out.png` draws them all in one numbered grid), and add uncertain facts to `CONTENT-NOTES.md`.
+3. `npm run data:audio -- ISO3`: a sound file for every foreign word (country and gov files) in `public/media/countries/{ISO3}/audio/`. A real recording from Wikimedia Commons (Lingua Libre) when one exists for exactly that word and language, otherwise a computer voice (`edge-tts`, Microsoft neural voices; install with `pipx install edge-tts`). Credits show under Sources. Words use the country's main language unless they have `lang`.
+4. `npm run data:index`: rebuilds `data/index.json` (all 197 countries; regions are assigned in `scripts/build-index.ts`).
+5. `npm run data:check`: the validator. Must report 0 errors.
+6. Look at every downloaded picture before publishing (`npm run data:sheet -- ISO3 out.png` draws them all in one numbered grid), and add uncertain facts to `CONTENT-NOTES.md`.
 
 Research helper: `npm run data:lookup -- "Tivoli Gardens" Q1748 "File:X.jpg" "Category:Paintings by Y"` (Wikidata picture/place/population, a Commons file's licence, a category's files). `data:media` deletes downloads a file no longer uses. Phase 8 helpers follow `dev/COUNTRY-BRIEF.md` (one country each) and leave notes in `dev/batch-notes/{ISO3}.md`, merged into `CONTENT-NOTES.md` per batch. `#/dev/maps?c=NOR,DNK` shows any countries' maps.
 
@@ -28,7 +29,7 @@ Finding pictures: Wikidata's main image (P18) for an item is usually a good, fre
 - Country page: `#/countries/country/{ISO3}`. Two layouts the owner can switch between (remembered on the device): one long page with a sticky jump bar, or tabs showing one topic at a time. This replaces the spec's accordion for layer 2.
 - Layer 3 ("read more") is a panel that slides over the country page (`DetailSheet.tsx`, a child route `…/{ISO3}/{city|artists|writers|composers|directors|historical|wonder}/{id}`), so Back returns to the same scroll spot and tab. Cities, people and wonders are short rows on the page; dishes and nature stay inline.
 - Full-screen picture viewer (`src/components/Viewer.tsx`): pinch/double-tap zoom, swipe, Back closes it (it adds a history step via router state).
-- Japanese kanji have several readings, so every Japanese `Native` gets `say` in kana (徳仁 → なるひと); speakers read `say` when present.
+- Japanese kanji have several readings, so every Japanese `Native` gets `say` in kana (徳仁 → なるひと); speakers read `say` when present, and play the `audio` file first.
 - Speaker buttons use the browser's speech in the country's main language (`names.native[0].lang`); hidden when the device has no such voice (Georgian). A `Pronunciation.audioFile` recording takes priority.
 - Read: start screen `#/countries/read` (list, random, search), list `#/countries/read/list` (by region / A–Z). A country page's `?from=region|az|random` decides what swipe and Previous/Next do (`lists.ts`). Countries without a data file get a short page (flag, names, map). Favourites and other lists live in localStorage (`useStoredList`).
 - Anything `position: fixed` inside a page must be portalled to `document.body` (the page fade-in would otherwise trap it).
