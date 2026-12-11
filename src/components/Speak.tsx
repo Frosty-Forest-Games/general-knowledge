@@ -18,9 +18,23 @@ if (synth) {
   synth.addEventListener?.('voiceschanged', update)
 }
 
+// Devices name some languages differently (Norwegian is "nb", "nn" or "no"), and a few
+// close languages can stand in for each other (Bosnian and Croatian).
+const SAME: Record<string, string[]> = {
+  nb: ['nb', 'no', 'nn'],
+  nn: ['nn', 'nb', 'no'],
+  he: ['he', 'iw'],
+  id: ['id', 'in'],
+  fil: ['fil', 'tl'],
+  bs: ['bs', 'hr', 'sr'],
+  hr: ['hr', 'bs'],
+}
+
+const base = (lang: string) => lang.toLowerCase().replace('_', '-').split('-')[0]
+
 function voiceFor(lang: string) {
-  const want = lang.toLowerCase()
-  const matching = voices.filter((v) => v.lang.toLowerCase().replace('_', '-').split('-')[0] === want)
+  const wants = SAME[base(lang)] ?? [base(lang)]
+  const matching = wants.flatMap((w) => voices.filter((v) => base(v.lang) === w))
   // Prefer the better-sounding voices when there is a choice.
   return matching.find((v) => /enhanced|premium|natural|google/i.test(v.name)) ?? matching.find((v) => v.localService) ?? matching[0]
 }
