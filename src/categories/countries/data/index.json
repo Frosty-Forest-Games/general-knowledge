@@ -1726,7 +1726,15 @@
    }
   ],
   "status": "un",
-  "hasData": false
+  "hasData": true,
+  "quiz": {
+   "coat": 1,
+   "cities": 4,
+   "portraits": 15,
+   "paintings": 15,
+   "wonders": 10,
+   "pins": 10
+  }
  },
  {
   "iso3": "AZE",
@@ -1753,7 +1761,15 @@
    }
   ],
   "status": "un",
-  "hasData": false
+  "hasData": true,
+  "quiz": {
+   "coat": 1,
+   "cities": 4,
+   "portraits": 13,
+   "paintings": 13,
+   "wonders": 9,
+   "pins": 9
+  }
  },
  {
   "iso3": "GEO",
@@ -1812,12 +1828,20 @@
    {
     "en": "Astana",
     "ru": "Астана",
-    "lat": 51.1333,
-    "lon": 71.4333
+    "lat": 51.1694,
+    "lon": 71.4491
    }
   ],
   "status": "un",
-  "hasData": false
+  "hasData": true,
+  "quiz": {
+   "coat": 1,
+   "cities": 4,
+   "portraits": 6,
+   "paintings": 0,
+   "wonders": 9,
+   "pins": 9
+  }
  },
  {
   "iso3": "KGZ",
@@ -1916,7 +1940,8 @@
    },
    {
     "text": "Ўзбекистон",
-    "lang": "uz"
+    "lang": "uz",
+    "latin": "Oʻzbekiston"
    }
   ],
   "region": "Central Asia",
@@ -1931,7 +1956,15 @@
    }
   ],
   "status": "un",
-  "hasData": false
+  "hasData": true,
+  "quiz": {
+   "coat": 1,
+   "cities": 4,
+   "portraits": 6,
+   "paintings": 7,
+   "wonders": 10,
+   "pins": 10
+  }
  },
  {
   "iso3": "BHR",
