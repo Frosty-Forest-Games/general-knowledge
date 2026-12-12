@@ -52,6 +52,14 @@ Keep every temp file (drafts, sheets, lookups) in your own folder, `<scratchpad>
 5. `du -sh public/media/countries/{ISO3}`: aim for about 3.5 MB, and at most about 5 MB.
 6. Write `dev/batch-notes/{ISO3}.md`: bullet points in the style of `CONTENT-NOTES.md` (a bold topic, then the doubt), for anything uncertain: disagreeing sources, close calls in the lists, pronunciations you are less sure of, pictures that are not ideal.
 
+## Lessons from earlier batches
+
+- Changing facts (office holders, 2026 sport results, recent events) come from a web search, never from memory; write only what you confirmed and note the rest.
+- If `data:media` gets HTTP 429 for more than about 20 minutes, stop it, leave the missing pictures as `{ "commons": … }` in the file, and list them in your report; the lead re-runs it later. Don't wait in a loop.
+- Edit the JSON directly. A build script that regenerates the file overwrites the media fields and later fixes.
+- Common wrong pictures caught in review: a street instead of the named monument, a different dish, a dark museum gallery, a tiny strip panorama. Look closely.
+- Photos of ancient sculpture for an `artists` entry must still be public domain (the validator enforces it); Marie-Lan Nguyen's (Jastrow) museum photos usually are.
+
 ## Don't
 
 - Edit any other file: no scripts, no `index.json` (don't run `data:index`), no other country, no `CONTENT-NOTES.md`, no `native-names.json`/`capitals.json`.
