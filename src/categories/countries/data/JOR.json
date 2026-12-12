@@ -1,0 +1,1121 @@
+{
+  "type": "country",
+  "iso2": "JO",
+  "iso3": "JOR",
+  "numericCode": "400",
+  "names": {
+    "en": "Jordan",
+    "official": "Hashemite Kingdom of Jordan",
+    "ru": "Иордания",
+    "native": [
+      {
+        "lang": "ar",
+        "language": "Arabic",
+        "script": "الأردن",
+        "latin": "al-Urdun",
+        "ipa": "ʔalˈʔurdunː",
+        "simpleEn": "al-OOR-doon",
+        "simpleRu": "аль-У́Р-дун",
+        "audioFile": "JOR/audio/word-684992.m4a",
+        "audioBy": "Kareem (Lingua Libre), CC BY-SA 4.0"
+      }
+    ]
+  },
+  "region": "Middle East",
+  "continent": "Asia",
+  "hook": "Rose-red Petra, and the lowest dry land on Earth at the Dead Sea shore",
+  "capitals": [
+    {
+      "name": "Amman",
+      "native": {
+        "text": "عمّان",
+        "latin": "ʿAmmān",
+        "simpleEn": "am-MAHN",
+        "simpleRu": "ам-МА́Н",
+        "audio": "JOR/audio/word-04070c.m4a",
+        "audioBy": "Computer voice (Microsoft)"
+      },
+      "lat": 31.9454,
+      "lon": 35.9284,
+      "population": 3696734,
+      "year": 2015,
+      "location": "north-west, north-west of the country, on hills about 800 m above sea level",
+      "founded": "Bronze Age; Philadelphia (3rd century BC)",
+      "about": "Amman is built on hills and valleys on the north-western plateau. It was the Ammonite capital Rabbath Ammon, then the Hellenistic and Roman city of Philadelphia, and was a small town of a few thousand people when Abdullah I made it the capital of Transjordan in 1921. Waves of refugees from 1948 onwards, and later from Iraq and Syria, made it a metropolis. The ancient Citadel overlooks the Roman Theatre and the busy downtown.",
+      "media": [
+        {
+          "commons": "File:Amman.jpg",
+          "file": "JOR/amman-f25a34.webp",
+          "thumb": "JOR/amman-f25a34-thumb.webp",
+          "width": 960,
+          "height": 640,
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+          "author": "David Bjorgen",
+          "source": "https://commons.wikimedia.org/wiki/File:Amman.jpg"
+        }
+      ]
+    }
+  ],
+  "largestCities": [
+    {
+      "name": "Zarqa",
+      "native": {
+        "text": "الزرقاء",
+        "latin": "az-Zarqāʾ",
+        "simpleEn": "az-ZAR-kah",
+        "simpleRu": "аз-ЗА́Р-ка",
+        "audio": "JOR/audio/word-93bef4.m4a",
+        "audioBy": "Computer voice (Microsoft)"
+      },
+      "lat": 32.0728,
+      "lon": 36.0876,
+      "population": 635160,
+      "year": 2015,
+      "location": "north-east of Amman, on the Zarqa River",
+      "founded": "1902",
+      "about": "Jordan's main industrial city grew from a settlement of Circassian immigrants founded in 1902 on the Hejaz Railway. It later received Palestinian refugees and now has oil refining, factories and a large military base. The city of Russeifa merges with it on the south-west. The name means 'the blue one', after the river.",
+      "media": [
+        {
+          "commons": "File:Zarqa14.jpg",
+          "file": "JOR/zarqa14-8719e2.webp",
+          "thumb": "JOR/zarqa14-8719e2-thumb.webp",
+          "width": 780,
+          "height": 960,
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+          "author": "روخو",
+          "source": "https://commons.wikimedia.org/wiki/File:Zarqa14.jpg"
+        }
+      ]
+    },
+    {
+      "name": "Irbid",
+      "native": {
+        "text": "إربد",
+        "latin": "Irbid",
+        "simpleEn": "IR-bid",
+        "simpleRu": "И́Р-бид",
+        "audio": "JOR/audio/word-6d08e8.m4a",
+        "audioBy": "Computer voice (Microsoft)"
+      },
+      "lat": 32.5556,
+      "lon": 35.85,
+      "population": 502714,
+      "year": 2015,
+      "location": "far north, near the Syrian border",
+      "founded": "ancient (Arbela)",
+      "about": "The main city of the north sits in a fertile farming region close to the Syrian border and is home to Yarmouk University and the Jordan University of Science and Technology. It is the birthplace of the poet Arar. The ancient Decapolis cities of Umm Qais and Pella lie in the governorate.",
+      "media": [
+        {
+          "commons": "File:Irbid1.jpg",
+          "file": "JOR/irbid1-39eace.webp",
+          "thumb": "JOR/irbid1-39eace-thumb.webp",
+          "width": 511,
+          "height": 222,
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+          "author": "Mazim82 (talk)",
+          "source": "https://commons.wikimedia.org/wiki/File:Irbid1.jpg"
+        }
+      ]
+    },
+    {
+      "name": "Russeifa",
+      "native": {
+        "text": "الرصيفة",
+        "latin": "ar-Ruṣayfa",
+        "simpleEn": "ar-roo-SAY-fah",
+        "simpleRu": "ар-ру-СЕ́Й-фа",
+        "audio": "JOR/audio/word-eef578.m4a",
+        "audioBy": "Computer voice (Microsoft)"
+      },
+      "lat": 32.0178,
+      "lon": 36.0464,
+      "population": 472604,
+      "year": 2015,
+      "location": "between Amman and Zarqa",
+      "founded": "early 20th century",
+      "about": "A crowded working-class city between Amman and Zarqa, it grew around the Hejaz Railway and the phosphate industry and received many refugees after 1948. Its population rose from about 228,000 in 2004 to over 470,000 in 2015.",
+      "media": [
+        {
+          "commons": "File:Russeifa1.jpg",
+          "file": "JOR/russeifa1-406134.webp",
+          "thumb": "JOR/russeifa1-406134-thumb.webp",
+          "width": 960,
+          "height": 540,
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+          "author": "روخو",
+          "source": "https://commons.wikimedia.org/wiki/File:Russeifa1.jpg"
+        }
+      ]
+    }
+  ],
+  "population": {
+    "value": 11937000,
+    "year": 2025,
+    "source": "Jordan Department of Statistics, estimate for the end of 2025 (includes non-Jordanians)"
+  },
+  "areaKm2": 89318,
+  "borders": [
+    "SYR",
+    "IRQ",
+    "SAU",
+    "ISR",
+    "PSE"
+  ],
+  "seaNeighbours": [
+    "EGY"
+  ],
+  "timeline": [
+    {
+      "date": "106 AD",
+      "event": "Rome annexes the Nabataean kingdom, whose capital was Petra, as the province of Arabia"
+    },
+    {
+      "date": "1921 and 1946",
+      "event": "Britain, which holds the League of Nations Mandate for Palestine, sets up the Emirate of Transjordan under Abdullah I (1921); on 25 May 1946 it becomes independent and Abdullah I is proclaimed king. He is assassinated in Jerusalem in 1951"
+    },
+    {
+      "date": "1948–1967",
+      "event": "Jordan's army holds the West Bank and East Jerusalem after the 1948 war; Jordan annexes them in 1950 (recognised by few states) and loses them to Israel in the Six-Day War of 1967"
+    },
+    {
+      "date": "1970",
+      "event": "Black September: the Jordanian army fights Palestinian armed groups led by the PLO, which had built up forces in the country, and drives them out by July 1971; thousands are killed (estimates vary widely)"
+    },
+    {
+      "date": "1994 and 1999",
+      "event": "Jordan signs a peace treaty with Israel on 26 October 1994, the second Arab state to do so. King Hussein, who reigned from 1952, dies in 1999 and his son Abdullah II succeeds him"
+    }
+  ],
+  "nationalDay": "25 May (Independence Day)",
+  "flag": {
+    "meaning": "Black, white and green stripes are the Pan-Arab colours of the Abbasid, Umayyad and Fatimid caliphates, and the red triangle stands for the Hashemite dynasty and the Arab Revolt. The seven-pointed star stands for the seven verses of the opening chapter of the Quran and for the unity of the Arab peoples.",
+    "adopted": "1928 (star added 1952)"
+  },
+  "coatOfArms": {
+    "meaning": "An eagle, wings spread, perches on a globe and a shield, with the royal crown above. Flags, spears, a sword, a bow, wheat and a palm frame the shield, and a scroll beneath carries the king's motto.",
+    "image": {
+      "commons": "File:Coat of arms of Jordan.svg",
+      "author": "Government of Jordan",
+      "file": "JOR/coat-of-arms-of-jordan-6af3a7.webp",
+      "thumb": "JOR/coat-of-arms-of-jordan-6af3a7-thumb.webp",
+      "width": 485,
+      "height": 640,
+      "license": "Public domain",
+      "source": "https://commons.wikimedia.org/wiki/File:Coat_of_arms_of_Jordan.svg"
+    }
+  },
+  "anthem": {
+    "native": {
+      "text": "السلام الملكي الأردني",
+      "latin": "as-Salām al-Malakī al-Urdunnī",
+      "simpleEn": "as-sah-LAHM al-MAH-lah-kee al-OOR-doo-nee",
+      "simpleRu": "ас-са-ЛА́М аль-МА́-ла-ки аль-У́Р-ду-ни",
+      "audio": "JOR/audio/word-12cc1c.m4a",
+      "audioBy": "Computer voice (Microsoft)"
+    },
+    "en": "The Royal Anthem of Jordan",
+    "note": "Adopted in 1946. Words by Abdul Monem al-Rifai, music by Abdul Qader al-Tanir.",
+    "audio": null
+  },
+  "currency": {
+    "name": "Jordanian dinar",
+    "native": {
+      "text": "دينار",
+      "latin": "dīnār",
+      "simpleEn": "dee-NAHR",
+      "simpleRu": "ди-НА́Р",
+      "audio": "JOR/audio/word-112a88.m4a",
+      "audioBy": "Computer voice (Microsoft)"
+    },
+    "code": "JOD",
+    "symbol": "JD (د.ا)",
+    "subunit": "1 dinar = 10 dirhams = 100 qirsh (piastres) = 1,000 fils",
+    "notesFeature": "The notes carry a portrait of the reigning king, Abdullah II. The dinar has been pegged to the US dollar at about 0.71 dinars per dollar since 1995 and is one of the highest-valued currencies in the world.",
+    "media": []
+  },
+  "languages": [
+    "Arabic"
+  ],
+  "timeZones": [
+    "UTC+3 (all year)"
+  ],
+  "callingCode": "+962",
+  "tld": ".jo",
+  "drivingSide": "right",
+  "exports": [
+    {
+      "item": "Clothing & textiles",
+      "icon": "👕"
+    },
+    {
+      "item": "Potash & phosphates",
+      "icon": "⛏️"
+    },
+    {
+      "item": "Medicines",
+      "icon": "💊"
+    },
+    {
+      "item": "Fertilisers",
+      "icon": "🧪"
+    },
+    {
+      "item": "Vegetables",
+      "icon": "🥒"
+    }
+  ],
+  "economySummary": "A small, mostly services economy with almost no oil or water. It lives on tourism, remittances, foreign aid, potash, phosphates, clothing and medicines, and hosts many refugees, above all Syrians and Palestinians.",
+  "religion": [
+    {
+      "name": "Muslim (mostly Sunni)",
+      "percent": 97
+    },
+    {
+      "name": "Christian",
+      "percent": 2
+    },
+    {
+      "name": "Other",
+      "percent": 1
+    }
+  ],
+  "religionYear": 2020,
+  "ethnicGroups": [
+    "Arabs (Jordanians and Palestinians)",
+    "Circassians and Chechens",
+    "Armenians and others"
+  ],
+  "nature": {
+    "highestPeak": {
+      "name": "Jabal Umm al Dami",
+      "native": {
+        "text": "جبل أم الدامي",
+        "latin": "Jabal Umm ad-Dāmī",
+        "simpleEn": "JAH-bal um ad-DAH-mee",
+        "simpleRu": "ДЖА́-баль умм ад-ДА́-ми",
+        "audio": "JOR/audio/word-dcffee.m4a",
+        "audioBy": "Computer voice (Microsoft)"
+      },
+      "fact": "1,854 m",
+      "note": "In the far south, in Wadi Rum's desert, near the Saudi border; the figure comes from satellite (SRTM) data. Jabal Ram, 1,734 m, is the best-known peak.",
+      "image": {
+        "commons": "File:Djebel Umm ad Dami.jpg",
+        "file": "JOR/djebel-umm-ad-dami-6266f1.webp",
+        "thumb": "JOR/djebel-umm-ad-dami-6266f1-thumb.webp",
+        "width": 960,
+        "height": 641,
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "author": "Roupicou",
+        "source": "https://commons.wikimedia.org/wiki/File:Djebel_Umm_ad_Dami.jpg"
+      }
+    },
+    "longestRiver": {
+      "name": "Jordan River",
+      "native": {
+        "text": "نهر الأردن",
+        "latin": "Nahr al-Urdun",
+        "simpleEn": "NAH-hr al-OOR-doon",
+        "simpleRu": "НА́ХР аль-У́Р-дун",
+        "audio": "JOR/audio/word-7afbe2.m4a",
+        "audioBy": "Computer voice (Microsoft)"
+      },
+      "fact": "about 120 km along the border",
+      "note": "The lower river, about 120 km from the Sea of Galilee to the Dead Sea, forms Jordan's western border with Israel and the West Bank; the whole river is about 251 km. The Zarqa River (65–105 km, sources differ) is the longest river entirely inside Jordan.",
+      "image": {
+        "commons": "File:Fluss Jordan mit der Taufstelle Jesu (4212522135).jpg",
+        "file": "JOR/fluss-jordan-mit-der-taufstelle-jesu-4212522135-9ad8be.webp",
+        "thumb": "JOR/fluss-jordan-mit-der-taufstelle-jesu-4212522135-9ad8be-thumb.webp",
+        "width": 960,
+        "height": 720,
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+        "author": "random exposure",
+        "source": "https://commons.wikimedia.org/wiki/File:Fluss_Jordan_mit_der_Taufstelle_Jesu_(4212522135).jpg"
+      }
+    },
+    "largestLake": {
+      "name": "Dead Sea",
+      "native": {
+        "text": "البحر الميت",
+        "latin": "al-Baḥr al-Mayyit",
+        "simpleEn": "al-BAH-hr al-MAY-yit",
+        "simpleRu": "аль-БА́ХР аль-МА́Й-йит",
+        "audio": "JOR/audio/word-1e4d20.m4a",
+        "audioBy": "Computer voice (Microsoft)"
+      },
+      "fact": "about 605 km²",
+      "note": "A salt lake shared with Israel and the West Bank, about 430 m below sea level, the lowest point on dry land. Its surface area is shrinking.",
+      "image": {
+        "commons": "File:Dead sea.jpg",
+        "file": "JOR/dead-sea-35a822.webp",
+        "thumb": "JOR/dead-sea-35a822-thumb.webp",
+        "width": 501,
+        "height": 960,
+        "license": "Public domain",
+        "author": "NASA, earthobservatory, https://earthobservatory.nasa.gov",
+        "source": "https://commons.wikimedia.org/wiki/File:Dead_sea.jpg"
+      }
+    },
+    "climate": "Mediterranean in the north-west highlands, with hot dry summers and cool wet winters (Amman sometimes gets snow). Most of the country is desert, and the Jordan Valley and Aqaba are very hot."
+  },
+  "people": {
+    "artists": [
+      {
+        "name": "Mahmoud Taha",
+        "native": {
+          "text": "محمود طه",
+          "latin": "Maḥmūd Ṭāhā",
+          "simpleEn": "mah-MOOD TAH-hah",
+          "simpleRu": "мах-МУ́Д ТА́-ха",
+          "audio": "JOR/audio/word-917365.m4a",
+          "audioBy": "Computer voice (Microsoft)"
+        },
+        "years": "1942–2017",
+        "knownFor": "Calligraphy turned into ceramics and sculpture",
+        "about": "Born in Jaffa in 1942, Taha settled in Jordan and became one of its best-known contemporary artists. He turned Arabic calligraphy into clay and sculpted forms, fusing lettering with pottery in a way that carried classical script into modern art. His works are held by the Jordan National Gallery of Fine Arts.",
+        "portrait": null,
+        "works": [],
+        "media": []
+      },
+      {
+        "name": "Wijdan Ali",
+        "native": {
+          "text": "وجدان علي",
+          "latin": "Wijdān ʿAlī",
+          "simpleEn": "wij-DAHN ah-LEE",
+          "simpleRu": "виж-ДА́Н а-ЛИ́",
+          "audio": "JOR/audio/word-bca037.m4a",
+          "audioBy": "Computer voice (Microsoft)"
+        },
+        "years": "born 1939",
+        "knownFor": "Painter and founder of Jordan's National Gallery of Fine Arts",
+        "about": "Born in Baghdad, Princess Wijdan Ali is a painter, art historian and diplomat. She founded the Royal Society of Fine Arts in 1979, which created the Jordan National Gallery of Fine Arts in 1980, and later served as Jordan's ambassador to Italy. She has written widely on modern Islamic art.",
+        "portrait": null,
+        "works": [],
+        "media": []
+      }
+    ],
+    "writers": [
+      {
+        "name": "Arar (Mustafa Wahbi al-Tal)",
+        "native": {
+          "text": "مصطفى وهبي التل",
+          "latin": "Muṣṭafā Wahbī at-Tall",
+          "simpleEn": "MUS-tah-fah WAH-bee at-TAHL",
+          "simpleRu": "МУ́С-та-фа ВА́Х-би ат-ТА́ЛЬ",
+          "audio": "JOR/audio/word-dbb6d4.m4a",
+          "audioBy": "Computer voice (Microsoft)"
+        },
+        "years": "1899–1949",
+        "knownFor": "Jordan's national poet",
+        "about": "Writing as Arar, the Irbid-born Tal was a poet, lawyer, teacher and civil servant. He wrote about justice, freedom and resistance to foreign rule, and translated Omar Khayyam's Rubaiyat into Arabic. His poems were collected after his death. Jordan's most prestigious literary prize carries his name, and in 2022 the Arab League's culture body named him an Arab cultural symbol. His son Wasfi al-Tal became prime minister.",
+        "portrait": {
+          "commons": "File:Arar.jpg",
+          "file": "JOR/arar-2395cb.webp",
+          "thumb": "JOR/arar-2395cb-thumb.webp",
+          "width": 288,
+          "height": 400,
+          "license": "Public domain",
+          "author": "NJT90",
+          "source": "https://commons.wikimedia.org/wiki/File:Arar.jpg"
+        },
+        "works": [
+          {
+            "title": "Ashiyyat Wadi al-Yabis (Evenings of Wadi al-Yabis)",
+            "year": 1954
+          }
+        ],
+        "media": []
+      },
+      {
+        "name": "Ibrahim Nasrallah",
+        "native": {
+          "text": "إبراهيم نصر الله",
+          "latin": "Ibrāhīm Naṣrallāh",
+          "simpleEn": "ib-rah-HEEM NAS-rul-lah",
+          "simpleRu": "иб-ра-ХИ́М НА́СР-улла",
+          "audio": "JOR/audio/word-6e9728.m4a",
+          "audioBy": "Computer voice (Microsoft)"
+        },
+        "years": "born 1954",
+        "knownFor": "Poet and novelist; the Palestinian Comedy novel cycle",
+        "about": "Born in Amman to parents who were expelled from Al-Burayj near Jerusalem in 1948, Nasrallah grew up in a refugee camp in Jordan. He is a leading Arabic poet and novelist and is best known for the Palestinian Comedy, a series of novels covering 250 years of Palestinian history. His novel The Second Dog War won the International Prize for Arabic Fiction in 2018. A poetry collection of his was banned in Jordan in 2006.",
+        "portrait": null,
+        "works": [
+          {
+            "title": "Prairies of Fever",
+            "year": 1985
+          },
+          {
+            "title": "Time of White Horses",
+            "year": 2007
+          },
+          {
+            "title": "The Second Dog War",
+            "year": 2016
+          }
+        ],
+        "media": []
+      }
+    ],
+    "composers": [
+      {
+        "name": "Zade Dirani",
+        "native": {
+          "text": "Zade Dirani",
+          "lang": "en",
+          "simpleEn": "ZAH-deh dih-RAH-nee",
+          "simpleRu": "ЗА́-де ди-РА́-ни",
+          "audio": "JOR/audio/zade-dirani-d731a3.m4a",
+          "audioBy": "Computer voice (Microsoft)"
+        },
+        "years": "born 1980",
+        "knownFor": "Pianist and composer blending Arab, Latin and classical music",
+        "about": "Born in Amman, Dirani is a Jordanian-American pianist and composer whose music mixes Middle Eastern, Latin, pop and classical styles. He founded the Zade Foundation in 2005 and in 2016 became a UNICEF ambassador for the Middle East and North Africa. He created Musiqati, a music-therapy programme for children in refugee camps.",
+        "portrait": {
+          "commons": "File:Zade Dirani, Alghad TV - Aug 19, 2016.jpg",
+          "file": "JOR/zade-dirani-alghad-tv-aug-19-2016-c1ef96.webp",
+          "thumb": "JOR/zade-dirani-alghad-tv-aug-19-2016-c1ef96-thumb.webp",
+          "width": 296,
+          "height": 400,
+          "license": "CC BY 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+          "author": "Alghad TV - قناة الغد",
+          "source": "https://commons.wikimedia.org/wiki/File:Zade_Dirani,_Alghad_TV_-_Aug_19,_2016.jpg"
+        },
+        "works": [
+          {
+            "title": "Beautiful World",
+            "year": 2006
+          },
+          {
+            "title": "Mediterrani",
+            "year": 2015
+          }
+        ],
+        "media": []
+      }
+    ],
+    "historical": [
+      {
+        "name": "Aretas IV",
+        "native": {
+          "text": "الحارث الرابع",
+          "latin": "al-Ḥārith ar-Rābiʿ",
+          "simpleEn": "al-HAH-rith ar-RAH-bee",
+          "simpleRu": "аль-ХА́-рис ар-РА́-би",
+          "audio": "JOR/audio/word-32b8e5.m4a",
+          "audioBy": "Computer voice (Microsoft)"
+        },
+        "years": "reigned 9 BC – AD 40",
+        "knownFor": "Nabataean king at the height of Petra",
+        "about": "Aretas IV ruled the Nabataean kingdom for almost fifty years, when Petra and its caravan trade in incense and spices were at their richest. Many of Petra's great rock-cut tombs date from his reign, and the Treasury is often linked to him, though no inscription says so. The Apostle Paul mentions a governor of 'King Aretas' in Damascus.",
+        "portrait": {
+          "commons": "File:Bronze Coin of Aretas IV.jpg",
+          "file": "JOR/bronze-coin-of-aretas-iv-300859.webp",
+          "thumb": "JOR/bronze-coin-of-aretas-iv-300859-thumb.webp",
+          "width": 252,
+          "height": 139,
+          "license": "Public domain",
+          "author": "Fulcran Vigouroux (drawing of a Nabataean coin)",
+          "source": "https://commons.wikimedia.org/wiki/File:Bronze_Coin_of_Aretas_IV.jpg"
+        },
+        "works": [],
+        "media": []
+      },
+      {
+        "name": "Abdullah I",
+        "native": {
+          "text": "عبد الله الأول بن الحسين",
+          "latin": "ʿAbd Allāh al-Awwal ibn al-Ḥusayn",
+          "simpleEn": "AB-dul-lah al-AW-wal",
+          "simpleRu": "АБ-дул-ЛА́ аль-А́У-валь",
+          "audio": "JOR/audio/word-541e87.m4a",
+          "audioBy": "Computer voice (Microsoft)"
+        },
+        "years": "1882–1951",
+        "knownFor": "Founded the Emirate of Transjordan and became Jordan's first king",
+        "about": "A son of Sharif Hussein of Mecca, Abdullah took part in the Arab Revolt against the Ottomans. Britain recognised him as emir of Transjordan in 1921, and he proclaimed himself king when the country became independent in 1946. After the 1948 war his army held the West Bank, which he annexed in 1950. He was assassinated in July 1951 outside the Al-Aqsa Mosque in Jerusalem.",
+        "portrait": {
+          "commons": "File:Portrait of Abdullah bin Hussein.png",
+          "file": "JOR/portrait-of-abdullah-bin-hussein-2220a5.webp",
+          "thumb": "JOR/portrait-of-abdullah-bin-hussein-2220a5-thumb.webp",
+          "width": 315,
+          "height": 400,
+          "license": "Public domain",
+          "author": "Author not identified at this source",
+          "source": "https://commons.wikimedia.org/wiki/File:Portrait_of_Abdullah_bin_Hussein.png"
+        },
+        "works": [],
+        "media": []
+      },
+      {
+        "name": "Hussein",
+        "native": {
+          "text": "الحسين بن طلال",
+          "latin": "al-Ḥusayn ibn Ṭalāl",
+          "simpleEn": "al-hoo-SAYN bin tah-LAHL",
+          "simpleRu": "аль-ху-СЕ́ЙН бин та-ЛА́ЛЬ",
+          "audio": "JOR/audio/word-a04544.m4a",
+          "audioBy": "Computer voice (Microsoft)"
+        },
+        "years": "1935–1999",
+        "knownFor": "King of Jordan for 47 years, 1952–1999",
+        "about": "Hussein became king at 16 and reigned through the loss of the West Bank in 1967, the 1970 conflict with Palestinian armed groups, and many regional crises. In 1988 he ended Jordan's legal claim to the West Bank, and in 1994 he signed the peace treaty with Israel. He is remembered at home for holding the small kingdom together. His son Abdullah II succeeded him.",
+        "portrait": {
+          "commons": "File:HusseinJordanien.jpg",
+          "file": "JOR/husseinjordanien-16657f.webp",
+          "thumb": "JOR/husseinjordanien-16657f-thumb.webp",
+          "width": 293,
+          "height": 400,
+          "license": "Public domain",
+          "author": "Helene C. Stikkel - First uploader was Wikifreund at de.wikipedia",
+          "source": "https://commons.wikimedia.org/wiki/File:HusseinJordanien.jpg"
+        },
+        "works": [],
+        "media": []
+      }
+    ],
+    "directors": [
+      {
+        "name": "Naji Abu Nowar",
+        "native": {
+          "text": "ناجي أبو نوار",
+          "latin": "Nājī Abū Nuwwār",
+          "simpleEn": "NAH-jee AH-boo noh-WAHR",
+          "simpleRu": "НА́-джи А́-бу но-ВА́Р",
+          "audio": "JOR/audio/word-355efe.m4a",
+          "audioBy": "Computer voice (Microsoft)"
+        },
+        "years": "born 1981",
+        "knownFor": "Theeb, the first Jordanian film nominated for an Oscar",
+        "about": "Abu Nowar's first feature, Theeb (2014), is a Bedouin boy's coming-of-age story set in the Arabian desert in 1916. It won the BAFTA for Outstanding Debut and was nominated for the Academy Award for Best Foreign Language Film, the first Jordanian film to be nominated. Its cast were non-professional Bedouin from Wadi Rum.",
+        "portrait": null,
+        "works": [
+          {
+            "title": "Theeb",
+            "year": 2014
+          },
+          {
+            "title": "Between Heaven and Earth",
+            "year": 2019
+          }
+        ],
+        "media": []
+      },
+      {
+        "name": "Amin Matalqa",
+        "native": {
+          "text": "أمين مطالقة",
+          "latin": "Amīn Maṭālqa",
+          "simpleEn": "ah-MEEN mah-TAL-kah",
+          "simpleRu": "а-МИ́Н ма-ТА́ЛЬ-ка",
+          "audio": "JOR/audio/word-d88d0f.m4a",
+          "audioBy": "Computer voice (Microsoft)"
+        },
+        "years": "born in Jordan; year not confirmed",
+        "knownFor": "Captain Abu Raed, Jordan's first Oscar submission",
+        "about": "Matalqa's debut Captain Abu Raed (2007), about an airport cleaner who pretends to be a pilot for the children of Amman, won the Audience Award at the Sundance Film Festival. He has since worked in the United States.",
+        "portrait": null,
+        "works": [
+          {
+            "title": "Captain Abu Raed",
+            "year": 2007
+          }
+        ],
+        "media": []
+      },
+      {
+        "name": "Darin J. Sallam",
+        "native": {
+          "text": "دارين سلام",
+          "latin": "Dārīn Sallām",
+          "simpleEn": "dah-REEN sal-LAHM",
+          "simpleRu": "да-РИ́Н сал-ЛА́М",
+          "audio": "JOR/audio/word-babe6f.m4a",
+          "audioBy": "Computer voice (Microsoft)"
+        },
+        "years": "born 1987",
+        "knownFor": "Farha, a Palestinian girl's story of 1948",
+        "about": "Sallam's first feature Farha (2021) follows a 14-year-old Palestinian girl locked in a pantry during the 1948 war. It premiered at the Toronto Film Festival and was Jordan's entry for the Academy Award for Best International Feature Film. Its release on Netflix in 2022 drew protests from Israeli officials and critics. Sallam says it is based on the account of a survivor of 1948.",
+        "portrait": null,
+        "works": [
+          {
+            "title": "Farha",
+            "year": 2021
+          }
+        ],
+        "media": []
+      }
+    ]
+  },
+  "wonders": [
+    {
+      "rank": 1,
+      "name": "Petra",
+      "native": {
+        "text": "البتراء",
+        "latin": "al-Batrāʾ",
+        "simpleEn": "al-BAT-rah",
+        "simpleRu": "аль-БА́Т-ра",
+        "audio": "JOR/audio/word-d444fc.m4a",
+        "audioBy": "Computer voice (Microsoft)"
+      },
+      "type": "ancient",
+      "natural": false,
+      "lat": 30.3285,
+      "lon": 35.4444,
+      "location": "south-west, in the desert mountains near Wadi Musa",
+      "about": "The capital of the Nabataean kingdom was carved into rose-red sandstone cliffs. Visitors enter through the narrow Siq gorge and come out facing the Treasury (Al-Khazneh). Beyond lie hundreds of tombs, a theatre, the Street of Facades and the Monastery, high on a mountain. Rediscovered by Johann Burckhardt for Europeans in 1812, it is Jordan's most visited site.",
+      "built": "from about 4th century BC; peak 1st century AD",
+      "builtBy": "Nabataeans",
+      "keyFact": "Voted one of the New Seven Wonders of the World in 2007",
+      "unesco": {
+        "listed": true,
+        "year": 1985
+      },
+      "media": [
+        {
+          "commons": "File:Treasury petra crop.jpeg",
+          "file": "JOR/treasury-petra-crop-bdf8c3.webp",
+          "thumb": "JOR/treasury-petra-crop-bdf8c3-thumb.webp",
+          "width": 794,
+          "height": 960,
+          "license": "CC BY-SA 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+          "author": "Al_Khazneh_Petra.jpg: Graham Racher from London, UK derivative work: MrPanyGoff",
+          "source": "https://commons.wikimedia.org/wiki/File:Treasury_petra_crop.jpeg"
+        }
+      ]
+    },
+    {
+      "rank": 2,
+      "name": "Wadi Rum",
+      "native": {
+        "text": "وادي رم",
+        "latin": "Wādī Ramm",
+        "simpleEn": "WAH-dee RUM",
+        "simpleRu": "ВА́-ди РУМ",
+        "audio": "JOR/audio/word-c4f774.m4a",
+        "audioBy": "Computer voice (Microsoft)"
+      },
+      "type": "nature",
+      "natural": true,
+      "lat": 29.5764,
+      "lon": 35.42,
+      "location": "far south, about 60 km north-east of Aqaba",
+      "about": "A desert valley of red sand, giant sandstone and granite cliffs, arches and canyons, where Bedouin still guide visitors by jeep and camel. T. E. Lawrence stayed here during the Arab Revolt, and films such as Lawrence of Arabia and The Martian were shot here. Rock carvings show human presence for thousands of years.",
+      "built": null,
+      "builtBy": null,
+      "keyFact": "Also called the Valley of the Moon",
+      "unesco": {
+        "listed": true,
+        "year": 2011
+      },
+      "media": [
+        {
+          "commons": "File:Wadi Rum BW 16.JPG",
+          "file": "JOR/wadi-rum-bw-16-38c9f8.webp",
+          "thumb": "JOR/wadi-rum-bw-16-38c9f8-thumb.webp",
+          "width": 960,
+          "height": 643,
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+          "author": "Berthold Werner",
+          "source": "https://commons.wikimedia.org/wiki/File:Wadi_Rum_BW_16.JPG"
+        }
+      ]
+    },
+    {
+      "rank": 3,
+      "name": "Jerash",
+      "native": {
+        "text": "جرش",
+        "latin": "Jarash",
+        "simpleEn": "JEH-rash",
+        "simpleRu": "ДЖЕ́-раш",
+        "audio": "JOR/audio/word-49a913.m4a",
+        "audioBy": "Computer voice (Microsoft)"
+      },
+      "type": "ancient",
+      "natural": false,
+      "lat": 32.2808,
+      "lon": 35.8993,
+      "location": "north of Amman, in the hills of Gilead",
+      "about": "Ancient Gerasa, a city of the Decapolis, is one of the best-preserved Roman provincial cities. Its long colonnaded street, oval forum, two theatres, Temple of Artemis and Hadrian's Arch survive. Its heyday was in the 2nd century AD, and an earthquake in 749 ruined it. Jordan has put it forward for UNESCO World Heritage, but it is not yet listed.",
+      "built": "Roman city from 63 BC",
+      "builtBy": "Seleucids, then Romans",
+      "keyFact": null,
+      "unesco": {
+        "listed": false,
+        "year": null
+      },
+      "media": [
+        {
+          "commons": "File:Jerash BW 1.JPG",
+          "file": "JOR/jerash-bw-1-59bab0.webp",
+          "thumb": "JOR/jerash-bw-1-59bab0-thumb.webp",
+          "width": 960,
+          "height": 677,
+          "license": "CC BY 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+          "author": "Berthold Werner",
+          "source": "https://commons.wikimedia.org/wiki/File:Jerash_BW_1.JPG"
+        }
+      ]
+    },
+    {
+      "rank": 4,
+      "name": "Dead Sea",
+      "native": {
+        "text": "البحر الميت",
+        "latin": "al-Baḥr al-Mayyit",
+        "simpleEn": "al-BAH-hr al-MAY-yit",
+        "simpleRu": "аль-БА́ХР аль-МА́Й-йит",
+        "audio": "JOR/audio/word-1e4d20.m4a",
+        "audioBy": "Computer voice (Microsoft)"
+      },
+      "type": "water",
+      "natural": true,
+      "lat": 31.5,
+      "lon": 35.5,
+      "location": "western border, in the Jordan Rift Valley",
+      "about": "A salt lake about ten times as salty as the ocean, so dense that swimmers float without effort. Its shore is the lowest dry land on Earth, about 430 m below sea level. The lake is shared with Israel and the West Bank, and its water level has dropped by more than a metre a year in recent decades. Resorts and mud treatments line the Jordanian shore.",
+      "built": null,
+      "builtBy": null,
+      "keyFact": "Lowest dry land on Earth",
+      "unesco": {
+        "listed": false,
+        "year": null
+      },
+      "media": [
+        {
+          "commons": "File:Dead Sea by David Shankbone.jpg",
+          "file": "JOR/dead-sea-by-david-shankbone-c241a3.webp",
+          "thumb": "JOR/dead-sea-by-david-shankbone-c241a3-thumb.webp",
+          "width": 960,
+          "height": 720,
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+          "author": "David Shankbone",
+          "source": "https://commons.wikimedia.org/wiki/File:Dead_Sea_by_David_Shankbone.jpg"
+        }
+      ]
+    },
+    {
+      "rank": 5,
+      "name": "Baptism Site (Bethany Beyond the Jordan)",
+      "native": {
+        "text": "المغطس",
+        "latin": "al-Maghṭas",
+        "simpleEn": "al-MAGH-tas",
+        "simpleRu": "аль-МА́Г-тас",
+        "audio": "JOR/audio/word-703999.m4a",
+        "audioBy": "Computer voice (Microsoft)"
+      },
+      "type": "religious",
+      "natural": false,
+      "lat": 31.8369,
+      "lon": 35.5472,
+      "location": "on the east bank of the Jordan River, near the Dead Sea",
+      "about": "Christian tradition holds that John the Baptist baptised Jesus here, at Wadi al-Kharrar on the east bank. Excavations since the 1990s found Roman and Byzantine chapels, pools and a monastery. Pilgrims, including popes John Paul II, Benedict XVI and Francis, have visited. Israel and the West Bank hold a rival traditional site, Qasr al-Yahud, across the river.",
+      "built": "Byzantine churches, 5th–6th century",
+      "builtBy": null,
+      "keyFact": null,
+      "unesco": {
+        "listed": true,
+        "year": 2015
+      },
+      "media": [
+        {
+          "commons": "File:Jordan Baptism site BW 1.JPG",
+          "file": "JOR/jordan-baptism-site-bw-1-aab1d2.webp",
+          "thumb": "JOR/jordan-baptism-site-bw-1-aab1d2-thumb.webp",
+          "width": 960,
+          "height": 643,
+          "license": "CC BY 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+          "author": "Berthold Werner",
+          "source": "https://commons.wikimedia.org/wiki/File:Jordan_Baptism_site_BW_1.JPG"
+        }
+      ]
+    },
+    {
+      "rank": 6,
+      "name": "Mount Nebo",
+      "native": {
+        "text": "جبل نيبو",
+        "latin": "Jabal Nībū",
+        "simpleEn": "JAH-bal NEE-boo",
+        "simpleRu": "ДЖА́-баль НИ́-бу",
+        "audio": "JOR/audio/word-39f832.m4a",
+        "audioBy": "Computer voice (Microsoft)"
+      },
+      "type": "religious",
+      "natural": false,
+      "lat": 31.7678,
+      "lon": 35.7256,
+      "location": "near Madaba, overlooking the Jordan Valley",
+      "about": "According to the Bible, Moses saw the Promised Land from this ridge and died nearby. A Byzantine church and monastery on the summit hold fine mosaics, and a modern serpent cross marks the viewpoint. On clear days, you can see the Dead Sea, Jericho and the hills around Jerusalem.",
+      "built": "Byzantine church, 4th century onwards",
+      "builtBy": null,
+      "keyFact": "Elevation 808 m",
+      "unesco": {
+        "listed": false,
+        "year": null
+      },
+      "media": [
+        {
+          "commons": "File:Mount Nebo BW 6.JPG",
+          "file": "JOR/mount-nebo-bw-6-f423e0.webp",
+          "thumb": "JOR/mount-nebo-bw-6-f423e0-thumb.webp",
+          "width": 960,
+          "height": 643,
+          "license": "CC BY 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+          "author": "Berthold Werner",
+          "source": "https://commons.wikimedia.org/wiki/File:Mount_Nebo_BW_6.JPG"
+        }
+      ]
+    },
+    {
+      "rank": 7,
+      "name": "Karak Castle",
+      "native": {
+        "text": "قلعة الكرك",
+        "latin": "Qalʿat al-Karak",
+        "simpleEn": "KAL-at al-KAH-rak",
+        "simpleRu": "КА́ЛЬ-ат аль-КА́-рак",
+        "audio": "JOR/audio/word-301d70.m4a",
+        "audioBy": "Computer voice (Microsoft)"
+      },
+      "type": "castle",
+      "natural": false,
+      "lat": 31.1806,
+      "lon": 35.7014,
+      "location": "in the town of Karak, on a hill above the King's Highway",
+      "about": "A large Crusader fortress begun around 1142 on a spur overlooking the Dead Sea. It controlled the route between Damascus and Egypt, and its lord Raynald of Châtillon raided Muslim caravans. Saladin took it in 1188. Under the Mamluks it was enlarged, and its vaulted halls and passages still stand.",
+      "built": "from 1142",
+      "builtBy": "Crusaders (Payen the Butler, Kingdom of Jerusalem)",
+      "keyFact": null,
+      "unesco": {
+        "listed": false,
+        "year": null
+      },
+      "media": [
+        {
+          "commons": "File:Kerak BW 1.JPG",
+          "file": "JOR/kerak-bw-1-40fe8f.webp",
+          "thumb": "JOR/kerak-bw-1-40fe8f-thumb.webp",
+          "width": 960,
+          "height": 643,
+          "license": "CC BY 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+          "author": "Berthold Werner",
+          "source": "https://commons.wikimedia.org/wiki/File:Kerak_BW_1.JPG"
+        }
+      ]
+    },
+    {
+      "rank": 8,
+      "name": "Madaba",
+      "native": {
+        "text": "مادبا",
+        "latin": "Mādabā",
+        "simpleEn": "MAH-dah-bah",
+        "simpleRu": "МА́-да-ба",
+        "audio": "JOR/audio/word-97801f.m4a",
+        "audioBy": "Computer voice (Microsoft)"
+      },
+      "type": "oldtown",
+      "natural": false,
+      "lat": 31.7167,
+      "lon": 35.8,
+      "location": "30 km south-west of Amman, on the King's Highway",
+      "about": "The 'City of Mosaics' is famous for the Madaba Map, a 6th-century floor mosaic in St George's Church that shows Jerusalem and the Holy Land. Many Byzantine and Umayyad mosaics survive in churches and museums. The city, with a large Christian community, is also a base for visiting Mount Nebo.",
+      "built": "Moabite town; Byzantine mosaics 6th century",
+      "builtBy": null,
+      "keyFact": "Its mosaic map is the oldest surviving map of the Holy Land",
+      "unesco": {
+        "listed": false,
+        "year": null
+      },
+      "media": [
+        {
+          "commons": "File:Madaba BW 7.JPG",
+          "file": "JOR/madaba-bw-7-156244.webp",
+          "thumb": "JOR/madaba-bw-7-156244-thumb.webp",
+          "width": 960,
+          "height": 688,
+          "license": "CC BY 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+          "author": "Berthold Werner",
+          "source": "https://commons.wikimedia.org/wiki/File:Madaba_BW_7.JPG"
+        }
+      ]
+    },
+    {
+      "rank": 9,
+      "name": "Ajloun Castle",
+      "native": {
+        "text": "قلعة عجلون",
+        "latin": "Qalʿat ʿAjlūn",
+        "simpleEn": "KAL-at aj-LOON",
+        "simpleRu": "КА́ЛЬ-ат адж-ЛУ́Н",
+        "audio": "JOR/audio/word-64ecbc.m4a",
+        "audioBy": "Computer voice (Microsoft)"
+      },
+      "type": "castle",
+      "natural": false,
+      "lat": 32.3256,
+      "lon": 35.7289,
+      "location": "north-west, on a hilltop above Ajloun town",
+      "about": "A Muslim hilltop fortress built in 1184–85 by an officer of Saladin to guard iron mines and to block the Crusaders in the Jordan Valley. It was part of a chain of beacons and pigeon posts linking Damascus and Cairo. The Mongols damaged it in 1260, and the Mamluks rebuilt it.",
+      "built": "1184–1185",
+      "builtBy": "Izz al-Din Usama, an emir of Saladin",
+      "keyFact": null,
+      "unesco": {
+        "listed": false,
+        "year": null
+      },
+      "media": [
+        {
+          "commons": "File:Ajloun Castle.jpg",
+          "file": "JOR/ajloun-castle-6bf928.webp",
+          "thumb": "JOR/ajloun-castle-6bf928-thumb.webp",
+          "width": 960,
+          "height": 720,
+          "license": "CC BY-SA 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+          "author": "Hiking in Jordan website and guidebook",
+          "source": "https://commons.wikimedia.org/wiki/File:Ajloun_Castle.jpg"
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "name": "Amman Citadel",
+      "native": {
+        "text": "جبل القلعة",
+        "latin": "Jabal al-Qalʿa",
+        "simpleEn": "JAH-bal al-KAL-ah",
+        "simpleRu": "ДЖА́-баль аль-КА́-ла",
+        "audio": "JOR/audio/word-0ca12f.m4a",
+        "audioBy": "Computer voice (Microsoft)"
+      },
+      "type": "ancient",
+      "natural": false,
+      "lat": 31.9547,
+      "lon": 35.9343,
+      "location": "on the highest hill in central Amman",
+      "about": "The hilltop has been occupied since the Bronze Age. It holds the columns of the Roman Temple of Hercules, a Byzantine church and the Umayyad Palace with its domed audience hall. The Jordan Archaeological Museum, with some of the Dead Sea Scrolls, stands on the site. The view over downtown Amman and the Roman Theatre is the best in the city.",
+      "built": "Roman temple, 2nd century AD; Umayyad palace, c. 730",
+      "builtBy": "Romans; Umayyads",
+      "keyFact": null,
+      "unesco": {
+        "listed": false,
+        "year": null
+      },
+      "media": [
+        {
+          "commons": "File:Amman Citadel.jpg",
+          "file": "JOR/amman-citadel-69856d.webp",
+          "thumb": "JOR/amman-citadel-69856d-thumb.webp",
+          "width": 960,
+          "height": 640,
+          "license": "CC BY 2.5",
+          "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+          "author": "David Bjorgen",
+          "source": "https://commons.wikimedia.org/wiki/File:Amman_Citadel.jpg"
+        }
+      ]
+    }
+  ],
+  "dishes": [
+    {
+      "name": "Mansaf",
+      "native": {
+        "text": "منسف",
+        "latin": "mansaf",
+        "simpleEn": "MAN-saf",
+        "simpleRu": "МА́Н-саф",
+        "audio": "JOR/audio/word-3e0648.m4a",
+        "audioBy": "Computer voice (Microsoft)"
+      },
+      "about": "Lamb cooked in a sauce of dried, fermented yoghurt (jameed) and served over rice on thin shuban bread, topped with pine nuts. The national dish, it is eaten by hand at weddings and feasts.",
+      "image": {
+        "commons": "File:Jordanian mansaf.jpg",
+        "file": "JOR/jordanian-mansaf-5c6612.webp",
+        "thumb": "JOR/jordanian-mansaf-5c6612-thumb.webp",
+        "width": 432,
+        "height": 960,
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "author": "Ema445",
+        "source": "https://commons.wikimedia.org/wiki/File:Jordanian_mansaf.jpg"
+      }
+    },
+    {
+      "name": "Maqluba",
+      "native": {
+        "text": "مقلوبة",
+        "latin": "maqlūba",
+        "simpleEn": "mak-LOO-bah",
+        "simpleRu": "мак-ЛУ́-ба",
+        "audio": "JOR/audio/word-c9cc8e.m4a",
+        "audioBy": "Computer voice (Microsoft)"
+      },
+      "about": "'Upside down': a pot of rice, meat and fried vegetables such as aubergine and cauliflower, turned out onto a platter at the table. It is eaten across the Levant.",
+      "image": {
+        "commons": "File:Maghlopa Jordanian Famous Food.jpg",
+        "file": "JOR/maghlopa-jordanian-famous-food-76373a.webp",
+        "thumb": "JOR/maghlopa-jordanian-famous-food-76373a-thumb.webp",
+        "width": 600,
+        "height": 800,
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "author": "beshtawy",
+        "source": "https://commons.wikimedia.org/wiki/File:Maghlopa_Jordanian_Famous_Food.jpg"
+      }
+    },
+    {
+      "name": "Musakhan",
+      "native": {
+        "text": "مسخن",
+        "latin": "musakhkhan",
+        "simpleEn": "moo-SAH-khan",
+        "simpleRu": "му-СА́-хан",
+        "audio": "JOR/audio/word-ac1d52.m4a",
+        "audioBy": "Computer voice (Microsoft)"
+      },
+      "about": "Roast chicken baked with onions, sumac and olive oil on taboon flatbread. It is a favourite of the north of Jordan and of the West Bank, and is also claimed as a Palestinian national dish.",
+      "image": {
+        "commons": "File:Musakhan.jpg",
+        "file": "JOR/musakhan-6b5695.webp",
+        "thumb": "JOR/musakhan-6b5695-thumb.webp",
+        "width": 640,
+        "height": 960,
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "author": "Amaiursancho5",
+        "source": "https://commons.wikimedia.org/wiki/File:Musakhan.jpg"
+      }
+    }
+  ],
+  "extras": {
+    "sport": "Football. Jordan reached the final of the AFC Asian Cup in 2024 (lost 1–3 to Qatar) and played its first World Cup in 2026, losing all three group games: 1–3 to Austria, 1–2 to Algeria and 1–3 to Argentina",
+    "contribution": "Nabataean water engineering: from cisterns and channels cut into rock, the Nabataeans fed a desert trading city at Petra"
+  },
+  "sources": [
+    "Jordan Department of Statistics: population estimate (end of 2025); 2015 census locality figures (via citypopulation.de), Greater Amman Municipality 3,696,734, city of Amman locality 1,812,059",
+    "IEMed Mediterranean Yearbook 2025, country profile Jordan (area 89,318 km²); CIA World Factbook archive (89,342 km²)",
+    "Wikipedia: Jordan River, Zarqa River, Jabal Umm ad Dami, Mustafa Wahbi Tal, Ibrahim Nasrallah, Zade Dirani",
+    "News reports on Jordan at the 2026 FIFA World Cup (The National, Arab News)",
+    "Wikidata (coordinates, picture choices); UNESCO World Heritage List"
+  ]
+}

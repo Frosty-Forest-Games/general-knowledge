@@ -2126,7 +2126,15 @@
    }
   ],
   "status": "un",
-  "hasData": false
+  "hasData": true,
+  "quiz": {
+   "coat": 1,
+   "cities": 4,
+   "portraits": 15,
+   "paintings": 0,
+   "wonders": 10,
+   "pins": 10
+  }
  },
  {
   "iso3": "JOR",
@@ -2149,12 +2157,20 @@
    {
     "en": "Amman",
     "ru": "Амман",
-    "lat": 31.931,
-    "lon": 35.9261
+    "lat": 31.9454,
+    "lon": 35.9284
    }
   ],
   "status": "un",
-  "hasData": false
+  "hasData": true,
+  "quiz": {
+   "coat": 1,
+   "cities": 4,
+   "portraits": 5,
+   "paintings": 0,
+   "wonders": 10,
+   "pins": 10
+  }
  },
  {
   "iso3": "KWT",
@@ -2210,7 +2226,15 @@
    }
   ],
   "status": "un",
-  "hasData": false
+  "hasData": true,
+  "quiz": {
+   "coat": 0,
+   "cities": 4,
+   "portraits": 11,
+   "paintings": 11,
+   "wonders": 10,
+   "pins": 10
+  }
  },
  {
   "iso3": "OMN",
@@ -2274,7 +2298,15 @@
    }
   ],
   "status": "observer",
-  "hasData": false
+  "hasData": true,
+  "quiz": {
+   "coat": 1,
+   "cities": 5,
+   "portraits": 9,
+   "paintings": 0,
+   "wonders": 9,
+   "pins": 9
+  }
  },
  {
   "iso3": "QAT",

@@ -77,4 +77,5 @@ Finding pictures: Wikidata's main image (P18) for an item is usually a good, fre
   - Largest lake = the largest natural lake, including shared ones (note "shared with X"); if a reservoir is bigger, mention it in the note.
   - Longest river = the river with the longest stretch inside the country; give the in-country length and mention the total length in the note.
   - People lists: never pad with people who don't fit the category (a guitarist is not a composer). Shorter lists are fine.
+- **Wording: accuracy, not softness.** State verifiable facts plainly: dates, events, who controls what, figures with their source (casualty figures too, attributed). No euphemisms, and don't leave out hard facts. Where facts or names are genuinely disputed, attribute each claim to its source ("X says…", "the UN reports…") instead of choosing a side or leaving it out.
 - **Re-check list.** Upcoming events that may change facts (elections, new census or population releases, works entering the public domain) go on the dated list at the top of `CONTENT-NOTES.md`.

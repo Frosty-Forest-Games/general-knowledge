@@ -1,0 +1,1419 @@
+{
+  "type": "country",
+  "iso2": "LB",
+  "iso3": "LBN",
+  "numericCode": "422",
+  "names": {
+    "en": "Lebanon",
+    "official": "Lebanese Republic",
+    "ru": "Ливан",
+    "native": [
+      {
+        "lang": "ar",
+        "language": "Arabic",
+        "script": "لبنان",
+        "latin": "Lubnān",
+        "ipa": "lubˈnaːn",
+        "simpleEn": "loob-NAHN",
+        "simpleRu": "луб-НА́Н",
+        "audioFile": "LBN/audio/word-498247.m4a",
+        "audioBy": "Eavqwiki (Lingua Libre), CC BY-SA 4.0"
+      }
+    ]
+  },
+  "region": "Middle East",
+  "continent": "Asia",
+  "hook": "A narrow land of cedars and Roman temples where the mountains meet the sea, with 18 officially recognised religious communities",
+  "capitals": [
+    {
+      "name": "Beirut",
+      "native": {
+        "text": "بيروت",
+        "latin": "Bayrūt",
+        "simpleEn": "bay-ROOT",
+        "simpleRu": "бей-РУ́Т",
+        "audio": "LBN/audio/word-5c71e6.m4a",
+        "audioBy": "Fjmustak (Lingua Libre), CC BY-SA 4.0"
+      },
+      "lat": 33.8869,
+      "lon": 35.5131,
+      "population": 433249,
+      "year": 2017,
+      "location": "on a headland of the Mediterranean coast, at the foot of Mount Lebanon",
+      "founded": "over 5,000 years ago",
+      "about": "One of the oldest cities in the world, settled by Canaanites and Phoenicians and later a Roman centre of law. The city was once called the Paris of the Middle East, and was divided by the civil war of 1975 to 1990. The explosion at its port on 4 August 2020 killed more than 200 people and damaged large parts of the city. Israeli strikes hit its southern suburbs, a Hezbollah stronghold, in 2024 and 2026. Beirut is the country's financial, publishing and cultural centre; the figure given is for the city itself, while Greater Beirut holds around 2.4 million people.",
+      "media": [
+        {
+          "commons": "File:Beirutcity.jpg",
+          "file": "LBN/beirutcity-0a6cac.webp",
+          "thumb": "LBN/beirutcity-0a6cac-thumb.webp",
+          "width": 800,
+          "height": 522,
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+          "author": "Yoniw",
+          "source": "https://commons.wikimedia.org/wiki/File:Beirutcity.jpg"
+        }
+      ]
+    }
+  ],
+  "largestCities": [
+    {
+      "name": "Tripoli",
+      "native": {
+        "text": "طرابلس",
+        "latin": "Ṭarābulus",
+        "simpleEn": "tah-RAH-boo-loos",
+        "simpleRu": "та-РА́-бу-лус",
+        "audio": "LBN/audio/word-201315.m4a",
+        "audioBy": "Computer voice (Microsoft)"
+      },
+      "lat": 34.4367,
+      "lon": 35.8344,
+      "population": 229398,
+      "year": 2016,
+      "location": "on the northern coast, about 80 km north of Beirut",
+      "founded": "c. 700 BC",
+      "about": "Lebanon's second city and its main northern port. Its old quarter is the best-preserved Mamluk city in the country, with madrasas, mosques, baths and covered souks. The Crusader-era Citadel of Raymond de Saint-Gilles looks over the town from a hill. Tripoli is famous for its Arab sweets and for the soap-making of its old khans.",
+      "media": [
+        {
+          "commons": "File:The skyline of Tripoli, Lebanon.jpg",
+          "file": "LBN/the-skyline-of-tripoli-lebanon-7cb861.webp",
+          "thumb": "LBN/the-skyline-of-tripoli-lebanon-7cb861-thumb.webp",
+          "width": 960,
+          "height": 540,
+          "license": "CC BY 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+          "author": "Vyacheslav Argenberg",
+          "source": "https://commons.wikimedia.org/wiki/File:The_skyline_of_Tripoli,_Lebanon.jpg"
+        }
+      ]
+    },
+    {
+      "name": "Sidon",
+      "native": {
+        "text": "صيدا",
+        "latin": "Ṣaydā",
+        "simpleEn": "SAY-dah",
+        "simpleRu": "СА́Й-да",
+        "audio": "LBN/audio/word-d53e6a.m4a",
+        "audioBy": "Computer voice (Microsoft)"
+      },
+      "lat": 33.5606,
+      "lon": 35.3758,
+      "population": 163554,
+      "year": 2016,
+      "location": "on the southern coast, about 40 km south of Beirut",
+      "about": "A Phoenician port city already important around 1000 BC, it was a rival of Tyre. Its Sea Castle, built by the Crusaders in 1228 on a small island joined to the shore by a causeway, is the town's landmark. Sidon has an old souk, a soap museum and a busy fishing harbour. It is the main city of southern Lebanon.",
+      "media": [
+        {
+          "commons": "File:SidonNewCity.jpg",
+          "file": "LBN/sidonnewcity-46450a.webp",
+          "thumb": "LBN/sidonnewcity-46450a-thumb.webp",
+          "width": 960,
+          "height": 696,
+          "license": "CC BY-SA 2.5",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5",
+          "author": "Heretiq",
+          "source": "https://commons.wikimedia.org/wiki/File:SidonNewCity.jpg"
+        }
+      ]
+    },
+    {
+      "name": "Tyre",
+      "native": {
+        "text": "صور",
+        "latin": "Ṣūr",
+        "simpleEn": "SOOR",
+        "simpleRu": "СУ́Р",
+        "audio": "LBN/audio/word-2e2109.m4a",
+        "audioBy": "Computer voice (Microsoft)"
+      },
+      "lat": 33.2705,
+      "lon": 35.2038,
+      "population": 135204,
+      "year": 2016,
+      "location": "on the southern coast, about 80 km south of Beirut",
+      "about": "Once the greatest Phoenician city, Tyre founded colonies across the Mediterranean, and by tradition Carthage as well. Alexander the Great took it in 332 BC after a seven-month siege, building a causeway that turned the island into a peninsula. Its Roman hippodrome and necropolis are on the UNESCO World Heritage List. Today it is a fishing and market town with long public beaches.",
+      "media": [
+        {
+          "commons": "File:Tyre Beach.jpg",
+          "file": "LBN/tyre-beach-c90666.webp",
+          "thumb": "LBN/tyre-beach-c90666-thumb.webp",
+          "width": 960,
+          "height": 540,
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "author": "NajdFarhat",
+          "source": "https://commons.wikimedia.org/wiki/File:Tyre_Beach.jpg"
+        }
+      ]
+    }
+  ],
+  "population": {
+    "value": 5849421,
+    "year": 2025,
+    "source": "UN World Population Prospects 2024 (mid-2025 estimate). Lebanon has had no census since 1932, so every figure is an estimate"
+  },
+  "areaKm2": 10452,
+  "borders": [
+    "SYR",
+    "ISR"
+  ],
+  "seaNeighbours": [
+    "CYP"
+  ],
+  "timeline": [
+    {
+      "date": "c. 3000 BC",
+      "event": "Phoenician city-states such as Byblos, Tyre and Sidon grow along the coast and spread the alphabet"
+    },
+    {
+      "date": "1920–1943",
+      "event": "Greater Lebanon is created under a French mandate; it becomes independent on 22 November 1943"
+    },
+    {
+      "date": "1975–1990",
+      "event": "Civil war, ended by the Taif Agreement, which re-balanced power between religious communities"
+    },
+    {
+      "date": "4 Aug 2020",
+      "event": "A huge explosion of stored ammonium nitrate at the Beirut port kills more than 200 people, during an economic collapse that began in 2019"
+    },
+    {
+      "date": "2023–2026",
+      "event": "Hezbollah and Israel fight from October 2023; Israel invades the south in October 2024, and a ceasefire follows on 27 Nov 2024. On 2 Mar 2026 Hezbollah attacks Israel after the killing of Iran's Supreme Leader, and Israel invades again. A ceasefire from mid-April has not stopped Israeli strikes; Israeli forces still hold a zone in the south, and Hezbollah refuses to disarm. Lebanon's Health Ministry reports 8,920 killed from October 2023 to early September 2026, 4,358 of them since 2 March"
+    }
+  ],
+  "nationalDay": "22 November (Independence Day)",
+  "flag": {
+    "meaning": "Two red bands for the blood shed for independence and sacrifice, and a white band for peace and snow. The green cedar in the middle stands for holiness, eternity and steadfastness.",
+    "adopted": "1943"
+  },
+  "coatOfArms": {
+    "meaning": "Lebanon has no formal coat of arms; the green cedar of Lebanon on a white field, as on the flag, serves as the national emblem. Cedar timber was exported by the Phoenicians and is mentioned many times in the Bible.",
+    "image": null
+  },
+  "anthem": {
+    "native": {
+      "text": "كلنا للوطن",
+      "latin": "Kullunā lil-waṭan",
+      "simpleEn": "KOOL-lu-na lil-WAH-tan",
+      "simpleRu": "КУ́Л-лу-на лиль-ВА́-тан",
+      "audio": "LBN/audio/word-748c0c.m4a",
+      "audioBy": "Computer voice (Microsoft)"
+    },
+    "en": "All of us, for our country, for our glory and flag",
+    "note": "Music by Wadih Sabra, words by Rashid Nakhle; adopted in 1927 under the French mandate and kept at independence",
+    "audio": {
+      "commons": "File:Lebanese national anthem.ogg",
+      "type": "audio",
+      "title": "Instrumental",
+      "file": "LBN/lebanese-national-anthem-d26710.m4a",
+      "license": "Public domain",
+      "author": "Rashid Nakhle / Wadia Sabra / United States Navy Band",
+      "source": "https://commons.wikimedia.org/wiki/File:Lebanese_national_anthem.ogg"
+    }
+  },
+  "currency": {
+    "name": "Lebanese pound",
+    "native": {
+      "text": "الليرة اللبنانية",
+      "latin": "al-Līra al-Lubnāniyya",
+      "simpleEn": "LEE-rah loob-NAH-nee-yah",
+      "simpleRu": "ЛИ́-ра луб-НА́-ни-я",
+      "audio": "LBN/audio/word-f1fc34.m4a",
+      "audioBy": "Computer voice (Microsoft)"
+    },
+    "code": "LBP",
+    "symbol": "ل.ل (LL)",
+    "subunit": "1 pound = 100 piastres (no longer used)",
+    "notesFeature": "The pound was pegged at 1,507.5 to the US dollar until 2019, then lost about 98% of its value in the economic crisis. Since February 2024 the official rate has been 89,500 pounds to the dollar. Notes carry cedar and other national symbols.",
+    "media": []
+  },
+  "languages": [
+    "Arabic",
+    "French",
+    "English",
+    "Armenian"
+  ],
+  "timeZones": [
+    "UTC+2 (summer UTC+3)"
+  ],
+  "callingCode": "+961",
+  "tld": ".lb",
+  "drivingSide": "right",
+  "exports": [
+    {
+      "item": "Gold & jewellery",
+      "icon": "💍"
+    },
+    {
+      "item": "Vehicles",
+      "icon": "🚗"
+    },
+    {
+      "item": "Scrap metals",
+      "icon": "🔩"
+    },
+    {
+      "item": "Electrical equipment",
+      "icon": "🔌"
+    },
+    {
+      "item": "Food & vegetables",
+      "icon": "🥬"
+    }
+  ],
+  "economySummary": "A small, service-based economy of banking, trade, tourism and remittances from the large Lebanese diaspora. It has been in deep crisis since 2019, with a collapsed currency and banking system, and was hit again by the 2020 port explosion and the war of 2026.",
+  "religion": [
+    {
+      "name": "Shia Muslim",
+      "percent": 32
+    },
+    {
+      "name": "Sunni Muslim",
+      "percent": 31
+    },
+    {
+      "name": "Christian (Maronite, Greek Orthodox and others)",
+      "percent": 32
+    },
+    {
+      "name": "Druze",
+      "percent": 5
+    }
+  ],
+  "religionYear": 2020,
+  "ethnicGroups": [
+    "Lebanese Arabs",
+    "Armenians",
+    "Palestinians"
+  ],
+  "nature": {
+    "highestPeak": {
+      "name": "Qurnat as Sawda'",
+      "native": {
+        "text": "القرنة السوداء",
+        "latin": "al-Qurna as-Sawdāʾ",
+        "simpleEn": "KOOR-nat as-saw-DAH",
+        "simpleRu": "КУ́Р-нат ас-со-ДА́",
+        "audio": "LBN/audio/word-12c349.m4a",
+        "audioBy": "Computer voice (Microsoft)"
+      },
+      "fact": "3,088 m",
+      "note": "The highest point in Lebanon, in the Mount Lebanon range above the Cedars of God. It is wholly inside Lebanon; snow covers it for much of the year.",
+      "image": {
+        "commons": "File:Qurnat As Sawda top of Lebanon 9 June 1985-EF-Bild-33.JPG",
+        "file": "LBN/qurnat-as-sawda-top-of-lebanon-9-june-1985-ef-bild-4c20a4.webp",
+        "thumb": "LBN/qurnat-as-sawda-top-of-lebanon-9-june-1985-ef-bild-4c20a4-thumb.webp",
+        "width": 960,
+        "height": 674,
+        "license": "Public domain",
+        "author": "Erwin Franzen",
+        "source": "https://commons.wikimedia.org/wiki/File:Qurnat_As_Sawda_top_of_Lebanon_9_June_1985-EF-Bild-33.JPG"
+      }
+    },
+    "longestRiver": {
+      "name": "Litani",
+      "native": {
+        "text": "الليطاني",
+        "latin": "al-Līṭānī",
+        "simpleEn": "al-lee-TAH-nee",
+        "simpleRu": "аль-ли-ТА́-ни",
+        "audio": "LBN/audio/word-547ff8.m4a",
+        "audioBy": "Computer voice (Microsoft)"
+      },
+      "fact": "about 170 km",
+      "note": "The longest river that flows wholly inside Lebanon. It rises near Baalbek, runs south through the Beqaa Valley and turns west to the sea north of Tyre. Lake Qaraoun is a reservoir on it.",
+      "image": {
+        "commons": "File:South litani river.JPG",
+        "file": "LBN/south-litani-river-2d2e7c.webp",
+        "thumb": "LBN/south-litani-river-2d2e7c-thumb.webp",
+        "width": 960,
+        "height": 643,
+        "license": "Public domain",
+        "author": "Original uploader was Eternalsleeper at en.wikipedia",
+        "source": "https://commons.wikimedia.org/wiki/File:South_litani_river.JPG"
+      }
+    },
+    "largestLake": {
+      "name": "Yammouneh Lake",
+      "native": {
+        "text": "بحيرة اليمونة",
+        "latin": "Buḥayrat al-Yammūna",
+        "simpleEn": "bu-HAY-rat al-yah-MOO-neh",
+        "simpleRu": "бу-ХЕ́-рат аль-я-МУ́-не",
+        "audio": "LBN/audio/word-0457a9.m4a",
+        "audioBy": "Computer voice (Microsoft)"
+      },
+      "fact": "small, seasonal",
+      "note": "A small spring-fed natural lake in the mountains above the Beqaa, which can dry out in late summer. Lebanon has no large natural lake: the biggest lake, Lake Qaraoun (about 12 km²), is a reservoir made in 1966.",
+      "image": null
+    },
+    "climate": "Mediterranean: hot, dry summers and mild, rainy winters on the coast, with snow on the mountains from December to April, so that one can ski and swim on the same day."
+  },
+  "people": {
+    "artists": [
+      {
+        "name": "Daoud Corm",
+        "native": {
+          "text": "داود قرم",
+          "latin": "Dāwūd Qurm",
+          "simpleEn": "dah-WOOD KORM",
+          "simpleRu": "да-ВУ́Д КО́РМ",
+          "audio": "LBN/audio/word-b69ada.m4a",
+          "audioBy": "Computer voice (Microsoft)"
+        },
+        "years": "1852–1930",
+        "knownFor": "Pioneer of modern Lebanese painting",
+        "about": "Born in Ghosta, Corm studied at the Accademia di San Luca in Rome from 1870 and returned to paint religious scenes and portraits of Beirut merchants and aristocrats. He is often credited with founding the modern Lebanese art movement, taught the young Khalil Gibran, and won a prize at the 1900 Paris Exhibition.",
+        "portrait": {
+          "commons": "File:Daoud Corm.jpg",
+          "file": "LBN/daoud-corm-536a54.webp",
+          "thumb": "LBN/daoud-corm-536a54-thumb.webp",
+          "width": 277,
+          "height": 369,
+          "license": "Public domain",
+          "author": "Daoud Corm",
+          "source": "https://commons.wikimedia.org/wiki/File:Daoud_Corm.jpg"
+        },
+        "works": [],
+        "media": [
+          {
+            "commons": "File:Daoud Corm - Melons - Google Art Project.jpg",
+            "title": "Melons",
+            "year": 1899,
+            "file": "LBN/daoud-corm-melons-google-art-project-e038c4.webp",
+            "thumb": "LBN/daoud-corm-melons-google-art-project-e038c4-thumb.webp",
+            "width": 960,
+            "height": 806,
+            "license": "Public domain",
+            "author": "Daoud Corm",
+            "source": "https://commons.wikimedia.org/wiki/File:Daoud_Corm_-_Melons_-_Google_Art_Project.jpg"
+          },
+          {
+            "commons": "File:View of Achrafieh Daoud Corm.png",
+            "title": "View of Achrafieh",
+            "year": 1881,
+            "file": "LBN/view-of-achrafieh-daoud-corm-850a14.webp",
+            "thumb": "LBN/view-of-achrafieh-daoud-corm-850a14-thumb.webp",
+            "width": 960,
+            "height": 642,
+            "license": "Public domain",
+            "author": "Daoud Corm",
+            "source": "https://commons.wikimedia.org/wiki/File:View_of_Achrafieh_Daoud_Corm.png"
+          },
+          {
+            "commons": "File:Our Lady of Victory Daoud Corm.png",
+            "title": "Our Lady of Victory",
+            "year": 1887,
+            "file": "LBN/our-lady-of-victory-daoud-corm-6ba571.webp",
+            "thumb": "LBN/our-lady-of-victory-daoud-corm-6ba571-thumb.webp",
+            "width": 283,
+            "height": 400,
+            "license": "Public domain",
+            "author": "Daoud Corm",
+            "source": "https://commons.wikimedia.org/wiki/File:Our_Lady_of_Victory_Daoud_Corm.png"
+          },
+          {
+            "commons": "File:The Madonna of Bikfaya Daoud Corm.png",
+            "title": "The Madonna of Bikfaya",
+            "year": "c. 1890",
+            "file": "LBN/the-madonna-of-bikfaya-daoud-corm-6a1a5c.webp",
+            "thumb": "LBN/the-madonna-of-bikfaya-daoud-corm-6a1a5c-thumb.webp",
+            "width": 692,
+            "height": 960,
+            "license": "Public domain",
+            "author": "Daoud Corm",
+            "source": "https://commons.wikimedia.org/wiki/File:The_Madonna_of_Bikfaya_Daoud_Corm.png"
+          },
+          {
+            "commons": "File:Saint John the Baptist Daoud Corm.png",
+            "title": "Saint John the Baptist",
+            "year": 1923,
+            "file": "LBN/saint-john-the-baptist-daoud-corm-4f5af1.webp",
+            "thumb": "LBN/saint-john-the-baptist-daoud-corm-4f5af1-thumb.webp",
+            "width": 261,
+            "height": 400,
+            "license": "Public domain",
+            "author": "Daoud Corm",
+            "source": "https://commons.wikimedia.org/wiki/File:Saint_John_the_Baptist_Daoud_Corm.png"
+          }
+        ]
+      },
+      {
+        "name": "Khalil Saleeby",
+        "native": {
+          "text": "خليل صليبي",
+          "latin": "Khalīl Ṣalībī",
+          "simpleEn": "kha-LEEL sa-LEE-bee",
+          "simpleRu": "ха-ЛИ́Л са-ЛИ́-би",
+          "audio": "LBN/audio/word-5a1c46.m4a",
+          "audioBy": "Computer voice (Microsoft)"
+        },
+        "years": "1870–1928",
+        "knownFor": "Portraits and studies of mountain villagers",
+        "about": "Saleeby was a Lebanese painter of the generation of Daoud Corm, known for portraits and for studies of mountain villagers in traditional dress. Many of his works are kept in the art collection of the American University of Beirut. He is counted among the pioneers of modern Lebanese painting.",
+        "portrait": {
+          "commons": "File:Khalil Saleeby.jpg",
+          "file": "LBN/khalil-saleeby-bca9f2.webp",
+          "thumb": "LBN/khalil-saleeby-bca9f2-thumb.webp",
+          "width": 117,
+          "height": 165,
+          "license": "Public domain",
+          "author": "Unknown author",
+          "source": "https://commons.wikimedia.org/wiki/File:Khalil_Saleeby.jpg"
+        },
+        "works": [],
+        "media": [
+          {
+            "commons": "File:Khalil Saleeby - Lady With a Rose - AUB Art Collection.jpg",
+            "title": "Lady with a Rose",
+            "file": "LBN/khalil-saleeby-lady-with-a-rose-aub-art-collection-f9869f.webp",
+            "thumb": "LBN/khalil-saleeby-lady-with-a-rose-aub-art-collection-f9869f-thumb.webp",
+            "width": 720,
+            "height": 960,
+            "license": "Public domain",
+            "author": "Marsupium",
+            "source": "https://commons.wikimedia.org/wiki/File:Khalil_Saleeby_-_Lady_With_a_Rose_-_AUB_Art_Collection.jpg"
+          },
+          {
+            "commons": "File:Khalil Saleeby - Mountain Dweller from the Chouf in Traditional Apparel - AUB Art Collection.jpg",
+            "title": "Mountain Dweller from the Chouf",
+            "file": "LBN/khalil-saleeby-mountain-dweller-from-the-chouf-in--f56cf8.webp",
+            "thumb": "LBN/khalil-saleeby-mountain-dweller-from-the-chouf-in--f56cf8-thumb.webp",
+            "width": 720,
+            "height": 960,
+            "license": "Public domain",
+            "author": "Marsupium",
+            "source": "https://commons.wikimedia.org/wiki/File:Khalil_Saleeby_-_Mountain_Dweller_from_the_Chouf_in_Traditional_Apparel_-_AUB_Art_Collection.jpg"
+          },
+          {
+            "commons": "File:Khalil Saleeby - Peasant from Btalloun Wearing Typical Mountain Head-dress - AUB Art Collection.jpg",
+            "title": "Peasant from Btalloun",
+            "file": "LBN/khalil-saleeby-peasant-from-btalloun-wearing-typic-d61022.webp",
+            "thumb": "LBN/khalil-saleeby-peasant-from-btalloun-wearing-typic-d61022-thumb.webp",
+            "width": 720,
+            "height": 960,
+            "license": "Public domain",
+            "author": "Marsupium",
+            "source": "https://commons.wikimedia.org/wiki/File:Khalil_Saleeby_-_Peasant_from_Btalloun_Wearing_Typical_Mountain_Head-dress_-_AUB_Art_Collection.jpg"
+          },
+          {
+            "commons": "File:Khalil Saleeby - Self-Portrait - AUB Art Collection.jpg",
+            "title": "Self-Portrait",
+            "file": "LBN/khalil-saleeby-self-portrait-aub-art-collection-f2d20d.webp",
+            "thumb": "LBN/khalil-saleeby-self-portrait-aub-art-collection-f2d20d-thumb.webp",
+            "width": 720,
+            "height": 960,
+            "license": "Public domain",
+            "author": "Marsupium",
+            "source": "https://commons.wikimedia.org/wiki/File:Khalil_Saleeby_-_Self-Portrait_-_AUB_Art_Collection.jpg"
+          },
+          {
+            "commons": "File:Khalil Saleeby - The Artist's Cousin - AUB Art Collection.jpg",
+            "title": "The Artist's Cousin",
+            "file": "LBN/khalil-saleeby-the-artist-s-cousin-aub-art-collect-d445a3.webp",
+            "thumb": "LBN/khalil-saleeby-the-artist-s-cousin-aub-art-collect-d445a3-thumb.webp",
+            "width": 720,
+            "height": 960,
+            "license": "Public domain",
+            "author": "Marsupium",
+            "source": "https://commons.wikimedia.org/wiki/File:Khalil_Saleeby_-_The_Artist%27s_Cousin_-_AUB_Art_Collection.jpg"
+          }
+        ]
+      },
+      {
+        "name": "Habib Srour",
+        "native": {
+          "text": "حبيب سرور",
+          "latin": "Ḥabīb Surūr",
+          "simpleEn": "hah-BEEB soo-ROOR",
+          "simpleRu": "ха-БИ́Б су-РУ́Р",
+          "audio": "LBN/audio/word-ba4b13.m4a",
+          "audioBy": "Computer voice (Microsoft)"
+        },
+        "years": "1860–1938",
+        "knownFor": "Early Lebanese portrait painter",
+        "about": "Srour was a Lebanese painter of the generation of Daoud Corm and Khalil Saleeby, active in the late Ottoman period and under the French mandate. He painted portraits of notable figures of his time. Little of his life is documented in English-language sources.",
+        "portrait": null,
+        "works": [],
+        "media": [
+          {
+            "commons": "File:Habib Srour - Portrait of Dignitary - Agial Art Gallery.jpg",
+            "title": "Portrait of a Dignitary",
+            "file": "LBN/habib-srour-portrait-of-dignitary-agial-art-galler-2cbca9.webp",
+            "thumb": "LBN/habib-srour-portrait-of-dignitary-agial-art-galler-2cbca9-thumb.webp",
+            "width": 720,
+            "height": 960,
+            "license": "Public domain",
+            "author": "Marsupium",
+            "source": "https://commons.wikimedia.org/wiki/File:Habib_Srour_-_Portrait_of_Dignitary_-_Agial_Art_Gallery.jpg"
+          }
+        ]
+      }
+    ],
+    "writers": [
+      {
+        "name": "Khalil Gibran",
+        "native": {
+          "text": "جبران خليل جبران",
+          "latin": "Jubrān Khalīl Jubrān",
+          "simpleEn": "jub-RAHN kha-LEEL jub-RAHN",
+          "simpleRu": "джуб-РА́Н ха-ЛИ́Л джуб-РА́Н",
+          "audio": "LBN/audio/word-b5e280.m4a",
+          "audioBy": "Computer voice (Microsoft)"
+        },
+        "years": "1883–1931",
+        "knownFor": "Wrote The Prophet, one of the best-selling books of poetry ever",
+        "about": "Born in Bsharri, Gibran emigrated with his family to Boston as a boy, then studied in Paris. He wrote in both Arabic and English and also painted. The Prophet, a book of poetic essays published in 1923, has been translated into over a hundred languages. He is a founder of modern Arab literature and a symbol of the Lebanese diaspora.",
+        "portrait": {
+          "commons": "File:Kahlil Gibran 1913.jpg",
+          "file": "LBN/kahlil-gibran-1913-e273b6.webp",
+          "thumb": "LBN/kahlil-gibran-1913-e273b6-thumb.webp",
+          "width": 274,
+          "height": 379,
+          "license": "Public domain",
+          "author": "Unknown author",
+          "source": "https://commons.wikimedia.org/wiki/File:Kahlil_Gibran_1913.jpg"
+        },
+        "works": [
+          {
+            "title": "The Prophet",
+            "year": 1923
+          },
+          {
+            "title": "Broken Wings",
+            "year": 1912
+          },
+          {
+            "title": "Sand and Foam",
+            "year": 1926
+          }
+        ],
+        "media": []
+      },
+      {
+        "name": "Emily Nasrallah",
+        "native": {
+          "text": "إميلي نصر الله",
+          "latin": "Imīlī Naṣr Allāh",
+          "simpleEn": "ih-MEE-lee NAS-rul-lah",
+          "simpleRu": "и-МИ́-ли НА́СР-алла",
+          "audio": "LBN/audio/word-7c1d2d.m4a",
+          "audioBy": "Computer voice (Microsoft)"
+        },
+        "years": "1931–2018",
+        "knownFor": "Novelist who wrote about village life and women in Lebanon",
+        "about": "Born in the south Lebanon village of Kaukaba, Nasrallah wrote novels and short stories about rural life, migration and the civil war, and campaigned for women's education and rights. Her novel Birds of September (1962) is a classic of modern Lebanese fiction.",
+        "portrait": null,
+        "works": [
+          {
+            "title": "The Birds of September",
+            "year": 1962
+          },
+          {
+            "title": "The Island of Illusion",
+            "year": 1973
+          },
+          {
+            "title": "Flight Against Time",
+            "year": 1981
+          }
+        ],
+        "media": []
+      },
+      {
+        "name": "Elias Khoury",
+        "native": {
+          "text": "إلياس خوري",
+          "latin": "Ilyās Khūrī",
+          "simpleEn": "il-YAHSS KHOO-ree",
+          "simpleRu": "иль-Я́С ХУ́-ри",
+          "audio": "LBN/audio/word-c52366.m4a",
+          "audioBy": "Computer voice (Microsoft)"
+        },
+        "years": "1948–2024",
+        "knownFor": "Novelist of the civil war and the Palestinian experience",
+        "about": "Born in Beirut, Khoury was a novelist, critic and long-time editor of cultural pages. His novel Gate of the Sun (1998) follows Palestinian refugees in Lebanon, and Little Mountain (1977) is set in the civil war. He is considered one of the most important Arabic novelists of his generation.",
+        "portrait": {
+          "commons": "File:Elias Khoury2.jpg",
+          "file": "LBN/elias-khoury2-a0ce46.webp",
+          "thumb": "LBN/elias-khoury2-a0ce46-thumb.webp",
+          "width": 275,
+          "height": 400,
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+          "author": "Suz",
+          "source": "https://commons.wikimedia.org/wiki/File:Elias_Khoury2.jpg"
+        },
+        "works": [
+          {
+            "title": "Little Mountain",
+            "year": 1977
+          },
+          {
+            "title": "Gate of the Sun",
+            "year": 1998
+          },
+          {
+            "title": "Yalo",
+            "year": 2002
+          }
+        ],
+        "media": []
+      }
+    ],
+    "composers": [
+      {
+        "name": "Wadih Sabra",
+        "native": {
+          "text": "وديع صبرا",
+          "latin": "Wadīʿ Ṣabrā",
+          "simpleEn": "wah-DEE SAB-rah",
+          "simpleRu": "ва-ДИ́ СА́Б-ра",
+          "audio": "LBN/audio/word-fa7d42.m4a",
+          "audioBy": "Computer voice (Microsoft)"
+        },
+        "years": "1876–1952",
+        "knownFor": "Composed the music of the Lebanese national anthem",
+        "about": "Born in Ain El Jdideh, Sabra studied at the Paris Conservatoire and founded the first school of music in Beirut in 1910; it grew into the National Conservatory. He wrote the music of the national anthem in 1927, after a national competition.",
+        "portrait": {
+          "commons": "File:Wadia Sabra.jpg",
+          "file": "LBN/wadia-sabra-b9f855.webp",
+          "thumb": "LBN/wadia-sabra-b9f855-thumb.webp",
+          "width": 300,
+          "height": 400,
+          "license": "Public domain",
+          "author": "ساندرا",
+          "source": "https://commons.wikimedia.org/wiki/File:Wadia_Sabra.jpg"
+        },
+        "works": [
+          {
+            "title": "Lebanese national anthem",
+            "year": 1927
+          }
+        ],
+        "media": []
+      },
+      {
+        "name": "Assi Rahbani",
+        "native": {
+          "text": "عاصي الرحباني",
+          "latin": "ʿĀṣī ar-Raḥbānī",
+          "simpleEn": "AH-see rah-BAH-nee",
+          "simpleRu": "А́-си рах-БА́-ни",
+          "audio": "LBN/audio/word-076fcb.m4a",
+          "audioBy": "Computer voice (Microsoft)"
+        },
+        "years": "1923–1986",
+        "knownFor": "Composer of the Rahbani Brothers, who gave Lebanon its modern musical sound",
+        "about": "With his brother Mansour, Assi wrote the songs and musical plays that made the singer Fairuz famous across the Arab world, blending Lebanese village melodies with Western orchestration. Their plays staged at the Baalbek International Festival shaped a modern Lebanese identity.",
+        "portrait": {
+          "commons": "File:Assi rahbani.jpg",
+          "file": "LBN/assi-rahbani-d1b075.webp",
+          "thumb": "LBN/assi-rahbani-d1b075-thumb.webp",
+          "width": 159,
+          "height": 240,
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+          "author": "Novalib2",
+          "source": "https://commons.wikimedia.org/wiki/File:Assi_rahbani.jpg"
+        },
+        "works": [
+          {
+            "title": "Itab",
+            "year": 1951
+          },
+          {
+            "title": "Petra",
+            "year": 1977
+          }
+        ],
+        "media": []
+      },
+      {
+        "name": "Marcel Khalife",
+        "native": {
+          "text": "مارسيل خليفة",
+          "latin": "Mārsīl Khalīfa",
+          "simpleEn": "mar-SEEL kha-LEE-fah",
+          "simpleRu": "мар-СИ́Л ха-ЛИ́-фа",
+          "audio": "LBN/audio/word-4d9477.m4a",
+          "audioBy": "Computer voice (Microsoft)"
+        },
+        "years": "born 1950",
+        "knownFor": "Oud player and composer of songs and orchestral works",
+        "about": "Born in Amchit, Khalife is a singer, oud player and composer. His music sets the poems of Mahmoud Darwish and others to melodies for oud and voice, and he has also written orchestral and chamber pieces. He is among the most widely loved Arab musicians.",
+        "portrait": {
+          "commons": "File:Marcel Khalife, Tunisia 19 march 2018.jpg",
+          "file": "LBN/marcel-khalife-tunisia-19-march-2018-3ac8df.webp",
+          "thumb": "LBN/marcel-khalife-tunisia-19-march-2018-3ac8df-thumb.webp",
+          "width": 400,
+          "height": 400,
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+          "author": "Habib M'henni",
+          "source": "https://commons.wikimedia.org/wiki/File:Marcel_Khalife,_Tunisia_19_march_2018.jpg"
+        },
+        "works": [
+          {
+            "title": "Promises of the Storm",
+            "year": 1976
+          },
+          {
+            "title": "Oriental Suite",
+            "year": 1996
+          }
+        ],
+        "media": []
+      }
+    ],
+    "historical": [
+      {
+        "name": "Fakhr al-Din II",
+        "native": {
+          "text": "فخر الدين المعني الثاني",
+          "latin": "Fakhr ad-Dīn al-Maʿnī",
+          "simpleEn": "FAKHR ad-DEEN al-MAH-nee",
+          "simpleRu": "ФА́ХР эд-ДИ́Н аль-МА́-ни",
+          "audio": "LBN/audio/word-97098e.m4a",
+          "audioBy": "Computer voice (Microsoft)"
+        },
+        "years": "1572–1635",
+        "knownFor": "Druze emir who built a semi-independent Lebanon",
+        "about": "As emir of Mount Lebanon he ruled much of today's Lebanon in the early 17th century, trading with Tuscany and opening the coast to Europe, until the Ottomans had him executed in Istanbul in 1635. Many Lebanese see him as a forerunner of the modern state.",
+        "portrait": {
+          "commons": "File:Emir Faḫereddin Ibn Ma'n ( Faḫereddin II)-2.png",
+          "file": "LBN/emir-fahereddin-ibn-ma-n-fahereddin-ii-2-32d6db.webp",
+          "thumb": "LBN/emir-fahereddin-ibn-ma-n-fahereddin-ii-2-32d6db-thumb.webp",
+          "width": 329,
+          "height": 400,
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+          "author": "باسم",
+          "source": "https://commons.wikimedia.org/wiki/File:Emir_Fa%E1%B8%ABereddin_Ibn_Ma%27n_(_Fa%E1%B8%ABereddin_II)-2.png"
+        },
+        "works": [],
+        "media": []
+      },
+      {
+        "name": "Riad al-Solh",
+        "native": {
+          "text": "رياض الصلح",
+          "latin": "Riyāḍ aṣ-Ṣulḥ",
+          "simpleEn": "ree-YAHD as-SULH",
+          "simpleRu": "ри-Я́Д ас-СУ́ЛХ",
+          "audio": "LBN/audio/word-66bf75.m4a",
+          "audioBy": "Computer voice (Microsoft)"
+        },
+        "years": "1894–1951",
+        "knownFor": "First prime minister of independent Lebanon",
+        "about": "A Sunni statesman from Sidon, al-Solh and Bechara El Khoury drew up the unwritten National Pact of 1943, which shares power between Lebanon's religious communities. He led the government at independence and was assassinated in Amman in 1951.",
+        "portrait": {
+          "commons": "File:Riad-el-Solh.png",
+          "file": "LBN/riad-el-solh-dc62e1.webp",
+          "thumb": "LBN/riad-el-solh-dc62e1-thumb.webp",
+          "width": 231,
+          "height": 400,
+          "license": "Public domain",
+          "author": "Unknown author",
+          "source": "https://commons.wikimedia.org/wiki/File:Riad-el-Solh.png"
+        },
+        "works": [],
+        "media": []
+      },
+      {
+        "name": "Rafic Hariri",
+        "native": {
+          "text": "رفيق الحريري",
+          "latin": "Rafīq al-Ḥarīrī",
+          "simpleEn": "rah-FEEK al-hah-REE-ree",
+          "simpleRu": "ра-ФИ́К аль-ха-РИ́-ри",
+          "audio": "LBN/audio/word-b3c32e.m4a",
+          "audioBy": "Computer voice (Microsoft)"
+        },
+        "years": "1944–2005",
+        "knownFor": "Prime minister who led the rebuilding of Beirut after the civil war",
+        "about": "A businessman from Sidon, Hariri was prime minister for most of the years from 1992 to 2004 and led the reconstruction of central Beirut. He was killed by a truck bomb in Beirut on 14 February 2005; the UN-backed Special Tribunal for Lebanon later convicted members of Hezbollah in absentia, and Hezbollah denies involvement.",
+        "portrait": {
+          "commons": "File:Rafic Hariri in 2001.jpg",
+          "file": "LBN/rafic-hariri-in-2001-2e6db0.webp",
+          "thumb": "LBN/rafic-hariri-in-2001-2e6db0-thumb.webp",
+          "width": 295,
+          "height": 400,
+          "license": "Public domain",
+          "author": "Helene C. Stikkel",
+          "source": "https://commons.wikimedia.org/wiki/File:Rafic_Hariri_in_2001.jpg"
+        },
+        "works": [],
+        "media": []
+      }
+    ],
+    "directors": [
+      {
+        "name": "Nadine Labaki",
+        "native": {
+          "text": "نادين لبكي",
+          "latin": "Nādīn Labakī",
+          "simpleEn": "nah-DEEN lah-BAH-kee",
+          "simpleRu": "на-ДИ́Н ла-БА́-ки",
+          "audio": "LBN/audio/word-534dea.m4a",
+          "audioBy": "Computer voice (Microsoft)"
+        },
+        "years": "born 1974",
+        "knownFor": "Directed Capernaum, nominated for an Oscar",
+        "about": "Born in Beirut, Labaki is a director and actress. Her first film Caramel (2007) was a worldwide hit, and Capernaum (2018) won the Jury Prize at Cannes and was nominated for the Academy Award for Best International Feature.",
+        "portrait": {
+          "commons": "File:Nadine Labaki by Matteo Chinellato (cropped).jpg",
+          "file": "LBN/nadine-labaki-by-matteo-chinellato-cropped-9678ab.webp",
+          "thumb": "LBN/nadine-labaki-by-matteo-chinellato-cropped-9678ab-thumb.webp",
+          "width": 315,
+          "height": 400,
+          "license": "CC BY 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+          "author": "Nadine Labaki",
+          "source": "https://commons.wikimedia.org/wiki/File:Nadine_Labaki_by_Matteo_Chinellato_(cropped).jpg"
+        },
+        "works": [
+          {
+            "title": "Caramel",
+            "year": 2007
+          },
+          {
+            "title": "Where Do We Go Now?",
+            "year": 2011
+          },
+          {
+            "title": "Capernaum",
+            "year": 2018
+          }
+        ],
+        "media": []
+      },
+      {
+        "name": "Maroun Bagdadi",
+        "native": {
+          "text": "مارون بغدادي",
+          "latin": "Mārūn Baghdādī",
+          "simpleEn": "mah-ROON bagh-DAH-dee",
+          "simpleRu": "ма-РУ́Н баг-ДА́-ди",
+          "audio": "LBN/audio/word-c66d36.m4a",
+          "audioBy": "Computer voice (Microsoft)"
+        },
+        "years": "1950–1993",
+        "knownFor": "Filmmaker of the Lebanese civil war",
+        "about": "Born in Beirut, Bagdadi made films about the war and its effect on ordinary people. His Little Wars (1982) and Hors la vie (1991) both played at Cannes, where Out of Life won the Jury Prize. He died in a fall in 1993.",
+        "portrait": null,
+        "works": [
+          {
+            "title": "Little Wars",
+            "year": 1982
+          },
+          {
+            "title": "Hors la vie",
+            "year": 1991
+          }
+        ],
+        "media": []
+      },
+      {
+        "name": "Ziad Doueiri",
+        "native": {
+          "text": "زياد دويري",
+          "latin": "Ziyād Duwayrī",
+          "simpleEn": "zee-YAHD doo-WAY-ree",
+          "simpleRu": "зи-Я́Д ду-ВЕ́Й-ри",
+          "audio": "LBN/audio/word-4dd7cb.m4a",
+          "audioBy": "Computer voice (Microsoft)"
+        },
+        "years": "born 1963",
+        "knownFor": "Directed The Insult, nominated for an Oscar",
+        "about": "Born in Beirut, Doueiri worked as a cameraman for Quentin Tarantino before directing. His films West Beirut (1998) and The Insult (2017), a courtroom drama about a quarrel that grows into a national conflict, were both well received; The Insult was nominated for the Academy Award for Best International Feature.",
+        "portrait": null,
+        "works": [
+          {
+            "title": "West Beirut",
+            "year": 1998
+          },
+          {
+            "title": "The Attack",
+            "year": 2012
+          },
+          {
+            "title": "The Insult",
+            "year": 2017
+          }
+        ],
+        "media": []
+      }
+    ]
+  },
+  "wonders": [
+    {
+      "rank": 1,
+      "name": "Baalbek",
+      "native": {
+        "text": "بعلبك",
+        "latin": "Baʿlabakk",
+        "simpleEn": "bah-lah-BAK",
+        "simpleRu": "ба-ла-БА́К",
+        "audio": "LBN/audio/word-6a7cdb.m4a",
+        "audioBy": "Computer voice (Microsoft)"
+      },
+      "type": "ancient",
+      "natural": false,
+      "lat": 34.0069,
+      "lon": 36.2039,
+      "location": "in the Beqaa Valley, about 85 km north-east of Beirut",
+      "about": "The largest Roman temple complex in the world. Behind the great court stand the six surviving columns of the Temple of Jupiter, among the tallest of the ancient world, and the almost intact Temple of Bacchus. Some of the stones in the foundation weigh over 800 tonnes. The site is the setting for the annual Baalbek International Festival.",
+      "built": "c. 16 BC – 3rd century AD",
+      "builtBy": "Romans, on an older Phoenician sanctuary",
+      "keyFact": "Its Temple of Bacchus is bigger than the Parthenon in Athens",
+      "unesco": {
+        "listed": true,
+        "year": 1984
+      },
+      "media": [
+        {
+          "commons": "File:Temple of Bacchus.jpg",
+          "file": "LBN/temple-of-bacchus-ef6b5d.webp",
+          "thumb": "LBN/temple-of-bacchus-ef6b5d-thumb.webp",
+          "width": 960,
+          "height": 540,
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "author": "Saadedine AL SAIDI",
+          "source": "https://commons.wikimedia.org/wiki/File:Temple_of_Bacchus.jpg"
+        }
+      ]
+    },
+    {
+      "rank": 2,
+      "name": "Byblos",
+      "native": {
+        "text": "جبيل",
+        "latin": "Jubayl",
+        "simpleEn": "joo-BAYL",
+        "simpleRu": "джу-БЕ́ЙЛ",
+        "audio": "LBN/audio/word-9c998f.m4a",
+        "audioBy": "Computer voice (Microsoft)"
+      },
+      "type": "oldtown",
+      "natural": false,
+      "lat": 34.1206,
+      "lon": 35.6481,
+      "location": "on the coast, 35 km north of Beirut",
+      "about": "One of the oldest continuously inhabited towns in the world, with remains from about 5000 BC. Its Phoenician traders exported cedar to Egypt, and the Greek word for book, biblos, comes from its name. A Crusader castle, a Roman theatre, ancient temples and a fishing harbour stand close together.",
+      "built": "c. 5000 BC",
+      "builtBy": "Canaanites and Phoenicians",
+      "keyFact": "The Phoenician alphabet appears here on the Ahiram sarcophagus, c. 1000 BC",
+      "unesco": {
+        "listed": true,
+        "year": 1984
+      },
+      "media": [
+        {
+          "commons": "File:Byblos ancient ruins, old Phoenician city of Byblos, Lebanon.jpg",
+          "file": "LBN/byblos-ancient-ruins-old-phoenician-city-of-byblos-bbd947.webp",
+          "thumb": "LBN/byblos-ancient-ruins-old-phoenician-city-of-byblos-bbd947-thumb.webp",
+          "width": 960,
+          "height": 720,
+          "license": "CC BY 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+          "author": "Vyacheslav Argenberg",
+          "source": "https://commons.wikimedia.org/wiki/File:Byblos_ancient_ruins,_old_Phoenician_city_of_Byblos,_Lebanon.jpg"
+        }
+      ]
+    },
+    {
+      "rank": 3,
+      "name": "Qadisha Valley",
+      "native": {
+        "text": "وادي قاديشا",
+        "latin": "Wādī Qādīshā",
+        "simpleEn": "WAH-dee kah-DEE-shah",
+        "simpleRu": "ВА́-ди ка-ДИ́-ша",
+        "audio": "LBN/audio/word-9f3980.m4a",
+        "audioBy": "Computer voice (Microsoft)"
+      },
+      "type": "nature",
+      "natural": true,
+      "lat": 34.2542,
+      "lon": 35.9536,
+      "location": "in the mountains of northern Lebanon, near Bsharri",
+      "about": "The Holy Valley is a deep gorge cut into Mount Lebanon, where Christian monks and hermits have lived in caves and monasteries since the early centuries of Christianity. Chapels and monasteries cling to its cliffs, and the valley was a refuge for the Maronite community. It is listed by UNESCO together with the Cedars of God.",
+      "built": "from the 4th century onwards",
+      "builtBy": "Christian monks and hermits",
+      "keyFact": "Listed by UNESCO together with the Cedars of God in 1998",
+      "unesco": {
+        "listed": true,
+        "year": 1998
+      },
+      "media": [
+        {
+          "commons": "File:A mystical canyon of Qadisha (Holy) Valley in northern Lebanon.jpg",
+          "file": "LBN/a-mystical-canyon-of-qadisha-holy-valley-in-northe-5da21e.webp",
+          "thumb": "LBN/a-mystical-canyon-of-qadisha-holy-valley-in-northe-5da21e-thumb.webp",
+          "width": 960,
+          "height": 720,
+          "license": "CC BY 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+          "author": "Vyacheslav Argenberg",
+          "source": "https://commons.wikimedia.org/wiki/File:A_mystical_canyon_of_Qadisha_(Holy)_Valley_in_northern_Lebanon.jpg"
+        }
+      ]
+    },
+    {
+      "rank": 4,
+      "name": "Jeita Grotto",
+      "native": {
+        "text": "مغارة جعيتا",
+        "latin": "Maghārat Jiʿītā",
+        "simpleEn": "mah-GHAH-rat jih-EE-tah",
+        "simpleRu": "ма-ГА́-рат джи-И́-та",
+        "audio": "LBN/audio/word-522621.m4a",
+        "audioBy": "Computer voice (Microsoft)"
+      },
+      "type": "nature",
+      "natural": true,
+      "lat": 33.9439,
+      "lon": 35.6406,
+      "location": "in the Nahr al-Kalb valley, 18 km north of Beirut",
+      "about": "Two linked limestone caves with enormous formations of stalactites and stalagmites. Visitors walk through the upper gallery and glide by boat through the lower cave, along an underground river that supplies water to Beirut. It was a finalist in the New 7 Wonders of Nature vote of 2011.",
+      "built": "discovered 1836, opened to visitors 1969",
+      "builtBy": "Natural",
+      "keyFact": "Its upper gallery holds one of the longest known stalactites in the world, about 8 m long",
+      "unesco": {
+        "listed": false,
+        "year": null
+      },
+      "media": [
+        {
+          "commons": "File:Upper Jeita Grotto.jpg",
+          "file": "LBN/upper-jeita-grotto-3a389d.webp",
+          "thumb": "LBN/upper-jeita-grotto-3a389d-thumb.webp",
+          "width": 800,
+          "height": 600,
+          "license": "CC BY 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+          "author": "kcakduman",
+          "source": "https://commons.wikimedia.org/wiki/File:Upper_Jeita_Grotto.jpg"
+        }
+      ]
+    },
+    {
+      "rank": 5,
+      "name": "Tyre",
+      "native": {
+        "text": "صور",
+        "latin": "Ṣūr",
+        "simpleEn": "SOOR",
+        "simpleRu": "СУ́Р",
+        "audio": "LBN/audio/word-2e2109.m4a",
+        "audioBy": "Computer voice (Microsoft)"
+      },
+      "type": "ancient",
+      "natural": false,
+      "lat": 33.2705,
+      "lon": 35.2038,
+      "location": "on the southern coast",
+      "about": "Founded as a Phoenician island city, Tyre grew rich on trade and purple dye. The remains today include a Roman hippodrome that could hold 20,000 spectators, one of the largest in the world, a triumphal arch, a colonnaded road and a necropolis, along with Crusader ruins. The Al-Bass site holds the main Roman remains.",
+      "built": "from the 3rd millennium BC",
+      "builtBy": "Phoenicians, later Romans",
+      "keyFact": null,
+      "unesco": {
+        "listed": true,
+        "year": 1984
+      },
+      "media": [
+        {
+          "commons": "File:Комплекс Эль-Басс.jpg",
+          "file": "LBN/file-d67f56.webp",
+          "thumb": "LBN/file-d67f56-thumb.webp",
+          "width": 960,
+          "height": 720,
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "author": "Ekaterina Kvelidze",
+          "source": "https://commons.wikimedia.org/wiki/File:%D0%9A%D0%BE%D0%BC%D0%BF%D0%BB%D0%B5%D0%BA%D1%81_%D0%AD%D0%BB%D1%8C-%D0%91%D0%B0%D1%81%D1%81.jpg"
+        }
+      ]
+    },
+    {
+      "rank": 6,
+      "name": "Cedars of God",
+      "native": {
+        "text": "أرز الرب",
+        "latin": "Arz ar-Rabb",
+        "simpleEn": "ARZ ar-RABB",
+        "simpleRu": "А́РЗ ар-РА́Б",
+        "audio": "LBN/audio/word-02ffb0.m4a",
+        "audioBy": "Computer voice (Microsoft)"
+      },
+      "type": "nature",
+      "natural": true,
+      "lat": 34.2436,
+      "lon": 36.0483,
+      "location": "near Bsharri, on the slopes of Mount Makmel",
+      "about": "One of the last groves of the ancient cedars of Lebanon, the tree on the national flag. A few of the trees are thought to be well over a thousand years old, and the cedar is mentioned frequently in the Bible. The grove is part of the Qadisha Valley World Heritage Site and a popular spot for winter snow.",
+      "built": "ancient",
+      "builtBy": "Natural",
+      "keyFact": "The grove stands at around 1,900 m, among the highest cedar stands in Lebanon",
+      "unesco": {
+        "listed": true,
+        "year": 1998
+      },
+      "media": [
+        {
+          "commons": "File:Forest of The cedars of God.jpg",
+          "file": "LBN/forest-of-the-cedars-of-god-e5fbab.webp",
+          "thumb": "LBN/forest-of-the-cedars-of-god-e5fbab-thumb.webp",
+          "width": 960,
+          "height": 720,
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+          "author": "BlingBling10 at English Wikipedia",
+          "source": "https://commons.wikimedia.org/wiki/File:Forest_of_The_cedars_of_God.jpg"
+        }
+      ]
+    },
+    {
+      "rank": 7,
+      "name": "Anjar",
+      "native": {
+        "text": "عنجر",
+        "latin": "ʿAnjar",
+        "simpleEn": "AHN-jar",
+        "simpleRu": "А́Н-джар",
+        "audio": "LBN/audio/word-c2b27e.m4a",
+        "audioBy": "Computer voice (Microsoft)"
+      },
+      "type": "ancient",
+      "natural": false,
+      "lat": 33.7264,
+      "lon": 35.9317,
+      "location": "in the Beqaa Valley, near the Syrian border",
+      "about": "The ruins of an Umayyad city, founded in the early 8th century as a trading and administrative centre. Its walls form a rectangle divided by two main streets which meet at a tetrapylon, with remains of a palace, mosque, baths and shops. It is the only Umayyad city site in Lebanon, and was soon abandoned after the Abbasid rise.",
+      "built": "early 8th century",
+      "builtBy": "Umayyad caliph al-Walid I (or al-Walid II)",
+      "keyFact": null,
+      "unesco": {
+        "listed": true,
+        "year": 1984
+      },
+      "media": [
+        {
+          "commons": "File:Anjar, Lebanon, Ancient ruins of the city of Anjar.jpg",
+          "file": "LBN/anjar-lebanon-ancient-ruins-of-the-city-of-anjar-d3c322.webp",
+          "thumb": "LBN/anjar-lebanon-ancient-ruins-of-the-city-of-anjar-d3c322-thumb.webp",
+          "width": 960,
+          "height": 720,
+          "license": "CC BY 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+          "author": "Vyacheslav Argenberg",
+          "source": "https://commons.wikimedia.org/wiki/File:Anjar,_Lebanon,_Ancient_ruins_of_the_city_of_Anjar.jpg"
+        }
+      ]
+    },
+    {
+      "rank": 8,
+      "name": "Beiteddine Palace",
+      "native": {
+        "text": "قصر بيت الدين",
+        "latin": "Qaṣr Bayt ad-Dīn",
+        "simpleEn": "KASR bayt ed-DEEN",
+        "simpleRu": "КА́СР бейт эд-ДИ́Н",
+        "audio": "LBN/audio/word-6d31c0.m4a",
+        "audioBy": "Computer voice (Microsoft)"
+      },
+      "type": "castle",
+      "natural": false,
+      "lat": 33.6962,
+      "lon": 35.5799,
+      "location": "in the Chouf mountains, 45 km south-east of Beirut",
+      "about": "The great palace of Emir Bashir Shihab II, built in the early 19th century of golden stone around three courtyards with arcades, fountains and mosaics. It is one of the best examples of Lebanese architecture of the late Ottoman period and hosts the annual Beiteddine Art Festival. The palace is also used as a summer residence by the president.",
+      "built": "1788–1818",
+      "builtBy": "Emir Bashir Shihab II",
+      "keyFact": null,
+      "unesco": {
+        "listed": false,
+        "year": null
+      },
+      "media": [
+        {
+          "commons": "File:Courtyard at Beiteddine Palace - 2009.jpg",
+          "file": "LBN/courtyard-at-beiteddine-palace-2009-431f8d.webp",
+          "thumb": "LBN/courtyard-at-beiteddine-palace-2009-431f8d-thumb.webp",
+          "width": 960,
+          "height": 646,
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+          "author": "Peripitus",
+          "source": "https://commons.wikimedia.org/wiki/File:Courtyard_at_Beiteddine_Palace_-_2009.jpg"
+        }
+      ]
+    },
+    {
+      "rank": 9,
+      "name": "Raouche Rocks",
+      "native": {
+        "text": "صخرة الروشة",
+        "latin": "Ṣakhrat ar-Rawsha",
+        "simpleEn": "SAKH-rat ar-RAW-shah",
+        "simpleRu": "СА́Х-рат ар-РА́-ша",
+        "audio": "LBN/audio/word-ddbed9.m4a",
+        "audioBy": "Computer voice (Microsoft)"
+      },
+      "type": "nature",
+      "natural": true,
+      "lat": 33.8903,
+      "lon": 35.4706,
+      "location": "on the Beirut seafront, at the end of the Corniche",
+      "about": "Two huge limestone sea stacks, one about 60 m high, standing in the water off the west tip of Beirut. Sea erosion has carved an arch in the larger of them. The Corniche walk along the shore is where Beirut residents go in the evening to see the sunset.",
+      "built": "natural",
+      "builtBy": null,
+      "keyFact": "The larger rock rises about 60 m from the sea",
+      "unesco": {
+        "listed": false,
+        "year": null
+      },
+      "media": [
+        {
+          "commons": "File:Pigeon Rocks of Beirut, Rock of Raouche, Beirut, Lebanon.jpg",
+          "file": "LBN/pigeon-rocks-of-beirut-rock-of-raouche-beirut-leba-0258b0.webp",
+          "thumb": "LBN/pigeon-rocks-of-beirut-rock-of-raouche-beirut-leba-0258b0-thumb.webp",
+          "width": 960,
+          "height": 720,
+          "license": "CC BY 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+          "author": "Vyacheslav Argenberg",
+          "source": "https://commons.wikimedia.org/wiki/File:Pigeon_Rocks_of_Beirut,_Rock_of_Raouche,_Beirut,_Lebanon.jpg"
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "name": "Sidon Sea Castle",
+      "native": {
+        "text": "قلعة صيدا البحرية",
+        "latin": "Qalʿat Ṣaydā al-Baḥriyya",
+        "simpleEn": "KAL-at SAY-dah al-bah-REE-yah",
+        "simpleRu": "КА́ЛЬ-ат СА́Й-да аль-бах-РИ́-я",
+        "audio": "LBN/audio/word-b2f11c.m4a",
+        "audioBy": "Computer voice (Microsoft)"
+      },
+      "type": "castle",
+      "natural": false,
+      "lat": 33.567,
+      "lon": 35.3711,
+      "location": "on a small island at the harbour of Sidon",
+      "about": "A Crusader fortress built in 1228 on a rocky island on the site of an earlier Phoenician temple, joined to the town by a stone causeway. It was partly destroyed by the Mamluks in 1291, and later rebuilt by Fakhr al-Din II.",
+      "built": "1228",
+      "builtBy": "Crusaders",
+      "keyFact": null,
+      "unesco": {
+        "listed": false,
+        "year": null
+      },
+      "media": [
+        {
+          "commons": "File:SidonSeaCastle.jpg",
+          "file": "LBN/sidonseacastle-0666a5.webp",
+          "thumb": "LBN/sidonseacastle-0666a5-thumb.webp",
+          "width": 789,
+          "height": 583,
+          "license": "CC BY-SA 2.5",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5",
+          "author": "Heretiq",
+          "source": "https://commons.wikimedia.org/wiki/File:SidonSeaCastle.jpg"
+        }
+      ]
+    }
+  ],
+  "dishes": [
+    {
+      "name": "Kibbeh",
+      "native": {
+        "text": "كبة",
+        "latin": "kibbe",
+        "simpleEn": "KIB-beh",
+        "simpleRu": "КИ́Б-бе",
+        "audio": "LBN/audio/word-deb3c0.m4a",
+        "audioBy": "Computer voice (Microsoft)"
+      },
+      "about": "The national dish: a mixture of finely ground lamb and bulgur wheat, formed into oval shapes and fried, baked, or served raw as kibbeh nayyeh with olive oil and mint.",
+      "image": {
+        "commons": "File:Kibbeh3.jpg",
+        "file": "LBN/kibbeh3-5e805e.webp",
+        "thumb": "LBN/kibbeh3-5e805e-thumb.webp",
+        "width": 960,
+        "height": 720,
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+        "author": "Bazel",
+        "source": "https://commons.wikimedia.org/wiki/File:Kibbeh3.jpg"
+      }
+    },
+    {
+      "name": "Tabbouleh",
+      "native": {
+        "text": "تبولة",
+        "latin": "tabbūla",
+        "simpleEn": "tah-BOO-leh",
+        "simpleRu": "та-БУ́-ле",
+        "audio": "LBN/audio/word-f042bd.m4a",
+        "audioBy": "Computer voice (Microsoft)"
+      },
+      "about": "A fresh salad of finely chopped parsley, tomato, mint, onion and fine bulgur, dressed with lemon juice and olive oil; the parsley is the main ingredient, not the wheat. It comes with most mezze meals.",
+      "image": {
+        "commons": "File:Flickr - cyclonebill - Tabbouleh.jpg",
+        "file": "LBN/flickr-cyclonebill-tabbouleh-4f23cf.webp",
+        "thumb": "LBN/flickr-cyclonebill-tabbouleh-4f23cf-thumb.webp",
+        "width": 960,
+        "height": 720,
+        "license": "CC BY-SA 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+        "author": "cyclonebill",
+        "source": "https://commons.wikimedia.org/wiki/File:Flickr_-_cyclonebill_-_Tabbouleh.jpg"
+      }
+    },
+    {
+      "name": "Manakish",
+      "native": {
+        "text": "مناقيش",
+        "latin": "manāqīsh",
+        "simpleEn": "mah-NAH-keesh",
+        "simpleRu": "ма-НА́-киш",
+        "audio": "LBN/audio/word-130a67.m4a",
+        "audioBy": "Computer voice (Microsoft)"
+      },
+      "about": "Flatbread baked with a topping, most often za'atar (thyme and sesame) and olive oil, or with cheese. It is the classic Lebanese breakfast, eaten hot from the corner bakery.",
+      "image": {
+        "commons": "File:Israeli zaatar manakeesh.jpg",
+        "file": "LBN/israeli-zaatar-manakeesh-6a190d.webp",
+        "thumb": "LBN/israeli-zaatar-manakeesh-6a190d-thumb.webp",
+        "width": 960,
+        "height": 657,
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "author": "Nsaum75",
+        "source": "https://commons.wikimedia.org/wiki/File:Israeli_zaatar_manakeesh.jpg"
+      }
+    }
+  ],
+  "extras": {
+    "sport": "Football and basketball; Lebanon has qualified for the FIBA Basketball World Cup several times, and skiing and sea-bathing are popular on the same day",
+    "contribution": "The Phoenician alphabet: the ancestor of the Greek, Latin and Arabic scripts; Lebanese Byblos gave the Greeks their word for book"
+  },
+  "sources": [
+    "UN World Population Prospects 2024, Lebanon (population; the pre-2025 Lebanese Central Administration of Statistics has published no census since 1932)",
+    "Wikipedia: Geography of Lebanon (area 10,452 km², Litani, Qaraoun), Qurnat as Sawda', Beirut, Tripoli, Sidon",
+    "Wikipedia: 2026 Lebanon war and 2026 Israel–Lebanon ceasefire; Reuters/Al Jazeera coverage of the 2026 talks",
+    "US State Department 2020 International Religious Freedom report (Statistics Lebanon estimates)",
+    "Banque du Liban exchange rate (89,500 LBP per USD since February 2024)",
+    "UNESCO World Heritage List (Baalbek, Byblos, Tyre, Anjar, Qadisha Valley and Cedars of God)",
+    "Wikidata and Wikimedia Commons (coordinates, picture choices)"
+  ]
+}

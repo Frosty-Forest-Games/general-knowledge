@@ -1,6 +1,6 @@
 # How to write one country (Phase 8)
 
-You are writing the full data file for **one country** of a personal, non-commercial general-knowledge app (a PWA). The owner reads English and Russian and is not a programmer; accuracy and calm, plain writing matter more than anything. Other helpers are writing other countries at the same time, so touch only your own country's files.
+You are writing the full data file for **one country** of a personal, non-commercial general-knowledge app (a PWA). The owner reads English and Russian and is not a programmer; factual accuracy and plain writing matter more than anything. Other helpers are writing other countries at the same time, so touch only your own country's files.
 
 ## Read first
 
@@ -25,8 +25,8 @@ Everything the schema asks for, as in FIN.json. The owner's rules, in short:
 - **Dishes:** exactly 3 national dishes, each with a photo.
 - **Anthem:** a public-domain recording if Commons has one (US Navy Band and similar US-government recordings are public domain), otherwise `audio: null`.
 - **Currency:** pictures only where the licence is clearly free (euro banknote and coin designs are not: no pictures for euro countries, as for Finland). Most banknote designs are copyrighted; if unsure, leave `media` empty.
-- **Neutral wording** for disputed borders and territories ("claimed by…", "administered by…").
-- **Lengths:** "about" texts at most ~120 words (the validator warns); short items at most 3 lines. Same calm, factual tone as FIN.json.
+- **Wording: accuracy, not softness.** State verifiable facts plainly: dates, events, who controls what, figures with their source (casualty figures too, attributed). No euphemisms; don't leave out hard facts. Where facts or names are genuinely disputed (borders, territories, death tolls, names), attribute each claim to its source ("X says…", "the UN reports…", "administered by…, claimed by…") instead of choosing a side or leaving it out.
+- **Lengths:** "about" texts at most ~120 words (the validator warns); short items at most 3 lines. Same plain, factual tone as FIN.json.
 - **mapBounds:** leave it out unless you know the country has far-away territories that would wreck its map; mention them in your report instead (the lead checks maps).
 - **sources:** the URLs you actually used.
 
