@@ -2818,7 +2818,15 @@
    }
   ],
   "status": "un",
-  "hasData": false
+  "hasData": true,
+  "quiz": {
+   "coat": 1,
+   "cities": 4,
+   "portraits": 11,
+   "paintings": 10,
+   "wonders": 10,
+   "pins": 10
+  }
  },
  {
   "iso3": "JPN",
@@ -2910,7 +2918,15 @@
    }
   ],
   "status": "un",
-  "hasData": false
+  "hasData": true,
+  "quiz": {
+   "coat": 1,
+   "cities": 4,
+   "portraits": 7,
+   "paintings": 0,
+   "wonders": 10,
+   "pins": 10
+  }
  },
  {
   "iso3": "KOR",
@@ -2933,12 +2949,20 @@
    {
     "en": "Seoul",
     "ru": "Сеул",
-    "lat": 37.56,
-    "lon": 126.99
+    "lat": 37.5665,
+    "lon": 126.978
    }
   ],
   "status": "un",
-  "hasData": false
+  "hasData": true,
+  "quiz": {
+   "coat": 1,
+   "cities": 4,
+   "portraits": 8,
+   "paintings": 8,
+   "wonders": 9,
+   "pins": 9
+  }
  },
  {
   "iso3": "TWN",
@@ -2966,7 +2990,15 @@
    }
   ],
   "status": "partial",
-  "hasData": false
+  "hasData": true,
+  "quiz": {
+   "coat": 1,
+   "cities": 4,
+   "portraits": 12,
+   "paintings": 5,
+   "wonders": 10,
+   "pins": 10
+  }
  },
  {
   "iso3": "BRN",
