@@ -1400,7 +1400,15 @@
    }
   ],
   "status": "un",
-  "hasData": false
+  "hasData": true,
+  "quiz": {
+   "coat": 1,
+   "cities": 4,
+   "portraits": 11,
+   "paintings": 7,
+   "wonders": 10,
+   "pins": 10
+  }
  },
  {
   "iso3": "CZE",
@@ -1497,7 +1505,15 @@
    }
   ],
   "status": "un",
-  "hasData": false
+  "hasData": true,
+  "quiz": {
+   "coat": 1,
+   "cities": 4,
+   "portraits": 8,
+   "paintings": 1,
+   "wonders": 8,
+   "pins": 8
+  }
  },
  {
   "iso3": "POL",
@@ -1559,7 +1575,15 @@
    }
   ],
   "status": "un",
-  "hasData": false
+  "hasData": true,
+  "quiz": {
+   "coat": 1,
+   "cities": 4,
+   "portraits": 15,
+   "paintings": 5,
+   "wonders": 10,
+   "pins": 10
+  }
  },
  {
   "iso3": "RUS",
@@ -1645,12 +1669,20 @@
    {
     "en": "Kyiv",
     "ru": "Киев",
-    "lat": 50.45,
-    "lon": 30.5236
+    "lat": 50.4501,
+    "lon": 30.5234
    }
   ],
   "status": "un",
-  "hasData": false
+  "hasData": true,
+  "quiz": {
+   "coat": 1,
+   "cities": 4,
+   "portraits": 12,
+   "paintings": 10,
+   "wonders": 8,
+   "pins": 8
+  }
  },
  {
   "iso3": "ARM",
