@@ -60,6 +60,8 @@ Keep every temp file (drafts, sheets, lookups) in your own folder, `<scratchpad>
 - Common wrong pictures caught in review: a street instead of the named monument, a different dish, a dark museum gallery, a tiny strip panorama. Look closely.
 - Photos of ancient sculpture for an `artists` entry must still be public domain (the validator enforces it); Marie-Lan Nguyen's (Jastrow) museum photos usually are.
 
+- If a command is refused by the permission system, don't find another way to do the same thing: note it and tell the lead in your report.
+
 ## Don't
 
 - Edit any other file: no scripts, no `index.json` (don't run `data:index`), no other country, no `CONTENT-NOTES.md`, no `native-names.json`/`capitals.json`.

@@ -1048,6 +1048,103 @@ Dated; check each item on or soon after its date, update the files, then delete 
 - **Vatican Museums picture** shows the Pigna courtyard (not a gallery or the staircase). Capital picture is an aerial view of St Peter's Square.
 - **Phonetics less certain:** Latin "Civitas Vaticana" (classical vs ecclesiastical pronunciation; the simple spelling follows the ecclesiastical "vah-tee-KAH-nah").
 
+## Eastern Europe (Phase 8, batch 8)
+
+- **Open question for the owner (rivers and lakes):** finished countries mix three rules for the largest lake (natural and wholly inside: France, Greece, Iceland, Slovakia; shared: Switzerland, Germany, Estonia, Lithuania; reservoir: Portugal, Czechia, Serbia, Bosnia, Luxembourg, Kosovo) and for the longest river (whole length of a river flowing through: Belgium, Netherlands, Portugal, Lithuania; stretch inside the country: Austria, Switzerland, Germany, Hungary; wholly inside: Spain, Greece, Bosnia, Estonia, Montenegro). Waiting for a rule.
+
+### Czechia
+
+- **Name:** the file uses "Czechia" (official short name since 2016; Czech "Česko") with `official` "Czech Republic". `native-names.json` has only "Česko", which matches; the long Czech form "Česká republika" belongs in `data/official/CZE.json`.
+- **City populations:** ČSÚ DataStat "Population in municipalities as at 1 January 2026" (published 18 May 2026): Prague 1,407,084, Brno 404,296, Ostrava 280,853, Plzeň 187,863 (Liberec 108,214 is fifth). I could not open the DataStat table itself (it loads by script); the figures come from Wikipedia's list, which cites that table. Czech statutory cities are single municipalities, so these are the cities themselves. Worth a direct check.
+- **Country population:** 10,915,839 at 31 December 2025 (ČSÚ, preliminary), used as the 1 January 2026 figure. ČSÚ later reported about 10.904 million at 30 June 2026.
+- **Area:** 78,871 km² (ČSÚ regional table). Wikipedia and others give 78,867 or 78,866 km² (cadastre figures).
+- **Highest point:** Sněžka 1,603 m (1,603.3 m in survey figures) on the Polish border, shared with Poland. The highest point wholly inside Czechia is Studniční hora, 1,554 m (from memory, not re-checked against a Czech source).
+- **Longest river:** Vltava 430 km (some Czech sources give 433 km). The Elbe is longer overall but only about 370 km of it is in Czechia.
+- **Largest lake:** Lipno reservoir (48.7 km²) is the biggest water surface; the largest natural lake is the Black Lake (Černé jezero, about 18 ha), mentioned in the note. Slovakia's file chose the natural lake, so the lead may want to be consistent.
+- **Ethnic groups (2021 census):** Czech 83.8% is the share of those who answered; 31.6% did not answer. Moravian 5.0%, Slovak 1.3%, Ukrainian 1.1%, Vietnamese 0.4% are also shares of answers (as quoted by ČSÚ summaries).
+- **Religion (2021):** shares of the whole population from scitani.gov.cz: no religion 47.8%, believers not in a church 9.1%, believers in a church or religious society 13.1% (Roman Catholic 7.0%), not stated 30.1%. "Other churches and religions" 6.0% is the remainder of the 13.1%.
+- **National day:** 28 October (Independence Day, 1918). 1 January (restoration of the independent state, 1993) and 8 May and 5 July are also public holidays.
+- **Government:** not in this file. Web results (October 2026) show Petr Pavel as president and Andrej Babiš as prime minister (government appointed December 2025); `data/gov/CZE.json` should be re-checked separately.
+- **Sport:** 2026 Winter Olympics men's hockey: lost the quarter-final to Canada 4-3 in overtime (NHL.com). US Open mixed doubles 2026: Menšík and Muchová beat Bencic and Cobolli (WTA, Al Jazeera, 26-27 August 2026). The 2026 hockey world championship placing was not found; the 2024 home title and six titles 1996-2010 and 1998 Olympic gold are from memory and should be checked.
+- **Lists, close calls:**
+  - Artists: Toyen (1902-1980) and Josef Lada (d. 1957, public domain only from 2028) are not public domain, so Mikoláš Aleš takes the third place; no woman painter is public domain and nationally top-ranked (Zdenka Braunerová, 1858-1934, would be a candidate).
+  - Writers: Kafka (wrote in German, Prague Jewish family) is included as the world-famous Prague writer; Jaroslav Hašek (The Good Soldier Švejk), Milan Kundera and Václav Havel were the close alternatives.
+  - Historical figures: no woman fits among the three; Saint Ludmila and Maria Theresa (Queen of Bohemia) were the options.
+  - Directors: Jan Švankmajer, Karel Zeman and Jan Svěrák were the close alternatives.
+  - Wonders: Olomouc Holy Trinity Column, Litomyšl, Kroměříž, Holašovice and Villa Tugendhat (all UNESCO) were left out for the Macocha Abyss and Pravčická Gate; Krkonoše is covered under the highest peak. UNESCO years: Historic Centre of Prague 1992, Český Krumlov 1992, Telč 1992, Kutná Hora 1995, Lednice-Valtice 1996.
+  - Dishes: svíčková and vepřo knedlo zelo are certain; the third is a choice between smažený sýr (fried cheese) and goulash.
+- **Pronunciations:** Prague (`PRAH-hah`, Czech h is voiced), Brno, Plzeň and Vltava have syllabic r/l, so the English and Russian spellings add a vowel ("BUR-no", "ПЫЛ-зень", "ВЭЛ-тава"); Czech ř is shown as "rzh" and "рж".
+- **Pictures:** Kupka's Amorpha and Vertical Planes were not found under a public-domain file name, so his gallery has The Yellow Scale, Babylon and The Way of Silence only. Charles IV has no portrait (the only free file found was a tiny engraving page), so initials are shown. Prague, Brno and Ostrava are skyline views, the clock picture shows the Astronomical Clock only in part. The anthem is the Commons file "Kde domov můj.ogg" (author and exact origin to check). No pictures of koruna notes (CNB designs are copyrighted).
+- **Currency:** Czechia has not adopted the euro (confirmed as of December 2026 from news only; no source quoted). Banknote portraits listed from memory.
+- **Check later:** Czechia's population and city figures are due again in May 2027 (ČSÚ 1 January 2027 release); the census next in 2031.
+- **Lead review (December 2026):** all pictures looked at. The helper once ran a command that stops programs by name (`pkill -f "s.py s"`), which may have stopped another helper's lookup script; no files were affected.
+
+### Hungary
+
+- **City populations:** KSH, 1 January 2026 (STADAT 8.1.2.9, "50 largest settlements"): Budapest 1,675,777; Debrecen 202,331; Szeged 157,596; Miskolc 139,246 (Pécs 137,976 is fifth, only about 1,300 behind Miskolc; Győr 128,225). Hungarian cities are the municipality itself, so no town/district split was needed. The Wikidata figures match.
+- **Population and area:** 9,488,428 (KSH, 1 January 2026, resident population) and 93,025 km² (KSH STADAT 8.1.2.1). Other sources give 93,028 or 93,030 km²; the CIA archive says 93,028.
+- **Highest point:** Kékes, 1,014 m, wholly inside Hungary; no higher border peak. Some sources give 1,013 or 1,015 m.
+- **Longest river:** the Tisza (about 597 km in Hungary) is longer inside the country than the Danube (about 417 km, KSH). Many readers would expect the Danube; the note says so.
+- **Largest lake:** Balaton, 596 km² (KSH). Wikidata and ILEC say 592–593 km²; other sources up to 600.
+- **Religion:** 2022 census figures are shares of the whole population, and 40.1% did not answer. The rounded rows add up to 98%; the rest (other answers, e.g. "religious in my own way") is not listed. Catholic combines Roman (27.5%) and Greek Catholic (1.7%).
+- **Ethnic groups:** 2022 census; people could give more than one identity, and 11.3% gave none. Shares are of the whole population.
+- **Flag "adopted":** the tricolour dates from 1848 (the colours from older arms); the present form without the communist arms has been in use since 1957 (confirmed in the 2011 constitution). Sources differ on which date to call "adopted".
+- **Anthem:** only the US Navy Band recording (public domain) was found on Commons; Hungary's own recordings are not clearly free. The legal status in the constitution is stated loosely in the text.
+- **Currency:** no pictures; the forint banknote and coin designs belong to the Hungarian National Bank. Banknote portraits taken from MNB pages: 500 Rákóczi II, 1,000 Matthias, 2,000 Bethlen, 5,000 Széchenyi, 10,000 Stephen I, 20,000 Deák (the 1,000 note's portrait was confirmed by only one source in my search).
+- **Sport:** Hungary did not qualify for the 2026 World Cup (third in UEFA Group F with 8 points; lost 3-2 to Ireland on the last matchday). Olympic gold count ("more than 180") varies by source: 177 to 189 across the sources found, depending on whether Winter Games are included.
+- **Politics:** the April 2026 election (12 April) gave Tisza 141 of 199 seats; the text mentions no office holders (they are in the gov file).
+- **People lists:** artists without a woman (no Hungarian woman painter of the first rank is in the public domain; Anna Margit, Vilma Lwoff-Parlaghy and others were considered too minor). Close calls: composers Ferenc Erkel (anthem), Miklós Rózsa; writers Imre Madách, Imre Kertész (Nobel 2002), Mór Jókai; historical István Széchenyi, Ferenc Rákóczi II; directors Béla Tarr, László Nemes, Károly Makk.
+- **Names:** Hungarian order (family name first) in `native.text`, English order in `name`. Liszt grew up speaking German and is Hungarian by his own claim, born at Doborján (now Raiding, Austria).
+- **Pronunciation:** Hungarian stress is always on the first syllable. The Russian renderings are approximate (for example "мо́дьор-орсаг", the Russian press writes "Мадьярорсаг" or just "Венгрия"). The English respelling of the vowel "a" as AW is an approximation of the rounded Hungarian [ɒ].
+- **Wonders:** the Danube banks and Buda Castle, Parliament and Széchenyi Bath are three rows for places in Budapest (only the first two are inside the UNESCO listing). Eger, Visegrád, Lake Hévíz and Tihany Abbey were left out. The Aggtelek karst is shared with Slovakia.
+- **Pictures (not ideal):** Miskolc is an aerial view of housing, not a landmark (no good free photo of the Diósgyőr castle or the centre was found in the time available); the Szabó István portrait has banner text behind him; the Bartók portrait (1943, RIA Novosti) is CC BY-SA, not public domain, and the validator accepts it; Munkácsy has only two paintings (Christ before Pilate has no free file name I could verify); the Balaton picture is used twice (nature item and wonder); Széchenyi Bath, Hortobágy and Tokaj photos are typical but not special. The Himnusz recording is the US Navy Band's instrumental.
+- **Goulash picture:** the first choice was GFDL (rejected by the validator); replaced with Gulyásleves.jpg (CC BY-SA 4.0).
+- **Media downloads:** Wikimedia returned HTTP 429 (Retry-After 600 s) for about 45 minutes in total; the run finished on its own, no pictures are missing.
+- **Lead review (December 2026):** the Balaton wonder repeated the nature photo; replaced with an aerial of Tihany Abbey (named in the text). The Tisza is shown as longest river because it is longer inside Hungary than the Danube; see the open question on rivers and lakes.
+
+### Poland
+
+- **Population:** 37,242,958 on 30 June 2026 (sum of the 16 voivodeships, GUS "Population. Size and structure ... as of 30 June", published 15 Oct 2026). At 31 Dec 2025 it was 37,332,510. GUS's separate experimental estimate (administrative "traces of life", about 38.8 million at end-2025, including about 2.3 million foreigners) is higher and was not used.
+- **Area:** 313,937 km² = land plus inland waters (GUS, area as of 1 Jan 2026). Wikipedia gives 312,696 km² (the older, commonly quoted figure). The 1 Jan 2026 GUS number is used because it is the most official.
+- **City populations:** the city itself is the gmina and the powiat, so the GUS figure is the city. All 30 June 2026, GUS table 11: Warsaw 1,866,929; Kraków 819,493; Wrocław 672,579; Łódź 636,753. These are registered residents; GUS's experimental estimates and newspaper figures (Warsaw "about 2.1 million") count people actually living there and are higher. Wrocław has overtaken Łódź as third city; Gdańsk (489,050) and Poznań (533,110) are fifth and sixth.
+- **Highest peak:** Rysy, north-west summit, 2,499 m (latest survey 2,499.44 m), on the Polish-Slovak border; the main summit (about 2,501 m) is wholly in Slovakia. Wikipedia pages give 2,499, 2,500 and 2,501 m in different places. Kozi Wierch (2,291 m) is the highest peak wholly in Poland.
+- **Longest river / largest lake:** Vistula 1,047 km (the usual figure; Wikidata agrees). Śniardwy: 113.8 km² (Wikidata) or 114.16 km² with the connected small lakes; shown as "about 114 km²".
+- **Religion:** 2021 census shares of the whole population (71.3% Catholic, 6.9% not affiliated, 20.5% refused to answer). "Protestant" 0.2% is Lutheran 0.17% plus Pentecostal 0.08%; "Other" 0.4% is the remainder of 100% and was calculated, not read from a table.
+- **Ethnic groups:** 2021 census, people could name two identities. "97.6% Polish, alone or with another" and the Silesian/Kashubian shares (about 1.5% and 0.5%) are from press reports of the preliminary GUS release (Notes from Poland); the final Silesian count is 596,224 (Wikipedia, citing GUS). I could not open the GUS tables themselves.
+- **Official minority languages:** Kashubian is the only regional language; Silesian has not been officially recognised (bills were vetoed). Wording kept short on purpose.
+- **Exports:** a general picture from 2025 trade data (machinery, electrical equipment, vehicles and parts lead by value in UN Comtrade); not a GUS ranking.
+- **Economy:** GDP growth of 3.6% in 2025 (GUS); goods exports EUR 366.2 billion (GUS, 2025).
+- **Sport:** the World Cup play-off loss (3-2 to Sweden, 31 March 2026) and the four Winter Olympic medals (3 silver, 1 bronze) are from Polish Radio and Wikipedia. Świątek's 2026 results (one title, Toronto, 26th career; best Slam result a quarter-final in Australia) are from Wikipedia's season page, last updated 26 October 2026; check the end of the season. The count of six Grand Slam titles (four French Opens, the 2022 US Open, Wimbledon 2025) was checked.
+- **Volleyball:** men's world titles in 2014 and 2018 checked (Poland also won in 1974).
+- **Wonders:** Wawel is part of the same UNESCO listing as Kraków's historic centre (1978), shown as listed for both. Tatras, Gdańsk Main Town and Jasna Góra are not World Heritage sites. Left out: Masurian Lakes, Toruń (UNESCO), Wrocław's Centennial Hall (UNESCO), the wooden churches (UNESCO), Zamość (UNESCO).
+- **Historical figures:** close calls left out: Mieszko I, Casimir the Great, Józef Piłsudski, John Paul II. Jadwiga's title: she was crowned "king" (rex) in 1384.
+- **Directors:** Roman Polański (born in Paris, raised in Kraków, convicted in the US in 1977 of a sex offence and a fugitive since) and Paweł Pawlikowski (Oscar for Ida, 2015) were left out; Agnieszka Holland chosen to include a woman.
+- **Writers/composers:** Olga Tokarczuk (Nobel 2018), Czesław Miłosz, Karol Szymanowski and Ignacy Paderewski are the nearest alternatives.
+- **Pronunciations:** Łódź "WOOCH" (Russian "вудзь" is the closest simple form; the Russian city name is Лодзь). Wałęsa, Kościuszko and Holland are given in Polish pronunciation, not the usual Russian spelling. Chopin is Fryderyk Chopin in Polish ("SHOH-pen").
+- **Currency:** no banknote or coin pictures (copyright of the National Bank of Poland not checked in detail). The list of rulers on the banknotes was checked against NBP pages.
+- **Anthem:** the recording is "Mazurek Dabrowskiego.ogg" (US Navy Band, public domain as a US government work).
+- **Portraits:** Kieślowski and Wałęsa photos are small or dated; Jadwiga's is an 18th-century imagined portrait (Bacciarelli); Boznańska's is a self-portrait.
+- **Lead review (December 2026):** all pictures looked at. Świątek's 2026 season trimmed to what was confirmed (no Grand Slam in 2026); the helper could read news only up to late October.
+
+### Slovakia
+
+- **City populations:** 31 December 2025 figures of the Statistical Office of the Slovak Republic (towns themselves, not districts), taken via citypopulation.de and Wikidata: Bratislava 480,902, Košice 222,286, Prešov 81,223, Žilina 79,873 (Nitra 75,301 is fifth). I did not open the Statistical Office's own tables; worth a re-check when the 2026 release appears.
+- **Country population:** 5,409,407 at 31 Dec 2025 (Statistical Office, via TASR/STVR). Other aggregators give slightly different numbers (e.g. 5,413,813).
+- **Area:** 49,035 km² (the figure on Wikipedia's infobox; its original source was not confirmed on the page).
+- **Highest point:** Gerlachovský štít 2,654.4 m (listed as 2,655 m), wholly inside Slovakia. Border peaks are lower (e.g. Rysy, 2,503 m, is shared with Poland).
+- **Longest river:** Váh 403 km (some sources say 406 km including the Čierny Váh branch). The Danube is longer but only forms the southern border (172 km).
+- **Largest lake:** the Large Hincovo Lake is the largest natural lake (20 ha). The Orava reservoir (about 35 km²) is the biggest water surface, ahead of Zemplínska šírava (about 33 km²), but I chose the natural lake and mention both reservoirs in the note.
+- **Ethnic groups (2021 census):** Slovaks 83.8%, Hungarians about 7.8% (one source gives 7.75% by first nationality, another 8.37% counting second nationality), Roma 1.2% by census (real share thought higher). Wikipedia's infobox gives 88.6% for Slovaks because it divides by stated answers only.
+- **Religion (2021):** the "Other Christian and other religions" 2.1% is a remainder, calculated from Christians 68.8% minus the listed churches plus other religions about 0.9%.
+- **National day:** Slovak law lists several state holidays; 1 September (Constitution Day) is commonly given as the national day, 1 January is the independence day.
+- **Sport:** 2026 Winter Olympics: no medals, hockey fourth (STVR); the hockey bronze match against Finland was lost (one report says 1:6, not confirmed in a second source, so the file gives no score). Vlhová's overall World Cup was 2022 (from memory, not re-checked).
+- **Pictures:** Master Paul of Levoča (no portrait exists), Ján Kadár and Martin Šulík have no free portrait (initials). The Dobšiná Ice Cave photo is dim and the Slovak Paradise photo shows a gorge, not a famous single view. The High Tatras picture is the Štrbské Pleso resort from the air. Mednyánszky is claimed by Slovak and Hungarian art history alike. Skutecký's birth year appears as 1848 or 1849 (1849 used).
+- **Master Paul:** dates uncertain (born between 1465 and 1480; died 1537 or 1546).
+- **Pronunciation:** Slovak stress is always on the first syllable. Vlkolínec begins with a syllabic "l"; the Russian respelling "ВУ́Л" is an approximation. The anthem audio is "Lightning over the Tatras.ogg" (Government of Slovakia, public domain per Commons).
+- **Hungarian names:** none of the places or people listed needed a Hungarian `lang` entry; the Hungarian forms are mentioned in the text only for Skutecký and Mednyánszky.
+- **Šulík birthplace (Žilina) and film details:** from memory, not checked on the web.
+- **Lead review (December 2026):** all pictures looked at; fine.
+
 ## Government (data/gov, checked December 2026)
 - **Re-check in January 2027 (in the middle of a change on 11 Dec 2026):** Spain (new government after the 29 Nov election), Serbia (presidential election due; new government after the October election), New Zealand (coalition talks after the 7 Nov election), Dominica (election 16 Dec), Indonesia (MPR vote on a new vice president, 11 Dec), Gambia and Cape Verde (December re-elections, provisional), Israel (Eisenkot government sworn in 10 Dec), Venezuela (acting president since January; nothing newer than April found), Belgium (De Wever offered to resign in November), São Tomé and Príncipe (court challenge to the PM's reappointment).
 - **Lead's own checks** (web search, 11 Dec 2026): UK Burnham; Paraguay Alliana; Hungary Magyar/Baka; Ukraine Koretskyi; Romania Niculescu; Russia, China, Qatar, Bahrain, UAE, USA, Brunei unchanged; Israel Eisenkot; Iran Mojtaba Khamenei; Morocco El Mansouri; Iraq Amedi/al-Zaidi; Norway King Haakon VIII (Harald V died 28 Aug 2026); Bangladesh Alamgir/Tarique Rahman; Vietnam To Lam/Le Minh Hung; Benin Wadagni; Senegal Lo.

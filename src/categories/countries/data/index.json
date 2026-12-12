@@ -1427,7 +1427,15 @@
    }
   ],
   "status": "un",
-  "hasData": false
+  "hasData": true,
+  "quiz": {
+   "coat": 1,
+   "cities": 4,
+   "portraits": 14,
+   "paintings": 13,
+   "wonders": 10,
+   "pins": 10
+  }
  },
  {
   "iso3": "HUN",
@@ -1454,7 +1462,15 @@
    }
   ],
   "status": "un",
-  "hasData": false
+  "hasData": true,
+  "quiz": {
+   "coat": 1,
+   "cities": 4,
+   "portraits": 15,
+   "paintings": 8,
+   "wonders": 10,
+   "pins": 10
+  }
  },
  {
   "iso3": "MDA",
@@ -1503,12 +1519,20 @@
    {
     "en": "Warsaw",
     "ru": "Варшава",
-    "lat": 52.23,
-    "lon": 21.0111
+    "lat": 52.2297,
+    "lon": 21.0122
    }
   ],
   "status": "un",
-  "hasData": false
+  "hasData": true,
+  "quiz": {
+   "coat": 1,
+   "cities": 4,
+   "portraits": 15,
+   "paintings": 7,
+   "wonders": 10,
+   "pins": 10
+  }
  },
  {
   "iso3": "ROU",
@@ -1590,7 +1614,15 @@
    }
   ],
   "status": "un",
-  "hasData": false
+  "hasData": true,
+  "quiz": {
+   "coat": 1,
+   "cities": 4,
+   "portraits": 12,
+   "paintings": 11,
+   "wonders": 10,
+   "pins": 10
+  }
  },
  {
   "iso3": "UKR",
