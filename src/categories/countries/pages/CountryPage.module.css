@@ -882,3 +882,21 @@ figcaption {
   font-size: 0.95rem;
   color: var(--text-muted);
 }
+
+/* Recent news (owner's rule): one dated block, apart from lasting facts. */
+.recent {
+  margin-bottom: 20px;
+  padding: 12px 16px;
+  border-radius: var(--radius);
+  border: 1px solid var(--line);
+}
+
+.recent h3 {
+  margin: 0 0 6px;
+}
+
+.recent ul {
+  margin: 0;
+  padding-left: 18px;
+  line-height: 1.5;
+}

@@ -118,6 +118,20 @@ for (const [iso, c] of countries) {
   if (religionTotal > 100.5 || religionTotal < 90) warn(iso, `religion adds up to ${religionTotal}%`)
   if (c.population.year < 2020) warn(iso, `population figure is from ${c.population.year}`)
 
+  // Recent news belongs in the dated "recent" block, not in lasting text (owner's rule).
+  const lastYear = new Date().getFullYear() - 1
+  const recentYear = (t: string) => (t.match(/\b(19|20)\d{2}\b/g) ?? []).some((y) => +y >= lastYear)
+  const lasting: [string, string][] = [
+    ['hook', c.hook],
+    ['extras.sport', c.extras.sport],
+    ['extras.contribution', c.extras.contribution],
+    ['economySummary', c.economySummary],
+    ...c.timeline.map((t, i) => [`timeline ${i + 1}`, `${t.date} ${t.event}`] as [string, string]),
+  ]
+  for (const [where, text] of lasting)
+    if (recentYear(text)) warn(iso, `${where} mentions ${lastYear} or later: move recent news to "recent" (keep lasting achievements)`)
+  if (c.recent) for (const item of c.recent.items) if (words(item) > 60) warn(iso, `recent: an item is ${words(item)} words (keep each short)`)
+
   // Wonders.
   c.wonders.forEach((w, i) => {
     if (w.rank !== i + 1) err(iso, `wonder "${w.name}" has rank ${w.rank}, expected ${i + 1}`)

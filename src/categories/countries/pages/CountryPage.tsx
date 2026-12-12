@@ -739,6 +739,18 @@ const TOPICS: Topic[] = [
     title: 'Extras',
     render: (c) => (
       <>
+        {c.recent && (
+          <div className={styles.recent}>
+            <h3>
+              Recent <span className={styles.muted}>(as of {c.recent.asOf})</span>
+            </h3>
+            <ul>
+              {c.recent.items.map((r) => (
+                <li key={r}>{r}</li>
+              ))}
+            </ul>
+          </div>
+        )}
         <p>
           <span className={styles.muted}>Sport: </span>
           {c.extras.sport}
