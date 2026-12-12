@@ -2,6 +2,19 @@
 
 Things worth a second look, collected after each batch (spec section 10).
 
+## Re-check list (upcoming events that may change facts)
+
+Dated; check each item on or soon after its date, update the files, then delete the line.
+
+- **16 Dec 2026:** Dominica general election (gov file).
+- **27 Dec 2026:** Serbia presidential election (gov file: acting president Čupić until then).
+- **Late Dec 2026:** Cyprus end-2025 population estimate (CYSTAT); CYP.json still uses end-2024.
+- **1 Jan 2027:** works of artists who died in 1956 enter the public domain: Cyprus's Nicos Nicolaides can be added.
+- **January 2027:** governments in the middle of a change on 11 Dec 2026: Spain (investiture after the 29 Nov election; Cortes meets 23 Dec), Serbia (new government after the October election), New Zealand (coalition talks), Gambia and Cape Verde (provisional December re-elections), Indonesia (new vice president), Israel (Eisenkot government sworn in 10 Dec), Venezuela (acting president; nothing newer than April found), Belgium (De Wever offered to resign in November), São Tomé and Príncipe (court challenge to the PM's reappointment).
+- **January 2027:** France's population estimate for 1 Jan 2027 (INSEE); new 1 January population figures for most European countries appear between January and June.
+- **1 Jan 2028:** works of artists who died in 1957 enter the public domain: Serbia's Paja Jovanović, Ireland's Jack B. Yeats.
+- **1 Jan 2029:** artists who died in 1958: Ireland's Paul Henry, Iceland's Ásgrímur Jónsson.
+
 ## Finland (Phase 2 sample)
 
 - **Area:** 338,478 km² = land + fresh water (Statistics Finland, via Wikidata). Other sources say 338,455 or 338,440 km².
@@ -23,6 +36,7 @@ Things worth a second look, collected after each batch (spec section 10).
 
 ## Georgia (Phase 2 sample)
 
+- **Area:** 69,700 km² is Geostat's figure for the whole recognised territory (Environment 2024 publication), including Abkhazia and the Tskhinvali region (about 12,560 km², which Geostat's data do not otherwise cover).
 - **Population:** 3,929,581 from the 2024 census (Geostat, final results published June 2026). It doesn't include Abkhazia and South Ossetia, which Georgia doesn't control. The area (69,700 km²) does include them.
 - **Cities:** Tbilisi (1,331,485) and Batumi (235,668) come from Geostat's census report. Kutaisi (160,971) and Rustavi (132,047) are the 2024 census figures as given on Wikidata; the Geostat summary only gives their growth rates.
 - **Continent:** set to Asia, following the UN's grouping. Georgia is often counted as European (Council of Europe, EU candidate). The app's own region is "Caucasus" either way.
@@ -57,6 +71,7 @@ Things worth a second look, collected after each batch (spec section 10).
 
 ### Denmark
 
+- **City populations (owner's rule, December 2026):** now urban-area (byområde) figures, DST table BY3, 1 Jan 2026: Aarhus 305,227, Odense 187,558, Aalborg 122,550 (Odense now ahead of Aalborg; by municipality Aalborg was second). Copenhagen keeps its municipality figure (674,381; the byområde "København" is 671,714), and its text says so.
 - **Map:** `mapBounds` is set so the outline keeps Bornholm, far out in the Baltic (the automatic rule dropped it).
 - **Scope:** Denmark proper only. Greenland and the Faroe Islands are self-governing parts of the Kingdom of Denmark; they are not separate entries here and are not part of the population, area or map. Population, area and cities are for Denmark proper.
 - **Population:** 6,044,001 on 1 October 2026 (Statistics Denmark, FOLK1A). The figure on 1 January 2026 was 6,025,603.
@@ -160,7 +175,7 @@ Things worth a second look, collected after each batch (spec section 10).
 
 - **Country vs island:** the file covers the Republic of Ireland only. Northern Ireland (part of the United Kingdom) is left out of the cities, wonders and nature: Belfast, the Giant's Causeway and Lough Neagh are not listed. Land border: United Kingdom only.
 - **Population:** 5,525,600 from the CSO's Population and Migration Estimates, April 2026 (published 24 August 2026). The 2022 census counted 5,149,139.
-- **Area:** 70,273 km² (CIA World Factbook, land and water).
+- **Area:** 70,273 km² (CIA World Factbook, land and water). Checked December 2026: no official CSO or Tailte Éireann total could be opened (CSO table F1011 holds it); land alone is about 68,883–68,895 km², so 70,273 is kept as the commonly cited total.
 - **City populations (2022 census):** the definitions differ, because Ireland has no single "city proper" figure for every city.
   - Dublin 592,713 and Cork 224,004 are the city council areas (Cork's was enlarged in 2019). Dublin with its suburbs has 1,263,219 people.
   - Galway 84,414 is the city council area; the built-up area ("city and suburbs") is 85,910. Wikidata gives 83,456.
@@ -256,6 +271,7 @@ Things worth a second look, collected after each batch (spec section 10).
 
 ### Norway
 
+- **City populations (owner's rule, December 2026):** now urban-settlement (tettsted) figures, SSB table 04859, 1 Jan 2026: Bergen 274,589, Trondheim 202,397. Stavanger keeps its municipality figure (151,669, SSB 06913) because SSB counts Stavanger and Sandnes as one tettsted (244,378) with no separate figure; its text says so. Next are Drammen (126,230) and Fredrikstad/Sarpsborg (123,608, also merged). Oslo keeps its municipality figure (731,375, Q3 2026).
 - **Population:** 5,646,598 at the end of the third quarter of 2026 (30 September, Statistics Norway, table 01222). The figure on 1 January 2026 was 5,627,400. SSB counts people registered as living in Norway; Svalbard has no permanent population of its own in these figures.
 - **Area:** 384,483 km² is SSB's "whole country" figure for 2026 (land 364,246 + fresh water 20,237, table 09280), and it **includes Svalbard (60,299 km²) and Jan Mayen (377 km²)**. Mainland Norway alone is about 323,807 km². Older sources give 385,178–385,207 km² (with Svalbard and Jan Mayen) and 323,779–323,802 km² (mainland); the CIA World Factbook gives 323,802 km². The app shows the mainland figure, 323,807 km², to match the map (which leaves out Svalbard and Jan Mayen) and the people-per-km² figure; with Svalbard and Jan Mayen the total is 384,483 km².
 - **Map:** `mapBounds` is set to the mainland only ([[4, 57.5], [32, 71.5]]), so Svalbard, Jan Mayen and Bouvet Island are not shown.
@@ -286,6 +302,7 @@ Things worth a second look, collected after each batch (spec section 10).
 
 ### Sweden
 
+- **City populations (owner's rule, December 2026):** now urban-area (tätort) figures for 2025, SCB (released 26 Nov 2026): Göteborg 684,932 (bigger than its municipality, as the tätort reaches into Mölndal and Partille), Malmö 344,906, Uppsala 181,881. Stockholm keeps its municipality figure (1,003,052; the tätort is 1,674,720, a metro area), and its text says so.
 - **Population:** 10,621,725 on 30 September 2026 (Statistics Sweden, SCB, monthly table BE0101G/MBefStatRegionCKM, published 11 November 2026). The figure on 31 December 2025 was 10,605,529.
 - **Area:** 450,020 km² = land 409,629 + lakes and rivers 40,390 (including the four big lakes, 8,870) on 1 January 2026 (SCB, MI0802/Areal2025). SCB's "total" of 531,925 km² also counts Sweden's sea waters (81,905 km²) and is not used. The CIA World Factbook and older sources give 450,295 km².
 - **City populations:** **municipality (kommun) figures** for 30 September 2026 (SCB, same table as above): Stockholm 1,003,052, Gothenburg 616,446, Malmö 368,994, Uppsala 251,025. Counted by **urban area (tätort, SCB 2025)** the order is the same: Stockholm 1,674,720, Gothenburg 684,932, Malmö 344,906, Uppsala 181,881. Linköping (169,588) is the fifth-largest municipality, so Uppsala's place is safe either way.
@@ -487,6 +504,8 @@ Things worth a second look, collected after each batch (spec section 10).
 - **Map:** no far-away territories; no `mapBounds` needed. Heligoland and the East Frisian and North Frisian islands are close to the coast.
 
 ### Netherlands
+
+- **Highest peak (owner's rule, December 2026):** Mount Scenery (870 m) on Saba, a special municipality of the Netherlands, is the country's highest point and is now shown; the Vaalserberg (322 m), the highest point of the European Netherlands, is named in the note.
 - **Scope:** the European Netherlands only. Bonaire, Sint Eustatius and Saba (the Caribbean Netherlands) are special municipalities of the Netherlands, but CBS counts them separately, and they are not in the population, area or cities. Aruba, Curaçao and Sint Maarten are separate countries within the Kingdom of the Netherlands and are not included either. `names.official` is "Kingdom of the Netherlands", the name of the sovereign state (the UN member). Strictly, "the Netherlands" is the largest of its four constituent countries.
 - **Population:** 18,202,147 is CBS's provisional figure for 31 October 2026 (table 37230ned). The final figure for 1 January 2026 is 18,130,208 (table 03759ned). The Caribbean Netherlands add about 30,000 more people.
 - **Cities:** municipality figures, also CBS provisional for 31 October 2026: Amsterdam 951,810, The Hague 569,932, Rotterdam 676,562, Utrecht 380,449, Eindhoven 250,827. Groningen (244,418) is close behind Eindhoven, then Almere (234,369) and Tilburg (230,876). The order is the same in the final 1 January 2026 figures (Eindhoven 249,783, Groningen 244,427). These are municipal populations; Groningen and Eindhoven could swap places in a year or two.
@@ -577,6 +596,7 @@ Things worth a second look, collected after each batch (spec section 10).
 
 ### Luxembourg
 
+- **City populations (owner's rule, December 2026):** now locality figures at 31 Dec 2025 (national register extract "Résidents par localité", data.public.lu; STATEC's own locality table could not be opened): Esch-sur-Alzette 38,269, Dudelange 22,377, Differdange 17,929 (the town; the commune with Niederkorn, Oberkorn and Lasauvage has 31,420), so Dudelange is now ahead of Differdange. Next are Schifflange (11,678) and Strassen (10,831).
 - **Population:** 690,959 on 1 January 2026 (STATEC, "Luxembourg's demography in figures 2026"), +8,986 (+1.3%) on 2025.
 - **Area:** 2,586 km² (STATEC, the government's "Everything you need to know about the Grand Duchy"; Wikipedia gives 2,586.4).
 - **City populations:** communes on 1 January 2026: Luxembourg City 137,678, Esch-sur-Alzette 38,275, Differdange 31,421, Dudelange 22,379; Pétange (21,290) is fifth. I could not open STATEC's own commune table, so these come from City Population (Brinkhoff) and Worldometer, which cite the Luxembourg Statistics Portal and agree with Wikidata. One citypopulation.de table gives 137,663 for the capital. The commune of Luxembourg City is the "city proper".
@@ -631,12 +651,12 @@ Things worth a second look, collected after each batch (spec section 10).
 - **Pronunciation:** French stress and Russian spellings are my own; Russian forms such as "ё-ро́" (euro) and "бозьо́" (Bosio) are approximate.
 - **Map:** Monaco is tiny (2 km²); the map should show it as a dot. No `mapBounds` needed. `seaNeighbours` is empty (France is the only neighbour, by land and sea).
 
-## Southern Europe (Phase 8, batches 4–6)
+## Southern Europe (Phase 8, batches 4–7)
 
 ### Italy
 
 - **Population and city figures:** Italy 58,943,000 is ISTAT's provisional figure for 1 January 2026 (final figures follow the permanent census, due December 2026). The four comuni (Rome 2,745,062; Milan 1,362,863; Naples 905,050; Turin 855,654) are ISTAT's preliminary 1 January 2026 values as listed on Wikipedia, not read from ISTAT's own tables. ISTAT's final 31 December 2024 figures were Rome 2,747,290 and Milan 1,365,698.
-- **Area:** 302,073 km² (ISTAT Annuario). tuttitalia.it shows 302,109.76 km²; I could not find which is the newest official figure.
+- **Area (updated December 2026):** 302,061 km², ISTAT Annuario Statistico Italiano 2024, chapter 1 (the newest national total; earlier yearbooks gave 302,073, 302,068, 302,069). ISTAT's sum of all municipalities (302,109.6 km², 31 Dec 2021) uses a different, map-based method.
 - **Mont Blanc:** French measurement of 4,807.47 m (September 2026, announced 14 October). The summit border between Italy and France is disputed by maps; the note says only that the maps differ. It is in the file as Italy's highest peak because that is the standard answer, but the summit may lie on the French side depending on the map.
 - **Mont Blanc photo:** taken from the Italian side (Lake Verney, Aosta Valley).
 - **Etna height:** no single number; the file says "about 3,300 m". INGV gave 3,357 m (2021), 3,347 m (recalculated), and the Voragine crater reached about 3,369 m in 2024.
@@ -661,7 +681,7 @@ Things worth a second look, collected after each batch (spec section 10).
 ### Malta
 
 - **Population and city figures:** Country 588,254 is the NSO estimate for 31 Dec 2025. City figures come from NSO's end-2024 locality estimates as repeated by Worldometer (NR 122/2025, which I could not open directly): St Paul's Bay 40,204, Birkirkara 29,482, Mosta 25,496 (Sliema is next at about 22,700). Wikipedia quotes slightly different mid-2024 NSO numbers (St Paul's Bay 38,844, Mosta 25,379). Valletta 5,226 is the mid-2024 NSO figure (via Wikipedia); Worldometer and Wikidata give 5,197 (a 2021 census value). Years are marked 2024 for all four. Localities are administrative (local council) areas, not built-up areas, so St Paul's Bay is several resort districts (Buġibba, Qawra, Xemxija).
-- **Area:** 316 km² (Wikidata and common sources); not checked against an NSO page.
+- **Area:** 316 km² (Wikidata and common sources; the government's own site says 316 sq km). The NSO site refused automated access in December 2026; other figures are 315.7 km². Kept.
 - **Religion:** 82.6% Roman Catholic is the share of residents aged 15 and over in Census 2021 (96.4% among Maltese citizens). "Other or none" is simply the remainder (17.4%); the census does not break it down in the sources I could open. A US religious freedom report gives a lower figure (about 72%) on a different base.
 - **Exports:** Order (electronics, pharmaceuticals, mineral fuels/refined petroleum) is from UN COMTRADE 2024 via Trading Economics; "Online gaming (services)" is added because it is a main earner, but it is a service, not a goods export.
 - **Anthem dates:** Sources disagree on whether Samut wrote the tune in 1922 or 1923; Dun Karm's words are usually dated 1923 (A. V. Laferla asked for them). First public performance is given as 27 Dec 1922 or 3 Feb 1923. Formally the national anthem from 1964 (some say 1945). The recording is the US Navy Band's, as for other countries.
@@ -683,6 +703,7 @@ Things worth a second look, collected after each batch (spec section 10).
 
 ### Portugal
 
+- **City populations (owner's rule, December 2026):** now 2021 census figures for the cities themselves (INE "cidades", via citypopulation.de; INE's own table could not be opened): Lisbon 545,796, Porto 231,800, Vila Nova de Gaia 188,421, **Amadora 171,454 (new)**; Braga (146,543) is next. **Sintra dropped out**: it is a large municipality, but the town itself is small (its biggest towns are Agualva-Cacém 81,006 and Queluz 73,047). This replaces the earlier 2025 municipality figures (Lisbon 658,236 etc.) so that all four use the same method; pt.wikipedia's slightly different figures (Gaia 188,443, Braga 148,977) are preliminary.
 - **Population:** 11,424,031 at 31 December 2025 (INE, estimate published 22 June 2026). This is a revised series: the same source gave 10,749,635 for 2024 before the revision, so older figures (and many websites) look about 0.7 million too low.
 - **Area:** 92,225 km², the INE/Pordata figure, including the Azores and Madeira. Some sources give 92,212 or 92,090 km².
 - **City figures are 2025 municipality (concelho) populations from INE's June 2026 release, taken from howto.pt and Wikidata (which quotes INE), not from INE's own tables, which I could not open:** Lisbon 658,236; Sintra 449,956; Vila Nova de Gaia 323,202; Porto 273,476. The Lisbon figure comes only from howto.pt; the other three agree with Wikidata. The old-series 2024 figures were 575,739 / 400,947 / 312,984 / 252,687, so the revision raised the big municipalities a lot.
@@ -741,7 +762,7 @@ Things worth a second look, collected after each batch (spec section 10).
 - **Coat of arms author:** written by hand as "Government of Spain".
 
 ### Croatia
-# Croatia (HRV) notes
+- **City populations (owner's rule, December 2026):** now settlement (naselje) figures, 2021 census (via citypopulation.de, relaying DZS; the DZS tables could not be opened): Zagreb 663,592 (the whole City of Zagreb, with Sesvete and other settlements, is 767,131), Split 149,830 (city 160,577), Rijeka 107,964, Osijek 75,535 (city 96,313). Zadar (67,309) is next. Each text also gives the wider city figure.
 
 - **Population:** 3,874,993 at mid-2025 (DZS population estimate, published 2026). The 2021 census counted 3,871,833. UN/Worldometer figures are lower (about 3.85 million).
 - **Area:** 56,594 km² (land and inland waters; the territorial sea is not included). Several sources, including Wikipedia (which cites the national yearbook), give this figure; I did not open the DZS yearbook itself.
@@ -771,7 +792,8 @@ Things worth a second look, collected after each batch (spec section 10).
 - **Lead review (December 2026):** the 2026 World Cup group results in the helper's draft (beat Panama and Ghana, lost 4–2 to England) could not be confirmed, so the text now says only: second in Group L, then lost 2–1 to Portugal in the round of 32 (winner in stoppage time), checked on the web. Split's picture replaced by a view from Marjan; Tomislav now has his Zagreb statue as a picture (his portrait still shows initials).
 
 ### Cyprus
-# Cyprus (CYP) notes
+- **City populations (owner's rule, December 2026):** the 2021 census counts municipalities, which in Cyprus are the towns themselves; ranked by that one method: Limassol 107,970, **Strovolos 70,823 (new)**, Larnaca 52,046. **Paphos dropped out** (37,991); Lakatamia (43,111) is next. Strovolos is a town of its own in Nicosia's built-up area (the open question from the last batch, now settled by the rule).
+- **Area:** 9,251 km² is the whole island (CIA: land 9,241, water 10); CYSTAT's page could not be opened in December 2026. The government-controlled area is about 5,896 km² and the north about 3,355 km²; whether the British Sovereign Base Areas (254 km²) sit inside the 5,896 was not checked.
 
 - **Which area the numbers cover.** Population (983,000, end of 2024, CYSTAT) is for the government-controlled areas only: the north and the two British Sovereign Base Areas are not included. Area (9,251 km²) is for the whole island (UN / Wikipedia). City figures are the 2021 census counts for the municipalities (CYSTAT, via citypopulation.de) and also cover only the government-controlled area. The census gave the whole Nicosia urban area about 255,000 and Limassol about 198,000; I used the municipality figures because the owner asked for "city proper". The Turkish Cypriot statistics office gives its own (separate) figures for the north (about 489,000 in a news item; not used, year and method not checked).
 - **Nicosia.** Municipality 56,479 is only the government-controlled part of a divided city. Strovolos (about 70,000) and Lakatamia (about 50,000) are separate municipalities in Nicosia's built-up area and are bigger than Paphos municipality; I treated them as parts of Nicosia and listed Limassol, Larnaca, Paphos as the next three "cities". A different reading could put Strovolos third. Please decide.
@@ -800,10 +822,11 @@ Things worth a second look, collected after each batch (spec section 10).
 
 
 ### Greece
+- **City populations (owner's rule, December 2026):** now 2021 census settlement figures (ELSTAT, via Wikipedia's list of cities and towns): Athens 643,452, Thessaloniki 309,617 (municipality about 319,000), Patras 170,755 (municipality about 216,000), **Piraeus 168,151 (new)**. **Heraklion dropped out** (149,501), and Larissa (146,595) is next. Close call: Patras and Piraeus differ by only about 2,600, and Piraeus lies inside the Athens built-up area but is its own city and settlement.
 - **Pictures to check on the sheet:** the Athens city picture is "Akropolis 2015" (mostly the Acropolis; a real skyline would be better). Kazantzakis portrait (1956 photo) may not be free: replace with `portrait: null` if the licence fails. Lake Trichonida and Haliacmon photos are Wikidata main images, not looked at. Santorini, Knossos, Mount Olympus and Samaria have only one picture each.
 - **Municipality figures (2021 census):** Athens 643,452 (Wikidata, the municipality; urban area about 3.15 million). Thessaloniki 319,045 (Wikidata). Patras 215,922 and Heraklion 179,302 (Wikipedia, from ELSTAT); Wikipedia's Heraklion page itself gives 211,370 for the "urban area" and shows it inconsistently, and Wikidata has other figures for settlements (Patras 173,600, Heraklion 145,440). I used municipality (dimos) values throughout. Peristeri (about 140,000) and Larissa (about 162,000) are close behind Heraklion; I did not check their exact 2021 values.
 - **Population:** 10,372,335 is ELSTAT's estimate at 1 January 2025 (released 18 Dec 2025). No estimate for 1 January 2026 was found. The 2021 census gave 10,482,487 (an earlier press figure, 10,432,481, was provisional).
-- **Area:** 131,957 km² is ELSTAT's usual figure (from memory of the yearbook; not re-checked online). citypopulation.de shows 132,017 km².
+- **Area:** 131,957 km² is ELSTAT's usual figure (checked December 2026: no ELSTAT page found; also the CIA and World Bank figure; range 131,957–132,017 km², kept)
 - **Religion:** Greece collects no religion statistics. 90% Orthodox, 2% Muslim, 8% other or none is a rounded estimate from Pew (2017) and Eurobarometer; surveys range from 81% to 90% Orthodox.
 - **Ethnic groups:** Greece does not record ethnicity. The three lines are by citizenship (2021 census: about 93.4% Greek, 6.6% other; Albanians about half of foreign citizens, so about 3%).
 - **Sea neighbours:** Italy, Cyprus, Egypt and Libya. The Greece–Libya and Greece–Turkey sea boundaries are not agreed, so the text avoids describing them. The validator warns that Cyprus does not list Greece back (the Cyprus helper's file).
@@ -821,6 +844,7 @@ Things worth a second look, collected after each batch (spec section 10).
 - **Lead review (December 2026):** pictures downloaded after the rate limit eased (49, none failed) and all looked at. Phidias's first two photos were a dark gallery shot and a CC BY photo (artworks must be public domain); replaced with two public-domain photos of the frieze horsemen (British Museum). Kazantzakis portrait passed the licence check. The Mount Olympus wonder reuses the nature photo (a dark aerial). El Greco also appears in Spain's file (born in Crete, worked in Toledo). Olympiacos winning the 2026 EuroLeague (92–85 over Real Madrid, Athens, 24 May) was checked on the web.
 
 ### Slovenia
+- **Area:** the government's "About Slovenia" page gives 20,271 km² as land; the CIA gives 20,273 km² total (land 20,151 + water 122). The 2 km² gap is labelling, not measuring. SURS/GURS pages could not be found in December 2026.
 - **City figures: settlement, not municipality.** Ljubljana 293,244, Maribor 98,097, Celje 38,175 and Kranj 38,089 are the town-proper (settlement) figures from SURS "Population - municipalities and settlements", read through Wikipedia's "List of cities and towns in Slovenia" (retrieved 11 June 2026; the page gives no exact reference date, presumably 1 January 2026). I could not open the SiStat table itself. The municipality figures are much larger for Maribor (Wikidata: about 114,000), and Wikidata mixes both kinds, so the choice of unit matters: I used settlements for all four. World Population Review quotes slightly lower SURS numbers (Ljubljana 291,825, Maribor 97,712, Celje 38,117, Kranj 37,960).
 - **Celje vs Kranj.** Third and fourth place are only 86 people apart on those figures (Celje 38,175, Kranj 38,089), so the order could flip with another year or another table. Both are in the list either way (the top three after Ljubljana are Maribor, Celje, Kranj). Koper is fifth with 26,579.
 - **Population and area.** 2,138,751 is SURS's figure for 1 July 2026 (shown on its home page as final). Area 20,271 km² is the government's "About Slovenia" figure; SURS-based pages quote 20,273 km².
@@ -844,6 +868,7 @@ Things worth a second look, collected after each batch (spec section 10).
 - **Lead review (December 2026):** Pogačar's fifth Tour de France (2026) checked on the web; Milan Kučan was still alive and speaking in public in October 2026.
 
 ### Albania
+- **Area:** 28,748 km² (CIA: land 27,398 + water 1,350; others round to 28,750). No INSTAT area figure could be found in December 2026, so the common figure is kept.
 - **City figures and units.** Wikidata and citypopulation.de give INSTAT 2023 census figures per city: Tirana 389,323, Durrës 101,728, Elbasan 66,834, Vlorë 66,320, Shkodër 61,633. The municipalities are much larger (Tirana 598,176, Durrës 153,614, Elbasan 115,101, Shkodër 102,434, Vlorë 83,683). I used the city figures and wrote both in each `about`. By municipality the third city would be Shkodër, not Vlorë. I could not open INSTAT's own PDFs (timeouts), so the figures come from citypopulation.de/Wikipedia, which cite INSTAT.
 - **Largest cities close calls.** Kashar (89,395) and Kamëz (61,739) are suburbs/separate municipalities beside Tirana; Kashar is an administrative unit of the Tirana area and was not counted as a city. Kamëz (a city of its own) is just below Vlorë.
 - **Population.** 2,335,930 on 1 January 2026 (INSTAT estimate, after a 1.16% drop). The 2023 census counted 2,402,113.
@@ -859,10 +884,11 @@ Things worth a second look, collected after each batch (spec section 10).
 - **Sport.** World Cup 2026 play-off: Poland 2–1 Albania on 26 March 2026 (Warsaw). Euro 2024 Bajrami goal (23 seconds) and Euro 2016 win over Romania from memory; not re-checked.
 - **Flag and arms.** Coat of arms adopted 28 November 1998 (Wikipedia); its helmet may or may not include the goat head, so the text does not say.
 - **Pictures that are not ideal.** Lake Shkodër photo is only 800 px wide. Ismail Kadare portrait is small (476 px).
-- **Highest peak:** the file shows Maja Jezercë (2,694 m, highest wholly inside Albania) and its note names Korab (2,764 m, on the border with North Macedonia). Italy's file uses Mont Blanc, also on a border, so Korab would be the consistent choice. A question for the owner.
+- **Highest peak (owner's rule, December 2026):** Korab (2,764 m), the highest point, shared with North Macedonia; Maja Jezercë (2,694 m, highest wholly inside Albania) is named in the note. City ranking re-checked with town figures: Shkodër town is about 61,600 (citypopulation.de, INSTAT 2023), below Vlorë, so the list is unchanged.
 - **Lead review (December 2026):** all pictures looked at; dropped Elbasan's sky-filled clock-tower photo and a Ksamil beach photo of mostly umbrellas.
 
 ### Bosnia and Herzegovina
+- **City populations (owner's rule, December 2026):** now settlement figures, 2013 census: Sarajevo 348,363 (the built-up settlement, which spreads beyond the four municipalities of the legal City of Sarajevo, 275,524, into East Sarajevo), Banja Luka 138,963 (state agency; Republika Srpska's office gives 135,059), Tuzla 74,457, Zenica 70,553. Mostar (60,195) is next. Sources: citypopulation.de, the RS office's settlement PDF, Wikipedia's list.
 - **Population:** the last census is 2013 (3,531,159). The Agency for Statistics (BHAS) mid-year estimate for 2024 is 3,412 thousand and is used as the headline figure; UN/World Bank style series give about 3.16 million, and Wikipedia's infobox gives 3.40 million for 2025. The gap is large and the 2013 census is itself contested in Republika Srpska. Ethnic and religious shares are from the 2013 census (religion: Muslim 50.7, Orthodox 30.75, Catholic 15.19; another source computes Muslim 51.33 with a different denominator).
 - **Area:** 51,209 km² (the common figure; some sources say 51,197).
 - **Cities:** ranked by 2013 census city/municipality area, not the urban settlement. Banja Luka 185,042 (urban settlement about 138,963), Tuzla 110,979, Zenica 110,663, Mostar 105,797. Tuzla and Zenica differ by only 316 people and Mostar is close behind, so the 2nd to 4th order depends on the definition (by urban settlement: Banja Luka 138,963, Tuzla about 80,570, Zenica 70,553, Mostar 60,195). Sarajevo's 275,524 is the city of four central municipalities (East Sarajevo in Republika Srpska is separate; Sarajevo Canton is 413,000+).
@@ -882,6 +908,8 @@ Things worth a second look, collected after each batch (spec section 10).
 - **Lead review (December 2026):** remaining pictures downloaded and all looked at. Dropped the Kastel fortress photo (only a bare wall) and the Baščaršija wonder's copy of the Sarajevo city photo; burek photo replaced by a plain Sarajevo burek on a tray (the first one showed a pot on a picnic table). 2026 football checked on the web: play-off wins over Wales and Italy (1–1, 4–1 on penalties, Zenica, 31 March), third in Group B, lost 2–0 to the USA in the round of 32.
 
 ### Montenegro
+- **City populations (owner's rule, December 2026):** now settlement figures, 2023 census (via citypopulation.de, citing MONSTAT; MONSTAT's own settlement tables could not be opened, so worth a re-check): Podgorica 173,024, Cetinje 12,460, Nikšić 54,394, **Budva 20,168 and Pljevlja 16,419 (new)**. Bar (town 15,868) and Bijelo Polje (town 11,635) dropped out; by municipality they were second and third. Budva's citadel and 1979 earthquake rebuilding and Pljevlja's Husein-pasha mosque (1590s) and Holy Trinity monastery were written from general knowledge.
+- **Area (updated December 2026):** 13,883 km², MONSTAT "Crna Gora u brojkama 2025" (revised each year as the cadastre work continues; the CIA and older yearbooks give 13,812).
 - **Capitals:** `scripts/capitals.json` lists two, Podgorica ("capital, seat of government") and Cetinje ("old royal capital"), so both are shown with a `role`. The constitution calls Cetinje the "Old Royal Capital" and the President's official seat is there; government and parliament are in Podgorica.
 - **City populations:** all are 2023 census figures (MONSTAT) for the whole municipality, not the town itself: Podgorica 179,505, Nikšić 65,705, Bar 45,812, Bijelo Polje 38,662, Cetinje 14,494. Municipalities in Montenegro are large and include many villages, so the "city" numbers are higher than the towns (for example, Wikidata gives 58,212 for the Nikšić settlement in 2023). The "about" texts say so. The three biggest after Podgorica are Nikšić, Bar and Bijelo Polje (Budva 27,445 and Herceg Novi 30,824 are smaller).
 - **Population and area:** 623,633 (2023 census, includes foreign citizens, about 7.5%). Area 13,812 km² is the figure widely quoted (Wikipedia, CIA archive); I did not find it on a MONSTAT page, so check if an official one is wanted.
@@ -909,7 +937,6 @@ Things worth a second look, collected after each batch (spec section 10).
 
 ### Serbia
 - **Kosovo and the figures:** population (6,532,019, estimate for 1 Jan 2026) and area (77,474 km²) are the Statistical Office of Serbia's numbers and EXCLUDE Kosovo and Metohija; the statistical office has had no data for Kosovo since 1998. The 2022 census (6,647,003) also excluded it. Including Kosovo the area is about 88,361 km² (from memory; not re-checked online). Ethnic and religion shares are of the 2022 census total, without Kosovo. Kosovo has no ISO3 code in our list, so it is not in `borders`; the 2006 timeline entry carries the neutral sentence about 2008.
-- **Area 77,474 km²:** quoted from memory of the statistical office's standard figure; I did not find it on a page during this session. Please re-check.
 - **City figures:** `population` for the four cities is the urban settlement ("city proper": naselje) from the 2022 census: Belgrade 1,197,714; Novi Sad 260,438; Niš 178,976; Kragujevac 146,315. The statistics office's administrative "cities" are bigger (Belgrade 1,681,405; Novi Sad 368,967; Niš 249,501; Kragujevac 171,186) and both figures are given in each city text. Belgrade's settlement figure is 1,197,714 on citypopulation.de and Wikidata; the English Wikipedia table printed 1,197,114 (a typo). The ranking is the same either way.
 - **Population year:** 2026 (1 January estimate); the 2022 census figure is in the source text.
 - **Highest peak:** Midžor (2,169 m) is the highest point of Serbia without Kosovo; Gjeravica/Đeravica (2,656 m) is in Kosovo. Stated in the note.
@@ -924,7 +951,102 @@ Things worth a second look, collected after each batch (spec section 10).
 - **Exports list:** from general knowledge (cars, electrical equipment, metals, tyres, frozen raspberries), not from a trade table; only the 2025 growth numbers were looked up.
 - **Pictures:** see the report: the media download was blocked by rate limits (HTTP 429), so file names were chosen from search results and have not been looked at on a sheet yet.
 - **Lead review (December 2026):** Paja Jovanović (died 1957, paintings not yet public domain) replaced by Milena Pavlović-Barili (1909–1945) with a public-domain portrait and four paintings. Dropped the Skull Tower photo (it showed a bust outside, not the tower) and Kragujevac's second photo (a lit street of uncertain place); Ljubica Marić's "portrait" was a memorial plaque, now initials; Petrovaradin's strip panorama replaced by a river view of the fortress and its clock tower. Djokovic's 2026 Australian Open final loss to Alcaraz checked on the web. Gov file already shows Aleksandar Čupić as acting president (presidential election due 27 December 2026: re-check after it).
-- **Area:** 77,474 km² (without Kosovo) is the CIA World Factbook figure; Wikipedia gives 77,612 km², and the statistics office's 88,499 km² total minus Kosovo's 10,910 km² gives about 77,589 km². No official "without Kosovo" figure was found.
+- **Area (updated December 2026):** 77,589 km² without Kosovo = the statistics office's Republic total 88,499 km² minus its Kosovo and Metohija region 10,910 km² (Statistical Calendar of Serbia 2025, source: Republic Geodetic Authority); the five other regions add up to the same. The CIA World Factbook's 77,474 km² was used before.
+
+### Andorra
+
+- **Cities are towns (nuclis), by owner's rule.** Town figures at 31 Dec 2025: Andorra la Vella 21,496; Escaldes-Engordany 16,162 (town = whole parish); Encamp 8,817; Sant Julia de Loria 8,312 (La Massana, 6,300, is fifth and dropped out). Source: citypopulation.de's locality table, which credits the "Departament d'Estadistica, Andorra" (and Worldometers repeats 21,496). I could not open a town table on estadistica.ad itself: the official December 2025 bulletin I read gives parishes only (Andorra la Vella 24,836; Escaldes 16,162; Encamp 13,520; La Massana 12,148; Sant Julia 10,256). Each text states the town figure and the parish figure. If the owner insists on figures read straight from estadistica.ad, revert to the parish ranking (Escaldes, Encamp, La Massana).
+- **Area 468 km2** (several sources; citypopulation.de lists 464). Coma Pedrosa 2,942 m (sources: 2,942 / 2,943 / 2,946).
+- **Longest river / largest lake: null.** I found no reliable length (Wikidata gives 24 km for Valira d'Orient, but the Gran Valira may be longer) and Andorra has no natural lake of note.
+- **Religion** 85% Catholic is "more than 85%" from the US 2022 religious freedom report (older reports say about 90%); there is no census by religion.
+- **Thin people lists.** No artists, composers or film directors with a verifiable Andorran link were found; left empty. Writers: only two (Fiter i Rossell, Salvado). Historical figures are the two signatories of the 1278 Pariatge (Pere d'Urtx, Roger-Bernat III) and Boris Skossyreff. Pere d'Urtx: Wikidata birth date 1300 is wrong, so only his bishopric dates are given. Skossyreff's birth date is disputed (12 June 1896 on Wikidata, different elsewhere): only the year is given.
+- **Flag "adopted 1866"** is a rough date (the tricolour is attested in the 19th century; current form 1993). Check if the owner wants this exact.
+- **Anthem** adoption 8 Sept 1921 (some sources say 1914). The Commons recording is CC0 (instrumental).
+- **Casa de la Vall:** I did not state when parliament stopped meeting there (check). "Antoni Puig, original owner" is from memory of the standard history.
+- **Caldea:** opened 1994; architect Jean-Michel Ruols; water "up to about 70 degrees" are from memory, not checked online.
+- **Dish 3** (bacallà a la llauna) is a Catalan-wide dish, eaten in Andorra; the picture is a restaurant photo from Catalonia.
+- **Pictures:** Escaldes-Engordany (street by the river) and Meritxell (only the arches of the sanctuary) are not ideal. The capital picture shows Andorra la Vella and Escaldes together.
+- **Co-princes:** the file names none; gov/AND.json has them (Serrano Pentinat, Macron), not re-checked here.
+- **Euro coins:** Andorra's own euro coins appeared from 2015 (first issued after the 2011 agreement; sources differ between January 2014 and 2015). The file does not give a year.
+
+### Kosovo
+
+- **Status wording:** neutral and consistent with SRB.json: independence declared 17 Feb 2008, recognised by about half of UN members, not by Serbia and several others, not a UN member. "About half" is a round figure; the exact count changes (some states withdrew recognition).
+- **numericCode:** ISO has no numeric code for Kosovo, but the schema needs three characters, so the file uses "000" (index.json has an empty string). The lead may prefer another placeholder.
+- **Borders:** the file lists ALB, MKD, MNE only. The validator rejects SRB because SRB.json does not list XKX (consistent with Serbia's position). Kosovo does have a boundary line with Serbia; the lead decides whether to add XKX to SRB.json borders or accept the omission.
+- **Cities (2024 census, Kosovo Agency of Statistics, town/settlement figures via citypopulation.de):** Pristina 143,469; Prizren 76,850; Gjilan 53,279; Ferizaj 48,472. Ferizaj's urban figure is 52,392 on English Wikipedia but 48,472 in the settlement table used here; Gjilan stays ahead either way. Mitrovica is counted as two places (Mitrovicë 33,628, and North Mitrovica, a boycotted municipality with an estimate only); added together they might outrank Gjilan and Ferizaj, but they are separate municipalities, so Mitrovica is left out. Fushë Kosovë (40,962) and Matiçan (38,360) are separate settlements next to Pristina, not counted as part of it.
+- **Census boycott:** the 2024 total of 1,602,515 contains estimates for Leposavić, Zubin Potok, Zvečan and North Mitrovica; counted people were 1,585,566. Ethnic and religion shares (Serbs 2.3%, Orthodox 2.31%) come from the counted population and are therefore understated.
+- **Population municipality figures** (Pristina about 227,000; Gjilan about 82,900; Ferizaj about 109,000) are rounded and the sources disagree slightly (Ferizaj 109,255 or 109,345).
+- **Area:** 10,887 km² (Kosovo Agency of Statistics, as quoted on Wikipedia). Wikipedia also gives 10,910 (CIA Factbook land area) and 10,908; the range is 10,887–10,910.
+- **Highest peak:** Rudoka (Velika Rudoka), 2,660 m, summit on the North Macedonia border, per the 2021 Statistical Yearbook of Serbia; older maps say 2,658 m. Gjeravica (2,656 m) is higher in many textbooks and in Kosovo's own yearbook, but it is lower than Rudoka. The Rudoka picture was taken on the Macedonian side.
+- **Longest river:** White Drin, about 122 km in Kosovo, from a single unsourced Wikipedia figure.
+- **Largest lake:** Ujmani/Gazivoda is an artificial reservoir (11.9 km², a small part in Serbia); Kosovo has no big natural lake.
+- **UNESCO monasteries:** the property "Medieval Monuments in Kosovo" is listed by UNESCO under Serbia, on the in-danger list since 2006. Kosovo is not a UNESCO member (its 2015 bid fell short). Wording describes who owns and uses the sites (Serbian Orthodox Church) and avoids saying which state they belong to. Dates for Ljeviša (rebuilt 1306–1307, mosque from 1756 to 1912) come from memory and general knowledge, not a fetched page; please re-check. Ljeviša has a title picture of the town (aerial view).
+- **Wonders:** Newborn monument, Ulpiana and the Pristina National Library were left out to keep the list to natural sites and the four UNESCO monasteries plus Prizren and Gjakova. Gadime Cave and Mirusha are the weakest entries.
+- **Pictures not ideal:** Sharr Mountains (a spruce on a ridge, no big view; better ones may exist), Prizren Fortress (distant wall), Gadime-type interior lighting, Qebapa photo is a grill tray from a restaurant in Peja, Rexhep Qosja portrait is small (144×137), Adem Demaçi photo is marked public domain with unknown author.
+- **No pictures:** artists (modern, work still in copyright), Lorenc Antoni, Rexho Mulliqi, Mengjiqi, Jashari (no free portrait found), Isa Qosja and the other directors. No anthem recording found (audio null). Currency has no pictures (euro).
+- **People:** all three artists are 20th century, so no public-domain paintings; Çavdarbasha's sculptures stay in copyright until 2070. Several people were born in Montenegro or North Macedonia but worked in Kosovo (Qosja, Rexho Mulliqi, Lorenc Antoni, Isa Qosja). Adem Jashari is celebrated in Kosovo and regarded differently in Serbia; the text gives both views. Important figures of Serbian history linked to Kosovo (Prince Lazar, Stefan Dušan, Patriarch Arsenije III) are not in the list, which follows the national figures of Kosovo itself. Rexhep Qosja died 23 April 2026. Blerta Basholli's and Visar Morina's birth years were not confirmed, so "years" says "active from the 2010s".
+- **Mendi Mengjiqi** birth year is given as "about 1958" by Wikipedia only.
+- **Pronunciations:** Albanian q/gj/ç are approximated as "ch"/"j"/"ch". Serbian names for the monasteries follow standard Serbian; the Serbian Cyrillic text has `lang: "sr"`.
+- **TLD:** ".xk" is used informally but is not in the internet root; many sites use .com or .org. Calling code +383 since 2016.
+- **Sport:** World Cup play-offs March 2026: Slovakia 3–4 Kosovo (26 Mar), Kosovo 0–1 Türkiye (31 Mar). Judo gold medals: Majlinda Kelmendi (Rio 2016), Distria Krasniqi (Tokyo 2020), from memory.
+- **Contribution:** Rita Ora (born Pristina 1990) and Dua Lipa (born London) from memory.
+- **Economy:** growth 3.6% in 2025 (IMF Article IV 2026), remittances nearly 13% of GDP (IFC), exports about 14% of imports (US Commerce Dept. guide). The export list is a general picture, not an exact ranking. Lignite as the main fuel for electricity is from general knowledge.
+- **Timeline claim:** "five centuries of Ottoman rule" for Pristina and "first recorded in 1342" are from general references; the Schengen visa-free date (1 Jan 2024) is from memory.
+- **Gov and official-name files** for XKX already existed and were not touched.
+- **Lead review (December 2026):** borders now list Serbia, and SRB.json lists Kosovo, to match MKD and MNE (which list both) and the map; the line is described neutrally in both texts. `numericCode` is "000" because ISO has none (index.json keeps an empty string). Rexhep Qosja's death on 23 April 2026 was checked on the web.
+
+### North Macedonia
+
+- **City figures (rule: the town itself).** Skopje 422,540, Kumanovo 75,051, Bitola 69,287, Prilep 63,308 are 2021 census settlement figures (citypopulation.de, from the State Statistical Office; Wikidata agrees). Wider units differ: City of Skopje 526,502; Prilep municipality is about 69,000 and the sex totals on citypopulation add to 69,025. I could not open the State Statistical Office tables themselves. Tetovo (63,176) is only 132 behind Prilep, so the 4th place is nearly a tie.
+- **Population.** 1,822,612 is the 2024 estimate as shown by citypopulation.de; the 2021 census counted 1,836,713 and 7.2% (132,260 people) were recorded from administrative sources only, so religion and ethnic shares are of the whole population as published, and are disputed by some parties. "Other, none and not stated" (21.69%) is the remainder after Orthodox 46.14 and Muslim 32.17.
+- **Area.** 25,713 km² (the figure used by citypopulation.de); not checked against the State Statistical Office publication.
+- **Highest peak.** Korab (2,764 m) on the Albanian border per the standing rule; Titov Vrv about 2,748 m (from memory, not re-checked) is named as the highest wholly inside.
+- **Lake Ohrid.** Wonder 1 is called "Lake Ohrid (North Macedonian shore) and Ohrid town", matching ALB's "(Albanian shore)"; the depth and age phrases are copied from ALB. UNESCO year shown 1979 (natural, cultural added 1980). St John at Kaneo and St Naum are marked as part of that site (1979). "Roughly two thirds belongs to North Macedonia" is from memory, not checked.
+- **Name, Bulgaria and Greece wording.** The 2019 name change and the Bulgarian dispute are described only as facts (Prespa Agreement in force 12 Feb 2019; EU talks opened July 2022; held up by a disagreement over language, history and naming Bulgarians in the constitution). Latest reports found were from October 2026 (Mickoski refuses unconditional constitutional change; Bulgaria insists); nothing from December 2026 was found. Re-check before publishing.
+- **Contested figures.** Dičo Zograf, Grigor Prličev, Clement of Ohrid and Goce Delčev are claimed in both North Macedonia and Bulgaria; the texts say both honour them. Prličev's Greek-language poem and the "second Homer" phrase are from memory.
+- **Artists.** Only Dičo Zograf is public domain; Martinoski and Ličenoski died in 1973 and 1964, so they have no pictures. His two pictures are photos of icons. No woman painter could be verified. Women writers and composers: none verified.
+- **Writers/composers details less sure.** Koneski's Mostot (1945) and Vezilka, Racin's Beli mugri (1939), Makedonski's Tančarka, Prokopiev's Galebe moj were checked only in a thin search; composer lists have few works and no portraits (the free pictures found were statue photos). Skalovski dates 1909-2004 per Wikidata.
+- **Tamara Kotevska.** Birth year 1993 is from memory, not verified. She co-directed Honeyland with Ljubomir Stefanov; the portrait file shows her on stage (alone with the co-director visible in the frame, not ideal). Teona Strugar Mitevska's picture is a press-conference photo.
+- **Mother Teresa.** Portrait is a CC BY-SA 2.0 de photo for someone who died in 1997 (the validator accepts it as a modern person). Named in Macedonian with the Albanian background stated.
+- **Anthem recording.** Commons has "North Macedonia's National Anthem.ogg" (US Navy Band) but it is labelled CC BY-SA 4.0 and the composer died in 2004, so the validator rejects it as not public domain: `audio: null`.
+- **Dishes.** Šopska salata is shared with Bulgaria and Serbia; the other two are also Balkan-wide. The Ajvar picture is a toast with ajvar.
+- **Pictures not ideal.** The Lake Ohrid "largest lake" picture shows reeds at Struga; Bitola picture is a portrait-shaped street shot; Nerezi shows frescoes inside, not the church outside.
+- **Sport.** Qualifying finish "behind Belgium and Wales" is inferred from reports (Wales 7-1 on the last day); the play-off semi-final (lost 4-0 to Denmark, 26 March 2026) is confirmed. Vardar's Champions League wins (2017, 2019) and Kiril Lazarov are from memory.
+- **Not verified from memory.** Kokino date (about 1800 BC), "currency about 61.5 denars per euro", Matka details (1930s dam, St Andrew 1389), Nerezi coordinates (approximate), Stobi theatre date.
+- **Names.** Added an Albanian second native name "Maqedonia e Veriut" to names.native (not in native-names.json).
+- **Lead review (December 2026):** all pictures looked at (fine; the "largest lake" photo of reeds at Struga is dim). Removed the inferred claim that North Macedonia finished behind Belgium and Wales in its World Cup group; the 4–0 play-off loss to Denmark (26 March 2026) stays. Mother Teresa appears in both ALB and MKD (born in Skopje to an Albanian family). The Albanian name "Maqedonia e Veriut" is in the file but not in `scripts/native-names.json`.
+
+### San Marino
+
+- **Cities are castelli.** The statistics office publishes the nine castelli, so Serravalle 11,265, Borgo Maggiore 7,006, Domagnano 3,613; the capital (Citta di San Marino castello) 4,158. These are 31 Dec 2025 estimates as shown on citypopulation.de (they add up to the official 34,172). Serravalle includes Dogana, San Marino's largest built-up area; by town, Dogana may be bigger than the capital.
+- **Population 34,172** (31 Dec 2025, Ufficio di Statistica, residents; 35,596 counting non-resident people present). Area 61.2 km2 (Wikipedia 61.19; citypopulation 61.19).
+- **Monte Titano** 749 m on Wikipedia (Wikidata has 739 and 756, a Danish encyclopedia 739): wholly inside San Marino.
+- **Religion** 94% Catholic is the Church's own figure for 2023 (GCatholic); estimates run from 85% to 97%. No census.
+- **Anthem:** Wikipedia says the Consolo hymn, with Carducci's words, was readopted on 26 Sept 2025 as "Terra di Liberta"; I could not confirm this on an official site, so the file uses the old title. The Commons recording is public domain.
+- **Flag:** "early 19th century, standardised 2011" from Wikipedia.
+- **Thin people lists.** Artists: only Marina Busignani Reffi (no free picture of her work, died 2006). Composers: only Francesco Maria Marini, who was active in San Marino in 1637 but probably born in Pesaro; Cesare Franchini Tassini (1925-2010) was mentioned in sources but I could not find a biography. Directors: only Gianluigi Toccafondo (animator; born in San Marino 1965); his credits "Pinocchio" (1999) and "La piccola Russia" (2004) come from search snippets, not a full filmography. Writers: Fattori and Ercolani; Pio Chiaruzzi and others exist but were not used.
+- **Saint Marinus** dates are tradition (Wikidata gives 275-366); the file gives "traditionally 3rd-4th century".
+- **Dishes:** Bustrengo has a Commons picture that looks more like a slice with custard than a typical cake; the recipe description is general (check). Torta Tre Monti picture shows a boxed pistachio version of a commercial brand. Piadina is shared with all of Romagna. "Nidi di rondine" was considered but no free picture was found.
+- **Guaita / Cesta wonders:** several pictures look alike (all the Three Towers from the ridge).
+- **Cesta museum** "more than 1,500 weapons" and Palazzo Pubblico/Basilica architect details are from Wikipedia memory, not checked on an official site.
+
+### Vatican City
+
+- **Holy See vs Vatican City State** is explained in the capital's "about". Pope Leo XIV confirmed on vatican.va (elected 8 May 2025, 267th pope); the file does not name him (gov/VAT.json does).
+- **Population 882** residents at 31 Dec 2024 (vaticanstate.va). Wikidata says 949 for the same date; vaticanstate.va also says 673 citizens (undated), 458 of them living inside the walls. The UN projections are far lower (about 500).
+- **Area 0.44 km2** (44 ha, the Vatican's own figure); Wikipedia gives 0.49 km2.
+- **Highest point 75 m** is an unnamed spot in the Vatican Gardens (CIA, Wikidata gives 75 m for Vatican Hill); lowest 19 m at St Peter's Square. The file calls it "Vatican Hill".
+- **No national day.** The Vatican has none; the file says the state dates from 11 Feb 1929 (in force 7 June 1929).
+- **People: nearly all categories left empty.** No Vatican-born artists, writers, composers or film directors fit honestly (Michelangelo, Raphael, Bernini, Palestrina are Italians; they are listed under Italy and are mentioned in wonders). Historical has three popes: Julius II, Pius XI, John Paul II (Italian, Italian and Polish by birth). The anthem's composer Gounod is French and was not listed as a composer.
+- **Anthem:** The Vatican says it is not a "national anthem" but a hymn; adopted 1949-50 (sources differ). The Commons recording is by the US Navy Band (public domain), as for Finland.
+- **Dishes:** the city-state has no cuisine of its own; the three are Roman dishes (carciofi alla romana, saltimbocca, cacio e pepe). The pictures are home or restaurant photos; the artichoke one shows the artichoke in a green sauce.
+- **Exports** are really income sources (museum tickets, stamps and coins, publications); the file says so in the economy text.
+- **Religion** "100% Roman Catholic" is by definition of citizenship; not a survey.
+- **John Paul II portrait:** CC BY 3.0 pl, taken in 1980 (the validator accepts it).
+- **Sistine Chapel date** 1473-81 and "Giovannino de' Dolci" are standard; Michelangelo's ceiling 1508-12, Last Judgment 1536-41. St Peter's dome height "about 136 m" (136.57 m is the usual figure).
+- **Vatican Museums picture** shows the Pigna courtyard (not a gallery or the staircase). Capital picture is an aerial view of St Peter's Square.
+- **Phonetics less certain:** Latin "Civitas Vaticana" (classical vs ecclesiastical pronunciation; the simple spelling follows the ecclesiastical "vah-tee-KAH-nah").
 
 ## Government (data/gov, checked December 2026)
 - **Re-check in January 2027 (in the middle of a change on 11 Dec 2026):** Spain (new government after the 29 Nov election), Serbia (presidential election due; new government after the October election), New Zealand (coalition talks after the 7 Nov election), Dominica (election 16 Dec), Indonesia (MPR vote on a new vice president, 11 Dec), Gambia and Cape Verde (December re-elections, provisional), Israel (Eisenkot government sworn in 10 Dec), Venezuela (acting president since January; nothing newer than April found), Belgium (De Wever offered to resign in November), São Tomé and Príncipe (court challenge to the PM's reappointment).

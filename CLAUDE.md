@@ -65,3 +65,13 @@ Finding pictures: Wikidata's main image (P18) for an item is usually a good, fre
 - Cities: the capital plus the 3 biggest cities NOT counting the capital. Label numbers as "Population".
 - Several capitals (South Africa, Bolivia, Netherlands…): show all of them, never pick one. Country files have `capitals: City[]` with a `role` on each when there are several; the index and `scripts/capitals.json` hold lists too.
 - Three national dishes, not one. Culture includes film directors (3).
+
+## Owner's standing rules (December 2026)
+
+- **Sources win.** Verified, current sources take precedence over the spec, this file and earlier drafts. When a source contradicts the docs, follow the source and note it in `CONTENT-NOTES.md`.
+- **Decide routine cases** with these rules; ask the owner only about genuinely new kinds of questions:
+  - Highest peak = the country's highest point, including peaks on a border (note "shared with X") and on far islands that are part of the country itself (Teide, Pico, Mount Scenery). Mention the highest point wholly inside / on the mainland in the note when it differs.
+  - City populations = the city or town itself, per the national statistics office. Where a municipality is a wider district holding a town plus villages or other towns (Portuguese concelhos, Greek dimoi, Balkan općine/opštine, Nordic kommuner…) and the office also publishes the town (settlement / urban locality) figure, use the town figure; use municipality figures only if nothing else exists, and say so. Where the city is itself the municipality (a German Stadt, an Italian comune, a French commune, a British city council area), that figure is the city. Rank all cities of a country by the same method.
+  - Areas that vary by source: the most official figure; if there is none, the most commonly cited one, with the range in the notes.
+  - People lists: never pad with people who don't fit the category (a guitarist is not a composer). Shorter lists are fine.
+- **Re-check list.** Upcoming events that may change facts (elections, new census or population releases, works entering the public domain) go on the dated list at the top of `CONTENT-NOTES.md`.

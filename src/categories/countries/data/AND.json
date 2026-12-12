@@ -1,0 +1,770 @@
+{
+  "type": "country",
+  "iso2": "AD",
+  "iso3": "AND",
+  "numericCode": "020",
+  "names": {
+    "en": "Andorra",
+    "official": "Principality of Andorra",
+    "ru": "Андорра",
+    "native": [
+      {
+        "lang": "ca",
+        "language": "Catalan",
+        "script": "Andorra",
+        "latin": "Andorra",
+        "ipa": "ənˈdorɾə",
+        "simpleEn": "an-DOR-ra",
+        "simpleRu": "андо́рра",
+        "audioFile": "AND/audio/andorra-f66a51.m4a",
+        "audioBy": "Millars (Lingua Libre), CC BY-SA 4.0"
+      }
+    ]
+  },
+  "region": "Southern Europe",
+  "continent": "Europe",
+  "hook": "A mountain country with two heads of state, neither of them Andorran: a French president and a Spanish bishop",
+  "capitals": [
+    {
+      "name": "Andorra la Vella",
+      "native": {
+        "text": "Andorra la Vella",
+        "simpleEn": "an-DOR-ra la VEL-ya",
+        "simpleRu": "андо́рра ла ве́лья",
+        "audio": "AND/audio/andorra-la-vella-3fbbc4.m4a",
+        "audioBy": "Computer voice (Microsoft)"
+      },
+      "lat": 42.5072,
+      "lon": 1.5222,
+      "population": 21496,
+      "year": 2025,
+      "location": "in a valley of the eastern Pyrenees, at about 1,000 m above sea level, the highest capital city in Europe",
+      "founded": "settled in the Middle Ages; parish since at least the 11th century",
+      "about": "The capital and the main town of Andorra's most populous parish. The figure here is the town itself, about 21,500 (Departament d'Estadística, 31 Dec 2025); the whole parish, which also includes Santa Coloma, has 24,836. The town runs into Escaldes-Engordany without a visible gap. The old quarter, Barri Antic, has the Casa de la Vall, the historic parliament house, and the church of Sant Esteve. The shops of Avinguda Meritxell draw visitors from France and Spain.",
+      "media": [
+        {
+          "commons": "File:Andorra la Vella and Escaldes-Engordany.JPG",
+          "file": "AND/andorra-la-vella-and-escaldes-engordany-411a36.webp",
+          "thumb": "AND/andorra-la-vella-and-escaldes-engordany-411a36-thumb.webp",
+          "width": 960,
+          "height": 720,
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+          "author": "Gertjan R.",
+          "source": "https://commons.wikimedia.org/wiki/File:Andorra_la_Vella_and_Escaldes-Engordany.JPG"
+        }
+      ]
+    }
+  ],
+  "largestCities": [
+    {
+      "name": "Escaldes-Engordany",
+      "native": {
+        "text": "Escaldes-Engordany",
+        "simpleEn": "es-KAL-des en-gor-DAN",
+        "simpleRu": "эска́льдес энгорда́нь",
+        "audio": "AND/audio/escaldes-engordany-8ab539.m4a",
+        "audioBy": "Computer voice (Microsoft)"
+      },
+      "lat": 42.5089,
+      "lon": 1.5408,
+      "population": 16162,
+      "year": 2025,
+      "location": "directly east of Andorra la Vella, along the Valira d'Orient river",
+      "founded": "parish created in 1978",
+      "about": "Andorra's second town. Its figure is the town itself, which is the whole parish of the same name, with 16,162 people; the parish was split from Andorra la Vella in 1978. The name means 'hot springs': the hot water that rises here made it the country's spa centre, with the large Caldea thermal complex. Busy shopping streets, hotels and the Prat del Roure sports area make it feel like one continuous city with the capital.",
+      "media": [
+        {
+          "commons": "File:Escaldes-Engordany. Andorra 107.jpg",
+          "file": "AND/escaldes-engordany-andorra-107-ca9c91.webp",
+          "thumb": "AND/escaldes-engordany-andorra-107-ca9c91-thumb.webp",
+          "width": 640,
+          "height": 960,
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+          "author": "Luis Miguel Bugallo Sánchez (Lmbuga)",
+          "source": "https://commons.wikimedia.org/wiki/File:Escaldes-Engordany._Andorra_107.jpg"
+        }
+      ]
+    },
+    {
+      "name": "Encamp",
+      "native": {
+        "text": "Encamp",
+        "simpleEn": "en-KAMP",
+        "simpleRu": "энка́мп",
+        "audio": "AND/audio/encamp-22d216.m4a",
+        "audioBy": "Computer voice (Microsoft)"
+      },
+      "lat": 42.5361,
+      "lon": 1.5828,
+      "population": 8817,
+      "year": 2025,
+      "location": "in the Valira d'Orient valley, east of the capital, on the road to the French border",
+      "about": "The third-largest town, with about 8,800 people (the figure is the town; the whole parish has 13,520, including the border village El Pas de la Casa). Encamp lies on the main road to France and is the starting point of the cable car to the Grandvalira ski area. It has the national car museum and a number of Romanesque churches in its villages.",
+      "media": [
+        {
+          "commons": "File:Vista d'Encamp - Andorra.jpg",
+          "file": "AND/vista-d-encamp-andorra-0b126c.webp",
+          "thumb": "AND/vista-d-encamp-andorra-0b126c-thumb.webp",
+          "width": 960,
+          "height": 719,
+          "license": "Public domain",
+          "author": "Joanjoc",
+          "source": "https://commons.wikimedia.org/wiki/File:Vista_d%27Encamp_-_Andorra.jpg"
+        }
+      ]
+    },
+    {
+      "name": "Sant Julià de Lòria",
+      "native": {
+        "text": "Sant Julià de Lòria",
+        "simpleEn": "san zhoo-lee-AH de LOH-ree-a",
+        "simpleRu": "са́н жулья́ де ло́рия",
+        "audio": "AND/audio/sant-julia-de-loria-ea70c9.m4a",
+        "audioBy": "Computer voice (Microsoft)"
+      },
+      "lat": 42.4637,
+      "lon": 1.4913,
+      "population": 8312,
+      "year": 2025,
+      "location": "in the south, on the Valira river near the Spanish border",
+      "about": "The main town of the south, fourth in the country, with about 8,300 people (the figure is the town; the whole parish has 10,256). It is the border crossing to Spain on the road to La Seu d'Urgell, and a shopping and light-industry centre. Its sports and cultural venues and a former tobacco factory, now a museum, stand beside the river.",
+      "media": [
+        {
+          "commons": "File:Sant Julia de Loria 2012.jpg",
+          "file": "AND/sant-julia-de-loria-2012-461895.webp",
+          "thumb": "AND/sant-julia-de-loria-2012-461895-thumb.webp",
+          "width": 960,
+          "height": 643,
+          "license": "CC BY-SA 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+          "author": "Joan Valls",
+          "source": "https://commons.wikimedia.org/wiki/File:Sant_Julia_de_Loria_2012.jpg"
+        }
+      ]
+    }
+  ],
+  "population": {
+    "value": 89058,
+    "year": 2025,
+    "source": "Department of Statistics of Andorra (estadistica.ad), resident population estimate, 31 December 2025"
+  },
+  "areaKm2": 468,
+  "borders": [
+    "FRA",
+    "ESP"
+  ],
+  "seaNeighbours": [],
+  "timeline": [
+    {
+      "date": "988",
+      "event": "Count Borrell II of Urgell gives the Andorran valleys to the Bishop of Urgell"
+    },
+    {
+      "date": "8 Sep 1278",
+      "event": "The first Pariatge: Bishop Pere d'Urtx and Count Roger-Bernat III of Foix agree to share rule over Andorra, creating the co-principality"
+    },
+    {
+      "date": "14 Mar 1993",
+      "event": "A referendum approves Andorra's first written constitution, making it a parliamentary co-principality"
+    },
+    {
+      "date": "28 Jul 1993",
+      "event": "Andorra joins the United Nations"
+    }
+  ],
+  "nationalDay": "8 September (Our Lady of Meritxell)",
+  "flag": {
+    "meaning": "Blue, yellow and red stripes with the coat of arms in the middle. The blue and red are the colours of France, and the yellow and red those of Spain, the two neighbours of the co-princes. The tricolour is first recorded in the 19th century; the coat of arms in the centre sets it apart from other blue-yellow-red flags.",
+    "adopted": "1866 (current form 1993)"
+  },
+  "coatOfArms": {
+    "meaning": "Four quarters for the two co-princes and their histories: the mitre and crozier of the Bishop of Urgell, the three red stripes of the Count of Foix, the four red bars of Catalonia and the two cows of Béarn. The motto is 'Virtus unita fortior' ('United virtue is stronger').",
+    "image": {
+      "commons": "File:Coat of Arms of Andorra.svg",
+      "author": "Heralder",
+      "file": "AND/coat-of-arms-of-andorra-98d8fa.webp",
+      "thumb": "AND/coat-of-arms-of-andorra-98d8fa-thumb.webp",
+      "width": 588,
+      "height": 640,
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Coat_of_Arms_of_Andorra.svg"
+    }
+  },
+  "anthem": {
+    "native": {
+      "text": "El Gran Carlemany",
+      "simpleEn": "el GRAN kar-le-MAN-ya",
+      "simpleRu": "эль гра́н карлема́нь",
+      "audio": "AND/audio/el-gran-carlemany-52f2ad.m4a",
+      "audioBy": "Computer voice (Microsoft)"
+    },
+    "en": "The Great Charlemagne",
+    "note": "Words by Joan Benlloch i Vivó, Bishop of Urgell; music by Enric Marfany Bons, a priest. The anthem tells in the first person how Charlemagne, according to legend, freed the valleys from the Moors. It has been official since 8 September 1921; a few sources give 1914.",
+    "audio": {
+      "type": "audio",
+      "commons": "File:El Gran Carlemany.ogg",
+      "file": "AND/el-gran-carlemany-41cebe.m4a",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "author": "Juan Benlloch i Vivó / Enric Marfany Bons",
+      "source": "https://commons.wikimedia.org/wiki/File:El_Gran_Carlemany.ogg"
+    }
+  },
+  "currency": {
+    "name": "Euro",
+    "native": {
+      "text": "euro",
+      "simpleEn": "EH-oo-roo",
+      "simpleRu": "э́уро",
+      "audio": "AND/audio/euro-bbabbb.m4a",
+      "audioBy": "Unjoanqualsevol (Lingua Libre), CC BY-SA 4.0"
+    },
+    "code": "EUR",
+    "symbol": "€",
+    "subunit": "1 euro = 100 cents (cèntims)",
+    "notesFeature": "Andorra uses the euro through a monetary agreement with the EU, in force since 1 April 2012, and may mint its own coins: they carry the Andorran coat of arms and other national designs. Before that it used the French franc and the Spanish peseta side by side. Andorra does not issue banknotes.",
+    "media": []
+  },
+  "languages": [
+    "Catalan",
+    "Spanish",
+    "French",
+    "Portuguese"
+  ],
+  "timeZones": [
+    "UTC+1 (summer UTC+2)"
+  ],
+  "callingCode": "+376",
+  "tld": ".ad",
+  "drivingSide": "right",
+  "exports": [
+    {
+      "item": "Tourism and duty-free shopping",
+      "icon": "🛍️"
+    },
+    {
+      "item": "Skiing and mountain sports",
+      "icon": "🎿"
+    },
+    {
+      "item": "Financial services",
+      "icon": "🏦"
+    }
+  ],
+  "economySummary": "A small services economy: tourism and shopping (visitors come for low taxes on goods), skiing, commerce and banking. There is almost no farming or heavy industry. Andorra has a customs union with the EU for industrial goods, uses the euro, and is not a member of the EU.",
+  "religion": [
+    {
+      "name": "Roman Catholic",
+      "percent": 85
+    },
+    {
+      "name": "Other or none",
+      "percent": 15
+    }
+  ],
+  "religionYear": 2022,
+  "ethnicGroups": [
+    "Andorrans (45% of residents)",
+    "Spaniards (24%)",
+    "Portuguese (9%)"
+  ],
+  "nature": {
+    "highestPeak": {
+      "name": "Coma Pedrosa",
+      "native": {
+        "text": "Coma Pedrosa",
+        "simpleEn": "KOH-ma pe-DROH-za",
+        "simpleRu": "ко́ма педро́за",
+        "audio": "AND/audio/coma-pedrosa-f06097.m4a",
+        "audioBy": "Computer voice (Microsoft)"
+      },
+      "fact": "2,942 m",
+      "note": "Wholly inside Andorra, in La Massana parish, near the Spanish and French borders. Sources give 2,942 to 2,946 m.",
+      "image": {
+        "commons": "File:Comapedrosa01.jpg",
+        "file": "AND/comapedrosa01-e08cbb.webp",
+        "thumb": "AND/comapedrosa01-e08cbb-thumb.webp",
+        "width": 960,
+        "height": 720,
+        "license": "Public domain",
+        "author": "Jlmoncada",
+        "source": "https://commons.wikimedia.org/wiki/File:Comapedrosa01.jpg"
+      }
+    },
+    "longestRiver": null,
+    "largestLake": null,
+    "climate": "A high-mountain climate: cold, snowy winters and mild, sunny summers, with the valleys at about 840 to 1,500 m and the peaks near 3,000 m. Snow lies from late autumn to spring, which supports the ski season. There are no large rivers or natural lakes, only mountain streams and many small glacial lakes."
+  },
+  "people": {
+    "artists": [],
+    "writers": [
+      {
+        "name": "Antoni Fiter i Rossell",
+        "native": {
+          "text": "Antoni Fiter i Rossell",
+          "simpleEn": "an-TOH-nee fee-TAIR ee roo-SEL",
+          "simpleRu": "анто́ни фите́р и россе́ль",
+          "audio": "AND/audio/antoni-fiter-i-rossell-012035.m4a",
+          "audioBy": "Computer voice (Microsoft)"
+        },
+        "years": "1706–1748",
+        "knownFor": "Author of the 'Manual Digest', the first book about Andorra's laws and history",
+        "about": "A lawyer from Ordino, Fiter i Rossell wrote the Manual Digest in 1748, an account of the valleys' history, rights and customs. It is the earliest known work by an Andorran about his own country and is still a key source on how the old co-principality worked. A literary prize in Andorra bears his name.",
+        "portrait": null,
+        "works": [
+          {
+            "title": "Manual Digest",
+            "year": 1748
+          }
+        ],
+        "media": []
+      },
+      {
+        "name": "Albert Salvadó",
+        "native": {
+          "text": "Albert Salvadó",
+          "simpleEn": "al-BAIR sal-va-DOH",
+          "simpleRu": "альбе́р сальвадо́",
+          "audio": "AND/audio/albert-salvado-8cde59.m4a",
+          "audioBy": "Computer voice (Microsoft)"
+        },
+        "years": "1951–2020",
+        "knownFor": "Andorran novelist in Catalan, best known for historical fiction and crime novels",
+        "about": "An engineer who became a writer, Salvadó wrote children's stories, historical novels and crime fiction in Catalan. He won the Nèstor Luján prize for historical novel in 1998 and 2005 and the Planeta group's Sèrie Negra prize in 2000. He served as Andorra la Vella's culture minister from 2003 to 2007 and was honoured in 2018 for his contribution to Andorran literature.",
+        "portrait": {
+          "commons": "File:Albert Salvadó (2005).jpg",
+          "file": "AND/albert-salvado-2005-b1125f.webp",
+          "thumb": "AND/albert-salvado-2005-b1125f-thumb.webp",
+          "width": 266,
+          "height": 400,
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "author": "GuillemMedina",
+          "source": "https://commons.wikimedia.org/wiki/File:Albert_Salvad%C3%B3_(2005).jpg"
+        },
+        "works": [
+          {
+            "title": "El mestre de Kheops",
+            "year": 1998
+          },
+          {
+            "title": "El rapte, el mort i el marsellès",
+            "year": 2000
+          },
+          {
+            "title": "Els ulls d'Anníbal",
+            "year": 2002
+          }
+        ],
+        "media": []
+      }
+    ],
+    "composers": [],
+    "historical": [
+      {
+        "name": "Pere d'Urtx",
+        "native": {
+          "text": "Pere d'Urtx",
+          "simpleEn": "PEH-re DOORCH",
+          "simpleRu": "пе́re ду́рч",
+          "audio": "AND/audio/pere-d-urtx-13bfd2.m4a",
+          "audioBy": "Computer voice (Microsoft)"
+        },
+        "years": "bishop 1269–1293",
+        "knownFor": "The Bishop of Urgell who signed the Pariatge of 1278",
+        "about": "Bishop of Urgell from 1269 until his death in 1293. In 1278 he and Count Roger-Bernat III of Foix signed the first Pariatge, a deal that ended a long dispute over the Andorran valleys by making them a shared lordship. A second agreement followed in 1288. His successors as bishop are still co-princes of Andorra.",
+        "portrait": null,
+        "works": [],
+        "media": []
+      },
+      {
+        "name": "Roger-Bernat III of Foix",
+        "native": {
+          "text": "Roger Bernat III de Foix",
+          "simpleEn": "roo-ZHEH ber-NAT ter-SEH duh FWAH",
+          "simpleRu": "рожэ́ берна́т терсе́ де фуа́",
+          "audio": "AND/audio/roger-bernat-iii-de-foix-9a94a3.m4a",
+          "audioBy": "Computer voice (Microsoft)"
+        },
+        "years": "1243–1302",
+        "knownFor": "The count who shared Andorra with the bishop in 1278",
+        "about": "Count of Foix from 1265 until his death, a lord of the southern French Pyrenees who was also a troubadour. In 1278 he and Bishop Pere d'Urtx signed the first Pariatge, which made Andorra a shared lordship. His rights later passed through the Counts of Foix and the Kings of France to today's French President.",
+        "portrait": null,
+        "works": [],
+        "media": []
+      },
+      {
+        "name": "Boris Skossyreff",
+        "native": {
+          "text": "Борис Скосырев",
+          "latin": "Boris Skosyrev",
+          "lang": "ru",
+          "simpleEn": "bah-REES skah-SY-ryef",
+          "simpleRu": "бори́с скосы́рев",
+          "audio": "AND/audio/word-cd2da4.m4a",
+          "audioBy": "Computer voice (Microsoft)"
+        },
+        "years": "1896–1989",
+        "knownFor": "Adventurer who declared himself 'King Boris I' of Andorra in 1934",
+        "about": "Born in Vilnius, then in the Russian Empire, Skossyreff arrived in Andorra in 1934 and persuaded the General Council to back a new monarchy under him, then declared war on the Bishop of Urgell. Spanish police arrested him in July 1934 and the 'kingdom' ended after a few weeks. He spent the rest of his life moving between prisons and countries, and died in Germany.",
+        "portrait": {
+          "commons": "File:Boris I Andorra (cropped).jpg",
+          "file": "AND/boris-i-andorra-cropped-a942b6.webp",
+          "thumb": "AND/boris-i-andorra-cropped-a942b6-thumb.webp",
+          "width": 312,
+          "height": 400,
+          "license": "Public domain",
+          "author": "Unknown author",
+          "source": "https://commons.wikimedia.org/wiki/File:Boris_I_Andorra_(cropped).jpg"
+        },
+        "works": [],
+        "media": []
+      }
+    ],
+    "directors": []
+  },
+  "wonders": [
+    {
+      "rank": 1,
+      "name": "Madriu-Perafita-Claror Valley",
+      "native": {
+        "text": "Vall del Madriu-Perafita-Claror",
+        "simpleEn": "VAL del ma-DREE-oo pe-ra-FEE-ta kla-ROR",
+        "simpleRu": "ва́ль дель мадри́у перафи́та кларо́р",
+        "audio": "AND/audio/vall-del-madriu-perafita-claror-1c003f.m4a",
+        "audioBy": "Computer voice (Microsoft)"
+      },
+      "type": "nature",
+      "natural": true,
+      "lat": 42.4921,
+      "lon": 1.5944,
+      "location": "south-east Andorra, above Escaldes-Engordany, reaching the border with Spain",
+      "about": "A glacier-carved valley with high pastures, lakes, forest and stone huts, in use as a mountain farming landscape for thousands of years. It covers about 9% of Andorra and is the country's only UNESCO World Heritage Site, listed as a cultural landscape. Marked trails lead from the edge of Escaldes-Engordany up to mountain refuges.",
+      "built": null,
+      "builtBy": null,
+      "keyFact": "About 4,247 hectares, roughly 9% of the country",
+      "unesco": {
+        "listed": true,
+        "year": 2004
+      },
+      "media": [
+        {
+          "commons": "File:Vall de Madriu (novembre 2011) - panoramio.jpg",
+          "file": "AND/vall-de-madriu-novembre-2011-panoramio-c4c721.webp",
+          "thumb": "AND/vall-de-madriu-novembre-2011-panoramio-c4c721-thumb.webp",
+          "width": 960,
+          "height": 720,
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+          "author": "EliziR",
+          "source": "https://commons.wikimedia.org/wiki/File:Vall_de_Madriu_(novembre_2011)_-_panoramio.jpg"
+        }
+      ]
+    },
+    {
+      "rank": 2,
+      "name": "Caldea",
+      "native": {
+        "text": "Caldea",
+        "simpleEn": "kal-DEH-a",
+        "simpleRu": "кальде́а",
+        "audio": "AND/audio/caldea-56487a.m4a",
+        "audioBy": "Computer voice (Microsoft)"
+      },
+      "type": "monument",
+      "natural": false,
+      "lat": 42.5117,
+      "lon": 1.5368,
+      "location": "in Escaldes-Engordany, beside the Valira d'Orient river",
+      "about": "A large thermal spa fed by the hot springs that gave Escaldes its name, with indoor and outdoor lagoons, saunas and pools. Its glass-and-steel building, with a tall spire, opened in 1994 and is a landmark of the valley. The hot water, which rises at up to about 70 degrees Celsius, was long used by locals for washing wool.",
+      "built": "1994",
+      "builtBy": "Jean-Michel Ruols (architect)",
+      "keyFact": null,
+      "unesco": {
+        "listed": false,
+        "year": null
+      },
+      "media": [
+        {
+          "commons": "File:Caldea 20231205 122111.jpg",
+          "file": "AND/caldea-20231205-122111-57e341.webp",
+          "thumb": "AND/caldea-20231205-122111-57e341-thumb.webp",
+          "width": 960,
+          "height": 541,
+          "license": "CC0",
+          "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+          "author": "FrankAndProust",
+          "source": "https://commons.wikimedia.org/wiki/File:Caldea_20231205_122111.jpg"
+        }
+      ]
+    },
+    {
+      "rank": 3,
+      "name": "Casa de la Vall",
+      "native": {
+        "text": "Casa de la Vall",
+        "simpleEn": "KAH-za de la VAL",
+        "simpleRu": "ка́за де ла ва́ль",
+        "audio": "AND/audio/casa-de-la-vall-1687c3.m4a",
+        "audioBy": "Computer voice (Microsoft)"
+      },
+      "type": "monument",
+      "natural": false,
+      "lat": 42.5067,
+      "lon": 1.5206,
+      "location": "in the old quarter of Andorra la Vella",
+      "about": "A stone manor built in 1580 that became the seat of the General Council, Andorra's parliament, in 1702. Inside is the 'cupboard of the seven keys', whose locks needed a key from each parish to open, so the old documents could not be touched without everyone agreeing. It is open to visitors and is a symbol of Andorran self-government.",
+      "built": "1580",
+      "builtBy": "Antoni Puig (the original owner)",
+      "keyFact": "Its archive cupboard has seven locks, one key for each parish",
+      "unesco": {
+        "listed": false,
+        "year": null
+      },
+      "media": [
+        {
+          "commons": "File:Casa de la Vall, Andorra la Vieja, Andorra, 2013-12-30, DD 01.JPG",
+          "file": "AND/casa-de-la-vall-andorra-la-vieja-andorra-2013-12-3-1f1d93.webp",
+          "thumb": "AND/casa-de-la-vall-andorra-la-vieja-andorra-2013-12-3-1f1d93-thumb.webp",
+          "width": 960,
+          "height": 640,
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+          "author": "Diego Delso",
+          "source": "https://commons.wikimedia.org/wiki/File:Casa_de_la_Vall,_Andorra_la_Vieja,_Andorra,_2013-12-30,_DD_01.JPG"
+        }
+      ]
+    },
+    {
+      "rank": 4,
+      "name": "Church of Sant Joan de Caselles",
+      "native": {
+        "text": "Església de Sant Joan de Caselles",
+        "simpleEn": "ez-GLAY-zya de san zhoo-AN de ka-ZEL-yes",
+        "simpleRu": "эгле́зья де са́н жуа́н де касе́льес",
+        "audio": "AND/audio/esglesia-de-sant-joan-de-caselles-1d34c0.m4a",
+        "audioBy": "Computer voice (Microsoft)"
+      },
+      "type": "religious",
+      "natural": false,
+      "lat": 42.5708,
+      "lon": 1.6078,
+      "location": "in the hamlet of Caselles, Canillo parish, at about 1,550 m",
+      "about": "A Romanesque church of the 11th to 12th centuries with a tall Lombard-style bell tower, often called the most beautiful of Andorra's many small Romanesque churches. Inside are old wall paintings and a carved wooden altarpiece from the 16th century. Its simple stone shape in the mountain landscape is one of the country's best-known views.",
+      "built": "11th–12th century",
+      "builtBy": null,
+      "keyFact": null,
+      "unesco": {
+        "listed": false,
+        "year": null
+      },
+      "media": [
+        {
+          "commons": "File:Saint John church in Caselles (8).jpg",
+          "file": "AND/saint-john-church-in-caselles-8-55e48b.webp",
+          "thumb": "AND/saint-john-church-in-caselles-8-55e48b-thumb.webp",
+          "width": 960,
+          "height": 666,
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "author": "Krzysztof Golik",
+          "source": "https://commons.wikimedia.org/wiki/File:Saint_John_church_in_Caselles_(8).jpg"
+        }
+      ]
+    },
+    {
+      "rank": 5,
+      "name": "Church of Santa Coloma",
+      "native": {
+        "text": "Església de Santa Coloma",
+        "simpleEn": "ez-GLAY-zya de SAN-ta koo-LOH-ma",
+        "simpleRu": "эгле́зья де са́нта коло́ма",
+        "audio": "AND/audio/esglesia-de-santa-coloma-10f77d.m4a",
+        "audioBy": "Computer voice (Microsoft)"
+      },
+      "type": "religious",
+      "natural": false,
+      "lat": 42.4942,
+      "lon": 1.4976,
+      "location": "in Santa Coloma, just south-west of the centre of Andorra la Vella",
+      "about": "One of the oldest churches in Andorra, with parts from the pre-Romanesque period, and the only one with a round bell tower. It stands on a small rise in the village of Santa Coloma. The church still serves the local community.",
+      "built": "pre-Romanesque, rebuilt in the Romanesque period",
+      "builtBy": null,
+      "keyFact": "Its round bell tower is unique in Andorra",
+      "unesco": {
+        "listed": false,
+        "year": null
+      },
+      "media": [
+        {
+          "commons": "File:Santa Coloma (Santa Coloma d'Andorra).jpg",
+          "file": "AND/santa-coloma-santa-coloma-d-andorra-f1d231.webp",
+          "thumb": "AND/santa-coloma-santa-coloma-d-andorra-f1d231-thumb.webp",
+          "width": 960,
+          "height": 820,
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+          "author": "Simonjoan (changes by Rabanus Flavus)",
+          "source": "https://commons.wikimedia.org/wiki/File:Santa_Coloma_(Santa_Coloma_d%27Andorra).jpg"
+        }
+      ]
+    },
+    {
+      "rank": 6,
+      "name": "Tristaina Lakes",
+      "native": {
+        "text": "Estanys de Tristaina",
+        "simpleEn": "es-TANS de tris-TY-na",
+        "simpleRu": "эста́нс де триста́йна",
+        "audio": "AND/audio/estanys-de-tristaina-232cb8.m4a",
+        "audioBy": "Computer voice (Microsoft)"
+      },
+      "type": "water",
+      "natural": true,
+      "lat": 42.6397,
+      "lon": 1.4862,
+      "location": "in Ordino parish, near the Ordino-Arcalís ski area, in the north-west of the country",
+      "about": "Three glacial lakes at about 2,300 m, set among bare peaks in the north-west near the border with France. The walk from the Arcalís road passes streams and high pastures. The lakes are among the most popular summer hikes in Andorra and freeze over in winter.",
+      "built": null,
+      "builtBy": null,
+      "keyFact": "Three glacial lakes at about 2,300 m",
+      "unesco": {
+        "listed": false,
+        "year": null
+      },
+      "media": [
+        {
+          "commons": "File:Estany de tristaina de Baix 02.JPG",
+          "file": "AND/estany-de-tristaina-de-baix-02-839967.webp",
+          "thumb": "AND/estany-de-tristaina-de-baix-02-839967-thumb.webp",
+          "width": 960,
+          "height": 640,
+          "license": "CC BY-SA 2.5",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5",
+          "author": "Josemanuel",
+          "source": "https://commons.wikimedia.org/wiki/File:Estany_de_tristaina_de_Baix_02.JPG"
+        }
+      ]
+    },
+    {
+      "rank": 7,
+      "name": "Sanctuary of Meritxell",
+      "native": {
+        "text": "Santuari de Meritxell",
+        "simpleEn": "san-too-AH-ree de me-ree-CHEL",
+        "simpleRu": "сантуа́ри де мериче́ль",
+        "audio": "AND/audio/santuari-de-meritxell-1741f6.m4a",
+        "audioBy": "Computer voice (Microsoft)"
+      },
+      "type": "religious",
+      "natural": false,
+      "lat": 42.5548,
+      "lon": 1.5909,
+      "location": "in Meritxell, Canillo parish, in the north-east",
+      "about": "The sanctuary of Our Lady of Meritxell, Andorra's patron saint, whose feast on 8 September is the national day. The old Romanesque chapel burned in 1972, and the new sanctuary by the architect Ricardo Bofill opened in 1976. Pilgrims and visitors come to see the statue of the Virgin it houses, a copy of the medieval one lost in the fire.",
+      "built": "1976 (new sanctuary)",
+      "builtBy": "Ricardo Bofill (architect)",
+      "keyFact": "Its feast, 8 September, is Andorra's national day",
+      "unesco": {
+        "listed": false,
+        "year": null
+      },
+      "media": [
+        {
+          "commons": "File:Santuari nou de Meritxell - 30.jpg",
+          "file": "AND/santuari-nou-de-meritxell-30-5cda99.webp",
+          "thumb": "AND/santuari-nou-de-meritxell-30-5cda99-thumb.webp",
+          "width": 960,
+          "height": 623,
+          "license": "CC BY-SA 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+          "author": "MARIA ROSA FERRE ✿",
+          "source": "https://commons.wikimedia.org/wiki/File:Santuari_nou_de_Meritxell_-_30.jpg"
+        }
+      ]
+    }
+  ],
+  "dishes": [
+    {
+      "name": "Escudella",
+      "native": {
+        "text": "escudella",
+        "simpleEn": "es-koo-DEL-ya",
+        "simpleRu": "эскуде́лья",
+        "audio": "AND/audio/escudella-59551c.m4a",
+        "audioBy": "Marvives (Lingua Libre), CC0"
+      },
+      "about": "A winter stew of meat, sausage, cabbage, potatoes and pasta or rice, cooked slowly. Served as a soup first, then the meats and vegetables ('carn d'olla') as a second course.",
+      "image": {
+        "commons": "File:Escudella.jpg",
+        "file": "AND/escudella-bbcfb8.webp",
+        "thumb": "AND/escudella-bbcfb8-thumb.webp",
+        "width": 960,
+        "height": 782,
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+        "author": "Unknown (see source)",
+        "source": "https://commons.wikimedia.org/wiki/File:Escudella.jpg"
+      }
+    },
+    {
+      "name": "Trinxat",
+      "native": {
+        "text": "trinxat",
+        "simpleEn": "treen-CHAT",
+        "simpleRu": "тринча́т",
+        "audio": "AND/audio/trinxat-2d5073.m4a",
+        "audioBy": "Computer voice (Microsoft)"
+      },
+      "about": "A mountain dish of mashed cabbage and potatoes, fried into a cake and served with crisp bacon. It comes from the Pyrenees and is also made in Catalonia and nearby parts of France.",
+      "image": {
+        "commons": "File:Trinxat 1.jpg",
+        "file": "AND/trinxat-1-92ff8b.webp",
+        "thumb": "AND/trinxat-1-92ff8b-thumb.webp",
+        "width": 960,
+        "height": 720,
+        "license": "CC BY-SA 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+        "author": "daniel.julia",
+        "source": "https://commons.wikimedia.org/wiki/File:Trinxat_1.jpg"
+      }
+    },
+    {
+      "name": "Bacallà a la llauna",
+      "native": {
+        "text": "bacallà a la llauna",
+        "simpleEn": "ba-ka-YAH a la LYOW-na",
+        "simpleRu": "бакалья́ а ла льяу́на",
+        "audio": "AND/audio/bacalla-a-la-llauna-9d1c8a.m4a",
+        "audioBy": "Computer voice (Microsoft)"
+      },
+      "about": "Salt cod cooked in a tin dish with garlic, parsley, olive oil and a little flour, a Catalan-style recipe much eaten in Andorra. The name means 'cod in the tin'.",
+      "image": {
+        "commons": "File:Ca l'Estevet- Bacallà a la llauna.JPG",
+        "file": "AND/ca-l-estevet-bacalla-a-la-llauna-05c929.webp",
+        "thumb": "AND/ca-l-estevet-bacalla-a-la-llauna-05c929-thumb.webp",
+        "width": 717,
+        "height": 960,
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+        "author": "Kippelboy",
+        "source": "https://commons.wikimedia.org/wiki/File:Ca_l%27Estevet-_Bacall%C3%A0_a_la_llauna.JPG"
+      }
+    }
+  ],
+  "extras": {
+    "sport": "Skiing and snowboarding: Grandvalira and Vallnord are among the best-known ski areas of the Pyrenees, and Tour de France stages have crossed the country",
+    "contribution": "A working model of shared sovereignty: the co-principality has lasted since 1278, and Andorra's old system of local government, run by the parishes, still influences its modern state"
+  },
+  "sources": [
+    "Department of Statistics of Andorra (estadistica.ad): population estimates and parish statistics, 31 December 2025",
+    "Andorra government and General Council (consellgeneral.ad): institutions, Casa de la Vall",
+    "UNESCO World Heritage Centre: Madriu-Perafita-Claror Valley (2004)",
+    "European Commission / ECB: Andorra and the euro (monetary agreement)",
+    "Wikipedia and Wikidata (history, coordinates, dates, picture choices)",
+    "US State Department religious freedom reports (Catholic share)"
+  ]
+}

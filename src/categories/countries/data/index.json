@@ -772,7 +772,15 @@
    }
   ],
   "status": "un",
-  "hasData": false
+  "hasData": true,
+  "quiz": {
+   "coat": 1,
+   "cities": 4,
+   "portraits": 2,
+   "paintings": 0,
+   "wonders": 7,
+   "pins": 7
+  }
  },
  {
   "iso3": "BIH",
@@ -990,7 +998,15 @@
    }
   ],
   "status": "partial",
-  "hasData": false
+  "hasData": true,
+  "quiz": {
+   "coat": 1,
+   "cities": 4,
+   "portraits": 5,
+   "paintings": 0,
+   "wonders": 10,
+   "pins": 10
+  }
  },
  {
   "iso3": "MLT",
@@ -1087,6 +1103,10 @@
     "text": "Северна Македонија",
     "lang": "mk",
     "latin": "Severna Makedonija"
+   },
+   {
+    "text": "Maqedonia e Veriut",
+    "lang": "sq"
    }
   ],
   "region": "Southern Europe",
@@ -1101,7 +1121,15 @@
    }
   ],
   "status": "un",
-  "hasData": false
+  "hasData": true,
+  "quiz": {
+   "coat": 1,
+   "cities": 4,
+   "portraits": 9,
+   "paintings": 2,
+   "wonders": 10,
+   "pins": 10
+  }
  },
  {
   "iso3": "PRT",
@@ -1156,14 +1184,22 @@
   "lon": 12.41666666,
   "capitals": [
    {
-    "en": "San Marino",
+    "en": "City of San Marino",
     "ru": "Сан-Марино",
     "lat": 43.932,
     "lon": 12.4484
    }
   ],
   "status": "un",
-  "hasData": false
+  "hasData": true,
+  "quiz": {
+   "coat": 1,
+   "cities": 4,
+   "portraits": 0,
+   "paintings": 0,
+   "wonders": 5,
+   "pins": 5
+  }
  },
  {
   "iso3": "SRB",
@@ -1300,7 +1336,15 @@
    }
   ],
   "status": "observer",
-  "hasData": false
+  "hasData": true,
+  "quiz": {
+   "coat": 1,
+   "cities": 1,
+   "portraits": 3,
+   "paintings": 0,
+   "wonders": 5,
+   "pins": 5
+  }
  },
  {
   "iso3": "BLR",

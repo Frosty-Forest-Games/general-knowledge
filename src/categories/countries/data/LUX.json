@@ -62,7 +62,7 @@
       "year": 2026,
       "location": "south of the country, on the Alzette and Pétrusse rivers",
       "founded": "963",
-      "about": "The city grew around a rock fortress that Count Siegfried acquired in 963. For centuries it was one of Europe's strongest fortresses, nicknamed the 'Gibraltar of the North', until its defences were dismantled after 1867. The old town, perched on cliffs above deep river gorges, is a UNESCO World Heritage Site. Today the city is a banking and investment-fund centre, and the seat of several European Union institutions, including the Court of Justice. It is by far the country's largest city.",
+      "about": "The city grew around a rock fortress that Count Siegfried acquired in 963. For centuries it was one of Europe's strongest fortresses, nicknamed the 'Gibraltar of the North', until its defences were dismantled after 1867. The old town, perched on cliffs above deep river gorges, is a UNESCO World Heritage Site. Today the city is a banking and investment-fund centre, and the seat of several European Union institutions, including the Court of Justice. It is by far the country's largest city. The population figure is for the city itself.",
       "media": [
         {
           "commons": "File:Luxembourg City pano Wikimedia Commons.jpg",
@@ -90,8 +90,8 @@
       },
       "lat": 49.4969,
       "lon": 5.9806,
-      "population": 38275,
-      "year": 2026,
+      "population": 38269,
+      "year": 2025,
       "location": "south-west corner, on the French border",
       "about": "Luxembourg's second city grew up around iron-ore mines and steelworks, which drew workers from Italy, Portugal and beyond. The mines are gone, and the old Belval steelworks site now holds the University of Luxembourg, new offices and two preserved blast furnaces. Esch was a European Capital of Culture in 2022, together with Kaunas and Novi Sad.",
       "media": [
@@ -109,35 +109,6 @@
       ]
     },
     {
-      "name": "Differdange",
-      "native": {
-        "text": "Déifferdeng",
-        "simpleEn": "DAY-fer-deng",
-        "simpleRu": "Дэ́йфердэнг",
-        "audio": "LUX/audio/deifferdeng-4c7359.m4a",
-        "audioBy": "Procrastineur49 (Lingua Libre), CC0"
-      },
-      "lat": 49.5222,
-      "lon": 5.8917,
-      "population": 31421,
-      "year": 2026,
-      "location": "far south-west, near the French border",
-      "about": "A steel town in the south-west corner of the country. Its mill began rolling wide-flange steel beams in 1901, and a steelworks still stands here. The commune includes the villages of Niederkorn, Oberkorn and Lasauvage. A 16th-century castle stands in the town centre.",
-      "media": [
-        {
-          "commons": "File:Differdange Castle8.JPG",
-          "file": "LUX/differdange-castle8-b911f8.webp",
-          "thumb": "LUX/differdange-castle8-b911f8-thumb.webp",
-          "width": 960,
-          "height": 720,
-          "license": "CC0",
-          "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-          "author": "Ipigott",
-          "source": "https://commons.wikimedia.org/wiki/File:Differdange_Castle8.JPG"
-        }
-      ]
-    },
-    {
       "name": "Dudelange",
       "native": {
         "text": "Diddeleng",
@@ -148,8 +119,8 @@
       },
       "lat": 49.4833,
       "lon": 6.0833,
-      "population": 22379,
-      "year": 2026,
+      "population": 22377,
+      "year": 2025,
       "location": "south, on the French border",
       "about": "Another town of the southern industrial belt, shaped by its steelworks. Today it is known for the National Audiovisual Centre, for the gallery named after the painter Dominique Lang, and for its football club F91 Dudelange, which in 2018 became the first Luxembourg side to reach the group stage of the Europa League.",
       "media": [
@@ -163,6 +134,35 @@
           "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
           "author": "User:Diddeleng",
           "source": "https://commons.wikimedia.org/wiki/File:D%C3%BCdelingen_Rathaus.jpg"
+        }
+      ]
+    },
+    {
+      "name": "Differdange",
+      "native": {
+        "text": "Déifferdeng",
+        "simpleEn": "DAY-fer-deng",
+        "simpleRu": "Дэ́йфердэнг",
+        "audio": "LUX/audio/deifferdeng-4c7359.m4a",
+        "audioBy": "Procrastineur49 (Lingua Libre), CC0"
+      },
+      "lat": 49.5222,
+      "lon": 5.8917,
+      "population": 17929,
+      "year": 2025,
+      "location": "far south-west, near the French border",
+      "about": "A steel town in the south-west corner of the country. Its mill began rolling wide-flange steel beams in 1901, and a steelworks still stands here. The population figure is for the town itself; the wider commune also includes Niederkorn, Oberkorn and Lasauvage. A 16th-century castle stands in the town centre.",
+      "media": [
+        {
+          "commons": "File:Differdange Castle8.JPG",
+          "file": "LUX/differdange-castle8-b911f8.webp",
+          "thumb": "LUX/differdange-castle8-b911f8-thumb.webp",
+          "width": 960,
+          "height": 720,
+          "license": "CC0",
+          "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+          "author": "Ipigott",
+          "source": "https://commons.wikimedia.org/wiki/File:Differdange_Castle8.JPG"
         }
       ]
     }
@@ -1340,6 +1340,7 @@
     "Commune populations on 1 January 2026 (STATEC data, as republished by City Population / Worldometer)",
     "STATEC and the Luxembourg government's 'Everything you need to know about the Grand Duchy of Luxembourg' (area, 2,586 km²)",
     "Wikipedia and Wikidata: dates, coordinates, heights, flag, arms and anthem history; religion estimates from Eurobarometer 516 (2021)",
-    "Banque centrale du Luxembourg press release, September 2025 (new coins with Guillaume V)"
+    "Banque centrale du Luxembourg press release, September 2025 (new coins with Guillaume V)",
+    "https://data.public.lu/fr/datasets/registre-national-des-personnes-physiques-rnpp-population-par-localite-population-per-locality/"
   ]
 }

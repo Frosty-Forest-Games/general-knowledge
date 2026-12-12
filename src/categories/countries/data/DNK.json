@@ -40,7 +40,7 @@
       "year": 2026,
       "location": "east coast of Zealand, on the Øresund strait facing Sweden",
       "founded": "fortified 1167",
-      "about": "Copenhagen began as a fishing village. In 1167 Bishop Absalon built a castle here, on the islet where Christiansborg Palace, the seat of parliament, now stands. Its name means 'merchants' harbour', and it became the royal capital in the 15th century. Today it is known for the colourful old harbour at Nyhavn, Tivoli Gardens, the Little Mermaid statue, its clean harbour baths and its bicycles: cycling is the everyday way to get around.",
+      "about": "Copenhagen began as a fishing village. In 1167 Bishop Absalon built a castle here, on the islet where Christiansborg Palace, the seat of parliament, now stands. Its name means 'merchants' harbour', and it became the royal capital in the 15th century. Today it is known for the colourful old harbour at Nyhavn, Tivoli Gardens, the Little Mermaid statue, its clean harbour baths and its bicycles: cycling is the everyday way to get around. The population figure is for Copenhagen Municipality only, not the wider built-up area.",
       "media": [
         {
           "commons": "File:Copenhagen - view from Christiansborg castle.jpg",
@@ -68,7 +68,7 @@
       },
       "lat": 56.1567,
       "lon": 10.2108,
-      "population": 381363,
+      "population": 305227,
       "year": 2026,
       "location": "east coast of Jutland, on Aarhus Bay",
       "founded": "Viking-age town, 8th century",
@@ -88,36 +88,6 @@
       ]
     },
     {
-      "name": "Aalborg",
-      "native": {
-        "text": "Aalborg",
-        "simpleEn": "OL-bor",
-        "simpleRu": "О́Л-бор",
-        "audio": "DNK/audio/aalborg-507a06.m4a",
-        "audioBy": "Computer voice (Microsoft)"
-      },
-      "lat": 57.048,
-      "lon": 9.9187,
-      "population": 227718,
-      "year": 2026,
-      "location": "northern Jutland, on the south bank of the Limfjord",
-      "founded": "town charter 1342",
-      "about": "Aalborg grew up around a crossing of the Limfjord, the long sound that cuts across northern Jutland. In the Middle Ages it grew rich on herring, and later it became known for shipbuilding, cement and Aalborg akvavit. Its old centre has the grand Jens Bang's Stone House from 1624. On a hill just north of the city, Lindholm Høje is one of Scandinavia's largest Viking burial grounds, with hundreds of graves, many marked by stones set in the shape of ships.",
-      "media": [
-        {
-          "commons": "File:Jens Bangs Stenhus, Østerågade, Aalborg.jpg",
-          "file": "DNK/jens-bangs-stenhus-steragade-aalborg-25c3bf.webp",
-          "thumb": "DNK/jens-bangs-stenhus-steragade-aalborg-25c3bf-thumb.webp",
-          "width": 960,
-          "height": 640,
-          "license": "CC BY-SA 3.0",
-          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-          "author": "Liberaler Humanist",
-          "source": "https://commons.wikimedia.org/wiki/File:Jens_Bangs_Stenhus,_%C3%98ster%C3%A5gade,_Aalborg.jpg"
-        }
-      ]
-    },
-    {
       "name": "Odense",
       "native": {
         "text": "Odense",
@@ -128,7 +98,7 @@
       },
       "lat": 55.3959,
       "lon": 10.3883,
-      "population": 214064,
+      "population": 187558,
       "year": 2026,
       "location": "in the middle of the island of Funen",
       "founded": "first mentioned 988",
@@ -144,6 +114,36 @@
           "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
           "author": "Jebulon",
           "source": "https://commons.wikimedia.org/wiki/File:Sankt_Knud_cathedral_side_view_Odense_Denmark.jpg"
+        }
+      ]
+    },
+    {
+      "name": "Aalborg",
+      "native": {
+        "text": "Aalborg",
+        "simpleEn": "OL-bor",
+        "simpleRu": "О́Л-бор",
+        "audio": "DNK/audio/aalborg-507a06.m4a",
+        "audioBy": "Computer voice (Microsoft)"
+      },
+      "lat": 57.048,
+      "lon": 9.9187,
+      "population": 122550,
+      "year": 2026,
+      "location": "northern Jutland, on the south bank of the Limfjord",
+      "founded": "town charter 1342",
+      "about": "Aalborg grew up around a crossing of the Limfjord, the long sound that cuts across northern Jutland. In the Middle Ages it grew rich on herring, and later it became known for shipbuilding, cement and Aalborg akvavit. Its old centre has the grand Jens Bang's Stone House from 1624. On a hill just north of the city, Lindholm Høje is one of Scandinavia's largest Viking burial grounds, with hundreds of graves, many marked by stones set in the shape of ships.",
+      "media": [
+        {
+          "commons": "File:Jens Bangs Stenhus, Østerågade, Aalborg.jpg",
+          "file": "DNK/jens-bangs-stenhus-steragade-aalborg-25c3bf.webp",
+          "thumb": "DNK/jens-bangs-stenhus-steragade-aalborg-25c3bf-thumb.webp",
+          "width": 960,
+          "height": 640,
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+          "author": "Liberaler Humanist",
+          "source": "https://commons.wikimedia.org/wiki/File:Jens_Bangs_Stenhus,_%C3%98ster%C3%A5gade,_Aalborg.jpg"
         }
       ]
     }
@@ -1499,6 +1499,7 @@
   "sources": [
     "Statistics Denmark, StatBank tables FOLK1A and FOLK1E (population 1 October 2026 for the country and municipalities), BY3 (urban areas 1 January 2026), ARE207 (area 2026), KM1 (Church of Denmark membership 1 January 2026)",
     "Wikidata (coordinates, inception dates, picture choices)",
-    "Wikipedia (cross-checking)"
+    "Wikipedia (cross-checking)",
+    "https://statbank.dk/BY3"
   ]
 }

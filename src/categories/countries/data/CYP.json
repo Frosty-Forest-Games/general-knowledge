@@ -85,7 +85,7 @@
       "population": 107970,
       "year": 2021,
       "location": "on the south coast, in the middle of Akrotiri Bay",
-      "about": "Limassol is the biggest city of the government-controlled area after the capital and the island's main port. Its container and cruise port, its tall seafront towers and its large international business community make it the most modern city on the island. The old town has a medieval castle where, by tradition, Richard the Lionheart married Berengaria of Navarre in 1191. Limassol is known for its annual carnival and for wine villages in the hills behind it. The figure is the 2021 census count for the municipality.",
+      "about": "Limassol is the biggest town of the government-controlled area and the island's main port. Its container and cruise port, its tall seafront towers and its large international business community make it the most modern city on the island. The old town has a medieval castle where, by tradition, Richard the Lionheart married Berengaria of Navarre in 1191. Limassol is known for its annual carnival and for wine villages in the hills behind it. The figure is the 2021 census count for the municipality.",
       "media": [
         {
           "commons": "File:Limassol Skyline.jpg",
@@ -97,6 +97,35 @@
           "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
           "author": "Στέφανος Νικολάου",
           "source": "https://commons.wikimedia.org/wiki/File:Limassol_Skyline.jpg"
+        }
+      ]
+    },
+    {
+      "name": "Strovolos",
+      "native": {
+        "text": "Στρόβολος",
+        "latin": "Stróvolos",
+        "simpleEn": "STROH-voh-los",
+        "simpleRu": "стро́волос",
+        "audio": "CYP/audio/word-cb2c3f.m4a",
+        "audioBy": "Computer voice (Microsoft)"
+      },
+      "lat": 35.138,
+      "lon": 33.343,
+      "population": 70823,
+      "year": 2021,
+      "location": "in the middle of the island, just south-west of Nicosia's old city",
+      "about": "Strovolos is the second biggest town in the government-controlled area and a separate municipality, although its streets run straight into those of Nicosia's built-up area, of which it is the largest part. It grew quickly after 1974, when many people who had left the north settled here, and it is mostly houses, schools, shops and offices. It has a municipal theatre and a large park, and it is home to part of the University of Cyprus. The figure is the 2021 census count for the municipality.",
+      "media": [
+        {
+          "commons": "File:Stovolos-municipal-theatre.JPG",
+          "file": "CYP/stovolos-municipal-theatre-63c8aa.webp",
+          "thumb": "CYP/stovolos-municipal-theatre-63c8aa-thumb.webp",
+          "width": 960,
+          "height": 720,
+          "license": "Public domain",
+          "author": "ChristosV",
+          "source": "https://commons.wikimedia.org/wiki/File:Stovolos-municipal-theatre.JPG"
         }
       ]
     },
@@ -127,36 +156,6 @@
           "licenseUrl": "http://artlibre.org/licence/lal/en",
           "author": "A.Savin",
           "source": "https://commons.wikimedia.org/wiki/File:Larnaca_01-2017_img14_Finikoudes.jpg"
-        }
-      ]
-    },
-    {
-      "name": "Paphos",
-      "native": {
-        "text": "Πάφος",
-        "latin": "Páfos",
-        "simpleEn": "PAH-fos",
-        "simpleRu": "па́фос",
-        "audio": "CYP/audio/word-b50617.m4a",
-        "audioBy": "Computer voice (Microsoft)"
-      },
-      "lat": 34.7754,
-      "lon": 32.4245,
-      "population": 37991,
-      "year": 2021,
-      "location": "on the south-west coast of the island",
-      "about": "Paphos is a harbour town beside some of the island's greatest ruins, including the mosaics of Roman villas. In ancient times it was a centre of the cult of Aphrodite and, in Roman times, the capital of Cyprus. Today it is a popular holiday resort with an airport, a small castle on the harbour and a long coastal path. It was a European Capital of Culture in 2017. The figure is the 2021 census count for the municipality.",
-      "media": [
-        {
-          "commons": "File:Fort pafos.jpg",
-          "file": "CYP/fort-pafos-3ca866.webp",
-          "thumb": "CYP/fort-pafos-3ca866-thumb.webp",
-          "width": 800,
-          "height": 600,
-          "license": "CC BY-SA 2.5",
-          "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5",
-          "author": "Unknown (see source)",
-          "source": "https://commons.wikimedia.org/wiki/File:Fort_pafos.jpg"
         }
       ]
     }
@@ -1322,6 +1321,7 @@
     "https://cyprus-mail.com/2025/03/31/pharmaceuticals-halloumi-lead-cyprus-exports",
     "https://whc.unesco.org/en/list/79 , /351 , /848 (Paphos, Painted Churches in the Troodos Region, Choirokoitia)",
     "https://en.wikipedia.org/wiki/Theodore_Apsevdis , /Giovanni_Kyprios , /Vasilis_Michaelides , /Costas_Montis , /Solon_Michaelides , /Marios_Tokas , /Manos_Loizos",
-    "https://www.wikidata.org (coordinates, dates, picture choices)"
+    "https://www.wikidata.org (coordinates, dates, picture choices)",
+    "https://citypopulation.de/en/cyprus/cities/ (2021 census, CYSTAT: Strovolos 70,823 ranks above Larnaca 52,046 and Paphos 37,991)"
   ]
 }
