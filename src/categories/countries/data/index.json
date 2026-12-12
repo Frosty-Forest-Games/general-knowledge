@@ -737,7 +737,15 @@
    }
   ],
   "status": "un",
-  "hasData": false
+  "hasData": true,
+  "quiz": {
+   "coat": 1,
+   "cities": 4,
+   "portraits": 7,
+   "paintings": 6,
+   "wonders": 10,
+   "pins": 10
+  }
  },
  {
   "iso3": "AND",
@@ -780,7 +788,8 @@
    },
    {
     "text": "Босна и Херцеговина",
-    "lang": "sr"
+    "lang": "sr",
+    "latin": "Bosna i Hercegovina"
    }
   ],
   "region": "Southern Europe",
@@ -795,7 +804,15 @@
    }
   ],
   "status": "un",
-  "hasData": false
+  "hasData": true,
+  "quiz": {
+   "coat": 1,
+   "cities": 4,
+   "portraits": 9,
+   "paintings": 5,
+   "wonders": 10,
+   "pins": 10
+  }
  },
  {
   "iso3": "HRV",
@@ -1024,7 +1041,8 @@
    },
    {
     "text": "Црна Гора",
-    "lang": "sr"
+    "lang": "sr",
+    "latin": "Crna Gora"
    }
   ],
   "region": "Southern Europe",
@@ -1047,7 +1065,15 @@
    }
   ],
   "status": "un",
-  "hasData": false
+  "hasData": true,
+  "quiz": {
+   "coat": 1,
+   "cities": 5,
+   "portraits": 9,
+   "paintings": 2,
+   "wonders": 9,
+   "pins": 9
+  }
  },
  {
   "iso3": "MKD",
@@ -1165,7 +1191,15 @@
    }
   ],
   "status": "un",
-  "hasData": false
+  "hasData": true,
+  "quiz": {
+   "coat": 1,
+   "cities": 4,
+   "portraits": 14,
+   "paintings": 12,
+   "wonders": 10,
+   "pins": 10
+  }
  },
  {
   "iso3": "SVN",
