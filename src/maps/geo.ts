@@ -48,7 +48,48 @@ function buildAtlas(topology: Topology): Atlas {
       isoOf.set(f, iso)
     }
   }
+  for (const [from, to, box] of RECOGNISED) moveParts(from, to, box, all, byIso, isoOf)
   return { all, byIso, isoOf }
+}
+
+/**
+ * Natural Earth draws some places with the country that controls them. The app follows
+ * internationally recognised borders, so those pieces are moved to their country:
+ * Crimea (with Sevastopol) is drawn as part of Russia, but recognised as Ukraine (UN GA 68/262).
+ */
+const RECOGNISED: [string, string, Bounds][] = [
+  [
+    'RUS',
+    'UKR',
+    [
+      [32.3, 44.3],
+      [36.8, 46.2],
+    ],
+  ],
+]
+
+function moveParts(from: string, to: string, [[w, s], [e, n]]: Bounds, all: Shape[], byIso: Map<string, Shape>, isoOf: Map<Shape, string>) {
+  const a = byIso.get(from)
+  const b = byIso.get(to)
+  if (!a || !b || a.geometry.type !== 'MultiPolygon') return
+  const inside = (p: Polygon['coordinates']) => {
+    const [lon, lat] = geoCentroid({ type: 'Polygon', coordinates: p })
+    return lon >= w && lon <= e && lat >= s && lat <= n
+  }
+  const moving = a.geometry.coordinates.filter(inside)
+  if (!moving.length) return
+  const bPolys = b.geometry.type === 'Polygon' ? [b.geometry.coordinates] : b.geometry.coordinates
+  const newA: Shape = { ...a, geometry: { type: 'MultiPolygon', coordinates: a.geometry.coordinates.filter((p) => !inside(p)) } }
+  const newB: Shape = { ...b, geometry: { type: 'MultiPolygon', coordinates: [...bPolys, ...moving] } }
+  for (const [old, next, iso] of [
+    [a, newA, from],
+    [b, newB, to],
+  ] as const) {
+    all[all.indexOf(old)] = next
+    byIso.set(iso, next)
+    isoOf.delete(old)
+    isoOf.set(next, iso)
+  }
 }
 
 /**
