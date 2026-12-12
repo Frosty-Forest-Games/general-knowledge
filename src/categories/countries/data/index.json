@@ -2262,7 +2262,15 @@
    }
   ],
   "status": "un",
-  "hasData": false
+  "hasData": true,
+  "quiz": {
+   "coat": 1,
+   "cities": 4,
+   "portraits": 2,
+   "paintings": 0,
+   "wonders": 8,
+   "pins": 8
+  }
  },
  {
   "iso3": "PSE",
@@ -2357,12 +2365,20 @@
    {
     "en": "Riyadh",
     "ru": "Эр-Рияд",
-    "lat": 24.6383,
-    "lon": 46.715
+    "lat": 24.7136,
+    "lon": 46.6753
    }
   ],
   "status": "un",
-  "hasData": false
+  "hasData": true,
+  "quiz": {
+   "coat": 1,
+   "cities": 4,
+   "portraits": 2,
+   "paintings": 0,
+   "wonders": 10,
+   "pins": 10
+  }
  },
  {
   "iso3": "SYR",
@@ -2456,12 +2472,20 @@
    {
     "en": "Abu Dhabi",
     "ru": "Абу-Даби",
-    "lat": 24.4511,
-    "lon": 54.3969
+    "lat": 24.4539,
+    "lon": 54.3773
    }
   ],
   "status": "un",
-  "hasData": false
+  "hasData": true,
+  "quiz": {
+   "coat": 1,
+   "cities": 4,
+   "portraits": 6,
+   "paintings": 0,
+   "wonders": 9,
+   "pins": 9
+  }
  },
  {
   "iso3": "YEM",
@@ -2484,20 +2508,28 @@
    {
     "en": "Sanaa",
     "ru": "Сана",
-    "lat": 15.35,
-    "lon": 44.2,
-    "role": "constitutional capital"
+    "lat": 15.3547,
+    "lon": 44.2067,
+    "role": "constitutional capital, held by the Houthis since 2014"
    },
    {
     "en": "Aden",
     "ru": "Аден",
-    "lat": 12.8,
-    "lon": 45.0333,
-    "role": "temporary seat of the recognised government"
+    "lat": 12.7855,
+    "lon": 45.0187,
+    "role": "temporary capital of the internationally recognised government"
    }
   ],
   "status": "un",
-  "hasData": false
+  "hasData": true,
+  "quiz": {
+   "coat": 1,
+   "cities": 5,
+   "portraits": 3,
+   "paintings": 0,
+   "wonders": 7,
+   "pins": 7
+  }
  },
  {
   "iso3": "AFG",
