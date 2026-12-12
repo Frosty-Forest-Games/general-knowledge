@@ -43,7 +43,7 @@ Finding pictures: Wikidata's main image (P18) for an item is usually a good, fre
 ## Maps (src/maps/)
 
 - Natural Earth via `world-atlas`: 110m for the world view, 50m for zoomed views; `src/maps/small-10m.json` holds detailed outlines for the 50 smallest countries (made by `node scripts/build-maps.ts`; broken shapes are replaced from `scripts/map-overrides/*.json`, e.g. the Vatican from OpenStreetMap).
-- Natural Earth draws Crimea with Russia; `RECOGNISED` in `src/maps/geo.ts` moves such pieces to the internationally recognised country on every map.
+- Natural Earth draws some occupied land with the country that holds it. `src/maps/geo.ts` gives it to the internationally recognised country on every map: `RECOGNISED` moves separate pieces (Crimea → Ukraine); `CUTS` splits a joined outline along a line (the Golan Heights → Syria, along the pre-1967 line).
 - `mainPart()` drops far-away territories automatically (French Guiana). Where that guesses wrong, set `mapBounds` in the country file. Known: the USA needs `mapBounds` to include Alaska and drop Hawaii.
 - World Map tab: `src/maps/ExploreMap.tsx` (own pan/zoom; 110m → 50m at 3× zoom; tiny countries get dots with a 30px tap area). Capitals for every country are in `scripts/capitals.json` (Wikidata), merged into `index.json` by `npm run data:index`.
 - Country page maps (`WorldMap`) open zoomed on the country's part of the world (World / Zoom in / Neighbours). ⤢ or a tap opens the World Map's `ExploreMap` full screen, centred on the country (`CountryMap` in `WorldMapPage.tsx`, a history step like the picture viewer).

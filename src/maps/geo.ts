@@ -49,7 +49,111 @@ function buildAtlas(topology: Topology): Atlas {
     }
   }
   for (const [from, to, box] of RECOGNISED) moveParts(from, to, box, all, byIso, isoOf)
+  for (const c of CUTS) cutAndMove(c, all, byIso, isoOf)
   return { all, byIso, isoOf }
+}
+
+/**
+ * Land drawn joined to the country that holds it, cut off along a line and given to the
+ * country it is internationally recognised as part of. The Golan Heights are drawn as part of
+ * Israel; the UN regards them as Syrian territory under occupation (Security Council
+ * resolution 497). The line runs from outside the shape, along the pre-1967 line (the Jordan
+ * and the east shore of the Sea of Galilee), to outside again; land east of it goes to `to`.
+ */
+const CUTS: { from: string; to: string; line: [number, number][] }[] = [
+  {
+    from: 'ISR',
+    to: 'SYR',
+    line: [
+      [35.7, 32.62],
+      [35.645, 32.75],
+      [35.655, 32.8],
+      [35.645, 32.86],
+      [35.625, 32.905],
+      [35.625, 32.98],
+      [35.63, 33.06],
+      [35.64, 33.14],
+      [35.66, 33.21],
+      [35.665, 33.245],
+      [35.64, 33.32],
+    ],
+  },
+]
+
+type Pt = [number, number]
+
+function cutAndMove({ from, to, line }: (typeof CUTS)[number], all: Shape[], byIso: Map<string, Shape>, isoOf: Map<Shape, string>) {
+  const a = byIso.get(from)
+  const b = byIso.get(to)
+  if (!a || !b) return
+  const polys = a.geometry.type === 'Polygon' ? [a.geometry.coordinates] : a.geometry.coordinates
+  const keep: Polygon['coordinates'][] = []
+  const moving: Polygon['coordinates'][] = []
+  for (const p of polys) {
+    const pieces = p.length === 1 ? splitRing(p[0] as Pt[], line) : null
+    if (!pieces) {
+      keep.push(p)
+      continue
+    }
+    // The piece whose centre lies further east is the one that moves.
+    const [x, y] = pieces.map((r) => geoCentroid({ type: 'Polygon', coordinates: [r] })[0])
+    keep.push([x < y ? pieces[0] : pieces[1]])
+    moving.push([x < y ? pieces[1] : pieces[0]])
+  }
+  if (!moving.length) return
+  const bPolys = b.geometry.type === 'Polygon' ? [b.geometry.coordinates] : b.geometry.coordinates
+  const newA: Shape = { ...a, geometry: { type: 'MultiPolygon', coordinates: keep } }
+  const newB: Shape = { ...b, geometry: { type: 'MultiPolygon', coordinates: [...bPolys, ...moving] } }
+  for (const [old, next, iso] of [
+    [a, newA, from],
+    [b, newB, to],
+  ] as const) {
+    all[all.indexOf(old)] = next
+    byIso.set(iso, next)
+    isoOf.delete(old)
+    isoOf.set(next, iso)
+  }
+}
+
+/** Split a closed ring in two along a polyline that crosses it exactly twice; null otherwise. Both pieces keep the ring's direction. */
+function splitRing(ring: Pt[], line: Pt[]): [Pt[], Pt[]] | null {
+  const hits: { i: number; t: number; j: number; s: number; p: Pt }[] = []
+  for (let j = 0; j < line.length - 1; j++)
+    for (let i = 0; i < ring.length - 1; i++) {
+      const h = intersect(ring[i], ring[i + 1], line[j], line[j + 1])
+      if (h) hits.push({ i, t: h[0], j, s: h[1], p: h[2] })
+    }
+  if (hits.length !== 2) return null
+  hits.sort((u, v) => u.j + u.s - (v.j + v.s))
+  const [P, Q] = hits
+  const cut: Pt[] = [P.p, ...line.slice(P.j + 1, Q.j + 1), Q.p] // P → Q along the line
+  // Walk the ring forward from one hit to the other.
+  const arc = (A: typeof P, B: typeof P): Pt[] => {
+    const out: Pt[] = [A.p]
+    const n = ring.length - 1
+    let k = A.i
+    if (!(A.i === B.i && A.t < B.t))
+      do {
+        k = (k + 1) % n
+        out.push(ring[k])
+      } while (k !== B.i)
+    out.push(B.p)
+    return out
+  }
+  const one = [...arc(P, Q), ...cut.slice(1, -1).reverse(), P.p] // P → Q on the ring, back along the line
+  const two = [...arc(Q, P), ...cut.slice(1)] // Q → P on the ring, then along the line to Q
+  return [one, two]
+}
+
+function intersect(a: Pt, b: Pt, c: Pt, d: Pt): [number, number, Pt] | null {
+  const r = [b[0] - a[0], b[1] - a[1]]
+  const s = [d[0] - c[0], d[1] - c[1]]
+  const den = r[0] * s[1] - r[1] * s[0]
+  if (den === 0) return null
+  const t = ((c[0] - a[0]) * s[1] - (c[1] - a[1]) * s[0]) / den
+  const u = ((c[0] - a[0]) * r[1] - (c[1] - a[1]) * r[0]) / den
+  if (t < 0 || t >= 1 || u < 0 || u > 1) return null
+  return [t, u, [a[0] + t * r[0], a[1] + t * r[1]]]
 }
 
 /**
