@@ -2039,12 +2039,20 @@
    {
     "en": "Tehran",
     "ru": "Тегеран",
-    "lat": 35.6889,
-    "lon": 51.3897
+    "lat": 35.6892,
+    "lon": 51.389
    }
   ],
   "status": "un",
-  "hasData": false
+  "hasData": true,
+  "quiz": {
+   "coat": 1,
+   "cities": 4,
+   "portraits": 15,
+   "paintings": 9,
+   "wonders": 10,
+   "pins": 10
+  }
  },
  {
   "iso3": "IRQ",
@@ -2077,7 +2085,15 @@
    }
   ],
   "status": "un",
-  "hasData": false
+  "hasData": true,
+  "quiz": {
+   "coat": 1,
+   "cities": 4,
+   "portraits": 11,
+   "paintings": 10,
+   "wonders": 10,
+   "pins": 10
+  }
  },
  {
   "iso3": "ISR",
@@ -2337,18 +2353,26 @@
    {
     "en": "Damascus",
     "ru": "Дамаск",
-    "lat": 33.513,
-    "lon": 36.292
+    "lat": 33.5131,
+    "lon": 36.2919
    }
   ],
   "status": "un",
-  "hasData": false
+  "hasData": true,
+  "quiz": {
+   "coat": 1,
+   "cities": 4,
+   "portraits": 7,
+   "paintings": 0,
+   "wonders": 10,
+   "pins": 10
+  }
  },
  {
   "iso3": "TUR",
   "iso2": "TR",
   "numericCode": "792",
-  "en": "Türkiye",
+  "en": "Turkey",
   "ru": "Турция",
   "native": "Türkiye",
   "natives": [
@@ -2364,12 +2388,20 @@
    {
     "en": "Ankara",
     "ru": "Анкара",
-    "lat": 39.9358,
-    "lon": 32.8387
+    "lat": 39.9334,
+    "lon": 32.8597
    }
   ],
   "status": "un",
-  "hasData": false
+  "hasData": true,
+  "quiz": {
+   "coat": 0,
+   "cities": 4,
+   "portraits": 9,
+   "paintings": 11,
+   "wonders": 10,
+   "pins": 10
+  }
  },
  {
   "iso3": "ARE",
