@@ -3157,7 +3157,15 @@
    }
   ],
   "status": "un",
-  "hasData": false
+  "hasData": true,
+  "quiz": {
+   "coat": 1,
+   "cities": 4,
+   "portraits": 13,
+   "paintings": 4,
+   "wonders": 8,
+   "pins": 8
+  }
  },
  {
   "iso3": "LAO",
@@ -3248,7 +3256,15 @@
    }
   ],
   "status": "un",
-  "hasData": false
+  "hasData": true,
+  "quiz": {
+   "coat": 1,
+   "cities": 4,
+   "portraits": 5,
+   "paintings": 5,
+   "wonders": 9,
+   "pins": 9
+  }
  },
  {
   "iso3": "PHL",
@@ -3335,12 +3351,20 @@
    {
     "en": "Bangkok",
     "ru": "Бангкок",
-    "lat": 13.75,
-    "lon": 100.5167
+    "lat": 13.7563,
+    "lon": 100.5018
    }
   ],
   "status": "un",
-  "hasData": false
+  "hasData": true,
+  "quiz": {
+   "coat": 1,
+   "cities": 4,
+   "portraits": 11,
+   "paintings": 2,
+   "wonders": 10,
+   "pins": 10
+  }
  },
  {
   "iso3": "TLS",
@@ -3393,12 +3417,20 @@
    {
     "en": "Hanoi",
     "ru": "Ханой",
-    "lat": 21.0245,
-    "lon": 105.8412
+    "lat": 21.0285,
+    "lon": 105.8542
    }
   ],
   "status": "un",
-  "hasData": false
+  "hasData": true,
+  "quiz": {
+   "coat": 1,
+   "cities": 4,
+   "portraits": 8,
+   "paintings": 2,
+   "wonders": 9,
+   "pins": 9
+  }
  },
  {
   "iso3": "AUS",

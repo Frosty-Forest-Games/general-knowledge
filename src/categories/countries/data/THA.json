@@ -1,0 +1,1347 @@
+{
+  "type": "country",
+  "iso2": "TH",
+  "iso3": "THA",
+  "numericCode": "764",
+  "names": {
+    "en": "Thailand",
+    "official": "Kingdom of Thailand",
+    "ru": "Таиланд",
+    "native": [
+      {
+        "lang": "th",
+        "language": "Thai",
+        "script": "ประเทศไทย",
+        "latin": "Prathet Thai",
+        "ipa": "praˈtʰeːt tʰaj",
+        "simpleEn": "prah-TAYT TIE",
+        "simpleRu": "пра-ТХЭ́Т ТХА́Й",
+        "audioFile": "THA/audio/word-53a3d0.m4a",
+        "audioBy": "Patsagorn Y. (Lingua Libre), CC0"
+      }
+    ]
+  },
+  "region": "Southeast Asia",
+  "continent": "Asia",
+  "hook": "Southeast Asia's only country never colonised by a European power – and the home of Muay Thai, pad thai and about 40 million visitors a year",
+  "capitals": [
+    {
+      "name": "Bangkok",
+      "native": {
+        "text": "กรุงเทพมหานคร",
+        "latin": "Krung Thep Maha Nakhon",
+        "simpleEn": "KRUNG-tep mah-hah-NAH-kon",
+        "simpleRu": "КРУ́НГ-тхэп ма-ха-НА́-кхон",
+        "audio": "THA/audio/word-2f2e83.m4a",
+        "audioBy": "Computer voice (Microsoft)"
+      },
+      "lat": 13.7563,
+      "lon": 100.5018,
+      "population": 5422567,
+      "year": 2025,
+      "location": "centre of the country, on the Chao Phraya river near the Gulf of Thailand",
+      "founded": "1782",
+      "about": "Bangkok became the capital in 1782, when King Rama I, founder of the Chakri dynasty, moved the court across the river from Thonburi and began building the Grand Palace. Thais call it Krung Thep ('City of Angels'); its full ceremonial name is one of the longest place names in the world. The figure here is the number of people registered as living in the city (Department of Provincial Administration, end of 2025). The number actually living there is commonly estimated at about 10 million, because many residents are registered in their home provinces. The city is the centre of Thai government, business and culture.",
+      "media": [
+        {
+          "commons": "File:Bangkok, Thailand, Sukhumvit Skyline, 2024.jpg",
+          "file": "THA/bangkok-thailand-sukhumvit-skyline-2024-c095af.webp",
+          "thumb": "THA/bangkok-thailand-sukhumvit-skyline-2024-c095af-thumb.webp",
+          "width": 960,
+          "height": 540,
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "author": "OPK-Photography",
+          "source": "https://commons.wikimedia.org/wiki/File:Bangkok,_Thailand,_Sukhumvit_Skyline,_2024.jpg"
+        }
+      ]
+    }
+  ],
+  "largestCities": [
+    {
+      "name": "Nonthaburi",
+      "native": {
+        "text": "นนทบุรี",
+        "latin": "Nonthaburi",
+        "simpleEn": "NON-tah-boo-ree",
+        "simpleRu": "НО́Н-тха-бу-ри",
+        "audio": "THA/audio/word-597b12.m4a",
+        "audioBy": "Computer voice (Microsoft)"
+      },
+      "lat": 13.8591,
+      "lon": 100.5217,
+      "population": 239041,
+      "year": 2025,
+      "location": "just north of Bangkok, on the Chao Phraya river",
+      "founded": "city municipality since 1995",
+      "about": "Nonthaburi lies on the Chao Phraya just north of Bangkok and has grown from a river port into one of its closest suburbs. It is the seat of the Ministry of Public Health, and its old riverside pier and market are a quiet contrast to the capital. The province is known for its durian orchards. The MRT Purple Line, opened in 2016, links the city to Bangkok.",
+      "media": [
+        {
+          "commons": "File:Nonthaburi1.jpg",
+          "file": "THA/nonthaburi1-c16f5f.webp",
+          "thumb": "THA/nonthaburi1-c16f5f-thumb.webp",
+          "width": 960,
+          "height": 720,
+          "license": "Public domain",
+          "author": "Daduschu at German Wikipedia (Original text: Daduschu)",
+          "source": "https://commons.wikimedia.org/wiki/File:Nonthaburi1.jpg"
+        }
+      ]
+    },
+    {
+      "name": "Pak Kret",
+      "native": {
+        "text": "ปากเกร็ด",
+        "latin": "Pak Kret",
+        "simpleEn": "PAHK-kret",
+        "simpleRu": "ПА́К-крет",
+        "audio": "THA/audio/word-0d3520.m4a",
+        "audioBy": "Computer voice (Microsoft)"
+      },
+      "lat": 13.9125,
+      "lon": 100.4983,
+      "population": 187449,
+      "year": 2025,
+      "location": "on the Chao Phraya river, north of Nonthaburi",
+      "founded": "city municipality since 2000",
+      "about": "Pak Kret grew from river villages settled by Mon people from the 18th century, and the island of Ko Kret, in Pak Kret district, is still known for its Mon-style clay pottery (the picture). Today it is a dense suburb of Bangkok. The Impact Muang Thong Thani complex in Pak Kret district is one of the largest exhibition and concert venues in the capital region.",
+      "media": [
+        {
+          "commons": "File:Nontaburi Ko Kret2.jpg",
+          "file": "THA/nontaburi-ko-kret2-b6ba65.webp",
+          "thumb": "THA/nontaburi-ko-kret2-b6ba65-thumb.webp",
+          "width": 960,
+          "height": 639,
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "author": "Mr.Peerapong Prasutr",
+          "source": "https://commons.wikimedia.org/wiki/File:Nontaburi_Ko_Kret2.jpg"
+        }
+      ]
+    },
+    {
+      "name": "Si Racha (Chao Phraya Surasak)",
+      "native": {
+        "text": "ศรีราชา",
+        "latin": "Si Racha",
+        "simpleEn": "see-rah-CHAH",
+        "simpleRu": "си-ра-ЧА́",
+        "audio": "THA/audio/word-266653.m4a",
+        "audioBy": "Computer voice (Microsoft)"
+      },
+      "lat": 13.1625,
+      "lon": 100.9267,
+      "population": 162222,
+      "year": 2025,
+      "location": "on the Gulf of Thailand, Chonburi province, about 100 km south-east of Bangkok",
+      "founded": "city municipality since 2013",
+      "about": "Si Racha is a port and industrial town on the eastern seaboard, close to the Laem Chabang deep-sea port and to large Japanese-owned factories, so it has a sizeable Japanese community. The hot sauce sriracha is named after the town. Ferries leave from here for the island of Ko Sichang. The city municipality is officially named Chao Phraya Surasak and is large (277 km²) because it includes the wider district, not only the town centre.",
+      "media": [
+        {
+          "commons": "File:Si Racha Skyline.jpg",
+          "file": "THA/si-racha-skyline-02cf71.webp",
+          "thumb": "THA/si-racha-skyline-02cf71-thumb.webp",
+          "width": 960,
+          "height": 540,
+          "license": "CC BY 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+          "author": "ArqueKappa",
+          "source": "https://commons.wikimedia.org/wiki/File:Si_Racha_Skyline.jpg"
+        }
+      ]
+    }
+  ],
+  "population": {
+    "value": 65809011,
+    "year": 2025,
+    "source": "Department of Provincial Administration (registered population, 31 December 2025)"
+  },
+  "areaKm2": 513120,
+  "borders": [
+    "MMR",
+    "LAO",
+    "KHM",
+    "MYS"
+  ],
+  "seaNeighbours": [
+    "MMR",
+    "VNM",
+    "IDN",
+    "IND",
+    "MYS",
+    "KHM"
+  ],
+  "timeline": [
+    {
+      "date": "c. 1238–1767",
+      "event": "The Sukhothai kingdom (from about 1238) and then the Ayutthaya kingdom (1351–1767) rule the Thai heartland; Burmese armies destroy the capital Ayutthaya in 1767"
+    },
+    {
+      "date": "1782",
+      "event": "King Rama I, founder of the Chakri dynasty that still reigns, makes Bangkok the capital. Siam keeps its independence in the colonial age but gives up land to France and Britain (1893–1909)"
+    },
+    {
+      "date": "24 Jun 1932",
+      "event": "Officers and civil servants of the People's Party seize power and end absolute monarchy; Siam becomes a constitutional monarchy and is renamed Thailand in 1939. The army has taken power repeatedly since"
+    },
+    {
+      "date": "2006 and 2014",
+      "event": "The army removes elected governments: Prime Minister Thaksin Shinawatra on 19 September 2006, and a caretaker government on 22 May 2014, when General Prayut Chan-o-cha takes power; he stays prime minister until 2023"
+    },
+    {
+      "date": "2020–2024",
+      "event": "Youth-led protests call for reform of the monarchy. Article 112 (lèse-majesté: 3 to 15 years in prison per count) is used against many people; Thai Lawyers for Human Rights counted 284 people charged in 317 cases in the five years from November 2020. In August 2024 the Constitutional Court dissolves the Move Forward Party, which had campaigned to amend the law"
+    }
+  ],
+  "nationalDay": "5 December (birthday of the late King Bhumibol; also Father's Day)",
+  "flag": {
+    "meaning": "Five horizontal stripes: red, white, a wider blue stripe, white, red. The stripes are officially explained as red for the nation and its people, white for religion (Buddhism) and blue for the monarchy. Blue was also the colour of the Allies, whose side Siam joined in the First World War. King Vajiravudh (Rama VI) introduced the 'tricolour' (Thong Trairong) in place of a white-elephant flag.",
+    "adopted": "28 September 1917"
+  },
+  "coatOfArms": {
+    "meaning": "The garuda, the mythical bird that carries the Hindu god Vishnu, is a symbol of royal authority in Thailand, where the king has long been likened to Vishnu. It was adopted as the national emblem in 1911 under King Vajiravudh and is used on government buildings and documents.",
+    "image": {
+      "commons": "File:Emblem of Thailand.svg",
+      "author": "Government of Thailand",
+      "file": "THA/emblem-of-thailand-0433ab.webp",
+      "thumb": "THA/emblem-of-thailand-0433ab-thumb.webp",
+      "width": 601,
+      "height": 640,
+      "license": "Public domain",
+      "source": "https://commons.wikimedia.org/wiki/File:Emblem_of_Thailand.svg"
+    }
+  },
+  "anthem": {
+    "native": {
+      "text": "เพลงชาติไทย",
+      "latin": "Phleng Chat Thai",
+      "simpleEn": "PLAYNG CHAHT TIE",
+      "simpleRu": "ПХЛЭ́НГ ЧА́Т ТХА́Й",
+      "audio": "THA/audio/word-8b29c3.m4a",
+      "audioBy": "Computer voice (Microsoft)"
+    },
+    "en": "Thai National Anthem",
+    "note": "Music by Phra Chenduriyang (Peter Feit) in 1932, words by Luang Saranupraphan in 1939. It is played on radio and television every day at 8:00 and 18:00 and people stand still in public places. The royal anthem, Phleng Sansoen Phra Barami, is played before films and at royal events.",
+    "audio": {
+      "commons": "File:Phleng Chat Thai (Fine Art Department Orchestra) - Rabbit Gramophone record N.123.ogg",
+      "type": "audio",
+      "title": "Fine Arts Department Orchestra, 1939 record",
+      "author": "Orchestra of the Fine Arts Department, Thailand",
+      "file": "THA/phleng-chat-thai-fine-art-department-orchestra-rab-f25edc.m4a",
+      "license": "Public domain",
+      "source": "https://commons.wikimedia.org/wiki/File:Phleng_Chat_Thai_(Fine_Art_Department_Orchestra)_-_Rabbit_Gramophone_record_N.123.ogg"
+    }
+  },
+  "currency": {
+    "name": "Thai baht",
+    "native": {
+      "text": "บาท",
+      "latin": "baht",
+      "simpleEn": "BAHT",
+      "simpleRu": "БА́Т",
+      "audio": "THA/audio/word-619677.m4a",
+      "audioBy": "Computer voice (Microsoft)"
+    },
+    "code": "THB",
+    "symbol": "฿",
+    "subunit": "1 baht = 100 satang (สตางค์)",
+    "notesFeature": "Banknotes carry the portrait of the king; the current family, introduced from 2018, shows King Vajiralongkorn (Rama X). The baht is named after an old weight of silver.",
+    "media": []
+  },
+  "languages": [
+    "Thai",
+    "Isan (Lao)",
+    "Northern Thai",
+    "Southern Thai",
+    "Pattani Malay"
+  ],
+  "timeZones": [
+    "UTC+7 (no daylight saving)"
+  ],
+  "callingCode": "+66",
+  "tld": ".th",
+  "drivingSide": "left",
+  "exports": [
+    {
+      "item": "Cars & car parts",
+      "icon": "🚗"
+    },
+    {
+      "item": "Computers & electronics",
+      "icon": "💻"
+    },
+    {
+      "item": "Rubber products",
+      "icon": "🛞"
+    },
+    {
+      "item": "Rice",
+      "icon": "🍚"
+    },
+    {
+      "item": "Refined fuels",
+      "icon": "⛽"
+    }
+  ],
+  "economySummary": "An export-led upper-middle-income economy: Southeast Asia's biggest car maker, a major electronics assembler, the world's largest producer of natural rubber and one of its biggest rice exporters. Tourism, about 40 million foreign visitors in 2019, is a large part of services. The population is ageing and shrinking.",
+  "religion": [
+    {
+      "name": "Buddhist (Theravada)",
+      "percent": 93.5
+    },
+    {
+      "name": "Muslim",
+      "percent": 5.4
+    },
+    {
+      "name": "Christian",
+      "percent": 1.1
+    }
+  ],
+  "religionYear": 2018,
+  "ethnicGroups": [
+    "Thai (Central Thai, Isan, Northern and Southern Thai)",
+    "Thai Chinese",
+    "Malay"
+  ],
+  "nature": {
+    "highestPeak": {
+      "name": "Doi Inthanon",
+      "native": {
+        "text": "ดอยอินทนนท์",
+        "latin": "Doi Inthanon",
+        "simpleEn": "doy in-tah-NON",
+        "simpleRu": "дой ин-тха-НО́Н",
+        "audio": "THA/audio/word-61208b.m4a",
+        "audioBy": "Computer voice (Microsoft)"
+      },
+      "fact": "2,565 m",
+      "note": "Wholly inside Thailand, in Chiang Mai province. Named after Inthawichayanon, the last king of Chiang Mai, whose ashes are kept near the summit. The air on top can fall close to freezing in winter.",
+      "image": {
+        "commons": "File:Doi Inthanon, View of the mountains, Thailand.jpg",
+        "file": "THA/doi-inthanon-view-of-the-mountains-thailand-ef25c6.webp",
+        "thumb": "THA/doi-inthanon-view-of-the-mountains-thailand-ef25c6-thumb.webp",
+        "width": 960,
+        "height": 640,
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+        "author": "Vyacheslav Argenberg",
+        "source": "https://commons.wikimedia.org/wiki/File:Doi_Inthanon,_View_of_the_mountains,_Thailand.jpg"
+      }
+    },
+    "longestRiver": {
+      "name": "Chi River",
+      "native": {
+        "text": "แม่น้ำชี",
+        "latin": "Mae Nam Chi",
+        "simpleEn": "may-NAHM CHEE",
+        "simpleRu": "мэ-НА́М ЧИ́",
+        "audio": "THA/audio/word-9b553a.m4a",
+        "audioBy": "Computer voice (Microsoft)"
+      },
+      "fact": "765 km",
+      "note": "The longest river flowing entirely inside Thailand, across the north-eastern Isan plateau to join the Mun, which reaches the Mekong. Other rivers can be called longer: the Mun (641–750 km, by source) and the Nan–Chao Phraya system (over 1,000 km if the Nan is counted).",
+      "image": {
+        "commons": "File:Chi River (I).jpg",
+        "file": "THA/chi-river-i-8a2310.webp",
+        "thumb": "THA/chi-river-i-8a2310-thumb.webp",
+        "width": 960,
+        "height": 394,
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+        "author": "Supanut Arunoprayote",
+        "source": "https://commons.wikimedia.org/wiki/File:Chi_River_(I).jpg"
+      }
+    },
+    "largestLake": {
+      "name": "Songkhla Lake",
+      "native": {
+        "text": "ทะเลสาบสงขลา",
+        "latin": "Thale Sap Songkhla",
+        "simpleEn": "tah-LAY SAHP song-KLAH",
+        "simpleRu": "тха-ЛЭ́ САП сонг-КХЛА́",
+        "audio": "THA/audio/word-a5d456.m4a",
+        "audioBy": "Computer voice (Microsoft)"
+      },
+      "fact": "about 1,040 km²",
+      "note": "A shallow, brackish lagoon system joined to the Gulf of Thailand, the largest body of water called a lake in Thailand; no reservoir is bigger. Bueng Boraphet (about 106 km² at normal level, partly regulated by a dam) is the largest freshwater lake.",
+      "image": {
+        "commons": "File:Songkhla Lake (747291297).jpg",
+        "file": "THA/songkhla-lake-747291297-8fe152.webp",
+        "thumb": "THA/songkhla-lake-747291297-8fe152-thumb.webp",
+        "width": 960,
+        "height": 640,
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+        "author": "Vyacheslav Argenberg from Rostov-on-Don, Russian Federation",
+        "source": "https://commons.wikimedia.org/wiki/File:Songkhla_Lake_(747291297).jpg"
+      }
+    },
+    "climate": "Tropical and humid, with three seasons: hot (March–May), rainy with the south-west monsoon (June–October) and cooler and drier (November–February). The north and the highlands are cooler in winter."
+  },
+  "people": {
+    "artists": [
+      {
+        "name": "Khrua In Khong",
+        "native": {
+          "text": "ครูอินโข่ง",
+          "latin": "Khrua In Khong",
+          "simpleEn": "KROO in-KONG",
+          "simpleRu": "КРУ́ ин-КХО́НГ",
+          "audio": "THA/audio/word-5b3840.m4a",
+          "audioBy": "Computer voice (Microsoft)"
+        },
+        "years": "active 1850s–1860s",
+        "knownFor": "Brought Western perspective into Thai temple murals",
+        "about": "A monk-painter under King Mongkut (Rama IV), he is credited as the first Thai artist to use Western perspective and light and shade. His murals in Bangkok's Wat Bowonniwet Vihara and Wat Borom Niwat set Buddhist scenes beside cityscapes, ships and Western-looking figures, some of them copied from European prints. Almost nothing is known about his life: sources give no firm dates of birth or death.",
+        "portrait": null,
+        "works": [
+          {
+            "title": "Murals of Wat Bowonniwet Vihara"
+          },
+          {
+            "title": "Murals of Wat Borom Niwat"
+          }
+        ],
+        "media": [
+          {
+            "commons": "File:Boromniwat.jpg",
+            "title": "Murals in the ordination hall of Wat Borom Niwat",
+            "file": "THA/boromniwat-a39453.webp",
+            "thumb": "THA/boromniwat-a39453-thumb.webp",
+            "width": 960,
+            "height": 540,
+            "license": "CC BY-SA 4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+            "author": "Kanpicha.K",
+            "source": "https://commons.wikimedia.org/wiki/File:Boromniwat.jpg"
+          },
+          {
+            "commons": "File:Khrua 01.jpg",
+            "title": "Mural attributed to Khrua In Khong",
+            "file": "THA/khrua-01-1975bf.webp",
+            "thumb": "THA/khrua-01-1975bf-thumb.webp",
+            "width": 540,
+            "height": 960,
+            "license": "CC BY-SA 4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+            "author": "Khrua In Khong",
+            "source": "https://commons.wikimedia.org/wiki/File:Khrua_01.jpg"
+          }
+        ]
+      },
+      {
+        "name": "Silpa Bhirasri (Corrado Feroci)",
+        "native": {
+          "text": "ศิลป์ พีระศรี",
+          "latin": "Sin Phirasi",
+          "simpleEn": "SIN pee-rah-SEE",
+          "simpleRu": "СИН пхи-ра-СИ́",
+          "audio": "THA/audio/word-0a57ff.m4a",
+          "audioBy": "Computer voice (Microsoft)"
+        },
+        "years": "1892–1962",
+        "knownFor": "Italian-born sculptor, father of modern Thai art",
+        "about": "Corrado Feroci came from Florence to Bangkok in 1923 to work as a court sculptor and stayed for life, taking Thai citizenship and the name Silpa Bhirasri in 1944. He made the statue of King Rama I beside Bangkok's Memorial Bridge and sculpted for the Victory Monument. In 1933 he founded the school of fine arts that became Silpakorn University, and he trained most of the next generation of Thai artists. His birthday, 15 September, is Silpa Bhirasri Day.",
+        "portrait": {
+          "commons": "File:Professeur Silpa Bhirasri.jpg",
+          "file": "THA/professeur-silpa-bhirasri-727d27.webp",
+          "thumb": "THA/professeur-silpa-bhirasri-727d27-thumb.webp",
+          "width": 230,
+          "height": 324,
+          "license": "FAL",
+          "licenseUrl": "http://artlibre.org/licence/lal/en",
+          "author": "Unknown (see source)",
+          "source": "https://commons.wikimedia.org/wiki/File:Professeur_Silpa_Bhirasri.jpg"
+        },
+        "works": [
+          {
+            "title": "Statue of King Rama I, Memorial Bridge",
+            "year": 1932
+          },
+          {
+            "title": "Victory Monument sculptures",
+            "year": 1941
+          }
+        ],
+        "media": []
+      },
+      {
+        "name": "Thawan Duchanee",
+        "native": {
+          "text": "ถวัลย์ ดัชนี",
+          "latin": "Thawan Datchani",
+          "simpleEn": "tah-WAHN doot-CHAH-nee",
+          "simpleRu": "тха-ВА́Н дут-ЧА́-ни",
+          "audio": "THA/audio/word-0cfd7f.m4a",
+          "audioBy": "Computer voice (Microsoft)"
+        },
+        "years": "1939–2014",
+        "knownFor": "Painter of Buddhist myth and dark imagery; builder of the Black House",
+        "about": "Born in Chiang Rai, Thawan studied in Bangkok and then in Amsterdam and became one of Thailand's best-known painters, combining Buddhist and Lanna themes with bold, often dark, expressionist forms. He was named a National Artist in 2001. His home in Chiang Rai, the Baan Dam ('Black House'), is a complex of dark wooden buildings full of animal skins, horns and carvings, and is now a museum.",
+        "portrait": {
+          "commons": "File:ถวัลย์ ดัชนี.png",
+          "file": "THA/file-7585d3.webp",
+          "thumb": "THA/file-7585d3-thumb.webp",
+          "width": 243,
+          "height": 400,
+          "license": "Public domain",
+          "author": "Unknown author",
+          "source": "https://commons.wikimedia.org/wiki/File:%E0%B8%96%E0%B8%A7%E0%B8%B1%E0%B8%A5%E0%B8%A2%E0%B9%8C_%E0%B8%94%E0%B8%B1%E0%B8%8A%E0%B8%99%E0%B8%B5.png"
+        },
+        "works": [
+          {
+            "title": "Baan Dam (Black House) museum"
+          }
+        ],
+        "media": []
+      }
+    ],
+    "writers": [
+      {
+        "name": "Sunthorn Phu",
+        "native": {
+          "text": "สุนทรภู่",
+          "latin": "Sunthon Phu",
+          "simpleEn": "soon-ton-POO",
+          "simpleRu": "сун-тон-ПХУ́",
+          "audio": "THA/audio/word-fad0e1.m4a",
+          "audioBy": "Patsagorn Y. (Lingua Libre), CC0"
+        },
+        "years": "1786–1855",
+        "knownFor": "Poet who wrote the epic Phra Aphai Mani",
+        "about": "Sunthorn Phu was a poet at the court of King Rama II, lost his position after the king's death in 1824, lived for years as a wandering monk and in poverty, and was made royal poet again by King Mongkut in 1851. His best-known work, the long verse tale Phra Aphai Mani, tells of a prince who plays a flute, fights sea-ogres and meets a mermaid. It is still taught in Thai schools and its characters are known to every child. UNESCO marked the 200th anniversary of his birth in 1986, and Thailand celebrates his birthday, 26 June, as Sunthorn Phu Day.",
+        "portrait": null,
+        "works": [
+          {
+            "title": "Nirat Mueang Klaeng",
+            "year": 1807
+          },
+          {
+            "title": "Phra Aphai Mani"
+          }
+        ],
+        "media": []
+      },
+      {
+        "name": "Kukrit Pramoj",
+        "native": {
+          "text": "คึกฤทธิ์ ปราโมช",
+          "latin": "Khukrit Pramot",
+          "simpleEn": "kook-RIT prah-MOHT",
+          "simpleRu": "кык-РИТ пра-МО́Т",
+          "audio": "THA/audio/word-867c6d.m4a",
+          "audioBy": "Computer voice (Microsoft)"
+        },
+        "years": "1911–1995",
+        "knownFor": "Wrote Four Reigns, the great Thai historical novel",
+        "about": "A prince by birth, Kukrit was a writer, newspaper owner, actor and politician who served as prime minister in 1975–76. His novel Four Reigns, published in instalments in his newspaper from about 1950, follows a court lady from the reign of Rama V to the end of Rama VIII's, and is one of the most widely read Thai novels. He also wrote on Thai customs and on cooking, and acted in a Hollywood film, The Ugly American (1963).",
+        "portrait": {
+          "commons": "File:Kukrit Pramoj 1974 (cropped).jpg",
+          "file": "THA/kukrit-pramoj-1974-cropped-3ac4f2.webp",
+          "thumb": "THA/kukrit-pramoj-1974-cropped-3ac4f2-thumb.webp",
+          "width": 255,
+          "height": 383,
+          "license": "CC BY 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+          "author": "Norman Peagam",
+          "source": "https://commons.wikimedia.org/wiki/File:Kukrit_Pramoj_1974_(cropped).jpg"
+        },
+        "works": [
+          {
+            "title": "Four Reigns"
+          },
+          {
+            "title": "Red Bamboo"
+          }
+        ],
+        "media": []
+      },
+      {
+        "name": "Botan",
+        "native": {
+          "text": "โบตั๋น",
+          "latin": "Botan",
+          "simpleEn": "boh-DAHN",
+          "simpleRu": "бо-ДА́Н",
+          "audio": "THA/audio/word-16e20e.m4a",
+          "audioBy": "Computer voice (Microsoft)"
+        },
+        "years": "born 1945",
+        "knownFor": "Novelist who wrote Letters from Thailand",
+        "about": "Botan is the pen name of Supa Sirisingh, who writes about Chinese-Thai families. Her first book, Letters from Thailand (written in the 1960s, published in 1969), is the story of a Chinese-Thai man's life told in letters and won a regional literary prize. It is among the best-known Thai novels in English. She has written dozens of novels about women's lives and about Chinese-Thai families.",
+        "portrait": null,
+        "works": [
+          {
+            "title": "Letters from Thailand",
+            "year": 1969
+          },
+          {
+            "title": "That Woman's Name Was Boonrod",
+            "year": 1980
+          }
+        ],
+        "media": []
+      }
+    ],
+    "composers": [
+      {
+        "name": "Luang Pradit Phairoh",
+        "native": {
+          "text": "หลวงประดิษฐไพเราะ",
+          "latin": "Luang Pradit Phairo",
+          "simpleEn": "looang prah-DIT pie-ROH",
+          "simpleRu": "луа́нг пра-ДИ́Т пхай-РО́",
+          "audio": "THA/audio/word-d49f9c.m4a",
+          "audioBy": "Computer voice (Microsoft)"
+        },
+        "years": "1881–1954",
+        "knownFor": "Master of the ranat xylophone and of Thai classical music",
+        "about": "Born as Sorn Silapabanleng in Samut Songkhram, he began learning the classical piphat orchestra from his father at 11 and became its greatest player of the ranat ek, the high wooden xylophone. He served at the courts of several kings, received the title Luang Pradit Phairoh in 1925, and composed many pieces and trained a generation of musicians. The film The Overture (2004) is based on his life.",
+        "portrait": {
+          "commons": "File:Son Sinlapabanleng (5).jpg",
+          "file": "THA/son-sinlapabanleng-5-be3be2.webp",
+          "thumb": "THA/son-sinlapabanleng-5-be3be2-thumb.webp",
+          "width": 317,
+          "height": 400,
+          "license": "Public domain",
+          "author": "Unknown author",
+          "source": "https://commons.wikimedia.org/wiki/File:Son_Sinlapabanleng_(5).jpg"
+        },
+        "works": [],
+        "media": []
+      },
+      {
+        "name": "Eua Sunthornsanan",
+        "native": {
+          "text": "เอื้อ สุนทรสนาน",
+          "latin": "Ue Sunthonsanan",
+          "simpleEn": "OO-ah soon-ton-sah-NAHN",
+          "simpleRu": "У́А сун-тон-са-НА́Н",
+          "audio": "THA/audio/word-f193ba.m4a",
+          "audioBy": "Computer voice (Microsoft)"
+        },
+        "years": "1910–1981",
+        "knownFor": "Bandleader and composer of Thai popular songs",
+        "about": "Eua Sunthornsanan led the Suntaraporn band, which played on Thai radio from 1939 and shaped Thai popular music for decades, mixing Western instruments and big-band style with Thai melodies. He is credited with more than two thousand songs, including the Loy Krathong festival song 'Rumwong Loy Kratong' and many songs for Thai films.",
+        "portrait": null,
+        "works": [],
+        "media": []
+      },
+      {
+        "name": "Bhumibol Adulyadej (Rama IX)",
+        "native": {
+          "text": "ภูมิพลอดุลยเดช",
+          "latin": "Phumiphon Adunyadet",
+          "simpleEn": "poo-mee-PON ah-DOON-yah-dayt",
+          "simpleRu": "пху-ми-ПХО́Н а-ДУ́Н-я-тхэт",
+          "audio": "THA/audio/word-c0eb43.m4a",
+          "audioBy": "Computer voice (Microsoft)"
+        },
+        "years": "1927–2016",
+        "knownFor": "King who was also a jazz saxophonist and composer of some 50 pieces",
+        "about": "King Bhumibol reigned from 1946 to 2016, longer than any other Thai monarch. He played saxophone and clarinet and composed some 50 pieces, including jazz standards such as 'Blue Day' and 'Falling Rain' and marches, and jammed with Benny Goodman and Stan Getz. The Thai public still sings his songs, and 5 December, his birthday, is Thailand's national day.",
+        "portrait": {
+          "commons": "File:Thiraluek Nai Kansadet (1963, p 188).jpg",
+          "file": "THA/thiraluek-nai-kansadet-1963-p-188-1ead89.webp",
+          "thumb": "THA/thiraluek-nai-kansadet-1963-p-188-1ead89-thumb.webp",
+          "width": 274,
+          "height": 400,
+          "license": "Public domain",
+          "author": "Unknown author",
+          "source": "https://commons.wikimedia.org/wiki/File:Thiraluek_Nai_Kansadet_(1963,_p_188).jpg"
+        },
+        "works": [
+          {
+            "title": "Blue Day"
+          },
+          {
+            "title": "Candlelight Blues"
+          },
+          {
+            "title": "Falling Rain"
+          }
+        ],
+        "media": []
+      }
+    ],
+    "historical": [
+      {
+        "name": "King Naresuan the Great",
+        "native": {
+          "text": "สมเด็จพระนเรศวรมหาราช",
+          "latin": "Somdet Phra Naresuan Maharat",
+          "simpleEn": "som-DET prah nah-ray-SOO-an mah-hah-RAHT",
+          "simpleRu": "сом-ДЭ́Т пхра на-рэ-СУ́-ан ма-ха-РА́Т",
+          "audio": "THA/audio/word-022258.m4a",
+          "audioBy": "Computer voice (Microsoft)"
+        },
+        "years": "c. 1555–1605",
+        "knownFor": "Freed Ayutthaya from Burmese rule",
+        "about": "Naresuan was a prince of Ayutthaya who was held at the Burmese court as a youth. In 1584 he declared Ayutthaya independent of Burma and then defeated repeated Burmese invasions. Tradition says that in 1593 he killed the Burmese crown prince in single combat on elephants, an event Thais remember on Royal Thai Armed Forces Day (25 January), though historians dispute the details. He ruled from 1590 until his death on campaign in 1605.",
+        "portrait": {
+          "commons": "File:KingNU.jpg",
+          "file": "THA/kingnu-0e77df.webp",
+          "thumb": "THA/kingnu-0e77df-thumb.webp",
+          "width": 265,
+          "height": 400,
+          "license": "Public domain",
+          "author": "Mixvasuvadh at Thai Wikipedia",
+          "source": "https://commons.wikimedia.org/wiki/File:KingNU.jpg"
+        },
+        "works": [],
+        "media": []
+      },
+      {
+        "name": "King Chulalongkorn (Rama V)",
+        "native": {
+          "text": "พระบาทสมเด็จพระจุลจอมเกล้าเจ้าอยู่หัว",
+          "latin": "Phra Bat Somdet Phra Chulachomklao Chao Yu Hua",
+          "simpleEn": "prah BAHT som-DET prah joon-lah-jom-GLAO jao yoo HUA",
+          "simpleRu": "пхра БАТ сом-ДЭ́Т пхра чу-ла-чом-КЛА́О чао ю́ ХУ́А",
+          "audio": "THA/audio/word-19ea02.m4a",
+          "audioBy": "Computer voice (Microsoft)"
+        },
+        "years": "1853–1910",
+        "knownFor": "Modernised Siam and kept it independent",
+        "about": "Chulalongkorn became king at 15 and reigned for 42 years. He ended slavery step by step, created ministries, schools, a modern army and the first railways, and travelled to Europe in 1897 and 1907. To keep Siam free, he gave up claims to Laos and parts of Cambodia and Malaya to France and Britain. Thais honour him as the 'Beloved Great King' and still leave flowers at his statue on 23 October.",
+        "portrait": {
+          "commons": "File:Chulalongkorn LoC.jpg",
+          "file": "THA/chulalongkorn-loc-d9d2ec.webp",
+          "thumb": "THA/chulalongkorn-loc-d9d2ec-thumb.webp",
+          "width": 314,
+          "height": 400,
+          "license": "Public domain",
+          "author": "Bain News Service, publisher.",
+          "source": "https://commons.wikimedia.org/wiki/File:Chulalongkorn_LoC.jpg"
+        },
+        "works": [],
+        "media": []
+      },
+      {
+        "name": "Pridi Banomyong",
+        "native": {
+          "text": "ปรีดี พนมยงค์",
+          "latin": "Pridi Phanomyong",
+          "simpleEn": "pree-DEE pah-nom-YONG",
+          "simpleRu": "при-ДИ́ па-ном-ЁНГ",
+          "audio": "THA/audio/word-cbf7bb.m4a",
+          "audioBy": "Patsagorn Y. (Lingua Libre), CC0"
+        },
+        "years": "1900–1983",
+        "knownFor": "Civilian leader of the 1932 revolution and founder of Thammasat University",
+        "about": "Pridi studied law in Paris and returned to lead the civilian wing of the People's Party, which ended absolute monarchy in 1932. He helped draft the first constitution, founded Thammasat University in 1934, led the Free Thai movement against Japan during the Second World War and was prime minister in 1946. After a failed coup attempt in 1949 he went into exile, in China and then France, where he died. He is still seen as a founder of Thai democracy.",
+        "portrait": {
+          "commons": "File:Pridi Panomyong (Scholar).jpg",
+          "file": "THA/pridi-panomyong-scholar-f57ab2.webp",
+          "thumb": "THA/pridi-panomyong-scholar-f57ab2-thumb.webp",
+          "width": 261,
+          "height": 400,
+          "license": "Public domain",
+          "author": "Unknown author",
+          "source": "https://commons.wikimedia.org/wiki/File:Pridi_Panomyong_(Scholar).jpg"
+        },
+        "works": [],
+        "media": []
+      }
+    ],
+    "directors": [
+      {
+        "name": "Apichatpong Weerasethakul",
+        "native": {
+          "text": "อภิชาติพงศ์ วีระเศรษฐกุล",
+          "latin": "Aphichatphong Wirasetthakun",
+          "simpleEn": "ah-pee-CHAHT-pong wee-rah-set-tah-GOON",
+          "simpleRu": "а-пхи-ЧА́Т-пхонг ви-ра-сэт-тха-КУ́Н",
+          "audio": "THA/audio/word-d71b6e.m4a",
+          "audioBy": "Computer voice (Microsoft)"
+        },
+        "years": "born 1970",
+        "knownFor": "Dreamlike films that won Thailand's first Palme d'Or",
+        "about": "Apichatpong makes slow, mysterious films that blend jungle, ghosts, dreams and political memory in north-eastern Thailand. Uncle Boonmee Who Can Recall His Past Lives won the Palme d'Or at Cannes in 2010, the first for a Thai film. Tropical Malady (2004) and Memoria (2021) each won the Cannes Jury Prize. His Syndromes and a Century (2006) was never shown in Thai cinemas after the censors demanded cuts, which he refused to make; he has been an open critic of film censorship.",
+        "portrait": {
+          "commons": "File:Apichatpong.jpg",
+          "file": "THA/apichatpong-a365c8.webp",
+          "thumb": "THA/apichatpong-a365c8-thumb.webp",
+          "width": 300,
+          "height": 400,
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+          "author": "Thachan.makan",
+          "source": "https://commons.wikimedia.org/wiki/File:Apichatpong.jpg"
+        },
+        "works": [
+          {
+            "title": "Blissfully Yours",
+            "year": 2002
+          },
+          {
+            "title": "Tropical Malady",
+            "year": 2004
+          },
+          {
+            "title": "Uncle Boonmee Who Can Recall His Past Lives",
+            "year": 2010
+          },
+          {
+            "title": "Memoria",
+            "year": 2021
+          }
+        ],
+        "media": []
+      },
+      {
+        "name": "Pen-Ek Ratanaruang",
+        "native": {
+          "text": "เป็นเอก รัตนเรือง",
+          "latin": "Pen-ek Rattanaruang",
+          "simpleEn": "pen-EK raht-tah-ROO-ang",
+          "simpleRu": "пэн-Э́К рат-та-РУ́-анг",
+          "audio": "THA/audio/word-232b3c.m4a",
+          "audioBy": "Computer voice (Microsoft)"
+        },
+        "years": "born 1962",
+        "knownFor": "Stylish, offbeat dramas and thrillers",
+        "about": "Pen-Ek studied in New York and worked in advertising before turning to film. His crime comedy Fun Bar Karaoke (1997) and the thriller 6ixtynin9 (1999) were part of the Thai 'new wave'. Last Life in the Universe (2003), a quiet story of a Japanese librarian and a Thai woman, premiered at Venice and made his name abroad. His films are known for dry humour and careful, moody images.",
+        "portrait": {
+          "commons": "File:Pen ek Rattanaruang June 5 2007.jpg",
+          "file": "THA/pen-ek-rattanaruang-june-5-2007-2c624b.webp",
+          "thumb": "THA/pen-ek-rattanaruang-june-5-2007-2c624b-thumb.webp",
+          "width": 262,
+          "height": 400,
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+          "author": "Wisekwai",
+          "source": "https://commons.wikimedia.org/wiki/File:Pen_ek_Rattanaruang_June_5_2007.jpg"
+        },
+        "works": [
+          {
+            "title": "6ixtynin9",
+            "year": 1999
+          },
+          {
+            "title": "Last Life in the Universe",
+            "year": 2003
+          },
+          {
+            "title": "Invisible Waves",
+            "year": 2006
+          }
+        ],
+        "media": []
+      },
+      {
+        "name": "Anocha Suwichakornpong",
+        "native": {
+          "text": "อโนชา สุวิชากรพงศ์",
+          "latin": "Anocha Suwichakonphong",
+          "simpleEn": "ah-noh-CHAH soo-wee-chah-gorn-PONG",
+          "simpleRu": "а-но-ЧА́ су-ви-чха-корн-ПХО́НГ",
+          "audio": "THA/audio/word-3f1684.m4a",
+          "audioBy": "Computer voice (Microsoft)"
+        },
+        "years": "born 1976",
+        "knownFor": "Independent director of quiet, politically aware films",
+        "about": "Anocha took a film degree at Columbia University in New York (her thesis film Graceland screened at Cannes in 2006) and became one of Thailand's leading independent filmmakers. Her first feature, Mundane History (2009), a story of a paralysed young man and his nurse, won the Tiger Award at the Rotterdam festival in 2010. By the Time It Gets Dark (2016) revisits the 1976 student massacre at Thammasat University and the way it is remembered. She co-founded the production company Electric Eel Films in Bangkok.",
+        "portrait": {
+          "commons": "File:Anocha Suwichakornpong.jpg",
+          "file": "THA/anocha-suwichakornpong-01ada5.webp",
+          "thumb": "THA/anocha-suwichakornpong-01ada5-thumb.webp",
+          "width": 300,
+          "height": 400,
+          "license": "CC BY 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+          "author": "Documentary Club",
+          "source": "https://commons.wikimedia.org/wiki/File:Anocha_Suwichakornpong.jpg"
+        },
+        "works": [
+          {
+            "title": "Mundane History",
+            "year": 2009
+          },
+          {
+            "title": "By the Time It Gets Dark",
+            "year": 2016
+          }
+        ],
+        "media": []
+      }
+    ]
+  },
+  "wonders": [
+    {
+      "rank": 1,
+      "name": "Grand Palace and Wat Phra Kaew",
+      "native": {
+        "text": "พระบรมมหาราชวัง",
+        "latin": "Phra Borommaharatchawang",
+        "simpleEn": "prah BOH-rom mah-hah-RAHT-chah-wahng",
+        "simpleRu": "пхра БО́-ром ма-ха-РА́Т-ча-ванг",
+        "audio": "THA/audio/word-40b059.m4a",
+        "audioBy": "Computer voice (Microsoft)"
+      },
+      "type": "monument",
+      "natural": false,
+      "lat": 13.7501,
+      "lon": 100.492,
+      "location": "beside the Chao Phraya river in old Bangkok",
+      "about": "The royal palace of Bangkok, a walled city of gilded spires, halls and courtyards laid out from 1782 for King Rama I. Within it, Wat Phra Kaew houses the Emerald Buddha, a small figure carved from a green stone, usually described as jade, and Thailand's most sacred image. Kings lived here until the early 20th century; today it is used for state ceremonies and is one of the country's most visited sights.",
+      "built": "from 1782",
+      "builtBy": "King Rama I and later Chakri kings",
+      "keyFact": "The Emerald Buddha is dressed in robes that the king changes three times a year",
+      "unesco": {
+        "listed": false,
+        "year": null
+      },
+      "media": [
+        {
+          "commons": "File:Grand Palace Bangkok, Thailand.jpg",
+          "file": "THA/grand-palace-bangkok-thailand-6cb6ba.webp",
+          "thumb": "THA/grand-palace-bangkok-thailand-6cb6ba-thumb.webp",
+          "width": 960,
+          "height": 540,
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+          "author": "Andy Marchand",
+          "source": "https://commons.wikimedia.org/wiki/File:Grand_Palace_Bangkok,_Thailand.jpg"
+        }
+      ]
+    },
+    {
+      "rank": 2,
+      "name": "Ayutthaya Historical Park",
+      "native": {
+        "text": "พระนครศรีอยุธยา",
+        "latin": "Phra Nakhon Si Ayutthaya",
+        "simpleEn": "prah nah-kon see ah-YOOT-tah-yah",
+        "simpleRu": "пхра на-кхон си а-Ю́Т-тха-я",
+        "audio": "THA/audio/word-f2acb4.m4a",
+        "audioBy": "Computer voice (Microsoft)"
+      },
+      "type": "ancient",
+      "natural": false,
+      "lat": 14.3516,
+      "lon": 100.5575,
+      "location": "about 80 km north of Bangkok, on an island between three rivers",
+      "about": "The ruined capital of the Ayutthaya kingdom, which ruled central Thailand from 1351 until Burmese armies sacked it in April 1767. Brick towers (prang), headless Buddhas and a Buddha head grown into the roots of a banyan tree survive among the ruins. At its height it was one of the largest cities in Asia, trading with Europeans, Chinese and Persians.",
+      "built": "from 1351",
+      "builtBy": "Kings of Ayutthaya",
+      "keyFact": "Capital for 416 years until it was sacked in 1767",
+      "unesco": {
+        "listed": true,
+        "year": 1991
+      },
+      "media": [
+        {
+          "commons": "File:Wat Chaiwatthanaram 2, Ayutthaya, Thailand.jpg",
+          "file": "THA/wat-chaiwatthanaram-2-ayutthaya-thailand-1edc3d.webp",
+          "thumb": "THA/wat-chaiwatthanaram-2-ayutthaya-thailand-1edc3d-thumb.webp",
+          "width": 960,
+          "height": 640,
+          "license": "CC BY 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+          "author": "Vyacheslav Argenberg",
+          "source": "https://commons.wikimedia.org/wiki/File:Wat_Chaiwatthanaram_2,_Ayutthaya,_Thailand.jpg"
+        }
+      ]
+    },
+    {
+      "rank": 3,
+      "name": "Sukhothai Historical Park",
+      "native": {
+        "text": "สุโขทัย",
+        "latin": "Sukhothai",
+        "simpleEn": "SOO-koh-tie",
+        "simpleRu": "СУ́-кхо-тхай",
+        "audio": "THA/audio/word-761bbd.m4a",
+        "audioBy": "Computer voice (Microsoft)"
+      },
+      "type": "ancient",
+      "natural": false,
+      "lat": 17.0211,
+      "lon": 99.7036,
+      "location": "in the lower north, near the town of Sukhothai",
+      "about": "The capital of the Sukhothai kingdom, traditionally seen as the first Thai kingdom, from about 1238 to the 14th century. Rows of lotus-bud stupas, large seated Buddhas and reflecting pools lie across a quiet park. Tradition credits King Ramkhamhaeng, who ruled in the late 13th century, with creating the Thai alphabet, although historians debate the date of the inscription that says so.",
+      "built": "13th century",
+      "builtBy": "Kings of Sukhothai",
+      "keyFact": "The name means 'Dawn of Happiness'",
+      "unesco": {
+        "listed": true,
+        "year": 1991
+      },
+      "media": [
+        {
+          "commons": "File:Sukhothai, Buddhist stupas on the lake, Thailand.jpg",
+          "file": "THA/sukhothai-buddhist-stupas-on-the-lake-thailand-59d0cb.webp",
+          "thumb": "THA/sukhothai-buddhist-stupas-on-the-lake-thailand-59d0cb-thumb.webp",
+          "width": 960,
+          "height": 640,
+          "license": "CC BY 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+          "author": "Vyacheslav Argenberg",
+          "source": "https://commons.wikimedia.org/wiki/File:Sukhothai,_Buddhist_stupas_on_the_lake,_Thailand.jpg"
+        }
+      ]
+    },
+    {
+      "rank": 4,
+      "name": "Wat Arun",
+      "native": {
+        "text": "วัดอรุณ",
+        "latin": "Wat Arun",
+        "simpleEn": "waht ah-ROON",
+        "simpleRu": "ват а-РУ́Н",
+        "audio": "THA/audio/word-a187bc.m4a",
+        "audioBy": "Computer voice (Microsoft)"
+      },
+      "type": "religious",
+      "natural": false,
+      "lat": 13.7437,
+      "lon": 100.4889,
+      "location": "on the west bank of the Chao Phraya river in Bangkok",
+      "about": "The 'Temple of Dawn' is crowned by a central prang, a tall Khmer-style tower covered in porcelain and seashells. It stands on the site of an older temple from the Ayutthaya era, and the tower reached its present height in the early 19th century under Rama II and Rama III. Visitors climb its steep steps for views over the river.",
+      "built": "early 19th century (older temple)",
+      "builtBy": "Kings Rama II and Rama III",
+      "keyFact": null,
+      "unesco": {
+        "listed": false,
+        "year": null
+      },
+      "media": [
+        {
+          "commons": "File:Wat Arun from Chao Phraya River.jpg",
+          "file": "THA/wat-arun-from-chao-phraya-river-618d8b.webp",
+          "thumb": "THA/wat-arun-from-chao-phraya-river-618d8b-thumb.webp",
+          "width": 960,
+          "height": 640,
+          "license": "CC BY 2.5",
+          "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+          "author": "Diliff",
+          "source": "https://commons.wikimedia.org/wiki/File:Wat_Arun_from_Chao_Phraya_River.jpg"
+        }
+      ]
+    },
+    {
+      "rank": 5,
+      "name": "Phang Nga Bay",
+      "native": {
+        "text": "อ่าวพังงา",
+        "latin": "Ao Phang-nga",
+        "simpleEn": "ow PAHNG-ngah",
+        "simpleRu": "ао ПХА́НГ-нга",
+        "audio": "THA/audio/word-2ec4f9.m4a",
+        "audioBy": "Computer voice (Microsoft)"
+      },
+      "type": "nature",
+      "natural": true,
+      "lat": 8.2833,
+      "lon": 98.6,
+      "location": "between Phuket and the mainland, in the Andaman Sea",
+      "about": "A bay of calm green water dotted with steep limestone towers rising straight from the sea, some hollowed into caves and tidal lagoons (hongs) that visitors explore by kayak. One needle-shaped rock, Khao Phing Kan, became 'James Bond Island' after appearing in The Man with the Golden Gun (1974). Mangrove forests line much of the shore.",
+      "built": null,
+      "builtBy": null,
+      "keyFact": "A national park protects about 400 km² of the bay",
+      "unesco": {
+        "listed": false,
+        "year": null
+      },
+      "media": [
+        {
+          "commons": "File:Dramatic karst landscape of Phang Nga Bay, Thailand.jpg",
+          "file": "THA/dramatic-karst-landscape-of-phang-nga-bay-thailand-9089bd.webp",
+          "thumb": "THA/dramatic-karst-landscape-of-phang-nga-bay-thailand-9089bd-thumb.webp",
+          "width": 960,
+          "height": 640,
+          "license": "CC BY 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+          "author": "Vyacheslav Argenberg",
+          "source": "https://commons.wikimedia.org/wiki/File:Dramatic_karst_landscape_of_Phang_Nga_Bay,_Thailand.jpg"
+        }
+      ]
+    },
+    {
+      "rank": 6,
+      "name": "Phi Phi Islands",
+      "native": {
+        "text": "หมู่เกาะพีพี",
+        "latin": "Mu Ko Phi Phi",
+        "simpleEn": "moo GOH pee-PEE",
+        "simpleRu": "му ко ПХИ́-пхи",
+        "audio": "THA/audio/word-b2363a.m4a",
+        "audioBy": "Computer voice (Microsoft)"
+      },
+      "type": "water",
+      "natural": true,
+      "lat": 7.7333,
+      "lon": 98.7667,
+      "location": "in the Andaman Sea, between Phuket and Krabi",
+      "about": "Steep limestone islands with white beaches, turquoise water and coral reefs. Maya Bay on Ko Phi Phi Leh was the setting of the film The Beach (2000), and so many visitors came that it was closed from 2018 to 2022 so that coral could recover. The 2004 Indian Ocean tsunami struck the village on Ko Phi Phi Don hard.",
+      "built": null,
+      "builtBy": null,
+      "keyFact": "Maya Bay was closed to visitors for about three and a half years from 2018",
+      "unesco": {
+        "listed": false,
+        "year": null
+      },
+      "media": [
+        {
+          "commons": "File:KohPhiPhi.JPG",
+          "file": "THA/kohphiphi-36fd7d.webp",
+          "thumb": "THA/kohphiphi-36fd7d-thumb.webp",
+          "width": 960,
+          "height": 636,
+          "license": "CC BY 3.0 au",
+          "licenseUrl": "https://creativecommons.org/licenses/by/3.0/au/deed.en",
+          "author": "Luxure",
+          "source": "https://commons.wikimedia.org/wiki/File:KohPhiPhi.JPG"
+        }
+      ]
+    },
+    {
+      "rank": 7,
+      "name": "Wat Phra That Doi Suthep",
+      "native": {
+        "text": "วัดพระธาตุดอยสุเทพ",
+        "latin": "Wat Phra That Doi Suthep",
+        "simpleEn": "waht prah taht doy soo-TAYP",
+        "simpleRu": "ват пхра тхат дой су-ТХЭ́П",
+        "audio": "THA/audio/word-2fd6c0.m4a",
+        "audioBy": "Computer voice (Microsoft)"
+      },
+      "type": "religious",
+      "natural": false,
+      "lat": 18.8052,
+      "lon": 98.9216,
+      "location": "on a mountain above Chiang Mai",
+      "about": "A temple founded, according to tradition, in 1383 on a mountainside west of Chiang Mai, in the Lanna style of the north. A staircase of 306 steps guarded by naga serpents leads to a gilded chedi said to hold a relic of the Buddha. From the terrace the whole city and its plain are visible.",
+      "built": "traditionally 1383",
+      "builtBy": "Kings of Lanna",
+      "keyFact": "Reached by a 306-step naga staircase",
+      "unesco": {
+        "listed": false,
+        "year": null
+      },
+      "media": [
+        {
+          "commons": "File:Phra That Doi Suthep 01.jpg",
+          "file": "THA/phra-that-doi-suthep-01-c69472.webp",
+          "thumb": "THA/phra-that-doi-suthep-01-c69472-thumb.webp",
+          "width": 960,
+          "height": 640,
+          "license": "CC BY 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+          "author": "เทวประภาส มากคล้าย (Wikimedia Commons)",
+          "source": "https://commons.wikimedia.org/wiki/File:Phra_That_Doi_Suthep_01.jpg"
+        }
+      ]
+    },
+    {
+      "rank": 8,
+      "name": "Wat Pho",
+      "native": {
+        "text": "วัดโพธิ์",
+        "latin": "Wat Pho",
+        "simpleEn": "waht POH",
+        "simpleRu": "ват ПХО́",
+        "audio": "THA/audio/word-92d523.m4a",
+        "audioBy": "Computer voice (Microsoft)"
+      },
+      "type": "religious",
+      "natural": false,
+      "lat": 13.7464,
+      "lon": 100.4936,
+      "location": "beside the Grand Palace in Bangkok",
+      "about": "One of Bangkok's oldest and largest temple complexes, rebuilt by King Rama I from 1788. Its most famous sight is the Reclining Buddha, 46 m long and covered in gold leaf, with mother-of-pearl feet. Wat Pho was an early centre of public education and is known as the home of traditional Thai medicine and massage, which is still taught here.",
+      "built": "rebuilt 1788",
+      "builtBy": "King Rama I",
+      "keyFact": "The Reclining Buddha is 46 m long and 15 m high",
+      "unesco": {
+        "listed": false,
+        "year": null
+      },
+      "media": [
+        {
+          "commons": "File:Reclining Buddha statue of Wat Pho9.jpg",
+          "file": "THA/reclining-buddha-statue-of-wat-pho9-cf9379.webp",
+          "thumb": "THA/reclining-buddha-statue-of-wat-pho9-cf9379-thumb.webp",
+          "width": 960,
+          "height": 640,
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "author": "Wolfgang Holzem / https://ehalal.io/",
+          "source": "https://commons.wikimedia.org/wiki/File:Reclining_Buddha_statue_of_Wat_Pho9.jpg"
+        }
+      ]
+    },
+    {
+      "rank": 9,
+      "name": "Khao Yai National Park",
+      "native": {
+        "text": "เขาใหญ่",
+        "latin": "Khao Yai",
+        "simpleEn": "KOW YIE",
+        "simpleRu": "КХА́О ЯЙ",
+        "audio": "THA/audio/word-c732f6.m4a",
+        "audioBy": "Computer voice (Microsoft)"
+      },
+      "type": "nature",
+      "natural": true,
+      "lat": 14.35,
+      "lon": 101.44,
+      "location": "in the mountains about 200 km north-east of Bangkok",
+      "about": "Thailand's first national park, created in 1962, covers hill forest, grassland and waterfalls. Wild elephants, gibbons, hornbills and macaques live here, and thousands of bats stream out of a cave at dusk. The park is part of the Dong Phayayen–Khao Yai Forest Complex, listed by UNESCO in 2005.",
+      "built": null,
+      "builtBy": null,
+      "keyFact": "Part of a UNESCO World Heritage forest complex of about 6,000 km²",
+      "unesco": {
+        "listed": true,
+        "year": 2005
+      },
+      "media": [
+        {
+          "commons": "File:KHAOYAI.JPG",
+          "file": "THA/khaoyai-b77a51.webp",
+          "thumb": "THA/khaoyai-b77a51-thumb.webp",
+          "width": 960,
+          "height": 720,
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+          "author": "Jtri at Dutch Wikipedia",
+          "source": "https://commons.wikimedia.org/wiki/File:KHAOYAI.JPG"
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "name": "Bridge over the River Kwai and the Death Railway",
+      "native": {
+        "text": "สะพานข้ามแม่น้ำแคว",
+        "latin": "Saphan Kham Mae Nam Khwae",
+        "simpleEn": "sah-PAHN kahm may-NAHM kway",
+        "simpleRu": "са-ПХА́Н кхам мэ-НА́М кхвэ",
+        "audio": "THA/audio/word-ed86b3.m4a",
+        "audioBy": "Computer voice (Microsoft)"
+      },
+      "type": "monument",
+      "natural": false,
+      "lat": 14.0408,
+      "lon": 99.5031,
+      "location": "at Kanchanaburi, in the west, near the Myanmar border",
+      "about": "Japan built the 415 km Thailand–Burma Railway in 1942–43 using about 60,000 Allied prisoners of war and many more Asian labourers. About 12,000 prisoners died, and the number of Asian labourers who died is estimated at about 90,000, which is why it is called the Death Railway. The bridge at Kanchanaburi, bombed by the Allies in 1944–45 and later repaired, and the museums and war cemeteries nearby remember them.",
+      "built": "1942–1943",
+      "builtBy": "Imperial Japanese Army, using forced labour",
+      "keyFact": null,
+      "unesco": {
+        "listed": false,
+        "year": null
+      },
+      "media": [
+        {
+          "commons": "File:Bridge on the River Kwai - tourist plaza.JPG",
+          "file": "THA/bridge-on-the-river-kwai-tourist-plaza-763f88.webp",
+          "thumb": "THA/bridge-on-the-river-kwai-tourist-plaza-763f88-thumb.webp",
+          "width": 960,
+          "height": 640,
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "author": "PumpkinSky",
+          "source": "https://commons.wikimedia.org/wiki/File:Bridge_on_the_River_Kwai_-_tourist_plaza.JPG"
+        }
+      ]
+    }
+  ],
+  "dishes": [
+    {
+      "name": "Pad thai",
+      "native": {
+        "text": "ผัดไทย",
+        "latin": "phat thai",
+        "simpleEn": "PAHT TIE",
+        "simpleRu": "ПХА́Т ТХА́Й",
+        "audio": "THA/audio/word-af4d27.m4a",
+        "audioBy": "Computer voice (Microsoft)"
+      },
+      "about": "Rice noodles stir-fried with egg, tofu, shrimp or chicken, bean sprouts and peanuts, seasoned with tamarind, fish sauce and palm sugar. It was promoted as a national dish in the 1930s–40s under Prime Minister Plaek Phibunsongkhram.",
+      "image": {
+        "commons": "File:Phat thai - Chiang Mai - 2017-07-08 (002).jpg",
+        "file": "THA/phat-thai-chiang-mai-2017-07-08-002-2caed2.webp",
+        "thumb": "THA/phat-thai-chiang-mai-2017-07-08-002-2caed2-thumb.webp",
+        "width": 960,
+        "height": 720,
+        "license": "CC0",
+        "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "author": "Iudexvivorum",
+        "source": "https://commons.wikimedia.org/wiki/File:Phat_thai_-_Chiang_Mai_-_2017-07-08_(002).jpg"
+      }
+    },
+    {
+      "name": "Tom yum goong",
+      "native": {
+        "text": "ต้มยำกุ้ง",
+        "latin": "tom yam kung",
+        "simpleEn": "TOM yahm GOONG",
+        "simpleRu": "ТО́М ям КУ́НГ",
+        "audio": "THA/audio/word-fd2c4d.m4a",
+        "audioBy": "Computer voice (Microsoft)"
+      },
+      "about": "A hot and sour soup of prawns with lemongrass, galangal, kaffir lime leaves, chillies and lime juice, sometimes with milk or chilli paste for a creamy version.",
+      "image": {
+        "commons": "File:Tom yam kung maenam.jpg",
+        "file": "THA/tom-yam-kung-maenam-f2cad2.webp",
+        "thumb": "THA/tom-yam-kung-maenam-f2cad2-thumb.webp",
+        "width": 960,
+        "height": 636,
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "author": "Takeaway",
+        "source": "https://commons.wikimedia.org/wiki/File:Tom_yam_kung_maenam.jpg"
+      }
+    },
+    {
+      "name": "Papaya salad",
+      "native": {
+        "text": "ส้มตำ",
+        "latin": "som tam",
+        "simpleEn": "SOM tahm",
+        "simpleRu": "СО́М там",
+        "audio": "THA/audio/word-139a61.m4a",
+        "audioBy": "Computer voice (Microsoft)"
+      },
+      "about": "Shredded green papaya pounded in a mortar with chillies, garlic, lime, fish sauce, palm sugar, dried shrimp and peanuts. It comes from the north-east (Isan) and is eaten across the country with sticky rice and grilled chicken.",
+      "image": {
+        "commons": "File:Som tam thai.JPG",
+        "file": "THA/som-tam-thai-d615e6.webp",
+        "thumb": "THA/som-tam-thai-d615e6-thumb.webp",
+        "width": 960,
+        "height": 643,
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "author": "Takeaway",
+        "source": "https://commons.wikimedia.org/wiki/File:Som_tam_thai.JPG"
+      }
+    }
+  ],
+  "extras": {
+    "sport": "Muay Thai (Thai boxing, which uses fists, elbows, knees and shins) is the national sport and has spread worldwide; sepak takraw, a kind of volleyball played with the feet and a rattan ball, is also traditional. Football is the most popular team sport, and the national team has won the Southeast Asian championship (AFF Championship) a record seven times. Boxer Somluck Kamsing won Thailand's first Olympic gold medal in 1996, and taekwondo fighter Panipak Wongpattanakit won gold at Tokyo 2020 and Paris 2024. Ariya Jutanugarn won the 2016 Women's British Open golf and became world number one in 2017.",
+    "contribution": "Thai cuisine, Thai massage (UNESCO-listed in 2019), the khon masked dance (2018) and the Songkran water festival (2023) are on UNESCO's intangible-heritage list. The energy drink Red Bull comes from Krating Daeng, a sweet tonic made by Chaleo Yoovidhya in 1976 and adapted for the world by the Austrian Dietrich Mateschitz. The old term 'Siamese twins' comes from Chang and Eng Bunker, conjoined twins born in Siam in 1811."
+  },
+  "recent": {
+    "asOf": "December 2026",
+    "items": [
+      "December 2025: fighting with Cambodia resumed on 7 December and ended in a ceasefire on 27 December, each side blaming the other. Reported deaths range from at least 47 (Dawn, official tallies) to over 100 (Al Jazeera); about one million people fled on both sides. Fighting in July 2025 had killed at least 35 to 43 (RFA, SCMP).",
+      "12 December 2026: Prime Minister Anutin said the land border crossings with Cambodia, closed since June 2025, stay shut until border demarcation and sea-boundary talks progress; the two countries are negotiating directly, and diplomatic relations have not been restored (Nation Thailand, Khaosod English).",
+      "8 February 2026: general election: Bhumjaithai 192 of 500 seats, People's Party 120, Pheu Thai 74, Kla Tham 58, Democrat 21; turnout 71.4%. Parliament re-elected Anutin Charnvirakul prime minister on 19 March (293 votes) with a coalition including Pheu Thai (election commission, Reuters, Al Jazeera).",
+      "8 February 2026: in a referendum held with the election, about 60% voted to draft a new constitution to replace the 2017 charter. On 28 September the Constitutional Court rejected a petition against the election's barcoded ballots (Nation Thailand, Khaosod English).",
+      "December 2025: as host, Thailand topped the 33rd Southeast Asian (SEA) Games medal table with a record 233 gold medals (OCA, The Thaiger).",
+      "31 March 2026: Thailand beat Turkmenistan 2–1 in Bangkok and qualified for the 2027 AFC Asian Cup in Saudi Arabia (Nation Thailand)."
+    ]
+  },
+  "sources": [
+    "Department of Provincial Administration (DOPA): registered population by municipality, end of 2025 (via Thai Wikipedia list of city municipalities); registered population by province, April 2025 and August 2026; Khaosod English, 27 March 2026",
+    "National Statistical Office of Thailand: Statistical Yearbook 2025; 2018 religion survey (via Wikipedia: Religion in Thailand)",
+    "Thai Lawyers for Human Rights (tlhr2014.com): Article 112 statistics; FIDH; Human Rights Watch (Move Forward dissolution, August 2024)",
+    "Al Jazeera, Dawn, RFA, SCMP, CBS News (Thailand–Cambodia fighting 2025); Nation Thailand and Khaosod English (December 2026)",
+    "Wikipedia: 2026 Thai general election, 2025 Cambodia–Thailand border crisis, Chi River, Songkhla Lake, Eua Sunthornsanan, Luang Pradit Pairoh, Supa Sirisingh",
+    "Wikidata (coordinates, inception dates, picture choices)"
+  ]
+}

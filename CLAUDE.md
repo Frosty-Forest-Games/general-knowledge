@@ -37,6 +37,7 @@ Finding pictures: Wikidata's main image (P18) for an item is usually a good, fre
 - Code style: `.prettierrc.json` (no semicolons, single quotes, 160 wide). Only format files you change.
 
 - Territories as full pages (later, after all countries): same file format with `"type": "territory"`, `parent` (owner ISO3), `status`, `relationshipType` (the map's kinds). Every country file has `"type": "country"`. The page already opens such a file (no index entry, no Previous/Next) and hides empty sections; no territory UI yet.
+- Afghanistan (owner's decision): the recognised tricolour is the main flag; the Taliban flag is shown beside it via the optional `flag.also` (label + picture). Use the same field for any similar case.
 - Official names: `data/official/{ISO3}.json` (schema `OfficialName`: English and Russian long form, own-language forms with phonetics and sound files), shown under the country name on full and short pages. `en`/`ru` null when the official name is just the short one. Brief: `dev/OFFICIAL-NAMES-BRIEF.md`.
 - Government: `data/gov/{ISO3}.json` (schema `Government`), separate from country files so every country can have it and office holders can be re-checked together; `checked` says when. Leader portraits are one 240×300 WebP (`data:media` handles gov files too). `npm run data:gov-prefill -- out.json` gives a Wikidata starting list (always re-check office holders on the web). Territories section on the country page comes from `src/maps/territories.ts` (`about` per territory).
 

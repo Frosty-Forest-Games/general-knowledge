@@ -1,0 +1,1256 @@
+{
+  "type": "country",
+  "iso2": "VN",
+  "iso3": "VNM",
+  "numericCode": "704",
+  "names": {
+    "en": "Vietnam",
+    "official": "Socialist Republic of Vietnam",
+    "ru": "Вьетнам",
+    "native": [
+      {
+        "lang": "vi",
+        "language": "Vietnamese",
+        "script": "Việt Nam",
+        "latin": "Việt Nam",
+        "ipa": "ˈviət̚˨˩ naːm˧˧",
+        "simpleEn": "VYET NAHM",
+        "simpleRu": "ВЬЕ́Т НАМ",
+        "audioFile": "VNM/audio/viet-nam-b8b7a8.m4a",
+        "audioBy": "Penn Zero MSSJ (Lingua Libre), CC0"
+      }
+    ]
+  },
+  "region": "Southeast Asia",
+  "continent": "Asia",
+  "hook": "A long, S-shaped country of rice terraces, limestone bays and motorbike-filled cities: a one-party state that fought France and the USA and is now one of Asia's fastest-growing economies",
+  "capitals": [
+    {
+      "name": "Hanoi",
+      "native": {
+        "text": "Hà Nội",
+        "simpleEn": "hah NOY",
+        "simpleRu": "ха НО́Й",
+        "audio": "VNM/audio/ha-noi-03ddd5.m4a",
+        "audioBy": "Computer voice (Microsoft)"
+      },
+      "lat": 21.0285,
+      "lon": 105.8542,
+      "population": 8857500,
+      "year": 2025,
+      "location": "in the Red River Delta, in the north of the country",
+      "founded": "1010 (as Thăng Long)",
+      "about": "Hanoi was founded as the royal capital Thăng Long ('Rising Dragon') by King Lý Thái Tổ in 1010. It was the capital of French Indochina from 1902, of North Vietnam from 1954 and of the whole country since reunification in 1976. The Temple of Literature (founded 1070) housed Vietnam's first university, and the Old Quarter keeps its '36 streets' of trades. The USA bombed the city in the Vietnam War, above all for eleven days in December 1972; the Vietnamese government says about 1,600 civilians died in Hanoi and Haiphong. Population: the whole city, including its rural districts (average for 2025, National Statistics Office).",
+      "media": [
+        {
+          "commons": "File:Hanoi Skyline - NKS.jpg",
+          "file": "VNM/hanoi-skyline-nks-7768df.webp",
+          "thumb": "VNM/hanoi-skyline-nks-7768df-thumb.webp",
+          "width": 960,
+          "height": 540,
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "author": "NKSTTSSHNVN",
+          "source": "https://commons.wikimedia.org/wiki/File:Hanoi_Skyline_-_NKS.jpg"
+        }
+      ]
+    }
+  ],
+  "largestCities": [
+    {
+      "name": "Ho Chi Minh City",
+      "native": {
+        "text": "Thành phố Hồ Chí Minh",
+        "simpleEn": "tahn-FOH hoh-shee-MIN",
+        "simpleRu": "тхань-ФО́ хо-ши-МИ́Н",
+        "audio": "VNM/audio/thanh-pho-ho-chi-minh-92ade2.m4a",
+        "audioBy": "Penn Zero MSSJ (Lingua Libre), CC0"
+      },
+      "lat": 10.7769,
+      "lon": 106.7009,
+      "population": 9690800,
+      "year": 2025,
+      "location": "on the Saigon River in the south, about 1,700 km by road from Hanoi",
+      "founded": "Vietnamese settlement from 1698",
+      "about": "The biggest city and the centre of business. A Khmer fishing village, Prey Nokor, stood here; Vietnamese settlers took over in the 1600s. The French made Saigon the capital of Cochinchina, and it was the capital of South Vietnam from 1955. North Vietnamese tanks entered it on 30 April 1975, the end of the war, and in 1976 it was renamed after Hồ Chí Minh (many people still say Sài Gòn). On 1 July 2025 the city was merged with Bình Dương and Bà Rịa–Vũng Tàu provinces: the new city has 13.8 million people on 6,797 km². Population: the former city boundaries (2025 average, National Statistics Office); the new area is not a city in the ordinary sense.",
+      "media": [
+        {
+          "commons": "File:Ho Chi Minh City Skyline.jpg",
+          "file": "VNM/ho-chi-minh-city-skyline-0307d1.webp",
+          "thumb": "VNM/ho-chi-minh-city-skyline-0307d1-thumb.webp",
+          "width": 960,
+          "height": 430,
+          "license": "CC0",
+          "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+          "author": "Pimnl",
+          "source": "https://commons.wikimedia.org/wiki/File:Ho_Chi_Minh_City_Skyline.jpg"
+        }
+      ]
+    },
+    {
+      "name": "Haiphong",
+      "native": {
+        "text": "Hải Phòng",
+        "simpleEn": "high-FONG",
+        "simpleRu": "хай-ФО́НГ",
+        "audio": "VNM/audio/hai-phong-180e9d.m4a",
+        "audioBy": "Computer voice (Microsoft)"
+      },
+      "lat": 20.8449,
+      "lon": 106.6881,
+      "population": 2152200,
+      "year": 2025,
+      "location": "on the Red River Delta coast, about 100 km east of Hanoi",
+      "founded": "1888 (as a French-run port)",
+      "about": "The main port of northern Vietnam, built up by the French from 1888 as Hanoi's outlet to the sea. In November 1946 French warships shelled the city and killed thousands of civilians (estimates vary); the incident helped start the First Indochina War. The USA bombed its harbour in the Vietnam War and mined it in May 1972. Today it has shipyards, deep-water container ports and large electronics factories. Population: the former city boundaries (2025 average, National Statistics Office); on 1 July 2025 it merged with Hải Dương province, and the new city has 4.15 million people.",
+      "media": [
+        {
+          "commons": "File:07-HAIPHONG PORT.jpg",
+          "file": "VNM/07-haiphong-port-b3bbcd.webp",
+          "thumb": "VNM/07-haiphong-port-b3bbcd-thumb.webp",
+          "width": 788,
+          "height": 516,
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+          "author": "HoangTuanAnh",
+          "source": "https://commons.wikimedia.org/wiki/File:07-HAIPHONG_PORT.jpg"
+        }
+      ]
+    },
+    {
+      "name": "Da Nang",
+      "native": {
+        "text": "Đà Nẵng",
+        "simpleEn": "dah NAHNG",
+        "simpleRu": "да НА́НГ",
+        "audio": "VNM/audio/a-nang-d5b604.m4a",
+        "audioBy": "Computer voice (Microsoft)"
+      },
+      "lat": 16.0544,
+      "lon": 108.2022,
+      "population": 1304700,
+      "year": 2025,
+      "location": "on the central coast, at the mouth of the Han River",
+      "founded": "a Cham port; French Tourane from 1888",
+      "about": "Da Nang is the biggest city of central Vietnam and a port with a long sandy beach. As Tourane it was where French and Spanish ships began the conquest of Vietnam in 1858, and in March 1965 the first US combat troops landed here. The Han River is crossed by a row of bridges, including the Dragon Bridge, which breathes fire on weekends. The ruins of Mỹ Sơn and the old town of Hội An are close by. Population: the former city boundaries (2025 average, National Statistics Office); on 1 July 2025 it merged with Quảng Nam province, and the new city has 2.86 million people.",
+      "media": [
+        {
+          "commons": "File:Dragon bridge from above.png",
+          "file": "VNM/dragon-bridge-from-above-8c9f15.webp",
+          "thumb": "VNM/dragon-bridge-from-above-8c9f15-thumb.webp",
+          "width": 960,
+          "height": 640,
+          "license": "Public domain",
+          "author": "Cuong Tran",
+          "source": "https://commons.wikimedia.org/wiki/File:Dragon_bridge_from_above.png"
+        }
+      ]
+    }
+  ],
+  "population": {
+    "value": 102345300,
+    "year": 2025,
+    "source": "National Statistics Office (formerly General Statistics Office), average population for 2025 (preliminary), Statistical Summary Book 2025"
+  },
+  "areaKm2": 332144,
+  "borders": [
+    "CHN",
+    "LAO",
+    "KHM"
+  ],
+  "seaNeighbours": [
+    "THA",
+    "MYS",
+    "IDN",
+    "PHL"
+  ],
+  "timeline": [
+    {
+      "date": "1858–1887",
+      "event": "French and Spanish warships attack Da Nang in 1858 and France takes Vietnam step by step: Cochinchina in the south, then protectorates over Annam and Tonkin in 1883–84. In 1887 France joins them with Cambodia into French Indochina."
+    },
+    {
+      "date": "1945–1954",
+      "event": "On 2 September 1945 Hồ Chí Minh declares independence in Hanoi. France returns and the First Indochina War follows; the Viet Minh win at Điện Biên Phủ on 7 May 1954. The Geneva agreements split the country at the 17th parallel into a communist North and a non-communist South"
+    },
+    {
+      "date": "1955–1976",
+      "event": "War between North and South, with the USA supporting the South and sending combat troops from 1965. The Vietnamese government's 1995 figure is about 1.1 million fighters and 2 million civilians killed on both sides in 1955–75; other estimates run from about 1 million to 3.8 million, and about 58,000 Americans died. Saigon falls on 30 April 1975 and the country is united in 1976 as a one-party state"
+    },
+    {
+      "date": "1978–1988",
+      "event": "Vietnam invades Cambodia in December 1978 and ends Khmer Rouge rule; China attacks the northern border in February–March 1979, and Vietnamese troops stay in Cambodia until 1989. China took the Paracel Islands from South Vietnam in 1974, and in March 1988 a clash at Johnson South Reef in the Spratlys killed 64 Vietnamese sailors (Vietnam's figure). Vietnam and China both claim both island groups; Taiwan, the Philippines and Malaysia claim parts of the Spratlys, and Brunei claims waters there. China rejected the 2016 tribunal ruling in the Philippines' case against its sea claims"
+    },
+    {
+      "date": "1986",
+      "event": "After years of poverty and hunger, the Communist Party launches Đổi Mới ('Renewal'): farmers and private business are allowed, and foreign investment is invited. The party keeps all political power. Vietnam and the USA restore relations in 1995 and Vietnam joins the World Trade Organization in 2007"
+    }
+  ],
+  "nationalDay": "2 September (Independence Day: Hồ Chí Minh's declaration of independence in 1945)",
+  "flag": {
+    "meaning": "A red field with a golden five-pointed star. Red stands for revolution and the blood shed for the country; the star stands for the Communist Party leadership and, in the usual explanation, for the five groups of the people: workers, farmers, intellectuals, youth and soldiers.",
+    "adopted": "1945 in the North (star redrawn 1955); whole country since 1976"
+  },
+  "coatOfArms": {
+    "meaning": "A gold star on a red disc, framed by two ears of rice and half a cogwheel (farmers and workers), with a ribbon reading 'Cộng hòa xã hội chủ nghĩa Việt Nam' (Socialist Republic of Vietnam).",
+    "image": {
+      "commons": "File:Emblem of Vietnam.svg",
+      "title": "National emblem of Vietnam",
+      "file": "VNM/emblem-of-vietnam-74d3ae.svg",
+      "thumb": "VNM/emblem-of-vietnam-74d3ae.svg",
+      "license": "Public domain",
+      "author": "Bùi Trang Chước",
+      "source": "https://commons.wikimedia.org/wiki/File:Emblem_of_Vietnam.svg"
+    }
+  },
+  "anthem": {
+    "native": {
+      "text": "Tiến Quân Ca",
+      "simpleEn": "tyen kwun KAH",
+      "simpleRu": "тьен-куа́н-КА́",
+      "audio": "VNM/audio/tien-quan-ca-6f0e3a.m4a",
+      "audioBy": "Computer voice (Microsoft)"
+    },
+    "en": "The Marching Song",
+    "note": "Words and music by Văn Cao (1944). It was the anthem of North Vietnam from 1945–46 and has been the anthem of the whole country since 1976.",
+    "audio": {
+      "commons": "File:Quoc ca Viet Nam.ogg",
+      "type": "audio",
+      "title": "Official recording of the national anthem",
+      "file": "VNM/quoc-ca-viet-nam-14506d.m4a",
+      "license": "Public domain",
+      "author": "Unknown (see source)",
+      "source": "https://commons.wikimedia.org/wiki/File:Quoc_ca_Viet_Nam.ogg"
+    }
+  },
+  "currency": {
+    "name": "Vietnamese đồng",
+    "native": {
+      "text": "Đồng",
+      "simpleEn": "DOHNG",
+      "simpleRu": "ДО́НГ",
+      "audio": "VNM/audio/ong-118692.m4a",
+      "audioBy": "Penn Zero MSSJ (Lingua Libre), CC0"
+    },
+    "code": "VND",
+    "symbol": "₫",
+    "subunit": "The đồng was once divided into 10 hào and 100 xu, but these are no longer used",
+    "notesFeature": "Every banknote shows a portrait of Hồ Chí Minh on the front. The notes from 10,000 to 500,000 đồng are printed on polymer plastic.",
+    "media": []
+  },
+  "languages": [
+    "Vietnamese (official)",
+    "Minority languages such as Tày, Hmong, Khmer and Cham",
+    "English (widely taught); French and Chinese are older foreign languages"
+  ],
+  "timeZones": [
+    "UTC+7 (Indochina Time, no summer time)"
+  ],
+  "callingCode": "+84",
+  "tld": ".vn",
+  "drivingSide": "right",
+  "exports": [
+    {
+      "item": "Phones & electronics",
+      "icon": "📱"
+    },
+    {
+      "item": "Computers & machinery",
+      "icon": "💻"
+    },
+    {
+      "item": "Clothing",
+      "icon": "👕"
+    },
+    {
+      "item": "Footwear",
+      "icon": "👟"
+    },
+    {
+      "item": "Coffee & rice",
+      "icon": "☕"
+    }
+  ],
+  "economySummary": "Since the Đổi Mới reforms of 1986 Vietnam has gone from one of the poorest countries to a middle-income one, with a market economy run by a one-party state. Foreign firms, above all Samsung, make phones, electronics and clothes here for the world; the USA is the biggest buyer. It is also the world's second-largest coffee producer (after Brazil) and one of the top rice exporters. Rural land and the Mekong Delta feed the country; sea-level rise and floods threaten the delta.",
+  "religion": [
+    {
+      "name": "No religion",
+      "percent": 86.3
+    },
+    {
+      "name": "Catholic",
+      "percent": 6.1
+    },
+    {
+      "name": "Buddhist",
+      "percent": 4.8
+    },
+    {
+      "name": "Protestant",
+      "percent": 1
+    },
+    {
+      "name": "Hòa Hảo Buddhist",
+      "percent": 1
+    },
+    {
+      "name": "Cao Đài and other",
+      "percent": 0.8
+    }
+  ],
+  "religionYear": 2019,
+  "ethnicGroups": [
+    "Kinh (Viet) 85.3%",
+    "53 other recognised groups (14.7%), including Tày, Thái, Mường, Hmong and Khmer"
+  ],
+  "nature": {
+    "highestPeak": {
+      "name": "Fansipan",
+      "native": {
+        "text": "Phan Xi Păng",
+        "simpleEn": "fahn-see-PAHNG",
+        "simpleRu": "фан-си-ПА́НГ",
+        "audio": "VNM/audio/phan-xi-pang-4571d0.m4a",
+        "audioBy": "Computer voice (Microsoft)"
+      },
+      "fact": "3,147 m",
+      "note": "The highest peak of Indochina, in the Hoàng Liên Sơn range near Sa Pa in the north-west; a cable car has taken visitors to the top since 2016. It was long given as 3,143 m; Vietnamese sources reported a new measurement of about 3,147 m in 2019.",
+      "image": {
+        "commons": "File:Fansipan Summit.jpg",
+        "file": "VNM/fansipan-summit-94ef1e.webp",
+        "thumb": "VNM/fansipan-summit-94ef1e-thumb.webp",
+        "width": 960,
+        "height": 869,
+        "license": "CC BY-SA 3.0 de",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+        "author": "Isderion (talk)",
+        "source": "https://commons.wikimedia.org/wiki/File:Fansipan_Summit.jpg"
+      }
+    },
+    "longestRiver": {
+      "name": "Đồng Nai River",
+      "native": {
+        "text": "Sông Đồng Nai",
+        "simpleEn": "song dohng NYE",
+        "simpleRu": "сонг донг НА́Й",
+        "audio": "VNM/audio/song-ong-nai-f322e8.m4a",
+        "audioBy": "Computer voice (Microsoft)"
+      },
+      "fact": "about 586 km",
+      "note": "The longest river wholly inside Vietnam. It rises in the Central Highlands, passes Biên Hòa and joins the Saigon River near Ho Chi Minh City; other sources give shorter lengths, depending on where the source is counted. The Red River has about 510 km inside Vietnam (1,149 km in all) and the Mekong's last, delta stretch in Vietnam is shorter.",
+      "image": {
+        "commons": "File:Dong Nai River in Bien Hoa (15286968737).jpg",
+        "file": "VNM/dong-nai-river-in-bien-hoa-15286968737-24c79b.webp",
+        "thumb": "VNM/dong-nai-river-in-bien-hoa-15286968737-24c79b-thumb.webp",
+        "width": 960,
+        "height": 640,
+        "license": "CC0",
+        "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "author": "Gary Todd from Xinzheng, China",
+        "source": "https://commons.wikimedia.org/wiki/File:Dong_Nai_River_in_Bien_Hoa_(15286968737).jpg"
+      }
+    },
+    "largestLake": {
+      "name": "Ba Bể Lake",
+      "native": {
+        "text": "Hồ Ba Bể",
+        "simpleEn": "hoh bah BAY",
+        "simpleRu": "хо ба БЭ́",
+        "audio": "VNM/audio/ho-ba-be-366634.m4a",
+        "audioBy": "Computer voice (Microsoft)"
+      },
+      "fact": "about 6.5 km²",
+      "note": "The largest natural lake, in a limestone valley in the north (Ba Bể National Park, a Ramsar site); its area changes between about 3 and 6.5 km² with the seasons. Hanoi's West Lake (about 5 km²) is nearly as big. The largest lake of all is the Dầu Tiếng reservoir north of Ho Chi Minh City, about 270 km².",
+      "image": {
+        "commons": "File:Babenp 2007 01 3.jpg",
+        "file": "VNM/babenp-2007-01-3-48aa92.webp",
+        "thumb": "VNM/babenp-2007-01-3-48aa92-thumb.webp",
+        "width": 960,
+        "height": 640,
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+        "author": "Rolf Müller (User:Rolfmueller)",
+        "source": "https://commons.wikimedia.org/wiki/File:Babenp_2007_01_3.jpg"
+      }
+    },
+    "climate": "A tropical monsoon climate. The north has four seasons: a cool, drizzly winter (Hanoi sometimes falls to about 10°C) and a hot, wet summer. The south is warm all year, with a dry season from November to April and rains from May to October. Typhoons hit the coast, mostly in the centre and north, between June and November. The mountains and highlands are cooler, with frost on the highest peaks in winter."
+  },
+  "people": {
+    "artists": [
+      {
+        "name": "Tô Ngọc Vân",
+        "native": {
+          "text": "Tô Ngọc Vân",
+          "simpleEn": "toh ngawk VUN",
+          "simpleRu": "то нгок ВА́Н",
+          "audio": "VNM/audio/to-ngoc-van-08b410.m4a",
+          "audioBy": "Computer voice (Microsoft)"
+        },
+        "years": "1906–1954",
+        "knownFor": "Painter of the Indochina Fine Arts College; best known for his portraits of young women",
+        "about": "Tô Ngọc Vân studied at the Indochina College of Fine Arts in Hanoi and combined French oil painting with Vietnamese subjects. His 'Young Woman with Lilies' (1943) is one of the best-known Vietnamese paintings. After 1945 he joined the resistance, taught artists in the jungle base areas and painted soldiers and farmers. He was killed in 1954 in a French air attack during the Điện Biên Phủ campaign.",
+        "portrait": {
+          "commons": "File:Portrait of Tô Ngọc Vân.png",
+          "file": "VNM/portrait-of-to-ngoc-van-3054d7.webp",
+          "thumb": "VNM/portrait-of-to-ngoc-van-3054d7-thumb.webp",
+          "width": 293,
+          "height": 400,
+          "license": "Public domain",
+          "author": "Gouvernement General de l'Indochine",
+          "source": "https://commons.wikimedia.org/wiki/File:Portrait_of_T%C3%B4_Ng%E1%BB%8Dc_V%C3%A2n.png"
+        },
+        "works": [
+          {
+            "title": "Young Woman with Lilies",
+            "year": 1943
+          },
+          {
+            "title": "Two Girls and a Child",
+            "year": 1944
+          }
+        ],
+        "media": [
+          {
+            "commons": "File:To Ngoc Van thieu nu ben hoa hue.jpg",
+            "title": "Young Woman with Lilies",
+            "year": 1943,
+            "file": "VNM/to-ngoc-van-thieu-nu-ben-hoa-hue-1d636d.webp",
+            "thumb": "VNM/to-ngoc-van-thieu-nu-ben-hoa-hue-1d636d-thumb.webp",
+            "width": 720,
+            "height": 960,
+            "license": "Public domain",
+            "author": "Tô Ngọc Vân",
+            "source": "https://commons.wikimedia.org/wiki/File:To_Ngoc_Van_thieu_nu_ben_hoa_hue.jpg"
+          },
+          {
+            "commons": "File:Hai thieu nu va em be.JPG",
+            "title": "Two Girls and a Child",
+            "year": 1944,
+            "file": "VNM/hai-thieu-nu-va-em-be-068fed.webp",
+            "thumb": "VNM/hai-thieu-nu-va-em-be-068fed-thumb.webp",
+            "width": 716,
+            "height": 960,
+            "license": "Public domain",
+            "author": "Tô Ngọc Vân",
+            "source": "https://commons.wikimedia.org/wiki/File:Hai_thieu_nu_va_em_be.JPG"
+          }
+        ]
+      },
+      {
+        "name": "Nguyễn Phan Chánh",
+        "native": {
+          "text": "Nguyễn Phan Chánh",
+          "simpleEn": "ngwin fahn CHAHN",
+          "simpleRu": "нгуен фан ТЬА́НЬ",
+          "audio": "VNM/audio/nguyen-phan-chanh-6552f2.m4a",
+          "audioBy": "Computer voice (Microsoft)"
+        },
+        "years": "1892–1984",
+        "knownFor": "Pioneer of Vietnamese silk painting",
+        "about": "Nguyễn Phan Chánh was among the first students of the Indochina College of Fine Arts in Hanoi. He gave up oil painting and worked in ink and colour on silk, with soft, flat shapes, to show village life: women washing vegetables, children playing, farmers at work. His silk paintings drew attention in France in the early 1930s and shaped what is now seen as Vietnamese modern painting. He taught at the college and lived through both wars.",
+        "portrait": null,
+        "works": [
+          {
+            "title": "Playing Ô ăn quan",
+            "year": 1931
+          },
+          {
+            "title": "Washing Vegetables at the Pond Bridge",
+            "year": 1932
+          }
+        ],
+        "media": []
+      },
+      {
+        "name": "Nguyễn Gia Trí",
+        "native": {
+          "text": "Nguyễn Gia Trí",
+          "simpleEn": "ngwin zah CHEE",
+          "simpleRu": "нгуен зя ЧИ́",
+          "audio": "VNM/audio/nguyen-gia-tri-c459d7.m4a",
+          "audioBy": "Computer voice (Microsoft)"
+        },
+        "years": "1908–1993",
+        "knownFor": "Master of modern lacquer painting",
+        "about": "Nguyễn Gia Trí studied at the Indochina College of Fine Arts and took the old craft of lacquer (sơn mài) into painting: many layers of resin with gold, silver and eggshell, polished until they glow. His large screen 'Spring Garden of North, Central and South' (1943–44) is a famous work. He moved to the South in 1954 and was later honoured in both halves of the country.",
+        "portrait": null,
+        "works": [
+          {
+            "title": "Spring Garden of North, Central and South",
+            "year": 1944
+          }
+        ],
+        "media": []
+      }
+    ],
+    "writers": [
+      {
+        "name": "Nguyễn Du",
+        "native": {
+          "text": "Nguyễn Du",
+          "simpleEn": "ngwin ZOO",
+          "simpleRu": "нгуен ЗУ́",
+          "audio": "VNM/audio/nguyen-du-e676a9.m4a",
+          "audioBy": "Computer voice (Microsoft)"
+        },
+        "years": "1766–1820",
+        "knownFor": "Wrote 'The Tale of Kiều', Vietnam's national poem",
+        "about": "Nguyễn Du was a scholar-official from a noble family at the end of the Lê dynasty and under the first Nguyễn emperors. His 'Truyện Kiều' (The Tale of Kiều), written in Vietnamese chữ Nôm script in 3,254 lines of verse, tells of a gifted young woman who sacrifices herself for her family and suffers many years of misfortune. Many Vietnamese know long passages by heart, and it is quoted and consulted like a book of wisdom.",
+        "portrait": null,
+        "works": [
+          {
+            "title": "The Tale of Kiều (Truyện Kiều)",
+            "year": "c. 1805–1820"
+          }
+        ],
+        "media": []
+      },
+      {
+        "name": "Hồ Xuân Hương",
+        "native": {
+          "text": "Hồ Xuân Hương",
+          "simpleEn": "hoh SWUN huhng",
+          "simpleRu": "хо суан-ХЫ́НГ",
+          "audio": "VNM/audio/ho-xuan-huong-2d71db.m4a",
+          "audioBy": "Computer voice (Microsoft)"
+        },
+        "years": "c. 1772–c. 1822",
+        "knownFor": "Woman poet famous for witty verse with double meanings",
+        "about": "Hồ Xuân Hương wrote in Nôm, the Vietnamese script, at a time when women were expected to keep quiet. Her poems look at first like riddles about everyday things: a jackfruit, a swing, a floating rice cake. They often carry a second, bold meaning about women's bodies and men's pride. Her life is known only in outline, and some poems are attributed to her without proof. She is often called the 'Queen of Nôm poetry'.",
+        "portrait": null,
+        "works": [
+          {
+            "title": "The Floating Cake (Bánh trôi nước)"
+          },
+          {
+            "title": "The Jackfruit (Quả mít)"
+          }
+        ],
+        "media": []
+      },
+      {
+        "name": "Nam Cao",
+        "native": {
+          "text": "Nam Cao",
+          "simpleEn": "nahm KOW",
+          "simpleRu": "нам КА́О",
+          "audio": "VNM/audio/nam-cao-9e2a8d.m4a",
+          "audioBy": "Computer voice (Microsoft)"
+        },
+        "years": "1915–1951",
+        "knownFor": "Wrote 'Chí Phèo', the best-known realist story about village poverty",
+        "about": "Nam Cao (born Trần Hữu Tri) wrote about poor peasants and failed small-town intellectuals under French rule. In 'Chí Phèo' (1941) a village drunkard, once a decent man, is wrecked by prison and the powerful. 'Lão Hạc' (1943) tells of an old man who kills himself rather than sell the dog and the land that belong to his son. He joined the Viet Minh and was killed by French troops in November 1951.",
+        "portrait": {
+          "commons": "File:Namcao.jpg",
+          "file": "VNM/namcao-13ce41.webp",
+          "thumb": "VNM/namcao-13ce41-thumb.webp",
+          "width": 150,
+          "height": 200,
+          "license": "Public domain",
+          "author": "The original uploader was Thái Nhi at Vietnamese Wikipedia.",
+          "source": "https://commons.wikimedia.org/wiki/File:Namcao.jpg"
+        },
+        "works": [
+          {
+            "title": "Chí Phèo",
+            "year": 1941
+          },
+          {
+            "title": "Lão Hạc",
+            "year": 1943
+          }
+        ],
+        "media": []
+      }
+    ],
+    "composers": [
+      {
+        "name": "Văn Cao",
+        "native": {
+          "text": "Văn Cao",
+          "simpleEn": "vahn KOW",
+          "simpleRu": "ван КА́О",
+          "audio": "VNM/audio/van-cao-caf7dc.m4a",
+          "audioBy": "Computer voice (Microsoft)"
+        },
+        "years": "1923–1995",
+        "knownFor": "Composer of the national anthem; also a painter and poet",
+        "about": "Văn Cao, from Haiphong, wrote 'Tiến Quân Ca' in 1944 for the Viet Minh; it became the national anthem. He also wrote romantic songs of the 1940s such as 'Trương Chi' and 'Suối mơ'. In the 1950s he was punished for his part in the Nhân Văn–Giai Phẩm literary movement, which had asked for freedom of writing, and was kept from publishing for many years. His anthem was never dropped.",
+        "portrait": {
+          "commons": "File:Mr Văn Cao at 23 or 24 years old.jpg",
+          "file": "VNM/mr-van-cao-at-23-or-24-years-old-20ab10.webp",
+          "thumb": "VNM/mr-van-cao-at-23-or-24-years-old-20ab10-thumb.webp",
+          "width": 400,
+          "height": 400,
+          "license": "Public domain",
+          "author": "Unknown photographer",
+          "source": "https://commons.wikimedia.org/wiki/File:Mr_V%C4%83n_Cao_at_23_or_24_years_old.jpg"
+        },
+        "works": [
+          {
+            "title": "Tiến Quân Ca",
+            "year": 1944
+          },
+          {
+            "title": "Trương Chi",
+            "year": 1942
+          }
+        ],
+        "media": []
+      },
+      {
+        "name": "Phạm Duy",
+        "native": {
+          "text": "Phạm Duy",
+          "simpleEn": "fahm ZWEE",
+          "simpleRu": "фам ЗУ́Й",
+          "audio": "VNM/audio/pham-duy-b5b895.m4a",
+          "audioBy": "Computer voice (Microsoft)"
+        },
+        "years": "1921–2013",
+        "knownFor": "Most prolific Vietnamese songwriter; set poems and folk tunes to modern music",
+        "about": "Phạm Duy, from Hanoi, wrote around a thousand songs: resistance marches in the 1940s, love songs, long song-cycles about the Vietnamese homeland and 'Tâm ca' (songs of the soul). He left the Viet Minh in 1951 and lived in the South, then in the USA after 1975. His songs were banned in Vietnam for years, then allowed again; he came home in 2005 and died in Ho Chi Minh City.",
+        "portrait": {
+          "commons": "File:Pham Duy 1937.jpg",
+          "file": "VNM/pham-duy-1937-f65116.webp",
+          "thumb": "VNM/pham-duy-1937-f65116-thumb.webp",
+          "width": 180,
+          "height": 248,
+          "license": "Public domain",
+          "author": "Pham Duy",
+          "source": "https://commons.wikimedia.org/wiki/File:Pham_Duy_1937.jpg"
+        },
+        "works": [
+          {
+            "title": "Bên cầu biên giới",
+            "year": 1949
+          }
+        ],
+        "media": []
+      },
+      {
+        "name": "Trịnh Công Sơn",
+        "native": {
+          "text": "Trịnh Công Sơn",
+          "simpleEn": "chinh kohng SUHN",
+          "simpleRu": "чинь конг ШО́Н",
+          "audio": "VNM/audio/trinh-cong-son-48292e.m4a",
+          "audioBy": "Computer voice (Microsoft)"
+        },
+        "years": "1939–2001",
+        "knownFor": "Songwriter of the 1960s–70s; his sad, poetic songs are loved across Vietnam",
+        "about": "Trịnh Công Sơn grew up in Huế and wrote songs in the 1960s that mix love, loss and a plea for peace, sung above all by Khánh Ly in Saigon. Some of his anti-war songs were banned in the South, and after 1975 his songs were again restricted for some years before they were allowed. He wrote about 600 songs, including 'Diễm xưa', and also painted and wrote poems.",
+        "portrait": null,
+        "works": [
+          {
+            "title": "Diễm xưa",
+            "year": "1960s"
+          }
+        ],
+        "media": []
+      }
+    ],
+    "historical": [
+      {
+        "name": "Trưng Trắc and Trưng Nhị (the Trưng Sisters)",
+        "native": {
+          "text": "Hai Bà Trưng",
+          "simpleEn": "high bah CHUHNG",
+          "simpleRu": "хай ба ЧЫ́НГ",
+          "audio": "VNM/audio/hai-ba-trung-daa711.m4a",
+          "audioBy": "Computer voice (Microsoft)"
+        },
+        "years": "died AD 43",
+        "knownFor": "Sisters who led the first great revolt against Chinese rule",
+        "about": "In AD 40 Trưng Trắc and her younger sister Trưng Nhị led an uprising against the Han Chinese governor, with Trưng Trắc's husband's death as the spark. They drove out the Chinese garrisons and ruled as queens for about three years until the Han general Ma Yuan crushed them in AD 43. By tradition they drowned themselves in a river. Hanoi has a district, streets and a temple named after them; many details come from legend.",
+        "portrait": null,
+        "works": [],
+        "media": []
+      },
+      {
+        "name": "Trần Hưng Đạo",
+        "native": {
+          "text": "Trần Hưng Đạo",
+          "simpleEn": "chun huhng DOW",
+          "simpleRu": "чан хынг ДА́О",
+          "audio": "VNM/audio/tran-hung-ao-42b262.m4a",
+          "audioBy": "Computer voice (Microsoft)"
+        },
+        "years": "1228–1300",
+        "knownFor": "Commander who beat the Mongol invasions",
+        "about": "Trần Quốc Tuấn, titled Hưng Đạo, was the chief general of the Trần dynasty. He led the Vietnamese armies against the Mongol-Yuan invasions of 1285 and 1287–88, using retreat, ambush and guerrilla war. At the Battle of Bạch Đằng in 1288 he had iron-tipped stakes set in the river bed and trapped the Mongol fleet at low tide. He is worshipped as a saint in many temples, and Vietnamese streets in nearly every city carry his name.",
+        "portrait": {
+          "commons": "File:Painting of Trần Hưng Đạo (1228 - 1300), Nguyễn dynasty, Vietnam.jpg",
+          "file": "VNM/painting-of-tran-hung-ao-1228-1300-nguyen-dynasty--338ee1.webp",
+          "thumb": "VNM/painting-of-tran-hung-ao-1228-1300-nguyen-dynasty--338ee1-thumb.webp",
+          "width": 300,
+          "height": 400,
+          "license": "Public domain",
+          "author": "Unknown author",
+          "source": "https://commons.wikimedia.org/wiki/File:Painting_of_Tr%E1%BA%A7n_H%C6%B0ng_%C4%90%E1%BA%A1o_(1228_-_1300),_Nguy%E1%BB%85n_dynasty,_Vietnam.jpg"
+        },
+        "works": [
+          {
+            "title": "Binh thư yếu lược (military handbook)"
+          }
+        ],
+        "media": []
+      },
+      {
+        "name": "Hồ Chí Minh",
+        "native": {
+          "text": "Hồ Chí Minh",
+          "simpleEn": "hoh chee MIN",
+          "simpleRu": "хо ши МИ́Н",
+          "audio": "VNM/audio/ho-chi-minh-36a234.m4a",
+          "audioBy": "Computer voice (Microsoft)"
+        },
+        "years": "1890–1969",
+        "knownFor": "Founder of the Vietnamese communist movement and first president of North Vietnam",
+        "about": "Born Nguyễn Sinh Cung, he left Vietnam in 1911 on a ship, lived in France, Russia and China, helped found the French and the Vietnamese Communist Parties, and led the Viet Minh. He proclaimed independence in Hanoi on 2 September 1945 and was president of North Vietnam until his death. He ruled a one-party state; the land reform of 1953–56 in the North killed thousands (estimates vary), and the party later admitted 'errors'. His embalmed body lies in a mausoleum in Hanoi, although he asked to be cremated.",
+        "portrait": {
+          "commons": "File:Hồ Chí Minh 1950s.jpg",
+          "file": "VNM/ho-chi-minh-1950s-c8732c.webp",
+          "thumb": "VNM/ho-chi-minh-1950s-c8732c-thumb.webp",
+          "width": 287,
+          "height": 400,
+          "license": "Public domain",
+          "author": "Unknown author",
+          "source": "https://commons.wikimedia.org/wiki/File:H%E1%BB%93_Ch%C3%AD_Minh_1950s.jpg"
+        },
+        "works": [
+          {
+            "title": "Declaration of Independence",
+            "year": 1945
+          }
+        ],
+        "media": []
+      }
+    ],
+    "directors": [
+      {
+        "name": "Đặng Nhật Minh",
+        "native": {
+          "text": "Đặng Nhật Minh",
+          "simpleEn": "dahng nyut MIN",
+          "simpleRu": "данг ньят МИ́Н",
+          "audio": "VNM/audio/ang-nhat-minh-b55a8b.m4a",
+          "audioBy": "Computer voice (Microsoft)"
+        },
+        "years": "born 1938",
+        "knownFor": "Director of 'When the Tenth Month Comes', often called the best Vietnamese film",
+        "about": "'When the Tenth Month Comes' (1984) follows a young woman who keeps the news of her husband's death in the war from his old father; it is often rated the best Vietnamese film. 'The Girl on the River' (1987) looks at a former prostitute in the South after 1975, and 'The Guava House' (2000) at Hanoi family life.",
+        "portrait": {
+          "commons": "File:Filmmaker Đặng Nhật Minh.jpg",
+          "file": "VNM/filmmaker-ang-nhat-minh-f10aab.webp",
+          "thumb": "VNM/filmmaker-ang-nhat-minh-f10aab-thumb.webp",
+          "width": 267,
+          "height": 400,
+          "license": "CC BY 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+          "author": "Ngọc An (tác giả bài báo) và Nguyễn Đình Toán (tác giả bức ảnh)",
+          "source": "https://commons.wikimedia.org/wiki/File:Filmmaker_%C4%90%E1%BA%B7ng_Nh%E1%BA%ADt_Minh.jpg"
+        },
+        "works": [
+          {
+            "title": "When the Tenth Month Comes",
+            "year": 1984
+          },
+          {
+            "title": "The Girl on the River",
+            "year": 1987
+          },
+          {
+            "title": "The Guava House",
+            "year": 2000
+          }
+        ],
+        "media": []
+      },
+      {
+        "name": "Trần Anh Hùng",
+        "native": {
+          "text": "Trần Anh Hùng",
+          "simpleEn": "chun ain HOONG",
+          "simpleRu": "чан ань ХУ́НГ",
+          "audio": "VNM/audio/tran-anh-hung-8e9d6e.m4a",
+          "audioBy": "Computer voice (Microsoft)"
+        },
+        "years": "born 1962",
+        "knownFor": "Vietnamese-French director of 'The Scent of Green Papaya' and 'The Taste of Things'",
+        "about": "Born in Da Nang, Trần Anh Hùng left Vietnam for France as a boy in 1975. His 'The Scent of Green Papaya' (1993), filmed in a studio, won the Caméra d'Or at Cannes and was nominated for an Oscar; 'Cyclo' (1995) won the Golden Lion in Venice. His French film 'The Taste of Things' (2023) won him the Best Director prize at Cannes.",
+        "portrait": {
+          "commons": "File:Tran Anh Hung from \"The Pot-au-Feu\" at Red Carpet of the Tokyo International Film Festival 2023 (53348533555) (cropped).jpg",
+          "file": "VNM/tran-anh-hung-from-the-pot-au-feu-at-red-carpet-of-42d7f4.webp",
+          "thumb": "VNM/tran-anh-hung-from-the-pot-au-feu-at-red-carpet-of-42d7f4-thumb.webp",
+          "width": 342,
+          "height": 400,
+          "license": "CC BY 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+          "author": "Dick Thomas Johnson from Tokyo, Japan",
+          "source": "https://commons.wikimedia.org/wiki/File:Tran_Anh_Hung_from_%22The_Pot-au-Feu%22_at_Red_Carpet_of_the_Tokyo_International_Film_Festival_2023_(53348533555)_(cropped).jpg"
+        },
+        "works": [
+          {
+            "title": "The Scent of Green Papaya",
+            "year": 1993
+          },
+          {
+            "title": "Cyclo",
+            "year": 1995
+          },
+          {
+            "title": "The Taste of Things",
+            "year": 2023
+          }
+        ],
+        "media": []
+      },
+      {
+        "name": "Phạm Thiên Ân",
+        "native": {
+          "text": "Phạm Thiên Ân",
+          "simpleEn": "fahm tyen UN",
+          "simpleRu": "фам тхиен А́Н",
+          "audio": "VNM/audio/pham-thien-an-91a208.m4a",
+          "audioBy": "Computer voice (Microsoft)"
+        },
+        "years": "born late 1980s",
+        "knownFor": "Won the Caméra d'Or at Cannes with his first film",
+        "about": "Phạm Thiên Ân's first full-length film, 'Inside the Yellow Cocoon Shell' (2023), won the Caméra d'Or for the best first film at Cannes. A slow, three-hour film about grief and a journey through Vietnam after a family death, it is shot in long takes in villages and towns.",
+        "portrait": null,
+        "works": [
+          {
+            "title": "Inside the Yellow Cocoon Shell",
+            "year": 2023
+          }
+        ],
+        "media": []
+      }
+    ]
+  },
+  "wonders": [
+    {
+      "rank": 1,
+      "name": "Hạ Long Bay",
+      "native": {
+        "text": "Vịnh Hạ Long",
+        "simpleEn": "vin hah LONG",
+        "simpleRu": "винь ха ЛО́НГ",
+        "audio": "VNM/audio/vinh-ha-long-3c9eb8.m4a",
+        "audioBy": "Computer voice (Microsoft)"
+      },
+      "type": "water",
+      "natural": true,
+      "lat": 20.9,
+      "lon": 107.2,
+      "location": "in the Gulf of Tonkin, in the north-east, about 150 km from Hanoi",
+      "about": "Nearly 2,000 limestone towers and islets rise from the emerald sea in the Gulf of Tonkin. Local legend says a dragon sent from heaven spat jewels that became the islands. The islands hold caves, floating fishing villages and rare plants, and tourist boats cruise among them; the bay is crowded in the main season. Tourism, coal ports and pollution put the landscape under pressure.",
+      "built": null,
+      "builtBy": null,
+      "keyFact": "Nearly 2,000 islands and islets, per UNESCO",
+      "unesco": {
+        "listed": true,
+        "year": 1994
+      },
+      "media": [
+        {
+          "commons": "File:Halong Bay in Vietnam.jpg",
+          "file": "VNM/halong-bay-in-vietnam-d21196.webp",
+          "thumb": "VNM/halong-bay-in-vietnam-d21196-thumb.webp",
+          "width": 960,
+          "height": 720,
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+          "author": "Thomas Hirsch / User:Ravn",
+          "source": "https://commons.wikimedia.org/wiki/File:Halong_Bay_in_Vietnam.jpg"
+        }
+      ]
+    },
+    {
+      "rank": 2,
+      "name": "Hội An Ancient Town",
+      "native": {
+        "text": "Phố cổ Hội An",
+        "simpleEn": "foh KOH hoy AHN",
+        "simpleRu": "фо ко хой А́Н",
+        "audio": "VNM/audio/pho-co-hoi-an-a02bf5.m4a",
+        "audioBy": "Computer voice (Microsoft)"
+      },
+      "type": "oldtown",
+      "natural": false,
+      "lat": 15.8777,
+      "lon": 108.3327,
+      "location": "on the central coast, about 30 km south of Da Nang",
+      "about": "A trading port for Chinese, Japanese and later European merchants from the 15th to the 19th century. When the river silted up and trade moved to Da Nang, the town stopped growing, and its wooden shophouses, assembly halls and the Japanese Covered Bridge were left as they were. It escaped serious damage in the wars. Today it is full of tailors and lanterns, and floods in the rainy season.",
+      "built": "15th–19th century",
+      "builtBy": "Vietnamese, Chinese and Japanese merchants",
+      "keyFact": "A port of the spice and silk trade",
+      "unesco": {
+        "listed": true,
+        "year": 1999
+      },
+      "media": [
+        {
+          "commons": "File:Hội An, Ancient Town, 2020-01 CN-06.jpg",
+          "file": "VNM/hoi-an-ancient-town-2020-01-cn-06-bb74a4.webp",
+          "thumb": "VNM/hoi-an-ancient-town-2020-01-cn-06-bb74a4-thumb.webp",
+          "width": 960,
+          "height": 618,
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "author": "Steffen Schmitz (more photos)",
+          "source": "https://commons.wikimedia.org/wiki/File:H%E1%BB%99i_An,_Ancient_Town,_2020-01_CN-06.jpg"
+        }
+      ]
+    },
+    {
+      "rank": 3,
+      "name": "Imperial City of Huế",
+      "native": {
+        "text": "Kinh thành Huế",
+        "simpleEn": "king tahn HWAY",
+        "simpleRu": "кинь-тхань-ХУЭ́",
+        "audio": "VNM/audio/kinh-thanh-hue-b3b8b7.m4a",
+        "audioBy": "Computer voice (Microsoft)"
+      },
+      "type": "castle",
+      "natural": false,
+      "lat": 16.4698,
+      "lon": 107.5786,
+      "location": "in central Vietnam, on the Perfume River",
+      "about": "The palace-citadel of the Nguyễn emperors, who ruled from Huế from 1802 until Emperor Bảo Đại gave up the throne in 1945. Inside a walled citadel with a moat lies the Forbidden Purple City, modelled on Beijing's, with gates, throne halls and temples. Much of it was destroyed in the Battle of Huế in 1968, and restoration continues. Imperial tombs along the Perfume River are part of the same listing.",
+      "built": "from 1804",
+      "builtBy": "Emperor Gia Long and his successors",
+      "keyFact": "Vietnam's last imperial capital",
+      "unesco": {
+        "listed": true,
+        "year": 1993
+      },
+      "media": [
+        {
+          "commons": "File:Hue Vietnam Citadel-of-Huế-01.jpg",
+          "file": "VNM/hue-vietnam-citadel-of-hue-01-40bcb3.webp",
+          "thumb": "VNM/hue-vietnam-citadel-of-hue-01-40bcb3-thumb.webp",
+          "width": 960,
+          "height": 640,
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+          "author": "CEphoto, Uwe Aranas",
+          "source": "https://commons.wikimedia.org/wiki/File:Hue_Vietnam_Citadel-of-Hu%E1%BA%BF-01.jpg"
+        }
+      ]
+    },
+    {
+      "rank": 4,
+      "name": "Phong Nha–Kẻ Bàng National Park",
+      "native": {
+        "text": "Phong Nha – Kẻ Bàng",
+        "simpleEn": "fong NYAH keh BAHNG",
+        "simpleRu": "фонг-НЬЯ́ ке-БА́НГ",
+        "audio": "VNM/audio/phong-nha-ke-bang-84ff6c.m4a",
+        "audioBy": "Computer voice (Microsoft)"
+      },
+      "type": "nature",
+      "natural": true,
+      "lat": 17.5333,
+      "lon": 106.15,
+      "location": "in the north of central Vietnam, near the border with Laos",
+      "about": "One of the oldest and largest karst areas in Asia, with more than 300 caves, underground rivers and jungle-covered limestone peaks. Sơn Đoòng cave, found by a local man in 1990 and first explored by a British team in 2009, is the largest known cave in the world by volume. Visiting it needs a permit and a guided expedition of several days, and the number of visitors is limited. In the war, the Hồ Chí Minh trail ran through the area, and its caves hid supplies and hospitals.",
+      "built": null,
+      "builtBy": null,
+      "keyFact": "Sơn Đoòng is the largest known cave in the world by volume",
+      "unesco": {
+        "listed": true,
+        "year": 2003
+      },
+      "media": [
+        {
+          "commons": "File:Phongnhakebang6.jpg",
+          "file": "VNM/phongnhakebang6-c83614.webp",
+          "thumb": "VNM/phongnhakebang6-c83614-thumb.webp",
+          "width": 960,
+          "height": 720,
+          "license": "Public domain",
+          "author": "Genghiskhanviet",
+          "source": "https://commons.wikimedia.org/wiki/File:Phongnhakebang6.jpg"
+        }
+      ]
+    },
+    {
+      "rank": 5,
+      "name": "Tràng An and Tam Cốc",
+      "native": {
+        "text": "Tràng An",
+        "simpleEn": "chahng AHN",
+        "simpleRu": "чанг-А́Н",
+        "audio": "VNM/audio/trang-an-91dc49.m4a",
+        "audioBy": "Computer voice (Microsoft)"
+      },
+      "type": "nature",
+      "natural": true,
+      "lat": 20.2567,
+      "lon": 105.8964,
+      "location": "in Ninh Bình province, about 90 km south of Hanoi",
+      "about": "A landscape of limestone peaks, rice fields and caves that rowers pass through in small boats; sometimes called 'Ha Long Bay on land'. The old capital Hoa Lư, seat of the Đinh and Early Lê dynasties in 968–1009, lies in the middle of it. UNESCO listed it for both nature and culture.",
+      "built": null,
+      "builtBy": null,
+      "keyFact": "Hoa Lư, capital of the Đinh and Early Lê dynasties (968–1009), is inside the site",
+      "unesco": {
+        "listed": true,
+        "year": 2014
+      },
+      "media": [
+        {
+          "commons": "File:Trang An Scenic Landscape Complex, northern Vietnam (354) (38540830421).jpg",
+          "file": "VNM/trang-an-scenic-landscape-complex-northern-vietnam-a1a015.webp",
+          "thumb": "VNM/trang-an-scenic-landscape-complex-northern-vietnam-a1a015-thumb.webp",
+          "width": 960,
+          "height": 613,
+          "license": "CC BY 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+          "author": "Richard Mortel from Riyadh, Saudi Arabia",
+          "source": "https://commons.wikimedia.org/wiki/File:Trang_An_Scenic_Landscape_Complex,_northern_Vietnam_(354)_(38540830421).jpg"
+        }
+      ]
+    },
+    {
+      "rank": 6,
+      "name": "Mỹ Sơn Sanctuary",
+      "native": {
+        "text": "Thánh địa Mỹ Sơn",
+        "simpleEn": "tahn dee-ah mee SUHN",
+        "simpleRu": "тхань ди́а ми ШО́Н",
+        "audio": "VNM/audio/thanh-ia-my-son-0c445a.m4a",
+        "audioBy": "Computer voice (Microsoft)"
+      },
+      "type": "ancient",
+      "natural": false,
+      "lat": 15.7632,
+      "lon": 108.1244,
+      "location": "in a jungle valley in central Vietnam, about 40 km west of Hội An",
+      "about": "A group of brick temple towers of the Cham kingdom of Champa, built between the 4th and 13th centuries for Hindu gods, above all Shiva. It was the religious centre of Champa for much of that time. US bombing in 1969 destroyed many towers, and some of the 70 or so remaining buildings stand beside bomb craters.",
+      "built": "4th–13th century",
+      "builtBy": "Kings of Champa",
+      "keyFact": "Many towers were destroyed in US bombing in 1969",
+      "unesco": {
+        "listed": true,
+        "year": 1999
+      },
+      "media": [
+        {
+          "commons": "File:2024 - Mỹ Sơn Group B, C and D - img 23.jpg",
+          "file": "VNM/2024-my-son-group-b-c-and-d-img-23-4baa62.webp",
+          "thumb": "VNM/2024-my-son-group-b-c-and-d-img-23-4baa62-thumb.webp",
+          "width": 960,
+          "height": 720,
+          "license": "CC BY 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+          "author": "Chainwit.",
+          "source": "https://commons.wikimedia.org/wiki/File:2024_-_M%E1%BB%B9_S%C6%A1n_Group_B,_C_and_D_-_img_23.jpg"
+        }
+      ]
+    },
+    {
+      "rank": 7,
+      "name": "Sa Pa and the Hoàng Liên Sơn mountains",
+      "native": {
+        "text": "Sa Pa",
+        "simpleEn": "sah PAH",
+        "simpleRu": "ша-ПА́",
+        "audio": "VNM/audio/sa-pa-d251ee.m4a",
+        "audioBy": "Computer voice (Microsoft)"
+      },
+      "type": "mountain",
+      "natural": false,
+      "lat": 22.3357,
+      "lon": 103.8417,
+      "location": "in the far north-west, near the Chinese border",
+      "about": "A former French hill station among steep mountains where Hmong, Dao and other mountain peoples farm rice terraces cut into the slopes. Fansipan, Indochina's highest peak, rises above the town. Treks lead through villages; the terraces are greenest before harvest in summer and golden in September.",
+      "built": "terraces cut by hand over generations",
+      "builtBy": "Hmong, Dao and other mountain peoples",
+      "keyFact": "Fansipan, the highest peak of Indochina, is next door",
+      "unesco": {
+        "listed": false,
+        "year": null
+      },
+      "media": [
+        {
+          "commons": "File:Rice terraces in Sapa, Vietnam.jpg",
+          "file": "VNM/rice-terraces-in-sapa-vietnam-f91107.webp",
+          "thumb": "VNM/rice-terraces-in-sapa-vietnam-f91107-thumb.webp",
+          "width": 960,
+          "height": 640,
+          "license": "CC0",
+          "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+          "author": "Eerin25",
+          "source": "https://commons.wikimedia.org/wiki/File:Rice_terraces_in_Sapa,_Vietnam.jpg"
+        }
+      ]
+    },
+    {
+      "rank": 8,
+      "name": "Mekong Delta",
+      "native": {
+        "text": "Đồng bằng sông Cửu Long",
+        "simpleEn": "dohng-BAHNG song KUH-oo long",
+        "simpleRu": "донг-банг сонг КЫ́У ЛО́НГ",
+        "audio": "VNM/audio/ong-bang-song-cuu-long-dfe4c8.m4a",
+        "audioBy": "Computer voice (Microsoft)"
+      },
+      "type": "water",
+      "natural": true,
+      "lat": 10.04,
+      "lon": 105.8,
+      "location": "in the far south, below Ho Chi Minh City",
+      "about": "Where the Mekong splits into branches before reaching the sea, 'the nine dragons'. It is the rice and fruit basket of Vietnam, with floating markets such as Cái Răng, houses on stilts and boat trips along small canals. It is also one of the places in the world most threatened by sea-level rise and by dams upstream that hold back silt.",
+      "built": null,
+      "builtBy": null,
+      "keyFact": "Vietnam's main rice-growing region",
+      "unesco": {
+        "listed": false,
+        "year": null
+      },
+      "media": [
+        {
+          "commons": "File:Vietnam, Phong Dien, Floating market, Boats.jpg",
+          "file": "VNM/vietnam-phong-dien-floating-market-boats-a1e058.webp",
+          "thumb": "VNM/vietnam-phong-dien-floating-market-boats-a1e058-thumb.webp",
+          "width": 960,
+          "height": 640,
+          "license": "CC BY 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+          "author": "Vyacheslav Argenberg",
+          "source": "https://commons.wikimedia.org/wiki/File:Vietnam,_Phong_Dien,_Floating_market,_Boats.jpg"
+        }
+      ]
+    },
+    {
+      "rank": 9,
+      "name": "Imperial Citadel of Thăng Long",
+      "native": {
+        "text": "Hoàng thành Thăng Long",
+        "simpleEn": "hwahng tahn tahng LONG",
+        "simpleRu": "хоанг-тхань-тханг-ЛО́НГ",
+        "audio": "VNM/audio/hoang-thanh-thang-long-23e5bf.m4a",
+        "audioBy": "Computer voice (Microsoft)"
+      },
+      "type": "castle",
+      "natural": false,
+      "lat": 21.0325,
+      "lon": 105.8397,
+      "location": "in the centre of Hanoi, next to Ba Đình Square",
+      "about": "The political centre of Vietnam for about 800 years, from the Lý dynasty in 1010 until the capital moved to Huế in 1802. The French destroyed most of the palaces; what remains are the Đoan Môn gate, the Flag Tower of 1812 and, since digs in 2002–04, the remains of buildings from the 7th to the 19th centuries. It lies beside the Ba Đình complex where Hồ Chí Minh proclaimed independence.",
+      "built": "from 1010",
+      "builtBy": "Lý dynasty and successors",
+      "keyFact": "Excavations since 2002 found layers from the 7th to the 19th century",
+      "unesco": {
+        "listed": true,
+        "year": 2010
+      },
+      "media": [
+        {
+          "commons": "File:Imperial Citadel of Thang Long (26910835332).jpg",
+          "file": "VNM/imperial-citadel-of-thang-long-26910835332-82c990.webp",
+          "thumb": "VNM/imperial-citadel-of-thang-long-26910835332-82c990-thumb.webp",
+          "width": 960,
+          "height": 640,
+          "license": "CC BY 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+          "author": "Bex Walton from London, England",
+          "source": "https://commons.wikimedia.org/wiki/File:Imperial_Citadel_of_Thang_Long_(26910835332).jpg"
+        }
+      ]
+    }
+  ],
+  "dishes": [
+    {
+      "name": "Phở",
+      "native": {
+        "text": "Phở",
+        "simpleEn": "FUH",
+        "simpleRu": "ФО́",
+        "audio": "VNM/audio/pho-afa753.m4a",
+        "audioBy": "Computer voice (Microsoft)"
+      },
+      "about": "A bowl of rice noodles in a clear broth simmered for hours with charred ginger and onion, star anise and cinnamon, topped with thin beef (phở bò) or chicken (phở gà) and fresh herbs. It began in northern Vietnam in the early 20th century; the Hanoi version is plainer, the southern one comes with bean sprouts and basil. Many Vietnamese eat it for breakfast.",
+      "image": {
+        "commons": "File:Phở đặc biệt.jpg",
+        "file": "VNM/pho-ac-biet-ed56a5.webp",
+        "thumb": "VNM/pho-ac-biet-ed56a5-thumb.webp",
+        "width": 960,
+        "height": 720,
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "author": "Azure Dragon of the East",
+        "source": "https://commons.wikimedia.org/wiki/File:Ph%E1%BB%9F_%C4%91%E1%BA%B7c_bi%E1%BB%87t.jpg"
+      }
+    },
+    {
+      "name": "Bánh mì",
+      "native": {
+        "text": "Bánh mì",
+        "simpleEn": "bahn MEE",
+        "simpleRu": "бань МИ́",
+        "audio": "VNM/audio/banh-mi-89edd2.m4a",
+        "audioBy": "Computer voice (Microsoft)"
+      },
+      "about": "A crisp, light baguette, a legacy of French rule, split and filled with pâté, pork or grilled meat, pickled carrot and radish, cucumber, coriander and chilli. It is Vietnam's street-food sandwich; the name simply means 'bread'.",
+      "image": {
+        "commons": "File:Bánh mì.jpg",
+        "file": "VNM/banh-mi-4a39bf.webp",
+        "thumb": "VNM/banh-mi-4a39bf-thumb.webp",
+        "width": 960,
+        "height": 720,
+        "license": "CC BY-SA 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+        "author": "Stu Spivack",
+        "source": "https://commons.wikimedia.org/wiki/File:B%C3%A1nh_m%C3%AC.jpg"
+      }
+    },
+    {
+      "name": "Bún chả",
+      "native": {
+        "text": "Bún chả",
+        "simpleEn": "boon CHAH",
+        "simpleRu": "бун ЧА́",
+        "audio": "VNM/audio/bun-cha-43bdc6.m4a",
+        "audioBy": "Computer voice (Microsoft)"
+      },
+      "about": "A Hanoi lunch dish: grilled pork patties and slices of pork belly in a bowl of sweet-sour fish-sauce broth with pickled papaya, eaten with cold rice vermicelli and a pile of herbs. The smoke of the charcoal grills fills the streets of Hanoi at noon. President Barack Obama ate it with Anthony Bourdain in Hanoi in 2016.",
+      "image": {
+        "commons": "File:Bún chả Hàng Mành.jpg",
+        "file": "VNM/bun-cha-hang-manh-83ed9f.webp",
+        "thumb": "VNM/bun-cha-hang-manh-83ed9f-thumb.webp",
+        "width": 960,
+        "height": 720,
+        "license": "CC BY-SA 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+        "author": "Larry",
+        "source": "https://commons.wikimedia.org/wiki/File:B%C3%BAn_ch%E1%BA%A3_H%C3%A0ng_M%C3%A0nh.jpg"
+      }
+    }
+  ],
+  "extras": {
+    "sport": "Football is the most popular sport. The men's national team won the ASEAN Championship (AFF Cup) in 2008, 2018 and 2024, and the women's team has won the SEA Games title many times. Badminton, table tennis and martial arts such as Vovinam are popular, and ordinary people play đá cầu (shuttlecock kicking) in parks. Vietnam's first Olympic medal was a taekwondo silver by Trần Hiếu Ngân in 2000, and Hoàng Xuân Vinh won its first Olympic gold, in the 10 m air pistol at Rio in 2016.",
+    "contribution": "Vietnamese is written in 'quốc ngữ', a Latin alphabet with marks for its six tones, worked out by Catholic missionaries in the 1600s (the Jesuit Alexandre de Rhodes published a dictionary in 1651) and in general use only in the 20th century. Vietnam is also known for water puppetry, the áo dài dress, lacquer painting and coffee brewed with condensed milk."
+  },
+  "recent": {
+    "asOf": "December 2026",
+    "items": [
+      "The 14th Party Congress (19–23 January 2026) re-elected Tô Lâm as the Communist Party's General Secretary (the Central Committee's vote on 23 January was unanimous).",
+      "In the National Assembly election of 15 March 2026, the National Election Council reported a turnout of 99.7%; the Communist Party won nearly 97% of the 500 seats (AFP), and women won 150 seats (30%).",
+      "On 7 April 2026 the new National Assembly elected Tô Lâm State President as well (all 495 deputies present voted for him) and elected Lê Minh Hưng prime minister, replacing Phạm Minh Chính.",
+      "From 1 July 2025 provinces were cut from 63 to 34 (28 provinces and 6 cities) and districts abolished; in 2026 Đồng Nai (30 April), Quảng Ninh (1 September) and Bắc Ninh (20 September) became centrally-run cities, making nine.",
+      "The economy grew 8.02% in 2025, the second-fastest year of 2011–2025 (National Statistics Office); the population was put at 102.3 million (preliminary).",
+      "Football: the men's under-22 team beat Thailand 3–2 after extra time in Bangkok on 18 December 2025 to win SEA Games gold, and the under-23s finished third at the AFC U23 Asian Cup in January 2026, beating South Korea on penalties (VnExpress, VOV)."
+    ]
+  },
+  "sources": [
+    "National Statistics Office of Vietnam: Statistical Summary Book 2025 (population, area as of 31 December 2024, urban share), published September 2026 (nso.gov.vn)",
+    "National Assembly Resolution 202/2025/QH15 on provincial reorganisation (12 June 2025); Wikipedia 'Subdivisions of Vietnam' (cities in 2026)",
+    "2019 Population and Housing Census (ethnic groups, religion); Wikipedia: Fansipan, West Lake, Đồng Nai River; Ramsar listing of Ba Bể",
+    "VnExpress, VOV, Vietnam News, Tuổi Trẻ, Al Jazeera, Reuters/AFP via The Star and Arab News, Jakarta Post (2026 events and results); UNESCO World Heritage List",
+    "Vietnamese government's 1995 war-death estimate and Obermeyer et al., BMJ 2008 (war deaths, cited with attribution)"
+  ]
+}
