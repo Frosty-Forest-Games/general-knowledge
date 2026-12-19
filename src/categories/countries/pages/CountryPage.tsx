@@ -514,10 +514,24 @@ const TOPICS: Topic[] = [
     render: (c) => (
       <>
         <div className={styles.bigFlag}>
-          <Flag iso2={c.iso2} size="large" alt={`Flag of ${c.names.en}`} />
+          {c.flag.also ? (
+            <div className={styles.flagPair}>
+              <figure>
+                <Flag iso2={c.iso2} size="large" alt={`Flag of ${c.names.en}`} />
+                <figcaption>Internationally recognised flag</figcaption>
+              </figure>
+              <figure>
+                <img src={mediaUrl(c.flag.also.image)} alt={c.flag.also.label} className={styles.flagAlso} />
+                <figcaption>{c.flag.also.label}</figcaption>
+              </figure>
+            </div>
+          ) : (
+            <Flag iso2={c.iso2} size="large" alt={`Flag of ${c.names.en}`} />
+          )}
         </div>
         <p>{c.flag.meaning}</p>
         {c.flag.adopted && <p className={styles.muted}>Adopted {c.flag.adopted}</p>}
+        {c.flag.also && <Credit m={c.flag.also.image} label="Second flag" />}
         <CoatOfArms c={c} />
         <h3>Anthem</h3>
         <p>

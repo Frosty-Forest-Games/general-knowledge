@@ -2329,6 +2329,11 @@ Owner's rule: recent news (sport results, single events, anything from 2025 on) 
 
 - Lead review: Cyclone Kaani (11 Dec 2026), the 4 April referendum (68.73% against) and Mauritius suspending relations (27 Feb 2026) checked on the web. The sukuk item now states the repayment (2 April 2026, US$524.7 million; World Bank June 2026 update for reserves). The Rasmalé protest item was dropped (only source was Wikipedia). No computer voice exists for Dhivehi, so native words have no sound.
 
+### Owner's decisions (19 Dec 2026)
+
+- Afghanistan's flag: the recognised black-red-green tricolour stays the main flag; the Taliban's white shahada flag is shown beside it, labelled "Flag used by the Taliban government, which has controlled the country since 2021" (new optional `flag.also` in the schema).
+- Sri Lanka's cities: the strict ranking stays (Kaduwela first after Colombo), as for every other country.
+
 ### Dominica (gov file)
 
 - 16 Dec 2026 election: Skerrit re-elected, DLP 16 of 21 seats (Reuters via ThePrint); gov/DMA.json updated, item removed from the re-check list.

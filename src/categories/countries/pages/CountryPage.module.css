@@ -829,6 +829,36 @@ figcaption {
   margin-bottom: 14px;
 }
 
+.flagPair {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+}
+
+.flagPair figure {
+  margin: 0;
+  flex: 1 1 140px;
+  max-width: 260px;
+}
+
+.flagPair figcaption {
+  margin-top: 6px;
+  font-size: 0.85rem;
+  color: var(--text-muted);
+}
+
+.flagAlso {
+  display: block;
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: contain;
+  border-radius: 10px;
+  box-shadow:
+    0 0 0 1px color-mix(in srgb, var(--text) 12%, transparent),
+    0 4px 14px rgb(40 35 25 / 0.1);
+  background: var(--surface);
+}
+
 .sources {
   padding-left: 18px;
   font-size: 0.85rem;

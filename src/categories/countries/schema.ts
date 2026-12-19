@@ -172,7 +172,12 @@ export const Country = z.object({
     .min(2)
     .max(5),
   nationalDay: z.string(),
-  flag: z.object({ meaning: z.string(), adopted: z.string().optional() }),
+  flag: z.object({
+    meaning: z.string(),
+    adopted: z.string().optional(),
+    /** A second flag shown beside the recognised one (owner's decision for Afghanistan): label says whose flag it is. */
+    also: z.object({ label: z.string(), image: Media }).optional(),
+  }),
   coatOfArms: z.object({ meaning: z.string(), image: Media.nullable() }),
   anthem: z.object({ native: Native, en: z.string(), note: z.string().optional(), audio: Media.nullable() }),
   currency: z.object({
