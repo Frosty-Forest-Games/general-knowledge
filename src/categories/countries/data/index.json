@@ -2567,6 +2567,11 @@
     "text": "افغانستان",
     "lang": "fa",
     "latin": "Afghānistān"
+   },
+   {
+    "text": "افغانستان",
+    "lang": "ps",
+    "latin": "Afġānistān"
    }
   ],
   "region": "South Asia",
@@ -2581,7 +2586,15 @@
    }
   ],
   "status": "un",
-  "hasData": false
+  "hasData": true,
+  "quiz": {
+   "coat": 1,
+   "cities": 4,
+   "portraits": 10,
+   "paintings": 6,
+   "wonders": 8,
+   "pins": 8
+  }
  },
  {
   "iso3": "BGD",
@@ -2625,10 +2638,10 @@
   "numericCode": "064",
   "en": "Bhutan",
   "ru": "Бутан",
-  "native": "འབྲུག་ཡུལ",
+  "native": "འབྲུག་ཡུལ།",
   "natives": [
    {
-    "text": "འབྲུག་ཡུལ",
+    "text": "འབྲུག་ཡུལ།",
     "lang": "dz",
     "latin": "Druk Yul"
    }
@@ -2640,12 +2653,20 @@
    {
     "en": "Thimphu",
     "ru": "Тхимпху",
-    "lat": 27.4714,
-    "lon": 89.6337
+    "lat": 27.4716,
+    "lon": 89.6386
    }
   ],
   "status": "un",
-  "hasData": false
+  "hasData": true,
+  "quiz": {
+   "coat": 1,
+   "cities": 4,
+   "portraits": 6,
+   "paintings": 0,
+   "wonders": 10,
+   "pins": 10
+  }
  },
  {
   "iso3": "IND",
@@ -2704,12 +2725,20 @@
    {
     "en": "Malé",
     "ru": "Мале",
-    "lat": 4.175,
-    "lon": 73.5083
+    "lat": 4.1755,
+    "lon": 73.5093
    }
   ],
   "status": "un",
-  "hasData": false
+  "hasData": true,
+  "quiz": {
+   "coat": 1,
+   "cities": 4,
+   "portraits": 4,
+   "paintings": 0,
+   "wonders": 7,
+   "pins": 7
+  }
  },
  {
   "iso3": "NPL",
@@ -2732,12 +2761,20 @@
    {
     "en": "Kathmandu",
     "ru": "Катманду",
-    "lat": 27.71,
-    "lon": 85.32
+    "lat": 27.7172,
+    "lon": 85.324
    }
   ],
   "status": "un",
-  "hasData": false
+  "hasData": true,
+  "quiz": {
+   "coat": 1,
+   "cities": 4,
+   "portraits": 8,
+   "paintings": 3,
+   "wonders": 8,
+   "pins": 8
+  }
  },
  {
   "iso3": "PAK",
@@ -2786,7 +2823,7 @@
    {
     "text": "ශ්‍රී ලංකාව",
     "lang": "si",
-    "latin": "Shrī Lankāva"
+    "latin": "Śrī Laṅkāva"
    },
    {
     "text": "இலங்கை",
@@ -2803,18 +2840,26 @@
     "ru": "Шри-Джаяварденепура-Котте",
     "lat": 6.9,
     "lon": 79.9164,
-    "role": "official capital, parliament"
+    "role": "official capital, seat of Parliament"
    },
    {
     "en": "Colombo",
     "ru": "Коломбо",
-    "lat": 6.9267,
-    "lon": 79.8606,
-    "role": "executive and commercial capital"
+    "lat": 6.9271,
+    "lon": 79.8612,
+    "role": "executive and judicial capital, commercial centre"
    }
   ],
   "status": "un",
-  "hasData": false
+  "hasData": true,
+  "quiz": {
+   "coat": 1,
+   "cities": 5,
+   "portraits": 6,
+   "paintings": 0,
+   "wonders": 10,
+   "pins": 10
+  }
  },
  {
   "iso3": "CHN",
