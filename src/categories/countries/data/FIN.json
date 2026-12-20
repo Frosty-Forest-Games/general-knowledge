@@ -69,36 +69,6 @@
   ],
   "largestCities": [
     {
-      "name": "Espoo",
-      "native": {
-        "text": "Espoo",
-        "simpleEn": "ES-poh",
-        "simpleRu": "Э́С-поо",
-        "audio": "FIN/audio/espoo-ec4477.m4a",
-        "audioBy": "Computer voice (Microsoft)"
-      },
-      "lat": 60.2056,
-      "lon": 24.6556,
-      "population": 325716,
-      "year": 2025,
-      "location": "west of Helsinki, on the Gulf of Finland",
-      "founded": "city since 1972",
-      "about": "Finland's second-largest city grew after the Second World War from a rural parish into a city of garden suburbs. Its Tapiola district was a model 'forest town' of the 1950s, and Otaniemi is home to Aalto University. Nokia has its headquarters here, and Nuuksio National Park lies on the city's northern edge.",
-      "media": [
-        {
-          "commons": "File:Keilaniemi ranta Espoo 191021.png",
-          "file": "FIN/keilaniemi-ranta-espoo-191021-435064.webp",
-          "thumb": "FIN/keilaniemi-ranta-espoo-191021-435064-thumb.webp",
-          "width": 960,
-          "height": 590,
-          "license": "CC BY-SA 4.0",
-          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-          "author": "Drefer",
-          "source": "https://commons.wikimedia.org/wiki/File:Keilaniemi_ranta_Espoo_191021.png"
-        }
-      ]
-    },
-    {
       "name": "Tampere",
       "native": {
         "text": "Tampere",
@@ -129,32 +99,62 @@
       ]
     },
     {
-      "name": "Vantaa",
+      "name": "Oulu",
       "native": {
-        "text": "Vantaa",
-        "simpleEn": "VAHN-tah",
-        "simpleRu": "ВА́Н-таа",
-        "audio": "FIN/audio/vantaa-f197d4.m4a",
+        "text": "Oulu",
+        "simpleEn": "OH-oo-loo",
+        "simpleRu": "о́улу",
+        "audio": "FIN/audio/oulu-d5f6ab.m4a",
         "audioBy": "Computer voice (Microsoft)"
       },
-      "lat": 60.2944,
-      "lon": 25.0403,
-      "population": 252956,
+      "lat": 65.0121,
+      "lon": 25.4651,
+      "population": 217469,
       "year": 2025,
-      "location": "just north of Helsinki",
-      "founded": "city since 1974",
-      "about": "Vantaa wraps around the northern edge of Helsinki and grew from a rural parish into a city in the 1970s. Helsinki Airport, Finland's main gateway to the world, lies within its borders. It is also home to the Heureka science centre and the 15th-century stone Church of St Lawrence, one of the oldest buildings in the Helsinki area.",
+      "location": "north-west coast, at the mouth of the Oulu river on the Gulf of Bothnia",
+      "founded": "1605",
+      "about": "Oulu is the biggest city of northern Finland. King Charles IX of Sweden founded it in 1605 beside Oulu Castle at the mouth of the Oulu river, and for two centuries it grew rich on tar and ships. Today it is known for technology, with a large university and a mobile-phone industry that grew out of Nokia, and for the Air Guitar World Championships held every summer. Its centre has many bridges and cycle paths, and the city is famous for cycling even through the dark, snowy winter.",
       "media": [
         {
-          "commons": "File:Church of St. Lawrence from west in Helsingin Pitäjän Kirkonkylä, Vantaa, Finland, 2021 July.jpg",
-          "file": "FIN/church-of-st-lawrence-from-west-in-helsingin-pitaj-e3aad8.webp",
-          "thumb": "FIN/church-of-st-lawrence-from-west-in-helsingin-pitaj-e3aad8-thumb.webp",
+          "commons": "File:Oulu City Hall 2018.jpg",
+          "file": "FIN/oulu-city-hall-2018-68a143.webp",
+          "thumb": "FIN/oulu-city-hall-2018-68a143-thumb.webp",
           "width": 960,
-          "height": 598,
-          "license": "CC BY 3.0",
-          "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
-          "author": "Ximonic (Simo Räsänen)",
-          "source": "https://commons.wikimedia.org/wiki/File:Church_of_St._Lawrence_from_west_in_Helsingin_Pit%C3%A4j%C3%A4n_Kirkonkyl%C3%A4,_Vantaa,_Finland,_2021_July.jpg"
+          "height": 749,
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "author": "Santeri Viinamäki",
+          "source": "https://commons.wikimedia.org/wiki/File:Oulu_City_Hall_2018.jpg"
+        }
+      ]
+    },
+    {
+      "name": "Turku",
+      "native": {
+        "text": "Turku",
+        "simpleEn": "TOOR-koo",
+        "simpleRu": "ту́рку",
+        "audio": "FIN/audio/turku-0c5179.m4a",
+        "audioBy": "Computer voice (Microsoft)"
+      },
+      "lat": 60.4518,
+      "lon": 22.2666,
+      "population": 209633,
+      "year": 2025,
+      "location": "south-west coast, on the Aura river by the archipelago",
+      "founded": "13th century",
+      "about": "Turku is the oldest city in Finland, founded in the 13th century. It was the biggest city of Finland under Swedish rule and, under Russian rule, the capital until 1812. Turku Castle, begun in the 1280s, and the medieval cathedral, the mother church of the Finnish Lutheran church, stand on the Aura river. The Swedish name of the city is Åbo, and Swedish is still spoken here. A ferry route links it to Sweden through the archipelago.",
+      "media": [
+        {
+          "commons": "File:Turku Cathedral Park 2020.jpg",
+          "file": "FIN/turku-cathedral-park-2020-3a004f.webp",
+          "thumb": "FIN/turku-cathedral-park-2020-3a004f-thumb.webp",
+          "width": 960,
+          "height": 640,
+          "license": "CC BY 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+          "author": "Ninara",
+          "source": "https://commons.wikimedia.org/wiki/File:Turku_Cathedral_Park_2020.jpg"
         }
       ]
     }
@@ -1171,15 +1171,15 @@
       },
       "media": [
         {
-          "commons": "File:Luonteri Neitvuori.jpg",
-          "file": "FIN/luonteri-neitvuori-566f90.webp",
-          "thumb": "FIN/luonteri-neitvuori-566f90-thumb.webp",
-          "width": 960,
-          "height": 640,
-          "license": "CC BY-SA 2.0",
-          "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
-          "author": "Adrián Pérez from Helsinki, Finland",
-          "source": "https://commons.wikimedia.org/wiki/File:Luonteri_Neitvuori.jpg"
+          "commons": "File:Sunset at Saimaa Lake.jpg",
+          "file": "FIN/sunset-at-saimaa-lake-d243ac.webp",
+          "thumb": "FIN/sunset-at-saimaa-lake-d243ac-thumb.webp",
+          "width": 754,
+          "height": 494,
+          "license": "CC0",
+          "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+          "author": "5snake5",
+          "source": "https://commons.wikimedia.org/wiki/File:Sunset_at_Saimaa_Lake.jpg"
         }
       ]
     },

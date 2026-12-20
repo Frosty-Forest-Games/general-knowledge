@@ -170,6 +170,18 @@ for (const [iso, c] of countries) {
   for (const [k, item] of Object.entries({ highestPeak: n.highestPeak, longestRiver: n.longestRiver, largestLake: n.largestLake }))
     check(item?.image, `nature ${k}`)
   c.dishes.forEach((d) => check(d.image, `dish ${d.name}`))
+
+  // The same picture twice on one page (a peak that is also a wonder): use a different photo for one of them.
+  const seen = new Map<string, number>()
+  const count = (node: any) => {
+    if (Array.isArray(node)) node.forEach(count)
+    else if (node && typeof node === 'object') {
+      if (typeof node.commons === 'string' && node.type !== 'audio') seen.set(node.commons, (seen.get(node.commons) ?? 0) + 1)
+      Object.values(node).forEach(count)
+    }
+  }
+  count(c)
+  for (const [file, k] of seen) if (k > 1) err(iso, `${file} is used ${k} times: pick a different photo for one of them`)
 }
 
 // Government files: format, a known country, and freely licensed portraits.

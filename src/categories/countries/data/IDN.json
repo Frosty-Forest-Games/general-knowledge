@@ -88,36 +88,6 @@
       "founded": "31 May 1293 (official date)"
     },
     {
-      "name": "Bekasi",
-      "native": {
-        "text": "Bekasi",
-        "simpleEn": "beh-KAH-see",
-        "simpleRu": "бе-КА́-си",
-        "audio": "IDN/audio/bekasi-64a439.m4a",
-        "audioBy": "Computer voice (Microsoft)"
-      },
-      "lat": -6.2349,
-      "lon": 106.9896,
-      "population": 2543676,
-      "year": 2020,
-      "location": "east of Jakarta, in West Java",
-      "about": "A city of factories, industrial estates and commuter housing on Jakarta's eastern edge, part of the Jakarta metropolitan area. Many residents work in the capital and travel by train and toll road. It became a city (kota) in 1997. It is ranked here as a city in its own right, using the same BPS 2020 census figure as the other cities.",
-      "media": [
-        {
-          "commons": "File:Kalimalang.jpg",
-          "file": "IDN/kalimalang-6ff484.webp",
-          "thumb": "IDN/kalimalang-6ff484-thumb.webp",
-          "width": 960,
-          "height": 540,
-          "license": "CC BY-SA 4.0",
-          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-          "author": "@preplime",
-          "source": "https://commons.wikimedia.org/wiki/File:Kalimalang.jpg"
-        }
-      ],
-      "founded": "city since 1997"
-    },
-    {
       "name": "Bandung",
       "native": {
         "text": "Bandung",
@@ -131,7 +101,7 @@
       "population": 2444160,
       "year": 2020,
       "location": "highlands of West Java, about 770 m above sea level",
-      "about": "The capital of West Java lies in a cool mountain basin. The Dutch built it up in the early 1900s with Art Deco buildings, and it was once called the Paris of Java. In 1955 it hosted the Asian-African Conference, where 29 newly independent or emerging states met. Today it is known for universities, design and fashion. Figure: 2020 census, BPS (Medan, 2,435,252, is fourth).",
+      "about": "The capital of West Java lies in a cool mountain basin. The Dutch built it up in the early 1900s with Art Deco buildings, and it was once called the Paris of Java. In 1955 it hosted the Asian-African Conference, where 29 newly independent or emerging states met. Today it is known for universities, design and fashion. Figure: 2020 census, BPS.",
       "media": [
         {
           "commons": "File:Gedung Sate Oktober 2024 - Rahmatdenas.jpg",
@@ -146,6 +116,36 @@
         }
       ],
       "founded": "25 September 1810 (official date)"
+    },
+    {
+      "name": "Medan",
+      "native": {
+        "text": "Medan",
+        "simpleEn": "MEH-dahn",
+        "simpleRu": "МЭ́-дан",
+        "audio": "IDN/audio/medan-d32e1f.m4a",
+        "audioBy": "Computer voice (Microsoft)"
+      },
+      "lat": 3.5894,
+      "lon": 98.6739,
+      "population": 2435252,
+      "year": 2020,
+      "location": "in the north of Sumatra, near the Strait of Malacca",
+      "about": "The capital of North Sumatra is the biggest city outside Java. It grew from a small trading village into the centre of the Dutch tobacco plantations of Deli in the late 1800s; the Sultan of Deli built the Maimun Palace here in 1888. Batak, Malay, Javanese, Chinese and Indian communities live side by side, and the city is known for its food and its markets. Figure: 2020 census, BPS.",
+      "media": [
+        {
+          "commons": "File:Medan city 2019 (cropped).jpg",
+          "file": "IDN/medan-city-2019-cropped-7b19fd.webp",
+          "thumb": "IDN/medan-city-2019-cropped-7b19fd-thumb.webp",
+          "width": 960,
+          "height": 594,
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "author": "Bluesatellite",
+          "source": "https://commons.wikimedia.org/wiki/File:Medan_city_2019_(cropped).jpg"
+        }
+      ],
+      "founded": "1590 (traditional date)"
     }
   ],
   "population": {
@@ -167,7 +167,8 @@
     "IND",
     "THA",
     "VNM",
-    "PLW"
+    "PLW",
+    "MYS"
   ],
   "timeline": [
     {
