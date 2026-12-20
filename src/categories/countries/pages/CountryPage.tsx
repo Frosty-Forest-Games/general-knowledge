@@ -99,7 +99,7 @@ function FullPage({ c, mode, setMode }: { c: Country; mode: ViewMode; setMode: (
   const openMap = useOpenMap()
   const others = c.names.native.filter((n) => n.script !== c.names.en)
   return (
-    <LangContext.Provider value={c.names.native[0].lang}>
+    <LangContext.Provider value={c.speechLang ?? c.names.native[0].lang}>
       <header className={styles.glance}>
         <div className={styles.glanceTop}>
           <Flag iso2={c.iso2} size="medium" alt={`Flag of ${c.names.en}`} />

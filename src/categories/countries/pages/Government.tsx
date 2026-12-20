@@ -24,7 +24,7 @@ export function GovernmentSection({ iso3, heading }: { iso3: string; heading?: b
   if (g === undefined) return null
   if (!g) return heading ? null : <p className={page.muted}>Not written yet.</p>
   return (
-    <LangContext.Provider value={entryOf(iso3)?.natives[0]?.lang ?? 'en'}>
+    <LangContext.Provider value={entryOf(iso3)?.speechLang ?? entryOf(iso3)?.natives[0]?.lang ?? 'en'}>
       {heading && <h2 className={styles.heading}>Government</h2>}
       <p className={styles.system}>{g.system}</p>
       <p>{g.summary}</p>

@@ -93,6 +93,7 @@ for (const [code, region] of regionOf) {
     ru: full?.names.ru ?? RU_NAME[iso3] ?? c.translations?.rus?.common ?? c.name.common,
     native: natives[0].text,
     natives,
+    ...(full?.speechLang ? { speechLang: full.speechLang } : {}),
     region,
     lat: c.latlng[0],
     lon: c.latlng[1],

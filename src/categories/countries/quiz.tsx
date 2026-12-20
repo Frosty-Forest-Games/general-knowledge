@@ -578,7 +578,7 @@ function itemsOf(t: QuestionType, entries: IndexEntry[]): DeckItem[] {
 
 /** Speaker buttons on a card use the country's own language. */
 function inLanguage(c: Country | null, card: QuizCard): QuizCard {
-  const lang = c?.names.native[0].lang ?? 'en'
+  const lang = c?.speechLang ?? c?.names.native[0].lang ?? 'en'
   const wrap = (node: ReactNode) => (node == null || node === false ? undefined : <LangContext.Provider value={lang}>{node}</LangContext.Provider>)
   return {
     ...card,

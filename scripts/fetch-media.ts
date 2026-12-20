@@ -105,7 +105,8 @@ async function fetchOne(iso3: string, m: any, path: string[]) {
 
   const dir = new URL(`${iso3}/`, MEDIA_DIR)
   mkdirSync(dir, { recursive: true })
-  const name = slug(title)
+  // A leader's 240×300 crop gets its own name: the same photo may also be a person's 400 px portrait on the country page.
+  const name = slug(title) + (path.includes('leaders') ? '-leader' : '')
 
   const svg = info.mime === 'image/svg+xml' ? await getBytes(info.url) : null
   if (svg && svg.length <= SVG_MAX_BYTES) {

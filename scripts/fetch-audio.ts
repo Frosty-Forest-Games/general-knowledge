@@ -343,10 +343,11 @@ let made = 0
 let recorded = 0
 let skipped = 0
 for (const iso3 of isoList) {
-  const main = index.find((e) => e.iso3 === iso3)?.natives[0]?.lang ?? 'en'
   const docs = [new URL(`${iso3}.json`, DATA_DIR), new URL(`${iso3}.json`, GOV_DIR), new URL(`${iso3}.json`, OFFICIAL_DIR)]
     .filter((url) => existsSync(url))
     .map((url) => ({ url, data: JSON.parse(readFileSync(url, 'utf8')) }))
+  // The country file's speechLang wins (New Zealand: English, though its first own-language name is Māori).
+  const main = docs[0]?.data.speechLang ?? index.find((e) => e.iso3 === iso3)?.natives[0]?.lang ?? 'en'
   // All the country's words that still need a sound, looked up on Commons together.
   const pairs: { word: string; lang: string }[] = []
   for (const { data } of docs)

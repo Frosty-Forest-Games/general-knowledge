@@ -1,0 +1,1432 @@
+{
+  "type": "country",
+  "iso2": "NZ",
+  "iso3": "NZL",
+  "numericCode": "554",
+  "names": {
+    "en": "New Zealand",
+    "ru": "Новая Зеландия",
+    "native": [
+      {
+        "lang": "mi",
+        "language": "Māori",
+        "script": "Aotearoa",
+        "latin": "Aotearoa",
+        "ipa": "aɔˈtɛaɾɔa",
+        "simpleEn": "ow-TEH-ah-ROH-ah",
+        "simpleRu": "ау-те́-а-ро́-а",
+        "audioFile": null
+      }
+    ]
+  },
+  "speechLang": "en",
+  "region": "Oceania",
+  "continent": "Oceania",
+  "hook": "First country where women won the vote, and home of the kiwi bird and the haka",
+  "capitals": [
+    {
+      "name": "Wellington",
+      "native": {
+        "text": "Wellington",
+        "lang": "en",
+        "simpleEn": "WEL-ing-tuhn",
+        "simpleRu": "У́Э-лин-тон",
+        "audio": "NZL/audio/wellington-3dfe6e.m4a",
+        "audioBy": "Computer voice (Microsoft)"
+      },
+      "lat": -41.2889,
+      "lon": 174.7772,
+      "population": 207300,
+      "year": 2026,
+      "location": "southern tip of the North Island, on Cook Strait",
+      "founded": "1840",
+      "about": "The capital has been Wellington since 1865, when Parliament moved here from Auckland because it sits in the middle of the country. British settlers of the New Zealand Company arrived in 1840 on land long used by Māori, whose name for the harbour is Te Whanganui-a-Tara. Parliament meets in the round 'Beehive' building. The compact city of steep hills and a deep harbour is windy, and is home to the national museum Te Papa, the Weta film studios and a busy café scene.",
+      "media": [
+        {
+          "commons": "File:Wellington Waterfront and Skylined.jpg",
+          "file": "NZL/wellington-waterfront-and-skylined-caaac6.webp",
+          "thumb": "NZL/wellington-waterfront-and-skylined-caaac6-thumb.webp",
+          "width": 960,
+          "height": 720,
+          "license": "Public domain",
+          "author": "Frozen-Coke-Rocks at English Wikipedia",
+          "source": "https://commons.wikimedia.org/wiki/File:Wellington_Waterfront_and_Skylined.jpg"
+        }
+      ]
+    }
+  ],
+  "largestCities": [
+    {
+      "name": "Auckland",
+      "native": {
+        "text": "Auckland",
+        "lang": "en",
+        "simpleEn": "AWK-luhnd",
+        "simpleRu": "О́К-лэнд",
+        "audio": "NZL/audio/auckland-2b2a99.m4a",
+        "audioBy": "Computer voice (Microsoft)"
+      },
+      "lat": -36.8509,
+      "lon": 174.7645,
+      "population": 1568800,
+      "year": 2026,
+      "location": "northern North Island, on a narrow isthmus between two harbours",
+      "founded": "1840",
+      "about": "Auckland is by far the biggest city in New Zealand, with about three in ten of the country's people. It was founded as the capital in 1840 and lost that role to Wellington in 1865. The Māori name is Tāmaki Makaurau. The city lies on a field of about 50 volcanic cones and between two harbours, which is why it is called the City of Sails. The Sky Tower, 328 m, is the tallest free-standing structure in the southern hemisphere. It is often described as the largest Polynesian city in the world.",
+      "media": [
+        {
+          "commons": "File:Auckland CBD.jpg",
+          "file": "NZL/auckland-cbd-ae364a.webp",
+          "thumb": "NZL/auckland-cbd-ae364a-thumb.webp",
+          "width": 960,
+          "height": 602,
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+          "author": "ChewyPineapple",
+          "source": "https://commons.wikimedia.org/wiki/File:Auckland_CBD.jpg"
+        }
+      ]
+    },
+    {
+      "name": "Christchurch",
+      "native": {
+        "text": "Christchurch",
+        "lang": "en",
+        "simpleEn": "KRYST-church",
+        "simpleRu": "КРА́ЙСТ-черч",
+        "audio": "NZL/audio/christchurch-ede067.m4a",
+        "audioBy": "Computer voice (Microsoft)"
+      },
+      "lat": -43.5321,
+      "lon": 172.6362,
+      "population": 410900,
+      "year": 2026,
+      "location": "east coast of the South Island, on the Canterbury Plains",
+      "founded": "1850",
+      "about": "The biggest city of the South Island was planned by the English Canterbury Association, whose first settlers landed in 1850, and its English character shows in the Gothic cathedral, punts on the Avon river and the botanic gardens. An earthquake on 22 February 2011 killed 185 people and wrecked the centre, which has been rebuilt since. On 15 March 2019 a gunman killed 51 people at two mosques; he was sentenced to life in prison without parole in 2020, the first such sentence in New Zealand. The Māori name is Ōtautahi.",
+      "media": [
+        {
+          "commons": "File:Avon River, Christchurch City, New Zealand 14.jpg",
+          "file": "NZL/avon-river-christchurch-city-new-zealand-14-a93242.webp",
+          "thumb": "NZL/avon-river-christchurch-city-new-zealand-14-a93242-thumb.webp",
+          "width": 960,
+          "height": 640,
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "author": "Michal Klajban",
+          "source": "https://commons.wikimedia.org/wiki/File:Avon_River,_Christchurch_City,_New_Zealand_14.jpg"
+        }
+      ]
+    },
+    {
+      "name": "Hamilton",
+      "native": {
+        "text": "Hamilton",
+        "lang": "en",
+        "simpleEn": "HAM-il-tuhn",
+        "simpleRu": "ХЭ́-мил-тон",
+        "audio": "NZL/audio/hamilton-65c8b4.m4a",
+        "audioBy": "Computer voice (Microsoft)"
+      },
+      "lat": -37.787,
+      "lon": 175.2793,
+      "population": 193000,
+      "year": 2026,
+      "location": "North Island, on the Waikato river south of Auckland",
+      "founded": "1864",
+      "about": "Hamilton began in 1864 as a military settlement on the Waikato river, at the end of the Waikato campaign of the New Zealand Wars, when the Crown seized large areas of land from the Waikato Māori. It is named after Captain John Fane Charles Hamilton, a British naval officer killed at the Battle of Gate Pa in 1864. The city sits in a rich dairy and horse-breeding area and has the University of Waikato and the Hamilton Gardens, which show gardens in the styles of different cultures. It is New Zealand's fourth-largest urban area.",
+      "media": [
+        {
+          "commons": "File:GardenPlaceHamilton.jpg",
+          "file": "NZL/gardenplacehamilton-f0a740.webp",
+          "thumb": "NZL/gardenplacehamilton-f0a740-thumb.webp",
+          "width": 960,
+          "height": 733,
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+          "author": "Nzwj",
+          "source": "https://commons.wikimedia.org/wiki/File:GardenPlaceHamilton.jpg"
+        }
+      ]
+    }
+  ],
+  "population": {
+    "value": 5357300,
+    "year": 2026,
+    "source": "Stats NZ, provisional estimated resident population, 30 June 2026"
+  },
+  "areaKm2": 268021,
+  "borders": [],
+  "seaNeighbours": [
+    "AUS"
+  ],
+  "timeline": [
+    {
+      "date": "c. 1250–1300",
+      "event": "Polynesian voyagers from the east settle the islands, the last large land mass to be settled; their descendants become the Māori"
+    },
+    {
+      "date": "6 Feb 1840",
+      "event": "The Treaty of Waitangi is signed by the Crown and Māori chiefs; its English and Māori texts differ, and the Waitangi Tribunal has ruled since 1975 on Crown breaches of it"
+    },
+    {
+      "date": "1845–1872",
+      "event": "The New Zealand Wars: Māori fight the Crown and settlers over land and authority; the Crown then confiscates millions of acres, which the Waitangi Tribunal later found to have been unjust"
+    },
+    {
+      "date": "1893",
+      "event": "New Zealand becomes the first self-governing country where women can vote in national elections"
+    },
+    {
+      "date": "25 Nov 1947",
+      "event": "Parliament adopts the Statute of Westminster, completing the country's legislative independence from Britain"
+    }
+  ],
+  "nationalDay": "6 February (Waitangi Day)",
+  "flag": {
+    "meaning": "A blue ensign with the Union Jack in the corner for the historic link with Britain, and the four red stars of the Southern Cross for the country's place in the South Pacific. In two referendums in 2015 and 2016 on a new design, 56.6 per cent of voters chose to keep it.",
+    "adopted": "1902"
+  },
+  "coatOfArms": {
+    "meaning": "The shield shows the four stars of the Southern Cross and symbols of the early economy: a golden fleece for sheep, a wheatsheaf for crops, crossed hammers for mining and a ship for trade. Supporters are a European woman holding the flag and a Māori warrior holding a taiaha (spear). Granted in 1911 and redesigned in 1956.",
+    "image": {
+      "commons": "File:Coat of arms of New Zealand.svg",
+      "author": "Government of New Zealand",
+      "file": "NZL/coat-of-arms-of-new-zealand-7f3fd6.webp",
+      "thumb": "NZL/coat-of-arms-of-new-zealand-7f3fd6-thumb.webp",
+      "width": 640,
+      "height": 617,
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Coat_of_arms_of_New_Zealand.svg"
+    }
+  },
+  "anthem": {
+    "native": {
+      "text": "E Ihowā Atua",
+      "lang": "mi",
+      "simpleEn": "eh ee-HOH-wah AH-too-ah",
+      "simpleRu": "э и-ХО́-ва А́-ту-а"
+    },
+    "en": "God Defend New Zealand",
+    "note": "Words by Thomas Bracken (1870s), music by John Joseph Woods (1876). Since 1977 it has had equal status with 'God Save the King', and is usually sung with the Māori verse first (translation by Thomas H. Smith, 1878).",
+    "audio": {
+      "type": "audio",
+      "commons": "File:New Zealand national anthem, performed by the United States Navy Band.wav",
+      "title": "Instrumental, United States Navy Band",
+      "author": "United States Navy Band",
+      "file": "NZL/new-zealand-national-anthem-performed-by-the-unite-a75d0c.m4a",
+      "license": "Public domain",
+      "source": "https://commons.wikimedia.org/wiki/File:New_Zealand_national_anthem,_performed_by_the_United_States_Navy_Band.wav"
+    }
+  },
+  "currency": {
+    "name": "New Zealand dollar",
+    "native": {
+      "text": "tāra",
+      "lang": "mi",
+      "simpleEn": "TAH-rah",
+      "simpleRu": "ТА́-ра"
+    },
+    "code": "NZD",
+    "symbol": "$",
+    "subunit": "1 dollar = 100 cents (hēneti)",
+    "notesFeature": "Polymer notes of 2015 and 2016 show Edmund Hillary ($5), Kate Sheppard ($10), Queen Elizabeth II ($20), Apirana Ngata ($50) and Ernest Rutherford ($100). The $1 coin shows a kiwi and the $2 a kōtuku (white heron).",
+    "media": []
+  },
+  "languages": [
+    "English",
+    "Māori",
+    "New Zealand Sign Language"
+  ],
+  "timeZones": [
+    "UTC+12 (summer UTC+13); Chatham Islands UTC+12:45 (summer UTC+13:45)"
+  ],
+  "callingCode": "+64",
+  "tld": ".nz",
+  "drivingSide": "left",
+  "exports": [
+    {
+      "item": "Dairy",
+      "icon": "🥛"
+    },
+    {
+      "item": "Meat",
+      "icon": "🥩"
+    },
+    {
+      "item": "Wood & forestry",
+      "icon": "🪵"
+    },
+    {
+      "item": "Fruit (kiwifruit)",
+      "icon": "🥝"
+    },
+    {
+      "item": "Wine",
+      "icon": "🍷"
+    }
+  ],
+  "economySummary": "A small, open economy built on farm exports: it is the world's largest exporter of whole milk powder, and sells meat, wool, timber, fruit and wine, mostly to China, Australia and the USA. Tourism and services are big employers.",
+  "religion": [
+    {
+      "name": "No religion",
+      "percent": 51.6
+    },
+    {
+      "name": "Christian",
+      "percent": 32.3
+    },
+    {
+      "name": "Hindu",
+      "percent": 2.9
+    },
+    {
+      "name": "Muslim",
+      "percent": 1.5
+    },
+    {
+      "name": "Other",
+      "percent": 4.8
+    }
+  ],
+  "religionYear": 2023,
+  "ethnicGroups": [
+    "European (mostly of British and Irish descent)",
+    "Māori",
+    "Asian"
+  ],
+  "nature": {
+    "highestPeak": {
+      "name": "Aoraki / Mount Cook",
+      "native": {
+        "text": "Aoraki",
+        "lang": "mi",
+        "simpleEn": "ow-RAH-kee",
+        "simpleRu": "ау-РА́-ки"
+      },
+      "fact": "3,724 m",
+      "note": "Southern Alps, wholly in New Zealand. The height is from a 2014 survey; the old figure of 3,764 m changed after the 1991 rock fall and erosion.",
+      "image": {
+        "commons": "File:Aoraki - Mt Cook, Aoraki - Mount Cook National Park, New Zealand.jpg",
+        "file": "NZL/aoraki-mt-cook-aoraki-mount-cook-national-park-new-e9ac15.webp",
+        "thumb": "NZL/aoraki-mt-cook-aoraki-mount-cook-national-park-new-e9ac15-thumb.webp",
+        "width": 960,
+        "height": 504,
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "author": "Michal Klajban",
+        "source": "https://commons.wikimedia.org/wiki/File:Aoraki_-_Mt_Cook,_Aoraki_-_Mount_Cook_National_Park,_New_Zealand.jpg"
+      }
+    },
+    "longestRiver": {
+      "name": "Waikato River",
+      "native": {
+        "text": "Waikato",
+        "lang": "mi",
+        "simpleEn": "wy-KAH-toh",
+        "simpleRu": "вай-КА́-то"
+      },
+      "fact": "425 km",
+      "note": "Rises on Mount Ruapehu, flows through Lake Taupō and Hamilton to the Tasman Sea; entirely in New Zealand. The longest in the South Island is the Clutha (Mata-Au), 338 km.",
+      "image": {
+        "commons": "File:Waikato River.jpg",
+        "file": "NZL/waikato-river-2b2ab3.webp",
+        "thumb": "NZL/waikato-river-2b2ab3-thumb.webp",
+        "width": 720,
+        "height": 960,
+        "license": "CC0",
+        "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "author": "Bjorktree",
+        "source": "https://commons.wikimedia.org/wiki/File:Waikato_River.jpg"
+      }
+    },
+    "largestLake": {
+      "name": "Lake Taupō",
+      "native": {
+        "text": "Taupō",
+        "lang": "mi",
+        "simpleEn": "TOW-poh",
+        "simpleRu": "ТА́У-по"
+      },
+      "fact": "616 km²",
+      "note": "Fills a caldera formed by a huge eruption about 25,500 years ago (the latest large eruption was about 1,800 years ago); the largest lake of New Zealand by area. The biggest reservoir, Lake Benmore, is much smaller.",
+      "image": {
+        "commons": "File:Lake taupo landsat.jpg",
+        "file": "NZL/lake-taupo-landsat-553333.webp",
+        "thumb": "NZL/lake-taupo-landsat-553333-thumb.webp",
+        "width": 960,
+        "height": 711,
+        "license": "Public domain",
+        "author": "NASA",
+        "source": "https://commons.wikimedia.org/wiki/File:Lake_taupo_landsat.jpg"
+      }
+    },
+    "climate": "Mild and rainy, with no extremes: a temperate maritime climate with warm summers and cool winters. The west of the South Island gets 6,000 mm of rain a year or more, and the east of the Southern Alps is dry. Weather changes quickly."
+  },
+  "people": {
+    "artists": [
+      {
+        "name": "Frances Hodgkins",
+        "native": {
+          "text": "Frances Hodgkins",
+          "lang": "en",
+          "simpleEn": "FRAN-sis HOJ-kinz",
+          "simpleRu": "ФРА́Н-сис ХО́ДЖ-кинз",
+          "audio": "NZL/audio/frances-hodgkins-daf807.m4a",
+          "audioBy": "Computer voice (Microsoft)"
+        },
+        "years": "1869–1947",
+        "knownFor": "Modernist painter, born in Dunedin, who made her career in Europe",
+        "about": "Born in Dunedin, Hodgkins left for Europe in 1901 and spent most of her life in Britain and France. She painted portraits, still lifes and landscapes in a free, colourful style that moved from late-Victorian realism towards modernism, and in the 1930s she joined the avant-garde Seven and Five Society in London. She is widely regarded as New Zealand's greatest painter of her generation. She died in England.",
+        "portrait": {
+          "commons": "File:Frances Hodgkins.jpg",
+          "file": "NZL/frances-hodgkins-3e8dbf.webp",
+          "thumb": "NZL/frances-hodgkins-3e8dbf-thumb.webp",
+          "width": 283,
+          "height": 331,
+          "license": "Public domain",
+          "author": "Unknown author",
+          "source": "https://commons.wikimedia.org/wiki/File:Frances_Hodgkins.jpg"
+        },
+        "works": [],
+        "media": [
+          {
+            "commons": "File:Frances Hodgkins - The Edwardians - 1969-13 - Auckland Art Gallery.jpg",
+            "title": "The Edwardians",
+            "year": 1918,
+            "file": "NZL/frances-hodgkins-the-edwardians-1969-13-auckland-a-acf4ca.webp",
+            "thumb": "NZL/frances-hodgkins-the-edwardians-1969-13-auckland-a-acf4ca-thumb.webp",
+            "width": 772,
+            "height": 768,
+            "license": "Public domain",
+            "author": "Frances Hodgkins",
+            "source": "https://commons.wikimedia.org/wiki/File:Frances_Hodgkins_-_The_Edwardians_-_1969-13_-_Auckland_Art_Gallery.jpg"
+          },
+          {
+            "commons": "File:Frances Hodgkins - Child in a pram - 1956-20-4 - Auckland Art Gallery.jpg",
+            "title": "Child in a Pram",
+            "year": 1925,
+            "file": "NZL/frances-hodgkins-child-in-a-pram-1956-20-4-aucklan-3eaf8a.webp",
+            "thumb": "NZL/frances-hodgkins-child-in-a-pram-1956-20-4-aucklan-3eaf8a-thumb.webp",
+            "width": 597,
+            "height": 800,
+            "license": "Public domain",
+            "author": "Frances Hodgkins",
+            "source": "https://commons.wikimedia.org/wiki/File:Frances_Hodgkins_-_Child_in_a_pram_-_1956-20-4_-_Auckland_Art_Gallery.jpg"
+          },
+          {
+            "commons": "File:Frances Hodgkins - Still life , anemones and hyacinths - 1956-20-5 - Auckland Art Gallery.jpg",
+            "title": "Still Life, Anemones and Hyacinths",
+            "year": 1925,
+            "file": "NZL/frances-hodgkins-still-life-anemones-and-hyacinths-76313c.webp",
+            "thumb": "NZL/frances-hodgkins-still-life-anemones-and-hyacinths-76313c-thumb.webp",
+            "width": 670,
+            "height": 800,
+            "license": "Public domain",
+            "author": "Frances Hodgkins",
+            "source": "https://commons.wikimedia.org/wiki/File:Frances_Hodgkins_-_Still_life_,_anemones_and_hyacinths_-_1956-20-5_-_Auckland_Art_Gallery.jpg"
+          },
+          {
+            "commons": "File:Frances Hodgkins - The Wheelwright's Shop - Sarjeant Gallery.jpg",
+            "title": "The Wheelwright's Shop",
+            "file": "NZL/frances-hodgkins-the-wheelwright-s-shop-sarjeant-g-af09d1.webp",
+            "thumb": "NZL/frances-hodgkins-the-wheelwright-s-shop-sarjeant-g-af09d1-thumb.webp",
+            "width": 822,
+            "height": 960,
+            "license": "Public domain",
+            "author": "Frances Hodgkins",
+            "source": "https://commons.wikimedia.org/wiki/File:Frances_Hodgkins_-_The_Wheelwright%27s_Shop_-_Sarjeant_Gallery.jpg"
+          },
+          {
+            "commons": "File:Frances Hodgkins - Belgian Mother and Child - Sarjeant Gallery.jpg",
+            "title": "Belgian Mother and Child",
+            "file": "NZL/frances-hodgkins-belgian-mother-and-child-sarjeant-17db47.webp",
+            "thumb": "NZL/frances-hodgkins-belgian-mother-and-child-sarjeant-17db47-thumb.webp",
+            "width": 642,
+            "height": 800,
+            "license": "Public domain",
+            "author": "Frances Hodgkins",
+            "source": "https://commons.wikimedia.org/wiki/File:Frances_Hodgkins_-_Belgian_Mother_and_Child_-_Sarjeant_Gallery.jpg"
+          }
+        ]
+      },
+      {
+        "name": "Gottfried Lindauer",
+        "native": {
+          "text": "Gottfried Lindauer",
+          "lang": "en",
+          "simpleEn": "GOT-freed LIN-dow-er",
+          "simpleRu": "ГО́Т-фрид ЛИ́Н-дауэр",
+          "audio": "NZL/audio/gottfried-lindauer-f92092.m4a",
+          "audioBy": "Computer voice (Microsoft)"
+        },
+        "years": "1839–1926",
+        "knownFor": "Czech-born painter of portraits of Māori leaders and of settlers",
+        "about": "Born in Plzeň in what is now Czechia, Lindauer came to New Zealand in 1874 and painted over 1,000 portraits of Māori people and Pākehā settlers. His patron Henry Partridge commissioned a large series of portraits of Māori chiefs, painted from life and from photographs. The portraits are valued today as a record of the faces of 19th-century Māori, and many hang in marae and in the Auckland Art Gallery. He died in Woodville.",
+        "portrait": {
+          "commons": "File:Gottfried Bohumir Lindauer self portrait.jpg",
+          "file": "NZL/gottfried-bohumir-lindauer-self-portrait-ab859e.webp",
+          "thumb": "NZL/gottfried-bohumir-lindauer-self-portrait-ab859e-thumb.webp",
+          "width": 260,
+          "height": 321,
+          "license": "Public domain",
+          "author": "Gottfried Lindauer",
+          "source": "https://commons.wikimedia.org/wiki/File:Gottfried_Bohumir_Lindauer_self_portrait.jpg"
+        },
+        "works": [],
+        "media": [
+          {
+            "commons": "File:Maori Girl Learning the Haka, by Gottfried Lindauer.jpg",
+            "title": "Māori Girl Learning the Haka",
+            "year": 1907,
+            "file": "NZL/maori-girl-learning-the-haka-by-gottfried-lindauer-36db06.webp",
+            "thumb": "NZL/maori-girl-learning-the-haka-by-gottfried-lindauer-36db06-thumb.webp",
+            "width": 960,
+            "height": 788,
+            "license": "Public domain",
+            "author": "Gottfried Lindauer",
+            "source": "https://commons.wikimedia.org/wiki/File:Maori_Girl_Learning_the_Haka,_by_Gottfried_Lindauer.jpg"
+          },
+          {
+            "commons": "File:Gottfried Lindauer - Portrait of Kate Sperrey - Sarjeant Gallery.jpg",
+            "title": "Portrait of Kate Sperrey",
+            "file": "NZL/gottfried-lindauer-portrait-of-kate-sperrey-sarjea-a13d10.webp",
+            "thumb": "NZL/gottfried-lindauer-portrait-of-kate-sperrey-sarjea-a13d10-thumb.webp",
+            "width": 824,
+            "height": 960,
+            "license": "Public domain",
+            "author": "Gottfried Lindauer",
+            "source": "https://commons.wikimedia.org/wiki/File:Gottfried_Lindauer_-_Portrait_of_Kate_Sperrey_-_Sarjeant_Gallery.jpg"
+          },
+          {
+            "commons": "File:Gottfried Lindauer - Mrs Sarah Rutherford - 1955-38-2 - Auckland Art Gallery.jpg",
+            "title": "Mrs Sarah Rutherford",
+            "year": 1876,
+            "file": "NZL/gottfried-lindauer-mrs-sarah-rutherford-1955-38-2--3c6ad6.webp",
+            "thumb": "NZL/gottfried-lindauer-mrs-sarah-rutherford-1955-38-2--3c6ad6-thumb.webp",
+            "width": 376,
+            "height": 480,
+            "license": "Public domain",
+            "author": "Gottfried Lindauer",
+            "source": "https://commons.wikimedia.org/wiki/File:Gottfried_Lindauer_-_Mrs_Sarah_Rutherford_-_1955-38-2_-_Auckland_Art_Gallery.jpg"
+          },
+          {
+            "commons": "File:Gottfried Lindauer - Portrait of Mrs Rosalia Schischka - 2018-37 - Auckland Art Gallery.jpg",
+            "title": "Portrait of Mrs Rosalia Schischka",
+            "year": 1876,
+            "file": "NZL/gottfried-lindauer-portrait-of-mrs-rosalia-schisch-88e712.webp",
+            "thumb": "NZL/gottfried-lindauer-portrait-of-mrs-rosalia-schisch-88e712-thumb.webp",
+            "width": 608,
+            "height": 768,
+            "license": "Public domain",
+            "author": "Gottfried Lindauer",
+            "source": "https://commons.wikimedia.org/wiki/File:Gottfried_Lindauer_-_Portrait_of_Mrs_Rosalia_Schischka_-_2018-37_-_Auckland_Art_Gallery.jpg"
+          }
+        ]
+      },
+      {
+        "name": "Charles Goldie",
+        "native": {
+          "text": "Charles Goldie",
+          "lang": "en",
+          "simpleEn": "CHARLZ GOHL-dee",
+          "simpleRu": "ЧА́РЛЗ ГО́ЛДИ",
+          "audio": "NZL/audio/charles-goldie-06975a.m4a",
+          "audioBy": "Computer voice (Microsoft)"
+        },
+        "years": "1870–1947",
+        "knownFor": "Painter of detailed portraits of elderly Māori with moko",
+        "about": "Born in Auckland and trained in Paris, Goldie specialised in highly detailed portraits of elderly Māori with traditional moko (facial tattoos), which he believed were of a dying people. His work sold well to Pākehā collectors, and the portraits remain among the best-known and most debated images in New Zealand art: critics point to the romantic 'dying race' idea behind them, and many descendants value them as likenesses of their ancestors.",
+        "portrait": {
+          "commons": "File:C.F. Goldie (cropped).jpg",
+          "file": "NZL/c-f-goldie-cropped-c50fbd.webp",
+          "thumb": "NZL/c-f-goldie-cropped-c50fbd-thumb.webp",
+          "width": 220,
+          "height": 275,
+          "license": "Public domain",
+          "author": "Gerald Jones (1880–1963)",
+          "source": "https://commons.wikimedia.org/wiki/File:C.F._Goldie_(cropped).jpg"
+        },
+        "works": [],
+        "media": [
+          {
+            "commons": "File:Arrival of the Maoris in New Zealand Auckland Art Gallery.jpg",
+            "title": "The Arrival of the Maoris in New Zealand (with Louis John Steele)",
+            "year": 1898,
+            "file": "NZL/arrival-of-the-maoris-in-new-zealand-auckland-art--1a3524.webp",
+            "thumb": "NZL/arrival-of-the-maoris-in-new-zealand-auckland-art--1a3524-thumb.webp",
+            "width": 800,
+            "height": 447,
+            "license": "Public domain",
+            "author": "Charles Goldie and Louis Steele",
+            "source": "https://commons.wikimedia.org/wiki/File:Arrival_of_the_Maoris_in_New_Zealand_Auckland_Art_Gallery.jpg"
+          },
+          {
+            "commons": "File:Charles Frederick Goldie - Maramena Wiari.jpg",
+            "title": "Maramena Wiari",
+            "year": 1912,
+            "file": "NZL/charles-frederick-goldie-maramena-wiari-658f6f.webp",
+            "thumb": "NZL/charles-frederick-goldie-maramena-wiari-658f6f-thumb.webp",
+            "width": 641,
+            "height": 960,
+            "license": "Public domain",
+            "author": "C. F. Goldie",
+            "source": "https://commons.wikimedia.org/wiki/File:Charles_Frederick_Goldie_-_Maramena_Wiari.jpg"
+          },
+          {
+            "commons": "File:Charles Frederick Goldie - Guide Sophia.jpg",
+            "title": "Guide Sophia",
+            "year": 1919,
+            "file": "NZL/charles-frederick-goldie-guide-sophia-a36c43.webp",
+            "thumb": "NZL/charles-frederick-goldie-guide-sophia-a36c43-thumb.webp",
+            "width": 681,
+            "height": 960,
+            "license": "Public domain",
+            "author": "C. F. Goldie",
+            "source": "https://commons.wikimedia.org/wiki/File:Charles_Frederick_Goldie_-_Guide_Sophia.jpg"
+          },
+          {
+            "commons": "File:Charles Frederick Goldie - Mita Taupopoki.jpg",
+            "title": "Mita Taupopoki",
+            "year": 1933,
+            "file": "NZL/charles-frederick-goldie-mita-taupopoki-746e8a.webp",
+            "thumb": "NZL/charles-frederick-goldie-mita-taupopoki-746e8a-thumb.webp",
+            "width": 639,
+            "height": 814,
+            "license": "Public domain",
+            "author": "C. F. Goldie",
+            "source": "https://commons.wikimedia.org/wiki/File:Charles_Frederick_Goldie_-_Mita_Taupopoki.jpg"
+          },
+          {
+            "commons": "File:Charles Frederick Goldie - Te Arani.jpg",
+            "title": "Te Arani",
+            "year": 1939,
+            "file": "NZL/charles-frederick-goldie-te-arani-8e18ea.webp",
+            "thumb": "NZL/charles-frederick-goldie-te-arani-8e18ea-thumb.webp",
+            "width": 837,
+            "height": 960,
+            "license": "Public domain",
+            "author": "C. F. Goldie",
+            "source": "https://commons.wikimedia.org/wiki/File:Charles_Frederick_Goldie_-_Te_Arani.jpg"
+          }
+        ]
+      }
+    ],
+    "writers": [
+      {
+        "name": "Katherine Mansfield",
+        "native": {
+          "text": "Katherine Mansfield",
+          "lang": "en",
+          "simpleEn": "KATH-er-in MANS-feeld",
+          "simpleRu": "КА́ТЕРИН МА́НСФИЛД",
+          "audio": "NZL/audio/katherine-mansfield-f9e5b6.m4a",
+          "audioBy": "Computer voice (Microsoft)"
+        },
+        "years": "1888–1923",
+        "knownFor": "Master of the modern short story",
+        "about": "Born Kathleen Beauchamp in Wellington, Mansfield settled in London in 1908, aged 19, and became a friend of Virginia Woolf and D. H. Lawrence. Her short stories, such as The Garden Party and Prelude, are built on small moments and sudden shifts of feeling, and helped shape the modern short story in English. She wrote about New Zealand family life from far away. She died of tuberculosis in France at 34.",
+        "portrait": {
+          "commons": "File:Mansfield 1917 cropped.jpg",
+          "file": "NZL/mansfield-1917-cropped-8a6d83.webp",
+          "thumb": "NZL/mansfield-1917-cropped-8a6d83-thumb.webp",
+          "width": 279,
+          "height": 400,
+          "license": "Public domain",
+          "author": "Ottoline Morrell (1873-1938)",
+          "source": "https://commons.wikimedia.org/wiki/File:Mansfield_1917_cropped.jpg"
+        },
+        "works": [
+          {
+            "title": "Prelude",
+            "year": 1918
+          },
+          {
+            "title": "Bliss and Other Stories",
+            "year": 1920
+          },
+          {
+            "title": "The Garden Party and Other Stories",
+            "year": 1922
+          }
+        ],
+        "media": []
+      },
+      {
+        "name": "Janet Frame",
+        "native": {
+          "text": "Janet Frame",
+          "lang": "en",
+          "simpleEn": "JAN-it FRAYM",
+          "simpleRu": "ДЖЕ́НЕТ ФРЭ́ЙМ",
+          "audio": "NZL/audio/janet-frame-6baa0a.m4a",
+          "audioBy": "Computer voice (Microsoft)"
+        },
+        "years": "1924–2004",
+        "knownFor": "Novelist and autobiographer, author of An Angel at My Table",
+        "about": "Born in Dunedin and raised in poverty in small towns, Frame spent about eight years in psychiatric hospitals after being wrongly diagnosed with schizophrenia. By her own account, a planned lobotomy was cancelled when her first book won a literary prize. Her novels, such as Owls Do Cry, use dense, poetic language to explore madness and loneliness. Her three-volume autobiography was filmed by Jane Campion as An Angel at My Table (1990).",
+        "portrait": null,
+        "works": [
+          {
+            "title": "Owls Do Cry",
+            "year": 1957
+          },
+          {
+            "title": "Faces in the Water",
+            "year": 1961
+          },
+          {
+            "title": "An Angel at My Table",
+            "year": 1984
+          }
+        ],
+        "media": []
+      },
+      {
+        "name": "Witi Ihimaera",
+        "native": {
+          "text": "Witi Ihimaera",
+          "lang": "mi",
+          "simpleEn": "WIT-ee ee-hee-MY-rah",
+          "simpleRu": "ВИ́ТИ и-хи-МА́Й-ра"
+        },
+        "years": "born 1944",
+        "knownFor": "First Māori novelist; author of The Whale Rider",
+        "about": "Born near Gisborne and of Te Whānau-a-Kai descent, Ihimaera published the first collection of short stories (Pounamu, Pounamu, 1972) and the first novel (Tangi, 1973) by a Māori writer. His book The Whale Rider (1987) tells of a girl who becomes leader of her people against tradition; the 2002 film version by Niki Caro was a worldwide success. His work, mixing Māori and English, has made Māori life central to New Zealand fiction.",
+        "portrait": {
+          "commons": "File:Witi Ihimaera.jpg",
+          "file": "NZL/witi-ihimaera-9482a3.webp",
+          "thumb": "NZL/witi-ihimaera-9482a3-thumb.webp",
+          "width": 267,
+          "height": 400,
+          "license": "CC BY 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+          "author": "NZatFrankfurt",
+          "source": "https://commons.wikimedia.org/wiki/File:Witi_Ihimaera.jpg"
+        },
+        "works": [
+          {
+            "title": "Pounamu, Pounamu",
+            "year": 1972
+          },
+          {
+            "title": "Tangi",
+            "year": 1973
+          },
+          {
+            "title": "The Whale Rider",
+            "year": 1987
+          }
+        ],
+        "media": []
+      }
+    ],
+    "composers": [
+      {
+        "name": "Douglas Lilburn",
+        "native": {
+          "text": "Douglas Lilburn",
+          "lang": "en",
+          "simpleEn": "DUG-las LIL-bern",
+          "simpleRu": "ДА́ГЛАС ЛИ́ЛБЕРН",
+          "audio": "NZL/audio/douglas-lilburn-3fa58c.m4a",
+          "audioBy": "Computer voice (Microsoft)"
+        },
+        "years": "1915–2001",
+        "knownFor": "Dean of New Zealand composers; three symphonies and the first electronic music in the country",
+        "about": "Born in Whanganui, Lilburn studied in London with Ralph Vaughan Williams and came home determined to write music rooted in the New Zealand landscape and poetry. He wrote three symphonies, songs to poems by New Zealand writers, and the Aotearoa Overture (1940). In 1966 he founded the electronic music studio at Victoria University of Wellington, the first in the country.",
+        "portrait": {
+          "commons": "File:Douglas Lilburn (26217792433).jpg",
+          "file": "NZL/douglas-lilburn-26217792433-603cf1.webp",
+          "thumb": "NZL/douglas-lilburn-26217792433-603cf1-thumb.webp",
+          "width": 400,
+          "height": 310,
+          "license": "CC BY-SA 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+          "author": "Archives New Zealand from New Zealand",
+          "source": "https://commons.wikimedia.org/wiki/File:Douglas_Lilburn_(26217792433).jpg"
+        },
+        "works": [
+          {
+            "title": "Aotearoa Overture",
+            "year": 1940
+          },
+          {
+            "title": "Symphony No. 1",
+            "year": 1949
+          },
+          {
+            "title": "Symphony No. 2",
+            "year": 1951
+          }
+        ],
+        "media": []
+      },
+      {
+        "name": "Gillian Whitehead",
+        "native": {
+          "text": "Gillian Whitehead",
+          "lang": "en",
+          "simpleEn": "JIL-ee-an WYT-hed",
+          "simpleRu": "ДЖИ́ЛИАН УА́ЙТХЕД",
+          "audio": "NZL/audio/gillian-whitehead-c4dcb6.m4a",
+          "audioBy": "Computer voice (Microsoft)"
+        },
+        "years": "born 1941",
+        "knownFor": "Composer of operas and orchestral music",
+        "about": "Born in Hamilton and of Ngāi Te Rangi descent, Dame Gillian Whitehead studied in Wellington, Sydney and England and taught composition in Sydney for 15 years. She has written operas including Tristan and Iseult (1976), Outrageous Fortune (1998) and Mate Ururoa (2021), as well as orchestral and choral works, often drawing on Māori and Pacific subjects. She became a Dame Companion of the New Zealand Order of Merit in 2009.",
+        "portrait": {
+          "commons": "File:Gillian Whitehead DCNZM (cropped).jpg",
+          "file": "NZL/gillian-whitehead-dcnzm-cropped-959c88.webp",
+          "thumb": "NZL/gillian-whitehead-dcnzm-cropped-959c88-thumb.webp",
+          "width": 266,
+          "height": 400,
+          "license": "CC BY 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+          "author": "New Zealand Government, Office of the Governor-General",
+          "source": "https://commons.wikimedia.org/wiki/File:Gillian_Whitehead_DCNZM_(cropped).jpg"
+        },
+        "works": [
+          {
+            "title": "Tristan and Iseult",
+            "year": 1976
+          },
+          {
+            "title": "Outrageous Fortune",
+            "year": 1998
+          },
+          {
+            "title": "Mate Ururoa",
+            "year": 2021
+          }
+        ],
+        "media": []
+      },
+      {
+        "name": "John Psathas",
+        "native": {
+          "text": "John Psathas",
+          "lang": "en",
+          "simpleEn": "JON SAH-thas",
+          "simpleRu": "ДЖОН СА́ТАС",
+          "audio": "NZL/audio/john-psathas-8eca3c.m4a",
+          "audioBy": "Computer voice (Microsoft)"
+        },
+        "years": "born 1966",
+        "knownFor": "Composer who blends classical, jazz and Greek music",
+        "about": "Born in Wellington to parents who had emigrated from Greece, Psathas writes music that mixes classical, jazz, electronic and Greek folk influences. His View from Olympus (2002) is a double concerto for percussion, piano and orchestra. He wrote the fanfares and other music for the opening and closing ceremonies of the Athens Olympic Games in 2004, heard by a worldwide television audience. He became an Officer of the New Zealand Order of Merit in 2005.",
+        "portrait": null,
+        "works": [
+          {
+            "title": "Matre's Dance",
+            "year": 1991
+          },
+          {
+            "title": "Omnifenix",
+            "year": 2000
+          },
+          {
+            "title": "View from Olympus",
+            "year": 2002
+          }
+        ],
+        "media": []
+      }
+    ],
+    "historical": [
+      {
+        "name": "Kate Sheppard",
+        "native": {
+          "text": "Kate Sheppard",
+          "lang": "en",
+          "simpleEn": "KAYT SHEP-erd",
+          "simpleRu": "КЕЙТ ШЕ́ПЕРД",
+          "audio": "NZL/audio/kate-sheppard-1e7057.m4a",
+          "audioBy": "Computer voice (Microsoft)"
+        },
+        "years": "1847–1934",
+        "knownFor": "Leader of the campaign that won women the vote in 1893",
+        "about": "Born in Liverpool, Sheppard moved to Christchurch in 1868 and became the best-known leader of the women's suffrage movement. She organised a petition of nearly 32,000 signatures, presented to Parliament in 1893. The Electoral Act was signed on 19 September 1893, making New Zealand the first self-governing country where women could vote in national elections. Women could not yet stand for Parliament, a right won in 1919. She appears on the ten-dollar note.",
+        "portrait": {
+          "commons": "File:Mrs. K. W. Sheppard (cropped).jpg",
+          "file": "NZL/mrs-k-w-sheppard-cropped-c7c765.webp",
+          "thumb": "NZL/mrs-k-w-sheppard-cropped-c7c765-thumb.webp",
+          "width": 286,
+          "height": 400,
+          "license": "Public domain",
+          "author": "H. H. Clifford",
+          "source": "https://commons.wikimedia.org/wiki/File:Mrs._K._W._Sheppard_(cropped).jpg"
+        },
+        "works": [],
+        "media": []
+      },
+      {
+        "name": "Hōne Heke",
+        "native": {
+          "text": "Hōne Heke",
+          "lang": "mi",
+          "simpleEn": "HOH-neh HEH-keh",
+          "simpleRu": "ХО́НЕ ХЕ́КЕ"
+        },
+        "years": "c. 1807–1850",
+        "knownFor": "Ngāpuhi chief who cut down the British flagstaff at Kororāreka",
+        "about": "A Ngāpuhi leader of the Bay of Islands, Heke was among the first chiefs to sign the Treaty of Waitangi in 1840. Disappointed by what he saw as broken promises, including the loss of trade and customs revenue after the capital moved from the Bay of Islands, he cut down the British flagstaff at Kororāreka (Russell) four times between 1844 and 1845. The fighting that followed, the Flagstaff War (1845–46), was the first major clash of the New Zealand Wars. He died of illness in 1850.",
+        "portrait": {
+          "commons": "File:HoneHeke1845.jpg",
+          "file": "NZL/honeheke1845-1e7be6.webp",
+          "thumb": "NZL/honeheke1845-1e7be6-thumb.webp",
+          "width": 222,
+          "height": 400,
+          "license": "Public domain",
+          "author": "Merrett, Joseph Jenner, 1816?-1854",
+          "source": "https://commons.wikimedia.org/wiki/File:HoneHeke1845.jpg"
+        },
+        "works": [],
+        "media": []
+      },
+      {
+        "name": "Edmund Hillary",
+        "native": {
+          "text": "Edmund Hillary",
+          "lang": "en",
+          "simpleEn": "ED-mund HIL-uh-ree",
+          "simpleRu": "Э́ДМУНД ХИ́ЛАРИ",
+          "audio": "NZL/audio/edmund-hillary-d5a856.m4a",
+          "audioBy": "Computer voice (Microsoft)"
+        },
+        "years": "1919–2008",
+        "knownFor": "With Tenzing Norgay, first confirmed climbers of Mount Everest",
+        "about": "A beekeeper from Auckland, Hillary became a mountaineer in the Southern Alps. On 29 May 1953, as part of John Hunt's British expedition, he and the Sherpa climber Tenzing Norgay reached the summit of Mount Everest. He later reached the South Pole overland (1958) and spent decades building schools and hospitals for Sherpa communities in Nepal through the Himalayan Trust. He appears on the five-dollar note.",
+        "portrait": {
+          "commons": "File:Edmund Hillary, c. 1953, autograph removed.jpg",
+          "file": "NZL/edmund-hillary-c-1953-autograph-removed-255e4e.webp",
+          "thumb": "NZL/edmund-hillary-c-1953-autograph-removed-255e4e-thumb.webp",
+          "width": 315,
+          "height": 400,
+          "license": "Public domain",
+          "author": "Photographer unidentified. Retouched by TimofKingsland.",
+          "source": "https://commons.wikimedia.org/wiki/File:Edmund_Hillary,_c._1953,_autograph_removed.jpg"
+        },
+        "works": [],
+        "media": []
+      }
+    ],
+    "directors": [
+      {
+        "name": "Peter Jackson",
+        "native": {
+          "text": "Peter Jackson",
+          "lang": "en",
+          "simpleEn": "PEE-ter JAK-sun",
+          "simpleRu": "ПИ́ТЕР ДЖЕ́КСОН",
+          "audio": "NZL/audio/peter-jackson-407042.m4a",
+          "audioBy": "Computer voice (Microsoft)"
+        },
+        "years": "born 1961",
+        "knownFor": "Directed The Lord of the Rings and The Hobbit trilogies",
+        "about": "Born in Pukerua Bay, Jackson started with cheap, gory comedies (Bad Taste, 1987) and the drama Heavenly Creatures (1994). He then made The Lord of the Rings, filmed in New Zealand in 1999 to 2000. The third film, The Return of the King (2003), won 11 Academy Awards including Best Picture and Best Director. He co-founded the Weta effects studios in Wellington, which turned the country into a film-making centre.",
+        "portrait": {
+          "commons": "File:Peter Jackson ONZ (cropped).jpg",
+          "file": "NZL/peter-jackson-onz-cropped-f11445.webp",
+          "thumb": "NZL/peter-jackson-onz-cropped-f11445-thumb.webp",
+          "width": 267,
+          "height": 400,
+          "license": "CC BY 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+          "author": "New Zealand Government, Office of the Governor-General",
+          "source": "https://commons.wikimedia.org/wiki/File:Peter_Jackson_ONZ_(cropped).jpg"
+        },
+        "works": [
+          {
+            "title": "Heavenly Creatures",
+            "year": 1994
+          },
+          {
+            "title": "The Fellowship of the Ring",
+            "year": 2001
+          },
+          {
+            "title": "The Return of the King",
+            "year": 2003
+          }
+        ],
+        "media": []
+      },
+      {
+        "name": "Jane Campion",
+        "native": {
+          "text": "Jane Campion",
+          "lang": "en",
+          "simpleEn": "JAYN KAM-pee-un",
+          "simpleRu": "ДЖЕЙН КА́МПИОН",
+          "audio": "NZL/audio/jane-campion-29cbaf.m4a",
+          "audioBy": "Computer voice (Microsoft)"
+        },
+        "years": "born 1954",
+        "knownFor": "First woman to win the Palme d'Or at Cannes",
+        "about": "Born in Wellington, Campion made short films before her first feature, Sweetie (1989). Her An Angel at My Table (1990) was based on Janet Frame's autobiography. The Piano (1993) won the Palme d'Or at Cannes, which she shared with Chen Kaige's Farewell My Concubine; she was the first woman to win the prize. She won the Oscar for Best Director in 2022 for The Power of the Dog (2021), the third woman to win that award.",
+        "portrait": {
+          "commons": "File:Jane Campion DNZM (cropped).jpg",
+          "file": "NZL/jane-campion-dnzm-cropped-db7f52.webp",
+          "thumb": "NZL/jane-campion-dnzm-cropped-db7f52-thumb.webp",
+          "width": 337,
+          "height": 400,
+          "license": "CC BY 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+          "author": "New Zealand Government, Office of the Governor-General",
+          "source": "https://commons.wikimedia.org/wiki/File:Jane_Campion_DNZM_(cropped).jpg"
+        },
+        "works": [
+          {
+            "title": "An Angel at My Table",
+            "year": 1990
+          },
+          {
+            "title": "The Piano",
+            "year": 1993
+          },
+          {
+            "title": "The Power of the Dog",
+            "year": 2021
+          }
+        ],
+        "media": []
+      },
+      {
+        "name": "Taika Waititi",
+        "native": {
+          "text": "Taika Waititi",
+          "lang": "en",
+          "simpleEn": "TY-kah wy-TEE-tee",
+          "simpleRu": "ТА́ЙКА ВАЙТИ́ТИ",
+          "audio": "NZL/audio/taika-waititi-e9f333.m4a",
+          "audioBy": "Computer voice (Microsoft)"
+        },
+        "years": "born 1975",
+        "knownFor": "Comic director of Hunt for the Wilderpeople, Jojo Rabbit and Thor: Ragnarok",
+        "about": "Born in Raukokore, of Te Whānau-ā-Apanui (Māori) and Russian-Jewish descent, Waititi made quirky comedies such as Boy (2010) and What We Do in the Shadows (2014, with Jemaine Clement), then Hunt for the Wilderpeople (2016). He directed the Marvel film Thor: Ragnarok (2017) and won the Academy Award for Best Adapted Screenplay for Jojo Rabbit (2019). His films often show Māori characters and dry humour.",
+        "portrait": {
+          "commons": "File:Taika Waititi photo by pouria afkhami (cropped).jpg",
+          "file": "NZL/taika-waititi-photo-by-pouria-afkhami-cropped-75aafb.webp",
+          "thumb": "NZL/taika-waititi-photo-by-pouria-afkhami-cropped-75aafb-thumb.webp",
+          "width": 329,
+          "height": 400,
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "author": "Pixoos",
+          "source": "https://commons.wikimedia.org/wiki/File:Taika_Waititi_photo_by_pouria_afkhami_(cropped).jpg"
+        },
+        "works": [
+          {
+            "title": "Boy",
+            "year": 2010
+          },
+          {
+            "title": "Hunt for the Wilderpeople",
+            "year": 2016
+          },
+          {
+            "title": "Jojo Rabbit",
+            "year": 2019
+          }
+        ],
+        "media": []
+      }
+    ]
+  },
+  "wonders": [
+    {
+      "rank": 1,
+      "name": "Milford Sound",
+      "native": {
+        "text": "Piopiotahi",
+        "lang": "mi",
+        "simpleEn": "pee-oh-pee-oh-TAH-hee",
+        "simpleRu": "пи-о-пи-о-ТА́-хи"
+      },
+      "type": "water",
+      "natural": true,
+      "lat": -44.6717,
+      "lon": 167.9256,
+      "location": "Fiordland, south-west South Island",
+      "about": "A fiord carved by glaciers, 15 km long, with sheer cliffs rising 1,200 m straight from the water and the pyramid of Mitre Peak. Rain, often more than 6,000 mm a year, feeds hundreds of waterfalls after storms. The Māori name Piopiotahi, 'single thrush', is linked to a legend of Māui. Despite the name, it is a fiord, not a sound. Most visitors come by the road from Te Anau or by air.",
+      "built": null,
+      "builtBy": null,
+      "keyFact": "Mitre Peak rises about 1,690 m straight above the water",
+      "unesco": {
+        "listed": true,
+        "year": 1990
+      },
+      "media": [
+        {
+          "commons": "File:00 1371 New Zealand - Milford Sound.jpg",
+          "file": "NZL/00-1371-new-zealand-milford-sound-954654.webp",
+          "thumb": "NZL/00-1371-new-zealand-milford-sound-954654-thumb.webp",
+          "width": 960,
+          "height": 640,
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "author": "W. Bulach",
+          "source": "https://commons.wikimedia.org/wiki/File:00_1371_New_Zealand_-_Milford_Sound.jpg"
+        }
+      ]
+    },
+    {
+      "rank": 2,
+      "name": "Aoraki / Mount Cook",
+      "native": {
+        "text": "Aoraki",
+        "lang": "mi",
+        "simpleEn": "ow-RAH-kee",
+        "simpleRu": "ау-РА́-ки"
+      },
+      "type": "mountain",
+      "natural": true,
+      "lat": -43.595,
+      "lon": 170.1419,
+      "location": "Southern Alps, central South Island",
+      "about": "At 3,724 m, the highest mountain in New Zealand, in a park of glaciers and more than 20 peaks over 3,000 m. In Ngāi Tahu tradition Aoraki was a young man whose canoe was wrecked, turning him and his brothers to stone. Edmund Hillary honed his climbing on these slopes before Everest. A rock fall in December 1991 took about 10 m off the summit.",
+      "built": null,
+      "builtBy": null,
+      "keyFact": "The Tasman Glacier, 27 km long, is the longest in New Zealand",
+      "unesco": {
+        "listed": true,
+        "year": 1990
+      },
+      "media": [
+        {
+          "commons": "File:00 1286 New Zealand Alps - Mount Cook (Māori \"Aoraki\").jpg",
+          "file": "NZL/00-1286-new-zealand-alps-mount-cook-maori-aoraki-ed9d55.webp",
+          "thumb": "NZL/00-1286-new-zealand-alps-mount-cook-maori-aoraki-ed9d55-thumb.webp",
+          "width": 960,
+          "height": 571,
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "author": "W. Bulach",
+          "source": "https://commons.wikimedia.org/wiki/File:00_1286_New_Zealand_Alps_-_Mount_Cook_(M%C4%81ori_%22Aoraki%22).jpg"
+        }
+      ]
+    },
+    {
+      "rank": 3,
+      "name": "Tongariro National Park",
+      "native": {
+        "text": "Tongariro",
+        "lang": "mi",
+        "simpleEn": "tong-ah-REE-roh",
+        "simpleRu": "тон-га-РИ́-ро"
+      },
+      "type": "mountain",
+      "natural": true,
+      "lat": -39.1333,
+      "lon": 175.65,
+      "location": "central North Island",
+      "about": "New Zealand's oldest national park, gifted in 1887 by the paramount chief Te Heuheu Tūkino IV so that the sacred volcanoes would be protected. Ruapehu, Ngāuruhoe and Tongariro are active volcanoes with emerald lakes and steaming craters; Ngāuruhoe played Mount Doom in The Lord of the Rings. The Tongariro Alpine Crossing is a one-day walk of about 19 km. The park has dual UNESCO listing for nature and for its sacred meaning to Māori.",
+      "built": null,
+      "builtBy": null,
+      "keyFact": "Listed for nature in 1990 and as a Māori cultural landscape in 1993",
+      "unesco": {
+        "listed": true,
+        "year": 1990
+      },
+      "media": [
+        {
+          "commons": "File:Tongariro alpine crossing Ngauruhoe behind volcanic mouth.JPG",
+          "file": "NZL/tongariro-alpine-crossing-ngauruhoe-behind-volcani-f5f65b.webp",
+          "thumb": "NZL/tongariro-alpine-crossing-ngauruhoe-behind-volcani-f5f65b-thumb.webp",
+          "width": 960,
+          "height": 720,
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+          "author": "Borvan53",
+          "source": "https://commons.wikimedia.org/wiki/File:Tongariro_alpine_crossing_Ngauruhoe_behind_volcanic_mouth.JPG"
+        }
+      ]
+    },
+    {
+      "rank": 4,
+      "name": "Rotorua geothermal area",
+      "native": {
+        "text": "Rotorua",
+        "lang": "mi",
+        "simpleEn": "roh-toh-ROO-ah",
+        "simpleRu": "ро-то-РУ́-а"
+      },
+      "type": "nature",
+      "natural": true,
+      "lat": -38.1637,
+      "lon": 176.2547,
+      "location": "Bay of Plenty, central North Island",
+      "about": "The Rotorua area sits on the Taupō Volcanic Zone and is full of geysers, boiling mud pools and coloured hot pools, such as Pōhutu geyser, which erupts up to 30 m, and Wai-O-Tapu. Te Arawa Māori have lived here for centuries and use the heat for cooking and bathing; the area is also a centre for Māori culture, with carved meeting houses and kapa haka performances. The sulphur smell is part of the experience.",
+      "built": null,
+      "builtBy": null,
+      "keyFact": "Pōhutu ('big splash') erupts up to 30 m",
+      "unesco": {
+        "listed": false,
+        "year": null
+      },
+      "media": [
+        {
+          "commons": "File:Pohutu geyser.jpg",
+          "file": "NZL/pohutu-geyser-aa8b48.webp",
+          "thumb": "NZL/pohutu-geyser-aa8b48-thumb.webp",
+          "width": 960,
+          "height": 720,
+          "license": "CC BY 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+          "author": "Marks6651",
+          "source": "https://commons.wikimedia.org/wiki/File:Pohutu_geyser.jpg"
+        }
+      ]
+    },
+    {
+      "rank": 5,
+      "name": "Bay of Islands and Waitangi",
+      "native": {
+        "text": "Te Pēwhairangi",
+        "lang": "mi",
+        "simpleEn": "teh PEH-fy-rah-ngee",
+        "simpleRu": "те ПЭ́-фай-ра-нги"
+      },
+      "type": "monument",
+      "natural": false,
+      "lat": -35.2659,
+      "lon": 174.0818,
+      "location": "Northland, northern tip of the North Island",
+      "about": "A sheltered bay of 144 islands, and the cradle of European settlement and of the nation's founding document. At the Waitangi Treaty Grounds, on 6 February 1840, Māori chiefs and the Crown's representative William Hobson signed the Treaty of Waitangi. The English and Māori texts differ: in English, the chiefs gave up sovereignty; in the Māori text, they gave up 'kāwanatanga' (governance) and kept 'tino rangatiratanga' (full chieftainship) over their lands. The Waitangi Tribunal has found, since 1975, that many Crown acts broke the Treaty.",
+      "built": "1840",
+      "builtBy": "Māori chiefs and the Crown",
+      "keyFact": null,
+      "unesco": {
+        "listed": false,
+        "year": null
+      },
+      "media": [
+        {
+          "commons": "File:Bay of Islands.jpg",
+          "file": "NZL/bay-of-islands-8a19c2.webp",
+          "thumb": "NZL/bay-of-islands-8a19c2-thumb.webp",
+          "width": 960,
+          "height": 720,
+          "license": "CC BY-SA 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+          "author": "Fuadounet",
+          "source": "https://commons.wikimedia.org/wiki/File:Bay_of_Islands.jpg"
+        },
+        {
+          "commons": "File:00 1563 Waitangi Treaty Grounds, National Reserve (NZ).jpg",
+          "file": "NZL/00-1563-waitangi-treaty-grounds-national-reserve-n-f348d0.webp",
+          "thumb": "NZL/00-1563-waitangi-treaty-grounds-national-reserve-n-f348d0-thumb.webp",
+          "width": 960,
+          "height": 640,
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "author": "W. Bulach",
+          "source": "https://commons.wikimedia.org/wiki/File:00_1563_Waitangi_Treaty_Grounds,_National_Reserve_(NZ).jpg"
+        }
+      ]
+    },
+    {
+      "rank": 6,
+      "name": "Waitomo Caves",
+      "native": {
+        "text": "Waitomo",
+        "lang": "mi",
+        "simpleEn": "WY-toh-moh",
+        "simpleRu": "ВА́Й-то-мо"
+      },
+      "type": "nature",
+      "natural": true,
+      "lat": -38.2607,
+      "lon": 175.1094,
+      "location": "Waikato, western North Island",
+      "about": "A network of limestone caves where thousands of glowworms (Arachnocampa luminosa, found only in New Zealand) light the ceiling like a night sky; visitors drift through on a boat. The name comes from wai (water) and tomo (hole). The caves were first explored by the chief Tāne Tinorau and the English surveyor Fred Mace in 1887, and the Ruakuri and Aranui caves nearby can also be visited.",
+      "built": null,
+      "builtBy": null,
+      "keyFact": "Glowworm species found only in New Zealand",
+      "unesco": {
+        "listed": false,
+        "year": null
+      },
+      "media": [
+        {
+          "commons": "File:Waitomo Caves - panoramio.jpg",
+          "file": "NZL/waitomo-caves-panoramio-ba61a3.webp",
+          "thumb": "NZL/waitomo-caves-panoramio-ba61a3-thumb.webp",
+          "width": 960,
+          "height": 720,
+          "license": "CC BY 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+          "author": "Николай Максимович",
+          "source": "https://commons.wikimedia.org/wiki/File:Waitomo_Caves_-_panoramio.jpg"
+        }
+      ]
+    },
+    {
+      "rank": 7,
+      "name": "Franz Josef Glacier",
+      "native": {
+        "text": "Kā Roimata o Hine Hukatere",
+        "lang": "mi",
+        "simpleEn": "kah ROY-mah-tah oh HEE-neh hoo-kah-TEH-reh",
+        "simpleRu": "ка РО́Й-ма-та о ХИ́-не ху-ка-ТЕ́-ре"
+      },
+      "type": "nature",
+      "natural": true,
+      "lat": -43.475,
+      "lon": 170.2,
+      "location": "West Coast, South Island",
+      "about": "A glacier about 11 km long that flows down from the Southern Alps almost into the rainforest, ending a few hundred metres above sea level. The German explorer Julius von Haast named it in 1865 after Emperor Franz Joseph I of Austria. Its Māori name means 'the tears of Hine Hukatere', a mountain-climbing woman whose lover died in an avalanche. Like most glaciers in New Zealand it has retreated strongly since the 2010s.",
+      "built": null,
+      "builtBy": null,
+      "keyFact": "Ends only a few hundred metres above sea level, close to temperate rainforest",
+      "unesco": {
+        "listed": true,
+        "year": 1990
+      },
+      "media": [
+        {
+          "commons": "File:Franz Josef Glacier.jpg",
+          "file": "NZL/franz-josef-glacier-c4d0da.webp",
+          "thumb": "NZL/franz-josef-glacier-c4d0da-thumb.webp",
+          "width": 960,
+          "height": 639,
+          "license": "Public domain",
+          "author": "User: (WT-shared) ED01 at wts wikivoyage",
+          "source": "https://commons.wikimedia.org/wiki/File:Franz_Josef_Glacier.jpg"
+        }
+      ]
+    },
+    {
+      "rank": 8,
+      "name": "Abel Tasman National Park",
+      "native": {
+        "text": "Abel Tasman",
+        "lang": "en",
+        "simpleEn": "AY-bul TAZ-muhn",
+        "simpleRu": "Э́Й-бел ТА́З-ман",
+        "audio": "NZL/audio/abel-tasman-410700.m4a",
+        "audioBy": "Computer voice (Microsoft)"
+      },
+      "type": "nature",
+      "natural": true,
+      "lat": -40.9,
+      "lon": 172.9715,
+      "location": "top of the South Island",
+      "about": "The country's smallest national park (about 225 km²), with golden beaches, granite cliffs and clear green bays on the Tasman Bay coast. The 60 km Abel Tasman Coast Track can be walked in three to five days, or paddled in sea kayaks. It is named after the Dutch navigator Abel Tasman, who anchored nearby in December 1642 and became the first European to sight New Zealand. Four of his crew were killed in a clash with local Māori, and he left without landing.",
+      "built": null,
+      "builtBy": null,
+      "keyFact": "The smallest of New Zealand's national parks",
+      "unesco": {
+        "listed": false,
+        "year": null
+      },
+      "media": [
+        {
+          "commons": "File:View south over Anatakapau Bay and Mutton Cove.jpg",
+          "file": "NZL/view-south-over-anatakapau-bay-and-mutton-cove-a35e15.webp",
+          "thumb": "NZL/view-south-over-anatakapau-bay-and-mutton-cove-a35e15-thumb.webp",
+          "width": 960,
+          "height": 565,
+          "license": "Public domain",
+          "author": "Pseudopanax at English Wikipedia",
+          "source": "https://commons.wikimedia.org/wiki/File:View_south_over_Anatakapau_Bay_and_Mutton_Cove.jpg"
+        }
+      ]
+    }
+  ],
+  "dishes": [
+    {
+      "name": "Hāngī",
+      "native": {
+        "text": "hāngī",
+        "lang": "mi",
+        "simpleEn": "HAH-ngee",
+        "simpleRu": "ХА́-нги"
+      },
+      "about": "Meat and vegetables slow-cooked for hours in a pit oven of hot stones covered with earth, the traditional Māori feast for gatherings.",
+      "image": {
+        "commons": "File:Cooked hāngi at Hākari Fusion.jpg",
+        "file": "NZL/cooked-hangi-at-hakari-fusion-ffcd19.webp",
+        "thumb": "NZL/cooked-hangi-at-hakari-fusion-ffcd19-thumb.webp",
+        "width": 960,
+        "height": 640,
+        "license": "CC0",
+        "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "author": "Office of the Governor-General of New Zealand",
+        "source": "https://commons.wikimedia.org/wiki/File:Cooked_h%C4%81ngi_at_H%C4%81kari_Fusion.jpg"
+      }
+    },
+    {
+      "name": "Pavlova",
+      "native": {
+        "text": "Pavlova",
+        "lang": "en",
+        "simpleEn": "pav-LOH-vuh",
+        "simpleRu": "ПАВЛО́ВА",
+        "audio": "NZL/audio/pavlova-487d65.m4a",
+        "audioBy": "Computer voice (Microsoft)"
+      },
+      "about": "A crisp meringue shell with a soft marshmallow centre, topped with whipped cream and fruit such as kiwifruit and strawberries. Named after the ballerina Anna Pavlova, who toured the country in 1926; New Zealand and Australia both claim to have invented it.",
+      "image": {
+        "commons": "File:Pavlova dessert.JPG",
+        "file": "NZL/pavlova-dessert-93b5a2.webp",
+        "thumb": "NZL/pavlova-dessert-93b5a2-thumb.webp",
+        "width": 960,
+        "height": 715,
+        "license": "Public domain",
+        "author": "Hazel Fowler",
+        "source": "https://commons.wikimedia.org/wiki/File:Pavlova_dessert.JPG"
+      }
+    },
+    {
+      "name": "Meat pie",
+      "native": {
+        "text": "Meat pie",
+        "lang": "en",
+        "simpleEn": "MEET PY",
+        "simpleRu": "МИ́Т ПА́Й",
+        "audio": "NZL/audio/meat-pie-03a1ec.m4a",
+        "audioBy": "Computer voice (Microsoft)"
+      },
+      "about": "A hand-sized pastry pie filled with minced or diced meat and gravy, often with cheese; the classic snack of dairies, bakeries and rugby grounds.",
+      "image": {
+        "commons": "File:Steak and cheese pie - Napier, New Zealand.jpg",
+        "file": "NZL/steak-and-cheese-pie-napier-new-zealand-fd5be8.webp",
+        "thumb": "NZL/steak-and-cheese-pie-napier-new-zealand-fd5be8-thumb.webp",
+        "width": 960,
+        "height": 960,
+        "license": "CC0",
+        "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "author": "Daderot",
+        "source": "https://commons.wikimedia.org/wiki/File:Steak_and_cheese_pie_-_Napier,_New_Zealand.jpg"
+      }
+    }
+  ],
+  "extras": {
+    "sport": "Rugby union; the All Blacks, who do the haka before matches, have won the Rugby World Cup three times (1987, 2011, 2015)",
+    "contribution": "Women's suffrage in 1893; Ernest Rutherford, born near Nelson, first split the atom (in Manchester, 1917); the commercial bungy jump (A. J. Hackett, Queenstown, 1988)"
+  },
+  "recent": {
+    "asOf": "December 2026",
+    "items": [
+      "General election, 7 November 2026 (final result 27 November): National 40 seats, Labour 36, Greens 17, ACT 13, NZ First 12, Opportunity 7, Te Pāti Māori 5. National, ACT and NZ First together have 65 of 130 seats, one short of a majority.",
+      "As of 18–19 December no new government had been agreed: Prime Minister Christopher Luxon's caretaker government was negotiating separate deals with ACT, NZ First and the Opportunity Party (RNZ, Farmers Weekly).",
+      "Governor-General Dame Cindy Kiro's term was extended from 21 October 2026 to 31 March 2027 (announced September 2025), so that a successor is not chosen during the election.",
+      "The All Whites played at the 2026 FIFA World Cup: 2–2 with Iran, 1–3 against Egypt, 1–5 against Belgium, and went out in the group stage (1News).",
+      "The All Blacks beat England 26–8 on 28 November 2026 to take third place in the first Nations Championship, after losing 12–37 to England earlier in the month.",
+      "Treaty Principles Bill: ACT's bill to define the Treaty's principles in law passed its first reading in November 2024 and was voted down 112–11 at its second reading on 10 April 2025; only ACT voted for it."
+    ]
+  },
+  "sources": [
+    "Stats NZ: provisional estimated resident population 30 June 2026 (5,357,300), via Waatea News and the Stats NZ release list",
+    "Stats NZ urban area estimates June 2026 (via Wikipedia's list of New Zealand urban areas) and June 2025 (via citypopulation.de)",
+    "Stats NZ 2023 Census: religion and ethnicity (via Wikipedia, Religion in New Zealand)",
+    "Konrad Adenauer Foundation, New Zealand election 2026; RNZ; Farmers Weekly; 1News (election and coalition talks, December 2026)",
+    "RNZ and Te Ao News on the Governor-General's extended term (September 2025)",
+    "RNZ and Wikipedia, Treaty Principles Bill (vote of 10 April 2025)",
+    "LINZ and MFAT on New Zealand's maritime boundaries; Australia–New Zealand Maritime Treaty (2004)",
+    "Wikidata and Wikipedia (coordinates, dates, picture choices)"
+  ]
+}

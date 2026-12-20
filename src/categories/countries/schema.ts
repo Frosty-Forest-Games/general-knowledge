@@ -156,6 +156,8 @@ export const Country = z.object({
     ru: z.string(),
     native: z.array(Pronunciation).min(1),
   }),
+  /** The language most words on the page are in, when it isn't the first own-language name's (New Zealand: English, though Aotearoa comes first). */
+  speechLang: z.string().optional(),
   region: z.enum(REGIONS),
   continent: z.enum(CONTINENTS),
   hook: z.string(),
@@ -246,6 +248,7 @@ export const IndexEntry = z.object({
   native: z.string(),
   /** Every own-language name, main one first (scripts/native-names.json, or the full file's names.native). */
   natives: z.array(z.object({ text: z.string(), lang: z.string(), latin: z.string().optional() })).min(1),
+  speechLang: z.string().optional(), // copied from the country file (see Country.speechLang)
   region: z.enum(REGIONS),
   lat: z.number(), // a central point, for markers on maps
   lon: z.number(),

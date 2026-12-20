@@ -103,7 +103,7 @@ for (const [iso, c] of countries) {
   for (const { where, n } of natives) {
     if (n.simpleEn === n.simpleEn.toLowerCase()) err(iso, `${where}: "${n.simpleEn}" has no CAPS stressed syllable`)
     if (!n.simpleRu.includes('\u0301')) err(iso, `${where}: "${n.simpleRu}" has no stress mark (́)`)
-    checkSound(iso, n, where, c.names.native[0].lang)
+    checkSound(iso, n, where, c.speechLang ?? c.names.native[0].lang)
   }
   for (const n of c.names.native) checkSound(iso, { text: n.script, say: n.say, audio: n.audioFile ?? undefined }, `names.native ${n.lang}`, n.lang)
   for (const n of c.names.native) {
