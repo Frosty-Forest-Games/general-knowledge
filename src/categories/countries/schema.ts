@@ -227,7 +227,8 @@ export const Country = z.object({
   /** Recent news (owner's rule): sport results, single events, anything from the last year or so,
    *  in one dated block, kept apart from lasting facts (which stay in the main text). */
   recent: z.object({ asOf: z.string(), items: z.array(z.string()).min(1).max(6) }).optional(),
-  /** Map override so overseas territories don't wreck the zoom: [[west, south], [east, north]]. */
+  /** Map override so overseas territories don't wreck the zoom: [[west, south], [east, north]].
+   *  West bigger than east means the box crosses the 180° line (Fiji: [[176, -21], [-178, -12]]). */
   mapBounds: z.tuple([z.tuple([z.number(), z.number()]), z.tuple([z.number(), z.number()])]).optional(),
   /** Where facts came from, for the accuracy check. */
   sources: z.array(z.string()),

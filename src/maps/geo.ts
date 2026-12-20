@@ -9,7 +9,10 @@ import { countryIndex } from '../categories/countries/data'
 
 export type Resolution = '110m' | '50m'
 export type Shape = Feature<Polygon | MultiPolygon, { name: string }>
-export type Bounds = [[number, number], [number, number]] // [[west, south], [east, north]]
+export type Bounds = [[number, number], [number, number]] // [[west, south], [east, north]]; west > east crosses the 180° line (Fiji)
+
+/** Is a longitude inside west…east? When west > east the range crosses the 180° line. */
+export const lonInside = (lon: number, w: number, e: number) => (w <= e ? lon >= w && lon <= e : lon >= w || lon <= e)
 
 export interface Atlas {
   all: Shape[] // every shape on the map, including ones that aren't countries in our list
@@ -210,7 +213,7 @@ export function mainPart(shape: Shape, override?: Bounds, places: [number, numbe
     const [[w, s], [e, n]] = override
     keep = polys.filter((p) => {
       const [lon, lat] = geoCentroid(p)
-      return lon >= w && lon <= e && lat >= s && lat <= n
+      return lonInside(lon, w, e) && lat >= s && lat <= n
     })
   } else {
     const largest = polys.reduce((a, b) => (geoArea(b) > geoArea(a) ? b : a))
@@ -224,7 +227,8 @@ export function mainPart(shape: Shape, override?: Bounds, places: [number, numbe
   }
   if (!override)
     for (const point of places) {
-      const home = polys.find((p) => geoContains(p, point)) ?? polys.reduce((a, b) => (geoDistance(geoCentroid(b), point) < geoDistance(geoCentroid(a), point) ? b : a))
+      const home =
+        polys.find((p) => geoContains(p, point)) ?? polys.reduce((a, b) => (geoDistance(geoCentroid(b), point) < geoDistance(geoCentroid(a), point) ? b : a))
       if (!keep.includes(home)) keep.push(home)
     }
   if (!keep.length) return shape
@@ -246,21 +250,15 @@ export function loadSmallShapes(): Promise<Map<string, Shape>> {
  * the wrong way round, it would mean "the whole Earth except this island": flip it back.
  */
 function rewind(f: Shape): Shape {
-  const fix = (rings: Polygon['coordinates']) =>
-    geoArea({ type: 'Polygon', coordinates: rings }) > 2 * Math.PI ? rings.map((r) => [...r].reverse()) : rings
+  const fix = (rings: Polygon['coordinates']) => (geoArea({ type: 'Polygon', coordinates: rings }) > 2 * Math.PI ? rings.map((r) => [...r].reverse()) : rings)
   const g = f.geometry
-  const geometry =
-    g.type === 'Polygon'
-      ? { ...g, coordinates: fix(g.coordinates) }
-      : { ...g, coordinates: g.coordinates.map(fix) }
+  const geometry = g.type === 'Polygon' ? { ...g, coordinates: fix(g.coordinates) } : { ...g, coordinates: g.coordinates.map(fix) }
   return { ...f, geometry } as Shape
 }
 
 /** Split a shape into its separate polygons (islands). */
 export function polygonsOf(shape: Shape): Polygon[] {
-  return shape.geometry.type === 'Polygon'
-    ? [shape.geometry]
-    : shape.geometry.coordinates.map((coordinates) => ({ type: 'Polygon', coordinates }))
+  return shape.geometry.type === 'Polygon' ? [shape.geometry] : shape.geometry.coordinates.map((coordinates) => ({ type: 'Polygon', coordinates }))
 }
 
 /** The best outline we have for one country: detailed for small countries, else 50m. */

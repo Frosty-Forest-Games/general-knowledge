@@ -2,7 +2,7 @@
 // can be seen. Three views: the whole world, "Zoom in" (the country in its part of the
 // world) and "Neighbours" (close up, land neighbours tinted). Switching zooms smoothly.
 import { useEffect, useMemo, useState } from 'react'
-import { geoPath } from 'd3-geo'
+import { geoArea, geoPath } from 'd3-geo'
 import {
   centreOf,
   getWorldProjection,
@@ -71,15 +71,23 @@ export function WorldMap({ iso3, neighbours = [], mapBounds, zoom = 'world', cho
     let box: [[number, number], [number, number]]
     // Bounds from the separate islands, skipping any that wrap round the date line
     // (Fiji, Tuvalu) and would otherwise stretch across the whole map.
-    const parts = main
+    let parts = main
       ? polygonsOf(main)
-          .map((p) => path.bounds(p))
-          .filter(([[a], [b]]) => b - a < WORLD_W / 2)
+          .map((p) => ({ box: path.bounds(p), area: geoArea(p) }))
+          .filter(({ box: [[a], [b]] }) => b - a < WORLD_W / 2)
       : []
+    // A country across the 180° line (Fiji, Kiribati) has islands at both edges of the map:
+    // frame the side that holds its largest island (the others still show coloured at the far edge).
+    if (parts.length && Math.max(...parts.map((p) => p.box[1][0])) - Math.min(...parts.map((p) => p.box[0][0])) > WORLD_W / 2) {
+      const largest = parts.reduce((a, b) => (b.area > a.area ? b : a))
+      const west = largest.box[0][0] < WORLD_W / 2
+      parts = parts.filter((p) => p.box[0][0] < WORLD_W / 2 === west)
+    }
     if (parts.length) {
+      const boxes = parts.map((p) => p.box)
       box = [
-        [Math.min(...parts.map((b) => b[0][0])), Math.min(...parts.map((b) => b[0][1]))],
-        [Math.max(...parts.map((b) => b[1][0])), Math.max(...parts.map((b) => b[1][1]))],
+        [Math.min(...boxes.map((b) => b[0][0])), Math.min(...boxes.map((b) => b[0][1]))],
+        [Math.max(...boxes.map((b) => b[1][0])), Math.max(...boxes.map((b) => b[1][1]))],
       ]
     } else {
       const [x, y] = projection(fallback ?? [0, 0]) ?? [0, 0]
@@ -93,7 +101,7 @@ export function WorldMap({ iso3, neighbours = [], mapBounds, zoom = 'world', cho
     const cy = (y0 + y1) / 2
     // Tiny = even its largest island is too small to see (Tuvalu's atolls are spread
     // over 600 km, but each one is a speck).
-    const largestPart = Math.max(0, ...parts.map(([[a, b], [c, d]]) => Math.max(c - a, d - b)))
+    const largestPart = Math.max(0, ...parts.map(({ box: [[a, b], [c, d]] }) => Math.max(c - a, d - b)))
     const tiny = !main || largestPart < TINY_PX
     const spread = Math.hypot(x1 - x0, y1 - y0) / 2
 

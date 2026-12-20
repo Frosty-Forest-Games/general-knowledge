@@ -3524,6 +3524,41 @@
   }
  },
  {
+  "iso3": "FSM",
+  "iso2": "FM",
+  "numericCode": "583",
+  "en": "Federated States of Micronesia",
+  "ru": "Федеративные Штаты Микронезии",
+  "native": "Micronesia",
+  "natives": [
+   {
+    "text": "Micronesia",
+    "lang": "en"
+   }
+  ],
+  "region": "Oceania",
+  "lat": 6.91666666,
+  "lon": 158.25,
+  "capitals": [
+   {
+    "en": "Palikir",
+    "ru": "Паликир",
+    "lat": 6.9178,
+    "lon": 158.185
+   }
+  ],
+  "status": "un",
+  "hasData": true,
+  "quiz": {
+   "coat": 1,
+   "cities": 4,
+   "portraits": 2,
+   "paintings": 0,
+   "wonders": 5,
+   "pins": 5
+  }
+ },
+ {
   "iso3": "FJI",
   "iso2": "FJ",
   "numericCode": "242",
@@ -3536,6 +3571,7 @@
     "lang": "fj"
    }
   ],
+  "speechLang": "en",
   "region": "Oceania",
   "lat": -18,
   "lon": 175,
@@ -3548,7 +3584,15 @@
    }
   ],
   "status": "un",
-  "hasData": false
+  "hasData": true,
+  "quiz": {
+   "coat": 1,
+   "cities": 4,
+   "portraits": 3,
+   "paintings": 0,
+   "wonders": 8,
+   "pins": 8
+  }
  },
  {
   "iso3": "KIR",
@@ -3575,7 +3619,15 @@
    }
   ],
   "status": "un",
-  "hasData": false
+  "hasData": true,
+  "quiz": {
+   "coat": 1,
+   "cities": 1,
+   "portraits": 2,
+   "paintings": 0,
+   "wonders": 5,
+   "pins": 5
+  }
  },
  {
   "iso3": "MHL",
@@ -3602,34 +3654,15 @@
    }
   ],
   "status": "un",
-  "hasData": false
- },
- {
-  "iso3": "FSM",
-  "iso2": "FM",
-  "numericCode": "583",
-  "en": "Micronesia",
-  "ru": "Федеративные Штаты Микронезии",
-  "native": "Micronesia",
-  "natives": [
-   {
-    "text": "Micronesia",
-    "lang": "en"
-   }
-  ],
-  "region": "Oceania",
-  "lat": 6.91666666,
-  "lon": 158.25,
-  "capitals": [
-   {
-    "en": "Palikir",
-    "ru": "Паликир",
-    "lat": 6.9178,
-    "lon": 158.185
-   }
-  ],
-  "status": "un",
-  "hasData": false
+  "hasData": true,
+  "quiz": {
+   "coat": 1,
+   "cities": 2,
+   "portraits": 3,
+   "paintings": 0,
+   "wonders": 5,
+   "pins": 5
+  }
  },
  {
   "iso3": "NRU",
@@ -3649,14 +3682,22 @@
   "lon": 166.91666666,
   "capitals": [
    {
-    "en": "Yaren District",
+    "en": "Yaren (de facto; there is no official capital)",
     "ru": "Ярен",
     "lat": -0.5477,
     "lon": 166.9209
    }
   ],
   "status": "un",
-  "hasData": false
+  "hasData": true,
+  "quiz": {
+   "coat": 1,
+   "cities": 1,
+   "portraits": 2,
+   "paintings": 0,
+   "wonders": 5,
+   "pins": 5
+  }
  },
  {
   "iso3": "NZL",
@@ -3719,7 +3760,15 @@
    }
   ],
   "status": "un",
-  "hasData": false
+  "hasData": true,
+  "quiz": {
+   "coat": 1,
+   "cities": 3,
+   "portraits": 3,
+   "paintings": 0,
+   "wonders": 7,
+   "pins": 7
+  }
  },
  {
   "iso3": "PNG",
@@ -3734,6 +3783,7 @@
     "lang": "tpi"
    }
   ],
+  "speechLang": "en",
   "region": "Oceania",
   "lat": -6,
   "lon": 147,
@@ -3746,7 +3796,15 @@
    }
   ],
   "status": "un",
-  "hasData": false
+  "hasData": true,
+  "quiz": {
+   "coat": 1,
+   "cities": 4,
+   "portraits": 2,
+   "paintings": 0,
+   "wonders": 8,
+   "pins": 8
+  }
  },
  {
   "iso3": "WSM",
@@ -3769,11 +3827,19 @@
     "en": "Apia",
     "ru": "Апиа",
     "lat": -13.8333,
-    "lon": -171.8333
+    "lon": -171.75
    }
   ],
   "status": "un",
-  "hasData": false
+  "hasData": true,
+  "quiz": {
+   "coat": 1,
+   "cities": 1,
+   "portraits": 6,
+   "paintings": 0,
+   "wonders": 7,
+   "pins": 7
+  }
  },
  {
   "iso3": "SLB",
@@ -3800,7 +3866,15 @@
    }
   ],
   "status": "un",
-  "hasData": false
+  "hasData": true,
+  "quiz": {
+   "coat": 1,
+   "cities": 4,
+   "portraits": 2,
+   "paintings": 0,
+   "wonders": 3,
+   "pins": 4
+  }
  },
  {
   "iso3": "TON",
@@ -3827,7 +3901,15 @@
    }
   ],
   "status": "un",
-  "hasData": false
+  "hasData": true,
+  "quiz": {
+   "coat": 1,
+   "cities": 4,
+   "portraits": 3,
+   "paintings": 0,
+   "wonders": 6,
+   "pins": 6
+  }
  },
  {
   "iso3": "TUV",
@@ -3854,7 +3936,15 @@
    }
   ],
   "status": "un",
-  "hasData": false
+  "hasData": true,
+  "quiz": {
+   "coat": 1,
+   "cities": 1,
+   "portraits": 1,
+   "paintings": 0,
+   "wonders": 2,
+   "pins": 2
+  }
  },
  {
   "iso3": "VUT",
@@ -3881,7 +3971,15 @@
    }
   ],
   "status": "un",
-  "hasData": false
+  "hasData": true,
+  "quiz": {
+   "coat": 1,
+   "cities": 2,
+   "portraits": 2,
+   "paintings": 0,
+   "wonders": 7,
+   "pins": 7
+  }
  },
  {
   "iso3": "DZA",
