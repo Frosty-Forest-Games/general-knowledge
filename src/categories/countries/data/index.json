@@ -3992,7 +3992,7 @@
    {
     "text": "الجزائر",
     "lang": "ar",
-    "latin": "al-Jazāʼir"
+    "latin": "al-Jazāʾir"
    }
   ],
   "region": "North Africa",
@@ -4002,12 +4002,20 @@
    {
     "en": "Algiers",
     "ru": "Алжир",
-    "lat": 36.7764,
-    "lon": 3.0586
+    "lat": 36.7538,
+    "lon": 3.0588
    }
   ],
   "status": "un",
-  "hasData": false
+  "hasData": true,
+  "quiz": {
+   "coat": 1,
+   "cities": 4,
+   "portraits": 11,
+   "paintings": 5,
+   "wonders": 9,
+   "pins": 9
+  }
  },
  {
   "iso3": "EGY",
@@ -4020,7 +4028,7 @@
    {
     "text": "مصر",
     "lang": "ar",
-    "latin": "Miṣr"
+    "latin": "Miṣr (Egyptian Arabic: Maṣr)"
    }
   ],
   "region": "North Africa",
@@ -4035,7 +4043,15 @@
    }
   ],
   "status": "un",
-  "hasData": false
+  "hasData": true,
+  "quiz": {
+   "coat": 1,
+   "cities": 4,
+   "portraits": 12,
+   "paintings": 2,
+   "wonders": 10,
+   "pins": 10
+  }
  },
  {
   "iso3": "LBY",
@@ -4063,7 +4079,15 @@
    }
   ],
   "status": "un",
-  "hasData": false
+  "hasData": true,
+  "quiz": {
+   "coat": 0,
+   "cities": 4,
+   "portraits": 4,
+   "paintings": 0,
+   "wonders": 8,
+   "pins": 8
+  }
  },
  {
   "iso3": "MAR",
@@ -4096,7 +4120,15 @@
    }
   ],
   "status": "un",
-  "hasData": false
+  "hasData": true,
+  "quiz": {
+   "coat": 1,
+   "cities": 4,
+   "portraits": 7,
+   "paintings": 0,
+   "wonders": 10,
+   "pins": 10
+  }
  },
  {
   "iso3": "SDN",
@@ -4124,7 +4156,15 @@
    }
   ],
   "status": "un",
-  "hasData": false
+  "hasData": true,
+  "quiz": {
+   "coat": 1,
+   "cities": 4,
+   "portraits": 5,
+   "paintings": 0,
+   "wonders": 7,
+   "pins": 7
+  }
  },
  {
   "iso3": "TUN",
@@ -4152,7 +4192,15 @@
    }
   ],
   "status": "un",
-  "hasData": false
+  "hasData": true,
+  "quiz": {
+   "coat": 1,
+   "cities": 4,
+   "portraits": 9,
+   "paintings": 0,
+   "wonders": 10,
+   "pins": 10
+  }
  },
  {
   "iso3": "BEN",

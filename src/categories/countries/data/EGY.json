@@ -1,0 +1,1335 @@
+{
+  "type": "country",
+  "iso2": "EG",
+  "iso3": "EGY",
+  "numericCode": "818",
+  "names": {
+    "en": "Egypt",
+    "official": "Arab Republic of Egypt",
+    "ru": "Египет",
+    "native": [
+      {
+        "lang": "ar",
+        "language": "Arabic",
+        "script": "مصر",
+        "latin": "Miṣr (Egyptian Arabic: Maṣr)",
+        "ipa": "mɑsˤɾ",
+        "simpleEn": "MASR",
+        "simpleRu": "ма́ср",
+        "audioFile": "EGY/audio/word-7a5828.m4a",
+        "audioBy": "Computer voice (Microsoft)"
+      }
+    ]
+  },
+  "region": "North Africa",
+  "continent": "Africa",
+  "hook": "The land of the pharaohs: pyramids, temples and tombs along the Nile, a river that makes a green ribbon of life through the desert, and the largest Arabic-speaking country",
+  "capitals": [
+    {
+      "name": "Cairo",
+      "native": {
+        "text": "القاهرة",
+        "latin": "al-Qāhira",
+        "simpleEn": "el-KAH-hi-ra",
+        "simpleRu": "эль-ка́хира",
+        "audio": "EGY/audio/word-ca7471.m4a",
+        "audioBy": "Computer voice (Microsoft)"
+      },
+      "lat": 30.0444,
+      "lon": 31.2358,
+      "population": 9801536,
+      "year": 2023,
+      "location": "on the Nile, at the point where the river splits into the Delta, in the north of the country",
+      "about": "Cairo was founded in 969 by the Fatimid dynasty, next to the older settlements of Fustat and the Roman fortress of Babylon; its name, al-Qahira, means \"the victorious\". It is the largest city in Africa and the Arab world, with a metropolitan area (Greater Cairo, with Giza and Shubra El Kheima) of more than 20 million people. It is crowded, noisy and busy day and night, and is home to the Egyptian Museum, Al-Azhar mosque and university, and the old bazaar of Khan el-Khalili. The figure is CAPMAS's estimate for 1 July 2023 for the city, as published by citypopulation.de; the Cairo governorate has about 10.2 million.",
+      "founded": "969",
+      "media": [
+        {
+          "commons": "File:Cairo Skyline (2020).jpg",
+          "file": "EGY/cairo-skyline-2020-65510c.webp",
+          "thumb": "EGY/cairo-skyline-2020-65510c-thumb.webp",
+          "width": 960,
+          "height": 566,
+          "license": "CC BY 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+          "author": "Faris El-Gwely",
+          "source": "https://commons.wikimedia.org/wiki/File:Cairo_Skyline_(2020).jpg"
+        }
+      ]
+    }
+  ],
+  "largestCities": [
+    {
+      "name": "Alexandria",
+      "native": {
+        "text": "الإسكندرية",
+        "latin": "al-Iskandariyya",
+        "simpleEn": "el-es-ken-de-RAY-ya",
+        "simpleRu": "эль-эскендере́йя",
+        "audio": "EGY/audio/word-2e2ea7.m4a",
+        "audioBy": "Computer voice (Microsoft)"
+      },
+      "lat": 31.2001,
+      "lon": 29.9187,
+      "population": 5362517,
+      "year": 2023,
+      "location": "on the Mediterranean coast, in the north-west of the Nile Delta",
+      "about": "Alexandria was founded by Alexander the Great in 331 BC and became the capital of the Ptolemies and one of the greatest cities of the ancient world, with the Lighthouse of Pharos, one of the Seven Wonders, and a famous library. Today it is Egypt's main port and second-largest city, a long seafront city of cafes and old apartment blocks. The Bibliotheca Alexandrina, a modern library, opened in 2002 near the site of the ancient one. The figure is CAPMAS's estimate for 1 July 2023.",
+      "founded": "331 BC",
+      "media": [
+        {
+          "commons": "File:AlexandriaSkyline.jpg",
+          "file": "EGY/alexandriaskyline-22bd9f.webp",
+          "thumb": "EGY/alexandriaskyline-22bd9f-thumb.webp",
+          "width": 960,
+          "height": 557,
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "author": "ASaber91",
+          "source": "https://commons.wikimedia.org/wiki/File:AlexandriaSkyline.jpg"
+        }
+      ]
+    },
+    {
+      "name": "Giza",
+      "native": {
+        "text": "الجيزة",
+        "latin": "al-Jīza",
+        "simpleEn": "el-GEE-za",
+        "simpleRu": "эль-ги́за",
+        "audio": "EGY/audio/word-3795b4.m4a",
+        "audioBy": "Computer voice (Microsoft)"
+      },
+      "lat": 30.0131,
+      "lon": 31.2089,
+      "population": 4458135,
+      "year": 2023,
+      "location": "on the west bank of the Nile, opposite Cairo; the Pyramids stand on its edge",
+      "about": "Giza is the capital of the Giza governorate and lies across the Nile from Cairo, so that it is today part of the continuous urban area of Greater Cairo. It is counted as a separate city here because it is the capital of its own governorate (owner's rule). It is best known for the Great Pyramid and the Sphinx on the plateau just outside, and holds Cairo University and the Giza Zoo. The figure is CAPMAS's estimate for 1 July 2023 and includes the districts of al-Warraq and al-Ahram.",
+      "media": [
+        {
+          "commons": "File:Giza Corniche.jpg",
+          "file": "EGY/giza-corniche-5ef664.webp",
+          "thumb": "EGY/giza-corniche-5ef664-thumb.webp",
+          "width": 960,
+          "height": 424,
+          "license": "CC BY 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+          "author": "Tanya Dedyukhina",
+          "source": "https://commons.wikimedia.org/wiki/File:Giza_Corniche.jpg"
+        }
+      ]
+    },
+    {
+      "name": "Port Said",
+      "native": {
+        "text": "بورسعيد",
+        "latin": "Būr Saʿīd",
+        "simpleEn": "boor sa-EED",
+        "simpleRu": "бур саи́д",
+        "audio": "EGY/audio/word-aaf9ab.m4a",
+        "audioBy": "Computer voice (Microsoft)"
+      },
+      "lat": 31.2653,
+      "lon": 32.3019,
+      "population": 791749,
+      "year": 2023,
+      "location": "on the Mediterranean coast, at the northern entrance of the Suez Canal",
+      "about": "Port Said was founded in 1859 when work on the Suez Canal began, and named after the ruler Said Pasha. It sits at the canal's Mediterranean end and is one of Egypt's main ports; ships queue offshore for the canal. It is also a governorate by itself. Port Said was bombed and invaded by Britain, France and Israel in the Suez Crisis of 1956. The figure is CAPMAS's estimate for 1 July 2023.",
+      "founded": "1859",
+      "media": [
+        {
+          "commons": "File:PortSaidEgypt2 byDanielCsorfoly.JPG",
+          "file": "EGY/portsaidegypt2-bydanielcsorfoly-1447f5.webp",
+          "thumb": "EGY/portsaidegypt2-bydanielcsorfoly-1447f5-thumb.webp",
+          "width": 960,
+          "height": 720,
+          "license": "Public domain",
+          "author": "Daniel Csörföly",
+          "source": "https://commons.wikimedia.org/wiki/File:PortSaidEgypt2_byDanielCsorfoly.JPG"
+        }
+      ]
+    }
+  ],
+  "population": {
+    "value": 109540965,
+    "year": 2026,
+    "source": "CAPMAS population clock, 19 September 2026 (egypttoday.com), residents in Egypt; Egyptians living abroad are not counted"
+  },
+  "areaKm2": 1010408,
+  "borders": [
+    "ISR",
+    "LBY",
+    "PSE",
+    "SDN"
+  ],
+  "seaNeighbours": [
+    "CYP",
+    "GRC",
+    "JOR",
+    "SAU"
+  ],
+  "timeline": [
+    {
+      "date": "c. 3100–30 BC",
+      "event": "Upper and Lower Egypt are united under the first pharaoh (traditionally Narmer or Menes); the Great Pyramid is built around 2560 BC. Alexander the Great takes Egypt in 332 BC and the Ptolemies, ending with Cleopatra VII, rule until Rome annexes it in 30 BC"
+    },
+    {
+      "date": "641",
+      "event": "Arab armies under Amr ibn al-As take Egypt from Byzantium; the country gradually becomes Muslim and Arabic-speaking, and Cairo is founded by the Fatimids in 969"
+    },
+    {
+      "date": "1869–1922",
+      "event": "The Suez Canal opens in 1869; Britain occupies Egypt in 1882 and rules it in all but name until independence in 1922 (British troops stay by the canal until 1956)"
+    },
+    {
+      "date": "1952",
+      "event": "The Free Officers, led by Gamal Abdel Nasser, overthrow King Farouk on 23 July; the republic follows in 1953. Egypt then fights wars with Israel (1956, 1967, 1973) and signs a peace treaty with it in 1979"
+    },
+    {
+      "date": "2011–2013",
+      "event": "A popular uprising forces Hosni Mubarak, in power since 1981, to resign on 11 February 2011; a government fact-finding committee counted at least 846 people killed. Mohamed Morsi of the Muslim Brotherhood wins the 2012 election. On 3 July 2013, after mass protests against him, the army under Abdel Fattah el-Sisi removes and detains him in a coup (the army and its supporters call it a response to the people's will). On 14 August security forces clear the Rabaa sit-in: the government counts 632–638 dead across Egypt that day, Human Rights Watch at least 817 at Rabaa alone. Sisi is president from 2014"
+    }
+  ],
+  "nationalDay": "23 July (Revolution Day, 1952)",
+  "flag": {
+    "meaning": "Three horizontal bands of red, white and black, the Arab Liberation colours, with the golden Eagle of Saladin in the centre of the white band. Red stands for the struggle against the monarchy and colonial rule, white for the bloodless revolution and a bright future, and black for the end of the oppression of the past.",
+    "adopted": "1984"
+  },
+  "coatOfArms": {
+    "meaning": "A golden eagle, the Eagle of Saladin (the Muslim ruler of the 12th century), holding a scroll with the country's name in Arabic, with a shield in the colours of the flag on its chest. It was adopted in its present form in 1984 and has stood in the middle of the flag since then.",
+    "image": {
+      "commons": "File:Coat of arms of Egypt.svg",
+      "author": "Government of Egypt",
+      "file": "EGY/coat-of-arms-of-egypt-e538fc.svg",
+      "thumb": "EGY/coat-of-arms-of-egypt-e538fc.svg",
+      "license": "Public domain",
+      "source": "https://commons.wikimedia.org/wiki/File:Coat_of_arms_of_Egypt.svg"
+    }
+  },
+  "anthem": {
+    "native": {
+      "text": "بلادي، بلادي، بلادي",
+      "latin": "Bilādī, Bilādī, Bilādī",
+      "simpleEn": "bi-LAH-dee bi-LAH-dee bi-LAH-dee",
+      "simpleRu": "било́ди било́ди било́ди",
+      "audio": "EGY/audio/word-3733cc.m4a",
+      "audioBy": "Computer voice (Microsoft)"
+    },
+    "en": "My Homeland, My Homeland, My Homeland",
+    "note": "Adopted in 1979. The music is by Sayed Darwish (1892–1923), from a song of the 1919 revolution against British rule; the words are by Younis al-Qadi. It replaced \"Walla Zaman Ya Selahi\", used since 1960.",
+    "audio": {
+      "commons": "File:Bilady, Bilady, Bilady.ogg",
+      "type": "audio",
+      "file": "EGY/bilady-bilady-bilady-eed3a0.m4a",
+      "license": "Public domain",
+      "author": "Unknown (see source)",
+      "source": "https://commons.wikimedia.org/wiki/File:Bilady,_Bilady,_Bilady.ogg"
+    }
+  },
+  "currency": {
+    "name": "Egyptian pound",
+    "native": {
+      "text": "جنيه مصري",
+      "latin": "gineh maṣri",
+      "simpleEn": "gi-NAY MAS-ree",
+      "simpleRu": "гине́й ма́сри",
+      "audio": "EGY/audio/word-dbb9ff.m4a",
+      "audioBy": "Computer voice (Microsoft)"
+    },
+    "code": "EGP",
+    "symbol": "E£",
+    "subunit": "100 piastres (qirsh)",
+    "notesFeature": "Banknotes show ancient Egyptian and Islamic monuments, with Arabic on one side and English numerals and text on the other",
+    "media": []
+  },
+  "languages": [
+    "Arabic (official; Egyptian Arabic is spoken, Modern Standard Arabic is written)",
+    "Sa'idi Arabic (Upper Egypt)",
+    "Nubian languages",
+    "Siwi (Berber)",
+    "English and French (widely used as second languages)"
+  ],
+  "timeZones": [
+    "UTC+2 (UTC+3 summer time from the last Friday of April to the last Thursday of October)"
+  ],
+  "callingCode": "+20",
+  "tld": ".eg",
+  "drivingSide": "right",
+  "exports": [
+    {
+      "item": "Petroleum products and crude oil",
+      "icon": "🛢️"
+    },
+    {
+      "item": "Fertilisers and chemicals",
+      "icon": "🧪"
+    },
+    {
+      "item": "Gold",
+      "icon": "🪙"
+    },
+    {
+      "item": "Oranges, potatoes and other fruit and vegetables",
+      "icon": "🍊"
+    },
+    {
+      "item": "Cotton, textiles and clothing",
+      "icon": "🧵"
+    }
+  ],
+  "economySummary": "One of the largest economies in Africa and the Arab world, with income from the Suez Canal, tourism, natural gas, money sent home by Egyptians working abroad, farming along the Nile, and industry. Egypt is the world's largest importer of wheat. High public debt, inflation and a weak pound have strained the economy for years, and the state and army own a large share of it.",
+  "religion": [
+    {
+      "name": "Muslim (almost all Sunni)",
+      "percent": 90
+    },
+    {
+      "name": "Christian (mostly Coptic Orthodox)",
+      "percent": 10
+    }
+  ],
+  "religionYear": 2020,
+  "ethnicGroups": [
+    "Egyptians (about 99%)",
+    "Nubians (in the south)",
+    "Bedouin Arabs and Berbers of Siwa"
+  ],
+  "nature": {
+    "highestPeak": {
+      "name": "Mount Catherine",
+      "native": {
+        "text": "جبل كاترين",
+        "latin": "Gebel Kātrīn",
+        "simpleEn": "GEH-bel kat-REEN",
+        "simpleRu": "ге́бель катри́н",
+        "audio": "EGY/audio/word-d1384c.m4a",
+        "audioBy": "Computer voice (Microsoft)"
+      },
+      "fact": "2,629 m",
+      "note": "In the south of the Sinai peninsula, wholly inside Egypt and near Saint Catherine's Monastery. Nearby Mount Sinai, the traditional mountain of Moses, is 2,285 m.",
+      "image": {
+        "commons": "File:Sinai-Mosesberg-168-Blick zum Katharinenberg-2009-gje.jpg",
+        "file": "EGY/sinai-mosesberg-168-blick-zum-katharinenberg-2009--34e234.webp",
+        "thumb": "EGY/sinai-mosesberg-168-blick-zum-katharinenberg-2009--34e234-thumb.webp",
+        "width": 960,
+        "height": 673,
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "author": "Gerd Eichmann",
+        "source": "https://commons.wikimedia.org/wiki/File:Sinai-Mosesberg-168-Blick_zum_Katharinenberg-2009-gje.jpg"
+      }
+    },
+    "longestRiver": {
+      "name": "Nile",
+      "native": {
+        "text": "النيل",
+        "latin": "an-Nīl",
+        "simpleEn": "en-NEEL",
+        "simpleRu": "ин-ни́ль",
+        "audio": "EGY/audio/word-321992.m4a",
+        "audioBy": "Computer voice (Microsoft)"
+      },
+      "fact": "about 1,500 km inside Egypt",
+      "note": "The whole Nile is about 6,650 km, and the longest river in Africa; in Egypt it runs north from Lake Nasser on the Sudan border to the Mediterranean. Nearly all Egyptians live on its banks or in its delta, which is only about 5% of the country's area.",
+      "image": {
+        "commons": "File:Nile & Islands at Aswan.jpg",
+        "file": "EGY/nile-islands-at-aswan-9e88f9.webp",
+        "thumb": "EGY/nile-islands-at-aswan-9e88f9-thumb.webp",
+        "width": 960,
+        "height": 532,
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "author": "Samemera",
+        "source": "https://commons.wikimedia.org/wiki/File:Nile_%26_Islands_at_Aswan.jpg"
+      }
+    },
+    "largestLake": {
+      "name": "Lake Manzala",
+      "native": {
+        "text": "بحيرة المنزلة",
+        "latin": "Buḥayrat al-Manzala",
+        "simpleEn": "bo-HAY-ret el-man-ZA-la",
+        "simpleRu": "бохе́йрет эль-манза́ла",
+        "audio": "EGY/audio/word-3e826d.m4a",
+        "audioBy": "Computer voice (Microsoft)"
+      },
+      "fact": "about 1,360 km² (shrinking)",
+      "note": "A shallow, shrinking coastal lagoon in the north-east of the Delta, near Port Said, and the largest of Egypt's northern lakes; its area has fallen through drainage and reclamation. The much larger Lake Nasser (about 5,250 km², of which most is in Egypt and the rest, called Lake Nubia, in Sudan) is a reservoir behind the Aswan High Dam, not a natural lake.",
+      "image": {
+        "commons": "File:Lake Manzala, image from space shuttle - crop.JPG",
+        "file": "EGY/lake-manzala-image-from-space-shuttle-crop-5a1411.webp",
+        "thumb": "EGY/lake-manzala-image-from-space-shuttle-crop-5a1411-thumb.webp",
+        "width": 960,
+        "height": 602,
+        "license": "Public domain",
+        "author": "NASA",
+        "source": "https://commons.wikimedia.org/wiki/File:Lake_Manzala,_image_from_space_shuttle_-_crop.JPG"
+      }
+    },
+    "climate": "Almost all of Egypt is desert: hot and dry, with very little rain (a few centimetres a year on the north coast, almost none in the south). Summers are very hot, winters mild, and nights in the desert can be cold. The Nile valley and Delta are green because of the river's water. In spring the hot khamsin wind blows dust from the Sahara."
+  },
+  "people": {
+    "artists": [
+      {
+        "name": "Thutmose",
+        "native": {
+          "text": "تحوتمس",
+          "latin": "Tuḥūtmus",
+          "simpleEn": "too-HOOT-mos",
+          "simpleRu": "тухутмо́с",
+          "audio": "EGY/audio/word-5135dc.m4a",
+          "audioBy": "Computer voice (Microsoft)"
+        },
+        "years": "active c. 1350 BC",
+        "knownFor": "Court sculptor of Akhenaten, probably the maker of the famous bust of Nefertiti",
+        "about": "Thutmose was the chief sculptor of the pharaoh Akhenaten at Amarna. The workshop found there in 1912 held the painted limestone bust of Queen Nefertiti, now in the Neues Museum in Berlin, and other portraits; the bust is generally attributed to his workshop, though no inscription names him as its maker. Egypt has asked Germany for its return since 1925, and Germany has so far refused. Very little else is known about his life.",
+        "portrait": null,
+        "works": [
+          {
+            "title": "Bust of Nefertiti",
+            "year": "c. 1345 BC"
+          }
+        ],
+        "media": [
+          {
+            "commons": "File:Nofretete Neues Museum.jpg",
+            "title": "Bust of Nefertiti",
+            "year": "c. 1345 BC",
+            "file": "EGY/nofretete-neues-museum-1ea60d.webp",
+            "thumb": "EGY/nofretete-neues-museum-1ea60d-thumb.webp",
+            "width": 656,
+            "height": 960,
+            "license": "CC BY-SA 3.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+            "author": "Philip Pikart",
+            "source": "https://commons.wikimedia.org/wiki/File:Nofretete_Neues_Museum.jpg"
+          }
+        ]
+      },
+      {
+        "name": "Mahmoud Mokhtar",
+        "native": {
+          "text": "محمود مختار",
+          "latin": "Maḥmūd Mukhtār",
+          "simpleEn": "mah-MOOD mokh-TAR",
+          "simpleRu": "махму́д мухта́р",
+          "audio": "EGY/audio/word-4b08d8.m4a",
+          "audioBy": "Computer voice (Microsoft)"
+        },
+        "years": "1891–1934",
+        "knownFor": "Sculptor of modern Egypt, who gave Egypt's national art a pharaonic and peasant face",
+        "about": "Mokhtar studied at the new School of Fine Arts in Cairo and then in Paris. His granite and bronze figures of Egyptian peasant women and national heroes made him the symbol of the revival of Egyptian art. His best known work, Egypt's Renaissance (1928), stands near Cairo University in Giza; he also made monuments to the nationalist leader Saad Zaghloul in Cairo and Alexandria. He died aged only 42, and the Mahmoud Mokhtar Museum in Cairo holds many of his works.",
+        "portrait": {
+          "commons": "File:Mahmoud Mokhtar.jpg",
+          "file": "EGY/mahmoud-mokhtar-e06894.webp",
+          "thumb": "EGY/mahmoud-mokhtar-e06894-thumb.webp",
+          "width": 295,
+          "height": 400,
+          "license": "Public domain",
+          "author": "روز اليوسف",
+          "source": "https://commons.wikimedia.org/wiki/File:Mahmoud_Mokhtar.jpg"
+        },
+        "works": [
+          {
+            "title": "Egypt's Renaissance",
+            "year": 1928
+          },
+          {
+            "title": "Bride of the Nile",
+            "year": 1929
+          }
+        ],
+        "media": [
+          {
+            "commons": "File:Cairo Museum of Modern Art Mahmoud Mokhtar Bride of the Nile.jpg",
+            "title": "Bride of the Nile",
+            "year": 1929,
+            "file": "EGY/cairo-museum-of-modern-art-mahmoud-mokhtar-bride-o-d2661e.webp",
+            "thumb": "EGY/cairo-museum-of-modern-art-mahmoud-mokhtar-bride-o-d2661e-thumb.webp",
+            "width": 610,
+            "height": 960,
+            "license": "Public domain",
+            "author": "Mahmoud Mokhtar",
+            "source": "https://commons.wikimedia.org/wiki/File:Cairo_Museum_of_Modern_Art_Mahmoud_Mokhtar_Bride_of_the_Nile.jpg"
+          }
+        ]
+      }
+    ],
+    "writers": [
+      {
+        "name": "Naguib Mahfouz",
+        "native": {
+          "text": "نجيب محفوظ",
+          "latin": "Najīb Maḥfūẓ",
+          "simpleEn": "na-GEEB mah-FOOZ",
+          "simpleRu": "наги́б махфу́з",
+          "audio": "EGY/audio/word-b07a08.m4a",
+          "audioBy": "Computer voice (Microsoft)"
+        },
+        "years": "1911–2006",
+        "knownFor": "Egypt's great novelist and the first Arab to win the Nobel Prize in Literature (1988)",
+        "about": "Mahfouz was born in Old Cairo and worked as a civil servant while writing more than 30 novels and many short stories about the people of Cairo's alleys. His Cairo Trilogy (1956–57) follows one family across three generations and is the best known work of modern Arabic literature. He won the Nobel Prize in 1988. In 1994 an Islamist stabbed him in the neck outside his home for his novel Children of Gebelawi; he survived but could write only with difficulty afterwards. He died in 2006.",
+        "portrait": {
+          "commons": "File:Naguib Mahfouz HR.jpg",
+          "file": "EGY/naguib-mahfouz-hr-bcc481.webp",
+          "thumb": "EGY/naguib-mahfouz-hr-bcc481-thumb.webp",
+          "width": 287,
+          "height": 400,
+          "license": "Public domain",
+          "author": "Unknown author",
+          "source": "https://commons.wikimedia.org/wiki/File:Naguib_Mahfouz_HR.jpg"
+        },
+        "works": [
+          {
+            "title": "Cairo Trilogy",
+            "year": "1956–57"
+          },
+          {
+            "title": "Children of Gebelawi",
+            "year": 1959
+          },
+          {
+            "title": "Midaq Alley",
+            "year": 1947
+          }
+        ],
+        "media": []
+      },
+      {
+        "name": "Taha Hussein",
+        "native": {
+          "text": "طه حسين",
+          "latin": "Ṭāhā Ḥusayn",
+          "simpleEn": "TAH-ha hoo-SAYN",
+          "simpleRu": "та́ха хусе́йн",
+          "audio": "EGY/audio/word-079028.m4a",
+          "audioBy": "Computer voice (Microsoft)"
+        },
+        "years": "1889–1973",
+        "knownFor": "Blind author and reformer, known as the \"Dean of Arabic Literature\"",
+        "about": "Hussein lost his sight as a small child but studied at Al-Azhar, then at the new Cairo University and in Paris. His book On Pre-Islamic Poetry (1926) questioned the authenticity of old Arabic poems and brought a storm of protest from religious scholars. His memoir The Days (1929) is a classic of Arabic autobiography. As minister of education he made primary education free in 1950, saying that education should be \"like water and air\".",
+        "portrait": {
+          "commons": "File:TahaHussein.jpg",
+          "file": "EGY/tahahussein-5a99fa.webp",
+          "thumb": "EGY/tahahussein-5a99fa-thumb.webp",
+          "width": 233,
+          "height": 300,
+          "license": "Public domain",
+          "author": "Original uploader was Zerida at en.wikipedia (Original text: Zerida)",
+          "source": "https://commons.wikimedia.org/wiki/File:TahaHussein.jpg"
+        },
+        "works": [
+          {
+            "title": "The Days (Al-Ayyam)",
+            "year": 1929
+          },
+          {
+            "title": "On Pre-Islamic Poetry",
+            "year": 1926
+          }
+        ],
+        "media": []
+      },
+      {
+        "name": "Ahmed Shawqi",
+        "native": {
+          "text": "أحمد شوقي",
+          "latin": "Aḥmad Shawqī",
+          "simpleEn": "AH-mad SHOW-kee",
+          "simpleRu": "а́хмед шау́ки",
+          "audio": "EGY/audio/word-c90973.m4a",
+          "audioBy": "Computer voice (Microsoft)"
+        },
+        "years": "1868–1932",
+        "knownFor": "The \"Prince of Poets\", the most famous Arab poet of the early 20th century",
+        "about": "Shawqi was a court poet of the khedives, studied law in France and was exiled to Spain by the British in 1914. He renewed classical Arabic verse, wrote poems about Egypt's history and the Nile, and introduced verse plays to Arabic, such as The Death of Cleopatra. In 1927 other Arab poets named him \"Prince of Poets\". His poems were sung by Umm Kulthum and Mohamed Abdel Wahab.",
+        "portrait": {
+          "commons": "File:Ahmad shawqy.jpg",
+          "file": "EGY/ahmad-shawqy-8f3caa.webp",
+          "thumb": "EGY/ahmad-shawqy-8f3caa-thumb.webp",
+          "width": 332,
+          "height": 400,
+          "license": "Public domain",
+          "author": "Unknown author",
+          "source": "https://commons.wikimedia.org/wiki/File:Ahmad_shawqy.jpg"
+        },
+        "works": [
+          {
+            "title": "Al-Shawqiyyat (collected poems)",
+            "year": "1898–1932"
+          },
+          {
+            "title": "The Death of Cleopatra (Masra' Kliyubatra)",
+            "year": 1927
+          }
+        ],
+        "media": []
+      }
+    ],
+    "composers": [
+      {
+        "name": "Sayed Darwish",
+        "native": {
+          "text": "سيد درويش",
+          "latin": "Sayyid Darwīsh",
+          "simpleEn": "SAY-yed dar-WEESH",
+          "simpleRu": "се́йед дарви́ш",
+          "audio": "EGY/audio/word-aa240d.m4a",
+          "audioBy": "Computer voice (Microsoft)"
+        },
+        "years": "1892–1923",
+        "knownFor": "Father of modern Egyptian music, who composed the melody of the national anthem",
+        "about": "Darwish was born in Alexandria into a poor family and began as a singer in cafes. He brought the sounds and troubles of ordinary people into Egyptian song and musical theatre, wrote some 30 operettas and about 200 songs, and set the songs of the 1919 revolution. The melody of \"Bilady, Bilady\" is his and became Egypt's national anthem in 1979. He died in 1923, aged 31.",
+        "portrait": {
+          "commons": "File:Sayed Darwish El Bahr.jpg",
+          "file": "EGY/sayed-darwish-el-bahr-62df50.webp",
+          "thumb": "EGY/sayed-darwish-el-bahr-62df50-thumb.webp",
+          "width": 302,
+          "height": 400,
+          "license": "Public domain",
+          "author": "Unknown",
+          "source": "https://commons.wikimedia.org/wiki/File:Sayed_Darwish_El_Bahr.jpg"
+        },
+        "works": [
+          {
+            "title": "Bilady, Bilady",
+            "year": 1919
+          },
+          {
+            "title": "Salma Ya Salama",
+            "year": 1919
+          }
+        ],
+        "media": []
+      },
+      {
+        "name": "Mohamed Abdel Wahab",
+        "native": {
+          "text": "محمد عبد الوهاب",
+          "latin": "Muḥammad ʿAbd al-Wahhāb",
+          "simpleEn": "mo-HAM-med ab-del-wa-HAB",
+          "simpleRu": "мухамме́д абдель-вахха́б",
+          "audio": "EGY/audio/word-c2f570.m4a",
+          "audioBy": "Computer voice (Microsoft)"
+        },
+        "years": "1902–1991",
+        "knownFor": "Singer, actor and composer who mixed Arab and Western music",
+        "about": "Abdel Wahab began as a boy singer and was taken up by the poet Ahmed Shawqi. In the 1930s he became a film star, and he composed more than a thousand songs, including music for Umm Kulthum and Abdel Halim Hafez, and the national anthems of Tunisia and the UAE. He used Western instruments, tango and waltz rhythms, and large orchestras, which made him both loved and criticised by traditionalists.",
+        "portrait": {
+          "commons": "File:Mohammed Abdel Wahab.jpg",
+          "file": "EGY/mohammed-abdel-wahab-369435.webp",
+          "thumb": "EGY/mohammed-abdel-wahab-369435-thumb.webp",
+          "width": 262,
+          "height": 400,
+          "license": "Public domain",
+          "author": "Production company",
+          "source": "https://commons.wikimedia.org/wiki/File:Mohammed_Abdel_Wahab.jpg"
+        },
+        "works": [
+          {
+            "title": "Enta Omri (for Umm Kulthum)",
+            "year": 1964
+          }
+        ],
+        "media": []
+      },
+      {
+        "name": "Riad al-Sunbati",
+        "native": {
+          "text": "رياض السنباطي",
+          "latin": "Riyāḍ as-Sunbāṭī",
+          "simpleEn": "ree-YAD es-son-BAH-tee",
+          "simpleRu": "рийа́д ес-сонба́ти",
+          "audio": "EGY/audio/word-433e33.m4a",
+          "audioBy": "Computer voice (Microsoft)"
+        },
+        "years": "1906–1981",
+        "knownFor": "Composer of Umm Kulthum's great songs and a master of the oud",
+        "about": "Sunbati was born in Faraskur in the Nile Delta, the son of a singer, and was known as a player of the oud and a composer of long songs in the classical Arabic style. He wrote many songs for Umm Kulthum, including \"Al-Atlal\" (1966) and \"Nahj al-Burda\", and is the composer most tied to her golden age.",
+        "portrait": {
+          "commons": "File:Riad Sunbati.jpg",
+          "file": "EGY/riad-sunbati-7d9a01.webp",
+          "thumb": "EGY/riad-sunbati-7d9a01-thumb.webp",
+          "width": 205,
+          "height": 318,
+          "license": "Public domain",
+          "author": "none",
+          "source": "https://commons.wikimedia.org/wiki/File:Riad_Sunbati.jpg"
+        },
+        "works": [
+          {
+            "title": "Al-Atlal (for Umm Kulthum)",
+            "year": 1966
+          },
+          {
+            "title": "Nahj al-Burda (for Umm Kulthum)",
+            "year": 1946
+          }
+        ],
+        "media": []
+      }
+    ],
+    "historical": [
+      {
+        "name": "Ramesses II",
+        "native": {
+          "text": "رمسيس الثاني",
+          "latin": "Ramsīs ath-Thānī",
+          "simpleEn": "ram-SEES eth-THAH-nee",
+          "simpleRu": "рамси́с эт-та́ни",
+          "audio": "EGY/audio/word-1d41b4.m4a",
+          "audioBy": "Computer voice (Microsoft)"
+        },
+        "years": "c. 1303–1213 BC",
+        "knownFor": "\"Ramesses the Great\", the pharaoh who ruled for 66 years",
+        "about": "Ramesses II ruled for 66 years in the 13th century BC and left more monuments than any other pharaoh, among them the temples at Abu Simbel and his additions at Karnak and Luxor. He fought the Hittites at the Battle of Kadesh (c. 1274 BC), which he claimed as a victory, and made a peace treaty with them about 1259 BC, one of the oldest known. He had many wives and about 100 children, and lived to about 90. His mummy is in the National Museum of Egyptian Civilisation in Cairo.",
+        "portrait": {
+          "commons": "File:Colossal bust of Ramesses II in the British Museum.jpg",
+          "file": "EGY/colossal-bust-of-ramesses-ii-in-the-british-museum-241604.webp",
+          "thumb": "EGY/colossal-bust-of-ramesses-ii-in-the-british-museum-241604-thumb.webp",
+          "width": 296,
+          "height": 400,
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "author": "Unknown artist",
+          "source": "https://commons.wikimedia.org/wiki/File:Colossal_bust_of_Ramesses_II_in_the_British_Museum.jpg"
+        },
+        "works": [],
+        "media": []
+      },
+      {
+        "name": "Cleopatra VII",
+        "native": {
+          "text": "كليوباترا السابعة",
+          "latin": "Kliyūbātrā as-Sābiʿa",
+          "simpleEn": "klee-yoo-BAH-tra es-SAH-be-a",
+          "simpleRu": "клиюба́тра эс-са́биа",
+          "audio": "EGY/audio/word-6427fe.m4a",
+          "audioBy": "Computer voice (Microsoft)"
+        },
+        "years": "69–30 BC",
+        "knownFor": "The last active queen of Egypt, ruler of the Ptolemaic kingdom",
+        "about": "Cleopatra, a Greek-speaking Macedonian by descent who learned Egyptian, ruled from 51 BC, at first with her brothers. She allied with Julius Caesar, who made her queen again, and later with Mark Antony, with whom she had three children. After their defeat by Octavian at Actium in 31 BC she died by suicide in 30 BC (the snake story is told by Roman writers). Egypt then became a Roman province.",
+        "portrait": {
+          "commons": "File:Kleopatra-VII.-Altes-Museum-Berlin1.jpg",
+          "file": "EGY/kleopatra-vii-altes-museum-berlin1-df6344.webp",
+          "thumb": "EGY/kleopatra-vii-altes-museum-berlin1-df6344-thumb.webp",
+          "width": 302,
+          "height": 400,
+          "license": "Public domain",
+          "author": "Louis le Grand",
+          "source": "https://commons.wikimedia.org/wiki/File:Kleopatra-VII.-Altes-Museum-Berlin1.jpg"
+        },
+        "works": [],
+        "media": []
+      },
+      {
+        "name": "Gamal Abdel Nasser",
+        "native": {
+          "text": "جمال عبد الناصر",
+          "latin": "Gamāl ʿAbd an-Nāṣir",
+          "simpleEn": "ga-MAL ab-den-NAH-ser",
+          "simpleRu": "гама́ль абдель-на́сер",
+          "audio": "EGY/audio/word-cec662.m4a",
+          "audioBy": "Computer voice (Microsoft)"
+        },
+        "years": "1918–1970",
+        "knownFor": "Leader of the 1952 revolution and president of Egypt 1956–1970",
+        "about": "Nasser was an army officer and the real leader of the Free Officers who overthrew the king in 1952. As president he nationalised the Suez Canal in 1956, built the Aswan High Dam with Soviet help, carried out land reform and became the most prominent leader in the Arab world. He also built a one-party state with a strong secret police that jailed communists and the Muslim Brotherhood. Egypt lost the war with Israel in 1967, and he died of a heart attack in 1970.",
+        "portrait": {
+          "commons": "File:Official Portrait - Gamal Abdel Nasser.jpg",
+          "file": "EGY/official-portrait-gamal-abdel-nasser-56aff8.webp",
+          "thumb": "EGY/official-portrait-gamal-abdel-nasser-56aff8-thumb.webp",
+          "width": 313,
+          "height": 400,
+          "license": "Public domain",
+          "author": "Press",
+          "source": "https://commons.wikimedia.org/wiki/File:Official_Portrait_-_Gamal_Abdel_Nasser.jpg"
+        },
+        "works": [],
+        "media": []
+      }
+    ],
+    "directors": [
+      {
+        "name": "Youssef Chahine",
+        "native": {
+          "text": "يوسف شاهين",
+          "latin": "Yūsuf Shāhīn",
+          "simpleEn": "YOO-sef sha-HEEN",
+          "simpleRu": "ю́сеф шахи́н",
+          "audio": "EGY/audio/word-3fdfdb.m4a",
+          "audioBy": "Computer voice (Microsoft)"
+        },
+        "years": "1926–2008",
+        "knownFor": "Egypt's best-known director, honoured at Cannes for his life's work",
+        "about": "Born in Alexandria to a Lebanese-Greek Christian family, Chahine made more than 40 films over six decades, from melodramas to political films and personal ones set in his home city. Cairo Station (1958) is a classic. He took on religious extremism and censorship, and Cannes gave him a prize for his whole career in 1997, the year of his film Destiny.",
+        "portrait": {
+          "commons": "File:Youssef Chahine in Cairo 1986.jpg",
+          "file": "EGY/youssef-chahine-in-cairo-1986-0827c7.webp",
+          "thumb": "EGY/youssef-chahine-in-cairo-1986-0827c7-thumb.webp",
+          "width": 321,
+          "height": 400,
+          "license": "Public domain",
+          "author": "Unknown (Al-Ahram, 1986)",
+          "source": "https://commons.wikimedia.org/wiki/File:Youssef_Chahine_in_Cairo_1986.jpg"
+        },
+        "works": [
+          {
+            "title": "Cairo Station",
+            "year": 1958
+          },
+          {
+            "title": "The Land",
+            "year": 1969
+          },
+          {
+            "title": "Alexandria... Why?",
+            "year": 1979
+          },
+          {
+            "title": "Destiny",
+            "year": 1997
+          }
+        ],
+        "media": []
+      },
+      {
+        "name": "Salah Abu Seif",
+        "native": {
+          "text": "صلاح أبو سيف",
+          "latin": "Ṣalāḥ Abū Sayf",
+          "simpleEn": "sa-LAH AH-boo SAYF",
+          "simpleRu": "сала́х а́бу сейф",
+          "audio": "EGY/audio/word-ab4de9.m4a",
+          "audioBy": "Computer voice (Microsoft)"
+        },
+        "years": "1915–1996",
+        "knownFor": "Father of Egyptian realist cinema",
+        "about": "Abu Seif directed about 40 films, many of them taken from Naguib Mahfouz's stories, and showed the lives of poor Cairenes with a sharp eye. He made The Strong Man (1957), Cairo 30 (1966) from Mahfouz's novel, and Beginning and End (1960). He also trained other directors.",
+        "portrait": null,
+        "works": [
+          {
+            "title": "Al-Fitewwa (The Strong Man)",
+            "year": 1957
+          },
+          {
+            "title": "Beginning and End",
+            "year": 1960
+          },
+          {
+            "title": "Cairo 30",
+            "year": 1966
+          }
+        ],
+        "media": []
+      },
+      {
+        "name": "Shadi Abdel Salam",
+        "native": {
+          "text": "شادي عبد السلام",
+          "latin": "Shādī ʿAbd as-Salām",
+          "simpleEn": "SHAH-dee ab-des-sa-LAM",
+          "simpleRu": "ша́ди абдес-сала́м",
+          "audio": "EGY/audio/word-cf4df4.m4a",
+          "audioBy": "Computer voice (Microsoft)"
+        },
+        "years": "1930–1986",
+        "knownFor": "Director of The Mummy, often called Egypt's greatest film",
+        "about": "Abdel Salam trained as an architect and worked as a costume and set designer, including for Cleopatra (1963). He directed only one feature film, The Mummy (1969, also called The Night of Counting the Years), about the 1881 discovery of a hidden royal tomb at Deir el-Bahari. It is slow and beautiful and is often picked as the best Egyptian film. He died in 1986 before finishing his film about Akhenaten.",
+        "portrait": {
+          "commons": "File:Shadi Abdel Salam.jpg",
+          "file": "EGY/shadi-abdel-salam-3d62dd.webp",
+          "thumb": "EGY/shadi-abdel-salam-3d62dd-thumb.webp",
+          "width": 300,
+          "height": 400,
+          "license": "Public domain",
+          "author": "Unknown author",
+          "source": "https://commons.wikimedia.org/wiki/File:Shadi_Abdel_Salam.jpg"
+        },
+        "works": [
+          {
+            "title": "The Mummy (The Night of Counting the Years)",
+            "year": 1969
+          }
+        ],
+        "media": []
+      }
+    ]
+  },
+  "wonders": [
+    {
+      "rank": 1,
+      "name": "Pyramids of Giza and the Sphinx",
+      "native": {
+        "text": "أهرامات الجيزة",
+        "latin": "Ahrāmāt al-Jīza",
+        "simpleEn": "ah-rah-MAHT el-GEE-za",
+        "simpleRu": "ахрама́т эль-ги́за",
+        "audio": "EGY/audio/word-17eb3d.m4a",
+        "audioBy": "Computer voice (Microsoft)"
+      },
+      "type": "ancient",
+      "natural": false,
+      "lat": 29.9792,
+      "lon": 31.1342,
+      "location": "on the Giza plateau, at the edge of Cairo",
+      "about": "Three great pyramids, those of Khufu, Khafre and Menkaure, stand on the plateau, with the Sphinx, a lion with a human head carved from the rock, beside the causeway of Khafre. The Great Pyramid of Khufu was the tallest human-made structure in the world for about 3,800 years, and is the only one of the Seven Wonders of the Ancient World still standing. The new Grand Egyptian Museum, opened in full on 1 November 2025, stands next to the site.",
+      "built": "c. 2600–2500 BC",
+      "builtBy": "Khufu, Khafre and Menkaure (Fourth Dynasty)",
+      "keyFact": "The Great Pyramid was about 146.6 m high and is built of about 2.3 million stone blocks",
+      "unesco": {
+        "listed": true,
+        "year": 1979
+      },
+      "media": [
+        {
+          "commons": "File:All Gizah Pyramids.jpg",
+          "file": "EGY/all-gizah-pyramids-f2a278.webp",
+          "thumb": "EGY/all-gizah-pyramids-f2a278-thumb.webp",
+          "width": 960,
+          "height": 638,
+          "license": "CC BY-SA 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+          "author": "Ricardo Liberato",
+          "source": "https://commons.wikimedia.org/wiki/File:All_Gizah_Pyramids.jpg"
+        }
+      ]
+    },
+    {
+      "rank": 2,
+      "name": "Karnak Temple",
+      "native": {
+        "text": "معبد الكرنك",
+        "latin": "Maʿbad al-Karnak",
+        "simpleEn": "MA-bad el-KAR-nak",
+        "simpleRu": "ма́бад эль-ка́рнак",
+        "audio": "EGY/audio/word-55931f.m4a",
+        "audioBy": "Computer voice (Microsoft)"
+      },
+      "type": "ancient",
+      "natural": false,
+      "lat": 25.7188,
+      "lon": 32.6573,
+      "location": "in Luxor, on the east bank of the Nile (ancient Thebes)",
+      "about": "The largest temple complex of ancient Egypt, built over some 2,000 years and dedicated mostly to the god Amun. Its Hypostyle Hall holds 134 stone columns, the tallest 21 m high, covered with carvings. A road lined with sphinxes once linked Karnak to Luxor Temple, 2.7 km away.",
+      "built": "from c. 2000 BC",
+      "builtBy": "many pharaohs, from the Middle Kingdom to the Ptolemies",
+      "keyFact": null,
+      "unesco": {
+        "listed": true,
+        "year": 1979
+      },
+      "media": [
+        {
+          "commons": "File:Luxor, Egypt, Karnak.jpg",
+          "file": "EGY/luxor-egypt-karnak-c86414.webp",
+          "thumb": "EGY/luxor-egypt-karnak-c86414-thumb.webp",
+          "width": 960,
+          "height": 640,
+          "license": "CC BY 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+          "author": "Vyacheslav Argenberg",
+          "source": "https://commons.wikimedia.org/wiki/File:Luxor,_Egypt,_Karnak.jpg"
+        }
+      ]
+    },
+    {
+      "rank": 3,
+      "name": "Valley of the Kings",
+      "native": {
+        "text": "وادي الملوك",
+        "latin": "Wādī al-Mulūk",
+        "simpleEn": "WAH-dee el-mo-LOOK",
+        "simpleRu": "ва́ди эль-мулю́к",
+        "audio": "EGY/audio/word-2fe126.m4a",
+        "audioBy": "Computer voice (Microsoft)"
+      },
+      "type": "ancient",
+      "natural": false,
+      "lat": 25.7402,
+      "lon": 32.6014,
+      "location": "on the west bank of the Nile at Luxor, among desert cliffs",
+      "about": "A desert valley where the pharaohs of the New Kingdom were buried, about 1539 to 1075 BC, in rock-cut tombs with painted walls. More than 60 tombs have been found, among them that of Tutankhamun, discovered almost intact by Howard Carter in 1922, and those of Seti I and Ramesses VI. Most of the royal tombs were robbed in antiquity.",
+      "built": "c. 1539–1075 BC",
+      "builtBy": "pharaohs of the 18th–20th dynasties",
+      "keyFact": null,
+      "unesco": {
+        "listed": true,
+        "year": 1979
+      },
+      "media": [
+        {
+          "commons": "File:Luxor Valley of the Kings R01.jpg",
+          "file": "EGY/luxor-valley-of-the-kings-r01-f17bbf.webp",
+          "thumb": "EGY/luxor-valley-of-the-kings-r01-f17bbf-thumb.webp",
+          "width": 960,
+          "height": 640,
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "author": "Marc Ryckaert",
+          "source": "https://commons.wikimedia.org/wiki/File:Luxor_Valley_of_the_Kings_R01.jpg"
+        }
+      ]
+    },
+    {
+      "rank": 4,
+      "name": "Abu Simbel",
+      "native": {
+        "text": "أبو سمبل",
+        "latin": "Abū Simbil",
+        "simpleEn": "AH-boo SIM-bel",
+        "simpleRu": "а́бу си́мбель",
+        "audio": "EGY/audio/word-ed4e67.m4a",
+        "audioBy": "Computer voice (Microsoft)"
+      },
+      "type": "ancient",
+      "natural": false,
+      "lat": 22.3372,
+      "lon": 31.6258,
+      "location": "on the shore of Lake Nasser, in the far south near the Sudan border",
+      "about": "Two temples cut into a sandstone cliff by Ramesses II, the larger one guarded by four seated statues of him, each 20 m high. When the Aswan High Dam was built, the temples were cut into blocks and rebuilt 65 m higher up in 1964–68, in one of the largest rescue operations in the history of archaeology. Twice a year the sun lights the statues deep inside the main temple.",
+      "built": "c. 1264–1244 BC",
+      "builtBy": "Ramesses II",
+      "keyFact": null,
+      "unesco": {
+        "listed": true,
+        "year": 1979
+      },
+      "media": [
+        {
+          "commons": "File:Großer Tempel (Abu Simbel) 31.jpg",
+          "file": "EGY/gro-er-tempel-abu-simbel-31-a8bf41.webp",
+          "thumb": "EGY/gro-er-tempel-abu-simbel-31-a8bf41-thumb.webp",
+          "width": 960,
+          "height": 720,
+          "license": "Public domain",
+          "author": "Olaf Tausch",
+          "source": "https://commons.wikimedia.org/wiki/File:Gro%C3%9Fer_Tempel_(Abu_Simbel)_31.jpg"
+        }
+      ]
+    },
+    {
+      "rank": 5,
+      "name": "Historic Cairo",
+      "native": {
+        "text": "القاهرة التاريخية",
+        "latin": "al-Qāhira at-Tārīkhiyya",
+        "simpleEn": "el-KAH-hi-ra et-ta-ree-KHEE-ya",
+        "simpleRu": "эль-ка́хира эт-тарихи́йя",
+        "audio": "EGY/audio/word-6a1499.m4a",
+        "audioBy": "Computer voice (Microsoft)"
+      },
+      "type": "oldtown",
+      "natural": false,
+      "lat": 30.0478,
+      "lon": 31.2617,
+      "location": "in the old centre of Cairo, east of the modern city",
+      "about": "One of the oldest Islamic cities in the world, with hundreds of mosques, madrasas, houses and gates from the 7th to the 19th centuries: the Al-Azhar Mosque (970), the Sultan Hassan Mosque, the Citadel of Saladin and the Khan el-Khalili bazaar. Its walls and the mosques of the Mamluk period show the city's wealth as the capital of the Muslim world.",
+      "built": "from the 7th century AD",
+      "builtBy": "Fatimids, Ayyubids, Mamluks and Ottomans",
+      "keyFact": null,
+      "unesco": {
+        "listed": true,
+        "year": 1979
+      },
+      "media": [
+        {
+          "commons": "File:مسجدى الرفاعى والسلطان القاهرة.jpg",
+          "file": "EGY/file-93d4b1.webp",
+          "thumb": "EGY/file-93d4b1-thumb.webp",
+          "width": 960,
+          "height": 723,
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "author": "Batoul Khalifa",
+          "source": "https://commons.wikimedia.org/wiki/File:%D9%85%D8%B3%D8%AC%D8%AF%D9%89_%D8%A7%D9%84%D8%B1%D9%81%D8%A7%D8%B9%D9%89_%D9%88%D8%A7%D9%84%D8%B3%D9%84%D8%B7%D8%A7%D9%86_%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9.jpg"
+        }
+      ]
+    },
+    {
+      "rank": 6,
+      "name": "Philae Temple",
+      "native": {
+        "text": "معبد فيلة",
+        "latin": "Maʿbad Fīlā",
+        "simpleEn": "MA-bad FEE-leh",
+        "simpleRu": "ма́бад фи́ле",
+        "audio": "EGY/audio/word-ea1c6d.m4a",
+        "audioBy": "Computer voice (Microsoft)"
+      },
+      "type": "ancient",
+      "natural": false,
+      "lat": 24.0253,
+      "lon": 32.8844,
+      "location": "on Agilkia Island in the Nile at Aswan",
+      "about": "A temple of the goddess Isis, built under the Ptolemies and Romans, and the last place in Egypt where the old religion was practised, until about the 6th century AD. After the Aswan Dam flooded its island, the temples were taken apart and rebuilt on higher ground in 1972–80 with UNESCO's help.",
+      "built": "c. 280 BC–AD 117",
+      "builtBy": "Ptolemies and Roman emperors",
+      "keyFact": null,
+      "unesco": {
+        "listed": true,
+        "year": 1979
+      },
+      "media": [
+        {
+          "commons": "File:Philae Temple Complex, Agilkia Island, Aswan, AG, EGY (48026823876).jpg",
+          "file": "EGY/philae-temple-complex-agilkia-island-aswan-ag-egy--39ae6c.webp",
+          "thumb": "EGY/philae-temple-complex-agilkia-island-aswan-ag-egy--39ae6c-thumb.webp",
+          "width": 720,
+          "height": 960,
+          "license": "CC0",
+          "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+          "author": "Warren LeMay from Cullowhee, NC, United States",
+          "source": "https://commons.wikimedia.org/wiki/File:Philae_Temple_Complex,_Agilkia_Island,_Aswan,_AG,_EGY_(48026823876).jpg"
+        }
+      ]
+    },
+    {
+      "rank": 7,
+      "name": "Saqqara and the Step Pyramid",
+      "native": {
+        "text": "سقارة",
+        "latin": "Saqqāra",
+        "simpleEn": "sak-KAH-ra",
+        "simpleRu": "сакка́ра",
+        "audio": "EGY/audio/word-126218.m4a",
+        "audioBy": "Computer voice (Microsoft)"
+      },
+      "type": "ancient",
+      "natural": false,
+      "lat": 29.8713,
+      "lon": 31.2165,
+      "location": "about 30 km south of Cairo, at the edge of the desert",
+      "about": "The huge burial ground of the old capital Memphis. Its Step Pyramid, built for King Djoser around 2650 BC by his architect Imhotep, is the oldest large stone building in the world and the first pyramid, with six steps rising to about 62 m. Saqqara holds hundreds of tombs with lively wall paintings.",
+      "built": "c. 2650 BC",
+      "builtBy": "King Djoser and the architect Imhotep",
+      "keyFact": null,
+      "unesco": {
+        "listed": true,
+        "year": 1979
+      },
+      "media": [
+        {
+          "commons": "File:Sakkara 01.jpg",
+          "file": "EGY/sakkara-01-346966.webp",
+          "thumb": "EGY/sakkara-01-346966-thumb.webp",
+          "width": 960,
+          "height": 719,
+          "license": "CC BY 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+          "author": "Olaf Tausch",
+          "source": "https://commons.wikimedia.org/wiki/File:Sakkara_01.jpg"
+        }
+      ]
+    },
+    {
+      "rank": 8,
+      "name": "Saint Catherine's Monastery",
+      "native": {
+        "text": "دير سانت كاترين",
+        "latin": "Dayr Sānt Kātrīn",
+        "simpleEn": "DAYR sant kat-REEN",
+        "simpleRu": "дейр сант катри́н",
+        "audio": "EGY/audio/word-4fec4f.m4a",
+        "audioBy": "Computer voice (Microsoft)"
+      },
+      "type": "religious",
+      "natural": false,
+      "lat": 28.556,
+      "lon": 33.976,
+      "location": "in the south of the Sinai peninsula, at the foot of Mount Sinai",
+      "about": "A Greek Orthodox monastery built by the Byzantine emperor Justinian, among the oldest Christian monasteries still in use. It stands where, by tradition, Moses saw the burning bush, and it holds one of the largest collections of early manuscripts and icons in the world, including the Codex Sinaiticus, found here in the 19th century. Pilgrims climb Mount Sinai at night to see the sunrise.",
+      "built": "AD 548–565",
+      "builtBy": "Emperor Justinian I",
+      "keyFact": null,
+      "unesco": {
+        "listed": true,
+        "year": 2002
+      },
+      "media": [
+        {
+          "commons": "File:Katharinenkloster Sinai BW 2.jpg",
+          "file": "EGY/katharinenkloster-sinai-bw-2-342c16.webp",
+          "thumb": "EGY/katharinenkloster-sinai-bw-2-342c16-thumb.webp",
+          "width": 960,
+          "height": 643,
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+          "author": "Berthold Werner",
+          "source": "https://commons.wikimedia.org/wiki/File:Katharinenkloster_Sinai_BW_2.jpg"
+        }
+      ]
+    },
+    {
+      "rank": 9,
+      "name": "Ras Mohammed National Park",
+      "native": {
+        "text": "محمية رأس محمد",
+        "latin": "Maḥmiyyat Raʾs Muḥammad",
+        "simpleEn": "mah-MEE-yet RAS mo-HAM-med",
+        "simpleRu": "махми́йет рас мухамме́д",
+        "audio": "EGY/audio/word-c22114.m4a",
+        "audioBy": "Computer voice (Microsoft)"
+      },
+      "type": "water",
+      "natural": true,
+      "lat": 27.7333,
+      "lon": 34.25,
+      "location": "at the southern tip of the Sinai peninsula, where the Gulf of Suez and the Gulf of Aqaba meet",
+      "about": "Egypt's first national park (1983), with coral reefs and walls of coral, shoals of fish, turtles and mangroves around a desert headland. The Red Sea reefs are among the best diving places in the world, and the sea around Sharm el-Sheikh and Dahab is a leading tourist area. The reefs are under pressure from tourism and warming of the sea.",
+      "built": null,
+      "builtBy": null,
+      "keyFact": "Its reefs hold more than 1,000 kinds of fish and about 200 kinds of coral",
+      "unesco": {
+        "listed": false,
+        "year": null
+      },
+      "media": [
+        {
+          "commons": "File:Peces payaso (Amphiprion bicinctus) en una anémona magnífica (Heteractis magnifica), parque nacional Ras Muhammad, Egipto, 2022-03-27, DD 35.jpg",
+          "file": "EGY/peces-payaso-amphiprion-bicinctus-en-una-anemona-m-2b77c3.webp",
+          "thumb": "EGY/peces-payaso-amphiprion-bicinctus-en-una-anemona-m-2b77c3-thumb.webp",
+          "width": 960,
+          "height": 793,
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "author": "Diego Delso",
+          "source": "https://commons.wikimedia.org/wiki/File:Peces_payaso_(Amphiprion_bicinctus)_en_una_an%C3%A9mona_magn%C3%ADfica_(Heteractis_magnifica),_parque_nacional_Ras_Muhammad,_Egipto,_2022-03-27,_DD_35.jpg"
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "name": "White Desert",
+      "native": {
+        "text": "الصحراء البيضاء",
+        "latin": "aṣ-Ṣaḥrāʾ al-Bayḍāʾ",
+        "simpleEn": "es-sah-RAH el-bay-DAH",
+        "simpleRu": "эс-сахра́ эль-бейда́",
+        "audio": "EGY/audio/word-2bcc31.m4a",
+        "audioBy": "Computer voice (Microsoft)"
+      },
+      "type": "nature",
+      "natural": true,
+      "lat": 27.3333,
+      "lon": 28.1167,
+      "location": "in the Western Desert, near the Farafra oasis",
+      "about": "A national park of the Sahara where wind has carved the white chalk into shapes like mushrooms, icebergs and animals, glowing in the evening light. Nearby lies the Black Desert with its dark volcanic hills. Visitors camp in the sand in four-wheel-drive trips from Bahariya or Farafra.",
+      "built": null,
+      "builtBy": null,
+      "keyFact": "Chalk rock shaped by wind and sand over thousands of years",
+      "unesco": {
+        "listed": false,
+        "year": null
+      },
+      "media": [
+        {
+          "commons": "File:White Desert, Rock formations in desert landscape, Egypt.jpg",
+          "file": "EGY/white-desert-rock-formations-in-desert-landscape-e-5dbe3d.webp",
+          "thumb": "EGY/white-desert-rock-formations-in-desert-landscape-e-5dbe3d-thumb.webp",
+          "width": 960,
+          "height": 640,
+          "license": "CC BY 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+          "author": "Vyacheslav Argenberg",
+          "source": "https://commons.wikimedia.org/wiki/File:White_Desert,_Rock_formations_in_desert_landscape,_Egypt.jpg"
+        }
+      ]
+    }
+  ],
+  "dishes": [
+    {
+      "name": "Koshari",
+      "native": {
+        "text": "كشري",
+        "latin": "kosharī",
+        "simpleEn": "ko-SHAH-ree",
+        "simpleRu": "коша́ри",
+        "audio": "EGY/audio/word-c78724.m4a",
+        "audioBy": "Computer voice (Microsoft)"
+      },
+      "about": "Egypt's best known national dish: rice, lentils and macaroni with a spiced tomato sauce, chickpeas and crispy fried onions, with garlic vinegar and hot sauce on the side. It is cheap and filling street food, sold in small restaurants all over the country and entirely free of meat.",
+      "image": {
+        "commons": "File:Egyptian food Koshary.jpg",
+        "file": "EGY/egyptian-food-koshary-97aca8.webp",
+        "thumb": "EGY/egyptian-food-koshary-97aca8-thumb.webp",
+        "width": 960,
+        "height": 666,
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "author": "Dina Said",
+        "source": "https://commons.wikimedia.org/wiki/File:Egyptian_food_Koshary.jpg"
+      }
+    },
+    {
+      "name": "Ful medames",
+      "native": {
+        "text": "فول مدمس",
+        "latin": "fūl mudammas",
+        "simpleEn": "FOOL me-DAM-mes",
+        "simpleRu": "фу́ль медамме́с",
+        "audio": "EGY/audio/word-042025.m4a",
+        "audioBy": "Computer voice (Microsoft)"
+      },
+      "about": "Slow-cooked fava beans mashed with oil, lemon, garlic and cumin, eaten for breakfast with flat bread and often with falafel (ta'amiya, made from beans in Egypt), eggs or pickles. It is the everyday food of working Egyptians and is sometimes called the national dish.",
+      "image": {
+        "commons": "File:Ful medames.jpg",
+        "file": "EGY/ful-medames-9b8abc.webp",
+        "thumb": "EGY/ful-medames-9b8abc-thumb.webp",
+        "width": 960,
+        "height": 720,
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "author": "Zachbe at en.wikipedia",
+        "source": "https://commons.wikimedia.org/wiki/File:Ful_medames.jpg"
+      }
+    },
+    {
+      "name": "Molokhia",
+      "native": {
+        "text": "ملوخية",
+        "latin": "mulūkhiyya",
+        "simpleEn": "mo-lo-KHAY-ya",
+        "simpleRu": "молохе́йя",
+        "audio": "EGY/audio/word-95d91e.m4a",
+        "audioBy": "Computer voice (Microsoft)"
+      },
+      "about": "A bright green, slightly slimy soup made from finely chopped jute leaves, cooked with garlic and coriander in chicken or rabbit stock, and served over rice or with bread. It has been eaten in Egypt for centuries, and many Egyptians count it a dish of home.",
+      "image": {
+        "commons": "File:Molokhia.jpg",
+        "file": "EGY/molokhia-c09b6d.webp",
+        "thumb": "EGY/molokhia-c09b6d-thumb.webp",
+        "width": 960,
+        "height": 956,
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "author": "Aseel zm",
+        "source": "https://commons.wikimedia.org/wiki/File:Molokhia.jpg"
+      }
+    }
+  ],
+  "extras": {
+    "sport": "Football is the national passion; Al Ahly and Zamalek of Cairo are the biggest clubs, and their derby is one of the biggest in African football. The national team, the Pharaohs, have won the Africa Cup of Nations a record seven times (1957 to 2010, including three in a row in 2006, 2008 and 2010) and played at four World Cups, the first in 1934. Mohamed Salah is the country's best-known player. Squash and handball are also strong, and Egyptian squash players have dominated the sport's world rankings in recent years.",
+    "contribution": "One of the first states and writing systems in history: hieroglyphs, a 365-day calendar, papyrus (the ancestor of paper), mathematics and medicine, and the first monumental stone buildings, the pyramids. The Rosetta Stone, found in 1799, let scholars read hieroglyphs. Cairo's Al-Azhar (founded 970) is among the oldest universities still working, and Alexandria's library was the greatest of the ancient world."
+  },
+  "recent": {
+    "asOf": "December 2026",
+    "items": [
+      "June–July 2026: At the World Cup Egypt reached the knockout stage for the first time (a 1-1 draw with Iran in Seattle), beat Australia 4-2 on penalties in the round of 32, and lost 3-2 to Argentina in the round of 16.",
+      "January 2026: Egypt reached the semi-final of the Africa Cup of Nations in Morocco, losing 1-0 to Senegal, and then lost the third-place match to Nigeria on penalties.",
+      "February 2026: President Sisi changed 13 ministers in a reshuffle, including a new defence minister; Prime Minister Mostafa Madbouly stayed on.",
+      "1 November 2025: The Grand Egyptian Museum next to the Pyramids opened in full, after about 20 years of work, with more than 5,000 objects from Tutankhamun's tomb.",
+      "2026: Egypt says it will not accept new Ethiopian dams on the Nile and asks for a legally binding agreement on the Grand Ethiopian Renaissance Dam, inaugurated by Ethiopia in September 2025.",
+      "15 December 2026: Egypt's 48-month IMF loan programme formally ended; inflation was reported at 14.3% in June and 14.9% in July 2026."
+    ]
+  },
+  "sources": [
+    "CAPMAS population clock, 19 September 2026 (egypttoday.com / Ahram Online); CAPMAS estimates for cities, 1 July 2023, as published by citypopulation.de",
+    "Wikipedia: Egypt (area 1,010,408 km2), Rabaa massacre, Egyptian revolution of 2011",
+    "Human Rights Watch: 'Egypt: Rab'a killings likely crimes against humanity', 12 August 2014; HRW, 19 August 2013",
+    "UNESCO World Heritage Centre (dates of inscription)",
+    "Ahram Online, Al Jazeera, The National (World Cup, AFCON, cabinet reshuffle 2026); IMF (economy 2026); timeanddate.com (summer time)",
+    "Wikidata and Wikimedia Commons (coordinates, dates, picture choices)"
+  ]
+}
