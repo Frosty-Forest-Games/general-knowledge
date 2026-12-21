@@ -1,0 +1,786 @@
+{
+  "type": "country",
+  "iso2": "CF",
+  "iso3": "CAF",
+  "numericCode": "140",
+  "names": {
+    "en": "Central African Republic",
+    "ru": "Центральноафриканская Республика",
+    "native": [
+      {
+        "lang": "fr",
+        "language": "French",
+        "script": "Centrafrique",
+        "latin": "Centrafrique",
+        "ipa": "sɑ̃.tʁaˈfʁik",
+        "simpleEn": "sahn-trah-FREEK",
+        "simpleRu": "сантрафри́к",
+        "audioFile": "CAF/audio/centrafrique-09d2ed.m4a",
+        "audioBy": "GrandCelinien (Lingua Libre), CC BY-SA 4.0"
+      },
+      {
+        "lang": "sg",
+        "language": "Sango",
+        "script": "Bêafrîka",
+        "latin": "Bêafrîka",
+        "ipa": "be.aˈfɾi.ka",
+        "simpleEn": "bay-ah-FREE-kah",
+        "simpleRu": "беафри́ка",
+        "audioFile": null
+      }
+    ]
+  },
+  "region": "Central Africa",
+  "continent": "Africa",
+  "hook": "A landlocked country in the middle of Africa, home to the forest elephants of Dzanga Bai and the self-crowned Emperor Bokassa, where civil war since 2012 has left the state dependent on UN peacekeepers and Russian paramilitaries",
+  "capitals": [
+    {
+      "name": "Bangui",
+      "native": {
+        "text": "Bangui",
+        "simpleEn": "bahn-GEE",
+        "simpleRu": "банги́",
+        "audio": "CAF/audio/bangui-b43bce.m4a",
+        "audioBy": "Computer voice (Microsoft)"
+      },
+      "lat": 4.3947,
+      "lon": 18.5582,
+      "population": 622771,
+      "year": 2003,
+      "location": "south, on the north bank of the Ubangi River, across from DR Congo",
+      "founded": "1889, as a French river post",
+      "about": "Bangui lies at the lowest navigable point of the Ubangi, where the river forms the border with DR Congo. French explorers founded a post here in 1889, and it became the capital of Ubangi-Shari and, in 1960, of the independent country. It has been the centre of the war since the Séléka rebels took it in March 2013; most of its Muslim residents fled the anti-balaka attacks that followed, and the PK5 district is now the main Muslim area. The figure is from the 2003 census, the last one held. A 2021 official estimate of 812,407 rests on an incomplete digital map, so it is not used.",
+      "media": [
+        {
+          "commons": "File:Ville de Bangui 1.jpg",
+          "file": "CAF/ville-de-bangui-1-1214f9.webp",
+          "thumb": "CAF/ville-de-bangui-1-1214f9-thumb.webp",
+          "width": 578,
+          "height": 309,
+          "license": "CC0",
+          "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+          "author": "Unknown author",
+          "source": "https://commons.wikimedia.org/wiki/File:Ville_de_Bangui_1.jpg"
+        }
+      ]
+    }
+  ],
+  "largestCities": [
+    {
+      "name": "Berbérati",
+      "native": {
+        "text": "Berbérati",
+        "simpleEn": "behr-bay-rah-TEE",
+        "simpleRu": "берберати́",
+        "audio": "CAF/audio/berberati-4d4f03.m4a",
+        "audioBy": "Computer voice (Microsoft)"
+      },
+      "lat": 4.2667,
+      "lon": 15.7833,
+      "population": 76918,
+      "year": 2003,
+      "location": "south-west, near the Cameroon border",
+      "about": "Berbérati is the main town of the south-west and the capital of the Mambéré-Kadéï prefecture, in a region of diamond digging, coffee and timber, close to the road to Cameroon. It is far from Bangui. The figure is from the 2003 census, the same year and method as for all the cities here.",
+      "media": [
+        {
+          "commons": "File:Croisement-du-centre-ville-de-Berberati-en-arriere-plan-la-vue-densemble-de-la-BEAC.jpg",
+          "file": "CAF/croisement-du-centre-ville-de-berberati-en-arriere-2c0099.webp",
+          "thumb": "CAF/croisement-du-centre-ville-de-berberati-en-arriere-2c0099-thumb.webp",
+          "width": 500,
+          "height": 375,
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "author": "CorbeauNews",
+          "source": "https://commons.wikimedia.org/wiki/File:Croisement-du-centre-ville-de-Berberati-en-arriere-plan-la-vue-densemble-de-la-BEAC.jpg"
+        }
+      ]
+    },
+    {
+      "name": "Carnot",
+      "native": {
+        "text": "Carnot",
+        "simpleEn": "kar-NOH",
+        "simpleRu": "карно́",
+        "audio": "CAF/audio/carnot-02f412.m4a",
+        "audioBy": "Jérémy-Günther-Heinz Jähnick (Lingua Libre), CC BY-SA 4.0"
+      },
+      "lat": 4.9333,
+      "lon": 15.8667,
+      "population": 45421,
+      "year": 2003,
+      "location": "south-west, about 70 km north of Berbérati",
+      "about": "Carnot is a diamond-trading town in the south-west. Diamonds, mined by hand by many small diggers, are among the few exports of a poor country, and the trade has been tied to armed groups. A Kimberley Process embargo on rough diamonds from the country was in force from 2013 and was later lifted for areas declared safe. The figure is from the 2003 census; an official 2021 estimate of 129,032 rests on an incomplete digital map and is not used.",
+      "media": []
+    },
+    {
+      "name": "Bambari",
+      "native": {
+        "text": "Bambari",
+        "simpleEn": "bahm-bah-REE",
+        "simpleRu": "бамбари́",
+        "audio": "CAF/audio/bambari-2b5d7c.m4a",
+        "audioBy": "Computer voice (Microsoft)"
+      },
+      "lat": 5.7667,
+      "lon": 20.6833,
+      "population": 41356,
+      "year": 2003,
+      "location": "centre-east, on the Ouaka River",
+      "about": "Bambari is the capital of the Ouaka prefecture and the main town of the centre-east, on the Ouaka River and at a crossroads of roads from Bangui. It has been fought over by armed groups: the UPC rebel group of Ali Darassa held it for years, and in 2017 the UN mission announced a campaign to make it a town free of armed groups. The figure is from the 2003 census. Bimbo and Bégoua, which are larger on paper, are suburbs of Bangui and are not counted.",
+      "media": [
+        {
+          "commons": "File:Bambari Downtown.jpg",
+          "file": "CAF/bambari-downtown-5248dd.webp",
+          "thumb": "CAF/bambari-downtown-5248dd-thumb.webp",
+          "width": 450,
+          "height": 338,
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "author": "Cyrille Jefferson Yapendé",
+          "source": "https://commons.wikimedia.org/wiki/File:Bambari_Downtown.jpg"
+        }
+      ]
+    }
+  ],
+  "population": {
+    "value": 5698984,
+    "year": 2026,
+    "source": "UN World Population Prospects 2024 (medium variant); the last census was in 2003, and no new one has been held"
+  },
+  "areaKm2": 622984,
+  "borders": [
+    "TCD",
+    "SDN",
+    "SSD",
+    "COD",
+    "COG",
+    "CMR"
+  ],
+  "seaNeighbours": [],
+  "timeline": [
+    {
+      "date": "1890s–1960",
+      "event": "France conquers the region and rules it as Ubangi-Shari, partly through private concession companies that use forced labour for rubber. Barthélemy Boganda, a former priest, founds the nationalist party MESAN and proclaims the Central African Republic on 1 December 1958. He dies in a plane crash in March 1959, the cause never established, and the country becomes independent on 13 August 1960 under David Dacko"
+    },
+    {
+      "date": "1966–1979",
+      "event": "Army chief Jean-Bédel Bokassa overthrows Dacko on 1 January 1966 and has himself crowned Emperor on 4 December 1977 in a ceremony that cost an estimated 10 million pounds or 20 million dollars, depending on the source. In April 1979 about 100 schoolchildren are reportedly beaten to death in prison after protests over uniforms. France ends his rule on 21 September 1979. A court sentences him to death in 1987 for murder, a sentence later reduced; he is freed in 1993 and dies in 1996"
+    },
+    {
+      "date": "1981–2012",
+      "event": "Coups, army mutinies and rebellions mark the decades after Bokassa. André Kolingba rules from 1981, Ange-Félix Patassé wins the 1993 election and faces repeated mutinies, and François Bozizé seizes power in 2003. The northern provinces are left almost without a state, and rebel groups grow there"
+    },
+    {
+      "date": "2012–2016",
+      "event": "The mainly Muslim Séléka rebel coalition takes Bangui in March 2013, and mainly Christian 'anti-balaka' militias fight back. A UN Commission of Inquiry estimated 3,000 to 6,000 civilian deaths from January 2013 to December 2014 and found that anti-balaka attacks on Muslims amounted to ethnic cleansing. By May 2014 more than half a million people were displaced inside the country and some 360,000 had fled abroad. A UN peacekeeping mission (MINUSCA) starts in 2014, and Faustin-Archange Touadéra wins the 2016 election"
+    },
+    {
+      "date": "2018 to now",
+      "event": "Russian paramilitaries of the Wagner group arrive in 2018 to protect the government. A peace agreement with 14 armed groups is signed in Khartoum in 2019, but fighting continues. A referendum in 2023, boycotted by the main opposition, lengthens the presidential term to seven years and removes the limit on terms, so that Touadéra can stand for a third time (see Recent). UN experts have reported serious abuses by the Russian personnel, which Russia and the government deny"
+    }
+  ],
+  "nationalDay": "1 December (Republic Day, 1958); independence was on 13 August 1960",
+  "flag": {
+    "meaning": "Four horizontal stripes of blue, white, green and yellow are crossed by a vertical red stripe, with a yellow star in the top left. Blue, white and red are the colours of the French flag and green, yellow and red are the pan-African colours, so the flag joins the two and stands for hope for unity. Red also stands for the blood shed, and the star for the future. Boganda designed it.",
+    "adopted": "1 December 1958"
+  },
+  "coatOfArms": {
+    "meaning": "A shield with four quarters holds an elephant's head, a tree (the baobab), three black diamonds for the country's minerals and a hand, the symbol of the former ruling party MESAN. At the centre is a map of Africa with a gold star over the country's location. A rising sun above shows the date 1 December 1958, and the motto is 'Unité, Dignité, Travail' (Unity, Dignity, Work), with the Sango motto 'Zo kwe zo' (every person is a person).",
+    "image": {
+      "commons": "File:Coat of arms of the Central African Republic.svg",
+      "file": "CAF/coat-of-arms-of-the-central-african-republic-0a955b.svg",
+      "thumb": "CAF/coat-of-arms-of-the-central-african-republic-0a955b.svg",
+      "license": "Public domain",
+      "author": "Fandos-Rius J., The Central African Republic Flag, page 17",
+      "source": "https://commons.wikimedia.org/wiki/File:Coat_of_arms_of_the_Central_African_Republic.svg"
+    }
+  },
+  "anthem": {
+    "native": {
+      "text": "La Renaissance",
+      "lang": "fr",
+      "simpleEn": "lah ruh-nay-SAHNS",
+      "simpleRu": "ла ренеса́нс",
+      "audio": "CAF/audio/la-renaissance-64d035.m4a",
+      "audioBy": "Computer voice (Microsoft)"
+    },
+    "en": "The Renaissance",
+    "note": "Words by Barthélemy Boganda, music by Herbert Pepper. Adopted at independence in 1960; there is also a Sango version. No public-domain recording was found.",
+    "audio": null
+  },
+  "currency": {
+    "name": "Central African CFA franc",
+    "native": {
+      "text": "franc CFA",
+      "lang": "fr",
+      "simpleEn": "frahnk say-eff-AH",
+      "simpleRu": "франк сэ-э́ф-а́",
+      "audio": "CAF/audio/franc-cfa-ef8c5d.m4a",
+      "audioBy": "Computer voice (Microsoft)"
+    },
+    "code": "XAF",
+    "symbol": "FCFA",
+    "subunit": "1 franc = 100 centimes (not used in practice)",
+    "notesFeature": "Shared with five other states of the Central African Economic and Monetary Community (Cameroon, Chad, Congo, Equatorial Guinea, Gabon) and pegged to the euro at 655.957 francs per euro with the guarantee of the French Treasury. Banknote designs were not checked for a free licence.",
+    "media": []
+  },
+  "languages": [
+    "French (official)",
+    "Sango, the national language and the main language of everyday life between the country's many ethnic groups, also an official language since 1991"
+  ],
+  "timeZones": [
+    "UTC+1 (all year)"
+  ],
+  "callingCode": "+236",
+  "tld": ".cf",
+  "drivingSide": "right",
+  "exports": [
+    {
+      "item": "Timber",
+      "icon": "🪵"
+    },
+    {
+      "item": "Gold",
+      "icon": "🥇"
+    },
+    {
+      "item": "Diamonds",
+      "icon": "💎"
+    },
+    {
+      "item": "Coffee and cotton",
+      "icon": "☕"
+    }
+  ],
+  "economySummary": "One of the poorest countries in the world, with an income of about 550 US dollars per person according to the African Development Bank (growth was about 3 percent, see Recent). Most people farm cassava, maize, groundnuts and other crops for their own use. Timber, gold, diamonds, coffee and cotton are the main exports, but the state collects little from them, and much of the mining is small-scale or run by armed groups or foreign companies, among them firms reported to be linked to Russia's Wagner network. Roads are poor and the country is landlocked, so goods go through Cameroon.",
+  "religion": [
+    {
+      "name": "Protestant",
+      "percent": 51
+    },
+    {
+      "name": "Roman Catholic",
+      "percent": 29
+    },
+    {
+      "name": "Muslim",
+      "percent": 15
+    },
+    {
+      "name": "Traditional beliefs and other",
+      "percent": 5
+    }
+  ],
+  "religionYear": 2003,
+  "ethnicGroups": [
+    "Gbaya (Baya), about 29% (2003 estimate), the largest group, in the west",
+    "Banda, about 23%, in the centre and east",
+    "Mandjia, Sara, M'Baka, Fula (Peul) and Mbum peoples, and in the south-east the Zande; the Aka (BaAka) forest people live in the south-west"
+  ],
+  "nature": {
+    "highestPeak": {
+      "name": "Mont Ngaoui",
+      "native": {
+        "text": "Mont Ngaoui",
+        "lang": "fr",
+        "simpleEn": "mohn n-gah-WEE",
+        "simpleRu": "мон нгауи́",
+        "audio": "CAF/audio/mont-ngaoui-ae5be4.m4a",
+        "audioBy": "Computer voice (Microsoft)"
+      },
+      "fact": "1,410 m",
+      "note": "On the Cameroon border in the north-west, so it is shared with Cameroon. Some older sources give 1,420 m. The highest point wholly inside the country is lower and not well documented.",
+      "image": {
+        "commons": "File:Mont Ngaoui.webp",
+        "file": "CAF/mont-ngaoui-9d05b7.webp",
+        "thumb": "CAF/mont-ngaoui-9d05b7-thumb.webp",
+        "width": 960,
+        "height": 720,
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "author": "Unknown (see source)",
+        "source": "https://commons.wikimedia.org/wiki/File:Mont_Ngaoui.webp"
+      }
+    },
+    "longestRiver": {
+      "name": "Ubangi River",
+      "native": {
+        "text": "Oubangui",
+        "lang": "fr",
+        "simpleEn": "oo-bahn-GEE",
+        "simpleRu": "убанги́",
+        "audio": "CAF/audio/oubangui-21df21.m4a",
+        "audioBy": "WikiLucas00 (Lingua Libre), CC BY-SA 4.0"
+      },
+      "fact": "about 650 km as the border with DR Congo",
+      "note": "The Ubangi forms the border with DR Congo from its start, where the Mbomou and Uele meet, to a point about 100 km below Bangui, and the whole river is about 1,060 km long. The in-country stretch is our estimate from those figures (610 to 670 km). Rivers that lie wholly inside the country, such as the Ouham, are shorter.",
+      "image": {
+        "commons": "File:Ubangi river near Bangui.jpg",
+        "file": "CAF/ubangi-river-near-bangui-96763d.webp",
+        "thumb": "CAF/ubangi-river-near-bangui-96763d-thumb.webp",
+        "width": 583,
+        "height": 389,
+        "license": "CC BY-SA 1.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/1.0",
+        "author": "Pete Chirico, USGS",
+        "source": "https://commons.wikimedia.org/wiki/File:Ubangi_river_near_Bangui.jpg"
+      }
+    },
+    "largestLake": null,
+    "climate": "Tropical. The south has rain and rainforest for most of the year, the centre has a wet season from May to October and the north is drier savanna with a long dry season. The harmattan wind brings dust in the dry months. It is hot all year, between about 20 and 35 degrees."
+  },
+  "people": {
+    "artists": [
+      {
+        "name": "Clément-Marie Biazin",
+        "native": {
+          "text": "Clément-Marie Biazin",
+          "lang": "fr",
+          "simpleEn": "klay-MAHN mah-REE bee-ah-ZAN",
+          "simpleRu": "клема́н мари́ бьяза́н",
+          "audio": "CAF/audio/clement-marie-biazin-1796bf.m4a",
+          "audioBy": "Computer voice (Microsoft)"
+        },
+        "years": "1924–1981",
+        "knownFor": "Self-taught painter of the Yakoma people",
+        "about": "Biazin began painting without any teacher. He wanted to record and pass on the history, customs and traditions of the peoples of his country, which he saw disappearing. A French film-maker discovered his work in Bangui, and he is listed among the artists of the Collection de l'Art Brut in Lausanne. He died in 1981, so his paintings are still under copyright and none is shown. Few Central African painters or sculptors have a documented biography; the list is short for that reason.",
+        "portrait": null,
+        "works": [],
+        "media": []
+      }
+    ],
+    "writers": [
+      {
+        "name": "Pierre Makombo Bamboté",
+        "native": {
+          "text": "Makombo Bamboté",
+          "simpleEn": "mah-KOM-boh bahm-boh-TAY",
+          "simpleRu": "мако́мбо бамботе́",
+          "audio": "CAF/audio/makombo-bambote-b39e82.m4a",
+          "audioBy": "Computer voice (Microsoft)"
+        },
+        "years": "born 1932",
+        "knownFor": "Poet and novelist, called the first Central African author of novels and short stories",
+        "about": "Born in Ouadda, Bamboté published his first poems around 1960, the children's book Les randonnées de Daba in 1965 and the novel Princesse Mandapu in 1972. His short stories, Nouvelles de Bangui, won a prize in 1980, and Coup d'état nègre followed in 1983. He lived in Canada for years, and his later poems deal with his country's crisis. We could not confirm whether he is still alive.",
+        "portrait": null,
+        "works": [
+          {
+            "title": "Les randonnées de Daba",
+            "year": 1965
+          },
+          {
+            "title": "Princesse Mandapu",
+            "year": 1972
+          },
+          {
+            "title": "Nouvelles de Bangui"
+          }
+        ],
+        "media": []
+      },
+      {
+        "name": "Étienne Goyémidé",
+        "native": {
+          "text": "Étienne Goyémidé",
+          "lang": "fr",
+          "simpleEn": "ay-TYEN goy-ay-mee-DAY",
+          "simpleRu": "этье́н гоеми́де",
+          "audio": "CAF/audio/etienne-goyemide-f58ec8.m4a",
+          "audioBy": "Computer voice (Microsoft)"
+        },
+        "years": "1942–1997",
+        "knownFor": "Novelist and playwright; author of Le silence de la forêt",
+        "about": "Born in Ippy, Goyémidé led a theatre troupe in Bangui and wrote plays before his novels. Le silence de la forêt (1984) tells of a civil servant who leaves his life to live among the Babinga forest people, and Dernier Survivant de la caravane (1985) deals with the slave trade. He was minister of education and research in 1991–1992. The film of Le silence de la forêt (2003) was the first Central African feature drama.",
+        "portrait": null,
+        "works": [
+          {
+            "title": "Le silence de la forêt",
+            "year": 1984
+          },
+          {
+            "title": "Dernier Survivant de la caravane",
+            "year": 1985
+          }
+        ],
+        "media": []
+      },
+      {
+        "name": "Georgette Florence Koyt-Deballé",
+        "native": {
+          "text": "Georgette Florence Koyt-Deballé",
+          "lang": "fr",
+          "simpleEn": "zhor-ZHET floh-RAHNS koyt-deh-bah-LAY",
+          "simpleRu": "жорже́т флора́нс койт-дебале́",
+          "audio": "CAF/audio/georgette-florence-koyt-deballe-352327.m4a",
+          "audioBy": "Computer voice (Microsoft)"
+        },
+        "years": "born 1960",
+        "knownFor": "Writer and professor of English; rector of the University of Bangui",
+        "about": "Koyt-Deballé studied in France and has taught English at the University of Bangui since 1988; she was its rector from 2011 to 2013. She writes poems, stories and children's books, among them C'est la vie (2007), Nago et sa grand-mère and Manu et les fourmis, and illustrated French–Sango dictionaries. She is one of the few Central African women authors with published books.",
+        "portrait": null,
+        "works": [
+          {
+            "title": "C'est la vie: poèmes",
+            "year": 2007
+          },
+          {
+            "title": "Manu et les fourmis",
+            "year": 2018
+          }
+        ],
+        "media": []
+      }
+    ],
+    "composers": [],
+    "historical": [
+      {
+        "name": "Barthélemy Boganda",
+        "native": {
+          "text": "Barthélemy Boganda",
+          "lang": "fr",
+          "simpleEn": "bar-tay-lay-MEE boh-GAHN-dah",
+          "simpleRu": "бартелеми́ бога́нда",
+          "audio": "CAF/audio/barthelemy-boganda-0a2523.m4a",
+          "audioBy": "Computer voice (Microsoft)"
+        },
+        "years": "about 1910–1959",
+        "knownFor": "Founder of the country and its first head of government",
+        "about": "Boganda was ordained a Catholic priest in 1938, left the priesthood and founded MESAN in 1949, and became the leading voice for independence from France. He proclaimed the Central African Republic on 1 December 1958, designed its flag and wrote the words of its anthem. He wanted a union of the French territories of central Africa. He died on 29 March 1959 when his plane crashed; investigators reportedly found traces of explosives, but no official report was published and the cause is undetermined. His birth date is given as 4 or 9 April 1910.",
+        "portrait": {
+          "commons": "File:Barthélemy Boganda in 1958.jpg",
+          "file": "CAF/barthelemy-boganda-in-1958-e12694.webp",
+          "thumb": "CAF/barthelemy-boganda-in-1958-e12694-thumb.webp",
+          "width": 264,
+          "height": 400,
+          "license": "Public domain",
+          "author": "unknown, Présence Congolaise",
+          "source": "https://commons.wikimedia.org/wiki/File:Barth%C3%A9lemy_Boganda_in_1958.jpg"
+        },
+        "works": [],
+        "media": []
+      },
+      {
+        "name": "Jean-Bédel Bokassa",
+        "native": {
+          "text": "Jean-Bédel Bokassa",
+          "lang": "fr",
+          "simpleEn": "zhahn bay-DEL boh-KAH-sah",
+          "simpleRu": "жан беде́ль бока́са",
+          "audio": "CAF/audio/jean-bedel-bokassa-f0c9f1.m4a",
+          "audioBy": "Computer voice (Microsoft)"
+        },
+        "years": "1921–1996",
+        "knownFor": "Ruler from 1966 to 1979 who crowned himself Emperor",
+        "about": "A French army veteran, Bokassa took power in the coup of 1 January 1966 and named himself president for life in 1972. On 4 December 1977 he was crowned Emperor of the Central African Empire in a ceremony modelled on Napoleon's. His rule was marked by killings and torture. Witnesses at his 1986–87 trial said he took part in the beating of schoolchildren in April 1979; he denied it. French troops removed him on 21 September 1979. He was convicted of murder in 1987, freed in 1993 and died in Bangui in 1996. His gift of diamonds to French politician Valéry Giscard d'Estaing, reported in 1979, hurt Giscard in the 1981 election.",
+        "portrait": {
+          "commons": "File:Bokassa portrait.jpg",
+          "file": "CAF/bokassa-portrait-46f669.webp",
+          "thumb": "CAF/bokassa-portrait-46f669-thumb.webp",
+          "width": 380,
+          "height": 400,
+          "license": "Attribution",
+          "author": "National Archives of Romania",
+          "source": "https://commons.wikimedia.org/wiki/File:Bokassa_portrait.jpg"
+        },
+        "works": [],
+        "media": []
+      },
+      {
+        "name": "David Dacko",
+        "native": {
+          "text": "David Dacko",
+          "lang": "fr",
+          "simpleEn": "dah-VEED DAH-koh",
+          "simpleRu": "дави́д да́ко",
+          "audio": "CAF/audio/david-dacko-3d9845.m4a",
+          "audioBy": "Computer voice (Microsoft)"
+        },
+        "years": "1930–2003",
+        "knownFor": "First president of the independent country",
+        "about": "A teacher and a relative of Boganda, Dacko became head of government after Boganda's death and the first president at independence in 1960. He ruled as the head of a one-party state until Bokassa, his army chief and cousin, overthrew him in 1966. French forces put him back in power in September 1979 after they deposed Bokassa, and General André Kolingba removed him in a coup in September 1981. He died in Yaoundé in 2003.",
+        "portrait": {
+          "commons": "File:David Dacko 1962 crop.jpg",
+          "file": "CAF/david-dacko-1962-crop-7b4b8e.webp",
+          "thumb": "CAF/david-dacko-1962-crop-7b4b8e-thumb.webp",
+          "width": 259,
+          "height": 400,
+          "license": "Public domain",
+          "author": "David Eldan",
+          "source": "https://commons.wikimedia.org/wiki/File:David_Dacko_1962_crop.jpg"
+        },
+        "works": [],
+        "media": []
+      }
+    ],
+    "directors": [
+      {
+        "name": "Joseph Akouissone",
+        "native": {
+          "text": "Joseph Akouissone",
+          "lang": "fr",
+          "simpleEn": "zhoh-ZEF ah-kwee-SOHN",
+          "simpleRu": "жозе́ф акуисо́н",
+          "audio": "CAF/audio/joseph-akouissone-7aa497.m4a",
+          "audioBy": "Computer voice (Microsoft)"
+        },
+        "years": "1943–2019",
+        "knownFor": "The first Central African to make a film",
+        "about": "Born in Bangassou, Akouissone studied audiovisual work in France and worked as a journalist and director. His documentary Un homme est un homme, also called Zo kwè zo in Sango (dated 1981 or 1982 in different sources), is called the first film made by a Central African. It won the best picture award at the Panafrican Film and Television Festival of Ouagadougou (FESPACO) in 1983. He retired in 2007 and wrote editorials against violence. His death is dated 15 or 17 February 2019 in different sources.",
+        "portrait": null,
+        "works": [
+          {
+            "title": "Un homme est un homme",
+            "year": 1981
+          }
+        ],
+        "media": []
+      },
+      {
+        "name": "Didier Ouénangaré",
+        "native": {
+          "text": "Didier Ouénangaré",
+          "lang": "fr",
+          "simpleEn": "dee-dee-AY way-nahn-gah-RAY",
+          "simpleRu": "дидье́ уэнангаре́",
+          "audio": "CAF/audio/didier-ouenangare-aa62e0.m4a",
+          "audioBy": "Computer voice (Microsoft)"
+        },
+        "years": "birth year not found",
+        "knownFor": "Co-director of the first Central African feature drama, Le silence de la forêt",
+        "about": "Born in Bambari, Ouénangaré studied film in Abidjan and at the University of Rennes and has made short films and documentaries in the country since 1995. With the Cameroonian Bassek Ba Kobhio he directed Le silence de la forêt (2003), based on Goyémidé's novel and shown in the Directors' Fortnight at Cannes. It was a Central African, Gabonese and Cameroonian co-production.",
+        "portrait": null,
+        "works": [
+          {
+            "title": "Le silence de la forêt",
+            "year": 2003
+          }
+        ],
+        "media": []
+      },
+      {
+        "name": "Léonie Yangba Zowe",
+        "native": {
+          "text": "Léonie Yangba Zowe",
+          "lang": "fr",
+          "simpleEn": "lay-oh-NEE yahn-bah ZOH-way",
+          "simpleRu": "леони́ янба́ зо́уэ",
+          "audio": "CAF/audio/leonie-yangba-zowe-a8b506.m4a",
+          "audioBy": "Computer voice (Microsoft)"
+        },
+        "years": "active from the 1980s",
+        "knownFor": "Film-maker who recorded Central African dances and rituals",
+        "about": "Yangba Zowe studied in France, where she wrote a thesis on the Nigerien film-maker Oumarou Ganda. Her early films were Super 8 documentaries about Central African dances and rituals, among them Yangba bolo and Lengue (1985), N'Zale (1986) and Paroles de sages (1987). Two were shown at the Créteil women's film festival in 1989. We found no birth or death date.",
+        "portrait": null,
+        "works": [
+          {
+            "title": "Paroles de sages",
+            "year": 1987
+          }
+        ],
+        "media": []
+      }
+    ]
+  },
+  "wonders": [
+    {
+      "rank": 1,
+      "name": "Dzanga-Sangha and Dzanga Bai",
+      "native": {
+        "text": "Dzanga-Sangha",
+        "lang": "sg",
+        "simpleEn": "DZAHN-gah SAHN-gah",
+        "simpleRu": "дза́нга са́нга"
+      },
+      "type": "nature",
+      "natural": true,
+      "lat": 2.9539,
+      "lon": 16.365,
+      "location": "far south-west, near Bayanga, on the border with Cameroon and Congo",
+      "about": "A rainforest reserve at the point where Central African Republic, Cameroon and Congo meet. Its main sight is Dzanga Bai, a large forest clearing where up to 100 or more forest elephants gather at once to dig for minerals in the soil, with gorillas, buffalo and sitatunga nearby. The Aka people, who live in the forest, work as trackers. With reserves in the other two countries it forms the Sangha Trinational, a UNESCO site.",
+      "built": null,
+      "builtBy": null,
+      "keyFact": "One of the few places to see forest elephants in numbers",
+      "unesco": {
+        "listed": true,
+        "year": 2012
+      },
+      "media": [
+        {
+          "commons": "File:Golden African forest elephants at Dzanga Bai.jpg",
+          "file": "CAF/golden-african-forest-elephants-at-dzanga-bai-9d903c.webp",
+          "thumb": "CAF/golden-african-forest-elephants-at-dzanga-bai-9d903c-thumb.webp",
+          "width": 960,
+          "height": 638,
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "author": "JosepMGracia",
+          "source": "https://commons.wikimedia.org/wiki/File:Golden_African_forest_elephants_at_Dzanga_Bai.jpg"
+        }
+      ]
+    },
+    {
+      "rank": 2,
+      "name": "Manovo-Gounda St. Floris National Park",
+      "native": {
+        "text": "Parc national du Manovo-Gounda St Floris",
+        "lang": "fr",
+        "simpleEn": "pahrk nah-syoh-NAHL doo mah-noh-voh goon-DAH sahn flo-REES",
+        "simpleRu": "парк насьона́ль дю мано́во гунда́ сан флори́с",
+        "audio": "CAF/audio/parc-national-du-manovo-gounda-st-floris-124494.m4a",
+        "audioBy": "Computer voice (Microsoft)"
+      },
+      "type": "nature",
+      "natural": true,
+      "lat": 9,
+      "lon": 21.2,
+      "location": "far north, near the Chad and Sudan borders",
+      "about": "A national park of savanna, floodplains and the Gounda and Manovo rivers, once one of Africa's great wildlife areas with rhinos, elephants and many antelope. Poaching and armed groups from the 1980s destroyed most of the large animals, and UNESCO has listed the park as 'in danger' since 1997. It is now hard to visit.",
+      "built": null,
+      "builtBy": null,
+      "keyFact": "On UNESCO's list of World Heritage in Danger since 1997",
+      "unesco": {
+        "listed": true,
+        "year": 1988
+      },
+      "media": [
+        {
+          "commons": "File:Manovo.jpg",
+          "file": "CAF/manovo-037d42.webp",
+          "thumb": "CAF/manovo-037d42-thumb.webp",
+          "width": 960,
+          "height": 638,
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "author": "Garoa larrañeta",
+          "source": "https://commons.wikimedia.org/wiki/File:Manovo.jpg"
+        }
+      ]
+    },
+    {
+      "rank": 3,
+      "name": "Boali Falls",
+      "native": {
+        "text": "Chutes de Boali",
+        "lang": "fr",
+        "simpleEn": "SHOOT duh boh-ah-LEE",
+        "simpleRu": "шют де боали́",
+        "audio": "CAF/audio/chutes-de-boali-0addff.m4a",
+        "audioBy": "Computer voice (Microsoft)"
+      },
+      "type": "water",
+      "natural": true,
+      "lat": 4.7586,
+      "lon": 18.1105,
+      "location": "about 100 km north-west of Bangui, on the Mbali River",
+      "about": "The falls of the Mbali River drop about 50 metres in a rocky gorge, a short drive from the capital and the country's best-known sight for Central Africans. They are strongest in the rainy season. A hydroelectric plant at the falls supplies most of the electricity for Bangui.",
+      "built": null,
+      "builtBy": null,
+      "keyFact": "A hydroelectric plant at the falls supplies Bangui",
+      "unesco": {
+        "listed": false,
+        "year": null
+      },
+      "media": [
+        {
+          "commons": "File:Chute boali.jpg",
+          "file": "CAF/chute-boali-bae612.webp",
+          "thumb": "CAF/chute-boali-bae612-thumb.webp",
+          "width": 960,
+          "height": 540,
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "author": "Kondotikodro",
+          "source": "https://commons.wikimedia.org/wiki/File:Chute_boali.jpg"
+        }
+      ]
+    }
+  ],
+  "dishes": [
+    {
+      "name": "Gozo",
+      "native": {
+        "text": "Gozo",
+        "lang": "sg",
+        "simpleEn": "GOH-zoh",
+        "simpleRu": "го́зо"
+      },
+      "about": "A firm, smooth paste of cassava flour cooked in water and stirred until stiff, eaten by hand in pieces dipped into sauces made with leaves, fish, meat or groundnuts. It is the everyday staple of most households, eaten at midday and in the evening.",
+      "image": {
+        "commons": "File:Fufu de gozo.jpg",
+        "file": "CAF/fufu-de-gozo-1c6d50.webp",
+        "thumb": "CAF/fufu-de-gozo-1c6d50-thumb.webp",
+        "width": 531,
+        "height": 416,
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "author": "Angéla Bérénice GOUNOUMOUNDJOU",
+        "source": "https://commons.wikimedia.org/wiki/File:Fufu_de_gozo.jpg"
+      }
+    },
+    {
+      "name": "Koko",
+      "native": {
+        "text": "Côcô",
+        "lang": "sg",
+        "simpleEn": "KOH-koh",
+        "simpleRu": "ко́ко"
+      },
+      "about": "The finely shredded leaves of the wild Gnetum vine, cooked with groundnut paste and smoked fish or meat and eaten with gozo. The leaves are gathered in the forest and sold in markets all over the south, and the dish is a favourite of the capital.",
+      "image": {
+        "commons": "File:Côcô na gozo.jpg",
+        "file": "CAF/coco-na-gozo-746566.webp",
+        "thumb": "CAF/coco-na-gozo-746566-thumb.webp",
+        "width": 720,
+        "height": 939,
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "author": "Cissé kensky",
+        "source": "https://commons.wikimedia.org/wiki/File:C%C3%B4c%C3%B4_na_gozo.jpg"
+      }
+    },
+    {
+      "name": "Maboké",
+      "native": {
+        "text": "Maboké",
+        "lang": "sg",
+        "simpleEn": "mah-boh-KAY",
+        "simpleRu": "маборе́"
+      },
+      "about": "Fish, often the large Nile perch called capitaine, seasoned with spices and onion and steamed or grilled in a wrapping of banana or other leaves. It is a dish of the river towns and is found across Central Africa.",
+      "image": {
+        "commons": "File:Maboké de capitaine avec les bananes frites.jpg",
+        "file": "CAF/maboke-de-capitaine-avec-les-bananes-frites-5a275e.webp",
+        "thumb": "CAF/maboke-de-capitaine-avec-les-bananes-frites-5a275e-thumb.webp",
+        "width": 601,
+        "height": 960,
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "author": "Lucia236",
+        "source": "https://commons.wikimedia.org/wiki/File:Mabok%C3%A9_de_capitaine_avec_les_bananes_frites.jpg"
+      }
+    }
+  ],
+  "extras": {
+    "sport": "Football is the most popular sport, but the national team, the Fauves, has never qualified for the Africa Cup of Nations; its closest attempt was in 2023. Basketball has been a strength: the men's team won the African championship (AfroBasket) in 1974, which was played in the country.",
+    "contribution": "The Aka polyphonic singing of the forest peoples, on UNESCO's list of intangible heritage, and the forest elephants of Dzanga Bai. Barthélemy Boganda is also remembered for his plan of a union of the French-speaking territories of central Africa, an early idea of African unity, which did not come about after his death."
+  },
+  "recent": {
+    "asOf": "December 2026",
+    "items": [
+      "28 December 2025 election: provisional results of 5 January gave Touadéra 76.15 percent, turnout 52.4 percent (Al Jazeera). On 19 January the Constitutional Court confirmed his win with 77.9 percent, and 13.5 percent for Anicet-Georges Dologuélé. The main opposition coalition (BRDC) boycotted the vote. Dologuélé and Henri-Marie Dondra alleged fraud; the government denies it. A seven-year third term follows.",
+      "African Development Bank: growth of 3.3 percent in 2025 (the IMF says 3.0), income about 550 US dollars per person; forestry is about 47 percent of exports (AfDB).",
+      "May 2026: Touadéra reappoints Félix Moloua as prime minister on 15 May and names a new government on 21 May (APA news, Koaci).",
+      "30 June 2026: armed men attack Am Dafok on the Sudan border and fire on the UN base. Early reports said 3 dead and 18 wounded; Africanews names Sudan's RSF and former Séléka fighters as attackers. The UN says 17,585 displaced people sheltered near its base by 15 July.",
+      "Wagner and Africa Corps: Russia asked in August 2025 for its defence ministry's Africa Corps to replace Wagner. AFP reported in November 2026 that Africa Corps is present but has not replaced Wagner. Touadéra visited Moscow in March 2026.",
+      "12 November 2026: the UN Security Council renews MINUSCA for a year, to 15 November 2027; Mohamed Ag Ayoya heads it from 2 December. The UN counted 427,479 displaced people at the end of 2025 and 2.3 million in need. Voting in six regions on 20 December completed the delayed local elections; no results were found."
+    ]
+  },
+  "sources": [
+    "citypopulation.de (ICASEES 2003 census, 2021 estimates); UN World Population Prospects 2024 via Worldometer",
+    "Al Jazeera, 5 January 2026; Jurist, 19 January 2026; Human Rights Watch, World Report 2026; Africanews, 17 December 2026",
+    "UN Commission of Inquiry on the Central African Republic (2014), via US Holocaust Memorial Museum; UN OCHA, Global Humanitarian Overview 2026",
+    "UN Working Group on mercenaries, statement of 31 March 2021; AFP via Malay Mail, 28 November 2026",
+    "Wikipedia: Barthélemy Boganda, Jean-Bédel Bokassa, Coat of arms of the Central African Republic, Ubangi River, Mont Ngaoui, Cinema of the Central African Republic",
+    "African Development Bank, Central African Republic economic outlook 2026"
+  ]
+}

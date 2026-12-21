@@ -4821,12 +4821,20 @@
    {
     "en": "Luanda",
     "ru": "Луанда",
-    "lat": -8.815,
-    "lon": 13.23
+    "lat": -8.8383,
+    "lon": 13.2344
    }
   ],
   "status": "un",
-  "hasData": false
+  "hasData": true,
+  "quiz": {
+   "coat": 1,
+   "cities": 4,
+   "portraits": 1,
+   "paintings": 0,
+   "wonders": 9,
+   "pins": 9
+  }
  },
  {
   "iso3": "CMR",
@@ -4839,10 +4847,6 @@
    {
     "text": "Cameroun",
     "lang": "fr"
-   },
-   {
-    "text": "Cameroon",
-    "lang": "en"
    }
   ],
   "region": "Central Africa",
@@ -4857,7 +4861,15 @@
    }
   ],
   "status": "un",
-  "hasData": false
+  "hasData": true,
+  "quiz": {
+   "coat": 1,
+   "cities": 4,
+   "portraits": 7,
+   "paintings": 0,
+   "wonders": 8,
+   "pins": 8
+  }
  },
  {
   "iso3": "CAF",
@@ -4883,12 +4895,20 @@
    {
     "en": "Bangui",
     "ru": "Банги",
-    "lat": 4.3732,
-    "lon": 18.5628
+    "lat": 4.3947,
+    "lon": 18.5582
    }
   ],
   "status": "un",
-  "hasData": false
+  "hasData": true,
+  "quiz": {
+   "coat": 1,
+   "cities": 4,
+   "portraits": 3,
+   "paintings": 0,
+   "wonders": 3,
+   "pins": 3
+  }
  },
  {
   "iso3": "TCD",
@@ -4920,14 +4940,22 @@
    }
   ],
   "status": "un",
-  "hasData": false
+  "hasData": true,
+  "quiz": {
+   "coat": 1,
+   "cities": 4,
+   "portraits": 0,
+   "paintings": 0,
+   "wonders": 5,
+   "pins": 5
+  }
  },
  {
   "iso3": "COD",
   "iso2": "CD",
   "numericCode": "180",
-  "en": "DR Congo",
-  "ru": "Демократическая Республика Конго",
+  "en": "Democratic Republic of the Congo",
+  "ru": "ДР Конго",
   "native": "RD Congo",
   "natives": [
    {
@@ -4947,7 +4975,15 @@
    }
   ],
   "status": "un",
-  "hasData": false
+  "hasData": true,
+  "quiz": {
+   "coat": 1,
+   "cities": 4,
+   "portraits": 8,
+   "paintings": 0,
+   "wonders": 8,
+   "pins": 8
+  }
  },
  {
   "iso3": "GNQ",
@@ -4979,18 +5015,26 @@
     "ru": "Малабо",
     "lat": 3.7521,
     "lon": 8.7737,
-    "role": "current capital"
+    "role": "seat of government until the move; former capital"
    },
    {
     "en": "Ciudad de la Paz",
     "ru": "Сьюдад-де-ла-Пас",
     "lat": 1.5917,
     "lon": 10.8222,
-    "role": "new capital, being built"
+    "role": "official capital since January 2026; still being built"
    }
   ],
   "status": "un",
-  "hasData": false
+  "hasData": true,
+  "quiz": {
+   "coat": 1,
+   "cities": 5,
+   "portraits": 5,
+   "paintings": 0,
+   "wonders": 5,
+   "pins": 5
+  }
  },
  {
   "iso3": "GAB",
@@ -5017,7 +5061,15 @@
    }
   ],
   "status": "un",
-  "hasData": false
+  "hasData": true,
+  "quiz": {
+   "coat": 1,
+   "cities": 4,
+   "portraits": 5,
+   "paintings": 0,
+   "wonders": 5,
+   "pins": 5
+  }
  },
  {
   "iso3": "COG",
@@ -5039,12 +5091,20 @@
    {
     "en": "Brazzaville",
     "ru": "Браззавиль",
-    "lat": -4.2694,
-    "lon": 15.2711
+    "lat": -4.2634,
+    "lon": 15.2429
    }
   ],
   "status": "un",
-  "hasData": false
+  "hasData": true,
+  "quiz": {
+   "coat": 1,
+   "cities": 4,
+   "portraits": 4,
+   "paintings": 0,
+   "wonders": 4,
+   "pins": 4
+  }
  },
  {
   "iso3": "STP",
@@ -5066,12 +5126,20 @@
    {
     "en": "São Tomé",
     "ru": "Сан-Томе",
-    "lat": 0.3375,
-    "lon": 6.7283
+    "lat": 0.3365,
+    "lon": 6.7273
    }
   ],
   "status": "un",
-  "hasData": false
+  "hasData": true,
+  "quiz": {
+   "coat": 1,
+   "cities": 4,
+   "portraits": 2,
+   "paintings": 0,
+   "wonders": 6,
+   "pins": 6
+  }
  },
  {
   "iso3": "BDI",

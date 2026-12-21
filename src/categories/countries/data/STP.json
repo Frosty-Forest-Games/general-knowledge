@@ -1,0 +1,853 @@
+{
+  "type": "country",
+  "iso2": "ST",
+  "iso3": "STP",
+  "numericCode": "678",
+  "names": {
+    "en": "São Tomé and Príncipe",
+    "official": "Democratic Republic of São Tomé and Príncipe",
+    "ru": "Сан-Томе и Принсипи",
+    "native": [
+      {
+        "lang": "pt",
+        "language": "Portuguese",
+        "script": "São Tomé e Príncipe",
+        "latin": "São Tomé e Príncipe",
+        "ipa": "sɐ̃w̃ tuˈmɛ i ˈpɾĩsipɨ",
+        "simpleEn": "sow too-MEH ee PREEN-see-puh",
+        "simpleRu": "сау туме́ и при́нсипе",
+        "audioFile": "STP/audio/sao-tome-e-principe-a872c4.m4a",
+        "audioBy": "Computer voice (Microsoft)"
+      }
+    ]
+  },
+  "region": "Central Africa",
+  "continent": "Africa",
+  "hook": "Two small volcanic islands on the equator in the Gulf of Guinea, 200–300 km off Gabon: no one lived here when the Portuguese arrived in the 1470s, and the islands became a plantation colony of sugar and then cocoa. Today it is Africa's second-smallest country, a multi-party democracy with rainforest, volcanic needles and a biosphere reserve on Príncipe",
+  "capitals": [
+    {
+      "name": "São Tomé",
+      "native": {
+        "text": "São Tomé",
+        "simpleEn": "sow too-MEH",
+        "simpleRu": "сау туме́",
+        "audio": "STP/audio/sao-tome-e57b74.m4a",
+        "audioBy": "Computer voice (Microsoft)"
+      },
+      "lat": 0.3365,
+      "lon": 6.7273,
+      "population": 66888,
+      "year": 2012,
+      "location": "on the north-east coast of São Tomé island, around the curved Ana Chaves Bay",
+      "about": "São Tomé is the capital and by far the biggest town; the district of Água-Grande around it (entirely urban) had 80,647 people in the 2024 census, 38% of the country. Settlement began in the 1480s and the town became the colony's capital; the fortress of São Sebastião (1566), the cathedral and the pastel-coloured colonial houses of the old centre face the bay. The airport, the port and the government are here. The figure is the INE's 2012 count for the urban area of São Tomé (the 2024 census published district totals only).",
+      "founded": "1485",
+      "media": [
+        {
+          "commons": "File:Cathédrale de São Tomé (5).jpg",
+          "file": "STP/cathedrale-de-sao-tome-5-9f052d.webp",
+          "thumb": "STP/cathedrale-de-sao-tome-5-9f052d-thumb.webp",
+          "width": 960,
+          "height": 640,
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "author": "Ji-Elle",
+          "source": "https://commons.wikimedia.org/wiki/File:Cath%C3%A9drale_de_S%C3%A3o_Tom%C3%A9_(5).jpg"
+        }
+      ]
+    }
+  ],
+  "largestCities": [
+    {
+      "name": "Neves",
+      "native": {
+        "text": "Neves",
+        "simpleEn": "NEH-vish",
+        "simpleRu": "не́веш",
+        "audio": "STP/audio/neves-31b0c9.m4a",
+        "audioBy": "Computer voice (Microsoft)"
+      },
+      "lat": 0.3556,
+      "lon": 6.5527,
+      "population": 8391,
+      "year": 2012,
+      "location": "on the north-west coast of São Tomé island, about 25 km from the capital",
+      "about": "Neves is the seat of Lembá district and the biggest town after the capital, on the north-west coast; it is known for its fishing and for grilled fish and the santola crab on the waterfront. The road to the capital runs along the north coast past former cocoa plantations. Figure: the INE's 2012 count for the urban area.",
+      "media": [
+        {
+          "commons": "File:Architecture coloniale à Neves (São Tomé).jpg",
+          "file": "STP/architecture-coloniale-a-neves-sao-tome-932d6a.webp",
+          "thumb": "STP/architecture-coloniale-a-neves-sao-tome-932d6a-thumb.webp",
+          "width": 960,
+          "height": 640,
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "author": "Ji-Elle",
+          "source": "https://commons.wikimedia.org/wiki/File:Architecture_coloniale_%C3%A0_Neves_(S%C3%A3o_Tom%C3%A9).jpg"
+        }
+      ]
+    },
+    {
+      "name": "Santana",
+      "native": {
+        "text": "Santana",
+        "simpleEn": "san-TAH-nah",
+        "simpleRu": "санта́на",
+        "audio": "STP/audio/santana-c1f321.m4a",
+        "audioBy": "Computer voice (Microsoft)"
+      },
+      "lat": 0.2569,
+      "lon": 6.7469,
+      "population": 7445,
+      "year": 2012,
+      "location": "on the east coast of São Tomé island, about 15 km south of the capital",
+      "about": "Santana is the seat of Cantagalo district and the main town of the east coast. Former plantations (roças) lie around it. Figure: the INE's 2012 count for the urban area.",
+      "media": []
+    },
+    {
+      "name": "Trindade",
+      "native": {
+        "text": "Trindade",
+        "simpleEn": "trin-DAH-duh",
+        "simpleRu": "тринда́де",
+        "audio": "STP/audio/trindade-52fbbd.m4a",
+        "audioBy": "Computer voice (Microsoft)"
+      },
+      "lat": 0.2833,
+      "lon": 6.65,
+      "population": 6685,
+      "year": 2012,
+      "location": "in the hills of São Tomé island, about 6 km south-west of the capital, at about 450 m",
+      "about": "Trindade is the seat of Mé-Zóchi, the most populous district after the capital. The Batepá massacre of 1953 happened in this district. Trindade lies close to the capital, but the INE counts it as a separate urban area; it is the starting point for the road up to the Monte Café plantation. Figure: the INE's 2012 count for the urban area.",
+      "media": [
+        {
+          "commons": "File:CH-NB - Portugal, San Thomé (São Tomé und Príncipe)- Ansicht der Ortschaft Trindade - Annemarie Schwarzenbach - SLA-Schwarzenbach-A-5-25-025.jpg",
+          "file": "STP/ch-nb-portugal-san-thome-sao-tome-und-principe-ans-edbea8.webp",
+          "thumb": "STP/ch-nb-portugal-san-thome-sao-tome-und-principe-ans-edbea8-thumb.webp",
+          "width": 960,
+          "height": 960,
+          "license": "Public domain",
+          "author": "Annemarie Schwarzenbach",
+          "source": "https://commons.wikimedia.org/wiki/File:CH-NB_-_Portugal,_San_Thom%C3%A9_(S%C3%A3o_Tom%C3%A9_und_Pr%C3%ADncipe)-_Ansicht_der_Ortschaft_Trindade_-_Annemarie_Schwarzenbach_-_SLA-Schwarzenbach-A-5-25-025.jpg"
+        }
+      ]
+    }
+  ],
+  "population": {
+    "value": 209607,
+    "year": 2024,
+    "source": "INE São Tomé e Príncipe, 5th census (V RGPH), November 2024: legal population"
+  },
+  "areaKm2": 1001,
+  "borders": [],
+  "seaNeighbours": [
+    "GAB",
+    "GNQ"
+  ],
+  "timeline": [
+    {
+      "date": "1470–1596",
+      "event": "Portuguese explorers find the uninhabited islands around 1470–71. Settlement starts in the 1480s–90s and the islands become a leading sugar producer, worked by enslaved Africans brought from the mainland. In 1595 enslaved people rise under a leader known as Amador and nearly take the island; the revolt is put down in 1596."
+    },
+    {
+      "date": "19th–20th century",
+      "event": "Coffee and then cocoa plantations (roças) make the islands one of the world's largest cocoa producers by about 1908. The work is done by contract labourers (serviçais) from Angola, Cape Verde and Mozambique under conditions that critics compared to slavery; a European boycott of São Tomé cocoa followed in 1909."
+    },
+    {
+      "date": "3 February 1953",
+      "event": "The Batepá massacre: after a rumour that Santomean Forros would be forced into plantation labour, colonial troops and settlers kill and torture local people. Historians give no firm toll; accounts speak of hundreds killed, and some of more than a thousand."
+    },
+    {
+      "date": "12 July 1975",
+      "event": "Independence from Portugal after the Carnation Revolution. The MLSTP under Manuel Pinto da Costa rules as a one-party state until 1990; the first multi-party elections are held in 1991."
+    },
+    {
+      "date": "1990s–today",
+      "event": "A stable democracy but a poor state with frequent changes of government and coup attempts in 1995, 2003 and 2022. Oil has been found in the surrounding sea but no commercial production has begun."
+    }
+  ],
+  "nationalDay": "12 July (Independence Day, 1975)",
+  "flag": {
+    "meaning": "Three horizontal stripes, green, a wider yellow and green, with a red triangle at the hoist and two black stars on the yellow stripe. The stars stand for the two islands. The Presidency describes red, yellow and green as the Pan-African colours of the independence movement, with red for equality; other sources say green is the lush vegetation and yellow the tropical sun, or cocoa.",
+    "adopted": "12 July 1975"
+  },
+  "coatOfArms": {
+    "meaning": "A shield shaped like a cocoa pod, with a palm tree on gold, held by a peregrine falcon and a grey parrot. A blue five-pointed star above it carries the country's name, and the motto at the foot is 'Unidade, Disciplina, Trabalho' (Unity, Discipline, Work). Adopted at independence in 1975.",
+    "image": {
+      "commons": "File:Coat of arms of São Tomé and Príncipe.svg",
+      "file": "STP/coat-of-arms-of-sao-tome-and-principe-df21d2.webp",
+      "thumb": "STP/coat-of-arms-of-sao-tome-and-principe-df21d2-thumb.webp",
+      "width": 640,
+      "height": 427,
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "author": "Josedar",
+      "source": "https://commons.wikimedia.org/wiki/File:Coat_of_arms_of_S%C3%A3o_Tom%C3%A9_and_Pr%C3%ADncipe.svg"
+    }
+  },
+  "anthem": {
+    "native": {
+      "text": "Independência Total",
+      "simpleEn": "een-deh-pen-DEN-syah toh-TAL",
+      "simpleRu": "индепенде́нсия тота́л",
+      "audio": "STP/audio/independencia-total-854b4c.m4a",
+      "audioBy": "Computer voice (Microsoft)"
+    },
+    "en": "Total Independence",
+    "note": "Words by Alda do Espírito Santo, music by Manuel dos Santos Barreto de Sousa e Almeida and Quintero Aguiar. Adopted at independence in 1975.",
+    "audio": {
+      "commons": "File:Independência total (instrumental).ogg",
+      "type": "audio",
+      "file": "STP/independencia-total-instrumental-9d8036.m4a",
+      "license": "Public domain",
+      "author": "United States Navy Band",
+      "source": "https://commons.wikimedia.org/wiki/File:Independ%C3%AAncia_total_(instrumental).ogg"
+    }
+  },
+  "currency": {
+    "name": "São Tomé and Príncipe dobra",
+    "native": {
+      "text": "dobra",
+      "simpleEn": "DOH-brah",
+      "simpleRu": "до́бра",
+      "audio": "STP/audio/dobra-65c4e0.m4a",
+      "audioBy": "Computer voice (Microsoft)"
+    },
+    "code": "STN",
+    "symbol": "Db",
+    "subunit": "1 dobra = 100 cêntimos",
+    "notesFeature": "The dobra replaced the Portuguese escudo in 1977. It was redenominated at 1,000 to 1 in January 2018 (the old code was STD, the current is STN) and is pegged to the euro at 24.5 dobras per euro, an arrangement backed by Portugal.",
+    "media": []
+  },
+  "languages": [
+    "Portuguese (official; spoken by nearly everybody)",
+    "Santomean Creole (Forro), Angolar, Principense (Lung'Ie) and Cape Verdean Creole"
+  ],
+  "timeZones": [
+    "UTC+0 all year (GMT, no daylight saving)"
+  ],
+  "callingCode": "+239",
+  "tld": ".st",
+  "drivingSide": "right",
+  "exports": [
+    {
+      "item": "Cocoa",
+      "icon": "🍫"
+    },
+    {
+      "item": "Palm oil",
+      "icon": "🌴"
+    },
+    {
+      "item": "Coffee",
+      "icon": "☕"
+    },
+    {
+      "item": "Fish and seafood",
+      "icon": "🐟"
+    }
+  ],
+  "economySummary": "A very small, poor economy that depends on foreign aid and imports almost everything it eats. Cocoa is by far the main export, much of it organic and sold to chocolate makers in Europe; palm oil, coffee and pepper are smaller. Fishing is important for local food, and tourism (beaches, hiking and Príncipe's eco-lodges) is the main growth sector. Oil and gas are believed to lie in the sea, but no commercial production has begun. Nigeria and São Tomé share a joint development zone for the waters between them.",
+  "religion": [
+    {
+      "name": "Roman Catholic",
+      "percent": 36.9
+    },
+    {
+      "name": "Evangelical / Assemblies of God",
+      "percent": 6.4
+    },
+    {
+      "name": "Seventh-day Adventist",
+      "percent": 5.7
+    },
+    {
+      "name": "New Apostolic Church",
+      "percent": 2.4
+    },
+    {
+      "name": "No religion",
+      "percent": 9.6
+    },
+    {
+      "name": "No answer",
+      "percent": 26.9
+    },
+    {
+      "name": "Other (other churches, atheists, not sure)",
+      "percent": 12.1
+    }
+  ],
+  "religionYear": 2024,
+  "ethnicGroups": [
+    "Forros (Creole descendants of early settlers and freed or escaped slaves)",
+    "Angolares (south of São Tomé, descendants of enslaved Africans)",
+    "Descendants of contract labourers from Angola, Cape Verde and Mozambique"
+  ],
+  "nature": {
+    "highestPeak": {
+      "name": "Pico de São Tomé",
+      "native": {
+        "text": "Pico de São Tomé",
+        "simpleEn": "PEE-koo duh sow too-MEH",
+        "simpleRu": "пи́ку де сау туме́",
+        "audio": "STP/audio/pico-de-sao-tome-3e1d2c.m4a",
+        "audioBy": "Computer voice (Microsoft)"
+      },
+      "fact": "2,024 m",
+      "note": "A volcanic peak in the middle of São Tomé island, in Obô Natural Park, covered by cloud forest. The highest point on Príncipe is Pico do Príncipe, 948 m.",
+      "image": null
+    },
+    "longestRiver": null,
+    "largestLake": null,
+    "climate": "Hot and humid on the coast with temperatures of 25–30 °C and cooler air in the mountains. The long rainy season runs from September to May with a short dry spell in between, and a dry season, the gravana, from June to August. The south and the interior are very wet, with several metres of rain a year on the peaks, while the north-east is much drier."
+  },
+  "people": {
+    "artists": [
+      {
+        "name": "Eduardo Malé",
+        "native": {
+          "text": "Eduardo Malé",
+          "simpleEn": "ed-WAR-doo mah-LEH",
+          "simpleRu": "эдуа́рду мале́",
+          "audio": "STP/audio/eduardo-male-fec38d.m4a",
+          "audioBy": "Computer voice (Microsoft)"
+        },
+        "years": "born 1973",
+        "knownFor": "Sculptor and painter, known for hollow figures made of burnt wire",
+        "about": "Born in São Tomé and Príncipe, Malé began as a self-taught artist in the mid-1990s and later studied in Lisbon and Caldas da Rainha. His sculptures, made of burnt wire, are often hollow and deal with identity, memory and resilience. He has shown at the São Tomé Biennial and in Portugal and Brazil, and he also runs cultural projects.",
+        "portrait": null,
+        "works": [],
+        "media": []
+      },
+      {
+        "name": "René Tavares",
+        "native": {
+          "text": "René Tavares",
+          "simpleEn": "reh-NEH tah-VAH-rish",
+          "simpleRu": "рене́ тава́реш",
+          "audio": "STP/audio/rene-tavares-a3534c.m4a",
+          "audioBy": "Computer voice (Microsoft)"
+        },
+        "years": "born 1986",
+        "knownFor": "Contemporary artist who works between São Tomé and Lisbon",
+        "about": "A graduate of the ESAD art school in Portugal, Tavares has shown his work since 2010, including at the Gulbenkian Foundation and the Serralves Museum. His work deals with memory, the plantation past and resistance. He won the PLMJ Foundation contemporary art prize in 2018.",
+        "portrait": null,
+        "works": [
+          {
+            "title": "Territórios de Resistência",
+            "year": 2021
+          }
+        ],
+        "media": []
+      }
+    ],
+    "writers": [
+      {
+        "name": "Alda do Espírito Santo",
+        "native": {
+          "text": "Alda do Espírito Santo",
+          "simpleEn": "AHL-dah doo esh-PEE-ree-too SAN-too",
+          "simpleRu": "а́лда ду эшпи́риту са́нту",
+          "audio": "STP/audio/alda-do-espirito-santo-6f1ddb.m4a",
+          "audioBy": "Computer voice (Microsoft)"
+        },
+        "years": "1926–2010",
+        "knownFor": "Poet, politician and writer of the national anthem",
+        "about": "Born in São Tomé, Alda studied in Lisbon, where she met the future leaders of African independence movements. Her poems speak of colonial labour and the longing for freedom. After independence she was a minister and president of the National Assembly, and she wrote the words of the national anthem.",
+        "portrait": null,
+        "works": [
+          {
+            "title": "É Nosso o Solo Sagrado da Terra",
+            "year": 1978
+          }
+        ],
+        "media": []
+      },
+      {
+        "name": "Francisco José Tenreiro",
+        "native": {
+          "text": "Francisco José Tenreiro",
+          "simpleEn": "fran-SEESH-koo zhoo-ZEH ten-RAY-roo",
+          "simpleRu": "франси́шку жузе́ тенре́йру",
+          "audio": "STP/audio/francisco-jose-tenreiro-d12a70.m4a",
+          "audioBy": "Computer voice (Microsoft)"
+        },
+        "years": "1921–1963",
+        "knownFor": "Poet and geographer, a founder of Lusophone African poetry",
+        "about": "Born on São Tomé, he lived in Lisbon and became a geographer and a leading voice in the negritude movement in Portuguese. His poetry (Ilha de Nome Santo, 1942) celebrates Black identity and the islands. He died young, at 41.",
+        "portrait": null,
+        "works": [
+          {
+            "title": "Ilha de Nome Santo",
+            "year": 1942
+          },
+          {
+            "title": "Coração em África",
+            "year": 1964
+          }
+        ],
+        "media": []
+      },
+      {
+        "name": "Conceição Lima",
+        "native": {
+          "text": "Conceição Lima",
+          "simpleEn": "kon-say-SOW LEE-mah",
+          "simpleRu": "консеисау́ ли́ма",
+          "audio": "STP/audio/conceicao-lima-f8b220.m4a",
+          "audioBy": "Computer voice (Microsoft)"
+        },
+        "years": "born 1961",
+        "knownFor": "Poet, the best-known voice of contemporary São Tomé",
+        "about": "Born in São Tomé, Lima worked as a journalist and has lived in London since the 1990s. Her poems of memory, the sea and exile have been translated into several languages. Her first book was O Útero da Casa (2004).",
+        "portrait": null,
+        "works": [
+          {
+            "title": "O Útero da Casa",
+            "year": 2004
+          },
+          {
+            "title": "A Dolorosa Raiz do Micondó",
+            "year": 2006
+          }
+        ],
+        "media": []
+      }
+    ],
+    "composers": [
+      {
+        "name": "Quintero Aguiar",
+        "native": {
+          "text": "Quintero Aguiar",
+          "simpleEn": "keen-TEH-roo ah-GYAR",
+          "simpleRu": "кинте́ру аги́ар",
+          "audio": "STP/audio/quintero-aguiar-fa99df.m4a",
+          "audioBy": "Computer voice (Microsoft)"
+        },
+        "years": "1923–2017",
+        "knownFor": "Founder of the Leoninos band and co-composer of the national anthem",
+        "about": "Aguiar founded the band Leoninos in 1959, widely seen as the godfather of modern São Tomé popular music, which brought local rhythms and Creole lyrics to the dance floor. A song, Ngandu, that criticised the colonialists was banned by the Portuguese radio station. He co-wrote the music of Independência Total.",
+        "portrait": null,
+        "works": [
+          {
+            "title": "Independência Total (anthem, music)",
+            "year": 1975
+          }
+        ],
+        "media": []
+      },
+      {
+        "name": "Camilo Domingos",
+        "native": {
+          "text": "Camilo Domingos",
+          "simpleEn": "kah-MEE-loo doo-MEEN-goosh",
+          "simpleRu": "ками́лу дому́нгуш",
+          "audio": "STP/audio/camilo-domingos-3fc28f.m4a",
+          "audioBy": "Computer voice (Microsoft)"
+        },
+        "years": "1965–2005",
+        "knownFor": "Singer of kizomba and zouk, the best-known Santomean singer of the 1990s",
+        "about": "Born on Príncipe as Domingos Lopes Gomes, he made his career in Lisbon from 1991. His albums, from Morena (1991) to Dor de Mundo (2005), made him known in Portugal, Angola and the Portuguese-speaking world. He died in 2005, aged 40.",
+        "portrait": null,
+        "works": [
+          {
+            "title": "Morena",
+            "year": 1991
+          },
+          {
+            "title": "Dor de Mundo",
+            "year": 2005
+          }
+        ],
+        "media": []
+      }
+    ],
+    "historical": [
+      {
+        "name": "Amador",
+        "native": {
+          "text": "Amador",
+          "simpleEn": "ah-mah-DOR",
+          "simpleRu": "амадо́р",
+          "audio": "STP/audio/amador-487c78.m4a",
+          "audioBy": "Computer voice (Microsoft)"
+        },
+        "years": "died 1596",
+        "knownFor": "Leader of the 1595 uprising of enslaved people, a national hero",
+        "about": "In July 1595 Amador, an enslaved man (later called Rei Amador, 'King Amador'), led a revolt on São Tomé that took much of the island and destroyed sugar mills. The Portuguese crushed it in 1596 and Amador was executed. He is regarded as a national hero.",
+        "portrait": null,
+        "works": [],
+        "media": []
+      },
+      {
+        "name": "Manuel Pinto da Costa",
+        "native": {
+          "text": "Manuel Pinto da Costa",
+          "simpleEn": "mah-noo-EL PEEN-too dah KOSH-tah",
+          "simpleRu": "мануэ́ль пи́нту да ко́шта",
+          "audio": "STP/audio/manuel-pinto-da-costa-067cf4.m4a",
+          "audioBy": "Computer voice (Microsoft)"
+        },
+        "years": "born 1937",
+        "knownFor": "First president of independent São Tomé and Príncipe, in office 1975–1991 and 2011–2016",
+        "about": "An economist trained in East Germany, he led the MLSTP independence movement and became president at independence in 1975. He ran a one-party state until 1990, left office in 1991 when multi-party elections were held, and returned as an elected president in 2011.",
+        "portrait": {
+          "commons": "File:Manuel Pinto da Costa 2014 (cropped).jpg",
+          "file": "STP/manuel-pinto-da-costa-2014-cropped-4707cd.webp",
+          "thumb": "STP/manuel-pinto-da-costa-2014-cropped-4707cd-thumb.webp",
+          "width": 310,
+          "height": 400,
+          "license": "CC BY 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+          "author": "總統府",
+          "source": "https://commons.wikimedia.org/wiki/File:Manuel_Pinto_da_Costa_2014_(cropped).jpg"
+        },
+        "works": [],
+        "media": []
+      },
+      {
+        "name": "Miguel Trovoada",
+        "native": {
+          "text": "Miguel Trovoada",
+          "simpleEn": "mee-GEL troh-VWAH-dah",
+          "simpleRu": "миге́ль трово́ада",
+          "audio": "STP/audio/miguel-trovoada-e57e4a.m4a",
+          "audioBy": "Computer voice (Microsoft)"
+        },
+        "years": "born 1936",
+        "knownFor": "First prime minister (1975–1979) and the first president elected in a multi-party vote (1991)",
+        "about": "A founder of the independence movement, Trovoada was prime minister, was jailed and later exiled in France. He returned in 1990 to run in the first free elections, was elected president in 1991 and served until 2001. His son Patrice Trovoada has also been prime minister.",
+        "portrait": {
+          "commons": "File:Miguel Trovoada in 1995.jpg",
+          "file": "STP/miguel-trovoada-in-1995-c65c70.webp",
+          "thumb": "STP/miguel-trovoada-in-1995-c65c70-thumb.webp",
+          "width": 284,
+          "height": 400,
+          "license": "CC BY 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+          "author": "European Commission, European Communities",
+          "source": "https://commons.wikimedia.org/wiki/File:Miguel_Trovoada_in_1995.jpg"
+        },
+        "works": [],
+        "media": []
+      }
+    ],
+    "directors": []
+  },
+  "wonders": [
+    {
+      "rank": 1,
+      "name": "Pico Cão Grande",
+      "native": {
+        "text": "Pico Cão Grande",
+        "simpleEn": "PEE-koo kow GRAN-duh",
+        "simpleRu": "пи́ку кау гра́нде",
+        "audio": "STP/audio/pico-cao-grande-fc384f.m4a",
+        "audioBy": "Computer voice (Microsoft)"
+      },
+      "type": "mountain",
+      "natural": true,
+      "lat": 0.1236,
+      "lon": 6.5442,
+      "location": "in the south of São Tomé island, inside the Obô Natural Park rainforest",
+      "about": "A volcanic needle of hard rock that rises almost vertically from the rainforest, the plug of an old volcano left standing after the softer rock around it eroded away. Its name means 'Great Dog Peak'. It is the best-known landmark of the country and the symbol of its wild south.",
+      "built": null,
+      "builtBy": null,
+      "keyFact": "About 660 m high",
+      "unesco": {
+        "listed": false,
+        "year": null
+      },
+      "media": [
+        {
+          "commons": "File:Pico Cão Grande.jpg",
+          "file": "STP/pico-cao-grande-ce0625.webp",
+          "thumb": "STP/pico-cao-grande-ce0625-thumb.webp",
+          "width": 960,
+          "height": 539,
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+          "author": "Philippe Bourachot",
+          "source": "https://commons.wikimedia.org/wiki/File:Pico_C%C3%A3o_Grande.jpg"
+        }
+      ]
+    },
+    {
+      "rank": 2,
+      "name": "Ilhéu das Rolas and the equator line",
+      "native": {
+        "text": "Ilhéu das Rolas",
+        "simpleEn": "eel-YEH-oo dahsh ROH-lahsh",
+        "simpleRu": "илье́у даш ро́лаш",
+        "audio": "STP/audio/ilheu-das-rolas-c3fd2a.m4a",
+        "audioBy": "Computer voice (Microsoft)"
+      },
+      "type": "nature",
+      "natural": true,
+      "lat": 0,
+      "lon": 6.5224,
+      "location": "on a small island off the southern tip of São Tomé island",
+      "about": "The equator passes through this little island off the southern tip of São Tomé, and a monument in memory of the Portuguese aviator Gago Coutinho and a painted line mark the spot, where visitors can stand in both hemispheres. The island also has a beach resort, small plantations and a village. It is a popular boat trip from the south coast.",
+      "built": null,
+      "builtBy": null,
+      "keyFact": "The equator runs across the island",
+      "unesco": {
+        "listed": false,
+        "year": null
+      },
+      "media": [
+        {
+          "commons": "File:Ligne de l'Équateur sur l'îlot de Rolas (São Tomé) (1).jpg",
+          "file": "STP/ligne-de-l-equateur-sur-l-ilot-de-rolas-sao-tome-1-61d79a.webp",
+          "thumb": "STP/ligne-de-l-equateur-sur-l-ilot-de-rolas-sao-tome-1-61d79a-thumb.webp",
+          "width": 640,
+          "height": 960,
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "author": "Ji-Elle",
+          "source": "https://commons.wikimedia.org/wiki/File:Ligne_de_l%27%C3%89quateur_sur_l%27%C3%AElot_de_Rolas_(S%C3%A3o_Tom%C3%A9)_(1).jpg"
+        }
+      ]
+    },
+    {
+      "rank": 3,
+      "name": "Príncipe Island and its biosphere reserve",
+      "native": {
+        "text": "Ilha do Príncipe",
+        "simpleEn": "EEL-yah doo PREEN-see-puh",
+        "simpleRu": "и́лья ду при́нсипе",
+        "audio": "STP/audio/ilha-do-principe-29c7f7.m4a",
+        "audioBy": "Computer voice (Microsoft)"
+      },
+      "type": "nature",
+      "natural": true,
+      "lat": 1.6,
+      "lon": 7.4,
+      "location": "about 150 km north-east of São Tomé island",
+      "about": "A small island of steep forested hills, volcanic spires and quiet beaches such as Praia Banana. All of Príncipe, with its islets, is a UNESCO biosphere reserve (since 2012), with a very high share of endemic birds and plants. It has been self-governing since 1995, with its own regional government.",
+      "built": null,
+      "builtBy": null,
+      "keyFact": "UNESCO biosphere reserve (2012)",
+      "unesco": {
+        "listed": false,
+        "year": null
+      },
+      "media": [
+        {
+          "commons": "File:BAN - Panoramic view of Praia Banana, Principe, Sao Tome and Principe, 2021.jpg",
+          "file": "STP/ban-panoramic-view-of-praia-banana-principe-sao-to-d21d04.webp",
+          "thumb": "STP/ban-panoramic-view-of-praia-banana-principe-sao-to-d21d04-thumb.webp",
+          "width": 960,
+          "height": 638,
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "author": "Josep M. Gracia",
+          "source": "https://commons.wikimedia.org/wiki/File:BAN_-_Panoramic_view_of_Praia_Banana,_Principe,_Sao_Tome_and_Principe,_2021.jpg"
+        }
+      ]
+    },
+    {
+      "rank": 4,
+      "name": "Roça Sundy",
+      "native": {
+        "text": "Roça Sundy",
+        "simpleEn": "ROH-sah SOON-dee",
+        "simpleRu": "ро́са су́нди",
+        "audio": "STP/audio/roca-sundy-43d304.m4a",
+        "audioBy": "Computer voice (Microsoft)"
+      },
+      "type": "ancient",
+      "natural": false,
+      "lat": 1.6339,
+      "lon": 7.4,
+      "location": "on the north of Príncipe island",
+      "about": "A former cocoa plantation on Príncipe. On 29 May 1919 a British expedition led by Arthur Eddington photographed a total solar eclipse here to test whether starlight is bent by gravity, which confirmed Einstein's general theory of relativity. A small memorial marks the site.",
+      "built": "19th century",
+      "builtBy": "Portuguese plantation owners",
+      "keyFact": "The 1919 eclipse test of general relativity",
+      "unesco": {
+        "listed": false,
+        "year": null
+      },
+      "media": [
+        {
+          "commons": "File:SUN - 1919 solar eclipse memorial at Roca Sundy, Principe, 2021.jpg",
+          "file": "STP/sun-1919-solar-eclipse-memorial-at-roca-sundy-prin-d8952b.webp",
+          "thumb": "STP/sun-1919-solar-eclipse-memorial-at-roca-sundy-prin-d8952b-thumb.webp",
+          "width": 637,
+          "height": 960,
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "author": "Josep M. Gracia",
+          "source": "https://commons.wikimedia.org/wiki/File:SUN_-_1919_solar_eclipse_memorial_at_Roca_Sundy,_Principe,_2021.jpg"
+        }
+      ]
+    },
+    {
+      "rank": 5,
+      "name": "Roça Monte Café",
+      "native": {
+        "text": "Roça Monte Café",
+        "simpleEn": "ROH-sah MON-tuh kah-FEH",
+        "simpleRu": "ро́са мо́нте кафе́",
+        "audio": "STP/audio/roca-monte-cafe-812461.m4a",
+        "audioBy": "Computer voice (Microsoft)"
+      },
+      "type": "ancient",
+      "natural": false,
+      "lat": 0.2833,
+      "lon": 6.6,
+      "location": "in the hills above Trindade",
+      "about": "A former coffee plantation (roça) in the cool hills above Trindade, founded in the 19th century. The old plantation buildings and drying yards show how the colony worked, and the estate still produces coffee that visitors can taste.",
+      "built": "19th century",
+      "builtBy": "Portuguese plantation owners",
+      "keyFact": null,
+      "unesco": {
+        "listed": false,
+        "year": null
+      },
+      "media": [
+        {
+          "commons": "File:Infrastructures de l'ancienne roça de Monte Café (São Tomé) (1).jpg",
+          "file": "STP/infrastructures-de-l-ancienne-roca-de-monte-cafe-s-eaa415.webp",
+          "thumb": "STP/infrastructures-de-l-ancienne-roca-de-monte-cafe-s-eaa415-thumb.webp",
+          "width": 960,
+          "height": 640,
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "author": "Ji-Elle",
+          "source": "https://commons.wikimedia.org/wiki/File:Infrastructures_de_l%27ancienne_ro%C3%A7a_de_Monte_Caf%C3%A9_(S%C3%A3o_Tom%C3%A9)_(1).jpg"
+        }
+      ]
+    },
+    {
+      "rank": 6,
+      "name": "Fortress of São Sebastião",
+      "native": {
+        "text": "Forte de São Sebastião",
+        "simpleEn": "FOR-tuh duh sow seh-bash-tee-OW",
+        "simpleRu": "фо́рте де сау себаштиа́у",
+        "audio": "STP/audio/forte-de-sao-sebastiao-775d55.m4a",
+        "audioBy": "Computer voice (Microsoft)"
+      },
+      "type": "castle",
+      "natural": false,
+      "lat": 0.3358,
+      "lon": 6.7347,
+      "location": "at the entrance to the bay of São Tomé city",
+      "about": "A Portuguese fort of 1566 built to guard the harbour; it now houses the National Museum, with religious art, colonial objects and exhibits on the plantation period.",
+      "built": "1566",
+      "builtBy": "Portuguese crown",
+      "keyFact": null,
+      "unesco": {
+        "listed": false,
+        "year": null
+      },
+      "media": [
+        {
+          "commons": "File:Fort São Sebastião (São Tomé) (12).jpg",
+          "file": "STP/fort-sao-sebastiao-sao-tome-12-8c1f3e.webp",
+          "thumb": "STP/fort-sao-sebastiao-sao-tome-12-8c1f3e-thumb.webp",
+          "width": 960,
+          "height": 640,
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "author": "Ji-Elle",
+          "source": "https://commons.wikimedia.org/wiki/File:Fort_S%C3%A3o_Sebasti%C3%A3o_(S%C3%A3o_Tom%C3%A9)_(12).jpg"
+        }
+      ]
+    }
+  ],
+  "dishes": [
+    {
+      "name": "Calulu",
+      "native": {
+        "text": "Calulu",
+        "simpleEn": "kah-LOO-loo",
+        "simpleRu": "калу́лу",
+        "audio": "STP/audio/calulu-d41312.m4a",
+        "audioBy": "Computer voice (Microsoft)"
+      },
+      "about": "A slow-cooked stew of smoked fish (or dried meat) and fresh fish or prawns with tomato, okra, aubergine, onion and spices, cooked in palm oil for hours. It is the best-known festive dish and is served at weddings and saints' days.",
+      "image": {
+        "commons": "File:Calulu.jpg",
+        "file": "STP/calulu-be91de.webp",
+        "thumb": "STP/calulu-be91de-thumb.webp",
+        "width": 960,
+        "height": 695,
+        "license": "CC BY 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+        "author": "elingunnur",
+        "source": "https://commons.wikimedia.org/wiki/File:Calulu.jpg"
+      }
+    },
+    {
+      "name": "Santola",
+      "native": {
+        "text": "Santola",
+        "simpleEn": "san-TOH-lah",
+        "simpleRu": "санто́ла",
+        "audio": "STP/audio/santola-ee166d.m4a",
+        "audioBy": "Computer voice (Microsoft)"
+      },
+      "about": "The spider crab (Maja squinado), served boiled or grilled and eaten with the hands; the restaurants of Neves on the north-west coast are known for it. Seafood, with grilled fish, is the basis of the islands' food.",
+      "image": {
+        "commons": "File:Santola à Neves (São Tomé) (4).jpg",
+        "file": "STP/santola-a-neves-sao-tome-4-fa2f62.webp",
+        "thumb": "STP/santola-a-neves-sao-tome-4-fa2f62-thumb.webp",
+        "width": 960,
+        "height": 640,
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "author": "Ji-Elle",
+        "source": "https://commons.wikimedia.org/wiki/File:Santola_%C3%A0_Neves_(S%C3%A3o_Tom%C3%A9)_(4).jpg"
+      }
+    },
+    {
+      "name": "Safú com banana",
+      "native": {
+        "text": "Safu com banana",
+        "simpleEn": "sah-FOO kong bah-NAH-nah",
+        "simpleRu": "сафу́ кон бана́на",
+        "audio": "STP/audio/safu-com-banana-c3d5bb.m4a",
+        "audioBy": "Computer voice (Microsoft)"
+      },
+      "about": "The safou (safú), an oily, purple, plum-like fruit of a forest tree, roasted or boiled and eaten warm, usually with grilled banana. It is sold on the roadside, especially in the cooler months, and is a favourite snack on the islands.",
+      "image": {
+        "commons": "File:Safous et bananes grillés à Neves (São Tomé).jpg",
+        "file": "STP/safous-et-bananes-grilles-a-neves-sao-tome-82b0e0.webp",
+        "thumb": "STP/safous-et-bananes-grilles-a-neves-sao-tome-82b0e0-thumb.webp",
+        "width": 960,
+        "height": 640,
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "author": "Ji-Elle",
+        "source": "https://commons.wikimedia.org/wiki/File:Safous_et_bananes_grill%C3%A9s_%C3%A0_Neves_(S%C3%A3o_Tom%C3%A9).jpg"
+      }
+    }
+  ],
+  "extras": {
+    "sport": "Football is the main sport, followed in the towns by athletics and basketball. The country has not qualified for a World Cup or an Africa Cup of Nations. Naide Gomes, born in São Tomé and competing for Portugal, was world indoor champion in the pentathlon (2004) and the long jump (2008).",
+    "contribution": "Cocoa and coffee from its plantations, and music: ússua and socopé, local dance rhythms, and the tchiloli, a 16th-century Portuguese play about the Emperor Charlemagne performed in a local style with masks and costumes, which is a unique tradition on the islands."
+  },
+  "recent": {
+    "asOf": "December 2026",
+    "items": [
+      "Presidential election, 19 July 2026: President Carlos Vila Nova was re-elected in the first round with 55.88% of the vote (Constitutional Court), ahead of Nito d'Abreu of the ADI with 41.46%.",
+      "Legislative election, 27 September 2026: the MLSTP won 24 of the 55 seats, the ADI 23, the MCI-PS/PUN coalition 6 and the Basta movement 2 (provisional results).",
+      "Government: on 12 November 2026 the president reappointed Américo Ramos (ADI) as prime minister, after the ADI and the MCI-PS/PUN coalition (29 seats together) gave written support. The MLSTP, the biggest party, asked the Constitutional Court to annul the decree; no ruling had been reported by 17 December 2026.",
+      "Parliament cleared the new government's programme on 17 December 2026."
+    ]
+  },
+  "sources": [
+    "https://www.ine.st/phocadownload/userupload/Documentos/Recenseamentos/2024/Resultado_VRGPH 2024.pdf (INE, V Recenseamento 2024)",
+    "https://www.citypopulation.de/en/saotome/cities/ (INE 2012 census, localities)",
+    "https://www.africanews.com/amp/2026/11/13/sao-tomes-president-reappoints-pm-following-legislative-elections/",
+    "https://forbesafricalusofona.com/?p=178871",
+    "https://www.riotimesonline.com/sao-tome-new-premier-court-challenge/",
+    "https://observador.pt/2026/07/28/tribunal-constitucional-confirma-reeleicao-de-carlos-vila-nova-como-presidente-de-sao-tome-e-principe-com-5588-dos-votos/",
+    "https://en.wikipedia.org/wiki/Batep%C3%A1_Massacre",
+    "https://en.wikipedia.org/wiki/Cuisine_of_S%C3%A3o_Tom%C3%A9_and_Pr%C3%ADncipe",
+    "https://en.wikipedia.org/wiki/Coat_of_arms_of_S%C3%A3o_Tom%C3%A9_and_Pr%C3%ADncipe"
+  ]
+}

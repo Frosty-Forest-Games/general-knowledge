@@ -1,0 +1,882 @@
+{
+  "type": "country",
+  "iso2": "CG",
+  "iso3": "COG",
+  "numericCode": "178",
+  "names": {
+    "en": "Republic of the Congo",
+    "ru": "Республика Конго",
+    "native": [
+      {
+        "lang": "fr",
+        "language": "French",
+        "script": "République du Congo",
+        "latin": "République du Congo",
+        "ipa": "ʁe.py.ˈblik dy kɔ̃.ˈɡo",
+        "simpleEn": "ray-poo-BLEEK doo kohn-GOH",
+        "simpleRu": "репюбли́к дю конго́",
+        "audioFile": "COG/audio/republique-du-congo-1526d5.m4a",
+        "audioBy": "GrandCelinien (Lingua Libre), CC BY-SA 4.0"
+      }
+    ]
+  },
+  "region": "Central Africa",
+  "continent": "Africa",
+  "hook": "A small oil-producing country on the Congo River, with a capital facing Kinshasa across the water, vast rainforests of gorillas and elephants, and a president who has ruled for all but five years since 1979",
+  "capitals": [
+    {
+      "name": "Brazzaville",
+      "native": {
+        "text": "Brazzaville",
+        "simpleEn": "brah-zah-VEEL",
+        "simpleRu": "браззави́ль",
+        "audio": "COG/audio/brazzaville-135bbf.m4a",
+        "audioBy": "WikiLucas00 (Lingua Libre), CC BY-SA 4.0"
+      },
+      "lat": -4.2634,
+      "lon": 15.2429,
+      "population": 2138236,
+      "year": 2023,
+      "location": "south, on the north bank of the Congo River at Malebo Pool, facing Kinshasa",
+      "founded": "1880, on the site of the Teke village of Mfoa",
+      "about": "Brazzaville is named after the Franco-Italian explorer Pierre Savorgnan de Brazza, who signed a treaty with the Teke king Makoko here in 1880 that began French rule. It was the capital of French Equatorial Africa, the African base of General de Gaulle's Free France from 1940, and the place of the 1944 Brazzaville Conference on the French colonies. Across the river, a few kilometres away, lies Kinshasa, the capital of DR Congo: the two are the closest pair of national capitals in the world apart from Rome and Vatican City. The figure is for the commune in the 2023 census; the whole Brazzaville department held 2,145,783.",
+      "media": [
+        {
+          "commons": "File:Kinshasa & Brazzaville - ISS007-E-6305 lrg.jpg",
+          "file": "COG/kinshasa-brazzaville-iss007-e-6305-lrg-94cea9.webp",
+          "thumb": "COG/kinshasa-brazzaville-iss007-e-6305-lrg-94cea9-thumb.webp",
+          "width": 960,
+          "height": 633,
+          "license": "Public domain",
+          "author": "NASA",
+          "source": "https://commons.wikimedia.org/wiki/File:Kinshasa_%26_Brazzaville_-_ISS007-E-6305_lrg.jpg"
+        }
+      ]
+    }
+  ],
+  "largestCities": [
+    {
+      "name": "Pointe-Noire",
+      "native": {
+        "text": "Pointe-Noire",
+        "simpleEn": "pwahnt-NWAHR",
+        "simpleRu": "пуэнт-нуа́р",
+        "audio": "COG/audio/pointe-noire-60fa09.m4a",
+        "audioBy": "Computer voice (Microsoft)"
+      },
+      "lat": -4.7692,
+      "lon": 11.8664,
+      "population": 1398812,
+      "year": 2023,
+      "location": "south-west, on the Atlantic coast",
+      "founded": "1883, as a fishing village",
+      "about": "Pointe-Noire is the country's economic capital and only major seaport, and the base of its offshore oil industry. It grew when the Congo–Ocean railway reached it from Brazzaville in 1934; the railway was built from 1921 with forced labour, and thousands of workers died. It has beaches and a long waterfront, and the nearby Diosso Gorge is a favourite outing. The figure is for the commune in the 2023 census; the whole department held 1,420,612.",
+      "media": [
+        {
+          "commons": "File:Pointe-Noire downtown.jpg",
+          "file": "COG/pointe-noire-downtown-fd810f.webp",
+          "thumb": "COG/pointe-noire-downtown-fd810f-thumb.webp",
+          "width": 803,
+          "height": 550,
+          "license": "CC BY 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+          "author": "David Stanley",
+          "source": "https://commons.wikimedia.org/wiki/File:Pointe-Noire_downtown.jpg"
+        }
+      ]
+    },
+    {
+      "name": "Dolisie",
+      "native": {
+        "text": "Dolisie",
+        "simpleEn": "doh-lee-ZEE",
+        "simpleRu": "долизи́",
+        "audio": "COG/audio/dolisie-1837bc.m4a",
+        "audioBy": "Computer voice (Microsoft)"
+      },
+      "lat": -4.1983,
+      "lon": 12.6667,
+      "population": 178172,
+      "year": 2023,
+      "location": "south-west, in the Mayombe hills on the Congo–Ocean railway",
+      "about": "Dolisie is the capital of the Niari department and the third city of the country, a market and railway town for the coffee, cocoa and timber of the south-west, named after the French explorer Albert Dolisie. The figure is the INS count of the 2023 census as shown by citypopulation.de.",
+      "media": [
+        {
+          "commons": "File:Dolisie.jpg",
+          "file": "COG/dolisie-ab6c72.webp",
+          "thumb": "COG/dolisie-ab6c72-thumb.webp",
+          "width": 600,
+          "height": 400,
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+          "author": "Jomako",
+          "source": "https://commons.wikimedia.org/wiki/File:Dolisie.jpg"
+        }
+      ]
+    },
+    {
+      "name": "Nkayi",
+      "native": {
+        "text": "Nkayi",
+        "simpleEn": "n-KAH-yee",
+        "simpleRu": "нка́йи",
+        "audio": "COG/audio/nkayi-35e512.m4a",
+        "audioBy": "Computer voice (Microsoft)"
+      },
+      "lat": -4.1842,
+      "lon": 13.2883,
+      "population": 104083,
+      "year": 2023,
+      "location": "south, in the Bouenza department, on the railway between Brazzaville and Pointe-Noire",
+      "about": "Nkayi is an industrial town in the Bouenza valley, known for the sugar mill that is among the country's largest farm industries, on the Congo–Ocean railway. It is the fourth city of the country. Kintélé, a new town next to Brazzaville with 71,629 people in 2023, is a suburb of the capital and is not counted. The figure is the INS count of the 2023 census as shown by citypopulation.de.",
+      "media": []
+    }
+  ],
+  "population": {
+    "value": 6142180,
+    "year": 2023,
+    "source": "INS Congo, fifth census (RGPH-5), 17 May 2023; final thematic results, presented on 10 November 2026, put the 2026 population at 6,650,650 (Journal de Brazza)"
+  },
+  "areaKm2": 342000,
+  "borders": [
+    "GAB",
+    "CMR",
+    "CAF",
+    "COD",
+    "AGO"
+  ],
+  "seaNeighbours": [],
+  "timeline": [
+    {
+      "date": "1880–1960",
+      "event": "Pierre Savorgnan de Brazza signs a treaty with the Teke king Makoko in 1880, and the area becomes French Congo, later Middle Congo within French Equatorial Africa. The Congo–Ocean railway, built from 1921 to 1934 with forced labour, costs thousands of lives. The country becomes independent on 15 August 1960 under President Fulbert Youlou"
+    },
+    {
+      "date": "1963–1991",
+      "event": "Youlou is forced out in the 'Three Glorious Days' of August 1963. Marien Ngouabi takes power in 1968–69, and the People's Republic of the Congo (1970) becomes a Marxist-Leninist one-party state under the Congolese Party of Labour. Ngouabi is assassinated on 18 March 1977, and Denis Sassou Nguesso becomes president in 1979. A national conference ends one-party rule in 1991"
+    },
+    {
+      "date": "1992–1999",
+      "event": "Pascal Lissouba wins the 1992 election, and fighting between militias of the political camps begins in 1993. In June 1997, before a presidential election, war breaks out in Brazzaville between Lissouba's forces and Sassou Nguesso's Cobras, who take the capital in October 1997 with the help of Angolan troops. Counts of the dead vary widely: battle-death datasets give 14,000 to 25,000, and other sources give more. In May 1999 at least 353 people returning from DR Congo disappeared at the Brazzaville river port ('the Beach'); a 2005 trial acquitted all 15 defendants"
+    },
+    {
+      "date": "2002–2017",
+      "event": "Sassou Nguesso wins the elections of 2002, 2009 and 2016. A 2015 referendum removes the age and term limits for the president. After the 2016 vote, a revolt by Pastor Ntumi's 'Ninja' militia in the Pool region displaces more than 138,000 people; a ceasefire is signed on 23 December 2017"
+    },
+    {
+      "date": "2021 to now",
+      "event": "Sassou Nguesso wins a fourth term in 2021 and a fifth term in a March election with about 95 percent of the vote (see Recent), after the two leading opposition figures of 2016, Jean-Marie Michel Mokoko and André Okombi Salissa, were jailed. He has been in power for all but five years since 1979"
+    }
+  ],
+  "nationalDay": "15 August (Independence Day, 1960)",
+  "flag": {
+    "meaning": "A diagonal band of yellow divides the flag into a green triangle at the top hoist and a red triangle at the bottom fly. Green stands for farming and forests, yellow for the friendship and nobility of the Congolese people, and red has no officially stated meaning. The three are pan-African colours. The flag replaced a red Marxist flag in 1991.",
+    "adopted": "15 September 1959; restored on 10 June 1991"
+  },
+  "coatOfArms": {
+    "meaning": "A golden shield crossed by a wavy green band shows a red lion with a black torch, supported by two black elephants with gold tusks on a red tree trunk, with a crown of forest above. The motto is 'Unité, Travail, Progrès' (Unity, Work, Progress). The arms were adopted in 1963, dropped under the one-party state and restored in 1991.",
+    "image": {
+      "commons": "File:Coat of arms of the Republic of the Congo.svg",
+      "file": "COG/coat-of-arms-of-the-republic-of-the-congo-9c8b34.svg",
+      "thumb": "COG/coat-of-arms-of-the-republic-of-the-congo-9c8b34.svg",
+      "license": "Public domain",
+      "author": "Original: Louis Mühlemann Vector: Fenn-O-maniC",
+      "source": "https://commons.wikimedia.org/wiki/File:Coat_of_arms_of_the_Republic_of_the_Congo.svg"
+    }
+  },
+  "anthem": {
+    "native": {
+      "text": "La Congolaise",
+      "lang": "fr",
+      "simpleEn": "lah kohn-goh-LEZ",
+      "simpleRu": "ла конголе́з",
+      "audio": "COG/audio/la-congolaise-a44373.m4a",
+      "audioBy": "Computer voice (Microsoft)"
+    },
+    "en": "The Congolese",
+    "note": "Words by Jacques Tondra and Georges Kibanghi, music by Jean Royer and Joseph Spadilière. Adopted in 1959, replaced in 1969 and restored in 1991. The recording is the instrumental by the United States Navy Band.",
+    "audio": {
+      "commons": "File:National anthem of the Republic of the Congo.oga",
+      "type": "audio",
+      "title": "Instrumental, United States Navy Band",
+      "file": "COG/national-anthem-of-the-republic-of-the-congo-388c0c.m4a",
+      "license": "Public domain",
+      "author": "Unknown (see source)",
+      "source": "https://commons.wikimedia.org/wiki/File:National_anthem_of_the_Republic_of_the_Congo.oga"
+    }
+  },
+  "currency": {
+    "name": "Central African CFA franc",
+    "native": {
+      "text": "franc CFA",
+      "lang": "fr",
+      "simpleEn": "frahnk say-eff-AH",
+      "simpleRu": "франк сэ-э́ф-а́",
+      "audio": "COG/audio/franc-cfa-ef8c5d.m4a",
+      "audioBy": "Computer voice (Microsoft)"
+    },
+    "code": "XAF",
+    "symbol": "FCFA",
+    "subunit": "1 franc = 100 centimes (not used in practice)",
+    "notesFeature": "Shared with five other states of the Central African Economic and Monetary Community (Cameroon, Central African Republic, Chad, Equatorial Guinea, Gabon) and pegged to the euro at 655.957 francs per euro with the guarantee of the French Treasury. Banknote designs were not checked for a free licence.",
+    "media": []
+  },
+  "languages": [
+    "French (official)",
+    "Lingala and Kituba (Monokutuba), the national languages and the main languages of daily life, with Teke, Mbochi and other local languages"
+  ],
+  "timeZones": [
+    "UTC+1 (all year)"
+  ],
+  "callingCode": "+242",
+  "tld": ".cg",
+  "drivingSide": "right",
+  "exports": [
+    {
+      "item": "Crude oil",
+      "icon": "🛢️"
+    },
+    {
+      "item": "Timber",
+      "icon": "🪵"
+    },
+    {
+      "item": "Natural gas",
+      "icon": "🔥"
+    }
+  ],
+  "economySummary": "Oil, pumped mostly offshore near Pointe-Noire, is the largest part of the economy, of exports and of state revenue, and output is below its 2010 peak. Timber and farm products are minor by comparison, and the country imports much of its food. The IMF puts public debt at about 97 percent of GDP, one of the highest levels in Africa. The last IMF programme has ended, and a new one is being negotiated (see Recent). The 2023 census reports unemployment of 14.4 percent and multidimensional poverty at 40.1 percent.",
+  "religion": [
+    {
+      "name": "Roman Catholic",
+      "percent": 33.1
+    },
+    {
+      "name": "Awakening churches (Christian revival)",
+      "percent": 22.3
+    },
+    {
+      "name": "Protestant",
+      "percent": 19.9
+    },
+    {
+      "name": "Other Christian (Salvation Army, Kimbanguist)",
+      "percent": 3.7
+    },
+    {
+      "name": "Muslim",
+      "percent": 1.6
+    },
+    {
+      "name": "Other or none",
+      "percent": 19.4
+    }
+  ],
+  "religionYear": 2010,
+  "ethnicGroups": [
+    "Kongo, about 40% (2014–15 estimate), in the south and the coast",
+    "Teke, about 17%, around Brazzaville and the plateaux",
+    "Mbochi, about 13%, in the north; the Sangha and the forest peoples (Aka and Baka) live in the north and in the forest"
+  ],
+  "nature": {
+    "highestPeak": {
+      "name": "Mont Nabemba",
+      "native": {
+        "text": "Mont Nabemba",
+        "lang": "fr",
+        "simpleEn": "mohn nah-BEM-bah",
+        "simpleRu": "мон набе́мба",
+        "audio": "COG/audio/mont-nabemba-752921.m4a",
+        "audioBy": "Computer voice (Microsoft)"
+      },
+      "fact": "1,020 m",
+      "note": "In the Sangha department in the far north-west, in forested hills about 50 km from the town of Souanké. It is also written Nabeba. The figure is usually given as 1,020 m; some sources say 1,040 m. We found no source on whether it is on the border with Cameroon or Gabon.",
+      "image": null
+    },
+    "longestRiver": {
+      "name": "Congo River",
+      "native": {
+        "text": "Fleuve Congo",
+        "lang": "fr",
+        "simpleEn": "FLUHV kohn-GOH",
+        "simpleRu": "флёв конго́",
+        "audio": "COG/audio/fleuve-congo-6ebabd.m4a",
+        "audioBy": "Computer voice (Microsoft)"
+      },
+      "fact": "about 4,700 km in all; it forms the border with DR Congo",
+      "note": "The Congo is shared: it runs along the border between Congo and DR Congo from the mouth of the Ubangi to Malebo Pool, where Brazzaville and Kinshasa face each other. Sources give the whole river 4,370 to 4,700 km. We found no source for the in-country stretch. The Sangha, 790 km in all, flows through the north and joins the Congo near Mossaka; the Ubangi is a border river with DR Congo.",
+      "image": {
+        "commons": "File:Sunrise near Mossaka (Congo).JPG",
+        "file": "COG/sunrise-near-mossaka-congo-861f36.webp",
+        "thumb": "COG/sunrise-near-mossaka-congo-861f36-thumb.webp",
+        "width": 960,
+        "height": 720,
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "author": "Bsm15",
+        "source": "https://commons.wikimedia.org/wiki/File:Sunrise_near_Mossaka_(Congo).JPG"
+      }
+    },
+    "largestLake": {
+      "name": "Lake Télé",
+      "native": {
+        "text": "Lac Télé",
+        "lang": "fr",
+        "simpleEn": "lahk teh-LAY",
+        "simpleRu": "лак теле́",
+        "audio": "COG/audio/lac-tele-ff62ea.m4a",
+        "audioBy": "Computer voice (Microsoft)"
+      },
+      "fact": "about 23 km²",
+      "note": "A round freshwater lake in the swamp forest of the north-east, in the Likouala region, in a Ramsar wetland reserve of about 4,390 km². No official lake areas were found, so it is named as the best-known lake. Local stories speak of a creature called Mokélé-mbembé living in it.",
+      "image": {
+        "commons": "File:1.5 DJI 0859.jpg",
+        "file": "COG/1-5-dji-0859-388708.webp",
+        "thumb": "COG/1-5-dji-0859-388708-thumb.webp",
+        "width": 960,
+        "height": 640,
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "author": "Lactele",
+        "source": "https://commons.wikimedia.org/wiki/File:1.5_DJI_0859.jpg"
+      }
+    },
+    "climate": "Equatorial and humid: hot all year, around 25 degrees on average, with rain in most months in the north and two rainy seasons in the south. A dry, cooler season from June to September is felt most in the south. Rainforest covers more than half of the country, and the coast on the Atlantic is only about 170 km long."
+  },
+  "people": {
+    "artists": [
+      {
+        "name": "Nicolas Ondongo",
+        "native": {
+          "text": "Nicolas Ondongo",
+          "lang": "fr",
+          "simpleEn": "nee-koh-LAH on-DONG-oh",
+          "simpleRu": "никола́ ондо́нго",
+          "audio": "COG/audio/nicolas-ondongo-71fd3d.m4a",
+          "audioBy": "Computer voice (Microsoft)"
+        },
+        "years": "1933–1990",
+        "knownFor": "Painter of the Poto-Poto school",
+        "about": "Ondongo was one of the first pupils recruited by the French painter Pierre Lods when he founded the Poto-Poto school of painting in Brazzaville in 1951. The school's painters, working in bright flat colours on scenes of village life and legend, were shown in Europe and the United States from the 1950s and gained international fame. His paintings are under copyright and none is shown. Marcel Gotène, François Thango and Jacques Zigoma are other well-known Poto-Poto painters; we did not find reliable dates for them.",
+        "portrait": null,
+        "works": [],
+        "media": []
+      }
+    ],
+    "writers": [
+      {
+        "name": "Sony Labou Tansi",
+        "native": {
+          "text": "Sony Labou Tansi",
+          "lang": "fr",
+          "simpleEn": "SOH-nee LAH-boo TAHN-see",
+          "simpleRu": "со́ни ла́бу та́нси",
+          "audio": "COG/audio/sony-labou-tansi-1c0ae4.m4a",
+          "audioBy": "Computer voice (Microsoft)"
+        },
+        "years": "1947–1995",
+        "knownFor": "Novelist and playwright of satire against dictators",
+        "about": "Born in the then Belgian Congo and raised in Congo-Brazzaville, Labou Tansi trained as a teacher. His novel La vie et demie (1979) and L'État honteux (1981) are dark, comic fables about tyrants in an imaginary African state. In 1979 he founded the Rocado Zulu Théâtre in Brazzaville, and he was known as a playwright across the French-speaking world. He died of AIDS in 1995.",
+        "portrait": null,
+        "works": [
+          {
+            "title": "La vie et demie",
+            "year": 1979
+          },
+          {
+            "title": "L'État honteux",
+            "year": 1981
+          }
+        ],
+        "media": []
+      },
+      {
+        "name": "Tchicaya U Tam'si",
+        "native": {
+          "text": "Tchicaya U Tam'si",
+          "lang": "fr",
+          "simpleEn": "chee-kah-YAH oo TAM-see",
+          "simpleRu": "чикая́ у там'си́",
+          "audio": "COG/audio/tchicaya-u-tam-si-723ea2.m4a",
+          "audioBy": "Computer voice (Microsoft)"
+        },
+        "years": "1931–1988",
+        "knownFor": "Poet of the Congo",
+        "about": "Born near Mpili and raised in Brazzaville and, from the age of 15, in France, Tchicaya wrote poems of the Congo, its wounds and its rhythms, among them Le mauvais sang (1955), Feu de brousse (1957) and Épitomé (1962). He also wrote novels and plays and worked for UNESCO in Paris. He died in France in 1988.",
+        "portrait": null,
+        "works": [
+          {
+            "title": "Le mauvais sang",
+            "year": 1955
+          },
+          {
+            "title": "Épitomé",
+            "year": 1962
+          }
+        ],
+        "media": []
+      },
+      {
+        "name": "Alain Mabanckou",
+        "native": {
+          "text": "Alain Mabanckou",
+          "lang": "fr",
+          "simpleEn": "ah-LAN mah-BAHN-koo",
+          "simpleRu": "ала́н мабанку́",
+          "audio": "COG/audio/alain-mabanckou-0548e5.m4a",
+          "audioBy": "Computer voice (Microsoft)"
+        },
+        "years": "born 1966",
+        "knownFor": "Novelist; winner of the Prix Renaudot",
+        "about": "Born in Pointe-Noire, Mabanckou studied in Brazzaville and France and has lived in France and the United States, where he taught at the University of California, Los Angeles. His comic novels about Congolese life include Verre cassé (Broken Glass, 2005), which was shortlisted for the Man Booker International Prize in 2015, and Mémoires de porc-épic (2006), which won the Prix Renaudot.",
+        "portrait": {
+          "commons": "File:Alain Mabanckou-1050121.jpg",
+          "file": "COG/alain-mabanckou-1050121-341fe0.webp",
+          "thumb": "COG/alain-mabanckou-1050121-341fe0-thumb.webp",
+          "width": 300,
+          "height": 400,
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "author": "Harald Krichel",
+          "source": "https://commons.wikimedia.org/wiki/File:Alain_Mabanckou-1050121.jpg"
+        },
+        "works": [
+          {
+            "title": "Verre cassé",
+            "year": 2005
+          },
+          {
+            "title": "Mémoires de porc-épic",
+            "year": 2006
+          }
+        ],
+        "media": []
+      }
+    ],
+    "composers": [
+      {
+        "name": "Franklin Boukaka",
+        "native": {
+          "text": "Franklin Boukaka",
+          "lang": "fr",
+          "simpleEn": "FRAHNK-lan boo-KAH-kah",
+          "simpleRu": "фра́нклен бука́ка",
+          "audio": "COG/audio/franklin-boukaka-14a963.m4a",
+          "audioBy": "Computer voice (Microsoft)"
+        },
+        "years": "1940–1972",
+        "knownFor": "Singer and songwriter of pan-African songs in the rumba style",
+        "about": "Born in Brazzaville, Boukaka led the band Cercul Jazz from 1962 to 1967 and then recorded under his own name. His songs, such as Pont sur le Congo (1967), a call for the two Congos to unite, and Le Bûcheron (1970), recorded in Paris with Manu Dibango, spoke of colonialism and African unity. He was named among those arrested after a failed coup against Marien Ngouabi on 22 February 1972 and died about that time; the circumstances were never explained, and many Congolese believe he was executed.",
+        "portrait": null,
+        "works": [
+          {
+            "title": "Pont sur le Congo",
+            "year": 1967
+          },
+          {
+            "title": "Le Bûcheron",
+            "year": 1970
+          }
+        ],
+        "media": []
+      },
+      {
+        "name": "Pamelo Mounk'a",
+        "native": {
+          "text": "Pamelo Mounk'a",
+          "lang": "fr",
+          "simpleEn": "pah-MEL-oh moonk-AH",
+          "simpleRu": "паме́ло мунка́",
+          "audio": "COG/audio/pamelo-mounk-a-e0980d.m4a",
+          "audioBy": "Computer voice (Microsoft)"
+        },
+        "years": "1945–1996",
+        "knownFor": "Singer and songwriter of Congolese rumba and soukous",
+        "about": "Born Yves André M'Bemba in Brazzaville, he began in 1963 with Les Bantous de la Capitale, the main band of the Brazzaville rumba, and formed the trio CEPAKOS in 1972. From 1981 he worked in Paris, where he recorded hits such as 'L'Argent appelle l'argent' and 'Samantha' (1981). He died of diabetes in 1996, and a bust of him stands in Brazzaville.",
+        "portrait": null,
+        "works": [
+          {
+            "title": "Mansuwa",
+            "year": 1968
+          },
+          {
+            "title": "L'Argent appelle l'argent",
+            "year": 1981
+          }
+        ],
+        "media": []
+      }
+    ],
+    "historical": [
+      {
+        "name": "André Matsoua",
+        "native": {
+          "text": "André Matsoua",
+          "lang": "fr",
+          "simpleEn": "ahn-DRAY mah-TSWAH",
+          "simpleRu": "андре́ мацуа́",
+          "audio": "COG/audio/andre-matsoua-8dee96.m4a",
+          "audioBy": "Computer voice (Microsoft)"
+        },
+        "years": "1899–1942",
+        "knownFor": "Founder of the first anti-colonial movement of the Congo",
+        "about": "Matsoua, a Lari from the Pool region, worked in France and in 1926 founded an association of Africans from French Equatorial Africa that demanded fair treatment and citizenship. He was jailed and exiled by the colonial authorities in the 1930s and died in custody in 1942. His supporters, the Matsouanists, long believed he was still alive, and the movement shaped politics in the south. The exact date and circumstances of his death are disputed.",
+        "portrait": {
+          "commons": "File:André Matswa.jpg",
+          "file": "COG/andre-matswa-6d9e64.webp",
+          "thumb": "COG/andre-matswa-6d9e64-thumb.webp",
+          "width": 269,
+          "height": 400,
+          "license": "CC0",
+          "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+          "author": "Archives Nationales d'Outre Mer",
+          "source": "https://commons.wikimedia.org/wiki/File:Andr%C3%A9_Matswa.jpg"
+        },
+        "works": [],
+        "media": []
+      },
+      {
+        "name": "Fulbert Youlou",
+        "native": {
+          "text": "Fulbert Youlou",
+          "lang": "fr",
+          "simpleEn": "fool-BEHR yoo-LOO",
+          "simpleRu": "фюльбе́р улу́",
+          "audio": "COG/audio/fulbert-youlou-6677b9.m4a",
+          "audioBy": "Computer voice (Microsoft)"
+        },
+        "years": "1917–1972",
+        "knownFor": "First president of the independent country",
+        "about": "A Catholic priest who left the priesthood for politics, Youlou became the first mayor of Brazzaville, head of government in 1958 and president at independence in 1960. He ruled with a strong hand and close ties to France until strikes and street protests, the 'Three Glorious Days' of 13–15 August 1963, forced him out. He died in exile in Madrid in 1972.",
+        "portrait": {
+          "commons": "File:Fulbert Youlou (cropped).JPG",
+          "file": "COG/fulbert-youlou-cropped-7a5ce7.webp",
+          "thumb": "COG/fulbert-youlou-cropped-7a5ce7-thumb.webp",
+          "width": 309,
+          "height": 400,
+          "license": "Public domain",
+          "author": "Republic of the Congo, Ministry of Information",
+          "source": "https://commons.wikimedia.org/wiki/File:Fulbert_Youlou_(cropped).JPG"
+        },
+        "works": [],
+        "media": []
+      },
+      {
+        "name": "Marien Ngouabi",
+        "native": {
+          "text": "Marien Ngouabi",
+          "lang": "fr",
+          "simpleEn": "mah-RYAN n-gwah-BEE",
+          "simpleRu": "мариа́н нгуаби́",
+          "audio": "COG/audio/marien-ngouabi-132bda.m4a",
+          "audioBy": "Computer voice (Microsoft)"
+        },
+        "years": "1938–1977",
+        "knownFor": "Marxist-Leninist president from 1969 to 1977",
+        "about": "An army officer from the north, Ngouabi took part in the 1968 coup, became president in January 1969 and founded the People's Republic of the Congo in 1970, with the Congolese Party of Labour as the only party. He was assassinated on 18 March 1977; Cardinal Émile Biayenda was killed soon after, and Ngouabi's predecessor Alphonse Massamba-Débat was executed. The cause is still disputed. His mausoleum stands in Brazzaville.",
+        "portrait": {
+          "commons": "File:Marien Ngouabi Janvier 1970.png",
+          "file": "COG/marien-ngouabi-janvier-1970-9dfe84.webp",
+          "thumb": "COG/marien-ngouabi-janvier-1970-9dfe84-thumb.webp",
+          "width": 261,
+          "height": 400,
+          "license": "CC0",
+          "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+          "author": "V13point4",
+          "source": "https://commons.wikimedia.org/wiki/File:Marien_Ngouabi_Janvier_1970.png"
+        },
+        "works": [],
+        "media": []
+      }
+    ],
+    "directors": [
+      {
+        "name": "Sébastien Kamba",
+        "native": {
+          "text": "Sébastien Kamba",
+          "lang": "fr",
+          "simpleEn": "say-bahs-TYAN KAHM-bah",
+          "simpleRu": "себастья́н ка́мба",
+          "audio": "COG/audio/sebastien-kamba-5af485.m4a",
+          "audioBy": "Computer voice (Microsoft)"
+        },
+        "years": "born 1941",
+        "knownFor": "Director of the first Congolese feature film",
+        "about": "Born in Brazzaville and active since 1964, Kamba made the short films Kaka yo (1966) and Mwana keba (1970). His feature La Rançon d'une alliance (1973), from a novel by Jean Malonga, is described as the first feature film from the Republic of the Congo. He has also written about cinema and the one-party state.",
+        "portrait": null,
+        "works": [
+          {
+            "title": "La Rançon d'une alliance",
+            "year": 1973
+          }
+        ],
+        "media": []
+      },
+      {
+        "name": "Jean-Michel Tchissoukou",
+        "native": {
+          "text": "Jean-Michel Tchissoukou",
+          "lang": "fr",
+          "simpleEn": "zhahn mee-SHEL chee-SOO-koo",
+          "simpleRu": "жан-мише́ль чису́ку",
+          "audio": "COG/audio/jean-michel-tchissoukou-b64c35.m4a",
+          "audioBy": "Computer voice (Microsoft)"
+        },
+        "years": "born 1942",
+        "knownFor": "Pioneer of Congolese cinema and television",
+        "about": "Born in Pointe-Noire, Tchissoukou worked for Congolese television from its start in 1963 and became head of film production at the national film office in 1979. His first colour feature was La Chapelle (1980). Sources give different years for his death (1987 or 1997), so none is stated here.",
+        "portrait": null,
+        "works": [
+          {
+            "title": "La Chapelle",
+            "year": 1980
+          }
+        ],
+        "media": []
+      }
+    ]
+  },
+  "wonders": [
+    {
+      "rank": 1,
+      "name": "Nouabalé-Ndoki National Park",
+      "native": {
+        "text": "Parc national de Nouabalé-Ndoki",
+        "lang": "fr",
+        "simpleEn": "pahrk nah-syoh-NAHL deh nwah-bah-LAY n-DOH-kee",
+        "simpleRu": "парк насьона́ль де нуабале́ ндо́ки",
+        "audio": "COG/audio/parc-national-de-nouabale-ndoki-633b3c.m4a",
+        "audioBy": "Computer voice (Microsoft)"
+      },
+      "type": "nature",
+      "natural": true,
+      "lat": 2.4428,
+      "lon": 16.5542,
+      "location": "far north, on the border with Cameroon and the Central African Republic",
+      "about": "A remote park of lowland rainforest and clearings (bais) in the north, one of the best places in Africa to watch gorillas and forest elephants that have seen few people. The Mbeli Bai clearing has been watched by researchers since 1995. With reserves in Cameroon and the Central African Republic it forms the Sangha Trinational, a UNESCO natural site.",
+      "built": null,
+      "builtBy": null,
+      "keyFact": "Forest elephants and gorillas that have had little contact with people",
+      "unesco": {
+        "listed": true,
+        "year": 2012
+      },
+      "media": [
+        {
+          "commons": "File:Gorilla tool use.png",
+          "file": "COG/gorilla-tool-use-1885be.webp",
+          "thumb": "COG/gorilla-tool-use-1885be-thumb.webp",
+          "width": 960,
+          "height": 642,
+          "license": "CC BY 2.5",
+          "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+          "author": "See Source",
+          "source": "https://commons.wikimedia.org/wiki/File:Gorilla_tool_use.png"
+        }
+      ]
+    },
+    {
+      "rank": 2,
+      "name": "Odzala-Kokoua National Park",
+      "native": {
+        "text": "Parc national d'Odzala-Kokoua",
+        "lang": "fr",
+        "simpleEn": "pahrk nah-syoh-NAHL doad-ZAH-lah koh-KOO-ah",
+        "simpleRu": "парк насьона́ль одза́ла коку́а",
+        "audio": "COG/audio/parc-national-d-odzala-kokoua-6821a6.m4a",
+        "audioBy": "Computer voice (Microsoft)"
+      },
+      "type": "nature",
+      "natural": true,
+      "lat": 0.8,
+      "lon": 14.9,
+      "location": "north-west, in the Cuvette-Ouest region",
+      "about": "A park of about 13,500 km² of rainforest and savanna, with a large population of western lowland gorillas and forest elephants. Ebola killed most of its gorillas in 2002–2005, and the numbers have partly recovered. African Parks has run it with the government since 2010. UNESCO listed the Forest Massif of Odzala-Kokoua in 2023.",
+      "built": null,
+      "builtBy": null,
+      "keyFact": "A large gorilla population, hit by Ebola in 2002–2005",
+      "unesco": {
+        "listed": true,
+        "year": 2023
+      },
+      "media": [
+        {
+          "commons": "File:Les Gorilles du Parc National d'odzala Kokoua.jpg",
+          "file": "COG/les-gorilles-du-parc-national-d-odzala-kokoua-e40c52.webp",
+          "thumb": "COG/les-gorilles-du-parc-national-d-odzala-kokoua-e40c52-thumb.webp",
+          "width": 720,
+          "height": 480,
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "author": "Ekassa",
+          "source": "https://commons.wikimedia.org/wiki/File:Les_Gorilles_du_Parc_National_d%27odzala_Kokoua.jpg"
+        }
+      ]
+    },
+    {
+      "rank": 3,
+      "name": "Basilica of Sainte-Anne",
+      "native": {
+        "text": "Basilique Sainte-Anne-du-Congo",
+        "lang": "fr",
+        "simpleEn": "bah-zee-LEEK sant AHN doo kohn-GOH",
+        "simpleRu": "базили́к сэнт-ан дю конго́",
+        "audio": "COG/audio/basilique-sainte-anne-du-congo-b47ae1.m4a",
+        "audioBy": "Computer voice (Microsoft)"
+      },
+      "type": "religious",
+      "natural": false,
+      "lat": -4.2685,
+      "lon": 15.2845,
+      "location": "central Brazzaville",
+      "about": "A modernist church in Brazzaville with a bright green tiled roof, long used as the city's best-known building. It was designed by the French architect Roger Erell and built in the 1940s; sources give 1943 or 1949 as the year it was completed. It is about 85 m long.",
+      "built": "1940s (1943 or 1949)",
+      "builtBy": "Architect Roger Erell",
+      "keyFact": "A modernist church with a green roof",
+      "unesco": {
+        "listed": false,
+        "year": null
+      },
+      "media": [
+        {
+          "commons": "File:Brazzaville - Basilique Sainte-Anne-du-Congo.jpg",
+          "file": "COG/brazzaville-basilique-sainte-anne-du-congo-b33523.webp",
+          "thumb": "COG/brazzaville-basilique-sainte-anne-du-congo-b33523-thumb.webp",
+          "width": 960,
+          "height": 727,
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "author": "Henri van der Noot",
+          "source": "https://commons.wikimedia.org/wiki/File:Brazzaville_-_Basilique_Sainte-Anne-du-Congo.jpg"
+        }
+      ]
+    },
+    {
+      "rank": 4,
+      "name": "Diosso Gorge",
+      "native": {
+        "text": "Gorges de Diosso",
+        "lang": "fr",
+        "simpleEn": "gorzh duh dee-oh-SOH",
+        "simpleRu": "горж де диосо́",
+        "audio": "COG/audio/gorges-de-diosso-18a9b6.m4a",
+        "audioBy": "Computer voice (Microsoft)"
+      },
+      "type": "nature",
+      "natural": true,
+      "lat": -4.6289,
+      "lon": 11.8489,
+      "location": "north of Pointe-Noire (20 to 35 km, depending on the source), in the Kouilou department",
+      "about": "A canyon of eroded sandstone cliffs in pink, yellow, orange and white, in forest and savanna near the coast, which Pointe-Noire residents call the Grand Canyon of the Congo. It is a short trip from the city. The cliffs are said to reach about 50 m; this figure is from a photographer's caption and is unverified.",
+      "built": null,
+      "builtBy": null,
+      "keyFact": "Coloured sandstone cliffs near the sea",
+      "unesco": {
+        "listed": false,
+        "year": null
+      },
+      "media": [
+        {
+          "commons": "File:Diosso Gorge (20196218901).jpg",
+          "file": "COG/diosso-gorge-20196218901-61cbee.webp",
+          "thumb": "COG/diosso-gorge-20196218901-61cbee-thumb.webp",
+          "width": 960,
+          "height": 720,
+          "license": "CC BY 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+          "author": "David Stanley from Nanaimo, Canada",
+          "source": "https://commons.wikimedia.org/wiki/File:Diosso_Gorge_(20196218901).jpg"
+        }
+      ]
+    }
+  ],
+  "dishes": [
+    {
+      "name": "Poulet moambé",
+      "native": {
+        "text": "Poulet à la moambé",
+        "lang": "fr",
+        "simpleEn": "poo-LAY ah lah mwahm-BAY",
+        "simpleRu": "пуле́ а ла муамбе́",
+        "audio": "COG/audio/poulet-a-la-moambe-b9610e.m4a",
+        "audioBy": "Computer voice (Microsoft)"
+      },
+      "about": "Chicken cooked in a thick, rich sauce of palm nuts (palm butter), often with garlic and onion, and served with rice, cassava bread (chikwangue) or fufu. It is often called the national dish of the country and of neighbouring Gabon and DR Congo.",
+      "image": {
+        "commons": "File:Point noir moambé avec riz et malwa.jpg",
+        "file": "COG/point-noir-moambe-avec-riz-et-malwa-580f9e.webp",
+        "thumb": "COG/point-noir-moambe-avec-riz-et-malwa-580f9e-thumb.webp",
+        "width": 720,
+        "height": 960,
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "author": "Florenceabedi",
+        "source": "https://commons.wikimedia.org/wiki/File:Point_noir_moamb%C3%A9_avec_riz_et_malwa.jpg"
+      }
+    },
+    {
+      "name": "Saka-saka",
+      "native": {
+        "text": "Saka-saka",
+        "lang": "ln",
+        "simpleEn": "SAH-kah SAH-kah",
+        "simpleRu": "са́ка-са́ка"
+      },
+      "about": "Pounded young cassava leaves cooked for hours with palm oil, onion and often fish or meat, a green, rich stew eaten with rice or chikwangue. It is one of the most common home dishes in Brazzaville.",
+      "image": {
+        "commons": "File:Le saka.jpg",
+        "file": "COG/le-saka-d37ee2.webp",
+        "thumb": "COG/le-saka-d37ee2-thumb.webp",
+        "width": 720,
+        "height": 720,
+        "license": "CC0",
+        "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "author": "Juliennekeren",
+        "source": "https://commons.wikimedia.org/wiki/File:Le_saka.jpg"
+      }
+    },
+    {
+      "name": "Liboké",
+      "native": {
+        "text": "Liboké",
+        "lang": "ln",
+        "simpleEn": "lee-boh-KAY",
+        "simpleRu": "либоке́"
+      },
+      "about": "Fish or meat seasoned with onion, chilli and herbs, wrapped in a leaf (banana or marantaceae) and steamed or grilled over charcoal. The word is Lingala for 'a package'. It is a street food and a restaurant dish.",
+      "image": {
+        "commons": "File:Liboké ya djombo na ngolo congolaise.jpg",
+        "file": "COG/liboke-ya-djombo-na-ngolo-congolaise-0e7dbb.webp",
+        "thumb": "COG/liboke-ya-djombo-na-ngolo-congolaise-0e7dbb-thumb.webp",
+        "width": 960,
+        "height": 720,
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "author": "BOKOBA veroly",
+        "source": "https://commons.wikimedia.org/wiki/File:Libok%C3%A9_ya_djombo_na_ngolo_congolaise.jpg"
+      }
+    }
+  ],
+  "extras": {
+    "sport": "Football is the main sport. The national team, the Red Devils, won the Africa Cup of Nations in 1972, beating Mali 3–2 in the final in Cameroon, and the country hosted the All-Africa Games in 2015.",
+    "contribution": "Congolese rumba, shared with the neighbouring Kinshasa and on UNESCO's list of intangible heritage since 2021, and the Poto-Poto school of painting. The fashion culture of La Sape, in which men dress in elegant suits and bright colours, also began in Brazzaville and Kinshasa."
+  },
+  "recent": {
+    "asOf": "December 2026",
+    "items": [
+      "15 March 2026 election: Sassou Nguesso wins a fifth term. Provisional results of 17 March gave 94.82 percent, turnout 84.65 percent; the Constitutional Court's final result on 28 March was 94.90 percent, turnout 85.99 percent. It rejected an appeal by candidate Dave Mafoula, and the African Union took note of the result.",
+      "Opposition and observers: two parties boycotted and the six other candidates were little known; Mokoko and Okombi Salissa, the opposition leaders of 2016, have been jailed for nearly ten years (Al Jazeera). Networks were cut on election day, and a civil-society group, refused observer accreditation, called the vote 'neither fair, nor free, nor transparent' (AllAfrica).",
+      "23 April 2026: after the government resigned on 17 April, Sassou Nguesso reappoints Anatole Collinet Makosso as prime minister; the new government of 24 April has one deputy prime minister, three ministers of state and 37 ministers.",
+      "May 2026: the government asks the IMF to open talks on a new programme (Africanews, 12 May). The IMF put public debt at 97.2 percent of GDP at the end of 2025.",
+      "10 November 2026: the final thematic results of the fifth census (RGPH-5) are presented in 18 reports. They put the population at 6,650,650 in 2026, unemployment at 14.4 percent (ILO measure) and multidimensional poverty at 40.1 percent."
+    ]
+  },
+  "sources": [
+    "citypopulation.de (INS Congo, RGPH-5 2023 city figures); Journal de Brazza, 11 November 2026; Trésor (France), Recensement 2023 au Congo-Brazzaville",
+    "Al Jazeera, 17 March 2026; AllAfrica, 17 April 2026 and 22 March 2026; Fr.AllAfrica, 30 March 2026 (Constitutional Court); African Union press release, 30 March 2026",
+    "Fr.AllAfrica, 20 April 2026 and Koaci, 24 April 2026 (new government); Africanews, 12 May 2026; IMF, Republic of Congo 2026 Post-Financing Assessment",
+    "UCDP via war-memorial.net, JusticeInfo (the 'Beach' disappearances); Africanews 24 December 2017 (Pool ceasefire)",
+    "Wikipedia: Flag, Coat of arms and anthem of the Republic of the Congo; Franklin Boukaka; Pamelo Mounk'a; Sébastien Kamba; Odzala-Kokoua National Park; Lake Tele; Mont Nabemba",
+    "UNESCO World Heritage List: Sangha Trinational (2012), Forest Massif of Odzala-Kokoua (2023)"
+  ]
+}
