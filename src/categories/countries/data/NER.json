@@ -1,0 +1,872 @@
+{
+  "type": "country",
+  "iso2": "NE",
+  "iso3": "NER",
+  "numericCode": "562",
+  "names": {
+    "en": "Niger",
+    "official": "Republic of Niger",
+    "ru": "Нигер",
+    "native": [
+      {
+        "lang": "fr",
+        "language": "French",
+        "script": "Niger",
+        "latin": "Niger",
+        "ipa": "niˈʒɛʁ",
+        "simpleEn": "nee-ZHAIR",
+        "simpleRu": "нижэ́р",
+        "audioFile": "NER/audio/niger-2907c2.m4a",
+        "audioBy": "Computer voice (Microsoft)"
+      },
+      {
+        "lang": "ha",
+        "language": "Hausa",
+        "script": "Nijar",
+        "latin": "Nijar",
+        "ipa": "ˈnid͡ʒaɾ",
+        "simpleEn": "NEE-jar",
+        "simpleRu": "ни́джар",
+        "audioFile": null
+      }
+    ]
+  },
+  "region": "West Africa",
+  "continent": "Africa",
+  "hook": "The vast Sahara and Sahel state of Tuareg caravans, the Aïr mountains and the Ténéré desert, a leading uranium producer, ruled since a July 2023 coup by a military junta that holds the elected president, Mohamed Bazoum, in detention",
+  "capitals": [
+    {
+      "name": "Niamey",
+      "native": {
+        "text": "Niamey",
+        "simpleEn": "nyah-MAY",
+        "simpleRu": "ньяме́",
+        "audio": "NER/audio/niamey-0fcaed.m4a",
+        "audioBy": "Computer voice (Microsoft)"
+      },
+      "lat": 13.5116,
+      "lon": 2.1254,
+      "population": 978029,
+      "year": 2012,
+      "location": "south-west, on the Niger River",
+      "founded": "a fishing village; capital of Niger from 1926",
+      "about": "Niamey is a fast-growing river city that was a village of a few thousand people when the French made it the capital in 1926. It lies on the Niger, with the National Museum of Niger (with a zoo, a dinosaur skeleton and craft workshops) and a famous craft market. It is the seat of the junta and has been attacked: the airport was attacked by an Islamic State affiliate in January 2026, and soldiers mutinied at the airbase on 29 August 2026. The figure is the 2012 census for the city (five communes); the whole capital district, with its rural parts, then held 1,026,848 people. Niger has had no census since 2012, so the real population is much higher.",
+      "media": [
+        {
+          "commons": "File:Niamey from grand mosque theatre 2006.jpg",
+          "file": "NER/niamey-from-grand-mosque-theatre-2006-613067.webp",
+          "thumb": "NER/niamey-from-grand-mosque-theatre-2006-613067-thumb.webp",
+          "width": 960,
+          "height": 740,
+          "license": "CC BY-SA 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+          "author": "Roland Huziaker",
+          "source": "https://commons.wikimedia.org/wiki/File:Niamey_from_grand_mosque_theatre_2006.jpg"
+        }
+      ]
+    }
+  ],
+  "largestCities": [
+    {
+      "name": "Maradi",
+      "native": {
+        "text": "Maradi",
+        "simpleEn": "mah-RAH-dee",
+        "simpleRu": "мара́ди",
+        "audio": "NER/audio/maradi-bc3484.m4a",
+        "audioBy": "Computer voice (Microsoft)"
+      },
+      "lat": 13.5,
+      "lon": 7.1017,
+      "population": 267249,
+      "year": 2012,
+      "location": "south, near the border with Nigeria",
+      "about": "Maradi is Niger's economic capital and the capital of the Maradi region, a trading centre on the border with northern Nigeria, with groundnuts, cattle and cross-border trade. The region is the most fertile and densely settled in Niger, and most of its people are Hausa. The figure is the 2012 census; the next census is not yet held.",
+      "media": [
+        {
+          "commons": "File:Marché central Maradi.jpg",
+          "file": "NER/marche-central-maradi-c8dc0a.webp",
+          "thumb": "NER/marche-central-maradi-c8dc0a-thumb.webp",
+          "width": 960,
+          "height": 640,
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "author": "Ibrahimassoumane",
+          "source": "https://commons.wikimedia.org/wiki/File:March%C3%A9_central_Maradi.jpg"
+        }
+      ]
+    },
+    {
+      "name": "Zinder",
+      "native": {
+        "text": "Zinder",
+        "simpleEn": "zan-DAIR",
+        "simpleRu": "зенде́р",
+        "audio": "NER/audio/zinder-31929f.m4a",
+        "audioBy": "Computer voice (Microsoft)"
+      },
+      "lat": 13.8,
+      "lon": 8.9833,
+      "population": 235605,
+      "year": 2012,
+      "location": "south-east, about 740 km from Niamey",
+      "founded": "1736 as the capital of Damagaram",
+      "about": "Zinder is the capital of the Zinder region and was the first capital of the colony of Niger. It was the centre of the Hausa and Kanuri Sultanate of Damagaram from 1736, and its old quarter of Birni has the Sultan's palace, a Great Mosque and Fort Tanimoune. It is a trading town for the south-east. The figure is the 2012 census.",
+      "media": [
+        {
+          "commons": "File:Zinder centre ville.jpg",
+          "file": "NER/zinder-centre-ville-09a911.webp",
+          "thumb": "NER/zinder-centre-ville-09a911-thumb.webp",
+          "width": 960,
+          "height": 488,
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "author": "Mab.black",
+          "source": "https://commons.wikimedia.org/wiki/File:Zinder_centre_ville.jpg"
+        }
+      ]
+    },
+    {
+      "name": "Tahoua",
+      "native": {
+        "text": "Tahoua",
+        "simpleEn": "tah-WAH",
+        "simpleRu": "тауа́",
+        "audio": "NER/audio/tahoua-a28864.m4a",
+        "audioBy": "Computer voice (Microsoft)"
+      },
+      "lat": 14.8903,
+      "lon": 5.2644,
+      "population": 117826,
+      "year": 2012,
+      "location": "centre-west, about 550 km from Niamey",
+      "about": "Tahoua is the capital of the Tahoua region, a market town for farmers and herders, where Tuareg traders from the north meet Fulani and Hausa from the south, and the home of the cheese called tchoukou. The figure is the 2012 census, only slightly above that of Agadez (110,497), the capital of the Agadez region, a city of the north.",
+      "media": [
+        {
+          "commons": "File:Gare routière de Tahoua 04.jpg",
+          "file": "NER/gare-routiere-de-tahoua-04-9dbddd.webp",
+          "thumb": "NER/gare-routiere-de-tahoua-04-9dbddd-thumb.webp",
+          "width": 960,
+          "height": 720,
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "author": "Barke11",
+          "source": "https://commons.wikimedia.org/wiki/File:Gare_routi%C3%A8re_de_Tahoua_04.jpg"
+        }
+      ]
+    }
+  ],
+  "population": {
+    "value": 28814878,
+    "year": 2026,
+    "source": "UN World Population Prospects 2024 (medium variant); INS census, 17,138,707 in 2012 (the last census)"
+  },
+  "areaKm2": 1267000,
+  "borders": [
+    "DZA",
+    "LBY",
+    "TCD",
+    "NGA",
+    "BEN",
+    "BFA",
+    "MLI"
+  ],
+  "seaNeighbours": [],
+  "timeline": [
+    {
+      "date": "15th–19th centuries",
+      "event": "The Tuareg Sultanate of Aïr is founded in Agadez about 1500, the Songhai and Zarma control the Niger valley, and the Hausa states and the Kanuri of Bornu control the south and east, where the Sultanate of Damagaram rules from Zinder after 1736. France conquers the area from the 1890s; the Voulet–Chanoine column kills many civilians on its march in 1899, including at Lougou, where the queen Sarraounia Mangou resists it. The Tuareg rising of Kaocen in 1916–1917 is put down"
+    },
+    {
+      "date": "1960–1974",
+      "event": "Niger becomes independent on 3 August 1960 under Hamani Diori, who rules for 14 years. Drought and famine in 1968–1974 weaken him, and the army chief Seyni Kountché overthrows him on 15 April 1974"
+    },
+    {
+      "date": "1974–2010",
+      "event": "Military rule lasts until 1991, followed by elections and several coups: in 1996, in 1999 (when President Baré Maïnassara is killed) and in 2010, after President Mamadou Tandja stays in office beyond his limit. The Tuareg rebellions of the 1990s and 2007–2009 end in peace deals. Uranium mining at Arlit and Akokan starts in 1971, and oil production begins in 2011"
+    },
+    {
+      "date": "2011–2023",
+      "event": "Mahamadou Issoufou is elected in 2011 and Mohamed Bazoum in 2021 in the first peaceful handover between elected presidents. Boko Haram attacks begin in the Diffa region in 2015, and Islamic State and al-Qaeda groups attack in Tillabéri and Tahoua from 2017, killing hundreds of civilians and soldiers. On 26 July 2023 the commander of the presidential guard, General Abdourahamane Tiani, detains Bazoum and takes power"
+    },
+    {
+      "date": "2023–2025",
+      "event": "ECOWAS imposes sanctions and threatens force; it lifts the sanctions in February 2024, and Niger leaves ECOWAS in January 2025. French troops leave in December 2023 and US troops by September 2024, while Russian instructors arrive from April 2024 and the Russian Africa Corps is based in Niamey. A charter of 26 March 2025 gives Tiani a five-year renewable term and bans parties. Bazoum is held without trial"
+    }
+  ],
+  "nationalDay": "18 December (Republic Day, 1958); independence was 3 August 1960",
+  "flag": {
+    "meaning": "Three horizontal stripes of orange, white and green with an orange disc in the white band. There is no official explanation. The common reading is orange for the Sahara in the north and for the sun, white for purity and the Niger River, and green for the fertile south and hope. The disc is the sun.",
+    "adopted": "23 November 1959"
+  },
+  "coatOfArms": {
+    "meaning": "A shield with a sun, crossed Tuareg swords, a zebu head and heads of millet, which stand for the nation's farming, herding and warrior traditions. The motto is 'Fraternity, Work, Progress' (Fraternité, Travail, Progrès; in Hausa Yan'uwantaka, Aiki, Ci gaba). The arms were adopted in 1962.",
+    "image": {
+      "commons": "File:Coat of arms of Niger.svg",
+      "file": "NER/coat-of-arms-of-niger-04b697.svg",
+      "thumb": "NER/coat-of-arms-of-niger-04b697.svg",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "author": "Pbroks13 (talk)",
+      "source": "https://commons.wikimedia.org/wiki/File:Coat_of_arms_of_Niger.svg"
+    }
+  },
+  "anthem": {
+    "native": {
+      "text": "La Nigérienne",
+      "lang": "fr",
+      "simpleEn": "lah nee-zhay-RYEN",
+      "simpleRu": "ла нижерье́н",
+      "audio": "NER/audio/la-nigerienne-8c7721.m4a",
+      "audioBy": "Computer voice (Microsoft)"
+    },
+    "en": "The woman of Niger",
+    "note": "Words by Maurice Albert Thiriet, music by Robert Jacquet and Nicolas Abel François Frionnet; adopted in 1961. No public-domain recording was found.",
+    "audio": null
+  },
+  "currency": {
+    "name": "West African CFA franc",
+    "native": {
+      "text": "franc CFA",
+      "simpleEn": "frahnk say-eff-AH",
+      "simpleRu": "франк сэ-э́ф-а́",
+      "audio": "NER/audio/franc-cfa-ef8c5d.m4a",
+      "audioBy": "Computer voice (Microsoft)"
+    },
+    "code": "XOF",
+    "symbol": "F CFA",
+    "subunit": "1 franc = 100 centimes (not used in practice)",
+    "notesFeature": "Shared with seven other states of the West African Economic and Monetary Union (UEMOA), pegged to the euro at 655.957 francs per euro with the guarantee of the French Treasury. Banknote designs were not checked for a free licence.",
+    "media": []
+  },
+  "languages": [
+    "Hausa (the national language under the 2025 charter, spoken by more than half of the people); French and English are the working languages",
+    "Zarma-Songhai, Fula, Kanuri, Tamasheq, Tubu, Arabic and others"
+  ],
+  "timeZones": [
+    "UTC+1 (all year)"
+  ],
+  "callingCode": "+227",
+  "tld": ".ne",
+  "drivingSide": "right",
+  "exports": [
+    {
+      "item": "Gold",
+      "icon": "🥇"
+    },
+    {
+      "item": "Crude oil",
+      "icon": "🛢️"
+    },
+    {
+      "item": "Uranium",
+      "icon": "☢️"
+    },
+    {
+      "item": "Livestock and onions",
+      "icon": "🧅"
+    }
+  ],
+  "economySummary": "One of the poorest countries in the world, with the fastest population growth: about 80% of people farm or herd millet, sorghum and cowpeas. Uranium from Arlit, mined since 1971, made Niger one of the world's main producers; the state has seized the French-run Somaïr mine and says it will sell the uranium itself. Oil has been produced since 2011, exported since 2023 through a pipeline to Benin. Gold and livestock are other exports. Drought, flooding and insecurity hit farmers each year, and the junta's break with ECOWAS and the closure of the Benin border in 2023 cut trade for a time.",
+  "religion": [
+    {
+      "name": "Muslim (mostly Sunni, with Sufi orders)",
+      "percent": 99.3
+    },
+    {
+      "name": "Christian",
+      "percent": 0.3
+    },
+    {
+      "name": "Traditional beliefs and other",
+      "percent": 0.4
+    }
+  ],
+  "religionYear": 2012,
+  "ethnicGroups": [
+    "Hausa, over half of the population (55% in the 2001 census)",
+    "Zarma and Songhai (21%), mostly in the west and around Niamey",
+    "Tuareg (9%) in the north, Fula (8.5%) and Kanuri (4.7%)"
+  ],
+  "nature": {
+    "highestPeak": {
+      "name": "Mont Idoukal-n-Taghès",
+      "native": {
+        "text": "Idoukal-n-Taghès",
+        "lang": "tmh",
+        "simpleEn": "ee-doo-KAL-en tah-GEZ",
+        "simpleRu": "идука́ль-эн-таге́с"
+      },
+      "fact": "2,022 m",
+      "note": "In the Aïr Mountains in the north. It was long thought that Mont Gréboun was the highest peak, until satellite data in 2001 showed that Idoukal-n-Taghès is higher. Some sources give other heights, up to 2,310 m.",
+      "image": null
+    },
+    "longestRiver": {
+      "name": "Niger River",
+      "native": {
+        "text": "Fleuve Niger",
+        "simpleEn": "FLUHV nee-ZHAIR",
+        "simpleRu": "флёв нижэ́р",
+        "audio": "NER/audio/fleuve-niger-d3e899.m4a",
+        "audioBy": "Computer voice (Microsoft)"
+      },
+      "fact": "about 550 km in Niger",
+      "note": "The Niger flows through the south-west, past Niamey, and it is the only permanent river of any size in the country. The length in Niger is a rounded figure; the whole river is about 4,200 km long.",
+      "image": {
+        "commons": "File:1997 270A-24 Niger River.jpg",
+        "file": "NER/1997-270a-24-niger-river-12c321.webp",
+        "thumb": "NER/1997-270a-24-niger-river-12c321-thumb.webp",
+        "width": 960,
+        "height": 514,
+        "license": "CC BY-SA 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+        "author": "Dan Lundberg",
+        "source": "https://commons.wikimedia.org/wiki/File:1997_270A-24_Niger_River.jpg"
+      }
+    },
+    "largestLake": {
+      "name": "Lake Chad",
+      "native": {
+        "text": "Lac Tchad",
+        "simpleEn": "lahk CHAHD",
+        "simpleRu": "лак ча́д",
+        "audio": "NER/audio/lac-tchad-7c4671.m4a",
+        "audioBy": "Computer voice (Microsoft)"
+      },
+      "fact": "whole lake: 1,350 to 25,000 km², varying",
+      "note": "Lake Chad is shared with Chad, Nigeria and Cameroon, and only a small corner in the south-east, near Diffa, is Niger's. Its area has varied from about 25,000 km² in 1963 to about 1,350 km² around 2000 and is bigger again now. The Kandadji reservoir is not built yet.",
+      "image": null
+    },
+    "climate": "Hot and dry: over 80% of the country is Sahara desert. The south has a short rainy season from June to September, the Sahel belt in the middle gets little rain, and the north gets almost none. The harmattan wind brings dust between December and March. Droughts (1968–1974, 1984, 2005, 2010) have caused famine, and floods along the Niger hit Niamey each year."
+  },
+  "people": {
+    "artists": [],
+    "writers": [
+      {
+        "name": "Boubou Hama",
+        "native": {
+          "text": "Boubou Hama",
+          "simpleEn": "boo-BOO HAH-mah",
+          "simpleRu": "бубу́ ха́ма",
+          "audio": "NER/audio/boubou-hama-1964b9.m4a",
+          "audioBy": "Computer voice (Microsoft)"
+        },
+        "years": "1906–1982",
+        "knownFor": "Writer, historian and Niger's first president of the National Assembly",
+        "about": "Born in Fonéko in the west, Hama was one of the first French-trained teachers from Niger and a leading politician: president of the National Assembly under Diori and mayor of Niamey from 1959 to 1966. He collected and wrote down the oral history and tales of the Songhai and Zarma. His autobiography Kotia-Nima (1969) won the Grand prix littéraire d'Afrique noire in 1971, and he also wrote the novel Bikado (1971). The national museum in Niamey is named after him.",
+        "portrait": null,
+        "works": [
+          {
+            "title": "Kotia-Nima",
+            "year": 1969
+          },
+          {
+            "title": "Bikado",
+            "year": 1971
+          }
+        ],
+        "media": []
+      },
+      {
+        "name": "Abdoulaye Mamani",
+        "native": {
+          "text": "Abdoulaye Mamani",
+          "simpleEn": "ab-doo-LAH-yeh mah-mah-NEE",
+          "simpleRu": "абдула́й мамани́",
+          "audio": "NER/audio/abdoulaye-mamani-a0369d.m4a",
+          "audioBy": "Computer voice (Microsoft)"
+        },
+        "years": "1932–1993",
+        "knownFor": "Author of the novel Sarraounia",
+        "about": "Mamani wrote poetry, plays and novels and was a journalist and a political prisoner under Kountché. His novel Sarraounia (1980) tells how the queen Sarraounia Mangou resisted the French column of Voulet and Chanoine in 1899. The Mauritanian director Med Hondo made it into a film in 1986.",
+        "portrait": null,
+        "works": [
+          {
+            "title": "Sarraounia",
+            "year": 1980
+          }
+        ],
+        "media": []
+      }
+    ],
+    "composers": [
+      {
+        "name": "Mamane Barka",
+        "native": {
+          "text": "Mamane Barka",
+          "simpleEn": "mah-MAH-neh BAR-kah",
+          "simpleRu": "мама́не ба́рка",
+          "audio": "NER/audio/mamane-barka-7de091.m4a",
+          "audioBy": "Computer voice (Microsoft)"
+        },
+        "years": "about 1959–2018",
+        "knownFor": "Master of the biram, the five-string harp of the Boudouma",
+        "about": "Born in Tesker in eastern Niger, Barka was the last great master of the biram, a five-string harp used by the Boudouma fishers of Lake Chad for songs of praise and histories. He brought it to concert stages in Europe and America. He died in Niamey in November 2018 (some sources give 1958 as his birth year).",
+        "portrait": null,
+        "works": [],
+        "media": []
+      },
+      {
+        "name": "Bombino",
+        "native": {
+          "text": "Bombino",
+          "lang": "tmh",
+          "simpleEn": "bom-BEE-noh",
+          "simpleRu": "бомби́но"
+        },
+        "years": "born 1980",
+        "knownFor": "Tuareg guitarist from Agadez",
+        "about": "Bombino (Omara Moctar), born near Agadez, learned guitar in exile during the Tuareg rebellions of the 1990s and plays desert blues, the Tuareg guitar music known as tishoumaren, in the Tamasheq language. His album Nomad (2013) was produced by Dan Auerbach of the Black Keys, He left Niger for a time during the 2007 rebellion.",
+        "portrait": null,
+        "works": [
+          {
+            "title": "Nomad",
+            "year": 2013
+          }
+        ],
+        "media": []
+      },
+      {
+        "name": "Mdou Moctar",
+        "native": {
+          "text": "Mdou Moctar",
+          "lang": "tmh",
+          "simpleEn": "em-DOO MOK-tar",
+          "simpleRu": "мдо́у мокта́р"
+        },
+        "years": "born 1986",
+        "knownFor": "Tuareg guitarist whose songs spread by phone",
+        "about": "Born Mahamadou Souleymane in Abalak, Mdou Moctar's early songs spread across West Africa from phone to phone. His band plays fast Tuareg guitar rock and has toured the world; Afrique Victime (2021) brought him wide fame. He has sung in Tamasheq about the Sahel's wars and about women's rights.",
+        "portrait": {
+          "commons": "File:Mdou Moctar (15609545012).jpg",
+          "file": "NER/mdou-moctar-15609545012-e9691f.webp",
+          "thumb": "NER/mdou-moctar-15609545012-e9691f-thumb.webp",
+          "width": 265,
+          "height": 400,
+          "license": "CC BY-SA 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+          "author": "Rafael Ojea Perez from Vigo, Galicia, España",
+          "source": "https://commons.wikimedia.org/wiki/File:Mdou_Moctar_(15609545012).jpg"
+        },
+        "works": [
+          {
+            "title": "Afrique Victime",
+            "year": 2021
+          }
+        ],
+        "media": []
+      }
+    ],
+    "historical": [
+      {
+        "name": "Sarraounia Mangou",
+        "native": {
+          "text": "Sarraounia Mangou",
+          "lang": "ha",
+          "simpleEn": "sah-rah-OO-nee-ah MAHN-goo",
+          "simpleRu": "сарау́ния ма́нгу"
+        },
+        "years": "late 19th century",
+        "knownFor": "Queen-priestess of the Azna who resisted the French conquest",
+        "about": "Sarraounia, 'queen' in Hausa, was the ruler and priestess of the Azna people of Lougou, in the south-west. In April 1899 her warriors fought the Voulet–Chanoine column, which killed many civilians on its march across the region. After the French took her fortress at Lougou she fought on as a guerrilla leader and then disappeared from the record. She became a symbol of resistance in Niger. Her exact dates are not known.",
+        "portrait": null,
+        "works": [],
+        "media": []
+      },
+      {
+        "name": "Kaocen",
+        "native": {
+          "text": "Kaocen",
+          "lang": "tmh",
+          "simpleEn": "kah-oh-SEN",
+          "simpleRu": "каосе́н"
+        },
+        "years": "about 1880–1919",
+        "knownFor": "Tuareg leader of the 1916–1917 revolt against France",
+        "about": "Kaocen ag Mohamed Wau Teguidda led the Tuareg uprising that took Agadez from the French in December 1916. It was supported by the Sanusiyya order and the Ottoman network, and the French needed more than a year to put it down. He fled to the Fezzan and was killed in 1919. The Kaocen revolt is remembered in Niger as a first national resistance.",
+        "portrait": null,
+        "works": [],
+        "media": []
+      },
+      {
+        "name": "Hamani Diori",
+        "native": {
+          "text": "Hamani Diori",
+          "simpleEn": "hah-MAH-nee jor-EE",
+          "simpleRu": "хама́ни джори́",
+          "audio": "NER/audio/hamani-diori-517471.m4a",
+          "audioBy": "Computer voice (Microsoft)"
+        },
+        "years": "1916–1989",
+        "knownFor": "First president of Niger",
+        "about": "A teacher from Soudouré, Diori founded the Nigerien Progressive Party, was a deputy in the French National Assembly and became the first president of independent Niger on 3 August 1960. He was close to France and a founder of the Francophonie, and lost power in the coup of 15 April 1974 after the drought famine. He was held until 1980 and died in exile in Rabat.",
+        "portrait": {
+          "commons": "File:Hamani Diori 1968b.jpg",
+          "file": "NER/hamani-diori-1968b-c34364.webp",
+          "thumb": "NER/hamani-diori-1968b-c34364-thumb.webp",
+          "width": 319,
+          "height": 400,
+          "license": "CC BY-SA 3.0 nl",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/nl/deed.en",
+          "author": "Kroon, Ron / Anefo",
+          "source": "https://commons.wikimedia.org/wiki/File:Hamani_Diori_1968b.jpg"
+        },
+        "works": [],
+        "media": []
+      }
+    ],
+    "directors": [
+      {
+        "name": "Oumarou Ganda",
+        "native": {
+          "text": "Oumarou Ganda",
+          "simpleEn": "oo-MAH-roo GAHN-dah",
+          "simpleRu": "ума́ру га́нда",
+          "audio": "NER/audio/oumarou-ganda-39adcb.m4a",
+          "audioBy": "Computer voice (Microsoft)"
+        },
+        "years": "1935–1981",
+        "knownFor": "Pioneer of Nigerien cinema",
+        "about": "Born in Niamey, Ganda fought for France in Indochina and acted in Jean Rouch's Moi, un noir (1958) before turning director. His Cabascabo (1968) is about a returned soldier; Le Wazzou polygame (1970) won the first top prize at FESPACO. He died in Niamey on 1 January 1981.",
+        "portrait": null,
+        "works": [
+          {
+            "title": "Cabascabo",
+            "year": 1968
+          },
+          {
+            "title": "Le Wazzou polygame",
+            "year": 1970
+          }
+        ],
+        "media": []
+      },
+      {
+        "name": "Moustapha Alassane",
+        "native": {
+          "text": "Moustapha Alassane",
+          "simpleEn": "moos-tah-FAH ah-lah-SAHN",
+          "simpleRu": "мустафа́ алассан",
+          "audio": "NER/audio/moustapha-alassane-463e1e.m4a",
+          "audioBy": "Computer voice (Microsoft)"
+        },
+        "years": "1942–2015",
+        "knownFor": "Film and animation pioneer",
+        "about": "Born in N'Dounga, Alassane trained as a mechanic and learned film with Jean Rouch, then animation in Canada with Norman McLaren. He made the first animated films of sub-Saharan Africa, with puppets and cut-outs, among them La Mort de Gandji (1964). His Le Retour d'un aventurier (1966) is regarded as the first African western, and his comedy Femmes, Villa, Voitures, Argent (FVVA, 1972) mocks the chase for wealth. MoMA gave him a retrospective in 2017. He died in Ouagadougou.",
+        "portrait": null,
+        "works": [
+          {
+            "title": "La Mort de Gandji",
+            "year": 1964
+          },
+          {
+            "title": "Le Retour d'un aventurier",
+            "year": 1966
+          }
+        ],
+        "media": []
+      },
+      {
+        "name": "Rahmatou Keïta",
+        "native": {
+          "text": "Rahmatou Keïta",
+          "simpleEn": "rah-mah-TOO KAY-tah",
+          "simpleRu": "рахма́ту кейта́",
+          "audio": "NER/audio/rahmatou-keita-e80e70.m4a",
+          "audioBy": "Computer voice (Microsoft)"
+        },
+        "years": "living",
+        "knownFor": "Director of Al'lèèssi and Zin'naariyâ!",
+        "about": "Born in Niger, Keïta worked as a journalist before she became a director. Her documentary Al'lèèssi… une actrice africaine (2005) is about the Nigerien actress Zalika Souley, and her first feature Zin'naariyâ! The Wedding Ring (2016) is a Songhai love story and the first Nigerien feature film shown by many festivals abroad.",
+        "portrait": null,
+        "works": [
+          {
+            "title": "Al'lèèssi… une actrice africaine",
+            "year": 2005
+          },
+          {
+            "title": "Zin'naariyâ!",
+            "year": 2016
+          }
+        ],
+        "media": []
+      }
+    ]
+  },
+  "wonders": [
+    {
+      "rank": 1,
+      "name": "Aïr and Ténéré Natural Reserves",
+      "native": {
+        "text": "Réserves naturelles de l'Aïr et du Ténéré",
+        "lang": "fr",
+        "simpleEn": "ray-ZERV nah-tü-REL duh lah-EER ay tay-nay-RAY",
+        "simpleRu": "резе́рв натюре́ль де ла-и́р э тенере́",
+        "audio": "NER/audio/reserves-naturelles-de-l-air-et-du-tener-a2bedd.m4a",
+        "audioBy": "Computer voice (Microsoft)"
+      },
+      "type": "nature",
+      "natural": true,
+      "lat": 18,
+      "lon": 8.5,
+      "location": "Agadez region, northern Niger",
+      "about": "One of the largest protected areas in Africa, over 77,000 km², including the Aïr massif, volcanic peaks, green valleys with Tuareg villages and rock art, and the dunes and gravel plains of the Ténéré desert to the east. Rare animals such as the addax and the Saharan cheetah live in the area, though the addax has almost vanished. UNESCO placed it on the danger list in 1992 because of conflict, and it has stayed there.",
+      "built": null,
+      "builtBy": null,
+      "keyFact": "One of the largest protected areas in Africa",
+      "unesco": {
+        "listed": true,
+        "year": 1991
+      },
+      "media": [
+        {
+          "commons": "File:Timia valley.JPG",
+          "file": "NER/timia-valley-c20db9.webp",
+          "thumb": "NER/timia-valley-c20db9-thumb.webp",
+          "width": 800,
+          "height": 533,
+          "license": "Public domain",
+          "author": "Denvermaxwell at English Wikipedia",
+          "source": "https://commons.wikimedia.org/wiki/File:Timia_valley.JPG"
+        }
+      ]
+    },
+    {
+      "rank": 2,
+      "name": "Historic Centre of Agadez",
+      "native": {
+        "text": "Centre historique d'Agadez",
+        "lang": "fr",
+        "simpleEn": "sahn-truh ee-stoh-REEK dah-gah-DEZ",
+        "simpleRu": "сантр исторѝк дагаде́з",
+        "audio": "NER/audio/centre-historique-d-agadez-f03f03.m4a",
+        "audioBy": "Computer voice (Microsoft)"
+      },
+      "type": "oldtown",
+      "natural": false,
+      "lat": 16.9722,
+      "lon": 7.9908,
+      "location": "Agadez, at the southern edge of the Aïr mountains",
+      "about": "A Saharan trading town of mud-brick houses and narrow lanes, the capital of the Tuareg Sultanate of Aïr since about 1500. Caravans crossed here between the Sahara and the Hausa lands. Its Grand Mosque, with a pyramid minaret of about 27 m, dates from 1515 in its first form and was rebuilt in 1844. UNESCO lists the historic centre. The town has been a hub for migrants heading north, and for Tuareg rebellions and kidnappings.",
+      "built": "from the 15th century",
+      "builtBy": "Tuareg sultans of Aïr",
+      "keyFact": "The mosque's mud minaret, about 27 m high, towers over the old town",
+      "unesco": {
+        "listed": true,
+        "year": 2013
+      },
+      "media": [
+        {
+          "commons": "File:1997 277-9A Agadez mosque cropped.jpg",
+          "file": "NER/1997-277-9a-agadez-mosque-cropped-a13e4e.webp",
+          "thumb": "NER/1997-277-9a-agadez-mosque-cropped-a13e4e-thumb.webp",
+          "width": 960,
+          "height": 647,
+          "license": "CC BY-SA 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+          "author": "Dan Lundberg",
+          "source": "https://commons.wikimedia.org/wiki/File:1997_277-9A_Agadez_mosque_cropped.jpg"
+        }
+      ]
+    },
+    {
+      "rank": 3,
+      "name": "W National Park",
+      "native": {
+        "text": "Parc national du W",
+        "lang": "fr",
+        "simpleEn": "park nah-syoh-NAL dü DOO-bluh-vay",
+        "simpleRu": "парк насьона́ль дю дубльве́",
+        "audio": "NER/audio/parc-national-du-w-7fad36.m4a",
+        "audioBy": "Computer voice (Microsoft)"
+      },
+      "type": "nature",
+      "natural": true,
+      "lat": 12.5253,
+      "lon": 2.6633,
+      "location": "south-west, on the border with Burkina Faso and Benin",
+      "about": "A savannah park named after the W-shaped bend of the Niger River, part of the shared W-Arly-Pendjari complex with Benin and Burkina Faso. It shelters elephants, hippos, lions, buffalo and more than 350 bird species, and some of the last populations of West African wildlife. UNESCO lists the Niger park since 1996. Jihadist groups have been active around the park in recent years, which has stopped most tourism.",
+      "built": null,
+      "builtBy": null,
+      "keyFact": "Part of West Africa's biggest protected savannah",
+      "unesco": {
+        "listed": true,
+        "year": 1996
+      },
+      "media": [
+        {
+          "commons": "File:Elephants bath park w Niger 2006.jpg",
+          "file": "NER/elephants-bath-park-w-niger-2006-acb236.webp",
+          "thumb": "NER/elephants-bath-park-w-niger-2006-acb236-thumb.webp",
+          "width": 960,
+          "height": 638,
+          "license": "CC BY-SA 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+          "author": "Roland Hunziker https://www.flickr.com/photos/rolandh/",
+          "source": "https://commons.wikimedia.org/wiki/File:Elephants_bath_park_w_Niger_2006.jpg"
+        }
+      ]
+    },
+    {
+      "rank": 4,
+      "name": "Ténéré Desert",
+      "native": {
+        "text": "Ténéré",
+        "lang": "fr",
+        "simpleEn": "tay-nay-RAY",
+        "simpleRu": "тенере́",
+        "audio": "NER/audio/tenere-15a332.m4a",
+        "audioBy": "Computer voice (Microsoft)"
+      },
+      "type": "nature",
+      "natural": true,
+      "lat": 17.5,
+      "lon": 10.5,
+      "location": "east of the Aïr mountains, Agadez region",
+      "about": "A sea of sand and gravel in the heart of the Sahara, with big dune fields to the east around Fachi and Bilma. The Ténéré was crossed by the salt caravans, called azalai, which carry salt from the oasis of Bilma to the south. The Tree of Ténéré, a lone acacia that was said to be the only tree for some 400 km, was knocked down by a lorry in 1973; a metal sculpture marks the place, and the remains are in the National Museum in Niamey.",
+      "built": null,
+      "builtBy": null,
+      "keyFact": "A desert so empty that a single tree was a landmark for caravans",
+      "unesco": {
+        "listed": false,
+        "year": null
+      },
+      "media": [
+        {
+          "commons": "File:Fachi-Bilma-Dünen.jpg",
+          "file": "NER/fachi-bilma-dunen-996ac0.webp",
+          "thumb": "NER/fachi-bilma-dunen-996ac0-thumb.webp",
+          "width": 800,
+          "height": 519,
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+          "author": "Holger Reineccius",
+          "source": "https://commons.wikimedia.org/wiki/File:Fachi-Bilma-D%C3%BCnen.jpg"
+        }
+      ]
+    },
+    {
+      "rank": 5,
+      "name": "Old Zinder and the Sultan's Palace",
+      "native": {
+        "text": "Birnin Zinder",
+        "lang": "ha",
+        "simpleEn": "BEER-nin ZIN-der",
+        "simpleRu": "бирни́н зи́ндер"
+      },
+      "type": "oldtown",
+      "natural": false,
+      "lat": 13.8,
+      "lon": 8.9833,
+      "location": "Birni quarter, Zinder",
+      "about": "The old Hausa town of Birni, with its mud-brick houses with decorated facades, the palace of the Sultan of Damagaram built about 1900, the Great Mosque and Fort Tanimoune. The sultanate was a Kanuri-Hausa state that resisted the French until 1899. Zinder was the first capital of colonial Niger. It is not a World Heritage site.",
+      "built": "Sultanate founded 1736; palace about 1900",
+      "builtBy": "Sultans of Damagaram",
+      "keyFact": "Hausa mud architecture with painted decoration",
+      "unesco": {
+        "listed": false,
+        "year": null
+      },
+      "media": [
+        {
+          "commons": "File:Zinder (6328132791).jpg",
+          "file": "NER/zinder-6328132791-33d9ac.webp",
+          "thumb": "NER/zinder-6328132791-33d9ac-thumb.webp",
+          "width": 960,
+          "height": 639,
+          "license": "CC BY-SA 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+          "author": "Roland",
+          "source": "https://commons.wikimedia.org/wiki/File:Zinder_(6328132791).jpg"
+        }
+      ]
+    }
+  ],
+  "dishes": [
+    {
+      "name": "Dambu",
+      "native": {
+        "text": "Dambu",
+        "lang": "ha",
+        "simpleEn": "DAM-boo",
+        "simpleRu": "да́мбу"
+      },
+      "about": "Steamed millet couscous, mixed with moringa leaves or other greens, onion and oil, and often eaten with groundnut oil or a hot pepper sauce. It is called dambou in French and is one of the best-known foods of Niger and northern Nigeria.",
+      "image": {
+        "commons": "File:Dambou.jpg",
+        "file": "NER/dambou-2cc9aa.webp",
+        "thumb": "NER/dambou-2cc9aa-thumb.webp",
+        "width": 960,
+        "height": 720,
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "author": "Saliousoft",
+        "source": "https://commons.wikimedia.org/wiki/File:Dambou.jpg"
+      }
+    },
+    {
+      "name": "Kilishi",
+      "native": {
+        "text": "Kilishi",
+        "lang": "ha",
+        "simpleEn": "kee-LEE-shee",
+        "simpleRu": "кили́ши"
+      },
+      "about": "Thin strips of dried beef, coated with a paste of ground groundnuts, ginger, chili and spices and sun-dried or grilled over a fire. It is a spicy beef jerky, a Hausa speciality from Niger and northern Nigeria, and a popular gift and travel snack.",
+      "image": {
+        "commons": "File:Niger kilishi.JPG",
+        "file": "NER/niger-kilishi-a887cd.webp",
+        "thumb": "NER/niger-kilishi-a887cd-thumb.webp",
+        "width": 960,
+        "height": 720,
+        "license": "CC0",
+        "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "author": "Rgaudin",
+        "source": "https://commons.wikimedia.org/wiki/File:Niger_kilishi.JPG"
+      }
+    },
+    {
+      "name": "Massa",
+      "native": {
+        "text": "Massa",
+        "lang": "ha",
+        "simpleEn": "MAH-sah",
+        "simpleRu": "ма́сса"
+      },
+      "about": "A fried or baked cake of rice or millet flour, sometimes with yeast, served at breakfast with sugar or a spicy sauce. It is a street food in the Hausa areas of Niger and Nigeria.",
+      "image": {
+        "commons": "File:Massa galette.jpg",
+        "file": "NER/massa-galette-409b06.webp",
+        "thumb": "NER/massa-galette-409b06-thumb.webp",
+        "width": 459,
+        "height": 960,
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "author": "Didia07",
+        "source": "https://commons.wikimedia.org/wiki/File:Massa_galette.jpg"
+      }
+    }
+  ],
+  "extras": {
+    "sport": "Football is the most popular sport; the national team, the Menas, has played in the Africa Cup of Nations in 2012 and 2013. Wrestling is Niger's traditional sport: the traditional wrestling championship, called La Lutte, draws huge crowds in Niamey, and the winner is a national hero.",
+    "contribution": "The Aïr and Ténéré, Agadez and the Tuareg: a desert culture of caravans, silverwork and rock art, with the tishoumaren guitar music that has reached world stages. Niger is also a leading source of uranium, and its Gerewol festival of the Wodaabe Fulani, in which men dress up and dance to be chosen by women, is among Africa's best-known cultural events."
+  },
+  "recent": {
+    "asOf": "December 2026",
+    "items": [
+      "January 2026: an Islamic State affiliate attacks the Niamey airport complex; the Russian Africa Corps, based at Base 101 there, helps repel it (Al Jazeera). On 29 August 2026 soldiers mutiny at Base 101, and the army regains control with Africa Corps support. State media say dozens were killed or arrested; Reuters could not verify this. AP puts Africa Corps at 200–300 men.",
+      "Uranium: Niger nationalised the French-run Somaïr mine in June 2025. An arbitration tribunal ordered it on 23 September 2025 not to sell the uranium, but Niger says it will sell it on the world market. In May 2026 the mining minister said nothing was sold yet. Russia is reported to be in talks to buy about 1,000 tonnes.",
+      "26 November 2026: an Islamic State attack on a National Guard post at Sanam, Tillabéri, kills at least 13 soldiers (defence ministry); IS claims 21. Two days earlier 11 soldiers die in an attack in the Diffa region, attributed to Boko Haram (Africanews).",
+      "Bazoum: on 20 December 2026 he had been detained 1,243 days. His lawyers said in March that he is held without visits except from a doctor; his presidential term formally ended on 2 April. On 16 December they asked the EU and ECOWAS not to resume ties with the junta without his release.",
+      "Oil: in May 2026 Niger signed new deals with China's CNPC after a year of dispute, and took a 45% stake in the pipeline company WAPCO (intellinews; the World Bank puts 2025 output at 33 million barrels).",
+      "23 December 2026 (not yet held): the third summit of the Alliance of Sahel States is due in Ouagadougou, where Tiani is expected to take over the rotating presidency from Burkina Faso's Traoré (Afrik Soir, Daily News Egypt)."
+    ]
+  },
+  "sources": [
+    "INS Niger census 2012 via citypopulation.de (cities, religion); UN World Population Prospects 2024 via Worldometer; Wikipedia: Niger (area 1,267,000 km², ethnic groups, flag, coat of arms, charter, languages), Mont Idoukal-n-Taghès, Agadez, Zinder, Tahoua, Niamey",
+    "AllAfrica, 31 March 2025 and 8 April 2025 (charter, five-year transition, Hausa as national language); Africanews, 31 March 2026 and AllAfrica, 17 December 2026 (Bazoum); HRW, 23 July 2026 (three years of military rule)",
+    "Al Jazeera, 31 August 2026 (Niamey mutiny); Africanews and Reuters, 26–28 November 2026 (Sanam and Diffa attacks); US Africa Command, 16 September 2024 (US withdrawal)",
+    "Reuters, Bloomberg, World Nuclear News, Boursorama (Somaïr, ICSID order of 23 September 2025, May 2026 statements); intellinews and World Bank on oil",
+    "UNESCO World Heritage Centre (Aïr and Ténéré 1991, W National Park 1996, Agadez 2013); Wikidata and Wikimedia Commons (pictures)"
+  ]
+}

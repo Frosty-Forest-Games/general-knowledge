@@ -1,0 +1,890 @@
+{
+  "type": "country",
+  "iso2": "LR",
+  "iso3": "LBR",
+  "numericCode": "430",
+  "names": {
+    "en": "Liberia",
+    "official": "Republic of Liberia",
+    "ru": "Либерия",
+    "native": [
+      {
+        "lang": "en",
+        "language": "English",
+        "script": "Liberia",
+        "latin": "Liberia",
+        "ipa": "laɪˈbɪəɹiə",
+        "simpleEn": "lye-BEER-ee-uh",
+        "simpleRu": "лайби́рия",
+        "audioFile": "LBR/audio/liberia-e88e27.m4a",
+        "audioBy": "Soundguys (Lingua Libre), CC0"
+      }
+    ]
+  },
+  "region": "West Africa",
+  "continent": "Africa",
+  "hook": "Africa's oldest republic, founded by freed Black Americans in 1822 and independent since 1847: a rainforest country on the Atlantic that has rebuilt after two civil wars and the worst Ebola epidemic on record",
+  "capitals": [
+    {
+      "name": "Monrovia",
+      "native": {
+        "text": "Monrovia",
+        "simpleEn": "mon-ROH-vee-uh",
+        "simpleRu": "монро́вия",
+        "audio": "LBR/audio/monrovia-a6b097.m4a",
+        "audioBy": "Vealhurl (Lingua Libre), CC BY-SA 4.0"
+      },
+      "lat": 6.3106,
+      "lon": -10.8047,
+      "population": 1761032,
+      "year": 2022,
+      "location": "on the Atlantic coast, on Cape Mesurado at the mouth of the Saint Paul River",
+      "about": "Monrovia is the capital and by far the biggest city, home to roughly a third of all Liberians. It was named in 1824 for the US president James Monroe, a supporter of the American Colonization Society, which sent the first freed Black American settlers to nearby Providence Island in 1822. The port, the ministries and the Executive Mansion are here. The city was shelled and looted in the wars of 1990 and 2003 and has since filled with people from the countryside. The figure is the 2022 census count as reported by citypopulation.de for Monrovia's built-up area, which includes suburbs such as Paynesville; the 2022 census's own district table gives 161,891 for the Greater Monrovia district, the city centre alone.",
+      "founded": "1822 (settlement); named Monrovia in 1824",
+      "media": [
+        {
+          "commons": "File:Liberia, Africa - panoramio (256).jpg",
+          "file": "LBR/liberia-africa-panoramio-256-15b592.webp",
+          "thumb": "LBR/liberia-africa-panoramio-256-15b592-thumb.webp",
+          "width": 960,
+          "height": 636,
+          "license": "CC BY 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+          "author": "blk24ga",
+          "source": "https://commons.wikimedia.org/wiki/File:Liberia,_Africa_-_panoramio_(256).jpg"
+        }
+      ]
+    }
+  ],
+  "largestCities": [
+    {
+      "name": "Gbarnga",
+      "native": {
+        "text": "Gbarnga",
+        "simpleEn": "BAHR-nuh-guh",
+        "simpleRu": "гба́рнга",
+        "audio": "LBR/audio/gbarnga-25b24e.m4a",
+        "audioBy": "Computer voice (Microsoft)"
+      },
+      "lat": 6.9956,
+      "lon": -9.4722,
+      "population": 56986,
+      "year": 2008,
+      "location": "in central Liberia, about 190 km north-east of Monrovia, capital of Bong County",
+      "about": "Gbarnga is the biggest town outside Monrovia and the trading centre of the Kpelle people. It was Charles Taylor's headquarters during the first civil war (1990–1996), when he ran much of the countryside from here. The figure is the 2008 census count of the town; the 2022 census published its results only by district, not by town.",
+      "founded": "an old Kpelle town",
+      "media": [
+        {
+          "commons": "File:Monrovia to Gbarnga highway.jpg",
+          "file": "LBR/monrovia-to-gbarnga-highway-e8bf46.webp",
+          "thumb": "LBR/monrovia-to-gbarnga-highway-e8bf46-thumb.webp",
+          "width": 960,
+          "height": 640,
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "author": "Jefferson Krua",
+          "source": "https://commons.wikimedia.org/wiki/File:Monrovia_to_Gbarnga_highway.jpg"
+        }
+      ]
+    },
+    {
+      "name": "Buchanan",
+      "native": {
+        "text": "Buchanan",
+        "simpleEn": "BYOO-kuh-nun",
+        "simpleRu": "бью́кэнэн",
+        "audio": "LBR/audio/buchanan-54c1a0.m4a",
+        "audioBy": "WangleLine (Lingua Libre), CC BY 4.0"
+      },
+      "lat": 5.8808,
+      "lon": -10.0467,
+      "population": 50245,
+      "year": 2008,
+      "location": "on the Atlantic coast, about 120 km south-east of Monrovia, capital of Grand Bassa County",
+      "about": "Buchanan is Liberia's second port, named for Thomas Buchanan, a governor of the Commonwealth of Liberia (a cousin of the US president James Buchanan). It ships iron ore from the mines of Nimba and Bong and is the seat of Grand Bassa County. The figure is the 2008 census count of the town.",
+      "founded": "settled from 1835",
+      "media": [
+        {
+          "commons": "File:BuchananLiberia.jpg",
+          "file": "LBR/buchananliberia-38e1c2.webp",
+          "thumb": "LBR/buchananliberia-38e1c2-thumb.webp",
+          "width": 223,
+          "height": 272,
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+          "author": "Global Photographer",
+          "source": "https://commons.wikimedia.org/wiki/File:BuchananLiberia.jpg"
+        }
+      ]
+    },
+    {
+      "name": "Ganta",
+      "native": {
+        "text": "Ganta",
+        "simpleEn": "GAHN-tah",
+        "simpleRu": "га́нта",
+        "audio": "LBR/audio/ganta-65b407.m4a",
+        "audioBy": "Computer voice (Microsoft)"
+      },
+      "lat": 7.2358,
+      "lon": -8.9736,
+      "population": 42077,
+      "year": 2008,
+      "location": "in the north, on the border region with Guinea, about 250 km north-east of Monrovia",
+      "about": "Ganta is the trading crossroads of Nimba County, near the Guinean border, a busy market town of the Gio and Mano peoples and of Mandingo traders. It is on the main road from Monrovia to Guinea and Côte d'Ivoire. The figure is the 2008 census count of the town.",
+      "founded": "an old trading town",
+      "media": [
+        {
+          "commons": "File:View of the Suakoko Highway in Ganta, Nimba, Liberia (2016).png",
+          "file": "LBR/view-of-the-suakoko-highway-in-ganta-nimba-liberia-6d6d3c.webp",
+          "thumb": "LBR/view-of-the-suakoko-highway-in-ganta-nimba-liberia-6d6d3c-thumb.webp",
+          "width": 960,
+          "height": 540,
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "author": "Dan Joseph for the American Red Cross @ Mapillary.com",
+          "source": "https://commons.wikimedia.org/wiki/File:View_of_the_Suakoko_Highway_in_Ganta,_Nimba,_Liberia_(2016).png"
+        }
+      ]
+    }
+  ],
+  "population": {
+    "value": 5250187,
+    "year": 2022,
+    "source": "Liberia Institute of Statistics and Geo-Information Services (LISGIS), 2022 National Population and Housing Census, final results"
+  },
+  "areaKm2": 111369,
+  "borders": [
+    "SLE",
+    "GIN",
+    "CIV"
+  ],
+  "seaNeighbours": [],
+  "timeline": [
+    {
+      "date": "1822–1847",
+      "event": "The American Colonization Society, which wanted to settle free Black Americans in Africa, founds a colony on the coast in 1822, buying land from local chiefs under pressure. Settlers and freed people (Americo-Liberians) rule over the indigenous peoples. Independence is declared on 26 July 1847, with Joseph Jenkins Roberts as the first president; Liberia and Ethiopia are the usual examples of African states that kept their independence through the colonial era"
+    },
+    {
+      "date": "1944–1980",
+      "event": "The True Whig Party, run by the settler elite, rules from 1878 to 1980. President William Tubman (1944–1971) opens the country to foreign investors and widens the vote to more indigenous Liberians. On 12 April 1980 Master Sergeant Samuel Doe, an indigenous Liberian, kills President William Tolbert in a coup and rules until 1990"
+    },
+    {
+      "date": "1989–2003",
+      "event": "Two civil wars. Charles Taylor's rebels invade from Côte d'Ivoire on 24 December 1989; West African peacekeepers intervene and Doe is killed in 1990. Taylor wins the 1997 election, and a second war (1999–2003) pits his government against the LURD and MODEL rebel groups. He leaves for exile on 11 August 2003. Estimates of the dead go as high as 250,000; about a million people were displaced. The UN keeps a peacekeeping force from 2003 to 2018"
+    },
+    {
+      "date": "2006–2018",
+      "event": "Ellen Johnson Sirleaf takes office in January 2006 as Africa's first elected woman head of state, and shares the 2011 Nobel Peace Prize with Leymah Gbowee and Tawakkol Karman. A Special Court for Sierra Leone convicts Charles Taylor in 2012 of aiding war crimes in Sierra Leone and sentences him to 50 years. In 2014–2016 Ebola kills about 4,800 people in Liberia (WHO and CDC figures: about 10,700 cases)"
+    },
+    {
+      "date": "2018–2024",
+      "event": "The footballer George Weah is president from January 2018; he concedes defeat to Joseph Boakai in the run-off of November 2023, and Boakai takes office on 22 January 2024. Weah's own 2018 victory was widely described as the first peaceful hand-over between elected presidents since 1944"
+    }
+  ],
+  "nationalDay": "26 July (Independence Day, 1847)",
+  "flag": {
+    "meaning": "Eleven red and white stripes for the eleven men who signed the Declaration of Independence in 1847, and a white star on a blue square in the corner. The star stands for Liberia as the first independent African republic, and the blue for the African continent. The design copies the US flag, from where the settlers came.",
+    "adopted": "26 July 1847"
+  },
+  "coatOfArms": {
+    "meaning": "A shield showing a 19th-century ship arriving at a shore with a palm tree, under a rising sun, with a plough and spade in front; above it a white dove with a scroll. The ship stands for the vessels that brought settlers from the United States, the plough and spade for work, the sun for a new nation and the dove for peace. The motto reads \"The love of liberty brought us here\"; adopted 1847.",
+    "image": {
+      "commons": "File:Coat of arms of Liberia.svg",
+      "author": "Government of Liberia",
+      "file": "LBR/coat-of-arms-of-liberia-60948b.svg",
+      "thumb": "LBR/coat-of-arms-of-liberia-60948b.svg",
+      "license": "Public domain",
+      "source": "https://commons.wikimedia.org/wiki/File:Coat_of_arms_of_Liberia.svg"
+    }
+  },
+  "anthem": {
+    "native": {
+      "text": "All Hail, Liberia, Hail!",
+      "simpleEn": "awl HAYL, lye-BEER-ee-uh, HAYL",
+      "simpleRu": "ол хэйл лайби́рия хэйл",
+      "audio": "LBR/audio/all-hail-liberia-hail-8a4b28.m4a",
+      "audioBy": "Computer voice (Microsoft)"
+    },
+    "en": "All Hail, Liberia, Hail!",
+    "note": "The words were written by Daniel Bashiel Warner (later the third president) and the music by Olmstead Luca. It has been the anthem since independence in 1847.",
+    "audio": null
+  },
+  "currency": {
+    "name": "Liberian dollar",
+    "native": {
+      "text": "dollar",
+      "simpleEn": "DOL-ur",
+      "simpleRu": "до́лар",
+      "audio": "LBR/audio/dollar-6c01dd.m4a",
+      "audioBy": "Vealhurl (Lingua Libre), CC BY-SA 4.0"
+    },
+    "code": "LRD",
+    "symbol": "L$ (or $)",
+    "subunit": "1 dollar = 100 cents",
+    "notesFeature": "Banknotes are issued by the Central Bank of Liberia. The US dollar is used almost as widely as the Liberian dollar, and many prices are quoted in US dollars; Liberia's use of US money goes back to the settlers.",
+    "media": []
+  },
+  "languages": [
+    "English (official)",
+    "Liberian English (a creole used by most)",
+    "Kpelle",
+    "Bassa",
+    "Grebo",
+    "Gio (Dan)",
+    "Mano",
+    "Kru",
+    "Lorma",
+    "Vai",
+    "about 16 indigenous languages in all"
+  ],
+  "timeZones": [
+    "UTC+0 (GMT) all year"
+  ],
+  "callingCode": "+231",
+  "tld": ".lr",
+  "drivingSide": "right",
+  "exports": [
+    {
+      "item": "Gold",
+      "icon": "🥇"
+    },
+    {
+      "item": "Iron ore",
+      "icon": "⛏️"
+    },
+    {
+      "item": "Natural rubber",
+      "icon": "🌳"
+    },
+    {
+      "item": "Palm oil",
+      "icon": "🌴"
+    },
+    {
+      "item": "Cocoa",
+      "icon": "🍫"
+    }
+  ],
+  "economySummary": "Liberia is among the poorest countries in the world. Most people work in farming, small trade and informal jobs. Iron ore, rubber (Firestone's plantation at Harbel, set up in 1926, is among the biggest in the world), gold and timber bring in export money, and Liberia has one of the world's largest ship registries: thousands of foreign ships sail under the Liberian flag for a fee. The economy collapsed during the civil wars and was hit again by Ebola in 2014–2016, which cost the country its growth. Foreign aid still matters a great deal, and the US dollar circulates beside the national currency.",
+  "religion": [
+    {
+      "name": "Christian",
+      "percent": 85
+    },
+    {
+      "name": "Muslim",
+      "percent": 12
+    },
+    {
+      "name": "No religion, traditional or other",
+      "percent": 3
+    }
+  ],
+  "religionYear": 2022,
+  "ethnicGroups": [
+    "Kpelle (20.2%)",
+    "Bassa (13.6%)",
+    "Grebo (9.9%)"
+  ],
+  "nature": {
+    "highestPeak": {
+      "name": "Mount Wuteve",
+      "native": {
+        "text": "Mount Wuteve",
+        "simpleEn": "mownt WOO-tev",
+        "simpleRu": "маунт ву́тев",
+        "audio": "LBR/audio/mount-wuteve-4f898d.m4a",
+        "audioBy": "Computer voice (Microsoft)"
+      },
+      "fact": "1,440 m",
+      "note": "In the Wologizi Range of Lofa County, in the north-west. Mount Nimba, on the border with Guinea and Côte d'Ivoire, is the best-known mountain, but its highest peaks are on the Guinean and Ivorian sides.",
+      "image": null
+    },
+    "longestRiver": {
+      "name": "Saint Paul River",
+      "native": {
+        "text": "Saint Paul River",
+        "simpleEn": "saynt PAWL RIV-ur",
+        "simpleRu": "сэйнт пол ри́вэр",
+        "audio": "LBR/audio/saint-paul-river-a08cc2.m4a",
+        "audioBy": "Computer voice (Microsoft)"
+      },
+      "fact": "about 485 km",
+      "note": "It rises in the highlands of Guinea (where it is called the Diani) and reaches the Atlantic just north of Monrovia, passing the Mount Coffee dam. The Cavalla River, about 515 km, is longer overall but forms the border with Côte d'Ivoire for most of its lower course.",
+      "image": null
+    },
+    "largestLake": {
+      "name": "Lake Piso",
+      "native": {
+        "text": "Lake Piso",
+        "simpleEn": "layk PEE-soh",
+        "simpleRu": "лэйк пи́со",
+        "audio": "LBR/audio/lake-piso-8e04a6.m4a",
+        "audioBy": "Computer voice (Microsoft)"
+      },
+      "fact": "about 100 km²",
+      "note": "A coastal lake (a lagoon) in Grand Cape Mount County, near Robertsport, separated from the sea by a sandy ridge. Figures vary by source, up to about 103 km².",
+      "image": {
+        "commons": "File:Lake Piso.jpg",
+        "file": "LBR/lake-piso-ca6bf1.webp",
+        "thumb": "LBR/lake-piso-ca6bf1-thumb.webp",
+        "width": 768,
+        "height": 960,
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "author": "Bethel. Anthony Chisom",
+        "source": "https://commons.wikimedia.org/wiki/File:Lake_Piso.jpg"
+      }
+    },
+    "climate": "Tropical and very wet: the coast gets some of the highest rainfall in West Africa (often over 4,000 mm a year) with a long rainy season from May to October and a short dry season from November to April. A dusty harmattan wind blows from the Sahara between December and March."
+  },
+  "people": {
+    "artists": [
+      {
+        "name": "Leslie Lumeh",
+        "native": {
+          "text": "Leslie Lumeh",
+          "simpleEn": "LEZ-lee loo-MAY",
+          "simpleRu": "ле́сли луме́",
+          "audio": "LBR/audio/leslie-lumeh-4dc665.m4a",
+          "audioBy": "Computer voice (Microsoft)"
+        },
+        "years": "born c. 1970",
+        "knownFor": "Painter and cartoonist called Liberia's most celebrated artist",
+        "about": "Born in Dambala in Grand Cape Mount County, Lumeh lived in exile in Abidjan for years during the wars. A cartoonist for the Daily Observer, he opened Art of the Heart, a gallery in Monrovia, in 2008, and founded the Liberian Visual Arts Academy in 2010. CNN called him \"Liberia's most celebrated artist\" in 2009. His works are under copyright.",
+        "portrait": null,
+        "works": [
+          {
+            "title": "Paintings and cartoons of postwar Liberia"
+          }
+        ],
+        "media": []
+      }
+    ],
+    "writers": [
+      {
+        "name": "Bai T. Moore",
+        "native": {
+          "text": "Bai T. Moore",
+          "simpleEn": "BYE tee MOOR",
+          "simpleRu": "бай ти му́р",
+          "audio": "LBR/audio/bai-t-moore-91749b.m4a",
+          "audioBy": "Computer voice (Microsoft)"
+        },
+        "years": "1916–1988",
+        "knownFor": "Poet and author of Murder in the Cassava Patch",
+        "about": "Born in the Gola village of Dimeh, Moore was a poet, novelist and folklorist who collected the oral tales of his people. His novella Murder in the Cassava Patch (1968) is among the best-known Liberian books. He helped found the National Cultural Center and served as minister of cultural affairs and tourism until his death.",
+        "portrait": null,
+        "works": [
+          {
+            "title": "Ebony Dust",
+            "year": 1962
+          },
+          {
+            "title": "Murder in the Cassava Patch",
+            "year": 1968
+          }
+        ],
+        "media": []
+      },
+      {
+        "name": "Wilton Sankawulo",
+        "native": {
+          "text": "Wilton Sankawulo",
+          "simpleEn": "WIL-tun sahn-kah-WOO-loh",
+          "simpleRu": "ви́лтон санкаву́ло",
+          "audio": "LBR/audio/wilton-sankawulo-a51095.m4a",
+          "audioBy": "Computer voice (Microsoft)"
+        },
+        "years": "1937–2009",
+        "knownFor": "Novelist who briefly led Liberia",
+        "about": "Born in Haindi in Bong County, Sankawulo wrote folktales and novels such as The Rain and the Night (1979) and Sundown at Dawn. He chaired the Council of State, Liberia's collective presidency during the first civil war, from September 1995 to September 1996.",
+        "portrait": null,
+        "works": [
+          {
+            "title": "The Marriage of Wisdom, and Other Tales",
+            "year": 1974
+          },
+          {
+            "title": "The Rain and the Night",
+            "year": 1979
+          }
+        ],
+        "media": []
+      },
+      {
+        "name": "Wayétu Moore",
+        "native": {
+          "text": "Wayétu Moore",
+          "simpleEn": "WAY-eh-too MOOR",
+          "simpleRu": "ва́йету мур",
+          "audio": "LBR/audio/wayetu-moore-4978ff.m4a",
+          "audioBy": "Computer voice (Microsoft)"
+        },
+        "years": "born 1985",
+        "knownFor": "Novelist and memoirist",
+        "about": "Born in Liberia and taken as a child to the United States during the first civil war, Moore wrote the novel She Would Be King (2018), set among freed slaves and the first settlers, and the memoir The Dragons, the Giant, the Women (2020), about her family's escape from the war. She founded a company that makes books for children in African languages.",
+        "portrait": {
+          "commons": "File:Wayetu Moore.jpg",
+          "file": "LBR/wayetu-moore-bee369.webp",
+          "thumb": "LBR/wayetu-moore-bee369-thumb.webp",
+          "width": 224,
+          "height": 224,
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "author": "Yoni Levy",
+          "source": "https://commons.wikimedia.org/wiki/File:Wayetu_Moore.jpg"
+        },
+        "works": [
+          {
+            "title": "She Would Be King",
+            "year": 2018
+          },
+          {
+            "title": "The Dragons, the Giant, the Women",
+            "year": 2020
+          }
+        ],
+        "media": []
+      }
+    ],
+    "composers": [
+      {
+        "name": "Olmstead Luca",
+        "native": {
+          "text": "Olmstead Luca",
+          "simpleEn": "OLM-sted LOO-kah",
+          "simpleRu": "о́лмстед лу́ка",
+          "audio": "LBR/audio/olmstead-luca-058560.m4a",
+          "audioBy": "Computer voice (Microsoft)"
+        },
+        "years": "1826–1869",
+        "knownFor": "Composer of the national anthem",
+        "about": "Luca was born in the United States and led the Luca Family Singers, a family group of Black American singers, before he moved to Liberia in about 1860. He wrote the music of the anthem All Hail, Liberia, Hail! and died in Liberia in 1869.",
+        "portrait": null,
+        "works": [
+          {
+            "title": "All Hail, Liberia, Hail!"
+          }
+        ],
+        "media": []
+      },
+      {
+        "name": "Fatu Gayflor",
+        "native": {
+          "text": "Fatu Gayflor",
+          "simpleEn": "FAH-too GAY-flor",
+          "simpleRu": "фа́ту гэ́йфлор",
+          "audio": "LBR/audio/fatu-gayflor-af5195.m4a",
+          "audioBy": "Computer voice (Microsoft)"
+        },
+        "years": "born 1966",
+        "knownFor": "Singer, the \"Golden Voice of Liberia\"",
+        "about": "Born in Kakata to a Loma family, Gayflor joined the Liberian National Cultural Troupe at 12 and became its lead singer. She recorded three albums, one in a refugee camp in Côte d'Ivoire after leaving Liberia in 1989, and later lived in the United States. She won a Pew Fellowship in the Arts in 2014.",
+        "portrait": null,
+        "works": [],
+        "media": []
+      }
+    ],
+    "historical": [
+      {
+        "name": "Joseph Jenkins Roberts",
+        "native": {
+          "text": "Joseph Jenkins Roberts",
+          "simpleEn": "JOH-zef JEN-kinz ROB-erts",
+          "simpleRu": "джо́зеф дже́нкинс ро́бертс",
+          "audio": "LBR/audio/joseph-jenkins-roberts-03d54c.m4a",
+          "audioBy": "Computer voice (Microsoft)"
+        },
+        "years": "1809–1876",
+        "knownFor": "First president of Liberia",
+        "about": "Born free in Virginia, Roberts emigrated to Liberia in 1829, became its first non-white governor in 1841 and led the declaration of independence in 1847. He was president from 1848 to 1856 and again from 1872 to 1876, and he founded Liberia College.",
+        "portrait": {
+          "commons": "File:Joseph Jenkins Roberts c. 1865 (A) (cropped).tif",
+          "file": "LBR/joseph-jenkins-roberts-c-1865-a-cropped-b253c4.webp",
+          "thumb": "LBR/joseph-jenkins-roberts-c-1865-a-cropped-b253c4-thumb.webp",
+          "width": 286,
+          "height": 400,
+          "license": "Public domain",
+          "author": "not stated",
+          "source": "https://commons.wikimedia.org/wiki/File:Joseph_Jenkins_Roberts_c._1865_(A)_(cropped).tif"
+        },
+        "works": [],
+        "media": []
+      },
+      {
+        "name": "Ellen Johnson Sirleaf",
+        "native": {
+          "text": "Ellen Johnson Sirleaf",
+          "simpleEn": "EL-en JON-sun SUR-leef",
+          "simpleRu": "э́лен джо́нсон сё́рлиф",
+          "audio": "LBR/audio/ellen-johnson-sirleaf-71040b.m4a",
+          "audioBy": "Computer voice (Microsoft)"
+        },
+        "years": "born 1938",
+        "knownFor": "First elected woman head of state in Africa",
+        "about": "Born in Monrovia, Sirleaf trained as an economist at Harvard, served as finance minister and worked at the UN. She was president from 2006 to 2018, helped rebuild the country after the wars, and shared the 2011 Nobel Peace Prize. Critics say she did too little against corruption and nepotism.",
+        "portrait": {
+          "commons": "File:Ellen Johnson-Sirleaf (2022) (cropped).jpg",
+          "file": "LBR/ellen-johnson-sirleaf-2022-cropped-24acd7.webp",
+          "thumb": "LBR/ellen-johnson-sirleaf-2022-cropped-24acd7-thumb.webp",
+          "width": 301,
+          "height": 400,
+          "license": "Public domain",
+          "author": "PMO Barbados",
+          "source": "https://commons.wikimedia.org/wiki/File:Ellen_Johnson-Sirleaf_(2022)_(cropped).jpg"
+        },
+        "works": [],
+        "media": []
+      },
+      {
+        "name": "Leymah Gbowee",
+        "native": {
+          "text": "Leymah Gbowee",
+          "simpleEn": "LAY-mah GBOH-wee",
+          "simpleRu": "ле́йма гбо́уи",
+          "audio": "LBR/audio/leymah-gbowee-5abb23.m4a",
+          "audioBy": "Computer voice (Microsoft)"
+        },
+        "years": "born 1972",
+        "knownFor": "Peace activist and Nobel Peace Prize winner",
+        "about": "Born in Gbarnga, Gbowee led the Women of Liberia Mass Action for Peace, in which Christian and Muslim women held sit-ins and protests in Monrovia and at the Accra peace talks in 2003 until the warring parties agreed to end the second civil war. She shared the 2011 Nobel Peace Prize and appears in the film Pray the Devil Back to Hell (2008).",
+        "portrait": {
+          "commons": "File:Leymah Gbowee no Fronteiras do Pensamento Porto Alegre 2013 (9730602149) (cropped).jpg",
+          "file": "LBR/leymah-gbowee-no-fronteiras-do-pensamento-porto-al-82a899.webp",
+          "thumb": "LBR/leymah-gbowee-no-fronteiras-do-pensamento-porto-al-82a899-thumb.webp",
+          "width": 300,
+          "height": 400,
+          "license": "CC BY-SA 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+          "author": "Fronteiras do Pensamento",
+          "source": "https://commons.wikimedia.org/wiki/File:Leymah_Gbowee_no_Fronteiras_do_Pensamento_Porto_Alegre_2013_(9730602149)_(cropped).jpg"
+        },
+        "works": [],
+        "media": []
+      }
+    ],
+    "directors": [
+      {
+        "name": "Cheryl Dunye",
+        "native": {
+          "text": "Cheryl Dunye",
+          "simpleEn": "SHER-il DUN-yay",
+          "simpleRu": "ше́рил дю́нье",
+          "audio": "LBR/audio/cheryl-dunye-202c79.m4a",
+          "audioBy": "Computer voice (Microsoft)"
+        },
+        "years": "born 1966",
+        "knownFor": "Director of The Watermelon Woman",
+        "about": "Born in Monrovia and raised in the United States, Dunye made The Watermelon Woman (1996), described as the first feature film directed by a Black lesbian, which won a Teddy Award in Berlin. She also directed Stranger Inside (2001) for HBO and episodes of television series.",
+        "portrait": {
+          "commons": "File:Cheryl Dunye Teddy 2026-4025.jpg",
+          "file": "LBR/cheryl-dunye-teddy-2026-4025-cd2b3f.webp",
+          "thumb": "LBR/cheryl-dunye-teddy-2026-4025-cd2b3f-thumb.webp",
+          "width": 400,
+          "height": 351,
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "author": "UlrikeZimmermann",
+          "source": "https://commons.wikimedia.org/wiki/File:Cheryl_Dunye_Teddy_2026-4025.jpg"
+        },
+        "works": [
+          {
+            "title": "The Watermelon Woman",
+            "year": 1996
+          },
+          {
+            "title": "Stranger Inside",
+            "year": 2001
+          }
+        ],
+        "media": []
+      },
+      {
+        "name": "Siatta Scott Johnson",
+        "native": {
+          "text": "Siatta Scott Johnson",
+          "simpleEn": "see-AH-tah SKOT JON-sun",
+          "simpleRu": "сиа́та ско́т джо́нсон",
+          "audio": "LBR/audio/siatta-scott-johnson-54880c.m4a",
+          "audioBy": "Computer voice (Microsoft)"
+        },
+        "years": "born 1974",
+        "knownFor": "Documentary maker and journalist",
+        "about": "Born in Buchanan, Scott Johnson directed the documentary Iron Ladies of Liberia (2007), about Ellen Johnson Sirleaf's first months in office, with Daniel Junge, and later led a media company in Monrovia. She served as president of the Female Journalists Association of Liberia.",
+        "portrait": {
+          "commons": "File:Siatta Scott Johnson 2007.jpg",
+          "file": "LBR/siatta-scott-johnson-2007-8c6a69.webp",
+          "thumb": "LBR/siatta-scott-johnson-2007-8c6a69-thumb.webp",
+          "width": 300,
+          "height": 400,
+          "license": "Public domain",
+          "author": "Jeffrey Reed, NARA Staff",
+          "source": "https://commons.wikimedia.org/wiki/File:Siatta_Scott_Johnson_2007.jpg"
+        },
+        "works": [
+          {
+            "title": "Iron Ladies of Liberia",
+            "year": 2007
+          }
+        ],
+        "media": []
+      }
+    ]
+  },
+  "wonders": [
+    {
+      "rank": 1,
+      "name": "Sapo National Park",
+      "native": {
+        "text": "Sapo National Park",
+        "simpleEn": "SAH-poh NASH-un-ul PARK",
+        "simpleRu": "са́по на́шнл парк",
+        "audio": "LBR/audio/sapo-national-park-c174ff.m4a",
+        "audioBy": "Computer voice (Microsoft)"
+      },
+      "type": "nature",
+      "natural": true,
+      "lat": 5.4,
+      "lon": -8.55,
+      "location": "in the south-east, in Sinoe County",
+      "about": "Liberia's only national park, about 1,800 km² of rainforest, one of the last large blocks of primary forest in West Africa. It shelters forest elephants, pygmy hippopotamuses, chimpanzees and rare forest antelopes. It is hard to reach and has little tourism infrastructure. Logging and mining pressures around it have caused concern.",
+      "built": "created 1983",
+      "builtBy": null,
+      "keyFact": "Liberia's only national park",
+      "unesco": {
+        "listed": false,
+        "year": null
+      },
+      "media": []
+    },
+    {
+      "rank": 2,
+      "name": "Providence Island",
+      "native": {
+        "text": "Providence Island",
+        "simpleEn": "PROV-i-dens EYE-lund",
+        "simpleRu": "про́видэнс а́йлэнд",
+        "audio": "LBR/audio/providence-island-86092f.m4a",
+        "audioBy": "Computer voice (Microsoft)"
+      },
+      "type": "monument",
+      "natural": false,
+      "lat": 6.3333,
+      "lon": -10.78,
+      "location": "in the Mesurado River, off central Monrovia",
+      "about": "A small island at the mouth of the Mesurado river, where the first settlers from the United States landed in 1822. It is the symbol of the founding of Liberia, with a monument and a museum,.",
+      "built": "1822",
+      "builtBy": null,
+      "keyFact": "Landing place of the first American settlers",
+      "unesco": {
+        "listed": false,
+        "year": null
+      },
+      "media": [
+        {
+          "commons": "File:Providence Island view of downtown Monrovia.jpg",
+          "file": "LBR/providence-island-view-of-downtown-monrovia-123a0e.webp",
+          "thumb": "LBR/providence-island-view-of-downtown-monrovia-123a0e-thumb.webp",
+          "width": 960,
+          "height": 720,
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "author": "Jforest59",
+          "source": "https://commons.wikimedia.org/wiki/File:Providence_Island_view_of_downtown_Monrovia.jpg"
+        }
+      ]
+    },
+    {
+      "rank": 3,
+      "name": "Kpatawee Waterfall",
+      "native": {
+        "text": "Kpatawee Waterfall",
+        "simpleEn": "puh-TAH-wee WAW-ter-fawl",
+        "simpleRu": "кпата́ви во́терфол",
+        "audio": "LBR/audio/kpatawee-waterfall-e77cd9.m4a",
+        "audioBy": "Computer voice (Microsoft)"
+      },
+      "type": "water",
+      "natural": true,
+      "lat": 6.9935,
+      "lon": -9.5817,
+      "location": "near Gbarnga, in Bong County, about 190 km from Monrovia",
+      "about": "A series of cascades on a river in forest and farmland close to Gbarnga. It is one of Liberia's most visited natural sights and a popular weekend trip for Monrovia residents and aid workers.",
+      "built": null,
+      "builtBy": null,
+      "keyFact": "One of the most visited natural sights in Liberia",
+      "unesco": {
+        "listed": false,
+        "year": null
+      },
+      "media": []
+    },
+    {
+      "rank": 4,
+      "name": "Robertsport and Lake Piso",
+      "native": {
+        "text": "Robertsport",
+        "simpleEn": "ROB-erts-port",
+        "simpleRu": "ро́бертспорт",
+        "audio": "LBR/audio/robertsport-7ddcac.m4a",
+        "audioBy": "Computer voice (Microsoft)"
+      },
+      "type": "nature",
+      "natural": true,
+      "lat": 6.7536,
+      "lon": -11.3711,
+      "location": "in the north-west, in Grand Cape Mount County",
+      "about": "A quiet coastal town on a peninsula between the Atlantic and Lake Piso, named for the first president. Its long surf beaches have made it the centre of Liberian surfing, and it is also known for its lagoon-lake and mangroves.",
+      "built": null,
+      "builtBy": null,
+      "keyFact": "Centre of surfing in Liberia",
+      "unesco": {
+        "listed": false,
+        "year": null
+      },
+      "media": [
+        {
+          "commons": "File:Robertsport hillside.jpg",
+          "file": "LBR/robertsport-hillside-150244.webp",
+          "thumb": "LBR/robertsport-hillside-150244-thumb.webp",
+          "width": 960,
+          "height": 643,
+          "license": "CC BY 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+          "author": "mjmkeating",
+          "source": "https://commons.wikimedia.org/wiki/File:Robertsport_hillside.jpg"
+        }
+      ]
+    },
+    {
+      "rank": 5,
+      "name": "Firestone Plantation, Harbel",
+      "native": {
+        "text": "Firestone Plantation",
+        "simpleEn": "FIRE-stohn plan-TAY-shun",
+        "simpleRu": "фа́йрстон плантэ́йшн",
+        "audio": "LBR/audio/firestone-plantation-28c277.m4a",
+        "audioBy": "Computer voice (Microsoft)"
+      },
+      "type": "monument",
+      "natural": false,
+      "lat": 6.2736,
+      "lon": -10.3586,
+      "location": "at Harbel, in Margibi County, about 50 km east of Monrovia",
+      "about": "A huge rubber plantation laid out from 1926 by the American company Firestone, which leased it for 99 years. It is often called the largest rubber plantation in the world under one management. Its history, including complaints about low pay and child labour, is part of Liberia's story.",
+      "built": "1926",
+      "builtBy": "Firestone Tire and Rubber Company",
+      "keyFact": null,
+      "unesco": {
+        "listed": false,
+        "year": null
+      },
+      "media": [
+        {
+          "commons": "File:Firestone rubber factory in Harbel.JPG",
+          "file": "LBR/firestone-rubber-factory-in-harbel-c6a5de.webp",
+          "thumb": "LBR/firestone-rubber-factory-in-harbel-c6a5de-thumb.webp",
+          "width": 960,
+          "height": 720,
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "author": "Bwoart",
+          "source": "https://commons.wikimedia.org/wiki/File:Firestone_rubber_factory_in_Harbel.JPG"
+        }
+      ]
+    }
+  ],
+  "dishes": [
+    {
+      "name": "Palm butter with rice",
+      "native": {
+        "text": "Palm butter",
+        "simpleEn": "pahm BUT-ur",
+        "simpleRu": "па́лм ба́тэр",
+        "audio": "LBR/audio/palm-butter-c9ae7d.m4a",
+        "audioBy": "Computer voice (Microsoft)"
+      },
+      "about": "A thick, red-orange soup made from the pulp of palm nuts, cooked with smoked fish or meat, onion and hot pepper, and served over rice. It is often called Liberia's national dish.",
+      "image": {
+        "commons": "File:A prepared dish of palm butter soup.jpg",
+        "file": "LBR/a-prepared-dish-of-palm-butter-soup-badef7.webp",
+        "thumb": "LBR/a-prepared-dish-of-palm-butter-soup-badef7-thumb.webp",
+        "width": 960,
+        "height": 432,
+        "license": "CC0",
+        "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "author": "Foundation Digital Schools Liberia",
+        "source": "https://commons.wikimedia.org/wiki/File:A_prepared_dish_of_palm_butter_soup.jpg"
+      }
+    },
+    {
+      "name": "Jollof rice",
+      "native": {
+        "text": "Jollof rice",
+        "simpleEn": "JOL-of RICE",
+        "simpleRu": "джо́лоф райс",
+        "audio": "LBR/audio/jollof-rice-05ac0b.m4a",
+        "audioBy": "Computer voice (Microsoft)"
+      },
+      "about": "Rice cooked in a spicy tomato and pepper sauce, with meat or fish. Liberia shares the dish with the rest of West Africa (and its neighbours argue about whose version is best); in Liberia it is a party and Sunday dish.",
+      "image": {
+        "commons": "File:Jollof Rice with Stew.jpg",
+        "file": "LBR/jollof-rice-with-stew-2e2ef3.webp",
+        "thumb": "LBR/jollof-rice-with-stew-2e2ef3-thumb.webp",
+        "width": 960,
+        "height": 636,
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "author": "Noahalorwu",
+        "source": "https://commons.wikimedia.org/wiki/File:Jollof_Rice_with_Stew.jpg"
+      }
+    },
+    {
+      "name": "Fufu (dumboy) with soup",
+      "native": {
+        "text": "Fufu",
+        "simpleEn": "FOO-foo",
+        "simpleRu": "фу́фу",
+        "audio": "LBR/audio/fufu-789d7d.m4a",
+        "audioBy": "Izundu Okechukwu (Lingua Libre), CC BY-SA 4.0"
+      },
+      "about": "A soft dough made from boiled, pounded cassava (or plantain), eaten with the fingers and dipped in a soup of fish, chicken or meat with greens such as cassava or potato leaves. Dumboy is a similar cassava dough.",
+      "image": {
+        "commons": "File:The making of Dumboy.jpg",
+        "file": "LBR/the-making-of-dumboy-f7e91a.webp",
+        "thumb": "LBR/the-making-of-dumboy-f7e91a-thumb.webp",
+        "width": 741,
+        "height": 960,
+        "license": "CC0",
+        "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "author": "Foundation Digital Schools Liberia",
+        "source": "https://commons.wikimedia.org/wiki/File:The_making_of_Dumboy.jpg"
+      }
+    }
+  ],
+  "extras": {
+    "sport": "Football is the national game. George Weah, born in Monrovia, is the only African to have won the Ballon d'Or (1995) and was also named FIFA World Player of the Year that year, and he was later president (2018–2024). The national team, the Lone Stars, has never qualified for a World Cup; it reached the Africa Cup of Nations in 2002.",
+    "contribution": "The Liberian ship registry; rubber from Firestone since 1926; the peace movement of women led by Leymah Gbowee that helped end the second civil war; and Ellen Johnson Sirleaf, Africa's first elected woman president."
+  },
+  "recent": {
+    "asOf": "December 2026",
+    "items": [
+      "UN Security Council: since 2 January 2026 Liberia has had a two-year seat, its first since 1961; it holds the presidency in December 2026, with President Boakai chairing a debate on protecting seafarers (allAfrica)",
+      "War crimes court: President Boakai sent bills for a war and economic crimes court and an anti-corruption court to the Legislature in May 2026. As of 24 August 2026 (Human Rights Watch) the court law had not yet passed; the Senate Judiciary Committee aimed for a final vote in December 2026",
+      "20 August 2026: former vice president Jewel Howard-Taylor was detained at the airport and charged with drug trafficking and money laundering (Wikipedia's 2026 timeline); in July the authorities had seized about 3,970 kg of cocaine at Duazon",
+      "20 August 2026: the first 20 deportees from the United States arrived under a deal to take up to 1,200 migrants",
+      "Sweden closed its embassy in Monrovia, ending an 18-year aid programme (31 October 2026)"
+    ]
+  },
+  "sources": [
+    "https://www.lisgis.gov.lr/uploads/publications/liberia-census-2022-final-results.pdf (2022 census: population 5,250,187, religion, ethnic groups, district tables)",
+    "https://www.citypopulation.de/en/liberia/ (Monrovia 2022; town counts of the 2008 census)",
+    "https://en.wikipedia.org/wiki/Geography_of_Liberia (area, peak, rivers, lake)",
+    "https://www.hrw.org/news/2026/08/24/liberias-long-awaited-war-crimes-court-momentum-and-risks",
+    "https://en.wikipedia.org/wiki/2026_in_Liberia",
+    "https://www.cdc.gov/vhf/ebola/outbreaks/2014-west-africa/case-counts-remove_02-2018.html (Ebola counts)",
+    "https://allafrica.com/stories/202612020150.html (Security Council presidency)"
+  ]
+}

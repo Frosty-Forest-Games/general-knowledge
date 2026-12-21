@@ -4235,7 +4235,15 @@
    }
   ],
   "status": "un",
-  "hasData": false
+  "hasData": true,
+  "quiz": {
+   "coat": 1,
+   "cities": 5,
+   "portraits": 7,
+   "paintings": 0,
+   "wonders": 5,
+   "pins": 5
+  }
  },
  {
   "iso3": "BFA",
@@ -4262,7 +4270,15 @@
    }
   ],
   "status": "un",
-  "hasData": false
+  "hasData": true,
+  "quiz": {
+   "coat": 1,
+   "cities": 4,
+   "portraits": 3,
+   "paintings": 0,
+   "wonders": 5,
+   "pins": 5
+  }
  },
  {
   "iso3": "CPV",
@@ -4275,6 +4291,10 @@
    {
     "text": "Cabo Verde",
     "lang": "pt"
+   },
+   {
+    "text": "Kabu Verdi",
+    "lang": "kea"
    }
   ],
   "region": "West Africa",
@@ -4289,34 +4309,15 @@
    }
   ],
   "status": "un",
-  "hasData": false
- },
- {
-  "iso3": "GMB",
-  "iso2": "GM",
-  "numericCode": "270",
-  "en": "Gambia",
-  "ru": "Гамбия",
-  "native": "Gambia",
-  "natives": [
-   {
-    "text": "Gambia",
-    "lang": "en"
-   }
-  ],
-  "region": "West Africa",
-  "lat": 13.46666666,
-  "lon": -16.56666666,
-  "capitals": [
-   {
-    "en": "Banjul",
-    "ru": "Банжул",
-    "lat": 13.4531,
-    "lon": -16.5775
-   }
-  ],
-  "status": "un",
-  "hasData": false
+  "hasData": true,
+  "quiz": {
+   "coat": 1,
+   "cities": 4,
+   "portraits": 4,
+   "paintings": 0,
+   "wonders": 6,
+   "pins": 6
+  }
  },
  {
   "iso3": "GHA",
@@ -4343,7 +4344,15 @@
    }
   ],
   "status": "un",
-  "hasData": false
+  "hasData": true,
+  "quiz": {
+   "coat": 1,
+   "cities": 4,
+   "portraits": 6,
+   "paintings": 0,
+   "wonders": 10,
+   "pins": 10
+  }
  },
  {
   "iso3": "GIN",
@@ -4370,7 +4379,15 @@
    }
   ],
   "status": "un",
-  "hasData": false
+  "hasData": true,
+  "quiz": {
+   "coat": 1,
+   "cities": 4,
+   "portraits": 2,
+   "paintings": 0,
+   "wonders": 5,
+   "pins": 5
+  }
  },
  {
   "iso3": "GNB",
@@ -4397,7 +4414,15 @@
    }
   ],
   "status": "un",
-  "hasData": false
+  "hasData": true,
+  "quiz": {
+   "coat": 1,
+   "cities": 4,
+   "portraits": 0,
+   "paintings": 0,
+   "wonders": 4,
+   "pins": 4
+  }
  },
  {
   "iso3": "CIV",
@@ -4432,7 +4457,15 @@
    }
   ],
   "status": "un",
-  "hasData": false
+  "hasData": true,
+  "quiz": {
+   "coat": 1,
+   "cities": 5,
+   "portraits": 9,
+   "paintings": 0,
+   "wonders": 6,
+   "pins": 6
+  }
  },
  {
   "iso3": "LBR",
@@ -4459,7 +4492,15 @@
    }
   ],
   "status": "un",
-  "hasData": false
+  "hasData": true,
+  "quiz": {
+   "coat": 1,
+   "cities": 4,
+   "portraits": 6,
+   "paintings": 0,
+   "wonders": 3,
+   "pins": 5
+  }
  },
  {
   "iso3": "MLI",
@@ -4481,12 +4522,20 @@
    {
     "en": "Bamako",
     "ru": "Бамако",
-    "lat": 12.6458,
-    "lon": -7.9922
+    "lat": 12.6392,
+    "lon": -8.0029
    }
   ],
   "status": "un",
-  "hasData": false
+  "hasData": true,
+  "quiz": {
+   "coat": 1,
+   "cities": 4,
+   "portraits": 8,
+   "paintings": 0,
+   "wonders": 6,
+   "pins": 6
+  }
  },
  {
   "iso3": "MRT",
@@ -4514,7 +4563,15 @@
    }
   ],
   "status": "un",
-  "hasData": false
+  "hasData": true,
+  "quiz": {
+   "coat": 1,
+   "cities": 4,
+   "portraits": 1,
+   "paintings": 0,
+   "wonders": 5,
+   "pins": 5
+  }
  },
  {
   "iso3": "NER",
@@ -4540,12 +4597,20 @@
    {
     "en": "Niamey",
     "ru": "Ниамей",
-    "lat": 13.515,
-    "lon": 2.1175
+    "lat": 13.5116,
+    "lon": 2.1254
    }
   ],
   "status": "un",
-  "hasData": false
+  "hasData": true,
+  "quiz": {
+   "coat": 1,
+   "cities": 4,
+   "portraits": 2,
+   "paintings": 0,
+   "wonders": 5,
+   "pins": 5
+  }
  },
  {
   "iso3": "NGA",
@@ -4553,21 +4618,23 @@
   "numericCode": "566",
   "en": "Nigeria",
   "ru": "Нигерия",
-  "native": "Nigeria",
+  "native": "Najeriya",
   "natives": [
    {
-    "text": "Nigeria",
-    "lang": "en"
-   },
-   {
-    "text": "Nijeriya",
-    "lang": "ha"
+    "text": "Najeriya",
+    "lang": "ha",
+    "latin": "Najeriya (also spelled Nijeriya)"
    },
    {
     "text": "Nàìjíríà",
     "lang": "yo"
+   },
+   {
+    "text": "Naịjirịa",
+    "lang": "ig"
    }
   ],
+  "speechLang": "en",
   "region": "West Africa",
   "lat": 10,
   "lon": 8,
@@ -4580,7 +4647,15 @@
    }
   ],
   "status": "un",
-  "hasData": false
+  "hasData": true,
+  "quiz": {
+   "coat": 1,
+   "cities": 4,
+   "portraits": 9,
+   "paintings": 0,
+   "wonders": 8,
+   "pins": 8
+  }
  },
  {
   "iso3": "SEN",
@@ -4611,7 +4686,15 @@
    }
   ],
   "status": "un",
-  "hasData": false
+  "hasData": true,
+  "quiz": {
+   "coat": 1,
+   "cities": 4,
+   "portraits": 11,
+   "paintings": 0,
+   "wonders": 9,
+   "pins": 9
+  }
  },
  {
   "iso3": "SLE",
@@ -4633,12 +4716,55 @@
    {
     "en": "Freetown",
     "ru": "Фритаун",
-    "lat": 8.4872,
-    "lon": -13.2356
+    "lat": 8.4657,
+    "lon": -13.2317
    }
   ],
   "status": "un",
-  "hasData": false
+  "hasData": true,
+  "quiz": {
+   "coat": 1,
+   "cities": 4,
+   "portraits": 4,
+   "paintings": 0,
+   "wonders": 4,
+   "pins": 5
+  }
+ },
+ {
+  "iso3": "GMB",
+  "iso2": "GM",
+  "numericCode": "270",
+  "en": "The Gambia",
+  "ru": "Гамбия",
+  "native": "The Gambia",
+  "natives": [
+   {
+    "text": "The Gambia",
+    "lang": "en"
+   }
+  ],
+  "region": "West Africa",
+  "lat": 13.46666666,
+  "lon": -16.56666666,
+  "capitals": [
+   {
+    "en": "Banjul",
+    "ru": "Банжул",
+    "lat": 13.4531,
+    "lon": -16.5775
+   }
+  ],
+  "status": "un",
+  "hasData": true,
+  "quiz": {
+   "coat": 1,
+   "cities": 4,
+   "portraits": 5,
+   "paintings": 0,
+   "wonders": 7,
+   "pins": 7
+  }
  },
  {
   "iso3": "TGO",
@@ -4665,7 +4791,15 @@
    }
   ],
   "status": "un",
-  "hasData": false
+  "hasData": true,
+  "quiz": {
+   "coat": 1,
+   "cities": 4,
+   "portraits": 6,
+   "paintings": 0,
+   "wonders": 7,
+   "pins": 7
+  }
  },
  {
   "iso3": "AGO",

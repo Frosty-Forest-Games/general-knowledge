@@ -91,12 +91,19 @@ function* mediaObjects(node: any, path: string[] = []): Generator<{ m: any; path
   }
 }
 
+// Pictures are at most 960 px, so a Commons standard-size copy (1280 px) is all we need: far lighter for Wikimedia's
+// file servers than the full original, which they throttle hardest. Smaller originals are fetched as they are.
+const THUMB_W = 1280
+const rasterUrl = (info: any) => (info.thumburl && info.width > THUMB_W ? info.thumburl : info.url)
+
 async function fetchOne(iso3: string, m: any, path: string[]) {
   const title = m.commons.startsWith('File:') ? m.commons : `File:${m.commons}`
   const rule = ruleFor(path)
   const api =
     'https://commons.wikimedia.org/w/api.php?action=query&format=json&prop=imageinfo' +
-    '&iiprop=url|size|mime|extmetadata&iiurlwidth=1920&titles=' +
+    '&iiprop=url|size|mime|extmetadata&iiurlwidth=' +
+    THUMB_W +
+    '&titles=' +
     encodeURIComponent(title)
   const page: any = Object.values((await getJson(api)).query.pages)[0]
   if (!page.imageinfo) throw new Error(`Not found on Commons: ${title}`)
@@ -115,7 +122,10 @@ async function fetchOne(iso3: string, m: any, path: string[]) {
     m.thumb = m.file
   } else if (svg) {
     // A very detailed drawing (some coats of arms are close to 1 MB): a sharp transparent picture is far smaller.
-    const img = sharp(svg, { density: 300 })
+    // Draw it at about twice the final size: a fixed high density overflows sharp's pixel limit on drawings with a huge canvas (Nigeria's arms).
+    const { width = 1000, height = 1000 } = await sharp(svg, { density: 72 }).metadata()
+    const density = Math.min(300, Math.max(1, (72 * 2 * ARMS.px) / Math.max(width, height)))
+    const img = sharp(svg, { density, limitInputPixels: false })
     const large = await img
       .clone()
       .resize(ARMS.px, ARMS.px, { fit: 'inside' })
@@ -137,7 +147,7 @@ async function fetchOne(iso3: string, m: any, path: string[]) {
     m.file = `${iso3}/${name}.m4a`
   } else if (path.includes('leaders')) {
     // A current leader: one small picture, cut to head and shoulders (sharp finds the face).
-    const src = await getBytes(info.thumburl && info.width > 1920 ? info.thumburl : info.url)
+    const src = await getBytes(rasterUrl(info))
     const one = await sharp(src, { failOn: 'none' })
       .rotate()
       .resize(LEADER.width, LEADER.height, { fit: 'cover', position: sharp.strategy.attention })
@@ -148,14 +158,18 @@ async function fetchOne(iso3: string, m: any, path: string[]) {
     m.width = one.info.width
     m.height = one.info.height
   } else {
-    const src = await getBytes(info.thumburl && info.width > 1920 ? info.thumburl : info.url)
+    const src = await getBytes(rasterUrl(info))
     const img = sharp(src, { failOn: 'none' }).rotate()
     const large = await img
       .clone()
       .resize(rule.px, rule.px, { fit: 'inside', withoutEnlargement: true })
       .webp({ quality: rule.quality, effort: 6 })
       .toBuffer({ resolveWithObject: true })
-    const thumb = await img.clone().resize(THUMB.px, THUMB.px, { fit: 'inside', withoutEnlargement: true }).webp({ quality: THUMB.quality, effort: 6 }).toBuffer()
+    const thumb = await img
+      .clone()
+      .resize(THUMB.px, THUMB.px, { fit: 'inside', withoutEnlargement: true })
+      .webp({ quality: THUMB.quality, effort: 6 })
+      .toBuffer()
     writeFileSync(new URL(`${name}.webp`, dir), large.data)
     writeFileSync(new URL(`${name}-thumb.webp`, dir), thumb)
     m.file = `${iso3}/${name}.webp`
@@ -200,7 +214,8 @@ for (const iso3 of isoList) {
   for (const { data } of docs) for (const { m } of mediaObjects(data)) for (const k of ['file', 'thumb']) if (typeof m[k] === 'string') used.add(m[k])
   const dir = new URL(`${iso3}/`, MEDIA_DIR)
   if (existsSync(dir))
-    for (const name of readdirSync(dir, { withFileTypes: true }).flatMap((d) => (d.isFile() ? [d.name] : []))) // audio/ is fetch-audio's
+    for (const name of readdirSync(dir, { withFileTypes: true }).flatMap((d) => (d.isFile() ? [d.name] : [])))
+      // audio/ is fetch-audio's
       if (!used.has(`${iso3}/${name}`)) {
         rmSync(new URL(name, dir))
         console.log(`– ${iso3}/${name} (no longer used, deleted)`)

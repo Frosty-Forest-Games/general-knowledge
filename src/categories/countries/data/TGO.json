@@ -1,0 +1,947 @@
+{
+  "type": "country",
+  "iso2": "TG",
+  "iso3": "TGO",
+  "numericCode": "768",
+  "names": {
+    "en": "Togo",
+    "official": "Togolese Republic",
+    "ru": "Того",
+    "native": [
+      {
+        "lang": "fr",
+        "language": "French",
+        "script": "Togo",
+        "latin": "Togo",
+        "ipa": "tɔɡo",
+        "simpleEn": "TOH-goh",
+        "simpleRu": "То́го",
+        "audioFile": "TGO/audio/togo-1955d0.m4a",
+        "audioBy": "Computer voice (Microsoft)"
+      }
+    ]
+  },
+  "region": "West Africa",
+  "continent": "Africa",
+  "hook": "A narrow strip of West Africa from the Gulf of Guinea to the Sahel: a deep-water port, the clay tower-houses of Koutammakou and a country run by one family since 1967",
+  "capitals": [
+    {
+      "name": "Lomé",
+      "native": {
+        "text": "Lomé",
+        "simpleEn": "loh-MAY",
+        "simpleRu": "ломе́",
+        "audio": "TGO/audio/lome-e8359c.m4a",
+        "audioBy": "Computer voice (Microsoft)"
+      },
+      "lat": 6.13,
+      "lon": 1.2158,
+      "population": 2188376,
+      "year": 2022,
+      "location": "on the Gulf of Guinea, in the far south-west, right on the border with Ghana",
+      "about": "Lomé is the capital, the biggest city by far and the country's port. Germany made it the capital of its Togoland colony in 1897; it stayed capital under French rule and after independence. The Port of Lomé is a deep-water container port and handles goods bound for Burkina Faso, Mali and Niger. The Grand Marché, an old trading hub, was long run by powerful women traders of wax-print cloth, the \"Nana Benz\". The figure is the 2022 census count for Grand Lomé (the Golfe and Agoè-Nyivé prefectures).",
+      "founded": "19th century (fishing and trading village; capital from 1897)",
+      "media": [
+        {
+          "commons": "File:Lomé-Monument de l'Indépendance.jpg",
+          "file": "TGO/lome-monument-de-l-independance-974202.webp",
+          "thumb": "TGO/lome-monument-de-l-independance-974202-thumb.webp",
+          "width": 720,
+          "height": 960,
+          "license": "CC BY-SA 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+          "author": "twohundred 2010",
+          "source": "https://commons.wikimedia.org/wiki/File:Lom%C3%A9-Monument_de_l%27Ind%C3%A9pendance.jpg"
+        }
+      ]
+    }
+  ],
+  "largestCities": [
+    {
+      "name": "Kara",
+      "native": {
+        "text": "Kara",
+        "simpleEn": "kah-RAH",
+        "simpleRu": "кара́",
+        "audio": "TGO/audio/kara-3cb9a8.m4a",
+        "audioBy": "Computer voice (Microsoft)"
+      },
+      "lat": 9.5511,
+      "lon": 1.1861,
+      "population": 158090,
+      "year": 2022,
+      "location": "in the north, about 410 km by road from Lomé; capital of the Kara Region",
+      "about": "Kara is the main city of the north and home town of the Kabiyè people. It was the stronghold of President Gnassingbé Eyadéma, who came from the nearby village of Pya, and has a university. It is the biggest town after Lomé in the 2022 census figures.",
+      "media": [
+        {
+          "commons": "File:Kara, Togo - panoramio.jpg",
+          "file": "TGO/kara-togo-panoramio-b3b649.webp",
+          "thumb": "TGO/kara-togo-panoramio-b3b649-thumb.webp",
+          "width": 960,
+          "height": 720,
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+          "author": "Milos58",
+          "source": "https://commons.wikimedia.org/wiki/File:Kara,_Togo_-_panoramio.jpg"
+        }
+      ]
+    },
+    {
+      "name": "Dapaong",
+      "native": {
+        "text": "Dapaong",
+        "simpleEn": "dah-pah-ONG",
+        "simpleRu": "дапао́нг",
+        "audio": "TGO/audio/dapaong-ede5f4.m4a",
+        "audioBy": "Computer voice (Microsoft)"
+      },
+      "lat": 10.8626,
+      "lon": 0.2076,
+      "population": 117675,
+      "year": 2022,
+      "location": "in the far north, near the borders with Burkina Faso and Ghana; capital of the Savanes Region",
+      "about": "Dapaong, the capital of the Savanes Region, sits in dry savanna and is the centre of a cotton and grain-growing area, home mostly to the Moba people. It is a trading town on the road to Burkina Faso. In 2022 its figure is just above Sokodé.",
+      "media": [
+        {
+          "commons": "File:Campement des allemands à Dapaong 08.jpg",
+          "file": "TGO/campement-des-allemands-a-dapaong-08-0f93b5.webp",
+          "thumb": "TGO/campement-des-allemands-a-dapaong-08-0f93b5-thumb.webp",
+          "width": 960,
+          "height": 540,
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "author": "Damenty",
+          "source": "https://commons.wikimedia.org/wiki/File:Campement_des_allemands_%C3%A0_Dapaong_08.jpg"
+        }
+      ]
+    },
+    {
+      "name": "Sokodé",
+      "native": {
+        "text": "Sokodé",
+        "simpleEn": "soh-koh-DAY",
+        "simpleRu": "соко́де",
+        "audio": "TGO/audio/sokode-182a05.m4a",
+        "audioBy": "Computer voice (Microsoft)"
+      },
+      "lat": 8.9833,
+      "lon": 1.1333,
+      "population": 115442,
+      "year": 2022,
+      "location": "in the centre of the country, about 340 km north of Lomé; capital of the Centrale Region",
+      "about": "Sokodé is the capital of the Centrale Region and the main town of the Tem (Kotokoli) people, among whom Islam is strong. It was once Togo's second city and lies on the main north–south road. Its 2022 figure is close to Dapaong's: the two differ by about 2,000 people.",
+      "media": [
+        {
+          "commons": "File:Sokodé-centre-ville.jpg",
+          "file": "TGO/sokode-centre-ville-fdc25a.webp",
+          "thumb": "TGO/sokode-centre-ville-fdc25a-thumb.webp",
+          "width": 845,
+          "height": 634,
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+          "author": "PhReym",
+          "source": "https://commons.wikimedia.org/wiki/File:Sokod%C3%A9-centre-ville.jpg"
+        }
+      ]
+    }
+  ],
+  "population": {
+    "value": 8133000,
+    "year": 2023,
+    "source": "UN Population Division (update of January 2026, based on the 2022 census; the census itself counted 8,095,498 in November 2022)"
+  },
+  "areaKm2": 56785,
+  "borders": [
+    "BEN",
+    "BFA",
+    "GHA"
+  ],
+  "seaNeighbours": [],
+  "timeline": [
+    {
+      "date": "1884–1960",
+      "event": "Germany makes a protectorate of Togoland after a treaty with King Mlapa III of Togoville on 5 July 1884. In 1914 British and French troops take it, and from 1922 the two split it as League of Nations mandates: British Togoland later joined Ghana in 1957 and French Togo became independent on 27 April 1960"
+    },
+    {
+      "date": "1960–1963",
+      "event": "Sylvanus Olympio becomes the first president. On 13 January 1963 soldiers, among them Sergeant Étienne (later Gnassingbé) Eyadéma, kill him outside the US embassy in Lomé, the first military coup in independent French-speaking Africa"
+    },
+    {
+      "date": "1967–2005",
+      "event": "Eyadéma seizes power by coup on 13 January 1967 and rules for 38 years, as head of a one-party state until 1991 and afterwards under multiparty elections that the opposition and observers disputed, until his death on 5 February 2005"
+    },
+    {
+      "date": "2005–2024",
+      "event": "After Eyadéma dies, the army names his son Faure Gnassingbé president; after protests at home and from abroad an election is held in April 2005, and Faure wins it. The UN human rights office estimated that 400–500 people were killed in the violence around it. He is re-elected in 2010, 2015 and 2020"
+    },
+    {
+      "date": "2024 onwards",
+      "event": "In 2024 Parliament, then dominated by Faure's party, adopts a new constitution making Togo a parliamentary system. Since it took effect Faure Gnassingbé has been President of the Council of Ministers, the real head of government, with no term limit; the President of the Republic is chosen by Parliament and has little power. The opposition and many critics call it a way to keep Faure in power indefinitely; the government presents it as a modernisation of the state"
+    }
+  ],
+  "nationalDay": "27 April (Independence Day, 1960)",
+  "flag": {
+    "meaning": "Five horizontal stripes, green, yellow, green, yellow, green, with a red square in the upper left corner holding a white five-pointed star. Green stands for hope and agriculture, yellow for faith in work and the country's mineral wealth, red for love and loyalty, and the white star for purity and the nation's freedom. The five stripes stand for the five regions. The sculptor Paul Ahyi designed it.",
+    "adopted": "1960"
+  },
+  "coatOfArms": {
+    "meaning": "Two lions with bows stand on either side of a shield which shows a red field under a white star, the motto \"Union, Paix, Solidarité\" below. The lions stand for the courage of the people, and the bows for their readiness to defend the country.",
+    "image": {
+      "commons": "File:Armoiries du Togo.svg",
+      "author": "Government of Togo",
+      "file": "TGO/armoiries-du-togo-efdca9.svg",
+      "thumb": "TGO/armoiries-du-togo-efdca9.svg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Armoiries_du_Togo.svg"
+    }
+  },
+  "anthem": {
+    "native": {
+      "text": "Salut à toi, pays de nos aïeux",
+      "simpleEn": "sah-LOO ah TWAH pay-EE duh noh zay-YUH",
+      "simpleRu": "салю́ а туа́ пеи́ де но зайе́",
+      "audio": "TGO/audio/salut-a-toi-pays-de-nos-aieux-0b2346.m4a",
+      "audioBy": "Computer voice (Microsoft)"
+    },
+    "en": "Hail to thee, land of our ancestors",
+    "note": "The words were written by Alex Casimir-Dosseh, and the song became the anthem at independence in 1960.",
+    "audio": null
+  },
+  "currency": {
+    "name": "West African CFA franc",
+    "native": {
+      "text": "franc CFA",
+      "simpleEn": "frahn say-eff-AH",
+      "simpleRu": "фран сефа́",
+      "audio": "TGO/audio/franc-cfa-ef8c5d.m4a",
+      "audioBy": "Computer voice (Microsoft)"
+    },
+    "code": "XOF",
+    "symbol": "F CFA",
+    "subunit": "1 franc = 100 centimes (not used)",
+    "notesFeature": "Issued by the central bank of the eight West African states (the BCEAO) and shared with Benin, Burkina Faso, Côte d'Ivoire, Guinea-Bissau, Mali, Niger and Senegal. It is pegged to the euro at 655.957 francs, a rate France guarantees. The notes are copyrighted, so no picture is shown.",
+    "media": []
+  },
+  "languages": [
+    "French (official)",
+    "Ewe and Kabiyè (national languages), and about 40 others"
+  ],
+  "timeZones": [
+    "UTC+0 (GMT) all year"
+  ],
+  "callingCode": "+228",
+  "tld": ".tg",
+  "drivingSide": "right",
+  "exports": [
+    {
+      "item": "Phosphates",
+      "icon": "🧪"
+    },
+    {
+      "item": "Cement and clinker",
+      "icon": "🏗️"
+    },
+    {
+      "item": "Cotton",
+      "icon": "🧵"
+    },
+    {
+      "item": "Gold and farm goods (cocoa, coffee)",
+      "icon": "🥇"
+    }
+  ],
+  "economySummary": "A small, mostly farming economy: roughly half of the workforce grows maize, cassava, yams, cotton, coffee and cocoa. Phosphate mining and cement are the main industries. The deep-water port of Lomé, with its container terminal, is the biggest earner, as landlocked Burkina Faso, Mali and Niger send goods through it. Poverty is widespread and income per head is low.",
+  "religion": [
+    {
+      "name": "Christian",
+      "percent": 49.2
+    },
+    {
+      "name": "Muslim",
+      "percent": 18.6
+    },
+    {
+      "name": "Traditional religions (including vodun)",
+      "percent": 17
+    },
+    {
+      "name": "No religion or other",
+      "percent": 15.2
+    }
+  ],
+  "religionYear": 2022,
+  "ethnicGroups": [
+    "Ewe and related peoples (about a third)",
+    "Kabiyè (about a quarter)",
+    "Tem, Moba and others in the north"
+  ],
+  "nature": {
+    "highestPeak": {
+      "name": "Mount Agou",
+      "native": {
+        "text": "Mont Agou",
+        "lang": "fr",
+        "simpleEn": "mohn ah-GOO",
+        "simpleRu": "мон агу́",
+        "audio": "TGO/audio/mont-agou-e2a614.m4a",
+        "audioBy": "Computer voice (Microsoft)"
+      },
+      "fact": "986 m",
+      "note": "In the Plateaux Region, in the Togo hills near Kpalimé; it is the highest point in Togo. The border with Ghana runs lower down the same range.",
+      "image": null
+    },
+    "longestRiver": {
+      "name": "Mono",
+      "native": {
+        "text": "Mono",
+        "simpleEn": "MOH-noh",
+        "simpleRu": "мо́но",
+        "audio": "TGO/audio/mono-714cb3.m4a",
+        "audioBy": "Computer voice (Microsoft)"
+      },
+      "fact": "about 400 km",
+      "note": "It rises in the central highlands and flows south; the lower stretch forms the border with Benin before it reaches the sea at Grand-Popo. The Oti, about 580 km in total, flows through the north of Togo into Ghana's Volta, but only part of its course is inside Togo.",
+      "image": {
+        "commons": "File:Cours du Mono au Bénin (53).jpg",
+        "file": "TGO/cours-du-mono-au-benin-53-e0455a.webp",
+        "thumb": "TGO/cours-du-mono-au-benin-53-e0455a-thumb.webp",
+        "width": 960,
+        "height": 640,
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "author": "Ji-Elle",
+        "source": "https://commons.wikimedia.org/wiki/File:Cours_du_Mono_au_B%C3%A9nin_(53).jpg"
+      }
+    },
+    "largestLake": {
+      "name": "Lake Togo",
+      "native": {
+        "text": "Lac Togo",
+        "lang": "fr",
+        "simpleEn": "lahk TOH-goh",
+        "simpleRu": "лак то́го",
+        "audio": "TGO/audio/lac-togo-3178b7.m4a",
+        "audioBy": "Computer voice (Microsoft)"
+      },
+      "fact": "about 60 km²",
+      "note": "A shallow lagoon-lake on the coast east of Lomé, linked to the sea by a channel at Aného. The much bigger Nangbeto reservoir (180 km²) on the Mono is artificial.",
+      "image": {
+        "commons": "File:Lagune in Aného.jpg",
+        "file": "TGO/lagune-in-aneho-c38988.webp",
+        "thumb": "TGO/lagune-in-aneho-c38988-thumb.webp",
+        "width": 960,
+        "height": 636,
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "author": "MaHeHoe",
+        "source": "https://commons.wikimedia.org/wiki/File:Lagune_in_An%C3%A9ho.jpg"
+      }
+    },
+    "climate": "Tropical. The south has two rainy seasons (April–July and September–November) and is hot and humid; the north has one rainy season (about May–October) and is drier. From December to February the dusty Harmattan wind blows from the Sahara."
+  },
+  "people": {
+    "artists": [
+      {
+        "name": "Paul Ahyi",
+        "native": {
+          "text": "Paul Ahyi",
+          "simpleEn": "POHL ah-YEE",
+          "simpleRu": "по́ль аи́",
+          "audio": "TGO/audio/paul-ahyi-c83dc9.m4a",
+          "audioBy": "Computer voice (Microsoft)"
+        },
+        "years": "1930–2010",
+        "knownFor": "Sculptor and painter who designed Togo's flag",
+        "about": "Born in Abomey (then French Dahomey), Ahyi settled in Togo and studied in France. He designed the flag unveiled at independence in 1960 and worked on the Independence Monument in Lomé, and made reliefs and sculpture shown in many countries; he developed his own technique of \"zota\", painting with embedded coloured materials. In 2009 UNESCO named him an Artist for Peace. His works are still under copyright, so none is shown.",
+        "works": [],
+        "media": [],
+        "portrait": null
+      },
+      {
+        "name": "Sokey Edorh",
+        "native": {
+          "text": "Sokey Edorh",
+          "simpleEn": "SOH-kay EH-dor",
+          "simpleRu": "со́кей э́дор",
+          "audio": "TGO/audio/sokey-edorh-5158bd.m4a",
+          "audioBy": "Computer voice (Microsoft)"
+        },
+        "years": "born 1956",
+        "knownFor": "Sculptor and painter of rust and scrap metal",
+        "about": "Born in Lomé, Edorh works with rust, cut metal and found objects, and has shown his sculpture in Africa and Europe. Works are under copyright.",
+        "portrait": null,
+        "works": [],
+        "media": []
+      }
+    ],
+    "writers": [
+      {
+        "name": "Tété-Michel Kpomassie",
+        "native": {
+          "text": "Tété-Michel Kpomassie",
+          "simpleEn": "tay-TAY mee-SHEL kpoh-mah-SEE",
+          "simpleRu": "тете́ мише́ль кпомаси́",
+          "audio": "TGO/audio/tete-michel-kpomassie-824081.m4a",
+          "audioBy": "Computer voice (Microsoft)"
+        },
+        "years": "born 1941",
+        "knownFor": "Wrote An African in Greenland",
+        "about": "Born in Togo, Kpomassie left home as a young man and travelled to Greenland in the 1960s. His book, L'Africain du Groenland (1981, English An African in Greenland, 2000), tells of the years he lived among the Inuit and was widely praised.",
+        "portrait": {
+          "commons": "File:Tete Michel Kpomassie.jpg",
+          "file": "TGO/tete-michel-kpomassie-bd0688.webp",
+          "thumb": "TGO/tete-michel-kpomassie-bd0688-thumb.webp",
+          "width": 266,
+          "height": 400,
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+          "author": "Ole-Christian Bjarkøy",
+          "source": "https://commons.wikimedia.org/wiki/File:Tete_Michel_Kpomassie.jpg"
+        },
+        "works": [
+          {
+            "title": "L'Africain du Groenland (An African in Greenland)",
+            "year": 1981
+          }
+        ],
+        "media": []
+      },
+      {
+        "name": "Kossi Efoui",
+        "native": {
+          "text": "Kossi Efoui",
+          "simpleEn": "KOH-see eh-FWEE",
+          "simpleRu": "ко́си эфу́и",
+          "audio": "TGO/audio/kossi-efoui-af7765.m4a",
+          "audioBy": "Computer voice (Microsoft)"
+        },
+        "years": "born 1962",
+        "knownFor": "Novelist and playwright in French",
+        "about": "Born in Anfoin, Efoui left Togo for France in 1992 after criticism of the regime. His novel La Polka (1998) is set in an unnamed country in the grip of civil war He also writes plays staged in France and elsewhere.",
+        "portrait": {
+          "commons": "File:Kossi Efoui.png",
+          "file": "TGO/kossi-efoui-ba52a1.webp",
+          "thumb": "TGO/kossi-efoui-ba52a1-thumb.webp",
+          "width": 400,
+          "height": 386,
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "author": "Baname LARE",
+          "source": "https://commons.wikimedia.org/wiki/File:Kossi_Efoui.png"
+        },
+        "works": [
+          {
+            "title": "La Polka",
+            "year": 1998
+          }
+        ],
+        "media": []
+      },
+      {
+        "name": "Sami Tchak",
+        "native": {
+          "text": "Sami Tchak",
+          "simpleEn": "SAH-mee CHAK",
+          "simpleRu": "са́ми чак",
+          "audio": "TGO/audio/sami-tchak-3ee0b0.m4a",
+          "audioBy": "Computer voice (Microsoft)"
+        },
+        "years": "born 1960",
+        "knownFor": "Novelist and sociologist in French",
+        "about": "Born in northern Togo, Tchak studied in Lomé and Paris and has lived in France. His novels, including Place des fêtes (2001), are often set in violent, poor settings in Africa and the Caribbean.",
+        "portrait": {
+          "commons": "File:Sami Tchak IMG 2660.JPG",
+          "file": "TGO/sami-tchak-img-2660-753de5.webp",
+          "thumb": "TGO/sami-tchak-img-2660-753de5-thumb.webp",
+          "width": 400,
+          "height": 400,
+          "license": "CC BY-SA 2.0 fr",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/fr/deed.en",
+          "author": "Rama",
+          "source": "https://commons.wikimedia.org/wiki/File:Sami_Tchak_IMG_2660.JPG"
+        },
+        "works": [
+          {
+            "title": "Place des fêtes",
+            "year": 2001
+          }
+        ],
+        "media": []
+      }
+    ],
+    "composers": [
+      {
+        "name": "Bella Bellow",
+        "native": {
+          "text": "Bella Bellow",
+          "simpleEn": "BEL-lah BEL-oh",
+          "simpleRu": "бе́лла бело́у",
+          "audio": "TGO/audio/bella-bellow-f9646b.m4a",
+          "audioBy": "Computer voice (Microsoft)"
+        },
+        "years": "1945–1973",
+        "knownFor": "Singer and songwriter, Togo's first international music star",
+        "about": "Born in Tsévié, Bellow was taken to Paris in 1968 and recorded songs in Ewe, French and other languages, including \"Rosa\". She died in a car crash near Lomé in December 1973, aged 28. The Beninese singer Angélique Kidjo has since covered her songs. The sources found are thin on other Togolese composers.",
+        "portrait": null,
+        "works": [
+          {
+            "title": "Rosa"
+          }
+        ],
+        "media": []
+      }
+    ],
+    "historical": [
+      {
+        "name": "Sylvanus Olympio",
+        "native": {
+          "text": "Sylvanus Olympio",
+          "simpleEn": "sil-VAH-nus oh-LIM-pee-oh",
+          "simpleRu": "сильва́нюс оли́мпио",
+          "audio": "TGO/audio/sylvanus-olympio-fb1cc4.m4a",
+          "audioBy": "Computer voice (Microsoft)"
+        },
+        "years": "1902–1963",
+        "knownFor": "Togo's first president and the leader of independence",
+        "about": "Born in Lomé into a rich merchant family, Olympio studied in Britain and worked for the trading company Unilever in Africa. He led the independence movement, became prime minister in 1958 and president in 1960. He was shot dead on 13 January 1963 during a military coup, the first in independent French-speaking Africa.",
+        "portrait": {
+          "commons": "File:Sylvanus Olympio.jpg",
+          "file": "TGO/sylvanus-olympio-f28c64.webp",
+          "thumb": "TGO/sylvanus-olympio-f28c64-thumb.webp",
+          "width": 344,
+          "height": 400,
+          "license": "CC BY-SA 3.0 de",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+          "author": "Ludwig Wegmann",
+          "source": "https://commons.wikimedia.org/wiki/File:Sylvanus_Olympio.jpg"
+        },
+        "works": [],
+        "media": []
+      },
+      {
+        "name": "Nicolas Grunitzky",
+        "native": {
+          "text": "Nicolas Grunitzky",
+          "simpleEn": "nee-koh-LAH groo-NEETS-kee",
+          "simpleRu": "никола́ груни́цки",
+          "audio": "TGO/audio/nicolas-grunitzky-47588f.m4a",
+          "audioBy": "Computer voice (Microsoft)"
+        },
+        "years": "1913–1969",
+        "knownFor": "Second president of Togo, from 1963 to 1967",
+        "about": "Born in Atakpamé, Grunitzky was Olympio's political rival. The army made him president after Olympio's killing in 1963; he was overthrown by Eyadéma on 13 January 1967, left for Côte d'Ivoire and died in a car accident in Paris in 1969.",
+        "portrait": {
+          "commons": "File:Nicolas Grunitzky 1964.jpg",
+          "file": "TGO/nicolas-grunitzky-1964-10a6ae.webp",
+          "thumb": "TGO/nicolas-grunitzky-1964-10a6ae-thumb.webp",
+          "width": 300,
+          "height": 400,
+          "license": "Public domain",
+          "author": "Moshe Pridan (Israel National Photo Collection)",
+          "source": "https://commons.wikimedia.org/wiki/File:Nicolas_Grunitzky_1964.jpg"
+        },
+        "works": [],
+        "media": []
+      },
+      {
+        "name": "Gnassingbé Eyadéma",
+        "native": {
+          "text": "Gnassingbé Eyadéma",
+          "simpleEn": "gnah-sing-BAY ay-ah-day-MAH",
+          "simpleRu": "гнассингбе́ эйадема́",
+          "audio": "TGO/audio/gnassingbe-eyadema-010a1e.m4a",
+          "audioBy": "Computer voice (Microsoft)"
+        },
+        "years": "1937–2005",
+        "knownFor": "Soldier who ruled Togo from 1967 until his death",
+        "about": "A Kabiyè from the north, Eyadéma served in the French army in Indochina and Algeria, took part in the 1963 coup, and seized power himself in 1967. He ran a one-party state until 1991 and then won multiparty elections that the opposition said were unfair; human rights groups reported torture and killings under his rule. His son Faure Gnassingbé succeeded him in 2005.",
+        "portrait": {
+          "commons": "File:Gnassingbe Eyadema detail1 DF-SC-84-10025.jpg",
+          "file": "TGO/gnassingbe-eyadema-detail1-df-sc-84-10025-4713fe.webp",
+          "thumb": "TGO/gnassingbe-eyadema-detail1-df-sc-84-10025-4713fe-thumb.webp",
+          "width": 300,
+          "height": 400,
+          "license": "Public domain",
+          "author": "SrA Felicia Wilson",
+          "source": "https://commons.wikimedia.org/wiki/File:Gnassingbe_Eyadema_detail1_DF-SC-84-10025.jpg"
+        },
+        "works": [],
+        "media": []
+      }
+    ],
+    "directors": [
+      {
+        "name": "Anne-Laure Folly",
+        "native": {
+          "text": "Anne-Laure Folly",
+          "simpleEn": "ahn-LOR fol-LEE",
+          "simpleRu": "анн-ло́р фолли́",
+          "audio": "TGO/audio/anne-laure-folly-b9d92b.m4a",
+          "audioBy": "Computer voice (Microsoft)"
+        },
+        "years": "born 1954",
+        "knownFor": "Documentary maker whose films follow women across Africa",
+        "about": "Born in Togo, Folly made Le Gardien des forces (1992), Femmes aux yeux ouverts (1994), which won the silver medal at the Monte Carlo Television Festival in 1994, and Les Oubliées (1996 or 1997), about women in Angola. The sources found name few other Togolese film directors, so the list is short.",
+        "portrait": null,
+        "works": [
+          {
+            "title": "Femmes aux yeux ouverts",
+            "year": 1994
+          },
+          {
+            "title": "Les Oubliées",
+            "year": 1996
+          }
+        ],
+        "media": []
+      }
+    ]
+  },
+  "wonders": [
+    {
+      "rank": 1,
+      "name": "Koutammakou",
+      "native": {
+        "text": "Koutammakou",
+        "simpleEn": "koo-tah-mah-KOO",
+        "simpleRu": "кутамаку́",
+        "audio": "TGO/audio/koutammakou-b90817.m4a",
+        "audioBy": "Computer voice (Microsoft)"
+      },
+      "type": "oldtown",
+      "natural": false,
+      "lat": 10,
+      "lon": 1.1,
+      "location": "in the north-east, in Kara Region, extending into Benin",
+      "about": "The land of the Batammariba people, where fortified two-storey clay houses with round towers and straw roofs (tata somba) stand among fields. Each house is both a home and a granary, and the shapes carry meaning in the local religion. UNESCO listed the area in 2004 as a living example of a traditional way of life, which also continues across the border in Benin.",
+      "built": "17th century onwards",
+      "builtBy": "Batammariba (Tamberma) builders",
+      "keyFact": "Houses built of clay with straw roofs",
+      "unesco": {
+        "listed": true,
+        "year": 2004
+      },
+      "media": [
+        {
+          "commons": "File:Concession des tatas somba.jpg",
+          "file": "TGO/concession-des-tatas-somba-690e38.webp",
+          "thumb": "TGO/concession-des-tatas-somba-690e38-thumb.webp",
+          "width": 960,
+          "height": 720,
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "author": "Kadi1366",
+          "source": "https://commons.wikimedia.org/wiki/File:Concession_des_tatas_somba.jpg"
+        }
+      ]
+    },
+    {
+      "rank": 2,
+      "name": "Togoville and Lake Togo",
+      "native": {
+        "text": "Togoville",
+        "simpleEn": "TOH-goh-veel",
+        "simpleRu": "то́го-виль",
+        "audio": "TGO/audio/togoville-d8fec1.m4a",
+        "audioBy": "Computer voice (Microsoft)"
+      },
+      "type": "religious",
+      "natural": false,
+      "lat": 6.2328,
+      "lon": 1.4667,
+      "location": "on the north shore of Lake Togo, about 30 km east of Lomé",
+      "about": "A small town on the lake, where King Mlapa III signed the treaty with the German explorer Gustav Nachtigal on 5 July 1884 that began German rule. It is also a centre of vodun, the traditional religion of the Ewe, with shrines, and a Catholic pilgrimage church (the Marian shrine of Togoville).",
+      "built": "19th century (treaty); older settlement",
+      "builtBy": "Mlapa dynasty",
+      "keyFact": "Where the German colony began, in 1884",
+      "unesco": {
+        "listed": false,
+        "year": null
+      },
+      "media": [
+        {
+          "commons": "File:Togoville harbour.jpg",
+          "file": "TGO/togoville-harbour-f882a3.webp",
+          "thumb": "TGO/togoville-harbour-f882a3-thumb.webp",
+          "width": 960,
+          "height": 720,
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+          "author": "Александра Пугачевская (Alexandra Pugachevsky)",
+          "source": "https://commons.wikimedia.org/wiki/File:Togoville_harbour.jpg"
+        }
+      ]
+    },
+    {
+      "rank": 3,
+      "name": "Fazao-Malfakassa National Park",
+      "native": {
+        "text": "Fazao-Malfakassa",
+        "simpleEn": "fah-ZAH-oh mal-fah-KAH-sah",
+        "simpleRu": "фаза́о малфака́са",
+        "audio": "TGO/audio/fazao-malfakassa-44c2af.m4a",
+        "audioBy": "Computer voice (Microsoft)"
+      },
+      "type": "nature",
+      "natural": true,
+      "lat": 8.6833,
+      "lon": 0.7667,
+      "location": "in the centre-west, in the Centrale Region",
+      "about": "Togo's largest protected area (about 1,920 km²), covering hills and forest in the Togo mountains, with waterfalls and caves, and home to elephants, hippos and many birds. Poaching and settlement have cut animal numbers sharply, and visitors come mainly for the scenery.",
+      "built": null,
+      "builtBy": null,
+      "keyFact": "About 1,920 km², the largest protected area in Togo",
+      "unesco": {
+        "listed": false,
+        "year": null
+      },
+      "media": [
+        {
+          "commons": "File:Vue de la montagne à Fazao.jpg",
+          "file": "TGO/vue-de-la-montagne-a-fazao-a290ff.webp",
+          "thumb": "TGO/vue-de-la-montagne-a-fazao-a290ff-thumb.webp",
+          "width": 960,
+          "height": 636,
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "author": "Zayneb Dhahbi",
+          "source": "https://commons.wikimedia.org/wiki/File:Vue_de_la_montagne_%C3%A0_Fazao.jpg"
+        }
+      ]
+    },
+    {
+      "rank": 4,
+      "name": "Mount Agou",
+      "native": {
+        "text": "Mont Agou",
+        "simpleEn": "mohn ah-GOO",
+        "simpleRu": "мон агу́",
+        "audio": "TGO/audio/mont-agou-e2a614.m4a",
+        "audioBy": "Computer voice (Microsoft)"
+      },
+      "type": "mountain",
+      "natural": true,
+      "lat": 6.85,
+      "lon": 0.7333,
+      "location": "in the Plateaux Region near Kpalimé",
+      "about": "The highest peak of Togo, 986 m, in green hills of coffee, cocoa and forest with butterflies and many birds. Tourists climb it from the village of Agou-Nyogbo; the Kpalimé area nearby is the country's best-known hiking region.",
+      "built": "natural",
+      "builtBy": null,
+      "keyFact": "Highest point of Togo",
+      "unesco": {
+        "listed": false,
+        "year": null
+      },
+      "media": [
+        {
+          "commons": "File:Mont agou.png",
+          "file": "TGO/mont-agou-fee541.webp",
+          "thumb": "TGO/mont-agou-fee541-thumb.webp",
+          "width": 800,
+          "height": 600,
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+          "author": "Christophe GUILLOUX",
+          "source": "https://commons.wikimedia.org/wiki/File:Mont_agou.png"
+        }
+      ]
+    },
+    {
+      "rank": 5,
+      "name": "Aného",
+      "native": {
+        "text": "Aného",
+        "simpleEn": "ah-NAY-oh",
+        "simpleRu": "ане́о",
+        "audio": "TGO/audio/aneho-7846a4.m4a",
+        "audioBy": "Computer voice (Microsoft)"
+      },
+      "type": "oldtown",
+      "natural": false,
+      "lat": 6.2292,
+      "lon": 1.5917,
+      "location": "on the coast, about 45 km east of Lomé, on the border with Benin",
+      "about": "Togo's first colonial capital, called Little Popo by Europeans, which was the German capital until 1897. It was a trading post and a slave-trade port, and holds a few old colonial houses, a market and beaches along the coast and the lagoon. The Guin people, who run a vodun festival (Epe-Ekpe) each September, live here.",
+      "built": "17th–19th century",
+      "builtBy": "Guin people and European traders",
+      "keyFact": null,
+      "unesco": {
+        "listed": false,
+        "year": null
+      },
+      "media": [
+        {
+          "commons": "File:Aného Beach, DSC01117 - by Fanfan.JPG",
+          "file": "TGO/aneho-beach-dsc01117-by-fanfan-5572ca.webp",
+          "thumb": "TGO/aneho-beach-dsc01117-by-fanfan-5572ca-thumb.webp",
+          "width": 720,
+          "height": 960,
+          "license": "CC BY 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+          "author": "Francois Jake Green (Fanfan)",
+          "source": "https://commons.wikimedia.org/wiki/File:An%C3%A9ho_Beach,_DSC01117_-_by_Fanfan.JPG"
+        }
+      ]
+    },
+    {
+      "rank": 6,
+      "name": "Kéran National Park",
+      "native": {
+        "text": "Parc national de la Kéran",
+        "simpleEn": "park nass-yoh-NAL duh lah kay-RAHN",
+        "simpleRu": "парк насьона́ль де ла кера́н",
+        "audio": "TGO/audio/parc-national-de-la-keran-11aa16.m4a",
+        "audioBy": "Computer voice (Microsoft)"
+      },
+      "type": "nature",
+      "natural": true,
+      "lat": 10,
+      "lon": 1,
+      "location": "in the far north-east, in the Kara Region",
+      "about": "A savanna park of about 1,630 km², home to elephants, antelope and buffalo, and a stop for birds on migration. It is the best place in the country for big wildlife but receives few visitors.",
+      "built": null,
+      "builtBy": null,
+      "keyFact": "About 1,630 km² of savanna",
+      "unesco": {
+        "listed": false,
+        "year": null
+      },
+      "media": [
+        {
+          "commons": "File:Keran National Park (31294475930).jpg",
+          "file": "TGO/keran-national-park-31294475930-c47f05.webp",
+          "thumb": "TGO/keran-national-park-31294475930-c47f05-thumb.webp",
+          "width": 960,
+          "height": 640,
+          "license": "CC BY-SA 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+          "author": "Damien Halleux Radermecker from BRUSSELS, BELGIUM",
+          "source": "https://commons.wikimedia.org/wiki/File:Keran_National_Park_(31294475930).jpg"
+        }
+      ]
+    },
+    {
+      "rank": 7,
+      "name": "Lomé Grand Marché and cathedral",
+      "native": {
+        "text": "Grand Marché de Lomé",
+        "simpleEn": "grahn mar-SHAY duh loh-MAY",
+        "simpleRu": "гран марше́ де ломе́",
+        "audio": "TGO/audio/grand-marche-de-lome-b253ed.m4a",
+        "audioBy": "Computer voice (Microsoft)"
+      },
+      "type": "monument",
+      "natural": false,
+      "lat": 6.1319,
+      "lon": 1.2222,
+      "location": "in the centre of Lomé",
+      "about": "The main market of the capital, a multi-storey hub of cloth, spices and everyday goods, next to the twin-towered Sacred Heart cathedral built in 1902 by the Germans. Both are a lively place for a walk in the city's centre.",
+      "built": "1902 (cathedral)",
+      "builtBy": "German colonial administration",
+      "keyFact": null,
+      "unesco": {
+        "listed": false,
+        "year": null
+      },
+      "media": [
+        {
+          "commons": "File:Lomé Grand Marché with the Cathédrale du Sacré Coeur (33592985581).jpg",
+          "file": "TGO/lome-grand-marche-with-the-cathedrale-du-sacre-coe-817a40.webp",
+          "thumb": "TGO/lome-grand-marche-with-the-cathedrale-du-sacre-coe-817a40-thumb.webp",
+          "width": 960,
+          "height": 640,
+          "license": "CC BY-SA 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+          "author": "Dan Sloan",
+          "source": "https://commons.wikimedia.org/wiki/File:Lom%C3%A9_Grand_March%C3%A9_with_the_Cath%C3%A9drale_du_Sacr%C3%A9_Coeur_(33592985581).jpg"
+        }
+      ]
+    }
+  ],
+  "dishes": [
+    {
+      "name": "Akple with okra soup",
+      "native": {
+        "text": "Akplé",
+        "lang": "ee",
+        "simpleEn": "AHK-play",
+        "simpleRu": "а́кпле"
+      },
+      "about": "A firm dough of maize (and cassava) flour, cooked in water and shaped into a ball, eaten by hand with a slimy okra soup (ademe) with fish, a staple among the Ewe in the south of Togo, Ghana and Benin.",
+      "image": {
+        "commons": "File:Akple & ademē detsi.jpg",
+        "file": "TGO/akple-ademe-detsi-97a785.webp",
+        "thumb": "TGO/akple-ademe-detsi-97a785-thumb.webp",
+        "width": 960,
+        "height": 540,
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "author": "Komavo",
+        "source": "https://commons.wikimedia.org/wiki/File:Akple_%26_adem%C4%93_detsi.jpg"
+      }
+    },
+    {
+      "name": "Fufu",
+      "native": {
+        "text": "Fufu",
+        "simpleEn": "FOO-foo",
+        "simpleRu": "фу́фу",
+        "audio": "TGO/audio/fufu-0d5acc.m4a",
+        "audioBy": "Computer voice (Microsoft)"
+      },
+      "about": "Pounded yam (or cassava and plantain) beaten into a smooth, stretchy dough and eaten with a peanut, palm-nut or other soup. In Togo it is often made from yam and eaten at celebrations.",
+      "image": {
+        "commons": "File:Foufou d'igname.jpg",
+        "file": "TGO/foufou-d-igname-2b97ea.webp",
+        "thumb": "TGO/foufou-d-igname-2b97ea-thumb.webp",
+        "width": 960,
+        "height": 432,
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "author": "Bako289",
+        "source": "https://commons.wikimedia.org/wiki/File:Foufou_d%27igname.jpg"
+      }
+    },
+    {
+      "name": "Akpan",
+      "native": {
+        "text": "Akpan",
+        "lang": "ee",
+        "simpleEn": "AHK-pahn",
+        "simpleRu": "а́кпан"
+      },
+      "about": "A sour, slightly sweet fermented maize porridge, boiled and shaped into balls or wrapped in leaves; eaten for breakfast with sugar or milk, or with a pepper sauce and fried fish at other times. It is common among the Ewe and the Fon.",
+      "image": {
+        "commons": "File:Akpan - boule d'akassa.jpg",
+        "file": "TGO/akpan-boule-d-akassa-fa1668.webp",
+        "thumb": "TGO/akpan-boule-d-akassa-fa1668-thumb.webp",
+        "width": 960,
+        "height": 540,
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "author": "Komavo",
+        "source": "https://commons.wikimedia.org/wiki/File:Akpan_-_boule_d%27akassa.jpg"
+      }
+    }
+  ],
+  "extras": {
+    "sport": "Football is the main sport. Togo reached the 2006 World Cup, its only one, and lost all three games; Emmanuel Adebayor is the best-known player, and the team made the 2013 Africa Cup of Nations quarter-finals. In January 2010 gunmen from the separatist FLEC group attacked the team bus in Angola before the Africa Cup of Nations; three men died and the team withdrew. Benjamin Boukpeti won Togo's only Olympic medal, a bronze in the kayak slalom at Beijing in 2008.",
+    "contribution": "The \"Nana Benz\" cloth traders of the Lomé Grand Marché, who built a wax-print trading empire; the Batammariba clay houses of Koutammakou; and the Lomé deep-water port, which carries the trade of three landlocked neighbours."
+  },
+  "recent": {
+    "asOf": "December 2026",
+    "items": [
+      "Politics: protests in Lomé and other towns in June 2025 against Faure Gnassingbé's hold on power were put down by security forces; civil-society groups say seven people died and more than 100 were arrested (Africa Briefing, Montage Africa). The opposition has since called for a return to the pre-2024 constitution",
+      "Law: in a judgment dated 29 January 2026 and made public in June, the ECOWAS Court of Justice ruled that the 2024 constitutional change was an \"unconstitutional change of government\" passed by an assembly whose mandate had expired; it did not annul the constitution or impose sanctions, only ordered future reforms to respect Togo's obligations. ECOWAS treaties call the court's judgments binding; by late November 2026 Togo had not said how it would comply (ECOWAS Court, Africanews)",
+      "Opposition: four opposition parties and civil-society groups formed a coalition (CNCC) in May 2026; a rally in Vogan on 25 July called for the old constitution, and reports in November 2026 said marches had been banned and the opposition was struggling to mobilise (Africanews, Icilome)"
+    ]
+  },
+  "sources": [
+    "https://inseed.tg/wp-content/uploads/2023/09/Depliant-Resultats-Definitifs_RGPH5_02Avril2023.pdf (INSEED, final results of the 2022 census)",
+    "https://www.citypopulation.de/en/togo/cities/ (2022 census, city figures)",
+    "https://www.koaci.com/index.php/article/2026/02/17/togo/societe/togo-demographie-la-population-estimee-a-8133-millions-dhabitants_194435.html (UN update, January 2026)",
+    "https://www.africanews.com/2026/07/27/protesters-in-togo-call-for-return-to-previous-constitution/",
+    "https://en.wikipedia.org/wiki/Religion_in_Togo"
+  ]
+}
