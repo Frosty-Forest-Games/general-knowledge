@@ -10,6 +10,7 @@ const MEDIA_DIR = new URL('../public/media/countries/', import.meta.url)
 
 const index = IndexEntry.array().parse(JSON.parse(readFileSync(new URL('index.json', DATA_DIR), 'utf8')))
 const known = new Set(index.map((e) => e.iso3))
+const seaZones: Record<string, string[]> = JSON.parse(readFileSync(new URL('sea-neighbours.json', import.meta.url), 'utf8'))
 const files = readdirSync(DATA_DIR).filter((f) => /^[A-Z]{3}\.json$/.test(f))
 
 let errors = 0
@@ -27,6 +28,34 @@ function checkSound(iso: string, n: any, where: string, mainLang: string) {
   if (langs[0] === 'ja' && /[\u4e00-\u9fff]/.test(n.text) && !n.say) err(iso, `${where}: "${n.text}" needs \`say\` in kana (kanji have several readings)`)
   if (n.audio && !existsSync(new URL(n.audio, MEDIA_DIR))) err(iso, `${where}: sound file ${n.audio} is missing (run npm run data:audio -- ${iso})`)
   if (!n.audio) warn(iso, `${where}: "${n.text}" has no sound file yet (npm run data:audio -- ${iso})`)
+}
+
+/** English and Russian phonetics must stress the same syllable, and Russian must have no Latin look-alike letters or stress marks on consonants. */
+function checkStress(iso: string, n: any, where: string) {
+  const ru = (n.simpleRu ?? '')
+    .normalize('NFD')
+    .replace(/и\u0306/g, 'й')
+    .replace(/И\u0306/g, 'Й')
+    .replace(/([её])\u0308?/gi, 'е')
+  if (ru.split(/[\s-]+/).some((w: string) => /[a-z]/i.test(w) && /[а-я]/i.test(w))) err(iso, `${where}: "${n.simpleRu}" mixes Latin and Russian letters`)
+  // A stressed р between consonants is a syllable of its own (др́жавна, ср́бия).
+  if (/[бвгджзйклмнпстфхцчшщь]\u0301/i.test(ru) || /[аеиоуыэюя]р\u0301/i.test(ru)) err(iso, `${where}: "${n.simpleRu}" has the stress mark on a consonant`)
+  const en = (n.simpleEn ?? '').split(/\s+/)
+  const words = ru.split(/\s+/)
+  if (en.length !== words.length) return
+  en.forEach((w: string, i: number) => {
+    const syllables = w.split('-').filter((x) => /[aeiouyü]/i.test(x))
+    const caps = syllables.flatMap((x, k) => (x === x.toUpperCase() ? [k] : []))
+    let k = -1
+    const marks: number[] = []
+    for (const ch of words[i]) {
+      if (/[аеиоуыэюя]/i.test(ch)) k++
+      else if (ch === '\u0301') marks.push(k)
+    }
+    if (/р\u0301/i.test(words[i])) return
+    if (syllables.length === k + 1 && caps.length === 1 && marks.length === 1 && caps[0] !== marks[0])
+      err(iso, `${where}: "${w}" and "${n.simpleRu.split(/\s+/)[i]}" stress different syllables`)
+  })
 }
 
 function checkMedia(iso: string, m: any, where: string, mustBePD = false) {
@@ -74,9 +103,13 @@ for (const [iso, c] of countries) {
     const other = countries.get(b)
     if (other && !other.borders.includes(iso)) err(iso, `borders ${b}, but ${b} doesn't border ${iso}`)
   }
-  for (const b of c.seaNeighbours) {
-    const other = countries.get(b)
-    if (other && !other.seaNeighbours.includes(iso)) warn(iso, `sea neighbour ${b} doesn't list ${iso} back`)
+  // Sea neighbours: 200-nautical-mile zones that meet or overlap, without land neighbours (scripts/sea-neighbours.json).
+  if (c.type === 'country') {
+    const want = (seaZones[iso] ?? []).filter((x) => !c.borders.includes(x))
+    const missing = want.filter((x) => !c.seaNeighbours.includes(x))
+    const extra = c.seaNeighbours.filter((x) => !want.includes(x))
+    if (missing.length) err(iso, `seaNeighbours is missing ${missing.join(', ')} (scripts/sea-neighbours.json)`)
+    if (extra.length) err(iso, `seaNeighbours should not list ${extra.join(', ')} (scripts/sea-neighbours.json)`)
   }
 
   // Cities.
@@ -104,8 +137,10 @@ for (const [iso, c] of countries) {
     if (n.simpleEn === n.simpleEn.toLowerCase()) err(iso, `${where}: "${n.simpleEn}" has no CAPS stressed syllable`)
     if (!n.simpleRu.includes('\u0301')) err(iso, `${where}: "${n.simpleRu}" has no stress mark (́)`)
     checkSound(iso, n, where, c.speechLang ?? c.names.native[0].lang)
+    checkStress(iso, n, where)
   }
   for (const n of c.names.native) checkSound(iso, { text: n.script, say: n.say, audio: n.audioFile ?? undefined }, `names.native ${n.lang}`, n.lang)
+  for (const n of c.names.native) checkStress(iso, n, `names.native ${n.lang}`)
   for (const n of c.names.native) {
     if (!/[A-Z]{2,}|^[A-Z][a-z]*$/.test(n.simpleEn) || n.simpleEn === n.simpleEn.toLowerCase())
       err(iso, `${n.lang}: simpleEn "${n.simpleEn}" has no CAPS stressed syllable`)
@@ -202,6 +237,7 @@ for (const f of existsSync(GOV_DIR) ? readdirSync(GOV_DIR).filter((f) => /^[A-Z]
     checkMedia(iso, l.portrait, `gov: ${l.name} portrait`)
     if (l.native && !/\u0301/.test(l.native.simpleRu)) err(iso, `gov: ${l.name}: Russian phonetics need a stress mark`)
     if (l.native) checkSound(iso, l.native, `gov: ${l.name}`, index.find((e) => e.iso3 === iso)?.natives[0]?.lang ?? 'en')
+    if (l.native) checkStress(iso, l.native, `gov: ${l.name}`)
   }
 }
 
@@ -223,6 +259,7 @@ for (const f of existsSync(OFFICIAL_DIR) ? readdirSync(OFFICIAL_DIR).filter((f) 
     if (!/[A-Z]{2}/.test(n.simpleEn)) err(iso, `official: ${n.text}: English phonetics need the stressed syllable in CAPS`)
     if (/[^\p{Script=Latin}\p{M}\p{Lm}\p{P}\p{Z}\d]/u.test(n.text) && !n.latin) err(iso, `official: ${n.text}: needs a Latin spelling`)
     checkSound(iso, n, `official: ${n.text}`, n.lang)
+    checkStress(iso, n, `official: ${n.text}`)
   }
 }
 if (officials < index.length) warn('ALL', `official names: ${officials} of ${index.length} countries have a file`)

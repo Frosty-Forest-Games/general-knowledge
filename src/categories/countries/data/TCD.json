@@ -162,7 +162,14 @@
     "source": "UN World Population Prospects 2024 (mid-2025 estimate); the last census was in 2009"
   },
   "areaKm2": 1284000,
-  "borders": ["LBY", "SDN", "CAF", "CMR", "NGA", "NER"],
+  "borders": [
+    "LBY",
+    "SDN",
+    "CAF",
+    "CMR",
+    "NGA",
+    "NER"
+  ],
   "seaNeighbours": [],
   "timeline": [
     {
@@ -236,7 +243,9 @@
     "French and Arabic (both official); Chadian Arabic is the common language of trade across the country",
     "More than 100 other languages, among them Sara and its relatives in the south, and Kanembu, Zaghawa, Daza and Ouaddaï languages in the north and east"
   ],
-  "timeZones": ["UTC+1 (West Africa Time, all year)"],
+  "timeZones": [
+    "UTC+1 (West Africa Time, all year)"
+  ],
   "callingCode": "+235",
   "tld": ".td",
   "drivingSide": "right",
@@ -480,7 +489,7 @@
         "native": {
           "text": "Idris Alooma",
           "simpleEn": "ID-rees ah-LOH-mah",
-          "simpleRu": "и́дрис алома́",
+          "simpleRu": "и́дрис ало́ма",
           "audio": "TCD/audio/idris-alooma-9d4bf1.m4a",
           "audioBy": "Computer voice (Microsoft)"
         },

@@ -3881,8 +3881,6 @@ Finland, Japan, Turkey, Moldova, Tajikistan, Bhutan and Tuvalu were re-checked l
 - **Moldova's third city:** Orhei instead of Cahul.
 
 ### Still open
-- **Sea neighbours: two different definitions are in use.** Early files list the countries across the water; recent batches list only agreed (treaty) sea borders. The owner never set the stricter version, and it is not in CLAUDE.md. By the strict version Japan would keep only South Korea, and Turkey would lose Cyprus and Romania. Tuvalu ↔ Samoa has no agreed border and their zones don't meet (about 480 nautical miles apart). Nothing changed until the owner decides.
-- **English and Russian stress that disagree:** a quick script found 171 words in 87 other countries where the two forms stress different syllables, so at least one is wrong (most: Algeria 8, Gabon 7, Kyrgyzstan 6, Turkmenistan and Egypt 5).
 - **Finland:** 168,000 lakes (Statistics Finland 2026, at least 500 m²) replaces the familiar 188,000. Kemijoki: 500 km (official) or 550. Saimaa: 4,280 km² as a whole, 1,393 km² for the main basin.
 - **Japan:** the accent of the surname Takaichi (one dictionary has it on "ka") is left as it was.
 - **Turkey:** the stress of Ceylan, Saygun, Osman Hamdi, Mihri, Erksan follows the general final-stress rule or Wikipedia; no dictionary entry found. Göbekli Tepe as a "temple" is now attributed. The exports list has no chemicals, though they were the second-largest export sector in 2025. Black Earth 1997; Itri's death year is 1711 or 1712.
@@ -3891,6 +3889,24 @@ Finland, Japan, Turkey, Moldova, Tajikistan, Bhutan and Tuvalu were re-checked l
 - **Bhutan:** Paro's 11,448 has no second source; the 272 km river length has none; no official list confirms Thorthormi as the largest lake; Dochula's Dzongkha spelling is unconfirmed; Phurba Namgay born 1963 or 1964; Buddha Dordenma 51.5 or 54 m tall (Thimphu district says 54).
 - **Tuvalu:** the highest point (4.6 m on Niulakita) has no survey behind it; one article gives 7.2 m on Nanumaga. Fish as an export: the statistics office shows almost none, partner countries' data show a lot. The Tuvaluan spelling may be Fogafale. The conservation area's photo shows Tepuka, just outside its boundary (the text says so).
 - **Same mistake elsewhere, fixed too:** the gov files of Australia, New Zealand, Papua New Guinea and the Solomon Islands said the King is shared with the UK and 14 other countries; it is 13 (15 realms in all).
+
+## Sea neighbours and stress marks, all finished countries (23 Dec 2026)
+
+### Sea neighbours: one rule
+The owner's rule: the countries whose 200-nautical-mile sea zones meet or overlap. It replaces every earlier note on sea neighbours in this file. All 197 lists are in `scripts/sea-neighbours.json`, made from Marine Regions' boundary lines and overlapping-claim zones (Flanders Marine Institute, CC BY 4.0). 38 finished countries changed. Choices made within the rule:
+- **Zones as they are drawn**, not the distance between coasts. Romania and Turkey, Bulgaria and Ukraine, and Japan and North Korea face each other over less than 400 nautical miles, but another country's zone lies between, so they are no longer listed.
+- **Land neighbours** are left out here, because the page already lists them under "Land" (Ireland and the UK, Finland and Sweden).
+- **Full parts of a country count, separate territories don't.** France gains nine countries through Guadeloupe, Martinique, Réunion and Mayotte (its land borders already count French Guiana); the Netherlands gains Venezuela and Saint Kitts and Nevis through Bonaire, Saba and Sint Eustatius. Greenland, the Faroes, Guam, Aruba, New Caledonia, Chagos and France's uninhabited Indian Ocean islands don't count. The small uninhabited US islands in the Pacific, which are not on our list of territories, do (Kiribati, Marshall Islands).
+- **South China Sea:** the map draws China's claim as one area without naming the others, so these were added by hand: China with the Philippines, Malaysia, Brunei and Indonesia; Vietnam with the Philippines (Spratlys). Taiwan's similar claim is not counted; it keeps Japan, China and the Philippines.
+- **Caspian:** no such zones exist there; the five states count as neighbours across it, as before.
+- **Disputed:** Libya–Turkey is drawn as an unsettled line that Greece rejects, and is counted. Western Sahara counts for no country. Palestine's zone meets only Israel's and Egypt's.
+
+### Stress marks
+All 171 words whose English and Russian forms stressed different syllables were settled, plus about 60 with a missing or misplaced mark, Latin letters inside Russian words, or both forms wrong. The validator now treats these as errors. The right stress came from Wikipedia and Wiktionary IPA where it exists, otherwise from the language's regular rule (first syllable in Czech and Slovak, second to last in Polish, last in French, Persian, Kazakh, Azerbaijani, Turkmen and Uzbek, the long or closed syllable in Arabic, antepenult in Macedonian). Less certain, with no dictionary entry found:
+- languages where stress is weak or undescribed: Marshallese, Palauan (Ngardmau), Pohnpeian (elimoang), Bambara, Hausa, Sinhala, Tamil, Bengali, Amharic, Korean, Burmese and Khmer names; the two forms now agree, but the stress itself is a convention;
+- Husein Gradaščević and Ivan Crnojević (by the pattern of similar names); Alyaksandr Turchin (Turchín);
+- Oliver N'Goma, Naïla Opiangah, Tchicaya U Tam'si: French final stress, as in the other Gabonese and Congolese names;
+- Kyrgyz and Turkmen surnames in -ов/-ow keep the usual Russian stress (Осмо́нов, Ния́зов).
 
 ## City lists under the suburb rule (20 Dec 2026)
 

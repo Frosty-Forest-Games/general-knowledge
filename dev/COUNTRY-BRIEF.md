@@ -61,6 +61,8 @@ Keep every temp file (drafts, sheets, lookups) in your own folder, `<scratchpad>
 - Common wrong pictures caught in review: a street instead of the named monument, a different dish, a dark museum gallery, a tiny strip panorama. Look closely.
 - Photos of ancient sculpture for an `artists` entry must still be public domain (the validator enforces it); Marie-Lan Nguyen's (Jastrow) museum photos usually are.
 - Largest lake = the largest natural lake, shared ones included (say "shared with X"); name a bigger reservoir in the note. Longest river = the river with the longest stretch inside the country; give that stretch and mention the total length in the note.
+- `seaNeighbours`: copy the country's list from `scripts/sea-neighbours.json` and leave out its land neighbours. Don't work it out yourself.
+- Pronunciation: the English and Russian forms must stress the same syllable; the validator reports an error when they don't.
 - Never stop programs by name (`pkill`, `killall`, `kill $(pgrep …)`): other helpers run the same commands. Only stop processes you started yourself, by their ID.
 - If a command is refused by the permission system, don't find another way to do the same thing: note it and tell the lead in your report.
 
