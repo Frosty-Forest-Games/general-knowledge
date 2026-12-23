@@ -24,16 +24,16 @@
         "language": "Latin",
         "script": "Civitas Vaticana",
         "latin": "Civitas Vaticana",
-        "ipa": "ˈkiːwɪtaːs watɪˈkaːna",
-        "simpleEn": "KEE-wee-tahs vah-tee-KAH-nah",
-        "simpleRu": "ки́витас ватика́на",
+        "ipa": "ˈtʃiːvitas vatiˈkaːna",
+        "simpleEn": "CHEE-vee-tahs vah-tee-KAH-nah",
+        "simpleRu": "чи́витас ватика́на",
         "audioFile": null
       }
     ]
   },
   "region": "Southern Europe",
   "continent": "Europe",
-  "hook": "The smallest country in the world, about the size of a large park in Rome, and the home of the head of the Catholic Church",
+  "hook": "The smallest country in the world, an enclave inside the city of Rome, and the home of the head of the Catholic Church",
   "capitals": [
     {
       "name": "Vatican City",
@@ -50,7 +50,7 @@
       "year": 2024,
       "location": "an enclave inside the city of Rome, on the west bank of the Tiber, on the slope of Vatican Hill",
       "founded": "state created by the Lateran Treaty, 11 February 1929",
-      "about": "There is no other town: the whole state is one city. Two things are easy to mix up. Vatican City State is the small territory and its government, created in 1929. The Holy See is the Pope's own government of the worldwide Catholic Church, far older, and it is the Holy See that has diplomats in about 180 countries and holds observer status at the United Nations. The Pope heads both. Most residents are clergy, Swiss Guards and lay staff, and citizenship comes with a job, not with birth. St Peter's Basilica, the Apostolic Palace, the museums and the gardens fill the territory.",
+      "about": "There is no other town: the whole state is one city. Two things are easy to mix up. Vatican City State is the small territory and its government, created in 1929. The Holy See is the Pope's own government of the worldwide Catholic Church, far older, and it is the Holy See that has diplomatic relations with more than 180 states and holds observer status at the United Nations. The Pope heads both. Most residents are clergy, Swiss Guards and lay staff, and citizenship comes with a job, not with birth. St Peter's Basilica, the Apostolic Palace, the museums and the gardens fill the territory.",
       "media": [
         {
           "commons": "File:Vatican City (St. Peter Square).jpg",
@@ -99,13 +99,13 @@
       "event": "UNESCO lists Vatican City as a World Heritage Site"
     }
   ],
-  "nationalDay": "None as such; the state dates from the Lateran Treaty of 11 February 1929 (in force 7 June 1929)",
+  "nationalDay": "No single national day. Public holidays include 11 February, the anniversary of the Lateran Treaty of 1929 that created the state, and the day the reigning Pope was elected (8 May for Leo XIV)",
   "flag": {
     "meaning": "A square flag, half yellow (next to the pole) and half white. The white half carries the crossed gold and silver keys of Saint Peter under the papal tiara: the keys of heaven that Jesus is said to have given to Peter. It is one of only two square national flags, with Switzerland's.",
     "adopted": "7 June 1929"
   },
   "coatOfArms": {
-    "meaning": "The crossed keys of Saint Peter, one gold and one silver, under the triple crown (the papal tiara) with a red cord.",
+    "meaning": "The crossed keys of Saint Peter, one gold and one silver, under the triple crown (the papal tiara), on a red shield.",
     "image": {
       "commons": "File:Coat of arms of Vatican City (2023–present).svg",
       "file": "VAT/coat-of-arms-of-vatican-city-2023-present-4d02e7.svg",
@@ -156,24 +156,24 @@
   "timeZones": [
     "UTC+1 (summer UTC+2)"
   ],
-  "callingCode": "+379",
+  "callingCode": "+39 06 698 (+379 is reserved for the Vatican but not in use)",
   "tld": ".va",
   "drivingSide": "right",
   "exports": [
     {
-      "item": "Museum tickets (Vatican Museums)",
-      "icon": "🏛️"
+      "item": "Postage stamps",
+      "icon": "📮"
     },
     {
-      "item": "Postage stamps and coins for collectors",
-      "icon": "📮"
+      "item": "Coins and medals",
+      "icon": "🪙"
     },
     {
       "item": "Publications and media",
       "icon": "📰"
     }
   ],
-  "economySummary": "Vatican City produces almost nothing for export. The state's income comes mainly from Vatican Museums admissions, stamps, coins, souvenirs and publications, plus donations to the Holy See (such as Peter's Pence). The Holy See and the city-state keep separate accounts. It uses the euro.",
+  "economySummary": "The state's income comes mainly from tickets to the Vatican Museums and from sales of stamps, coins, medals, souvenirs and publications. The Holy See has a separate budget, paid for partly by donations from Catholics around the world. The currency is the euro.",
   "religion": [
     {
       "name": "Roman Catholic",
@@ -195,7 +195,7 @@
         "audioBy": "Computer voice (Microsoft)"
       },
       "fact": "about 75 m",
-      "note": "The highest point is an unnamed spot in the Vatican Gardens, about 75 m above sea level, on the slope of Vatican Hill; the lowest, about 19 m, is St Peter's Square. Both are within the state.",
+      "note": "The highest point is an unnamed spot in the Vatican Gardens, about 75 m above sea level (the CIA World Factbook gave 78 m), on the slope of Vatican Hill; the lowest, about 19 m, is St Peter's Square. Both are within the state.",
       "image": {
         "commons": "File:Gardens in the Vatican City (3).jpg",
         "file": "VAT/gardens-in-the-vatican-city-3-5aba4d.webp",
@@ -246,8 +246,8 @@
         "name": "Pius XI",
         "native": {
           "text": "Pio XI",
-          "simpleEn": "PEE-oh UN-dee-cheez-ee-moh",
-          "simpleRu": "пи́о у́ндичезимо",
+          "simpleEn": "PEE-oh oon-dee-CHEH-zee-moh",
+          "simpleRu": "пи́о ундиче́зимо",
           "audio": "VAT/audio/pio-xi-b319ca.m4a",
           "audioBy": "Computer voice (Microsoft)"
         },
@@ -309,8 +309,8 @@
       },
       "type": "religious",
       "natural": false,
-      "lat": 41.9022,
-      "lon": 12.4539,
+      "lat": 41.90222,
+      "lon": 12.45333,
       "location": "at the west end of St Peter's Square, over the traditional tomb of the Apostle Peter",
       "about": "The greatest church of the Catholic world, one of the largest churches ever built. It was begun in 1506 and finished in 1626, and its architects include Bramante, Michelangelo, who designed the dome, and Carlo Maderno, who added the façade and nave. Inside are Michelangelo's Pietà, Bernini's bronze canopy over the high altar and the tombs of many popes.",
       "built": "1506–1626",
@@ -346,11 +346,11 @@
       },
       "type": "religious",
       "natural": false,
-      "lat": 41.9029,
-      "lon": 12.4545,
+      "lat": 41.90306,
+      "lon": 12.45444,
       "location": "inside the Apostolic Palace, reached through the Vatican Museums",
       "about": "The Pope's chapel and the place where cardinals elect a new pope. It was built in 1473–81 for Pope Sixtus IV, and is world famous for its frescoes. Michelangelo painted the ceiling, with scenes from Genesis, in 1508–12, and the great 'Last Judgment' on the end wall in 1536–41. Wall paintings by Botticelli, Perugino and others complete the decoration.",
-      "built": "1473–1481",
+      "built": "1473–1481 (the Vatican Museums say 1477–1480)",
       "builtBy": "Giovannino de' Dolci for Sixtus IV; frescoes by Michelangelo and others",
       "keyFact": "New popes are elected here by the cardinals' vote",
       "unesco": {
@@ -383,8 +383,8 @@
       },
       "type": "monument",
       "natural": false,
-      "lat": 41.9065,
-      "lon": 12.4536,
+      "lat": 41.9064,
+      "lon": 12.4544,
       "location": "inside the Vatican, next to the Apostolic Palace; entrance on Viale Vaticano",
       "about": "A vast group of museums that grew from the collections begun by Julius II in 1506, when the ancient statue of Laocoön was displayed. They hold ancient Roman and Egyptian art, Renaissance masterpieces, tapestries, maps and modern religious art. Highlights include the Raphael Rooms, the Gallery of Maps and the double spiral staircase, and the route ends in the Sistine Chapel. The museums are among the most visited in the world.",
       "built": "from 1506",
@@ -421,9 +421,9 @@
       "type": "monument",
       "natural": false,
       "lat": 41.9022,
-      "lon": 12.4568,
+      "lon": 12.4572,
       "location": "in front of the basilica, at the eastern edge of the state",
-      "about": "A vast oval square enclosed by curving colonnades, designed by Gian Lorenzo Bernini and built in 1656–67. Four rows of columns, 284 in all, are topped by 140 statues of saints, and an Egyptian obelisk stands in the middle. It is where crowds gather for the Pope's Sunday blessing and for great ceremonies. The papal altar stands on the steps for large services.",
+      "about": "A vast oval square enclosed by curving colonnades, designed by Gian Lorenzo Bernini and built in 1656–67. Four rows of columns, 284 in all, are topped by 140 statues of saints, and an Egyptian obelisk stands in the middle. It is where crowds gather for the Pope's Sunday blessing and for great ceremonies.",
       "built": "1656–1667",
       "builtBy": "Gian Lorenzo Bernini",
       "keyFact": "284 columns topped by 140 statues of saints",
@@ -457,10 +457,10 @@
       },
       "type": "nature",
       "natural": false,
-      "lat": 41.9017,
-      "lon": 12.4486,
+      "lat": 41.90306,
+      "lon": 12.45056,
       "location": "behind the basilica, on the west side of the state",
-      "about": "About 23 hectares of lawns, fountains, groves and formal gardens that cover roughly half of the whole state. Some parts date from the Middle Ages, others from the Renaissance and Baroque periods, with later grottos, copies of Lourdes and the Pope's retreat. They are open to visitors on guided tours only.",
+      "about": "About 23 hectares of lawns, fountains, groves and formal gardens that cover roughly half of the whole state. Some parts date from the Middle Ages, others from the Renaissance and Baroque periods, with later additions such as a copy of the Lourdes grotto. They are open to visitors on guided tours only.",
       "built": "medieval and later",
       "builtBy": null,
       "keyFact": "Covers about half of the country",
@@ -493,7 +493,7 @@
         "audio": "VAT/audio/carciofi-alla-romana-9dfb60.m4a",
         "audioBy": "Computer voice (Microsoft)"
       },
-      "about": "Whole artichokes stuffed with mint and garlic and braised slowly in olive oil and white wine. A spring dish of Rome, eaten in the Vatican as well; the city-state has no cuisine of its own.",
+      "about": "Whole artichokes stuffed with mint and garlic and braised slowly in olive oil and water, sometimes with white wine. A spring dish of Rome; the city-state has no cuisine of its own to speak of.",
       "image": {
         "commons": "File:Carciofo alla romana.jpg",
         "file": "VAT/carciofo-alla-romana-c52e73.webp",
@@ -553,7 +553,7 @@
     }
   ],
   "extras": {
-    "sport": "Little organised sport: Athletica Vaticana is the amateur athletics club of Vatican staff, and the Clericus Cup is a football tournament of Rome's priests and seminarians",
+    "sport": "Athletica Vaticana began in 2019 as an athletics club of Vatican staff and is now the state's official sports association, with cycling, taekwondo, padel and cricket too. The Clericus Cup, a football tournament for Rome's seminarians and priests, was played from 2007 to 2019",
     "contribution": "A centre of Western art and learning: the Vatican Library and Museums keep one of the world's great collections, and the Sistine Chapel ceiling is among the best known artworks"
   },
   "sources": [
@@ -562,5 +562,11 @@
     "UNESCO World Heritage Centre: Vatican City (1984)",
     "Wikipedia and Wikidata (history, coordinates, dates, picture choices)",
     "CIA World Factbook archive (elevations)"
-  ]
+  ],
+  "recent": {
+    "asOf": "December 2026",
+    "items": [
+      "31 July 2026: Pope Leo XIV signed a new Fundamental Law, the constitution of Vatican City State, replacing the one of 2023. It confirms that the head of its government need not be a cardinal; the post is held by a nun, Sister Raffaella Petrini."
+    ]
+  }
 }

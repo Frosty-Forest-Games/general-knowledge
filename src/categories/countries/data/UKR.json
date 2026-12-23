@@ -34,8 +34,8 @@
         "audio": "UKR/audio/word-4e267b.m4a",
         "audioBy": "Computer voice (Microsoft)"
       },
-      "lat": 50.4501,
-      "lon": 30.5234,
+      "lat": 50.45,
+      "lon": 30.5236,
       "population": 2952301,
       "year": 2022,
       "location": "north-central Ukraine, on the high western bank of the Dnipro river",
@@ -71,16 +71,16 @@
       "name": "Kharkiv",
       "native": {
         "text": "Харків",
-        "simpleEn": "khar-KEEV",
-        "simpleRu": "харки́в",
+        "simpleEn": "KHAR-keev",
+        "simpleRu": "ха́ркив",
         "audio": "UKR/audio/word-a366e1.m4a",
         "audioBy": "Computer voice (Microsoft)"
       },
-      "lat": 49.9935,
-      "lon": 36.2304,
+      "lat": 49.9925,
+      "lon": 36.2311,
       "population": 1421125,
       "year": 2022,
-      "location": "north-east, about 30 km from the Russian border",
+      "location": "north-east, near the Russian border",
       "founded": "1654",
       "about": "Ukraine's second city and a major centre of universities, science and engineering. It was founded in 1654 as a Cossack-era fortress town and was the capital of Soviet Ukraine from 1919 to 1934. Its huge Freedom Square and the 1920s Derzhprom building reflect that period. Kharkiv has been under frequent attack since February 2022. The figure is the State Statistics Service estimate for 1 January 2022, before the invasion; the last census was in 2001, and the present number is not known.",
       "media": [
@@ -117,8 +117,8 @@
         "audio": "UKR/audio/word-3a8b25.m4a",
         "audioBy": "Computer voice (Microsoft)"
       },
-      "lat": 46.4825,
-      "lon": 30.7233,
+      "lat": 46.4842,
+      "lon": 30.7325,
       "population": 1010537,
       "year": 2022,
       "location": "south-west, on the Black Sea coast",
@@ -147,13 +147,13 @@
         "audio": "UKR/audio/word-d36e0e.m4a",
         "audioBy": "Computer voice (Microsoft)"
       },
-      "lat": 48.4647,
-      "lon": 35.0462,
+      "lat": 48.4675,
+      "lon": 35.04,
       "population": 968502,
       "year": 2022,
       "location": "central-east, on both banks of the Dnipro river",
-      "founded": "1776",
-      "about": "A big industrial and rocket-building city on the Dnipro. It was founded in 1776 as Yekaterynoslav (Catherine's glory) and was renamed Dnipropetrovsk in 1926; in 2016 it took the name Dnipro. It is known for its long river embankment, steelworks and the Soviet-era Pivdenmash space and missile factory. Since 2022 it has received many people who left the east. Figure: State Statistics Service estimate for 1 January 2022, before the invasion; the last census was in 2001.",
+      "founded": "1776 as Yekaterynoslav; the city officially counts from 1526",
+      "about": "A big industrial and rocket-building city on the Dnipro. The city of Yekaterynoslav (Catherine's glory) was founded here in 1776, but the city council now counts from 1526, the date it gives for an older settlement on the site. It was renamed Dnipropetrovsk in 1926; in 2016 it took the name Dnipro. It is known for its long river embankment, steelworks and the Soviet-era Pivdenmash space and missile factory. Since 2022 it has received many people who left the east. Figure: State Statistics Service estimate for 1 January 2022, before the invasion; the last census was in 2001.",
       "media": [
         {
           "commons": "File:Monastyrsky island, Dnipro, Ukraine; 16.08.19.jpg",
@@ -205,7 +205,7 @@
     },
     {
       "date": "1648 and 1932–33",
-      "event": "A Cossack uprising led by Bohdan Khmelnytsky begins in 1648 and creates the Cossack Hetmanate; later centuries bring Ukrainian lands under Russian, Austrian and Polish rule. In 1932–33 Soviet policies cause a man-made famine, the Holodomor, in which millions die (estimates range from about 3 to 7 million). Ukraine, about 35 countries and the EU recognise it as a genocide; Russia rejects that term"
+      "event": "A Cossack uprising led by Bohdan Khmelnytsky begins in 1648 and creates the Cossack Hetmanate; later centuries bring Ukrainian lands under Russian, Austrian and Polish rule. In 1932–33 Soviet policies cause a man-made famine, the Holodomor, in which millions die: recent studies give about 3.5 to 5 million, while a statement by 25 countries at the UN in 2003 said 7 to 10 million. As of January 2025, 35 countries, Ukraine among them, and the European Parliament recognise it as a genocide; Russia rejects that term"
     },
     {
       "date": "24 Aug 1991",
@@ -270,12 +270,33 @@
     "code": "UAH",
     "symbol": "₴",
     "subunit": "1 hryvnia = 100 kopiykas (копійка)",
-    "notesFeature": "The name comes from the old Rus word for a neck ornament and a unit of weight in silver; the hryvnia was also the medieval currency of Kyivan Rus. The present hryvnia was introduced in September 1996. Banknotes show Ukrainians of different eras: Taras Shevchenko on the 100, Lesya Ukrainka on the 200, the philosopher Hryhorii Skovoroda on the 500 and the scientist Volodymyr Vernadsky on the 1000. The designs are protected, so none are pictured here.",
-    "media": []
+    "notesFeature": "The name comes from the old Rus word for a neck ornament and a unit of weight in silver; the hryvnia was also the medieval currency of Kyivan Rus. The present hryvnia was introduced in September 1996. Banknotes show Ukrainians of different eras: Taras Shevchenko on the 100, Lesya Ukrainka on the 200, the philosopher Hryhorii Skovoroda on the 500 and the scientist Volodymyr Vernadsky on the 1000.",
+    "media": [
+      {
+        "commons": "File:100 Ukrainian hryvnia in 2014 Obverse.jpg",
+        "file": "UKR/100-ukrainian-hryvnia-in-2014-obverse-5a0c46.webp",
+        "thumb": "UKR/100-ukrainian-hryvnia-in-2014-obverse-5a0c46-thumb.webp",
+        "width": 600,
+        "height": 320,
+        "license": "Public domain",
+        "author": "ТамараГончарук",
+        "source": "https://commons.wikimedia.org/wiki/File:100_Ukrainian_hryvnia_in_2014_Obverse.jpg"
+      },
+      {
+        "commons": "File:200-uah-2020-1.png",
+        "file": "UKR/200-uah-2020-1-c4d98c.webp",
+        "thumb": "UKR/200-uah-2020-1-c4d98c-thumb.webp",
+        "width": 889,
+        "height": 441,
+        "license": "Public domain",
+        "author": "Національний Банк України(The National Bank of Ukraine)",
+        "source": "https://commons.wikimedia.org/wiki/File:200-uah-2020-1.png"
+      }
+    ]
   },
   "languages": [
     "Ukrainian (the only state language)",
-    "Russian is widely spoken, especially in the east and south; Crimean Tatar, Hungarian, Romanian, Polish and others are minority languages"
+    "Russian is spoken by about a third of people at home; Crimean Tatar is an indigenous language, and Hungarian, Romanian, Polish and others are minority languages"
   ],
   "timeZones": [
     "UTC+2 (summer UTC+3)"
@@ -293,19 +314,19 @@
       "icon": "🌻"
     },
     {
-      "item": "Iron ore",
-      "icon": "⛏️"
-    },
-    {
       "item": "Oilseeds (rapeseed, soya)",
       "icon": "🌱"
     },
     {
       "item": "Iron & steel",
       "icon": "🏭"
+    },
+    {
+      "item": "Iron ore",
+      "icon": "⛏️"
     }
   ],
-  "economySummary": "An upper-middle-income economy that is one of the world's biggest exporters of grain and sunflower oil, helped by its black earth (chernozem) soil. Iron ore, steel and farm goods dominate exports. The war has damaged industry, energy and ports and cut the workforce, and the state relies on foreign financing and military aid. Ukraine has been an EU candidate since June 2022, and accession talks opened in June 2024.",
+  "economySummary": "An upper-middle-income economy that is one of the world's biggest exporters of grain and sunflower oil, helped by its black earth (chernozem) soil. Iron ore, steel and farm goods dominate exports. The war has damaged industry and the energy system and left a shortage of workers, and more than a third of state spending is paid for by other countries. Ukraine has been an EU candidate since June 2022, and accession talks opened in June 2024.",
   "religion": [
     {
       "name": "Orthodox",
@@ -391,8 +412,8 @@
       "native": {
         "text": "Ялпуг",
         "latin": "Yalpuh",
-        "simpleEn": "YAHL-pookh",
-        "simpleRu": "я́лпух",
+        "simpleEn": "yahl-POOKH",
+        "simpleRu": "ялпу́х",
         "audio": "UKR/audio/word-859926.m4a",
         "audioBy": "Computer voice (Microsoft)"
       },
@@ -426,7 +447,7 @@
         },
         "years": "1844–1930",
         "knownFor": "Realist painter, born in Chuhuiv near Kharkiv",
-        "about": "Born in Chuhuiv in what is now Kharkiv Oblast, Repin studied in Saint Petersburg and became one of the most famous painters of the Russian Empire, with a lasting reputation in Ukraine too. His huge painting Reply of the Zaporozhian Cossacks to Sultan Mehmed IV, which took him over ten years, shows Cossacks laughing as they write a rude answer to the Ottoman sultan; it is one of the best-known images of Ukrainian history. He also painted Barge Haulers on the Volga. He is often counted among Russian painters as well.",
+        "about": "Born in Chuhuiv in what is now Kharkiv Oblast, Repin studied in Saint Petersburg and became one of the most famous painters of the Russian Empire. His huge painting Reply of the Zaporozhian Cossacks to Sultan Mehmed IV, which took him over ten years, shows the legend of Cossacks laughing as they write a rude answer to the Ottoman sultan; it is often used as a symbol of the Cossacks in general. He also painted Barge Haulers on the Volga. He is usually called a Russian painter, and he considered himself one.",
         "portrait": {
           "commons": "File:Ilya Repin self-portrait at work.jpg",
           "file": "UKR/ilya-repin-self-portrait-at-work-6873f5.webp",
@@ -502,7 +523,7 @@
         },
         "years": "1879–1935",
         "knownFor": "Founder of Suprematism and painter of the Black Square",
-        "about": "Born in Kyiv to a family of Polish origin, Malevich grew up in villages in Ukraine and studied in Kyiv before moving to Moscow. In 1915 he showed the Black Square, a plain black square on white, and called the new style Suprematism: painting without any recognisable objects. It is one of the most discussed works of the 20th century. Both Ukraine and Russia count him in their art history.",
+        "about": "Born in Kyiv to a family of Polish origin, Malevich grew up in villages in Ukraine and studied in Kyiv before moving to Moscow. In 1915 he showed the Black Square, a plain black square on white, and called the new style Suprematism: painting without any recognisable objects. It is one of the most recognisable paintings of the 20th century. Both Ukraine and Russia count him in their art history.",
         "portrait": {
           "commons": "File:Self-Portrait (1908 or 1910-1911) (Kazimir Malevich).jpg",
           "file": "UKR/self-portrait-1908-or-1910-1911-kazimir-malevich-d2a7bc.webp",
@@ -529,16 +550,16 @@
         ],
         "media": [
           {
-            "commons": "File:Malevich, Kazimir Severinovich - Black Square.jpg",
+            "commons": "File:Kazimir Malevich, 1915, Black Suprematic Square, oil on linen canvas, 79.5 x 79.5 cm, Tretyakov Gallery, Moscow.jpg",
             "title": "Black Square",
-            "year": 1915,
-            "file": "UKR/malevich-kazimir-severinovich-black-square-e66b74.webp",
-            "thumb": "UKR/malevich-kazimir-severinovich-black-square-e66b74-thumb.webp",
-            "width": 960,
-            "height": 956,
-            "license": "Public domain",
+            "year": "1915",
             "author": "Kazimir Malevich",
-            "source": "https://commons.wikimedia.org/wiki/File:Malevich,_Kazimir_Severinovich_-_Black_Square.jpg"
+            "file": "UKR/kazimir-malevich-1915-black-suprematic-square-oil--aee828.webp",
+            "thumb": "UKR/kazimir-malevich-1915-black-suprematic-square-oil--aee828-thumb.webp",
+            "width": 960,
+            "height": 960,
+            "license": "Public domain",
+            "source": "https://commons.wikimedia.org/wiki/File:Kazimir_Malevich,_1915,_Black_Suprematic_Square,_oil_on_linen_canvas,_79.5_x_79.5_cm,_Tretyakov_Gallery,_Moscow.jpg"
           },
           {
             "commons": "File:White on White (Malevich, 1918).png",
@@ -578,7 +599,7 @@
         },
         "years": "1869–1941",
         "knownFor": "Painter of landscapes and portraits, a leader of Galician art",
-        "about": "Born in the village of Vysotske near Brody in western Ukraine, Trush studied in Kraków, Munich and Vienna and lived mostly in Lviv, where he headed the Ukrainian art scene before the Second World War. He is best known for atmospheric landscapes of the Carpathians and for portraits of Ukrainian writers and cultural figures, among them Ivan Franko and Lesya Ukrainka. He also organised art exhibitions and helped found Ukrainian art institutions in Galicia.",
+        "about": "Born in the village of Vysotsko near Brody in western Ukraine, Trush studied in Kraków, Munich and Vienna and lived mostly in Lviv, where he organised much of the artistic life of Galicia. He is best known for landscapes, from forests at sunset to views of the Dnipro, Crimea, Venice and Egypt, and for portraits of Ukrainian writers and cultural figures, among them Ivan Franko and Lesya Ukrainka. He also organised art exhibitions and helped found Ukrainian art institutions in Galicia.",
         "portrait": null,
         "works": [
           {
@@ -654,7 +675,7 @@
         },
         "years": "1814–1861",
         "knownFor": "National poet of Ukraine, also a painter",
-        "about": "Born a serf in the village of Moryntsi, Shevchenko was bought out of serfdom by artists in 1838, studied at the Academy of Arts in Saint Petersburg and published his first book of poems, Kobzar, in 1840. His poems about Ukrainian history, freedom and the hard lives of ordinary people made him the symbol of Ukrainian identity. He was exiled for ten years for his political verse. He was also a gifted painter and etcher. His monuments stand in almost every Ukrainian town, and he is on the 100-hryvnia note.",
+        "about": "Born a serf in the village of Moryntsi, Shevchenko was bought out of serfdom by artists in 1838, studied at the Academy of Arts in Saint Petersburg and published his first book of poems, Kobzar, in 1840. His poems about Ukrainian history, freedom and the hard lives of ordinary people made him the national poet of Ukraine. He was exiled for ten years for his political verse. He was also a gifted painter and etcher. He is on the 100-hryvnia note.",
         "portrait": {
           "commons": "File:Taras Shevchenko selfportrait oil 1840.jpg",
           "file": "UKR/taras-shevchenko-selfportrait-oil-1840-ba84c8.webp",
@@ -693,7 +714,7 @@
         },
         "years": "1871–1913",
         "knownFor": "Poet and playwright, one of Ukraine's great women writers",
-        "about": "Born Larysa Kosach in Novohrad-Volynskyi, she was an educated and sickly young woman who started writing as a teenager and wrote poems, dramas and essays while fighting tuberculosis of the bone. Her best-known work is the fairy-tale play Lisova pisnia (The Forest Song, 1911), based on Volhynian folk beliefs. Many of her dramas take stories from the ancient world to speak about freedom and duty. She is on the 200-hryvnia banknote.",
+        "about": "Born Larysa Kosach in Novohrad-Volynskyi, she wrote her first poem at about eight and published her first at thirteen. She wrote poems, plays and essays while ill with tuberculosis of the bone. Her best-known work is the fairy-tale play Lisova pisnia (The Forest Song, 1911), based on Volhynian folk beliefs. Many of her dramas take stories from the ancient world to speak about freedom and duty. She is on the 200-hryvnia banknote.",
         "portrait": {
           "commons": "File:Lesya Ukrainka portrait crop.jpg",
           "file": "UKR/lesya-ukrainka-portrait-crop-575dac.webp",
@@ -732,7 +753,7 @@
         },
         "years": "1856–1916",
         "knownFor": "Poet, novelist, scholar and public figure of Western Ukraine",
-        "about": "The son of a village blacksmith in the Carpathian foothills, Franko became a doctor of philosophy in Vienna and worked in Lviv as a writer, journalist, translator and historian. He wrote poems, novels, short stories and plays, and translated Goethe, Shakespeare and others into Ukrainian. His poem Moisei (Moses, 1905) is the best-known of his works and calls for a nation to find its way to freedom. The university in Lviv carries his name, and he is on the 20-hryvnia note.",
+        "about": "The son of a blacksmith from the village of Nahuievychi in western Ukraine, Franko became a doctor of philosophy in Vienna and worked in Lviv as a writer, journalist, translator and historian. He wrote poems, novels, short stories and plays, and translated Goethe, Shakespeare and others into Ukrainian. His poem Moisei (Moses, 1905) is about a leader and his people, and about the future of Ukraine. The university in Lviv carries his name, and he is on the 20-hryvnia note.",
         "portrait": {
           "commons": "File:Ivan Franko 2.jpg",
           "file": "UKR/ivan-franko-2-a10149.webp",
@@ -766,14 +787,14 @@
         "native": {
           "text": "Микола Лисенко",
           "latin": "Mykola Lysenko",
-          "simpleEn": "mee-KOH-lah lih-SEN-koh",
-          "simpleRu": "мико́ла лисе́нко",
+          "simpleEn": "mee-KOH-lah LIH-sen-koh",
+          "simpleRu": "мико́ла ли́сенко",
           "audio": "UKR/audio/word-4fcc91.m4a",
           "audioBy": "Computer voice (Microsoft)"
         },
         "years": "1842–1912",
         "knownFor": "Founder of the Ukrainian national classical music school",
-        "about": "Born in Hrynky near Poltava, Lysenko studied in Kyiv and Leipzig and spent his life collecting and arranging Ukrainian folk songs. He wrote the first Ukrainian national operas, including Natalka Poltavka (1889) and Taras Bulba, as well as songs and choral works. He set many of Taras Shevchenko's poems to music. His choral work Molytva za Ukrainu (Prayer for Ukraine, 1885) is still sung as an unofficial second anthem.",
+        "about": "Born in Hrynky near Poltava, Lysenko studied in Kyiv and Leipzig and spent his life collecting and arranging Ukrainian folk songs. He wrote operas in Ukrainian, among them Natalka Poltavka (1889) and Taras Bulba, as well as songs and choral works. He set many of Taras Shevchenko's poems to music. His choral work Molytva za Ukrainu (Prayer for Ukraine, 1885) is still sung as an unofficial second anthem.",
         "portrait": {
           "commons": "File:Mykola Lysenko.jpg",
           "file": "UKR/mykola-lysenko-dd6a5f.webp",
@@ -791,7 +812,7 @@
           },
           {
             "title": "Taras Bulba",
-            "year": "1880s–1890s"
+            "year": "1880–1891"
           },
           {
             "title": "Molytva za Ukrainu (Prayer for Ukraine)",
@@ -846,7 +867,7 @@
         },
         "years": "born 1937",
         "knownFor": "Composer of quiet, lyrical modern music",
-        "about": "Born in Kyiv, Silvestrov began in the avant-garde style but from the 1970s wrote slow, quiet, tonal music that he described as echoes of music already heard. He is one of the best-known living Ukrainian composers, with symphonies, songs, piano music and choral works including his Requiem for Larissa (1997–1999), written in memory of his wife. His music is performed across Europe.",
+        "about": "Born in Kyiv, Silvestrov began in the avant-garde style but from the 1970s wrote slow, quiet, tonal music that he described as echoes of music already heard. His works include nine symphonies, songs, piano music and choral works, among them the Requiem for Larissa (1997–1999), written in memory of his wife. He has lived in Berlin since the Russian invasion of 2022.",
         "portrait": {
           "commons": "File:Valentyn Silvestrov, composer (July 2022, Kurort Gohrisch, Germany).jpg",
           "file": "UKR/valentyn-silvestrov-composer-july-2022-kurort-gohr-cc60f7.webp",
@@ -864,8 +885,8 @@
             "year": "1997–1999"
           },
           {
-            "title": "Silent Music",
-            "year": 2002
+            "title": "Silent Songs (Tykhi pisni)",
+            "year": "1977"
           }
         ],
         "media": []
@@ -884,7 +905,7 @@
         },
         "years": "about 958–1015",
         "knownFor": "Prince of Kyiv who brought Christianity to Rus",
-        "about": "Volodymyr became prince of Novgorod and then of Kyiv, and ruled the large state of Kyivan Rus from 980 until his death. In 988 he was baptised and made Christianity, in its Byzantine form, the state religion; the people of Kyiv were baptised in the Dnipro. He expanded the state's borders and built churches and fortifications. He is remembered as a saint in the Orthodox Church, and his tryzub (trident) symbol is now Ukraine's coat of arms.",
+        "about": "Volodymyr became prince of Novgorod and then of Kyiv, and ruled the large state of Kyivan Rus from about 978 until his death. In 988 he was baptised and made Christianity, in its Byzantine form, the state religion; the people of Kyiv were baptised in the Dnipro. He expanded the state's borders and built churches and fortifications. He is remembered as a saint in the Orthodox Church, and his tryzub (trident) symbol is now Ukraine's coat of arms.",
         "portrait": null,
         "works": [],
         "media": []
@@ -927,7 +948,7 @@
         },
         "years": "1866–1934",
         "knownFor": "Historian and first head of the Ukrainian state of 1917",
-        "about": "A professor in Lviv and Kyiv, Hrushevsky wrote the ten-volume History of Ukraine-Rus, which presented Ukrainians as a nation with its own continuous history. In 1917 he became the head of the Central Rada, the parliament of the Ukrainian People's Republic, and so the first leader of modern Ukraine. He returned to Soviet Ukraine in 1924 as a scholar, was persecuted in the 1930s and died in Kislovodsk in Russia in 1934. He is on the 50-hryvnia note.",
+        "about": "A professor of Ukrainian history in Lviv, Hrushevsky wrote the ten-volume History of Ukraine-Rus, which presented Ukrainians as a nation with its own continuous history. In 1917 he became the head of the Central Rada, the parliament of the Ukrainian People's Republic, and so the first leader of modern Ukraine. He returned to Soviet Ukraine in 1924 as a scholar, was persecuted in the 1930s and died in Kislovodsk in Russia in 1934. He is on the 50-hryvnia note.",
         "portrait": {
           "commons": "File:Hrushevskyi Mykhailo XX.jpg",
           "file": "UKR/hrushevskyi-mykhailo-xx-87843b.webp",
@@ -953,8 +974,8 @@
         "native": {
           "text": "Олександр Довженко",
           "latin": "Oleksandr Dovzhenko",
-          "simpleEn": "oh-lek-SAHN-dr DOHV-zhen-koh",
-          "simpleRu": "олекса́ндр до́вженко",
+          "simpleEn": "oh-lek-SAHN-dr dov-ZHEN-koh",
+          "simpleRu": "олекса́ндр довже́нко",
           "audio": "UKR/audio/word-477ccc.m4a",
           "audioBy": "Computer voice (Microsoft)"
         },
@@ -999,7 +1020,7 @@
         },
         "years": "1934–2018",
         "knownFor": "Odesa filmmaker of dark, original comedies and dramas",
-        "about": "Born in Soroca (now Moldova), Muratova worked for decades at the Odesa Film Studio. Her films, such as Brief Encounters (1967) and the harsh Asthenic Syndrome (1989), were often banned or limited by Soviet censors. Later films like The Tuner (2004) made her a recognised figure of European art cinema. She won the Special Jury Prize of the Berlin festival for Asthenic Syndrome and received the Ukrainian Shevchenko Prize.",
+        "about": "Born in Soroca (now Moldova), Muratova worked for decades at the Odesa Film Studio. Her films, such as Brief Encounters (1967) and the harsh Asthenic Syndrome (1989), were often banned or limited by Soviet censors. Later films include The Tuner (2004), which was shown at the Venice festival. She won the Special Jury Prize of the Berlin festival for Asthenic Syndrome and received the Ukrainian Shevchenko Prize.",
         "portrait": {
           "commons": "File:Кира Муратова (cropped).jpg",
           "file": "UKR/cropped-5fbbbd.webp",
@@ -1017,7 +1038,7 @@
             "year": 1967
           },
           {
-            "title": "Asteniceskij sindrom (Asthenic Syndrome)",
+            "title": "Astenicheskiy sindrom (Asthenic Syndrome)",
             "year": 1989
           },
           {
@@ -1073,11 +1094,11 @@
       },
       "type": "religious",
       "natural": false,
-      "lat": 50.4529,
+      "lat": 50.4528,
       "lon": 30.5144,
       "location": "in the old centre of Kyiv",
-      "about": "A great Orthodox cathedral begun in the 11th century under Prince Yaroslav the Wise, who is buried here. Its interior keeps original mosaics and frescoes from about 1040, including a huge mosaic of the Virgin Orans, the Prayer, in the main apse. The green-and-white exterior with golden and green domes is mostly 17th–18th century Ukrainian Baroque. It was built to rival Hagia Sophia in Constantinople.",
-      "built": "from about 1037",
+      "about": "A great Orthodox cathedral begun in the 11th century under Prince Yaroslav the Wise, who is buried here. Its interior keeps original mosaics and frescoes from the 11th century, including a huge mosaic of the Virgin Orans, the Prayer, in the main apse. The exterior is mostly Ukrainian Baroque of the 17th and 18th centuries.",
+      "built": "11th century (chronicles give 1017 or 1037)",
       "builtBy": "Yaroslav the Wise",
       "keyFact": "Its 11th-century mosaics and frescoes are original",
       "unesco": {
@@ -1122,8 +1143,8 @@
       },
       "type": "religious",
       "natural": false,
-      "lat": 50.4347,
-      "lon": 30.5575,
+      "lat": 50.4342,
+      "lon": 30.5592,
       "location": "on the hills above the Dnipro in Kyiv",
       "about": "The 'Monastery of the Caves', founded in 1051 by monks who dug cells into the hillside, was for centuries the leading spiritual and cultural centre of the Orthodox East Slavs. Today it is a complex of golden-domed churches, a tall bell tower and underground cave passages with the burial places of monks. The Dormition Cathedral was blown up in 1941 and rebuilt in 1998–2000.",
       "built": "from 1051",
@@ -1160,8 +1181,8 @@
       },
       "type": "oldtown",
       "natural": false,
-      "lat": 49.8419,
-      "lon": 24.0315,
+      "lat": 49.8417,
+      "lon": 24.0319,
       "location": "in the centre of Lviv, in western Ukraine",
       "about": "The historic heart of Lviv, a city founded in the 13th century and long ruled by Poland and later Austria. It grew as a meeting place of Ukrainians, Poles, Jews, Armenians and Germans, and its narrow streets, Market Square and many churches show Gothic, Renaissance and Baroque styles side by side. It is famous for its coffee houses.",
       "built": "from the 13th century",
@@ -1198,8 +1219,8 @@
       },
       "type": "oldtown",
       "natural": false,
-      "lat": 46.4858,
-      "lon": 30.741,
+      "lat": 46.485,
+      "lon": 30.7411,
       "location": "in the centre of Odesa, on the Black Sea",
       "about": "A 19th-century port city built on a regular plan, with wide boulevards, grand buildings and the Potemkin Stairs, the monumental staircase down to the harbour, made famous by Eisenstein's 1925 film. The Opera and Ballet Theatre of 1887 is a landmark. UNESCO added the centre to the World Heritage List in January 2023 and to the list of sites in danger at the same time.",
       "built": "from 1794",
@@ -1228,7 +1249,7 @@
       "name": "Primeval Beech Forests of the Carpathians",
       "native": {
         "text": "Букові праліси Карпат",
-        "latin": "Bukovi praulisy Karpat",
+        "latin": "Bukovi pralisy Karpat",
         "simpleEn": "BOO-koh-vee PRAH-lee-sih kahr-PAHT",
         "simpleRu": "бу́кови пра́лиси карпа́т",
         "audio": "UKR/audio/word-060f92.m4a",
@@ -1236,10 +1257,10 @@
       },
       "type": "nature",
       "natural": true,
-      "lat": 48.2833,
-      "lon": 23.6333,
+      "lat": 48.3061,
+      "lon": 23.6961,
       "location": "in the Ukrainian Carpathians, in Zakarpattia and Ivano-Frankivsk regions",
-      "about": "Large, untouched stretches of old beech forest in the Carpathian mountains, where trees have grown without felling for centuries. The Ukrainian parts were listed in 2007 together with Slovakia; later additions across many European countries made it one of the largest World Heritage sites in Europe. The forests show how beech spread across the continent after the last Ice Age and shelter bears, lynx and wolves.",
+      "about": "Large, untouched stretches of old beech forest in the Carpathian mountains, where trees have grown without felling for centuries. The Ukrainian parts were listed in 2007 together with Slovakia; later additions have spread the site over 18 European countries. The forests show how beech spread across the continent after the last Ice Age and shelter bears, lynx and wolves.",
       "built": null,
       "builtBy": null,
       "keyFact": "Part of a transnational World Heritage site that covers many European countries",
@@ -1249,15 +1270,15 @@
       },
       "media": [
         {
-          "commons": "File:Carpathian beech forest in its winter coat.jpg",
-          "file": "UKR/carpathian-beech-forest-in-its-winter-coat-6a6f92.webp",
-          "thumb": "UKR/carpathian-beech-forest-in-its-winter-coat-6a6f92-thumb.webp",
+          "commons": "File:Mala Uholka Urwald 3 DSC 2664.jpg",
+          "file": "UKR/mala-uholka-urwald-3-dsc-2664-5886d7.webp",
+          "thumb": "UKR/mala-uholka-urwald-3-dsc-2664-5886d7-thumb.webp",
           "width": 960,
-          "height": 640,
-          "license": "CC BY 4.0",
-          "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
-          "author": "AS Photography",
-          "source": "https://commons.wikimedia.org/wiki/File:Carpathian_beech_forest_in_its_winter_coat.jpg"
+          "height": 643,
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "author": "Urs-Beat Brändli",
+          "source": "https://commons.wikimedia.org/wiki/File:Mala_Uholka_Urwald_3_DSC_2664.jpg"
         }
       ]
     },
@@ -1268,7 +1289,7 @@
         "text": "Резиденція буковинських і далматинських митрополитів",
         "latin": "Rezydentsiia bukovynskykh i dalmatynskykh mytropolytiv",
         "simpleEn": "reh-zee-DEN-tsee-yah boo-koh-VEEN-skeekh ee dahl-mah-TEEN-skeekh mee-troh-poh-LEE-tiv",
-        "simpleRu": "резиде́нция букови́нских и далмати́нских митрополи́тов",
+        "simpleRu": "резиде́нция букови́нських и далмати́нських митрополи́тив",
         "audio": "UKR/audio/word-82ad4c.m4a",
         "audioBy": "Computer voice (Microsoft)"
       },
@@ -1277,7 +1298,7 @@
       "lat": 48.2969,
       "lon": 25.9244,
       "location": "in Chernivtsi, south-west Ukraine",
-      "about": "A red-brick palace in a Byzantine-Romanesque style with Moorish touches, built in the 19th century as the home of the Orthodox bishops of the Habsburg province of Bukovina. Today it is the main building of Chernivtsi National University. Its courtyard, with a seminary church and a clock tower, is one of the most unusual architectural sights of Ukraine.",
+      "about": "A red-brick palace in a Byzantine-Romanesque style with Moorish touches, built in the 19th century as the home of the Orthodox bishops of the Habsburg province of Bukovina. Today it is the main building of Chernivtsi National University. The complex has a seminary church and a clock tower.",
       "built": "1864–1882",
       "builtBy": "Josef Hlávka (architect)",
       "keyFact": "Now the main building of Chernivtsi University",
@@ -1326,7 +1347,7 @@
       "lat": 48.5219,
       "lon": 26.4983,
       "location": "on the Dniester river in Chernivtsi Oblast, south-west Ukraine",
-      "about": "A large stone fortress on a cliff above the Dniester, started in the 13th century and strengthened by Moldavian princes and later the Ottomans. It guarded the border between several powers and was the scene of two major battles in 1621 and 1673. With its round towers and thick walls, it is among the best-preserved castles in Ukraine and a frequent film location.",
+      "about": "A large stone fortress on a cliff above the Dniester, started in the 13th century and strengthened by Moldavian princes and later the Ottomans. It guarded the border between several powers and was the scene of two major battles in 1621 and 1673. Its walls are five to six metres thick, and many historical adventure films were shot here.",
       "built": "13th–18th centuries",
       "builtBy": "Moldavian princes and Ottomans",
       "keyFact": "Site of the Battle of Khotyn in 1621",
@@ -1437,7 +1458,7 @@
       "name": "Varenyky",
       "native": {
         "text": "вареники",
-        "latin": "vareniky",
+        "latin": "varenyky",
         "simpleEn": "vah-REH-nih-kih",
         "simpleRu": "варе́ники",
         "audio": "UKR/audio/word-e193a3.m4a",
@@ -1487,12 +1508,12 @@
   "recent": {
     "asOf": "December 2026",
     "items": [
-      "December 2026: Fighting continues in the war with Russia.",
-      "End of 2025: DeepState, a Ukrainian monitoring group, put the area under Russian occupation at about 19% of Ukraine.",
-      "End of June 2026: The UN human rights office had verified at least 16,431 civilians killed and says the real number is higher.",
-      "2025: The State Statistics Service's preliminary figure is real GDP growth of 1.8%. As of autumn 2026, four of the six groups (clusters) of EU accession talks had been approved to open.",
-      "2026: At the Milan Cortina Winter Olympics 46 Ukrainian athletes won no medals, but at the Winter Paralympics Ukraine won 19 medals (3 gold) and was third in the total.",
-      "26 March 2026: Ukraine lost 1–3 to Sweden in the World Cup qualifying play-offs and did not go to the finals."
+      "December 2026: The war with Russia goes on, without a lasting ceasefire. Russia announced short pauses for Christmas, New Year and Orthodox Christmas, and Ukraine backed them. On 23 December, hours before the first, Russian attacks killed at least 15 people.",
+      "End of 2025: DeepState, a Ukrainian monitoring group, put the area under Russian occupation at about 19% of Ukraine. In December 2026 the UN migration agency counted 5.7 million Ukrainians abroad because of the war and 3.7 million displaced inside the country.",
+      "November 2026: The UN human rights mission counted almost 18,000 civilians killed and almost 58,000 injured since February 2022. In July the US think tank CSIS estimated that about 450,000 Russian and 125,000 to 150,000 Ukrainian soldiers had been killed.",
+      "18 December 2026: The EU opened talks with Ukraine on the last two of the six groups (clusters) of membership topics, so all six are now open. The economy grew by 1.8% in 2025, by the State Statistics Service's preliminary figure.",
+      "2026: At the Winter Olympics 46 Ukrainian athletes won no medals; at the Winter Paralympics Ukraine won 19 (3 gold), the third-highest total. In football, a 1–3 defeat by Sweden on 26 March ended its hopes of reaching the World Cup.",
+      "15 June 2026: A Russian drone set fire to the roof of the Dormition Cathedral in the Kyiv Pechersk Lavra. In July UNESCO added Chersonesos to its list of sites in danger, where Kyiv, Lviv and Odesa already were."
     ]
   },
   "sources": [

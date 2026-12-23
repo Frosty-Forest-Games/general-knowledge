@@ -1,14 +1,3702 @@
 [
-  {
-    "paths": [
-      "gov:leaders.0.native.simpleEn",
-      "gov:leaders.0.native.simpleRu"
-    ],
-    "says": "Guillaume \\ɡi.jom\\; cinq /sɛ̃k/",
-    "sources": [
-      "https://fr.wiktionary.org/wiki/Guillaume",
-      "https://en.wiktionary.org/wiki/cinq"
-    ],
-    "opened": "2026-12-23"
-  }
+ {
+  "paths": [
+   "names.en",
+   "names.official",
+   "names.native.0.script",
+   "names.native.0.latin",
+   "names.native.0.language",
+   "names.native.1.script",
+   "names.native.1.latin",
+   "names.native.1.language",
+   "names.native.2.script",
+   "names.native.2.latin",
+   "names.native.2.language",
+   "official:en",
+   "official:native.0.text",
+   "official:native.1.text",
+   "official:native.2.text"
+  ],
+  "says": "Luxembourg, officially the Grand Duchy of Luxembourg; Lëtzebuerg in Luxembourgish, Luxembourg in French, Luxemburg in German; long forms Groussherzogtum Lëtzebuerg, Grand-Duché de Luxembourg, Großherzogtum Luxemburg",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Luxembourg"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "names.ru",
+   "official:ru"
+  ],
+  "says": "Люксембург, official name Великое Герцогство Люксембург",
+  "sources": [
+   "https://ru.wikipedia.org/wiki/Люксембург"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "names.native.0.ipa",
+   "names.native.0.simpleEn",
+   "names.native.0.simpleRu",
+   "capitals.0.native.simpleEn",
+   "capitals.0.native.simpleRu"
+  ],
+  "says": "Lëtzebuerg is said ˈlətsəbuəɕ (Wiktionary) or ˈlətsəbuːɐ̯ɕ (dictionary)",
+  "sources": [
+   "https://en.wiktionary.org/wiki/Lëtzebuerg",
+   "https://lod.lu/api/lb/entry/LETZEBUERG1"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "names.native.1.ipa"
+  ],
+  "says": "French name [lyksɑ̃buʁ]",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Luxembourg"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "names.native.1.simpleEn",
+   "names.native.1.simpleRu"
+  ],
+  "says": "French name [lyksɑ̃buʁ]; French stress falls on the final full syllable",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Luxembourg",
+   "https://en.wikipedia.org/wiki/French_phonology"
+  ],
+  "opened": "2026-12-23",
+  "rule": "French: stress on the final full syllable"
+ },
+ {
+  "paths": [
+   "names.native.2.ipa",
+   "names.native.2.simpleEn",
+   "names.native.2.simpleRu"
+  ],
+  "says": "German name ˈlʊksəmbʊʁk, [ˈlʊksm̩bʊʁkʰ]",
+  "sources": [
+   "https://en.wiktionary.org/wiki/Luxemburg",
+   "https://en.wikipedia.org/wiki/Luxembourg"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "official:native.0.simpleEn",
+   "official:native.0.simpleRu"
+  ],
+  "says": "Groussherzogtum ˈɡʀəʊshɛʀtsoːχtum; Lëtzebuerg ˈlətsəbuːɐ̯ɕ",
+  "sources": [
+   "https://lod.lu/api/lb/entry/GROUSSHERZOGTUM1",
+   "https://lod.lu/api/lb/entry/LETZEBUERG1"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "official:native.1.simpleEn",
+   "official:native.1.simpleRu"
+  ],
+  "says": "[ɡʁɑ̃ dyʃe də lyksɑ̃buʁ]; French stress falls on the final full syllable",
+  "sources": [
+   "https://ru.wikipedia.org/wiki/Люксембург",
+   "https://en.wikipedia.org/wiki/French_phonology"
+  ],
+  "opened": "2026-12-23",
+  "rule": "French: stress on the final full syllable of each word group"
+ },
+ {
+  "paths": [
+   "official:native.2.simpleEn",
+   "official:native.2.simpleRu"
+  ],
+  "says": "Großherzogtum ˈɡʁoːsˌhɛʁt͡soːktuːm; Luxemburg ˈlʊksəmbʊʁk",
+  "sources": [
+   "https://en.wiktionary.org/wiki/Großherzogtum",
+   "https://en.wiktionary.org/wiki/Luxemburg"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "hook"
+  ],
+  "covers": "The world's only sovereign grand duchy: three languages",
+  "says": "The world's only remaining sovereign grand duchy; Luxembourgish, French and German are its languages",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Luxembourg"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "hook"
+  ],
+  "covers": "castles on cliffs and the remains of a great fortress",
+  "says": "One of Europe's strongest fortresses; many old walls and towers survive on the cliffs of the city",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Fortress_of_Luxembourg"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "capitals.0.name",
+   "capitals.0.native.text"
+  ],
+  "says": "Luxembourg City, the capital, stands where the Alzette and Pétrusse meet in the south of the country; Lëtzebuerg in Luxembourgish",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Luxembourg_City"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "capitals.0.location"
+  ],
+  "covers": "south of the country, on the Alzette and Pétrusse rivers",
+  "says": "Luxembourg City, the capital, stands where the Alzette and Pétrusse meet in the south of the country; Lëtzebuerg in Luxembourgish",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Luxembourg_City"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "capitals.0.lat",
+   "capitals.0.lon"
+  ],
+  "says": "49.61139, 6.13",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q1842"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "capitals.0.population",
+   "capitals.0.year"
+  ],
+  "says": "Luxembourg City had 137,678 people on 1 January 2026",
+  "sources": [
+   "https://lustat.statec.lu/rest/data/LU1,DF_X021/all?startPeriod=2024"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "capitals.0.founded"
+  ],
+  "says": "Siegfried acquired the site in 963 by an exchange with the abbey of St Maximin",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Luxembourg_City"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "capitals.0.about"
+  ],
+  "covers": "The city grew around a rock fortress that Count Siegfried acquired in 963.",
+  "says": "In 963 Siegfried acquired the rock and built a small castle, around which a settlement grew",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Fortress_of_Luxembourg"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "capitals.0.about"
+  ],
+  "covers": "For centuries it was one of Europe's strongest fortresses, nicknamed the 'Gibraltar of the North', until its defences were dismantled after 1867.",
+  "says": "One of Europe's strongest fortresses, called the Gibraltar of the North; taken down over 16 years from 1867",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Fortress_of_Luxembourg"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "capitals.0.about"
+  ],
+  "covers": "The old town, perched on cliffs above deep river gorges, is a UNESCO World Heritage Site.",
+  "says": "The old quarters and fortifications have been a UNESCO World Heritage Site since 1994; the city is cut by deep gorges",
+  "sources": [
+   "https://luxembourg.public.lu/en/visit/arts-and-culture/unesco-heritage-luxembourg.html",
+   "https://en.wikipedia.org/wiki/Luxembourg_City"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "capitals.0.about"
+  ],
+  "covers": "Today the city is a banking and investment-fund centre, and the seat of several European Union institutions, including the Court of Justice.",
+  "says": "The city is a banking centre and seat of the Court of Justice, the Court of Auditors, the Investment Bank and other EU bodies",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Luxembourg_City"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "capitals.0.about"
+  ],
+  "covers": "investment-fund centre",
+  "says": "The world's second-largest investment fund centre",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Luxembourg"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "capitals.0.about"
+  ],
+  "covers": "It is by far the country's largest city.",
+  "says": "The capital is by far the largest city",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Geography_of_Luxembourg"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "capitals.0.about"
+  ],
+  "covers": "The population figure is for the city itself.",
+  "says": "Figure for Luxembourg City itself: 137,678",
+  "sources": [
+   "https://lustat.statec.lu/rest/data/LU1,DF_X021/all?startPeriod=2024"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "largestCities.0.population",
+   "largestCities.0.year"
+  ],
+  "says": "National register by locality, 31 December 2025: Esch-sur-Alzette 38,269",
+  "sources": [
+   "https://data.public.lu/fr/datasets/registre-national-des-personnes-physiques-rnpp-population-par-localite-population-per-locality/",
+   "https://download.data.public.lu/resources/registre-national-des-personnes-physiques-rnpp-population-par-localite-population-per-locality/20260104-105558/rnrpp-population-commune-localite.csv"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "largestCities.1.population",
+   "largestCities.1.year"
+  ],
+  "says": "National register by locality, 31 December 2025: Dudelange 22,377",
+  "sources": [
+   "https://data.public.lu/fr/datasets/registre-national-des-personnes-physiques-rnpp-population-par-localite-population-per-locality/",
+   "https://download.data.public.lu/resources/registre-national-des-personnes-physiques-rnpp-population-par-localite-population-per-locality/20260104-105558/rnrpp-population-commune-localite.csv"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "largestCities.2.population",
+   "largestCities.2.year"
+  ],
+  "says": "National register by locality, 31 December 2025: Differdange 17,929",
+  "sources": [
+   "https://data.public.lu/fr/datasets/registre-national-des-personnes-physiques-rnpp-population-par-localite-population-per-locality/",
+   "https://download.data.public.lu/resources/registre-national-des-personnes-physiques-rnpp-population-par-localite-population-per-locality/20260104-105558/rnrpp-population-commune-localite.csv"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "largestCities.0.name",
+   "largestCities.0.native.text",
+   "largestCities.0.location"
+  ],
+  "says": "Esch-sur-Alzette, in Luxembourgish Esch-Uelzecht, lies in the south-west on the border with France",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Esch-sur-Alzette",
+   "https://lb.wikipedia.org/wiki/Esch-Uelzecht"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "largestCities.0.native.simpleEn",
+   "largestCities.0.native.simpleRu"
+  ],
+  "says": "æʃˈuəltsəɕt",
+  "sources": [
+   "https://lod.lu/api/lb/entry/ESCHUELZECHT1"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "largestCities.0.lat",
+   "largestCities.0.lon"
+  ],
+  "says": "49.4969, 5.9806",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Esch-sur-Alzette"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "largestCities.0.about"
+  ],
+  "covers": "Luxembourg's second city grew up around iron-ore mines and steelworks",
+  "says": "Second most populous commune; grew with the iron mines and the steel company ARBED",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Esch-sur-Alzette"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "largestCities.0.about"
+  ],
+  "covers": "which drew workers from Italy, Portugal and beyond.",
+  "says": "The steel industry drew workers from Germany and Italy and later Portugal",
+  "sources": [
+   "https://luxembourg.public.lu/en/society-and-culture/history/steel-industry-luxembourg.html"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "largestCities.0.about"
+  ],
+  "covers": "The mines are gone, and the old Belval steelworks site now holds the University of Luxembourg",
+  "says": "The mines were shut and the last blast furnace stopped in 1997; the University of Luxembourg stands around the old blast furnaces",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Esch-sur-Alzette"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "largestCities.0.about"
+  ],
+  "covers": "new offices and preserved blast furnaces.",
+  "says": "Three blast furnaces, A, B and C, were built; C was taken apart in 1996. The blast furnaces still stand as part of the renovated site, next to the House of Knowledge",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Belval,_Luxembourg",
+   "https://www.fonds-belval.lu/index.php?lang=en&page=3&sub=2"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "largestCities.0.about"
+  ],
+  "covers": "Esch was a European Capital of Culture in 2022, together with Kaunas and Novi Sad.",
+  "says": "European Capital of Culture 2022 with Kaunas and Novi Sad",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Esch-sur-Alzette"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "largestCities.1.name",
+   "largestCities.1.native.text"
+  ],
+  "says": "Dudelange, Luxembourgish Diddeleng",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Dudelange"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "largestCities.1.location"
+  ],
+  "says": "In southern Luxembourg; the lowest point of the commune lies on the French border",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Dudelange",
+   "https://lb.wikipedia.org/wiki/Diddeleng"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "largestCities.1.native.simpleEn",
+   "largestCities.1.native.simpleRu"
+  ],
+  "says": "ˈdidəleŋ",
+  "sources": [
+   "https://lod.lu/api/lb/entry/DIDDELENG1"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "largestCities.1.lat",
+   "largestCities.1.lon"
+  ],
+  "says": "49.4833, 6.0833",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Dudelange"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "largestCities.1.about"
+  ],
+  "covers": "Another town of the southern industrial belt, shaped by its steelworks.",
+  "says": "An industrial town in the south that grew out of three villages and a steel mill in 1900",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Dudelange"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "largestCities.1.about"
+  ],
+  "covers": "Today it is known for the National Audiovisual Centre, for the gallery named after the painter Dominique Lang",
+  "says": "Home of the Centre national de l'audiovisuel; one gallery is the Galerie Dominique Lang",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Dudelange",
+   "https://lb.wikipedia.org/wiki/Dominique_Lang"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "largestCities.1.about"
+  ],
+  "covers": "F91 Dudelange, which in 2018 became the first Luxembourg side to reach the group stage of the Europa League.",
+  "says": "First Luxembourg club to reach the group stage of a European competition, the 2018–19 Europa League",
+  "sources": [
+   "https://en.wikipedia.org/wiki/F91_Dudelange"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "largestCities.2.name",
+   "largestCities.2.native.text",
+   "largestCities.2.location"
+  ],
+  "says": "Differdange, Luxembourgish Déifferdeng, in the south-west near the borders with Belgium and France",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Differdange"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "largestCities.2.native.simpleEn",
+   "largestCities.2.native.simpleRu"
+  ],
+  "says": "ˈdɜɪfɐdeŋ",
+  "sources": [
+   "https://lod.lu/api/lb/entry/DEIFFERDENG1"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "largestCities.2.lat",
+   "largestCities.2.lon"
+  ],
+  "says": "49.5222, 5.8917",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Differdange"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "largestCities.2.about"
+  ],
+  "covers": "A steel town in the south-west corner of the country.",
+  "says": "An industrial town in the south-west, a centre of the country's steel production",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Differdange"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "largestCities.2.about"
+  ],
+  "covers": "Its mill began rolling wide-flange steel beams in 1901",
+  "says": "The first wide-flange beam was rolled on 1 July 1901; Differdange was the first works in the world to do so",
+  "sources": [
+   "https://orbi.uliege.be/bitstream/2268/223567/1/"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "largestCities.2.about"
+  ],
+  "covers": "and a steelworks still stands here.",
+  "says": "ArcelorMittal keeps a steel plant in the town",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Differdange"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "largestCities.2.about"
+  ],
+  "covers": "The population figure is for the town itself; the wider commune also includes Niederkorn, Oberkorn and Lasauvage.",
+  "says": "Differdange 17,929, listed apart from Niederkorn 8,232, Oberkorn 4,802 and Lasauvage 457 in the same commune",
+  "sources": [
+   "https://data.public.lu/fr/datasets/registre-national-des-personnes-physiques-rnpp-population-par-localite-population-per-locality/",
+   "https://download.data.public.lu/resources/registre-national-des-personnes-physiques-rnpp-population-par-localite-population-per-locality/20260104-105558/rnrpp-population-commune-localite.csv"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "largestCities.2.about"
+  ],
+  "covers": "A 16th-century castle stands in the town centre.",
+  "says": "The castle, built in 1577, stands on a hill in the town centre",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Differdange"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "population.value",
+   "population.year"
+  ],
+  "says": "690,959 people on 1 January 2026",
+  "sources": [
+   "https://statistiques.public.lu/en/actualites/2026/demographie-lux-en-chiffres-2026.html"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "areaKm2"
+  ],
+  "says": "Area 2,586 km2",
+  "sources": [
+   "https://luxembourg.public.lu/en/society-and-culture/territoire-et-climat/territoire.html"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "borders.0",
+   "borders.1",
+   "borders.2"
+  ],
+  "says": "Borders with Belgium 148 km, Germany 135 km and France 73 km",
+  "sources": [
+   "https://luxembourg.public.lu/en/society-and-culture/territoire-et-climat/territoire.html"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "timeline.0.event"
+  ],
+  "covers": "Count Siegfried acquires the rock of Lucilinburhuc, the origin of the city and the country",
+  "says": "In 963 Siegfried acquired the small castle Lucilinburhuc from the abbey of St Maximin; the city and the country grew from it",
+  "sources": [
+   "https://luxembourg.public.lu/en/society-and-culture/history/fondation-du-luxembourg.html"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "timeline.0.date"
+  ],
+  "says": "In 963 Siegfried acquired the small castle Lucilinburhuc from the abbey of St Maximin; the city and the country grew from it",
+  "sources": [
+   "https://luxembourg.public.lu/en/society-and-culture/history/fondation-du-luxembourg.html"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "timeline.1.event"
+  ],
+  "covers": "The Congress of Vienna makes Luxembourg a grand duchy, ruled by the Dutch king",
+  "says": "The Congress of Vienna of 1815 made Luxembourg a grand duchy under King William I of the Netherlands",
+  "sources": [
+   "https://luxembourg.public.lu/en/society-and-culture/history/renaissance-dun-pays.html"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "timeline.1.date"
+  ],
+  "says": "The Congress of Vienna of 1815 made Luxembourg a grand duchy under King William I of the Netherlands",
+  "sources": [
+   "https://luxembourg.public.lu/en/society-and-culture/history/renaissance-dun-pays.html"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "timeline.2.event"
+  ],
+  "covers": "The larger western part of the country becomes a province of Belgium",
+  "says": "The Treaty of London of 1839 divided the country; the western part became a province of Belgium, and the grand duchy lost more than half its territory",
+  "sources": [
+   "https://luxembourg.public.lu/en/society-and-culture/history/renaissance-dun-pays.html",
+   "https://en.wikipedia.org/wiki/Luxembourg"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "timeline.2.date"
+  ],
+  "says": "The Treaty of London of 1839 divided the country; the western part became a province of Belgium, and the grand duchy lost more than half its territory",
+  "sources": [
+   "https://luxembourg.public.lu/en/society-and-culture/history/renaissance-dun-pays.html",
+   "https://en.wikipedia.org/wiki/Luxembourg"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "timeline.3.event"
+  ],
+  "covers": "The Treaty of London declares Luxembourg independent and neutral; the fortress is dismantled",
+  "says": "The Treaty of London of 11 May 1867 granted full independence and neutrality; the fortifications were to be demolished",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Treaty_of_London_(1867)"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "timeline.3.date"
+  ],
+  "says": "The Treaty of London of 11 May 1867 granted full independence and neutrality; the fortifications were to be demolished",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Treaty_of_London_(1867)"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "timeline.4.event"
+  ],
+  "covers": "Occupied by Germany; US troops free most of the country in September 1944, and the last town, Vianden, in February 1945",
+  "says": "Occupied from 10 May 1940; freed by American troops in September 1944; after the Battle of the Bulge Vianden was freed in February 1945",
+  "sources": [
+   "https://luxembourg.public.lu/en/society-and-culture/history/second-world-war.html",
+   "https://luxembourg.public.lu/en/society-and-culture/history/battle-bulge.html"
+  ],
+  "opened": "2026-12-23",
+  "doubtful": "The day Vianden was freed: one government page has 12 February 1945, the other 22 February."
+ },
+ {
+  "paths": [
+   "timeline.4.date"
+  ],
+  "says": "Occupied from 10 May 1940; freed by American troops in September 1944; after the Battle of the Bulge Vianden was freed in February 1945",
+  "sources": [
+   "https://luxembourg.public.lu/en/society-and-culture/history/second-world-war.html",
+   "https://luxembourg.public.lu/en/society-and-culture/history/battle-bulge.html"
+  ],
+  "opened": "2026-12-23",
+  "doubtful": "The day Vianden was freed: one government page has 12 February 1945, the other 22 February."
+ },
+ {
+  "paths": [
+   "nationalDay"
+  ],
+  "says": "The Grand Duke's official birthday, the national day, is 23 June, fixed in 1961",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Grand_Duke's_Official_Birthday"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "flag.meaning"
+  ],
+  "covers": "Red, white and light blue stripes, taken from the colours of the old arms of the counts of Luxembourg.",
+  "says": "Red, white and light blue stripes; the colours come from the lion of Limburg and the striped banner of the early counts",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Flag_of_Luxembourg"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "flag.meaning"
+  ],
+  "covers": "The blue is lighter than the Netherlands' blue, which is the easiest way to tell the two flags apart.",
+  "says": "To tell the flags apart: the Dutch blue is ultramarine, Luxembourg's is sky blue",
+  "sources": [
+   "https://luxembourg.public.lu/en/society-and-culture/political-system/national-symbols.html"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "flag.adopted"
+  ],
+  "covers": "1848 (set in law in 1972; exact shades fixed in 1993)",
+  "says": "Tricolour defined in 1848; the law of 23 June 1972 on the national emblems describes it, and the 1993 regulation fixes the shades",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Flag_of_Luxembourg",
+   "https://data.legilux.public.lu/file/eli-etat-leg-memorial-1993-73-fr-pdf.pdf"
+  ],
+  "opened": "2026-12-23",
+  "doubtful": "English Wikipedia says there was no law on the flag before 1993; the official gazette of 1993 amends a law of 1972 that already defines it."
+ },
+ {
+  "paths": [
+   "coatOfArms.meaning"
+  ],
+  "covers": "A red crowned lion with a double tail on ten blue and silver stripes: the arms of the medieval counts of Luxembourg, whose lion came from the Dukes of Limburg in the 13th century.",
+  "says": "Ten silver and blue bars with a red lion, crowned gold, with a forked tail; first borne by Count Henry V (1216–1281), taken from the lion of Limburg",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Coat_of_arms_of_Luxembourg"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "coatOfArms.meaning"
+  ],
+  "covers": "The picture shows the large arms, with the Grand Duchy's crown and mantle.",
+  "says": "The large arms have two lions as supporters, a red mantle lined with ermine and the grand-ducal crown",
+  "sources": [
+   "https://data.legilux.public.lu/file/eli-etat-leg-memorial-1993-73-fr-pdf.pdf",
+   "https://commons.wikimedia.org/wiki/File:Grandes_armoiries_du_Grand-Duché_de_Luxembourg.svg"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "anthem.native.text",
+   "anthem.en"
+  ],
+  "says": "Ons Heemecht, 'Our Homeland'",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Ons_Heemecht"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "anthem.native.simpleEn",
+   "anthem.native.simpleRu"
+  ],
+  "says": "ons; ˈheːməɕt",
+  "sources": [
+   "https://lod.lu/api/lb/entry/ONS1",
+   "https://lod.lu/api/lb/entry/HEEMECHT1"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "anthem.note"
+  ],
+  "covers": "Words by Michel Lentz (1859), music by Jean-Antoine Zinnen (1864).",
+  "says": "Written by Michel Lentz in 1859, set to music by Jean Antoine Zinnen in 1864",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Ons_Heemecht"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "anthem.note"
+  ],
+  "covers": "Sung in Luxembourgish; since a law of 1993 only the first and last verses are official.",
+  "says": "Article added by the 1993 law: the anthem is the first and last verse of Ons Heemecht",
+  "sources": [
+   "https://data.legilux.public.lu/file/eli-etat-leg-memorial-1993-73-fr-pdf.pdf",
+   "https://en.wikipedia.org/wiki/Ons_Heemecht"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "currency.name",
+   "currency.code",
+   "currency.native.text"
+  ],
+  "says": "Currency: euro (€, EUR)",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Luxembourg"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "currency.native.simpleEn",
+   "currency.native.simpleRu"
+  ],
+  "says": "ˈɔɪʀoː",
+  "sources": [
+   "https://lod.lu/api/lb/entry/EURO1"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "currency.subunit"
+  ],
+  "says": "One euro is divided into 100 cents",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Euro"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "currency.notesFeature"
+  ],
+  "covers": "Luxembourg's own euro coins carry the Grand Duke's portrait; coins with Guillaume V began to replace those of Henri in 2026",
+  "says": "Coins of the Luxembourg State bear the effigy of the reigning sovereign; coins with Grand Duke Guillaume are issued in 2026",
+  "sources": [
+   "https://www.bcl.lu/en/Media-and-News/Press-releases/2025/09/nouvelles-faces/index.html"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "currency.notesFeature"
+  ],
+  "covers": "and the older ones stay valid.",
+  "says": "In circulation since 13 July 2026; the central bank says coins with Henri remain legal tender",
+  "sources": [
+   "https://en.paperjam.lu/article/a-successful-launch-for-grand-duke-guillaumes-new-coins"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "currency.notesFeature"
+  ],
+  "covers": "The euro replaced the Luxembourg franc in 2002.",
+  "says": "The franc stayed in circulation until 2002, when the euro replaced it",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Luxembourg_franc"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "languages.0",
+   "languages.1",
+   "languages.2"
+  ],
+  "says": "Luxembourgish is the national language; French, German and Luxembourgish are used in administration",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Luxembourg"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "timeZones.0",
+   "callingCode",
+   "tld"
+  ],
+  "says": "UTC+1, summer UTC+2; +352; .lu",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Luxembourg"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "drivingSide"
+  ],
+  "says": "Luxembourg: right-hand traffic",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Left-_and_right-hand_traffic"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "exports.0.item",
+   "exports.1.item",
+   "exports.2.item",
+   "exports.3.item",
+   "exports.4.item"
+  ],
+  "says": "Goods exports 2025: STATEC has metals 2,667 million euros, machinery 2,581, chemicals with plastics 1,915, transport equipment 1,741; Eurostat has plastics and rubber 2,427, vehicles 1,705, chemicals 1,088",
+  "sources": [
+   "https://lustat.statec.lu/rest/data/LU1,DSD_INT_TRAD@DF_E4102/all",
+   "https://ec.europa.eu/eurostat/api/comext/dissemination/statistics/1.0/data/DS-045409?format=JSON&freq=A&reporter=LU&flow=2&indicators=VALUE_IN_EUROS&time=2025&partner=EXT_EU27_2020&partner=INT_EU27_2020&product=39&product=40&product=72&product=73&product=76&product=84&product=85&product=87&product=88&product=TOTAL&product=30&product=70"
+  ],
+  "opened": "2026-12-23",
+  "doubtful": "Eurostat puts machinery (3,557) before metals (2,711); STATEC puts metals first."
+ },
+ {
+  "paths": [
+   "economySummary"
+  ],
+  "covers": "A very rich, services-led economy: banking, investment funds",
+  "says": "Services make 88% of the wealth, almost a third of it from finance; steel shaped the country",
+  "sources": [
+   "https://luxembourg.public.lu/en/society-and-culture/history/steel-industry-luxembourg.html"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "economySummary"
+  ],
+  "covers": "banking, investment funds and insurance, plus steel, satellites and the European institutions.",
+  "says": "Second-largest investment fund centre in the world and Europe's leading centre for reinsurance; seat of EU institutions",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Luxembourg"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "economySummary"
+  ],
+  "covers": "satellites",
+  "says": "SES, a satellite operator, is Luxembourgish",
+  "sources": [
+   "https://en.wikipedia.org/wiki/SES_(company)"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "economySummary"
+  ],
+  "covers": "GDP per person is among the highest in the world",
+  "says": "GDP per person ranked first by the IMF",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Luxembourg"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "economySummary"
+  ],
+  "covers": "more than 200,000 people cross the border to work here every day.",
+  "says": "237,200 cross-border commuters work in the country",
+  "sources": [
+   "https://luxembourg.public.lu/en/society-and-culture/population/demographics.html"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "religion.0.name",
+   "religion.0.percent",
+   "religion.1.name",
+   "religion.1.percent",
+   "religion.2.name",
+   "religion.2.percent",
+   "religion.3.name",
+   "religion.3.percent",
+   "religionYear"
+  ],
+  "says": "2021 (Eurobarometer 516): Catholic 46%, other Christian 7%, no religion 38%, other 9%",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Luxembourg",
+   "https://en.wikipedia.org/wiki/Religion_in_Luxembourg"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "ethnicGroups.0",
+   "ethnicGroups.1",
+   "ethnicGroups.2"
+  ],
+  "says": "Residents by nationality, 1 January 2026: Luxembourgers 368,909, Portuguese 88,260, French 49,255",
+  "sources": [
+   "https://lustat.statec.lu/rest/data/LU1,DF_B1101/all"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "nature.highestPeak.name",
+   "nature.highestPeak.native.text",
+   "nature.highestPeak.fact"
+  ],
+  "says": "Kneiff, 560 m, the highest point in the country",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Kneiff"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "nature.highestPeak.native.simpleEn",
+   "nature.highestPeak.native.simpleRu"
+  ],
+  "says": "\"Op Kneiff\" opˈknɑɪf",
+  "sources": [
+   "https://lod.lu/api/lb/entry/OPKNEIFF1"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "nature.highestPeak.note"
+  ],
+  "covers": "A gentle hill in the Ardennes of the far north, near Wilwerdange.",
+  "says": "A hill in the Ardennes in the far north, close to Wilwerdange",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Kneiff"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "nature.highestPeak.note"
+  ],
+  "covers": "Nearby Buurgplaatz (559 m) was counted as the highest point until a GPS survey in 1997.",
+  "says": "Buurgplaatz, 559 m, was held to be the highest point until 1997",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Kneiff",
+   "https://en.wikipedia.org/wiki/Buurgplaatz"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "nature.longestRiver.name",
+   "nature.longestRiver.native.text"
+  ],
+  "says": "The country's longest river is the Sauer (Sûre)",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Geography_of_Luxembourg",
+   "https://en.wikipedia.org/wiki/Sauer_(river)"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "nature.longestRiver.native.simpleEn",
+   "nature.longestRiver.native.simpleRu"
+  ],
+  "says": "ˈzɑʊɐ",
+  "sources": [
+   "https://lod.lu/api/lb/entry/SAUER2"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "nature.longestRiver.fact"
+  ],
+  "says": "The Sûre runs for 135 km in Luxembourg",
+  "sources": [
+   "https://luxembourg.public.lu/en/society-and-culture/territoire-et-climat/rivages-rivieres-pittoresques-romantiques.html"
+  ],
+  "opened": "2026-12-23",
+  "doubtful": "Other government pages say 136 km."
+ },
+ {
+  "paths": [
+   "nature.longestRiver.note"
+  ],
+  "covers": "Rises in Belgium (173 km in all), crosses northern Luxembourg and then forms the border with Germany before joining the Moselle.",
+  "says": "173 km long; rises in Belgium, crosses northern Luxembourg, forms the border with Germany and joins the Moselle",
+  "sources": [
+   "https://de.wikipedia.org/wiki/Sauer_(Mosel)"
+  ],
+  "opened": "2026-12-23",
+  "doubtful": "A government page gives 206 km for the whole river."
+ },
+ {
+  "paths": [
+   "nature.longestRiver.note"
+  ],
+  "covers": "The Moselle forms only a short stretch of the south-east border.",
+  "says": "The Moselle runs along the country for 39 km from Schengen to Wasserbillig, on the German side",
+  "sources": [
+   "https://luxembourg.public.lu/en/society-and-culture/territoire-et-climat/rivages-rivieres-pittoresques-romantiques.html"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "nature.largestLake.name",
+   "nature.largestLake.native.text"
+  ],
+  "says": "Upper Sûre Lake, Luxembourgish Stauséi Uewersauer",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Upper_Sûre_Lake"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "nature.largestLake.native.simpleEn",
+   "nature.largestLake.native.simpleRu"
+  ],
+  "says": "ˈʃtɑʊzɜɪ",
+  "sources": [
+   "https://lod.lu/api/lb/entry/STAUSEI1"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "nature.largestLake.fact"
+  ],
+  "says": "Average surface 3.8 km2",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Upper_Sûre_Lake"
+  ],
+  "opened": "2026-12-23",
+  "doubtful": "A government page gives 308 hectares (3.08 km2)."
+ },
+ {
+  "paths": [
+   "nature.largestLake.note"
+  ],
+  "covers": "A reservoir made by a dam on the Sûre built in the late 1950s.",
+  "says": "The dam was built between 1955 and 1957 and the lake first filled in 1959",
+  "sources": [
+   "https://lb.wikipedia.org/wiki/Uewersauer-Stauséi"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "nature.largestLake.note"
+  ],
+  "covers": "It is the country’s biggest body of water and an important source of drinking water.",
+  "says": "The largest body of water in the country, giving drinking water to about 70% of the people",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Upper_Sûre_Lake",
+   "https://luxembourg.public.lu/en/visit/nature-and-discovery/nature-reserve-upper-sure.html"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "nature.largestLake.note"
+  ],
+  "covers": "Luxembourg has no natural lakes of any size.",
+  "says": "There are no large natural lakes in Luxembourg",
+  "sources": [
+   "https://lb.wikipedia.org/wiki/Uewersauer-Stauséi"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "nature.climate"
+  ],
+  "covers": "Mild and damp, with cool summers and winters that are rarely harsh.",
+  "says": "Winters are mild, summers fairly cool and rainfall high",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Geography_of_Luxembourg"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "nature.climate"
+  ],
+  "covers": "Rain falls all year round, and the northern Ardennes are cooler and wetter than the south.",
+  "says": "Rain is plentiful; the north gets about 1,200 mm a year and the south about 800 mm, with warmer summers in the south",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Geography_of_Luxembourg"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.artists.0.name",
+   "people.artists.0.native.text",
+   "people.artists.0.years"
+  ],
+  "says": "Joseph Kutter (12 December 1894 – 2 January 1941)",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Joseph_Kutter"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.artists.0.native.simpleEn",
+   "people.artists.0.native.simpleRu"
+  ],
+  "says": "Joseph ˈjoːzɛf; Kutter ˈkʊtɐ (German)",
+  "sources": [
+   "https://de.wiktionary.org/wiki/Joseph",
+   "https://de.wiktionary.org/wiki/Kutter"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.artists.0.knownFor"
+  ],
+  "covers": "Luxembourg's leading expressionist painter, famous for his sad clowns",
+  "says": "One of Luxembourg's most important painters, with his own Expressionist style; his clowns of 1936–37 show dejection and despair",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Joseph_Kutter",
+   "https://lb.wikipedia.org/wiki/Joseph_Kutter"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.artists.0.about"
+  ],
+  "covers": "Born in Luxembourg City, Kutter studied in Strasbourg and Munich.",
+  "says": "Born in Luxembourg City; studied in Strasbourg and Munich",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Joseph_Kutter",
+   "https://lb.wikipedia.org/wiki/Joseph_Kutter"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.artists.0.about"
+  ],
+  "covers": "After returning home he turned to a bold, colourful expressionism and helped found the Luxembourg Secession.",
+  "says": "Back in Luxembourg in 1924 he turned to Expressionism with strong lines and colours, and in 1926 was a founding member of the Luxembourg Secession",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Joseph_Kutter"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.artists.0.about"
+  ],
+  "covers": "He painted portraits, villages and many melancholy clowns, and was labelled 'degenerate' in Germany in 1933.",
+  "says": "Portraits, landscapes and clowns; in 1933 he stopped exhibiting in Germany after being called degenerate",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Joseph_Kutter",
+   "https://lb.wikipedia.org/wiki/Joseph_Kutter"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.artists.0.about"
+  ],
+  "covers": "He died in Luxembourg in 1941, and the National Museum of Archaeology, History and Art holds several of his paintings.",
+  "says": "Died on 2 January 1941 in Luxembourg City; the national museum holds several of his paintings, listed by name",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Joseph_Kutter",
+   "https://lb.wikipedia.org/wiki/Joseph_Kutter",
+   "https://en.wikipedia.org/wiki/National_Museum_of_Archaeology,_History_and_Art"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.artists.0.works.0.title",
+   "people.artists.0.works.0.year",
+   "people.artists.0.media.2.title",
+   "people.artists.0.media.2.year"
+  ],
+  "says": "Femme accoudée (woman leaning on her elbow), about 1929",
+  "sources": [
+   "https://commons.wikimedia.org/wiki/File:Joseph_Kutter_Femme_Accoudée_c._1929.jpg"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.artists.0.works.1.title",
+   "people.artists.0.works.1.year",
+   "people.artists.0.media.3.title",
+   "people.artists.0.media.3.year"
+  ],
+  "says": "L'homme au doigt coupé (man with the cut finger), 1930",
+  "sources": [
+   "https://commons.wikimedia.org/wiki/File:Joseph_Kutter_L'homme_au_doigt_coupé.jpg"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.artists.0.works.2.title",
+   "people.artists.0.works.2.year",
+   "people.artists.0.media.0.title",
+   "people.artists.0.media.0.year"
+  ],
+  "says": "Clown à l'accordéon, 1936",
+  "sources": [
+   "https://commons.wikimedia.org/wiki/File:Joseph_Kutter_Clown_à_l'accordéon_1936.jpg"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.artists.0.works.3.title",
+   "people.artists.0.works.3.year",
+   "people.artists.0.media.1.title",
+   "people.artists.0.media.1.year"
+  ],
+  "says": "Château de Clervaux, about 1936",
+  "sources": [
+   "https://commons.wikimedia.org/wiki/File:Joseph_Kutter_-_Château_de_Clervaux.jpg"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.artists.0.media.4.title",
+   "people.artists.0.media.4.year"
+  ],
+  "says": "Fleurs, about 1935–39",
+  "sources": [
+   "https://commons.wikimedia.org/wiki/File:Joseph_Kutter_Fleurs_ca._1935-39.jpg"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.artists.1.name",
+   "people.artists.1.native.text",
+   "people.artists.1.years"
+  ],
+  "says": "Dominique Lang (1874–1919)",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Dominique_Lang"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.artists.1.native.simpleEn",
+   "people.artists.1.native.simpleRu"
+  ],
+  "says": "Dominique is a French name, Lang is said laŋ; French stress falls on the final full syllable",
+  "sources": [
+   "https://en.wiktionary.org/wiki/Dominique",
+   "https://de.wiktionary.org/wiki/Lang",
+   "https://en.wikipedia.org/wiki/French_phonology"
+  ],
+  "opened": "2026-12-23",
+  "rule": "French: stress on the final full syllable"
+ },
+ {
+  "paths": [
+   "people.artists.1.knownFor"
+  ],
+  "covers": "Painter of Luxembourg's countryside and its leading Impressionist",
+  "says": "Considered Luxembourg's most important Impressionist painter; portraits and landscapes",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Dominique_Lang"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.artists.1.about"
+  ],
+  "covers": "Born in Dudelange, Lang worked as an art teacher and ran a photographic studio to earn a living, because painting alone did not pay.",
+  "says": "Born in Dudelange; worked as an art teacher and opened a photographic studio for income because he could not live from painting",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Dominique_Lang",
+   "https://lb.wikipedia.org/wiki/Dominique_Lang"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.artists.1.about"
+  ],
+  "covers": "He studied at the Munich Academy from 1906 and became Luxembourg's leading Impressionist, painting bright landscapes",
+  "says": "Admitted to the Munich Academy in March 1906; the country's most important Impressionist, with bright light in his pictures",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Dominique_Lang"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.artists.1.about"
+  ],
+  "covers": "the Alzette valley and the south.",
+  "says": "A painting of the banks of the Alzette, 1915",
+  "sources": [
+   "https://commons.wikimedia.org/wiki/File:Lang_Banks_of_the_Alzette_1915.jpg"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.artists.1.about"
+  ],
+  "covers": "He received little recognition in his lifetime and died in 1919.",
+  "says": "Little recognition during his lifetime; died in 1919",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Dominique_Lang"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.artists.1.about"
+  ],
+  "covers": "A gallery in Dudelange carries his name.",
+  "says": "Galerie Dominique Lang in Dudelange",
+  "sources": [
+   "https://lb.wikipedia.org/wiki/Dominique_Lang"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.artists.1.works.0.title",
+   "people.artists.1.works.0.year",
+   "people.artists.1.media.0.title",
+   "people.artists.1.media.0.year"
+  ],
+  "says": "Frühlingsboten (messengers of spring), 1904",
+  "sources": [
+   "https://commons.wikimedia.org/wiki/File:Dominique_Lang,_Frühlingsboten,_HT_(1904).jpg"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.artists.1.works.1.title",
+   "people.artists.1.works.1.year",
+   "people.artists.1.media.1.title",
+   "people.artists.1.media.1.year"
+  ],
+  "says": "Journée de l'aviation, Mondorf, 1911",
+  "sources": [
+   "https://commons.wikimedia.org/wiki/File:Dominique_Lang_-_Journée_de_l'aviation,_Mondorf,_1911.jpg"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.artists.1.works.2.title",
+   "people.artists.1.works.2.year",
+   "people.artists.1.media.2.title",
+   "people.artists.1.media.2.year"
+  ],
+  "says": "Banks of the Alzette, 1915",
+  "sources": [
+   "https://commons.wikimedia.org/wiki/File:Lang_Banks_of_the_Alzette_1915.jpg"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.artists.1.media.3.title",
+   "people.artists.1.media.3.year"
+  ],
+  "says": "Walnut Tree in Spring Sunshine, 1915",
+  "sources": [
+   "https://commons.wikimedia.org/wiki/File:Lang_Walnut_Tree_in_Spring_Sunshine_1915.jpg"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.artists.1.media.4.title",
+   "people.artists.1.media.4.year"
+  ],
+  "says": "Reconnaissance à la nature, 1918",
+  "sources": [
+   "https://commons.wikimedia.org/wiki/File:Dominique_Lang_-_Reconnaissance_à_la_nature_-_1918.jpg"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.artists.2.name",
+   "people.artists.2.native.text",
+   "people.artists.2.years"
+  ],
+  "says": "Jean Jacoby (26 March 1891 – 9 September 1936)",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Jean_Jacoby"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.artists.2.native.simpleEn",
+   "people.artists.2.native.simpleRu"
+  ],
+  "says": "Jean is the French name; the page for Jacoby has no pronunciation in German or Luxembourgish, so no stress is shown",
+  "sources": [
+   "https://en.wiktionary.org/wiki/Jean",
+   "https://en.wiktionary.org/wiki/Jacoby"
+  ],
+  "opened": "2026-12-23",
+  "rule": "No stress shown: no source gives it"
+ },
+ {
+  "paths": [
+   "people.artists.2.knownFor"
+  ],
+  "covers": "Won two Olympic gold medals in the art competitions",
+  "says": "Olympic gold medals in the art competitions of 1924 and 1928",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Jean_Jacoby"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.artists.2.about"
+  ],
+  "covers": "A Luxembourg painter and illustrator who worked mostly in Alsace and Germany.",
+  "says": "A Luxembourg artist who grew up in Alsace, studied and worked in Strasbourg, then in Berlin and Wiesbaden, and died in Mulhouse; illustrator for Berlin newspapers",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Jean_Jacoby"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.artists.2.about"
+  ],
+  "covers": "He loved to draw sport, and at the Olympic Games, which then held art competitions, he won gold for painting in Paris in 1924 and for drawing in Amsterdam in 1928.",
+  "says": "Often drew sport; gold in painting at Paris 1924 and gold for the drawing Rugby at Amsterdam 1928",
+  "sources": [
+   "https://www.olympedia.org/athletes/921031",
+   "https://en.wikipedia.org/wiki/Art_competitions_at_the_Summer_Olympics"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.artists.2.about"
+  ],
+  "covers": "He is the only artist to have won two golds.",
+  "says": "Won gold twice, which no other Olympic artist did",
+  "sources": [
+   "https://lb.wikipedia.org/wiki/Jean_Jacoby"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.artists.2.about"
+  ],
+  "covers": "He died in 1936.",
+  "says": "Died on 9 September 1936",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Jean_Jacoby"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.artists.2.about"
+  ],
+  "covers": "Art medals were dropped from the countries' medal counts in 1952, but the IOC includes them again today.",
+  "says": "Art medals were removed from the national medal counts in 1952; since at least June 2021 the IOC takes them into account again",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Art_competitions_at_the_Summer_Olympics"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.artists.2.works.0.title",
+   "people.artists.2.works.0.year"
+  ],
+  "says": "Gold in 1924 for Étude de Sport, a set of three studies: Corner, Start and Rugby",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Art_competitions_at_the_Summer_Olympics",
+   "https://www.olympedia.org/athletes/921031"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.artists.2.works.1.title",
+   "people.artists.2.works.1.year",
+   "people.artists.2.media.0.title",
+   "people.artists.2.media.0.year"
+  ],
+  "says": "Rugby, gold medal drawing of 1928",
+  "sources": [
+   "https://commons.wikimedia.org/wiki/File:Rugby_by_Jean_Jacoby.png",
+   "https://www.olympedia.org/athletes/921031"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.artists.2.media.1.title",
+   "people.artists.2.media.1.year"
+  ],
+  "says": "Hurdling, between 1920 and 1935",
+  "sources": [
+   "https://commons.wikimedia.org/wiki/File:Jean_Jacoby_-_Hurdling.jpg"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.artists.2.media.2.title",
+   "people.artists.2.media.2.year"
+  ],
+  "says": "Football, 1935",
+  "sources": [
+   "https://commons.wikimedia.org/wiki/File:Jean_Jacoby_-_Football_-_1935.jpg"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.writers.0.name",
+   "people.writers.0.native.text",
+   "people.writers.0.years"
+  ],
+  "says": "Michel Rodange (3 January 1827 – 27 August 1876)",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Michel_Rodange"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.writers.0.native.simpleEn",
+   "people.writers.0.native.simpleRu"
+  ],
+  "says": "Michel is ˈmɪçl̩ as a German name and miˈʃɛl as a French one; the place Rodange is ˈʀodɑ̃ːʃ. No page gives the writer's name, so no stress is shown",
+  "sources": [
+   "https://de.wiktionary.org/wiki/Michel",
+   "https://lod.lu/api/lb/entry/RODANGE1"
+  ],
+  "opened": "2026-12-23",
+  "rule": "No stress shown: the sources point different ways"
+ },
+ {
+  "paths": [
+   "people.writers.0.knownFor",
+   "people.writers.0.works.0.title",
+   "people.writers.0.works.0.year"
+  ],
+  "says": "Best known for Luxembourg's national epic, Renert (1872), an adaptation in Luxembourgish",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Michel_Rodange",
+   "https://lb.wikipedia.org/wiki/Michel_Rodange"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.writers.0.about"
+  ],
+  "covers": "Born in Waldbillig, Rodange worked as a village schoolteacher.",
+  "says": "Born in Waldbillig; schoolteacher in Steinsel and Larochette",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Michel_Rodange"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.writers.0.about"
+  ],
+  "covers": "In 1872 he published Renert, a long comic poem adapted from Goethe's version of the old tale of Reynard the Fox, but set in Luxembourg and written in Luxembourgish.",
+  "says": "Renert, published in 1872, adapts Goethe's fox epic Reineke Fuchs to Luxembourg, in Luxembourgish",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Michel_Rodange",
+   "https://lb.wikipedia.org/wiki/Michel_Rodange"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.writers.0.about"
+  ],
+  "covers": "It is a satire of Luxembourg society and is regarded as the national epic.",
+  "says": "A satirical work about the people of Luxembourg, the country's national epic; a fable on Luxembourg society",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Michel_Rodange",
+   "https://luxembourg.public.lu/en/society-and-culture/artistic-creation/luxembourgish-writers.html"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.writers.0.about"
+  ],
+  "covers": "He died in 1876, aged 49.",
+  "says": "Died on 27 August 1876, only 49 years old",
+  "sources": [
+   "https://lb.wikipedia.org/wiki/Michel_Rodange"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.writers.1.name",
+   "people.writers.1.native.text",
+   "people.writers.1.years"
+  ],
+  "says": "Batty Weber (25 November 1860 – December 1940)",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Batty_Weber"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.writers.1.native.simpleEn",
+   "people.writers.1.native.simpleRu"
+  ],
+  "says": "Weber ˈveːbɐ; no page gives the stress of Batty, so no stress is shown",
+  "sources": [
+   "https://de.wiktionary.org/wiki/Weber"
+  ],
+  "opened": "2026-12-23",
+  "rule": "No stress shown: no source gives it for Batty"
+ },
+ {
+  "paths": [
+   "people.writers.1.knownFor"
+  ],
+  "says": "One of Luxembourg's most influential journalists and authors",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Batty_Weber"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.writers.1.about"
+  ],
+  "covers": "Born in Rumelange, Weber edited the Luxemburger Zeitung and wrote its daily column Abreisskalender from 1913 until his death.",
+  "says": "Born in Rumelange; editor in chief of the Luxemburger Zeitung from 1893; daily column Abreisskalender from 1913 to 1940",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Batty_Weber"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.writers.1.about"
+  ],
+  "covers": "He wrote novels and stories mostly in German, and plays and poems mostly in Luxembourgish.",
+  "says": "His novels were in German, most of his many plays in Luxembourgish; also poems in Luxembourgish",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Batty_Weber"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.writers.1.about"
+  ],
+  "covers": "He encouraged younger writers and painters, and the country's main literary prize, the Batty Weber Prize, is named after him.",
+  "says": "Supported younger writers and painters such as Joseph Kutter; the Batty Weber Prize is the national literary prize",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Batty_Weber"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.writers.1.works.0.title",
+   "people.writers.1.works.0.year",
+   "people.writers.1.works.1.title",
+   "people.writers.1.works.1.year",
+   "people.writers.1.works.2.title",
+   "people.writers.1.works.2.year"
+  ],
+  "says": "Selected works: Bella Ghita 1889, Fenn Kaß 1912; Abreisskalender 1913 to 1940",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Batty_Weber"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.writers.2.name",
+   "people.writers.2.native.text",
+   "people.writers.2.years"
+  ],
+  "says": "Anise Koltz (12 June 1928 – 1 March 2023)",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Anise_Koltz"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.writers.2.native.simpleEn",
+   "people.writers.2.native.simpleRu"
+  ],
+  "says": "French stress falls on the final full syllable",
+  "sources": [
+   "https://en.wikipedia.org/wiki/French_phonology"
+  ],
+  "opened": "2026-12-23",
+  "rule": "French: stress on the final full syllable; Koltz has one syllable"
+ },
+ {
+  "paths": [
+   "people.writers.2.knownFor"
+  ],
+  "says": "Considered Luxembourg's most important contemporary poet",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Anise_Koltz"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.writers.2.about"
+  ],
+  "covers": "Born in Eich, now part of Luxembourg City, Koltz began by writing in German and Luxembourgish, and later mostly in French.",
+  "says": "Born in Eich, Luxembourg City; wrote first in German and Luxembourgish; from the 1970s on her books are mostly in French",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Anise_Koltz",
+   "https://lb.wikipedia.org/wiki/Anise_Koltz"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.writers.2.about"
+  ],
+  "covers": "Many of her works have been translated into English, Spanish and Italian.",
+  "says": "Many of her works translated into English, Spanish and Italian",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Anise_Koltz"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.writers.2.about"
+  ],
+  "covers": "She won the Prix Guillaume Apollinaire in 1998 and the Servais Prize in 2008, and in 1962 she helped to found the Mondorf literary days, now the European Academy of Poetry.",
+  "says": "Prix Guillaume Apollinaire 1998, Servais Prize 2008; in 1962 co-founder of the Journées littéraires de Mondorf, now Académie Européenne de Poésie",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Anise_Koltz"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.writers.2.about"
+  ],
+  "covers": "She died in 2023, aged 94.",
+  "says": "Born 12 June 1928, died 1 March 2023",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Anise_Koltz"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.writers.2.works.0.title",
+   "people.writers.2.works.0.year",
+   "people.writers.2.works.1.title",
+   "people.writers.2.works.1.year",
+   "people.writers.2.works.2.title",
+   "people.writers.2.works.2.year"
+  ],
+  "says": "Le jour inventé 1975, Le mur du son 1997, L'ailleurs des mots 2007",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Anise_Koltz"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.composers.0.name",
+   "people.composers.0.native.text",
+   "people.composers.0.years",
+   "people.composers.0.knownFor"
+  ],
+  "says": "Jean-Antoine Zinnen (25 April 1827 – 16 May 1898), composer of the national anthem",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Jean_Antoine_Zinnen",
+   "https://lb.wikipedia.org/wiki/Jean-Antoine_Zinnen"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.composers.0.native.simpleEn",
+   "people.composers.0.native.simpleRu"
+  ],
+  "says": "French stress falls on the final full syllable; the weak e of German -en occurs only in unstressed syllables",
+  "sources": [
+   "https://en.wikipedia.org/wiki/French_phonology",
+   "https://en.wikipedia.org/wiki/German_phonology"
+  ],
+  "opened": "2026-12-23",
+  "rule": "French first name: stress on the last syllable; Zinnen: the ending -en is never stressed, so the stress is on the first syllable"
+ },
+ {
+  "paths": [
+   "people.composers.0.about"
+  ],
+  "covers": "Born in Neuerburg, just over the Prussian border, Zinnen moved to Luxembourg as a child and became a citizen in 1849.",
+  "says": "Born in Neuerburg in the Prussian Rhineland, close to the border; moved to Luxembourg at six; citizen in 1849",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Jean_Antoine_Zinnen"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.composers.0.about"
+  ],
+  "covers": "He was the first director of a choral society in Diekirch, then led Luxembourg City's music and its conservatoire, and from 1863 the national music society.",
+  "says": "1851 first director of the Diekirch choral society; 1852 director of music of Luxembourg City and soon of its conservatoire; 1863 director of the Allgemeiner Luxemburger Musikverein",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Jean_Antoine_Zinnen"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.composers.0.about"
+  ],
+  "covers": "His setting of Michel Lentz's poem Ons Heemecht, first sung by a choir and heard with instruments in Vianden in 1865, became the national anthem.",
+  "says": "Set Lentz's words to music; sung by a choir, then first performed with instruments at Vianden on 25 June 1865; later the national anthem",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Jean_Antoine_Zinnen"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.composers.0.about"
+  ],
+  "covers": "He died in France in 1898 and is buried in Luxembourg City.",
+  "says": "Died in Neuilly-sur-Seine, France; buried in Limpertsberg, Luxembourg City",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Jean_Antoine_Zinnen"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.composers.0.works.0.title",
+   "people.composers.0.works.0.year"
+  ],
+  "says": "Ons Heemecht, music 1864",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Ons_Heemecht"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.composers.1.name",
+   "people.composers.1.native.text",
+   "people.composers.1.years"
+  ],
+  "says": "Laurent Menager (1835–1902), composer and choirmaster, founded the choral association Sang a Klang",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Laurent_Menager"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.composers.1.knownFor"
+  ],
+  "covers": "Choirmaster who founded the Sang a Klang choral association",
+  "says": "Laurent Menager (1835–1902), composer and choirmaster, founded the choral association Sang a Klang",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Laurent_Menager"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.composers.1.native.simpleEn",
+   "people.composers.1.native.simpleRu"
+  ],
+  "says": "Laurent, or Lorenz, Menager; no pronunciation is given, so no stress is shown",
+  "sources": [
+   "https://lb.wikipedia.org/wiki/Laurent_Menager"
+  ],
+  "opened": "2026-12-23",
+  "rule": "No stress shown: no source gives it"
+ },
+ {
+  "paths": [
+   "people.composers.1.about"
+  ],
+  "covers": "Born in the Pfaffenthal district of Luxembourg City, Menager worked for the city for 46 years, taught music and singing at schools including the Athénée, and directed several choirs.",
+  "says": "Born in Pfaffenthal; employed by the city for 46 years; taught music and singing at the Athénée and the teachers' school; directed several choral societies",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Laurent_Menager"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.composers.1.about"
+  ],
+  "covers": "In 1857 he founded the choral association Sang a Klang.",
+  "says": "Founded Sang a Klang in 1857",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Laurent_Menager"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.composers.1.about"
+  ],
+  "covers": "He wrote songs, choral pieces and a Luxembourgish operetta, Den Här an d'Madame Tullepant (1893)",
+  "says": "Many songs and choral works; operetta Den Här an d'Madame Tullepant (1893)",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Laurent_Menager",
+   "https://lb.wikipedia.org/wiki/Laurent_Menager"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.composers.1.works.0.title",
+   "people.composers.1.works.0.year"
+  ],
+  "says": "Operetta Den Här an d'Madame Tullepant, 1893",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Laurent_Menager"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.composers.2.name",
+   "people.composers.2.native.text",
+   "people.composers.2.years"
+  ],
+  "says": "Helen Buchholtz (24 November 1877 – 22 October 1953), mainly self-taught; songs, piano pieces, choral works",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Helen_Buchholtz",
+   "https://lb.wikipedia.org/wiki/Helen_Buchholtz"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.composers.2.knownFor"
+  ],
+  "covers": "Self-taught composer of songs, piano music and choral works",
+  "says": "Helen Buchholtz (24 November 1877 – 22 October 1953), mainly self-taught; songs, piano pieces, choral works",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Helen_Buchholtz",
+   "https://lb.wikipedia.org/wiki/Helen_Buchholtz"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.composers.2.native.simpleEn",
+   "people.composers.2.native.simpleRu"
+  ],
+  "says": "Buchholz ˈbuːxˌhɔlts; no page gives the stress of Helen in Luxembourg, so no stress is shown",
+  "sources": [
+   "https://de.wiktionary.org/wiki/Buchholz"
+  ],
+  "opened": "2026-12-23",
+  "rule": "No stress shown: no source gives it for Helen"
+ },
+ {
+  "paths": [
+   "people.composers.2.about"
+  ],
+  "covers": "Born in Esch-sur-Alzette, Buchholtz taught herself most of her composing",
+  "says": "Born in Esch-sur-Alzette; her composing skills were mainly self-taught",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Helen_Buchholtz",
+   "https://lb.wikipedia.org/wiki/Helen_Buchholtz"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.composers.2.about"
+  ],
+  "covers": "She left about 136 works, among them songs, piano sonatas, choral pieces and works for orchestra.",
+  "says": "About 136 works: 53 songs, nineteen choral works, fourteen piano sonatas, eight works for symphony orchestra",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Helen_Buchholtz"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.composers.2.about"
+  ],
+  "covers": "She lived in Wiesbaden from her marriage in 1914 until her husband died in 1921, then returned to Luxembourg City, where she died in 1953.",
+  "says": "Married a German doctor in April 1914 and moved to Wiesbaden; returned to Luxembourg City after he died in 1921; died there in 1953",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Helen_Buchholtz",
+   "https://lb.wikipedia.org/wiki/Helen_Buchholtz"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.historical.0.name",
+   "people.historical.0.native.text",
+   "people.historical.0.years",
+   "people.historical.0.knownFor"
+  ],
+  "says": "Siegfried (c. 922 – 28 October 998), count in the Ardennes, known as founder and first ruler of Luxembourg",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Siegfried,_Count_of_the_Ardennes"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.historical.0.native.simpleEn",
+   "people.historical.0.native.simpleRu"
+  ],
+  "says": "ˈziːkˌfʁiːt",
+  "sources": [
+   "https://de.wiktionary.org/wiki/Siegfried"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.historical.0.about"
+  ],
+  "covers": "In 963 Siegfried, a count from the Ardennes region, exchanged land with the abbey of St Maximin in Trier for a small rock fortress called Lucilinburhuc, 'little castle'.",
+  "says": "Acquired Lucilinburhuc from the abbey of St Maximin in Trier in exchange for land near Feulen; the name means small castle",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Siegfried,_Count_of_the_Ardennes",
+   "https://luxembourg.public.lu/en/society-and-culture/history/fondation-du-luxembourg.html"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.historical.0.about"
+  ],
+  "covers": "Around it grew the town and, over the centuries, the country.",
+  "says": "A marketplace and a settlement grew around the castle, and the country from it",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Siegfried,_Count_of_the_Ardennes",
+   "https://luxembourg.public.lu/en/society-and-culture/history/fondation-du-luxembourg.html"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.historical.0.about"
+  ],
+  "covers": "Later counts, descended from him through the female line, became Holy Roman Emperors and kings of Bohemia.",
+  "says": "The later dynasty was not a male-line continuation of the first counts; the county passed in 1247 to Henry of Limburg through his mother. Its members were emperors and kings of Bohemia",
+  "sources": [
+   "https://en.wikipedia.org/wiki/House_of_Luxembourg",
+   "https://en.wikipedia.org/wiki/Siegfried,_Count_of_the_Ardennes"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.historical.0.about"
+  ],
+  "covers": "Dates and details of his life are uncertain.",
+  "says": "Birth only about 922; the deed of the exchange was drawn up only in 987; what he built may have been a repaired older structure",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Siegfried,_Count_of_the_Ardennes"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.historical.1.name",
+   "people.historical.1.native.text",
+   "people.historical.1.years"
+  ],
+  "says": "John the Blind, Luxembourgish Jang de Blannen (10 August 1296 – 26 August 1346), King of Bohemia and Count of Luxembourg, a national hero in Luxembourg",
+  "sources": [
+   "https://en.wikipedia.org/wiki/John_of_Bohemia"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.historical.1.knownFor"
+  ],
+  "covers": "Count of Luxembourg and King of Bohemia, a national hero",
+  "says": "John the Blind, Luxembourgish Jang de Blannen (10 August 1296 – 26 August 1346), King of Bohemia and Count of Luxembourg, a national hero in Luxembourg",
+  "sources": [
+   "https://en.wikipedia.org/wiki/John_of_Bohemia"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.historical.1.native.simpleEn",
+   "people.historical.1.native.simpleRu"
+  ],
+  "says": "Jang ʒɑŋ (in Baache Jang); blann blɑn; the weak -en is unstressed",
+  "sources": [
+   "https://lod.lu/api/lb/entry/BAACHEJANG1",
+   "https://lod.lu/api/lb/entry/BLANN1",
+   "https://en.wikipedia.org/wiki/Luxembourgish_phonology"
+  ],
+  "opened": "2026-12-23",
+  "rule": "Blannen: the weak ending is unstressed, so the stress is on the first syllable"
+ },
+ {
+  "paths": [
+   "people.historical.1.about"
+  ],
+  "covers": "John, son of Emperor Henry VII, became King of Bohemia by marriage in 1310 and Count of Luxembourg in 1313.",
+  "says": "Eldest son of Emperor Henry VII; married Elizabeth of Bohemia and became king in 1310; Count of Luxembourg from 1313",
+  "sources": [
+   "https://en.wikipedia.org/wiki/John_of_Bohemia"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.historical.1.about"
+  ],
+  "covers": "A restless knight, he travelled all over Europe",
+  "says": "A life of travel to Silesia, Poland, Lithuania, Tyrol, northern Italy and Avignon",
+  "sources": [
+   "https://en.wikipedia.org/wiki/John_of_Bohemia"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.historical.1.about"
+  ],
+  "covers": "and lost his sight around 1340.",
+  "says": "Lost the right eye in 1337 and the left three years later; a famous tournament fighter",
+  "sources": [
+   "https://de.wikipedia.org/wiki/Johann_von_Böhmen"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.historical.1.about"
+  ],
+  "covers": "He died at the Battle of Crécy in 1346, fighting for the French king and, tradition says, riding into battle with his horse tied to those of his knights.",
+  "says": "Killed at Crécy on 26 August 1346 on the French side; Froissart tells that his men tied their horses' reins together with his",
+  "sources": [
+   "https://en.wikipedia.org/wiki/John_of_Bohemia",
+   "https://de.wikipedia.org/wiki/Johann_von_Böhmen"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.historical.1.about"
+  ],
+  "covers": "His son was the Emperor Charles IV.",
+  "says": "Charles IV was his eldest son and heir",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Charles_IV,_Holy_Roman_Emperor"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.historical.1.about"
+  ],
+  "covers": "John's tomb is in Notre-Dame Cathedral in Luxembourg City.",
+  "says": "His remains are in the crypt of the cathedral",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Notre-Dame_Cathedral,_Luxembourg"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.historical.2.name",
+   "people.historical.2.native.text",
+   "people.historical.2.years"
+  ],
+  "says": "Charlotte, Grand Duchess of Luxembourg (23 January 1896 – 9 July 1985)",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Charlotte,_Grand_Duchess_of_Luxembourg"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.historical.2.native.simpleEn",
+   "people.historical.2.native.simpleRu"
+  ],
+  "says": "Charlotte is a French name, German ʃaʁˈlɔtə; French stress falls on the final full syllable",
+  "sources": [
+   "https://en.wiktionary.org/wiki/Charlotte",
+   "https://en.wikipedia.org/wiki/French_phonology"
+  ],
+  "opened": "2026-12-23",
+  "rule": "French: stress on the final full syllable (the last e is silent)",
+  "doubtful": "The Luxembourgish dictionary has only the common noun charlotte, stressed on the first syllable."
+ },
+ {
+  "paths": [
+   "people.historical.2.knownFor"
+  ],
+  "covers": "Grand Duchess from 1919 to 1964, in exile during the German occupation",
+  "says": "Grand Duchess from January 1919 to her abdication in 1964; in exile during the occupation",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Charlotte,_Grand_Duchess_of_Luxembourg"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.historical.2.about"
+  ],
+  "covers": "Charlotte became Grand Duchess in 1919, aged 22.",
+  "says": "Accession on 14 January 1919; born 23 January 1896",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Charlotte,_Grand_Duchess_of_Luxembourg"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.historical.2.about"
+  ],
+  "covers": "When Germany invaded in 1940, she fled into exile in London and Canada, and spoke to her people on BBC radio.",
+  "says": "Left on the night of the invasion for Portugal, then Canada, and finally London; broadcast to her country on the BBC",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Charlotte,_Grand_Duchess_of_Luxembourg",
+   "https://luxembourg.public.lu/en/society-and-culture/history/second-world-war.html"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.historical.2.about"
+  ],
+  "covers": "She returned in April 1945.",
+  "says": "Returned on 14 April 1945",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Charlotte,_Grand_Duchess_of_Luxembourg",
+   "https://luxembourg.public.lu/en/society-and-culture/history/second-world-war.html"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.historical.2.about"
+  ],
+  "covers": "She handed the throne to her son Jean in 1964 and died in 1985.",
+  "says": "Abdicated in 1964, succeeded by her son Jean; died 9 July 1985",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Charlotte,_Grand_Duchess_of_Luxembourg"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.directors.0.name",
+   "people.directors.0.native.text",
+   "people.directors.0.years"
+  ],
+  "says": "Andy Bausch, born 12 April 1959 in Dudelange",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Andy_Bausch"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.directors.0.native.simpleEn",
+   "people.directors.0.native.simpleRu"
+  ],
+  "says": "Bausch baʊ̯ʃ; Andy as in English, stressed on the first syllable",
+  "sources": [
+   "https://de.wiktionary.org/wiki/Bausch",
+   "https://en.wiktionary.org/wiki/Andy"
+  ],
+  "opened": "2026-12-23",
+  "rule": "Andy is an English short name with first-syllable stress"
+ },
+ {
+  "paths": [
+   "people.directors.0.knownFor"
+  ],
+  "says": "Seen as a pioneer of the Luxembourg film industry; Troublemaker is often called cult",
+  "sources": [
+   "https://lb.wikipedia.org/wiki/Andy_Bausch"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.directors.0.about"
+  ],
+  "covers": "Born in Dudelange, Bausch studied painting and photography before turning to film.",
+  "says": "Born in Dudelange; studied painting and photography",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Andy_Bausch"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.directors.0.about"
+  ],
+  "covers": "In the 1980s he brought films made in Luxembourg to a large audience, and he is seen as a pioneer of the country's film industry.",
+  "says": "In the 1980s he brought films made in Luxembourg to a large audience; seen as a pioneer of the film industry",
+  "sources": [
+   "https://luxembourg.public.lu/en/society-and-culture/artistic-creation/luxembourg-must-see-films.html",
+   "https://lb.wikipedia.org/wiki/Andy_Bausch"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.directors.0.about"
+  ],
+  "covers": "His films include the cult hit Troublemaker and A Wopbopaloobop A Lopbamboom, set in Dudelange in the 1960s.",
+  "says": "Troublemaker often called cult; A Wopbopaloobop A Lopbamboom is set in Dudelange in the 1960s",
+  "sources": [
+   "https://lb.wikipedia.org/wiki/Andy_Bausch"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.directors.0.works.0.title",
+   "people.directors.0.works.0.year",
+   "people.directors.0.works.1.title",
+   "people.directors.0.works.1.year",
+   "people.directors.0.works.2.title",
+   "people.directors.0.works.2.year",
+   "people.directors.0.works.3.title",
+   "people.directors.0.works.3.year"
+  ],
+  "says": "Troublemaker 1988, A Wopbopaloobop A Lopbamboom 1989, Back in Trouble 1997, Deepfrozen 2006",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Andy_Bausch",
+   "https://lb.wikipedia.org/wiki/Andy_Bausch"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.directors.1.name",
+   "people.directors.1.native.text",
+   "people.directors.1.years"
+  ],
+  "says": "Pol Cruchten (30 July 1963 – 3 July 2019), director and producer; Hochzäitsnuecht screened at Cannes in 1992",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Pol_Cruchten",
+   "https://lb.wikipedia.org/wiki/Pol_Cruchten"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.directors.1.knownFor"
+  ],
+  "covers": "Director and producer whose film Hochzäitsnuecht was shown at Cannes",
+  "says": "Pol Cruchten (30 July 1963 – 3 July 2019), director and producer; Hochzäitsnuecht screened at Cannes in 1992",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Pol_Cruchten",
+   "https://lb.wikipedia.org/wiki/Pol_Cruchten"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.directors.1.native.simpleEn",
+   "people.directors.1.native.simpleRu"
+  ],
+  "says": "Pol poːl; the weak -en is unstressed",
+  "sources": [
+   "https://lod.lu/api/lb/entry/POL1",
+   "https://en.wikipedia.org/wiki/Luxembourgish_phonology"
+  ],
+  "opened": "2026-12-23",
+  "rule": "Cruchten: the weak ending -en is unstressed, so the stress is on the first syllable"
+ },
+ {
+  "paths": [
+   "people.directors.1.about"
+  ],
+  "covers": "Born in Pétange, Cruchten was a director, producer and screenwriter.",
+  "says": "Born in Pétange; producer, screenwriter and director",
+  "sources": [
+   "https://lb.wikipedia.org/wiki/Pol_Cruchten"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.directors.1.about"
+  ],
+  "covers": "His film Hochzäitsnuecht ('Wedding Night') was shown in the Un Certain Regard section at the Cannes Film Festival in 1992.",
+  "says": "Hochzäitsnuecht ('Wedding Night') was screened in Un Certain Regard at Cannes in 1992",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Pol_Cruchten",
+   "https://luxembourg.public.lu/en/society-and-culture/artistic-creation/luxembourg-must-see-films.html"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.directors.1.about"
+  ],
+  "covers": "Later he made Boys on the Run and a documentary about Chernobyl.",
+  "says": "Boys on the Run 2001; Voices from Chernobyl, a documentary, 2016",
+  "sources": [
+   "https://lb.wikipedia.org/wiki/Pol_Cruchten"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.directors.1.about"
+  ],
+  "covers": "He died in 2019, aged 55.",
+  "says": "30 July 1963 – 3 July 2019",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Pol_Cruchten"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.directors.1.works.0.title",
+   "people.directors.1.works.0.year",
+   "people.directors.1.works.1.title",
+   "people.directors.1.works.1.year",
+   "people.directors.1.works.2.title",
+   "people.directors.1.works.2.year",
+   "people.directors.1.works.3.title",
+   "people.directors.1.works.3.year"
+  ],
+  "says": "Hochzäitsnuecht 1992, Boys on the Run 2001, Never Die Young 2013, Voices from Chernobyl 2016",
+  "sources": [
+   "https://lb.wikipedia.org/wiki/Pol_Cruchten"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.directors.2.name",
+   "people.directors.2.native.text",
+   "people.directors.2.years"
+  ],
+  "says": "Laura Schroeder, born 7 June 1980",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Laura_Schroeder"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.directors.2.native.simpleEn",
+   "people.directors.2.native.simpleRu"
+  ],
+  "says": "Laura ˈlaʊ̯ʁa; Schröder ˈʃʁøːdɐ",
+  "sources": [
+   "https://de.wiktionary.org/wiki/Laura",
+   "https://de.wiktionary.org/wiki/Schröder"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.directors.2.knownFor"
+  ],
+  "says": "Best known for Barrage, the Luxembourg entry for the 90th Academy Awards (held in 2018)",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Laura_Schroeder",
+   "https://en.wikipedia.org/wiki/Barrage_(film)"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.directors.2.about"
+  ],
+  "covers": "Born in Luxembourg City, Schroeder studied film in Paris and London.",
+  "says": "Born in Luxembourg City; studied at the Sorbonne in Paris and the National Film and Television School in London",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Laura_Schroeder"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.directors.2.about"
+  ],
+  "covers": "Her feature film Barrage, about three generations of women over one weekend, premiered at the Berlin Film Festival in 2017.",
+  "says": "Three generations of women over a turbulent weekend; premiered at the Berlin festival in 2017",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Barrage_(film)",
+   "https://en.wikipedia.org/wiki/Laura_Schroeder"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.directors.2.about"
+  ],
+  "covers": "It was Luxembourg's official entry for the Best Foreign Language Film Oscar.",
+  "says": "Luxembourg entry for the Best Foreign Language Film at the 90th Academy Awards",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Barrage_(film)"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.directors.2.works.0.title",
+   "people.directors.2.works.0.year"
+  ],
+  "says": "Barrage, 2017",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Barrage_(film)"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.0.name",
+   "wonders.0.native.text",
+   "wonders.0.unesco.listed",
+   "wonders.0.unesco.year",
+   "wonders.0.location"
+  ],
+  "says": "Luxembourg City, old quarters and fortifications (Vieux quartiers et fortifications), World Heritage Site since 1994",
+  "sources": [
+   "https://luxembourg.public.lu/en/visit/arts-and-culture/unesco-heritage-luxembourg.html"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.0.native.simpleEn",
+   "wonders.0.native.simpleRu"
+  ],
+  "says": "vieux, quartier and fortification are French words; French stress falls on the final full syllable",
+  "sources": [
+   "https://en.wiktionary.org/wiki/vieux",
+   "https://en.wiktionary.org/wiki/quartier",
+   "https://en.wiktionary.org/wiki/fortification",
+   "https://en.wikipedia.org/wiki/French_phonology"
+  ],
+  "opened": "2026-12-23",
+  "rule": "French: stress on the final full syllable of each word"
+ },
+ {
+  "paths": [
+   "wonders.0.lat",
+   "wonders.0.lon"
+  ],
+  "says": "The Bock: 49.6117, 6.1369",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Bock_(Luxembourg)"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.0.about"
+  ],
+  "covers": "The old town stands on a rocky spur above the Alzette and Pétrusse gorges.",
+  "says": "The old city stands on rock above the Alzette and Pétrusse valleys, up to 70 m deep",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Luxembourg_City"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.0.about"
+  ],
+  "covers": "For centuries the Spanish, French, Austrians and Prussians fought over it and strengthened its walls, until it was called the 'Gibraltar of the North'.",
+  "says": "Burgundians, Spanish, French, Austrians and Prussians held the fortress in turn and enlarged it; compared with Gibraltar",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Fortress_of_Luxembourg",
+   "https://en.wikipedia.org/wiki/Luxembourg_City"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.0.about"
+  ],
+  "covers": "The Bock Casemates, a maze of tunnels cut into the rock, could house up to 1,200 soldiers.",
+  "says": "The Bock casemates, underground passages with cannon posts, could hold up to 1,200 soldiers",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Bock_(Luxembourg)"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.0.about"
+  ],
+  "covers": "After 1867 most of the fortress was dismantled, but the cliffs and many old walls, towers and gates remain.",
+  "says": "Dismantled from 1867 to 1883; many old walls and towers survive, among them the Three Towers, an old gate",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Fortress_of_Luxembourg"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.0.built"
+  ],
+  "says": "Fortifications built over nine centuries, starting with the castle of 963",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Fortress_of_Luxembourg"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.0.builtBy"
+  ],
+  "covers": "Counts of Luxembourg, then Spanish, French, Austrian and Prussian engineers",
+  "says": "From the counts of Luxembourg to the Spanish, French (Vauban), Austrian and Prussian periods",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Fortress_of_Luxembourg"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.0.keyFact"
+  ],
+  "covers": "About 17 km of the fortress's 23 km of tunnels survive",
+  "says": "Underground galleries of 23 km; after the dismantling the casemates were reduced to 17 km",
+  "sources": [
+   "https://www.luxembourg-city.com/en/things-to-do/sights/underground"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.1.name",
+   "wonders.1.native.text"
+  ],
+  "says": "Vianden Castle, Luxembourgish Buerg Veianen",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Vianden_Castle",
+   "https://lb.wikipedia.org/wiki/Buerg_Veianen"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.1.location"
+  ],
+  "covers": "on a hill above the town of Vianden, in the north-east",
+  "says": "A Luxembourg icon in the north-east; stands on a rocky height above the town of Vianden",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Vianden_Castle",
+   "https://luxembourg.public.lu/en/visit/arts-and-culture/castles-luxembourg.html"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.1.native.simpleEn",
+   "wonders.1.native.simpleRu"
+  ],
+  "says": "Buerg buːɐ̯ɕ; Veianen ˈfɑɪɑnən",
+  "sources": [
+   "https://lod.lu/api/lb/entry/BUERG1",
+   "https://lod.lu/api/lb/entry/VEIANEN1"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.1.lat",
+   "wonders.1.lon"
+  ],
+  "says": "49.935, 6.20278",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q1014402"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.1.about"
+  ],
+  "covers": "One of the largest and finest feudal castles west of the Rhine, set above the Our valley.",
+  "says": "One of the largest fortified castles west of the Rhine, looking over the river Our; one of the most beautiful feudal residences of the Romanesque and Gothic periods",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Vianden_Castle",
+   "https://luxembourg.public.lu/en/visit/arts-and-culture/castles-luxembourg.html"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.1.about"
+  ],
+  "covers": "It was home to the counts of Vianden, and in 1417 it passed to the House of Nassau.",
+  "says": "Seat of the counts of Vianden until 1417, when it passed to the House of Nassau",
+  "sources": [
+   "https://lb.wikipedia.org/wiki/Buerg_Veianen"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.1.about"
+  ],
+  "covers": "Its Romanesque and Gothic halls fell into ruin in the 19th century, after it was sold in 1820 and stripped.",
+  "says": "Sold in 1820 to Wenzel Coster, who sold off roof tiles, panelling, doors and windows; the castle was left in ruins",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Vianden_Castle"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.1.about"
+  ],
+  "covers": "It became state property in 1977, and a careful restoration followed.",
+  "says": "Became state property in 1977 and has been restored since",
+  "sources": [
+   "https://lb.wikipedia.org/wiki/Buerg_Veianen"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.1.about"
+  ],
+  "covers": "Victor Hugo stayed in the town in 1871.",
+  "says": "Victor Hugo spent a longer period in Vianden in 1871",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Vianden"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.1.built",
+   "wonders.1.builtBy"
+  ],
+  "says": "Built from the 11th to the 14th century; seat of the counts of Vianden",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Vianden_Castle",
+   "https://lb.wikipedia.org/wiki/Buerg_Veianen"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.1.keyFact"
+  ],
+  "covers": "State property since 1977, and restored since then",
+  "says": "State property since 1977 and restored since then",
+  "sources": [
+   "https://lb.wikipedia.org/wiki/Buerg_Veianen"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.2.name",
+   "wonders.2.native.text",
+   "wonders.2.location"
+  ],
+  "says": "The Mullerthal, Mëllerdall or Little Switzerland, in the east; Echternach, Berdorf and other towns lie in it",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Mullerthal",
+   "https://luxembourg.public.lu/en/visit/activities/hiking-i-mullerthal-moselle.html"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.2.native.simpleEn",
+   "wonders.2.native.simpleRu"
+  ],
+  "says": "ˈməlɐdɑl",
+  "sources": [
+   "https://lod.lu/api/lb/entry/MELLERDALL1"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.2.lat",
+   "wonders.2.lon"
+  ],
+  "says": "49.78926, 6.3111",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q1762154"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.2.about"
+  ],
+  "covers": "A region of sandstone cliffs, narrow gorges and beech forests.",
+  "says": "Sandstone and dolomite rocks, deep valleys, cliffs and forests with tall beeches",
+  "sources": [
+   "https://luxembourg.public.lu/en/visit/nature-and-discovery/nature-reserve-mellerdall.html",
+   "https://luxembourg.public.lu/en/visit/activities/hiking-i-mullerthal-moselle.html"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.2.about"
+  ],
+  "covers": "Streams have carved the rock into strange shapes and passages, such as the Schiessentümpel waterfall.",
+  "says": "Rivers have sculpted the rocky landscape; the Schéissendëmpel waterfalls lie on a trail",
+  "sources": [
+   "https://luxembourg.public.lu/en/visit/nature-and-discovery/nature-reserve-mellerdall.html",
+   "https://luxembourg.public.lu/en/visit/activities/hiking-i-mullerthal-moselle.html"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.2.about"
+  ],
+  "covers": "It is popular hiking country, with the long-distance Mullerthal Trail winding through it.",
+  "says": "Hiking is the best way to see it; the Mullerthal Trail has three routes",
+  "sources": [
+   "https://luxembourg.public.lu/en/visit/nature-and-discovery/nature-reserve-mellerdall.html"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.2.about"
+  ],
+  "covers": "Because of the rocks and forest it has long been called 'Little Switzerland'.",
+  "says": "Named for its likeness to Switzerland: craggy ground and thick forests",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Mullerthal"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.2.keyFact"
+  ],
+  "says": "The Mullerthal Trail is 112 km long",
+  "sources": [
+   "https://luxembourg.public.lu/en/visit/nature-and-discovery/nature-reserve-mellerdall.html",
+   "https://www.mullerthal-trail.lu/en"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.3.name",
+   "wonders.3.native.text",
+   "wonders.3.location"
+  ],
+  "says": "The abbey and basilica at Echternach (Iechternach), on the Sauer in eastern Luxembourg, on the border with Germany",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Echternach",
+   "https://en.wikipedia.org/wiki/Abbey_of_Echternach",
+   "https://lod.lu/api/lb/entry/ABTEI1",
+   "https://lod.lu/api/lb/entry/IECHTERNACH1"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.3.native.simpleEn",
+   "wonders.3.native.simpleRu"
+  ],
+  "says": "Abtei ɑpˈtɑɪ; Iechternach ˈiəɕtɐnɑχ",
+  "sources": [
+   "https://lod.lu/api/lb/entry/ABTEI1",
+   "https://lod.lu/api/lb/entry/IECHTERNACH1"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.3.lat",
+   "wonders.3.lon"
+  ],
+  "says": "49.81389, 6.4225",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Abbey_of_Echternach"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.3.about"
+  ],
+  "covers": "The abbey was founded in 698 by Saint Willibrord, an Anglo-Saxon missionary, and became a famous centre of learning and manuscript-making.",
+  "says": "Founded in 698 by the Northumbrian missionary Willibrord; its scriptorium was one of the leading ones",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Abbey_of_Echternach"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.3.about"
+  ],
+  "covers": "Its basilica holds his tomb.",
+  "says": "Saint Willibrord is buried there; the 8th-century crypt survives",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Abbey_of_Echternach"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.3.about"
+  ],
+  "covers": "It was badly damaged in the Battle of the Bulge in 1944–45 and carefully rebuilt in the Romanesque style.",
+  "says": "Partly blown up on 26 December 1944; rebuilt in the Romanesque style and consecrated again in 1953",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Abbey_of_Echternach"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.3.about"
+  ],
+  "covers": "Each Whit Tuesday thousands join the Dancing Procession of Echternach, a pilgrimage on UNESCO's list of intangible heritage.",
+  "says": "Held every Whit Tuesday, with thousands of dancers and pilgrims; on the UNESCO list of intangible heritage since 2010",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Dancing_procession_of_Echternach",
+   "https://luxembourg.public.lu/en/society-and-culture/festivals-and-traditions/echternach-hopping-procession.html"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.3.built",
+   "wonders.3.builtBy"
+  ],
+  "says": "Founded in 698 by Willibrord; rebuilt after the damage of 1944, consecrated in 1953",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Abbey_of_Echternach"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.3.keyFact"
+  ],
+  "covers": "The Dancing Procession has been on UNESCO's intangible heritage list since 2010",
+  "says": "Inscribed in 2010 on the UNESCO list of the intangible heritage",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Dancing_procession_of_Echternach"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.4.name",
+   "wonders.4.native.text",
+   "wonders.4.location",
+   "wonders.4.built",
+   "wonders.4.builtBy"
+  ],
+  "says": "Notre-Dame Cathedral (Kathedral Notre-Dame) in Luxembourg City; a Jesuit church, first stone 1613, consecrated 1621, enlarged 1935 to 1938",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Notre-Dame_Cathedral,_Luxembourg",
+   "https://luxembourg.public.lu/en/visit/arts-and-culture/cathedral-notre-dame-luxembourg.html"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.4.native.simpleEn",
+   "wonders.4.native.simpleRu"
+  ],
+  "says": "Kathedral kɑteːˈdʀaːl; Notre-Dame is French, with stress on the final full syllable",
+  "sources": [
+   "https://lod.lu/api/lb/entry/KATHEDRAL1",
+   "https://en.wikipedia.org/wiki/French_phonology"
+  ],
+  "opened": "2026-12-23",
+  "rule": "Notre-Dame, French: stress on the final full syllable"
+ },
+ {
+  "paths": [
+   "wonders.4.lat",
+   "wonders.4.lon"
+  ],
+  "says": "49.60967, 6.13156",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q1348719"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.4.about"
+  ],
+  "covers": "Built as a Jesuit church in the early 1600s in a late Gothic style with Renaissance details, it became the cathedral of the diocese in 1870.",
+  "says": "A Jesuit church begun in 1613, late Gothic with many Renaissance elements; cathedral since 1870",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Notre-Dame_Cathedral,_Luxembourg"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.4.about"
+  ],
+  "covers": "It holds a wooden statue of Our Lady, Comforter of the Afflicted, the patron of the country.",
+  "says": "The wooden statue of the Virgin Mary, comforter of the afflicted, patron saint of the Grand Duchy since 1678",
+  "sources": [
+   "https://luxembourg.public.lu/en/visit/arts-and-culture/cathedral-notre-dame-luxembourg.html"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.4.about"
+  ],
+  "covers": "The crypt contains the tombs of the grand-ducal family and that of John the Blind.",
+  "says": "The crypt holds the remains of grand dukes and grand duchesses and of John of Bohemia",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Notre-Dame_Cathedral,_Luxembourg"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.4.about"
+  ],
+  "covers": "A large extension was added in the 1930s.",
+  "says": "Enlarged from 1935 to 1938",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Notre-Dame_Cathedral,_Luxembourg"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.5.name",
+   "wonders.5.native.text",
+   "wonders.5.location"
+  ],
+  "says": "The Grand Ducal Palace, Luxembourgish Groussherzogleche Palais, in Luxembourg City",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Grand_Ducal_Palace,_Luxembourg"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.5.native.simpleEn",
+   "wonders.5.native.simpleRu"
+  ],
+  "says": "groussherzoglech ˈɡʀəʊshɛʀtsoːʁləɕ; Palais pɑˈlɛː",
+  "sources": [
+   "https://lod.lu/api/lb/entry/GROUSSHERZOGLECH1",
+   "https://lod.lu/api/lb/entry/PALAIS1"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.5.lat",
+   "wonders.5.lon"
+  ],
+  "says": "49.61089, 6.13283",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q1205254"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.5.about"
+  ],
+  "covers": "The palace began as the town hall in the 1570s, with a Renaissance front, and it became the grand-ducal palace in 1890.",
+  "says": "Rebuilt as town hall in the early 1570s, with a Renaissance front from that time; reserved for the grand duke in 1890",
+  "sources": [
+   "https://monarchie.lu/en/residences/grand-ducal-palace",
+   "https://en.wikipedia.org/wiki/Grand_Ducal_Palace,_Luxembourg"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.5.about"
+  ],
+  "covers": "It is the Grand Duke's city palace, used for official duties and state visits.",
+  "says": "His workplace as head of state; foreign heads of state stay there on official visits",
+  "sources": [
+   "https://monarchie.lu/en/residences/grand-ducal-palace",
+   "https://en.wikipedia.org/wiki/Grand_Ducal_Palace,_Luxembourg"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.5.about"
+  ],
+  "covers": "Soldiers stand guard in front, and the palace opens to visitors for a few weeks each summer.",
+  "says": "Soldiers do guard duty at the palace; open for guided tours in summer",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Grand_Ducal_Palace,_Luxembourg",
+   "https://monarchie.lu/en/residences/grand-ducal-palace"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.5.built"
+  ],
+  "says": "Early 1570s; converted from 1891, works completed in 1895",
+  "sources": [
+   "https://monarchie.lu/en/residences/grand-ducal-palace"
+  ],
+  "opened": "2026-12-23",
+  "doubtful": "1572 (English Wikipedia) or 1573 (German Wikipedia) for the town hall."
+ },
+ {
+  "paths": [
+   "wonders.5.builtBy"
+  ],
+  "covers": "Built as the town hall; enlarged for Grand Duke Adolphe",
+  "says": "Built as the town hall; converted and enlarged under Grand Duke Adolphe",
+  "sources": [
+   "https://monarchie.lu/en/residences/grand-ducal-palace"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.6.name",
+   "wonders.6.native.text",
+   "wonders.6.location",
+   "wonders.6.built",
+   "wonders.6.builtBy"
+  ],
+  "says": "The Adolphe Bridge (Adolphe-Bréck) over the Pétrusse in Luxembourg City, built 1900–1903, designed by Paul Séjourné and Albert Rodange",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Adolphe_Bridge",
+   "https://lb.wikipedia.org/wiki/Adolphe-Bréck"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.6.native.simpleEn",
+   "wonders.6.native.simpleRu"
+  ],
+  "says": "Bréck bʀek; the compound has no entry, so no stress is shown",
+  "sources": [
+   "https://lod.lu/api/lb/entry/BRECK1"
+  ],
+  "opened": "2026-12-23",
+  "rule": "No stress shown: no source gives it for the compound"
+ },
+ {
+  "paths": [
+   "wonders.6.lat",
+   "wonders.6.lon"
+  ],
+  "says": "49.60831, 6.12707",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q365643"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.6.about"
+  ],
+  "covers": "A great stone arch built across the Pétrusse valley to link the old town with the new districts.",
+  "says": "A stone arch bridge over the Pétrusse from the upper town to the Gare district, built as the city spread southwards",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Adolphe_Bridge"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.6.about"
+  ],
+  "covers": "When it opened in 1903, its main arch of about 85 m was among the largest stone arches in the world.",
+  "says": "Opened on 24 July 1903; the central span of 84.65 m was to be the largest stone arch in existence",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Adolphe_Bridge"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.6.about"
+  ],
+  "covers": "Since 2018 a path for cyclists and walkers has hung beneath the road.",
+  "says": "The lower deck, hung beneath the upper one and opened in 2018, carries a cycle path open to pedestrians",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Adolphe_Bridge"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.6.about"
+  ],
+  "covers": "It is named after Grand Duke Adolphe, and it has become an unofficial national symbol.",
+  "says": "Named after Grand Duke Adolphe; an unofficial national symbol",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Adolphe_Bridge"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "dishes.0.name",
+   "dishes.0.native.text"
+  ],
+  "says": "Judd mat Gaardebounen, smoked pork collar with broad beans",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Judd_mat_Gaardebounen"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "dishes.0.native.simpleEn",
+   "dishes.0.native.simpleRu"
+  ],
+  "says": "Judd jut; mat mɑt; Gaardeboun ˈɡaːʀdəbəʊn",
+  "sources": [
+   "https://lod.lu/api/lb/entry/JUDD1",
+   "https://lod.lu/api/lb/entry/MAT1",
+   "https://lod.lu/api/lb/entry/GAARDEBOUN1"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "dishes.0.about"
+  ],
+  "covers": "Smoked pork collar boiled and served with broad beans in a thick sauce, with boiled potatoes.",
+  "says": "Smoked pork collar cooked and served with beans in a sauce, with boiled potatoes",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Judd_mat_Gaardebounen"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "dishes.0.about"
+  ],
+  "covers": "It is often called the national dish.",
+  "says": "Considered the national dish",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Luxembourgish_cuisine"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "dishes.1.name",
+   "dishes.1.native.text"
+  ],
+  "says": "Bouneschlupp, a Luxembourgish green bean soup",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Bouneschlupp"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "dishes.1.native.simpleEn",
+   "dishes.1.native.simpleRu"
+  ],
+  "says": "bəʊnəˈʃlup",
+  "sources": [
+   "https://lod.lu/api/lb/entry/BOUNESCHLUPP1"
+  ],
+  "opened": "2026-12-23",
+  "doubtful": "English Wiktionary puts the main stress on the first syllable."
+ },
+ {
+  "paths": [
+   "dishes.1.about"
+  ],
+  "covers": "A thick soup of green beans, potatoes, bacon and cream, with leeks, onions and herbs.",
+  "says": "Green beans, potatoes, bacon and onions; recipes add cream, leek and herbs",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Bouneschlupp",
+   "https://lb.wikipedia.org/wiki/Bouneschlupp",
+   "https://www.luxembourg-city.com/en/about-luxembourg-city/traditions/luxembourgish-cuisine/bouneschlupp",
+   "https://anneskitchen.lu/classic-bouneschlupp/"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "dishes.2.name",
+   "dishes.2.native.text"
+  ],
+  "says": "Gromperekichelcher, fried potato patties",
+  "sources": [
+   "https://luxembourg.public.lu/en/society-and-culture/culinary-delights/gromperekichelcher-potato-patties-luxembourg.html"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "dishes.2.native.simpleEn",
+   "dishes.2.native.simpleRu"
+  ],
+  "says": "ɡʀompəʀəˈkiɕəlɕən (singular form)",
+  "sources": [
+   "https://lod.lu/api/lb/entry/GROMPEREKICHELCHEN1"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "dishes.2.about"
+  ],
+  "covers": "Crisp patties of grated potato, onion and parsley fried in oil.",
+  "says": "Potatoes, onion and parsley, fried in oil",
+  "sources": [
+   "https://luxembourg.public.lu/en/society-and-culture/culinary-delights/gromperekichelcher-potato-patties-luxembourg.html",
+   "https://en.wikipedia.org/wiki/Luxembourgish_cuisine"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "dishes.2.about"
+  ],
+  "covers": "They are served hot with apple sauce, and are a favourite at fairs and markets.",
+  "says": "Eaten warm, usually with apple sauce, at fairs, festivals and markets",
+  "sources": [
+   "https://luxembourg.public.lu/en/society-and-culture/culinary-delights/gromperekichelcher-potato-patties-luxembourg.html"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "extras.sport"
+  ],
+  "covers": "four Luxembourg riders have won the Tour de France: François Faber (1909), Nicolas Frantz (1927, 1928), Charly Gaul (1958) and Andy Schleck (2010)",
+  "says": "Winners from Luxembourg: François Faber 1909, Nicolas Frantz 1927 and 1928, Charly Gaul 1958, Andy Schleck 2010",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_Tour_de_France_general_classification_winners"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "extras.contribution"
+  ],
+  "covers": "The Schengen Agreement: signed in 1985 on a boat on the Moselle at Schengen, it opened borders across Europe",
+  "says": "Signed on 14 June 1985 on the ship Princesse Marie-Astrid at Schengen on the Moselle; led to the Schengen Area without internal border checks",
+  "sources": [
+   "https://luxembourg.public.lu/en/society-and-culture/international-openness/schengen-agreements.html",
+   "https://en.wikipedia.org/wiki/Schengen_Agreement"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "gov:system"
+  ],
+  "says": "A parliamentary representative democratic monarchy",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Politics_of_Luxembourg"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "gov:summary"
+  ],
+  "covers": "The Grand Duke is head of state with mostly ceremonial duties.",
+  "says": "The Grand Duke is head of state with only the powers the Constitution gives him; in practice he follows the election result",
+  "sources": [
+   "https://luxembourg.public.lu/en/society-and-culture/political-system/grand-duke.html"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "gov:summary"
+  ],
+  "covers": "Real power lies with the Prime Minister and the government, who need the support of the Chamber of Deputies.",
+  "says": "The government manages public affairs; ministers need the confidence of parliament's majority, at least 31 of 60 deputies",
+  "sources": [
+   "https://luxembourg.public.lu/en/society-and-culture/political-system/government.html"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "gov:leaders.0.role",
+   "gov:leaders.0.name",
+   "gov:leaders.0.native.text",
+   "gov:leaders.0.since",
+   "gov:leaders.0.headOf"
+  ],
+  "says": "Guillaume V, Grand Duke of Luxembourg since 3 October 2025, head of state",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Guillaume_V,_Grand_Duke_of_Luxembourg",
+   "https://luxembourg.public.lu/en/society-and-culture/political-system/grand-duke.html"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "gov:leaders.0.ru"
+  ],
+  "says": "Гийом V, великий герцог Люксембурга",
+  "sources": [
+   "https://ru.wikipedia.org/wiki/Гийом_V_(великий_герцог_Люксембурга)"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "gov:leaders.0.native.simpleEn",
+   "gov:leaders.0.native.simpleRu"
+  ],
+  "says": "Guillaume is a French name and cinq the French number five; French stress falls on the final full syllable",
+  "sources": [
+   "https://en.wiktionary.org/wiki/Guillaume",
+   "https://en.wiktionary.org/wiki/cinq",
+   "https://en.wikipedia.org/wiki/French_phonology"
+  ],
+  "opened": "2026-12-23",
+  "rule": "French: stress on the final full syllable"
+ },
+ {
+  "paths": [
+   "gov:leaders.0.power"
+  ],
+  "covers": "Ceremonial head of state.",
+  "says": "Head of state, with only the powers that the Constitution gives him",
+  "sources": [
+   "https://luxembourg.public.lu/en/society-and-culture/political-system/grand-duke.html"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "gov:leaders.0.power"
+  ],
+  "covers": "Appoints the government and signs laws on ministers' advice.",
+  "says": "Appoints the prime minister and ministers after elections; his acts must be countersigned by a member of the government; he promulgates the laws",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Constitution_of_Luxembourg",
+   "https://en.wikipedia.org/wiki/Monarchy_of_Luxembourg"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "gov:leaders.1.role",
+   "gov:leaders.1.name",
+   "gov:leaders.1.native.text",
+   "gov:leaders.1.since",
+   "gov:leaders.1.headOf",
+   "gov:leaders.1.main"
+  ],
+  "says": "Luc Frieden, Prime Minister since 17 November 2023; still in office in December 2026",
+  "sources": [
+   "https://gouvernement.lu/en/gouvernement/luc-frieden.html",
+   "https://en.paperjam.lu/article/luc-frieden-2026-was-a-good-year-for-luxembourg",
+   "https://en.wikipedia.org/wiki/Luc_Frieden"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "gov:leaders.1.ru"
+  ],
+  "says": "Люк Фриден",
+  "sources": [
+   "https://ru.wikipedia.org/wiki/Фриден,_Люк"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "gov:leaders.1.native.simpleEn",
+   "gov:leaders.1.native.simpleRu"
+  ],
+  "says": "lyk ˈfʀiːdən",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Luc_Frieden"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "gov:leaders.1.power"
+  ],
+  "covers": "Head of government.",
+  "says": "The prime minister is head of government, leads the executive and chairs the Council of Government",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_prime_ministers_of_Luxembourg"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "gov:leaders.1.power"
+  ],
+  "covers": "Leads the Cabinet and sets policy with a coalition majority.",
+  "says": "He heads a coalition of the CSV and the DP",
+  "sources": [
+   "https://en.paperjam.lu/article/luc-frieden-2026-was-a-good-year-for-luxembourg",
+   "https://en.wikipedia.org/wiki/Luc_Frieden"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "gov:leaders.0.native.simpleEn",
+   "gov:leaders.0.native.simpleRu"
+  ],
+  "says": "Guillaume \\ɡi.jom\\; cinq /sɛ̃k/",
+  "sources": [
+   "https://fr.wiktionary.org/wiki/Guillaume",
+   "https://en.wiktionary.org/wiki/cinq"
+  ],
+  "opened": "2026-12-23"
+ }
 ]

@@ -14,7 +14,8 @@ Dated; check each item on or soon after its date, update the files, then delete 
 - **15 January 2027:** Croatia's parliament meets again: does the new majority of 77 of 151 hold? (HRV recent block, gov/HRV.json). Bosnia's new Council of Ministers and a permanent High Representative (BIH recent block, gov/BIH.json).
 - **March 2027:** Estonia's parliamentary election (gov/EST.json, EST recent block; Prime Minister Michal will not be his party's candidate for prime minister).
 - **Late Dec 2026:** Romania's revised resident population for 1 Jan 2026 (INS; ROU.json uses the provisional 19,041,322).
-- **Ongoing:** Ukraine war status (UKR.json says fighting continues as of December 2026; re-check any ceasefire or settlement, also for RUS).
+- **9 January 2027:** Ukraine: did the announced pauses (24–26 Dec, 31 Dec–2 Jan, 6–8 Jan) hold, and any ceasefire or settlement (UKR recent block, also for RUS).
+- **Ongoing:** Slovakia's minority government (coalition at 75 of 150 since November 2026; gov/SVK.json); Romania's minority government (about six months of promised support from October 2026; gov/ROU.json); Belarus's prisoner releases (BLR recent block).
 - **Ongoing:** Iran's situation after the 2026 war (IRN.json timeline says no settled peace by December 2026); also a new Iranian census or Statistical Centre city counts, and the end of the transition to the redenominated rial.
 - **Ongoing:** Gaza, Lebanon and Israel war figures and control lines (ISR, PSE, LBN timelines quote ministry counts of 21 Nov / early Sept 2026); Israel's minority government (new election if it falls).
 - **Ongoing:** Yemen (Houthi advance on Aden, ceasefire proposal of 29 Nov 2026) and the Iran war's effects on the Gulf (OMN, ARE timelines).
@@ -87,6 +88,16 @@ The owner asked (23 Dec 2026) for the remaining audits, the tracing of the 63 ea
 - **Serbia, banknotes:** the page said that the designs are protected, but Commons treats Serbian banknotes as free. The sentence is gone; pictures could be added later.
 - **Latvia, exports:** fuels are now in the list (fourth place) although most are re-exports, so that the order follows the statistics.
 - **New recent blocks** for Estonia, Latvia and Lithuania (elections and new governments of 2026), and new items for the other four.
+
+### Audit batch 12 (Slovakia, Bulgaria, Romania, Belarus, Ukraine, Luxembourg, Iceland, the Vatican)
+- **Romania, timeline:** added the murder of Jews and Roma under Antonescu (280,000–380,000 and over 11,000, Wiesel Commission) and the 1,104 dead of the 1989 revolution. The page did not mention either.
+- **Ukraine, soldiers killed:** added the estimate of the US think tank CSIS (450,000 Russian, 125,000–150,000 Ukrainian) next to the UN's count of civilians.
+- **Ukraine, Holodomor:** both ranges are given with who says them (recent studies 3.5–5 million; statement of 25 countries at the UN, 7–10 million).
+- **Ukraine, Dnipro:** both founding years are given: 1776, and 1526, which the city council made official in August 2026.
+- **Belarus, Khatyn:** names the units that burned the village (auxiliary police, mostly Ukrainian and other Soviet collaborators, and the SS unit Dirlewanger) instead of "German police".
+- **Belarus, recent news:** all four items replaced (election result, political prisoners, prisoner releases for US sanctions relief, end of the Olympic restrictions).
+- **Bulgaria, recent news:** added the drone attacks on ships in October 2026, with the prime minister's comment that there is no clear evidence of who did it but that the outcome benefits Russia.
+- **New recent blocks or items** for Iceland (EU referendum), Slovakia, Romania and the Vatican.
 
 ## Finland (Phase 2 sample)
 
@@ -211,6 +222,8 @@ The owner asked (23 Dec 2026) for the remaining audits, the tracing of the 63 ea
 - **Map:** no far-away territories; Saaremaa and Hiiumaa lie close to the mainland, so no `mapBounds` is needed.
 
 ### Iceland
+
+*Written before the audit of 23 Dec 2026. Where it differs from "Audit batch 12" or the source log, those are right.*
 
 - **Population:** 394,324 on 1 January 2026 (Statistics Iceland, table MAN02005, published 12 March 2026).
 - **Area:** 103,000 km² (CIA World Factbook, rounded). Other sources give 102,775, 103,125, 103,492 or 103,592 km², depending on the date of the survey and on how lakes, glaciers and islands are counted.
@@ -672,6 +685,8 @@ The owner asked (23 Dec 2026) for the remaining audits, the tracing of the 63 ea
 - **Phonetics:** German stress is on the first syllable of most words; "Vaduz" stresses the second (fah-DOOTS). The local pronunciation is Alemannic ("Vadoz"), but the standard German is given.
 
 ### Luxembourg
+
+*Written before the audit of 23 Dec 2026. Where it differs from "Audit batch 12" or the source log, those are right.*
 
 - **City populations (owner's rule, December 2026):** now locality figures at 31 Dec 2025 (national register extract "Résidents par localité", data.public.lu; STATEC's own locality table could not be opened): Esch-sur-Alzette 38,269, Dudelange 22,377, Differdange 17,929 (the town; the commune with Niederkorn, Oberkorn and Lasauvage has 31,420), so Dudelange is now ahead of Differdange. Next are Schifflange (11,678) and Strassen (10,831).
 - **Population:** 690,959 on 1 January 2026 (STATEC, "Luxembourg's demography in figures 2026"), +8,986 (+1.3%) on 2025.
@@ -1140,6 +1155,8 @@ The owner asked (23 Dec 2026) for the remaining audits, the tracing of the 63 ea
 
 ### Vatican City
 
+*Written before the audit of 23 Dec 2026. Where it differs from "Audit batch 12" or the source log, those are right.*
+
 - **Holy See vs Vatican City State** is explained in the capital's "about". Pope Leo XIV confirmed on vatican.va (elected 8 May 2025, 267th pope); the file does not name him (gov/VAT.json does).
 - **Population 882** residents at 31 Dec 2024 (vaticanstate.va). Wikidata says 949 for the same date; vaticanstate.va also says 673 citizens (undated), 458 of them living inside the walls. The UN projections are far lower (about 500).
 - **Area 0.44 km2** (44 ha, the Vatican's own figure); Wikipedia gives 0.49 km2.
@@ -1235,6 +1252,8 @@ The owner asked (23 Dec 2026) for the remaining audits, the tracing of the 63 ea
 
 ### Slovakia
 
+*Written before the audit of 23 Dec 2026. Where it differs from "Audit batch 12" or the source log, those are right.*
+
 - **City populations:** 31 December 2025 figures of the Statistical Office of the Slovak Republic (towns themselves, not districts), taken via citypopulation.de and Wikidata: Bratislava 480,902, Košice 222,286, Prešov 81,223, Žilina 79,873 (Nitra 75,301 is fifth). I did not open the Statistical Office's own tables; worth a re-check when the 2026 release appears.
 - **Country population:** 5,409,407 at 31 Dec 2025 (Statistical Office, via TASR/STVR). Other aggregators give slightly different numbers (e.g. 5,413,813).
 - **Area:** 49,035 km² (the figure on Wikipedia's infobox; its original source was not confirmed on the page).
@@ -1294,6 +1313,8 @@ AUT, DEU, HRV, HUN, CZE, POL, EST, LVA, SVK, FIN, FRA, GBR, IRL, ISL, ITA, JPN, 
 
 ### Romania
 
+*Written before the audit of 23 Dec 2026. Where it differs from "Audit batch 12" or the source log, those are right.*
+
 - **Population.** 19,041,322 resident population on 1 January 2026 (INS, provisional; INS will revise it in December 2026, so add to the re-check list). The domicile-based figure for the same date is about 21.65 million (includes Romanians living abroad); the two must not be mixed. The 19,041,322 number is from press coverage (profit.ro), not from the INS release itself, which I could not open.
 - **City populations.** No locality-level INS figures newer than the 2021 census were found, so all four cities use the 2021 census (1 December 2021, municipiu itself): Bucharest 1,716,961, Cluj-Napoca 286,598, Iași 271,692, Constanța 263,688 (Wikidata shows 263,707). The order Iași before Constanța could differ by domicile figures (INS publishes locality numbers by domicile in TEMPO; not checked). Brașov (237,589) is the next city.
 - **Area.** 238,397 km² (INS figure as quoted in Wikipedia-based sources); the CIA Factbook archive says 238,391. Could not open the INS yearbook.
@@ -1317,6 +1338,8 @@ AUT, DEU, HRV, HUN, CZE, POL, EST, LVA, SVK, FIN, FRA, GBR, IRL, ISL, ITA, JPN, 
 - **Map.** No far-away territories; no mapBounds needed.
 
 ### Bulgaria
+
+*Written before the audit of 23 Dec 2026. Where it differs from "Audit batch 12" or the source log, those are right.*
 
 - **City populations:** NSI end-2025 figures for the town itself (urban settlement): Sofia 1,213,134, Plovdiv 333,994, Varna 322,683, Burgas 189,086 (checked on citypopulation.de, which quotes NSI; Stara Zagora 120,976 matches NSI's own regional report). Plovdiv municipality is the city alone, so both figures are the same. Wider municipalities: Sofia 1,303,813, Varna 331,260 (NSI, 2025). Next in size: Stara Zagora 120,976 and Ruse 120,282.
 - **Population and area:** 6,423,207 (NSI final figure for 31 December 2025; a news site quoted 6,437,360, which does not match NSI). Area 110,996.80 km² from NSI's 2025 territory balance (cadastral digital models); other sources say 110,879 or 111,002 km².
@@ -1357,6 +1380,8 @@ AUT, DEU, HRV, HUN, CZE, POL, EST, LVA, SVK, FIN, FRA, GBR, IRL, ISL, ITA, JPN, 
 
 ### Ukraine
 
+*Written before the audit of 23 Dec 2026. Where it differs from "Audit batch 12" or the source log, those are right.*
+
 - **War wording.** The file describes the 2014 annexation of Crimea and the February 2022 full-scale invasion factually, with Ukraine's internationally recognised borders (UN General Assembly resolutions 68/262 and ES-11/4). Status as of 12 December 2026, from web searches: Russia holds about a fifth of Ukraine (trackers say about 19%; exact shares of Donetsk and Zaporizhzhia oblasts differ by source); no general ceasefire; short truces in April and May 2026 held only partly; on 11 December 2026 Trump said Putin had agreed to holiday ceasefires (dates still being settled) and the Kremlin said no new peace-talk date was agreed. The file says only "fighting continues as of December 2026". Re-check before publishing.
 - **Population.** No census since 2001. Used the Ptukha Institute estimate for mid-2026, about 28.5 million, reported on 22 October 2026 (Ukrainska Pravda, Ukrinform, via Libanova). It covers the government-controlled territory, not Crimea or the occupied east and south (the report itself does not say so; this is from the earlier July 2026 estimate of 29 million, described as such). Other figures: State Statistics Service 41.17 million on 1 January 2022 (without Crimea and Sevastopol; one table gives 40.998 million); UN World Population Prospects 2024 model about 39.5 million for mid-2026 for the whole territory. These differ by 11 million, so the number is very uncertain. The institute is part of the Academy of Sciences, not the statistics office; the statistics office has published no recent estimate.
 - **City populations.** All four are State Statistics Service estimates for 1 January 2022 (before the invasion), per citypopulation.de and Wikidata; Kyiv 2,952,301; Kharkiv 1,421,125; Odesa 1,010,537; Dnipro 968,502. Donetsk (901,645) and Zaporizhzhia (710,052) are smaller than Dnipro. Figures for the Donetsk region were calculated from administrative data and are less reliable. The present populations of Kharkiv and Odesa are not known (war, displacement).
@@ -1382,6 +1407,8 @@ AUT, DEU, HRV, HUN, CZE, POL, EST, LVA, SVK, FIN, FRA, GBR, IRL, ISL, ITA, JPN, 
 - **Lead review (batch 9):** Romania's 19,041,322 (INS provisional, 1 Jan 2026) and Bulgaria's 6,423,207 (NSI final, 31 Dec 2025) and Moldova's 2,409,200 (2024 census estimated resident population) were web-checked; Moldova's gov file (Sandu, Tofan since July 2026) is current; Sheriff Tiraspol's 2–1 win at Real Madrid (2021) confirmed. Bulgaria: dropped the Tsarevets strip panorama, the night Burgas photo and the second Madara Rider photo; the Danube picture is now the view from Baba Vida, Vidin. Ukraine: Hoverla picture replaced (was a dark silhouette); sea neighbours UKR↔BGR, UKR/ROU→TUR. **Ukraine's population** stays at the Ptukha Institute's 28.5 million for government-controlled territory, as Moldova shows the census figure without Transnistria (the country's own count, for the territory it controls); the UN model (about 39.5 million, which assumes refugees return) is in the source line. Ask the owner if this should change.
 
 ### Belarus
+
+*Written before the audit of 23 Dec 2026. Where it differs from "Audit batch 12" or the source log, those are right.*
 
 - **Politics wording.** Neutral and factual: Lukashenko president since 1994; the 2020 and January 2025 elections are not regarded as free and fair by the EU and others (timeline line only). Mass protests of 2020, the Union State with Russia and the use of Belarusian territory in the 2022 invasion of Ukraine are NOT in the country file (no place for them besides the one timeline line); the gov file was not touched. Recent events seen in web searches: US sanctions relief for prisoner releases (123 in December 2025, 250 in March 2026, 25 in September 2026); the EU kept its sanctions. Nothing found for December 2026. Re-check before publishing.
 - **Population.** 9,056,080 on 1 January 2026 (Belstat, via reform.news and myfin.by; Belstat's own page says 9,056.1 thousand). Down 53,200 on the year.
@@ -4310,6 +4337,36 @@ Error check and source tracing in one pass. All seven have a complete source log
 - **Latvia:** Homeland (Podnieks) 1990 (Latvian film archive) or 1992; Gauja 452 to 460 km; Musica dolorosa 1983 or 1984; Jūrmala 24 or 30 km long; the President's Russian name Ринкевич or Ринкевичс.
 - **Lithuania:** stress of Drūkšiai (place-name dictionary: last syllable; Wikipedia: first); Aukštaitija National Park's area; highest dune of the Curonian Spit.
 - UNESCO, Britannica and several government sites refuse automated access, so many facts rest on Wikipedia, opened for each of them.
+
+## Audit batch 12: Slovakia, Bulgaria, Romania, Belarus, Ukraine, Luxembourg, Iceland and the Vatican (23 Dec 2026)
+
+Error check and source tracing in one pass. All eight have a complete source log and are off the backlog list.
+
+| Country | Errors | No source (removed or reworded) | Outdated | Rule breaks | Doubtful |
+|---|---|---|---|---|---|
+| Slovakia | 29 | 23 | 2 | 0 | 2 |
+| Bulgaria | 38 | 17 | 4 | 0 | 1 |
+| Romania | 40 | 43 | 4 | 2 | 8 |
+| Belarus | 36 | 15 | 5 | 2 | 3 |
+| Ukraine | 20 | 17 | 6 | 1 | 2 |
+| Luxembourg | 29 | 20 | 2 | 2 | 3 |
+| Iceland | 19 | 22 | 2 | 1 | 4 |
+| Vatican | 7 | 5 | 2 | 2 | 2 |
+
+### Found here, checked everywhere
+- **A photo taken in another country:** Ukraine's beech forest was photographed in Poland. New check `node dev/picture-place-check.mjs`: it compares the place given on each picture's Commons page with our pin or the country's outline. All countries checked (2,107 place pictures, 795 with a location): 27 hits, all explained (large parks, border peaks, slips in Commons' coordinates), no other wrong picture. Pictures without a location on Commons are not covered.
+- **"The designs are protected"** on banknotes was wrong for Bulgaria's page and Ukraine's (Ukrainian banknotes are free: pictures of the 100 and 200 hryvnia added). Turkmenistan's page still says it; it is checked when that country is traced.
+
+### Doubts, where sources disagree
+- **Slovakia:** Master Paul of Levoča's years (about 1470/80 to 1537/42); Dom v stráni 1903–04 or 1911–12; Všetko čo mám rád 1992 or 1993; Adrift 1969 or 1971.
+- **Bulgaria:** Plovdiv's theatre: 1st century under Domitian, or under Trajan (98–117); the length of the Maritsa; no source for the stress of Bagryana.
+- **Romania:** Lake Razim 394, 400 or 511 km² (about 400 used); Moldoveanu 2,544 or 2,545 m; Peleș 160 or over 170 rooms; Bran and Dracula: the castle's owners say that it fits Stoker's description, Wikipedia that it does not (both given). No source for the stress of Razim and Ivanovici.
+- **Belarus:** religion shares (Orthodox 48 to 83%, depending on the survey); order of exports after food (part of the trade data is secret); Ogiński's authorship of the polonaise; children killed at Khatyn 70 or 75; the Dnieper 689 or 690 km in Belarus; stress of Luchenok's first name.
+- **Ukraine:** Volodymyr's reign from 978, 979 or 980; Saint Sophia begun 1011, 1017 or 1037; Boiarynia 1910 or 1913; Chersonesos 5th or 6th century BC. Population 28.5 million is an estimate by the Ptukha Institute (mid-2026). A 2,000-hryvnia note has existed since September 2026 (not mentioned on the page).
+- **Luxembourg:** stress of Bouneschlupp (official dictionary: last syllable; Wiktionary: first); whether Vianden Castle was given or sold to the state in 1977; no source for the stress of six names.
+- **Iceland:** Akureyri's trading post (1602 only on a travel site); the bird in the arms (vulture, eagle or griffin); Strokkur every 6–10 or 5–10 minutes; Gunnarshólmi 1837 or 1838; Þingvallavatn 84 or 82 km². Reynisfjara: Wikipedia says that part of the basalt columns fell in February 2026, a travel site says not; left out.
+- **Vatican:** area 0.44 km² (the state itself) or 0.49; highest point 75 or 78 m; the Sistine Chapel built 1473–81 or 1477–80.
+- UNESCO, Britannica and many government sites refuse automated access, so many facts rest on Wikipedia, opened for each of them.
 
 ## City lists under the suburb rule (20 Dec 2026)
 

@@ -1,7 +1,7 @@
 {
   "iso3": "BLR",
   "system": "Presidential republic",
-  "summary": "The President holds almost all executive power and can issue decrees with the force of law. The Prime Minister, appointed by the President, runs the government's day-to-day work.",
+  "summary": "The President holds almost all executive power and issues binding decrees and orders. The Prime Minister, appointed by the President, runs the government's day-to-day work.",
   "leaders": [
     {
       "role": "President",
@@ -9,9 +9,10 @@
       "ru": "Александр Лукашенко",
       "native": {
         "text": "Александр Лукашенко",
-        "latin": "Aliaksandr Lukashenka",
+        "latin": "Aleksandr Lukashenko",
         "simpleEn": "ah-lyek-SAHN-dr loo-kah-SHEN-kah",
-        "simpleRu": "алекса́ндр лукаше́нко"
+        "simpleRu": "алекса́ндр лукаше́нко",
+        "lang": "ru"
       },
       "since": "July 1994",
       "headOf": "state",
@@ -37,11 +38,14 @@
         "text": "Александр Турчин",
         "latin": "Aleksandr Turchin",
         "simpleEn": "ah-lyek-SAHN-dr toor-CHIN",
-        "simpleRu": "алекса́ндр турчи́н"
+        "simpleRu": "алекса́ндр турчи́н",
+        "lang": "ru",
+        "audio": "BLR/audio/word-1c7525.m4a",
+        "audioBy": "Computer voice (Microsoft)"
       },
       "since": "March 2025",
       "headOf": "government",
-      "power": "Head of the Council of Ministers, appointed by the President. Carries out economic and social policy under his direction.",
+      "power": "Head of the Council of Ministers, appointed by the President with the approval of the House of Representatives. The government carries out economic and social policy and answers to the President.",
       "portrait": {
         "commons": "File:Aliaksandr Turčyn.png",
         "thumb": "BLR/aliaksandr-turcyn-acadb9-leader.webp",

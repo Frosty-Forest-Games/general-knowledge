@@ -23,7 +23,7 @@
   },
   "region": "Eastern Europe",
   "continent": "Europe",
-  "hook": "Europe's last great lowland primeval forest, where the wild bison still roams",
+  "hook": "Home to one of the last and largest pieces of Europe's primeval forest, where wild bison still roam",
   "capitals": [
     {
       "name": "Minsk",
@@ -64,8 +64,8 @@
         "simpleEn": "HOH-myel",
         "simpleRu": "ГО́-мель"
       },
-      "lat": 52.4345,
-      "lon": 30.9754,
+      "lat": 52.4417,
+      "lon": 30.9833,
       "population": 499853,
       "year": 2026,
       "location": "south-east, on the Sozh river",
@@ -93,13 +93,13 @@
         "simpleEn": "HROHD-nah",
         "simpleRu": "ГРО́Д-на"
       },
-      "lat": 53.6693,
-      "lon": 23.8131,
+      "lat": 53.6667,
+      "lon": 23.8167,
       "population": 364902,
       "year": 2026,
       "location": "west, on the Neman river near the Polish and Lithuanian borders",
       "founded": "first mentioned 1127",
-      "about": "Grodno, first mentioned in 1127, stands on the high bank of the Neman and has more old buildings than most Belarusian cities, because it was less damaged in the war. The Old Castle was a residence of the Grand Dukes of Lithuania, and King Stephen Báthory died here in 1586. The Kalozha church, the cathedral and many 18th-century streets give it a Central European look.",
+      "about": "Grodno, first mentioned in 1127, stands on the high bank of the Neman and still has many old buildings, although its old town was badly damaged in the war. The Old Castle was a residence of the Grand Dukes of Lithuania, and King Stephen Báthory died here in 1586. The Kalozha church dates from the 12th century, and the cathedral stands in the old centre.",
       "media": [
         {
           "commons": "File:Horadnia (Hrodna), Vilienskaja. Горадня, Віленская (2021) 05.jpg",
@@ -122,13 +122,13 @@
         "simpleEn": "VEE-tsepsk",
         "simpleRu": "ВИ́-цепск"
       },
-      "lat": 55.1848,
-      "lon": 30.2016,
+      "lat": 55.1917,
+      "lon": 30.2056,
       "population": 357899,
       "year": 2026,
       "location": "north-east, on the Western Dvina river",
       "founded": "traditionally 974",
-      "about": "Vitebsk, traditionally dated to 974, lies where the Vitba river meets the Western Dvina. It was the home town of Marc Chagall, who ran an art school here in 1919–20 and invited Kazimir Malevich to teach. Many old buildings were lost in the war, but the rebuilt Assumption Cathedral by the river and the town hall are landmarks. Every July it hosts the Slavianski Bazaar arts festival.",
+      "about": "Vitebsk, traditionally dated to 974, lies where the Vitba river meets the Western Dvina. It was the home town of Marc Chagall, who founded an art school here after becoming commissar of arts in 1918 and left in 1920; Kazimir Malevich also taught there. Many old buildings were lost in the war, but the rebuilt Assumption Cathedral by the river and the town hall are landmarks. Every July it hosts the Slavianski Bazaar arts festival.",
       "media": [
         {
           "commons": "File:Витебск. Успенский собор..JPG",
@@ -186,7 +186,7 @@
     "adopted": "1995 (modified 2012)"
   },
   "coatOfArms": {
-    "meaning": "A golden outline of Belarus under a rising sun, framed by wheat ears and clover flowers and bound by a ribbon in the flag's colours, with the country's name on it. A star sits above. The design dates from 1995; the shape of the country was slightly updated in 2020.",
+    "meaning": "A golden outline of Belarus lies over the rays of a sun rising behind a globe, framed by wheat ears with clover and flax flowers and bound by a ribbon in the flag's colours, with the country's name on it. A star sits above. The design dates from 1995 and was changed slightly in 2012 and 2020.",
     "image": {
       "commons": "File:Coat of arms of Belarus (2020–present).svg",
       "author": "Government of Belarus (vector: Кот Баюн, Добромир Костадинов)",
@@ -206,7 +206,7 @@
       "simpleRu": "МЫ БЕЛАРУ́СЫ"
     },
     "en": "We, Belarusians",
-    "note": "Music by Nester Sakalouski (1955). The words were rewritten in 2002 (Mikhas Klimovich and Uladzimir Karyzny) to drop Soviet references.",
+    "note": "Music by Nester Sakalouski, written in 1944 and adopted in 1955. New words by Mikhas Klimkovich and Uladzimir Karyzna, without the Soviet references, were adopted in 2002.",
     "audio": {
       "type": "audio",
       "commons": "File:Belarusian national anthem, performed by the United States Navy Band.mp3",
@@ -221,8 +221,8 @@
     "name": "Belarusian ruble",
     "native": {
       "text": "рубель",
-      "simpleEn": "ROO-bel",
-      "simpleRu": "РУ́БЕЛЬ",
+      "simpleEn": "roo-BEL",
+      "simpleRu": "РУБЕ́ЛЬ",
       "audio": "BLR/audio/word-88e145.m4a",
       "audioBy": "Ssvb (Lingua Libre), CC0"
     },
@@ -244,27 +244,27 @@
   "drivingSide": "right",
   "exports": [
     {
-      "item": "Potash & fertilisers",
-      "icon": "🧪"
-    },
-    {
-      "item": "Dairy products",
+      "item": "Dairy, meat & other food",
       "icon": "🥛"
     },
     {
-      "item": "Machinery & trucks",
+      "item": "Machinery, tractors & trucks",
       "icon": "🚜"
+    },
+    {
+      "item": "Potash fertilisers & petrochemicals",
+      "icon": "🧪"
     },
     {
       "item": "Refined fuels",
       "icon": "⛽"
     },
     {
-      "item": "Meat & food",
-      "icon": "🥩"
+      "item": "Metals",
+      "icon": "🔩"
     }
   ],
-  "economySummary": "A state-run economy built on potash, dairy, tractors and heavy trucks (MTZ, BelAZ), with about two thirds of exports going to Russia. EU and US sanctions since 2020–22 have pushed trade further towards Russia and China.",
+  "economySummary": "A state-run economy built on potash, dairy, tractors and heavy trucks (MTZ, BelAZ), with about two thirds of exports going to Russia. EU and US sanctions since 2020–22 have pushed trade further towards Russia.",
   "religion": [
     {
       "name": "Orthodox Christian",
@@ -276,7 +276,7 @@
     },
     {
       "name": "Other",
-      "percent": 4
+      "percent": 3
     },
     {
       "name": "No religion",
@@ -295,8 +295,8 @@
       "native": {
         "text": "Дзяржынская гара",
         "latin": "Dziaržynskaja hara",
-        "simpleEn": "jar-ZHIN-skah-yah HAH-rah",
-        "simpleRu": "ДЗЯРЖЫ́НСКАЯ ГА́РА"
+        "simpleEn": "jar-ZHIN-skah-yah hah-RAH",
+        "simpleRu": "ДЗЯРЖЫ́НСКАЯ ГАРА́"
       },
       "fact": "345 m",
       "note": "A hill west of Minsk, called Svyataya Hara until 1958. Some sources give 346 m. It lies wholly inside Belarus; there is no higher border peak.",
@@ -320,8 +320,8 @@
         "simpleEn": "dnyah-PROH",
         "simpleRu": "ДНЯПРО́"
       },
-      "fact": "689 km in Belarus",
-      "note": "Enters from Russia near Orsha and flows south through Mogilev and Rechitsa into Ukraine. Its full length is about 2,200 km. Rivers wholly or mostly in Belarus include the Pripyat and the Neman.",
+      "fact": "690 km in Belarus",
+      "note": "Enters from Russia near Orsha and flows south through Mogilev and Rechitsa into Ukraine. Its full length is about 2,200 km. Most of the Pripyat also runs through Belarus, and the Neman rises here.",
       "image": {
         "commons": "File:Река Днепр.jpg",
         "file": "BLR/file-9a610c.webp",
@@ -356,7 +356,7 @@
         "source": "https://commons.wikimedia.org/wiki/File:Nara%C4%8D_-_4.jpg"
       }
     },
-    "climate": "Moderately continental: cold, snowy winters (Minsk averages around −5 °C in January) and mild, humid summers (around 18 °C in July). The land is flat and low, with forests, marshes and many lakes."
+    "climate": "Moderately continental: cold, snowy winters (Minsk averages around −4 °C in January) and mild, humid summers (around 19 °C in July). The land is flat and low, with forests, marshes and many lakes."
   },
   "people": {
     "artists": [
@@ -369,8 +369,8 @@
           "simpleRu": "МА́РК ША-ГА́Л"
         },
         "years": "1887–1985",
-        "knownFor": "Dreamlike painter of Jewish village life, born in Vitebsk",
-        "about": "Born Moyshe Shagal near Vitebsk to a Hasidic family, he studied under Yehuda Pen and then in St Petersburg and Paris. His floating lovers, fiddlers and animals draw on memories of Vitebsk, which he painted for decades from abroad. He returned in 1918 to head the Vitebsk art school. Later he made stained glass for cathedrals and synagogues and the ceiling of the Paris Opera. He died in 1985, so his works are still in copyright and no pictures are shown here.",
+        "knownFor": "Dreamlike painter of Jewish village life, from Vitebsk",
+        "about": "Born Moyshe Shagal near Vitebsk to a Hasidic family, he studied under Yehuda Pen and then in St Petersburg and Paris. His floating lovers, fiddlers and animals draw on memories of Vitebsk, which he painted for decades from abroad. In 1918 he became commissar of arts for Vitebsk and founded an art school there. Later he made stained glass for cathedrals and synagogues and the ceiling of the Paris Opera. He died in 1985, so his works are still in copyright and no pictures are shown here.",
         "portrait": null,
         "works": [],
         "media": []
@@ -385,7 +385,7 @@
         },
         "years": "1810–1885",
         "knownFor": "Painter of still lifes and portraits, born near Lepel",
-        "about": "Born in Ulla, near Lepel, he studied at the St Petersburg Academy of Arts and became an academician in 1839. After his father's death he settled on the family estate of Zacharnichy, where he is buried. His fruit and flower still lifes, with glowing colours and a smooth finish, made his name. He also painted portraits and views of his family estate. Many of his works are in the National Art Museum in Minsk.",
+        "about": "Born in Ulla, near Lepel, he studied at the St Petersburg Academy of Arts and became an academician in 1839. After his father's death he left St Petersburg, and in 1844 he bought the estate of Zacharnichy near Polotsk, where he lived until he died. His fruit and flower still lifes, with glowing colours and a smooth finish, made his name. He also painted portraits and views of his estate. Many of his works are in the National Art Museum in Minsk.",
         "portrait": {
           "commons": "File:Ivan Khrutsky - Self-portrait (1884).jpg",
           "file": "BLR/ivan-khrutsky-self-portrait-1884-f1022d.webp",
@@ -462,14 +462,14 @@
       {
         "name": "Yehuda Pen",
         "native": {
-          "text": "Юдэль Пэн",
-          "latin": "Judel Pen",
-          "simpleEn": "YOO-del PEN",
-          "simpleRu": "Ю́ДЭЛЬ ПЭН"
+          "text": "Юдаль Пэн",
+          "latin": "Judal Pen",
+          "simpleEn": "YOO-dahl PEN",
+          "simpleRu": "Ю́ДАЛЬ ПЭН"
         },
         "years": "1854–1937",
         "knownFor": "Vitebsk painter of Jewish life and Chagall's first teacher",
-        "about": "Pen opened a drawing school in Vitebsk in 1897, where the young Chagall and El Lissitzky studied. He painted tailors, watchmakers, old men studying the Torah and matchmakers with warm, careful realism, and so recorded the world of Belarusian Jewry. He was killed in his home in 1937. Many of his paintings are in the Vitebsk museum and in Israel.",
+        "about": "Pen opened a drawing school in Vitebsk in 1897, where the young Chagall and El Lissitzky studied. He painted tailors, watchmakers, old men studying the Torah and matchmakers with warm, careful realism, and so recorded the world of Belarusian Jewry. He was killed in his home in 1937. Many of his paintings are in the Vitebsk museum and in the National Art Museum in Minsk.",
         "portrait": {
           "commons": "File:Yehuda Pen, 1905.jpg",
           "file": "BLR/yehuda-pen-1905-494f37.webp",
@@ -538,7 +538,8 @@
             "height": 855,
             "license": "Public domain",
             "author": "Yehuda Pen",
-            "source": "https://commons.wikimedia.org/wiki/File:Yehuda_Pen_Watchmaker.jpg"
+            "source": "https://commons.wikimedia.org/wiki/File:Yehuda_Pen_Watchmaker.jpg",
+            "year": 1914
           }
         ]
       }
@@ -554,7 +555,7 @@
         },
         "years": "1882–1942",
         "knownFor": "National poet of Belarus",
-        "about": "Born Ivan Lutsevich, he took his pen name from the midsummer festival of Kupala. His poems and plays, written in Belarusian when the language was little used in print, gave the nation a voice and a sense of itself, for example the play Tutejshyya (The Locals). Kupala died in Moscow in 1942 under unclear circumstances. A museum, a theatre and a university in Grodno carry his name.",
+        "about": "Born Ivan Lutsevich, he became famous under his pen name. He wrote his poems and plays in Belarusian and helped to create the modern literary language; his play Tutejshyya (The Locals) was soon banned for nationalism. In 1925 he became the first People's Poet of the Byelorussian SSR. Kupala died in Moscow in 1942 under unclear circumstances. A museum, a theatre and a university in Grodno carry his name.",
         "portrait": {
           "commons": "File:Jan Lucevič (Janka Kupala). Ян Луцэвіч (Янка Купала) (1925).jpg",
           "file": "BLR/jan-lucevic-janka-kupala-1925-0c46b3.webp",
@@ -581,12 +582,12 @@
         "native": {
           "text": "Васіль Быкаў",
           "latin": "Vasiĺ Bykaŭ",
-          "simpleEn": "vah-SEEL bih-KOW",
-          "simpleRu": "ВАСИ́ЛЬ БЫКА́Ў"
+          "simpleEn": "vah-SEEL BIH-kahw",
+          "simpleRu": "ВАСИ́ЛЬ БЫ́КАЎ"
         },
         "years": "1924–2003",
         "knownFor": "Novelist of the Second World War",
-        "about": "Bykau fought in the Red Army from 1943 and wrote about the war all his life, in Belarusian and Russian. His short novels, such as Sotnikov, show ordinary soldiers facing moral choices rather than heroic victories. He was nominated several times for the Nobel Prize and later criticised the government. He lived abroad from 1998 and returned to Minsk shortly before his death.",
+        "about": "Bykau was drafted into the Red Army as a teenager and later wrote mainly about the war. He wrote in Belarusian and translated several of his works into Russian himself. His short novels, such as Sotnikov, show ordinary soldiers facing moral choices rather than heroic victories. He was proposed for the Nobel Prize and sharply criticised the government of Alexander Lukashenko. He lived abroad from 1998 and returned to Minsk shortly before his death.",
         "portrait": {
           "commons": "File:Vasil Bykov (cropped).jpg",
           "file": "BLR/vasil-bykov-cropped-3b6cc5.webp",
@@ -625,7 +626,7 @@
         },
         "years": "born 1948",
         "knownFor": "Nobel Prize winner who gives voice to ordinary people",
-        "about": "Born in Ukraine to a Belarusian father and Ukrainian mother, she grew up in Belarus. She writes in Russian, building books from hundreds of interviews, among them women soldiers of the Second World War, the Soviet war in Afghanistan, the Chernobyl disaster and the Soviet collapse. She won the Nobel Prize in Literature in 2015. She left Belarus in 2020, during the protests.",
+        "about": "Born in Ukraine to a Belarusian father and Ukrainian mother, she grew up in Belarus. She writes in Russian and builds her books from interviews. They cover women soldiers of the Second World War, the Soviet war in Afghanistan, the Chernobyl disaster and the Soviet collapse. She won the Nobel Prize in Literature in 2015. She left Belarus in 2020, during the protests.",
         "portrait": {
           "commons": "File:Svetlana Alexievich asv2024-01.jpg",
           "file": "BLR/svetlana-alexievich-asv2024-01-e488fa.webp",
@@ -664,12 +665,12 @@
         "native": {
           "text": "Станіслаў Манюшка",
           "latin": "Stanisłaŭ Maniuška",
-          "simpleEn": "stah-NEE-slahw mah-NYOOSH-kah",
-          "simpleRu": "СТАНИ́СЛАЎ МАНЮ́ШКА"
+          "simpleEn": "stah-nee-SLAHW mah-NYOOSH-kah",
+          "simpleRu": "СТАНИСЛА́Ў МАНЮ́ШКА"
         },
         "years": "1819–1872",
         "knownFor": "Father of Polish national opera, born near Minsk",
-        "about": "Born at the family estate of Ubiel near Minsk, Moniuszko studied in Warsaw and Berlin and lived in Minsk, then Vilnius, before settling in Warsaw. His operas Halka and The Haunted Manor are central to Polish music, and he wrote over 300 songs. Belarus counts him as its own because he was born and raised on Belarusian lands.",
+        "about": "Born at the family estate of Ubiel near Minsk, Moniuszko studied in Warsaw, Minsk and Berlin and lived in Vilnius before settling in Warsaw. His operas Halka and The Haunted Manor are central to Polish music, and he wrote over 300 songs. Since the 1990s Belarus has honoured him as an important figure of its own culture too.",
         "portrait": {
           "commons": "File:Stanisłaŭ Maniuška. Станіслаў Манюшка (T. Maleszewski, 1865).jpg",
           "file": "BLR/stanis-au-maniuska-t-maleszewski-1865-996f4e.webp",
@@ -700,12 +701,13 @@
         "native": {
           "text": "Міхал Клеафас Агінскі",
           "latin": "Michał Kleafas Ahinski",
-          "simpleEn": "mee-KHAHL kleh-AH-fahs ah-HEEN-skee",
-          "simpleRu": "МИХА́Л КЛЕА́ФАС АГИ́НСКИ"
+          "simpleEn": "mee-khahl kleh-ah-fahs ah-heen-skee",
+          "simpleRu": "михал клеафас агински",
+          "stressUnknown": true
         },
         "years": "1765–1833",
-        "knownFor": "Composer of the polonaise Farewell to the Homeland",
-        "about": "A nobleman and diplomat, Ogiński took part in the 1794 uprising against Russia and then lived in exile. His polonaise Farewell to the Homeland is one of the best-known pieces in Polish and Belarusian music. In the 1790s he also wrote an opera. He later lived at his estate of Zalesie, near Smarhon, in what is now Belarus.",
+        "knownFor": "Composer credited with the polonaise Farewell to the Homeland",
+        "about": "A nobleman and diplomat, Ogiński took part in the 1794 uprising against Russia and then lived in exile. The famous polonaise Farewell to the Homeland is traditionally credited to him, though recent research disputes this. In the 1790s he also wrote an opera. He later lived at his estate of Zalesie, near Smarhon, in what is now Belarus.",
         "portrait": {
           "commons": "File:Michał Kleafas Aginski. Міхал Клеафас Агінскі (F. Fabre, 1805).jpg",
           "file": "BLR/micha-kleafas-aginski-f-fabre-1805-d6a6c4.webp",
@@ -732,8 +734,8 @@
         "native": {
           "text": "Ігар Лучанок",
           "latin": "Ihar Lučanok",
-          "simpleEn": "EE-hahr loo-CHAH-nok",
-          "simpleRu": "И́ГАР ЛУЧА́НОК"
+          "simpleEn": "EE-hahr loo-chah-NOK",
+          "simpleRu": "И́ГАР ЛУЧАНО́К"
         },
         "years": "1938–2018",
         "knownFor": "Songwriter of the Soviet and Belarusian stage",
@@ -764,7 +766,7 @@
         },
         "years": "c. 1104–1167",
         "knownFor": "Princess, nun and patron of learning",
-        "about": "A princess of Polotsk, she became a nun as a teenager and founded a convent and a monastery near her city. She had books copied and promoted learning, and she commissioned the famous six-armed cross, which was later lost. She died in Jerusalem on pilgrimage. She is a saint of the Orthodox Church and a symbol of medieval Belarusian culture.",
+        "about": "A princess of Polotsk, she became a nun in her youth and founded a convent and a monastery near her city. She had books copied and promoted learning, and she commissioned the famous six-armed cross, which was later lost. She died in Jerusalem on pilgrimage. She is a saint of the Orthodox Church and one of the patron saints of Belarus.",
         "portrait": {
           "commons": "File:Euphrosyne of Polatsk (icon).jpg",
           "file": "BLR/euphrosyne-of-polatsk-icon-0aab69.webp",
@@ -787,8 +789,8 @@
           "simpleRu": "ФРАНЦИ́ШАК СКАРЫ́НА"
         },
         "years": "c. 1490–c. 1551",
-        "knownFor": "Printed the first books in the East Slavic lands",
-        "about": "Born in Polotsk and trained at Kraków and Padua, he set up a printing press in Prague in 1517 and printed the Bible in a language close to the Belarusian of his time. He later printed in Vilnius. He wrote introductions in plain language for ordinary readers. His exact dates are uncertain, and the year of his death is given as 1541 or 1551.",
+        "knownFor": "Pioneer of book printing among the East Slavs",
+        "about": "Born in Polotsk, he studied at Kraków and took a doctorate in medicine at Padua. In Prague he set up a printing press and from 1517 printed books of the Bible in the Belarusian form of Church Slavonic. He later printed in Vilnius. He wrote his own prefaces to the books. His exact dates are uncertain, and the year of his death is given as 1541 or 1551.",
         "portrait": {
           "commons": "File:Francišak Skaryna.jpg",
           "file": "BLR/francisak-skaryna-683328.webp",
@@ -811,8 +813,8 @@
           "simpleRu": "КАСТУ́СЬ КАЛИНО́ЎСКИ"
         },
         "years": "1838–1864",
-        "knownFor": "Leader of the 1863 uprising in Belarus and Lithuania",
-        "about": "A lawyer and nobleman, Kalinouski led the uprising against Russian rule in the Belarusian and Lithuanian lands in 1863. He edited the newspaper Muzhytskaya Pravda (Peasants' Truth), written in Belarusian for the peasants. He was captured and hanged in Vilnius in 1864. He is a national hero in Belarus and also honoured in Poland and Lithuania. His remains were identified and reburied in Vilnius in 2019.",
+        "knownFor": "One of the leaders of the 1863 uprising in Belarus and Lithuania",
+        "about": "A nobleman who had studied at the university in St Petersburg, Kalinouski was one of the leaders of the uprising against Russian rule in the Belarusian and Lithuanian lands in 1863. He edited the newspaper Muzhytskaya Pravda (Peasants' Truth), written in Belarusian for the peasants. He was captured and hanged in Vilnius in 1864. He is a national hero in Belarus and also honoured in Poland and Lithuania. His remains were found in 2017 and reburied in Vilnius in 2019.",
         "portrait": {
           "commons": "File:Konstanty Kalinowski - between 1862 and 1863.jpg",
           "file": "BLR/konstanty-kalinowski-between-1862-and-1863-e71a6d.webp",
@@ -833,12 +835,12 @@
         "native": {
           "text": "Віктар Тураў",
           "latin": "Viktar Turaŭ",
-          "simpleEn": "VEEK-tahr too-ROW",
-          "simpleRu": "ВИ́КТАР ТУРА́Ў"
+          "simpleEn": "VEEK-tahr TOO-rahw",
+          "simpleRu": "ВИ́КТАР ТУ́РАЎ"
         },
         "years": "1936–1996",
-        "knownFor": "War films seen through a child's eyes",
-        "about": "Born in the Mogilev region, Turov worked at the Belarusfilm studio from 1959. His Across the Cemetery (1964) and I Come from My Childhood (1966) are both on the list of the best Belarusian films. He drew on his own wartime childhood. He taught young directors at the Belarusian Academy of Arts.",
+        "knownFor": "Director of war films at the Belarusfilm studio",
+        "about": "Born in Mogilev, Turov worked at the Belarusfilm studio from 1959. His Across the Cemetery (1964) and I Come from My Childhood (1966) are both on the list of the best Belarusian films. During the war his father was shot and he was held with his mother in a camp in Germany. He taught young directors at the Belarusian Academy of Arts.",
         "portrait": null,
         "works": [],
         "media": []
@@ -853,7 +855,7 @@
         },
         "years": "born 1971",
         "knownFor": "Director of Mysterium Occupation, rated second-best Belarusian film",
-        "about": "Kudinenko's Mysterium Occupation (2004) was placed second in the Belarusian Film Academy's poll of the 50 best Belarusian films. Little more is written about him in English.",
+        "about": "Kudinenko's Mysterium Occupation (2004) was placed second in the Belarusian Independent Film Academy's poll of the 50 best Belarusian films. Born in Brest, he graduated from the Belarusian Academy of Arts in 1998 and was one of the last students of Viktor Turov.",
         "portrait": {
           "commons": "File:Andrey Kudinenko 2012 AD film director Belarus.JPG",
           "file": "BLR/andrey-kudinenko-2012-ad-film-director-belarus-6dd138.webp",
@@ -882,15 +884,15 @@
       "native": {
         "text": "Мірскі замак",
         "latin": "Mirski zamak",
-        "simpleEn": "meer-SKEE ZAH-mahk",
-        "simpleRu": "МИРСКИ́ ЗА́МАК"
+        "simpleEn": "MEER-skee ZAH-mahk",
+        "simpleRu": "МИ́РСКИ ЗА́МАК"
       },
       "type": "castle",
       "natural": false,
       "lat": 53.4513,
       "lon": 26.4729,
       "location": "Mir, Grodno region",
-      "about": "A fairy-tale castle with five towers, begun in Gothic style around 1520 and finished in Renaissance style by the Radziwiłł family, who owned it from 1568. It was badly damaged in the Napoleonic wars and the Second World War and has been restored and opened as a museum. It is one of Belarus's best-known sights.",
+      "about": "A fairy-tale castle with five towers, begun in Gothic style around 1520 and finished in Renaissance style by the Radziwiłł family, who owned it from 1568. It was badly damaged in the Napoleonic wars, and the German occupiers used it as a ghetto in the Second World War. It has been restored and is now a museum.",
       "built": "early 16th century",
       "builtBy": "Jerzy Ilinicz, then the Radziwiłł family",
       "keyFact": null,
@@ -917,16 +919,16 @@
       "name": "Nesvizh Castle",
       "native": {
         "text": "Нясвіжскі замак",
-        "latin": "Niasviski zamak",
+        "latin": "Niasvižski zamak",
         "simpleEn": "nyahs-VEEZH-skee ZAH-mahk",
         "simpleRu": "НЯСВИ́ЖСКИ ЗА́МАК"
       },
       "type": "castle",
       "natural": false,
-      "lat": 53.2225,
-      "lon": 26.6919,
+      "lat": 53.2229,
+      "lon": 26.6917,
       "location": "Nesvizh, Minsk region",
-      "about": "The seat of the Radziwiłł family, among the richest and most powerful families of the Grand Duchy of Lithuania. The palace and fortress, with moats, bastions and a park, were built from 1583 and became a model for later palaces in Central and Eastern Europe. Nearby stands the Corpus Christi church, the family burial place.",
+      "about": "The seat of the Radziwiłł family, among the richest and most powerful families of the Grand Duchy of Lithuania. The palace and fortress, with bastions, ponds and a park, were built from 1583 and helped to bring new styles from southern and western Europe to this part of the continent. Nearby stands the Corpus Christi church, the family burial place.",
       "built": "1583 onwards",
       "builtBy": "Giovanni Maria Bernardoni for Mikołaj Radziwiłł \"the Orphan\"",
       "keyFact": null,
@@ -952,17 +954,17 @@
       "rank": 3,
       "name": "Białowieża Forest",
       "native": {
-        "text": "Белавежская пуща",
+        "text": "Белавежская пушча",
         "latin": "Biełaviežskaja pušča",
-        "simpleEn": "byeh-lah-VEH-zhskah-yah POO-shah",
-        "simpleRu": "БЕЛАВЕ́ЖСКАЯ ПУ́ША"
+        "simpleEn": "byeh-lah-VEH-zhskah-yah POOSH-chah",
+        "simpleRu": "БЕЛАВЕ́ЖСКАЯ ПУ́ШЧА"
       },
       "type": "nature",
       "natural": true,
-      "lat": 52.7,
-      "lon": 23.85,
+      "lat": 52.5855,
+      "lon": 23.8791,
       "location": "on the border with Poland, Brest region",
-      "about": "The last large remnant of the primeval forest that once covered the European plain, shared with Poland. Oaks, hornbeams and spruces more than 400 years old grow here, and it is home to the largest herd of the European bison, which was saved from extinction. The larger part of the forest lies in Belarus.",
+      "about": "The last large remnant of the primeval forest that once covered the European plain, shared with Poland. Some of its oaks have reached about 450 years, and it is home to the largest free-roaming population of the European bison, which was saved from extinction.",
       "built": null,
       "builtBy": null,
       "keyFact": "World Heritage Site shared with Poland; the Belarusian part was added in 1992",
@@ -989,17 +991,17 @@
       "name": "Brest Fortress",
       "native": {
         "text": "Брэсцкая крэпасць",
-        "latin": "Brescki krepasć",
+        "latin": "Bresckaja krepasć",
         "simpleEn": "BREST-skah-yah KREH-pahsts",
         "simpleRu": "БРЭ́СТСКАЯ КРЭ́ПАСЦЬ"
       },
       "type": "monument",
       "natural": false,
       "lat": 52.0833,
-      "lon": 23.6564,
+      "lon": 23.6528,
       "location": "Brest, on the Polish border",
-      "about": "A 19th-century Russian fortress on the border at Brest. In June 1941 its garrison held out for weeks after the German attack on the USSR. It was named a Hero Fortress in 1965, and the memorial complex, with a giant sculpted head and a bayonet-shaped obelisk, opened in 1971. It is now a museum and the site of Belarus's best-known war memorial.",
-      "built": "1838–1842",
+      "about": "A 19th-century Russian fortress on the border at Brest. When Germany attacked the USSR in June 1941 its garrison came under attack at once, and a few soldiers held out until late July. It was named a Hero Fortress in 1965, and the memorial complex, with a giant sculpted head and a bayonet-shaped obelisk, opened in 1971. It is now a museum and war memorial.",
+      "built": "1833–1842",
       "builtBy": "Russian Empire",
       "keyFact": null,
       "unesco": {
@@ -1034,7 +1036,7 @@
       "lat": 54.3346,
       "lon": 27.9442,
       "location": "near Minsk",
-      "about": "On 22 March 1943 German police and collaborators burned the village of Khatyn with its inhabitants: 149 people died, including 75 children. The memorial, opened in 1969, stands on the site and honours all Belarusian villages burned during the occupation. Chimneys mark the burned houses, and bells toll for the dead. Belarus lost about a quarter of its population in the war.",
+      "about": "On 22 March 1943 an auxiliary police battalion, made up mostly of Ukrainian and other Soviet collaborators, and the German SS unit Dirlewanger burned the village of Khatyn with its inhabitants: 149 people died, including 70 or 75 children. The memorial, opened in 1969, stands on the site and honours all Belarusian villages burned during the occupation. Chimneys mark the burned houses, and bells toll for the dead. Belarus lost about a quarter of its population in the war.",
       "built": "1969",
       "builtBy": "Architects Yuri Gradov, Valentin Zankovich, Leonid Levin; sculptor Sergei Selikhanov",
       "keyFact": null,
@@ -1072,19 +1074,19 @@
       "name": "Braslav Lakes",
       "native": {
         "text": "Браслаўскія азёры",
-        "latin": "Braslaŭskija azioryj",
-        "simpleEn": "brah-SLAWS-kee-yah ah-ZYOH-rih",
-        "simpleRu": "БРАСЛА́ЎСКИЯ АЗЁ́РЫ"
+        "latin": "Braslaŭskija aziory",
+        "simpleEn": "BRAH-slahw-skee-yah ah-ZYOH-rih",
+        "simpleRu": "БРА́СЛАЎСКИЯ АЗЁ́РЫ"
       },
       "type": "water",
       "natural": true,
-      "lat": 55.6372,
-      "lon": 27.0442,
+      "lat": 55.5961,
+      "lon": 27.0539,
       "location": "Braslav district, Vitebsk region",
-      "about": "A group of glacial lakes in the far north of the country, linked by channels, with sandy shores, pine forests and hills. The biggest, Drivyaty, is about 36 km². The area is a national park and a favourite for summer holidays, boating and bird-watching.",
+      "about": "A group of glacial lakes in the far north of the country, linked by small rivers and channels, among pine forests and hills. The biggest, Drivyaty, is about 36 km². The area is a national park with many holiday centres on the shores.",
       "built": null,
       "builtBy": null,
-      "keyFact": "More than 30 lakes in a national park; Drivyaty, the largest, is about 36 km²",
+      "keyFact": "30 lakes in a national park; Drivyaty, the largest, is about 36 km²",
       "unesco": {
         "listed": false,
         "year": null
@@ -1150,10 +1152,10 @@
       },
       "type": "religious",
       "natural": false,
-      "lat": 53.8967,
-      "lon": 27.5483,
+      "lat": 53.8965,
+      "lon": 27.5475,
       "location": "Independence Square, Minsk",
-      "about": "A red-brick Catholic church in neo-Romanesque style, built in 1905–10 in memory of two children who died young. It survived the war, was used as a film studio in Soviet times and was returned to the church in 1990. It stands opposite the House of Government on Independence Square.",
+      "about": "A red-brick Catholic church in neo-Romanesque style, built in 1905–10 in memory of two children who died young. It survived the war, was used as a film studio in Soviet times and was returned to the church in 1990. It stands next to the House of Government on Independence Square.",
       "built": "1905–1910",
       "builtBy": "Tomasz Pajzderski and Władysław Marconi",
       "keyFact": null,
@@ -1184,7 +1186,7 @@
         "simpleEn": "DRAH-nee-kee",
         "simpleRu": "ДРА́НИКИ"
       },
-      "about": "Crisp pancakes of grated potato, fried in a pan and served hot with sour cream. A classic of Belarusian home cooking, they are sometimes eaten with meat sauce.",
+      "about": "Pancakes of grated potato, fried in a pan and eaten hot, or baked in a pot with sour cream, onions and mushrooms. They count as a national dish of Belarus and are sometimes eaten with a meat sauce.",
       "image": {
         "commons": "File:Potato pancakes.jpg",
         "file": "BLR/potato-pancakes-898b6e.webp",
@@ -1204,7 +1206,7 @@
         "simpleEn": "mah-CHAHN-kah",
         "simpleRu": "МАЧА́НКА"
       },
-      "about": "A thick stew of pork, sausage and smoked meat in a creamy sauce, eaten with draniki or pancakes. It has been on Belarusian tables for centuries.",
+      "about": "A thick gravy with pieces of smoked or salted meat and sausage, eaten with pancakes or draniki. It goes back to an 18th-century dish called vereshchaka.",
       "image": {
         "commons": "File:Belarus 2024 Stamp Mačanka BY 1565.jpg",
         "file": "BLR/belarus-2024-stamp-macanka-by-1565-525fb2.webp",
@@ -1225,7 +1227,7 @@
         "audio": "BLR/audio/word-f73041.m4a",
         "audioBy": "Даша Міськевіч, Ігор Кучміенко, Nicolas Vion (Wikimedia Commons), CC BY 3.0 us"
       },
-      "about": "Potato dumplings, or dumplings of dough, filled with minced meat, and baked or boiled. They are served with sour cream and, like draniki, are made all over the country.",
+      "about": "Dumplings of dough filled with meat, mushrooms or fresh cheese, then boiled, baked or fried. They are served with melted butter, sour cream or fried onions, depending on the filling.",
       "image": {
         "commons": "File:Koldūnai.JPG",
         "file": "BLR/koldunai-1a8f5d.webp",
@@ -1240,21 +1242,21 @@
     }
   ],
   "extras": {
-    "sport": "Ice hockey, biathlon, tennis (Aryna Sabalenka has four Grand Slam titles) and rhythmic gymnastics. Since 2022 Belarusian athletes have competed in the Olympics only as individual neutral athletes, without flag or anthem.",
-    "contribution": "Francysk Skaryna printed the first books in the East Slavic lands (Prague, 1517); BelAZ trucks are among the largest mining dump trucks in the world."
+    "sport": "Ice hockey, biathlon, tennis (Aryna Sabalenka has four Grand Slam titles) and rhythmic gymnastics. At the 2024 and 2026 Olympics Belarusian athletes could compete only as individual neutral athletes, without flag or anthem.",
+    "contribution": "Francysk Skaryna was a pioneer of book printing among the East Slavs (Prague, 1517); BelAZ trucks are among the largest mining dump trucks in the world."
   },
   "recent": {
     "asOf": "December 2026",
     "items": [
-      "2025: The EU and others do not consider the 2025 election free and fair.",
-      "June 2026: The rights centre Viasna listed 854 political prisoners.",
-      "2025: The US eased sanctions on potash.",
-      "October 2025: Belarus did not reach the 2026 football World Cup; its qualifying group ended."
+      "January 2025: Lukashenko was declared the winner of the presidential election with about 87% of the vote; the EU called it neither free nor fair.",
+      "October 2026: The rights centre Viasna counted 886 political prisoners in detention, down from 1,131 in December 2025.",
+      "December 2025: The US lifted sanctions on Belarusian potash and 123 prisoners were freed, among them the Nobel laureate Ales Bialiatski; 250 more followed in March 2026 and 25 in September 2026, again for US sanctions relief.",
+      "May 2026: The International Olympic Committee lifted its restrictions on Belarusian athletes, so they may again compete under their own flag and anthem."
     ]
   },
   "sources": [
     "Belstat (belstat.gov.by): population of the country and of Minsk, 1 January 2026; city figures for Grodno and Brest from Naša Niva (27 March 2026), others cross-checked with Wikidata",
-    "official Belarus government website (president.gov.by) for area, Dnieper length and Dzyarzhynskaya Hara",
+    "Wikipedia in Belarusian, Russian and English (geography, people, sights)",
     "Wikidata (coordinates, founding dates, picture choices)",
     "Belarusian Film Academy list of the 50 best Belarusian films (belfilmacademy.com)",
     "UNESCO World Heritage Centre (Struve Geodetic Arc, Mir, Nesvizh, Białowieża)",
