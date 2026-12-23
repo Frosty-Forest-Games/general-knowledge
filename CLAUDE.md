@@ -6,6 +6,16 @@ The full build spec is [dev/General-Knowledge-App-Spec.md](dev/General-Knowledge
 - Live app: https://frosty-forest-games.github.io/general-knowledge/ (each push to `main` deploys via `.github/workflows/deploy.yml`).
 - Commands: `npm run dev` (local), `npm run build`, `npm run icons` (regenerate icons from `public/icon.svg`).
 
+## Helper model (owner's setting)
+
+**Helper model: same as the main session (spending mode)**
+
+Always follow the line above when starting helper agents. The owner switches it by changing that line.
+
+- **Spending mode:** helpers use the same model as the main session (whatever the owner has selected in VS Code), at high effort (Agent tool: leave `model` out so it is inherited, `effort: "high"`).
+- **Saving mode:** helpers use Sonnet (`model: "sonnet"`, no `effort`).
+- Everything else in the process stays the same either way (briefs, rules, grouping of small countries, the lead's review).
+
 ## Country data workflow
 
 1. Write `src/categories/countries/data/{ISO3}.json` following `src/categories/countries/schema.ts` (the single source of truth for the format). For each picture write only `{ "commons": "File:…" }` (+ `title`/`year` for artworks).

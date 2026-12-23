@@ -1,0 +1,51 @@
+# How to audit one finished country
+
+You are re-checking **one finished country** of a personal, non-commercial general-knowledge app with fresh eyes. Assume nothing in the files is right because it is already there. You **report**; you do not fix. The lead checks every finding before changing anything, so a wrong "correction" is as harmful as a missed error.
+
+## What to check
+
+Files: `src/categories/countries/data/{ISO3}.json`, `data/gov/{ISO3}.json`, `data/official/{ISO3}.json`, and the country's entries in `scripts/native-names.json` and `scripts/capitals.json`. The lead has put a flat list of every value (`claims.txt`, one `path: value` per line, licence fields left out) and a numbered contact sheet of the pictures (`sheet.png`, with `pictures.txt` naming each number) in your scratch folder.
+
+1. **Every factual claim**: each number with its year, date, name, spelling, place, "largest / first / only" claim, historical statement, death toll, quotation, title and year of each artwork, book, film and piece, birth and death years, and who did what. Go through `claims.txt` line by line so nothing is skipped.
+2. **Every foreign word and pronunciation**: the native spelling, IPA, simple English syllables (stressed syllable in CAPS) and simple Russian syllables (accent on the stressed vowel), and the Russian names. Check the stress and sounds against a dictionary, Wiktionary, Wikipedia's IPA or the language's regular rules. The simple forms are approximations on purpose: report only what would make the reader say it wrongly (wrong stress, wrong sound, missing syllable).
+3. **Changing facts**: office holders, populations, records, sport, the `recent` block. Always from a web search, never from memory. Today's date is in your instructions.
+4. **The current rules in `CLAUDE.md`** ("Owner's content rules" and "Owner's standing rules"): city choice and suburbs, highest point, largest natural lake, longest river, areas, several capitals, people lists, attribution of disputed facts, plain wording, recent news only in `recent`.
+5. **Pictures**: look at the contact sheet. Does each one show what it is said to show?
+
+## How to judge
+
+- Use at least one good source per claim: official bodies, national statistics offices, encyclopedias, museums, major news agencies. Before you call something an error, find **two independent sources**, or the one official source, and open the page instead of trusting a search snippet. Wikipedia alone is enough only for undisputed, simple facts.
+- Sources that differ are not an error. If the file's figure has a respectable source, it is at most "doubtful".
+- Style preferences, extra facts that could be added, and missing portraits or sound files are not findings.
+- Do your own check first. Only then read the country's section(s) in `CONTENT-NOTES.md`: doubts already noted there are not new findings, unless you can now settle them.
+
+## Findings file
+
+Write `dev/audit/{ISO3}.json`: a list, with one entry per problem (the same mistake repeated in several places is one entry listing all paths):
+
+```json
+{
+  "paths": ["timeline.3.event"],
+  "verdict": "error | outdated | rule | doubtful",
+  "kind": "number | date | name | pronunciation | statement | picture | rule",
+  "seriousness": "major | minor",
+  "current": "the exact words now in the file",
+  "proposed": "the exact replacement text",
+  "why": "one or two plain sentences",
+  "sources": ["https://… (what it says)"]
+}
+```
+
+- **error**: wrong when it was written. **outdated**: right then, but since changed. **rule**: breaks a rule in CLAUDE.md. **doubtful**: sources disagree or it can't be confirmed.
+- **major**: a reader would learn something clearly false. **minor**: a small slip.
+
+## Don't
+
+- Edit any file except your own `dev/audit/{ISO3}.json` and your scratch folder. Don't commit, push, build, or start other agents.
+- Pad the list. "No errors found" is a good result. Don't leave out a finding because it is embarrassing or small, either.
+- Stop programs by name. Work around rate limits or refused permissions: say so in the report instead.
+- Put anything about the owner or this project in a web request.
+
+## Report back (short)
+
+Counts per verdict and kind; the worst findings in one line each; roughly how many claims you checked against a source and which ones you could not check. Be exact about this last point: never say a claim was checked when it wasn't.

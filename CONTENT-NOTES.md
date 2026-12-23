@@ -37,6 +37,8 @@ Dated; check each item on or soon after its date, update the files, then delete 
 - **Ongoing:** DR Congo: Ebola outbreak figures, the M23/AFC and Kabila front, the Washington and Doha peace tracks (COD recent block as of 15–17 Dec 2026); a reported cobalt export suspension (30 Nov 2026) not yet verified.
 - **January 2027:** Equatorial Guinea's capital move: institutions have until January 2027 to move to Ciudad de la Paz (GNQ capitals and roles); a Ciudad de la Paz population figure.
 - **2027 or later:** Chad's 2026 census results (TCD cities from 2009); Congo-Brazzaville's 2023 census city tables from the INS (COG cities from citypopulation.de); a DR Congo census.
+- **Ongoing:** Turkey, the National Security Council's decision that the PKK has disarmed, which starts the benefits of the August 2026 law (TUR recent block).
+- **Early 2027:** Finland's final end-2026 population (FIN uses the final end-2025 figure; the preliminary November 2026 figure is 5,664,457); **18 April 2027:** Finland's parliamentary election (gov/FIN.json).
 - **1 Jan 2027:** works of artists who died in 1956 enter the public domain: Cyprus's Nicos Nicolaides can be added.
 - **January 2027:** governments in the middle of a change on 11 Dec 2026: Spain (investiture after the 29 Nov election; Cortes meets 23 Dec), Serbia (new government after the October election), New Zealand (coalition talks), Gambia and Cape Verde (provisional December re-elections), Israel (Eisenkot government sworn in 10 Dec), Venezuela (acting president; nothing newer than April found), Belgium (De Wever offered to resign in November), São Tomé and Príncipe (court challenge to the PM's reappointment).
 - **January 2027:** France's population estimate for 1 Jan 2027 (INSEE); new 1 January population figures for most European countries appear between January and June.
@@ -48,13 +50,10 @@ Dated; check each item on or soon after its date, update the files, then delete 
 
 ## Finland (Phase 2 sample)
 
-- **Area:** 338,478 km² = land + fresh water (Statistics Finland, via Wikidata). Other sources say 338,455 or 338,440 km².
-- **City populations:** all end-2025 figures from Statistics Finland (table 11ra).
-- **Biggest cities:** the three biggest besides Helsinki are Espoo, Tampere and Vantaa. Oulu (217,469) is fifth.
+- **Area, cities, religion:** changed in the test audit of 23 Dec 2026 (see that section).
 - **Halti:** 1,324 m is the highest point on the Finnish side. The summit is in Norway; its height is given as 1,361–1,365 m depending on the source, so no number is shown.
 - **Swedish pronunciation:** Finland-Swedish /ˈfɪnland/, without the Sweden-Swedish pitch accent.
 - **Wonders:** the Kvarken Archipelago (a UNESCO natural site) was left out in favour of Pallas–Yllästunturi in Lapland, which more visitors would expect. Verla mill, Sammallahdenmäki and the Struve Arc are also UNESCO sites but minor.
-- **Religion:** rounded 2024 figures: Lutheran 62%, Orthodox 1%, other 2%, none 35%.
 - **Ethnic groups:** Finland doesn't record ethnicity, so the groups are by language.
 - **Exports:** a general picture of the main export sectors, not an exact ranking.
 - **Hook:** "about three million saunas" is the commonly quoted estimate.
@@ -87,8 +86,7 @@ Dated; check each item on or soon after its date, update the files, then delete 
 - **City populations:**
   - All four are 2025 census figures.
   - Osaka (2,805,371) and Nagoya (2,345,186) are final counts from the cities' own reports.
-  - Tokyo (14,246,219) and Yokohama (3,754,840) are preliminary, so they may change slightly.
-  - Tokyo means the whole of Tokyo Metropolis; the 23 central wards alone have about 9.8 million people.
+  - All final figures (29 Sept 2026) since the test audit. Tokyo now means the 23 central wards (9,944,109); the Metropolis (14,236,627) is in its text.
 - **Area:** 377,973 km² (Wikidata; the official figure varies slightly by year as land is reclaimed).
 - **Phonetics:** Japanese has no stress, only pitch, and syllables are spoken evenly. CAPS mark the syllable that is pitched higher where known, otherwise the usual English stress. The Russian phonetics use ши/дзи/дзё for し/じ/じょ, which is closer to the real sound than the traditional Polivanov spelling (Токио, суси).
 - **Map:** the outline drops Okinawa and the Ryukyu Islands, because they lie far from the main islands. A `mapBounds` setting can add them if wanted.
@@ -1518,11 +1516,11 @@ Georgia was written in Phase 2 (see above). Caspian Sea: the largest lake for Ru
 - **Largest lake:** Karakul, 380 km² (yearbook), natural and salty. Sarez is 86.5 km² in the yearbook and 79.7 km² on Wikidata. Largest reservoir: Kayrakkum, 520 km² (yearbook); Nurek is 106 km².
 - **Civil war (1992–97):** wording kept factual with no death toll. Estimates found in general sources run from about 50,000 to over 100,000; not written because I could not tie them to one reliable source.
 - **Kyrgyz border treaty:** signed 13 March 2025 in Bishkek; the instruments of ratification were exchanged on 31 March 2025 in Khujand, where a tripoint agreement with Uzbekistan was also signed. Written as "March 2025". A report on the treaty coming into force was seen but not read in full.
-- **Religion:** estimates disagree: ARDA/2020 summary Sunni 87.6%, Ismaili Shia 9.9%; a 2025 figure 87.9% / 9.7%; the US State Department says about 4% of Muslims are Ismaili. Used 88 / 10 / 2 as a rough 2020 estimate.
+- **Religion:** estimates disagree: ARDA/2020 summary Sunni 87.6%, Ismaili Shia 9.9%; a 2025 figure 87.9% / 9.7%; the US State Department says about 4% of Muslims are Ismaili. Used 95 / 3 / 2 (CIA World Factbook, 2014) since the test audit: all of Gorno-Badakhshan, where most Ismailis live, has only 2.2% of the population, so 10% is not plausible.
 - **Ethnic groups:** 2020 census (secondary summary): Tajiks 86.1%, Uzbeks 11.3%, Kyrgyz 0.4%. The Agency's own table was not found.
 - **Exports:** first half of 2025 (minister's figures): semi-precious metals 30%, minerals 26.5%, aluminium 13.8%, cotton 5.7%. Full-year shares differ by source, so no percentages are written. Remittances 49% of GDP in 2024 (World Bank); other sources say 45–48%.
 - **Artists:** none written. I could not confirm a Tajik painter or sculptor with public-domain work, and Behzod is claimed by Uzbekistan (and left out there too). The validator warns "0 people (expected 3)".
-- **Composers:** only two. Yudakov is of Bukharan Jewish family and born in Samarkand; he is counted here because he wrote the Tajik anthem's tune, and sources also link him to Uzbek opera. Tolib Shahidi (born 1946) and Yakhiel Sabzanov were not added.
+- **Composers:** only two. Yudakov is of Bukharan Jewish family and born in Kokand; he is counted here because he wrote the Tajik anthem's tune, and sources also link him to Uzbek opera. Tolib Shahidi (born 1946) and Yakhiel Sabzanov were not added.
 - **Writers/shared figures:** Ayni was born near Bukhara (today Uzbekistan) and Rudaki is claimed by Iran, Afghanistan and Uzbekistan too; both are included because Tajikistan counts them as national figures. Avicenna was left out, as in Uzbekistan.
 - **Historical:** Spitamenes is also honoured in Uzbekistan (not on UZB.json, so no repeat). Ghafurov was both a historian and the Communist Party head of the Tajik republic (1946–56); the text says both. His book year (1972) and details of his Moscow post come from general sources and should be re-checked.
 - **Directors:** Kimyagarov is Russian-born; I did not verify his birthplace. Khudojnazarov's Silver Lion (Kosh ba kosh) and Usmonov's Cannes screenings are from secondary summaries.
@@ -1584,7 +1582,7 @@ Georgia was written in Phase 2 (see above). Caspian Sea: the largest lake for Ru
 - **Portraits:** no free (public-domain) portrait found for Yunus Emre, Itri, Ahmed Adnan Saygun, Nâzım Hikmet (the free-looking Berlin 1956 photo is CC BY-SA, and he died in 1963), Yılmaz Güney and Metin Erksan, so they have `portrait: null`.
 - **Lists, close calls:** Wonders: Ani (UNESCO 2016) and the Süleymaniye Mosque were left out to stay at ten; Sümela (not UNESCO-listed, on the tentative list) is in. Writers: Halide Edib Adıvar and Yaşar Kemal were considered; Nâzım Hikmet and Pamuk are internationally better known. Historical figures: no woman in the three; Hürrem Sultan is mentioned under Suleiman, Halide Edib was also considered. Directors: Fatih Akın is German-born, so left out. Composers: Fazıl Say is alive; the "Turkish Five" were Saygun, Cemal Reşit Rey, Ulvi Cemal Erkin, Ferit Tüzün and Necil Kâzım Akses.
 - **Artists' pictures:** Osman Hamdi's "Two Young Girls Visiting a Shrine" and the Şeker Ahmed and Mihri pieces have no reliable dates on Commons, so no year is shown. Mihri's portraits: confirm they show what the Commons titles say (Atatürk, Edison).
-- **Contested topics:** the file avoids the Armenian genocide, the Kurdish conflict and Cyprus. Cyprus appears only as a sea neighbour (CYP lists TUR too). Pamuk's text does not mention his 2005 prosecution.
+- **Contested topics:** the Armenian genocide, the Kurdish conflict and Cyprus are in the timeline with attributed claims (added later, see the wording review). Pamuk's text does not mention his 2005 prosecution.
 - **Sport (2026):** Turkey qualified by beating Kosovo 1–0 in the play-off final (end of March 2026), lost 2–0 to Australia and 1–0 to Paraguay, then beat the USA 3–2 on 25 June (Kaan Ayhan's stoppage-time winner, one report; Al Jazeera and others agree). Galatasaray won the 2025–26 Süper Lig (26th title, fourth in a row). I did not confirm the European results of Galatasaray and Fenerbahçe, so none are mentioned.
 - **Pronunciations:** stress marks on Turkish words are the least certain (Turkish word stress is usually on the last syllable, but not in place names such as Ankara, İstanbul, Sultanahmet and many foreign names). "Mantı", "baklava", "Itri" and "Truva" are mostly guesses at common stress.
 - **Re-check:** next TurkStat ADNKS release (Feb 2027); the 2026–27 football season; Göbekli Tepe/Karahan Tepe research news.
@@ -3863,6 +3861,37 @@ Owner's rule: recent news (sport results, single events, anything from 2025 on) 
 
 The validator now reports the same picture used twice in one country as an error. Fixed: BEL, BIH, FIN, GRC, JPN, OMN, PRT, SVN (the wonder got a new photo), KHM, LAO (helpers), and MYS (Shah Alam's second mosque photo dropped).
 
+## Test audit of seven finished countries (23 Dec 2026)
+
+Finland, Japan, Turkey, Moldova, Tajikistan, Bhutan and Tuvalu were re-checked line by line by one fresh auditor each (Opus, high effort, `dev/AUDIT-BRIEF.md`). The lead opened the sources of the major findings and a large share of the minor ones; the rest rest on the auditor's sources. All 83 errors were fixed.
+
+| Country | Errors | of which pronunciation | of which major | Outdated | Rule breaks | Doubtful |
+|---|---|---|---|---|---|---|
+| Finland | 5 | 1 | 2 | 3 | 2 | 4 |
+| Japan | 7 | 6 | 0 | 3 | 1 | 2 |
+| Turkey | 18 | 10 | 3 | 1 | 0 | 3 |
+| Moldova | 14 | 6 | 2 | 1 | 1 | 5 |
+| Tajikistan | 16 | 5 | 2 | 1 | 1 | 3 |
+| Bhutan | 16 | 1 | 4 | 1 | 0 | 10 |
+| Tuvalu | 7 | 2 | 1 | 4 | 0 | 3 |
+
+### Changed because of a rule
+- **Finland's cities:** urban-area figures (31 Dec 2025) like the other Nordic countries: Tampere 373,663, Turku 301,866, Oulu 218,850 (Turku now second). Helsinki keeps its municipality figure, as Stockholm, Oslo and Copenhagen do, and says so.
+- **Tokyo:** the 23 wards (9,944,109), the city itself, instead of the Metropolis (14,236,627), which also holds other towns, villages and islands.
+- **Moldova's third city:** Orhei instead of Cahul.
+
+### Still open
+- **Sea neighbours: two different definitions are in use.** Early files list the countries across the water; recent batches list only agreed (treaty) sea borders. The owner never set the stricter version, and it is not in CLAUDE.md. By the strict version Japan would keep only South Korea, and Turkey would lose Cyprus and Romania. Tuvalu ↔ Samoa has no agreed border and their zones don't meet (about 480 nautical miles apart). Nothing changed until the owner decides.
+- **English and Russian stress that disagree:** a quick script found 171 words in 87 other countries where the two forms stress different syllables, so at least one is wrong (most: Algeria 8, Gabon 7, Kyrgyzstan 6, Turkmenistan and Egypt 5).
+- **Finland:** 168,000 lakes (Statistics Finland 2026, at least 500 m²) replaces the familiar 188,000. Kemijoki: 500 km (official) or 550. Saimaa: 4,280 km² as a whole, 1,393 km² for the main basin.
+- **Japan:** the accent of the surname Takaichi (one dictionary has it on "ka") is left as it was.
+- **Turkey:** the stress of Ceylan, Saygun, Osman Hamdi, Mihri, Erksan follows the general final-stress rule or Wikipedia; no dictionary entry found. Göbekli Tepe as a "temple" is now attributed. The exports list has no chemicals, though they were the second-largest export sector in 2025. Black Earth 1997; Itri's death year is 1711 or 1712.
+- **Moldova:** Gagiu's stress is taken from the identical dictionary word; "Curchi" as one syllable follows the regular rule. Tiraspol is bigger than Bălți on every count found; the page now says so.
+- **Tajikistan:** the Hisor gate's rebuilding (1980s, or 1982–2002) has no scholarly source.
+- **Bhutan:** Paro's 11,448 has no second source; the 272 km river length has none; no official list confirms Thorthormi as the largest lake; Dochula's Dzongkha spelling is unconfirmed; Phurba Namgay born 1963 or 1964; Buddha Dordenma 51.5 or 54 m tall (Thimphu district says 54).
+- **Tuvalu:** the highest point (4.6 m on Niulakita) has no survey behind it; one article gives 7.2 m on Nanumaga. Fish as an export: the statistics office shows almost none, partner countries' data show a lot. The Tuvaluan spelling may be Fogafale. The conservation area's photo shows Tepuka, just outside its boundary (the text says so).
+- **Same mistake elsewhere, fixed too:** the gov files of Australia, New Zealand, Papua New Guinea and the Solomon Islands said the King is shared with the UK and 14 other countries; it is 13 (15 realms in all).
+
 ## City lists under the suburb rule (20 Dec 2026)
 
 Owner's decision: skip towns that are part of the capital's or another listed city's continuous urban area (suburbs) and take the next real city; exception: a town is kept if it is the capital of its own province, state, prefecture or emirate (first-level division) or is itself such a unit. All finished countries were re-checked.
@@ -3886,7 +3915,7 @@ Owner's decision: skip towns that are part of the capital's or another listed ci
 - Exception check: first level = the 13 regions; Piraeus is only the seat of a regional unit (second level), Attica's seat is Athens, so it stays skipped.
 
 #### Finland
-- Skipped **Espoo** (325,716) and **Vantaa** (252,956): both are municipalities inside the continuous Helsinki capital-region urban area (Statistics Finland's urban settlement "Helsinki" covers Helsinki, Espoo, Vantaa, Kauniainen and more). Replaced by **Oulu** (217,469) and **Turku** (209,633), figures of 31 Dec 2025 for the municipality (city), as for Tampere (263,337). Close call: Tampere's own urban area also includes neighbouring municipalities (Kangasala, Lempäälä...), but Tampere itself is a separate city.
+- Skipped **Espoo** (325,716) and **Vantaa** (252,956): both are municipalities inside the continuous Helsinki capital-region urban area (Statistics Finland's urban settlement "Helsinki" covers Helsinki, Espoo, Vantaa, Kauniainen and more). Replaced by **Turku** and **Oulu** (urban-area figures since the test audit). Close call: Tampere's own urban area also includes neighbouring municipalities (Kangasala, Lempäälä...), but Tampere itself is a separate city.
 - Exception check: first level = the 19 regions; Espoo and Vantaa are municipalities of Uusimaa, whose seat is Helsinki, so they stay skipped.
 
 #### Iceland
@@ -3894,7 +3923,7 @@ Owner's decision: skip towns that are part of the capital's or another listed ci
 - Exception check: first level = the 8 regions; none of the capital-area municipalities is a regional seat, so they stay skipped.
 
 #### Moldova
-- Skipped **Durlești** (26,308): a town directly west of Chișinău, built up without a gap. Replaced by **Cahul** (22,223, 2024 census; Wikipedia/Wikidata figure). Close call: the National Bureau of Statistics publishes only rounded figures, with Cahul and Orhei both at 22,200; citypopulation.de gives Orhei 22,183 and Cahul 21,326, Wikipedia gives Cahul 22,223 and Orhei 22,183. I chose Cahul (slightly bigger in the figure used for the rest of the file); Orhei could equally be third. Tiraspol and Bender remain unranked (no 2024 census count).
+- Skipped **Durlești** (26,308): a town directly west of Chișinău, built up without a gap. Replaced by **Cahul** (22,223, 2024 census; Wikipedia/Wikidata figure). Close call: the National Bureau of Statistics publishes only rounded figures, with Cahul and Orhei both at 22,200; citypopulation.de gives Orhei 22,183 and Cahul 21,326, Wikipedia gives Cahul 22,223 and Orhei 22,183. Settled in the test audit: Cahul's 22,223 includes the village of Cotihana, the town alone has 21,326 (NBS census table 6), so **Orhei** (22,183) is third. Tiraspol and Bender remain unranked (no 2024 census count).
 - Exception check: first level = raions and municipalities; Durlești is a city inside Chișinău municipality, not a unit of its own, so it stays skipped.
 
 #### Malta

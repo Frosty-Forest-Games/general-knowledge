@@ -101,7 +101,7 @@ Countries without a full page yet still have a **short page**: flag, names, offi
 - **Pages and settings:**
   - Hash URLs, e.g. `#/countries/country/NOR`.
   - Favourites and settings are remembered on the device.
-- **Content writers:** Phase 8 country pages are drafted by helper agents (Claude Sonnet), one country each. The lead (Claude Opus) reviews them, checks every picture, and runs a validator that must show 0 errors.
+- **Content writers:** Phase 8 country pages are drafted by helper agents, one country each (Claude Sonnet up to Central Africa; since then the model set by "Helper model" in CLAUDE.md). The lead (Claude Opus) reviews them, checks every picture, and runs a validator that must show 0 errors.
 - **Doubtful facts:** written down in `CONTENT-NOTES.md` in the repository.
 
 ## Open questions and things to check later

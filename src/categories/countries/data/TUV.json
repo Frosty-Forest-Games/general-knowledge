@@ -75,10 +75,10 @@
     },
     {
       "date": "1978",
-      "event": "Tuvalu becomes independent on 1 October 1978, with the King (now Charles III) as head of state, and joins the Commonwealth. It joins the United Nations in September 2000, the 189th member"
+      "event": "Tuvalu becomes independent on 1 October 1978, with Queen Elizabeth II as head of state (Charles III since 2022), and joins the Commonwealth. It joins the United Nations in September 2000, the 189th member"
     },
     {
-      "date": "2000s",
+      "date": "1998–2021",
       "event": "Tuvalu licenses its .tv internet domain to a commercial operator from 1998 and earns royalties from it. As the sea rises it becomes a leading voice on climate change, and in 2021 its foreign minister, Simon Kofe, addresses the COP26 conference standing knee-deep in the sea"
     },
     {
@@ -109,8 +109,8 @@
   "anthem": {
     "native": {
       "text": "Tuvalu mo te Atua",
-      "simpleEn": "too-VAH-loo moh teh AH-too-ah",
-      "simpleRu": "ту-ВА́-лу мо тэ А́-ту-а"
+      "simpleEn": "too-VAH-loo moh teh ah-TOO-ah",
+      "simpleRu": "ту-ВА́-лу мо тэ а-ТУ́-а"
     },
     "en": "Tuvalu for the Almighty",
     "note": "Words and music by Afaese Manoa; adopted at independence in 1978. The only recording found on Commons is a MIDI-based file under a CC BY-SA licence, which the app cannot use (anthem recordings must be public domain).",
@@ -142,23 +142,19 @@
   "drivingSide": "left",
   "exports": [
     {
-      "item": "Copra (dried coconut)",
-      "icon": "🥥"
-    },
-    {
-      "item": "Fish",
-      "icon": "🐟"
-    },
-    {
       "item": "Fishing licences sold to foreign fleets (a service export)",
       "icon": "🎣"
     },
     {
       "item": ".tv internet domain royalties (a service export)",
       "icon": "🌐"
+    },
+    {
+      "item": "Fish (landed abroad by fishing ships; almost none leaves from Tuvalu itself)",
+      "icon": "🐟"
     }
   ],
-  "economySummary": "Tuvalu has almost no land to farm and hardly any industry, so it lives on money from the sea and from abroad: licences sold to foreign tuna fleets to fish in its huge ocean zone (about 750,000 km², the largest single revenue line in the budget), royalties from the .tv domain (about 7 million Australian dollars a year, Wikipedia says), grants from Australia, New Zealand and others, income from the Tuvalu Trust Fund (about 191 million Australian dollars in 2022) and money from Tuvaluan sailors working on foreign ships. The government employs about two-thirds of the people with formal jobs. Goods exports are tiny, mostly copra and fish; the Australian dollar is the currency, with Tuvaluan coins.",
+  "economySummary": "Tuvalu has almost no land to farm and hardly any industry, so it lives on money from the sea and from abroad: licences sold to foreign tuna fleets to fish in its huge ocean zone (about 750,000 km², the largest single revenue line in the budget), royalties from the .tv domain (about 9 million Australian dollars in 2023, according to press reports on the budget), grants from Australia, New Zealand and others, income from the Tuvalu Trust Fund (about 191 million Australian dollars in 2022) and money from Tuvaluan sailors working on foreign ships. The government employs about two-thirds of the people with formal jobs. Goods exports are tiny: scrap metal and re-exported fuel in most recent years, by the statistics office’s tables, while copra, once the main export, has almost disappeared; the Australian dollar is the currency, with Tuvaluan coins.",
   "religion": [
     {
       "name": "Church of Tuvalu (Congregational, Calvinist)",
@@ -171,8 +167,9 @@
   ],
   "religionYear": 2022,
   "ethnicGroups": [
-    "Tuvaluans, Polynesians (about 96%)",
-    "Others, mainly I-Kiribati (Micronesian) and Europeans (about 4%)"
+    "Tuvaluan (94%, 2022 census)",
+    "Tuvaluan and I-Kiribati (Micronesian) mixed (4%)",
+    "Others (about 2%)"
   ],
   "nature": {
     "highestPeak": {
@@ -219,7 +216,7 @@
         },
         "years": "1928–2014",
         "knownFor": "Led Tuvalu to independence and was its first prime minister",
-        "about": "Toaripi Lauti was born on 28 November 1928 and was the leader of the movement that separated the Ellice Islands from the Gilbert Islands in 1975. He was chief minister from 1975 to 1978, prime minister from independence in 1978 to 1981, and governor-general from 1990 to 1993. He died on 25 May 2014.",
+        "about": "Toaripi Lauti was born on 28 November 1928 and entered politics in 1974, shortly before the Ellice Islands separated from the Gilbert Islands. He was the first chief minister from 1975 to 1978, prime minister from independence in 1978 to 1981, and governor-general from 1990 to 1993. He died on 25 May 2014.",
         "portrait": null,
         "works": [],
         "media": []
@@ -279,7 +276,7 @@
       "lat": -8.5167,
       "lon": 179.05,
       "location": "on the western side of Funafuti atoll and lagoon",
-      "about": "A marine conservation area of about 33 km² on the western side of the Funafuti lagoon, in force since 1 December 1999, with reef, lagoon, channels and six islets (Tepuka Savilivili, Fualopa, Fuafatu, Vasafua, Fuagea and Tefala). The islets hold native forest and nesting beaches of green turtles, a breeding colony of black noddies on Fualopa and the endemic Tuvalu forest gecko; the reef has reef sharks, rays and groupers at low numbers. Cyclone Pam in 2015 washed the palms off Vasafua, leaving a sand bar. The reserve is called Kogatapu.",
+      "about": "A marine conservation area of about 33 km² on the western side of the Funafuti lagoon, in force since 1 December 1999, with reef, lagoon, channels and six islets (Tepuka Savilivili, Fualopa, Fuafatu, Vasafua, Fuagea and Tefala). The islets hold native forest and nesting beaches of green turtles, a breeding colony of black noddies on Fualopa and the endemic Tuvalu forest gecko; the reef has reef sharks, rays and groupers at low numbers. Cyclone Pam in 2015 washed the palms off Vasafua, leaving a sand bar. The reserve is called Kogatapu. The picture shows Tepuka, the islet just outside its northern edge.",
       "built": "1999",
       "builtBy": "Tuvalu government with the Funafuti community",
       "keyFact": "Protects about 33 km² of reef, lagoon and islets",
@@ -314,7 +311,7 @@
       "lat": -8.5167,
       "lon": 179.2,
       "location": "the main islet of Funafuti atoll",
-      "about": "The lagoon of Funafuti, about 275 km², is one of the largest lagoons in the Pacific, and its only road runs along the thin islet of Fongafale, in places only a few hundred metres wide, with the lagoon on one side and the ocean on the other. It is a vivid picture of how thin and low an atoll country is. The airport, the government buildings and most people are here.",
+      "about": "The lagoon of Funafuti, about 275 km², is the largest in Tuvalu, and the main road runs along the thin islet of Fongafale, in places only about 20 metres wide, with the lagoon on one side and the ocean on the other. It is a vivid picture of how thin and low an atoll country is. The airport, the government buildings and most people are here.",
       "built": null,
       "builtBy": null,
       "keyFact": "The lagoon covers about 275 km²",
@@ -370,13 +367,13 @@
     }
   ],
   "extras": {
-    "sport": "Te Ano, a traditional game like volleyball played with two hard balls of woven pandanus leaf that the teams must keep from touching the ground, and kilikiti, a local form of cricket, are the traditional sports. Tuvalu has sent athletes to the Olympic Games since 2008; its best Olympic result is 12th place in weightlifting (Tuau Lapua Lapua, London 2012). It won its first Pacific Games gold medal in 2015, in powerlifting (Telupe Iosefa), and a gold at the 2019 Pacific Games in table tennis (Ioane Hawaii).",
+    "sport": "Te Ano, a traditional game like volleyball played with two hard balls of woven pandanus leaf that the teams must keep from touching the ground, and kilikiti, a local form of cricket, are the traditional sports. Tuvalu has sent athletes to the Olympic Games since 2008; its best Olympic result is 11th place in weightlifting (Tuau Lapua Lapua, London 2012). It won its first Pacific Games gold medal in 2015, in powerlifting (Telupe Iosefa), and a gold at the 2019 Pacific Games in table tennis (Ioane Hawaii).",
     "contribution": "Tuvalu has been one of the loudest small voices on climate change: its leaders have told the UN that rising seas threaten the survival of the country, and in 2022 it announced plans to preserve its statehood, culture and records digitally as a \"digital nation\" if the land is lost. Fatele, the Tuvaluan group song and dance, is a living tradition, with each island having its own dances."
   },
   "recent": {
     "asOf": "December 2026",
     "items": [
-      "On 30 September 2026 Temukisa Auina Penehuro Hauma was sworn in as governor-general, the first woman to hold the post, for a four-year term, the day before the 48th Independence anniversary; she replaced Sir Tofiga Vaevalu Falani, who served five years (PINA).",
+      "On 30 September 2026 Temukisa Auina Penehuro Hauma was sworn in as governor-general, the first woman appointed to the post (another woman, Teniku Talesi, had acted in it from 2019 to 2021), for a four-year term, the day before the 48th Independence anniversary; she replaced Sir Tofiga Vaevalu Falani, who served five years (PINA).",
       "At the Commonwealth Games in Glasgow in July 2026 the boxer Tarona Taafaki won a bronze medal in the women’s 75 kg event, Tuvalu’s first medal at the Games (Wikipedia, Sport in Tuvalu).",
       "The Falepili Mobility Pathway visa ballot, which gives up to 280 Tuvaluans a year the right to live and work in Australia, held its second online registration from 1 May to 1 June 2026; officials said more than 100 people had already moved to Australia (Australian High Commission, Tuvalu)."
     ]
