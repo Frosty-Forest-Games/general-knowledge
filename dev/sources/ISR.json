@@ -1,0 +1,4463 @@
+[
+ {
+  "paths": [
+   "names.en",
+   "names.official"
+  ],
+  "says": "Israel, officially the State of Israel",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Israel"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "names.ru"
+  ],
+  "says": "Изра́иль",
+  "sources": [
+   "https://ru.wikipedia.org/wiki/Израиль"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "names.native.0.language",
+   "names.native.0.script",
+   "names.native.0.latin"
+  ],
+  "says": "Hebrew: יִשְׂרָאֵל, romanized Yīsrāʾēl",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Israel",
+   "https://en.wiktionary.org/wiki/ישראל"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "names.native.0.ipa",
+   "names.native.0.simpleEn",
+   "names.native.0.simpleRu"
+  ],
+  "says": "IPA (j)isʁaˈʔel, stress on the last syllable; Russian transcription Исраэ́ль",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Israel",
+   "https://en.wiktionary.org/wiki/ישראל",
+   "https://ru.wikipedia.org/wiki/Израиль"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "names.native.1.language",
+   "names.native.1.script",
+   "names.native.1.latin"
+  ],
+  "says": "Arabic: إِسْرَائِيل, ʾIsrāʾīl",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Israel",
+   "https://en.wiktionary.org/wiki/إسرائيل"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "names.native.1.ipa",
+   "names.native.1.simpleEn",
+   "names.native.1.simpleRu"
+  ],
+  "says": "IPA for Dawlat Isrāʼīl: dawlat ʔisraːˈʔiːl, stress on the last syllable",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Israel"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "official:en",
+   "official:ru"
+  ],
+  "says": "State of Israel; Госуда́рство Изра́иль",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Israel",
+   "https://ru.wikipedia.org/wiki/Израиль"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "official:native.0.text",
+   "official:native.0.latin"
+  ],
+  "says": "מְדִינַת יִשְׂרָאֵל, Medīnat Yīsrāʾēl",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Israel",
+   "https://en.wiktionary.org/wiki/מדינת_ישראל"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "official:native.0.simpleEn",
+   "official:native.0.simpleRu"
+  ],
+  "says": "IPA /me.di.ˈnat (j)is.ʁa.ˈ(ʔ)el/; Медина́т Исраэ́ль",
+  "sources": [
+   "https://en.wiktionary.org/wiki/מדינת_ישראל",
+   "https://ru.wikipedia.org/wiki/Израиль"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "official:native.1.text",
+   "official:native.1.latin"
+  ],
+  "says": "دَوْلَة إِسْرَائِيل, Dawlat Isrāʼīl",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Israel"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "official:native.1.simpleEn",
+   "official:native.1.simpleRu"
+  ],
+  "says": "IPA dawlat ʔisraːˈʔiːl; dawla is stressed on its first syllable (ˈdaw.le)",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Israel",
+   "https://en.wiktionary.org/wiki/دولة"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "hook"
+  ],
+  "covers": "Home of the Dead Sea, the lowest dry land on Earth, and a city holy to three religions",
+  "says": "the Dead Sea shore is the lowest land-based elevation on Earth; Jerusalem is holy to Judaism, Christianity and Islam",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Dead_Sea",
+   "https://en.wikipedia.org/wiki/Jerusalem"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "capitals.0.name"
+  ],
+  "says": "Jerusalem is the seat of the Knesset, government and Supreme Court and Israel's capital under its law, a status not widely recognised",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Jerusalem",
+   "https://en.wikipedia.org/wiki/Jerusalem_Law"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "capitals.0.native.text",
+   "capitals.0.native.latin",
+   "capitals.0.native.simpleEn",
+   "capitals.0.native.simpleRu"
+  ],
+  "says": "יְרוּשָׁלַיִם, Yerushaláyim, IPA jeʁuʃaˈlajim; Йерушала́(й)им",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Jerusalem",
+   "https://en.wiktionary.org/wiki/ירושלים",
+   "https://ru.wikipedia.org/wiki/Иерусалим"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "capitals.0.lat",
+   "capitals.0.lon"
+  ],
+  "says": "31.77668, 35.23416 (rounded in the file)",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q1218"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "capitals.0.population",
+   "capitals.0.year"
+  ],
+  "says": "Jerusalem = 1,050,153, Central Bureau of Statistics, end of 2024",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Template:Israel_populations"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "capitals.0.location"
+  ],
+  "covers": "in the Judean Hills, about 60 km from the Mediterranean",
+  "says": "on a plateau in the Judaean Mountains, 60 km east of Tel Aviv and the Mediterranean Sea",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Jerusalem"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "capitals.0.founded"
+  ],
+  "says": "the City of David shows first settlement in the 4th millennium BC",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Jerusalem"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "capitals.0.about"
+  ],
+  "covers": "Holy to Jews, Christians and Muslims.",
+  "says": "holy city for Judaism, Christianity and Islam",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Jerusalem"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "capitals.0.about"
+  ],
+  "covers": "Israel's parliament, government and Supreme Court sit in the western part.",
+  "says": "the Knesset, government offices and Supreme Court are in Jerusalem (the west of the city)",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Jerusalem"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "capitals.0.about"
+  ],
+  "covers": "Israel took East Jerusalem from Jordan in 1967 and annexed it in 1980; the UN Security Council called the annexation invalid (resolution 478), and Palestinians claim East Jerusalem as the capital of a future state.",
+  "says": "East Jerusalem captured from Jordan in 1967; Jerusalem Law of 1980; Security Council resolution 478 calls it null and void; claimed by the State of Palestine as its capital",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Jerusalem_Law",
+   "https://en.wikipedia.org/wiki/Jerusalem"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "capitals.0.about"
+  ],
+  "covers": "Most countries keep their embassies in Tel Aviv; the United States moved its embassy to Jerusalem in 2018.",
+  "says": "most embassies are in Tel Aviv or its surroundings; the US embassy opened in Jerusalem on 14 May 2018",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Tel_Aviv",
+   "https://en.wikipedia.org/wiki/Embassy_of_the_United_States,_Jerusalem"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "capitals.0.about"
+  ],
+  "covers": "The population figure is the Central Bureau of Statistics count for the whole city including East Jerusalem, where about 38% of all residents were Arabs at the end of 2025.",
+  "says": "1,050,153 at the end of 2024 (CBS); the CBS counts East Jerusalem; 38.4% of residents were Arabs at the end of 2025",
+  "sources": [
+   "https://www.jns.org/news/israel-news/jerusalem-has-1-063-million-residents",
+   "https://en.wikipedia.org/wiki/Demographics_of_Israel",
+   "https://en.wikipedia.org/wiki/Template:Israel_populations"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "largestCities.0.name"
+  ],
+  "says": "Tel Aviv, officially Tel Aviv-Yafo, the largest city after Jerusalem",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Tel_Aviv"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "largestCities.0.native.text",
+   "largestCities.0.native.latin"
+  ],
+  "says": "תֵּל אָבִיב-יָפוֹ, Tel Aviv-Yafo",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Tel_Aviv",
+   "https://en.wiktionary.org/wiki/תל_אביב"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "largestCities.0.native.simpleEn",
+   "largestCities.0.native.simpleRu"
+  ],
+  "says": "IPA tel aˈviv; Yafo /jaˈfo/ or /ˈjafo/",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Tel_Aviv",
+   "https://en.wiktionary.org/wiki/יפו"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "largestCities.0.lat",
+   "largestCities.0.lon"
+  ],
+  "says": "32.08, 34.78",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Tel_Aviv"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "largestCities.0.population",
+   "largestCities.0.year"
+  ],
+  "says": "Tel Aviv - Yafo = 494,900, CBS, end of 2024",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Template:Israel_populations"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "largestCities.0.location"
+  ],
+  "says": "on the Israeli Mediterranean coastline, coastal plain",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Tel_Aviv"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "largestCities.0.founded"
+  ],
+  "says": "founded in 1909; Jaffa and Tel Aviv merged in 1950",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Tel_Aviv"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "largestCities.0.about"
+  ],
+  "covers": "Founded in 1909 by Jewish families on sand dunes north of the old port of Jaffa, and merged with Jaffa in 1950.",
+  "says": "founded in 1909 on sand dunes north of Jaffa by Jewish families of the Ahuzat Bayit society; merged with Jaffa in 1950",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Tel_Aviv"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "largestCities.0.about"
+  ],
+  "covers": "It is Israel's business and technology centre, a city of beaches, cafés and nightlife, and its 'White City' of 1930s Bauhaus-style buildings is a World Heritage Site.",
+  "says": "economic and technological centre of the country; beaches, nightlife and café culture; White City of Bauhaus / International Style buildings from the 1930s, World Heritage since 2003",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Tel_Aviv",
+   "https://en.wikipedia.org/wiki/White_City,_Tel_Aviv"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "largestCities.0.about"
+  ],
+  "covers": "Israel's declaration of independence was read here in 1948.",
+  "says": "declaration of independence proclaimed in the Tel Aviv Museum on 14 May 1948",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Israeli_Declaration_of_Independence"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "largestCities.0.about"
+  ],
+  "covers": "Most foreign embassies are in or near the city.",
+  "says": "home to most of Israel's foreign embassies, in or near the city",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Tel_Aviv"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "largestCities.0.about"
+  ],
+  "covers": "Ramat Gan, Bnei Brak, Holon, Petah Tikva and Rishon LeZion are built up right up to its borders and count as part of its urban area.",
+  "says": "inner ring of the metropolitan area: Ramat Gan, Bnei Brak, Holon and others; middle ring: Petah Tikva, Rishon LeZion and others",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Gush_Dan"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "largestCities.1.name"
+  ],
+  "says": "Haifa, third-largest city",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Haifa"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "largestCities.1.native.text",
+   "largestCities.1.native.latin"
+  ],
+  "says": "חֵיפָה, Ḥēyfā",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Haifa",
+   "https://en.wiktionary.org/wiki/חיפה"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "largestCities.1.native.simpleEn",
+   "largestCities.1.native.simpleRu"
+  ],
+  "says": "formal /χejˈfa/, common /ˈχajfa/",
+  "sources": [
+   "https://en.wiktionary.org/wiki/חיפה"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "largestCities.1.lat",
+   "largestCities.1.lon"
+  ],
+  "says": "32.81917, 34.99917",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Haifa"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "largestCities.1.population",
+   "largestCities.1.year"
+  ],
+  "says": "Haifa = 297,082, CBS, end of 2024",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Template:Israel_populations"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "largestCities.1.location"
+  ],
+  "covers": "north coast, on the slopes of Mount Carmel",
+  "says": "seaport on the Mediterranean coast in the north, built on the slopes of Mount Carmel",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Haifa"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "largestCities.1.founded"
+  ],
+  "says": "in 1761, 1765 or 1769 Daher al-Umar destroyed the old town and moved the people to a new village, the nucleus of modern Haifa",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Haifa"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "largestCities.1.about"
+  ],
+  "covers": "Israel's main northern port, built on terraces climbing Mount Carmel above a wide bay.",
+  "says": "largest of Israel's three main international seaports; the city lies on the slopes of Mount Carmel by the Bay of Haifa",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Port_of_Haifa",
+   "https://en.wikipedia.org/wiki/Haifa"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "largestCities.1.about"
+  ],
+  "covers": "Jews and Arabs live in the same city, and the Bahá'í world centre, with its famous terraced gardens, is here.",
+  "says": "one of Israel's mixed cities of Jews and Arabs; home to the Baháʼí World Centre and its terraces",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Haifa",
+   "https://en.wikipedia.org/wiki/Terraces_(Baháʼí)"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "largestCities.1.about"
+  ],
+  "covers": "The Technion, Israel's oldest technical university (opened 1924), sits on the hillside, and the city has long had heavy industry, an oil refinery and a growing technology sector.",
+  "says": "the Technion, on Mount Carmel, is the oldest university in the country, teaching since 1924; heavy industry and petroleum refining around the bay; Matam, one of the largest high-tech parks",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Technion_–_Israel_Institute_of_Technology",
+   "https://en.wikipedia.org/wiki/Haifa",
+   "https://en.wikipedia.org/wiki/Oil_Refineries_Ltd"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "largestCities.2.name"
+  ],
+  "says": "Netanya",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Netanya"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "largestCities.2.native.text",
+   "largestCities.2.native.latin"
+  ],
+  "says": "נְתַנְיָה, Netanya",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Netanya",
+   "https://en.wiktionary.org/wiki/נתניה"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "largestCities.2.native.simpleEn",
+   "largestCities.2.native.simpleRu"
+  ],
+  "says": "common /naˈtanja/, formal /netanˈja/",
+  "sources": [
+   "https://en.wiktionary.org/wiki/נתניה"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "largestCities.2.lat",
+   "largestCities.2.lon"
+  ],
+  "says": "32.32861, 34.85667 (rounded in the file)",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Netanya"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "largestCities.2.population",
+   "largestCities.2.year"
+  ],
+  "says": "Netanya = 234,813, CBS, end of 2024",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Template:Israel_populations"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "largestCities.2.location"
+  ],
+  "covers": "central coast, about 30 km north of Tel Aviv",
+  "says": "on the coastal Sharon plain, 30 km north of Tel Aviv",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Netanya"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "largestCities.2.founded"
+  ],
+  "says": "founded in 1929",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Netanya"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "largestCities.2.about"
+  ],
+  "covers": "Founded in 1929 as a citrus-growing settlement and named after the American Jewish philanthropist Nathan Straus.",
+  "says": "founded in 1929, first as a farming settlement with citrus groves; named after Nathan Straus, Jewish American merchant and philanthropist",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Netanya"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "largestCities.2.about"
+  ],
+  "covers": "It grew into a seaside resort city on a cliff above the Mediterranean, with a long beach promenade, and is known for its large communities of French-speaking and Russian-speaking immigrants.",
+  "says": "14 km of beaches and a popular resort; cliff promenade; a main destination of French Jewish immigration; one in four speaks Russian",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Netanya"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "largestCities.2.about"
+  ],
+  "covers": "It was once a centre of diamond cutting, but most workshops have closed.",
+  "says": "first diamond polishing plant in Palestine opened there in 1939; the industry later moved to the Tel Aviv area and most workshops closed",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Netanya"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "largestCities.2.about"
+  ],
+  "covers": "Netanya lies about 30 km north of Tel Aviv across open land and has its own centre; the Central Bureau of Statistics counts it in Tel Aviv's outer ring, not in the continuous urban core.",
+  "says": "30 km north of Tel Aviv; the CBS outer ring of the metropolitan area includes Netanya",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Netanya",
+   "https://en.wikipedia.org/wiki/Gush_Dan"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "population.value",
+   "population.year"
+  ],
+  "says": "10.305 million (10,305,000) in September 2026, Central Bureau of Statistics",
+  "sources": [
+   "https://www.jpost.com/israel-news/article-908103",
+   "https://www.jewishvirtuallibrary.org/israel-wing/demographics/population-statistics-and-trends/latest-population-statistics-for-israel"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "areaKm2"
+  ],
+  "says": "22,072 km² including East Jerusalem and the Golan Heights; 20,770 km² within the Green Line",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Israel",
+   "https://en.wikipedia.org/wiki/Geography_of_Israel"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "borders.0",
+   "borders.1",
+   "borders.2",
+   "borders.3",
+   "borders.4"
+  ],
+  "says": "borders Lebanon, Syria, Jordan, Egypt, the West Bank and the Gaza Strip",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Israel"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "timeline.0.date"
+  ],
+  "says": "declaration of 14 May 1948",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Israeli_Declaration_of_Independence"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "timeline.0.event"
+  ],
+  "covers": "As British rule over Palestine ends, David Ben-Gurion declares the State of Israel.",
+  "says": "David Ben-Gurion proclaimed the State of Israel on 14 May 1948 at the end of the British Mandate",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Israeli_Declaration_of_Independence",
+   "https://en.wikipedia.org/wiki/David_Ben-Gurion"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "timeline.0.event"
+  ],
+  "covers": "Egypt, Jordan, Syria, Iraq and Lebanon attack the next day; armistice agreements in 1949 set the 'Green Line'.",
+  "says": "on 15 May the armies of Egypt, Transjordan, Syria and Iraq (with Lebanon among the Arab states) entered; the 1949 armistice agreements set the Green Line",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1948_Arab–Israeli_War",
+   "https://en.wikipedia.org/wiki/1949_Armistice_Agreements"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "timeline.0.event"
+  ],
+  "covers": "About 700,000 Palestinians flee or are expelled during the fighting",
+  "says": "700,000 Palestinians fled or were expelled by Zionist militias and the Israeli military",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Israel"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "timeline.1.date"
+  ],
+  "says": "5–10 June 1967",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Six-Day_War"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "timeline.1.event"
+  ],
+  "covers": "In the Six-Day War Israel takes the West Bank and East Jerusalem from Jordan, the Gaza Strip and Sinai from Egypt, and the Golan Heights from Syria.",
+  "says": "Israel took the West Bank including East Jerusalem from Jordan, Gaza and Sinai from Egypt, and the Golan Heights from Syria",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Six-Day_War"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "timeline.1.event"
+  ],
+  "covers": "It returned Sinai under the 1979 treaty with Egypt and annexed East Jerusalem (1980) and the Golan (1981); the UN Security Council called both annexations invalid",
+  "says": "peace treaty with Egypt in 1979, Sinai returned in 1982; East Jerusalem law of 1980 and Golan law of December 1981, called null and void by resolutions 478 and 497",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Israel",
+   "https://en.wikipedia.org/wiki/Jerusalem_Law",
+   "https://en.wikipedia.org/wiki/Golan_Heights_Law",
+   "https://en.wikipedia.org/wiki/United_Nations_Security_Council_Resolution_497"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "timeline.2.date"
+  ],
+  "says": "attack of 7 October 2023",
+  "sources": [
+   "https://en.wikipedia.org/wiki/October_7_attacks"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "timeline.2.event"
+  ],
+  "covers": "Hamas-led gunmen attack southern Israel; Israel says about 1,200 people were killed and 251 taken hostage. Israel's war in Gaza follows",
+  "says": "the attack by Hamas-led militants killed some 1,200 people in Israel and saw 251 others taken hostage; Israel's offensive in Gaza followed (a later count gives 1,195 killed)",
+  "sources": [
+   "https://www.pbs.org/newshour/world/hamas-says-it-has-dissolved-its-government-in-gaza-to-transfer-power-to-a-un-backed-committee",
+   "https://en.wikipedia.org/wiki/October_7_attacks"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "nationalDay"
+  ],
+  "covers": "Independence Day, 5 Iyar in the Hebrew calendar (22 April in 2026); independence was declared on 14 May 1948",
+  "says": "Independence Day is kept on 5 Iyar; it fell on 22 April in 2026; independence was declared on 14 May 1948",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Independence_Day_(Israel)",
+   "https://www.cbs.gov.il/he/mediarelease/DocLib/2026/117/11_26_117e.pdf"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "flag.meaning"
+  ],
+  "covers": "A blue Star of David between two blue stripes on white, taken from the Jewish prayer shawl (tallit) and used by the Zionist movement from 1897.",
+  "says": "two horizontal blue stripes like those of the tallit above and below a blue Star of David on white; used by the Zionist movement from 1897",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Flag_of_Israel"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "flag.meaning"
+  ],
+  "covers": "It was made the state flag on 28 October 1948.",
+  "says": "officially adopted on 28 October 1948",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Flag_of_Israel"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "flag.adopted"
+  ],
+  "says": "28 October 1948",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Flag_of_Israel"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "coatOfArms.meaning"
+  ],
+  "covers": "A seven-branched menorah, modelled on the one shown on the Arch of Titus in Rome, between two olive branches (a sign of peace), with the word 'Israel' in Hebrew beneath.",
+  "says": "a menorah as shown on the Arch of Titus, with an olive branch on each side (for peace) and the word Israel in Hebrew",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Emblem_of_Israel"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "coatOfArms.meaning"
+  ],
+  "covers": "It was adopted in 1949.",
+  "says": "officially adopted on 10 February 1949",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Emblem_of_Israel"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "anthem.native.text",
+   "anthem.native.latin"
+  ],
+  "says": "הַתִּקְוָה, HaTikva",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Hatikvah"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "anthem.native.simpleEn",
+   "anthem.native.simpleRu"
+  ],
+  "says": "IPA hatikˈva, stress on the last syllable",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Hatikvah"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "anthem.en"
+  ],
+  "says": "The Hope",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Hatikvah"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "anthem.note"
+  ],
+  "covers": "Words from a poem by Naftali Herz Imber (1878); the tune was arranged by Samuel Cohen from a folk melody known in Romania and Moldova.",
+  "says": "text by Naftali Herz Imber, written in 1877 or 1878; Shmuel Cohen set it to a folk melody he knew from Romania (Carul cu boi); the Russian page calls the melody Moldavian",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Hatikvah",
+   "https://he.wikipedia.org/wiki/התקווה",
+   "https://ru.wikipedia.org/wiki/Гимн_Израиля"
+  ],
+  "opened": "2026-12-23",
+  "doubtful": "The same page gives 1877 in one place and 1878 in another."
+ },
+ {
+  "paths": [
+   "anthem.note"
+  ],
+  "covers": "It was sung at Zionist congresses from 1901, became the movement's official anthem in 1933 and was written into Israeli law in 2004.",
+  "says": "sung at the Fifth Zionist Congress in 1901 and later ones; formally adopted by the movement in 1933; official anthem by law in 2004",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Hatikvah"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "currency.name"
+  ],
+  "says": "Israeli new shekel",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Israeli_new_shekel"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "currency.native.text",
+   "currency.native.latin"
+  ],
+  "says": "שֶׁקֶל חָדָשׁ, sheqel ẖadash",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Israeli_new_shekel"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "currency.native.simpleEn",
+   "currency.native.simpleRu"
+  ],
+  "says": "IPA ˈʃekel χaˈdaʃ",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Israeli_new_shekel",
+   "https://en.wiktionary.org/wiki/שקל",
+   "https://en.wiktionary.org/wiki/חדש"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "currency.code",
+   "currency.subunit"
+  ],
+  "says": "ISO code ILS; one shekel is divided into 100 agorot",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Israeli_new_shekel"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "currency.notesFeature"
+  ],
+  "covers": "The notes show Israeli poets: Rachel Bluwstein (20 shekels), Shaul Tchernichovsky (50), Leah Goldberg (100) and Nathan Alterman (200).",
+  "says": "current notes: Rachel Bluwstein (20), Shaul Tchernichovsky (50), Leah Goldberg (100), Nathan Alterman (200)",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Israeli_new_shekel"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "currency.notesFeature"
+  ],
+  "covers": "The new shekel replaced the old shekel on 1 January 1986.",
+  "says": "in use since 1 January 1986, when it replaced the old shekel",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Israeli_new_shekel"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "languages.0",
+   "languages.1"
+  ],
+  "says": "Hebrew is the official language; Arabic has a special status",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Israel"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "timeZones.0"
+  ],
+  "says": "UTC+2:00, summer UTC+3:00",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Israel"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "callingCode",
+   "tld"
+  ],
+  "says": "calling code +972; .il",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Israel"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "drivingSide"
+  ],
+  "says": "Israel: right-hand traffic",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Left-_and_right-hand_traffic"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "exports.0.item",
+   "exports.1.item",
+   "exports.2.item",
+   "exports.3.item",
+   "exports.4.item"
+  ],
+  "says": "2025: electrical and electronic equipment 13.52, optical and medical apparatus 7.77, precious stones and metals 4.98, machinery and boilers (with computers) 4.89, mineral fuels 3.93 billion dollars",
+  "sources": [
+   "https://tradingeconomics.com/israel/exports-by-category"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "economySummary"
+  ],
+  "covers": "A wealthy economy led by technology: software, cybersecurity and medical devices from hundreds of start-ups around Tel Aviv, plus diamond cutting, medicines and Dead Sea minerals.",
+  "says": "highly developed high-income economy; technology with software, cybersecurity, medical devices and an advanced start-up scene centred on Tel Aviv; diamond cutting, pharmaceuticals and Dead Sea potash",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Economy_of_Israel",
+   "https://en.wikipedia.org/wiki/Tel_Aviv"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "economySummary"
+  ],
+  "covers": "Offshore gas fields such as Tamar and Leviathan supply most of the country's electricity and are exported to Egypt and Jordan.",
+  "says": "natural gas is the main energy source for electricity; Tamar and Leviathan fields; exports to Jordan and Egypt",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Natural_gas_in_Israel",
+   "https://en.wikipedia.org/wiki/Tamar_gas_field",
+   "https://en.wikipedia.org/wiki/Leviathan_gas_field"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "religion.0.name",
+   "religion.1.name",
+   "religion.2.name",
+   "religion.3.name",
+   "religion.4.name"
+  ],
+  "says": "Jewish, Muslim, Christian, Druze, others and unclassified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Religion_in_Israel"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "religion.0.percent",
+   "religion.1.percent",
+   "religion.2.percent",
+   "religion.3.percent",
+   "religion.4.percent"
+  ],
+  "says": "73.6% Jewish, 18.1% Muslim, 1.9% Christian, 1.6% Druze, 4.8% others and unclassified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Religion_in_Israel"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "religionYear"
+  ],
+  "says": "as of 2022",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Religion_in_Israel"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "ethnicGroups.0",
+   "ethnicGroups.1",
+   "ethnicGroups.2"
+  ],
+  "says": "Jews and others 76%, Arabs 21%, foreign nationals 3%",
+  "sources": [
+   "https://www.cbs.gov.il/he/mediarelease/DocLib/2026/117/11_26_117e.pdf"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "nature.highestPeak.name"
+  ],
+  "says": "Mount Meron, the highest peak within the Green Line",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Mount_Meron",
+   "https://en.wikipedia.org/wiki/Geography_of_Israel"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "nature.highestPeak.native.text",
+   "nature.highestPeak.native.latin",
+   "nature.highestPeak.native.simpleEn",
+   "nature.highestPeak.native.simpleRu"
+  ],
+  "says": "הַר מֵירוֹן, Har Merón",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Mount_Meron",
+   "https://he.wikipedia.org/wiki/הר_מירון"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "nature.highestPeak.fact"
+  ],
+  "says": "1,208 m",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Geography_of_Israel"
+  ],
+  "opened": "2026-12-23",
+  "doubtful": "The article Mount Meron gives 1,204 m; Geography of Israel gives 1,208 m twice."
+ },
+ {
+  "paths": [
+   "nature.highestPeak.note"
+  ],
+  "covers": "Highest point inside Israel's internationally recognised borders (1949 armistice lines), in the Upper Galilee.",
+  "says": "highest point in territory internationally recognised as Israeli, in the Upper Galilee near Safed",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Geography_of_Israel",
+   "https://en.wikipedia.org/wiki/Mount_Meron"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "nature.highestPeak.note"
+  ],
+  "covers": "Israel also holds the southern slopes of Mount Hermon in the Golan Heights, taken from Syria in 1967 and not recognised as Israeli by the UN, and since December 2024 its troops have occupied the summit (2,814 m) on the border of Syria and Lebanon.",
+  "says": "2,814 m, on the border between Syria and Lebanon; southern slopes Israeli-occupied since 1967 and the summit since December 2024; resolution 497 calls the Golan annexation null and void",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Mount_Hermon",
+   "https://en.wikipedia.org/wiki/United_Nations_Security_Council_Resolution_497"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "nature.longestRiver.name"
+  ],
+  "says": "the Jordan is Israel's longest and largest river",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Geography_of_Israel",
+   "https://en.wikipedia.org/wiki/Jordan_River"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "nature.longestRiver.native.text",
+   "nature.longestRiver.native.latin",
+   "nature.longestRiver.native.simpleEn",
+   "nature.longestRiver.native.simpleRu"
+  ],
+  "says": "נְהַר הַיַּרְדֵּן; IPA /jaʁˈden/",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Jordan_River",
+   "https://en.wiktionary.org/wiki/ירדן"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "nature.longestRiver.fact"
+  ],
+  "says": "251 km",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Jordan_River"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "nature.longestRiver.note"
+  ],
+  "covers": "Whole length of the river, from Mount Hermon to the Dead Sea.",
+  "says": "251 km from its sources around Mount Hermon to the Dead Sea",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Jordan_River",
+   "https://en.wikipedia.org/wiki/Mount_Hermon"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "nature.longestRiver.note"
+  ],
+  "covers": "It runs through northern Israel, then forms the border with Jordan and the West Bank.",
+  "says": "the section north of the Sea of Galilee lies within Israel; further south it is the border of Jordan with Israel and the West Bank",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Jordan_River"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "nature.longestRiver.note"
+  ],
+  "covers": "For comparison, the Kishon, which reaches the sea near Haifa, is about 70 km long.",
+  "says": "70 km, flows into the Mediterranean near Haifa",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Kishon_River"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "nature.largestLake.name"
+  ],
+  "says": "Dead Sea, bordered by Jordan, the West Bank and Israel",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Dead_Sea"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "nature.largestLake.native.text",
+   "nature.largestLake.native.latin",
+   "wonders.2.native.text",
+   "wonders.2.native.latin"
+  ],
+  "says": "יַם הַמֶּלַח, Yam hamMelaḥ",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Dead_Sea",
+   "https://he.wikipedia.org/wiki/ים_המלח"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "nature.largestLake.native.simpleEn",
+   "nature.largestLake.native.simpleRu",
+   "wonders.2.native.simpleEn",
+   "wonders.2.native.simpleRu"
+  ],
+  "says": "IPA /jam (h)aˈmelaχ/",
+  "sources": [
+   "https://en.wiktionary.org/wiki/ים_המלח"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "nature.largestLake.fact"
+  ],
+  "says": "surface area 605 km² (2016)",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Dead_Sea"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "nature.largestLake.note"
+  ],
+  "covers": "Shared with Jordan and the West Bank.",
+  "says": "bordered by Jordan to the east, the Israeli-occupied West Bank to the west and Israel to the southwest",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Dead_Sea"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "nature.largestLake.note"
+  ],
+  "covers": "Its shore is the lowest dry land on Earth, about 440 m below sea level, and it is shrinking.",
+  "says": "surface 439.78 m below sea level in 2025, the lowest land-based elevation on Earth; the lake is receding",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Dead_Sea"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "nature.largestLake.note"
+  ],
+  "covers": "The largest lake wholly inside Israel is the Sea of Galilee, about 166 km².",
+  "says": "Sea of Galilee: surface area 166 km²",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Sea_of_Galilee"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "nature.climate"
+  ],
+  "covers": "Mediterranean in the north and centre, with hot, dry summers and mild, rainy winters.",
+  "says": "the northern half has a Mediterranean climate with long, hot, rainless summers and short, mild, rainy winters",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Climate_of_Israel"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "nature.climate"
+  ],
+  "covers": "The Negev desert covers more than half of the land, and the Dead Sea and Eilat are among the hottest places in the country.",
+  "says": "the Negev covers more than half of the country; Eilat often has the highest summer temperatures; Dead Sea summer averages of 32 to 39 °C",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Negev",
+   "https://en.wikipedia.org/wiki/Climate_of_Israel",
+   "https://en.wikipedia.org/wiki/Dead_Sea"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.artists.0.name",
+   "people.artists.0.years"
+  ],
+  "says": "Boris Schatz, 1866–1932",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Boris_Schatz"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.artists.0.native.text",
+   "people.artists.0.native.latin"
+  ],
+  "says": "בוריס שץ",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Boris_Schatz",
+   "https://he.wikipedia.org/wiki/בוריס_שץ"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.artists.0.native.simpleEn",
+   "people.artists.0.native.simpleRu"
+  ],
+  "says": "spelling only (בוריס שץ); no page gives the stress, so none is marked",
+  "sources": [
+   "https://he.wikipedia.org/wiki/בוריס_שץ"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.artists.0.knownFor"
+  ],
+  "covers": "Sculptor who founded the Bezalel art school in Jerusalem",
+  "says": "sculptor, founder of the Bezalel school in Jerusalem",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Boris_Schatz"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.artists.0.about"
+  ],
+  "covers": "Born in Lithuania, Schatz trained as a sculptor in Paris and became court sculptor to Prince Ferdinand of Bulgaria.",
+  "says": "born in Varniai, now Lithuania; studied painting and sculpture in Paris; official court sculptor to Prince Ferdinand of Bulgaria from 1895",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Boris_Schatz"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.artists.0.about"
+  ],
+  "covers": "In 1906 he founded the Bezalel School of Arts and Crafts in Jerusalem, which blended Jewish themes with Art Nouveau and Middle Eastern styles.",
+  "says": "Bezalel opened in Jerusalem in 1906; biblical and Zionist subjects in a style influenced by Jugendstil (Art Nouveau) and Persian and Syrian art",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Boris_Schatz",
+   "https://en.wikipedia.org/wiki/Bezalel_Academy_of_Arts_and_Design"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.artists.0.about"
+  ],
+  "covers": "Today's Bezalel Academy of Arts and Design descends from it.",
+  "says": "Bezalel Academy of Arts and Design, established in 1906 by Schatz",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Bezalel_Academy_of_Arts_and_Design"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.artists.0.about"
+  ],
+  "covers": "He also began a national art museum, now part of the Israel Museum, and is seen as the father of Israeli art.",
+  "says": "his collection and the national art museum became the nucleus of the Israel Museum; an exhibition book and the press call him the father of Israeli art",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Boris_Schatz",
+   "https://en.wikipedia.org/wiki/Israel_Museum",
+   "https://he.wikipedia.org/wiki/בוריס_שץ"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.artists.1.name",
+   "people.artists.1.years"
+  ],
+  "says": "Ephraim Moses Lilien, 1874–1925",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Ephraim_Moses_Lilien"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.artists.1.native.text",
+   "people.artists.1.native.latin"
+  ],
+  "says": "אפרים משה ליליין",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Ephraim_Moses_Lilien"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.artists.1.native.simpleEn",
+   "people.artists.1.native.simpleRu"
+  ],
+  "says": "'efráyim; moshé /moˈʃe/; surname IPA ˈliljɛn",
+  "sources": [
+   "https://en.wiktionary.org/wiki/אפרים",
+   "https://en.wiktionary.org/wiki/משה",
+   "https://en.wikipedia.org/wiki/Ephraim_Moses_Lilien"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.artists.1.knownFor"
+  ],
+  "covers": "Art Nouveau illustrator who gave early Zionism its look",
+  "says": "Art Nouveau illustrator noted for Jewish themes, sometimes called the first Zionist artist",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Ephraim_Moses_Lilien"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.artists.1.about"
+  ],
+  "covers": "Born in Drohobych in Galicia, then in Austria-Hungary, Lilien became known for his ornamental Art Nouveau drawings in the 1890s.",
+  "says": "born in Drohobych in Galicia, Austria-Hungary; Art Nouveau illustrator and printmaker, working from the 1890s",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Ephraim_Moses_Lilien",
+   "https://de.wikipedia.org/wiki/Ephraim_Moses_Lilien"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.artists.1.about"
+  ],
+  "covers": "He was one of the first artists to bring Jewish and biblical themes into modern graphic art, and he took part in the Zionist congresses.",
+  "says": "particularly noted for his art on Jewish and biblical themes, sometimes called the first Zionist artist; attended the Fifth and Seventh Zionist Congresses",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Ephraim_Moses_Lilien"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.artists.1.about"
+  ],
+  "covers": "He travelled to Ottoman Palestine in 1906 and helped Boris Schatz set up the Bezalel school.",
+  "says": "accompanied Boris Schatz in 1906 to found Bezalel and taught its first class",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Ephraim_Moses_Lilien"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.artists.1.about"
+  ],
+  "covers": "He later worked in Germany and died in Badenweiler.",
+  "says": "worked for German publishers; died in Badenweiler in 1925",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Ephraim_Moses_Lilien",
+   "https://de.wikipedia.org/wiki/Ephraim_Moses_Lilien"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.artists.2.name",
+   "people.artists.2.years"
+  ],
+  "says": "Hermann Struck, 1876–1944",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Hermann_Struck"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.artists.2.native.text",
+   "people.artists.2.native.latin"
+  ],
+  "says": "הרמן שטרוק",
+  "sources": [
+   "https://he.wikipedia.org/wiki/הרמן_שטרוק"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.artists.2.native.simpleEn",
+   "people.artists.2.native.simpleRu"
+  ],
+  "says": "spelling only (הרמן שטרוק); no page gives the stress, so none is marked",
+  "sources": [
+   "https://he.wikipedia.org/wiki/הרמן_שטרוק"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.artists.2.knownFor"
+  ],
+  "covers": "Etcher of portraits and landscapes, and teacher of Marc Chagall",
+  "says": "known for etchings: portraits and views of the country; Marc Chagall was among his students",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Hermann_Struck"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.artists.2.about"
+  ],
+  "covers": "Born in Berlin, Struck became one of the best-known printmakers of his time.",
+  "says": "born in Berlin; recognised as one of the leading artists of his time; etcher and lithographer",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Hermann_Struck",
+   "https://de.wikipedia.org/wiki/Hermann_Struck_(Maler)"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.artists.2.about"
+  ],
+  "covers": "He drew Jewish village life in Eastern Europe and portraits of famous people, and wrote a guide to etching.",
+  "says": "sketches from Lithuania, Belarus and Courland and drawings for Arnold Zweig's book on the faces of Eastern Jews; portraits of Ibsen, Nietzsche, Freud, Einstein, Herzl; textbook The Art of Etching (1908)",
+  "sources": [
+   "https://de.wikipedia.org/wiki/Hermann_Struck_(Maler)",
+   "https://en.wikipedia.org/wiki/Hermann_Struck"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.artists.2.about"
+  ],
+  "covers": "A religious Zionist, he settled in Haifa in 1922, where he drew the landscapes of the country.",
+  "says": "a founder of the religious Zionist movement Mizrachi; emigrated to Palestine in 1922 and lived in Haifa; prints of the Land of Israel, among them Jaffa",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Hermann_Struck"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.artists.2.about"
+  ],
+  "covers": "He died in Haifa in 1944.",
+  "says": "died in Haifa on 11 January 1944",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Hermann_Struck",
+   "https://de.wikipedia.org/wiki/Hermann_Struck_(Maler)"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.writers.0.name"
+  ],
+  "says": "Shmuel Yosef Agnon",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Shmuel_Yosef_Agnon"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.writers.0.years"
+  ],
+  "says": "8 August 1887 – 17 February 1970",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Shmuel_Yosef_Agnon",
+   "https://he.wikipedia.org/wiki/שמואל_יוסף_עגנון"
+  ],
+  "opened": "2026-12-23",
+  "doubtful": "In later life Agnon gave the fast of Tisha B'Av in 1888 as his birthday, and older biographies repeat 1888."
+ },
+ {
+  "paths": [
+   "people.writers.0.native.text",
+   "people.writers.0.native.latin",
+   "people.writers.0.native.simpleEn",
+   "people.writers.0.native.simpleRu"
+  ],
+  "says": "שְׁמוּאֵל יוֹסֵף עַגְנוֹן, shmuél yoséf agnón",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Shmuel_Yosef_Agnon",
+   "https://en.wiktionary.org/wiki/יוסף"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.writers.0.knownFor"
+  ],
+  "covers": "Nobel Prize winner who wrote in Hebrew about a vanished Jewish world",
+  "says": "Nobel laureate writing in Hebrew about the fading traditions of the European Jewish town",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Shmuel_Yosef_Agnon"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.writers.0.about"
+  ],
+  "covers": "Born in Buczacz in Galicia, Agnon settled in Jerusalem in 1924 and wrote stories and novels in a rich, old-fashioned Hebrew that mixed legend, humour and dream.",
+  "says": "born in Buczacz, Galicia; settled in Jerusalem in 1924; distinctive style mixing modern and rabbinic Hebrew; reworked legends and folklore; surreal, dreamlike pieces; humour and irony",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Shmuel_Yosef_Agnon",
+   "https://de.wikipedia.org/wiki/Samuel_Agnon",
+   "https://ru.wikipedia.org/wiki/Агнон,_Шмуэль_Йосеф"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.writers.0.about"
+  ],
+  "covers": "His main subject was the fading world of Eastern European Jews and the shock of arriving in the Land of Israel.",
+  "says": "works about the conflict of traditional Jewish life with the modern world and the fading traditions of the shtetl; Only Yesterday tells of a newcomer to Palestine",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Shmuel_Yosef_Agnon"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.writers.0.about"
+  ],
+  "covers": "In 1966 he shared the Nobel Prize in Literature with the German-Swedish poet Nelly Sachs.",
+  "says": "shared the 1966 Nobel Prize in Literature with the poet Nelly Sachs",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Shmuel_Yosef_Agnon"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.writers.0.works.0.title",
+   "people.writers.0.works.1.title",
+   "people.writers.0.works.2.title",
+   "people.writers.0.works.0.year",
+   "people.writers.0.works.1.year",
+   "people.writers.0.works.2.year"
+  ],
+  "says": "The Bridal Canopy (1931), A Guest for the Night (1939), Only Yesterday (1945)",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Shmuel_Yosef_Agnon"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.writers.1.name",
+   "people.writers.1.years"
+  ],
+  "says": "Leah Goldberg, 29 May 1911 – 15 January 1970",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Leah_Goldberg"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.writers.1.native.text",
+   "people.writers.1.native.latin"
+  ],
+  "says": "לאה גולדברג",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Leah_Goldberg"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.writers.1.native.simpleEn",
+   "people.writers.1.native.simpleRu"
+  ],
+  "says": "spelling only (לאה גולדברג); no page gives the stress of the surname, so none is marked",
+  "sources": [
+   "https://he.wikipedia.org/wiki/לאה_גולדברג"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.writers.1.knownFor"
+  ],
+  "covers": "Poet, translator and children's author, many of whose poems became songs",
+  "says": "poet, translator and children's author; many of her poems set to music became lasting Hebrew songs",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Leah_Goldberg",
+   "https://he.wikipedia.org/wiki/לאה_גולדברג"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.writers.1.about"
+  ],
+  "covers": "Born in Königsberg and raised in Kaunas, Lithuania, Goldberg moved to Tel Aviv in 1935.",
+  "says": "born in Königsberg, grew up in Kaunas; moved to Tel Aviv in 1935",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Leah_Goldberg"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.writers.1.about"
+  ],
+  "covers": "Her clear, quiet poems about love, landscape and loneliness made her one of the most loved Hebrew poets.",
+  "says": "her poems on love, nature and loneliness; her writings are considered classics of Israeli literature",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Leah_Goldberg",
+   "https://he.wikipedia.org/wiki/לאה_גולדברג"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.writers.1.about"
+  ],
+  "covers": "She also translated widely, wrote children's books and taught literature at the Hebrew University, where she founded the comparative literature department.",
+  "says": "translated Tolstoy and others, wrote children's books, taught at the Hebrew University and founded its department of comparative literature",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Leah_Goldberg",
+   "https://he.wikipedia.org/wiki/לאה_גולדברג"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.writers.1.about"
+  ],
+  "covers": "Her portrait is on the 100-shekel note.",
+  "says": "the 100 new shekel banknote includes her portrait",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Leah_Goldberg"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.writers.1.works.0.title",
+   "people.writers.1.works.1.title",
+   "people.writers.1.works.2.title",
+   "people.writers.1.works.0.year",
+   "people.writers.1.works.1.year",
+   "people.writers.1.works.2.year"
+  ],
+  "says": "על הפריחה (1948), ברק בבוקר (1955); the children's book Room (Apartment) for Rent, first printed in 1948 and as a book in 1959",
+  "sources": [
+   "https://he.wikipedia.org/wiki/לאה_גולדברג",
+   "https://en.wikipedia.org/wiki/Leah_Goldberg"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.writers.2.name",
+   "people.writers.2.years"
+  ],
+  "says": "Amos Oz, 4 May 1939 – 28 December 2018",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Amos_Oz"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.writers.2.native.text",
+   "people.writers.2.native.latin",
+   "people.writers.2.native.simpleEn",
+   "people.writers.2.native.simpleRu"
+  ],
+  "says": "עמוס עוז; first name ámos",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Amos_Oz",
+   "https://en.wiktionary.org/wiki/עמוס"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.writers.2.knownFor"
+  ],
+  "covers": "Novelist whose books are translated into more than 40 languages",
+  "says": "novelist; work published in 45 languages",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Amos_Oz"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.writers.2.about"
+  ],
+  "covers": "Born Amos Klausner in Jerusalem, Oz grew up in a family of Eastern European immigrants and joined a kibbutz at 14.",
+  "says": "born Amos Klausner in Jerusalem to immigrants from Eastern Europe; joined Kibbutz Hulda at 14",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Amos_Oz"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.writers.2.about"
+  ],
+  "covers": "His novels show life in Israel, the kibbutz included, with an ironic touch, and many of his essays are about politics and the conflict with the Palestinians.",
+  "says": "protagonists shown realistically with an ironic touch, life in the kibbutz seen critically; essays on political issues and the Israeli–Palestinian conflict",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Amos_Oz"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.writers.2.about"
+  ],
+  "covers": "He was a long-time supporter of a two-state solution and a co-founder of Peace Now.",
+  "says": "prominent advocate of a two-state solution from 1967; one of the founders of Peace Now in 1978",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Amos_Oz",
+   "https://en.wikipedia.org/wiki/Peace_Now"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.writers.2.about"
+  ],
+  "covers": "His memoir A Tale of Love and Darkness (2002) sold about a million copies, and he won the Goethe Prize (2005) and the Prince of Asturias Award for Literature (2007).",
+  "says": "A Tale of Love and Darkness (2002), his memoir, sold about a million copies; Goethe Prize 2005, Prince of Asturias Award 2007",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Amos_Oz",
+   "https://he.wikipedia.org/wiki/עמוס_עוז"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.writers.2.works.0.title",
+   "people.writers.2.works.1.title",
+   "people.writers.2.works.2.title",
+   "people.writers.2.works.0.year",
+   "people.writers.2.works.1.year",
+   "people.writers.2.works.2.year"
+  ],
+  "says": "My Michael (1968), A Perfect Peace (1982), A Tale of Love and Darkness (2002)",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Amos_Oz"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.composers.0.name",
+   "people.composers.0.years"
+  ],
+  "says": "Naomi Shemer, 1930–2004",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Naomi_Shemer"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.composers.0.native.text",
+   "people.composers.0.native.latin",
+   "people.composers.0.native.simpleEn",
+   "people.composers.0.native.simpleRu"
+  ],
+  "says": "נעמי שמר; no'omí /no.ʔoˈmi/; shémer; Нао́ми Ше́мер",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Naomi_Shemer",
+   "https://en.wiktionary.org/wiki/נעמי",
+   "https://en.wiktionary.org/wiki/שמר",
+   "https://ru.wikipedia.org/wiki/Шемер,_Наоми"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.composers.0.knownFor"
+  ],
+  "covers": "Wrote 'Jerusalem of Gold', often called Israel's unofficial second anthem",
+  "says": "Jerusalem of Gold is often regarded as a second national anthem",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Naomi_Shemer"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.composers.0.about"
+  ],
+  "covers": "Born at Kibbutz Kinneret, Shemer studied music and became the best-loved songwriter in Hebrew, writing both words and music.",
+  "says": "born at Kvutzat Kinneret; studied at the music academies in Tel Aviv and Jerusalem; called the first lady of Israeli song; Israel Prize for words and melody",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Naomi_Shemer"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.composers.0.about"
+  ],
+  "covers": "She wrote 'Jerusalem of Gold' in 1967, a few weeks before the Six-Day War, and it became an unofficial anthem of the Israeli victory after the army captured the Old City that June.",
+  "says": "written for the Israeli Song Festival of 15 May 1967; the Old City was captured on 7 June; widely seen as an informal anthem of the Israeli victory",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Jerusalem_of_Gold"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.composers.0.about"
+  ],
+  "covers": "Her 'Lu Yehi' (1973), based on 'Let It Be', and 'Al Kol Eleh' ('For All These Things') are also much sung.",
+  "says": "Lu Yehi, an adaptation of Let It Be, 1973; both songs are named among those that belong to the Israeli heritage",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Naomi_Shemer",
+   "https://he.wikipedia.org/wiki/נעמי_שמר"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.composers.0.about"
+  ],
+  "covers": "She won the Israel Prize in 1983.",
+  "says": "among the winners of the 1983 Israel Prize",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Naomi_Shemer"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.composers.0.works.0.title",
+   "people.composers.0.works.1.title",
+   "people.composers.0.works.2.title",
+   "people.composers.0.works.0.year",
+   "people.composers.0.works.1.year",
+   "people.composers.0.works.2.year"
+  ],
+  "says": "Jerusalem of Gold (1967), Lu Yehi (1973), Al Kol Eleh (1980)",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Naomi_Shemer",
+   "https://en.wikipedia.org/wiki/Jerusalem_of_Gold"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.composers.1.name",
+   "people.composers.1.years"
+  ],
+  "says": "Paul Ben-Haim, 5 July 1897 – 14 January 1984",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Paul_Ben-Haim"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.composers.1.native.text",
+   "people.composers.1.native.latin"
+  ],
+  "says": "פָּאוּל בֵּן חַיִּים",
+  "sources": [
+   "https://de.wikipedia.org/wiki/Paul_Ben-Haim",
+   "https://he.wikipedia.org/wiki/פאול_בן-חיים"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.composers.1.native.simpleEn",
+   "people.composers.1.native.simpleRu"
+  ],
+  "says": "vowelled פָּאוּל בֵּן חַיִּים (Pa-ul Ben Khayim); no page gives the stress of the full name, so none is marked",
+  "sources": [
+   "https://de.wikipedia.org/wiki/Paul_Ben-Haim"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.composers.1.knownFor"
+  ],
+  "covers": "Composer who gave Israeli art music a Mediterranean voice",
+  "says": "his work reflected the \"Mediterranean style\" and was representative of Israeli composers",
+  "sources": [
+   "https://jewish-music.huji.ac.il/node/11353"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.composers.1.about"
+  ],
+  "covers": "Born Paul Frankenburger in Munich, he was a conductor in Germany before leaving in 1933 after the Nazis came to power.",
+  "says": "born Paul Frankenburger in Munich; conductor in Augsburg 1924–1931; emigrated in 1933",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Paul_Ben-Haim",
+   "https://de.wikipedia.org/wiki/Paul_Ben-Haim"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.composers.1.about"
+  ],
+  "covers": "In Tel Aviv he changed his name and developed a style that joined European classical forms with the melodies and rhythms of Yemenite, Sephardic and Arab music.",
+  "says": "lived in Tel Aviv under the name Ben-Haim; used the Sephardi and Yemenite tunes he arranged for the singer Bracha Zefira, and Arab songs learned through her",
+  "sources": [
+   "https://jewish-music.huji.ac.il/node/11353",
+   "https://de.wikipedia.org/wiki/Paul_Ben-Haim"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.composers.1.about"
+  ],
+  "covers": "His works include two symphonies, a violin concerto and the orchestral work 'The Sweet Psalmist of Israel'.",
+  "says": "two symphonies (1940 and 1945), a violin concerto; The Sweet Psalmist of Israel among his most significant works",
+  "sources": [
+   "https://de.wikipedia.org/wiki/Paul_Ben-Haim",
+   "https://jewish-music.huji.ac.il/node/11353"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.composers.1.about"
+  ],
+  "covers": "He won the Israel Prize in 1957.",
+  "says": "Israel Prize for music in 1957",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Paul_Ben-Haim"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.composers.1.works.0.title",
+   "people.composers.1.works.1.title",
+   "people.composers.1.works.2.title",
+   "people.composers.1.works.0.year",
+   "people.composers.1.works.1.year",
+   "people.composers.1.works.2.year"
+  ],
+  "says": "first symphony 1940; Concerto for Strings 1947; The Sweet Psalmist of Israel 1953",
+  "sources": [
+   "https://de.wikipedia.org/wiki/Paul_Ben-Haim",
+   "https://en.wikipedia.org/wiki/Paul_Ben-Haim",
+   "https://jewish-music.huji.ac.il/node/11353"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.composers.2.name",
+   "people.composers.2.years"
+  ],
+  "says": "Sasha Argov, 1914 (5 November, or 26 October in the English page) – 27 September 1995",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Sasha_Argov",
+   "https://ru.wikipedia.org/wiki/Саша_Аргов"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.composers.2.native.text",
+   "people.composers.2.native.latin",
+   "people.composers.2.native.simpleEn",
+   "people.composers.2.native.simpleRu"
+  ],
+  "says": "סשה ארגוב; Са́ша Арго́в",
+  "sources": [
+   "https://he.wikipedia.org/wiki/סשה_ארגוב",
+   "https://ru.wikipedia.org/wiki/Саша_Аргов"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.composers.2.knownFor"
+  ],
+  "covers": "Composer of more than 1,000 Hebrew songs, among them 'Hareut' (Friendship)",
+  "says": "over 1,000 songs; Hareut among the best known",
+  "sources": [
+   "https://encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/argov-alexander",
+   "https://en.wikipedia.org/wiki/Sasha_Argov"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.composers.2.about"
+  ],
+  "covers": "Born in Moscow, Argov came to Palestine in 1934.",
+  "says": "born in Moscow; moved to Palestine in 1934",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Sasha_Argov",
+   "https://www.jewishvirtuallibrary.org/sacha-argov"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.composers.2.about"
+  ],
+  "covers": "He earned his living as a bank clerk and later ran a bookshop, and composed in his free time, for army and civilian entertainment troupes, theatre and film.",
+  "says": "music was not his main income: bank clerk, later owner of a bookshop; wrote for army and regular entertainment groups, theatre and film",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Sasha_Argov",
+   "https://encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/argov-alexander"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.composers.2.about"
+  ],
+  "covers": "He set words by major poets such as Natan Alterman and Leah Goldberg and wrote more than 1,000 songs, among them 'Hareut' (Friendship) and 'Vidui'.",
+  "says": "set works of Leah Goldberg and Natan Alterman; over 1,000 songs (others say 1,200, one page more than 800); Hareut; Vidui, with his tune first sung in 1971",
+  "sources": [
+   "https://www.jewishvirtuallibrary.org/sacha-argov",
+   "https://encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/argov-alexander",
+   "https://jewish-music.huji.ac.il/en/content/sasha-argov",
+   "https://he.wikipedia.org/wiki/סשה_ארגוב",
+   "https://he.wikipedia.org/wiki/וידוי_(שיר)"
+  ],
+  "opened": "2026-12-23",
+  "doubtful": "Counts of his songs differ: more than 800, over 1,000 or 1,200."
+ },
+ {
+  "paths": [
+   "people.composers.2.about"
+  ],
+  "covers": "He won the Israel Prize in 1988.",
+  "says": "won the Israel Prize in 1988",
+  "sources": [
+   "https://encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/argov-alexander",
+   "https://www.jewishvirtuallibrary.org/sacha-argov"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.composers.2.works.0.title"
+  ],
+  "says": "Hareut",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Sasha_Argov"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.composers.2.works.1.title"
+  ],
+  "says": "Vidui (words by Alexander Penn), best-known tune by Argov",
+  "sources": [
+   "https://he.wikipedia.org/wiki/וידוי_(שיר)"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.historical.0.name",
+   "people.historical.0.years"
+  ],
+  "says": "Theodor Herzl, 2 May 1860 – 3 July 1904",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Theodor_Herzl"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.historical.0.native.text",
+   "people.historical.0.native.latin"
+  ],
+  "says": "Hebrew name בנימין זאב הרצל, Binyamin Ze'ev",
+  "sources": [
+   "https://he.wikipedia.org/wiki/בנימין_זאב_הרצל",
+   "https://en.wikipedia.org/wiki/Theodor_Herzl"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.historical.0.native.simpleEn",
+   "people.historical.0.native.simpleRu"
+  ],
+  "says": "/bin.jaˈmin/; /zeˈʔev/; Herzl IPA ˈhɛʁtsl̩",
+  "sources": [
+   "https://en.wiktionary.org/wiki/בנימין",
+   "https://en.wiktionary.org/wiki/זאב",
+   "https://en.wikipedia.org/wiki/Theodor_Herzl"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.historical.0.knownFor"
+  ],
+  "says": "father of modern political Zionism",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Theodor_Herzl"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.historical.0.about"
+  ],
+  "covers": "Born in Budapest, Herzl was a Vienna journalist who covered the Dreyfus affair in Paris and concluded that Jews needed a state of their own.",
+  "says": "born in Pest; journalist of Vienna's Neue Freie Presse, followed the Dreyfus affair as Paris correspondent; he said himself that it made him a Zionist",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Theodor_Herzl"
+  ],
+  "opened": "2026-12-23",
+  "doubtful": "Historians dispute how far the Dreyfus affair, rather than antisemitism in Vienna, changed his mind."
+ },
+ {
+  "paths": [
+   "people.historical.0.about"
+  ],
+  "covers": "In 1896 he published The Jewish State, and in 1897 he called the First Zionist Congress in Basel, which set up the Zionist Organization.",
+  "says": "Der Judenstaat, 1896; First Zionist Congress in Basel in 1897, president of the Zionist Organization",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Theodor_Herzl",
+   "https://en.wikipedia.org/wiki/Der_Judenstaat"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.historical.0.about"
+  ],
+  "covers": "He met rulers such as Kaiser Wilhelm II and the Ottoman sultan without winning a charter.",
+  "says": "appealed to Kaiser Wilhelm II and Sultan Abdul Hamid II without success",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Theodor_Herzl"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.historical.0.about"
+  ],
+  "covers": "He died at 44; his remains were moved to Mount Herzl in Jerusalem in 1949.",
+  "says": "died in 1904 aged 44; remains reburied on Mount Herzl in Jerusalem in 1949",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Theodor_Herzl"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.historical.0.works.0.title",
+   "people.historical.0.works.1.title",
+   "people.historical.0.works.0.year",
+   "people.historical.0.works.1.year"
+  ],
+  "says": "The Jewish State (1896); Altneuland (1902)",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Der_Judenstaat",
+   "https://en.wikipedia.org/wiki/Altneuland"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.historical.1.name",
+   "people.historical.1.years"
+  ],
+  "says": "David Ben-Gurion, 16 October 1886 – 1 December 1973",
+  "sources": [
+   "https://en.wikipedia.org/wiki/David_Ben-Gurion"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.historical.1.native.text",
+   "people.historical.1.native.latin",
+   "people.historical.1.native.simpleEn",
+   "people.historical.1.native.simpleRu"
+  ],
+  "says": "דָּוִד בֶּן־גּוּרִיּוֹן, IPA daˈvid ben ɡuʁˈjon",
+  "sources": [
+   "https://en.wikipedia.org/wiki/David_Ben-Gurion"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.historical.1.knownFor"
+  ],
+  "covers": "Declared the state in 1948 and was its first prime minister",
+  "says": "proclaimed the state in 1948; first prime minister",
+  "sources": [
+   "https://en.wikipedia.org/wiki/David_Ben-Gurion"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.historical.1.about"
+  ],
+  "covers": "Born David Grün in Płońsk, Poland, he moved to Ottoman Palestine in 1906 and led the Jewish labour movement and the Jewish Agency under British rule.",
+  "says": "born David Grün in Płońsk; came to Palestine in 1906; led the labour movement and headed the Jewish Agency",
+  "sources": [
+   "https://en.wikipedia.org/wiki/David_Ben-Gurion"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.historical.1.about"
+  ],
+  "covers": "On 14 May 1948 he read Israel's declaration of independence in Tel Aviv.",
+  "says": "proclaimed the state on 14 May 1948 in the Tel Aviv Museum",
+  "sources": [
+   "https://en.wikipedia.org/wiki/David_Ben-Gurion",
+   "https://en.wikipedia.org/wiki/Israeli_Declaration_of_Independence"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.historical.1.about"
+  ],
+  "covers": "He was prime minister and defence minister in 1948–1954 and 1955–1963, built up the army and absorbed hundreds of thousands of immigrants.",
+  "says": "prime minister and defence minister until January 1954 and again 1955–1963; united the militias in the army; oversaw the absorption of immigrants; the Jewish population grew from 700,000 to 1,400,000 in the first three years",
+  "sources": [
+   "https://en.wikipedia.org/wiki/David_Ben-Gurion",
+   "https://en.wikipedia.org/wiki/Israel"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.historical.1.about"
+  ],
+  "covers": "He retired to Kibbutz Sde Boker in the Negev.",
+  "says": "lived in retirement at Kibbutz Sde Boker in the Negev",
+  "sources": [
+   "https://en.wikipedia.org/wiki/David_Ben-Gurion"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.historical.2.name",
+   "people.historical.2.years"
+  ],
+  "says": "Golda Meir, 3 May 1898 – 8 December 1978",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Golda_Meir"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.historical.2.native.text",
+   "people.historical.2.native.latin",
+   "people.historical.2.native.simpleEn",
+   "people.historical.2.native.simpleRu"
+  ],
+  "says": "גולדה מאיר, IPA ˈɡolda meˈ(ʔ)iʁ",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Golda_Meir"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.historical.2.knownFor"
+  ],
+  "says": "prime minister 1969–1974, Israel's first and to date only female head of government",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Golda_Meir"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.historical.2.about"
+  ],
+  "covers": "Born in Kyiv, she grew up in Milwaukee, USA, and moved to Palestine in 1921.",
+  "says": "born in Kyiv, raised in Milwaukee, moved to Palestine in 1921",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Golda_Meir"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.historical.2.about"
+  ],
+  "covers": "She was one of two women to sign the declaration of independence in 1948, then served as minister of labour and foreign minister.",
+  "says": "one of two women among the signatories of the declaration; labour minister 1949–1956, foreign minister 1956–1966",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Golda_Meir"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.historical.2.about"
+  ],
+  "covers": "As prime minister she led the country through the Yom Kippur War of October 1973, when Egypt and Syria attacked.",
+  "says": "prime minister during the war of 6–25 October 1973, begun by Egypt and Syria",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Golda_Meir",
+   "https://en.wikipedia.org/wiki/Yom_Kippur_War"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.historical.2.about"
+  ],
+  "covers": "Public anger at the lack of preparation led to her resignation in 1974.",
+  "says": "public anger over the lack of preparation; she resigned in 1974",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Golda_Meir"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.directors.0.name",
+   "people.directors.0.years"
+  ],
+  "says": "Ephraim Kishon, 23 August 1924 – 29 January 2005",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Ephraim_Kishon"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.directors.0.native.text",
+   "people.directors.0.native.latin"
+  ],
+  "says": "אפרים קישון",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Ephraim_Kishon"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.directors.0.native.simpleEn",
+   "people.directors.0.native.simpleRu"
+  ],
+  "says": "spelling only (אפרים קישון); no page gives the stress of the surname, so none is marked",
+  "sources": [
+   "https://he.wikipedia.org/wiki/אפרים_קישון"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.directors.0.knownFor"
+  ],
+  "covers": "Satirist whose comedy Sallah Shabati was nominated for an Oscar",
+  "says": "leading satirist; Sallah Shabati nominated for the Academy Award",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Ephraim_Kishon"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.directors.0.about"
+  ],
+  "covers": "Born in Budapest, Kishon survived the Holocaust and moved to Israel in 1949.",
+  "says": "born in Budapest, Holocaust survivor, immigrated to Israel in 1949",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Ephraim_Kishon"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.directors.0.about"
+  ],
+  "covers": "He became the country's best-known humorist, writing newspaper columns, plays and screenplays that poked fun at bureaucracy and everyday Israeli life, and his books sold especially well in German.",
+  "says": "the young state's leading satirist, with a daily column, plays and films on bureaucracy and everyday life; bestsellers in West Germany and Austria",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Ephraim_Kishon"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.directors.0.about"
+  ],
+  "covers": "His film Sallah Shabati (1964), starring Chaim Topol as a Mizrahi immigrant, was nominated for the Oscar for best foreign-language film.",
+  "says": "Sallah Shabati (1964) with Chaim Topol, about Mizrahi immigrants; nominated for the Academy Award for best foreign language film",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Sallah_Shabati",
+   "https://en.wikipedia.org/wiki/Ephraim_Kishon"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.directors.0.works.0.title",
+   "people.directors.0.works.1.title",
+   "people.directors.0.works.0.year",
+   "people.directors.0.works.1.year"
+  ],
+  "says": "Sallah Shabati (1964), The Policeman (1971)",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Ephraim_Kishon"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.directors.1.name",
+   "people.directors.1.years"
+  ],
+  "says": "Amos Gitai, born 11 October 1950",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Amos_Gitai"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.directors.1.native.text",
+   "people.directors.1.native.latin"
+  ],
+  "says": "עמוס גיתאי",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Amos_Gitai"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.directors.1.native.simpleEn",
+   "people.directors.1.native.simpleRu"
+  ],
+  "says": "spelling only (עמוס גיתאי); no page gives the stress of the surname, so none is marked",
+  "sources": [
+   "https://he.wikipedia.org/wiki/עמוס_גיתאי"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.directors.1.knownFor"
+  ],
+  "covers": "Films on Israeli society, borders and history, shown often at Cannes",
+  "says": "trilogies on Israeli cities, history and borders; several films at Cannes",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Amos_Gitai"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.directors.1.about"
+  ],
+  "covers": "Born in Haifa, Gitai trained as an architect before turning to film after being wounded in the 1973 Yom Kippur War.",
+  "says": "born in Haifa; studied architecture at the Technion and Berkeley; wounded in 1973 when his helicopter was hit; then turned to film",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Amos_Gitai"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.directors.1.about"
+  ],
+  "covers": "His films deal with Israeli society, religion, memory and the conflict with the Palestinians.",
+  "says": "films on religion in Jerusalem (Kadosh), the war of 1973, memory and exile, Jews and Arabs, and Israeli political and military practices",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Amos_Gitai"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.directors.1.about"
+  ],
+  "covers": "Several of them were in competition at Cannes: Kadosh (1999), Kippur (2000), Kedma (2002) and Free Zone (2005).",
+  "says": "in competition at Cannes: Kadosh 1999, Kippur 2000, Kedma 2002, Free Zone 2005",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Amos_Gitai",
+   "https://en.wikipedia.org/wiki/Kadosh",
+   "https://en.wikipedia.org/wiki/Kippur",
+   "https://en.wikipedia.org/wiki/Kedma_(film)",
+   "https://en.wikipedia.org/wiki/Free_Zone_(film)"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.directors.1.about"
+  ],
+  "covers": "He has made documentaries and films in several languages.",
+  "says": "feature films and documentaries, made in Israel and France, with characters of different languages",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Amos_Gitai"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.directors.1.works.0.title",
+   "people.directors.1.works.1.title",
+   "people.directors.1.works.2.title",
+   "people.directors.1.works.0.year",
+   "people.directors.1.works.1.year",
+   "people.directors.1.works.2.year"
+  ],
+  "says": "Kadosh (1999), Kippur (2000), Free Zone (2005)",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Amos_Gitai"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.directors.2.name",
+   "people.directors.2.years"
+  ],
+  "says": "Ari Folman, born 17 December 1962",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Ari_Folman"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.directors.2.native.text",
+   "people.directors.2.native.latin"
+  ],
+  "says": "ארי פולמן",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Ari_Folman"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.directors.2.native.simpleEn",
+   "people.directors.2.native.simpleRu"
+  ],
+  "says": "spelling only (ארי פולמן); no page gives the stress, so none is marked",
+  "sources": [
+   "https://he.wikipedia.org/wiki/ארי_פולמן"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.directors.2.knownFor"
+  ],
+  "says": "director of the animated documentary Waltz with Bashir",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Ari_Folman"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.directors.2.about"
+  ],
+  "covers": "Folman served as a soldier in the 1982 Lebanon war.",
+  "says": "his experience as a 19-year-old soldier in the 1982 Lebanon War",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Ari_Folman"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.directors.2.about"
+  ],
+  "covers": "In Waltz with Bashir (2008) he used animation to retrace his own lost memories of the Sabra and Shatila massacre.",
+  "says": "the film shows his search for lost memories of the 1982 war and the Sabra and Shatila massacre",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Waltz_with_Bashir"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.directors.2.about"
+  ],
+  "covers": "It won the Golden Globe for best foreign-language film and was nominated for an Oscar.",
+  "says": "Golden Globe for best foreign language film; nominated for the Academy Award",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Waltz_with_Bashir"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.directors.2.about"
+  ],
+  "covers": "He later made The Congress (2013) and the animated Where Is Anne Frank (2021).",
+  "says": "The Congress (2013); Where Is Anne Frank (2021), animated",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Ari_Folman",
+   "https://en.wikipedia.org/wiki/The_Congress_(2013_film)",
+   "https://en.wikipedia.org/wiki/Where_Is_Anne_Frank"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.directors.2.works.0.title",
+   "people.directors.2.works.1.title",
+   "people.directors.2.works.2.title",
+   "people.directors.2.works.0.year",
+   "people.directors.2.works.1.year",
+   "people.directors.2.works.2.year"
+  ],
+  "says": "Waltz with Bashir (2008), The Congress (2013), Where Is Anne Frank (2021)",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Ari_Folman",
+   "https://en.wikipedia.org/wiki/Where_Is_Anne_Frank"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.0.name"
+  ],
+  "says": "Old City of Jerusalem",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Old_City_of_Jerusalem"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.0.native.text",
+   "wonders.0.native.latin",
+   "wonders.0.native.simpleEn",
+   "wonders.0.native.simpleRu"
+  ],
+  "says": "הָעִיר הָעַתִּיקָה, ha'ír ha'atiká",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Old_City_of_Jerusalem",
+   "https://en.wiktionary.org/wiki/עתיק"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.0.lat",
+   "wonders.0.lon"
+  ],
+  "says": "31.77667, 35.23417",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Old_City_of_Jerusalem",
+   "https://www.wikidata.org/wiki/Q213274"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.0.location"
+  ],
+  "covers": "central Jerusalem, inside walls built in the 1500s",
+  "says": "walled area in Jerusalem; walls built 1535–1542",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Old_City_of_Jerusalem"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.0.about"
+  ],
+  "covers": "A walled square kilometre holding the Western Wall, the Temple Mount (Haram al-Sharif) with the Dome of the Rock and Al-Aqsa Mosque, and the Church of the Holy Sepulchre, sacred sites of Judaism, Islam and Christianity.",
+  "says": "a 0.9 km² walled area with the Western Wall, Temple Mount with Dome of the Rock and Al-Aqsa Mosque, and Church of the Holy Sepulchre, holy to the three religions",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Old_City_of_Jerusalem"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.0.about"
+  ],
+  "covers": "It lies in East Jerusalem, which Israel took from Jordan in 1967 and annexed in 1980; the UN does not recognise the annexation.",
+  "says": "in East Jerusalem, captured from Jordan in 1967; the annexation law of 1980 was declared null and void by the Security Council",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Old_City_of_Jerusalem",
+   "https://en.wikipedia.org/wiki/Jerusalem_Law"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.0.about"
+  ],
+  "covers": "UNESCO lists the site as 'Jerusalem (Proposed by Jordan)' and has kept it on its danger list since 1982.",
+  "says": "World Heritage Site since 1981, proposed by Jordan; on the danger list since 1982",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Old_City_of_Jerusalem",
+   "https://en.wikipedia.org/wiki/Walls_of_Jerusalem"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.0.built",
+   "wonders.0.builtBy",
+   "wonders.0.unesco.year"
+  ],
+  "says": "walls built 1535–1542 under Suleiman the Magnificent; UNESCO list 1981",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Old_City_of_Jerusalem"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.0.unesco.listed"
+  ],
+  "says": "on the World Heritage list",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Old_City_of_Jerusalem"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.1.name"
+  ],
+  "says": "Masada",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Masada"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.1.native.text",
+   "wonders.1.native.latin",
+   "wonders.1.native.simpleEn",
+   "wonders.1.native.simpleRu"
+  ],
+  "says": "מְצָדָה, məṣādā; мецада́",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Masada",
+   "https://he.wikipedia.org/wiki/מצדה",
+   "https://ru.wikipedia.org/wiki/Масада"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.1.lat",
+   "wonders.1.lon"
+  ],
+  "says": "31.31556, 35.35389 (Masada); 31.3156, 35.3536 (Siege of Masada)",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Masada",
+   "https://en.wikipedia.org/wiki/Siege_of_Masada"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.1.location"
+  ],
+  "covers": "on a rock plateau above the Dead Sea, in the Judean Desert",
+  "says": "on an isolated rock plateau at the edge of the Judaean Desert, overlooking the Dead Sea",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Masada",
+   "https://en.wikipedia.org/wiki/Judaean_Desert"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.1.about"
+  ],
+  "covers": "A fortress-palace on an isolated cliff 400 m above the Dead Sea, built by King Herod in the 1st century BC.",
+  "says": "built in the 1st century BC with palaces of Herod the Great, on a plateau whose cliffs fall about 400 m on the Dead Sea side",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Masada"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.1.about"
+  ],
+  "covers": "During the Jewish revolt against Rome, rebels held it until the Roman army built a siege ramp in AD 73 or 74.",
+  "says": "last holdout of Jewish rebels in the First Jewish–Roman War; the Romans built a ramp; walls breached in 73/74 AD",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Masada",
+   "https://en.wikipedia.org/wiki/Siege_of_Masada"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.1.about"
+  ],
+  "covers": "According to the ancient historian Josephus, the 960 defenders took their own lives rather than surrender.",
+  "says": "according to Josephus the defenders killed each other or themselves, 960 men, women and children in total",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Masada"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.1.about"
+  ],
+  "covers": "Modern Israelis treat the site as a symbol of resistance; a cable car and a footpath lead to the top.",
+  "says": "a symbol of heroism in Israeli national identity; the Snake Path and a cable car lead up",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Masada"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.1.built",
+   "wonders.1.builtBy"
+  ],
+  "says": "1st century BC; Herod the Great",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Masada"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.1.unesco.listed",
+   "wonders.1.unesco.year"
+  ],
+  "says": "World Heritage Site since 2001",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Masada"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.2.name"
+  ],
+  "says": "Dead Sea",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Dead_Sea"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.2.lat",
+   "wonders.2.lon"
+  ],
+  "says": "31.5207, 35.4845",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q23883"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.2.location"
+  ],
+  "covers": "south-east, on the border with Jordan and the West Bank",
+  "says": "Jordan to the east, the West Bank to the west, Israel to the southwest",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Dead_Sea"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.2.about"
+  ],
+  "covers": "A salt lake about 440 m below sea level, the lowest dry land on Earth.",
+  "says": "salt lake whose surface was 439.78 m below sea level in 2025; its shores are the lowest land-based elevation on Earth",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Dead_Sea"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.2.about"
+  ],
+  "covers": "Its water is around ten times saltier than the ocean, so swimmers float without effort and almost nothing lives in it.",
+  "says": "9.6 times as salty as the ocean; anyone can easily float; only small amounts of bacteria and fungi live in it",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Dead_Sea"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.2.about"
+  ],
+  "covers": "Its mud and minerals have drawn visitors since ancient times, and the shores have spas and potash works.",
+  "says": "one of the world's first health resorts; mud and minerals used in treatments; hotels at Ein Bokek; potash works in Israel and Jordan",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Dead_Sea",
+   "https://en.wikipedia.org/wiki/Economy_of_Israel"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.2.about"
+  ],
+  "covers": "The lake is shrinking by about a metre a year because the Jordan River's water is diverted and its minerals are mined.",
+  "says": "the level drops by more than a metre a year because the Jordan's water is diverted and mineral companies draw on its water",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Dead_Sea"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.2.about"
+  ],
+  "covers": "Israel's shore is in the south-west; the north-west shore is in the West Bank.",
+  "says": "Israel to the southwest, the Israeli-occupied West Bank to the west",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Dead_Sea"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.2.keyFact"
+  ],
+  "covers": "About 34% salt, nearly ten times saltier than the ocean",
+  "says": "salinity 34.2%, 9.6 times as salty as the ocean",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Dead_Sea"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.3.name"
+  ],
+  "says": "Old City of Acre",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Old_City_of_Acre"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.3.native.text",
+   "wonders.3.native.latin",
+   "wonders.3.native.simpleEn",
+   "wonders.3.native.simpleRu"
+  ],
+  "says": "עכו /ˈako/; עתיקה atiká",
+  "sources": [
+   "https://en.wiktionary.org/wiki/עכו",
+   "https://en.wiktionary.org/wiki/עתיק"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.3.lat",
+   "wonders.3.lon"
+  ],
+  "says": "32.92139, 35.06889",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Old_City_of_Acre"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.3.location"
+  ],
+  "covers": "northern coast, on a headland north of Haifa",
+  "says": "port town at the northern end of Haifa Bay on the coast",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Acre,_Israel"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.3.about"
+  ],
+  "covers": "A walled port town with two layers of history. The Crusaders held it for most of the years from 1104 to 1291 and made it their capital in the 1190s, after losing Jerusalem; the huge vaulted halls of the Knights Hospitaller lie buried under the Ottoman town built on top in the 1700s.",
+  "says": "Crusader rule from 1104 with a break after 1187 until 1291; de facto capital of the Kingdom of Jerusalem in 1192; the halls of the Knights Hospitaller lie deep under the present town, rebuilt in the 18th century",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Acre,_Israel"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.3.about"
+  ],
+  "covers": "Today it has mosques, a market, a lighthouse and fishing boats in the harbour, and an Arab-majority population.",
+  "says": "El-Jazzar and other mosques, the White Market, the Akko Light on the walls and the fishing port; in 2022 94.5% of the old city's residents were Muslim Arabs",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Acre,_Israel",
+   "https://en.wikipedia.org/wiki/Old_City_of_Acre",
+   "https://he.wikipedia.org/wiki/עכו_העתיקה"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.3.about"
+  ],
+  "covers": "In 1799 it held out against a siege by Napoleon.",
+  "says": "Napoleon's siege of March 1799 failed",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Acre,_Israel"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.3.built"
+  ],
+  "says": "captured by the Crusaders in 1104 and lost in 1291; rebuilt in the 18th century",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Acre,_Israel"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.3.builtBy"
+  ],
+  "says": "halls of the Knights Hospitaller; walls, mosque and khan of Jazzar Pasha",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Acre,_Israel"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.3.unesco.listed",
+   "wonders.3.unesco.year"
+  ],
+  "says": "World Heritage Site since 2001",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Acre,_Israel"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.4.name"
+  ],
+  "says": "terraces and gardens of the Baháʼí Faith in Haifa",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Terraces_(Baháʼí)"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.4.native.text",
+   "wonders.4.native.latin"
+  ],
+  "says": "גנים, ganím; בהאי, Baháʼí",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Terraces_(Baháʼí)",
+   "https://en.wiktionary.org/wiki/גן",
+   "https://en.wiktionary.org/wiki/בהאי"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.4.native.simpleEn",
+   "wonders.4.native.simpleRu"
+  ],
+  "says": "ganím and baha'í; no page gives the stress of the plural form, so none is marked",
+  "sources": [
+   "https://en.wiktionary.org/wiki/גן",
+   "https://en.wiktionary.org/wiki/בהאי"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.4.lat",
+   "wonders.4.lon"
+  ],
+  "says": "32.81444, 34.98694 (rounded in the file)",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Terraces_(Baháʼí)"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.4.location"
+  ],
+  "covers": "on the slope of Mount Carmel above Haifa",
+  "says": "on the slopes of Mount Carmel in Haifa",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Terraces_(Baháʼí)"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.4.about"
+  ],
+  "covers": "Nineteen terraces of lawns, stairways and fountains run down Mount Carmel from the golden-domed Shrine of the Báb, where the Báb, forerunner of the Bahá'í Faith, is buried.",
+  "says": "nineteen terraces with stairs and streams of running water; the Shrine of the Báb with its golden dome holds the remains of the Báb, forerunner of the faith",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Terraces_(Baháʼí)",
+   "https://en.wikipedia.org/wiki/Shrine_of_the_Báb"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.4.about"
+  ],
+  "covers": "The terraces were finished in 2001 and are the faith's best-known landmark.",
+  "says": "completed and opened in 2001; one of the most popular sights in Israel",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Terraces_(Baháʼí)"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.4.about"
+  ],
+  "covers": "Haifa and the Western Galilee hold the Bahá'í world centre, and UNESCO listed the shrines and gardens in Haifa and Acre in 2008.",
+  "says": "the World Centre has sites in or near Acre and Haifa; added to the World Heritage list in July 2008",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Baháʼí_World_Centre"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.4.built"
+  ],
+  "says": "shrine completed in 1953; terraces designed from 1987, opened in 2001",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Shrine_of_the_Báb",
+   "https://en.wikipedia.org/wiki/Terraces_(Baháʼí)"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.4.builtBy"
+  ],
+  "says": "Baháʼí Faith; William Sutherland Maxwell designed the shrine",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Shrine_of_the_Báb"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.4.unesco.listed",
+   "wonders.4.unesco.year"
+  ],
+  "says": "World Heritage since July 2008",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Baháʼí_World_Centre"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.5.name"
+  ],
+  "says": "Sea of Galilee",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Sea_of_Galilee"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.5.native.text",
+   "wonders.5.native.latin",
+   "wonders.5.native.simpleEn",
+   "wonders.5.native.simpleRu"
+  ],
+  "says": "הכנרת; כִּנֶּרֶת kinéret",
+  "sources": [
+   "https://he.wikipedia.org/wiki/הכנרת",
+   "https://en.wiktionary.org/wiki/כנרת"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.5.lat",
+   "wonders.5.lon"
+  ],
+  "says": "32.81891, 35.59003 (rounded in the file)",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q126982"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.5.location"
+  ],
+  "covers": "north-east, in the Jordan Valley",
+  "says": "in the northeast, in the Jordan Rift Valley",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Sea_of_Galilee"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.5.about"
+  ],
+  "covers": "A freshwater lake about 21 km long, fed by the Jordan River. Its level rises and falls, between about 209 and 215 m below the sea.",
+  "says": "freshwater lake, 21 km long, main source the Jordan; level between 209 and 215 m below sea level, now 214.66 m",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Sea_of_Galilee"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.5.about"
+  ],
+  "covers": "It is mentioned in the Gospels as the place where Jesus taught and walked, and towns such as Tiberias and Capernaum lie on its shore.",
+  "says": "in the New Testament Jesus preaches there and appears on its shore; Tiberias and Capernaum lie on it",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Sea_of_Galilee",
+   "https://en.wikipedia.org/wiki/Capernaum"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.5.about"
+  ],
+  "covers": "Since 1964 its water has been piped across the country through the National Water Carrier, but desalinated sea water has largely taken over: in 2016 the lake gave only about a tenth of the drinking water.",
+  "says": "the National Water Carrier was completed in 1964; as of 2016 the lake supplied about 10% of the drinking water, after large-scale desalination",
+  "sources": [
+   "https://en.wikipedia.org/wiki/National_Water_Carrier_of_Israel"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.5.about"
+  ],
+  "covers": "Israelis call it the Kinneret; popular tradition links the name to the Hebrew word for a harp.",
+  "says": "also called Kinneret; popular etymology links it to kinnor, harp or lyre; scholars think otherwise",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Sea_of_Galilee"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.5.keyFact"
+  ],
+  "covers": "About 21 km long, 209 to 215 m below sea level",
+  "says": "21 km long; 209 to 215 m below sea level",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Sea_of_Galilee"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.6.name"
+  ],
+  "says": "White City of Tel Aviv",
+  "sources": [
+   "https://en.wikipedia.org/wiki/White_City,_Tel_Aviv"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.6.native.text",
+   "wonders.6.native.latin",
+   "wonders.6.native.simpleEn",
+   "wonders.6.native.simpleRu"
+  ],
+  "says": "הָעִיר הַלְּבָנָה, ha'ír halevaná",
+  "sources": [
+   "https://en.wikipedia.org/wiki/White_City,_Tel_Aviv",
+   "https://en.wiktionary.org/wiki/לבן"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.6.lat",
+   "wonders.6.lon"
+  ],
+  "says": "32.07778, 34.77389",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q159070"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.6.location"
+  ],
+  "covers": "central Tel Aviv, around Rothschild Boulevard and Dizengoff",
+  "says": "central Tel Aviv, with zones around Rothschild Boulevard and Dizengoff Square",
+  "sources": [
+   "https://he.wikipedia.org/wiki/העיר_הלבנה",
+   "https://en.wikipedia.org/wiki/White_City,_Tel_Aviv"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.6.about"
+  ],
+  "covers": "More than 4,000 buildings in the Bauhaus and International style, built from the 1930s by architects, many of them German Jews who had trained in Europe and fled the Nazis.",
+  "says": "over 4,000 buildings from the 1930s in Bauhaus / International Style, by German Jewish and other European architects who fled the Nazis",
+  "sources": [
+   "https://en.wikipedia.org/wiki/White_City,_Tel_Aviv"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.6.about"
+  ],
+  "covers": "They have flat roofs, rounded balconies and white plaster suited to the sun.",
+  "says": "flat roofs, typical rounded balconies, white and light colours reflecting the heat; white plaster",
+  "sources": [
+   "https://en.wikipedia.org/wiki/White_City,_Tel_Aviv",
+   "https://he.wikipedia.org/wiki/העיר_הלבנה"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.6.about"
+  ],
+  "covers": "It is described as the world's largest collection of such buildings, and UNESCO listed the White City in 2003.",
+  "says": "largest number of such buildings of any city in the world; UNESCO World Heritage 2003",
+  "sources": [
+   "https://en.wikipedia.org/wiki/White_City,_Tel_Aviv"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.6.built"
+  ],
+  "says": "from the 1930s until 1948",
+  "sources": [
+   "https://he.wikipedia.org/wiki/העיר_הלבנה"
+  ],
+  "opened": "2026-12-23",
+  "doubtful": "The UNESCO page refused access and may give another end date."
+ },
+ {
+  "paths": [
+   "wonders.6.builtBy"
+  ],
+  "covers": "Architects such as Arieh Sharon, Dov Karmi and Genia Averbuch",
+  "says": "architects listed: Genia Averbuch, Dov Karmi, Arieh Sharon and others",
+  "sources": [
+   "https://en.wikipedia.org/wiki/White_City,_Tel_Aviv"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.6.unesco.listed",
+   "wonders.6.unesco.year"
+  ],
+  "says": "World Heritage Site since 2003",
+  "sources": [
+   "https://en.wikipedia.org/wiki/White_City,_Tel_Aviv"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.7.name"
+  ],
+  "says": "Makhtesh Ramon",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Makhtesh_Ramon"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.7.native.text",
+   "wonders.7.native.latin"
+  ],
+  "says": "מכתש רמון",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Makhtesh_Ramon"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.7.native.simpleEn",
+   "wonders.7.native.simpleRu"
+  ],
+  "says": "makhtésh; IPA ʁaˈmon",
+  "sources": [
+   "https://en.wiktionary.org/wiki/מכתש",
+   "https://en.wikipedia.org/wiki/Ilan_Ramon"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.7.lat",
+   "wonders.7.lon"
+  ],
+  "says": "30.57861, 34.81778",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Makhtesh_Ramon"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.7.location"
+  ],
+  "covers": "central Negev desert, near the town of Mitzpe Ramon",
+  "says": "in the Negev, 85 km south of Beersheba; Mitzpe Ramon stands on its northern edge",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Makhtesh_Ramon"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.7.about"
+  ],
+  "covers": "A huge erosion crater about 40 km long, up to 10 km wide and 500 m deep, the largest of its kind in the world.",
+  "says": "40 km long, 2–10 km wide and 500 m deep; the world's largest erosion cirque",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Makhtesh_Ramon"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.7.about"
+  ],
+  "covers": "It is not a meteor crater: water wore away the rock layers of an upturned dome and carried the material out through one valley.",
+  "says": "not an impact crater; water carved out the softer rock inside a hump-shaped hill; most of it is drained by the Ramon stream",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Makhtesh_Ramon",
+   "https://he.wikipedia.org/wiki/מכתש_רמון"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.7.about"
+  ],
+  "covers": "The walls show bands of coloured sandstone and fossils, and ibex and wild asses live inside.",
+  "says": "sandstone in the makhtesh, ammonite fossils; onagers and ibex",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Makhtesh_Ramon"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.7.about"
+  ],
+  "covers": "A visitor centre stands on the rim.",
+  "says": "the visitor centre stands on the edge of the crater in Mitzpe Ramon",
+  "sources": [
+   "https://he.wikipedia.org/wiki/מכתש_רמון"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.7.keyFact"
+  ],
+  "says": "40 km long and 500 m deep",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Makhtesh_Ramon"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.8.name"
+  ],
+  "says": "Caesarea",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Caesarea_Maritima"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.8.native.text",
+   "wonders.8.native.latin"
+  ],
+  "says": "קיסריה, Qesarya",
+  "sources": [
+   "https://he.wikipedia.org/wiki/קיסריה",
+   "https://en.wikipedia.org/wiki/Caesarea"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.8.native.simpleEn",
+   "wonders.8.native.simpleRu"
+  ],
+  "says": "Кейса́рья",
+  "sources": [
+   "https://ru.wikipedia.org/wiki/Кесария_Палестинская"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.8.lat",
+   "wonders.8.lon"
+  ],
+  "says": "32.5, 34.89167",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Caesarea_Maritima"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.8.location"
+  ],
+  "covers": "Mediterranean coast, between Haifa and Tel Aviv",
+  "says": "on the Mediterranean coast between Tel Aviv and Haifa",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Caesarea_Maritima",
+   "https://en.wikipedia.org/wiki/Caesarea"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.8.about"
+  ],
+  "covers": "A port city built by King Herod from about 22 BC and named for the Roman emperor Caesar Augustus.",
+  "says": "Herod began the city and port in 22 BC and named it after Caesar Augustus",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Caesarea_Maritima"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.8.about"
+  ],
+  "covers": "It later became the Roman capital of Judea, and the Crusaders rebuilt its walls.",
+  "says": "capital of the Roman province; the Crusaders strengthened the town",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Caesarea_Maritima"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.8.about"
+  ],
+  "covers": "Visitors see a Roman theatre still used for concerts, the remains of a hippodrome, a harbour and a Crusader fortress.",
+  "says": "Roman theatre, hippodrome, harbour, Crusader town; the theatre, opened again with a Pablo Casals concert in 1961, hosts pop and rock shows",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Caesarea_Maritima",
+   "https://he.wikipedia.org/wiki/קיסריה"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.8.about"
+  ],
+  "covers": "A line of arches on the shore is part of the aqueduct.",
+  "says": "Roman double aqueduct that brought water from the foot of the Carmel range",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Caesarea_Maritima"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.8.built",
+   "wonders.8.builtBy"
+  ],
+  "says": "built by Herod from 22 BC to about 10–9 BC",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Caesarea_Maritima"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.9.name"
+  ],
+  "says": "Tel Megiddo",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Tel_Megiddo"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.9.native.text",
+   "wonders.9.native.latin",
+   "wonders.9.native.simpleEn",
+   "wonders.9.native.simpleRu"
+  ],
+  "says": "תל מגידו; megído",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Tel_Megiddo",
+   "https://en.wiktionary.org/wiki/מגידו",
+   "https://en.wiktionary.org/wiki/תל"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.9.lat",
+   "wonders.9.lon"
+  ],
+  "says": "32.58528, 35.18444 (rounded in the file)",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Tel_Megiddo"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.9.location"
+  ],
+  "says": "in the Jezreel Valley in northern Israel",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Tel_Megiddo"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.9.about"
+  ],
+  "covers": "A mound made of at least 20 layers of cities built over about 5,000 years at a key crossing of trade and military routes.",
+  "says": "20 strata of ruins; inhabited from about 5000 to 350 BC; at the crossroads of trade and military routes",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Tel_Megiddo"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.9.about"
+  ],
+  "covers": "Pharaoh Thutmose III won a battle here in about 1457 BC, and the Bible credits King Solomon with fortifying it.",
+  "says": "Thutmose III won the Battle of Megiddo in 1457 BC; in the Bible Solomon strengthened or rebuilt Hazor, Megiddo and Gezer",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Battle_of_Megiddo_(15th_century_BC)",
+   "https://en.wikipedia.org/wiki/Solomon"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.9.about"
+  ],
+  "covers": "Its name, in Greek 'Armageddon', appears in the Book of Revelation as the site of a final battle.",
+  "says": "Greek name Armageddon; Revelation 16:16 tells of an apocalyptic battle there",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Tel_Megiddo"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.9.about"
+  ],
+  "covers": "The visitor can see a Bronze Age gate and a long water tunnel.",
+  "says": "Late Bronze Age city gate; a shaft 35 m deep opening into a tunnel of 100 m to a pool of water",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Tel_Megiddo"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.9.built"
+  ],
+  "says": "occupied continuously from about 3000 BC to 332 BC",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Tel_Megiddo"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.9.unesco.listed",
+   "wonders.9.unesco.year"
+  ],
+  "says": "Biblical Tells – Megiddo, Hazor, Beer Sheba, 2005",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Tel_Megiddo"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "dishes.0.name",
+   "dishes.0.native.text",
+   "dishes.0.native.latin"
+  ],
+  "says": "falafel, פלאפל",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Falafel",
+   "https://en.wiktionary.org/wiki/פלאפל"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "dishes.0.native.simpleEn",
+   "dishes.0.native.simpleRu"
+  ],
+  "says": "IPA /faˈlafel/",
+  "sources": [
+   "https://en.wiktionary.org/wiki/פלאפל"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "dishes.0.about"
+  ],
+  "covers": "Deep-fried balls of ground chickpeas and herbs, stuffed into a pita with salad, pickles and tahini sauce.",
+  "says": "deep-fried balls of ground chickpeas mixed with herbs and spices, served in pita; tahina is the usual dressing",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Falafel",
+   "https://en.wikipedia.org/wiki/Israeli_cuisine"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "dishes.0.about"
+  ],
+  "covers": "It is Israel's best-known street food.",
+  "says": "long considered the national dish and a favourite street food in Israel",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Israeli_cuisine"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "dishes.0.about"
+  ],
+  "covers": "It is also eaten across the Arab world, and its origin is disputed.",
+  "says": "popular throughout the Middle East; origin uncertain, probably Egypt; ownership claimed by several countries",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Falafel"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "dishes.1.name",
+   "dishes.1.native.text",
+   "dishes.1.native.latin"
+  ],
+  "says": "shakshuka, שקשוקה",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Shakshouka",
+   "https://en.wiktionary.org/wiki/שקשוקה"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "dishes.1.native.simpleEn",
+   "dishes.1.native.simpleRu"
+  ],
+  "says": "IPA /ʃakˈʃu.ka/",
+  "sources": [
+   "https://en.wiktionary.org/wiki/שקשוקה"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "dishes.1.about"
+  ],
+  "covers": "Eggs poached in a spicy sauce of tomatoes, peppers and onions, cooked and served in the same pan with bread for dipping.",
+  "says": "eggs poached in a spiced sauce of tomatoes, peppers and onion; served in the pan with thick slices of bread",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Shakshouka",
+   "https://en.wikipedia.org/wiki/Israeli_cuisine"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "dishes.1.about"
+  ],
+  "covers": "It came with North African Jewish immigrants and is a favourite breakfast.",
+  "says": "brought by Maghrebi Jews in the 1950s; originally a workman's breakfast, popular in Israel",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Shakshouka",
+   "https://en.wikipedia.org/wiki/Israeli_cuisine"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "dishes.2.name",
+   "dishes.2.native.text",
+   "dishes.2.native.latin"
+  ],
+  "says": "hummus, חומוס",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Hummus",
+   "https://en.wiktionary.org/wiki/חומוס"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "dishes.2.native.simpleEn",
+   "dishes.2.native.simpleRu"
+  ],
+  "says": "IPA /ˈχumus/",
+  "sources": [
+   "https://en.wiktionary.org/wiki/חומוס"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "dishes.2.about"
+  ],
+  "covers": "A smooth paste of chickpeas, tahini, lemon and garlic, served in a bowl with olive oil, whole chickpeas and warm pita.",
+  "says": "chickpeas blended with tahini, lemon juice and garlic, garnished with olive oil and whole chickpeas, eaten with pita",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Hummus"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "dishes.2.about"
+  ],
+  "covers": "Israelis often eat it as a full meal in dedicated hummus restaurants.",
+  "says": "restaurants specialised in hummus; a common part of everyday meals in Israel",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Hummus",
+   "https://he.wikipedia.org/wiki/חומוס",
+   "https://en.wikipedia.org/wiki/Israeli_cuisine"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "dishes.2.about"
+  ],
+  "covers": "The dish is shared across the Levant, and countries argue over who invented it.",
+  "says": "Levantine dish; Lebanon and Israel compete over its ownership; the place of invention cannot be determined",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Hummus"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "extras.sport"
+  ],
+  "covers": "Football and basketball are the most popular sports; Maccabi Tel Aviv is the best-known basketball club.",
+  "says": "the most popular sports are football and basketball; Maccabi Tel Aviv has won 6 European basketball titles",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Sport_in_Israel"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "extras.contribution"
+  ],
+  "covers": "Modern drip irrigation: engineer Simcha Blass worked with Kibbutz Hatzerim, and their company Netafim, founded in 1965, introduced the first commercial dripper in 1966",
+  "says": "Simcha Blass and Kibbutz Hatzerim agreed in 1965 to establish Netafim; first commercial dripper in 1966",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Netafim",
+   "https://en.wikipedia.org/wiki/Drip_irrigation",
+   "https://en.wikipedia.org/wiki/Simcha_Blass"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "recent.asOf"
+  ],
+  "says": "pages of December 2026",
+  "sources": [
+   "https://www.siasat.com/six-palestinians-killed-in-gaza-in-48-hours-of-israeli-attacks-3604365/amp/",
+   "https://koreatimes.co.kr/world/20261223/trump-and-israels-eisenkot-meet-to-discuss-iran-gaza-and-syria-in-their-first-face-to-face-talks"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "recent.items.0"
+  ],
+  "covers": "10 October 2025: A US-brokered Gaza ceasefire takes effect. The Gaza Health Ministry reports 1,794 Palestinians killed by Israeli attacks since then (to 19 December 2026).",
+  "says": "ceasefire since 10 October 2025; 1,794 Palestinians killed by Israeli attacks since then by 19 December 2026",
+  "sources": [
+   "https://www.siasat.com/six-palestinians-killed-in-gaza-in-48-hours-of-israeli-attacks-3604365/amp/",
+   "https://www.ochaopt.org/content/humanitarian-situation-report-17-december-2026"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "recent.items.0"
+  ],
+  "covers": "Israel's army still holds most of Gaza, and Hamas has not disarmed.",
+  "says": "the Yellow Line leaves most of Gaza under Israeli control; Eisenkot says troops will stay; Hamas's disarmament remains stuck",
+  "sources": [
+   "https://www.aljazeera.com/news/2026/12/20/eisenkots-gaza-strategy-mixes-trump-diplomacy-with-renewed-war-threats",
+   "https://www.latintimes.com/gaza-death-toll-truce-israel-hamas-stalled-602146"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "recent.items.1"
+  ],
+  "covers": "19 December 2026: The Gaza Health Ministry, part of the Hamas-run authorities, reports 74,933 Palestinians killed since October 2023.",
+  "says": "74,933 killed since October 2023, ministry's report of 19 December 2026; the ministry is part of the Hamas-led government",
+  "sources": [
+   "https://www.siasat.com/six-palestinians-killed-in-gaza-in-48-hours-of-israeli-attacks-3604365/amp/",
+   "https://www.pbs.org/newshour/world/hamas-says-it-has-dissolved-its-government-in-gaza-to-transfer-power-to-a-un-backed-committee"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "recent.items.1"
+  ],
+  "covers": "UN agencies and Israel's army consider its count largely reliable; Israel says that its forces have killed over 24,000 fighters.",
+  "says": "records viewed as generally reliable by UN agencies; the Israeli army regards the count as largely reliable; Israel says it killed over 24,000 fighters",
+  "sources": [
+   "https://www.pbs.org/newshour/world/hamas-says-it-has-dissolved-its-government-in-gaza-to-transfer-power-to-a-un-backed-committee",
+   "https://www.latintimes.com/gaza-death-toll-truce-israel-hamas-stalled-602146"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "recent.items.2"
+  ],
+  "covers": "September 2025: A UN Commission of Inquiry concluded that Israel has committed genocide in Gaza; Israel rejects this.",
+  "says": "the UN Independent International Commission of Inquiry found on 16 September 2025 that Israel's actions in Gaza constitute genocide, a charge Israel rejected",
+  "sources": [
+   "https://news.un.org/en/story/2025/09/1165856"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "recent.items.2"
+  ],
+  "covers": "In South Africa's genocide case at the International Court of Justice, Israel answered in March 2026; written arguments run until May 2029.",
+  "says": "Israel's written pleading filed in March 2026; South Africa's reply due 22 November 2027, Israel's rejoinder by 22 May 2029",
+  "sources": [
+   "https://www.gov.za/news/media-statements/presidency-notes-icj-order-south-africa-and-israel-case-02-jun-2026"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "recent.items.3"
+  ],
+  "covers": "28 February 2026: Israel and the US go to war with Iran.",
+  "says": "the United States and Israel attacked Iran on 28 February 2026",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2026_Iran_war"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "recent.items.3"
+  ],
+  "covers": "Iranian missiles had killed 26 civilians in Israel by August.",
+  "says": "as of 5 August 26 civilians had died in Israel in Iranian missile strikes",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Casualties_of_the_2026_Iran_war"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "recent.items.3"
+  ],
+  "covers": "A June truce collapsed on 8 July and the US–Iran war goes on; Israel has not struck Iran since July.",
+  "says": "the June ceasefire collapsed on 8 July; war ongoing, nearly ten months old in December; Israel has refrained from attacks on Iran since July",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2026_Iran_war",
+   "https://en.wikipedia.org/wiki/Template:2026_Iran_war_infobox",
+   "https://koreatimes.co.kr/world/20261223/trump-and-israels-eisenkot-meet-to-discuss-iran-gaza-and-syria-in-their-first-face-to-face-talks"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "recent.items.4"
+  ],
+  "covers": "10 December 2026: After the 27 October election gives neither bloc a majority, Gadi Eisenkot becomes prime minister by a 58–50 Knesset vote, heading a minority government and replacing Benjamin Netanyahu.",
+  "says": "election of 27 October 2026: Netanyahu's bloc 53 seats, the bloc led by Eisenkot 48; confidence vote 58–50 on 10 December; minority coalition",
+  "sources": [
+   "https://www.aljazeera.com/news/2026/12/10/israels-gadi-eisenkot-wins-confidence-vote-ousting-netanyahu-as-pm",
+   "https://en.wikipedia.org/wiki/Thirty-eighth_government_of_Israel",
+   "https://en.wikipedia.org/wiki/Gadi_Eisenkot"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "recent.items.5"
+  ],
+  "covers": "2 March 2026: Hezbollah attacks, and Israel invades Lebanon again.",
+  "says": "Hezbollah attacked in March 2026 and Israel invaded Lebanon",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2026_Lebanon_war"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "recent.items.5"
+  ],
+  "covers": "Lebanon's Health Ministry counts 4,389 people killed there by 12 October.",
+  "says": "4,389 killed in Lebanon since 2 March, health ministry, 12 October 2026",
+  "sources": [
+   "https://qna.org.qa/en/News-Area/News/2026-10/13/victims-of-israeli-attacks-on-lebanon-rise-to-8956-killed-30660-injured"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "recent.items.5"
+  ],
+  "covers": "Despite a ceasefire since June, Israeli troops still hold parts of the south and about 300,000 people are displaced.",
+  "says": "about 300,000 people remained displaced despite a ceasefire in place since June; Israeli forces remain in occupied areas of the south",
+  "sources": [
+   "https://koreatimes.co.kr/world/20261223/trump-and-israels-eisenkot-meet-to-discuss-iran-gaza-and-syria-in-their-first-face-to-face-talks",
+   "https://en.wikipedia.org/wiki/2026_Lebanon_war"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "gov:system"
+  ],
+  "says": "unitary parliamentary republic",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Israel"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "gov:summary"
+  ],
+  "covers": "Israel has no single written constitution.",
+  "says": "the Basic Laws function as an uncodified constitution",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Israel"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "gov:summary"
+  ],
+  "covers": "Every government needs a vote of confidence from the Knesset (parliament); the Prime Minister, who leads a coalition, runs the government.",
+  "says": "a government must receive a vote of confidence from the Knesset; executive power lies with the cabinet led by the prime minister, usually leading a coalition",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Prime_Minister_of_Israel",
+   "https://en.wikipedia.org/wiki/President_of_Israel",
+   "https://en.wikipedia.org/wiki/Israel"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "gov:summary"
+  ],
+  "covers": "The President is a mostly ceremonial head of state.",
+  "says": "the president's role is mostly ceremonial; head of state",
+  "sources": [
+   "https://en.wikipedia.org/wiki/President_of_Israel"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "gov:summary"
+  ],
+  "covers": "A new government took office on 10 December 2026.",
+  "says": "38th government approved on 10 December 2026",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Thirty-eighth_government_of_Israel",
+   "https://www.aljazeera.com/news/2026/12/10/israels-gadi-eisenkot-wins-confidence-vote-ousting-netanyahu-as-pm"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "gov:leaders.0.role",
+   "gov:leaders.0.name",
+   "gov:leaders.0.since",
+   "gov:leaders.0.headOf"
+  ],
+  "says": "Isaac Herzog, president and head of state since 7 July 2021",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Isaac_Herzog",
+   "https://en.wikipedia.org/wiki/President_of_Israel"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "gov:leaders.0.ru"
+  ],
+  "says": "Ицха́к Ге́рцог",
+  "sources": [
+   "https://ru.wikipedia.org/wiki/Герцог,_Ицхак"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "gov:leaders.0.native.text",
+   "gov:leaders.0.native.latin"
+  ],
+  "says": "יצחק הרצוג",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Isaac_Herzog",
+   "https://he.wikipedia.org/wiki/יצחק_הרצוג"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "gov:leaders.0.native.simpleEn",
+   "gov:leaders.0.native.simpleRu"
+  ],
+  "says": "/(j)it͡sˈχak/; Ге́рцог",
+  "sources": [
+   "https://en.wiktionary.org/wiki/יצחק",
+   "https://ru.wikipedia.org/wiki/Герцог,_Ицхак"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "gov:leaders.0.power"
+  ],
+  "covers": "Head of state, elected by the Knesset for one seven-year term.",
+  "says": "elected by the Knesset for a single seven-year term",
+  "sources": [
+   "https://en.wikipedia.org/wiki/President_of_Israel"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "gov:leaders.0.power"
+  ],
+  "covers": "Mostly ceremonial; assigns a politician to form a government and can grant pardons.",
+  "says": "mostly ceremonial; government formation and granting pardons",
+  "sources": [
+   "https://en.wikipedia.org/wiki/President_of_Israel"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "gov:leaders.1.role",
+   "gov:leaders.1.name",
+   "gov:leaders.1.since",
+   "gov:leaders.1.headOf",
+   "gov:leaders.1.main"
+  ],
+  "says": "Gadi Eisenkot, prime minister and head of government since 10 December 2026; met President Trump on 22 December as prime minister",
+  "sources": [
+   "https://www.aljazeera.com/news/2026/12/10/israels-gadi-eisenkot-wins-confidence-vote-ousting-netanyahu-as-pm",
+   "https://koreatimes.co.kr/world/20261223/trump-and-israels-eisenkot-meet-to-discuss-iran-gaza-and-syria-in-their-first-face-to-face-talks",
+   "https://en.wikipedia.org/wiki/Prime_Minister_of_Israel"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "gov:leaders.1.ru"
+  ],
+  "says": "Га́ди А́йзенкот",
+  "sources": [
+   "https://ru.wikipedia.org/wiki/Айзенкот,_Гади"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "gov:leaders.1.native.text",
+   "gov:leaders.1.native.latin"
+  ],
+  "says": "גדי איזנקוט",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Gadi_Eisenkot",
+   "https://he.wikipedia.org/wiki/גדי_איזנקוט"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "gov:leaders.1.native.simpleEn",
+   "gov:leaders.1.native.simpleRu"
+  ],
+  "says": "IPA ˈgadi ˈajzenkot; Га́ди А́йзенкот",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Gadi_Eisenkot",
+   "https://ru.wikipedia.org/wiki/Айзенкот,_Гади"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "gov:leaders.1.power"
+  ],
+  "covers": "Head of government.",
+  "says": "head of government",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Prime_Minister_of_Israel"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "gov:leaders.1.power"
+  ],
+  "covers": "Won the Knesset's confidence vote on 10 December 2026, leading a minority coalition and replacing Benjamin Netanyahu.",
+  "says": "confidence vote won 58–50 on 10 December 2026; minority government; replaces Netanyahu",
+  "sources": [
+   "https://www.aljazeera.com/news/2026/12/10/israels-gadi-eisenkot-wins-confidence-vote-ousting-netanyahu-as-pm",
+   "https://en.wikipedia.org/wiki/Thirty-eighth_government_of_Israel"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "gov:leaders.1.power"
+  ],
+  "covers": "Also holds the interior portfolio.",
+  "says": "will also serve as interior minister",
+  "sources": [
+   "https://www.aljazeera.com/news/2026/12/10/israels-gadi-eisenkot-wins-confidence-vote-ousting-netanyahu-as-pm"
+  ],
+  "opened": "2026-12-23"
+ }
+]

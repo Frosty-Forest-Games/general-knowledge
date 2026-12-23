@@ -28,6 +28,7 @@ Dated; check each item on or soon after its date, update the files, then delete 
 - **February 2027:** Myanmar's planned peace conference (Min Aung Hlaing, Nov 2026); MMR recent block.
 - **1 July 2027:** the World Bank's new income groups (16 country files name one: search for "-income").
 - **2027:** Pakse's proposed new name (LAO). Laos 2025 census city figures (LAO cities use 2015); Cambodia/Thailand border and sea-boundary talks (KHM, THA recent blocks); Najib's appeal (MYS).
+- **January 2027:** Pakistan: the war with Afghanistan (PAK, AFG), the Reko Diq mine, the Iran talks; the Mecca pact and new members (PAK, SAU, TUR); Vietnam's tariff talks with the US and the second tour into Sơn Đoòng (VNM).
 - **16 January 2027:** Nigeria's presidential and parliamentary election, governors on 6 February (NGA recent block, gov/NGA.json).
 - **January 2027:** Malaysia: does Anwar keep his majority without Barisan Nasional, and are the new deputy prime minister and ministers sworn in (MYS recent block, gov/MYS.json)? Philippines: Vice President Sotto's oath; Rodrigo Duterte's trial (PHL).
 - **Ongoing:** Hashim Thaçi's appeal at the Kosovo Specialist Chambers (case KSC-CA-2026-04; XKX recent block); the protests in Albania against the Rama government (ALB recent block); Montenegro's EU chapters, 27 of 33 closed on 15 Dec 2026 (MNE recent block).
@@ -133,6 +134,17 @@ The owner asked (23 Dec 2026) for the remaining audits, the tracing of the 63 ea
 - **Nigeria, timeline:** the killings between herders and farmers (19,000 to 28,000 since 1999) and by the gangs in the north-west were missing and are added.
 - **Taiwan, White Terror:** both published ranges of figures instead of "tens of thousands" and "thousands".
 - **Saudi Arabia, Empty Quarter:** the old picture was taken in the UAE. The new one is from near Najran; it shows flat sand and a bush, because no free picture of the high dunes on the Saudi side was found among those looked at.
+
+### Audit batch 16 (Indonesia, Singapore, Vietnam, Thailand, Iran, Israel, Pakistan, Czechia, Hungary)
+- **Israel, 1948:** the timeline now says that about 700,000 Palestinians fled or were expelled (a hard fact that was missing). Under Recent, the war in Lebanon replaces a World Cup item.
+- **Hungary, the Holocaust** was missing from the timeline and is added (over 434,000 deported in 1944; about 550,000 killed, US Holocaust Memorial Museum). The Compromise of 1867 and the Treaty of Trianon now share one item, because the timeline holds five.
+- **Czechia, timeline:** the years 1938–68 (German occupation and the Holocaust, the expulsion of the Germans, the communist takeover, the invasion of 1968) were missing and are added.
+- **Indonesia, timeline:** the tsunami of December 2004 is added.
+- **Iran, timeline:** the Iran–Iraq War takes the place of the events of 2025–26, which are under Recent.
+- **Pakistan, Recent:** the conflict with India of May 2025 stays, since India's page has it too; the International Monetary Fund's loan review gave way.
+- **Saudi Arabia, Recent:** the defence pact replaces the World Cup results.
+- **Thailand, cities:** "Si Racha" had mixed up a small town with the city beside it. The city, Chaophraya Surasak, takes its place. Nonthaburi stays by your rule for provincial capitals; Hat Yai is in, Surat Thani out. Population figures now come from the 2025 census and register.
+- **Thailand, longest river:** the Chi stays (the longest stretch inside the country); the Mekong's stretch along the border is mentioned.
 
 ## Finland (Phase 2 sample)
 
@@ -1213,6 +1225,8 @@ The owner asked (23 Dec 2026) for the remaining audits, the tracing of the 63 ea
 
 ### Czechia
 
+*Written before the audit of 23 Dec 2026. Where it differs from "Audit batch 16" or the source log, those are right.*
+
 - **Name:** the file uses "Czechia" (official short name since 2016; Czech "Česko") with `official` "Czech Republic". `native-names.json` has only "Česko", which matches; the long Czech form "Česká republika" belongs in `data/official/CZE.json`.
 - **City populations:** ČSÚ DataStat "Population in municipalities as at 1 January 2026" (published 18 May 2026): Prague 1,407,084, Brno 404,296, Ostrava 280,853, Plzeň 187,863 (Liberec 108,214 is fifth). I could not open the DataStat table itself (it loads by script); the figures come from Wikipedia's list, which cites that table. Czech statutory cities are single municipalities, so these are the cities themselves. Worth a direct check.
 - **Country population:** 10,915,839 at 31 December 2025 (ČSÚ, preliminary), used as the 1 January 2026 figure. ČSÚ later reported about 10.904 million at 30 June 2026.
@@ -1239,6 +1253,8 @@ The owner asked (23 Dec 2026) for the remaining audits, the tracing of the 63 ea
 - **Lead review (December 2026):** all pictures looked at. The helper once ran a command that stops programs by name (`pkill -f "s.py s"`), which may have stopped another helper's lookup script; no files were affected.
 
 ### Hungary
+
+*Written before the audit of 23 Dec 2026. Where it differs from "Audit batch 16" or the source log, those are right.*
 
 - **City populations:** KSH, 1 January 2026 (STADAT 8.1.2.9, "50 largest settlements"): Budapest 1,675,777; Debrecen 202,331; Szeged 157,596; Miskolc 139,246 (Pécs 137,976 is fifth, only about 1,300 behind Miskolc; Győr 128,225). Hungarian cities are the municipality itself, so no town/district split was needed. The Wikidata figures match.
 - **Population and area:** 9,488,428 (KSH, 1 January 2026, resident population) and 93,025 km² (KSH STADAT 8.1.2.1). Other sources give 93,028 or 93,030 km²; the CIA archive says 93,028.
@@ -1731,6 +1747,8 @@ Georgia was written in Phase 2 (see above). Caspian Sea: the largest lake for Ru
 
 ### Iran
 
+*Written before the audit of 23 Dec 2026. Where it differs from "Audit batch 16" or the source log, those are right.*
+
 - **Population:** 87,000,000 is a rounded figure: the Statistical Centre of Iran said on 2 August 2026 (IRNA, Tehran Times) that the population "has passed 87 million" (about 67 million urban) and expects 87.134 million by March 2027. I could not find the unrounded figure. Earlier SCI figure: 85,961,000 (February 2025). UN-based estimates (World Population Prospects 2024) are about 93 million for mid-2026, roughly 6 million higher; the two should not be mixed. Last full census: 2016 (79.9 million).
 - **Cities:** all four figures are the 2016 census counts for the municipality (SCI, as listed on Wikipedia): Tehran 8,693,706; Mashhad 3,001,184; Isfahan 1,961,260; Karaj 1,592,492. I found no newer official city counts (Wikipedia's "2019" figures of 4.2 million for Mashhad and others are unsourced estimates). **Close call:** Karaj (1,592,492) edges Shiraz (1,565,572), and Tabriz is 1,558,693, so three cities are within 2% of each other; a new census would likely change the order. The Tehran metro area is cited as 14-16 million; the file says "more than 14 million" without a source.
 - **Area:** 1,648,195 km², from the Iranian foreign ministry's general information page (and the CIA Factbook archive: 1,531,595 land + 116,600 water). I could not reach the Statistical Centre's own figure. One embassy page calls Iran the 16th largest country, Wikipedia 17th.
@@ -1813,6 +1831,8 @@ Georgia was written in Phase 2 (see above). Caspian Sea: the largest lake for Ru
 - **Pronunciations:** Arabic names are given in standard Arabic form; Syrian speech differs (for example Ḥalab, Dimashq). Maaloula is "Maʿlūlā" in Arabic (the Aramaic is different).
 
 ### Israel
+
+*Written before the audit of 23 Dec 2026. Where it differs from "Audit batch 16" or the source log, those are right.*
 
 - **Neutral wording / disputed territory:** Figures for population and area use the Central Bureau of Statistics (CBS) definition, which includes East Jerusalem and the Golan Heights (annexed by Israel in 1980 and 1981; UN Security Council resolutions 478 and 497 call the annexations invalid) and excludes the West Bank and Gaza. The app's maps draw the Golan with Syria, so the area figure (22,072 km²) is larger than the map shows; inside the 1949 armistice lines the area is about 20,770 km² (Wikipedia, "Geography of Israel"). The 22,072 figure was taken from Wikipedia's citation of CBS, not from a CBS page opened directly.
 - **Capital:** Jerusalem, following `scripts/capitals.json`. The text states Israel's position (Basic Law 1980), the UN position, the Palestinian claim to East Jerusalem and that most embassies are in Tel Aviv; the US moved its embassy in 2018 (not re-checked in 2026).
@@ -2303,6 +2323,8 @@ Owner's rule: recent news (sport results, single events, anything from 2025 on) 
 
 ### Pakistan (PAK)
 
+*Written before the audit of 23 Dec 2026. Where it differs from "Audit batch 16" or the source log, those are right.*
+
 - **Area:** 796,095 km² is the sum of the four provinces and Islamabad Capital Territory in the 2023 census tables (205,344 + 140,914 + 101,741 + 347,190 + 906; Federally Administered Tribal Areas already merged into Khyber Pakhtunkhwa). It does NOT include Azad Jammu and Kashmir (about 13,297 km²) or Gilgit-Baltistan (figures 72,496 to 77,676 km²). Dawn (2019) also quotes 822,409 km² and 908,677 km² with both regions; I could not find a primary PBS page stating the figure directly, so it is derived and cross-checked with citypopulation.de (796,096). The area is not stated in the file text (no field for it); the population source line says the Kashmir regions are excluded.
 - **Population:** 241,499,431 is the 2023 census count of the four provinces and ICT. A secondary source (Wikipedia, 2023 census) gives 247,541,947 when Azad Kashmir and Gilgit-Baltistan are added; I did not verify that against the bureau. No newer UN or bureau estimate used.
 - **Cities:** Karachi 18,868,021, Lahore 13,004,135, Faisalabad 3,691,999 are the 2023 census "urban localities" figures as compiled by citypopulation.de (they include cantonments; Lahore also Kahna Nau and Raiwind). I could not open the PBS tables themselves (404), so the figures come from that compilation. Rawalpindi (3,357,612) is the close fourth. Islamabad 1,108,872 is the urban part (Islamabad Metropolitan Corporation); the whole territory is 2,363,863, 53% rural. Karachi's count is contested: Jamaat-e-Islami says it is undercounted; MQM-P first rejected and later accepted the result (Dawn reports).
@@ -2525,6 +2547,8 @@ Owner's rule: recent news (sport results, single events, anything from 2025 on) 
 
 ### Vietnam (VNM)
 
+*Written before the audit of 23 Dec 2026. Where it differs from "Audit batch 16" or the source log, those are right.*
+
 - **Cities (close call, owner's rule applied):** since 1 July 2025 Ho Chi Minh City, Haiphong, Da Nang and Cần Thơ are huge merged units (HCMC took in Bình Dương and Bà Rịa–Vũng Tàu: 13.8 million on 6,797 km²), and Đồng Nai became a "centrally-run city" on 30 April 2026 (4.49 million; Quảng Ninh and Bắc Ninh followed in September 2026). The National Statistics Office (NSO, formerly GSO) does not publish urban-only figures per city. Its Statistical Summary Book 2025 does, however, give 2025 average population for the 63 *old* provinces, including the old city boundaries: Hanoi 8,857.5 thousand, Ho Chi Minh City 9,690.8, Haiphong 2,152.2, Da Nang 1,304.7, Cần Thơ 1,285.7, Huế 1,190.3. I used those (the same method for every city, and the closest to "the city itself") and said in each city's text that the boundaries are the former ones and what the merged city has now. Using the new units instead would have ranked Đồng Nai (4.49 million, a province-sized area around Biên Hòa) and Haiphong (4.15 million) as the 2nd and 3rd "cities", ahead of Da Nang; I judged that misleading. Even the old HCMC, Haiphong and Da Nang still include rural districts. Biên Hòa (about 1.2 million) and Thủ Đức are no longer separate units and are not published, so they are not ranked. Alternative if the owner prefers the legal cities: HCMC 13,803,800; Đồng Nai 4,493,700; Haiphong 4,149,900 (NSO 2025 averages, new boundaries).
 - **Hanoi population:** 8,857,500 is NSO's 2025 average for the whole city, rural districts included (Wikidata has 8,717,600 for 2024).
 - **Population and area:** 102,345,300 is the preliminary 2025 average population (NSO, September 2026 summary book); area 332,144.4 km² is NSO's figure at 31 December 2024 (Decision 456/QĐ-BNNMT of 3 February 2026). Older sources give about 331,000–331,350 km².
@@ -2552,6 +2576,8 @@ Owner's rule: recent news (sport results, single events, anything from 2025 on) 
 - Contact sheet checked: no duplicates or wrong subjects. Weak pictures: Fansipan (fog) and the Đồng Nai aerial view.
 
 ### Thailand (THA)
+
+*Written before the audit of 23 Dec 2026. Where it differs from "Audit batch 16" or the source log, those are right.*
 
 - **Population.** 65,809,011 = registered population (Department of Provincial Administration, DOPA), 31 Dec 2025. The exact digits came from a secondary report (Khaosod English, 27 Mar 2026; Prachachat confirms "65.80 million"); DOPA's own monthly tables (April 2025: 65,893,593; August 2026: 65,677,170) were read directly. DOPA counts only people registered in a house record: undocumented migrants are missing, and many Thais are registered in a home province, not where they live. The UN and the NSO give higher totals (about 71 million for 2025 in UN estimates, not re-checked). Re-check: DOPA publishes the year-end figure each spring.
 - **Bangkok 5,422,567 (DOPA 2025).** The exact digits are from CEIC's DOPA series (the rounded 5.42 million is confirmed by Prachachat). DOPA's own tables: 5,442,588 (April 2025), 5,403,135 (August 2026). Actual residents are commonly put at about 10 million; the page says so in the "about" text. No figure for the real population was verified from a primary source.
@@ -2615,6 +2641,8 @@ Owner's rule: recent news (sport results, single events, anything from 2025 on) 
 - Re-check: Feb 2027 peace conference; ICJ-ordered report due within two years.
 
 ### Indonesia (IDN)
+
+*Written before the audit of 23 Dec 2026. Where it differs from "Audit batch 16" or the source log, those are right.*
 
 - **Capital:** Law 3/2022 names Nusantara (East Kalimantan) the capital, but its transfer needs a presidential decree. As of 17–19 Dec 2026 none has been issued, and the Constitutional Court (May 2026) confirmed that Jakarta stays the capital until then. IDN.json lists Jakarta only and says so in its text. Re-check if a decree appears (Bernama, 17 Dec 2026: functional readiness expected by 2028).
 - **Capital population:** 10,562,088 is the 2020 census figure for the province of DKI Jakarta (BPS). Jakarta is a special province made of five cities and one regency, so there is no smaller "city proper". Dukcapil's June 2024 registry says 11.1 million.
@@ -3755,6 +3783,8 @@ Owner's rule: recent news (sport results, single events, anything from 2025 on) 
 
 ### Singapore (SGP)
 
+*Written before the audit of 23 Dec 2026. Where it differs from "Audit batch 16" or the source log, those are right.*
+
 - **Cities (empty list on purpose).** Singapore is one island city-state and one continuous urban area; the statistics office defines no separate towns (only planning areas such as Jurong or Tampines, which are districts of the same city). So `largestCities` is empty and the validator's "0 cities besides the capital" warning is expected. The capital entry holds the whole country's population (6.21 million, June 2026, SingStat Population Trends 2026; 4.23 million of them residents).
 - **Language for sound.** `names.native` lists Malay (the national language, as in `native-names.json`), Mandarin and Tamil. English-named places and people are tagged `lang: "en"`, Chinese names `zh`. Malay words (Masjid Sultan, Dolar Singapura, anthem) carry no tag. Mandarin names use a Mandarin reading although many older Singaporeans know them in Hokkien or Cantonese. Hainanese chicken rice is given as 海南鸡饭 (zh), chilli crab as the English name.
 - **Population.** June 2026 total (6.21 million) is newer than the 2025 figure (6.11 million). Ethnic shares are of residents only (June 2026: Chinese 73.9, Malay 13.5, Indian 9.0, others 3.6). Religion is from the General Household Survey 2025 (residents aged 15+, published 30 June 2026; the listed items sum to 99.6, so "Other" is entered as 0.4).
@@ -4497,6 +4527,39 @@ Error check and source tracing in one pass. All six have a complete source log a
 - **Nigeria:** the River Niger inside the country, about 1,110 km, rests on one source; the first Benin bronzes 13th or 14th century; Ajani Ogun 1975 or 1976; the Yoruba official name has two forms (the one of the Yoruba Wikipedia is used); no Igbo official name, because the form found is disputed. The auditor's Lagos figure (8,166,223) counted one district too many; the 16 districts add up to 8,048,430.
 - **Taiwan:** Pai Hsien-yung born in Guilin or Nanning; the order of exports 3 to 5 could not be checked.
 - UNESCO, Britannica and many news and government sites refuse automated access, so many facts rest on Wikipedia, opened for each of them.
+
+## Audit batch 16: Indonesia, Singapore, Vietnam, Thailand, Iran, Israel, Pakistan, Czechia and Hungary (23 Dec 2026)
+
+Error check and source tracing in one pass. All nine have a complete source log and are off the backlog list.
+
+| Country | Errors | No source (removed or reworded) | Outdated | Rule breaks | Doubtful |
+|---|---|---|---|---|---|
+| Indonesia | 23 | 9 | 5 | 0 | 2 |
+| Singapore | 22 | 15 | 4 | 3 | 1 |
+| Vietnam | 26 | 11 | 4 | 2 | 1 |
+| Thailand | 23 | 15 | 8 | 1 | 0 |
+| Iran | 35 | 24 | 2 | 3 | 0 |
+| Israel | 20 | 8 | 9 | 4 | 3 |
+| Pakistan | 43 | 28 | 6 | 4 | 0 |
+| Czechia | 17 | 15 | 1 | 1 | 3 |
+| Hungary | 15 | 5 | 2 | 1 | 1 |
+
+### Found here, checked everywhere
+- **The Mecca defence pact** (Saudi Arabia, Turkey and Pakistan, 7 August 2026) was missing from all three pages. Now under Recent on each.
+- **Pakistani strikes in Afghanistan** of 22–23 December 2026 added to Afghanistan's page too.
+- **Hockey World Cup record** (now shared by Pakistan and Germany): no other page claims it.
+
+### Doubts, where sources disagree
+- **Indonesia:** Raden Saleh's birth year (another page gives 1851 for one of his dates); Borobudur 8th or 9th century; one book dated 1981 on another page. All are marked in the source log.
+- **Singapore:** the last character of the painter Cheong Soo Pieng's name has two forms. The picture of the Bukit Timah summit stone carries a wrong place mark on Commons (in Indonesia); the stone itself names the hill.
+- **Vietnam:** the Đồng Nai 586 or 487 km, the Red River 510 or 556 km inside the country. Vietnamese is a tone language, so its words are shown without a stressed syllable.
+- **Thailand:** the stairs of Doi Suthep, 306 or 309 steps; the statue of Rama I from 1929 or 1932. The new city's photo shows a school stadium in the city; Wikipedia uses the same picture for it, and no better free one was found.
+- **Iran:** the Karun 950 or 830 km; the Kurds' share of the population; the birth years of the composers Vaziri and Saba.
+- **Israel:** Agnon born in 1887 or 1888; Mount Meron 1,208 or 1,204 m.
+- **Pakistan:** Chughtai's birth year; the years of two books by Faiz; the area of Lake Manchar (200–500 km², once 36); no published length of the Indus inside the country, so only the whole length is given; the stress in "Nusrat".
+- **Czechia:** Kutná Hora's distance from Prague; the size of the November protests (a range is given). Two pages cited for the government (Yahoo, FPRI) refused access at the last check.
+- **Hungary:** Munkácsy's "Christ before Pilate" 1881 or 1882; the Tokaj decree 1737 or 1757.
+- UNESCO, Britannica, Dawn, Reuters and many statistics offices refuse automated access, so many facts rest on Wikipedia, opened for each of them.
 
 ## City lists under the suburb rule (20 Dec 2026)
 

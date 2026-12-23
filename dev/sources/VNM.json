@@ -1,0 +1,4597 @@
+[
+ {
+  "paths": [
+   "names.en",
+   "names.official",
+   "names.native.0.language",
+   "names.native.0.script",
+   "names.native.0.latin",
+   "official:en"
+  ],
+  "says": "Vietnam, officially the Socialist Republic of Vietnam; Vietnamese: Việt Nam; official language Vietnamese",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Vietnam"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "names.ru",
+   "official:ru"
+  ],
+  "says": "Вьетнам; Социалистическая Республика Вьетнам",
+  "sources": [
+   "https://ru.wikipedia.org/wiki/Вьетнам"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "names.native.0.ipa",
+   "names.native.0.simpleEn",
+   "names.native.0.simpleRu"
+  ],
+  "says": "Hanoi [viət̚˧˨ʔ naːm˧˧]; English /ˌvjɛtˈnɑːm/; Russian Вьетна́м",
+  "sources": [
+   "https://en.wiktionary.org/wiki/Việt_Nam",
+   "https://en.wiktionary.org/wiki/Vietnam",
+   "https://en.wiktionary.org/wiki/Вьетнам"
+  ],
+  "opened": "2026-12-23",
+  "rule": "Stress as in the English and Russian dictionary entries"
+ },
+ {
+  "paths": [
+   "official:native.0.text"
+  ],
+  "covers": "Cộng hòa xã hội chủ nghĩa Việt Nam",
+  "says": "Cộng hòa Xã hội chủ nghĩa Việt Nam",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Vietnam",
+   "https://ru.wikipedia.org/wiki/Вьетнам"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "official:native.0.simpleEn",
+   "official:native.0.simpleRu"
+  ],
+  "says": "Hanoi IPA of the full name in the entry; Vietnam /ˌvjɛtˈnɑːm/, Вьетна́м",
+  "sources": [
+   "https://en.wiktionary.org/wiki/Cộng_hoà_Xã_hội_chủ_nghĩa_Việt_Nam",
+   "https://en.wiktionary.org/wiki/Vietnam",
+   "https://en.wiktionary.org/wiki/Вьетнам"
+  ],
+  "opened": "2026-12-23",
+  "rule": "Only the name of the country carries a stress, as in the dictionaries"
+ },
+ {
+  "paths": [
+   "hook"
+  ],
+  "covers": "A long, S-shaped country of rice terraces, limestone bays and motorbike-filled cities",
+  "says": "elongated, roughly S-shaped country; motorcycles and scooters among the most popular forms of road transport; Ha Long Bay's limestone islets; rice terraces of the north",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Geography_of_Vietnam",
+   "https://en.wikipedia.org/wiki/Vietnam",
+   "https://en.wikipedia.org/wiki/Ha_Long_Bay",
+   "https://vietnam.travel/things-to-do/vietnam-rice-terraces"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "hook"
+  ],
+  "covers": "a one-party state that fought France and the USA and is now one of Asia's fastest-growing economies",
+  "says": "unitary communist state; wars against France and with the USA; economy among the fastest-growing in the world, 8.02% in 2025",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Vietnam",
+   "https://en.wikipedia.org/wiki/Economy_of_Vietnam",
+   "https://en.wikipedia.org/wiki/First_Indochina_War",
+   "https://en.wikipedia.org/wiki/Vietnam_War",
+   "https://news.tuoitre.vn/vietnams-gdp-grows-802-in-2025-second-highest-in-15-years-103260106150642491.htm"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "capitals.0.name",
+   "capitals.0.native.text"
+  ],
+  "says": "Hanoi, Vietnamese Hà Nội, the capital",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Hanoi"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "capitals.0.native.simpleEn",
+   "capitals.0.native.simpleRu"
+  ],
+  "says": "/hæˈnɔɪ/, /hɑːˈnɔɪ/; Russian Хано́й; Hanoi [haː˨˩ noj˧˨ʔ]",
+  "sources": [
+   "https://en.wiktionary.org/wiki/Hanoi",
+   "https://en.wiktionary.org/wiki/Ханой",
+   "https://en.wiktionary.org/wiki/Hà_Nội"
+  ],
+  "opened": "2026-12-23",
+  "rule": "Stress as in the English and Russian dictionary entries"
+ },
+ {
+  "paths": [
+   "capitals.0.lat",
+   "capitals.0.lon"
+  ],
+  "says": "21.0245, 105.8412 for the whole city; the city point in OpenStreetMap is 21.0283334, 105.8540410",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q1858",
+   "https://nominatim.openstreetmap.org/search?q=H%C3%A0+N%E1%BB%99i&format=json&limit=2"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "capitals.0.population",
+   "capitals.0.year"
+  ],
+  "says": "Average population 2025 (preliminary), former provincial boundaries, thousand persons: Hà Nội 8857.5 (8,857,500)",
+  "sources": [
+   "https://www.nso.gov.vn/wp-content/uploads/2026/09/Nien-giam-thong-ke-Tom-tat-2025.pdf"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "largestCities.0.population",
+   "largestCities.0.year"
+  ],
+  "says": "Average population 2025 (preliminary), former provincial boundaries, thousand persons: TP. Hồ Chí Minh 9690.8 (9,690,800)",
+  "sources": [
+   "https://www.nso.gov.vn/wp-content/uploads/2026/09/Nien-giam-thong-ke-Tom-tat-2025.pdf"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "largestCities.1.population",
+   "largestCities.1.year"
+  ],
+  "says": "Average population 2025 (preliminary), former provincial boundaries, thousand persons: Hải Phòng 2152.2 (2,152,200)",
+  "sources": [
+   "https://www.nso.gov.vn/wp-content/uploads/2026/09/Nien-giam-thong-ke-Tom-tat-2025.pdf"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "largestCities.2.population",
+   "largestCities.2.year"
+  ],
+  "says": "Average population 2025 (preliminary), former provincial boundaries, thousand persons: Đà Nẵng 1304.7 (1,304,700)",
+  "sources": [
+   "https://www.nso.gov.vn/wp-content/uploads/2026/09/Nien-giam-thong-ke-Tom-tat-2025.pdf"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "capitals.0.location"
+  ],
+  "covers": "in the Red River Delta, in the north of the country",
+  "says": "in the Red River Delta region, northern Vietnam",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Hanoi"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "capitals.0.founded"
+  ],
+  "says": "capital established in 1010 as Thăng Long",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Hanoi"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "capitals.0.about"
+  ],
+  "covers": "Hanoi was founded as the royal capital Thăng Long ('Rising Dragon') by King Lý Thái Tổ in 1010.",
+  "says": "In 1010 Lý Thái Tổ established the capital here and named it Thăng Long; Thăng Long means ascending dragon",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Hanoi",
+   "https://www.nationalgeographic.com/travel/article/halong-bay-world-hertitage-site"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "capitals.0.about"
+  ],
+  "covers": "It was the capital of French Indochina from 1902, of North Vietnam from 1954 and of the whole country since reunification in 1976.",
+  "says": "capital of French Indochina 1902–1945; part of the DRV 1954–1976; capital of the unified country in 1976",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Hanoi"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "capitals.0.about"
+  ],
+  "covers": "The Temple of Literature (founded 1070) housed Vietnam's first university",
+  "says": "founded in 1070; hosted the Imperial Academy, the first national university, from 1076",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Temple_of_Literature,_Hanoi"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "capitals.0.about"
+  ],
+  "covers": "the Old Quarter keeps its '36 streets' of trades",
+  "says": "the area is also called the 36 streets, after the guild streets, each for one trade",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Old_Quarter,_Hanoi"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "capitals.0.about"
+  ],
+  "covers": "The USA bombed the city in the Vietnam War, above all for eleven days in December 1972; the Vietnamese government says about 1,600 civilians died in Hanoi and Haiphong.",
+  "says": "18 to 29 December 1972; official North Vietnamese sources: 1,624 civilians killed, 306 in Haiphong and 1,328 in Hanoi",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Operation_Linebacker_II"
+  ],
+  "opened": "2026-12-23",
+  "doubtful": "A Vietnamese army publisher's book gives 2,368 civilians killed; in Vietnam the raids are called the twelve days"
+ },
+ {
+  "paths": [
+   "capitals.0.about"
+  ],
+  "covers": "Population: the whole city, including its rural communes (average for 2025, National Statistics Office).",
+  "says": "average population 2025 of the whole city, 8857.5 thousand; communes and wards replaced the districts on 1 July 2025",
+  "sources": [
+   "https://www.nso.gov.vn/wp-content/uploads/2026/09/Nien-giam-thong-ke-Tom-tat-2025.pdf",
+   "https://en.baochinhphu.vn/historic-milestone-in-modern-viet-nam-111250701123506887.htm"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "largestCities.0.name",
+   "largestCities.0.native.text"
+  ],
+  "says": "Ho Chi Minh City; Thành phố Hồ Chí Minh",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Ho_Chi_Minh_City"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "largestCities.0.native.simpleEn",
+   "largestCities.0.native.simpleRu"
+  ],
+  "says": "Hồ Chí Minh /ˌhoʊ tʃiː ˈmɪn/; Hanoi t͡ɕi for Chí; Russian Хошими́н",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Ho_Chi_Minh",
+   "https://en.wiktionary.org/wiki/Thành_phố_Hồ_Chí_Minh",
+   "https://en.wiktionary.org/wiki/Хошимин"
+  ],
+  "opened": "2026-12-23",
+  "rule": "Stress as in the published English and Russian forms"
+ },
+ {
+  "paths": [
+   "largestCities.0.lat",
+   "largestCities.0.lon"
+  ],
+  "says": "10.7756, 106.7019",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Ho_Chi_Minh_City"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "largestCities.0.location"
+  ],
+  "covers": "on the Saigon River in the south",
+  "says": "rivers and canals, the largest is the Saigon River",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Ho_Chi_Minh_City"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "largestCities.0.location"
+  ],
+  "covers": "about 1,600 km by road from Hanoi",
+  "says": "just shy of 1,600 km by road; roughly 1,600 km",
+  "sources": [
+   "https://www.roughguides.com/vietnam/getting-around/hanoi-to-ho-chi-minh-city/",
+   "https://www.vietnamtourism.com/en/vietnam-map-with-cities-how-to-read-the-country-before-you"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "largestCities.0.founded"
+  ],
+  "says": "founded 1698, when Nguyễn Hữu Cảnh set up the Vietnamese administration",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Ho_Chi_Minh_City"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "largestCities.0.about"
+  ],
+  "covers": "The biggest city and the centre of business.",
+  "says": "the most populous city and biggest financial centre of Vietnam",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Ho_Chi_Minh_City"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "largestCities.0.about"
+  ],
+  "covers": "A Khmer fishing village, Prey Nokor, stood here; Vietnamese settlers took over in the 1600s.",
+  "says": "Prey Nokor grew from a fishing village; Vietnamese settlers came in the 17th century; Vietnamese rule from 1698",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Ho_Chi_Minh_City"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "largestCities.0.about"
+  ],
+  "covers": "The French made Saigon the capital of Cochinchina, and it was the capital of South Vietnam from 1955.",
+  "says": "capital of French Cochinchina 1862–1949; capital of the Republic of Vietnam from 1955",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Ho_Chi_Minh_City"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "largestCities.0.about"
+  ],
+  "covers": "North Vietnamese tanks entered it on 30 April 1975, the end of the war, and in 1976 it was renamed after Hồ Chí Minh (many people still say Sài Gòn).",
+  "says": "captured by North Vietnam on 30 April 1975, ending the war; renamed in 1976; Saigon still used in everyday speech",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Fall_of_Saigon",
+   "https://en.wikipedia.org/wiki/Ho_Chi_Minh_City"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "largestCities.0.about"
+  ],
+  "covers": "On 1 July 2025 the city was merged with Bình Dương and Bà Rịa–Vũng Tàu provinces: the new city has 13.8 million people on 6,797 km².",
+  "says": "both provinces merged into the city in 2025; new boundaries: 13803.8 thousand people, 6,796.9 km²",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Ho_Chi_Minh_City",
+   "https://www.nso.gov.vn/wp-content/uploads/2026/09/Nien-giam-thong-ke-Tom-tat-2025.pdf"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "largestCities.0.about"
+  ],
+  "covers": "Population: the former city boundaries (2025 average, National Statistics Office)",
+  "says": "table by former boundaries: 9690.8 thousand",
+  "sources": [
+   "https://www.nso.gov.vn/wp-content/uploads/2026/09/Nien-giam-thong-ke-Tom-tat-2025.pdf"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "largestCities.1.name",
+   "largestCities.1.native.text"
+  ],
+  "says": "Haiphong, Vietnamese Hải Phòng",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Haiphong"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "largestCities.1.native.simpleEn",
+   "largestCities.1.native.simpleRu"
+  ],
+  "says": "/ˌhaɪˈfɒŋ/, also /ˈhaɪfɒŋ/; Hanoi [haːj˧˩ fawŋ͡m˨˩]",
+  "sources": [
+   "https://en.wiktionary.org/wiki/Haiphong",
+   "https://en.wiktionary.org/wiki/Hải_Phòng"
+  ],
+  "opened": "2026-12-23",
+  "rule": "Second of the two published English stresses"
+ },
+ {
+  "paths": [
+   "largestCities.1.lat",
+   "largestCities.1.lon"
+  ],
+  "says": "20.8651389, 106.6838333",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Haiphong"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "largestCities.1.location"
+  ],
+  "covers": "on the Red River Delta coast",
+  "says": "coastal city in the Red River Delta region, at the mouth of the Cấm River",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Haiphong"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "largestCities.1.location"
+  ],
+  "covers": "about 120 km by road east of Hanoi",
+  "says": "Hanoi to Haiphong: 120 km by road",
+  "sources": [
+   "https://www.vietnamtourism.com/en/vietnam-map-with-cities-how-to-read-the-country-before-you"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "largestCities.1.founded"
+  ],
+  "says": "the French created the city by decree on 19 July 1888; port built up under French rule",
+  "sources": [
+   "https://vi.wikipedia.org/wiki/Hải_Phòng"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "largestCities.1.about"
+  ],
+  "covers": "The main port of northern Vietnam, built up by the French from 1888 as Hanoi's outlet to the sea.",
+  "says": "city founded by French decree on 19 July 1888 and planned as an important port of Tonkin; its ports carry the sea trade of the north",
+  "sources": [
+   "https://vi.wikipedia.org/wiki/Hải_Phòng"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "largestCities.1.about"
+  ],
+  "covers": "In November 1946 French warships shelled the city and killed about 6,000 people by the most quoted estimate, reported by the French scholar Paul Mus (the French general Valluy said 300, the US consul about 2,000, the Viet Minh 10,000 to 20,000); the incident helped start the First Indochina War.",
+  "says": "23 November 1946; most cited estimate around 6,000 (Paul Mus); Valluy 300; US consul around 2,000; Hồ Chí Minh around 3,000; Viet Minh 10,000 to 20,000; led to the Battle of Hanoi and the outbreak of the war",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Haiphong_incident"
+  ],
+  "opened": "2026-12-23",
+  "doubtful": "Estimates run from 300 to 20,000"
+ },
+ {
+  "paths": [
+   "largestCities.1.about"
+  ],
+  "covers": "The USA bombed its harbour in the Vietnam War and mined it in May 1972.",
+  "says": "bombed by US Navy and Air Force aircraft; harbour mined on 8 May 1972",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Haiphong"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "largestCities.1.about"
+  ],
+  "covers": "Today it has shipyards, deep-water container ports and large electronics factories.",
+  "says": "shipbuilding among its fast-growing industries; new container terminal 16.8 to 18.4 m deep at Lach Huyen; LG Innotek factory, over 2 billion dollars invested",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Haiphong",
+   "https://vietnamnet.vn/en/inside-hai-phong-s-brand-new-240-million-international-container-port-2413225.html",
+   "https://theinvestor.vn/s-koreas-lg-innotek-to-double-investment-to-2-bln-in-hai-phong-city-d5541.html"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "largestCities.1.about"
+  ],
+  "covers": "Population: the former city boundaries (2025 average, National Statistics Office); on 1 July 2025 it merged with Hải Dương province, and the new city has 4.15 million people.",
+  "says": "2152.2 thousand in the former boundaries, 4149.9 thousand in the new ones; Hải Dương merged into the city",
+  "sources": [
+   "https://www.nso.gov.vn/wp-content/uploads/2026/09/Nien-giam-thong-ke-Tom-tat-2025.pdf",
+   "https://en.wikipedia.org/wiki/Haiphong"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "largestCities.2.name",
+   "largestCities.2.native.text"
+  ],
+  "says": "Da Nang, Vietnamese Đà Nẵng",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Da_Nang"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "largestCities.2.native.simpleEn",
+   "largestCities.2.native.simpleRu"
+  ],
+  "says": "/dəˈnæŋ/, also /ˈdɑːnæŋ/; Russian Дана́нг",
+  "sources": [
+   "https://en.wiktionary.org/wiki/Da_Nang",
+   "https://ru.wikipedia.org/wiki/Дананг"
+  ],
+  "opened": "2026-12-23",
+  "rule": "Last syllable, one of the two published English stresses and the only Russian one"
+ },
+ {
+  "paths": [
+   "largestCities.2.lat",
+   "largestCities.2.lon"
+  ],
+  "says": "16.0694, 108.2097",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Da_Nang"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "largestCities.2.location"
+  ],
+  "covers": "on the central coast, at the mouth of the Han River",
+  "says": "South Central Coast; old name Cửa Hàn, estuary of the Hàn River",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Da_Nang"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "largestCities.2.founded"
+  ],
+  "covers": "a Cham port; French Tourane from 1888",
+  "says": "in the Cham region, later a small settlement at the river mouth; Tourane, the French name; official from 1888 (Vietnamese page)",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Da_Nang",
+   "https://vi.wikipedia.org/wiki/Đà_Nẵng"
+  ],
+  "opened": "2026-12-23",
+  "doubtful": "The English page gives 1889 for the French concession"
+ },
+ {
+  "paths": [
+   "largestCities.2.about"
+  ],
+  "covers": "Da Nang is the biggest city of central Vietnam and a port with a long sandy beach.",
+  "says": "fourth largest city of Vietnam, on the South Central Coast; port; My Khe Beach",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Da_Nang"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "largestCities.2.about"
+  ],
+  "covers": "As Tourane it was where French and Spanish ships began the conquest of Vietnam in 1858, and in March 1965 the first US combat troops landed here.",
+  "says": "September 1858 Franco-Spanish force landed at Tourane; March 1965 US Marines in combat gear came ashore at Da Nang",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Cochinchina_campaign",
+   "https://en.wikipedia.org/wiki/March_1965"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "largestCities.2.about"
+  ],
+  "covers": "The Han River is crossed by a row of bridges, including the Dragon Bridge, which breathes fire on weekends.",
+  "says": "bridge over the River Hàn shaped like a dragon, breathing fire and water on Saturday and Sunday nights",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Dragon_Bridge_(Da_Nang)"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "largestCities.2.about"
+  ],
+  "covers": "The ruins of Mỹ Sơn and the old town of Hội An are close by.",
+  "says": "Mỹ Sơn is in Da Nang city, 68 km from the centre; Hội An 28 km south",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Mỹ_Sơn_archaeological_site",
+   "https://en.wikipedia.org/wiki/Hội_An_Ancient_Town"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "largestCities.2.about"
+  ],
+  "covers": "Population: the former city boundaries (2025 average, National Statistics Office); on 1 July 2025 it merged with Quảng Nam province, and the new city has 2.86 million people.",
+  "says": "1304.7 thousand in the former boundaries, 2856.4 thousand in the new ones; merged with Quảng Nam from 1 July 2025",
+  "sources": [
+   "https://www.nso.gov.vn/wp-content/uploads/2026/09/Nien-giam-thong-ke-Tom-tat-2025.pdf",
+   "https://en.wikipedia.org/wiki/Da_Nang"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "population.value",
+   "population.year"
+  ],
+  "says": "whole country, average population 2025 (preliminary): 102345.3 thousand (102,345,300)",
+  "sources": [
+   "https://www.nso.gov.vn/wp-content/uploads/2026/09/Nien-giam-thong-ke-Tom-tat-2025.pdf"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "areaKm2"
+  ],
+  "says": "total area 33214.4 thousand hectares = 332,144.4 km²",
+  "sources": [
+   "https://www.nso.gov.vn/wp-content/uploads/2026/09/Nien-giam-thong-ke-Tom-tat-2025.pdf"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "borders.0",
+   "borders.1",
+   "borders.2"
+  ],
+  "says": "bordered by China to the north, Laos and Cambodia to the west",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Vietnam"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "timeline.0.date"
+  ],
+  "says": "campaign began on 1 September 1858; French Indochina established on 17 October 1887",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Cochinchina_campaign",
+   "https://en.wikipedia.org/wiki/French_Indochina"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "timeline.0.event"
+  ],
+  "covers": "French and Spanish warships attack Da Nang in 1858 and France takes Vietnam step by step: Cochinchina in the south, then protectorates over Annam and Tonkin in 1883–84.",
+  "says": "joint French and Spanish force took Tourane in September 1858; Cochinchina became a colony; the Nguyễn surrendered in 1883; protectorates of Annam and Tonkin",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Cochinchina_campaign",
+   "https://en.wikipedia.org/wiki/French_Indochina",
+   "https://en.wikipedia.org/wiki/Vietnam"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "timeline.0.event"
+  ],
+  "covers": "In 1887 France joins them with Cambodia into French Indochina.",
+  "says": "established 17 October 1887; Laos added in 1899",
+  "sources": [
+   "https://en.wikipedia.org/wiki/French_Indochina"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "timeline.1.date"
+  ],
+  "says": "declaration of independence 2 September 1945; Geneva conference 1954",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Declaration_of_independence_of_the_Democratic_Republic_of_Vietnam",
+   "https://en.wikipedia.org/wiki/1954_Geneva_Conference"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "timeline.1.event"
+  ],
+  "covers": "On 2 September 1945 Hồ Chí Minh declares independence in Hanoi.",
+  "says": "2 September 1945, Ba Đình Square, Hanoi",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Declaration_of_independence_of_the_Democratic_Republic_of_Vietnam"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "timeline.1.event"
+  ],
+  "covers": "France returns and the First Indochina War follows; the Viet Minh win at Điện Biên Phủ on 7 May 1954.",
+  "says": "battle 13 March to 7 May 1954, Viet Minh victory",
+  "sources": [
+   "https://en.wikipedia.org/wiki/First_Indochina_War",
+   "https://en.wikipedia.org/wiki/Battle_of_Dien_Bien_Phu"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "timeline.1.event"
+  ],
+  "covers": "The Geneva agreements split the country at the 17th parallel into a communist North and a non-communist South",
+  "says": "partition at the 17th parallel, DRV to the north, State of Vietnam to the south",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1954_Geneva_Conference"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "timeline.2.date"
+  ],
+  "says": "war 1955–1975; reunification in 1976",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Vietnam_War",
+   "https://en.wikipedia.org/wiki/Vietnam"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "timeline.2.event"
+  ],
+  "covers": "War between North and South, with the USA supporting the South and sending combat troops from 1965.",
+  "says": "US combat troops landed at Da Nang in March 1965",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Vietnam_War",
+   "https://en.wikipedia.org/wiki/March_1965"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "timeline.2.event"
+  ],
+  "covers": "The Vietnamese government's 1995 figure is about 1.1 million fighters and 2 million civilians killed on both sides in 1955–75; other estimates run from about 1 million to 3.8 million, and about 58,000 Americans died.",
+  "says": "government figures for 1955–75: 1.1 million fighters dead, 2.0 million civilians; 1995 demographic study 791,000 to 1,141,000 (1965–75); BMJ 2008 3,812,000 (1955–2002); US deaths 58,220 to 58,281",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Vietnam_War_casualties"
+  ],
+  "opened": "2026-12-23",
+  "doubtful": "Estimates run from under 1 million to 3.8 million, partly for different years"
+ },
+ {
+  "paths": [
+   "timeline.2.event"
+  ],
+  "covers": "Saigon falls on 30 April 1975 and the country is united in 1976 as a one-party state",
+  "says": "captured on 30 April 1975; unified in 1976; the Communist Party rules alone",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Fall_of_Saigon",
+   "https://en.wikipedia.org/wiki/Vietnam"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "timeline.3.date"
+  ],
+  "says": "Cambodia from December 1978; Johnson South Reef 14 March 1988",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Cambodian–Vietnamese_War",
+   "https://en.wikipedia.org/wiki/Johnson_South_Reef_Skirmish"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "timeline.3.event"
+  ],
+  "covers": "Vietnam invades Cambodia in December 1978 and ends Khmer Rouge rule; China attacks the northern border in February–March 1979, and Vietnamese troops stay in Cambodia until 1989.",
+  "says": "23 December 1978 to 26 September 1989; Chinese attack 17 February to 16 March 1979",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Cambodian–Vietnamese_War",
+   "https://en.wikipedia.org/wiki/Sino-Vietnamese_War"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "timeline.3.event"
+  ],
+  "covers": "China took the Paracel Islands from South Vietnam in 1974, and in March 1988 a clash at Johnson South Reef in the Spratlys killed 64 Vietnamese sailors (Vietnam's figure).",
+  "says": "battle of 19–20 January 1974; 14 March 1988, Vietnamese losses 64 killed",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Battle_of_the_Paracel_Islands",
+   "https://en.wikipedia.org/wiki/Johnson_South_Reef_Skirmish"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "timeline.3.event"
+  ],
+  "covers": "Vietnam and China both claim both island groups; Taiwan, the Philippines and Malaysia claim parts of the Spratlys, and Brunei claims waters there.",
+  "says": "table of claims: Paracels claimed by China, Taiwan and Vietnam; Spratlys also by Brunei, Malaysia and the Philippines",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Territorial_disputes_in_the_South_China_Sea"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "timeline.3.event"
+  ],
+  "covers": "China rejected the 2016 tribunal ruling in the Philippines' case against its sea claims",
+  "says": "award of 12 July 2016; China has rejected the ruling, as has Taiwan",
+  "sources": [
+   "https://en.wikipedia.org/wiki/South_China_Sea_Arbitration"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "timeline.4.date"
+  ],
+  "says": "reforms launched in December 1986 at the 6th National Congress",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Đổi_Mới"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "timeline.4.event"
+  ],
+  "covers": "After years of poverty and hunger, the Communist Party launches Đổi Mới ('Renewal'): farmers and private business are allowed, and foreign investment is invited.",
+  "says": "food shortages were a regular occurrence, two thirds below the poverty line; Đổi Mới from 1986: farmers may sell freely, private enterprise and foreign investment encouraged",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Đổi_Mới",
+   "https://www.rosalux.de/en/news/id/45887/from-over-socialization-to-the-socialist-oriented-market-economy",
+   "https://www.imf.org/en/countries/vnm/vietnam-raising-millions-out-of-poverty"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "timeline.4.event"
+  ],
+  "covers": "The party keeps all political power.",
+  "says": "unitary communist state led by the Communist Party",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Vietnam"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "timeline.4.event"
+  ],
+  "covers": "Vietnam and the USA restore relations in 1995 and Vietnam joins the World Trade Organization in 2007",
+  "says": "relations normalised in 1995; WTO member on 11 January 2007",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Vietnam–United_States_relations",
+   "https://en.wikipedia.org/wiki/Economy_of_Vietnam"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "nationalDay"
+  ],
+  "covers": "2 September (Independence Day: Hồ Chí Minh's declaration of independence in 1945)",
+  "says": "National Day, 2 September: Ho Chi Minh read the declaration of independence in 1945",
+  "sources": [
+   "https://en.wikipedia.org/wiki/National_Day_(Vietnam)"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "flag.meaning"
+  ],
+  "covers": "A red field with a golden five-pointed star.",
+  "says": "a large gold five-pointed star on a red field",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Flag_of_Vietnam"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "flag.meaning"
+  ],
+  "covers": "Red stands for revolution and the blood shed for the country; the star stands for the soul of the nation, and its five points for five groups of the people: intellectuals, farmers, workers, traders and soldiers.",
+  "says": "red: revolution and bloodshed; star: soul of the nation; five points: five classes (scholars, farmers, workers, traders, soldiers)",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Flag_of_Vietnam",
+   "https://vi.wikipedia.org/wiki/Quốc_kỳ_Việt_Nam"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "flag.adopted"
+  ],
+  "covers": "1945 in the North (star redrawn 1955); whole country since 1976",
+  "says": "decree of 5 September 1945; modified 30 November 1955; flag of the unified country in 1976",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Flag_of_Vietnam"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "coatOfArms.meaning"
+  ],
+  "covers": "A gold star on a red disc, framed by two ears of rice and half a cogwheel (farmers and workers), with a ribbon reading 'Cộng hòa xã hội chủ nghĩa Việt Nam' (Socialist Republic of Vietnam).",
+  "says": "1992 Constitution: circular, red background, five-pointed golden star framed by rice ears, below half a cogwheel and the inscription; cog and crops stand for industry and farming",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Emblem_of_Vietnam"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "coatOfArms.image.title"
+  ],
+  "says": "National emblem of Vietnam",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Emblem_of_Vietnam"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "anthem.native.text",
+   "anthem.en"
+  ],
+  "says": "Tiến Quân Ca, the song of the marching troops, national anthem",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Tiến_Quân_Ca"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "anthem.note"
+  ],
+  "covers": "Words and music by Văn Cao (1944).",
+  "says": "written and composed by Văn Cao in 1944",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Tiến_Quân_Ca"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "anthem.note"
+  ],
+  "covers": "It was the anthem of North Vietnam from 1945–46 and has been the anthem of the whole country since 1976.",
+  "says": "approved in August 1945, national anthem by the 1946 constitution, of the unified country in 1976",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Tiến_Quân_Ca"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "currency.name",
+   "currency.native.text",
+   "currency.code"
+  ],
+  "says": "Vietnamese đồng, VND; formerly divided into 10 hào, each of 10 xu, neither used now",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Vietnamese_đồng"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "currency.subunit"
+  ],
+  "covers": "The đồng was once divided into 10 hào and 100 xu, but these are no longer used",
+  "says": "formerly 10 hào, further divided into 10 xu, neither now used",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Vietnamese_đồng"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "currency.native.simpleEn",
+   "currency.native.simpleRu"
+  ],
+  "says": "Hanoi pronunciation of đồng; one syllable",
+  "sources": [
+   "https://en.wiktionary.org/wiki/đồng"
+  ],
+  "opened": "2026-12-23",
+  "rule": "One syllable, stressed by itself"
+ },
+ {
+  "paths": [
+   "currency.notesFeature"
+  ],
+  "covers": "Every banknote shows a portrait of Hồ Chí Minh on the front.",
+  "says": "tables of banknotes: obverse Ho Chi Minh",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Vietnamese_đồng"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "currency.notesFeature"
+  ],
+  "covers": "The notes from 10,000 to 500,000 đồng are printed on polymer plastic.",
+  "says": "polymer for 10,000 and above; 500,000 the highest note",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Vietnamese_đồng"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "languages.1"
+  ],
+  "covers": "Minority languages such as Tày, Hmong, Khmer and Cham",
+  "says": "national language Vietnamese; minority languages Tày, Nùng, Mường, Cham, Khmer, Chinese, Hmong; English obligatory in most schools; French gave way to English; Chinese among the school languages",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Vietnam"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "languages.2"
+  ],
+  "covers": "English (widely taught); French and Chinese are older foreign languages",
+  "says": "national language Vietnamese; minority languages Tày, Nùng, Mường, Cham, Khmer, Chinese, Hmong; English obligatory in most schools; French gave way to English; Chinese among the school languages",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Vietnam"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "languages.0"
+  ],
+  "says": "national language Vietnamese; minority languages Tày, Nùng, Mường, Cham, Khmer, Chinese, Hmong; English obligatory in most schools; French gave way to English; Chinese among the school languages",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Vietnam"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "timeZones.0"
+  ],
+  "says": "UTC+7, Indochina Time, no daylight saving",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Time_in_Vietnam"
+  ],
+  "opened": "2026-12-23",
+  "covers": "UTC+7 (Indochina Time, no summer time)"
+ },
+ {
+  "paths": [
+   "callingCode",
+   "tld"
+  ],
+  "says": "+84, .vn",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Vietnam"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "drivingSide"
+  ],
+  "says": "right-hand traffic",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Left-_and_right-hand_traffic"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "exports.0.item",
+   "exports.1.item",
+   "exports.2.item",
+   "exports.3.item",
+   "exports.4.item"
+  ],
+  "says": "exports 2025 in billion USD: electronics and computers 107.7; machinery 59.0; phones 56.7; textiles 39.6; footwear 24.2",
+  "sources": [
+   "https://www.nso.gov.vn/wp-content/uploads/2026/09/Nien-giam-thong-ke-Tom-tat-2025.pdf"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "economySummary"
+  ],
+  "covers": "Since the Đổi Mới reforms of 1986 Vietnam has gone from one of the poorest countries to an upper-middle-income one, with a market economy run by a one-party state.",
+  "says": "poorest member of Comecon, two thirds below the poverty line; upper-middle-income since July 2026; socialist-oriented market economy",
+  "sources": [
+   "https://www.rosalux.de/en/news/id/45887/from-over-socialization-to-the-socialist-oriented-market-economy",
+   "https://www.worldbank.org/en/country/vietnam/overview",
+   "https://en.baochinhphu.vn/viet-nam-officially-elevated-to-upper-middle-income-status-111260702152005508.htm"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "economySummary"
+  ],
+  "covers": "Foreign firms, above all Samsung, make phones, electronics and clothes here for the world; the USA is the biggest buyer.",
+  "says": "Samsung makes a large part of its phones in Vietnam; its exports reached 65 billion dollars in 2022; the United States took 153.1 billion dollars of exports in 2025, 32.2%",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Samsung",
+   "https://en.wikipedia.org/wiki/Economy_of_Vietnam",
+   "https://www.nso.gov.vn/wp-content/uploads/2026/09/Nien-giam-thong-ke-Tom-tat-2025.pdf"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "economySummary"
+  ],
+  "covers": "It is also the world's second-largest coffee producer (after Brazil) and one of the top rice exporters.",
+  "says": "second largest coffee producer after Brazil; one of the top rice exporters",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Coffee_production_in_Vietnam",
+   "https://en.wikipedia.org/wiki/Economy_of_Vietnam",
+   "https://en.wikipedia.org/wiki/Rice"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "economySummary"
+  ],
+  "covers": "Rural land and the Mekong Delta feed the country; sea-level rise and floods threaten the delta.",
+  "says": "more than half of the national rice output; very low land, at risk from sea-level rise and floods",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Mekong_Delta"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "religion.0.name",
+   "religion.0.percent",
+   "religion.1.name",
+   "religion.1.percent",
+   "religion.2.name",
+   "religion.2.percent",
+   "religion.3.name",
+   "religion.3.percent",
+   "religion.4.name",
+   "religion.4.percent",
+   "religion.5.name",
+   "religion.5.percent",
+   "religionYear"
+  ],
+  "says": "2019 census: no religion 86.32%, Catholic 6.1%, Buddhist 4.79%, Protestant 1.00%, Hoahao 1.02%, Caodai 0.58%, the rest other religions",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Religion_in_Vietnam"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "ethnicGroups.1"
+  ],
+  "covers": "53 other recognised groups (14.7%), including Tày, Thái, Mường, Hmong and Khmer",
+  "says": "54 recognised groups; Kinh 85.32%, Tày 1.92%, Thái 1.89%, Mường 1.51%, Hmong 1.45%, Khmer 1.32%",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Ethnic_groups_in_Vietnam"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "ethnicGroups.0"
+  ],
+  "says": "54 recognised groups; Kinh 85.32%, Tày 1.92%, Thái 1.89%, Mường 1.51%, Hmong 1.45%, Khmer 1.32%",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Ethnic_groups_in_Vietnam"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "ethnicGroups.1"
+  ],
+  "covers": "53 other recognised groups (14.7%), including Tày, Thái, Mường, Hmong and Khmer",
+  "says": "54 recognised groups; Kinh 85.32%, Tày 1.92%, Thái 1.89%, Mường 1.51%, Hmong 1.45%, Khmer 1.32%",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Ethnic_groups_in_Vietnam"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "nature.highestPeak.name",
+   "nature.highestPeak.native.text",
+   "nature.highestPeak.fact"
+  ],
+  "says": "Fansipan, Vietnamese Phan Xi Păng, 3,147.3 m",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Fansipan"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "nature.highestPeak.note"
+  ],
+  "covers": "The highest peak of Indochina, in the Hoàng Liên Sơn range near Sa Pa in the north-west; a cable car has taken visitors to the top since 2016.",
+  "says": "highest mountain of the Indochinese peninsula, 9 km from Sa Pa; cable car opened in February 2016; Hoàng Liên Sơn range",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Fansipan",
+   "https://vi.wikipedia.org/wiki/Fansipan"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "nature.highestPeak.note"
+  ],
+  "covers": "It was long given as 3,143 m; Vietnamese sources reported a new measurement of about 3,147 m in 2019.",
+  "says": "3143 m in 1909; 3147.3 m by the state survey department at the end of June 2019",
+  "sources": [
+   "https://vi.wikipedia.org/wiki/Fansipan"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "nature.longestRiver.name",
+   "nature.longestRiver.native.text",
+   "nature.longestRiver.fact"
+  ],
+  "says": "Đồng Nai River, sông Đồng Nai, 586 km, the longest river entirely in Vietnam",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Đồng_Nai_river",
+   "https://vi.wikipedia.org/wiki/Sông_Đồng_Nai"
+  ],
+  "opened": "2026-12-23",
+  "doubtful": "487 km when counted from the confluence with the Đa Nhim; 568 km in one info box"
+ },
+ {
+  "paths": [
+   "nature.longestRiver.native.simpleEn",
+   "nature.longestRiver.native.simpleRu"
+  ],
+  "says": "English /ˈdɒŋnaɪ/",
+  "sources": [
+   "https://en.wiktionary.org/wiki/Đồng_Nai"
+  ],
+  "opened": "2026-12-23",
+  "rule": "Stress as in the English dictionary entry"
+ },
+ {
+  "paths": [
+   "nature.longestRiver.note"
+  ],
+  "covers": "The longest river wholly inside Vietnam.",
+  "says": "longest river entirely located in Vietnam",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Đồng_Nai_river"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "nature.longestRiver.note"
+  ],
+  "covers": "It rises in the Central Highlands, passes Biên Hòa and joins the Saigon River near Ho Chi Minh City; other sources give shorter lengths, depending on where the source is counted.",
+  "says": "rises in the Central Highlands; passes Biên Hòa; Saigon River a tributary; 586 km from the Đa Dâng source, 487 km otherwise",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Đồng_Nai_river",
+   "https://vi.wikipedia.org/wiki/Sông_Đồng_Nai"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "nature.longestRiver.note"
+  ],
+  "covers": "The Red River has about 510 km inside Vietnam (1,149 km in all) and the Mekong's last, delta stretch in Vietnam is shorter.",
+  "says": "Red River 1,149 km, 510 km of it in Vietnam; Tiền 234 km and Hậu 230 km, the two arms of the Mekong",
+  "sources": [
+   "https://dewiki.de/Lexikon/Roter_Fluss",
+   "https://kienthuc.net.vn/di-san/lang-ngam-ve-dep-cac-dong-song-tren-ba-mien-dat-nuoc-1867211.html",
+   "https://en.wikipedia.org/wiki/Red_River_(Asia)"
+  ],
+  "opened": "2026-12-23",
+  "doubtful": "The Vietnamese Wikipedia gives 556 km for the Red River in Vietnam"
+ },
+ {
+  "paths": [
+   "nature.largestLake.name",
+   "nature.largestLake.native.text",
+   "nature.largestLake.fact"
+  ],
+  "says": "Ba Bể Lake, Hồ Ba Bể, 6.5 km², the largest natural lake in Vietnam",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Ba_Bể_Lake",
+   "https://vi.wikipedia.org/wiki/Hồ_Ba_Bể"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "nature.largestLake.note"
+  ],
+  "covers": "The largest natural lake, in a limestone valley in the north (Ba Bể National Park, a Ramsar site)",
+  "says": "largest natural lake in Vietnam, among limestone cliffs; Ramsar site",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Ba_Bể_Lake",
+   "https://en.wikipedia.org/wiki/Ba_Bể_National_Park",
+   "https://en.nbca.gov.vn/khu-ramsar-ho-ba-be-tinh-bac-kan-2011/"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "nature.largestLake.note"
+  ],
+  "covers": "Hanoi's West Lake (about 5 km²) is nearly as big.",
+  "says": "500 hectares; 5.26 km² in the box",
+  "sources": [
+   "https://en.wikipedia.org/wiki/West_Lake_(Hanoi)"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "nature.largestLake.note"
+  ],
+  "covers": "The largest lake of all is the Dầu Tiếng reservoir north of Ho Chi Minh City, about 270 km².",
+  "says": "up to 270 km²; 70 km north of Ho Chi Minh City; largest irrigation reservoir in Vietnam",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Dầu_Tiếng_Lake"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "nature.climate"
+  ],
+  "covers": "A tropical monsoon climate.",
+  "says": "monsoon climate",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Climate_of_Vietnam"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "nature.climate"
+  ],
+  "covers": "The north has four seasons: a cool, drizzly winter (Hanoi sometimes falls to about 10°C) and a hot, wet summer.",
+  "says": "four seasons in the north; drizzle typical of winter; Hanoi lows of 10 degrees from late December to March",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Climate_of_Vietnam",
+   "https://vietnam.travel/things-to-do/weather-and-climate-vietnam"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "nature.climate"
+  ],
+  "covers": "The south is warm all year, with a dry season from November to April and rains from May to October.",
+  "says": "dry season roughly November to April; southern temperatures steady all year; wet season May to November; rainy season late April/early May to October",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Vietnam",
+   "https://en.wikipedia.org/wiki/Climate_of_Vietnam",
+   "https://vietnam.travel/things-to-do/weather-and-climate-vietnam"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "nature.climate"
+  ],
+  "covers": "Typhoons hit the coast, mostly in the centre and north, between June and November.",
+  "says": "season June to November; highest storm frequency from Quảng Ninh to Thanh Hoá, lowest in the far south; tropical storms hit the centre hard from September",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Typhoons_in_Vietnam",
+   "https://vietnam.travel/things-to-do/weather-and-climate-vietnam"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "nature.climate"
+  ],
+  "covers": "The mountains and highlands are cooler, with frost on the highest peaks in winter.",
+  "says": "snowfall and hoarfrost can occur in the Hoàng Liên Sơn; northern highlands 11 to 17 °C in the coolest month",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Climate_of_Vietnam"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.artists.0.name",
+   "people.artists.0.native.text",
+   "people.artists.0.years"
+  ],
+  "says": "Tô Ngọc Vân, born 15 December 1906 (some sources 1908), killed 17 June 1954",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Tô_Ngọc_Vân",
+   "https://vi.wikipedia.org/wiki/Tô_Ngọc_Vân"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.artists.0.knownFor"
+  ],
+  "covers": "Painter of the Indochina Fine Arts College; best known for his portraits of young women",
+  "says": "studied and taught at the Indochina College of Fine Arts; subjects above all women, portraits of young women",
+  "sources": [
+   "https://vi.wikipedia.org/wiki/Tô_Ngọc_Vân"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.artists.0.about"
+  ],
+  "covers": "Tô Ngọc Vân studied at the Indochina College of Fine Arts in Hanoi and combined French oil painting with Vietnamese subjects.",
+  "says": "trained at the Indochina College of Fine Arts; first to master oil paint in Vietnam and use it for Vietnamese subjects",
+  "sources": [
+   "https://vi.wikipedia.org/wiki/Tô_Ngọc_Vân"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.artists.0.about"
+  ],
+  "covers": "His 'Young Woman with Lilies' (1943) is one of the best-known Vietnamese paintings.",
+  "says": "1943, oil, a well-known work of modern Vietnamese painting",
+  "sources": [
+   "https://vi.wikipedia.org/wiki/Thiếu_nữ_bên_hoa_huệ",
+   "https://vi.wikipedia.org/wiki/Tô_Ngọc_Vân"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.artists.0.about"
+  ],
+  "covers": "After 1945 he joined the resistance, taught artists in the jungle base areas and painted soldiers and farmers.",
+  "says": "joined the resistance after August 1945; ran the art school in Việt Bắc from 1950; resistance subjects, soldiers resting by a hill",
+  "sources": [
+   "https://vi.wikipedia.org/wiki/Tô_Ngọc_Vân"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.artists.0.about"
+  ],
+  "covers": "He was killed in 1954 in a French air attack during the Điện Biên Phủ campaign.",
+  "says": "shot by a French aircraft on 17 June 1954 beyond the Lũng Lô pass, near the Điện Biên Phủ battlefield",
+  "sources": [
+   "https://vi.wikipedia.org/wiki/Tô_Ngọc_Vân"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.artists.0.works.0.title",
+   "people.artists.0.works.0.year",
+   "people.artists.0.media.0.title",
+   "people.artists.0.media.0.year"
+  ],
+  "says": "Girl by the lily, 1943",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Tô_Ngọc_Vân"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.artists.0.works.1.title",
+   "people.artists.0.works.1.year",
+   "people.artists.0.media.1.title",
+   "people.artists.0.media.1.year"
+  ],
+  "says": "Two Girls and a Baby, 1944",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Tô_Ngọc_Vân"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.artists.1.name",
+   "people.artists.1.native.text",
+   "people.artists.1.years"
+  ],
+  "says": "Nguyễn Phan Chánh, 21 July 1892 – 22 November 1984",
+  "sources": [
+   "https://vi.wikipedia.org/wiki/Nguyễn_Phan_Chánh"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.artists.1.knownFor"
+  ],
+  "says": "the first to bring fame to Vietnamese silk painting; seen as founder of modern silk painting",
+  "sources": [
+   "https://vi.wikipedia.org/wiki/Nguyễn_Phan_Chánh"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.artists.1.about"
+  ],
+  "covers": "Nguyễn Phan Chánh was among the first students of the Indochina College of Fine Arts in Hanoi.",
+  "says": "student of the first class, 1925",
+  "sources": [
+   "https://vi.wikipedia.org/wiki/Nguyễn_Phan_Chánh"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.artists.1.about"
+  ],
+  "covers": "He gave up oil painting and worked in ink and colour on silk, with soft, flat shapes, to show village life: women washing vegetables, children playing, farmers at work.",
+  "says": "struggled with oil, became a master on silk; subdued colours and soft forms from everyday life; girl washing vegetables, children's game, planting rice",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Nguyễn_Phan_Chánh",
+   "https://vi.wikipedia.org/wiki/Nguyễn_Phan_Chánh",
+   "https://faam.city.fukuoka.lg.jp/en/collections/6702/"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.artists.1.about"
+  ],
+  "covers": "His silk paintings drew attention in France in the early 1930s and shaped what is now seen as Vietnamese modern painting.",
+  "says": "Paris exhibition 1931; four pictures in L'Illustration, Christmas 1932",
+  "sources": [
+   "https://vi.wikipedia.org/wiki/Nguyễn_Phan_Chánh"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.artists.1.about"
+  ],
+  "covers": "He taught at the college and lived through both wars.",
+  "says": "teacher at the art university in Hanoi from 1955; lived 1892 to 1984, with paintings from both wars",
+  "sources": [
+   "https://vi.wikipedia.org/wiki/Nguyễn_Phan_Chánh"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.artists.1.works.0.title",
+   "people.artists.1.works.0.year"
+  ],
+  "says": "To Play O An Quan, 1931",
+  "sources": [
+   "https://faam.city.fukuoka.lg.jp/en/collections/6702/"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.artists.1.works.1.title",
+   "people.artists.1.works.1.year"
+  ],
+  "says": "La laveuse de légumes (Washing Vegetables), inscribed winter 1931",
+  "sources": [
+   "https://jeanfrancoishubert.com/en/2026/03/12/nguyen-phan-chanh-la-laveuse-de-legumes-washing-vegetables-1931-or-the-simple-purity-of-time-standing-still-2/",
+   "https://www.christies.com.cn/lot/lot-6182725"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.artists.2.name",
+   "people.artists.2.native.text",
+   "people.artists.2.years"
+  ],
+  "says": "Nguyễn Gia Trí, 1908–1993",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Nguyễn_Gia_Trí",
+   "https://vi.wikipedia.org/wiki/Nguyễn_Gia_Trí"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.artists.2.knownFor"
+  ],
+  "says": "called the father of modern Vietnamese lacquer painting",
+  "sources": [
+   "https://vi.wikipedia.org/wiki/Nguyễn_Gia_Trí"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.artists.2.about"
+  ],
+  "covers": "Nguyễn Gia Trí studied at the Indochina College of Fine Arts and took the old craft of lacquer (sơn mài) into painting: many layers of resin with gold, silver and eggshell, polished until they glow.",
+  "says": "graduated in 1936; turned lacquer from decoration into art, with gold, silver, eggshell; lacquer is built up in layers of resin",
+  "sources": [
+   "https://vi.wikipedia.org/wiki/Nguyễn_Gia_Trí",
+   "https://en.wikipedia.org/wiki/Lacquer_painting"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.artists.2.about"
+  ],
+  "covers": "His large screen 'Spring Garden of North, Central and South' (1969–89) is a famous work.",
+  "says": "painted from 1969 to 1989; a national treasure",
+  "sources": [
+   "https://vietnamnet.vn/en/lacquer-masterpiece-damaged-by-improper-cleaning-experts-528594.html",
+   "https://e.vnexpress.net/news/life/culture/eight-protected-national-art-treasures-3919731.html"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.artists.2.about"
+  ],
+  "covers": "He moved to the South in 1954, and was given the Hồ Chí Minh Prize in 2012, after his death.",
+  "says": "moved south in 1954; Hồ Chí Minh Prize awarded posthumously in 2012",
+  "sources": [
+   "https://vi.wikipedia.org/wiki/Nguyễn_Gia_Trí"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.artists.2.works.0.title",
+   "people.artists.2.works.0.year"
+  ],
+  "says": "Spring Garden of Central, South and North, 1969–1989",
+  "sources": [
+   "https://vietnamnet.vn/en/lacquer-masterpiece-damaged-by-improper-cleaning-experts-528594.html",
+   "https://e.vnexpress.net/news/life/culture/eight-protected-national-art-treasures-3919731.html"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.writers.0.name",
+   "people.writers.0.native.text",
+   "people.writers.0.years"
+  ],
+  "says": "Nguyễn Du, 3 January 1766 – 16 September 1820",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Nguyễn_Du"
+  ],
+  "opened": "2026-12-23",
+  "doubtful": "The page on the poem gives 1765 for his birth"
+ },
+ {
+  "paths": [
+   "people.writers.0.knownFor"
+  ],
+  "covers": "Wrote 'The Tale of Kiều', Vietnam's national poem",
+  "says": "author of The Tale of Kiều, the masterpiece of Vietnamese literature",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Nguyễn_Du",
+   "https://en.wikipedia.org/wiki/The_Tale_of_Kiều"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.writers.0.about"
+  ],
+  "covers": "Nguyễn Du was a scholar-official from a noble family at the end of the Lê dynasty and under the first Nguyễn emperors.",
+  "says": "noble, educated family; lived through the Lê, the Tây Sơn and the Nguyễn",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Nguyễn_Du"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.writers.0.about"
+  ],
+  "covers": "His 'Truyện Kiều' (The Tale of Kiều), written in Vietnamese chữ Nôm script in 3,254 lines of verse, tells of a gifted young woman who sacrifices herself for her family and suffers many years of misfortune.",
+  "says": "chữ Nôm, 3,254 verses; Kiều, beautiful and talented, sells herself to save her family",
+  "sources": [
+   "https://en.wikipedia.org/wiki/The_Tale_of_Kiều"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.writers.0.about"
+  ],
+  "covers": "Many Vietnamese know long passages by heart, and it is quoted and consulted like a book of wisdom.",
+  "says": "known by heart by many people, even illiterate villagers; a \"bible\" for the Vietnamese; bói Kiều, fortune-telling from its lines",
+  "sources": [
+   "https://vietnamnet.vn/en/the-celebrated-pen-of-nguyen-du-678495.html",
+   "https://vietnam.vnanet.vn/english/print/the-tale-of-kieu-–-a-story-transcending-time-and-space-100953.html"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.writers.0.works.0.title",
+   "people.writers.0.works.0.year"
+  ],
+  "says": "issued 1820; written before 1814 or between 1814 and 1820",
+  "sources": [
+   "https://en.wikipedia.org/wiki/The_Tale_of_Kiều",
+   "https://vi.wikipedia.org/wiki/Truyện_Kiều"
+  ],
+  "opened": "2026-12-23",
+  "doubtful": "The year of writing is disputed"
+ },
+ {
+  "paths": [
+   "people.writers.1.name",
+   "people.writers.1.native.text",
+   "people.writers.1.years"
+  ],
+  "says": "Hồ Xuân Hương, 1772–1822",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Hồ_Xuân_Hương"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.writers.1.knownFor"
+  ],
+  "covers": "Woman poet famous for witty verse with double meanings",
+  "says": "irreverent poems full of double entendres",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Hồ_Xuân_Hương"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.writers.1.about"
+  ],
+  "covers": "Hồ Xuân Hương wrote in Nôm, the Vietnamese script, and went against the norms of the Confucian society she lived in.",
+  "says": "wrote in chữ Nôm; a single woman in a Confucian society, independent-minded and resistant to its norms",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Hồ_Xuân_Hương"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.writers.1.about"
+  ],
+  "covers": "Her poems look at first like riddles about everyday things: a jackfruit, a swing, a floating rice cake.",
+  "says": "The Jackfruit, The Drifting Cake in the Water; double entendres; a poem Đánh đu (playing on the swing) in the list",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Hồ_Xuân_Hương",
+   "https://vi.wikipedia.org/wiki/Hồ_Xuân_Hương"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.writers.1.about"
+  ],
+  "covers": "They often carry a second, bold meaning about women's bodies and men's pride.",
+  "says": "frank sexual humour, double entendres; the cake: my body is white, in the hands of the one who kneads",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Hồ_Xuân_Hương"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.writers.1.about"
+  ],
+  "covers": "Her life is known only in outline, and some poems are attributed to her without proof.",
+  "says": "facts of her life are hard to verify; collections mix in poems by other authors",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Hồ_Xuân_Hương",
+   "https://vi.wikipedia.org/wiki/Hồ_Xuân_Hương"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.writers.1.about"
+  ],
+  "covers": "She is often called the 'Queen of Nôm poetry'.",
+  "says": "Xuân Diệu called her the Queen of Nôm poetry",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Hồ_Xuân_Hương"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.writers.1.works.0.title"
+  ],
+  "says": "Bánh Trôi Nước, The Drifting Cake in the Water",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Hồ_Xuân_Hương"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.writers.1.works.1.title"
+  ],
+  "says": "Quả mít, The Jackfruit",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Hồ_Xuân_Hương"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.writers.2.name",
+   "people.writers.2.native.text",
+   "people.writers.2.years"
+  ],
+  "says": "Nam Cao, 29 October 1915 – 30 November 1951",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Nam_Cao"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.writers.2.knownFor"
+  ],
+  "covers": "Wrote 'Chí Phèo', the best-known realist story about village poverty",
+  "says": "Chí Phèo became his best-known work; critical realism; rural peasants",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Nam_Cao"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.writers.2.about"
+  ],
+  "covers": "Nam Cao (born Trần Hữu Tri) wrote about poor peasants and failed small-town intellectuals under French rule.",
+  "says": "born Trần Hữu Tri; two themes: poor farmers and insecure lower-middle-class intellectuals",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Nam_Cao"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.writers.2.about"
+  ],
+  "covers": "In 'Chí Phèo' (1941) a village drunkard, once a decent man, is wrecked by prison and the powerful.",
+  "says": "1941 story of a decent farm labourer turned village drunkard after prison",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Nam_Cao",
+   "https://vi.wikipedia.org/wiki/Chí_Phèo"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.writers.2.about"
+  ],
+  "covers": "'Lão Hạc' (1943) tells of an old man who has to sell the dog he loves, and then kills himself rather than sell the garden he is keeping for his son.",
+  "says": "written in 1943; he sells the dog Vàng to keep the garden for his son and ends his life with dog poison",
+  "sources": [
+   "https://vi.wikipedia.org/wiki/Lão_Hạc"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.writers.2.about"
+  ],
+  "covers": "He joined the Viet Minh and was killed by French troops in November 1951.",
+  "says": "joined a Viet Minh cultural group in 1943; killed by French forces on 30 November 1951",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Nam_Cao"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.writers.2.works.0.title",
+   "people.writers.2.works.0.year"
+  ],
+  "says": "Chí Phèo, 1941",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Nam_Cao"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.writers.2.works.1.title",
+   "people.writers.2.works.1.year"
+  ],
+  "says": "Lão Hạc, 1943",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Nam_Cao",
+   "https://vi.wikipedia.org/wiki/Lão_Hạc"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.composers.0.name",
+   "people.composers.0.native.text",
+   "people.composers.0.years"
+  ],
+  "says": "Văn Cao, 15 November 1923 – 10 July 1995",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Văn_Cao"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.composers.0.knownFor"
+  ],
+  "covers": "Composer of the national anthem; also a painter and poet",
+  "says": "composer of Tiến Quân Ca; also a notable poet and a painter",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Văn_Cao"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.composers.0.about"
+  ],
+  "covers": "Văn Cao, from Haiphong, wrote 'Tiến Quân Ca' in 1944 for the Viet Minh; it became the national anthem.",
+  "says": "born in Haiphong; wrote the song in 1944 at the request of Vũ Quý of the Viet Minh",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Văn_Cao",
+   "https://en.wikipedia.org/wiki/Tiến_Quân_Ca"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.composers.0.about"
+  ],
+  "covers": "He also wrote romantic songs of the 1940s such as 'Trương Chi' and 'Suối mơ'.",
+  "says": "romantic songs, above all Bến xuân, Suối mơ, Thiên Thai and Trương Chi",
+  "sources": [
+   "https://vi.wikipedia.org/wiki/Văn_Cao"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.composers.0.about"
+  ],
+  "covers": "In the 1950s he was punished for his part in the Nhân Văn–Giai Phẩm literary movement, which had asked for freedom of writing, and was kept from publishing for many years.",
+  "says": "movement for freedom of speech and creativity, 1956; sent to a political course in 1958; his name almost vanished from the journals, most songs banned",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Văn_Cao",
+   "https://en.wikipedia.org/wiki/Nhân_Văn–Giai_Phẩm_affair",
+   "https://vi.wikipedia.org/wiki/Văn_Cao"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.composers.0.about"
+  ],
+  "covers": "His anthem was never dropped.",
+  "says": "most of his songs were banned, except Tiến Quân Ca and a few others",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Văn_Cao"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.composers.0.works.0.title",
+   "people.composers.0.works.0.year"
+  ],
+  "says": "Tiến Quân Ca, 1944",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Tiến_Quân_Ca"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.composers.0.works.1.title",
+   "people.composers.0.works.1.year"
+  ],
+  "says": "Trương Chi, 1942",
+  "sources": [
+   "https://vi.wikipedia.org/wiki/Trương_Chi_(bài_hát)"
+  ],
+  "opened": "2026-12-23",
+  "doubtful": "The English page on Văn Cao gives 1943"
+ },
+ {
+  "paths": [
+   "people.composers.1.name",
+   "people.composers.1.native.text",
+   "people.composers.1.years"
+  ],
+  "says": "Phạm Duy, 5 October 1921 – 27 January 2013",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Phạm_Duy"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.composers.1.knownFor"
+  ],
+  "covers": "One of the most prolific Vietnamese songwriters; set poems and folk tunes to modern music",
+  "says": "one of the most prolific and varied musicians; set poems to music, new folk songs (dân ca)",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Phạm_Duy",
+   "https://vi.wikipedia.org/wiki/Phạm_Duy"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.composers.1.about"
+  ],
+  "covers": "Phạm Duy, from Hanoi, wrote around a thousand songs: resistance marches in the 1940s, love songs, long song-cycles about the Vietnamese homeland and 'Tâm ca' (songs of the soul).",
+  "says": "born in Hanoi; more than one thousand songs; resistance songs, trường ca such as Con đường cái quan, Tâm ca",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Phạm_Duy",
+   "https://vi.wikipedia.org/wiki/Phạm_Duy"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.composers.1.about"
+  ],
+  "covers": "He left the Viet Minh in 1951 and lived in the South, then in the USA after 1975.",
+  "says": "left in May 1951, moved to Saigon; settled in Midway City, California",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Phạm_Duy"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.composers.1.about"
+  ],
+  "covers": "His songs were banned in Vietnam for years, then allowed again; he came home in 2005 and died in Ho Chi Minh City.",
+  "says": "banned 1975–2005; returned in 2005; died in Ho Chi Minh City",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Phạm_Duy"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.composers.1.works.0.title",
+   "people.composers.1.works.0.year"
+  ],
+  "says": "Bên cầu biên giới, 1947",
+  "sources": [
+   "https://vi.wikipedia.org/wiki/Bên_cầu_biên_giới",
+   "https://vi.wikipedia.org/wiki/Phạm_Duy"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.composers.2.name",
+   "people.composers.2.native.text",
+   "people.composers.2.years"
+  ],
+  "says": "Trịnh Công Sơn, 28 February 1939 – 1 April 2001",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Trịnh_Công_Sơn"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.composers.2.knownFor"
+  ],
+  "covers": "Songwriter of the 1960s–70s; his sad, poetic songs are loved across Vietnam",
+  "says": "melancholic songs about love; popular across the country",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Trịnh_Công_Sơn"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.composers.2.about"
+  ],
+  "covers": "Trịnh Công Sơn grew up in Huế and wrote songs in the 1960s that mix love, loss and a plea for peace, sung above all by Khánh Ly in Saigon.",
+  "says": "grew up in Huế; love, loss, anti-war feeling; Khánh Ly helped make his songs known",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Trịnh_Công_Sơn"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.composers.2.about"
+  ],
+  "covers": "Some of his anti-war songs were banned in the South, and after 1975 his songs were again restricted for some years before they were allowed.",
+  "says": "the Thiệu government banned some of his songs in 1969; for a long time after 1975 many could not be distributed",
+  "sources": [
+   "https://vi.wikipedia.org/wiki/Trịnh_Công_Sơn"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.composers.2.about"
+  ],
+  "covers": "He wrote about 600 songs, including 'Diễm xưa', and also painted and wrote poems.",
+  "says": "at least 600 songs by estimate; also poet and painter",
+  "sources": [
+   "https://vi.wikipedia.org/wiki/Trịnh_Công_Sơn"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.composers.2.works.0.title",
+   "people.composers.2.works.0.year"
+  ],
+  "says": "Diễm xưa, written in 1960",
+  "sources": [
+   "https://vi.wikipedia.org/wiki/Diễm_xưa"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.historical.0.name"
+  ],
+  "covers": "Trưng Trắc and Trưng Nhị (the Trưng Sisters)",
+  "says": "Trưng Trắc and Trưng Nhị, Hai Bà Trưng, died c. AD 43",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Trưng_sisters"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.historical.0.native.text",
+   "people.historical.0.years"
+  ],
+  "says": "Trưng Trắc and Trưng Nhị, Hai Bà Trưng, died c. AD 43",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Trưng_sisters"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.historical.0.knownFor"
+  ],
+  "covers": "Sisters who led the first great revolt against Chinese rule",
+  "says": "rebellion in AD 40 against the first Chinese domination",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Trưng_sisters"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.historical.0.about"
+  ],
+  "covers": "In AD 40 Trưng Trắc and her younger sister Trưng Nhị led an uprising against the Han Chinese governor, with Trưng Trắc's husband's death as the spark.",
+  "says": "in March AD 40, after the governor killed her husband Thi Sách",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Trưng_sisters"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.historical.0.about"
+  ],
+  "covers": "They drove out the Chinese garrisons and ruled as queens for about three years until the Han general Ma Yuan crushed them in AD 43.",
+  "says": "controlled some sixty-five towns; ruled three years; expedition under Ma Yuan",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Trưng_sisters"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.historical.0.about"
+  ],
+  "covers": "By tradition they drowned themselves in a river.",
+  "says": "legend: drowned in the Hát river; the Book of the Later Han says they were beheaded",
+  "sources": [
+   "https://vi.wikipedia.org/wiki/Khởi_nghĩa_Hai_Bà_Trưng",
+   "https://vi.wikipedia.org/wiki/Hai_Bà_Trưng"
+  ],
+  "opened": "2026-12-23",
+  "doubtful": "The Chinese chronicle says they were beheaded"
+ },
+ {
+  "paths": [
+   "people.historical.0.about"
+  ],
+  "covers": "Hanoi has a ward, streets and a temple named after them; many details come from legend.",
+  "says": "ward of Hanoi named after them; temple to the sisters there",
+  "sources": [
+   "https://vi.wikipedia.org/wiki/Hai_Bà_Trưng_(phường)",
+   "https://vi.wikipedia.org/wiki/Đền_Hai_Bà_Trưng",
+   "https://vi.wikipedia.org/wiki/Hai_Bà_Trưng"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.historical.1.name",
+   "people.historical.1.native.text",
+   "people.historical.1.years"
+  ],
+  "says": "Trần Hưng Đạo, 1228–1300",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Trần_Hưng_Đạo"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.historical.1.knownFor"
+  ],
+  "says": "commander who defeated the Mongol-Yuan invasions",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Trần_Hưng_Đạo"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.historical.1.about"
+  ],
+  "covers": "Trần Quốc Tuấn, titled Hưng Đạo, was the chief general of the Trần dynasty.",
+  "says": "born Trần Quốc Tuấn, Grand Prince Hưng Đạo, commander-in-chief",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Trần_Hưng_Đạo"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.historical.1.about"
+  ],
+  "covers": "He led the Vietnamese armies against the Mongol-Yuan invasions of 1285 and 1287–88, using retreat, ambush and guerrilla war.",
+  "says": "invasions of 1285 and 1287–88; guerrilla warfare, scorched earth, ambush of the supply fleet",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Trần_Hưng_Đạo"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.historical.1.about"
+  ],
+  "covers": "At the Battle of Bạch Đằng in 1288 he had iron-tipped stakes set in the river bed and trapped the Mongol fleet at low tide.",
+  "says": "iron-headed poles set under the rivers; ships caught when the tide went out",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Battle_of_Bạch_Đằng_(1288)"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.historical.1.about"
+  ],
+  "covers": "He is worshipped as a saint in many temples, and streets in most Vietnamese cities carry his name.",
+  "says": "deified as Đức Thánh Trần; most cities and towns have central streets named after him",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Trần_Hưng_Đạo"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.historical.1.works.0.title"
+  ],
+  "covers": "Binh thư yếu lược (military handbook, attributed to him; the original is lost)",
+  "says": "attributed to him, now lost; the text known today is a later forgery, 1869 at the earliest",
+  "sources": [
+   "https://vi.wikipedia.org/wiki/Binh_thư_yếu_lược"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.historical.2.name",
+   "people.historical.2.native.text",
+   "people.historical.2.years"
+  ],
+  "says": "Hồ Chí Minh, 19 May 1890 – 2 September 1969",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Ho_Chi_Minh"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.historical.2.native.simpleEn",
+   "people.historical.2.native.simpleRu"
+  ],
+  "says": "/ˌhoʊ tʃiː ˈmɪn/; Russian Хошими́н",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Ho_Chi_Minh",
+   "https://en.wiktionary.org/wiki/Хошимин"
+  ],
+  "opened": "2026-12-23",
+  "rule": "Stress as in the published English and Russian forms"
+ },
+ {
+  "paths": [
+   "people.historical.2.knownFor"
+  ],
+  "covers": "Founder of the Vietnamese communist movement and first president of North Vietnam",
+  "says": "founded the Indochinese Communist Party in 1930; president of the DRV until 1969",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Ho_Chi_Minh"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.historical.2.about"
+  ],
+  "covers": "Born Nguyễn Sinh Cung, he left Vietnam in 1911 on a ship, lived in France, Russia and China, helped found the French and the Vietnamese Communist Parties, and led the Viet Minh.",
+  "says": "born Nguyễn Sinh Cung; left as kitchen helper on a steamer on 5 June 1911; France, Soviet Union, China; founding member of the French party in 1920, founded the Vietnamese one in 1930",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Ho_Chi_Minh"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.historical.2.about"
+  ],
+  "covers": "He proclaimed independence in Hanoi on 2 September 1945 and was president of North Vietnam until his death.",
+  "says": "read the declaration on 2 September 1945; president until 2 September 1969",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Ho_Chi_Minh"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.historical.2.about"
+  ],
+  "covers": "He ruled a one-party state; the land reform of 1953–56 in the North was violent: estimates of the executions run from 800 to 200,000 (the historian Edwin Moïse counts about 13,500, Gareth Porter 800 to 2,500), and the party later admitted 'errors'.",
+  "says": "1953 to 1956; estimates of executions 800 to 200,000; Moïse 13,500; Porter 800 to 2,500; \"Correction of Errors\" campaign of 1956",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Land_reform_in_North_Vietnam"
+  ],
+  "opened": "2026-12-23",
+  "doubtful": "Estimates of the executions run from 800 to 200,000"
+ },
+ {
+  "paths": [
+   "people.historical.2.about"
+  ],
+  "covers": "His embalmed body lies in a mausoleum in Hanoi, although he asked to be cremated.",
+  "says": "embalmed against his express wish to be cremated; on display in Hanoi",
+  "sources": [
+   "https://www.rferl.org/a/vietnam-calls-in-russia-s-embalm-squad/30012915.html",
+   "https://en.wikipedia.org/wiki/Ho_Chi_Minh_Mausoleum"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.historical.2.works.0.title",
+   "people.historical.2.works.0.year"
+  ],
+  "says": "Declaration of Independence, 2 September 1945",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Declaration_of_independence_of_the_Democratic_Republic_of_Vietnam"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.directors.0.name",
+   "people.directors.0.native.text",
+   "people.directors.0.years"
+  ],
+  "says": "Đặng Nhật Minh, born May 1938",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Đặng_Nhật_Minh"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.directors.0.knownFor"
+  ],
+  "covers": "Director of 'When the Tenth Month Comes', often listed among the best Asian films",
+  "says": "When the Tenth Month Comes, which many news agencies consider one of the best Asian films of all time",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Đặng_Nhật_Minh"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.directors.0.about"
+  ],
+  "covers": "'When the Tenth Month Comes' (1984) follows a young woman who keeps the news of her husband's death in the war from his old father; it is often listed among the best Asian films.",
+  "says": "1984; Duyên hides her husband's death, above all from her sick father-in-law; one of the best Asian films by many news agencies",
+  "sources": [
+   "https://en.wikipedia.org/wiki/When_the_Tenth_Month_Comes",
+   "https://en.wikipedia.org/wiki/Đặng_Nhật_Minh"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.directors.0.about"
+  ],
+  "covers": "'The Girl on the River' (1987) looks at a former prostitute in the South after 1975, and 'The Guava House' (2000) at Hanoi family life.",
+  "says": "Nguyệt, a prostitute on the Perfume River in the war, seeks the man she saved after the liberation of Huế; Mùa ổi: a mentally disabled man and his family's lost house in Hanoi",
+  "sources": [
+   "https://vi.wikipedia.org/wiki/Cô_gái_trên_sông",
+   "https://vi.wikipedia.org/wiki/Mùa_ổi",
+   "https://www.kviff.com/en/programme/film/43/17910-the-season-of-guavas",
+   "https://vietnamnews.vn/life-style/301203/a-filmmaker-digs-deep-into-the-human-soul.html"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.directors.0.works.0.title",
+   "people.directors.0.works.0.year"
+  ],
+  "says": "When the Tenth Month Comes, 1984",
+  "sources": [
+   "https://en.wikipedia.org/wiki/When_the_Tenth_Month_Comes"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.directors.0.works.1.title",
+   "people.directors.0.works.1.year"
+  ],
+  "says": "The Girl on the River, 1987",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Đặng_Nhật_Minh",
+   "https://vi.wikipedia.org/wiki/Cô_gái_trên_sông"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.directors.0.works.2.title",
+   "people.directors.0.works.2.year"
+  ],
+  "says": "Mùa ổi, 2000; in English The Guava Season or The Season of Guavas",
+  "sources": [
+   "https://vi.wikipedia.org/wiki/Mùa_ổi",
+   "https://en.wikipedia.org/wiki/Đặng_Nhật_Minh"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.directors.1.name",
+   "people.directors.1.native.text",
+   "people.directors.1.years"
+  ],
+  "says": "Trần Anh Hùng, born 23 December 1962",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Trần_Anh_Hùng"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.directors.1.knownFor"
+  ],
+  "covers": "Vietnamese-French director of 'The Scent of Green Papaya' and 'The Taste of Things'",
+  "says": "Vietnamese-born French filmmaker",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Trần_Anh_Hùng"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.directors.1.about"
+  ],
+  "covers": "Born in Da Nang, Trần Anh Hùng left Vietnam for France as a boy in 1975.",
+  "says": "born in Da Nang; went to France at 12 after the fall of Saigon in 1975",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Trần_Anh_Hùng"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.directors.1.about"
+  ],
+  "covers": "His 'The Scent of Green Papaya' (1993), filmed in a studio, won the Caméra d'Or at Cannes and was nominated for an Oscar; 'Cyclo' (1995) won the Golden Lion in Venice.",
+  "says": "shot on a soundstage in France; Caméra d'Or 1993; Academy Award nomination; Cyclo: Golden Lion at the 52nd Venice festival",
+  "sources": [
+   "https://en.wikipedia.org/wiki/The_Scent_of_Green_Papaya",
+   "https://en.wikipedia.org/wiki/Cyclo_(film)"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.directors.1.about"
+  ],
+  "covers": "His French film 'The Taste of Things' (2023) won him the Best Director prize at Cannes.",
+  "says": "Cannes 2023, Best Director",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Trần_Anh_Hùng",
+   "https://en.wikipedia.org/wiki/The_Taste_of_Things"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.directors.1.works.0.title",
+   "people.directors.1.works.0.year"
+  ],
+  "says": "1993",
+  "sources": [
+   "https://en.wikipedia.org/wiki/The_Scent_of_Green_Papaya"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.directors.1.works.1.title",
+   "people.directors.1.works.1.year"
+  ],
+  "says": "1995",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Cyclo_(film)"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.directors.1.works.2.title",
+   "people.directors.1.works.2.year"
+  ],
+  "says": "2023",
+  "sources": [
+   "https://en.wikipedia.org/wiki/The_Taste_of_Things"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.directors.2.name",
+   "people.directors.2.native.text",
+   "people.directors.2.years"
+  ],
+  "says": "Phạm Thiên Ân, born November 1989",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Phạm_Thiên_Ân"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.directors.2.knownFor"
+  ],
+  "covers": "Won the Caméra d'Or at Cannes with his first film",
+  "says": "feature film Inside the Yellow Cocoon Shell won the Caméra d'Or in 2023",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Phạm_Thiên_Ân",
+   "https://en.wikipedia.org/wiki/Inside_the_Yellow_Cocoon_Shell"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.directors.2.about"
+  ],
+  "covers": "Phạm Thiên Ân's first full-length film, 'Inside the Yellow Cocoon Shell' (2023), won the Caméra d'Or for the best first film at Cannes.",
+  "says": "Caméra d'Or 2023, for the best first feature film",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Inside_the_Yellow_Cocoon_Shell"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.directors.2.about"
+  ],
+  "covers": "A slow, three-hour film about grief and a journey through Vietnam after a family death",
+  "says": "179 minutes; \"slow cinema\", a meditation on faith and death; he takes his nephew and the body of his sister-in-law to their village",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Inside_the_Yellow_Cocoon_Shell"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.directors.2.works.0.title",
+   "people.directors.2.works.0.year"
+  ],
+  "says": "Inside the Yellow Cocoon Shell, 2023",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Inside_the_Yellow_Cocoon_Shell"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.0.name",
+   "wonders.0.native.text"
+  ],
+  "says": "Hạ Long Bay, Vịnh Hạ Long",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Ha_Long_Bay"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.0.lat",
+   "wonders.0.lon"
+  ],
+  "says": "20.9, 107.2",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Ha_Long_Bay"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.0.unesco.listed",
+   "wonders.0.unesco.year"
+  ],
+  "says": "World Heritage Site since 1994",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Ha_Long_Bay",
+   "https://en.wikipedia.org/wiki/List_of_World_Heritage_Sites_in_Vietnam"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.0.location"
+  ],
+  "covers": "in the Gulf of Tonkin, in the north-east",
+  "says": "bay in Northeastern Vietnam, on the Gulf of Tonkin",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Ha_Long_Bay"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.0.location"
+  ],
+  "covers": "about 165 km from Hanoi",
+  "says": "165 km from Hanoi",
+  "sources": [
+   "https://www.nationalgeographic.com/travel/article/halong-bay-world-hertitage-site",
+   "https://www.vietnamairlines.com/sg/en/plan-book/travel/travel-guide/hanoi-to-halong-bay"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.0.about"
+  ],
+  "covers": "Nearly 2,000 limestone towers and islets rise from the emerald sea in the Gulf of Tonkin.",
+  "says": "1,969 islets, most of them limestone, in the bay on the Gulf of Tonkin",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Ha_Long_Bay"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.0.about"
+  ],
+  "covers": "Local legend says a dragon sent from heaven spat jewels that became the islands.",
+  "says": "the gods sent a family of dragons, who spat out jewels and jade that turned into the islands",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Ha_Long_Bay"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.0.about"
+  ],
+  "covers": "The islands hold caves, floating fishing villages and rare plants, and tourist boats cruise among them.",
+  "says": "large caves in hollow islands; four fishing villages on floating houses; 14 endemic plant species; boat tours",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Ha_Long_Bay"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.0.about"
+  ],
+  "covers": "Mass tourism, coal mining, ports and waste put the landscape under pressure.",
+  "says": "mass tourism, waste and large-scale development threaten the landscape (IUCN); fast growth of shipping, coal mining and tourism around the bay (encyclopedia)",
+  "sources": [
+   "https://worldheritageoutlook.iucn.org/node/1128",
+   "https://en.wikipedia.org/wiki/Ha_Long_Bay"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.0.keyFact"
+  ],
+  "covers": "1,969 islands and islets, most of them limestone",
+  "says": "around 1,553 km² with 1,969 islets, most of which are limestone",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Ha_Long_Bay"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.1.name",
+   "wonders.1.native.text"
+  ],
+  "says": "Hội An Ancient Town, Phố cổ Hội An",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Hội_An_Ancient_Town"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.1.lat",
+   "wonders.1.lon"
+  ],
+  "says": "15.8777, 108.3327",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q36160"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.1.unesco.listed",
+   "wonders.1.unesco.year"
+  ],
+  "says": "World Heritage Site since 1999",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Hội_An_Ancient_Town",
+   "https://en.wikipedia.org/wiki/List_of_World_Heritage_Sites_in_Vietnam"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.1.location"
+  ],
+  "covers": "on the central coast, about 30 km south of Da Nang",
+  "says": "some 28 km south of Da Nang, on the Thu Bồn River in Central Vietnam",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Hội_An_Ancient_Town"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.1.about"
+  ],
+  "covers": "A trading port for Chinese, Japanese and later European merchants from the 15th to the 19th century.",
+  "says": "trading post for foreign traders from the 15th to the 19th century; Chinese and Japanese residents; Portuguese and Dutch visitors",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Hội_An_Ancient_Town",
+   "https://en.wikipedia.org/wiki/Hội_An_(city)"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.1.about"
+  ],
+  "covers": "When the river silted up and trade moved to Da Nang, the town stopped growing, and its wooden shophouses, assembly halls and the Japanese Covered Bridge were left as they were.",
+  "says": "silting in the 19th century kept large ships out; Chinese merchants moved to Da Nang after 1888; almost untouched by change; timber-frame houses, five Chinese assembly halls, the Japanese bridge",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Hội_An_(city)",
+   "https://en.wikipedia.org/wiki/Hội_An_Ancient_Town",
+   "https://en.wikipedia.org/wiki/List_of_World_Heritage_Sites_in_Vietnam"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.1.about"
+  ],
+  "covers": "It escaped serious damage in the wars.",
+  "says": "escaped damage in both the French and the American wars",
+  "sources": [
+   "https://www.roughguides.com/vietnam/the-central-coast/hoi-an/"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.1.about"
+  ],
+  "covers": "Today it is full of tailors and lanterns, and floods in the rainy season.",
+  "says": "many tailors; lanterns on the house fronts; flooding every year, usually in October or November; rainy season September to January",
+  "sources": [
+   "https://www.roughguides.com/vietnam/the-central-coast/hoi-an/",
+   "https://en.wikipedia.org/wiki/Hội_An_(city)"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.1.built"
+  ],
+  "says": "trading post from the 15th until the 19th century",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Hội_An_Ancient_Town"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.1.builtBy"
+  ],
+  "says": "Vietnamese, Chinese and Japanese residents built the town, halls and bridge",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Hội_An_Ancient_Town"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.1.keyFact"
+  ],
+  "covers": "A port of the spice and silk trade",
+  "says": "spice trade under the Chams; silk among the goods bought by Japanese merchants",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Hội_An_(city)"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.2.name",
+   "wonders.2.native.text"
+  ],
+  "says": "Imperial City of Huế; the citadel is Kinh thành",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Imperial_City_of_Huế"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.2.unesco.listed",
+   "wonders.2.unesco.year"
+  ],
+  "says": "World Heritage Site since 1993",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Complex_of_Huế_Monuments",
+   "https://en.wikipedia.org/wiki/List_of_World_Heritage_Sites_in_Vietnam"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.2.location"
+  ],
+  "says": "Huế in central Vietnam; the citadel faces the Perfume River",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Imperial_City_of_Huế",
+   "https://en.wikipedia.org/wiki/Complex_of_Huế_Monuments"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.2.about"
+  ],
+  "covers": "The palace-citadel of the Nguyễn emperors, who ruled from Huế from 1802 until Emperor Bảo Đại gave up the throne in 1945.",
+  "says": "capital from 1802; abdication of Bảo Đại there on 30 August 1945",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Imperial_City_of_Huế",
+   "https://en.wikipedia.org/wiki/Complex_of_Huế_Monuments"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.2.about"
+  ],
+  "covers": "Inside a walled citadel with a moat lies the Forbidden Purple City, modelled on Beijing's, with gates, throne halls and temples.",
+  "says": "walled citadel with ringing moat; palace complex based on Beijing's Forbidden City; Purple Forbidden City; Meridian Gate, Thái Hòa hall, Thế Miếu temple",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Imperial_City_of_Huế"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.2.about"
+  ],
+  "covers": "Fighting in 1947 and the Battle of Huế in 1968 destroyed much of it, and restoration continues.",
+  "says": "six-week siege in 1947 destroyed many major structures and the palace burned; after the battle of 1968 only 10 of 160 buildings remained; undergoing restoration",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Imperial_City_of_Huế"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.2.about"
+  ],
+  "covers": "Imperial tombs along the Perfume River are part of the same listing.",
+  "says": "the listing includes the tombs of the emperors outside the city, along the river",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Complex_of_Huế_Monuments"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.2.built"
+  ],
+  "says": "constructed in 1804",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Imperial_City_of_Huế"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.2.builtBy"
+  ],
+  "says": "under Gia Long; enlarged to its present size in 1833, with halls built under Minh Mạng",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Imperial_City_of_Huế"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.2.keyFact"
+  ],
+  "says": "capital of the Nguyễn, the last dynasty, which ended in 1945",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Imperial_City_of_Huế"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.3.name",
+   "wonders.3.native.text"
+  ],
+  "says": "Phong Nha–Kẻ Bàng National Park",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Phong_Nha_–_Kẻ_Bàng_National_Park"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.3.unesco.listed",
+   "wonders.3.unesco.year"
+  ],
+  "says": "World Heritage Site since 2003",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Phong_Nha_–_Kẻ_Bàng_National_Park",
+   "https://en.wikipedia.org/wiki/List_of_World_Heritage_Sites_in_Vietnam"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.3.location"
+  ],
+  "covers": "in the north of central Vietnam, near the border with Laos",
+  "says": "borders Khammouane Province, Laos; about 500 km south of Hanoi, in the north of the central coast",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Phong_Nha_–_Kẻ_Bàng_National_Park"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.3.about"
+  ],
+  "covers": "One of the oldest and largest karst areas in Asia, with more than 300 caves, underground rivers and jungle-covered limestone peaks.",
+  "says": "oldest major karst area in Asia, one of the two largest limestone regions; 300 caves and grottoes; underground rivers; limestone forest",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Phong_Nha_–_Kẻ_Bàng_National_Park"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.3.about"
+  ],
+  "covers": "Sơn Đoòng cave, found by a local man in 1990 and first explored by a British team in 2009, is the largest known cave in the world by volume.",
+  "says": "found by Hồ Khanh in 1990; surveyed by the BCRA in April 2009; largest known cave passage by volume, 38,500,000 m³",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Sơn_Đoòng_Cave"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.3.about"
+  ],
+  "covers": "It can be seen only on a guided expedition of several days, and the number of visitors is limited to about 1,000 a year.",
+  "says": "one company only may take visitors in; four-day tour capped at 1000 visitors a year; a second, shorter tour is planned for 2027",
+  "sources": [
+   "https://e.vnexpress.net/news/places/why-son-doong-cave-tour-priced-at-3000-a-person-4415951.html",
+   "https://vietnamnet.vn/en/son-doong-cave-to-see-year-round-tour-to-beat-seasonal-shutdown-2582004.html",
+   "https://en.wikipedia.org/wiki/Sơn_Đoòng_Cave"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.3.about"
+  ],
+  "covers": "In the war, the Hồ Chí Minh trail ran through the area, and one of its caves held a command post, supplies and an infirmary.",
+  "says": "command cave of the trail forces at Phong Nha: infirmary, logistics store, communications, command centre",
+  "sources": [
+   "https://oxalisadventure.com/commander-cave-phong-nha/",
+   "https://vietnamnet.vn/en/truong-son-war-logistics-base-revived-inside-7-level-command-cave-2423112.html"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.3.keyFact"
+  ],
+  "covers": "Sơn Đoòng is the largest known cave in the world by volume",
+  "says": "largest known cave passage in the world by volume",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Sơn_Đoòng_Cave"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.4.name",
+   "wonders.4.native.text"
+  ],
+  "says": "Tràng An, with Tam Cốc–Bích Động in the complex",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Tràng_An_Scenic_Landscape_Complex"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.4.lat",
+   "wonders.4.lon"
+  ],
+  "says": "20.2567, 105.8964",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Tràng_An_Scenic_Landscape_Complex"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.4.unesco.listed",
+   "wonders.4.unesco.year"
+  ],
+  "says": "World Heritage Site since 2014",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Tràng_An_Scenic_Landscape_Complex",
+   "https://en.wikipedia.org/wiki/List_of_World_Heritage_Sites_in_Vietnam"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.4.location"
+  ],
+  "covers": "in Ninh Bình province, about 90 km south of Hanoi",
+  "says": "Ninh Bình Province; Hoa Lư is approximately 90 km south of Hanoi",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Tràng_An_Scenic_Landscape_Complex",
+   "https://en.wikipedia.org/wiki/Hoa_Lư_Ancient_Capital"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.4.about"
+  ],
+  "covers": "A landscape of limestone peaks, rice fields and caves that rowers pass through in small boats; sometimes called the 'dry Ha Long Bay'.",
+  "says": "rowboats pass through caves among limestone karsts and rice fields; known as the dry Halong Bay",
+  "sources": [
+   "https://www.thestar.com.my/lifestyle/travel/2025/06/01/exploring-trang-an-also-known-as-the-039dry-halong-bay039-in-vietnam",
+   "https://vietnam.travel/places-to-go/northern-vietnam/ninh-binh"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.4.about"
+  ],
+  "covers": "The old capital Hoa Lư, seat of the Đinh and Early Lê dynasties in 968–1010, lies in the middle of it.",
+  "says": "capital from 968 to 1010, of the Đinh and the Early Lê; the complex includes Hoa Lư and Tam Cốc",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Hoa_Lư_Ancient_Capital",
+   "https://en.wikipedia.org/wiki/Tràng_An_Scenic_Landscape_Complex"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.4.about"
+  ],
+  "covers": "UNESCO listed it for both nature and culture.",
+  "says": "mixed site, listed for cultural and natural criteria",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_World_Heritage_Sites_in_Vietnam"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.4.keyFact"
+  ],
+  "covers": "Hoa Lư, capital of the Đinh and Early Lê dynasties (968–1010), is inside the site",
+  "says": "Hoa Lư, capital from 968 to 1010 under the Đinh and Early Lê; included in the complex",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Hoa_Lư_Ancient_Capital",
+   "https://en.wikipedia.org/wiki/Tràng_An_Scenic_Landscape_Complex"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.5.name",
+   "wonders.5.native.text"
+  ],
+  "says": "Mỹ Sơn, Thánh địa Mỹ Sơn",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Mỹ_Sơn_archaeological_site",
+   "https://vi.wikipedia.org/wiki/Thánh_địa_Mỹ_Sơn"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.5.unesco.listed",
+   "wonders.5.unesco.year"
+  ],
+  "says": "World Heritage Site since 1999",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Mỹ_Sơn_archaeological_site",
+   "https://en.wikipedia.org/wiki/List_of_World_Heritage_Sites_in_Vietnam"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.5.location"
+  ],
+  "covers": "in a jungle valley in central Vietnam",
+  "says": "valley two kilometres wide between two mountain ranges, central Vietnam; dense jungle",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Mỹ_Sơn_archaeological_site",
+   "https://hoiandaytrip.com/my-son-sanctuary-bombing/"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.5.location"
+  ],
+  "covers": "about 40 km south-west of Hội An",
+  "says": "36 km from Hội An in the English page, 45 km in the Vietnamese one",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Mỹ_Sơn_archaeological_site",
+   "https://vi.wikipedia.org/wiki/Thánh_địa_Mỹ_Sơn"
+  ],
+  "opened": "2026-12-23",
+  "doubtful": "36 or 45 km"
+ },
+ {
+  "paths": [
+   "wonders.5.about"
+  ],
+  "covers": "A group of brick temple towers of the Cham kingdom of Champa, built between the 4th and 13th centuries for Hindu gods, above all Shiva.",
+  "says": "Hindu temples built between the 4th and the 13th century by the kings of Champa, for the worship of Shiva; brick towers",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Mỹ_Sơn_archaeological_site"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.5.about"
+  ],
+  "covers": "It was the religious centre of Champa for much of that time.",
+  "says": "site of religious ceremony for the kings from the 4th to the 13th century; may have been the religious and cultural centre",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Mỹ_Sơn_archaeological_site",
+   "https://vi.wikipedia.org/wiki/Thánh_địa_Mỹ_Sơn"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.5.about"
+  ],
+  "covers": "More than 70 temples and tombs once stood here; US bombing in August 1969 destroyed most of them, and those that are left stand among bomb craters.",
+  "says": "over 70 temples and tombs; a large majority destroyed by US bombing in one week in August 1969; bomb craters beside the structures",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Mỹ_Sơn_archaeological_site",
+   "https://hoiandaytrip.com/my-son-sanctuary-bombing/"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.5.built"
+  ],
+  "says": "between the 4th and the 13th century",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Mỹ_Sơn_archaeological_site"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.5.builtBy"
+  ],
+  "says": "by the Kings of Champa",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Mỹ_Sơn_archaeological_site"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.5.keyFact"
+  ],
+  "covers": "Many towers were destroyed in US bombing in 1969",
+  "says": "large majority of its architecture destroyed by US bombing in August 1969",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Mỹ_Sơn_archaeological_site",
+   "https://hoiandaytrip.com/my-son-sanctuary-bombing/"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.6.name"
+  ],
+  "covers": "Sa Pa and the Hoàng Liên Sơn mountains",
+  "says": "Sa Pa, on the plateau along the Hoàng Liên Sơn range",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Sa_Pa"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.6.native.text"
+  ],
+  "says": "Sa Pa, on the plateau along the Hoàng Liên Sơn range",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Sa_Pa"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.6.lat",
+   "wonders.6.lon"
+  ],
+  "says": "22°20′8″N 103°50′31″E (22.3356, 103.8419)",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Sa_Pa"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.6.location"
+  ],
+  "covers": "in the far north-west, near the Chinese border",
+  "says": "Lào Cai province, north-west Vietnam, bordering China",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Sa_Pa"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.6.about"
+  ],
+  "covers": "A former French hill station among steep mountains where Hmong, Dao and other mountain peoples farm rice terraces cut into the slopes.",
+  "says": "hill resort in French-ruled Indochina; terraces carved into steep slopes by Hmong, Dao and other ethnic minority farmers",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Sa_Pa",
+   "https://localvietnam.com/lao-cai/sapa/sapa-rice-fields/"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.6.about"
+  ],
+  "covers": "Fansipan, Indochina's highest peak, rises above the town.",
+  "says": "highest mountain of Indochina, nine kilometres south-west of Sa Pa",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Sa_Pa",
+   "https://en.wikipedia.org/wiki/Fansipan"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.6.about"
+  ],
+  "covers": "Treks lead through villages; the terraces are greenest before harvest in summer and golden in September.",
+  "says": "treks through terraces and villages; fields full and green in July, harvest colours in September",
+  "sources": [
+   "https://vietnam.travel/places-to-go/northern-vietnam/sapa",
+   "https://localvietnam.com/lao-cai/sapa/sapa-rice-fields/"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.6.built",
+   "wonders.6.builtBy"
+  ],
+  "says": "carved into the slopes, shaped by generations of Hmong, Dao and other ethnic minority farmers",
+  "sources": [
+   "https://localvietnam.com/lao-cai/sapa/sapa-rice-fields/"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.6.keyFact"
+  ],
+  "covers": "Fansipan, the highest peak of Indochina, is next door",
+  "says": "Fansipan, highest mountain in Indochina, nine km from Sa Pa",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Sa_Pa",
+   "https://en.wikipedia.org/wiki/Fansipan"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.7.name",
+   "wonders.7.native.text"
+  ],
+  "says": "Mekong Delta; Đồng bằng sông Cửu Long",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Mekong_Delta",
+   "https://vi.wikipedia.org/wiki/Chợ_nổi_Cái_Răng"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.7.lat",
+   "wonders.7.lon"
+  ],
+  "says": "10.04, 105.8",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Mekong_Delta"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.7.location"
+  ],
+  "covers": "in the far south, below Ho Chi Minh City",
+  "says": "south-western tip of Vietnam; Ho Chi Minh City is the starting point to the north-east",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Mekong_Delta",
+   "https://cazloyd.com/vietnam/places-to-visit/mekong-delta/"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.7.about"
+  ],
+  "covers": "Where the Mekong splits into branches before reaching the sea, 'the nine dragons'.",
+  "says": "the river splits into nine distributaries before the sea; the name Cửu Long means Nine Dragons",
+  "sources": [
+   "https://www.vietnamtourism.com/en/things-to-do-in-the-mekong-delta-towns-markets-and-experiences",
+   "https://en.wikipedia.org/wiki/Mekong"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.7.about"
+  ],
+  "covers": "It is the rice and fruit basket of Vietnam, with floating markets such as Cái Răng, houses on stilts and boat trips along small canals.",
+  "says": "more than half of the rice and most of the fruit; Cái Răng floating market; stilted homes; small boats on canals",
+  "sources": [
+   "https://www.vietnamtourism.com/en/things-to-do-in-the-mekong-delta-towns-markets-and-experiences",
+   "https://cazloyd.com/vietnam/places-to-visit/mekong-delta/",
+   "https://vi.wikipedia.org/wiki/Chợ_nổi_Cái_Răng"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.7.about"
+  ],
+  "covers": "The low land is threatened by sea-level rise and by dams upstream that hold back silt.",
+  "says": "low-lying, vulnerable to rising sea level; sediment loads reduced by dams in the upper Mekong",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Mekong_Delta"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.7.keyFact"
+  ],
+  "says": "more than half of the rice output of Vietnam",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Mekong_Delta",
+   "https://www.vietnamtourism.com/en/things-to-do-in-the-mekong-delta-towns-markets-and-experiences"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.8.name",
+   "wonders.8.native.text"
+  ],
+  "says": "Imperial Citadel of Thăng Long, Hoàng thành Thăng Long",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Imperial_Citadel_of_Thăng_Long",
+   "https://vi.wikipedia.org/wiki/Hoàng_thành_Thăng_Long"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.8.lat",
+   "wonders.8.lon"
+  ],
+  "says": "21.0325, 105.8397",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q206219"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.8.unesco.listed",
+   "wonders.8.unesco.year"
+  ],
+  "says": "World Heritage Site since 2010",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Imperial_Citadel_of_Thăng_Long",
+   "https://en.wikipedia.org/wiki/List_of_World_Heritage_Sites_in_Vietnam"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.8.location"
+  ],
+  "covers": "in the centre of Hanoi, next to Ba Đình Square",
+  "says": "in the centre of Hanoi, in Ba Đình ward and district, by the Ba Đình political centre",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Imperial_Citadel_of_Thăng_Long",
+   "https://vi.wikipedia.org/wiki/Hoàng_thành_Thăng_Long"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.8.about"
+  ],
+  "covers": "The political centre of Vietnam for about 800 years, from the Lý dynasty in 1010 until the capital moved to Huế in 1802.",
+  "says": "built from 1010; seat of the court until 1789; the Nguyễn took control in 1802 and the capital was moved to Huế",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Imperial_Citadel_of_Thăng_Long"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.8.about"
+  ],
+  "covers": "War ruined the old palaces, and the French pulled down most of the citadel rebuilt here in 1805; what remains are the Đoan Môn gate, the Flag Tower of 1812 and, since digs in 2002–04, the remains of buildings from the 7th to the 19th centuries.",
+  "says": "palaces burned several times in war; Gia Long rebuilt it in 1805; largely demolished by the French; Đoan Môn gate; flag tower finished in 1812; digs of 2002–2004 found remains from the 7th to the 19th century",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Imperial_Citadel_of_Thăng_Long",
+   "https://vi.wikipedia.org/wiki/Hoàng_thành_Thăng_Long",
+   "https://vi.wikipedia.org/wiki/Cột_cờ_Hà_Nội"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.8.about"
+  ],
+  "covers": "It lies beside the Ba Đình complex where Hồ Chí Minh proclaimed independence.",
+  "says": "in the Ba Đình political centre of Hanoi; independence was declared at Ba Đình Square on 2 September 1945",
+  "sources": [
+   "https://vi.wikipedia.org/wiki/Hoàng_thành_Thăng_Long",
+   "https://en.wikipedia.org/wiki/Declaration_of_independence_of_the_Democratic_Republic_of_Vietnam"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.8.built"
+  ],
+  "says": "construction began in 1010",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Imperial_Citadel_of_Thăng_Long"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.8.builtBy"
+  ],
+  "says": "Lý Thái Tổ of the Lý dynasty, expanded by later dynasties",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Imperial_Citadel_of_Thăng_Long"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.8.keyFact"
+  ],
+  "covers": "Excavations since 2002 found layers from the 7th to the 19th century",
+  "says": "dig finds from the period of Sui and Tang rule (7th to 9th century) through to the Nguyễn",
+  "sources": [
+   "https://vi.wikipedia.org/wiki/Hoàng_thành_Thăng_Long"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.2.lat",
+   "wonders.2.lon"
+  ],
+  "says": "16.4697, 107.5778",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Imperial_City_of_Huế"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.3.lat",
+   "wonders.3.lon"
+  ],
+  "says": "17.5333, 106.15",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q23513"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.5.lat",
+   "wonders.5.lon"
+  ],
+  "says": "15.7632, 108.1244",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q391406"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "dishes.0.name",
+   "dishes.0.native.text"
+  ],
+  "says": "phở, Vietnamese noodle soup",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Pho"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "dishes.0.native.simpleEn",
+   "dishes.0.native.simpleRu"
+  ],
+  "says": "one syllable, Hanoi [fəː˧˩]; English /fʌ/ or /fəʊ/",
+  "sources": [
+   "https://en.wiktionary.org/wiki/phở",
+   "https://en.wiktionary.org/wiki/pho"
+  ],
+  "opened": "2026-12-23",
+  "rule": "One syllable, stressed by itself"
+ },
+ {
+  "paths": [
+   "dishes.0.about"
+  ],
+  "covers": "A bowl of rice noodles in a clear broth simmered for hours with charred ginger and onion, star anise and cinnamon, topped with thin beef (phở bò) or chicken (phở gà) and fresh herbs.",
+  "says": "soup of broth, rice noodles, herbs and meat, usually beef, sometimes chicken; bones simmered with charred onion, charred ginger and spices such as star anise and cinnamon",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Pho"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "dishes.0.about"
+  ],
+  "covers": "It began in northern Vietnam in the early 20th century; the Hanoi version is plainer, the southern one comes with bean sprouts and basil.",
+  "says": "originated in Northern Vietnam in the early 20th century; southern style with basil and bean sprouts and more garnishes",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Pho"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "dishes.0.about"
+  ],
+  "covers": "Many Vietnamese eat it for breakfast.",
+  "says": "first in a list of what Vietnamese people eat every morning",
+  "sources": [
+   "https://www.vietnamairlines.com/en/useful-information/travel-guide/vietnamese-breakfast"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "dishes.1.name",
+   "dishes.1.native.text"
+  ],
+  "says": "bánh mì, baguette or sandwich",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Bánh_mì"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "dishes.1.native.simpleEn",
+   "dishes.1.native.simpleRu"
+  ],
+  "says": "English /ˈbɑːn miː/",
+  "sources": [
+   "https://en.wiktionary.org/wiki/banh_mi"
+  ],
+  "opened": "2026-12-23",
+  "rule": "Stress as in the English dictionary entry"
+ },
+ {
+  "paths": [
+   "dishes.1.about"
+  ],
+  "covers": "A crisp, light baguette, a legacy of French rule, split and filled with pâté, pork or grilled meat, pickled carrot and radish, cucumber, coriander and chilli.",
+  "says": "short baguette with thin, crisp crust and airy texture, introduced under the French; pâté, pork, coriander, cucumber, pickled carrots and daikon, red chili",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Bánh_mì"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "dishes.1.about"
+  ],
+  "covers": "It is Vietnam's street-food sandwich; the name simply means 'bread'.",
+  "says": "sandwich sold on the street; taken alone, the words mean any kind of bread",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Bánh_mì"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "dishes.2.name",
+   "dishes.2.native.text"
+  ],
+  "says": "bún chả, grilled pork and noodles",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Bún_chả"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "dishes.2.about"
+  ],
+  "covers": "A Hanoi lunch dish: grilled pork patties and slices of pork belly in a bowl of sweet-sour fish-sauce broth with pickled papaya, eaten with soft rice vermicelli and a pile of herbs.",
+  "says": "lunchtime staple in Hanoi; pork patties and pork belly slices in a light sauce; soft rice vermicelli; herbs; papaya and carrot in the fish sauce",
+  "sources": [
+   "https://guide.michelin.com/vn/en/article/features/iconic-dishes-what-is-vietnamese-bun-cha",
+   "https://vi.wikipedia.org/wiki/Bún_chả"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "dishes.2.about"
+  ],
+  "covers": "The meat is grilled over charcoal, and the smell draws people in at lunchtime.",
+  "says": "cooked over charcoal grills; its aroma draws diners; a lunchtime staple",
+  "sources": [
+   "https://guide.michelin.com/vn/en/article/features/iconic-dishes-what-is-vietnamese-bun-cha"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "dishes.2.about"
+  ],
+  "covers": "President Barack Obama ate it with Anthony Bourdain in Hanoi in 2016.",
+  "says": "Obama and Bourdain at Bún chả Hương Liên, Hanoi, May 2016",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Bún_chả"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "extras.sport"
+  ],
+  "covers": "Football is the most popular sport.",
+  "says": "association football is the most popular sport",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Football_in_Vietnam"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "extras.sport"
+  ],
+  "covers": "The men's national team has won the ASEAN Championship (AFF Cup) four times, the first in 2008, and the women's team has won the SEA Games title many times.",
+  "says": "champions in 2008, 2018, 2024 and 2026; women: SEA Games gold in 2001, 2003, 2005 and later, eight in all",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Vietnam_national_football_team",
+   "https://en.wikipedia.org/wiki/Vietnam_women's_national_football_team"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "extras.sport"
+  ],
+  "covers": "Badminton, table tennis and martial arts such as Vovinam are popular, and ordinary people play đá cầu (shuttlecock kicking) in parks.",
+  "says": "badminton and ping-pong widely popular; Vovinam widespread; đá cầu, the Vietnamese name of the shuttlecock game played in streets and parks",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Vietnam",
+   "https://en.wikipedia.org/wiki/Đá_cầu"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "extras.sport"
+  ],
+  "covers": "Vietnam's first Olympic medal was a taekwondo silver by Trần Hiếu Ngân in 2000, and Hoàng Xuân Vinh won its first Olympic gold, in the 10 m air pistol at Rio in 2016.",
+  "says": "silver at Sydney 2000, first Vietnamese Olympic medal; gold in the 10 m air pistol at Rio 2016, the first for Vietnam",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Trần_Hiếu_Ngân",
+   "https://en.wikipedia.org/wiki/Hoàng_Xuân_Vinh"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "extras.contribution"
+  ],
+  "covers": "Vietnamese is written in 'quốc ngữ', a Latin alphabet with marks for its six tones, worked out by Catholic missionaries in the 1600s (the Jesuit Alexandre de Rhodes published a dictionary in 1651) and in general use only in the 20th century.",
+  "says": "Latin script developed by Francisco de Pina and other Jesuits in the early 17th century; five tone marks and an unmarked tone; trilingual dictionary printed in Rome in 1651; mostly used since the 1920s",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Vietnamese_alphabet",
+   "https://en.wikipedia.org/wiki/Alexandre_de_Rhodes"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "extras.contribution"
+  ],
+  "covers": "Vietnam is also known for water puppetry, the áo dài dress, lacquer painting and coffee brewed with condensed milk.",
+  "says": "water puppetry, a Vietnamese tradition; áo dài, the traditional clothing; sơn mài lacquer painting; coffee with sweetened condensed milk",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Water_puppetry",
+   "https://en.wikipedia.org/wiki/Áo_dài",
+   "https://en.wikipedia.org/wiki/Lacquer_painting",
+   "https://en.wikipedia.org/wiki/Vietnamese_iced_coffee"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "recent.asOf"
+  ],
+  "says": "portal of the government read on 23 December 2026; newest event 14 December 2026",
+  "sources": [
+   "https://en.baochinhphu.vn/",
+   "https://www.nationthailand.com/business/40074659"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "recent.items.0"
+  ],
+  "covers": "The Communist Party's 14th Congress (19–23 January 2026) kept Tô Lâm as General Secretary.",
+  "says": "congress 19 to 23 January 2026; Tô Lâm elected again",
+  "sources": [
+   "https://en.wikipedia.org/wiki/14th_National_Congress_of_the_Communist_Party_of_Vietnam",
+   "https://vietnamnews.vn/politics-laws/1764380/to-lam-re-elected-general-secretary-of-the-14th-party-central-committee.html"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "recent.items.0"
+  ],
+  "covers": "On 7 April the new National Assembly also elected him State President, and Lê Minh Hưng prime minister in place of Phạm Minh Chính.",
+  "says": "both elected on 7 April 2026; the previous prime minister was Phạm Minh Chính",
+  "sources": [
+   "https://en.baochinhphu.vn/general-secretary-to-lam-unanimously-elected-as-state-president-of-viet-nam-111260407092432176.htm",
+   "https://en.baochinhphu.vn/le-minh-hung-unanimously-elected-as-new-prime-minister-of-viet-nam-111260407121245654.htm",
+   "https://en.wikipedia.org/wiki/Lê_Minh_Hưng",
+   "https://en.wikipedia.org/wiki/Tô_Lâm"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "recent.items.0"
+  ],
+  "covers": "All three votes were unanimous.",
+  "says": "each of the three votes unanimous",
+  "sources": [
+   "https://vietnamnews.vn/politics-laws/1764380/to-lam-re-elected-general-secretary-of-the-14th-party-central-committee.html",
+   "https://en.baochinhphu.vn/general-secretary-to-lam-unanimously-elected-as-state-president-of-viet-nam-111260407092432176.htm",
+   "https://en.baochinhphu.vn/le-minh-hung-unanimously-elected-as-new-prime-minister-of-viet-nam-111260407121245654.htm"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "recent.items.1"
+  ],
+  "covers": "In the National Assembly election of 15 March 2026, the National Election Council reported a turnout of 99.7%",
+  "says": "15 March 2026, all 500 seats filled; turnout 99.70%",
+  "sources": [
+   "https://vietnamnews.vn/politics-laws/1777839/results-of-16th-national-assembly-election-announced.html",
+   "https://en.wikipedia.org/wiki/2026_Vietnamese_legislative_election"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "recent.items.1"
+  ],
+  "covers": "the Communist Party won nearly 97% of the 500 seats (Reuters)",
+  "says": "nearly 97 percent of the 500 seats, Reuters report",
+  "sources": [
+   "https://www.arabnews.com/node/2637218/world"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "recent.items.1"
+  ],
+  "covers": "and women won 150 seats (30%).",
+  "says": "women deputies 150, 30.00%",
+  "sources": [
+   "https://avpi.org.au/wp-content/uploads/2026/04/AVPI-Summary-Vietnams-16th-National-Assembly-Election.pdf"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "recent.items.2"
+  ],
+  "covers": "On 14 December 2026 Donald Trump and Tô Lâm signed a joint statement at the G20 summit in Florida: trade talks are largely finished.",
+  "says": "joint statement on the substantial conclusion of trade talks, 14 December 2026, G20 summit in Doral, Florida",
+  "sources": [
+   "https://www.nationthailand.com/business/40074659",
+   "https://kuwaittimes.com/article/55610/business/trump-inks-trade-agreement-with-vietnam/",
+   "https://www.thestar.com.my/news/world/2026/12/15/trump-vietnamese-president-lam-sign-trade-document-at-g20-summit"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "recent.items.2"
+  ],
+  "covers": "Vietnam is to drop tariffs on almost all US goods; the US tariff on Vietnamese goods is still open.",
+  "says": "Vietnam will eliminate tariffs on almost all US exports; the final US rate has not been set",
+  "sources": [
+   "https://www.nationthailand.com/business/40074659",
+   "https://kuwaittimes.com/article/55610/business/trump-inks-trade-agreement-with-vietnam/",
+   "https://www.thestar.com.my/news/world/2026/12/15/trump-vietnamese-president-lam-sign-trade-document-at-g20-summit"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "recent.items.3"
+  ],
+  "covers": "From 1 July 2025 provinces were cut from 63 to 34 (28 provinces and 6 cities) and districts abolished; in 2026 Đồng Nai (30 April), Quảng Ninh (1 September) and Bắc Ninh (20 September) became centrally-run cities, making nine.",
+  "says": "34 provinces and cities (28 provinces, 6 cities) instead of 63 and no districts from 1 July 2025; Đồng Nai a city from 30 April 2026, Quảng Ninh from 1 September 2026, Bắc Ninh from 20 September 2026, the ninth",
+  "sources": [
+   "https://en.baochinhphu.vn/historic-milestone-in-modern-viet-nam-111250701123506887.htm",
+   "https://vietnamnet.vn/en/vietnam-now-has-34-provincial-level-administrative-units-2410821.html",
+   "https://vtcnews.vn/viet-nam-hien-co-bao-nhieu-thanh-pho-ar1036185.html",
+   "https://moj.gov.vn/portal/tin-tuc/chi-tiet/quoc-hoi-thong-qua-nghi-quyet-ve-viec-thanh-lap-tp-quang-ninh-tp-bac-ninh-tkb05899c4.html",
+   "https://en.wikipedia.org/wiki/Subdivisions_of_Vietnam"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "recent.items.4"
+  ],
+  "covers": "The economy grew 8.02% in 2025, the second-fastest year of 2011–2025 (National Statistics Office); the population was put at 102.3 million (preliminary).",
+  "says": "GDP up 8.02 percent in 2025, second-highest rate of 2011–2025; average population 102345.3 thousand (preliminary)",
+  "sources": [
+   "https://en.baochinhphu.vn/viet-nam-posts-802-gdp-growth-in-2025-11126010515474478.htm",
+   "https://www.nso.gov.vn/wp-content/uploads/2026/09/Nien-giam-thong-ke-Tom-tat-2025.pdf"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "recent.items.5"
+  ],
+  "covers": "Football: on 26 August 2026 Vietnam won the ASEAN Cup for the fourth time, beating Thailand 4–2 over two matches.",
+  "says": "26 August 2026: 2-2 in Hanoi, 4-2 on aggregate, fourth title",
+  "sources": [
+   "https://www.aseanfootball.org/v3/?p=60084",
+   "https://koreatimes.co.kr/sports/20260827/korean-coach-leads-vietnam-to-top-asean-football-title"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "recent.items.5"
+  ],
+  "covers": "The under-22 team won SEA Games gold in December 2025, and the under-23s came third at the AFC U23 Asian Cup in January 2026.",
+  "says": "3-2 against Thailand after extra time for the gold; third place on penalties against South Korea",
+  "sources": [
+   "https://e.vnexpress.net/evolution/football/vietnam-rally-past-thailand-3-2-after-extra-time-to-win-sea-games-men-s-football-gold-4995558.html",
+   "https://english.vov.vn/en/sports/vietnam-beat-south-korea-on-penalties-to-finish-third-at-afc-u23-asian-cup-post1263815.vov"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "gov:system"
+  ],
+  "says": "unitary one-party state led by the Communist Party; socialist republic",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Vietnam"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "gov:summary"
+  ],
+  "covers": "Vietnam is a one-party state run by the Communist Party.",
+  "says": "the Communist Party is the only legal party and leads the state",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Vietnam",
+   "https://www.ksat.com/news/world/2026/04/07/vietnam-elects-communist-party-chief-as-president-echoing-chinas-power-structure/"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "gov:summary"
+  ],
+  "covers": "To Lam is both Party General Secretary (re-elected January 2026) and State President (since April 2026), so he holds the highest party and state posts.",
+  "says": "elected again as party chief in January 2026; elected State President on 7 April 2026",
+  "sources": [
+   "https://vietnamnews.vn/politics-laws/1764380/to-lam-re-elected-general-secretary-of-the-14th-party-central-committee.html",
+   "https://en.baochinhphu.vn/general-secretary-to-lam-unanimously-elected-as-state-president-of-viet-nam-111260407092432176.htm",
+   "https://www.ksat.com/news/world/2026/04/07/vietnam-elects-communist-party-chief-as-president-echoing-chinas-power-structure/"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "gov:summary"
+  ],
+  "covers": "The Prime Minister runs the government.",
+  "says": "the prime minister is the head of government",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Prime_Minister_of_Vietnam"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "gov:leaders.0.name",
+   "gov:leaders.0.native.text",
+   "gov:leaders.0.role",
+   "gov:leaders.0.since",
+   "gov:leaders.0.headOf",
+   "gov:leaders.0.main"
+  ],
+  "says": "Tô Lâm: General Secretary since 3 August 2024, State President since 7 April 2026; head of state and top leader",
+  "sources": [
+   "https://en.baochinhphu.vn/top-four-leaders-of-viet-nam-111260408095328246.htm",
+   "https://en.wikipedia.org/wiki/Tô_Lâm"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "gov:leaders.0.ru"
+  ],
+  "says": "То Лам",
+  "sources": [
+   "https://ru.wikipedia.org/wiki/То_Лам"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "gov:leaders.0.power"
+  ],
+  "covers": "Leader of the Communist Party and, since April 2026, head of state.",
+  "says": "party General Secretary, sworn in as president on 7 April 2026",
+  "sources": [
+   "https://www.ksat.com/news/world/2026/04/07/vietnam-elects-communist-party-chief-as-president-echoing-chinas-power-structure/",
+   "https://en.wikipedia.org/wiki/Tô_Lâm"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "gov:leaders.0.power"
+  ],
+  "covers": "The most powerful figure in the country.",
+  "says": "the General Secretary is the foremost political leader of the country",
+  "sources": [
+   "https://en.wikipedia.org/wiki/14th_National_Congress_of_the_Communist_Party_of_Vietnam"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "gov:leaders.1.name",
+   "gov:leaders.1.native.text",
+   "gov:leaders.1.role",
+   "gov:leaders.1.since",
+   "gov:leaders.1.headOf"
+  ],
+  "says": "Lê Minh Hưng, Prime Minister, head of government, since 7 April 2026",
+  "sources": [
+   "https://en.baochinhphu.vn/top-four-leaders-of-viet-nam-111260408095328246.htm",
+   "https://en.baochinhphu.vn/le-minh-hung-unanimously-elected-as-new-prime-minister-of-viet-nam-111260407121245654.htm",
+   "https://en.wikipedia.org/wiki/Lê_Minh_Hưng"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "gov:leaders.1.ru"
+  ],
+  "says": "Ле Минь Хынг",
+  "sources": [
+   "https://ru.wikipedia.org/wiki/Ле_Минь_Хынг"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "gov:leaders.1.power"
+  ],
+  "covers": "Head of government. Leads the cabinet under the Party.",
+  "says": "the prime minister leads the cabinet, in a state led by the party",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Prime_Minister_of_Vietnam",
+   "https://en.wikipedia.org/wiki/Vietnam"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "gov:leaders.1.power"
+  ],
+  "covers": "A former central bank governor, elected by the National Assembly in April 2026.",
+  "says": "Governor of the State Bank of Vietnam from 2016; elected on 7 April 2026",
+  "sources": [
+   "https://en.baochinhphu.vn/le-minh-hung-unanimously-elected-as-new-prime-minister-of-viet-nam-111260407121245654.htm",
+   "https://en.wikipedia.org/wiki/Lê_Minh_Hưng"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.composers.2.native.simpleEn",
+   "people.composers.2.native.simpleRu"
+  ],
+  "says": "sounds of Hanoi speech for these letters; no agreement that Vietnamese has word stress",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Help:IPA/Vietnamese",
+   "https://en.wikipedia.org/wiki/Vietnamese_phonology",
+   "https://resolve.cambridge.org/core/product/13F3BF93FCA2C9BD365B2AC012C35B7D/core-reader"
+  ],
+  "opened": "2026-12-23",
+  "rule": "No published stress found for this word; the study opened finds little evidence for word stress in Vietnamese, so none is shown"
+ },
+ {
+  "paths": [
+   "wonders.5.native.simpleEn",
+   "wonders.5.native.simpleRu"
+  ],
+  "says": "sounds of Hanoi speech for these letters; no agreement that Vietnamese has word stress",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Help:IPA/Vietnamese",
+   "https://en.wikipedia.org/wiki/Vietnamese_phonology",
+   "https://resolve.cambridge.org/core/product/13F3BF93FCA2C9BD365B2AC012C35B7D/core-reader"
+  ],
+  "opened": "2026-12-23",
+  "rule": "No published stress found for this word; the study opened finds little evidence for word stress in Vietnamese, so none is shown"
+ },
+ {
+  "paths": [
+   "wonders.6.native.simpleEn",
+   "wonders.6.native.simpleRu"
+  ],
+  "says": "sounds of Hanoi speech for these letters; no agreement that Vietnamese has word stress",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Help:IPA/Vietnamese",
+   "https://en.wikipedia.org/wiki/Vietnamese_phonology",
+   "https://resolve.cambridge.org/core/product/13F3BF93FCA2C9BD365B2AC012C35B7D/core-reader"
+  ],
+  "opened": "2026-12-23",
+  "rule": "No published stress found for this word; the study opened finds little evidence for word stress in Vietnamese, so none is shown"
+ },
+ {
+  "paths": [
+   "anthem.native.simpleEn",
+   "anthem.native.simpleRu"
+  ],
+  "says": "sounds of Hanoi speech for these letters; no agreement that Vietnamese has word stress",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Help:IPA/Vietnamese",
+   "https://en.wikipedia.org/wiki/Vietnamese_phonology",
+   "https://resolve.cambridge.org/core/product/13F3BF93FCA2C9BD365B2AC012C35B7D/core-reader"
+  ],
+  "opened": "2026-12-23",
+  "rule": "No published stress found for this word; the study opened finds little evidence for word stress in Vietnamese, so none is shown"
+ },
+ {
+  "paths": [
+   "nature.highestPeak.native.simpleEn",
+   "nature.highestPeak.native.simpleRu"
+  ],
+  "says": "sounds of Hanoi speech for these letters; no agreement that Vietnamese has word stress",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Help:IPA/Vietnamese",
+   "https://en.wikipedia.org/wiki/Vietnamese_phonology",
+   "https://resolve.cambridge.org/core/product/13F3BF93FCA2C9BD365B2AC012C35B7D/core-reader"
+  ],
+  "opened": "2026-12-23",
+  "rule": "No published stress found for this word; the study opened finds little evidence for word stress in Vietnamese, so none is shown"
+ },
+ {
+  "paths": [
+   "nature.largestLake.native.simpleEn",
+   "nature.largestLake.native.simpleRu"
+  ],
+  "says": "sounds of Hanoi speech for these letters; no agreement that Vietnamese has word stress",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Help:IPA/Vietnamese",
+   "https://en.wikipedia.org/wiki/Vietnamese_phonology",
+   "https://resolve.cambridge.org/core/product/13F3BF93FCA2C9BD365B2AC012C35B7D/core-reader"
+  ],
+  "opened": "2026-12-23",
+  "rule": "No published stress found for this word; the study opened finds little evidence for word stress in Vietnamese, so none is shown"
+ },
+ {
+  "paths": [
+   "people.artists.0.native.simpleEn",
+   "people.artists.0.native.simpleRu"
+  ],
+  "says": "sounds of Hanoi speech for these letters; no agreement that Vietnamese has word stress",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Help:IPA/Vietnamese",
+   "https://en.wikipedia.org/wiki/Vietnamese_phonology",
+   "https://resolve.cambridge.org/core/product/13F3BF93FCA2C9BD365B2AC012C35B7D/core-reader"
+  ],
+  "opened": "2026-12-23",
+  "rule": "No published stress found for this word; the study opened finds little evidence for word stress in Vietnamese, so none is shown"
+ },
+ {
+  "paths": [
+   "people.artists.1.native.simpleEn",
+   "people.artists.1.native.simpleRu"
+  ],
+  "says": "sounds of Hanoi speech for these letters; no agreement that Vietnamese has word stress",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Help:IPA/Vietnamese",
+   "https://en.wikipedia.org/wiki/Vietnamese_phonology",
+   "https://resolve.cambridge.org/core/product/13F3BF93FCA2C9BD365B2AC012C35B7D/core-reader"
+  ],
+  "opened": "2026-12-23",
+  "rule": "No published stress found for this word; the study opened finds little evidence for word stress in Vietnamese, so none is shown"
+ },
+ {
+  "paths": [
+   "people.artists.2.native.simpleEn",
+   "people.artists.2.native.simpleRu"
+  ],
+  "says": "sounds of Hanoi speech for these letters; no agreement that Vietnamese has word stress",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Help:IPA/Vietnamese",
+   "https://en.wikipedia.org/wiki/Vietnamese_phonology",
+   "https://resolve.cambridge.org/core/product/13F3BF93FCA2C9BD365B2AC012C35B7D/core-reader"
+  ],
+  "opened": "2026-12-23",
+  "rule": "No published stress found for this word; the study opened finds little evidence for word stress in Vietnamese, so none is shown"
+ },
+ {
+  "paths": [
+   "people.writers.0.native.simpleEn",
+   "people.writers.0.native.simpleRu"
+  ],
+  "says": "sounds of Hanoi speech for these letters; no agreement that Vietnamese has word stress",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Help:IPA/Vietnamese",
+   "https://en.wikipedia.org/wiki/Vietnamese_phonology",
+   "https://resolve.cambridge.org/core/product/13F3BF93FCA2C9BD365B2AC012C35B7D/core-reader"
+  ],
+  "opened": "2026-12-23",
+  "rule": "No published stress found for this word; the study opened finds little evidence for word stress in Vietnamese, so none is shown"
+ },
+ {
+  "paths": [
+   "people.writers.1.native.simpleEn",
+   "people.writers.1.native.simpleRu"
+  ],
+  "says": "sounds of Hanoi speech for these letters; no agreement that Vietnamese has word stress",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Help:IPA/Vietnamese",
+   "https://en.wikipedia.org/wiki/Vietnamese_phonology",
+   "https://resolve.cambridge.org/core/product/13F3BF93FCA2C9BD365B2AC012C35B7D/core-reader"
+  ],
+  "opened": "2026-12-23",
+  "rule": "No published stress found for this word; the study opened finds little evidence for word stress in Vietnamese, so none is shown"
+ },
+ {
+  "paths": [
+   "people.writers.2.native.simpleEn",
+   "people.writers.2.native.simpleRu"
+  ],
+  "says": "sounds of Hanoi speech for these letters; no agreement that Vietnamese has word stress",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Help:IPA/Vietnamese",
+   "https://en.wikipedia.org/wiki/Vietnamese_phonology",
+   "https://resolve.cambridge.org/core/product/13F3BF93FCA2C9BD365B2AC012C35B7D/core-reader"
+  ],
+  "opened": "2026-12-23",
+  "rule": "No published stress found for this word; the study opened finds little evidence for word stress in Vietnamese, so none is shown"
+ },
+ {
+  "paths": [
+   "people.composers.0.native.simpleEn",
+   "people.composers.0.native.simpleRu"
+  ],
+  "says": "sounds of Hanoi speech for these letters; no agreement that Vietnamese has word stress",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Help:IPA/Vietnamese",
+   "https://en.wikipedia.org/wiki/Vietnamese_phonology",
+   "https://resolve.cambridge.org/core/product/13F3BF93FCA2C9BD365B2AC012C35B7D/core-reader"
+  ],
+  "opened": "2026-12-23",
+  "rule": "No published stress found for this word; the study opened finds little evidence for word stress in Vietnamese, so none is shown"
+ },
+ {
+  "paths": [
+   "people.composers.1.native.simpleEn",
+   "people.composers.1.native.simpleRu"
+  ],
+  "says": "sounds of Hanoi speech for these letters; no agreement that Vietnamese has word stress",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Help:IPA/Vietnamese",
+   "https://en.wikipedia.org/wiki/Vietnamese_phonology",
+   "https://resolve.cambridge.org/core/product/13F3BF93FCA2C9BD365B2AC012C35B7D/core-reader"
+  ],
+  "opened": "2026-12-23",
+  "rule": "No published stress found for this word; the study opened finds little evidence for word stress in Vietnamese, so none is shown"
+ },
+ {
+  "paths": [
+   "people.historical.0.native.simpleEn",
+   "people.historical.0.native.simpleRu"
+  ],
+  "says": "sounds of Hanoi speech for these letters; no agreement that Vietnamese has word stress",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Help:IPA/Vietnamese",
+   "https://en.wikipedia.org/wiki/Vietnamese_phonology",
+   "https://resolve.cambridge.org/core/product/13F3BF93FCA2C9BD365B2AC012C35B7D/core-reader"
+  ],
+  "opened": "2026-12-23",
+  "rule": "No published stress found for this word; the study opened finds little evidence for word stress in Vietnamese, so none is shown"
+ },
+ {
+  "paths": [
+   "people.historical.1.native.simpleEn",
+   "people.historical.1.native.simpleRu"
+  ],
+  "says": "sounds of Hanoi speech for these letters; no agreement that Vietnamese has word stress",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Help:IPA/Vietnamese",
+   "https://en.wikipedia.org/wiki/Vietnamese_phonology",
+   "https://resolve.cambridge.org/core/product/13F3BF93FCA2C9BD365B2AC012C35B7D/core-reader"
+  ],
+  "opened": "2026-12-23",
+  "rule": "No published stress found for this word; the study opened finds little evidence for word stress in Vietnamese, so none is shown"
+ },
+ {
+  "paths": [
+   "people.directors.0.native.simpleEn",
+   "people.directors.0.native.simpleRu"
+  ],
+  "says": "sounds of Hanoi speech for these letters; no agreement that Vietnamese has word stress",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Help:IPA/Vietnamese",
+   "https://en.wikipedia.org/wiki/Vietnamese_phonology",
+   "https://resolve.cambridge.org/core/product/13F3BF93FCA2C9BD365B2AC012C35B7D/core-reader"
+  ],
+  "opened": "2026-12-23",
+  "rule": "No published stress found for this word; the study opened finds little evidence for word stress in Vietnamese, so none is shown"
+ },
+ {
+  "paths": [
+   "people.directors.1.native.simpleEn",
+   "people.directors.1.native.simpleRu"
+  ],
+  "says": "sounds of Hanoi speech for these letters; no agreement that Vietnamese has word stress",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Help:IPA/Vietnamese",
+   "https://en.wikipedia.org/wiki/Vietnamese_phonology",
+   "https://resolve.cambridge.org/core/product/13F3BF93FCA2C9BD365B2AC012C35B7D/core-reader"
+  ],
+  "opened": "2026-12-23",
+  "rule": "No published stress found for this word; the study opened finds little evidence for word stress in Vietnamese, so none is shown"
+ },
+ {
+  "paths": [
+   "people.directors.2.native.simpleEn",
+   "people.directors.2.native.simpleRu"
+  ],
+  "says": "sounds of Hanoi speech for these letters; no agreement that Vietnamese has word stress",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Help:IPA/Vietnamese",
+   "https://en.wikipedia.org/wiki/Vietnamese_phonology",
+   "https://resolve.cambridge.org/core/product/13F3BF93FCA2C9BD365B2AC012C35B7D/core-reader"
+  ],
+  "opened": "2026-12-23",
+  "rule": "No published stress found for this word; the study opened finds little evidence for word stress in Vietnamese, so none is shown"
+ },
+ {
+  "paths": [
+   "wonders.0.native.simpleEn",
+   "wonders.0.native.simpleRu"
+  ],
+  "says": "sounds of Hanoi speech for these letters; no agreement that Vietnamese has word stress",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Help:IPA/Vietnamese",
+   "https://en.wikipedia.org/wiki/Vietnamese_phonology",
+   "https://resolve.cambridge.org/core/product/13F3BF93FCA2C9BD365B2AC012C35B7D/core-reader"
+  ],
+  "opened": "2026-12-23",
+  "rule": "No published stress found for this word; the study opened finds little evidence for word stress in Vietnamese, so none is shown"
+ },
+ {
+  "paths": [
+   "wonders.1.native.simpleEn",
+   "wonders.1.native.simpleRu"
+  ],
+  "says": "sounds of Hanoi speech for these letters; no agreement that Vietnamese has word stress",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Help:IPA/Vietnamese",
+   "https://en.wikipedia.org/wiki/Vietnamese_phonology",
+   "https://resolve.cambridge.org/core/product/13F3BF93FCA2C9BD365B2AC012C35B7D/core-reader"
+  ],
+  "opened": "2026-12-23",
+  "rule": "No published stress found for this word; the study opened finds little evidence for word stress in Vietnamese, so none is shown"
+ },
+ {
+  "paths": [
+   "wonders.2.native.simpleEn",
+   "wonders.2.native.simpleRu"
+  ],
+  "says": "sounds of Hanoi speech for these letters; no agreement that Vietnamese has word stress",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Help:IPA/Vietnamese",
+   "https://en.wikipedia.org/wiki/Vietnamese_phonology",
+   "https://resolve.cambridge.org/core/product/13F3BF93FCA2C9BD365B2AC012C35B7D/core-reader"
+  ],
+  "opened": "2026-12-23",
+  "rule": "No published stress found for this word; the study opened finds little evidence for word stress in Vietnamese, so none is shown"
+ },
+ {
+  "paths": [
+   "wonders.3.native.simpleEn",
+   "wonders.3.native.simpleRu"
+  ],
+  "says": "sounds of Hanoi speech for these letters; no agreement that Vietnamese has word stress",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Help:IPA/Vietnamese",
+   "https://en.wikipedia.org/wiki/Vietnamese_phonology",
+   "https://resolve.cambridge.org/core/product/13F3BF93FCA2C9BD365B2AC012C35B7D/core-reader"
+  ],
+  "opened": "2026-12-23",
+  "rule": "No published stress found for this word; the study opened finds little evidence for word stress in Vietnamese, so none is shown"
+ },
+ {
+  "paths": [
+   "wonders.4.native.simpleEn",
+   "wonders.4.native.simpleRu"
+  ],
+  "says": "sounds of Hanoi speech for these letters; no agreement that Vietnamese has word stress",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Help:IPA/Vietnamese",
+   "https://en.wikipedia.org/wiki/Vietnamese_phonology",
+   "https://resolve.cambridge.org/core/product/13F3BF93FCA2C9BD365B2AC012C35B7D/core-reader"
+  ],
+  "opened": "2026-12-23",
+  "rule": "No published stress found for this word; the study opened finds little evidence for word stress in Vietnamese, so none is shown"
+ },
+ {
+  "paths": [
+   "wonders.7.native.simpleEn",
+   "wonders.7.native.simpleRu"
+  ],
+  "says": "sounds of Hanoi speech for these letters; no agreement that Vietnamese has word stress",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Help:IPA/Vietnamese",
+   "https://en.wikipedia.org/wiki/Vietnamese_phonology",
+   "https://resolve.cambridge.org/core/product/13F3BF93FCA2C9BD365B2AC012C35B7D/core-reader"
+  ],
+  "opened": "2026-12-23",
+  "rule": "No published stress found for this word; the study opened finds little evidence for word stress in Vietnamese, so none is shown"
+ },
+ {
+  "paths": [
+   "wonders.8.native.simpleEn",
+   "wonders.8.native.simpleRu"
+  ],
+  "says": "sounds of Hanoi speech for these letters; no agreement that Vietnamese has word stress",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Help:IPA/Vietnamese",
+   "https://en.wikipedia.org/wiki/Vietnamese_phonology",
+   "https://resolve.cambridge.org/core/product/13F3BF93FCA2C9BD365B2AC012C35B7D/core-reader"
+  ],
+  "opened": "2026-12-23",
+  "rule": "No published stress found for this word; the study opened finds little evidence for word stress in Vietnamese, so none is shown"
+ },
+ {
+  "paths": [
+   "dishes.2.native.simpleEn",
+   "dishes.2.native.simpleRu"
+  ],
+  "says": "sounds of Hanoi speech for these letters; no agreement that Vietnamese has word stress",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Help:IPA/Vietnamese",
+   "https://en.wikipedia.org/wiki/Vietnamese_phonology",
+   "https://resolve.cambridge.org/core/product/13F3BF93FCA2C9BD365B2AC012C35B7D/core-reader"
+  ],
+  "opened": "2026-12-23",
+  "rule": "No published stress found for this word; the study opened finds little evidence for word stress in Vietnamese, so none is shown"
+ },
+ {
+  "paths": [
+   "gov:leaders.0.native.simpleEn",
+   "gov:leaders.0.native.simpleRu"
+  ],
+  "says": "sounds of Hanoi speech for these letters; no agreement that Vietnamese has word stress",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Help:IPA/Vietnamese",
+   "https://en.wikipedia.org/wiki/Vietnamese_phonology",
+   "https://resolve.cambridge.org/core/product/13F3BF93FCA2C9BD365B2AC012C35B7D/core-reader"
+  ],
+  "opened": "2026-12-23",
+  "rule": "No published stress found for this word; the study opened finds little evidence for word stress in Vietnamese, so none is shown"
+ },
+ {
+  "paths": [
+   "gov:leaders.1.native.simpleEn",
+   "gov:leaders.1.native.simpleRu"
+  ],
+  "says": "sounds of Hanoi speech for these letters; no agreement that Vietnamese has word stress",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Help:IPA/Vietnamese",
+   "https://en.wikipedia.org/wiki/Vietnamese_phonology",
+   "https://resolve.cambridge.org/core/product/13F3BF93FCA2C9BD365B2AC012C35B7D/core-reader"
+  ],
+  "opened": "2026-12-23",
+  "rule": "No published stress found for this word; the study opened finds little evidence for word stress in Vietnamese, so none is shown"
+ }
+]

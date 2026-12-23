@@ -1,0 +1,3232 @@
+[
+ {
+  "paths": [
+   "names.en",
+   "names.official"
+  ],
+  "says": "Singapore, officially the Republic of Singapore",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Singapore"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "names.ru",
+   "official:ru"
+  ],
+  "says": "Сингапур, Республика Сингапур",
+  "sources": [
+   "https://ru.wikipedia.org/wiki/Сингапур"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "names.native.0.language",
+   "names.native.0.script",
+   "names.native.0.latin",
+   "capitals.0.native.text",
+   "official:native.0.text"
+  ],
+  "says": "Malay: Singapura, Republik Singapura",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Names_of_Singapore"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "names.native.0.ipa",
+   "names.native.0.simpleEn",
+   "names.native.0.simpleRu",
+   "capitals.0.native.simpleEn",
+   "capitals.0.native.simpleRu"
+  ],
+  "says": "Singapura: ˌsiŋaˈpura (penultimate stress)",
+  "sources": [
+   "https://en.wiktionary.org/wiki/Singapura",
+   "https://en.wikipedia.org/wiki/Malay_phonology"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "names.native.1.language",
+   "names.native.1.script",
+   "names.native.1.latin"
+  ],
+  "says": "Chinese: 新加坡, Xīnjiāpō",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Names_of_Singapore"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "names.native.1.simpleEn",
+   "names.native.1.simpleRu",
+   "names.native.1.ipa"
+  ],
+  "says": "新加坡: Xīnjiāpō, ɕin⁵⁵ t͡ɕi̯ä⁵⁵ pʰu̯ɔ⁵⁵; \"strongest stress on the final syllable\" in some descriptions",
+  "sources": [
+   "https://en.wiktionary.org/wiki/新加坡",
+   "https://en.wikipedia.org/wiki/Standard_Chinese_phonology"
+  ],
+  "opened": "2026-12-23",
+  "rule": "Mandarin, by the published description the file follows: the last full syllable of a word or phrase carries the strongest stress; sounds from the pinyin",
+  "doubtful": "other linguists reject word stress on the last syllable"
+ },
+ {
+  "paths": [
+   "names.native.2.language",
+   "names.native.2.script",
+   "names.native.2.latin"
+  ],
+  "says": "Tamil: சிங்கப்பூர், Ciṅkappūr",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Names_of_Singapore"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "names.native.2.ipa",
+   "names.native.2.simpleEn",
+   "names.native.2.simpleRu"
+  ],
+  "says": "சிங்கப்பூர்: [sɪŋɡɐpːuːɾ]; no lexically distinctive stress; indications that word-initial syllables are prominent",
+  "sources": [
+   "https://en.wiktionary.org/wiki/சிங்கப்பூர்",
+   "https://cambridge.org/core/journals/journal-of-the-international-phonetic-association/article/prominence-in-tamil/C047364512414CC0A8A7909B4AC31D30"
+  ],
+  "opened": "2026-12-23",
+  "rule": "Tamil has no distinctive stress; the first syllable of a word carries the prominence"
+ },
+ {
+  "paths": [
+   "hook"
+  ],
+  "covers": "A city, an island and a country in one: 6.2 million people on 745 km², and one of the busiest ports in the world",
+  "says": "total population 6.21 million (June 2026); land area 745.1 sq km (June 2026); second-busiest port in the world by shipping tonnage; city-state",
+  "sources": [
+   "https://www.singstat.gov.sg/publication-resources/population-trends-2026",
+   "https://www.singstat.gov.sg/find-data/explore-data-themes/society/environment/latest-news-data",
+   "https://en.wikipedia.org/wiki/Port_of_Singapore",
+   "https://en.wikipedia.org/wiki/Singapore"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "capitals.0.name"
+  ],
+  "says": "capital: Singapore (city-state)",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Singapore"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "capitals.0.lat",
+   "capitals.0.lon"
+  ],
+  "says": "1.2899175, 103.8519072",
+  "sources": [
+   "https://nominatim.openstreetmap.org/search?q=Singapore"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "capitals.0.population",
+   "capitals.0.year",
+   "population.value",
+   "population.year"
+  ],
+  "says": "total population 6.21 million (6,210,000) as at end-June 2026",
+  "sources": [
+   "https://www.singstat.gov.sg/publication-resources/population-trends-2026"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "capitals.0.location"
+  ],
+  "covers": "island at the southern tip of the Malay Peninsula, across the Johor Strait from Malaysia",
+  "says": "island country off the southern tip of the Malay Peninsula, separated from Malaysia by the Straits of Johor",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Singapore"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "capitals.0.founded"
+  ],
+  "says": "Raffles established the British post in 1819",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Singapore",
+   "https://en.wikipedia.org/wiki/Stamford_Raffles"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "capitals.0.about"
+  ],
+  "covers": "Singapore is both the country and its capital: a city-state.",
+  "says": "city-state; capital Singapore",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Singapore"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "capitals.0.about"
+  ],
+  "covers": "Stamford Raffles of the British East India Company set up a trading post in 1819; Japan occupied the island from February 1942 to September 1945.",
+  "says": "Raffles of the East India Company set up a post in 1819; Singapore fell on 15 February 1942; the occupation ended in September 1945",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Singapore",
+   "https://en.wikipedia.org/wiki/Fall_of_Singapore",
+   "https://en.wikipedia.org/wiki/Japanese_occupation_of_Singapore"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "capitals.0.about"
+  ],
+  "covers": "Independent since 1965, it has been governed without a break by the People's Action Party since 1959.",
+  "says": "independent on 9 August 1965; the PAP has dominated without a break since 1959",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Singapore"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "capitals.0.about"
+  ],
+  "covers": "The state can detain people without trial under the Internal Security Act, and drug trafficking above set amounts carries the death penalty, mandatory in most cases.",
+  "says": "the Act allows preventive detention without trial; drug trafficking above a threshold amount carries the death penalty, since 2012 not mandatory under certain conditions",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Internal_Security_Act_(Singapore)",
+   "https://en.wikipedia.org/wiki/Capital_punishment_in_Singapore"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "capitals.0.about"
+  ],
+  "covers": "The figure is the whole population in June 2026, of which 4.23 million are residents (citizens and permanent residents).",
+  "says": "total population 6.21 million, residents 4.23 million, June 2026",
+  "sources": [
+   "https://www.singstat.gov.sg/publication-resources/population-trends-2026"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "areaKm2"
+  ],
+  "says": "land area 745.1 sq km, June 2026",
+  "sources": [
+   "https://www.singstat.gov.sg/find-data/explore-data-themes/society/environment/latest-news-data"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "timeline.0.date"
+  ],
+  "says": "1819",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Singapore"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "timeline.0.event"
+  ],
+  "covers": "Stamford Raffles of the British East India Company founds a trading post; Singapore becomes a British crown colony in 1867",
+  "says": "Raffles set up the post in 1819; the Straits Settlements, with Singapore, became a crown colony on 1 April 1867",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Stamford_Raffles",
+   "https://en.wikipedia.org/wiki/Straits_Settlements"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "timeline.1.date"
+  ],
+  "says": "self-government in 1959",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Singapore"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "timeline.1.event"
+  ],
+  "covers": "Self-government: the People's Action Party under Lee Kuan Yew wins power; it has governed ever since",
+  "says": "self-government in 1959; PAP dominance since 1959; Lee Kuan Yew prime minister from 5 June 1959",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Singapore",
+   "https://en.wikipedia.org/wiki/Lee_Kuan_Yew"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "timeline.2.date"
+  ],
+  "says": "2 February 1963",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Operation_Coldstore"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "timeline.2.event"
+  ],
+  "covers": "Operation Coldstore (February): more than 100 left-wing opponents detained without trial.",
+  "says": "2 February 1963: 113 people, including left-wing leaders, arrested and detained without trial",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Operation_Coldstore"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "timeline.2.event"
+  ],
+  "covers": "The government called them communist subversives; critics, citing declassified British papers, say the aim was to remove the PAP's rivals.",
+  "says": "the stated aim was to neutralise communist influence; critics say it was meant to eliminate the PAP's most effective opponents; British colonial records and declassified archive documents are cited in the debate",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Operation_Coldstore"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "timeline.2.event"
+  ],
+  "covers": "In September Singapore joins Malaysia",
+  "says": "a state of Malaysia from 16 September 1963",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Singapore_in_Malaysia"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "timeline.3.date"
+  ],
+  "says": "9 August 1965",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Singapore"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "timeline.3.event"
+  ],
+  "covers": "Separation from Malaysia after political clashes; Singapore becomes an independent republic with Lee Kuan Yew as prime minister until 1990",
+  "says": "Singapore left Malaysia on 9 August 1965 after political differences; Lee prime minister until 28 November 1990",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Singapore_in_Malaysia",
+   "https://en.wikipedia.org/wiki/Lee_Kuan_Yew"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "timeline.4.date"
+  ],
+  "says": "1987",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Operation_Spectrum"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "timeline.4.event"
+  ],
+  "covers": "Operation Spectrum: 22 people detained under the Internal Security Act as an alleged Marxist plot.",
+  "says": "22 people arrested in May and June 1987 and detained without trial under the Internal Security Act over an alleged \"Marxist Conspiracy\"",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Operation_Spectrum"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "timeline.4.event"
+  ],
+  "covers": "Those detained denied it; the government stands by its account",
+  "says": "released detainees denied the accusations; the PAP government maintained its stand",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Operation_Spectrum"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "nationalDay"
+  ],
+  "says": "independence on 9 August 1965",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Singapore",
+   "https://en.wikipedia.org/wiki/National_Day_Parade"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "flag.meaning"
+  ],
+  "covers": "Two equal bands: red for universal brotherhood and equality, white for purity and virtue.",
+  "says": "red: universal fellowship / brotherhood and equality; white: pervading and everlasting purity and virtue",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Flag_of_Singapore"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "flag.meaning"
+  ],
+  "covers": "The crescent stands for a young nation on the rise, and the five stars for democracy, peace, progress, justice and equality.",
+  "says": "crescent: a young nation on the ascendant; stars: democracy, peace, progress, justice and equality",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Flag_of_Singapore"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "flag.meaning"
+  ],
+  "covers": "The flag was introduced with self-government in December 1959 and kept at independence in 1965.",
+  "says": "adopted 3 December 1959, kept as national flag at independence in 1965",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Flag_of_Singapore"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "flag.adopted"
+  ],
+  "says": "adopted 3 December 1959",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Flag_of_Singapore"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "coatOfArms.meaning"
+  ],
+  "covers": "A red shield with a white crescent and five stars, held by a lion (for Singapore, the 'Lion City') and a tiger (for the island's link with Malaya).",
+  "says": "red shield with white crescent and five stars; the lion stands for Singapore, the tiger for the historical ties with Malaya",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Coat_of_arms_of_Singapore"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "coatOfArms.meaning"
+  ],
+  "covers": "Below is the motto 'Majulah Singapura', 'Onward, Singapore'.",
+  "says": "motto Majulah Singapura (Onward Singapore) on a blue ribbon below",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Coat_of_arms_of_Singapore"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "anthem.native.text",
+   "anthem.en"
+  ],
+  "says": "Majulah Singapura, \"Onward Singapore\"",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Majulah_Singapura"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "anthem.native.simpleEn",
+   "anthem.native.simpleRu"
+  ],
+  "says": "majulah: mad͡ʒulah siŋapura; Singapura ˌsiŋaˈpura; Malay words in isolation are perceived with penultimate stress, unless that vowel is a schwa",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Majulah_Singapura",
+   "https://en.wiktionary.org/wiki/Singapura",
+   "https://en.wikipedia.org/wiki/Malay_phonology"
+  ],
+  "opened": "2026-12-23",
+  "rule": "Malay words spoken alone are heard with stress on the last syllable but one"
+ },
+ {
+  "paths": [
+   "anthem.note"
+  ],
+  "covers": "Words and music by Zubir Said (1958), first performed in September 1958 at a concert for the reopening of the renovated Victoria Theatre.",
+  "says": "composed by Zubir Said in 1958; performed on 6 September 1958 at a concert celebrating the reopening of the Victoria Theatre",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Majulah_Singapura",
+   "https://www.esplanade.com/offstage/arts/zubir-said"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "anthem.note"
+  ],
+  "covers": "It was the state anthem from 1959 and the national anthem at independence in 1965.",
+  "says": "adopted in 1959 when the island became self-governing; national anthem at independence in 1965",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Majulah_Singapura"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "anthem.note"
+  ],
+  "covers": "By law it is sung only in the original Malay.",
+  "says": "the law allows it to be sung only with the official Malay lyrics",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Majulah_Singapura"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "currency.name",
+   "currency.native.text",
+   "currency.code"
+  ],
+  "says": "Singapore dollar (Malay: Dolar Singapura), SGD",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Singapore_dollar"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "currency.subunit"
+  ],
+  "says": "divided into 100 cents (Malay: sen)",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Singapore_dollar"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "currency.native.simpleEn",
+   "currency.native.simpleRu"
+  ],
+  "says": "dolar; Singapura ˌsiŋaˈpura; Malay words in isolation are perceived with penultimate stress, unless that vowel is a schwa",
+  "sources": [
+   "https://en.wiktionary.org/wiki/dolar",
+   "https://en.wiktionary.org/wiki/Singapura",
+   "https://en.wikipedia.org/wiki/Malay_phonology"
+  ],
+  "opened": "2026-12-23",
+  "rule": "Malay words spoken alone are heard with stress on the last syllable but one"
+ },
+ {
+  "paths": [
+   "currency.notesFeature"
+  ],
+  "covers": "The notes carry the portrait of Yusof Ishak, the first president.",
+  "says": "Yusof bin Ishak on the notes of the Portrait Series, issued since 1999; first president",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Singapore_dollar",
+   "https://en.wikipedia.org/wiki/Yusof_Ishak"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "currency.notesFeature"
+  ],
+  "covers": "Under a 1967 agreement the Brunei dollar is accepted at par in Singapore, and the Singapore dollar in Brunei.",
+  "says": "agreement in force since 12 June 1967; the two dollars are exchanged at par without charges",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Currency_Interchangeability_Agreement"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "languages.0",
+   "languages.1",
+   "languages.2",
+   "languages.3"
+  ],
+  "says": "official languages English, Malay, Mandarin and Tamil; Malay is the national language",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Singapore"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "timeZones.0",
+   "callingCode",
+   "tld"
+  ],
+  "says": "UTC+8; +65; .sg",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Singapore"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "drivingSide"
+  ],
+  "says": "Singapore: LHT (left-hand traffic)",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Left-_and_right-hand_traffic"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "exports.0.item",
+   "exports.1.item",
+   "exports.2.item",
+   "exports.3.item"
+  ],
+  "says": "2025: integrated circuits $135.5bn, processed petroleum oils $51.5bn, computers $38.5bn, machinery for making semiconductors $27.6bn",
+  "sources": [
+   "https://www.worldstopexports.com/singapores-top-exports/"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "economySummary"
+  ],
+  "covers": "A trading and financial hub with almost no natural resources: it earns its living from one of the world's busiest container ports, banking and wealth management, electronics (especially chips), oil refining and chemicals.",
+  "says": "few natural resources; wealth-management and financial hub, electronics, petroleum refining, chemicals; second-busiest port and busiest transshipment port",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Economy_of_Singapore",
+   "https://en.wikipedia.org/wiki/Port_of_Singapore"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "economySummary"
+  ],
+  "covers": "A large share of its exports are re-exports of goods made elsewhere.",
+  "says": "2025: total exports S$739,441.7 million, domestic exports S$284,668 million; the rest are re-exports",
+  "sources": [
+   "https://www.singstat.gov.sg/find-data/explore-data-themes/trade-investment/merchandise-trade/latest-news-data"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "economySummary"
+  ],
+  "covers": "State-linked companies and the sovereign funds GIC and Temasek play a big role, and income per person is among the highest in the world.",
+  "says": "state-owned enterprises play a part; Temasek holds majority stakes in large companies; GIC is a sovereign fund; nominal GDP per person sixth in the world (2026)",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Economy_of_Singapore"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "religion.0.name",
+   "religion.0.percent",
+   "religion.1.name",
+   "religion.1.percent",
+   "religion.2.name",
+   "religion.2.percent",
+   "religion.3.name",
+   "religion.3.percent",
+   "religion.4.name",
+   "religion.4.percent",
+   "religion.5.name",
+   "religion.5.percent",
+   "religionYear"
+  ],
+  "says": "General Household Survey 2025, residents aged 15 and over: Buddhist 30.9%, no religion 23.9%, Christian 17.1%, Muslim 15%, Taoist 7.3%, Hindu 5.4%",
+  "sources": [
+   "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/06/30/more-singapore-residents-have-no-religion-in-2025-than-in-2020"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "religion.6.name",
+   "religion.6.percent"
+  ],
+  "says": "other religions 0.4%",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Singapore"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "ethnicGroups.0",
+   "ethnicGroups.1",
+   "ethnicGroups.2"
+  ],
+  "says": "residents, June 2026: Chinese 73.9%, Malay 13.5%, Indian 9.0%",
+  "sources": [
+   "https://www.singstat.gov.sg/publication-resources/population-trends-2026"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "nature.highestPeak.name",
+   "nature.highestPeak.native.text",
+   "wonders.7.native.text"
+  ],
+  "says": "Bukit Timah Hill, highest natural point of Singapore; Malay: Bukit Timah",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Bukit_Timah_Hill"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "nature.highestPeak.native.simpleEn",
+   "nature.highestPeak.native.simpleRu"
+  ],
+  "says": "Malay words in isolation are perceived with penultimate stress, unless that vowel is a schwa",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Malay_phonology"
+  ],
+  "opened": "2026-12-23",
+  "rule": "Malay words spoken alone are heard with stress on the last syllable but one"
+ },
+ {
+  "paths": [
+   "wonders.7.native.simpleEn",
+   "wonders.7.native.simpleRu"
+  ],
+  "says": "Malay words in isolation are perceived with penultimate stress, unless that vowel is a schwa",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Malay_phonology"
+  ],
+  "opened": "2026-12-23",
+  "rule": "Malay words spoken alone are heard with stress on the last syllable but one"
+ },
+ {
+  "paths": [
+   "nature.highestPeak.fact"
+  ],
+  "says": "163.63 m on the summit marker",
+  "sources": [
+   "https://www.gunungbagging.com/?p=55012"
+  ],
+  "opened": "2026-12-23",
+  "doubtful": "NParks says 163 m, Wikipedia 164 m"
+ },
+ {
+  "paths": [
+   "nature.highestPeak.note"
+  ],
+  "covers": "In the Bukit Timah Nature Reserve in the centre of the island.",
+  "says": "the reserve is near the geographic centre and includes the slopes of the hill",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Bukit_Timah_Nature_Reserve"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "nature.highestPeak.note"
+  ],
+  "covers": "It lies wholly in Singapore.",
+  "says": "highest natural peak in Singapore, in Bukit Panjang",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Bukit_Timah_Hill"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "nature.highestPeak.note"
+  ],
+  "covers": "The height is the one on the summit stone; other sources give 163 or 164 m.",
+  "says": "summit marker 163.63 m; NParks 163 m; Wikipedia 164 m",
+  "sources": [
+   "https://www.gunungbagging.com/?p=55012",
+   "https://www.nparks.gov.sg/visit/parks/park-detail/bukit-timah-nature-reserve",
+   "https://en.wikipedia.org/wiki/Bukit_Timah_Hill"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "nature.longestRiver.name",
+   "nature.longestRiver.native.text",
+   "nature.longestRiver.fact"
+  ],
+  "says": "Kallang River (Malay: Sungei Kallang), the longest river in Singapore, 10 km",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Kallang_River"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "nature.longestRiver.native.simpleEn",
+   "nature.longestRiver.native.simpleRu"
+  ],
+  "says": "Kallang: ˈkɑːlɑːŋ; sungai: ˈsuŋaj",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Kallang",
+   "https://en.wiktionary.org/wiki/sungai"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "nature.longestRiver.note"
+  ],
+  "covers": "The longest river on the island; it runs from the Lower Peirce Reservoir to the Kallang Basin.",
+  "says": "longest river, from the Lower Peirce Reservoir to the Kallang Basin",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Kallang_River"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "nature.longestRiver.note"
+  ],
+  "covers": "Singapore has no large rivers; the better-known Singapore River is only about 3 km long.",
+  "says": "the longest river is 10 km; the Singapore River is 3.2 km long",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Kallang_River",
+   "https://en.wikipedia.org/wiki/Singapore_River"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "nature.climate"
+  ],
+  "covers": "Tropical and humid all year, with temperatures of about 25–32 °C and no true dry season.",
+  "says": "mean daily maximum 30.5–32.4 °C, minimum 24.3–25.7 °C; high humidity; rain in every month, no distinct dry season",
+  "sources": [
+   "https://www.weather.gov.sg/climate-climate-of-singapore/"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "nature.climate"
+  ],
+  "covers": "Rain is heaviest in the northeast monsoon (November to January); haze from forest fires in Indonesia sometimes affects air quality between June and October.",
+  "says": "wettest months: November 252 mm, December 332 mm, January 222 mm; haze common in the Southwest Monsoon, June to September; Wikipedia: haze from fires in Indonesia, usually July to October",
+  "sources": [
+   "https://www.weather.gov.sg/climate-climate-of-singapore/",
+   "https://en.wikipedia.org/wiki/Singapore"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.artists.0.name",
+   "people.artists.0.native.text",
+   "people.artists.0.native.latin",
+   "people.artists.0.years"
+  ],
+  "says": "Liu Kang, 刘抗, Liú Kàng; 1 April 1911 – 1 June 2004",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Liu_Kang_(artist)"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.artists.0.native.simpleEn",
+   "people.artists.0.native.simpleRu"
+  ],
+  "says": "刘抗: Liú Kàng; \"strongest stress on the final syllable\" in some descriptions",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Liu_Kang_(artist)",
+   "https://en.wikipedia.org/wiki/Standard_Chinese_phonology"
+  ],
+  "opened": "2026-12-23",
+  "rule": "Mandarin, by the published description the file follows: the last full syllable of a word or phrase carries the strongest stress; sounds from the pinyin",
+  "doubtful": "other linguists reject word stress on the last syllable"
+ },
+ {
+  "paths": [
+   "people.artists.0.knownFor"
+  ],
+  "says": "with three others he gave birth to the Nanyang style",
+  "sources": [
+   "https://www.esplanade.com/offstage/arts/liu-kang"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.artists.0.about"
+  ],
+  "covers": "Chinese-born painter who studied in Shanghai and Paris and returned to Malaya in 1937, moving to Singapore in 1942.",
+  "says": "born in Yongchun, China; studied in Shanghai and in Paris; moved to Muar in August 1937 and to Singapore in 1942",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Liu_Kang_(artist)"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.artists.0.about"
+  ],
+  "covers": "In 1952 he travelled to Bali with Chen Chong Swee, Chen Wen Hsi and Cheong Soo Pieng, and the trip shaped the Nanyang style: bright colours and local subjects mixed with Chinese and French painting.",
+  "says": "1952 trip to Bali with Chen Chong Swee, Chen Wen Hsi and Cheong Soo Pieng; the style blends Western and Eastern painting; influenced by fauvism and post-impressionism",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Liu_Kang_(artist)"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.artists.0.about"
+  ],
+  "covers": "He is counted among the pioneers of Singapore art.",
+  "says": "pioneering first-generation artist of Singapore",
+  "sources": [
+   "https://www.esplanade.com/offstage/arts/liu-kang"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.artists.0.about"
+  ],
+  "covers": "His works are not yet in the public domain, so none are shown here.",
+  "says": "Singapore: life of the author + 70 years; Liu Kang died in 2004",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_copyright_duration_by_country",
+   "https://en.wikipedia.org/wiki/Liu_Kang_(artist)"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.artists.0.works.0.title",
+   "people.artists.0.works.0.year"
+  ],
+  "says": "Liu Kang, Artist and Model, 1954",
+  "sources": [
+   "https://www.roots.gov.sg/Collection-Landing/listing/1032028"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.artists.1.name",
+   "people.artists.1.native.text",
+   "people.artists.1.native.latin",
+   "people.artists.1.years"
+  ],
+  "says": "Georgette Chen, 张荔英, Zhāng Lìyīng; 23 October 1906 – 15 March 1993",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Georgette_Chen"
+  ],
+  "opened": "2026-12-23",
+  "doubtful": "some sources give 1907 as the year of birth"
+ },
+ {
+  "paths": [
+   "people.artists.1.native.simpleEn",
+   "people.artists.1.native.simpleRu"
+  ],
+  "says": "张荔英: Zhāng Lìyīng; \"strongest stress on the final syllable\" in some descriptions",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Georgette_Chen",
+   "https://en.wikipedia.org/wiki/Standard_Chinese_phonology"
+  ],
+  "opened": "2026-12-23",
+  "rule": "Mandarin, by the published description the file follows: the last full syllable of a word or phrase carries the strongest stress; sounds from the pinyin",
+  "doubtful": "other linguists reject word stress on the last syllable"
+ },
+ {
+  "paths": [
+   "people.artists.1.knownFor"
+  ],
+  "says": "movement: Post-Impressionism among others; still lifes, portraits and landscapes in oil",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Georgette_Chen"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.artists.1.about"
+  ],
+  "covers": "Born in Zhejiang, China, she grew up between China and Paris and trained in New York and Paris.",
+  "says": "born in Zhejiang, China; childhood between Paris and China; art studies in New York and Paris",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Georgette_Chen",
+   "https://www.esplanade.com/offstage/series/tributesg/visual-arts/georgette-chen-liying"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.artists.1.about"
+  ],
+  "covers": "She settled in Singapore in 1953 and taught at the Nanyang Academy of Fine Arts for more than 25 years.",
+  "says": "came to Singapore in 1953; taught at the academy from 1954 to 1980 (Wikipedia: 1981)",
+  "sources": [
+   "https://culturepaedia.singaporeccc.org.sg/art/pioneer-artist-georgette-chen/",
+   "https://en.wikipedia.org/wiki/Georgette_Chen"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.artists.1.about"
+  ],
+  "covers": "Her portraits, landscapes and still lifes of tropical fruit blend French Post-Impressionism with Southeast Asian subjects.",
+  "says": "still lifes of tropical fruit, portraits and landscapes; School of Paris, Post-Impressionism and Nanyang style",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Georgette_Chen",
+   "https://culturepaedia.singaporeccc.org.sg/art/pioneer-artist-georgette-chen/"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.artists.1.about"
+  ],
+  "covers": "She received the Cultural Medallion, Singapore's top arts honour, in 1982.",
+  "says": "Cultural Medallion 1982",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Georgette_Chen",
+   "https://en.wikipedia.org/wiki/Cultural_Medallion"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.artists.1.about"
+  ],
+  "covers": "Her paintings are still under copyright.",
+  "says": "Singapore: life of the author + 70 years; Georgette Chen died in 1993",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_copyright_duration_by_country",
+   "https://en.wikipedia.org/wiki/Georgette_Chen"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.artists.2.name",
+   "people.artists.2.native.text",
+   "people.artists.2.native.latin"
+  ],
+  "says": "Cheong Soo Pieng, 钟泗宾, Zhōng Sì Bīn",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Cheong_Soo_Pieng"
+  ],
+  "opened": "2026-12-23",
+  "doubtful": "the last character is also written 滨"
+ },
+ {
+  "paths": [
+   "people.artists.2.years"
+  ],
+  "says": "1917–1983",
+  "sources": [
+   "https://culturepaedia.singaporeccc.org.sg/art/pioneer-artist-cheong-soo-pieng/",
+   "https://www.wikidata.org/wiki/Q5091621"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.artists.2.native.simpleEn",
+   "people.artists.2.native.simpleRu"
+  ],
+  "says": "钟泗宾: Zhōng Sì Bīn; \"strongest stress on the final syllable\" in some descriptions",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Cheong_Soo_Pieng",
+   "https://en.wikipedia.org/wiki/Standard_Chinese_phonology"
+  ],
+  "opened": "2026-12-23",
+  "rule": "Mandarin, by the published description the file follows: the last full syllable of a word or phrase carries the strongest stress; sounds from the pinyin",
+  "doubtful": "other linguists reject word stress on the last syllable"
+ },
+ {
+  "paths": [
+   "people.artists.2.knownFor"
+  ],
+  "says": "pioneer of the Nanyang art style",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Cheong_Soo_Pieng"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.artists.2.about"
+  ],
+  "covers": "Born in Xiamen, China, he came to Singapore in 1946 and taught at the Nanyang Academy of Fine Arts.",
+  "says": "born in Amoy (Xiamen); came to Singapore in late 1946; lecturer at the academy for about 20 years",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Cheong_Soo_Pieng"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.artists.2.about"
+  ],
+  "covers": "After the 1952 Bali trip he developed an elongated, simplified way of drawing people, with Chinese ink painting and Southeast Asian scenes, which became a hallmark of the Nanyang style.",
+  "says": "Bali trip of 1952; figures with elongated limbs and torso; Chinese ink; Southeast Asian people as subjects; pioneer of the Nanyang style",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Cheong_Soo_Pieng",
+   "https://culturepaedia.singaporeccc.org.sg/art/pioneer-artist-cheong-soo-pieng/",
+   "https://en.wikipedia.org/wiki/Liu_Kang_(artist)"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.artists.2.about"
+  ],
+  "covers": "His paintings are still under copyright.",
+  "says": "Singapore: life of the author + 70 years; Cheong died in 1983",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_copyright_duration_by_country",
+   "https://en.wikipedia.org/wiki/Cheong_Soo_Pieng"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.artists.2.works.0.title",
+   "people.artists.2.works.0.year"
+  ],
+  "says": "Drying Salted Fish, 1978",
+  "sources": [
+   "https://artsandculture.google.com/asset/drying-salted-fish/gwHWdP-ySeYbCA"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.writers.0.name",
+   "people.writers.0.native.text",
+   "people.writers.0.years"
+  ],
+  "says": "Catherine Lim, born 21 March 1942; fiction writer hailed as the \"doyenne of Singapore writers\"",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Catherine_Lim"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.writers.0.knownFor"
+  ],
+  "covers": "Fiction writer, often called the doyenne of Singapore writers",
+  "says": "hailed as the \"doyenne of Singapore writers\"; stories and novels",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Catherine_Lim"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.writers.0.native.simpleEn",
+   "people.writers.0.native.simpleRu"
+  ],
+  "says": "Catherine: first syllable stressed, ˈkæθ(ə)ɹɪn; Lim: one syllable",
+  "sources": [
+   "https://en.wiktionary.org/wiki/Catherine",
+   "https://en.wiktionary.org/wiki/Lim"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.writers.0.about"
+  ],
+  "covers": "Born in Malaya, she made her name in Singapore with short-story collections such as \"Little Ironies\" (1978) and novels such as \"The Bondmaid\" (1995).",
+  "says": "born in Malaya; Little Ironies (1978) and The Bondmaid (1995)",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Catherine_Lim",
+   "https://www.esplanade.com/offstage/arts/catherine-lim"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.writers.0.about"
+  ],
+  "covers": "In 1994 her essay \"The PAP and the People: A Great Affective Divide\" drew a public rebuke from Prime Minister Goh Chok Tong; the affair gave rise to talk of \"out-of-bounds markers\", the limits of political comment.",
+  "says": "her 1994 article on the \"Great Affective Divide\" was publicly criticised by Prime Minister Goh Chok Tong; the episode gave rise to the political \"out of bounds\" marker",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Catherine_Lim",
+   "https://mothership.sg/2019/09/catherine-lim-interview"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.writers.0.works.0.title",
+   "people.writers.0.works.0.year",
+   "people.writers.0.works.1.title",
+   "people.writers.0.works.1.year"
+  ],
+  "says": "Little Ironies: Stories of Singapore, 1978; The Bondmaid, 1995",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Catherine_Lim",
+   "https://www.esplanade.com/offstage/arts/catherine-lim"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.writers.1.name",
+   "people.writers.1.native.text",
+   "people.writers.1.years"
+  ],
+  "says": "Edwin Thumboo, born 22 November 1933",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Edwin_Thumboo"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.writers.1.knownFor"
+  ],
+  "covers": "Poet and academic, often called Singapore's unofficial poet laureate",
+  "says": "often dubbed Singapore's unofficial poet laureate; emeritus professor",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Edwin_Thumboo",
+   "https://www.esplanade.com/offstage/arts/edwin-thumboo"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.writers.1.native.simpleEn",
+   "people.writers.1.native.simpleRu"
+  ],
+  "says": "Edwin: ˈɛdwɪn; no stress is given for Thumboo",
+  "sources": [
+   "https://en.wiktionary.org/wiki/Edwin"
+  ],
+  "opened": "2026-12-23",
+  "rule": "surname as spelled; stress not known"
+ },
+ {
+  "paths": [
+   "people.writers.1.about"
+  ],
+  "covers": "English-language poet who helped shape Singapore writing in English after independence, as both a poet and a professor at the University of Singapore.",
+  "says": "English-language poet and professor of English at the University of Singapore, later NUS; called the unofficial poet laureate",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Edwin_Thumboo",
+   "https://www.esplanade.com/offstage/arts/edwin-thumboo"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.writers.1.about"
+  ],
+  "covers": "His poems deal with Singapore identity, history and the multi-ethnic city, and he edited several early anthologies of the country's poetry.",
+  "says": "poetry on history, national identity and multiculturalism; editor of early anthologies such as The Flowering Tree (1970), Seven Poets (1973) and The Second Tongue (1979)",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Edwin_Thumboo",
+   "https://www.esplanade.com/offstage/arts/edwin-thumboo"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.writers.1.works.0.title",
+   "people.writers.1.works.0.year",
+   "people.writers.1.works.1.title",
+   "people.writers.1.works.1.year"
+  ],
+  "says": "Ulysses by the Merlion (1979); A Third Map: New and Selected Poems (1993)",
+  "sources": [
+   "https://www.esplanade.com/offstage/arts/edwin-thumboo"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.writers.2.name",
+   "people.writers.2.native.text",
+   "people.writers.2.native.latin",
+   "people.writers.2.years"
+  ],
+  "says": "Kuo Pao Kun, 郭宝崑, Guō Bǎokūn; 1939 – 10 September 2002",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Kuo_Pao_Kun"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.writers.2.native.simpleEn",
+   "people.writers.2.native.simpleRu"
+  ],
+  "says": "郭宝崑: Guō Bǎokūn; \"strongest stress on the final syllable\" in some descriptions",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Kuo_Pao_Kun",
+   "https://en.wikipedia.org/wiki/Standard_Chinese_phonology"
+  ],
+  "opened": "2026-12-23",
+  "rule": "Mandarin, by the published description the file follows: the last full syllable of a word or phrase carries the strongest stress; sounds from the pinyin",
+  "doubtful": "other linguists reject word stress on the last syllable"
+ },
+ {
+  "paths": [
+   "people.writers.2.knownFor"
+  ],
+  "covers": "Playwright and theatre director, founder of The Theatre Practice",
+  "says": "1986 founder of the Practice Theatre Ensemble, later renamed The Theatre Practice",
+  "sources": [
+   "https://www.esplanade.com/offstage/arts/kuo-pao-kun"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.writers.2.about"
+  ],
+  "covers": "Playwright and director who wrote in Mandarin and English and is one of the most influential figures of modern Singapore theatre.",
+  "says": "bilingual English and Mandarin playwright; perhaps Singapore's most influential dramatist",
+  "sources": [
+   "https://www.esplanade.com/offstage/arts/kuo-pao-kun",
+   "https://en.wikipedia.org/wiki/Kuo_Pao_Kun"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.writers.2.about"
+  ],
+  "covers": "His best-known play, \"The Coffin is Too Big for the Hole\" (1985), is a satire on rigid rules.",
+  "says": "about a man asking unyielding officials for permission to bury his father in a coffin too large for the standard grave",
+  "sources": [
+   "https://www.esplanade.com/offstage/arts/kuo-pao-kun",
+   "https://en.wikipedia.org/wiki/Kuo_Pao_Kun"
+  ],
+  "opened": "2026-12-23",
+  "doubtful": "year: written and staged in 1984 according to the Esplanade, staged in Mandarin in 1985 according to Wikipedia"
+ },
+ {
+  "paths": [
+   "people.writers.2.about"
+  ],
+  "covers": "He was arrested over an alleged communist plot, held without trial under the Internal Security Act from 1976 to 1980, and stripped of his citizenship.",
+  "says": "1976: arrested over an alleged communist plot; detained without trial for more than four years; stripped of his citizenship",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Internal_Security_Act_(Singapore)",
+   "https://www.esplanade.com/offstage/arts/kuo-pao-kun",
+   "https://en.wikipedia.org/wiki/Kuo_Pao_Kun"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.writers.2.about"
+  ],
+  "covers": "He founded the Substation arts centre in 1990.",
+  "says": "1990: founder of The Substation",
+  "sources": [
+   "https://www.esplanade.com/offstage/arts/kuo-pao-kun"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.writers.2.works.0.title",
+   "people.writers.2.works.0.year"
+  ],
+  "says": "The Coffin is Too Big for the Hole: written 1984, Mandarin staging 1985",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Kuo_Pao_Kun",
+   "https://www.esplanade.com/offstage/arts/kuo-pao-kun"
+  ],
+  "opened": "2026-12-23",
+  "doubtful": "1984 according to the Esplanade"
+ },
+ {
+  "paths": [
+   "people.writers.2.works.1.title",
+   "people.writers.2.works.1.year"
+  ],
+  "says": "1995: writer and director, Descendants of the Eunuch Admiral",
+  "sources": [
+   "https://www.esplanade.com/offstage/arts/kuo-pao-kun"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.composers.0.name",
+   "people.composers.0.native.text",
+   "people.composers.0.years"
+  ],
+  "says": "Zubir Said, 22 July 1907 – 16 November 1987",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Zubir_Said"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.composers.0.native.simpleEn",
+   "people.composers.0.native.simpleRu"
+  ],
+  "says": "Malay words in isolation are perceived with penultimate stress, unless that vowel is a schwa",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Malay_phonology"
+  ],
+  "opened": "2026-12-23",
+  "rule": "Malay words spoken alone are heard with stress on the last syllable but one"
+ },
+ {
+  "paths": [
+   "people.composers.0.knownFor"
+  ],
+  "says": "composer of the national anthem Majulah Singapura",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Zubir_Said"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.composers.0.about"
+  ],
+  "covers": "Born in Bukittinggi on Sumatra, he settled in Singapore in 1928 and worked as a musician and film composer.",
+  "says": "born in Fort de Kock (now Bukittinggi); went to Singapore in 1928 to work as a musician; later wrote for film studios",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Zubir_Said"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.composers.0.about"
+  ],
+  "covers": "He wrote \"Majulah Singapura\" in 1958; it became the national anthem at independence.",
+  "says": "Majulah Singapura of 1958 became the national anthem of independent Singapore",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Zubir_Said",
+   "https://en.wikipedia.org/wiki/Majulah_Singapura"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.composers.0.about"
+  ],
+  "covers": "He also composed music for Malay films in the 1950s.",
+  "says": "from 1952 with Cathay-Keris, writing songs and scores for its Malay films",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Zubir_Said"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.composers.1.name",
+   "people.composers.1.native.text",
+   "people.composers.1.years",
+   "people.composers.1.knownFor"
+  ],
+  "says": "Leong Yoon Pin, 1931–2011, composer and conductor, \"Father of Singaporean Composers\"",
+  "sources": [
+   "https://culturepaedia.singaporeccc.org.sg/music/leong-yoon-pin/",
+   "https://www.esplanade.com/offstage/arts/leong-yoon-pin"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.composers.1.native.simpleEn",
+   "people.composers.1.native.simpleRu"
+  ],
+  "says": "Leong Yoon Pin; no pronunciation given",
+  "sources": [
+   "https://www.esplanade.com/offstage/arts/leong-yoon-pin"
+  ],
+  "opened": "2026-12-23",
+  "rule": "as spelled; stress not known"
+ },
+ {
+  "paths": [
+   "people.composers.1.about"
+  ],
+  "covers": "Composer, conductor and teacher who taught a generation of younger musicians.",
+  "says": "composer, conductor and teacher who nurtured a generation of students",
+  "sources": [
+   "https://www.esplanade.com/offstage/arts/leong-yoon-pin"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.composers.1.about"
+  ],
+  "covers": "He received the Cultural Medallion in 1982 and taught composers such as Phoon Yew Tien.",
+  "says": "Cultural Medallion 1982; Phoon Yew Tien was taught by him",
+  "sources": [
+   "https://www.esplanade.com/offstage/arts/leong-yoon-pin",
+   "https://en.wikipedia.org/wiki/Phoon_Yew_Tien"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.composers.2.name",
+   "people.composers.2.native.text",
+   "people.composers.2.years",
+   "people.composers.2.knownFor"
+  ],
+  "says": "Dick Lee, born 24 August 1956, singer-songwriter and composer",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Dick_Lee"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.composers.2.native.simpleEn",
+   "people.composers.2.native.simpleRu"
+  ],
+  "says": "both names have one syllable",
+  "sources": [
+   "https://en.wiktionary.org/wiki/Dick",
+   "https://en.wiktionary.org/wiki/Lee"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.composers.2.about"
+  ],
+  "covers": "Singer-songwriter who worked Asian sounds into his pop songs, above all on the album \"The Mad Chinaman\" (1989).",
+  "says": "pioneering use of Asian elements in pop; landmark album The Mad Chinaman (1989)",
+  "sources": [
+   "https://www.esplanade.com/offstage/series/tributesg/music/dick-lee",
+   "https://en.wikipedia.org/wiki/Dick_Lee"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.composers.2.about"
+  ],
+  "covers": "He also co-created the musical \"Beauty World\" (1988), wrote several National Day songs and received the Cultural Medallion.",
+  "says": "co-created Beauty World (1988); wrote Home, We Will Get There and other National Day songs; Cultural Medallion",
+  "sources": [
+   "https://www.esplanade.com/offstage/series/tributesg/music/dick-lee",
+   "https://en.wikipedia.org/wiki/Dick_Lee",
+   "https://en.wikipedia.org/wiki/Cultural_Medallion"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.composers.2.works.0.title",
+   "people.composers.2.works.0.year",
+   "people.composers.2.works.1.title",
+   "people.composers.2.works.1.year"
+  ],
+  "says": "Beauty World (1988); The Mad Chinaman (1989)",
+  "sources": [
+   "https://www.esplanade.com/offstage/series/tributesg/music/dick-lee"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.historical.0.name",
+   "people.historical.0.native.text",
+   "people.historical.0.years",
+   "people.historical.0.knownFor"
+  ],
+  "says": "Stamford Raffles, 1781–1826, founder of modern Singapore (1819)",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Stamford_Raffles"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.historical.0.native.simpleEn",
+   "people.historical.0.native.simpleRu"
+  ],
+  "says": "Stamford: ˈstæm fərd; Raffles: ˈɹæfəlz",
+  "sources": [
+   "https://www.dictionary.com/browse/stamford",
+   "https://en.wiktionary.org/wiki/Raffles"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.historical.0.about"
+  ],
+  "covers": "British colonial official of the East India Company who landed on the island in January 1819, signed a treaty with Sultan Hussein and Temenggong Abdul Rahman, and made Singapore a free-trade port.",
+  "says": "East India Company official; arrived in January 1819; treaty with Hussein Shah and the Temenggong Abdul Rahman; free port",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Stamford_Raffles",
+   "https://en.wikipedia.org/wiki/Founding_years_of_modern_Singapore",
+   "https://www.roots.gov.sg/stories-landing/stories/founding-of-modern-singapore/story"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.historical.0.about"
+  ],
+  "covers": "His longest stay in Singapore lasted about eight months; he died in England on 5 July 1826.",
+  "says": "longest tenure in Singapore only eight months; died in north London on his 45th birthday, 5 July 1826",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Stamford_Raffles"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.historical.0.about"
+  ],
+  "covers": "Streets, a hotel and a school still carry his name.",
+  "says": "Raffles Place; Raffles Institution, which he founded; Raffles Hotel, named after him",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Stamford_Raffles",
+   "https://en.wikipedia.org/wiki/Raffles_Institution",
+   "https://en.wikipedia.org/wiki/Raffles_Hotel"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.historical.1.name",
+   "people.historical.1.native.text",
+   "people.historical.1.native.latin",
+   "people.historical.1.years",
+   "people.historical.1.knownFor"
+  ],
+  "says": "Lee Kuan Yew, 李光耀, Lǐ Guāngyào, 1923–2015, first prime minister 1959–1990",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Lee_Kuan_Yew"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.historical.1.native.simpleEn",
+   "people.historical.1.native.simpleRu"
+  ],
+  "says": "李光耀: Lǐ Guāngyào; \"strongest stress on the final syllable\" in some descriptions",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Lee_Kuan_Yew",
+   "https://en.wikipedia.org/wiki/Standard_Chinese_phonology"
+  ],
+  "opened": "2026-12-23",
+  "rule": "Mandarin, by the published description the file follows: the last full syllable of a word or phrase carries the strongest stress; sounds from the pinyin",
+  "doubtful": "other linguists reject word stress on the last syllable"
+ },
+ {
+  "paths": [
+   "people.historical.1.about"
+  ],
+  "covers": "Cambridge-trained lawyer who led the People's Action Party and was prime minister for 31 years.",
+  "says": "read law at Fitzwilliam House, Cambridge; barrister; led the PAP; prime minister from 5 June 1959 to 28 November 1990",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Lee_Kuan_Yew"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.historical.1.about"
+  ],
+  "covers": "Under him Singapore went from a poor port to one of the richest countries per person, with strong public housing, schools and anti-corruption enforcement.",
+  "says": "national income per person rose from $1,240 in 1959 to $18,437 in 1990; public housing, education and anti-corruption policy",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Lee_Kuan_Yew"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.historical.1.about"
+  ],
+  "covers": "His government also used the Internal Security Act against opponents, restricted the press and sued critics, which he defended as necessary for stability.",
+  "says": "detention without trial, curbs on the press and defamation suits; he argued that limits on rights were needed for social cohesion, stability and development",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Lee_Kuan_Yew"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.historical.2.name",
+   "people.historical.2.native.text",
+   "people.historical.2.years",
+   "people.historical.2.knownFor"
+  ],
+  "says": "Yusof Ishak, 1910–1970, first president of Singapore 1965–1970",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Yusof_Ishak"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.historical.2.native.simpleEn",
+   "people.historical.2.native.simpleRu"
+  ],
+  "says": "ˈjʊsɒf … ˈɪshɑːk, respelled ISS-hahk",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Yusof_Ishak"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.historical.2.about"
+  ],
+  "covers": "Malay journalist born in Perak who co-founded the newspaper Utusan Melayu in Singapore in 1939.",
+  "says": "journalist born in Padang Gajah, Perak; one of the group that set up the Malay-owned paper Utusan Melayu, first published in 1939",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Yusof_Ishak"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.historical.2.about"
+  ],
+  "covers": "He was head of state from 1959 (Yang di-Pertuan Negara) and became the first president when Singapore became a republic in 1965.",
+  "says": "Yang di-Pertuan Negara from 3 December 1959 to 9 August 1965, then president",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Yusof_Ishak"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.historical.2.about"
+  ],
+  "covers": "His portrait is on the banknotes issued since 1999.",
+  "says": "portrait on the current Portrait Series, introduced in 1999",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Yusof_Ishak",
+   "https://en.wikipedia.org/wiki/Singapore_dollar"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.directors.0.name",
+   "people.directors.0.native.text",
+   "people.directors.0.native.latin",
+   "people.directors.0.years",
+   "people.directors.0.knownFor"
+  ],
+  "says": "Eric Khoo, 邱金海, Qiū Jīnhǎi, born 27 March 1965; often credited for the revival of Singapore's modern film industry",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Eric_Khoo"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.directors.0.native.simpleEn",
+   "people.directors.0.native.simpleRu"
+  ],
+  "says": "邱金海: Qiū Jīnhǎi; \"strongest stress on the final syllable\" in some descriptions",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Eric_Khoo",
+   "https://en.wikipedia.org/wiki/Standard_Chinese_phonology"
+  ],
+  "opened": "2026-12-23",
+  "rule": "Mandarin, by the published description the file follows: the last full syllable of a word or phrase carries the strongest stress; sounds from the pinyin",
+  "doubtful": "other linguists reject word stress on the last syllable"
+ },
+ {
+  "paths": [
+   "people.directors.0.about"
+  ],
+  "covers": "His first feature, \"Mee Pok Man\" (1995), helped revive local cinema, and \"12 Storeys\" (1997) was shown in Cannes' Un Certain Regard section.",
+  "says": "Mee Pok Man (1995), credited with the revival; 12 Storeys in Un Certain Regard at Cannes in 1997",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Eric_Khoo",
+   "https://en.wikipedia.org/wiki/Mee_Pok_Man",
+   "https://en.wikipedia.org/wiki/12_Storeys"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.directors.0.about"
+  ],
+  "covers": "\"My Magic\" (2008) was the first Singapore film in the Cannes competition.",
+  "says": "first film from Singapore in the main competition at Cannes, 2008",
+  "sources": [
+   "https://www.screendaily.com/wild-bunch-picks-up-world-rights-to-khoos-my-magic/4038423.article"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.directors.0.about"
+  ],
+  "covers": "His later films include \"Ramen Teh\" (2018).",
+  "says": "Ramen Teh, 2018",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Eric_Khoo"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.directors.0.works.0.title",
+   "people.directors.0.works.0.year",
+   "people.directors.0.works.1.title",
+   "people.directors.0.works.1.year",
+   "people.directors.0.works.2.title",
+   "people.directors.0.works.2.year"
+  ],
+  "says": "Mee Pok Man (1995), 12 Storeys (1997), My Magic (2008)",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Eric_Khoo"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.directors.1.name",
+   "people.directors.1.native.text",
+   "people.directors.1.native.latin",
+   "people.directors.1.years",
+   "people.directors.1.knownFor"
+  ],
+  "says": "Anthony Chen, 陈哲艺, Chén Zhéyì, born 18 April 1984; known for Ilo Ilo",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Anthony_Chen"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.directors.1.native.simpleEn",
+   "people.directors.1.native.simpleRu"
+  ],
+  "says": "陈哲艺: Chén Zhéyì; \"strongest stress on the final syllable\" in some descriptions",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Anthony_Chen",
+   "https://en.wikipedia.org/wiki/Standard_Chinese_phonology"
+  ],
+  "opened": "2026-12-23",
+  "rule": "Mandarin, by the published description the file follows: the last full syllable of a word or phrase carries the strongest stress; sounds from the pinyin",
+  "doubtful": "other linguists reject word stress on the last syllable"
+ },
+ {
+  "paths": [
+   "people.directors.1.about"
+  ],
+  "covers": "His first feature, \"Ilo Ilo\" (2013), about a family and its Filipina maid during the 1997 Asian financial crisis, won the Caméra d'Or for best first film at Cannes.",
+  "says": "Ilo Ilo (2013): a family and its domestic worker from the Philippines at the start of the 1997 Asian financial crisis; Caméra d'Or at Cannes",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Ilo_Ilo",
+   "https://en.wikipedia.org/wiki/Anthony_Chen"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.directors.1.about"
+  ],
+  "covers": "He later made \"Wet Season\" (2019) and \"The Breaking Ice\" (2023).",
+  "says": "Wet Season (2019), The Breaking Ice (2023)",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Anthony_Chen"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.directors.1.works.0.title",
+   "people.directors.1.works.0.year",
+   "people.directors.1.works.1.title",
+   "people.directors.1.works.1.year"
+  ],
+  "says": "Ilo Ilo (2013), Wet Season (2019)",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Anthony_Chen"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.directors.2.name",
+   "people.directors.2.native.text",
+   "people.directors.2.native.latin",
+   "people.directors.2.years"
+  ],
+  "says": "Jack Neo, 梁志强 (also 梁智强), Liáng Zhìqiáng, born 24 January 1960",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Jack_Neo"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.directors.2.knownFor"
+  ],
+  "says": "comedian and filmmaker; comedies on schoolchildren, army recruits and money",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Jack_Neo",
+   "https://en.wikipedia.org/wiki/I_Not_Stupid",
+   "https://en.wikipedia.org/wiki/Ah_Boys_to_Men"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.directors.2.native.simpleEn",
+   "people.directors.2.native.simpleRu"
+  ],
+  "says": "梁志强: Liáng Zhìqiáng; \"strongest stress on the final syllable\" in some descriptions",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Jack_Neo",
+   "https://en.wikipedia.org/wiki/Standard_Chinese_phonology"
+  ],
+  "opened": "2026-12-23",
+  "rule": "Mandarin, by the published description the file follows: the last full syllable of a word or phrase carries the strongest stress; sounds from the pinyin",
+  "doubtful": "other linguists reject word stress on the last syllable"
+ },
+ {
+  "paths": [
+   "people.directors.2.about"
+  ],
+  "covers": "Comedian turned director.",
+  "says": "Singaporean filmmaker, comedian and actor",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Jack_Neo"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.directors.2.about"
+  ],
+  "covers": "He wrote and starred in \"Money No Enough\" (1998), then directed local box-office hits such as \"I Not Stupid\" (2002) and \"Ah Boys to Men\" (2012).",
+  "says": "Money No Enough (1998) directed by Tay Teck Lock, written by and starring Neo; I Not Stupid (2002) took S$3.8 million; Ah Boys to Men (2012) took a record S$6.18 million",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Money_No_Enough",
+   "https://en.wikipedia.org/wiki/Jack_Neo",
+   "https://en.wikipedia.org/wiki/I_Not_Stupid",
+   "https://en.wikipedia.org/wiki/Ah_Boys_to_Men"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.directors.2.about"
+  ],
+  "covers": "They use Singlish and Hokkien and deal with school, national service and money.",
+  "says": "dialogue in Mandarin, Hokkien, English and Singlish; school streaming, National Service, money troubles",
+  "sources": [
+   "https://en.wikipedia.org/wiki/I_Not_Stupid",
+   "https://en.wikipedia.org/wiki/Ah_Boys_to_Men",
+   "https://en.wikipedia.org/wiki/Money_No_Enough"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.directors.2.works.0.title",
+   "people.directors.2.works.0.year",
+   "people.directors.2.works.1.title",
+   "people.directors.2.works.1.year",
+   "people.directors.2.works.2.title",
+   "people.directors.2.works.2.year"
+  ],
+  "says": "Money No Enough 2 (2008), I Not Stupid (2002), Ah Boys to Men (2012)",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Jack_Neo",
+   "https://en.wikipedia.org/wiki/I_Not_Stupid",
+   "https://en.wikipedia.org/wiki/Ah_Boys_to_Men"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.0.name",
+   "wonders.0.native.text",
+   "wonders.0.built"
+  ],
+  "says": "Gardens by the Bay, opened 29 June 2012",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Gardens_by_the_Bay"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.0.native.simpleEn",
+   "wonders.0.native.simpleRu"
+  ],
+  "says": "garden: first syllable stressed; bay: one syllable",
+  "sources": [
+   "https://en.wiktionary.org/wiki/garden",
+   "https://en.wiktionary.org/wiki/bay"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.0.lat",
+   "wonders.0.lon"
+  ],
+  "says": "1.28472222, 103.865",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Gardens_by_the_Bay"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.0.location"
+  ],
+  "says": "in Marina Bay",
+  "sources": [
+   "https://divisare.com/projects/213453-wilkinsoneyre-cooled-conservatories-at-gardens-by-the-bay"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.0.about"
+  ],
+  "covers": "A 101-hectare garden on reclaimed land opened in 2012.",
+  "says": "101 hectares in three waterfront gardens; Bay South stands on reclaimed land; opened 29 June 2012",
+  "sources": [
+   "https://divisare.com/projects/213453-wilkinsoneyre-cooled-conservatories-at-gardens-by-the-bay",
+   "https://cpgcorp.com.sg/project/gardens-by-the-bay-singapore/",
+   "https://en.wikipedia.org/wiki/Gardens_by_the_Bay"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.0.about"
+  ],
+  "covers": "Its landmark is the Supertree Grove: steel 'trees' 25 to 50 m tall covered in plants (18 in all, 12 of them in the Grove), with a walkway high between two of them.",
+  "says": "18 Supertrees, vertical gardens 25 to 50 m tall, 12 of them in the Supertree Grove; a raised walkway between two of the larger ones",
+  "sources": [
+   "https://www.gardensbythebay.com.sg/en/things-to-do/attractions/supertree-grove.html",
+   "https://en.wikipedia.org/wiki/Gardens_by_the_Bay"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.0.about"
+  ],
+  "covers": "Two glass conservatories, the Flower Dome and the Cloud Forest, hold plants from dry and cool tropical mountain climates.",
+  "says": "Flower Dome: cool and dry, Mediterranean climate; Cloud Forest: cool and moist, tropical mountains",
+  "sources": [
+   "https://divisare.com/projects/213453-wilkinsoneyre-cooled-conservatories-at-gardens-by-the-bay",
+   "https://en.wikipedia.org/wiki/Gardens_by_the_Bay"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.0.builtBy"
+  ],
+  "says": "gardens by Grant Associates, conservatories by WilkinsonEyre",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Gardens_by_the_Bay",
+   "https://divisare.com/projects/213453-wilkinsoneyre-cooled-conservatories-at-gardens-by-the-bay"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.0.keyFact"
+  ],
+  "covers": "The Supertrees collect rainwater and some host solar panels",
+  "says": "the Supertrees collect rainwater and carry photovoltaic cells",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Gardens_by_the_Bay"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.1.name",
+   "wonders.1.native.text",
+   "wonders.1.location",
+   "wonders.1.built",
+   "wonders.1.builtBy"
+  ],
+  "says": "Marina Bay Sands, fronting Marina Bay; opened 2010; architect Moshe Safdie",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Marina_Bay_Sands"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.1.native.simpleEn",
+   "wonders.1.native.simpleRu"
+  ],
+  "says": "marina: məˈɹinə; bay and sands: one syllable each",
+  "sources": [
+   "https://en.wiktionary.org/wiki/marina",
+   "https://en.wiktionary.org/wiki/bay",
+   "https://en.wiktionary.org/wiki/sands"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.1.lat",
+   "wonders.1.lon"
+  ],
+  "says": "1.2825, 103.86",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Marina_Bay_Sands"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.1.about"
+  ],
+  "covers": "A hotel and casino resort of three 55-storey towers joined at the top by the SkyPark, a 340 m long platform with an infinity pool.",
+  "says": "resort with hotel and casino; three 55-storey towers; 340 m SkyPark with a 150 m infinity pool",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Marina_Bay_Sands"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.1.about"
+  ],
+  "covers": "It opened in 2010 and became the skyline symbol of modern Singapore.",
+  "says": "opened in 2010; has become the iconic emblem of Singapore",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Marina_Bay_Sands",
+   "https://theb1m.com/video/singapores-13bn-skyscraper-gamble"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.1.keyFact"
+  ],
+  "covers": "The 340 m SkyPark is longer than the Eiffel Tower is tall (about 330 m)",
+  "says": "SkyPark 340 m; Eiffel Tower 330 m",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Marina_Bay_Sands",
+   "https://en.wikipedia.org/wiki/Eiffel_Tower"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.2.name",
+   "wonders.2.native.text",
+   "wonders.2.built",
+   "wonders.2.unesco.listed",
+   "wonders.2.unesco.year",
+   "wonders.2.builtBy"
+  ],
+  "says": "Singapore Botanic Gardens, founded 1859 by the Agri-horticultural Society; World Heritage Site since 2015",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Singapore_Botanic_Gardens",
+   "https://en.wikipedia.org/wiki/List_of_World_Heritage_Sites_in_Singapore"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.2.location"
+  ],
+  "covers": "Tanglin, at the edge of the Orchard Road district",
+  "says": "Tanglin; at the fringe of the Orchard Road shopping district",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Singapore_Botanic_Gardens"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.2.native.simpleEn",
+   "wonders.2.native.simpleRu"
+  ],
+  "says": "Singapore: SING-(g)ə-por, first syllable; botanic: bəˈtæn.ɪk; garden: first syllable",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Singapore",
+   "https://en.wiktionary.org/wiki/botanic",
+   "https://en.wiktionary.org/wiki/garden"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.2.lat",
+   "wonders.2.lon"
+  ],
+  "says": "1.3151, 103.8162",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Singapore_Botanic_Gardens"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.2.about"
+  ],
+  "covers": "Founded in 1859, these 82-hectare gardens hold a patch of original rainforest, the National Orchid Garden with thousands of orchids, and Singapore's own rubber-tree research history.",
+  "says": "founded 1859; 82 ha; about 6 ha of rainforest; National Orchid Garden with 1,200 species and 2,000 hybrids; rubber research under Ridley",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Singapore_Botanic_Gardens"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.2.about"
+  ],
+  "covers": "In 2015 they became the first tropical botanic garden on the UNESCO World Heritage List.",
+  "says": "World Heritage Site since 2015, the only tropical garden with that honour",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Singapore_Botanic_Gardens"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.2.keyFact"
+  ],
+  "covers": "The gardens' research on rubber trees in the early 1900s helped start the Malayan rubber industry",
+  "says": "played a pivotal part in the region's rubber boom of the early twentieth century through Ridley's research",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Singapore_Botanic_Gardens"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.3.name",
+   "wonders.3.native.text",
+   "wonders.3.built"
+  ],
+  "says": "Merlion statue, installed 15 September 1972",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Merlion"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.3.native.simpleEn",
+   "wonders.3.native.simpleRu"
+  ],
+  "says": "merlion: ˈmɜːˌlaɪən",
+  "sources": [
+   "https://en.wiktionary.org/wiki/merlion"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.3.lat",
+   "wonders.3.lon"
+  ],
+  "says": "1.28680556, 103.8545",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Merlion"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.3.location"
+  ],
+  "says": "Merlion Park, on the waterfront in front of the Fullerton Hotel, Marina Bay",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Merlion",
+   "https://en.wikipedia.org/wiki/Merlion_Park"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.3.about"
+  ],
+  "covers": "A statue with a lion's head and a fish's body, the tourist emblem of Singapore since 1964.",
+  "says": "lion's head and fish body; logo of the tourism board from 26 March 1964",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Merlion"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.3.about"
+  ],
+  "covers": "The lion recalls the legend of Sang Nila Utama, who named the island Singapura, 'lion city'; the fish stands for its origins as a fishing village.",
+  "says": "the lion stands for the name Singapura, 'lion city', which Sang Nila Utama gave the island after seeing a lion-like beast, according to the Malay Annals; the fish for the fishing village",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Merlion",
+   "https://en.wikipedia.org/wiki/Sang_Nila_Utama"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.3.about"
+  ],
+  "covers": "The 8.6 m statue by Lim Nang Seng was unveiled in 1972 and moved to its present place in 2002.",
+  "says": "8.6 m high, made by Lim Nang Seng; installed 15 September 1972; moved 23–25 April 2002",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Merlion",
+   "https://en.wikipedia.org/wiki/Lim_Nang_Seng"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.3.builtBy"
+  ],
+  "covers": "Lim Nang Seng (sculptor); design by Alec Fraser-Brunner",
+  "says": "statue by Lim Nang Seng; symbol designed by Alec Fraser-Brunner",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Merlion",
+   "https://en.wikipedia.org/wiki/Lim_Nang_Seng"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.3.keyFact"
+  ],
+  "covers": "The name Singapura comes from Sanskrit simha, lion, and pura, city",
+  "says": "Sanskrit siṃha, lion, and pura, city",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Names_of_Singapore"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.4.name",
+   "wonders.4.native.text",
+   "wonders.4.built"
+  ],
+  "says": "Sultan Mosque, Masjid Sultan, in Kampong Glam; present building 1932",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Masjid_Sultan",
+   "https://www.roots.gov.sg/places/places-landing/places/national-monuments/sultan-mosque"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.4.location"
+  ],
+  "covers": "Kampong Glam, the old Malay and Arab quarter",
+  "says": "in Kampong Glam, historically a Malay area where Arab traders also settled",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Masjid_Sultan",
+   "https://en.wikipedia.org/wiki/Kampong_Glam"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.4.native.simpleEn",
+   "wonders.4.native.simpleRu"
+  ],
+  "says": "masjid: ˈmasd͡ʒid; sultan: ˈsultan (Indonesian forms)",
+  "sources": [
+   "https://en.wiktionary.org/wiki/masjid",
+   "https://en.wiktionary.org/wiki/sultan"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.4.lat",
+   "wonders.4.lon"
+  ],
+  "says": "1.30214, 103.859",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q1907146"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.4.about"
+  ],
+  "covers": "Singapore's best-known mosque, with a large golden dome.",
+  "says": "historic mosque with gold-coloured domes, counted as the most important in Singapore",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Masjid_Sultan"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.4.about"
+  ],
+  "covers": "The present building dates from 1932, designed by the Irish architect Denis Santry; it replaced an earlier mosque, finished in 1826 for Sultan Hussein, that the East India Company had helped to pay for.",
+  "says": "rebuilt in its present form in 1932 to the design of the Irish architect Denis Santry; first mosque completed in 1826, a royal mosque for Sultan Hussein, paid for by locals and with $3,000 from the East India Company through Raffles",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Masjid_Sultan",
+   "https://www.roots.gov.sg/places/places-landing/places/national-monuments/sultan-mosque"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.4.about"
+  ],
+  "covers": "It is a national monument and can hold several thousand worshippers.",
+  "says": "national monument since 1975; the hall holds up to 5,000",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Masjid_Sultan",
+   "https://www.roots.gov.sg/places/places-landing/places/national-monuments/sultan-mosque"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.4.builtBy"
+  ],
+  "says": "Denis Santry of Swan & Maclaren",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Masjid_Sultan"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.4.keyFact"
+  ],
+  "covers": "Tradition says the base of the dome is decorated with bottle ends donated by poorer Muslims",
+  "says": "the base of the domes is decorated with glass bottle ends collected from the poor",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Masjid_Sultan",
+   "https://www.roots.gov.sg/places/places-landing/places/national-monuments/sultan-mosque"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.5.name",
+   "wonders.5.native.text",
+   "wonders.5.built",
+   "wonders.5.builtBy"
+  ],
+  "says": "Raffles Hotel, opened 1887 by the Sarkies Brothers",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Raffles_Hotel"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.5.location"
+  ],
+  "says": "1 Beach Road",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Raffles_Hotel",
+   "https://en.wikipedia.org/wiki/Civic_District,_Singapore"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.5.native.simpleEn",
+   "wonders.5.native.simpleRu"
+  ],
+  "says": "Raffles: ˈɹæfəlz; hotel: həʊˈtɛl",
+  "sources": [
+   "https://en.wiktionary.org/wiki/Raffles",
+   "https://en.wiktionary.org/wiki/hotel"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.5.lat",
+   "wonders.5.lon"
+  ],
+  "says": "1.294889, 103.854483",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Raffles_Hotel"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.5.about"
+  ],
+  "covers": "A colonial luxury hotel opened in 1887 by the Sarkies brothers, Armenian hoteliers from Persia.",
+  "says": "historic luxury hotel opened in 1887 by the Sarkies Brothers, Armenians born in Isfahan, Iran",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Raffles_Hotel",
+   "https://en.wikipedia.org/wiki/Sarkies_Brothers"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.5.about"
+  ],
+  "covers": "Its Long Bar is credited as the birthplace of the Singapore Sling cocktail, around 1915.",
+  "says": "the Singapore Sling is reputed to have been developed in 1915 by a bartender at the Long Bar",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Singapore_Sling"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.5.about"
+  ],
+  "covers": "It became a national monument in 1987.",
+  "says": "gazetted as a national monument in 1987",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Raffles_Hotel"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.6.name",
+   "wonders.6.native.text",
+   "wonders.6.location",
+   "wonders.6.built",
+   "wonders.6.builtBy"
+  ],
+  "says": "Jewel Changi Airport, at Changi Airport; opened 2019; Safdie Architects (Moshe Safdie)",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Jewel_Changi_Airport"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.6.native.simpleEn",
+   "wonders.6.native.simpleRu"
+  ],
+  "says": "jewel and airport: first syllable stressed; Changi: ˈtʃæŋ.i / ˈtʃɑːŋ.i",
+  "sources": [
+   "https://en.wiktionary.org/wiki/jewel",
+   "https://en.wiktionary.org/wiki/Changi",
+   "https://en.wiktionary.org/wiki/airport"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.6.lat",
+   "wonders.6.lon"
+  ],
+  "says": "1.36022, 103.98976",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q28419359"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.6.about"
+  ],
+  "covers": "A glass-domed shopping and garden complex beside Changi Airport, opened in 2019.",
+  "says": "shopping and entertainment complex with a glass and steel dome, opened 17 April 2019",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Jewel_Changi_Airport"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.6.about"
+  ],
+  "covers": "Its centre is the Rain Vortex, a 40 m waterfall falling through the roof into a forest valley, billed as the tallest indoor waterfall in the world.",
+  "says": "Rain Vortex, 40 m, the tallest indoor waterfall in the world, in the Forest Valley",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Jewel_Changi_Airport"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.7.name"
+  ],
+  "says": "Bukit Timah Nature Reserve",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Bukit_Timah_Nature_Reserve"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.7.location"
+  ],
+  "says": "near the geographic centre of Singapore",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Bukit_Timah_Nature_Reserve"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.7.lat",
+   "wonders.7.lon"
+  ],
+  "says": "1.35277778, 103.77833333",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Bukit_Timah_Nature_Reserve"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.7.about"
+  ],
+  "covers": "A reserve of 163 hectares with one of the few patches of primary rainforest left on the island, protected as a forest reserve since 1883.",
+  "says": "park size 163 hectares; one of Singapore's few primary rainforests; reserve created in 1883",
+  "sources": [
+   "https://www.nparks.gov.sg/visit/parks/park-detail/bukit-timah-nature-reserve",
+   "https://en.wikipedia.org/wiki/Bukit_Timah_Nature_Reserve"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.7.about"
+  ],
+  "covers": "It holds the island's highest point and is home to long-tailed macaques, flying lemurs and hundreds of plant species.",
+  "says": "highest natural peak; crab-eating (long-tailed) macaque, Malayan colugo; over 840 species of flowering plants",
+  "sources": [
+   "https://www.nparks.gov.sg/visit/parks/park-detail/bukit-timah-nature-reserve",
+   "https://en.wikipedia.org/wiki/Bukit_Timah_Nature_Reserve"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.7.built"
+  ],
+  "says": "forest reserve created in 1883",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Bukit_Timah_Nature_Reserve"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.7.keyFact"
+  ],
+  "says": "lies on the slopes of Bukit Timah Hill, the country's highest natural peak",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Bukit_Timah_Nature_Reserve"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "dishes.0.name",
+   "dishes.0.native.text",
+   "dishes.0.native.latin"
+  ],
+  "says": "Hainanese chicken rice, 海南鸡饭, Hǎinán jīfàn",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Hainanese_chicken_rice"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "dishes.0.native.simpleEn",
+   "dishes.0.native.simpleRu"
+  ],
+  "says": "海南鸡饭: Hǎinán jīfàn; \"strongest stress on the final syllable\" in some descriptions",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Hainanese_chicken_rice",
+   "https://en.wikipedia.org/wiki/Standard_Chinese_phonology"
+  ],
+  "opened": "2026-12-23",
+  "rule": "Mandarin, by the published description the file follows: the last full syllable of a word or phrase carries the strongest stress; sounds from the pinyin",
+  "doubtful": "other linguists reject word stress on the last syllable"
+ },
+ {
+  "paths": [
+   "dishes.0.about"
+  ],
+  "covers": "Poached chicken with rice cooked in the chicken stock, served with chilli sauce, ginger paste and dark soy sauce.",
+  "says": "whole chicken poached; rice cooked in the stock; served with chilli and garlic dip, dark soy sauce and ground ginger",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Hainanese_chicken_rice"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "dishes.0.about"
+  ],
+  "covers": "It came with Chinese immigrants from Hainan island and is often called Singapore's unofficial national dish.",
+  "says": "adapted from early Chinese immigrants from Hainan; widely considered one of the national dishes of Singapore",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Hainanese_chicken_rice",
+   "https://www.roots.gov.sg/ich-landing/ich/chicken-rice"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "dishes.1.name",
+   "dishes.1.native.text"
+  ],
+  "says": "Chilli crab",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Chilli_crab"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "dishes.1.native.simpleEn",
+   "dishes.1.native.simpleRu"
+  ],
+  "says": "chilli: first syllable stressed; crab: one syllable",
+  "sources": [
+   "https://en.wiktionary.org/wiki/chilli",
+   "https://en.wiktionary.org/wiki/crab"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "dishes.1.about"
+  ],
+  "covers": "Mud crab stir-fried in a sweet, savoury and mildly spicy sauce of tomato, chilli and egg, eaten with fried or steamed buns (mantou) to soak up the sauce.",
+  "says": "mud crabs stir-fried in a sweet and savoury sauce of tomato and chilli, thickened with egg; served with mantou",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Chilli_crab",
+   "https://www.roots.gov.sg/ich-landing/ich/chilli-crab"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "dishes.1.about"
+  ],
+  "covers": "It was created in the 1950s by the cook Cher Yam Tian, who sold it with her husband from a pushcart by the Kallang River.",
+  "says": "developed in the 1950s by Cher Yam Tian; from 1956 sold with her husband from a pushcart along the Kallang River",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Chilli_crab",
+   "https://www.roots.gov.sg/ich-landing/ich/chilli-crab"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "dishes.2.name",
+   "dishes.2.native.text"
+  ],
+  "says": "Laksa",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Laksa"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "dishes.2.native.simpleEn",
+   "dishes.2.native.simpleRu"
+  ],
+  "says": "laksa: ˈlaksa",
+  "sources": [
+   "https://en.wiktionary.org/wiki/laksa"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "dishes.2.about"
+  ],
+  "covers": "Rice noodles in a rich coconut-milk and chilli broth with prawns and cockles.",
+  "says": "rice noodles in a spicy coconut-milk soup with cockles and prawns",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Katong_laksa"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "dishes.2.about"
+  ],
+  "covers": "The Singapore version, often called Katong laksa after the district, has the noodles cut short so that it can be eaten with a spoon alone.",
+  "says": "Katong laksa: noodles cut into short pieces, eaten with a spoon only; named after the Katong area",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Katong_laksa"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "dishes.2.about"
+  ],
+  "covers": "It comes from the Peranakan (Straits Chinese) kitchen.",
+  "says": "originates from Peranakan Chinese cuisine",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Laksa"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "extras.sport"
+  ],
+  "covers": "Football is the most followed sport, and table tennis and badminton are strong.",
+  "says": "football is the most popular sport; strong results in badminton and table tennis",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Football_in_Singapore",
+   "https://en.wikipedia.org/wiki/Sport_in_Singapore"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "extras.sport"
+  ],
+  "covers": "The women's table-tennis team won Olympic silver in 2008, and in 2016 the swimmer Joseph Schooling won Singapore's first Olympic gold medal, in the 100 m butterfly.",
+  "says": "silver for the women's table tennis team in August 2008; Joseph Schooling won Singapore's first Olympic gold on 12 August 2016, 100 m butterfly",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Singapore_at_the_2008_Summer_Olympics",
+   "https://en.wikipedia.org/wiki/Joseph_Schooling"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "extras.contribution"
+  ],
+  "covers": "Its model of the planned, high-density city: most people live in public housing built by the Housing and Development Board, and in 1975 it became the first city to charge drivers for entering its centre, later copied in London and Stockholm",
+  "says": "close to 80% of residents in public housing (2025), built by the Housing and Development Board in planned new towns; first urban congestion charge in the world in 1975; its road pricing inspired London and Stockholm",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Public_housing_in_Singapore",
+   "https://en.wikipedia.org/wiki/Singapore_Area_Licensing_Scheme",
+   "https://en.wikipedia.org/wiki/Electronic_Road_Pricing"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "recent.asOf"
+  ],
+  "says": "newest item: news of 24 November 2026",
+  "sources": [
+   "https://malaymail.com/news/singapore/2026/11/24/singapore-raises-2026-gdp-growth-forecast-to-6pc-on-ai-boom/244506"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "recent.items.0"
+  ],
+  "covers": "3 May 2025: general election.",
+  "says": "general election of 3 May 2025",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2025_Singaporean_general_election"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "recent.items.0"
+  ],
+  "covers": "The ruling People's Action Party won 87 of 97 seats with 65.57% of the vote; the Workers' Party kept its 10 seats (Elections Department).",
+  "says": "PAP 87 of 97 seats and 65.57%; Workers' Party kept its ten seats",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2025_Singaporean_general_election"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "recent.items.1"
+  ],
+  "covers": "22 July 2026: Prime Minister Lawrence Wong reshuffled the cabinet: K. Shanmugam became Senior Minister and Ng Chee Meng returned as a minister; the trade ministry became the Ministry of Energy, Trade and Industry from 1 October (Prime Minister's Office).",
+  "says": "22 July 2026: K. Shanmugam Senior Minister, Ng Chee Meng Minister in the Prime Minister's Office; trade ministry renamed from 1 October 2026",
+  "sources": [
+   "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/07/22/pm-wong-unveils-new-singapore-cabinet-appoints-first-term-politicians-to-larger-roles",
+   "https://mothership.sg/2026/07/ministry-energy-trade-industry-new-name/"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "recent.items.2"
+  ],
+  "covers": "9 September 2026: Singapore carried out its 19th execution of the year, all for drug offences, the most in over 20 years, European embassies said.",
+  "says": "statement of the EU missions, Norway, Switzerland and the UK, 9 September 2026: 19 executions this year, the highest number in over 20 years; all 19 for drug trafficking",
+  "sources": [
+   "https://www.eeas.europa.eu/delegations/singapore/joint-local-statement-following-execution-singapore-9-september-2026_en",
+   "https://en.wikipedia.org/wiki/Capital_punishment_in_Singapore"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "recent.items.2"
+  ],
+  "covers": "Amnesty International counted 17 in 2025 and 9 in 2024.",
+  "says": "Singapore: 9 executions in 2024, 17 in 2025",
+  "sources": [
+   "https://www.amnesty.org/en/latest/news/2026/05/executions-surge-highest-recorded-figure-44-years/"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "recent.items.2"
+  ],
+  "covers": "The government says the death penalty deters crime.",
+  "says": "minister K. Shanmugam: the death penalty is a powerful deterrent to capital crimes",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Capital_punishment_in_Singapore"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "recent.items.3"
+  ],
+  "covers": "June 2026: total population 6.21 million, up 1.6% in a year, of whom 4.23 million were residents (Department of Statistics).",
+  "says": "June 2026: total population 6.21 million, up 1.6%; residents 4.23 million",
+  "sources": [
+   "https://www.singstat.gov.sg/publication-resources/population-trends-2026"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "recent.items.4"
+  ],
+  "covers": "24 November 2026: the trade ministry raised its 2026 growth forecast to about 6.0%, from 4.5–5.5%, after growth of 6.1% in the third quarter.",
+  "says": "24 November 2026: 2026 forecast raised to around 6.0% from 4.5–5.5%; third quarter 6.1%",
+  "sources": [
+   "https://www.singstat.gov.sg/news/performance-of-singapore-economy-3q2026",
+   "https://malaymail.com/news/singapore/2026/11/24/singapore-raises-2026-gdp-growth-forecast-to-6pc-on-ai-boom/244506"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "recent.items.4"
+  ],
+  "covers": "The economy grew 5.0% in 2025.",
+  "says": "growth of 5.0% in 2025",
+  "sources": [
+   "https://asianews.network/singapore-lifts-2026-growth-forecast-to-2-4-on-ai-outlook-after-economy-outperforms-in-2025/"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "recent.items.5"
+  ],
+  "covers": "June 2026: the General Household Survey 2025 showed 23.9% of residents aged 15 and over with no religion, up from 20.0% in 2020.",
+  "says": "General Household Survey 2025, published June 2026: 23.9% of residents aged 15 and over without religion, 20.0% in 2020",
+  "sources": [
+   "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/06/30/more-singapore-residents-have-no-religion-in-2025-than-in-2020"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "gov:system"
+  ],
+  "says": "parliamentary republic",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Singapore"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "gov:summary"
+  ],
+  "covers": "Singapore is a parliamentary republic.",
+  "says": "parliamentary republic",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Singapore"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "gov:summary"
+  ],
+  "covers": "The elected President is head of state with mainly ceremonial duties and some safeguard powers over public funds.",
+  "says": "head of state, directly elected; largely ceremonial, with powers over the reserves and key appointments",
+  "sources": [
+   "https://en.wikipedia.org/wiki/President_of_Singapore"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "gov:summary"
+  ],
+  "covers": "The Prime Minister leads the government and holds real power.",
+  "says": "the prime minister is the head of government",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Prime_Minister_of_Singapore"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "gov:leaders.0.role",
+   "gov:leaders.0.name",
+   "gov:leaders.0.native.text",
+   "gov:leaders.0.native.latin",
+   "gov:leaders.0.since",
+   "gov:leaders.0.headOf"
+  ],
+  "says": "President since 14 September 2023; Tharman Shanmugaratnam, தர்மன் சண்முகரத்னம்; head of state",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Tharman_Shanmugaratnam",
+   "https://en.wikipedia.org/wiki/President_of_Singapore"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "gov:leaders.0.ru"
+  ],
+  "says": "Тарман Шанмугаратнам",
+  "sources": [
+   "https://ru.wikipedia.org/wiki/Тарман_Шанмугаратнам"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "gov:leaders.0.native.simpleEn",
+   "gov:leaders.0.native.simpleRu"
+  ],
+  "says": "ˈtɑːrmən ʃɑːnmuːɡəˈrɑːtnəm",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Tharman_Shanmugaratnam"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "gov:leaders.0.power"
+  ],
+  "covers": "Head of state, elected by the public.",
+  "says": "elected in 2023 with 70.4% of the vote",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Tharman_Shanmugaratnam"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "gov:leaders.0.power"
+  ],
+  "covers": "Mostly ceremonial, with a role guarding the national reserves and key appointments.",
+  "says": "largely ceremonial; safeguards the reserves and key public appointments",
+  "sources": [
+   "https://en.wikipedia.org/wiki/President_of_Singapore"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "gov:leaders.1.role",
+   "gov:leaders.1.name",
+   "gov:leaders.1.native.text",
+   "gov:leaders.1.native.latin",
+   "gov:leaders.1.since",
+   "gov:leaders.1.headOf",
+   "gov:leaders.1.main"
+  ],
+  "says": "Prime Minister since 15 May 2024; Lawrence Wong, 黄循财, Huáng Xúncái; head of government",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Lawrence_Wong",
+   "https://en.wikipedia.org/wiki/Prime_Minister_of_Singapore"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "gov:leaders.1.ru"
+  ],
+  "says": "Вонг, Лоуренс",
+  "sources": [
+   "https://ru.wikipedia.org/wiki/Лоуренс_Вонг"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "gov:leaders.1.native.simpleEn",
+   "gov:leaders.1.native.simpleRu"
+  ],
+  "says": "黄循财: Huáng Xúncái; \"strongest stress on the final syllable\" in some descriptions",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Lawrence_Wong",
+   "https://en.wikipedia.org/wiki/Standard_Chinese_phonology"
+  ],
+  "opened": "2026-12-23",
+  "rule": "Mandarin, by the published description the file follows: the last full syllable of a word or phrase carries the strongest stress; sounds from the pinyin",
+  "doubtful": "other linguists reject word stress on the last syllable"
+ },
+ {
+  "paths": [
+   "gov:leaders.1.power"
+  ],
+  "covers": "Head of government.",
+  "says": "head of government",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Prime_Minister_of_Singapore"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "gov:leaders.1.power"
+  ],
+  "covers": "Leads the cabinet and sets policy; his party, the People's Action Party, has governed since 1959.",
+  "says": "leads the cabinet; the PAP has held power since 1959",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Prime_Minister_of_Singapore",
+   "https://en.wikipedia.org/wiki/Singapore"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "official:en"
+  ],
+  "says": "Republic of Singapore",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Singapore"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "official:native.0.simpleEn",
+   "official:native.0.simpleRu"
+  ],
+  "says": "republik: reˈpublik; Singapura: ˌsiŋaˈpura",
+  "sources": [
+   "https://en.wiktionary.org/wiki/republik",
+   "https://en.wiktionary.org/wiki/Singapura"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "official:native.1.text",
+   "official:native.1.latin"
+  ],
+  "says": "新加坡共和国, Xīnjiāpō Gònghéguó",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Names_of_Singapore"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "official:native.1.simpleEn",
+   "official:native.1.simpleRu"
+  ],
+  "says": "新加坡共和国: Xīnjiāpō Gònghéguó; \"strongest stress on the final syllable\" in some descriptions",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Names_of_Singapore",
+   "https://en.wikipedia.org/wiki/Standard_Chinese_phonology"
+  ],
+  "opened": "2026-12-23",
+  "rule": "Mandarin, by the published description the file follows: the last full syllable of a word or phrase carries the strongest stress; sounds from the pinyin",
+  "doubtful": "other linguists reject word stress on the last syllable"
+ },
+ {
+  "paths": [
+   "official:native.2.text",
+   "official:native.2.latin"
+  ],
+  "says": "சிங்கப்பூர் குடியரசு, Ciṅkappūr Kuṭiyaracu",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Names_of_Singapore"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "official:native.2.simpleEn",
+   "official:native.2.simpleRu"
+  ],
+  "says": "சிங்கப்பூர் [sɪŋɡɐpːuːɾ], குடியரசு [kʊɖɪjɐɾɐsɯ]; no lexically distinctive stress; indications that word-initial syllables are prominent",
+  "sources": [
+   "https://en.wiktionary.org/wiki/சிங்கப்பூர்",
+   "https://en.wiktionary.org/wiki/குடியரசு",
+   "https://cambridge.org/core/journals/journal-of-the-international-phonetic-association/article/prominence-in-tamil/C047364512414CC0A8A7909B4AC31D30"
+  ],
+  "opened": "2026-12-23",
+  "rule": "Tamil has no distinctive stress; the first syllable of a word carries the prominence"
+ }
+]
