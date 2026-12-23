@@ -24,6 +24,8 @@ Dated; check each item on or soon after its date, update the files, then delete 
 - **3 Feb 2027:** Fiji general election and constitutional referendum (gov/FJI.json: PM Rabuka); date announced 18 Dec 2026; the referendum date is disputed and depends on Parliament passing the amendment bill.
 - **2027:** first results of Kiribati's 2025 census and Samoa's 2026 census (KIR, WSM populations); Papua New Guinea's 2024 census town tables (PNG cities now use 2011 urban figures) and religion tables; FSM municipal figures from the 2023 census (FSM cities mix 2010 and 2023).
 - **2027:** Nauru: news reports say its country code will change from NRU to NRO (not confirmed by ISO), and the passport price offer ends 31 Dec 2026; Palau: Pacific leaders' summit in Yokohama, July 2027.
+- **2027:** results of Guinea-Bissau's June 2026 census (GNB cities use 2009) and Samoa's late-2026 census.
+- **July 2027:** the World Heritage Committee's new sites: compare with every country's wonders.
 - **March 2027:** Micronesia (FSM) congressional elections; **1 Feb 2027:** UNESCO state-of-conservation report for Nan Madol (FSM).
 - **Ongoing:** Sudan's war (SDN recent block: front lines, ceasefire talks after the UAE left the Quad on 2 Dec 2026; casualty and displacement figures as of mid-2026); Libya's rival governments and the "4+4" election process (LBY); Western Sahara after MINURSO's mandate lapsed on 31 Oct 2026 (MAR).
 - **2027 or later:** Morocco's possible appeal to the Swiss Federal Supreme Court over the Africa Cup of Nations title (MAR recent block); Tunisia's Ghannouchi appeal (TUN).
@@ -3985,7 +3987,7 @@ Kiribati, Marshall Islands, Micronesia, Nauru, Palau, Solomon Islands, Vanuatu. 
 | Nauru | 13 | 4 | 5 | 4 | 0 | 2 |
 
 ### Found here, checked everywhere
-- **Map pins with rounded coordinates.** All seven files had misplaced pins, from 1 to 23 km off. All 1,691 pins in the finished countries were then compared with Wikipedia's coordinates (1,353 have a matching article). Parks, deserts, lakes and archipelagos differ harmlessly, since they have no single point; 26 real mistakes were corrected, nearly all checked against OpenStreetMap as well, the worst being Jubbah's rock art (SAU, 113 km), Yankari (NGA, 50 km), Waw an Namus (LBY, 48 km), Waza (CMR, 28 km), Rohtas Fort (PAK, 18 km), the Mogao Caves (CHN, 12 km) and Bunce Island (SLE, 9 km). The Belarus pin of the Struve Arc marked none of the listed points and now marks Tupishki. The 338 pins without a matching article are being compared with OpenStreetMap separately.
+- **Map pins with rounded coordinates.** All seven files had misplaced pins, from 1 to 23 km off. All 1,691 pins in the finished countries were then compared with Wikipedia's coordinates (1,353 have a matching article). Parks, deserts, lakes and archipelagos differ harmlessly, since they have no single point; 26 real mistakes were corrected, nearly all checked against OpenStreetMap as well, the worst being Jubbah's rock art (SAU, 113 km), Yankari (NGA, 50 km), Waw an Namus (LBY, 48 km), Waza (CMR, 28 km), Rohtas Fort (PAK, 18 km), the Mogao Caves (CHN, 12 km) and Bunce Island (SLE, 9 km). The Belarus pin of the Struve Arc marked none of the listed points and now marks Tupishki. For the 338 pins without a matching article, see batch 4.
 - **"not found" remarks** in the text of 11 more countries (dates, areas and lengths "not found"): reworded; the validator now reports them.
 - **El Niño and La Niña** were mixed up in one file; every other mention was checked and is right.
 
@@ -3998,6 +4000,35 @@ Kiribati, Marshall Islands, Micronesia, Nauru, Palau, Solomon Islands, Vanuatu. 
 - **Micronesia:** no final official death toll for Typhoon Sinlaku was found.
 - **Palau:** no official export table was found; the list (fish, scrap metal, re-exported boats and computers) rests on trade summaries. The longest river is the Ngerdorch by drainage area; some sources name the Ngermeskang. Lake Ngardok has about 6 ha of open water; the 500 ha often quoted is the protected site.
 - **Nauru:** ethnic shares are now the census's own ethnic table (94.6% Nauruan); the old 92.1% was the share born in Nauru. Own-language long form "Repubrikin Naoero" (most sources) replaces "Ripublik Naoero" (Russian Wikipedia only); Russian "Республика Наоэро" per Russian news reports; no foreign-ministry source found. Command Ridge: 65, 70 or 71 m by source. The passport price (US$90,000) is a 2026 offer.
+
+## Audit batch 4: rest of Oceania, and three small West African states (23 Dec 2026)
+
+Fiji, Papua New Guinea, Tonga, Samoa, Cape Verde, São Tomé and Príncipe, Guinea-Bissau. Same method as before: the lead opened or searched sources for the World Heritage listings and Conceição Lima's death; the rest are from the auditors' sources. All errors, outdated facts and rule breaks were fixed; doubtful points were changed to the better-sourced version unless listed below. Where older notes on these countries say something else, this section wins.
+
+| Country | Errors | of which pronunciation | Major (all kinds) | Outdated | Rule breaks | Doubtful |
+|---|---|---|---|---|---|---|
+| Fiji | 20 | 4 | 8 | 1 | 1 | 7 |
+| Papua New Guinea | 7 | 2 | 3 | 2 | 0 | 4 |
+| Tonga | 15 | 3 | 5 | 2 | 0 | 3 |
+| Samoa | 18 | 8 | 3 | 3 | 0 | 4 |
+| Cape Verde | 14 | 4 | 4 | 3 | 1 | 4 |
+| São Tomé and Príncipe | 18 | 4 | 5 | 5 | 0 | 3 |
+| Guinea-Bissau | 23 | 6 | 5 | 3 | 2 | 6 |
+
+### Found here, checked everywhere
+- **World Heritage listings of 2024–2026 were missing.** Every sight in the 139 finished countries was compared with the full list (Wikidata's site numbers and the lists by year). Corrected: Roça Sundy and Monte Café (STP, 2026), Bijagós (GNB, 2025), Tiwai and Gola (SLE, 2025), Tiébélé (BFA, 2024), Mount Olympus (GRC, 2026), Sebastia (PSE, 2026), Sidi Bou Said (TUN, 2026). Tashkent Metro is not listed as a whole; its Kosmonavtlar station is one of ten parts of the 2026 site, and the text says so. Sights that merely lie inside a listed old town (Luxembourg's palace, Valletta's co-cathedral) stay unmarked.
+- **Map pins without a Wikipedia article** (338) were compared with OpenStreetMap: 216 were found, and 15 more pins corrected, the worst being Khongoryn Els (MNG, 85 km), Edge of the World (SAU, 31 km) and Boali Falls (CAF, 15 km). 122 have no entry under our name and are still unchecked; audits look at them country by country.
+- **Capitals' pins** in `scripts/capitals.json` were compared with Wikipedia for all countries: Apia (7.5 km), Mexico City (9 km), Bandar Seri Begawan (6 km) and Paramaribo (4 km) corrected. Other differences are only different centres of a large city. Eleven capitals with ambiguous names (Kingston, Georgetown, Victoria…) were not compared.
+
+### Decisions and doubts
+- **Stress in Tongan, Samoan and Fijian** follows each language's published rule (last vowel but one, long final vowels and final diphthongs stressed); there are hardly any dictionary entries for the names. "Matanitu" and Taveuni (tah-VEH-oo-nee, Wikipedia's IPA) stay uncertain. Fijian b is said "mb".
+- **Fiji:** water's share of exports is about a quarter of domestic exports (Reserve Bank table); no source was found for the old 27%. The first settlement is dated about 1000 BC.
+- **Papua New Guinea:** the export order rests on trade-database figures; the Bank of PNG's tables could not be opened. The stress of "Niugini" and of "Mathias" is unsettled. The photos of Lae and Wewak don't show the towns; no good free one was found.
+- **Tonga:** "Fale Fakatuʻi" for the Royal Palace had no source; replaced by the plain word pālasi.
+- **Samoa:** exports follow the 2025 table. "Vehicle wiring sets" (7.5 million tala, second) are left out because the table doesn't say whether they are made in Samoa. Ethnic shares are a 2011 estimate based on citizenship; the 2021 census has none.
+- **Cape Verde:** religion now from the 2021 census (read in search results and on Wikipedia, not in the census table). The statistics office shows postage stamps as 9% of exports in 2025, which is odd; left out. Flag adopted on 25 September 1992 (the constitution); Flags of the World says the 22nd.
+- **São Tomé and Príncipe:** Camilo Domingos was removed from the composers (all sources call him a singer only). Tenreiro's Coração em África: 1982 edition, after his death.
+- **Guinea-Bissau:** highest point 266 m (GPS survey of 2021) instead of 277 m (CIA). The Geba's 350 km inside the country was measured on OpenStreetMap; no published figure was found. The film Mortu Nega is called the first full-length fiction film, because a 1987 feature came before it. The fish-stew photo is now a caldo branco from Guinea-Bissau.
 
 ## City lists under the suburb rule (20 Dec 2026)
 

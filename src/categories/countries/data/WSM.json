@@ -31,12 +31,12 @@
         "simpleEn": "ah-PEE-ah",
         "simpleRu": "а-ПИ́-а"
       },
-      "lat": -13.8333,
-      "lon": -171.75,
+      "lat": -13.833,
+      "lon": -171.766,
       "population": 35974,
       "year": 2021,
       "location": "on the north coast of Upolu, the second-largest island",
-      "about": "Apia is the only real town in Samoa and holds the government, the main harbour and most shops, banks and hotels. It grew from a trading village in the 19th century into a port where German, British and American consuls competed; in 1889 a hurricane wrecked warships of all three countries in the harbour. The Bureau of Statistics counts 35,974 people in the Apia Urban Area in the 2021 census, out of 205,557 in the whole country. Robert Louis Stevenson lived in the hills above the town from 1890 until his death in 1894. Apia is Samoa's only town: the statistics office counts every other place as a village, and the biggest of them (Vaitele, Faleasiu, Leauva'a) lie along the coast road within 15 km of Apia.",
+      "about": "Apia is the only real town in Samoa and holds the government, the main harbour and most shops, banks and hotels. It grew from a trading village in the 19th century into a port where German, British and American consuls competed; in 1889 a hurricane wrecked or drove ashore six German and American warships in the harbour, while the only British one, HMS Calliope, escaped to the open sea. The Bureau of Statistics counts 35,974 people in the Apia Urban Area in the 2021 census, out of 205,557 in the whole country. Robert Louis Stevenson lived in the hills above the town from 1890 until his death in 1894. Apia is Samoa's only town: the statistics office counts every other place as a village, and the biggest of them (Vaitele, Faleasiu, Leauva'a) lie west of Apia, within about 20 km.",
       "media": [
         {
           "commons": "File:Apia Waterfront (30099185820).jpg",
@@ -91,7 +91,7 @@
     "adopted": "24 February 1949 (a four-star version was approved in 1948)"
   },
   "coatOfArms": {
-    "meaning": "A shield with five stars of the Southern Cross on a blue sea, above them a green sea with a coconut palm, and a golden cross on top. The design follows the emblem of the United Nations, which supervised the trust territory before independence. The motto is \"Faʻavae i le Atua Samoa\", \"Samoa is founded on God\".",
+    "meaning": "A shield with five stars of the Southern Cross on a blue field, above them a green sea with a coconut palm, and a golden cross on top. The design follows the emblem of the United Nations, which supervised the trust territory before independence. The motto is \"Faʻavae i le Atua Samoa\", \"Samoa is founded on God\".",
     "image": {
       "commons": "File:Coat of arms of Samoa.svg",
       "title": "Coat of arms of Samoa",
@@ -117,8 +117,8 @@
     "name": "Samoan tālā",
     "native": {
       "text": "Tālā",
-      "simpleEn": "TAH-lah",
-      "simpleRu": "ТА́-ла"
+      "simpleEn": "tah-LAH",
+      "simpleRu": "та-ЛА́"
     },
     "code": "WST",
     "symbol": "T",
@@ -138,23 +138,27 @@
   "drivingSide": "left",
   "exports": [
     {
-      "item": "Coconut oil and coconut cream",
+      "item": "Petroleum products (re-exported fuel, mostly for aircraft and ships)",
+      "icon": "🛢️"
+    },
+    {
+      "item": "Coconut oil",
       "icon": "🥥"
     },
     {
-      "item": "Fresh and frozen fish",
-      "icon": "🐟"
+      "item": "Beer",
+      "icon": "🍺"
     },
     {
-      "item": "Noni juice",
+      "item": "Fruit juices, including noni",
       "icon": "🧃"
     },
     {
-      "item": "Taro and other root crops",
+      "item": "Taro",
       "icon": "🍠"
     }
   ],
-  "economySummary": "Samoa lives mainly on money sent home by Samoans abroad (mostly in New Zealand, Australia and the United States), on tourism, and on services; farming and fishing employ many people but sell little abroad. The trade deficit is large (goods exports are a small fraction of imports) and is covered by remittances, aid and seasonal work schemes in New Zealand and Australia. Coconut products, noni, fish and root crops are the traditional exports; in recent statistics fuel re-exports and food appear first.",
+  "economySummary": "Samoa lives mainly on money sent home by Samoans abroad (mostly in New Zealand, Australia and the United States), on tourism, and on services; farming and fishing employ many people but sell little abroad. The trade deficit is large (goods exports are a small fraction of imports) and is covered by remittances, aid and seasonal work schemes in New Zealand and Australia. Coconut products, noni, fish and root crops are the traditional exports; in recent statistics re-exported fuel comes first by far (56% of goods exports in 2025), and fish exports have almost stopped.",
   "religion": [
     {
       "name": "Congregational Christian Church of Samoa",
@@ -187,8 +191,8 @@
   ],
   "religionYear": 2021,
   "ethnicGroups": [
-    "Samoans (about 93%)",
-    "Euronesians, people of mixed Samoan and European descent (about 7%)"
+    "Samoans (about 96%, 2011 estimate)",
+    "Dual Samoan and New Zealand citizens (about 2%) and others (about 2%)"
   ],
   "nature": {
     "highestPeak": {
@@ -205,9 +209,9 @@
     "longestRiver": {
       "name": "Maliolio River",
       "native": {
-        "text": "Maliʻolio",
-        "simpleEn": "mah-lee-OH-lee-oh",
-        "simpleRu": "мали-О́-лио"
+        "text": "Maliʻoliʻo",
+        "simpleEn": "mah-lee-oh-LEE-oh",
+        "simpleRu": "ма-ли-о-ЛИ́-о"
       },
       "fact": "about 26 km",
       "note": "Wikipedia (from mapping data) gives 26 km for this river on Savaiʻi, which rises on the slopes of Mount Mataʻaga and reaches the sea in the north-east. There is no official ranking of rivers. Rivers in Samoa are short and often run underground through the lava.",
@@ -323,7 +327,7 @@
           "simpleRu": "СИ́-а фи-ГИ́Л"
         },
         "years": "1967–2026",
-        "knownFor": "Novelist, poet and painter; her Where We Once Belonged is often called the first major Samoan novel",
+        "knownFor": "Novelist, poet and painter; her Where We Once Belonged was the first novel by a Samoan woman published in the United States",
         "about": "Sia Figiel was born on 6 January 1967 in Samoa. Her first novel, Where We Once Belonged (1996), won the Commonwealth Writers’ Prize for best first book in the South East Asia and South Pacific region in 1997. She also wrote poetry, plays and paintings. She was arrested in May 2024 and charged with the murder of the writer Caroline Sinavaiana-Gabbard, and was in prison awaiting sentencing when she was found dead in her cell on 26 January 2026 (RNZ and other reports; the cause of death was still under investigation).",
         "portrait": {
           "commons": "File:Sia Figiel.jpg",
@@ -370,8 +374,8 @@
         "name": "Tupua Tamasese Lealofi III",
         "native": {
           "text": "Tupua Tamasese Lealofi III",
-          "simpleEn": "TOO-poo-ah tah-mah-SEH-seh leh-ah-LOH-fee",
-          "simpleRu": "ТУ́-пуа та-ма-СЭ́-сэ ле-а-ЛО́-фи"
+          "simpleEn": "too-POO-ah tah-mah-SEH-seh leh-ah-LOH-fee",
+          "simpleRu": "ту-ПУ́-а та-ма-СЭ́-сэ ле-а-ЛО́-фи"
         },
         "years": "1901–1929",
         "knownFor": "Paramount chief and leader of the Mau independence movement",
@@ -398,7 +402,7 @@
         },
         "years": "1913–2007",
         "knownFor": "Head of state from independence in 1962 until his death",
-        "about": "Born on 4 January 1913, Malietoa Tanumafili II received the Malietoa title in 1940 and, with Tupua Tamasese Meaʻole, designed the present flag in 1948. He shared the office of head of state (O le Ao o le Malo) at independence, and after Tamasese died in 1963 held it alone until his own death on 11 May 2007, a reign of 45 years. He was a member of the Bahaʻi Faith and was a member of the Bahaʻi Faith; the Bahaʻi House of Worship near Apia was dedicated in 1984.",
+        "about": "Born on 4 January 1913, Malietoa Tanumafili II received the Malietoa title in 1940 and, with Tupua Tamasese Meaʻole, designed the present flag in 1948. He shared the office of head of state (O le Ao o le Malo) at independence, and after Tamasese died in 1963 held it alone until his own death on 11 May 2007, a reign of 45 years. He was a member of the Bahaʻi Faith, the first serving head of state to join it; the Bahaʻi House of Worship near Apia was dedicated in 1984.",
         "portrait": {
           "commons": "File:Malietoa Tanumafili II (cropped).jpg",
           "file": "WSM/malietoa-tanumafili-ii-cropped-cd77c8.webp",
@@ -417,8 +421,8 @@
         "name": "Fiamē Naomi Mataʻafa",
         "native": {
           "text": "Fiamē Naomi Mataʻafa",
-          "simpleEn": "fee-AH-meh nah-OH-mee mah-tah-AH-fah",
-          "simpleRu": "фи-А́-мэ на-О́-ми ма-та-А́-фа"
+          "simpleEn": "fee-ah-MEH nah-OH-mee mah-tah-AH-fah",
+          "simpleRu": "фи-а-МЭ́ на-О́-ми ма-та-А́-фа"
         },
         "years": "born 1957",
         "knownFor": "The first woman to lead the government of Samoa",
@@ -495,7 +499,7 @@
       "type": "water",
       "natural": true,
       "lat": -14.0428,
-      "lon": -171.5697,
+      "lon": -171.5621,
       "location": "near Lotofaga, on the south coast of Upolu",
       "about": "A huge sinkhole in the lava rock, about 30 m deep, filled with clear seawater that flows in through an underground tunnel from the ocean. Visitors climb down a long wooden ladder to swim in it. The name means \"giant swimming hole\". It belongs to the village of Lotofaga, which charges an entry fee, and is the best-known sight on Upolu.",
       "built": null,
@@ -564,10 +568,10 @@
       },
       "type": "monument",
       "natural": false,
-      "lat": -13.8564,
-      "lon": -171.7776,
+      "lat": -13.8666,
+      "lon": -171.7655,
       "location": "in the hills south of Apia, at the foot of Mount Vaea",
-      "about": "The house where the Scottish author of Treasure Island and Dr Jekyll and Mr Hyde lived from 1890 until his death in December 1894. Vailima, \"five waters\", was built after he moved to Samoa for his health, and the Samoans called him Tusitala, \"teller of tales\". He is buried on top of nearby Mount Vaea. The house later served as the German governor’s residence and is now a museum, and the grounds also hold the head of state’s official residence.",
+      "about": "The house where the Scottish author of Treasure Island and Dr Jekyll and Mr Hyde lived from 1890 until his death in December 1894. Vailima (popularly explained as \"five waters\", though the name is also read as \"water in the hand\") was built after he moved to Samoa for his health, and the Samoans called him Tusitala, \"teller of tales\". He is buried on top of nearby Mount Vaea. The house later served as the German governor’s residence and is now a museum, and the grounds also hold the head of state’s official residence.",
       "built": "1890–1891",
       "builtBy": "Robert Louis Stevenson",
       "keyFact": "Stevenson was buried on Mount Vaea (472 m) on 4 December 1894",
@@ -594,8 +598,8 @@
       "name": "Alofaʻaga Blowholes",
       "native": {
         "text": "Alofaʻaga",
-        "simpleEn": "ah-loh-FAH-ah-ngah",
-        "simpleRu": "а-ло-ФА́-а-нга"
+        "simpleEn": "ah-loh-fah-AH-ngah",
+        "simpleRu": "а-ло-фа-А́-нга"
       },
       "type": "water",
       "natural": true,
@@ -628,9 +632,9 @@
       "rank": 5,
       "name": "Saleaula Lava Fields",
       "native": {
-        "text": "Saleaula",
-        "simpleEn": "sah-leh-ah-OO-lah",
-        "simpleRu": "са-ле-а-У́-ла"
+        "text": "Saleʻaula",
+        "simpleEn": "sah-leh-AH-oo-lah",
+        "simpleRu": "са-ле-А́-у-ла"
       },
       "type": "nature",
       "natural": true,
@@ -671,8 +675,8 @@
       "natural": true,
       "lat": -13.8733,
       "lon": -171.597,
-      "location": "on the north coast of Upolu, about 20 km east of Apia",
-      "about": "A pool of clear, cool freshwater in a cave under the grounds of the Piula Theological College, joined to the sea. Visitors swim in it, and a second pool lies a few steps away in the open air. The water is fresh because it comes from springs in the lava, and it is believed to have healing powers.",
+      "location": "on the north coast of Upolu, about 26 km east of Apia by road",
+      "about": "A pool of clear, cool freshwater in a cave under the grounds of the Piula Theological College, joined to the sea. Visitors swim in it, and a short underwater passage leads from the main cave to a smaller second cave. The water is fresh because it comes from springs in the lava.",
       "built": null,
       "builtBy": null,
       "keyFact": "The pool is fed by freshwater springs in the lava",
@@ -699,8 +703,8 @@
       "name": "Pulemelei Mound",
       "native": {
         "text": "Pulemelei",
-        "simpleEn": "poo-leh-MEH-leh-ee",
-        "simpleRu": "пуле-МЭ́-ле-и"
+        "simpleEn": "poo-leh-meh-LEH-ee",
+        "simpleRu": "пу-ле-ме-ЛЕ́-и"
       },
       "type": "ancient",
       "natural": false,
@@ -779,10 +783,10 @@
   "recent": {
     "asOf": "December 2026",
     "items": [
-      "On 27 March 2026 the District Court in Apia cleared Prime Minister Laʻauli Leuatea Schmidt of all charges (conspiring to pervert the course of justice and fabricating evidence) in a case about the investigation of a 2021 hit-and-run; two co-defendants were convicted (RNZ).",
+      "On 27 March 2026 the District Court in Apia cleared Prime Minister Laʻauli Leuatea Schmidt of all charges (including conspiring to pervert the course of justice and fabricating evidence) in a case about the investigation of a 2021 hit-and-run; two co-defendants were convicted (RNZ). In December 2026 the court let the prosecution drop the 12 charges left against him in a second case, over online interviews in 2024: harassment, criminal defamation and breach of the peace (Samoa Global News).",
       "In March 2026 the Supreme Court found Deputy Prime Minister Toelupe Poumulinuku Onesemo had committed bribery during the 2025 election and removed him from Parliament; the Court of Appeal upheld the ruling on 29 June 2026 (Wikipedia, citing news reports).",
       "Samoa Bureau of Statistics, Statistical Abstract 2025: GDP for 2025 was about 3.6 billion tālā at current prices, real growth 1.8%; goods exports were 71.8 million tālā against imports of 1.34 billion.",
-      "The 2026/27 budget, read by Finance Minister Mulipola Anarosa Ale Molioʻo, is about 1.5 billion tālā and sets aside about 156 million for fuel and energy measures because of high oil prices linked to the conflict in the Middle East (RNZ, government budget address).",
+      "The 2026/27 budget, read by Finance Minister Mulipola Anarosa Ale Molioʻo, is about 1.5 billion tālā and sets aside 100 million for its fuel supply crisis response, mainly for the state power company, because of high oil prices linked to the conflict in the Middle East (government budget address).",
       "On 4 and 5 October 2026 the prime minister apologised after the Samoa Observer published a 2007 family video showing him giving a Nazi salute and saying \"heil Hitler\"; he called it inappropriate and said he rejects Nazism and racism (ABC News)."
     ]
   },

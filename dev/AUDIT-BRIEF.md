@@ -73,5 +73,7 @@ Look at these with extra care:
 - **Ethnic shares** that are really shares by birthplace or citizenship, or come from an older census than the text says: open the census table itself.
 - **City photos** that show a beach or landscape instead of the town.
 - **Letters read the English way** in the phonetics (ch, ng, d, j) where the language's spelling means another sound.
+- **World Heritage:** the committee adds sites every July; check `unesco` against the current list.
+- **People who have died** in the last year or two, still described as alive.
 - **Government:** who is tagged head of state or government, and since when in this very post.
 - The leaders' portraits are not on `sheet.png`: open the files named in `data/gov/{ISO3}.json` under `public/media/countries/`.
