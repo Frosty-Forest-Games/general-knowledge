@@ -1,0 +1,4287 @@
+[
+ {
+  "paths": [
+   "names.en",
+   "names.official",
+   "official:en"
+  ],
+  "says": "Slovenia, officially the Republic of Slovenia",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Slovenia",
+   "https://www.gov.si/en/topics/about-slovenia/"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "names.ru",
+   "official:ru"
+  ],
+  "says": "Словения, официально — Республика Словения",
+  "sources": [
+   "https://ru.wikipedia.org/wiki/Словения"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "names.native.0.language",
+   "names.native.0.script",
+   "names.native.0.latin",
+   "official:native.0.text"
+  ],
+  "says": "Slovene: Republika Slovenija",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Slovenia"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "names.native.0.simpleEn",
+   "names.native.0.simpleRu",
+   "names.native.0.ipa"
+  ],
+  "says": "Slovénija: stress on the second syllable, long close e (ẹ́); v before a vowel is [ʋ]",
+  "sources": [
+   "https://fran.si/iskanje?View=1&Query=Slovenija",
+   "https://en.wikipedia.org/wiki/Slovene_phonology"
+  ],
+  "opened": "2026-12-23",
+  "rule": "IPA written from the dictionary form Slovẹ́nija with the Slovene sound values"
+ },
+ {
+  "paths": [
+   "official:native.0.simpleEn",
+   "official:native.0.simpleRu"
+  ],
+  "says": "repúblika; Slovénija",
+  "sources": [
+   "https://fran.si/iskanje?View=1&Query=republika",
+   "https://fran.si/iskanje?View=1&Query=Slovenija"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "hook"
+  ],
+  "covers": "Small green land between the Alps and the Adriatic, with a fairy-tale lake, huge caves and forests over more than half its land",
+  "says": "At the meeting of the Alps and the Adriatic; more than half forested; Lake Bled; Postojna and Škocjan caves",
+  "sources": [
+   "https://www.gov.si/en/topics/about-slovenia/",
+   "https://en.wikipedia.org/wiki/Slovenia",
+   "https://en.wikipedia.org/wiki/Lake_Bled",
+   "https://en.wikipedia.org/wiki/%C5%A0kocjan_Caves"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "capitals.0.name",
+   "capitals.0.native.text"
+  ],
+  "says": "Ljubljana",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Ljubljana"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "capitals.0.native.simpleEn",
+   "capitals.0.native.simpleRu"
+  ],
+  "says": "Ljubljána",
+  "sources": [
+   "https://fran.si/iskanje?View=1&Query=Ljubljana"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "capitals.0.lat",
+   "capitals.0.lon"
+  ],
+  "says": "46.0514, 14.5061 (rounded)",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q437"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "capitals.0.population",
+   "capitals.0.year"
+  ],
+  "says": "Ljubljana settlement: 293,244, year 2026",
+  "sources": [
+   "https://pxweb.stat.si/SiStatData/api/v1/en/Data/H232S.px",
+   "https://en.wikipedia.org/wiki/List_of_cities_and_towns_in_Slovenia"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "capitals.0.location"
+  ],
+  "says": "near the centre of the country, on the Ljubljanica",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Ljubljana"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "largestCities.0.name",
+   "largestCities.0.native.text"
+  ],
+  "says": "Maribor",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Maribor"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "largestCities.0.native.simpleEn",
+   "largestCities.0.native.simpleRu"
+  ],
+  "says": "Máribor",
+  "sources": [
+   "https://fran.si/iskanje?View=1&Query=Maribor"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "largestCities.0.lat",
+   "largestCities.0.lon"
+  ],
+  "says": "46.5575, 15.64556 (rounded)",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Maribor"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "largestCities.0.population",
+   "largestCities.0.year"
+  ],
+  "says": "Maribor settlement: 98,097, year 2026",
+  "sources": [
+   "https://pxweb.stat.si/SiStatData/api/v1/en/Data/H232S.px",
+   "https://en.wikipedia.org/wiki/List_of_cities_and_towns_in_Slovenia"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "largestCities.0.location"
+  ],
+  "says": "north-east (Styria), on the Drava",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Maribor"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "largestCities.1.name",
+   "largestCities.1.native.text"
+  ],
+  "says": "Celje",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Celje"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "largestCities.1.native.simpleEn",
+   "largestCities.1.native.simpleRu"
+  ],
+  "says": "Cêlje",
+  "sources": [
+   "https://fran.si/iskanje?View=1&Query=Celje"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "largestCities.1.lat",
+   "largestCities.1.lon"
+  ],
+  "says": "46.2291, 15.2641 (rounded)",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q1012"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "largestCities.1.population",
+   "largestCities.1.year"
+  ],
+  "says": "Celje settlement: 38,175, year 2026",
+  "sources": [
+   "https://pxweb.stat.si/SiStatData/api/v1/en/Data/H232S.px",
+   "https://en.wikipedia.org/wiki/List_of_cities_and_towns_in_Slovenia"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "largestCities.1.location"
+  ],
+  "says": "lower Savinja Valley, on the road from Ljubljana to Maribor",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Celje"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "largestCities.2.name",
+   "largestCities.2.native.text"
+  ],
+  "says": "Kranj",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Kranj"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "largestCities.2.native.simpleEn",
+   "largestCities.2.native.simpleRu"
+  ],
+  "says": "Kránj",
+  "sources": [
+   "https://fran.si/iskanje?View=1&Query=Kranj"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "largestCities.2.lat",
+   "largestCities.2.lon"
+  ],
+  "says": "46.2389, 14.3556 (rounded)",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q1021"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "largestCities.2.population",
+   "largestCities.2.year"
+  ],
+  "says": "Kranj settlement: 38,089, year 2026",
+  "sources": [
+   "https://pxweb.stat.si/SiStatData/api/v1/en/Data/H232S.px",
+   "https://en.wikipedia.org/wiki/List_of_cities_and_towns_in_Slovenia"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "largestCities.2.location"
+  ],
+  "covers": "north-west, on a rocky terrace above the Sava river",
+  "says": "Upper Carniola (north-west), at the confluence of the Sava and Kokra; a town on a rock",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Kranj",
+   "https://www.slovenia.info/en/places-to-go/cities/kranj"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "capitals.0.founded"
+  ],
+  "covers": "Roman Emona, 1st century AD; first recorded in the 12th century",
+  "says": "Walled settlement of Emona built in AD 14; Ljubljana first mentioned in the first half of the 12th century",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Emona",
+   "https://en.wikipedia.org/wiki/Ljubljana"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "capitals.0.about"
+  ],
+  "covers": "Ljubljana stands where the Roman town of Emona once was, and later became the capital of the Habsburg province of Carniola.",
+  "says": "A Roman city called Emona stood in the area; historical capital of Carniola under the Habsburgs",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Ljubljana"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "capitals.0.about"
+  ],
+  "covers": "The earthquake of 1895 destroyed about a tenth of its buildings, and much of the centre was renewed.",
+  "says": "1895 earthquake: some 10% of the 1,400 buildings destroyed; much of the centre destroyed, followed by an extensive renovation",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Ljubljana"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "capitals.0.about"
+  ],
+  "covers": "The architect Jože Plečnik later gave it the Triple Bridge, the riverside market and the national library.",
+  "says": "Plečnik designed the Triple Bridge, the National and University Library and the Central Market buildings",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Jo%C5%BEe_Ple%C4%8Dnik"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "capitals.0.about"
+  ],
+  "covers": "It has been the capital of Slovenia since independence in 1991.",
+  "says": "Independence declared in June 1991; capital Ljubljana",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Ljubljana",
+   "https://www.gov.si/en/topics/about-slovenia/"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "capitals.0.about"
+  ],
+  "covers": "Its old town lies below a medieval hilltop castle, its centre is closed to most cars, and in 2016 it was the European Green Capital.",
+  "says": "Castle on Castle Hill, originally a medieval fortress; core centre closed for motor traffic since September 2007; European Green Capital 2016",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Ljubljana_Castle",
+   "https://en.wikipedia.org/wiki/Ljubljana"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "capitals.0.about"
+  ],
+  "covers": "It is also the country's main seat of government, university and culture.",
+  "says": "The country's cultural, educational, economic, political and administrative centre",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Ljubljana"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "largestCities.0.founded"
+  ],
+  "says": "First mentioned as a castle on 20 October 1164",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Maribor"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "largestCities.0.about"
+  ],
+  "covers": "Slovenia's second city lies on the Drava at the foot of the Pohorje hills.",
+  "says": "Second-largest city, on the Drava, with the Pohorje slopes on the outskirts",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Maribor"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "largestCities.0.about"
+  ],
+  "covers": "It grew around a castle first mentioned in 1164 and was long a mostly German-speaking town of the province of Styria; in 1918 it passed to the new Yugoslav state, led by General Rudolf Maister.",
+  "says": "Castle mentioned in 1164, settlement grew below it; 82.3% German-speaking in 1900; Rudolf Maister secured it for the State of Slovenes, Croats and Serbs in 1918",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Maribor"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "largestCities.0.about"
+  ],
+  "covers": "It is a university city and a centre of wine.",
+  "says": "University of Maribor (1975); known for wine; \"Slovenia’s wine capital\"",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Maribor",
+   "https://www.maribor-pohorje.si/en/"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "largestCities.0.about"
+  ],
+  "covers": "On its riverside Lent stands the Old Vine, planted more than 400 years ago and recorded by Guinness as the world's oldest vine that still bears fruit.",
+  "says": "Vine on Lent, about 440 years old, in Guinness World Records since 2004 as the oldest living vine still producing fruit",
+  "sources": [
+   "https://sl.wikipedia.org/wiki/Stara_trta",
+   "https://en.wikipedia.org/wiki/%C5%BDametovka"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "largestCities.1.founded"
+  ],
+  "says": "Municipium Claudia Celeia, town rights in AD 45",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Celje"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "largestCities.1.about"
+  ],
+  "covers": "Celje began as the Roman town of Celeia.",
+  "says": "Known as Celeia in Roman times",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Celje"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "largestCities.1.about"
+  ],
+  "covers": "In the 14th and 15th centuries it was the seat of the Counts of Celje, the most powerful noble family of the region, whose three stars are now on Slovenia's coat of arms.",
+  "says": "Counts of Celje: most influential late medieval dynasty in present-day Slovenia; their three stars are in the coat of arms",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Counts_of_Celje",
+   "https://en.wikipedia.org/wiki/Coat_of_arms_of_Slovenia"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "largestCities.1.about"
+  ],
+  "covers": "The ruins of their huge castle still rise above the town.",
+  "says": "Castle ruin on hills above Celje, once the largest fortification on Slovenian territory",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Celje_Castle"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "largestCities.1.about"
+  ],
+  "covers": "After the First World War industry made the town grow quickly.",
+  "says": "Rapid industrialization and a substantial growth in population after the First World War",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Celje"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "largestCities.2.founded"
+  ],
+  "says": "The Romans founded the settlement of Carnium",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Kranj"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "largestCities.2.about"
+  ],
+  "covers": "Kranj sits on a cliff above the confluence of the Sava and Kokra rivers, where the Romans founded a settlement called Carnium.",
+  "says": "The Romans founded Carnium at the confluence of the Sava and Kokra; the Kokra canyon is 40 m deep",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Kranj"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "largestCities.2.about"
+  ],
+  "covers": "It has a well-preserved medieval old town, with the Khislstein castle and the Prešeren Theatre.",
+  "says": "Well-preserved medieval old town; Prešeren Theatre; Khislstein (Kieselstein) Castle in Kranj",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Kranj",
+   "https://en.wikipedia.org/wiki/Kieselstein_Castle"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "largestCities.2.about"
+  ],
+  "covers": "The poet France Prešeren lived and died here.",
+  "says": "Prešeren moved to Kranj in 1846 and died there on 8 February 1849",
+  "sources": [
+   "https://en.wikipedia.org/wiki/France_Pre%C5%A1eren"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "largestCities.2.about"
+  ],
+  "covers": "Kranj is mainly an industrial city, and the largest town in the Slovene Alps.",
+  "says": "Mainly industrial city; largest urban centre of Upper Carniola and the Slovene Alps",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Kranj"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "population.value",
+   "population.year"
+  ],
+  "says": "2,138,751 on 1 July 2026",
+  "sources": [
+   "https://pxweb.stat.si/SiStatData/api/v1/en/Data/05A1002S.px"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "areaKm2"
+  ],
+  "says": "Land surface: 20,271 km2",
+  "sources": [
+   "https://www.gov.si/en/topics/about-slovenia/",
+   "https://pxweb.stat.si/SiStatData/api/v1/en/Data/05C5006S.px"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "borders.0",
+   "borders.1",
+   "borders.2",
+   "borders.3"
+  ],
+  "says": "Borders Italy 232 km, Austria 318 km, Hungary 100 km, Croatia 672 km",
+  "sources": [
+   "https://www.gov.si/en/topics/about-slovenia/"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "timeline.0.date"
+  ],
+  "says": "1550",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Primo%C5%BE_Trubar"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "timeline.0.event"
+  ],
+  "covers": "Primož Trubar prints the first books in Slovene, the Catechismus and Abecedarium",
+  "says": "Catechismus and Abecedarium, the first two books in Slovene, printed in 1550",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Primo%C5%BE_Trubar"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "timeline.1.date"
+  ],
+  "says": "1918",
+  "sources": [
+   "https://www.gov.si/en/topics/history-of-slovenia/"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "timeline.1.event"
+  ],
+  "covers": "After Austria-Hungary collapses, the Slovene lands join the new Kingdom of Serbs, Croats and Slovenes (later Yugoslavia)",
+  "says": "After 1918 the central part of the Slovenian lands became part of the Kingdom of Serbs, Croats and Slovenes, from 1929 Yugoslavia",
+  "sources": [
+   "https://www.gov.si/en/topics/history-of-slovenia/"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "timeline.2.date"
+  ],
+  "says": "1945",
+  "sources": [
+   "https://www.gov.si/en/topics/history-of-slovenia/"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "timeline.2.event"
+  ],
+  "covers": "Slovenia becomes one of the six republics of socialist Yugoslavia",
+  "says": "After 1945 Slovenia was a republic of socialist Yugoslavia, one of six",
+  "sources": [
+   "https://www.gov.si/en/topics/history-of-slovenia/",
+   "https://en.wikipedia.org/wiki/Coat_of_arms_of_Slovenia"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "timeline.3.date"
+  ],
+  "says": "25 June 1991",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Ten-Day_War"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "timeline.3.event"
+  ],
+  "covers": "Slovenia declares independence; a ten-day war follows, and the Yugoslav army leaves by October",
+  "says": "Independence declared 25 June 1991; war 27 June – 7 July; withdrawal of the Yugoslav army by the end of October",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Ten-Day_War"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "timeline.4.date"
+  ],
+  "says": "2004 to 2007",
+  "sources": [
+   "https://www.gov.si/en/topics/history-of-slovenia/"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "timeline.4.event"
+  ],
+  "covers": "Slovenia joins NATO and the EU (2004), then the Schengen area and the euro (2007)",
+  "says": "NATO 29 March 2004, EU 1 May 2004, euro 1 January 2007, Schengen December 2007",
+  "sources": [
+   "https://www.gov.si/en/topics/history-of-slovenia/",
+   "https://en.wikipedia.org/wiki/Schengen_Area"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "nationalDay"
+  ],
+  "covers": "25 June (Statehood Day, marking the 1991 declaration of independence)",
+  "says": "25 June, Statehood Day, declaration of independence in 1991",
+  "sources": [
+   "https://www.gov.si/en/topics/national-holidays/",
+   "https://en.wikipedia.org/wiki/Statehood_Day_(Slovenia)"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "flag.adopted"
+  ],
+  "says": "June 1991",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Flag_of_Slovenia"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "flag.meaning"
+  ],
+  "covers": "White, blue and red are the Pan-Slavic colours, and also the colours of the old province of Carniola.",
+  "says": "Colours considered pan-Slavic, but taken from the arms of the Duchy of Carniola",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Flag_of_Slovenia"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "flag.meaning"
+  ],
+  "covers": "The coat of arms in the upper left corner places the country's symbol, Mount Triglav, on a blue shield.",
+  "says": "Arms in the upper left; Triglav in white on a blue background",
+  "sources": [
+   "https://www.gov.si/en/topics/national-symbols/"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "coatOfArms.meaning"
+  ],
+  "covers": "A blue shield with the white three-peaked Mount Triglav, Slovenia's highest mountain.",
+  "says": "Blue shield with white Mount Triglav; Triglav is the highest mountain, with three peaks",
+  "sources": [
+   "https://www.gov.si/en/topics/national-symbols/",
+   "https://en.wikipedia.org/wiki/Triglav"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "coatOfArms.meaning"
+  ],
+  "covers": "Two wavy blue lines below stand for the sea and the rivers, and three golden six-pointed stars above come from the arms of the Counts of Celje.",
+  "says": "Two wavy lines for the sea and rivers; three golden six-pointed stars of the Counts of Celje",
+  "sources": [
+   "https://www.gov.si/en/topics/national-symbols/",
+   "https://en.wikipedia.org/wiki/Coat_of_arms_of_Slovenia"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "anthem.native.text"
+  ],
+  "says": "Zdravljica",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Zdravljica"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "anthem.native.simpleEn",
+   "anthem.native.simpleRu"
+  ],
+  "says": "zdravljíca, [zdrau̯ljíca]",
+  "sources": [
+   "https://fran.si/iskanje?View=1&Query=Zdravljica",
+   "https://en.wikipedia.org/wiki/Zdravljica"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "anthem.en"
+  ],
+  "says": "\"A Toast\"",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Zdravljica"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "anthem.note"
+  ],
+  "covers": "The seventh verse of a poem by France Prešeren (1844), set to music by Stanko Premrl in 1905.",
+  "says": "Poem written in 1844; Premrl composed the music in 1905; the 7th stanza begins \"Žive naj vsi narodi\"",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Zdravljica",
+   "https://en.wikipedia.org/wiki/Stanko_Premrl",
+   "https://en.wikipedia.org/wiki/Slovenian_euro_coins"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "anthem.note"
+  ],
+  "covers": "It was adopted as the regional anthem in 1989 and became the national anthem at independence in 1991.",
+  "says": "Regional anthem 1989, national anthem 1991",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Zdravljica"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "anthem.note"
+  ],
+  "covers": "This verse is a toast that wishes God’s blessing on all nations.",
+  "says": "\"God’s blessing on all nations\"",
+  "sources": [
+   "https://www.ecb.europa.eu/euro/coins/html/sl.en.html"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "currency.name",
+   "currency.native.text",
+   "currency.code",
+   "currency.subunit"
+  ],
+  "says": "Euro (EUR); Slovene evro; 100 cents",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Slovenia",
+   "https://en.wikipedia.org/wiki/Slovenian_euro_coins",
+   "https://fran.si/iskanje?View=1&Query=evro"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "currency.native.simpleEn",
+   "currency.native.simpleRu"
+  ],
+  "says": "évro",
+  "sources": [
+   "https://fran.si/iskanje?View=1&Query=evro"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "currency.notesFeature"
+  ],
+  "covers": "Euro notes are the same in every euro country.",
+  "says": "Each country has its own coin designs; notes are common to the euro area",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Slovenian_euro_coins",
+   "https://www.ecb.europa.eu/euro/coins/html/sl.en.html"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "currency.notesFeature"
+  ],
+  "covers": "Slovenia's own coins show a stork (1 cent), the Prince's Stone (2), a sower (5), Plečnik's plan for the Parliament (10), Lipizzaner horses (20), Mount Triglav (50), Primož Trubar (€1) and France Prešeren (€2).",
+  "says": "1 c stork, 2 c enthronement stone (Prince’s Stone), 5 c sower, 10 c Plečnik’s unrealised Parliament, 20 c Lipizzaners, 50 c Triglav, €1 Trubar, €2 Prešeren",
+  "sources": [
+   "https://www.ecb.europa.eu/euro/coins/html/sl.en.html",
+   "https://en.wikipedia.org/wiki/Slovenian_euro_coins"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "currency.notesFeature"
+  ],
+  "covers": "The euro replaced the tolar on 1 January 2007, making Slovenia the first new EU member to adopt it.",
+  "says": "Euro from 1 January 2007 instead of the tolar, first of the ten new members",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Slovenia",
+   "https://en.wikipedia.org/wiki/Economy_of_Slovenia"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "languages.0"
+  ],
+  "says": "Slovenian is the official language",
+  "sources": [
+   "https://www.gov.si/en/topics/about-slovenia/"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "languages.1"
+  ],
+  "covers": "Italian and Hungarian (official alongside Slovene in the ethnically mixed coastal and Prekmurje areas)",
+  "says": "Italian and Hungarian are also official in ethnically mixed regions",
+  "sources": [
+   "https://www.gov.si/en/topics/about-slovenia/",
+   "https://en.wikipedia.org/wiki/Languages_of_Slovenia"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "timeZones.0",
+   "callingCode",
+   "tld"
+  ],
+  "says": "UTC+1, summer UTC+2; +386; .si",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Slovenia"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "drivingSide"
+  ],
+  "says": "Slovenia drives on the right",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Left-_and_right-hand_traffic"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "exports.0.item"
+  ],
+  "says": "Medicinal and pharmaceutical products 44.4% of exports in 2025",
+  "sources": [
+   "https://pxweb.stat.si/SiStatData/api/v1/en/Data/2490321S.px"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "exports.1.item"
+  ],
+  "says": "Machinery (SITC 71–75) 6.8% in 2025",
+  "sources": [
+   "https://pxweb.stat.si/SiStatData/api/v1/en/Data/2490321S.px"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "exports.2.item"
+  ],
+  "says": "Electrical and telecommunications equipment, with household appliances (SITC 76–77), 6.7% in 2025",
+  "sources": [
+   "https://pxweb.stat.si/SiStatData/api/v1/en/Data/2490321S.px"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "exports.3.item"
+  ],
+  "says": "Road vehicles 6.6% in 2025",
+  "sources": [
+   "https://pxweb.stat.si/SiStatData/api/v1/en/Data/2490321S.px"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "exports.4.item"
+  ],
+  "says": "Metals and metal products (SITC 67–69) 5.9% in 2025",
+  "sources": [
+   "https://pxweb.stat.si/SiStatData/api/v1/en/Data/2490321S.px"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "economySummary"
+  ],
+  "covers": "A small, open, high-income economy that depends heavily on exports.",
+  "says": "High-income economy, highly export-oriented",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Slovenia"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "economySummary"
+  ],
+  "covers": "By far the biggest buyer is Switzerland, because Swiss company Novartis ships its medicines through Slovenia; Germany, Croatia, Italy and Austria come next.",
+  "says": "2025: Switzerland 42.6%, Germany 10.1%, Croatia 6.7%, Italy 6.3%, Austria 3.9%; Switzerland first because of the logistics of Novartis",
+  "sources": [
+   "https://pxweb.stat.si/SiStatData/api/v1/en/Data/2490004S.px",
+   "https://www.gov.si/en/registries/projects/slovenian-presidency-of-med9/the-mediterranean-a-sea-of-challenges-and-opportunities/a-third-of-slovenias-exports-go-to-the-mediterranean-region/"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "economySummary"
+  ],
+  "covers": "The main industries are medicines, vehicles, electrical equipment and machinery.",
+  "says": "Main industries: motor vehicles, electric and electronic equipment, machinery, pharmaceuticals",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Slovenia"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "economySummary"
+  ],
+  "covers": "Tourism is developed too, and the country lies at a crossroads of major trade routes.",
+  "says": "Developed tourism sector; at the crossroads of major trade routes",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Slovenia"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "religion.0.name",
+   "religion.0.percent"
+  ],
+  "says": "Catholic: 1,135,626 (57.8%) of 1,964,036, census 2002",
+  "sources": [
+   "https://pxweb.stat.si/SiStatData/api/v1/en/Data/05W2206S.px"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "religion.1.name",
+   "religion.1.percent"
+  ],
+  "says": "Islam: 47,488 (2.4%) of 1,964,036, census 2002",
+  "sources": [
+   "https://pxweb.stat.si/SiStatData/api/v1/en/Data/05W2206S.px"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "religion.2.name",
+   "religion.2.percent"
+  ],
+  "says": "Orthodox: 45,908 (2.3%) of 1,964,036, census 2002",
+  "sources": [
+   "https://pxweb.stat.si/SiStatData/api/v1/en/Data/05W2206S.px"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "religion.3.name",
+   "religion.3.percent"
+  ],
+  "says": "Protestant: 16,135 (0.8%) of 1,964,036, census 2002",
+  "sources": [
+   "https://pxweb.stat.si/SiStatData/api/v1/en/Data/05W2206S.px"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "religion.4.name",
+   "religion.4.percent"
+  ],
+  "says": "Atheists: 199,264 (10.1%) of 1,964,036, census 2002",
+  "sources": [
+   "https://pxweb.stat.si/SiStatData/api/v1/en/Data/05W2206S.px"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "religion.5.name",
+   "religion.5.percent"
+  ],
+  "says": "Other religion, believer without religion, no reply, unknown: 3,831 + 68,714 + 307,973 + 139,097 (26.5%) of 1,964,036, census 2002",
+  "sources": [
+   "https://pxweb.stat.si/SiStatData/api/v1/en/Data/05W2206S.px"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "religionYear"
+  ],
+  "says": "Census 2002",
+  "sources": [
+   "https://pxweb.stat.si/SiStatData/api/v1/en/Data/05W2206S.px"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "ethnicGroups.0"
+  ],
+  "says": "Slovenes 1,631,363 (83.1%), census 2002",
+  "sources": [
+   "https://pxweb.stat.si/SiStatData/api/v1/en/Data/05W1609S.px"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "ethnicGroups.1"
+  ],
+  "covers": "Peoples of the former Yugoslavia: Serbs (2%), Croats (1.8%), Bosniaks (1.1%) and others",
+  "says": "Serbs 38,964 (2.0%), Croats 35,642 (1.8%), Bosniaks 21,542 (1.1%)",
+  "sources": [
+   "https://pxweb.stat.si/SiStatData/api/v1/en/Data/05W1609S.px"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "ethnicGroups.2"
+  ],
+  "covers": "Recognised national communities: Italians and Hungarians; the Roma have a special status",
+  "says": "Hungarian and Italian national communities protected by the Constitution; special position of the Roma",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Demographics_of_Slovenia"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "nature.highestPeak.name",
+   "nature.highestPeak.native.text",
+   "nature.highestPeak.fact"
+  ],
+  "says": "Triglav, highest peak, 2,864 m",
+  "sources": [
+   "https://www.gov.si/en/topics/about-slovenia/",
+   "https://en.wikipedia.org/wiki/Triglav"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "nature.highestPeak.native.simpleEn",
+   "nature.highestPeak.native.simpleRu"
+  ],
+  "says": "[ˈtɾíːɡlaw]",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Triglav"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "nature.highestPeak.note"
+  ],
+  "covers": "The three-headed peak of the Julian Alps gave the country its symbol, and tradition says every Slovene should climb it once.",
+  "says": "Name means three-headed; symbol of the nation; \"It is said that every true Slovenian person should have stood on the peak at least once\"",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Triglav"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "nature.highestPeak.note"
+  ],
+  "covers": "The Aljaž Tower, a tiny metal shelter, stands on the summit.",
+  "says": "Small metal structure at the top",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Triglav",
+   "https://en.wikipedia.org/wiki/Alja%C5%BE_Tower"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "nature.longestRiver.name",
+   "nature.longestRiver.native.text",
+   "nature.longestRiver.fact"
+  ],
+  "says": "Sava, longest river; 221 km through Slovenia and along its border (English page); 221 km in Slovenia and 4 km along the border (Slovene page)",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Sava",
+   "https://sl.wikipedia.org/wiki/Sava",
+   "https://en.wikipedia.org/wiki/Geography_of_Slovenia"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "nature.longestRiver.native.simpleEn",
+   "nature.longestRiver.native.simpleRu"
+  ],
+  "says": "Sáva",
+  "sources": [
+   "https://fran.si/iskanje?View=1&Query=Sava"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "nature.longestRiver.note"
+  ],
+  "covers": "The country’s longest river is formed by two streams from the Julian Alps, the Sava Dolinka and Sava Bohinjka.",
+  "says": "Formed by the Sava Dolinka and Sava Bohinjka; longest river of Slovenia",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Sava",
+   "https://en.wikipedia.org/wiki/Geography_of_Slovenia"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "nature.longestRiver.note"
+  ],
+  "covers": "It crosses Slovenia and flows on through Croatia, Bosnia and Serbia to the Danube at Belgrade; it is about 945 km long in all.",
+  "says": "945 km (990 km with the Sava Dolinka); through Croatia, along Bosnia, Serbia, into the Danube at Belgrade",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Sava"
+  ],
+  "opened": "2026-12-23",
+  "doubtful": "English page: 945 km without the Sava Dolinka, 990 km with it. Slovene page: 947 km with it."
+ },
+ {
+  "paths": [
+   "nature.largestLake.name",
+   "nature.largestLake.native.text",
+   "nature.largestLake.fact"
+  ],
+  "says": "Lake Bohinj (Bohinjsko jezero), 3.18 km2, largest permanent lake",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Lake_Bohinj"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "nature.largestLake.native.simpleEn",
+   "nature.largestLake.native.simpleRu"
+  ],
+  "says": "bohínjski; jézero",
+  "sources": [
+   "https://fran.si/iskanje?View=1&Query=bohinjski",
+   "https://fran.si/iskanje?View=1&Query=jezero"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "nature.largestLake.note"
+  ],
+  "covers": "Slovenia's largest permanent lake lies in the Triglav National Park, at 526 m.",
+  "says": "Largest permanent lake, part of Triglav National Park, surface at 526 m",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Lake_Bohinj"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "nature.largestLake.note"
+  ],
+  "covers": "The seasonal Lake Cerknica is bigger when full, but it drains away in dry summers.",
+  "says": "Intermittent lake, 38 km2 at most, drains in summer",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Lake_Cerknica"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "nature.climate"
+  ],
+  "covers": "Three climates meet here: Alpine in the north-west mountains, with long snowy winters; continental in the east, with hot summers and cold winters; and mild Mediterranean on the short Adriatic coast.",
+  "says": "Mountain climate with frequent snow in the Alps; continental type in the north-east with the greatest summer–winter difference; submediterranean on the coast",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Geography_of_Slovenia",
+   "https://en.wikipedia.org/wiki/Slovenia"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "nature.climate"
+  ],
+  "covers": "Rain is plentiful, and more than half of the country is forest.",
+  "says": "Precipitation is high away from the coast; more than half forested",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Geography_of_Slovenia",
+   "https://www.gov.si/en/topics/about-slovenia/"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.artists.0.name",
+   "people.artists.0.native.text",
+   "people.artists.0.years"
+  ],
+  "says": "Ivana Kobilca, 1861–1926",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Ivana_Kobilca"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.artists.0.native.simpleEn",
+   "people.artists.0.native.simpleRu"
+  ],
+  "says": "Ivána; Kobílca",
+  "sources": [
+   "https://fran.si/iskanje?View=1&Query=Ivan",
+   "https://fran.si/iskanje?View=1&Query=Kobilca"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.artists.0.knownFor"
+  ],
+  "covers": "Slovenia's leading woman painter, a realist who studied in Munich and Paris",
+  "says": "Most prominent Slovene woman painter; realist; studied and worked in Vienna, Munich, Paris",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Ivana_Kobilca"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.artists.0.about"
+  ],
+  "covers": "Born in Ljubljana, Kobilca studied in Vienna and Munich, painted in Paris in 1891 and 1892, and later lived in Sarajevo and Berlin before returning home.",
+  "says": "Born in Ljubljana; Vienna, Munich; Paris 1891–92; Sarajevo 1897–1905; Berlin 1906–14; then back to Ljubljana",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Ivana_Kobilca"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.artists.0.about"
+  ],
+  "covers": "While others turned to impressionism, she stayed a realist, with portraits and everyday scenes such as Summer.",
+  "says": "In the time of impressionism she stayed true to realism; portraits, genre works; Summer, 1889",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Ivana_Kobilca"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.artists.0.about"
+  ],
+  "covers": "Her first solo exhibition was held in Ljubljana in 1889.",
+  "says": "First solo exhibition in Ljubljana in 1889",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Ivana_Kobilca"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.artists.0.works.0.title",
+   "people.artists.0.works.0.year"
+  ],
+  "says": "Kofetarica (Coffee Drinker), 1888",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Ivana_Kobilca",
+   "https://commons.wikimedia.org/wiki/File:Ivana_Kobilca_-_Kofetarica.jpg"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.artists.0.works.1.title",
+   "people.artists.0.works.1.year"
+  ],
+  "says": "Poletje (Summer), 1889",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Ivana_Kobilca"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.artists.0.media.0.title",
+   "people.artists.0.media.0.year"
+  ],
+  "says": "Summer (Poletje), 1889 and 1890",
+  "sources": [
+   "https://commons.wikimedia.org/wiki/File:Ivana_Kobilca_-_Poletje.jpg"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.artists.0.media.1.title",
+   "people.artists.0.media.1.year"
+  ],
+  "says": "Coffee drinker (Kofetarica), 1888",
+  "sources": [
+   "https://commons.wikimedia.org/wiki/File:Ivana_Kobilca_-_Kofetarica.jpg"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.artists.0.media.2.title",
+   "people.artists.0.media.2.year"
+  ],
+  "says": "Pariška branjevka, circa 1892",
+  "sources": [
+   "https://commons.wikimedia.org/wiki/File:Ivana_Kobilca_-_Pariska_branjevka.jpg"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.artists.0.media.3.title"
+  ],
+  "says": "Under a Pergola (Sisters), 1891",
+  "sources": [
+   "https://commons.wikimedia.org/wiki/File:Ivana_Kobilca_Under_a_Pergola.jpg"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.artists.1.name",
+   "people.artists.1.native.text",
+   "people.artists.1.years"
+  ],
+  "says": "Rihard Jakopič, 1869–1943",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Rihard_Jakopi%C4%8D"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.artists.1.native.simpleEn",
+   "people.artists.1.native.simpleRu"
+  ],
+  "says": "Ríhard; Jákopič",
+  "sources": [
+   "https://fran.si/iskanje?View=1&Query=Rihard",
+   "https://fran.si/iskanje?View=1&Query=Jakopič"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.artists.1.knownFor"
+  ],
+  "says": "The leading Slovene Impressionist painter",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Rihard_Jakopi%C4%8D"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.artists.1.about"
+  ],
+  "covers": "A painter from Ljubljana, Jakopič studied in Vienna and Munich and became the leading Slovene impressionist.",
+  "says": "Born in Ljubljana; Academy in Vienna, from 1889 Munich; leading Slovene Impressionist",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Rihard_Jakopi%C4%8D"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.artists.1.about"
+  ],
+  "covers": "In 1908 he built the Jakopič Pavilion in Ljubljana, the first building in what is now Slovenia made for art exhibitions; it opened in 1909.",
+  "says": "Built in 1908, opened 12 June 1909, first purpose-built art exhibition venue in present-day Slovenia",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Jakopi%C4%8D_Pavilion"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.artists.1.about"
+  ],
+  "covers": "He also founded a school of drawing and painting.",
+  "says": "Established the Slovene School of Impressionist Drawing and Painting",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Rihard_Jakopi%C4%8D"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.artists.1.media.0.title"
+  ],
+  "says": "Breze v soncu (Birches in the Sun)",
+  "sources": [
+   "https://commons.wikimedia.org/wiki/File:Rihard_Jakopič_-_Breze_v_soncu.jpg"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.artists.1.media.1.title"
+  ],
+  "says": "Križanke v jeseni (Križanke in Autumn)",
+  "sources": [
+   "https://commons.wikimedia.org/wiki/File:Rihard_Jakopič_-_Križanke_v_jeseni.jpg"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.artists.1.media.2.title"
+  ],
+  "says": "Pri klavirju (Nokturno)",
+  "sources": [
+   "https://commons.wikimedia.org/wiki/File:Rihard_Jakopič_-_Pri_klavirju_(Nokturno).jpg"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.artists.1.media.3.title"
+  ],
+  "says": "In Red (In the Red Room)",
+  "sources": [
+   "https://commons.wikimedia.org/wiki/File:Rihard_Jakopič_In_Red.jpg"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.artists.2.name",
+   "people.artists.2.native.text",
+   "people.artists.2.years"
+  ],
+  "says": "Anton Ažbe, 1862–1905",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Anton_A%C5%BEbe"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.artists.2.native.simpleEn",
+   "people.artists.2.native.simpleRu"
+  ],
+  "says": "Antón; Ažbè",
+  "sources": [
+   "https://fran.si/iskanje?View=1&Query=Anton",
+   "https://fran.si/iskanje?View=1&Query=Ažbe"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.artists.2.knownFor"
+  ],
+  "covers": "Painter who taught a generation of artists in Munich",
+  "says": "Trained the big four Slovenian impressionists and a whole generation of painters at his Munich school",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Anton_A%C5%BEbe"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.artists.2.about"
+  ],
+  "covers": "Born in a village in Carniola, Ažbe went to Munich and founded a private painting school there in 1891.",
+  "says": "Born in Dolenčice, Carniola; private school in Munich from 1891 (Slovene page) or 1892 (English page) to 1905",
+  "sources": [
+   "https://sl.wikipedia.org/wiki/Anton_A%C5%BEbe",
+   "https://en.wikipedia.org/wiki/Anton_A%C5%BEbe"
+  ],
+  "opened": "2026-12-23",
+  "doubtful": "The Slovene page gives 1891 for the school, the English page 1892."
+ },
+ {
+  "paths": [
+   "people.artists.2.about"
+  ],
+  "covers": "It drew students from all over eastern Europe, among them Wassily Kandinsky and Slovene impressionists.",
+  "says": "Popular with Eastern European students; pupils Kandinsky, Jakopič, Grohar, Jama, Sternen",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Anton_A%C5%BEbe"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.artists.2.about"
+  ],
+  "covers": "He painted with pure, unmixed colours; Black Woman is his best-known picture.",
+  "says": "Use of pure colours, paints not mixed on the palette; best-known picture Zamorka",
+  "sources": [
+   "https://sl.wikipedia.org/wiki/Anton_A%C5%BEbe",
+   "https://en.wikipedia.org/wiki/Anton_A%C5%BEbe"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.artists.2.media.0.title",
+   "people.artists.2.media.0.year"
+  ],
+  "says": "Zamorka, 1895",
+  "sources": [
+   "https://commons.wikimedia.org/wiki/File:Anton_Azbe_-_Zamorka.jpg"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.artists.2.media.1.title",
+   "people.artists.2.media.1.year"
+  ],
+  "says": "Village Choir (Pevska vaja), circa 1900",
+  "sources": [
+   "https://commons.wikimedia.org/wiki/File:Anton_Ažbe_1900_Village_choir.jpg"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.artists.2.media.2.title"
+  ],
+  "says": "Still life with roses and mallow",
+  "sources": [
+   "https://commons.wikimedia.org/wiki/File:Anton_Ažbe_-_Stillleben_mit_Rosen_und_Malven.jpg"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.artists.2.media.3.title"
+  ],
+  "says": "V ateljeju",
+  "sources": [
+   "https://commons.wikimedia.org/wiki/File:Anton_Ažbe_-_V_ateljeju.jpg"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.writers.0.name",
+   "people.writers.0.native.text",
+   "people.writers.0.years"
+  ],
+  "says": "France Prešeren, 1800–1849",
+  "sources": [
+   "https://en.wikipedia.org/wiki/France_Pre%C5%A1eren"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.writers.0.native.simpleEn",
+   "people.writers.0.native.simpleRu"
+  ],
+  "says": "Francè; Prešéren",
+  "sources": [
+   "https://fran.si/iskanje?View=1&Query=France",
+   "https://fran.si/iskanje?View=1&Query=Prešeren"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.writers.0.knownFor"
+  ],
+  "covers": "The greatest Slovene poet, author of the words of the national anthem",
+  "says": "Considered the greatest Slovene classical poet; Zdravljica is the national anthem",
+  "sources": [
+   "https://en.wikipedia.org/wiki/France_Pre%C5%A1eren",
+   "https://en.wikipedia.org/wiki/Zdravljica"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.writers.0.about"
+  ],
+  "covers": "Prešeren grew up on a farm in Carniola, studied law in Vienna and worked as a lawyer in Ljubljana and Kranj.",
+  "says": "Born in Vrba to a well-off farmer; law in Vienna; lawyer in Ljubljana and Kranj",
+  "sources": [
+   "https://en.wikipedia.org/wiki/France_Pre%C5%A1eren"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.writers.0.about"
+  ],
+  "covers": "He is considered the greatest Slovene classical poet and inspired the literature that came after him.",
+  "says": "Considered the greatest Slovene classical poet; inspired later Slovene literature",
+  "sources": [
+   "https://en.wikipedia.org/wiki/France_Pre%C5%A1eren"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.writers.0.about"
+  ],
+  "covers": "His love poems, many of them for the unattainable Julija Primic, and his patriotic 'A Toast' made him the national poet.",
+  "says": "Unhappy love for Julija Primic; leading name of the Slovene literary canon",
+  "sources": [
+   "https://en.wikipedia.org/wiki/France_Pre%C5%A1eren"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.writers.0.about"
+  ],
+  "covers": "His book Poems appeared in 1847, two years before his death, and 8 February, the day he died, is Slovenia's culture day.",
+  "says": "Poezije published in 1847; died 8 February 1849; Prešeren Day, the Slovene Cultural Holiday",
+  "sources": [
+   "https://en.wikipedia.org/wiki/France_Pre%C5%A1eren",
+   "https://en.wikipedia.org/wiki/Pre%C5%A1eren_Day"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.writers.0.works.0.title",
+   "people.writers.0.works.0.year"
+  ],
+  "says": "A Wreath of Sonnets, 1834",
+  "sources": [
+   "https://en.wikipedia.org/wiki/France_Pre%C5%A1eren",
+   "https://en.wikipedia.org/wiki/Wreath_of_Sonnets"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.writers.0.works.1.title",
+   "people.writers.0.works.1.year"
+  ],
+  "says": "Written 1835–36, published 14 April 1836",
+  "sources": [
+   "https://en.wikipedia.org/wiki/The_Baptism_on_the_Savica"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.writers.0.works.2.title",
+   "people.writers.0.works.2.year"
+  ],
+  "says": "Zdravljica, written in 1844",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Zdravljica"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.writers.0.works.3.title",
+   "people.writers.0.works.3.year"
+  ],
+  "says": "Poezije, 1847",
+  "sources": [
+   "https://en.wikipedia.org/wiki/France_Pre%C5%A1eren"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.writers.1.name",
+   "people.writers.1.native.text",
+   "people.writers.1.years"
+  ],
+  "says": "Ivan Cankar, 1876–1918",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Ivan_Cankar"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.writers.1.native.simpleEn",
+   "people.writers.1.native.simpleRu"
+  ],
+  "says": "[ˈíːʋan ˈtsàːŋkaɾ]",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Ivan_Cankar"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.writers.1.knownFor"
+  ],
+  "says": "Writer and playwright, regarded as the greatest writer in Slovene",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Ivan_Cankar"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.writers.1.about"
+  ],
+  "covers": "Born in Vrhnika, Cankar studied in Vienna and wrote novels, stories and plays about poverty, injustice and the life of the Slovene nation.",
+  "says": "Born in Vrhnika; University of Vienna; plays, short stories, novels; social, national and moral themes; misery of the poor",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Ivan_Cankar"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.writers.1.about"
+  ],
+  "covers": "He is regarded as the greatest writer in the Slovene language.",
+  "says": "Regarded as the greatest writer in Slovene",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Ivan_Cankar"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.writers.1.about"
+  ],
+  "covers": "His best-known works include the novel On the Hillside and the play The Serfs.",
+  "says": "Best-known works Hlapci (Serfs) and the novel Na klancu",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Ivan_Cankar"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.writers.1.about"
+  ],
+  "covers": "He died in Ljubljana in December 1918, weeks after the new south Slav state was founded.",
+  "says": "Died in Ljubljana on 11 December 1918; State of Slovenes, Croats and Serbs proclaimed 29 October, Kingdom 1 December 1918",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Ivan_Cankar",
+   "https://en.wikipedia.org/wiki/State_of_Slovenes,_Croats_and_Serbs"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.writers.1.works.0.title",
+   "people.writers.1.works.0.year"
+  ],
+  "says": "Na klancu, 1902",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Ivan_Cankar"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.writers.1.works.1.title",
+   "people.writers.1.works.1.year"
+  ],
+  "says": "Hiša Marije Pomočnice, 1904",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Ivan_Cankar"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.writers.1.works.2.title",
+   "people.writers.1.works.2.year"
+  ],
+  "says": "Hlapec Jernej in njegova pravica, 1907",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Ivan_Cankar"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.writers.2.name",
+   "people.writers.2.native.text",
+   "people.writers.2.years"
+  ],
+  "says": "Boris Pahor, 1913–2022",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Boris_Pahor"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.writers.2.native.simpleEn",
+   "people.writers.2.native.simpleRu"
+  ],
+  "says": "[ˈbóːɾis ˈpàːxɔɾ]",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Boris_Pahor"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.writers.2.knownFor"
+  ],
+  "covers": "Slovene writer from Trieste, known worldwide for his camp memoir Necropolis",
+  "says": "Slovene novelist from Trieste; Necropolis, about the Natzweiler-Struthof camp, translated into several languages",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Boris_Pahor"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.writers.2.about"
+  ],
+  "covers": "Pahor was born in Trieste, then in Austria-Hungary, and grew up as a Slovene in Italy under Fascism.",
+  "says": "Born in Trieste, Austria-Hungary, 1913; childhood under Italian Fascism",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Boris_Pahor"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.writers.2.about"
+  ],
+  "covers": "In the Second World War he was imprisoned in German camps, including Natzweiler-Struthof, an experience he described in Necropolis (1967), now translated into many languages.",
+  "says": "Dachau, Natzweiler-Struthof, Dora, Bergen-Belsen; Nekropola 1967; translated into English and several other languages",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Boris_Pahor",
+   "https://en.wikipedia.org/wiki/Necropolis_(Pahor_novel)"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.writers.2.about"
+  ],
+  "covers": "He kept writing in Slovene in Trieste for the rest of his long life and died there at 108.",
+  "says": "Lived in Trieste, wrote in Slovene, died there on 30 May 2022 aged 108",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Boris_Pahor"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.writers.2.works.0.title",
+   "people.writers.2.works.0.year"
+  ],
+  "says": "Nekropola, 1967",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Boris_Pahor"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.writers.2.works.1.title",
+   "people.writers.2.works.1.year"
+  ],
+  "says": "2006 Trg Oberdan (in German: Piazza Oberdan)",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Boris_Pahor"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.composers.0.name",
+   "people.composers.0.native.text",
+   "people.composers.0.years"
+  ],
+  "says": "Jacobus Gallus (Jakob Petelin, Handl), 1550–1591",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Jacobus_Gallus"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.composers.0.native.simpleEn",
+   "people.composers.0.native.simpleRu"
+  ],
+  "says": "Latin [jaːˈkoː.bʊs]; Gállus",
+  "sources": [
+   "https://en.wiktionary.org/wiki/Iacobus",
+   "https://fran.si/iskanje?View=1&Query=Gallus"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.composers.0.knownFor"
+  ],
+  "covers": "Renaissance choral composer, known in Slovene as Jakob Petelin",
+  "says": "Late-Renaissance composer; motets and masses; Jakob Petelin",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Jacobus_Gallus",
+   "https://sl.wikipedia.org/wiki/Jakob_Petelin_Gallus"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.composers.0.about"
+  ],
+  "covers": "Born in Carniola, Gallus (Jakob Petelin; also Jacob Handl) was probably educated at the Cistercian abbey of Stična.",
+  "says": "Born in Carniola; most likely educated at the Cistercian Stična Abbey; Jacob Handl",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Jacobus_Gallus"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.composers.0.about"
+  ],
+  "covers": "He travelled to Austria, Bohemia, Moravia and Silesia, was choirmaster to the bishop of Olomouc and finally worked as an organist in Prague.",
+  "says": "Austria, Bohemia, Moravia, Silesia; Kapellmeister to the bishop of Olomouc; organist in Prague from 1585",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Jacobus_Gallus"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.composers.0.about"
+  ],
+  "covers": "His main work is Opus musicum, printed in Prague from 1586 to 1590: 374 motets for the whole church year.",
+  "says": "Opus musicum 1586–1590, 374 motets for the entire church year, printed in Prague",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Jacobus_Gallus"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.composers.0.about"
+  ],
+  "covers": "About 20 of his masses also survive.",
+  "says": "20 extant masses",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Jacobus_Gallus"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.composers.0.works.0.title",
+   "people.composers.0.works.0.year"
+  ],
+  "says": "Opus musicum, 1586–1590",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Jacobus_Gallus"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.composers.1.name",
+   "people.composers.1.native.text",
+   "people.composers.1.years"
+  ],
+  "says": "Stanko Premrl, 1880–1965",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Stanko_Premrl"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.composers.1.native.simpleEn",
+   "people.composers.1.native.simpleRu"
+  ],
+  "says": "Stánko; no source for the stress of the surname",
+  "sources": [
+   "https://fran.si/iskanje?View=1&Query=Stanko",
+   "https://fran.si/iskanje?View=1&Query=Premrl"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.composers.1.knownFor"
+  ],
+  "covers": "Priest and composer who set Zdravljica to music in 1905",
+  "says": "Roman Catholic priest and composer; music for Zdravljica on 24 September 1905",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Stanko_Premrl"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.composers.1.about"
+  ],
+  "covers": "Born in Šent Vid (now Podnanos) in the Vipava Valley, Premrl was a Catholic priest and musician who shaped Slovene church music and published more than 2,000 songs.",
+  "says": "Born in Šent Vid (now Podnanos), upper Vipava Valley; priest; development of Slovenian church music; over 2,000 songs",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Stanko_Premrl",
+   "https://sl.wikipedia.org/wiki/Stanko_Premrl"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.composers.1.about"
+  ],
+  "covers": "In 1905 he set Prešeren's poem Zdravljica for a choir, and this music became the national anthem of Slovenia nearly a century later.",
+  "says": "Choral composition 1905; national anthem in 1991",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Zdravljica",
+   "https://en.wikipedia.org/wiki/Stanko_Premrl"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.composers.1.works.0.title",
+   "people.composers.1.works.0.year"
+  ],
+  "says": "Zdravljica, 1905",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Stanko_Premrl"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.composers.2.name",
+   "people.composers.2.native.text",
+   "people.composers.2.years"
+  ],
+  "says": "Slavko Avsenik, 1929–2015",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Slavko_Avsenik"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.composers.2.native.simpleEn",
+   "people.composers.2.native.simpleRu"
+  ],
+  "says": "[ˈslɑʊ̯ko ˈɑʊ̯sɘnɪk]",
+  "sources": [
+   "https://de.wikipedia.org/wiki/Slavko_Avsenik"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.composers.2.knownFor"
+  ],
+  "says": "The ensemble’s original \"Oberkrainer\" sound",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Slavko_Avsenik"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.composers.2.about"
+  ],
+  "covers": "Born in Begunje in Upper Carniola, Avsenik played the accordion and wrote cheerful polkas and waltzes.",
+  "says": "Born in Begunje, Upper Carniola; piano accordion; polkas and waltzes",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Slavko_Avsenik"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.composers.2.about"
+  ],
+  "covers": "With his brother Vilko and his Original Oberkrainer quintet, formed in the 1950s, he created a style of folk music, with a trumpet and clarinet sound, that became hugely popular in Germany and Austria.",
+  "says": "Ensemble with brother Vilko from 1953, Original Oberkrainer; clarinet and trumpet; popular in Germany and Austria",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Slavko_Avsenik",
+   "https://de.wikipedia.org/wiki/Slavko_Avsenik"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.composers.2.about"
+  ],
+  "covers": "His piece Trompetenecho (Trumpet Echo) is known all over the German-speaking world.",
+  "says": "Trompetenecho, \"Trumpet Echoes\": his biggest hit, considered by some the most played instrumental; fame in the German-speaking world",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Slavko_Avsenik",
+   "https://de.wikipedia.org/wiki/Slavko_Avsenik"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.composers.2.works.0.title",
+   "people.composers.2.works.0.year"
+  ],
+  "says": "\"Na Golici\" in Slovene, \"Trompetenecho\" in German, 1954 hit",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Slavko_Avsenik",
+   "https://de.wikipedia.org/wiki/Slavko_Avsenik"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.historical.0.name",
+   "people.historical.0.native.text",
+   "people.historical.0.years"
+  ],
+  "says": "Primož Trubar, 1508–1586",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Primo%C5%BE_Trubar"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.historical.0.native.simpleEn",
+   "people.historical.0.native.simpleRu"
+  ],
+  "says": "Prímož Trúbar",
+  "sources": [
+   "https://fran.si/iskanje?View=1&Query=Primož",
+   "https://fran.si/iskanje?View=1&Query=Trubar"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.historical.0.knownFor"
+  ],
+  "covers": "Protestant reformer who wrote the first printed books in Slovene",
+  "says": "Protestant Reformer, author of the first printed book in Slovene",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Primo%C5%BE_Trubar"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.historical.0.about"
+  ],
+  "covers": "Trubar was a Catholic priest who joined the Reformation and was expelled from Ljubljana in 1547.",
+  "says": "Priest from 1527; leaned towards Protestantism; expelled from Ljubljana in 1547",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Primo%C5%BE_Trubar"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.historical.0.about"
+  ],
+  "covers": "He became a Protestant preacher in Germany.",
+  "says": "Protestant preacher in Rothenburg in 1550; died in Derendingen, Germany",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Primo%C5%BE_Trubar"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.historical.0.about"
+  ],
+  "covers": "In 1550 he printed in Germany the first two books in Slovene, a catechism and an alphabet book, and later translated the New Testament.",
+  "says": "Catechismus and Abecedarium printed in 1550 in Schwäbisch Hall; New Testament in parts until 1577",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Primo%C5%BE_Trubar"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.historical.0.about"
+  ],
+  "covers": "He is known for strengthening the Slovene language, and he appears on the one-euro coin.",
+  "says": "Known for consolidating the Slovenian language; on the Slovene 1 euro coin",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Primo%C5%BE_Trubar"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.historical.0.works.0.title",
+   "people.historical.0.works.0.year"
+  ],
+  "says": "Catechismus, 1550",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Primo%C5%BE_Trubar"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.historical.0.works.1.title",
+   "people.historical.0.works.1.year"
+  ],
+  "says": "Abecedarium, 1550",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Primo%C5%BE_Trubar"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.historical.0.works.2.title",
+   "people.historical.0.works.2.year"
+  ],
+  "says": "New Testament in three parts, 1557 to 1577",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Primo%C5%BE_Trubar"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.historical.1.name",
+   "people.historical.1.native.text",
+   "people.historical.1.years"
+  ],
+  "says": "Rudolf Maister, 1874–1934",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Rudolf_Maister"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.historical.1.native.simpleEn",
+   "people.historical.1.native.simpleRu"
+  ],
+  "says": "Rúdolf; Máister",
+  "sources": [
+   "https://fran.si/iskanje?View=1&Query=Rudolf",
+   "https://fran.si/iskanje?View=1&Query=Maister"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.historical.1.knownFor"
+  ],
+  "covers": "General and poet who secured Maribor for the Slovene state in 1918",
+  "says": "Officer and poet; seized control of Maribor on 23 November 1918",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Rudolf_Maister"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.historical.1.about"
+  ],
+  "covers": "An Austro-Hungarian officer and poet from Kamnik, Maister was in Maribor when the empire fell in November 1918.",
+  "says": "Born in Kamnik; Austro-Hungarian army officer and poet; commander of Maribor in 1918",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Rudolf_Maister"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.historical.1.about"
+  ],
+  "covers": "He took command of Slovene troops and secured the city and the surrounding Lower Styria for the new south Slav state.",
+  "says": "Took control of Maribor and the surrounding region of Lower Styria in November 1918",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Rudolf_Maister"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.historical.1.about"
+  ],
+  "covers": "The peace treaties of 1919 confirmed that Maribor would stay on the Slovene side of the border.",
+  "says": "Treaty of Saint-Germain, 10 September 1919: Maribor and Lower Styria to the Kingdom of Serbs, Croats and Slovenes",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Marburg's_Bloody_Sunday",
+   "https://en.wikipedia.org/wiki/Styria_(Slovenia)"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.historical.2.name",
+   "people.historical.2.native.text",
+   "people.historical.2.years"
+  ],
+  "says": "Milan Kučan, born 14 January 1941",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Milan_Ku%C4%8Dan"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.historical.2.native.simpleEn",
+   "people.historical.2.native.simpleRu"
+  ],
+  "says": "[ˈmíːlaŋ ˈkúːtʃan]",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Milan_Ku%C4%8Dan"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.historical.2.knownFor"
+  ],
+  "says": "First President of Slovenia, 1991 to 2002",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Milan_Ku%C4%8Dan"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.historical.2.about"
+  ],
+  "covers": "Born in Križevci in Prekmurje, Kučan led the Slovenian communists from 1986 to 1989 and pushed for reform and multi-party elections, which Slovenia held in 1990.",
+  "says": "Raised in Križevci, Prekmurje; led the League of Communists of Slovenia 1986–1989; first multi-party elections April 1990",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Milan_Ku%C4%8Dan"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.historical.2.about"
+  ],
+  "covers": "As president he led the country through its declaration of independence on 25 June 1991, the ten-day war and the early years of the new state, until he left office in 2002 after two terms.",
+  "says": "Elected 1990; represented Slovenia at the peace conference and the UN; President until 22 December 2002, elected in 1992 and 1997",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Milan_Ku%C4%8Dan",
+   "https://en.wikipedia.org/wiki/Ten-Day_War"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.directors.0.name",
+   "people.directors.0.native.text",
+   "people.directors.0.years"
+  ],
+  "says": "France Štiglic, 1919–1993",
+  "sources": [
+   "https://en.wikipedia.org/wiki/France_%C5%A0tiglic"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.directors.0.native.simpleEn",
+   "people.directors.0.native.simpleRu"
+  ],
+  "says": "Francè; Štíglic",
+  "sources": [
+   "https://fran.si/iskanje?View=1&Query=France",
+   "https://fran.si/iskanje?View=1&Query=Štiglic"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.directors.0.knownFor"
+  ],
+  "says": "Director of the first Slovene sound feature film",
+  "sources": [
+   "https://en.wikipedia.org/wiki/France_%C5%A0tiglic",
+   "https://en.wikipedia.org/wiki/On_Our_Own_Land"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.directors.0.about"
+  ],
+  "covers": "Born in Kranj, Štiglic made some of the first Slovene feature films after the Second World War.",
+  "says": "Born in Kranj; director from 1946; first Slovene sound feature in 1948",
+  "sources": [
+   "https://en.wikipedia.org/wiki/France_%C5%A0tiglic",
+   "https://en.wikipedia.org/wiki/On_Our_Own_Land"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.directors.0.about"
+  ],
+  "covers": "His On Our Own Land (1948) was the first Slovene sound film and was entered at the Cannes Festival in 1949.",
+  "says": "First Slovene sound feature film; 1949 Cannes Film Festival",
+  "sources": [
+   "https://en.wikipedia.org/wiki/On_Our_Own_Land"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.directors.0.about"
+  ],
+  "covers": "His Valley of Peace (1956) is a classic, shown at Cannes Classics in 2016.",
+  "says": "Cannes Classics 2016",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Valley_of_Peace_(film)"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.directors.0.about"
+  ],
+  "covers": "His Yugoslav film The Ninth Circle (1960) was shortlisted for an Oscar.",
+  "says": "Yugoslav submission, shortlisted for the Academy Award",
+  "sources": [
+   "https://en.wikipedia.org/wiki/France_%C5%A0tiglic"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.directors.0.works.0.title",
+   "people.directors.0.works.0.year"
+  ],
+  "says": "On Our Own Land (Na svoji zemlji), 1948",
+  "sources": [
+   "https://en.wikipedia.org/wiki/France_%C5%A0tiglic"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.directors.0.works.1.title",
+   "people.directors.0.works.1.year"
+  ],
+  "says": "Valley of Peace (Dolina miru), 1956",
+  "sources": [
+   "https://en.wikipedia.org/wiki/France_%C5%A0tiglic"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.directors.0.works.2.title",
+   "people.directors.0.works.2.year"
+  ],
+  "says": "The Ninth Circle, 1960",
+  "sources": [
+   "https://en.wikipedia.org/wiki/France_%C5%A0tiglic"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.directors.1.name",
+   "people.directors.1.native.text",
+   "people.directors.1.years"
+  ],
+  "says": "Karpo Godina, born 26 June 1943",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Karpo_Godina"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.directors.1.native.simpleEn",
+   "people.directors.1.native.simpleRu"
+  ],
+  "says": "Gódina; no source for the stress of Karpo",
+  "sources": [
+   "https://fran.si/iskanje?View=1&Query=Godina"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.directors.1.knownFor"
+  ],
+  "says": "Cinematographer and film director, Yugoslav Black Wave",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Karpo_Godina"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.directors.1.about"
+  ],
+  "covers": "Born in Skopje (now North Macedonia), Godina is regarded as one of the most important film-makers of the Yugoslav 'Black Wave' of the 1960s and 70s.",
+  "says": "Born in Skopje; one of the most important representatives of the Yugoslav Black Wave (1964–1973)",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Karpo_Godina"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.directors.1.about"
+  ],
+  "covers": "He was the cameraman of more than twenty films.",
+  "says": "Director of photography on more than twenty films",
+  "sources": [
+   "https://sl.wikipedia.org/wiki/Karpo_Godina"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.directors.1.about"
+  ],
+  "covers": "His own films include Red Boogie (1982) and Artificial Paradise (1990), which was shown at Cannes.",
+  "says": "Red Boogie 1982; Artificial Paradise at Cannes in 1990, out of competition",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Karpo_Godina",
+   "https://sl.wikipedia.org/wiki/Karpo_Godina"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.directors.1.about"
+  ],
+  "covers": "He received the Prešeren Prize for lifetime work in 2006.",
+  "says": "Prešeren Prize for lifetime work, 2006",
+  "sources": [
+   "https://www.24ur.com/novice/slovenija/fotozgodba-podelili-presernove-nagrade.html"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.directors.1.works.0.title",
+   "people.directors.1.works.0.year"
+  ],
+  "says": "Red Boogie, 1982",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Karpo_Godina"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.directors.1.works.1.title",
+   "people.directors.1.works.1.year"
+  ],
+  "says": "Artificial Paradise, 1990",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Karpo_Godina"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.directors.2.name",
+   "people.directors.2.native.text",
+   "people.directors.2.years"
+  ],
+  "says": "Damjan Kozole, born 1964",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Damjan_Kozole"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.directors.2.native.simpleEn",
+   "people.directors.2.native.simpleRu"
+  ],
+  "says": "Damján; no source for the stress of Kozole",
+  "sources": [
+   "https://fran.si/iskanje?View=1&Query=Damjan"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.directors.2.knownFor"
+  ],
+  "covers": "Director of the award-winning films Spare Parts and Nightlife",
+  "says": "Spare Parts and Nightlife won international awards",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Damjan_Kozole"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.directors.2.about"
+  ],
+  "covers": "Born in Brežice, Kozole makes tough films about ordinary people on the edge of society.",
+  "says": "Born in Brežice; \"raffish, funky and even sordid characters discover their own humanity\"",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Damjan_Kozole"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.directors.2.about"
+  ],
+  "covers": "His film Spare Parts (2003), about people smuggling, was nominated for the Golden Bear in Berlin and was named one of the ten most important films of the 'New Europe' by Sight & Sound magazine.",
+  "says": "Two human traffickers; Golden Bear nomination; Sight & Sound 2008, ten most important films of the New Europe",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Damjan_Kozole"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.directors.2.about"
+  ],
+  "covers": "He won the best director award at Karlovy Vary in 2016 for Nightlife.",
+  "says": "Best director, 51st Karlovy Vary festival, 2016",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Damjan_Kozole"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.directors.2.works.0.title",
+   "people.directors.2.works.0.year"
+  ],
+  "says": "Spare Parts, 2003",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Damjan_Kozole"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.directors.2.works.1.title",
+   "people.directors.2.works.1.year"
+  ],
+  "says": "Slovenian Girl, 2009",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Damjan_Kozole"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.directors.2.works.2.title",
+   "people.directors.2.works.2.year"
+  ],
+  "says": "Nightlife, 2016",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Damjan_Kozole"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.0.name",
+   "wonders.0.native.text"
+  ],
+  "says": "Lake Bled (Blejsko jezero)",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Lake_Bled"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.0.lat",
+   "wonders.0.lon"
+  ],
+  "says": "46.36444, 14.09472",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q648902"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.0.native.simpleEn",
+   "wonders.0.native.simpleRu"
+  ],
+  "says": "blêjski; jézero",
+  "sources": [
+   "https://fran.si/iskanje?View=1&Query=blejski",
+   "https://fran.si/iskanje?View=1&Query=jezero"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.0.location"
+  ],
+  "covers": "in the Julian Alps, 55 km north-west of Ljubljana",
+  "says": "In the Julian Alps, north-western Slovenia, 55 km from Ljubljana",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Lake_Bled"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.0.about"
+  ],
+  "covers": "One of the country’s top sights: a lake shaped by glaciers, with a little island, a pilgrimage church on it and a medieval castle on a cliff above.",
+  "says": "Tourist destination; mixed glacial and tectonic origin; island with pilgrimage church; medieval castle on a precipice above the lake; first of the \"Top 10 sights\"",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Lake_Bled",
+   "https://en.wikipedia.org/wiki/Bled_Castle",
+   "https://www.slovenia.info/en/places-to-go/cities/celje"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.0.about"
+  ],
+  "covers": "Visitors ride on traditional wooden boats called pletna to the island, where 99 steps lead up to the church.",
+  "says": "Wooden boat called pletna; stairway with 99 stone steps",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Lake_Bled"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.0.about"
+  ],
+  "covers": "Bled is also known for its cream cake, the kremšnita.",
+  "says": "Culinary specialty kremšnita, a cream pastry",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Lake_Bled"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.0.built"
+  ],
+  "says": "First mentioned on 22 May 1011",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Bled_Castle"
+  ],
+  "opened": "2026-12-23",
+  "doubtful": "The Lake Bled page says the castle was built in 1004."
+ },
+ {
+  "paths": [
+   "wonders.0.keyFact"
+  ],
+  "says": "Pilgrimage church of the Assumption on Bled Island",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Lake_Bled"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.1.name",
+   "wonders.1.native.text"
+  ],
+  "says": "Postojna Cave (Postojnska jama)",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Postojna_Cave"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.1.lat",
+   "wonders.1.lon"
+  ],
+  "says": "45.782667, 14.203667",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Postojna_Cave"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.1.native.simpleEn",
+   "wonders.1.native.simpleRu"
+  ],
+  "says": "postójnski; jáma",
+  "sources": [
+   "https://fran.si/iskanje?View=1&Query=postojnski",
+   "https://fran.si/iskanje?View=1&Query=jama"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.1.location"
+  ],
+  "covers": "in the south-west, under an hour’s drive from Ljubljana",
+  "says": "South-western Slovenia; less than an hour from Ljubljana",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Postojna_Cave",
+   "https://www.postojnska-jama.eu/en/how-to-reach-us/"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.1.about"
+  ],
+  "covers": "The second-longest cave system in Slovenia, 24 km long, and one of the country’s top sights.",
+  "says": "24.34 km, second-longest in Slovenia, one of its top tourism sites",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Postojna_Cave"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.1.about"
+  ],
+  "covers": "A small electric train carries visitors deep inside through halls of stalactites and stalagmites, and the tour includes an aquarium with olms, the white cave salamanders sometimes called 'baby dragons'.",
+  "says": "Small electric locomotives; train ride of 3.7 km; aquarium with olms on the tour; olms called baby dragons",
+  "sources": [
+   "https://sl.wikipedia.org/wiki/Postojnska_jama",
+   "https://www.postojnska-jama.eu/en/postojna-cave/",
+   "https://en.wikipedia.org/wiki/Postojna_Cave",
+   "https://en.wikipedia.org/wiki/Olm"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.1.about"
+  ],
+  "covers": "Nearby stands Predjama Castle.",
+  "says": "Predjama Castle is 9 km from Postojna Cave",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Predjama_Castle"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.1.built"
+  ],
+  "covers": "formed over millions of years; tourist cave since 1819",
+  "says": "Shaped by tiny droplets over millions of years; tourist destination since 1819",
+  "sources": [
+   "https://www.postojnska-jama.eu/en/postojna-cave/",
+   "https://en.wikipedia.org/wiki/Postojna_Cave"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.1.keyFact"
+  ],
+  "says": "First cave train for tourists in 1872",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Postojna_Cave"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.2.name",
+   "wonders.2.native.text"
+  ],
+  "says": "Škocjan Caves (Škocjanske jame)",
+  "sources": [
+   "https://en.wikipedia.org/wiki/%C5%A0kocjan_Caves"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.2.lat",
+   "wonders.2.lon"
+  ],
+  "says": "45.665, 13.99472",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q500376"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.2.native.simpleEn",
+   "wonders.2.native.simpleRu"
+  ],
+  "says": "škocjánski; jáma",
+  "sources": [
+   "https://fran.si/iskanje?View=1&Query=škocjanski",
+   "https://fran.si/iskanje?View=1&Query=jama"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.2.location"
+  ],
+  "says": "On the Karst Plateau; the Reka flows on underground to Italy",
+  "sources": [
+   "https://en.wikipedia.org/wiki/%C5%A0kocjan_Caves"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.2.about"
+  ],
+  "covers": "A giant underground canyon cut by the river Reka, which disappears into the earth and flows 34 km below ground before it reappears in Italy.",
+  "says": "Underground canyon of the Reka, which flows 34 km underground and resurfaces near Monfalcone, Italy",
+  "sources": [
+   "https://en.wikipedia.org/wiki/%C5%A0kocjan_Caves"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.2.about"
+  ],
+  "covers": "Walkers cross a bridge 47 m above the river.",
+  "says": "Cerkvenik Bridge 47 metres above the Reka; another park page says some 45 metres",
+  "sources": [
+   "https://www.park-skocjanske-jame.si/en/read/the-skocjan-caves/skocjan-caves-id",
+   "https://www.park-skocjanske-jame.si/en/news/visits-of-the-skocjan-caves"
+  ],
+  "opened": "2026-12-23",
+  "doubtful": "The park gives 47 m on its facts page and \"some 45 m\" in a news item; Slovene Wikipedia says 50 m."
+ },
+ {
+  "paths": [
+   "wonders.2.about"
+  ],
+  "covers": "The caves also hold the Martel Chamber, one of the biggest underground halls known in Europe.",
+  "says": "Martel Chamber: one of the largest underground chambers in Europe",
+  "sources": [
+   "https://www.park-skocjanske-jame.si/en/read/the-skocjan-caves/skocjan-caves-id",
+   "https://en.wikipedia.org/wiki/%C5%A0kocjan_Caves"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.2.about"
+  ],
+  "covers": "UNESCO listed the caves in 1986.",
+  "says": "World Heritage Site since 1986",
+  "sources": [
+   "https://en.wikipedia.org/wiki/%C5%A0kocjan_Caves",
+   "https://www.park-skocjanske-jame.si/en/read/the-skocjan-caves/skocjan-caves-id"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.2.built"
+  ],
+  "covers": "formed by the Reka river over millions of years",
+  "says": "Caves formed by the Reka in Cretaceous limestone",
+  "sources": [
+   "https://en.wikipedia.org/wiki/%C5%A0kocjan_Caves"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.2.keyFact"
+  ],
+  "says": "Martel’s Chamber 2.2 million cubic metres",
+  "sources": [
+   "https://en.wikipedia.org/wiki/%C5%A0kocjan_Caves",
+   "https://www.park-skocjanske-jame.si/en/read/the-skocjan-caves/skocjan-caves-id"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.2.unesco.listed",
+   "wonders.2.unesco.year"
+  ],
+  "says": "Inscribed in 1986, reference 390",
+  "sources": [
+   "https://en.wikipedia.org/wiki/%C5%A0kocjan_Caves"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.3.name",
+   "wonders.3.native.text"
+  ],
+  "says": "Triglav National Park (Triglavski narodni park); Mount Triglav",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Triglav_National_Park"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.3.lat",
+   "wonders.3.lon"
+  ],
+  "says": "46.37833, 13.83667",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q1024"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.3.native.simpleEn",
+   "wonders.3.native.simpleRu"
+  ],
+  "says": "tríglavski (also triglávski); národni; párk; v as in [ˈtɾíːɡlaw]",
+  "sources": [
+   "https://fran.si/iskanje?View=1&Query=triglavski",
+   "https://fran.si/iskanje?View=1&Query=naroden",
+   "https://fran.si/iskanje?View=1&Query=park",
+   "https://en.wikipedia.org/wiki/Triglav"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.3.location"
+  ],
+  "says": "North-western part of the country, Julian Alps",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Triglav_National_Park"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.3.about"
+  ],
+  "covers": "Slovenia's only national park covers the Julian Alps around Mount Triglav (2,864 m), the symbol on the flag and the country's coat of arms.",
+  "says": "Only national park; around Triglav, 2,864 m, symbol on flag and arms",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Triglav_National_Park",
+   "https://en.wikipedia.org/wiki/Triglav"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.3.about"
+  ],
+  "covers": "It holds lakes, deep valleys and waterfalls, with chamois and ibex, and the Soča and Sava rivers rise here.",
+  "says": "Triglav Lakes Valley, valleys, many waterfalls; sources of the Soča and Sava; ibex settled in the Julian Alps from 1964, chamois in Slovenia",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Triglav_National_Park",
+   "https://sl.wikipedia.org/wiki/Alpski_kozorog",
+   "https://en.wikipedia.org/wiki/Slovenia"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.3.about"
+  ],
+  "covers": "The Vršič Pass road, built by Russian prisoners of war in 1915–1917, winds across it.",
+  "says": "Road built by Russian prisoners of war 1915–1917; the Russian Chapel beside it is among the park’s sights",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Vr%C5%A1i%C4%8D_Pass",
+   "https://www.tnp.si/en/"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.3.built"
+  ],
+  "says": "Established in its modern form in 1981",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Triglav_National_Park"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.3.keyFact"
+  ],
+  "says": "Triglav 2,864 m",
+  "sources": [
+   "https://www.gov.si/en/topics/about-slovenia/"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.4.name",
+   "wonders.4.native.text"
+  ],
+  "says": "Predjama Castle (Predjamski grad)",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Predjama_Castle"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.4.lat",
+   "wonders.4.lon"
+  ],
+  "says": "45.8152, 14.12759",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q79217"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.4.native.simpleEn",
+   "wonders.4.native.simpleRu"
+  ],
+  "says": "Predjámski; grád, final d read as t",
+  "sources": [
+   "https://fran.si/iskanje?View=1&Query=Predjamski",
+   "https://fran.si/iskanje?View=1&Query=grad",
+   "https://en.wikipedia.org/wiki/Slovene_phonology"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.4.location"
+  ],
+  "says": "9 km from Postojna Cave; south-central Slovenia, Inner Carniola",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Predjama_Castle"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.4.about"
+  ],
+  "covers": "A Renaissance castle built into the mouth of a cave in a 123 m cliff.",
+  "says": "Renaissance castle in a cave mouth; 123 m cliff",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Predjama_Castle",
+   "https://www.postojnska-jama.eu/en/predjama-castle/"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.4.about"
+  ],
+  "covers": "The legend of the robber knight Erazem Lueger, who defied the Habsburg emperor from here in the 1480s until a servant betrayed him, is part of its fame.",
+  "says": "Erasmus of Lueg against Emperor Frederick III; siege, killed in 1484; legend of the servant’s betrayal",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Predjama_Castle",
+   "https://de.wikipedia.org/wiki/H%C3%B6hlenburg_Predjama",
+   "https://www.postojnska-jama.eu/en/predjama-castle/"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.4.about"
+  ],
+  "covers": "Behind the castle, a cave leads into the hill; it is recognised as the world's largest cave castle.",
+  "says": "Cave behind the castle; Guinness World Records: largest cave castle",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Predjama_Castle",
+   "https://www.guinnessworldrecords.com/world-records/113417-largest-cave-castle"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.4.built"
+  ],
+  "says": "First mentioned in 1274; present castle built in 1570",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Predjama_Castle"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.4.builtBy"
+  ],
+  "says": "Leased and then bought by the Cobenzl family; new castle in 1570",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Predjama_Castle"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.4.keyFact"
+  ],
+  "says": "123 m high cliff",
+  "sources": [
+   "https://www.postojnska-jama.eu/en/predjama-castle/",
+   "https://sl.wikipedia.org/wiki/Predjamski_grad"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.5.name",
+   "wonders.5.native.text"
+  ],
+  "says": "The works of Jože Plečnik in Ljubljana; Slovene surname Plečnik, adjective Plečnikov",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Jo%C5%BEe_Ple%C4%8Dnik",
+   "https://en.wikipedia.org/wiki/Ljubljana",
+   "https://fran.si/iskanje?View=1&Query=Plečnik"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.5.lat",
+   "wonders.5.lon"
+  ],
+  "says": "Triple Bridge: 46.05108, 14.5062",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q676315"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.5.native.simpleEn",
+   "wonders.5.native.simpleRu"
+  ],
+  "says": "Pléčnik, Pléčnikov; Ljubljána",
+  "sources": [
+   "https://fran.si/iskanje?View=1&Query=Plečnik",
+   "https://fran.si/iskanje?View=1&Query=Ljubljana"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.5.location"
+  ],
+  "says": "Ljubljana city centre",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Triple_Bridge"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.5.about"
+  ],
+  "covers": "The architect Jože Plečnik reshaped his native city between the 1920s and the 1950s: the Triple Bridge and the Market colonnade along the river, the National and University Library, the Žale cemetery and the riverside promenades.",
+  "says": "Born in Ljubljana, back from 1921, died 1957; Triple Bridge 1929–32, library 1930–41, market, cemetery, embankments",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Jo%C5%BEe_Ple%C4%8Dnik",
+   "https://en.wikipedia.org/wiki/%C5%BDale"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.5.about"
+  ],
+  "covers": "The sites were listed by UNESCO as 'The works of Jože Plečnik in Ljubljana – Human Centred Urban Design' in 2021.",
+  "says": "Listed in 2021 as \"The works of Jože Plečnik in Ljubljana – Human Centred Urban Design\"",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Ljubljana",
+   "https://en.wikipedia.org/wiki/Triple_Bridge"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.5.built"
+  ],
+  "says": "Returned to Ljubljana in 1921, worked there until his death in 1957",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Jo%C5%BEe_Ple%C4%8Dnik"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.5.builtBy"
+  ],
+  "says": "Jože Plečnik",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Jo%C5%BEe_Ple%C4%8Dnik"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.5.unesco.listed",
+   "wonders.5.unesco.year"
+  ],
+  "says": "Inscribed in 2021 (44th session), reference 1643",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Triple_Bridge",
+   "https://en.wikipedia.org/wiki/Ljubljana"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.6.name",
+   "wonders.6.native.text"
+  ],
+  "says": "Piran",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Piran"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.6.lat",
+   "wonders.6.lon"
+  ],
+  "says": "45.52833, 13.56833",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Piran"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.6.native.simpleEn",
+   "wonders.6.native.simpleRu"
+  ],
+  "says": "Pirán",
+  "sources": [
+   "https://fran.si/iskanje?View=1&Query=Piran"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.6.location"
+  ],
+  "says": "At the tip of the Piran peninsula, on the Adriatic",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Piran"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.6.about"
+  ],
+  "covers": "A Venetian-style port town on the tip of Slovenia's short coast, with narrow lanes, compact houses and a seaside promenade.",
+  "says": "Medieval architecture, narrow streets and compact houses; Venetian Gothic town; promenade along the beach",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Piran",
+   "https://en.wikipedia.org/wiki/Tourism_in_Slovenia"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.6.about"
+  ],
+  "covers": "In the main square, Tartini Square, stands a statue of the violinist Giuseppe Tartini, who was born here in 1692.",
+  "says": "Tartini Square, bronze statue; 200th anniversary of his birth in 1892",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Piran"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.6.about"
+  ],
+  "covers": "The bell tower of St George's church, modelled on the one of San Marco in Venice, looks over the Gulf of Piran.",
+  "says": "Bell tower a replica of St Mark’s Campanile; church on the hill above the town",
+  "sources": [
+   "https://en.wikipedia.org/wiki/St._George's_Parish_Church_(Piran)"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.6.about"
+  ],
+  "covers": "Many street names and signs are written in both Slovene and Italian.",
+  "says": "Bilingual city; picture of a bilingual sign in Piran; Italian official in the municipality",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Piran",
+   "https://en.wikipedia.org/wiki/Languages_of_Slovenia"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.6.about"
+  ],
+  "covers": "The sea border in Piran Bay is disputed with Croatia: an international arbitration tribunal ruled in 2017 mostly in Slovenia's favour, but Croatia does not accept the ruling.",
+  "says": "29 June 2017: tribunal awarded Slovenia three quarters of the gulf and access to the high seas; hailed by Slovenia, rejected by Croatia",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Croatia–Slovenia_border_disputes",
+   "https://www.bbc.com/news/world-europe-40449776"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.6.built"
+  ],
+  "says": "Venetian from 1283 to 1797",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Piran"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.6.keyFact"
+  ],
+  "says": "Bilingual city, Slovene and Italian",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Piran"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.7.name",
+   "wonders.7.native.text"
+  ],
+  "says": "Soča Valley (Dolina Soče, Posočje)",
+  "sources": [
+   "https://sl.wikipedia.org/wiki/Poso%C4%8Dje"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.7.lat",
+   "wonders.7.lon"
+  ],
+  "says": "46.217, 13.617",
+  "sources": [
+   "https://sl.wikipedia.org/wiki/Poso%C4%8Dje"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.7.native.simpleEn",
+   "wonders.7.native.simpleRu"
+  ],
+  "says": "dolína; Sóča",
+  "sources": [
+   "https://fran.si/iskanje?View=1&Query=dolina",
+   "https://fran.si/iskanje?View=1&Query=Soča",
+   "https://en.wikipedia.org/wiki/So%C4%8Da"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.7.location"
+  ],
+  "says": "River from the Julian Alps to Italy, past Bovec and Kobarid",
+  "sources": [
+   "https://en.wikipedia.org/wiki/So%C4%8Da"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.7.about"
+  ],
+  "covers": "The Soča is known for its extraordinary emerald-green colour, and its valley is a favourite for rafting, kayaking and hiking.",
+  "says": "Emerald-green water, \"The Emerald Beauty\"; ideal for kayakers and rafters; hiking trails",
+  "sources": [
+   "https://en.wikipedia.org/wiki/So%C4%8Da",
+   "https://sl.wikipedia.org/wiki/So%C4%8Da",
+   "https://www.soca-valley.com/en/in-search-of-adventure/activities/2020120110560946/rafting/",
+   "https://www.soca-valley.com/en/"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.7.about"
+  ],
+  "covers": "The river rises in the Trenta valley and is 138 km long, flowing on into Italy.",
+  "says": "Source in the Trenta Valley; 138 km; into Italy",
+  "sources": [
+   "https://en.wikipedia.org/wiki/So%C4%8Da"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.7.about"
+  ],
+  "covers": "In the First World War the Isonzo front ran along it, and Ernest Hemingway's A Farewell to Arms describes the Italian retreat after the battle of Kobarid (Caporetto).",
+  "says": "Battles of the Isonzo; the retreat after Caporetto (Kobarid) in A Farewell to Arms",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Kobarid",
+   "https://en.wikipedia.org/wiki/A_Farewell_to_Arms"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.7.about"
+  ],
+  "covers": "A museum in Kobarid tells the story.",
+  "says": "The battle is documented in the museum in Kobarid",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Kobarid"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.7.keyFact"
+  ],
+  "covers": "138 km long, 96 km of it in Slovenia",
+  "says": "138 km, 96 km in Slovenia",
+  "sources": [
+   "https://en.wikipedia.org/wiki/So%C4%8Da"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.8.name",
+   "wonders.8.native.text"
+  ],
+  "says": "Lake Bohinj (Bohinjsko jezero)",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Lake_Bohinj"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.8.lat",
+   "wonders.8.lon"
+  ],
+  "says": "46.2823083, 13.858222",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Lake_Bohinj"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.8.native.simpleEn",
+   "wonders.8.native.simpleRu"
+  ],
+  "says": "bohínjski; jézero",
+  "sources": [
+   "https://fran.si/iskanje?View=1&Query=bohinjski",
+   "https://fran.si/iskanje?View=1&Query=jezero"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.8.location"
+  ],
+  "covers": "in the Julian Alps, in the Triglav National Park",
+  "says": "Bohinj Valley of the Julian Alps, part of Triglav National Park",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Lake_Bohinj"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.8.about"
+  ],
+  "covers": "Slovenia's largest permanent lake lies in the Triglav National Park and is fed by the Savica waterfall.",
+  "says": "Largest permanent lake, part of the park; Savica is its main source",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Lake_Bohinj",
+   "https://en.wikipedia.org/wiki/Savica_Falls"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.8.about"
+  ],
+  "covers": "The medieval church of St John the Baptist, with its old frescoes, stands beside the water.",
+  "says": "Church from the 12th century with Gothic frescoes, by Lake Bohinj",
+  "sources": [
+   "https://www.bohinj.si/en/church-of-st-john-the-baptist/"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.8.about"
+  ],
+  "covers": "People come to swim and for other water sports, and a cable car goes up to a viewpoint on Mount Vogel.",
+  "says": "Popular for swimming and other water sports; cable car to the Vogel viewpoint",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Lake_Bohinj",
+   "https://www.bohinj.si/en/"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.8.keyFact"
+  ],
+  "says": "Largest permanent lake in Slovenia",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Lake_Bohinj"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.9.name",
+   "wonders.9.native.text"
+  ],
+  "says": "Lipica Stud Farm (Kobilarna Lipica)",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Lipica,_Se%C5%BEana",
+   "https://sl.wikipedia.org/wiki/Kobilarna_Lipica"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.9.lat",
+   "wonders.9.lon"
+  ],
+  "says": "45.66695, 13.88321",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q1364744"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.9.native.simpleEn",
+   "wonders.9.native.simpleRu"
+  ],
+  "says": "kobilárna; lípica",
+  "sources": [
+   "https://fran.si/iskanje?View=1&Query=kobilarna",
+   "https://fran.si/iskanje?View=1&Query=Lipica"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.9.location"
+  ],
+  "says": "Karst region, close to the border with Italy",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Lipica,_Se%C5%BEana"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.9.about"
+  ],
+  "covers": "The original home of the Lipizzaner horses, which are born dark and turn white as they age.",
+  "says": "Original home of the Lipizzan; foals dark, coat turns grey-white with age",
+  "sources": [
+   "https://www.lipica.org/en/",
+   "https://en.wikipedia.org/wiki/Lipizzan"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.9.about"
+  ],
+  "covers": "The stud was founded in 1580 by Archduke Charles II of Austria, and the breed is the horse of the Spanish Riding School in Vienna.",
+  "says": "Founded in 1580 by Archduke Charles II; Spanish Riding School of Vienna",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Lipizzan"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.9.about"
+  ],
+  "covers": "Today visitors can see the horses on the meadows, watch their training and ride them.",
+  "says": "Visits of the stud farm, official trainings, trail riding on Lipizzans",
+  "sources": [
+   "https://www.lipica.org/en/",
+   "https://www.lipica.org/en/activities"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.9.built"
+  ],
+  "says": "1580",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Lipizzan",
+   "https://www.lipica.org/en/"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.9.builtBy"
+  ],
+  "says": "Archduke Charles II, ruler of Inner Austria",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Lipizzan"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.9.keyFact"
+  ],
+  "covers": "The Lipizzaner breed takes its name from the village",
+  "says": "Breed named after the village of Lipica",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Lipizzan"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "dishes.0.name",
+   "dishes.0.native.text"
+  ],
+  "says": "Potica; potica",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Potica"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "dishes.0.native.simpleEn",
+   "dishes.0.native.simpleRu"
+  ],
+  "says": "potíca",
+  "sources": [
+   "https://fran.si/iskanje?View=1&Query=potica"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "dishes.1.name",
+   "dishes.1.native.text"
+  ],
+  "says": "Carniolan sausage; kranjska klobasa",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Kranjska_klobasa"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "dishes.1.native.simpleEn",
+   "dishes.1.native.simpleRu"
+  ],
+  "says": "kránjski; klobása",
+  "sources": [
+   "https://fran.si/iskanje?View=1&Query=kranjski",
+   "https://fran.si/iskanje?View=1&Query=klobasa"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "dishes.2.name",
+   "dishes.2.native.text"
+  ],
+  "says": "Prekmurska gibanica, Prekmurje layer pastry",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Prekmurska_gibanica"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "dishes.2.native.simpleEn",
+   "dishes.2.native.simpleRu"
+  ],
+  "says": "prekmúrski; gibánica (also gíbanica)",
+  "sources": [
+   "https://fran.si/iskanje?View=1&Query=prekmurski",
+   "https://fran.si/iskanje?View=1&Query=gibanica"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "dishes.0.about"
+  ],
+  "covers": "A rolled sweet yeast cake with a spiral filling, most often ground walnuts, though tarragon, honey, poppy seed and cottage cheese are also popular.",
+  "says": "Rolled leavened dough, most often with walnut filling; tarragon, quark, poppy seed, honey",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Potica"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "dishes.0.about"
+  ],
+  "covers": "It is baked for Christmas and Easter, and for every big family occasion.",
+  "says": "Festive pastry, served every Easter and Christmas",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Potica"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "dishes.1.about"
+  ],
+  "covers": "A thick pork sausage with a little bacon, seasoned with garlic and pepper, smoked and then heated in hot water.",
+  "says": "Pork with at most 20% bacon, garlic, black pepper; hot smoked, heat-cured at about 70 °C",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Kranjska_klobasa"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "dishes.1.about"
+  ],
+  "covers": "It is served with mustard, horseradish and a bun.",
+  "says": "Served with a bun, mustard and horseradish",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Kranjska_klobasa"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "dishes.1.about"
+  ],
+  "covers": "It carries a protected geographical indication of the European Union.",
+  "says": "Protected geographical indication since January 2015",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Kranjska_klobasa"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "dishes.2.about"
+  ],
+  "covers": "A rich cake from the far north-east, with layers of poppy seeds, walnuts, apples and cottage cheese between thin pastry.",
+  "says": "From Prekmurje; poppy seeds, walnuts, apples, raisins, quark; layers of thin dough",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Prekmurska_gibanica"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "dishes.2.about"
+  ],
+  "covers": "It is eaten at weddings and other celebrations and is protected in the EU.",
+  "says": "Festive dish, at weddings already in 1828; Traditional Speciality Guaranteed since March 2010",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Prekmurska_gibanica"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "extras.sport"
+  ],
+  "covers": "Cycling, basketball and skiing: Tadej Pogačar has won the Tour de France several times, and Primož Roglič has won the Vuelta four times.",
+  "says": "Five Tours de France; Vuelta four times (2019, 2020, 2021, 2024)",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Tadej_Poga%C4%8Dar",
+   "https://en.wikipedia.org/wiki/Primo%C5%BE_Rogli%C4%8D"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "extras.sport"
+  ],
+  "covers": "Luka Dončić is among the best basketball players in the world, and the national team won the EuroBasket title in 2017.",
+  "says": "Six times All-NBA First Team; EuroBasket gold 2017",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Luka_Don%C4%8Di%C4%87",
+   "https://en.wikipedia.org/wiki/Slovenia_men's_national_basketball_team"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "extras.sport"
+  ],
+  "covers": "Ski jumpers fly at Planica, which has one of the two largest ski-flying hills in the world.",
+  "says": "One of the two largest ski flying hills in the world",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Letalnica_bratov_Gori%C5%A1ek"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "extras.contribution"
+  ],
+  "covers": "The word and the science of karst: the limestone landscape of caves, sinkholes and rivers that vanish underground is named after the Kras plateau in Slovenia, and the study of karst and of cave animals began at Postojna Cave.",
+  "says": "\"Karst topography\" refers to Slovenia’s Karst Plateau; Postojna Cave at the birth of karst science and cave biology, \"cradle of speleobiology\"",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Slovenia",
+   "https://en.wikipedia.org/wiki/Karst",
+   "https://sl.wikipedia.org/wiki/Postojnska_jama",
+   "https://www.postojnska-jama.eu/en/postojna-cave/"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "extras.contribution"
+  ],
+  "covers": "The Lipizzaner horse also takes its name from Lipica.",
+  "says": "Name of the breed from the village of Lipica",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Lipizzan"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "recent.asOf"
+  ],
+  "says": "Pages read in December 2026",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2026_Tour_de_France",
+   "https://tax-fin-lex.si/Home/Novica/38145"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "recent.items.0"
+  ],
+  "covers": "2026: Tadej Pogačar won the Tour de France for a record-equalling fifth time.",
+  "says": "Pogačar won for the fifth time, 26 July 2026; five wins is the record, shared by five riders",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2026_Tour_de_France",
+   "https://en.wikipedia.org/wiki/List_of_Tour_de_France_general_classification_winners"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "recent.items.1"
+  ],
+  "covers": "2026: After the election of 22 March, parliament chose Janez Janša as Prime Minister on 22 May.",
+  "says": "Election 22 March 2026; Janša elected on 22 May with 51 votes",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2026_Slovenian_parliamentary_election",
+   "https://www.gov.si/en/state-administration/prime-minister/janez-jansa/"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "recent.items.1"
+  ],
+  "covers": "His fourth government, a right-of-centre coalition, took office on 4 June.",
+  "says": "Fourth Janša government, right-of-centre coalition, in office from 4 June 2026",
+  "sources": [
+   "https://www.gov.si/en/news/2026-06-05-national-assembly-confirms-new-government-cabinet/",
+   "https://www.gov.si/en/state-administration/prime-minister/janez-jansa/",
+   "https://en.wikipedia.org/wiki/2026_Slovenian_parliamentary_election"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "recent.items.2"
+  ],
+  "covers": "6 December 2026: In a referendum, almost 59% voted against the governing coalition’s law on taxes, pensions and health care, so it was thrown out.",
+  "says": "58.72% against, quorum for rejection reached; law on taxes, pensions, health care and more",
+  "sources": [
+   "https://tax-fin-lex.si/Home/Novica/38145",
+   "https://n1info.rs/svet/slovenci-referendum-odbacili-zakon-o-interventnim-merama/"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "recent.items.2"
+  ],
+  "covers": "Turnout was about 49%.",
+  "says": "Turnout about 49% (49.15%)",
+  "sources": [
+   "https://tax-fin-lex.si/Home/Novica/38145",
+   "https://n1info.rs/svet/slovenci-referendum-odbacili-zakon-o-interventnim-merama/"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "gov:system"
+  ],
+  "says": "Parliamentary system of government, republic",
+  "sources": [
+   "https://en.wikipedia.org/wiki/President_of_Slovenia"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "gov:summary"
+  ],
+  "covers": "Slovenia's Prime Minister leads the government and holds most of the power.",
+  "says": "Executive authority is vested in the Government; the President has limited power",
+  "sources": [
+   "https://en.wikipedia.org/wiki/President_of_Slovenia"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "gov:summary"
+  ],
+  "covers": "Janez Janša began his fourth term in June 2026, heading a right-of-centre coalition.",
+  "says": "Fourth term, in office from 4 June 2026; right-of-centre coalition",
+  "sources": [
+   "https://www.gov.si/en/state-administration/prime-minister/janez-jansa/",
+   "https://www.gov.si/en/news/2026-06-05-national-assembly-confirms-new-government-cabinet/",
+   "https://en.wikipedia.org/wiki/2026_Slovenian_parliamentary_election"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "gov:summary"
+  ],
+  "covers": "The President, elected directly for five years, is head of state with mostly ceremonial duties.",
+  "says": "Directly elected for five years; predominantly ceremonial",
+  "sources": [
+   "https://en.wikipedia.org/wiki/President_of_Slovenia"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "gov:leaders.0.role",
+   "gov:leaders.0.name",
+   "gov:leaders.0.native.text",
+   "gov:leaders.0.since",
+   "gov:leaders.0.headOf"
+  ],
+  "says": "Nataša Pirc Musar, President (head of state) since 23 December 2022",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Nata%C5%A1a_Pirc_Musar",
+   "https://en.wikipedia.org/wiki/President_of_Slovenia"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "gov:leaders.0.ru"
+  ],
+  "says": "Наташа Пирц-Мусар",
+  "sources": [
+   "https://ru.wikipedia.org/wiki/Пирц-Мусар,_Наташа"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "gov:leaders.0.native.simpleEn",
+   "gov:leaders.0.native.simpleRu"
+  ],
+  "says": "Natáša; Pírc; no source for the stress of Musar",
+  "sources": [
+   "https://fran.si/iskanje?View=1&Query=Nataša",
+   "https://fran.si/iskanje?View=1&Query=Pirc"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "gov:leaders.0.power"
+  ],
+  "covers": "Head of state and commander of the armed forces.",
+  "says": "Head of state and commander-in-chief",
+  "sources": [
+   "https://en.wikipedia.org/wiki/President_of_Slovenia"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "gov:leaders.0.power"
+  ],
+  "covers": "Proposes a Prime Minister candidate to Parliament and signs laws.",
+  "says": "Nominates a candidate for prime minister; signs laws passed by the National Assembly",
+  "sources": [
+   "https://en.wikipedia.org/wiki/President_of_Slovenia"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "gov:leaders.1.role",
+   "gov:leaders.1.name",
+   "gov:leaders.1.native.text",
+   "gov:leaders.1.since",
+   "gov:leaders.1.headOf",
+   "gov:leaders.1.main"
+  ],
+  "says": "Janez Janša, Prime Minister (head of government) since 4 June 2026",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Prime_Minister_of_Slovenia",
+   "https://www.gov.si/en/state-administration/prime-minister/janez-jansa/"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "gov:leaders.1.ru"
+  ],
+  "says": "Янез Янша",
+  "sources": [
+   "https://ru.wikipedia.org/wiki/Янша,_Янез"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "gov:leaders.1.native.simpleEn",
+   "gov:leaders.1.native.simpleRu"
+  ],
+  "says": "[ˈjàːnɛs ˈjàːnʃa]",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Janez_Jan%C5%A1a"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "gov:leaders.1.power"
+  ],
+  "covers": "Head of government.",
+  "says": "Head of government",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Prime_Minister_of_Slovenia"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "gov:leaders.1.power"
+  ],
+  "covers": "Elected by Parliament in May 2026; his cabinet took office on 4 June.",
+  "says": "Elected on 22 May 2026; government in office from 4 June",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2026_Slovenian_parliamentary_election",
+   "https://www.gov.si/en/news/2026-06-05-national-assembly-confirms-new-government-cabinet/"
+  ],
+  "opened": "2026-12-23"
+ }
+]

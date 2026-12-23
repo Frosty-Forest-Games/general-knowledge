@@ -40,7 +40,7 @@
       "year": 2026,
       "location": "on the Gulf of Riga, near the mouth of the Daugava river",
       "founded": "1201",
-      "about": "Bishop Albert founded Riga in 1201 as a base for the German crusade into the eastern Baltic, and it grew into a rich Hanseatic trading port. It was later ruled by Poland, Sweden (whose largest city it was in the 17th century) and Russia. Around 1900 it boomed as an industrial city of the Russian Empire and gained the Art Nouveau buildings it is famous for. Today it is the largest city in the Baltic states, with a UNESCO-listed historic centre, a huge Central Market in former Zeppelin hangars and its own herbal liqueur, Riga Black Balsam.",
+      "about": "Bishop Albert founded Riga in 1201 as a base for the German crusade into the eastern Baltic, and it grew into a rich Hanseatic trading port. It was later ruled by Poland, Sweden (whose largest city it was in the 17th century) and Russia. Around 1900 it boomed as an industrial city of the Russian Empire and gained the Art Nouveau buildings it is famous for. Today it is by far the largest city in Latvia, with a UNESCO-listed historic centre, a huge Central Market in former Zeppelin hangars and its own herbal liqueur, Riga Black Balsam.",
       "media": [
         {
           "commons": "File:Vistas desde la iglesia de San Pedro, Riga, Letonia, 2012-08-07, DD 12.JPG",
@@ -61,8 +61,8 @@
       "name": "Daugavpils",
       "native": {
         "text": "Daugavpils",
-        "simpleEn": "DOW-gahf-pils",
-        "simpleRu": "ДА́У-гав-пилс",
+        "simpleEn": "DOW-gow-pils",
+        "simpleRu": "ДА́У-гау-пилс",
         "audio": "LVA/audio/daugavpils-cc2e2a.m4a",
         "audioBy": "Xil (Wikimedia Commons), CC BY-SA 3.0"
       },
@@ -249,6 +249,10 @@
   "drivingSide": "right",
   "exports": [
     {
+      "item": "Food, drinks & farm products",
+      "icon": "🥫"
+    },
+    {
       "item": "Timber & wood products",
       "icon": "🪵"
     },
@@ -257,19 +261,15 @@
       "icon": "🔌"
     },
     {
-      "item": "Machinery",
-      "icon": "⚙️"
+      "item": "Mineral fuels",
+      "icon": "🛢️"
     },
     {
-      "item": "Food & drinks",
-      "icon": "🥫"
-    },
-    {
-      "item": "Pharmaceuticals",
-      "icon": "💊"
+      "item": "Vehicles",
+      "icon": "🚗"
     }
   ],
-  "economySummary": "A small, open economy built on timber, food, transport through its Baltic ports and a growing tech sector; Latvia joined the EU and NATO in 2004 and the euro in 2014.",
+  "economySummary": "An economy built on timber, food, transit transport, machinery and electronics; Latvia joined the EU and NATO in 2004 and the euro in 2014.",
   "religion": [
     {
       "name": "Lutheran Christian",
@@ -381,8 +381,8 @@
           "audioBy": "Computer voice (Microsoft)"
         },
         "years": "1866–1916",
-        "knownFor": "Founder of Latvian national painting",
-        "about": "Rozentāls grew up in rural Kurzeme and studied at the Imperial Academy of Arts in St Petersburg. His painting Leaving the Church (1894) showed Latvian country people with a new dignity and became a landmark of Latvian art. He went on to paint lively portraits, sunlit summer scenes and dreamy symbolist pictures, and helped to organise the first exhibitions of Latvian artists. In 1915, during the First World War, he moved to Helsinki, home of his wife, the Finnish singer Elli Forssell, and died there the next year.",
+        "knownFor": "One of the founders of Latvian national painting",
+        "about": "Rozentāls grew up in rural Kurzeme and studied at the Imperial Academy of Arts in St Petersburg. His painting Leaving the Church (1894) showed Latvian country people with a new dignity and became a landmark of Latvian art. He went on to paint lively portraits, sunlit summer scenes and dreamy symbolist pictures, and helped to organise exhibitions of Latvian art abroad. In 1915, during the First World War, he moved to Helsinki, home of his wife, the Finnish singer Elli Forssell, and died there the next year.",
         "portrait": {
           "commons": "File:Rozentals Pasportrets.jpg",
           "file": "LVA/rozentals-pasportrets-a195c1.webp",
@@ -616,7 +616,7 @@
           },
           {
             "commons": "File:Johans Valters - Mountain near Metzinger - Google Art Project.jpg",
-            "title": "Mountain near Metzingen",
+            "title": "Mountain near Metzinger",
             "year": 1925,
             "file": "LVA/johans-valters-mountain-near-metzinger-google-art--1a5d02.webp",
             "thumb": "LVA/johans-valters-mountain-near-metzinger-google-art--1a5d02-thumb.webp",
@@ -717,8 +717,8 @@
           "audioBy": "Computer voice (Microsoft)"
         },
         "years": "1863–1908",
-        "knownFor": "Wrote Tailor's Days in Silmači, Latvia's favourite comedy",
-        "about": "The son of a manor cook, Blaumanis knew country life from the inside and wrote about farm people's passions and weaknesses with deep understanding. His comedy Tailor's Days in Silmači, about matchmaking muddles on a farm, is still staged in Latvia almost every year. His drama Indrāni shows a family torn between old and young, and the story In the Shadow of Death follows fishermen adrift on an ice floe. He died of tuberculosis in a Finnish sanatorium at 45.",
+        "knownFor": "Wrote Tailor's Days in Silmači, a comedy staged every year at Midsummer",
+        "about": "The son of a manor cook, Blaumanis knew country life from the inside and wrote realistic stories and plays about farm people. His comedy Tailor's Days in Silmači, about matchmaking muddles on a farm, is still staged in Latvia almost every year. His drama Indrāni shows a family torn between old and young, and the story In the Shadow of Death follows fishermen adrift on an ice floe. He died of tuberculosis in a Finnish sanatorium at 45.",
         "portrait": {
           "commons": "File:Rozentals Blaumana portrets.jpg",
           "file": "LVA/rozentals-blaumana-portrets-b43804.webp",
@@ -751,8 +751,8 @@
         "name": "Jāzeps Vītols",
         "native": {
           "text": "Jāzeps Vītols",
-          "simpleEn": "YAH-zeps VEE-tols",
-          "simpleRu": "Я́-зепс ВИ́-толс",
+          "simpleEn": "YAH-zeps VEE-twols",
+          "simpleRu": "Я́-зепс ВИ́-туолс",
           "audio": "LVA/audio/jazeps-vitols-6db04e.m4a",
           "audioBy": "Computer voice (Microsoft)"
         },
@@ -794,7 +794,7 @@
         },
         "years": "born 1936",
         "knownFor": "Songwriter of Million Scarlet Roses, loved across the former Soviet Union",
-        "about": "Latvia's best-loved songwriter began as a jazz pianist and led the Riga Variety Orchestra. His songs for Alla Pugacheva, Valery Leontiev and Latvian singers made him famous across the Soviet Union: Million Scarlet Roses (1982) began life as the Latvian song 'Dāvāja Māriņa'. He also wrote musicals and film scores, such as the music for Long Road in the Dunes. From 1988 to 1993 he was Latvia's Minister of Culture, and Latvia marked his 90th birthday in 2026 as the Year of Raimonds Pauls.",
+        "about": "Latvia's best-loved songwriter began as a jazz pianist and led the Riga Variety Orchestra. His songs for Alla Pugacheva, Valery Leontiev and Latvian singers made him famous across the Soviet Union: Million Scarlet Roses (1982) began life as the Latvian song 'Dāvāja Māriņa'. He also wrote musicals and film scores, such as the music for Long Road in the Dunes. From 1988 to 1993 he was Latvia's Minister of Culture.",
         "portrait": {
           "commons": "File:Flickr - Saeima - 9.Saeimas deputāts Raimonds Pauls.jpg",
           "file": "LVA/flickr-saeima-9-saeimas-deputats-raimonds-pauls-416846.webp",
@@ -832,8 +832,8 @@
           "audioBy": "Computer voice (Microsoft)"
         },
         "years": "born 1946",
-        "knownFor": "Composer of glowing, hopeful music for strings and choir",
-        "about": "The son of a Baptist pastor, Vasks could not study composition in Soviet Latvia because of his family's faith, so he studied in Vilnius, Lithuania, while playing double bass in orchestras. His music moves from anguished outbursts to slow, glowing calm, and often speaks of nature, loss and hope. The violinist Gidon Kremer championed it in the 1990s, and works such as Cantabile, Musica dolorosa and the violin concerto Distant Light are now played around the world.",
+        "knownFor": "Composer of lyrical works for strings and choir, often about nature",
+        "about": "The son of a Baptist pastor, Vasks could not study composition in Soviet Latvia because of his family's faith, so he studied in Vilnius, Lithuania, while playing double bass in orchestras. In his music lyrical passages can give way to harsh, agitated ones, and nature, both unspoilt and destroyed, is a frequent theme. The violinist Gidon Kremer championed it in the 1990s, which made Vasks known abroad. His important works include Cantabile, Musica dolorosa and the violin concerto Distant Light.",
         "portrait": {
           "commons": "File:Vasks11.jpg",
           "file": "LVA/vasks11-c166c2.webp",
@@ -874,7 +874,7 @@
         },
         "years": "1610–1682",
         "knownFor": "Duke of Courland who founded colonies in Africa and the Caribbean",
-        "about": "Duke of Courland and Semigallia from 1642, Jacob turned his small duchy into a trading power. He encouraged manufacturing and shipbuilding, and his fleet of warships and merchant ships sailed across Europe. He even founded colonies: Fort Jacob on an island in the Gambia River in West Africa (1651) and New Courland on the Caribbean island of Tobago (1654). Swedish troops captured him in 1658, during the war between Sweden and Poland, and while he was a prisoner his colonies were attacked and lost. He is remembered as Courland's most enterprising ruler.",
+        "about": "Duke of Courland and Semigallia from 1642, Jacob turned his small duchy into a trading power. He encouraged manufacturing and shipbuilding, and his fleet of warships and merchant ships sailed across Europe. He even founded colonies: Fort Jacob on an island in the Gambia River in West Africa (1651) and New Courland on the Caribbean island of Tobago (1654). Swedish troops captured him in 1658, during the war between Sweden and Poland, and while he was a prisoner his colonies were attacked and lost. He is remembered as a fair ruler, and under him the duchy was at its richest.",
         "portrait": {
           "commons": "File:Jakob, 1610-82, hertig av Kurland - Nationalmuseum - 14853.tif",
           "file": "LVA/jakob-1610-82-hertig-av-kurland-nationalmuseum-148-25cab4.webp",
@@ -898,8 +898,8 @@
           "audioBy": "Computer voice (Microsoft)"
         },
         "years": "1835–1923",
-        "knownFor": "Collected the dainas, Latvia's folk songs",
-        "about": "Barons gave his life to the dainas, the short four-line folk songs that hold Latvian beliefs, customs and wisdom. With helpers all over the country he gathered and arranged some 218,000 texts and published them as Latvju dainas in six volumes (1894–1915). The wooden cabinet holding his paper slips, the Cabinet of Folksongs, is on UNESCO's Memory of the World register. A leader of the national awakening of the 1860s, he is often called the 'Father of the Dainas', and his bearded face was on the 100-lats banknote.",
+        "knownFor": "Arranged and published the dainas, Latvia's folk songs",
+        "about": "Barons gave his life to the dainas, the short four-line folk songs that hold Latvian beliefs, customs and wisdom. He sorted and arranged some 218,000 texts, sent in by hundreds of contributors, and published them as Latvju dainas in six volumes (1894–1915). The cabinet holding his paper slips, the Cabinet of Folksongs, is on UNESCO's Memory of the World register. A leader of the national awakening of the 1860s, he is often called the 'Father of the Dainas', and his bearded face was on the 100-lats banknote.",
         "portrait": {
           "commons": "File:Krišjānis Barons 1910.gads.jpg",
           "file": "LVA/krisjanis-barons-1910-gads-42d742.webp",
@@ -919,13 +919,13 @@
         "native": {
           "text": "Vaira Vīķe-Freiberga",
           "simpleEn": "VYE-rah VEE-kyeh FRAY-ber-gah",
-          "simpleRu": "ВА́Й-ра ВИ́-че ФРЕ́Й-бер-га",
+          "simpleRu": "ВА́Й-ра ВИ́-ке ФРЕ́Й-бер-га",
           "audio": "LVA/audio/vaira-vike-freiberga-5c7635.m4a",
           "audioBy": "Computer voice (Microsoft)"
         },
         "years": "born 1937",
         "knownFor": "Latvia's first woman president, who led it into the EU and NATO",
-        "about": "Born in Riga, she fled with her family as a child in 1944 and grew up in refugee camps in Germany, then in Morocco and Canada. She became a professor of psychology at the University of Montreal and a leading scholar of the dainas. She returned to Latvia in 1998 and the next year was elected President. During her two terms (1999–2007) Latvia joined the European Union and NATO, and she became one of the best-known voices of the new Europe.",
+        "about": "Born in Riga, she fled with her family as a child in 1944 and grew up in refugee camps in Germany, then in Morocco and Canada. She became a professor of psychology at the University of Montreal and a leading scholar of the dainas. She returned to Latvia in 1998 and the next year was elected President. During her two terms (1999–2007) Latvia joined the European Union and NATO, and she became known as a strong supporter of European unity.",
         "portrait": {
           "commons": "File:VVF2022.jpg",
           "file": "LVA/vvf2022-e0d5c1.webp",
@@ -953,7 +953,7 @@
         },
         "years": "1936–2026",
         "knownFor": "Made the beloved comedy A Limousine the Colour of Midsummer's Eve",
-        "about": "Born in Preiļi, in the eastern region of Latgale, Streičs became the most popular Latvian feature director of the late Soviet years. Theatre (1978), from Somerset Maugham's novel, was loved across the Soviet Union. His comedy A Limousine the Colour of Midsummer's Eve, about relatives circling a rich old aunt, is one of the best-loved Latvian films. The Child of Man (1991), about a boy growing up in Latgale, was Latvia's entry for the Oscars. He died in 2026 at the age of 89.",
+        "about": "Born in Preiļi, in the eastern region of Latgale, Streičs became one of Latvia's best-loved film directors. Theatre (1978), from Somerset Maugham's novel, became a classic of Latvian cinema. His comedy A Limousine the Colour of Midsummer's Eve, about relatives courting an old aunt who has won a car in a lottery, is one of the best-loved Latvian films. The Child of Man (1991), about a boy growing up in Latgale, was Latvia's entry for the Oscars. He died in 2026 at the age of 89.",
         "portrait": {
           "commons": "File:Jānis Streičs (cropped).jpg",
           "file": "LVA/janis-streics-cropped-3b09aa.webp",
@@ -985,14 +985,14 @@
         "name": "Juris Podnieks",
         "native": {
           "text": "Juris Podnieks",
-          "simpleEn": "YOO-ris POD-nyeks",
-          "simpleRu": "Ю́-рис ПО́Д-ниекс",
+          "simpleEn": "YOO-ris PWOD-nyeks",
+          "simpleRu": "Ю́-рис ПУ́ОД-ниекс",
           "audio": "LVA/audio/juris-podnieks-4822d0.m4a",
           "audioBy": "Computer voice (Microsoft)"
         },
         "years": "1950–1992",
         "knownFor": "Documentary maker of Is It Easy to Be Young?",
-        "about": "Latvia's most famous documentary maker caught the end of the Soviet era on film. Is It Easy to Be Young? (1986), about the frustrations of young people, broke Soviet box-office records for a documentary and became a symbol of the glasnost years. With British television he made the series Hello, Do You Hear Us? about life across the Soviet Union. While filming the barricades in Riga in January 1991, two of his crew were fatally shot. He drowned in a diving accident in 1992, aged 41.",
+        "about": "A documentary maker of international fame, Podnieks caught the end of the Soviet era on film. Is It Easy to Be Young? (1986), about the frustrations of young people, broke Soviet box-office records for a documentary and became a symbol of the glasnost years. With British television he made the series Hello, Do You Hear Us? about life across the Soviet Union. While filming the barricades in Riga in January 1991, two of his crew were fatally shot. He drowned in a diving accident in 1992, aged 41.",
         "portrait": null,
         "works": [
           {
@@ -1005,7 +1005,7 @@
           },
           {
             "title": "Homeland",
-            "year": 1992
+            "year": 1990
           }
         ],
         "media": []
@@ -1014,8 +1014,8 @@
         "name": "Gints Zilbalodis",
         "native": {
           "text": "Gints Zilbalodis",
-          "simpleEn": "GINTS ZIL-bah-lo-dis",
-          "simpleRu": "ГИ́НТС ЗИ́Л-ба-ло-дис",
+          "simpleEn": "GINTS ZIL-bah-lwo-dis",
+          "simpleRu": "ГИ́НТС ЗИ́Л-ба-луо-дис",
           "audio": "LVA/audio/gints-zilbalodis-e85c2b.m4a",
           "audioBy": "Computer voice (Microsoft)"
         },
@@ -1060,8 +1060,8 @@
       },
       "type": "oldtown",
       "natural": false,
-      "lat": 56.949,
-      "lon": 24.106,
+      "lat": 56.9485,
+      "lon": 24.1082,
       "location": "on the right bank of the Daugava in central Riga",
       "about": "The medieval heart of Riga is a maze of cobbled lanes, church spires and merchants' houses. Riga Cathedral, begun in 1211, is the largest medieval church in the Baltic states, and the tower of St Peter's Church gives a view over the red roofs. The Three Brothers are among the city's oldest stone houses, and the ornate House of the Blackheads, destroyed in 1941, was rebuilt in 1999. The historic centre is a UNESCO World Heritage Site.",
       "built": "13th–18th centuries",
@@ -1097,8 +1097,8 @@
       },
       "type": "oldtown",
       "natural": false,
-      "lat": 56.9592,
-      "lon": 24.1083,
+      "lat": 56.959,
+      "lon": 24.1097,
       "location": "in the 'Quiet Centre' north-east of Old Riga, around Alberta iela",
       "about": "Riga has one of the world's finest collections of Art Nouveau buildings: about a third of the buildings in its centre. Most went up between 1899 and 1914, when the city was booming. On Alberta iela the facades are covered with masks, sphinxes and peacocks, many designed by Mikhail Eisenstein, father of the film director Sergei Eisenstein. Latvian architects such as Eižens Laube added a sterner 'National Romantic' style inspired by folk art.",
       "built": "1899–1914",
@@ -1136,8 +1136,8 @@
       "natural": false,
       "lat": 56.4133,
       "lon": 24.0248,
-      "location": "in the countryside of Zemgale, about 75 km south of Riga",
-      "about": "A Baroque and Rococo palace designed by Bartolomeo Rastrelli, the architect of the Winter Palace in St Petersburg, as a summer residence for Ernst Johann von Biron, Duke of Courland and favourite of Empress Anna of Russia. Work stopped when Biron fell from power and was exiled, and was finished only in the 1760s. With its Gold Hall, White Hall and French-style rose garden, it is the grandest palace in the Baltic states.",
+      "location": "in the countryside of Zemgale, 12 km west of the town of Bauska",
+      "about": "A Baroque and Rococo palace designed by Bartolomeo Rastrelli, the architect of the Winter Palace in St Petersburg, as a summer residence for Ernst Johann von Biron, Duke of Courland and favourite of Empress Anna of Russia. Work stopped when Biron fell from power and was exiled, and was finished only in the 1760s. Visitors see the Gold Hall, the White Hall and a French-style garden with a large rose garden.",
       "built": "1736–1740 and 1764–1768",
       "builtBy": "Bartolomeo Rastrelli, for Duke Ernst Johann von Biron",
       "keyFact": null,
@@ -1171,8 +1171,8 @@
       },
       "type": "nature",
       "natural": true,
-      "lat": 57.17,
-      "lon": 24.9,
+      "lat": 57.4167,
+      "lon": 25.4167,
       "location": "along the Gauja valley around Sigulda and Cēsis, about 50 km north-east of Riga",
       "about": "Latvia's oldest and largest national park follows the Gauja through a deep, wooded valley cut into red sandstone. Cliffs and caves line the river, among them Gūtmanis Cave, the widest and tallest cave in the Baltic states. Medieval castles at Sigulda, Turaida and Cēsis stand above the valley, which is famous for its autumn colours and is often called the 'Switzerland of Vidzeme'.",
       "built": null,
@@ -1248,7 +1248,7 @@
       "lat": 56.9514,
       "lon": 24.1133,
       "location": "on Brīvības bulvāris, between Old Riga and the city centre",
-      "about": "A 42-metre monument to those who died in Latvia's War of Independence (1918–1920), paid for by public donations. On top, a copper figure of Liberty, nicknamed 'Milda', holds up three gold stars for the historical regions. In Soviet times laying flowers here could lead to arrest; in 1987 a gathering at its foot became one of the first open protests of the independence movement. An honour guard stands before it today.",
+      "about": "A 42-metre monument to those who died in Latvia's War of Independence (1918–1920), paid for by public donations. On top, a copper figure of Liberty, nicknamed 'Milda', holds up three gold stars for the historical regions. The Soviet authorities banned the laying of flowers here; in 1987 a gathering at its foot became one of the first open protests of the independence movement. An honour guard stands before it today.",
       "built": "1931–1935",
       "builtBy": "Sculptor Kārlis Zāle, architect Ernests Štālbergs",
       "keyFact": "42 m tall",
@@ -1318,8 +1318,8 @@
       },
       "type": "water",
       "natural": true,
-      "lat": 56.9715,
-      "lon": 23.795,
+      "lat": 56.9722,
+      "lon": 23.7969,
       "location": "on the Gulf of Riga, about 25 km west of Riga",
       "about": "A resort town strung out along a long, white sandy beach backed by pine forest; its name simply means 'seaside'. In the 19th century it became a fashionable spa of the Russian Empire, and later one of the favourite holiday places of the Soviet Union. Hundreds of wooden villas with carved verandas survive among the pines, and the open-air Dzintari Concert Hall hosts music festivals every summer.",
       "built": null,
@@ -1358,8 +1358,8 @@
       "lat": 57.3133,
       "lon": 25.27,
       "location": "in the old town of Cēsis, above the Gauja valley, about 90 km north-east of Riga",
-      "about": "The castle of Wenden, as Cēsis was called, was the residence of the Masters of the Livonian Order and one of the strongest fortresses in Livonia. In 1577, besieged by Ivan the Terrible, its defenders blew it up rather than surrender. Visitors now climb its dark towers by candle lantern. In 1919, near the town, Estonian and Latvian troops won the Battle of Cēsis, a turning point in the War of Independence.",
-      "built": "1209 onwards",
+      "about": "The castle of Wenden, as Cēsis was called, was the residence of the Masters of the Livonian Order and one of the strongest fortresses in Livonia. In 1577, besieged by Ivan the Terrible, about 300 people sheltering inside blew themselves up rather than be captured. Visitors now climb its dark towers by candle lantern. In 1919, near the town, Estonian and Latvian troops won the Battle of Cēsis, a turning point in the War of Independence.",
+      "built": "from about 1214",
       "builtBy": "The Livonian Brothers of the Sword, later the Livonian Order",
       "keyFact": null,
       "unesco": {
@@ -1395,7 +1395,7 @@
       "lat": 56.1269,
       "lon": 27.0156,
       "location": "in the lake country of Latgale, eastern Latvia",
-      "about": "Latvia's most important Catholic shrine is a white, twin-towered Baroque church between two lakes. It keeps an icon of the Virgin Mary believed to work miracles, and every 15 August, the Feast of the Assumption, tens of thousands of pilgrims gather here. Pope John Paul II celebrated Mass at Aglona in 1993 and Pope Francis visited in 2018.",
+      "about": "Latvia's most important Catholic shrine is a white, twin-towered Baroque church between two lakes. It keeps an icon of the Virgin Mary believed to work miracles, and every 15 August, the Feast of the Assumption, thousands of pilgrims gather here. Pope John Paul II celebrated Mass at Aglona in 1993 and Pope Francis visited in 2018.",
       "built": "1768–1780",
       "builtBy": "Dominican friars",
       "keyFact": null,
@@ -1450,7 +1450,7 @@
         "audio": "LVA/audio/piragi-e75826.m4a",
         "audioBy": "Computer voice (Microsoft)"
       },
-      "about": "Soft, crescent-shaped yeast buns filled with chopped bacon and onion, baked for every festival and family gathering.",
+      "about": "Soft, crescent-shaped yeast buns filled with chopped bacon and onion, a favourite at Christmas and Midsummer.",
       "image": {
         "commons": "File:Latvian piragi (bacon buns).jpg",
         "file": "LVA/latvian-piragi-bacon-buns-0cc466.webp",
@@ -1502,5 +1502,12 @@
     "Kuldīga Old Town UNESCO listing (2023), including the Venta Rapid and brick bridge: https://www.worldheritagesite.org/list/kuldiga",
     "Wikidata (coordinates, heights, lengths, inception dates, picture choices)",
     "Wikipedia (cross-checking)"
-  ]
+  ],
+  "recent": {
+    "asOf": "December 2026",
+    "items": [
+      "Government: after the election of 3 October 2026, the Saeima approved Andris Kulbergs's second government on 17 November by 57 votes to 34.",
+      "Year of Raimonds Pauls: Latvia is honouring the songwriter in 2026, the year he turned 90 (on 12 January)."
+    ]
+  }
 }

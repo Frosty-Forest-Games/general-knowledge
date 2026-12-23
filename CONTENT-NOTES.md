@@ -10,7 +10,9 @@ Dated; check each item on or soon after its date, update the files, then delete 
 - **Early 2027:** Cameroon's 2026 census results (CMR population, cities, religion); Gabon's 2026 census figures for towns (GAB cities use 2013); results of the Central African local elections of 20 Dec 2026 (CAF recent block); Congo-Brazzaville's talks with the IMF (COG).
 - **7 Jan – 5 Feb 2027:** AFC Asian Cup in Saudi Arabia (Yemen's second; results for all Asian countries' sport texts and recent blocks).
 - **Early 2027:** the Derna dams retrial in Benghazi and the "4+4" agreement (LBY); Sudan's street exchange rate and a reported plan to bring back the 1956 flag (SDN); Iran's strikes on Kuwait and shipping near Oman (KWT, OMN recent blocks); Kuwait's exact end-2026 population (PACI).
-- **27 Dec 2026:** Serbia presidential election (gov file: acting president Čupić until then).
+- **27 Dec 2026 and after:** Serbia's presidential election (gov file: acting president Čupić until then) and the new government after the October election (Dejan Šoškić is the candidate for prime minister; SRB recent block and gov file).
+- **15 January 2027:** Croatia's parliament meets again: does the new majority of 77 of 151 hold? (HRV recent block, gov/HRV.json). Bosnia's new Council of Ministers and a permanent High Representative (BIH recent block, gov/BIH.json).
+- **March 2027:** Estonia's parliamentary election (gov/EST.json, EST recent block; Prime Minister Michal will not be his party's candidate for prime minister).
 - **Late Dec 2026:** Romania's revised resident population for 1 Jan 2026 (INS; ROU.json uses the provisional 19,041,322).
 - **Ongoing:** Ukraine war status (UKR.json says fighting continues as of December 2026; re-check any ceasefire or settlement, also for RUS).
 - **Ongoing:** Iran's situation after the 2026 war (IRN.json timeline says no settled peace by December 2026); also a new Iranian census or Statistical Centre city counts, and the end of the transition to the redenominated rial.
@@ -74,6 +76,17 @@ The owner asked (23 Dec 2026) for the remaining audits, the tracing of the 63 ea
 - **Monaco, religion:** took Pew's 2010 figures instead of a newer estimate whose source could not be opened.
 - **Malta:** the temples of Ħaġar Qim and Mnajdra carry the year they were listed themselves (1992), not the year of the first temple on the list (1980). Same for the Albanian shore of Lake Ohrid (2019, not 1979).
 - **Unknown stress:** names without a published stress (Çavdarbasha, Bogorodica Ljeviška, Daija, Zla Kolata, Spajić) are shown as "stress not known" rather than guessed.
+
+### Audit batch 11 (Bosnia and Herzegovina, Serbia, Slovenia, Croatia, Estonia, Latvia, Lithuania)
+- **Bosnia, population:** kept the national agency's 3,412,000 instead of the World Bank's 3,140,095, after reading the agency's own table in the Internet Archive.
+- **Bosnia, Andrić:** the text says that he came from a Croat family, later saw himself as a Serb, and that some Bosniak critics accuse his books of bias against Muslims.
+- **Croatia, war of 1991–95:** added the expulsion of at least 170,000 Croats and other non-Serbs (UN war crimes prosecutors) next to the flight of 150,000–200,000 Serbs in 1995.
+- **Croatia, recent news:** added the break-up of the coalition over a memorial park for Aleksandra Zec, a Serb girl killed by Croatian reserve police in 1991.
+- **Croatia, Dalibor Matanić (film director, living):** Wikipedia says that he has admitted sexually harassing colleagues. Not added, because no second source was read. **For you to decide:** add it with a news source, or choose another director.
+- **Serbia, sarma:** the photo showed a meatless version; replaced with one that matches the text (minced meat and rice).
+- **Serbia, banknotes:** the page said that the designs are protected, but Commons treats Serbian banknotes as free. The sentence is gone; pictures could be added later.
+- **Latvia, exports:** fuels are now in the list (fourth place) although most are re-exports, so that the order follows the statistics.
+- **New recent blocks** for Estonia, Latvia and Lithuania (elections and new governments of 2026), and new items for the other four.
 
 ## Finland (Phase 2 sample)
 
@@ -158,6 +171,8 @@ The owner asked (23 Dec 2026) for the remaining audits, the tracing of the 63 ea
 - **Anthem:** Denmark has two: the national anthem "Der er et yndigt land" and the royal anthem "Kong Christian stod ved højen mast". The recording is the public-domain US Navy Band version of "Der er et yndigt land".
 
 ### Estonia
+
+*Written before the audit of 23 Dec 2026. Where it differs from "Audit batch 11" or the source log, those are right.*
 
 - **Population:** 1,360,745 on 1 January 2026 (Statistics Estonia, revised figure published April 2026). The preliminary January figure was 1,362,954.
 - **Area:** 45,335 km², the Estonian Land Board's latest figure (its coastline survey also counted 2,317 islands). The CIA World Factbook says 45,228 km²; Britannica 45,339 km².
@@ -263,6 +278,8 @@ The owner asked (23 Dec 2026) for the remaining audits, the tracing of the 63 ea
 
 ### Latvia
 
+*Written before the audit of 23 Dec 2026. Where it differs from "Audit batch 11" or the source log, those are right.*
+
 - **Population:** 1,845,096 on 1 January 2026 (Central Statistical Bureau, table IRS010). Since 2025 the bureau counts "usual residents" with a new method based on activity in state registers, so figures before 2025 are not directly comparable. Wikidata also lists 1,856,932 for 2025 (the older figure; the bureau's revised 2025 figure is 1,860,565).
 - **Area:** 64,594 km², the bureau's current figure (table DRT020, 2026). The CIA World Factbook and Wikipedia still give the older 64,589 km².
 - **City populations (1 Jan 2026, table IRD081):** Riga 588,911, Daugavpils 77,486, Liepāja 66,746, Jelgava 54,408. Jūrmala (52,926) is fifth and growing, so it may overtake Jelgava within a few years.
@@ -274,7 +291,7 @@ The owner asked (23 Dec 2026) for the remaining audits, the tracing of the 63 ea
 - **Lubāns:** 80.7 km² (Wikidata), written "about 81 km²". Its area changes a lot with the water level (figures from about 25 to 100 km² appear in older sources).
 - **Religion:** Latvia's census does not ask about religion. The figures (Lutheran 37%, Catholic 19%, Orthodox 13%, none about 30%, other 1% as the remainder) are the Ministry of Justice's 2022 figures as quoted on Wikipedia and by the US State Department; they come from the churches' own reports. Surveys differ a lot: a 2018 SKDS poll found Orthodox 26%, Catholic 20%, Lutheran 17%.
 - **Ethnic groups (1 Jan 2026, table IRE010):** Latvians 63.8%, Russians 23.1%, Belarusians 2.8%. Ukrainians are almost exactly level with Belarusians (51,867 against 51,943), so the third place could change next year.
-- **Exports:** 2025 figures from the bureau: wood 15.3%, electrical machinery 10.2%, mineral fuels 8.5%. Fuels were left out because they are mostly re-exported through Latvian ports. The list is a general picture, not an exact ranking.
+- **Exports:** 2025 figures from the bureau: wood 15.3%, electrical machinery 10.2%, mineral fuels 8.5%. The list now follows the 2025 order, with food and farm products (22.5%) first and fuels (8.6%, mostly re-exports through Latvian ports) included (audit batch 11).
 - **Wonders:** Old Riga and the Art Nouveau district are both part of the one UNESCO site (Historic Centre of Riga, 1997) but are listed separately, because they are two very different sights. The Venta Rapid is included in the UNESCO site "Old town of Kuldīga" (2023), according to Latvian tourism sources; "widest waterfall in Europe" is the usual claim (249 m, up to about 270 m in floods). Left out: the Ķemeri bog boardwalk, Cape Kolka, Riga Central Market (mentioned under Riga), Bauska Castle, Liepāja's Karosta, Ventspils, Sigulda's castles (mentioned under Gauja National Park).
 - **Jūrmala:** listed as a natural site (the beach), though its wooden villas are part of the attraction. "About 30 km along the coast" is a rounded figure (sources say 26–33 km for the beach).
 - **Artists:** Rozentāls, Purvītis and Johann Walter-Kurau (Jānis Valters). Kārlis Padegs (died 1940, public domain), Jāzeps Grosvalds (died 1920) and the sculptor Kārlis Zāle (Freedom Monument) are the alternatives. Later favourites such as Ģederts Eliass, Aleksandra Beļcova and Jānis Pauļuks are still under copyright. No woman painter of equal standing is public domain.
@@ -285,7 +302,7 @@ The owner asked (23 Dec 2026) for the remaining audits, the tracing of the 63 ea
 - **Film directors:** Jānis Streičs (died 5 March 2026), Juris Podnieks and Gints Zilbalodis. Alternatives: Rolands Kalniņš, Aloizs Brenčs (Long Road in the Dunes), and Laila Pakalniņa, the best-known woman director. "Latvia's entry for the Oscars" for The Child of Man is correct; whether it was Latvia's very first entry was not confirmed.
 - **Podnieks:** "two of his crew were fatally shot" in January 1991: cameraman Andris Slapiņš was killed and Gvido Zvaigzne died later of his wounds.
 - **Dishes:** grey peas with bacon, pīrāgi and sklandrausis (EU traditional speciality guaranteed). Rye bread (rupjmaize), cold beetroot soup (aukstā zupa) and Jāņi cheese are the alternatives.
-- **Phonetics:** Latvian stress is almost always on the first syllable. "ķ" and "ģ" are soft sounds between "t/k" and "d/g"; "speķi" is written "SPEH-tyee"/"СПЕ́-ти". "ie" is a diphthong, written "yeh" in English and "ие" in Russian (Liepāja: ЛИ́Е-па-я; the usual Russian name is Лиепа́я, stressed differently). Daugavpils is pronounced with an "f" before "p" ([ˈdauɡafpils]); the Russian syllables keep the spelling "в", which a Russian reader devoices naturally. Vīķe-Freiberga is written "VEE-kyeh"/"ВИ́-че". Russian forms the owner may know: Раймонд Паулс, Юрис Подниекс, Янис Райнис.
+- **Phonetics:** Latvian stress is almost always on the first syllable. "ķ" and "ģ" are soft sounds between "t/k" and "d/g"; "speķi" is written "SPEH-tyee"/"СПЕ́-ти". "ie" is a diphthong, written "yeh" in English and "ие" in Russian (Liepāja: ЛИ́Е-па-я; the usual Russian name is Лиепа́я, stressed differently). Daugavpils: the v before p is not an "f" but joins the a, as in "cow" (IPA ˈdauɡaupils; corrected in audit batch 11). Vīķe-Freiberga is written "VEE-kyeh"/"ВИ́-че". Russian forms the owner may know: Раймонд Паулс, Юрис Подниекс, Янис Райнис.
 - **Hook:** "over half the land is forest" (forest covers about 52–55% of Latvia, depending on the source).
 - **Contribution:** Jacob Davis (born Jacob Youphes in Riga, 1831) is well documented as the inventor of riveted work trousers (US patent 1873, with Levi Strauss). Riga's claim to the first decorated Christmas tree (1510) was left out because Tallinn makes the same claim.
 - **Currency pictures:** none (euro designs are copyrighted).
@@ -293,6 +310,8 @@ The owner asked (23 Dec 2026) for the remaining audits, the tracing of the 63 ea
 - **Rozentāls:** the Commons file "After Church" (1894) is the painting known in Latvian as "No baznīcas", usually called "Leaving the Church" in English, which is the title used here.
 
 ### Lithuania
+
+*Written before the audit of 23 Dec 2026. Where it differs from "Audit batch 11" or the source log, those are right.*
 
 - **Population:** 2,886,883 on 1 January 2026 (Statistics Lithuania / State Data Agency, as given on citypopulation.de; the agency's own press release says "2,886.9 thousand", 0.1% fewer than a year earlier). The 2021 census counted 2,810,761. UN estimates are lower (about 2.81 million).
 - **Area:** 65,286 km² (World Bank surface area, Britannica). The CIA World Factbook rounds it to 65,300 km².
@@ -320,7 +339,7 @@ The owner asked (23 Dec 2026) for the remaining audits, the tracing of the 63 ea
 - **Modernist Kaunas photo:** Lithuanian law allows photos of modern buildings only for non-commercial use, so pictures of buildings like the Church of Christ's Resurrection (architect Karolis Reisonas, died 1981) can be removed from Commons. Fine for this non-commercial app, but worth knowing.
 - **Trakai:** rebuilt from ruins after the Second World War; Wikipedia says most work was finished by 1961, other sources say 1987.
 - **Curonian Spit:** dunes "about 60 m" (Wikipedia); Parnidis Dune is 52 m. The Wikidata main picture shows the Efa dune on the Russian side, so a photo from Nida was used instead.
-- **Phonetics:** standard dictionary stress: Vìlnius, Kaũnas, Klaĩpėda, Šiaũliai, Trakaĩ, Kernavė̃, Nẽmunas, Lietuvà. Russian usually stresses Шяуля́й on the last syllable; the phonetics follow the Lithuanian first-syllable stress (ШЯ́У-ляй). Less sure: Aukštojas (aukš-TO-jas), Drūkšiai (first syllable, from Wikipedia's IPA), Zikaras, Smuglevičius, Dvarionas, Pažaislis and Kutavičius. "ie" and "uo" are diphthongs ("lye", "woh"); in Russian they are written ье/ие and уо.
+- **Phonetics:** standard dictionary stress: Vìlnius, Kaũnas, Klaĩpėda, Trakaĩ, Kernavė̃, Nẽmunas, Lietuvà. Šiauliai is stressed on the last syllable in both Lithuanian and Russian (corrected in audit batch 11; an earlier version of this note had it on the first). Less sure: Aukštojas (aukš-TO-jas), Drūkšiai (first syllable, from Wikipedia's IPA), Zikaras, Smuglevičius, Dvarionas, Pažaislis and Kutavičius. "ie" and "uo" are diphthongs ("lye", "woh"); in Russian they are written ье/ие and уо.
 - **Pictures:** the Aukštojas photo shows the boulder that marks the summit (the hill itself is a gentle forested rise and photographs poorly). The Zikaras portrait is an engraving with a small caption underneath.
 - **Anthem:** the US Navy Band recording (about 2003) is public domain.
 - **Currency pictures:** none (euro designs are copyrighted).
@@ -824,6 +843,9 @@ The owner asked (23 Dec 2026) for the remaining audits, the tracing of the 63 ea
 - **Coat of arms author:** written by hand as "Government of Spain".
 
 ### Croatia
+
+*Written before the audit of 23 Dec 2026. Where it differs from "Audit batch 11" or the source log, those are right.*
+
 - **City populations (owner's rule, December 2026):** now settlement (naselje) figures, 2021 census (via citypopulation.de, relaying DZS; the DZS tables could not be opened): Zagreb 663,592 (the whole City of Zagreb, with Sesvete and other settlements, is 767,131), Split 149,830 (city 160,577), Rijeka 107,964, Osijek 75,535 (city 96,313). Zadar (67,309) is next. Each text also gives the wider city figure.
 
 - **Population:** 3,874,993 at mid-2025 (DZS population estimate, published 2026). The 2021 census counted 3,871,833. UN/Worldometer figures are lower (about 3.85 million).
@@ -908,6 +930,9 @@ The owner asked (23 Dec 2026) for the remaining audits, the tracing of the 63 ea
 - **Lead review (December 2026):** pictures downloaded after the rate limit eased (49, none failed) and all looked at. Phidias's first two photos were a dark gallery shot and a CC BY photo (artworks must be public domain); replaced with two public-domain photos of the frieze horsemen (British Museum). Kazantzakis portrait passed the licence check. The Mount Olympus wonder reuses the nature photo (a dark aerial). El Greco also appears in Spain's file (born in Crete, worked in Toledo). Olympiacos winning the 2026 EuroLeague (92–85 over Real Madrid, Athens, 24 May) was checked on the web.
 
 ### Slovenia
+
+*Written before the audit of 23 Dec 2026. Where it differs from "Audit batch 11" or the source log, those are right.*
+
 - **Area:** the government's "About Slovenia" page gives 20,271 km² as land; the CIA gives 20,273 km² total (land 20,151 + water 122). The 2 km² gap is labelling, not measuring. SURS/GURS pages could not be found in December 2026.
 - **City figures: settlement, not municipality.** Ljubljana 293,244, Maribor 98,097, Celje 38,175 and Kranj 38,089 are the town-proper (settlement) figures from SURS "Population - municipalities and settlements", read through Wikipedia's "List of cities and towns in Slovenia" (retrieved 11 June 2026; the page gives no exact reference date, presumably 1 January 2026). I could not open the SiStat table itself. The municipality figures are much larger for Maribor (Wikidata: about 114,000), and Wikidata mixes both kinds, so the choice of unit matters: I used settlements for all four. World Population Review quotes slightly lower SURS numbers (Ljubljana 291,825, Maribor 97,712, Celje 38,117, Kranj 37,960).
 - **Celje vs Kranj.** Third and fourth place are only 86 people apart on those figures (Celje 38,175, Kranj 38,089), so the order could flip with another year or another table. Both are in the list either way (the top three after Ljubljana are Maribor, Celje, Kranj). Koper is fifth with 26,579.
@@ -955,6 +980,9 @@ The owner asked (23 Dec 2026) for the remaining audits, the tracing of the 63 ea
 - **Lead review (December 2026):** all pictures looked at; dropped Elbasan's sky-filled clock-tower photo and a Ksamil beach photo of mostly umbrellas.
 
 ### Bosnia and Herzegovina
+
+*Written before the audit of 23 Dec 2026. Where it differs from "Audit batch 11" or the source log, those are right.*
+
 - **City populations (owner's rule, December 2026):** now settlement figures, 2013 census: Sarajevo 348,363 (the built-up settlement, which spreads beyond the four municipalities of the legal City of Sarajevo, 275,524, into East Sarajevo), Banja Luka 138,963 (state agency; Republika Srpska's office gives 135,059), Tuzla 74,457, Zenica 70,553. Mostar (60,195) is next. Sources: citypopulation.de, the RS office's settlement PDF, Wikipedia's list.
 - **Population:** the last census is 2013 (3,531,159). The Agency for Statistics (BHAS) mid-year estimate for 2024 is 3,412 thousand and is used as the headline figure; UN/World Bank style series give about 3.16 million, and Wikipedia's infobox gives 3.40 million for 2025. The gap is large and the 2013 census is itself contested in Republika Srpska. Ethnic and religious shares are from the 2013 census (religion: Muslim 50.7, Orthodox 30.75, Catholic 15.19; another source computes Muslim 51.33 with a different denominator).
 - **Area:** 51,209 km² (the common figure; some sources say 51,197).
@@ -1006,6 +1034,9 @@ The owner asked (23 Dec 2026) for the remaining audits, the tracing of the 63 ea
 - **Lead review (December 2026):** all pictures looked at. Miloš Karadaglić removed from composers (he is a guitarist, not a composer), so Montenegro lists two composers rather than padding. Dropped Nikšić's Freedom Square photo (mostly a young tree). Ivanišević's and Nikolić's portraits are postage stamps (licence passed the check). The 2012 women's handball titles (European champions, Olympic silver) match what is known.
 
 ### Serbia
+
+*Written before the audit of 23 Dec 2026. Where it differs from "Audit batch 11" or the source log, those are right.*
+
 - **Kosovo and the figures:** population (6,532,019, estimate for 1 Jan 2026) and area (77,474 km²) are the Statistical Office of Serbia's numbers and EXCLUDE Kosovo and Metohija; the statistical office has had no data for Kosovo since 1998. The 2022 census (6,647,003) also excluded it. Including Kosovo the area is about 88,361 km² (from memory; not re-checked online). Ethnic and religion shares are of the 2022 census total, without Kosovo. Kosovo has no ISO3 code in our list, so it is not in `borders`; the 2006 timeline entry carries the neutral sentence about 2008.
 - **City figures:** `population` for the four cities is the urban settlement ("city proper": naselje) from the 2022 census: Belgrade 1,197,714; Novi Sad 260,438; Niš 178,976; Kragujevac 146,315. The statistics office's administrative "cities" are bigger (Belgrade 1,681,405; Novi Sad 368,967; Niš 249,501; Kragujevac 171,186) and both figures are given in each city text. Belgrade's settlement figure is 1,197,714 on citypopulation.de and Wikidata; the English Wikipedia table printed 1,197,114 (a typo). The ranking is the same either way.
 - **Population year:** 2026 (1 January estimate); the 2022 census figure is in the source text.
@@ -1015,7 +1046,7 @@ The owner asked (23 Dec 2026) for the remaining audits, the tracing of the 63 ea
 - **Office holders:** not named in the file (they belong in `data/gov/SRB.json`). Search results in December 2026 show Aleksandar Vučić resigned as president in late September 2026 to run for prime minister and Ana Brnabić is acting president; elections were held on 25 October 2026 and a government must be formed by 15 February 2027. This changes fast and needs a fresh web check by whoever writes the gov file.
 - **Pronunciation:** Serbian syllabic r is written "ur" in the English respelling (SUR-bee-yah) and with a stressed р́ in Russian. `ђ`/`џ` are written "j"/"dzh"; I am less sure about the Russian respellings of Đerdap, Đavolja varoš and Midžor.
 - **Flag and arms date:** "2004" is from memory (the present design of the state symbols dates from 2004, with the law of 2010). Check if it matters.
-- **Dinar:** banknote portraits taken from nbs.rs (100 Tesla, 200 Nadežda Petrović, 2000 Milanković, 50 Mokranjac). No pictures: banknote designs are protected. The claim "first known coins in the 13th century" is a loose reading of a search result that said the dinar was used in Serbia from 1214; worth checking.
+- **Dinar:** banknote portraits taken from nbs.rs (100 Tesla, 200 Nadežda Petrović, 2000 Milanković, 50 Mokranjac). No pictures yet (Commons treats Serbian banknotes as free, so some could be added). The claim "first known coins in the 13th century" is a loose reading of a search result that said the dinar was used in Serbia from 1214; worth checking.
 - **People, close calls:** artists (Predić, Petrović, Paja Jovanović; Milena Pavlović-Barili would be the alternative woman); writers (Andrić is claimed by Serbia and Bosnia; Crnjanski, Kiš and Pavić were left out); composers (Jenko was born in Slovenia but wrote the anthem); historical (Dušan, Miloš Obrenović, Tito, Princip left out; Dušan appears in a painting caption only); directors (Kusturica was born in Sarajevo). Ljubica Marić's work titles and dates are from memory.
 - **Wonders:** Medieval Monuments in Kosovo (Visoki Dečani, Peć, Gračanica), which UNESCO lists under Kosovo and Serbia counts as its own, are left out on purpose, as is Žiča. Coordinates for Stari Ras / Sopoćani and the Iron Gates are approximate.
 - **Exports list:** from general knowledge (cars, electrical equipment, metals, tyres, frozen raspberries), not from a trade table; only the 2025 growth numbers were looked up.
@@ -4250,6 +4281,35 @@ Error check and source tracing in one pass. All seven have a complete source log
 - **Kosovo:** Gadime cave found in 1966 or 1969, 1,200 to 1,500 m long; Ferizaj 48,472 (settlement) or 52,392 (urban); recognitions counted by Kosovo (about 120) and Serbia (about 84), both given. The "Women of Lubeniq" is dated 1996 (documenta) or 1987 (Wikipedia).
 - **Albania:** anthem music about 1883 or 1880; "Broken April" 1980 or 1978; first ballet by Daija or Zadeja; Apollonia 588 or about 600 BC. Edi Rama's stress rests on two pronunciation websites; the length of the Riviera and the Theth walk on travel sites.
 - UNESCO, several statistics offices and Britannica refuse automated access, so many facts rest on Wikipedia, opened for each of them.
+
+## Audit batch 11: Bosnia and Herzegovina, Serbia, Slovenia, Croatia, Estonia, Latvia and Lithuania (23 Dec 2026)
+
+Error check and source tracing in one pass. All seven have a complete source log and are off the backlog list.
+
+| Country | Errors | No source (removed or reworded) | Outdated | Rule breaks | Doubtful |
+|---|---|---|---|---|---|
+| Bosnia and Herzegovina | 36 | 22 | 2 | 1 | 4 |
+| Serbia | 42 | 15 | 6 | 0 | 2 |
+| Slovenia | 41 | 19 | 4 | 0 | 0 |
+| Croatia | 40 | 19 | 2 | 1 | 2 |
+| Estonia | 9 | 17 | 2 | 0 | 1 |
+| Latvia | 13 | 17 | 1 | 3 | 0 |
+| Lithuania | 24 | 17 | 2 | 1 | 1 |
+
+### Found here, checked everywhere
+- **Stress in Bosnian, Croatian, Serbian and Slovene names** was often guessed on the first syllable (Rijeka, Sokolović, ćevapi, Milanović). Now taken from the Croatian dictionary portal (hjp.znanje.hr), the Slovene one (fran.si) or published IPA. The words found wrong in Bosnia's file are in no other country file.
+- **Riga is no longer the largest city in the Baltic states:** Vilnius passed it. No other file said so.
+- **Exports** are now in the order of the newest full year (2025). For Slovenia medicines come first and Switzerland is by far the biggest buyer, because Novartis ships through Slovenia.
+
+### Doubts, where sources disagree
+- **Bosnia and Herzegovina:** population 3,412,000 (national agency, 2024; read in the Internet Archive because the agency's site does not answer) or 3,140,095 (World Bank, 2025). War dead: both main counts are given with their source. Lake Blidinje: herders are said to have sealed its sinkholes in the late 19th century, so how natural it is is disputed; it stays as the largest natural lake, with that note. Una National Park about 200 km² (one table says 350); Štrbački buk 24.5 or 25 m; coast 20 or 24 km.
+- **Serbia:** Kosovo's recognitions (both counts given); largest lake 3.8, 4.2 or 4.6 km²; Saint Sava born 1169, 1174 or 1175; relics burned 1594 or 1595.
+- **Slovenia:** Bled Castle first mentioned 1011 (another page: built 1004); the bridge in the Škocjan Caves 45, 47 or 50 m high; Ažbe's school 1891 or 1892; Sava 945 to 990 km. No source for the stress of Premrl, Musar, Kozole and Karpo, so those words carry no stress mark.
+- **Croatia:** Jasenovac dead: the memorial's list of names (83,145) and the US Holocaust Memorial Museum's estimate (77,000 to 99,000) are given; stress of "domovino" and "Kornati" (dictionary form used); Glembajevi 1928 or 1929; Pula Arena 29.4 or 32.45 m high; 71, 72 or 74 heads at Šibenik.
+- **Estonia:** Võhandu 162 to 166 km; Soomaa 390 or 398 km²; the age of the Kaali crater.
+- **Latvia:** Homeland (Podnieks) 1990 (Latvian film archive) or 1992; Gauja 452 to 460 km; Musica dolorosa 1983 or 1984; Jūrmala 24 or 30 km long; the President's Russian name Ринкевич or Ринкевичс.
+- **Lithuania:** stress of Drūkšiai (place-name dictionary: last syllable; Wikipedia: first); Aukštaitija National Park's area; highest dune of the Curonian Spit.
+- UNESCO, Britannica and several government sites refuse automated access, so many facts rest on Wikipedia, opened for each of them.
 
 ## City lists under the suburb rule (20 Dec 2026)
 

@@ -40,7 +40,7 @@
       "year": 2026,
       "location": "centre, on the Ljubljanica river",
       "founded": "Roman Emona, 1st century AD; first recorded in the 12th century",
-      "about": "Ljubljana grew from the Roman town of Emona and later became the capital of the Habsburg province of Carniola. After the earthquake of 1895 it was largely rebuilt, and the architect Jože Plečnik gave it its famous bridges, market colonnade and library. It has been the capital of Slovenia since independence in 1991. Its old town lies below a medieval hilltop castle, its centre is closed to most cars, and in 2016 it was the European Green Capital. It is also the country's main seat of government, university and culture.",
+      "about": "Ljubljana stands where the Roman town of Emona once was, and later became the capital of the Habsburg province of Carniola. The earthquake of 1895 destroyed about a tenth of its buildings, and much of the centre was renewed. The architect Jože Plečnik later gave it the Triple Bridge, the riverside market and the national library. It has been the capital of Slovenia since independence in 1991. Its old town lies below a medieval hilltop castle, its centre is closed to most cars, and in 2016 it was the European Green Capital. It is also the country's main seat of government, university and culture.",
       "media": [
         {
           "commons": "File:2021-07-28 Ljubljana-0881.jpg",
@@ -66,13 +66,13 @@
         "audio": "SVN/audio/maribor-128b03.m4a",
         "audioBy": "Computer voice (Microsoft)"
       },
-      "lat": 46.5547,
-      "lon": 15.6459,
+      "lat": 46.5575,
+      "lon": 15.64556,
       "population": 98097,
       "year": 2026,
       "location": "north-east, on the Drava river",
       "founded": "first recorded 1164 as a castle",
-      "about": "Slovenia's second city lies on the Drava at the foot of the Pohorje hills, close to the Austrian border. It grew around a castle first mentioned in 1164 and was long a mostly German-speaking town of the province of Styria; in 1918 it passed to the new Yugoslav state, led by General Rudolf Maister. It is a university city and a centre of wine. On its riverside Lent stands the Old Vine, planted more than 400 years ago and recorded by Guinness as the world's oldest vine that still bears fruit.",
+      "about": "Slovenia's second city lies on the Drava at the foot of the Pohorje hills. It grew around a castle first mentioned in 1164 and was long a mostly German-speaking town of the province of Styria; in 1918 it passed to the new Yugoslav state, led by General Rudolf Maister. It is a university city and a centre of wine. On its riverside Lent stands the Old Vine, planted more than 400 years ago and recorded by Guinness as the world's oldest vine that still bears fruit.",
       "media": [
         {
           "commons": "File:19-03-03-Maribor-RalfR-DJI 0444.jpg",
@@ -102,7 +102,7 @@
       "year": 2026,
       "location": "east-central, on the Savinja river",
       "founded": "Roman Celeia, 1st century AD",
-      "about": "Celje began as the Roman town of Celeia. In the 14th and 15th centuries it was the seat of the Counts of Celje, the most powerful noble family of the region, whose three stars are now on Slovenia's coat of arms. The ruins of their huge castle still rise above the town. Today Celje is a market and industrial town with a pleasant old centre.",
+      "about": "Celje began as the Roman town of Celeia. In the 14th and 15th centuries it was the seat of the Counts of Celje, the most powerful noble family of the region, whose three stars are now on Slovenia's coat of arms. The ruins of their huge castle still rise above the town. After the First World War industry made the town grow quickly.",
       "media": [
         {
           "commons": "File:Celje 2016.jpg",
@@ -131,8 +131,8 @@
       "population": 38089,
       "year": 2026,
       "location": "north-west, on a rocky terrace above the Sava river",
-      "founded": "Early medieval settlement of Carnium",
-      "about": "Kranj sits on a cliff above the confluence of the Sava and Kokra rivers, where an early medieval settlement called Carnium stood; the old name of the region, Carniola, comes from it. Its old town is one of the best preserved in the country, with the Khislstein castle and the Prešeren Theatre. The poet France Prešeren lived and died here. Kranj is a centre of industry and sport, and the gateway to the Julian Alps and Lake Bled.",
+      "founded": "Roman Carnium",
+      "about": "Kranj sits on a cliff above the confluence of the Sava and Kokra rivers, where the Romans founded a settlement called Carnium. It has a well-preserved medieval old town, with the Khislstein castle and the Prešeren Theatre. The poet France Prešeren lived and died here. Kranj is mainly an industrial city, and the largest town in the Slovene Alps.",
       "media": [
         {
           "commons": "File:Kranj - 2019-04-21 01.jpg",
@@ -202,13 +202,13 @@
   "anthem": {
     "native": {
       "text": "Zdravljica",
-      "simpleEn": "ZDRAHV-lee-tsah",
-      "simpleRu": "ЗДРА́В-ли-ца",
+      "simpleEn": "zdrahw-LYEE-tsah",
+      "simpleRu": "здрау-ЛЬИ́-ца",
       "audio": "SVN/audio/zdravljica-28aa51.m4a",
       "audioBy": "Computer voice (Microsoft)"
     },
     "en": "A Toast",
-    "note": "The seventh verse of a poem by France Prešeren (1844), set to music by Stanko Premrl in 1905. It was adopted as the regional anthem in 1989 and became the national anthem at independence in 1991. It is a toast to peace and friendship between all nations, not a song about Slovenia itself.",
+    "note": "The seventh verse of a poem by France Prešeren (1844), set to music by Stanko Premrl in 1905. It was adopted as the regional anthem in 1989 and became the national anthem at independence in 1991. This verse is a toast that wishes God’s blessing on all nations.",
     "audio": {
       "type": "audio",
       "commons": "File:Slovenia's national anthem, performed by the United States Navy Band.oga",
@@ -246,27 +246,27 @@
   "drivingSide": "right",
   "exports": [
     {
-      "item": "Cars & car parts",
-      "icon": "🚗"
-    },
-    {
       "item": "Medicines",
       "icon": "💊"
-    },
-    {
-      "item": "Household appliances & electrical goods",
-      "icon": "🔌"
     },
     {
       "item": "Machinery",
       "icon": "⚙️"
     },
     {
+      "item": "Household appliances & electrical goods",
+      "icon": "🔌"
+    },
+    {
+      "item": "Cars & car parts",
+      "icon": "🚗"
+    },
+    {
       "item": "Metals & metal products",
       "icon": "🔩"
     }
   ],
-  "economySummary": "A small, open and wealthy economy that exports most of what it makes, mainly to Germany, Italy, Croatia and Austria. It is built on car assembly and parts, medicines, household appliances and machinery, with growing tourism, and its position between the Alps and the Adriatic makes it a trading crossroads.",
+  "economySummary": "A small, open, high-income economy that depends heavily on exports. By far the biggest buyer is Switzerland, because Swiss company Novartis ships its medicines through Slovenia; Germany, Croatia, Italy and Austria come next. The main industries are medicines, vehicles, electrical equipment and machinery. Tourism is developed too, and the country lies at a crossroads of major trade routes.",
   "religion": [
     {
       "name": "Catholic Christian",
@@ -282,7 +282,7 @@
     },
     {
       "name": "Protestant Christian",
-      "percent": 0.9
+      "percent": 0.8
     },
     {
       "name": "No religion",
@@ -304,8 +304,8 @@
       "name": "Mount Triglav",
       "native": {
         "text": "Triglav",
-        "simpleEn": "TREE-glow",
-        "simpleRu": "ТРИ́-глав",
+        "simpleEn": "TREE-glahw",
+        "simpleRu": "ТРИ́-глау",
         "audio": "SVN/audio/triglav-20b06e.m4a",
         "audioBy": "Computer voice (Microsoft)"
       },
@@ -350,8 +350,8 @@
       "name": "Lake Bohinj",
       "native": {
         "text": "Bohinjsko jezero",
-        "simpleEn": "BOH-heen-sko YEH-zeh-ro",
-        "simpleRu": "БО́-хин-ско Е́-зе-ро",
+        "simpleEn": "bo-HEEN-sko YEH-zeh-ro",
+        "simpleRu": "бо-ХИ́Н-ско Е́-зе-ро",
         "audio": "SVN/audio/bohinjsko-jezero-69c994.m4a",
         "audioBy": "Computer voice (Microsoft)"
       },
@@ -384,7 +384,7 @@
         },
         "years": "1861–1926",
         "knownFor": "Slovenia's leading woman painter, a realist who studied in Munich and Paris",
-        "about": "Born in Ljubljana, Kobilca trained in Ljubljana and Munich and then lived in Sarajevo, Paris and Berlin, selling her paintings abroad as well as at home. Her realistic and later impressionist scenes of women at work and at rest, such as Summer, were exhibited in Paris and Vienna. She was one of the first Slovene women to live from her art.",
+        "about": "Born in Ljubljana, Kobilca studied in Vienna and Munich, painted in Paris in 1891 and 1892, and later lived in Sarajevo and Berlin before returning home. While others turned to impressionism, she stayed a realist, with portraits and everyday scenes such as Summer. Her first solo exhibition was held in Ljubljana in 1889.",
         "portrait": {
           "commons": "File:Ivana Kobilca - Avtoportret v belem.jpg",
           "file": "SVN/ivana-kobilca-avtoportret-v-belem-3e225b.webp",
@@ -459,14 +459,14 @@
         "name": "Rihard Jakopič",
         "native": {
           "text": "Rihard Jakopič",
-          "simpleEn": "REE-hart yah-KOH-peech",
-          "simpleRu": "РИ́-харт я-КО́-пич",
+          "simpleEn": "REE-hart YAH-ko-peech",
+          "simpleRu": "РИ́-харт Я́-ко-пич",
           "audio": "SVN/audio/rihard-jakopic-fa24e7.m4a",
           "audioBy": "Computer voice (Microsoft)"
         },
         "years": "1869–1943",
         "knownFor": "Leader of Slovene impressionism",
-        "about": "A painter from Ljubljana, Jakopič studied in Vienna and Munich and became the figure around whom Slovene impressionism formed, painting light and colour in landscapes and park scenes. In 1909 he built the Jakopič Pavilion in Ljubljana, the first gallery in the Slovene lands made for art exhibitions. He also helped younger artists.",
+        "about": "A painter from Ljubljana, Jakopič studied in Vienna and Munich and became the leading Slovene impressionist. In 1908 he built the Jakopič Pavilion in Ljubljana, the first building in what is now Slovenia made for art exhibitions; it opened in 1909. He also founded a school of drawing and painting.",
         "portrait": {
           "commons": "File:Rihard Jakopič 1905-10.jpg",
           "file": "SVN/rihard-jakopic-1905-10-21e0a5.webp",
@@ -529,14 +529,14 @@
         "name": "Anton Ažbe",
         "native": {
           "text": "Anton Ažbe",
-          "simpleEn": "AHN-ton AHZH-beh",
-          "simpleRu": "А́Н-тон А́Ж-бе",
+          "simpleEn": "ahn-TOHN ahzh-BEH",
+          "simpleRu": "ан-ТО́Н аж-БЕ́",
           "audio": "SVN/audio/anton-azbe-7c4e65.m4a",
           "audioBy": "Computer voice (Microsoft)"
         },
         "years": "1862–1905",
         "knownFor": "Painter who taught a generation of artists in Munich",
-        "about": "Born in a village in Carniola, Ažbe went to Munich and founded a private painting school there in 1891. It drew students from all over eastern Europe, among them Wassily Kandinsky and Slovene impressionists. His own paintings, such as Black Woman, are known for their strong colour and light.",
+        "about": "Born in a village in Carniola, Ažbe went to Munich and founded a private painting school there in 1891. It drew students from all over eastern Europe, among them Wassily Kandinsky and Slovene impressionists. He painted with pure, unmixed colours; Black Woman is his best-known picture.",
         "portrait": {
           "commons": "File:Anton Ažbe 1886 Avtoportret.jpg",
           "file": "SVN/anton-azbe-1886-avtoportret-2001ea.webp",
@@ -552,7 +552,7 @@
           {
             "commons": "File:Anton Azbe - Zamorka.jpg",
             "title": "Black Woman",
-            "year": 1892,
+            "year": 1895,
             "file": "SVN/anton-azbe-zamorka-3a8657.webp",
             "thumb": "SVN/anton-azbe-zamorka-3a8657-thumb.webp",
             "width": 676,
@@ -603,14 +603,14 @@
         "name": "France Prešeren",
         "native": {
           "text": "France Prešeren",
-          "simpleEn": "FRAHN-tseh preh-SHEH-ren",
-          "simpleRu": "ФРА́Н-це пре-ШЕ́-рен",
+          "simpleEn": "frahn-TSEH preh-SHEH-ren",
+          "simpleRu": "фран-ЦЕ́ пре-ШЕ́-рен",
           "audio": "SVN/audio/france-preseren-ae5e53.m4a",
           "audioBy": "Computer voice (Microsoft)"
         },
         "years": "1800–1849",
         "knownFor": "The greatest Slovene poet, author of the words of the national anthem",
-        "about": "Prešeren grew up on a farm in Carniola, studied law in Vienna and worked as a lawyer in Ljubljana and Kranj. He raised Slovene from a peasant language to the language of high poetry. His love poems, many of them for the unattainable Julija Primic, and his patriotic 'A Toast' made him the national poet. His book Poems appeared in 1847, two years before his death, and 8 February, the day he died, is Slovenia's culture day.",
+        "about": "Prešeren grew up on a farm in Carniola, studied law in Vienna and worked as a lawyer in Ljubljana and Kranj. He is considered the greatest Slovene classical poet and inspired the literature that came after him. His love poems, many of them for the unattainable Julija Primic, and his patriotic 'A Toast' made him the national poet. His book Poems appeared in 1847, two years before his death, and 8 February, the day he died, is Slovenia's culture day.",
         "portrait": {
           "commons": "File:Prešern-Goldenstein.jpg",
           "file": "SVN/presern-goldenstein-edade6.webp",
@@ -645,14 +645,14 @@
         "name": "Ivan Cankar",
         "native": {
           "text": "Ivan Cankar",
-          "simpleEn": "ee-VAHN TSAHN-kar",
-          "simpleRu": "и-ВА́Н ЦА́Н-кар",
+          "simpleEn": "EE-vahn TSAHN-kar",
+          "simpleRu": "И́-ван ЦА́Н-кар",
           "audio": "SVN/audio/ivan-cankar-95f995.m4a",
           "audioBy": "Computer voice (Microsoft)"
         },
         "years": "1876–1918",
         "knownFor": "The great Slovene prose writer and playwright",
-        "about": "Born in Vrhnika, Cankar studied in Vienna and wrote novels, stories and plays about poverty, the Slovene countryside and the longing for a better life. His sharp, lyrical style and his political writing made him the most influential Slovene prose writer. His best-known works are the novel Bailiff Yerney and His Rights and the play The Serfs. He died in Ljubljana in December 1918, weeks after the new south Slav state was founded.",
+        "about": "Born in Vrhnika, Cankar studied in Vienna and wrote novels, stories and plays about poverty, injustice and the life of the Slovene nation. He is regarded as the greatest writer in the Slovene language. His best-known works include the novel On the Hillside and the play The Serfs. He died in Ljubljana in December 1918, weeks after the new south Slav state was founded.",
         "portrait": {
           "commons": "File:Ivan Cankar (cropped).jpg",
           "file": "SVN/ivan-cankar-cropped-7e1853.webp",
@@ -721,12 +721,12 @@
         "native": {
           "text": "Jacobus Gallus",
           "lang": "la",
-          "simpleEn": "YAH-ko-boos GAH-loos",
-          "simpleRu": "Я́-ко-бус ГА́-люс"
+          "simpleEn": "yah-KOH-boos GAH-loos",
+          "simpleRu": "я-КО́-бус ГА́-люс"
         },
         "years": "c. 1550–1591",
         "knownFor": "Renaissance choral composer, known in Slovene as Jakob Petelin",
-        "about": "Born in Carniola, Gallus (Jakob Petelin; also Jacob Handl) was a Cistercian monk who travelled to Austria, Moravia and Bohemia and worked in Olomouc and finally Prague. His many church motets and masses in the Renaissance style are some of the best of his age. His collection Opus musicum, printed in Prague in the 1580s, is his main work.",
+        "about": "Born in Carniola, Gallus (Jakob Petelin; also Jacob Handl) was probably educated at the Cistercian abbey of Stična. He travelled to Austria, Bohemia, Moravia and Silesia, was choirmaster to the bishop of Olomouc and finally worked as an organist in Prague. His main work is Opus musicum, printed in Prague from 1586 to 1590: 374 motets for the whole church year. About 20 of his masses also survive.",
         "portrait": {
           "commons": "File:Jakob Petelin Gallus 1590 (cropped).jpg",
           "file": "SVN/jakob-petelin-gallus-1590-cropped-acffa1.webp",
@@ -749,14 +749,14 @@
         "name": "Stanko Premrl",
         "native": {
           "text": "Stanko Premrl",
-          "simpleEn": "STAHN-ko PREM-rl",
-          "simpleRu": "СТА́Н-ко ПРЕ́М-рл",
+          "simpleEn": "STAHN-ko prem-rl",
+          "simpleRu": "СТА́Н-ко прем-рл",
           "audio": "SVN/audio/stanko-premrl-8a9e16.m4a",
           "audioBy": "Computer voice (Microsoft)"
         },
         "years": "1880–1965",
         "knownFor": "Priest and composer who set Zdravljica to music in 1905",
-        "about": "Born in Postojna, Premrl was a Catholic priest and church musician in Ljubljana who wrote masses and other church music. In 1905 he set Prešeren's poem Zdravljica for a choir, and this music became the national anthem of Slovenia nearly a century later.",
+        "about": "Born in Šent Vid (now Podnanos) in the Vipava Valley, Premrl was a Catholic priest and musician who shaped Slovene church music and published more than 2,000 songs. In 1905 he set Prešeren's poem Zdravljica for a choir, and this music became the national anthem of Slovenia nearly a century later.",
         "portrait": {
           "commons": "File:Stanko Premrl.jpg",
           "file": "SVN/stanko-premrl-0b6dee.webp",
@@ -779,13 +779,13 @@
         "name": "Slavko Avsenik",
         "native": {
           "text": "Slavko Avsenik",
-          "simpleEn": "SLAHV-ko OW-seh-neek",
-          "simpleRu": "СЛА́В-ко А́В-се-ник",
+          "simpleEn": "SLAHW-ko OW-seh-neek",
+          "simpleRu": "СЛА́У-ко А́У-се-ник",
           "audio": "SVN/audio/slavko-avsenik-90cfd3.m4a",
           "audioBy": "Computer voice (Microsoft)"
         },
         "years": "1929–2015",
-        "knownFor": "Founder of the Oberkrainer folk sound, the best-known Slovene musician abroad",
+        "knownFor": "Founder of the Oberkrainer folk sound",
         "about": "Born in Begunje in Upper Carniola, Avsenik played the accordion and wrote cheerful polkas and waltzes. With his brother Vilko and his Original Oberkrainer quintet, formed in the 1950s, he created a style of folk music, with a trumpet and clarinet sound, that became hugely popular in Germany and Austria. His piece Trompetenecho (Trumpet Echo) is known all over the German-speaking world.",
         "portrait": {
           "commons": "File:Slavko Avsenik 1961.jpg",
@@ -799,10 +799,8 @@
         },
         "works": [
           {
-            "title": "Trompetenecho"
-          },
-          {
-            "title": "Na Golici"
+            "title": "Na Golici (Trompetenecho)",
+            "year": 1954
           }
         ],
         "media": []
@@ -820,7 +818,7 @@
         },
         "years": "1508–1586",
         "knownFor": "Protestant reformer who wrote the first printed books in Slovene",
-        "about": "Trubar was a Catholic priest who joined the Reformation and had to flee from Carniola to Germany, where he spent most of his life. In 1550 he printed in Germany the first two books in Slovene, a catechism and an alphabet book, and later translated the New Testament. His work created the written Slovene language and the idea of a Slovene literary culture, which is why he appears on the one-euro coin.",
+        "about": "Trubar was a Catholic priest who joined the Reformation and was expelled from Ljubljana in 1547. He became a Protestant preacher in Germany. In 1550 he printed in Germany the first two books in Slovene, a catechism and an alphabet book, and later translated the New Testament. He is known for strengthening the Slovene language, and he appears on the one-euro coin.",
         "portrait": {
           "commons": "File:Primož Trubar (woodcut).jpg",
           "file": "SVN/primoz-trubar-woodcut-8668f7.webp",
@@ -884,7 +882,7 @@
         },
         "years": "born 1941",
         "knownFor": "First president of independent Slovenia (1991–2002)",
-        "about": "Born in Križevci in Prekmurje, Kučan was the head of the Slovenian communists during the 1980s and pushed for reform and multi-party elections, which Slovenia held in 1990. As president he led the country through its declaration of independence on 25 June 1991, the ten-day war and the early years of the new state, until he left office in 2002 after two terms.",
+        "about": "Born in Križevci in Prekmurje, Kučan led the Slovenian communists from 1986 to 1989 and pushed for reform and multi-party elections, which Slovenia held in 1990. As president he led the country through its declaration of independence on 25 June 1991, the ten-day war and the early years of the new state, until he left office in 2002 after two terms.",
         "portrait": {
           "commons": "File:Milan Kučan EP (cropped).jpg",
           "file": "SVN/milan-kucan-ep-cropped-0e84cf.webp",
@@ -904,8 +902,8 @@
         "name": "France Štiglic",
         "native": {
           "text": "France Štiglic",
-          "simpleEn": "FRAHN-tseh SHTEE-gleets",
-          "simpleRu": "ФРА́Н-це ШТИ́-глиц",
+          "simpleEn": "frahn-TSEH SHTEE-gleets",
+          "simpleRu": "фран-ЦЕ́ ШТИ́-глиц",
           "audio": "SVN/audio/france-stiglic-d78976.m4a",
           "audioBy": "Computer voice (Microsoft)"
         },
@@ -942,14 +940,14 @@
         "name": "Karpo Godina",
         "native": {
           "text": "Karpo Godina",
-          "simpleEn": "KAR-po go-DEE-nah",
-          "simpleRu": "КА́Р-по го-ДИ́-на",
+          "simpleEn": "kar-po GOH-dee-nah",
+          "simpleRu": "кар-по ГО́-ди-на",
           "audio": "SVN/audio/karpo-godina-e0be0e.m4a",
           "audioBy": "Computer voice (Microsoft)"
         },
         "years": "born 1943",
         "knownFor": "Director and cameraman of the 'Yugoslav Black Wave'",
-        "about": "Born in Skopje (now North Macedonia), Godina is regarded as one of the most important film-makers of Slovenia and of the Yugoslav 'Black Wave' of the 1960s and 70s. As a cinematographer he filmed many of the key Yugoslav experimental films. His own films include Red Boogie (1982) and Artificial Paradise (1990), which was shown at Cannes. He received the Prešeren Prize for lifetime work in 2006.",
+        "about": "Born in Skopje (now North Macedonia), Godina is regarded as one of the most important film-makers of the Yugoslav 'Black Wave' of the 1960s and 70s. He was the cameraman of more than twenty films. His own films include Red Boogie (1982) and Artificial Paradise (1990), which was shown at Cannes. He received the Prešeren Prize for lifetime work in 2006.",
         "portrait": {
           "commons": "File:Karpo Godina 02.jpg",
           "file": "SVN/karpo-godina-02-05da9e.webp",
@@ -977,13 +975,13 @@
         "name": "Damjan Kozole",
         "native": {
           "text": "Damjan Kozole",
-          "simpleEn": "DAHM-yahn ko-ZOH-leh",
-          "simpleRu": "ДА́М-ян ко-ЗО́-ле",
+          "simpleEn": "dahm-YAHN ko-zoh-leh",
+          "simpleRu": "дам-Я́Н ко-зо-ле",
           "audio": "SVN/audio/damjan-kozole-7a1e60.m4a",
           "audioBy": "Computer voice (Microsoft)"
         },
         "years": "born 1964",
-        "knownFor": "Best-known director of Slovenia since independence",
+        "knownFor": "Director of the award-winning films Spare Parts and Nightlife",
         "about": "Born in Brežice, Kozole makes tough films about ordinary people on the edge of society. His film Spare Parts (2003), about people smuggling, was nominated for the Golden Bear in Berlin and was named one of the ten most important films of the 'New Europe' by Sight & Sound magazine. He won the best director award at Karlovy Vary in 2016 for Nightlife.",
         "portrait": {
           "commons": "File:Damjan Kozole na festivalu v Karlovyh Varyh, 2016.jpg",
@@ -1030,8 +1028,8 @@
       "lat": 46.3644,
       "lon": 14.0947,
       "location": "in the Julian Alps, 55 km north-west of Ljubljana",
-      "about": "The country's best-loved view: a green glacial lake with a little island, a pilgrimage church on it and a medieval castle on a cliff above. Visitors ride on traditional wooden boats called pletna to the island, where 99 steps lead up to the church. Bled is also known for its cream cake, the kremšnita.",
-      "built": "castle first mentioned in 1004",
+      "about": "One of the country’s top sights: a lake shaped by glaciers, with a little island, a pilgrimage church on it and a medieval castle on a cliff above. Visitors ride on traditional wooden boats called pletna to the island, where 99 steps lead up to the church. Bled is also known for its cream cake, the kremšnita.",
+      "built": "castle first mentioned in 1011",
       "builtBy": null,
       "keyFact": "Island church of the Assumption",
       "unesco": {
@@ -1066,8 +1064,8 @@
       "natural": true,
       "lat": 45.7826,
       "lon": 14.2034,
-      "location": "in the south-west, 50 km from Ljubljana",
-      "about": "One of the biggest cave systems in Europe, 24 km long, and the most visited. A small electric train carries visitors deep inside through halls of stalactites and stalagmites, and the tour ends in an aquarium with olms, the white cave salamanders sometimes called 'baby dragons'. Nearby stands Predjama Castle.",
+      "location": "in the south-west, under an hour’s drive from Ljubljana",
+      "about": "The second-longest cave system in Slovenia, 24 km long, and one of the country’s top sights. A small electric train carries visitors deep inside through halls of stalactites and stalagmites, and the tour includes an aquarium with olms, the white cave salamanders sometimes called 'baby dragons'. Nearby stands Predjama Castle.",
       "built": "formed over millions of years; tourist cave since 1819",
       "builtBy": null,
       "keyFact": "Tourist train in the cave since 1872",
@@ -1101,10 +1099,10 @@
       },
       "type": "nature",
       "natural": true,
-      "lat": 45.6639,
-      "lon": 14.0031,
+      "lat": 45.665,
+      "lon": 13.99472,
       "location": "in the Karst plateau, near the Italian border",
-      "about": "A giant underground canyon cut by the river Reka, which disappears into the earth and flows 34 km below ground before it reappears in Italy. Walkers cross a bridge 45 m above the roaring river through the Martel Chamber, one of the biggest underground halls known in Europe. UNESCO listed the caves in 1986.",
+      "about": "A giant underground canyon cut by the river Reka, which disappears into the earth and flows 34 km below ground before it reappears in Italy. Walkers cross a bridge 47 m above the river. The caves also hold the Martel Chamber, one of the biggest underground halls known in Europe. UNESCO listed the caves in 1986.",
       "built": "formed by the Reka river over millions of years",
       "builtBy": null,
       "keyFact": "Martel Chamber holds 2.2 million m³",
@@ -1131,8 +1129,8 @@
       "name": "Triglav National Park and Mount Triglav",
       "native": {
         "text": "Triglavski narodni park",
-        "simpleEn": "TREE-glahv-skee NAH-rod-nee PARK",
-        "simpleRu": "ТРИ́-глав-ски НА́-род-ни ПАРК",
+        "simpleEn": "TREE-glahw-skee NAH-rod-nee PARK",
+        "simpleRu": "ТРИ́-глау-ски НА́-род-ни ПАРК",
         "audio": "SVN/audio/triglavski-narodni-park-2a7dee.m4a",
         "audioBy": "Computer voice (Microsoft)"
       },
@@ -1141,7 +1139,7 @@
       "lat": 46.3786,
       "lon": 13.8367,
       "location": "in the Julian Alps, north-west corner of Slovenia",
-      "about": "Slovenia's only national park covers the Julian Alps around Mount Triglav (2,864 m), the symbol on the flag and the country's coat of arms. It holds lakes, deep valleys, waterfalls and alpine meadows, with chamois and ibex, and the Soča and Sava rivers rise here. The Vršič Pass road, built by Russian prisoners of war in 1915–1917, winds across it.",
+      "about": "Slovenia's only national park covers the Julian Alps around Mount Triglav (2,864 m), the symbol on the flag and the country's coat of arms. It holds lakes, deep valleys and waterfalls, with chamois and ibex, and the Soča and Sava rivers rise here. The Vršič Pass road, built by Russian prisoners of war in 1915–1917, winds across it.",
       "built": "park founded 1981",
       "builtBy": null,
       "keyFact": "Triglav is 2,864 m",
@@ -1175,9 +1173,9 @@
       },
       "type": "castle",
       "natural": false,
-      "lat": 45.8164,
-      "lon": 14.1272,
-      "location": "9 km from Postojna, in the south-west",
+      "lat": 45.8152,
+      "lon": 14.12759,
+      "location": "9 km from Postojna Cave, in the south-west",
       "about": "A Renaissance castle built into the mouth of a cave in a 123 m cliff. The legend of the robber knight Erazem Lueger, who defied the Habsburg emperor from here in the 1480s until a servant betrayed him, is part of its fame. Behind the castle, a cave leads into the hill; it is recognised as the world's largest cave castle.",
       "built": "first recorded 1274; rebuilt about 1570",
       "builtBy": "Rebuilt by the Cobenzl family",
@@ -1212,10 +1210,10 @@
       },
       "type": "oldtown",
       "natural": false,
-      "lat": 46.0505,
-      "lon": 14.5058,
+      "lat": 46.05108,
+      "lon": 14.5062,
       "location": "central Ljubljana",
-      "about": "The architect Jože Plečnik reshaped his native city between the 1920s and the 1950s: the Triple Bridge and the Market colonnade along the river, the National and University Library, the Žale cemetery and the riverside promenades. Together they give Ljubljana a calm, classical look unlike any other capital. The sites were listed by UNESCO as 'The works of Jože Plečnik in Ljubljana – Human Centred Urban Design' in 2021.",
+      "about": "The architect Jože Plečnik reshaped his native city between the 1920s and the 1950s: the Triple Bridge and the Market colonnade along the river, the National and University Library, the Žale cemetery and the riverside promenades. The sites were listed by UNESCO as 'The works of Jože Plečnik in Ljubljana – Human Centred Urban Design' in 2021.",
       "built": "1920s–1950s",
       "builtBy": "Jože Plečnik",
       "keyFact": null,
@@ -1252,7 +1250,7 @@
       "lat": 45.5283,
       "lon": 13.5683,
       "location": "on a narrow peninsula on the Adriatic coast",
-      "about": "A Venetian-style port town on the tip of Slovenia's short coast, with narrow lanes, pastel houses and a seaside promenade. In the main square, Tartini Square, stands a statue of the violinist Giuseppe Tartini, who was born here in 1692. The bell tower of St George's church, modelled on the one of San Marco in Venice, looks over the Gulf of Piran. Many street names and signs are written in both Slovene and Italian. The sea border in Piran Bay is disputed with Croatia: an international arbitration tribunal ruled in 2017 mostly in Slovenia's favour, but Croatia does not accept the ruling.",
+      "about": "A Venetian-style port town on the tip of Slovenia's short coast, with narrow lanes, compact houses and a seaside promenade. In the main square, Tartini Square, stands a statue of the violinist Giuseppe Tartini, who was born here in 1692. The bell tower of St George's church, modelled on the one of San Marco in Venice, looks over the Gulf of Piran. Many street names and signs are written in both Slovene and Italian. The sea border in Piran Bay is disputed with Croatia: an international arbitration tribunal ruled in 2017 mostly in Slovenia's favour, but Croatia does not accept the ruling.",
       "built": "Venetian rule 1283–1797",
       "builtBy": null,
       "keyFact": "Bilingual Slovene-Italian town",
@@ -1286,13 +1284,13 @@
       },
       "type": "water",
       "natural": true,
-      "lat": 46.1823,
-      "lon": 13.5834,
+      "lat": 46.217,
+      "lon": 13.617,
       "location": "in the Julian Alps, near the Italian border",
-      "about": "The Soča is known for its extraordinary emerald-green colour, and its valley is a favourite for rafting, kayaking and hiking. The river rises in the Trenta valley and is 138 km long, flowing on into Italy. In the First World War the Isonzo front ran along it, and Ernest Hemingway's A Farewell to Arms is set here, near Kobarid, where an open-air museum remembers the battles.",
+      "about": "The Soča is known for its extraordinary emerald-green colour, and its valley is a favourite for rafting, kayaking and hiking. The river rises in the Trenta valley and is 138 km long, flowing on into Italy. In the First World War the Isonzo front ran along it, and Ernest Hemingway's A Farewell to Arms describes the Italian retreat after the battle of Kobarid (Caporetto). A museum in Kobarid tells the story.",
       "built": null,
       "builtBy": null,
-      "keyFact": "138 km long, mostly in Slovenia and Italy",
+      "keyFact": "138 km long, 96 km of it in Slovenia",
       "unesco": {
         "listed": false,
         "year": null
@@ -1316,17 +1314,17 @@
       "name": "Lake Bohinj",
       "native": {
         "text": "Bohinjsko jezero",
-        "simpleEn": "BOH-heen-sko YEH-zeh-ro",
-        "simpleRu": "БО́-хин-ско Е́-зе-ро",
+        "simpleEn": "bo-HEEN-sko YEH-zeh-ro",
+        "simpleRu": "бо-ХИ́Н-ско Е́-зе-ро",
         "audio": "SVN/audio/bohinjsko-jezero-69c994.m4a",
         "audioBy": "Computer voice (Microsoft)"
       },
       "type": "water",
       "natural": true,
-      "lat": 46.2823,
-      "lon": 13.8514,
-      "location": "in the Julian Alps, 26 km from Bled",
-      "about": "Slovenia's largest permanent lake, quieter and wilder than Bled, fed by the Savica waterfall and the Triglav mountains around it. Its clean, cold water is surrounded by forest and meadows, and the church of St John the Baptist stands at the eastern end. In summer people swim, kayak and walk the lakeshore path; a cable car goes up Mount Vogel.",
+      "lat": 46.28231,
+      "lon": 13.85822,
+      "location": "in the Julian Alps, in the Triglav National Park",
+      "about": "Slovenia's largest permanent lake lies in the Triglav National Park and is fed by the Savica waterfall. The medieval church of St John the Baptist, with its old frescoes, stands beside the water. People come to swim and for other water sports, and a cable car goes up to a viewpoint on Mount Vogel.",
       "built": null,
       "builtBy": null,
       "keyFact": "The biggest permanent lake in Slovenia",
@@ -1353,15 +1351,15 @@
       "name": "Lipica Stud Farm",
       "native": {
         "text": "Kobilarna Lipica",
-        "simpleEn": "ko-BEE-lahr-nah lee-PEE-tsah",
-        "simpleRu": "ко-БИ́-лар-на ли-ПИ́-ца",
+        "simpleEn": "ko-bee-LAR-nah LEE-pee-tsah",
+        "simpleRu": "ко-би-ЛА́Р-на ЛИ́-пи-ца",
         "audio": "SVN/audio/kobilarna-lipica-0d03a5.m4a",
         "audioBy": "Computer voice (Microsoft)"
       },
       "type": "monument",
       "natural": false,
-      "lat": 45.6628,
-      "lon": 13.8758,
+      "lat": 45.66695,
+      "lon": 13.88321,
       "location": "on the Karst plateau, near the Italian border",
       "about": "The original home of the Lipizzaner horses, which are born dark and turn white as they age. The stud was founded in 1580 by Archduke Charles II of Austria, and the breed is the horse of the Spanish Riding School in Vienna. Today visitors can see the horses on the meadows, watch their training and ride them.",
       "built": "founded 1580",
@@ -1418,7 +1416,7 @@
         "audio": "SVN/audio/kranjska-klobasa-ac9d6c.m4a",
         "audioBy": "Computer voice (Microsoft)"
       },
-      "about": "A thick pork sausage with a little bacon, seasoned with garlic and pepper, smoked and then heated in hot water. It is served with mustard, horseradish and sauerkraut or bread. It carries a protected geographical indication of the European Union.",
+      "about": "A thick pork sausage with a little bacon, seasoned with garlic and pepper, smoked and then heated in hot water. It is served with mustard, horseradish and a bun. It carries a protected geographical indication of the European Union.",
       "image": {
         "commons": "File:Carniolian sausage - Kranjska klobasa - Klobasarna Ljubljana.jpg",
         "file": "SVN/carniolian-sausage-kranjska-klobasa-klobasarna-lju-18d05e.webp",
@@ -1440,7 +1438,7 @@
         "audio": "SVN/audio/prekmurska-gibanica-08f8a4.m4a",
         "audioBy": "Computer voice (Microsoft)"
       },
-      "about": "A rich cake from the far north-east, with layers of poppy seeds, walnuts, apples and cottage cheese between thin pastry, topped with cream or sour cream. It is eaten at weddings and other celebrations and is protected in the EU.",
+      "about": "A rich cake from the far north-east, with layers of poppy seeds, walnuts, apples and cottage cheese between thin pastry. It is eaten at weddings and other celebrations and is protected in the EU.",
       "image": {
         "commons": "File:PrekmurskaGibanica1.JPG",
         "file": "SVN/prekmurskagibanica1-100dd0.webp",
@@ -1454,13 +1452,15 @@
     }
   ],
   "extras": {
-    "sport": "Cycling, basketball and skiing: Tadej Pogačar has won the Tour de France several times, and Primož Roglič has won the Vuelta four times. Luka Dončić is among the best basketball players in the world, and the national team won the EuroBasket title in 2017. Ski jumpers fly at Planica, which has the biggest ski-flying hill in the world.",
-    "contribution": "The word and the science of karst: the limestone landscape of caves, sinkholes and rivers that vanish underground is named after the Kras plateau in Slovenia, and the Postojna and Škocjan caves helped found cave science. The Lipizzaner horse also takes its name from Lipica."
+    "sport": "Cycling, basketball and skiing: Tadej Pogačar has won the Tour de France several times, and Primož Roglič has won the Vuelta four times. Luka Dončić is among the best basketball players in the world, and the national team won the EuroBasket title in 2017. Ski jumpers fly at Planica, which has one of the two largest ski-flying hills in the world.",
+    "contribution": "The word and the science of karst: the limestone landscape of caves, sinkholes and rivers that vanish underground is named after the Kras plateau in Slovenia, and the study of karst and of cave animals began at Postojna Cave. The Lipizzaner horse also takes its name from Lipica."
   },
   "recent": {
     "asOf": "December 2026",
     "items": [
-      "2026: Tadej Pogačar won the Tour de France for a record-equalling fifth time."
+      "2026: Tadej Pogačar won the Tour de France for a record-equalling fifth time.",
+      "2026: After the election of 22 March, parliament chose Janez Janša as Prime Minister on 22 May. His fourth government, a right-of-centre coalition, took office on 4 June.",
+      "6 December 2026: In a referendum, almost 59% voted against the governing coalition’s law on taxes, pensions and health care, so it was thrown out. Turnout was about 49%."
     ]
   },
   "sources": [
