@@ -6,6 +6,7 @@ Things worth a second look, collected after each batch (spec section 10).
 
 Dated; check each item on or soon after its date, update the files, then delete the line.
 
+- **January 2027:** Commons' decision on Mariama Bâ's portrait (put it back if kept; SEN). Côte d'Ivoire's electoral bill of 16 Dec 2026: passed or not (CIV recent block). Niger: the Benin border, and the CNPC and WAPCO dispute (NER).
 - **27 Dec 2026:** Serbia presidential election (gov file: acting president Čupić until then).
 - **Late Dec 2026:** Romania's revised resident population for 1 Jan 2026 (INS; ROU.json uses the provisional 19,041,322).
 - **Ongoing:** Ukraine war status (UKR.json says fighting continues as of December 2026; re-check any ceasefire or settlement, also for RUS).
@@ -2769,7 +2770,7 @@ Owner's rule: recent news (sport results, single events, anything from 2025 on) 
 - **Population:** 35,064,272 is the UN World Population Prospects 2024 mid-2025 figure (Worldometer's copy); UNFPA says 35.1 million. The 2021 census counted 30,832,019. The Ghana Statistical Service's own current projection was not found.
 - **Area:** 238,533 km² (GSS, whole country including inland water; not re-checked on the GSS site). UN-based land area is 227,540 km².
 - **Longest river:** no source gives the length inside Ghana. The text names the Volta system (about 1,600 km with the Black Volta, which mostly lies in Burkina Faso) and says the Pra (about 240 km) is the longest wholly inside the country. The lead may prefer another choice.
-- **Highest peak:** Mount Afadjato 885 m (sources 880–886 m). It is not on the border proper (it is a few km from Togo).
+- **Highest peak:** Leklata, about 900 m (see "Audit batch 6"); Afadja (Afadjato), long named as the highest, is only about 587 m by newer measurements.
 - **Largest lake:** Lake Bosumtwi (about 49 km²) as the biggest natural lake; Lake Volta is a reservoir. Two photos of Bosumtwi are used (wonder, and lake entry).
 - **Religion:** GSS 2021: Christian 71.3, Muslim 19.9, traditional 3.2; "no religion or other" is 4.5 + 1.1 added together. Ethnic percentages (Akan 45.7, Mole-Dagbani 18.5, Ewe 12.8) are from memory of the 2021 census and were not re-checked.
 - **Currency notes:** the text says the 1–200 cedi notes carry portraits of the "Big Six" founders; this was not verified, and there is a December 2026 news item about a new "heritage series" of notes (counterfeiting). Check before the page is final.
@@ -2833,8 +2834,8 @@ Owner's rule: recent news (sport results, single events, anything from 2025 on) 
 
 - **English name.** `names.en` is "Ivory Coast" to match `index.json` and the English-language press; the official name and the French form "Côte d'Ivoire" are given in `names.official` and `names.native`.
 - **Two capitals.** Yamoussoukro ("official capital") and Abidjan ("seat of government in practice") are both listed, with the roles from `scripts/capitals.json`. Abidjan's 5,616,633 (2021) is the figure the Ivorian open-data site and French Wikipedia give for the city; the autonomous district (which adds Anyama, Bingerville, Songon…) is reported at about 6.3 million. Anyama (389,592 in the same list) is part of the Abidjan district and was not counted as a separate city.
-- **City counts (2021 census, RGPH).** One source and one method for all cities: the table in French Wikipedia's list of Ivorian communes, which cites the RGPH 2021 results document (Abidjan 5,616,633; Bouaké 832,371; Korhogo 440,926; Daloa 421,879; Yamoussoukro 340,234). We did not find the INS table itself. data.gouv.ci gives Bouaké 728,733 (and 740,000 elsewhere); we kept 832,371 to stay consistent with the other cities. The ranking does not change.
-- **Highest peak.** Mont Richard-Molard / Nimba, 1,752 m, shared with Guinea (the Nimba range also touches Liberia). We did not find a verified highest peak wholly inside the country; Mont Tonkoui (about 1,190 m, near Man) is only mentioned as the best known.
+- **City counts (2021 census, RGPH).** Bouaké is the town figure (728,733, data.gouv.ci); its sub-prefecture has 832,371. Korhogo, Daloa and Yamoussoukro are sub-prefecture figures, because no 2021 town figures were found for them; the texts say so. The ranking is the same either way.
+- **Highest peak.** Mont Richard-Molard / Nimba, 1,752 m, shared with Guinea (the Nimba range also touches Liberia). Highest wholly inside the country: Mont Tonkoui, 1,189 m.
 - **Largest lake.** The entry is the Ébrié Lagoon (about 566 km²), a coastal lagoon, not a true lake. There is no large natural lake; Lake Kossou, a reservoir on the Bandama (about 1,600 km²), is bigger. The note in the file says both.
 - **Longest river.** Bandama, about 1,050 km, entirely inside the country (Wikipedia figure).
 - **Religion.** 2021 census: Islam 42.5%, Christianity 39.8% (per the 2023 US religious-freedom report quoting the official results); "no religion" 12.6% from another report. The last row (5.1%) is simply the remainder, not a published figure.
@@ -3017,11 +3018,11 @@ Owner's rule: recent news (sport results, single events, anything from 2025 on) 
 - **Population.** National figure is the UN 2024 medium projection for 2026 (25.9 million); the 2022 census counted 22,395,489. Area: 1,240,192 km² (Wikipedia/official figure; UN land area 1,220,190).
 - **Highest peak.** Hombori Tondo 1,155 m (Wikidata says 1,153 m). Shown as 1,155 with the other figure in the note.
 - **Longest river.** Niger, "about 1,700 km" in Mali is a round figure from memory/atlases, not an official one. Please re-check.
-- **Largest lake.** Lake Faguibine, "up to about 590 km²" is from memory (seasonal, mostly dry since the 1970s–80s). The Sélingué reservoir is bigger when full. Please re-check the area.
+- **Largest lake.** Lake Faguibine: checked in audit batch 6 (see that section).
 - **Recent block, Mali.** The April 2026 offensive, the Bamako blockade and the Kidal return rest on Wikipedia's "2026 Mali offensives", Al Jazeera (6 Oct 2026), CommandEleven and a Crisis Group brief, plus AFP (30 Nov). I could not read primary sources for all claims. Casualty claims (army, Africa Corps, FLA) are all from the parties and unverified. Goïta naming himself defence minister (4 May 2026) is from Wikipedia and a CIA leaders page; the Feb 2026 decree and an Oct 2026 report still show Prime Minister Abdoulaye Maïga in office. Check the gov file: the Mali office holders look right (Goïta, Maïga), but if Goïta is also defence minister that is not in the gov file.
 - **Wagner to Africa Corps.** I did not find a source for the date Wagner left (it is widely reported as June 2025); the file only says the Africa Corps replaced Wagner.
 - **Moura.** At least 500 killed, 27–31 March 2022: UN human rights office (OHCHR report, May 2023); the government says 203 militants.
-- **Kayes pronunciation** ("KAH-yes") is a guess; locals say roughly "kah-YES"/"kayz". Tigadèguèna is Bambara (tagged `bm`).
+- **Kayes** is one syllable, "KYE" / «кай» (corrected in audit batch 6). Tigadèguèna is Bambara (tagged `bm`).
 - **Artists.** Only Abdoulaye Konaté qualifies as a painter/textile artist with a clear record; Mali's most famous visual artists are photographers (Seydou Keïta, Malick Sidibé), who are not painters or sculptors. The list is therefore one name. Ismaël Diabaté and Amahiguéré Dolo came up but I could not verify them.
 - **Close calls.** Composers: Oumou Sangaré (and Salif Keita's namesake footballer) left out for the 3-person limit. Directors: Abderrahmane Sissako was born in Mauritania and raised in Mali; counted as Malian-Mauritanian. Aoua Kéita "among the first women elected" is from memory.
 - **Pictures.** Weak: Koutiala (an old cotton market photo), Kayes (generic), Sikasso (Tiéba camp), Delta (see the sheet), the riz gras dish (a generic jollof photo, not Mali-specific; no Mali photo found). Bandiagara and Djenné were chosen from Wikidata's main images.
@@ -4060,6 +4061,35 @@ Guinea, The Gambia, Benin, Sierra Leone, Togo, Liberia, Burkina Faso. Same metho
 - **Togo:** Olympio's birthplace is Kpando in most sources, Lomé in some. Eyadéma: 1935 is the official birth year. The stress of Aného and Togoville follows the French rule. The market hall's rebuilding was 60% done in September 2024; nothing newer found.
 - **Liberia:** Olmstead Luca died in 1872 (Trotter, 1878); Wikipedia's article says 1869. The Saint Paul's 280 km inside Liberia was measured on OpenStreetMap; no published figure was found. "BAHNG-guh" for Gbarnga rests on the spellings Gbanga and Gbanka. The Kpatawee pin is a travel site's point that matches the Ramsar sheet.
 - **Burkina Faso:** the Mouhoun's 650 km inside the country is from FAO (an old survey). Lake Bam's 35 km² is from a 2017 press report; 53 km² is the protected wetland. The Bobo-Dioulasso minaret: no report of rebuilding found. "Ouédraogo" is stressed on the last syllable by the French rule. Siriki Ky: one dealer gives 1943 as his birth year. The Sahel summit of 23 December had no reported result yet.
+
+## Audit batch 6: West Africa, second half, and Chad (23 Dec 2026)
+
+Mauritania, Mali, Ghana, Senegal, Côte d'Ivoire, Niger, Chad. Same method as before: the lead checked the changing facts on the web (Mali's Loulo-Gounkoto mine and lithium exports, Ghana's highest point and new banknotes, Masra's pardon, Niger's dispute with CNPC, Côte d'Ivoire's electoral commission) and viewed the new pictures; the rest are from the auditors' sources. All errors, outdated facts and rule breaks were fixed; doubtful points were changed to the better-sourced version unless listed below. Where older notes on these countries say something else, this section wins.
+
+| Country | Errors | Outdated | Rule breaks | Doubtful |
+|---|---|---|---|---|
+| Mauritania | 18 | 1 | 1 | 4 |
+| Mali | 11 | 5 | 2 | 6 |
+| Ghana | 15 | 2 | 0 | 4 |
+| Senegal | 17 | 3 | 0 | 6 |
+| Côte d'Ivoire | 14 | 1 | 3 | 7 |
+| Niger | 13 | 5 | 1 | 6 |
+| Chad | 14 | 6 | 0 | 7 |
+
+### Found here, checked everywhere
+- **People shown as living who have died:** `dev/living-check.py` compares every person without a death year with Wikidata. Nine missed deaths in eight countries, corrected: Gjergj Xhuvani (ALB, 2019), Didier Ouénangaré (2006) and Léonie Yangba Zowe (2023; both CAF), Jean-Michel Tchissoukou (COG, 1997; one site says 1987), Mohammed Lakhdar-Hamina (DZA, 2025), Sami Mohammad (KWT, August 2026), Ali Omar Ermes (LBY, 2021), Sliman Mansour (PSE, 2026), Hamad bin Khalifa Al Thani (QAT, 2026). Yangba Zowe's dates rest on one site (cineartistes.com). About 80 people have no usable Wikidata entry and are left to the audits.
+- **Farming's share of jobs** compared with World Bank figures: Cameroon (42%) and Guinea (about half) corrected.
+- **Pictures of rivers, lakes, peaks and dishes:** all 705 were compared with their descriptions on Wikimedia Commons, because two of Côte d'Ivoire's showed something else (a tributary, a snail dish). No other wrong one was found.
+- **Remarks about our sources** removed from the text in Côte d'Ivoire, Belarus, Nigeria and Romania.
+
+### Decisions and doubts
+- **Mauritania:** Noura Mint Seymali's birth year (1978) has one source. Med Hondo: born 1935 or 1936, and the birthplace differs by source. The Imraguen's fishing with dolphins is told in the past or present by different sources. Arabic pronunciations follow the rules of the language only.
+- **Mali:** the "900 tankers" item had no source; the 807-tanker convoy of 26 June 2026 replaces it. The Tomb of Askia's pin is within 0.7 km. The river in the Djenné photo may be the Bani.
+- **Ghana:** highest point is now Leklata, about 900 m (Afadja about 587 m). No picture and no published pronunciation was found for it.
+- **Senegal:** Mariama Bâ's portrait was taken out: since 28 November 2026 Commons has had an open request to delete it (doubtful licence). The highest point is the ridge near Népen Diakha (Baunez); only Wikipedia names it. Wolof stress has no dictionary source. Whether gold or refined products came second in 2025 exports is unclear. The Thiès tapestry workshop: 1965 or 1966.
+- **Côte d'Ivoire:** the basilica's stained glass is given as 7,000, 7,400 or 8,400 m². Djédjé was born in 1947 or 1948, Lacôte in 1969 (Rotterdam festival) or 1971. Tiken Jah Fakoly left in 2002 or 2003. "Daloa" and "Aboudia" follow the French stress rule only. Export order is from 2024 shares; the mosque pin is Kong's.
+- **Niger:** the anthem is "L'Honneur de la Patrie" since 2023. Zinder: 1736 or 1812 as the sultans' seat. Mdou Moctar: 1984 to 1986. Sources conflict on whether the pipeline company stake (45% of WAPCO) was completed. The dambou photo was taken in Benin.
+- **Chad:** religion is from the 2014–15 survey. Idris Alooma's dates differ by source. Koulsy Lamko's work is dated 1979 or 1983. Whether the Sudan border is open to ordinary traffic is unclear. Tombalbaye's stress follows the French rule. Sarh has no free photo of the town (the 1924 one on Commons shows musicians), so the 1926 painting stays, now with a caption.
 
 ## City lists under the suburb rule (20 Dec 2026)
 

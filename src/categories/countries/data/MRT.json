@@ -23,7 +23,7 @@
   },
   "region": "West Africa",
   "continent": "Africa",
-  "hook": "A vast Saharan country of dunes, ancient caravan towns with manuscript libraries, the huge 'Eye of the Sahara' and a coast where dolphins help fishermen; the last country in the world to abolish slavery, in 1981, and one where the practice has been reported to persist",
+  "hook": "A vast Saharan country of dunes, ancient caravan towns with manuscript libraries, the huge 'Eye of the Sahara' and a coast where dolphins have helped fishermen; the last country in the world to abolish slavery, in 1981, and one where the practice has been reported to persist",
   "capitals": [
     {
       "name": "Nouakchott",
@@ -132,7 +132,7 @@
       "lon": -12.4667,
       "population": 62380,
       "year": 2023,
-      "location": "in the far north, in the Sahara, in the Tiris Zemmour region, about 650 km from Nouadhibou",
+      "location": "in the far north, in the Sahara, in the Tiris Zemmour region, about 700 km by rail from Nouadhibou",
       "about": "Zouérat is a mining town in the middle of the desert, and the capital of the Tiris Zemmour region. It was built in the 1960s next to the iron-ore mountains of Kédia d'Idjil, whose ore is carried to Nouadhibou by a 700 km railway; the state mining company SNIM is the main employer. Dust and heat are extreme. The figure is the 2023 census count (ANSADE) for the town.",
       "founded": "1960s, as a company town for the iron mines",
       "media": [
@@ -192,7 +192,7 @@
     "adopted": "1959 (red bands added in 2017)"
   },
   "coatOfArms": {
-    "meaning": "A gold crescent and star above a date palm and millet, the country's two main crops, in a circle: the emblem of the republic.",
+    "meaning": "A gold star above a crescent, the symbols of Islam, with a date palm and a millet plant in front of the crescent, on green. The red ring, with the country's name in Arabic and French, was added after the 2017 referendum.",
     "image": {
       "commons": "File:Seal of Mauritania.svg",
       "file": "MRT/seal-of-mauritania-ee39a9.svg",
@@ -205,9 +205,9 @@
   "anthem": {
     "native": {
       "text": "بلاد الأباة الهداة الكرام",
-      "latin": "Bilādu l-ubāti l-hudāti l-kirām",
-      "simpleEn": "bi-LAH-doo l-oo-BAH-tee l-hoo-DAH-tee l-ki-RAM",
-      "simpleRu": "била́ду л-уба́ти л-худа́ти л-кира́м",
+      "latin": "Bilāda l-ubāti l-hudāti l-kirām",
+      "simpleEn": "bi-LAH-da l-oo-BAH-tee l-hoo-DAH-tee l-ki-RAM",
+      "simpleRu": "била́да л-уба́ти л-худа́ти л-кира́м",
       "audio": "MRT/audio/word-a2fb6a.m4a",
       "audioBy": "Computer voice (Microsoft)"
     },
@@ -227,7 +227,7 @@
     },
     "code": "MRU",
     "symbol": "UM",
-    "subunit": "1 ouguiya = 5 khoums (the khoum is the old unit and is still used in speech)",
+    "subunit": "1 ouguiya = 5 khoums (hardly used today)",
     "notesFeature": "The ouguiya was redenominated on 1 January 2018: one new ouguiya equals ten old ones, so a zero was dropped. The old ouguiya has the code MRO. The ouguiya is not pegged.",
     "media": []
   },
@@ -245,12 +245,12 @@
   "drivingSide": "right",
   "exports": [
     {
-      "item": "Iron ore",
-      "icon": "⛏️"
-    },
-    {
       "item": "Gold",
       "icon": "🪙"
+    },
+    {
+      "item": "Iron ore",
+      "icon": "⛏️"
     },
     {
       "item": "Fish and seafood",
@@ -265,7 +265,7 @@
       "icon": "🔥"
     }
   ],
-  "economySummary": "Iron ore from the mountains near Zouérat, carried to Nouadhibou on one of the world's longest trains, has been the main export for decades; gold, copper and, more recently, fish now matter as much. The cold current off the coast makes it one of the richest fishing waters in Africa, fished by foreign fleets under licence. Gas from the Grand Tortue Ahmeyim field, shared with Senegal, has only just begun to be shipped. Most people still live from herding, especially camels and goats, and from small farms in the south along the Senegal river, and many are poor. Droughts and the advance of the desert are a constant danger.",
+  "economySummary": "Iron ore from the mountains near Zouérat, carried to Nouadhibou on one of the world's longest trains, was the main export for decades; gold has now overtaken it, and fish is third. The cold current off the coast makes it one of the richest fishing waters in Africa, fished by foreign fleets under licence. Gas from the Grand Tortue Ahmeyim field, shared with Senegal, has only just begun to be shipped. About a third of workers live from herding and farming, the farms mostly in the south along the Senegal river, and many people are poor. Droughts and the advance of the desert are a constant danger.",
   "religion": [
     {
       "name": "Muslim (Sunni, mostly Maliki)",
@@ -288,8 +288,8 @@
       "native": {
         "text": "كدية الجل",
         "latin": "Kudyat al-Jil",
-        "simpleEn": "ke-DEET ej JEEL",
-        "simpleRu": "кеди́т эдж джи́ль",
+        "simpleEn": "KED-yet ej JIL",
+        "simpleRu": "ке́дьет эдж джи́ль",
         "audio": "MRT/audio/word-d762af.m4a",
         "audioBy": "Computer voice (Microsoft)"
       },
@@ -307,8 +307,8 @@
         "audio": "MRT/audio/word-10ec84.m4a",
         "audioBy": "Computer voice (Microsoft)"
       },
-      "fact": "about 1,086 km in all, much of it the border with Senegal",
-      "note": "Mauritania's only permanent river. It forms the border with Senegal for most of its lower course, and the farms along it are the country's main farmland. The river is shared with Senegal.",
+      "fact": "about 740 km along the border with Senegal (1,086 km in all)",
+      "note": "Mauritania's only permanent river. It forms the border with Senegal for most of its lower course, and the farms along it are the country's main farmland. The river is shared with Senegal and Mali.",
       "image": null
     },
     "largestLake": {
@@ -316,8 +316,8 @@
       "native": {
         "text": "بحيرة أركيز",
         "latin": "Buḥayrat Arkīz",
-        "simpleEn": "ba-HEE-rat AR-keez",
-        "simpleRu": "бахи́рат а́ркиз",
+        "simpleEn": "boo-HAY-rat ar-KEEZ",
+        "simpleRu": "буха́йрат арки́з",
         "audio": "MRT/audio/word-9bd50b.m4a",
         "audioBy": "Computer voice (Microsoft)"
       },
@@ -365,8 +365,8 @@
         "name": "Amy Sow",
         "native": {
           "text": "Amy Sow",
-          "simpleEn": "AY-mee SO",
-          "simpleRu": "э́йми со́",
+          "simpleEn": "AH-mee SO",
+          "simpleRu": "а́ми со́",
           "audio": "MRT/audio/amy-sow-4d2c50.m4a",
           "audioBy": "Computer voice (Microsoft)"
         },
@@ -434,7 +434,7 @@
         },
         "years": "1958–2011",
         "knownFor": "Griot singer who brought Moorish music to the world",
-        "about": "Born into a griot family, Dimi Mint Abba sang the classical music of the Moors, accompanied by her husband on the tidinit lute and by the women's ardin harp. She became famous across the Arab world and toured Europe and the United States from the 1980s. She died in 2011 after collapsing on stage in Morocco.",
+        "about": "Born into a griot family, Dimi Mint Abba sang the classical music of the Moors, accompanied by her husband on the tidinit lute and by the women's ardin harp. She became famous across the Arab world and toured Europe from 1989 and the United States in the 1990s. She died in Morocco in June 2011 of a brain haemorrhage suffered while performing in El Aaiún, Western Sahara.",
         "portrait": null,
         "works": [],
         "media": []
@@ -450,7 +450,7 @@
         },
         "years": "born 1960",
         "knownFor": "Singer who brought together Moorish tradition and modern music",
-        "about": "Born in Mederdra, Malouma comes from a griot family and sings Moorish music in Hassaniya, with electric instruments, about women's rights and politics. She has released many albums and was a senator from 2007 to 2012.",
+        "about": "Born in Mederdra, Malouma comes from a griot family and sings Moorish music in Hassaniya, with electric instruments, about women's rights and politics. She has released many albums and was a senator from 2007 until the Senate was abolished in 2017.",
         "portrait": null,
         "works": [],
         "media": []
@@ -464,9 +464,9 @@
           "audio": "MRT/audio/noura-mint-seymali-db6700.m4a",
           "audioBy": "Computer voice (Microsoft)"
         },
-        "years": "born 1982",
-        "knownFor": "Singer and guitarist of the younger generation",
-        "about": "A griot singer, Noura is the daughter of the griot Seymali Ould Nanna and the stepdaughter of Dimi Mint Abba, and she plays the ardin harp. She leads a band with her husband, the guitarist Jeiche Ould Chighaly, that mixes Moorish tradition with rock and funk, and tours the world.",
+        "years": "born 1978 (one source)",
+        "knownFor": "Singer and ardin (harp) player of the younger generation",
+        "about": "A griot singer, Noura is the daughter of the musician Seymali Ould Ahmed Vall and the stepdaughter of Dimi Mint Abba, and she plays the ardin harp. She leads a band with her husband, the guitarist Jeiche Ould Chighaly, that mixes Moorish tradition with rock and funk, and tours the world.",
         "portrait": null,
         "works": [],
         "media": []
@@ -509,7 +509,7 @@
         },
         "years": "1831–1910",
         "knownFor": "Saharan scholar and resistance leader",
-        "about": "A Sufi scholar and writer born in the western Sahara, Ma al-Aynin founded a religious centre at Smara and wrote many works. He led the resistance of the Sahrawi and Moorish tribes to the French advance in the early 1900s, and died in Tiznit, Morocco, in 1910.",
+        "about": "A Sufi scholar and writer born in the Hodh, in the south-east of today's Mauritania, Ma al-Aynin founded a religious centre at Smara and wrote many works. He led the resistance of the Sahrawi and Moorish tribes to the French advance in the early 1900s, and died in Tiznit, Morocco, in 1910.",
         "portrait": null,
         "works": [],
         "media": []
@@ -525,7 +525,7 @@
         },
         "years": "died 1087",
         "knownFor": "Almoravid leader from the Sahara",
-        "about": "A Sanhaja chief of the Lamtuna, Abu Bakr led the Almoravids after the death of their founder in 1059, from his base in the Sahara. He gave command of the north to his cousin Yusuf ibn Tashfin, under whom Marrakesh was founded around 1070, and died in 1087.",
+        "about": "A Sanhaja chief of the Lamtuna, Abu Bakr led the Almoravids after the death of their founder in 1059, from his base in the Sahara. He founded Marrakesh around 1070, then went back to the Sahara, leaving the north to his cousin Yusuf ibn Tashfin, and died in 1087.",
         "portrait": null,
         "works": [],
         "media": []
@@ -570,9 +570,9 @@
           "audio": "MRT/audio/med-hondo-41eafd.m4a",
           "audioBy": "Computer voice (Microsoft)"
         },
-        "years": "1936–2019",
+        "years": "1935 or 1936–2019",
         "knownFor": "Director of Soleil Ô",
-        "about": "Born in Atar, Hondo moved to France in the 1950s, worked as an actor and a dubbing artist, and became a pioneer of African cinema. His first feature, Soleil Ô (1970), about an African migrant in Paris, was a landmark; Sarraounia (1986) tells of an African queen's fight against the French. He died in Paris in 2019.",
+        "about": "Born in Atar (some sources say Aïn Beni Mathar in Morocco), Hondo moved to France in the 1950s, worked as an actor and a dubbing artist, and became a pioneer of African cinema. His first feature, Soleil Ô (1970), about an African migrant in Paris, was a landmark; Sarraounia (1986) tells of an African queen's fight against the French. He died in Paris in 2019.",
         "portrait": null,
         "works": [
           {
@@ -595,20 +595,20 @@
       "native": {
         "text": "منتزه حوض آركين",
         "latin": "Muntazah Ḥawḍ Arkīn",
-        "simpleEn": "MAN-ta-zah HAWD ar-KEEN",
-        "simpleRu": "ма́нтаза ха́уд арки́н",
+        "simpleEn": "MOON-ta-zah HAWD ar-KEEN",
+        "simpleRu": "му́нтазах ха́уд арки́н",
         "audio": "MRT/audio/word-9f6645.m4a",
         "audioBy": "Computer voice (Microsoft)"
       },
       "type": "nature",
       "natural": true,
-      "lat": 19.9167,
-      "lon": -16.3,
+      "lat": 20.2347,
+      "lon": -16.1089,
       "location": "on the Atlantic coast in the north-west, between Nouakchott and Nouadhibou",
-      "about": "A huge, shallow bay where the Sahara meets the sea: dunes, mudflats, seagrass and islands. It is a wintering place for about two million waders and other birds from Europe, Siberia and Greenland, one of the biggest such gatherings in the world. The Imraguen fishermen, who fish from sailing boats and work with wild dolphins that herd mullet to their nets, live in the park. UNESCO listed it in 1989.",
+      "about": "A huge, shallow bay where the Sahara meets the sea: dunes, mudflats, seagrass and islands. It is a wintering place for about two million waders and other birds from Europe, Siberia and Greenland, one of the biggest such gatherings in the world. The Imraguen fishermen, who fish from sailing boats and have traditionally worked with wild dolphins that herd mullet to their nets, live in the park. UNESCO listed it in 1989.",
       "built": null,
       "builtBy": null,
-      "keyFact": "Imraguen fishermen and wild dolphins fish together",
+      "keyFact": "Imraguen fishermen traditionally fished with the help of wild dolphins",
       "unesco": {
         "listed": true,
         "year": 1989
@@ -679,7 +679,7 @@
       "natural": false,
       "lat": 20.4617,
       "lon": -12.3694,
-      "location": "in the Adrar plateau, in the Sahara, about 100 km from Atar",
+      "location": "in the Adrar plateau, in the Sahara, about 85 km from Atar",
       "about": "A desert town of stone houses half-buried by dunes, once a rest stop on the caravans to Mecca and called the seventh holy city of Islam. Its old mosque, with a square minaret, dates from the 13th century. Its family libraries hold thousands of old manuscripts on law, astronomy and medicine. In Arabic the whole country was long called Bilad Shinqit, the land of Chinguetti. UNESCO listed it with Ouadane, Tichitt and Oualata in 1996.",
       "built": "13th century",
       "builtBy": "Local Saharan scholars and merchants",
@@ -785,7 +785,9 @@
         "text": "ceebu jën",
         "lang": "wo",
         "simpleEn": "CHEH-boo-jen",
-        "simpleRu": "че́бу джен"
+        "simpleRu": "че́бу джен",
+        "audio": "MRT/audio/ceebu-jen-deca65.m4a",
+        "audioBy": "Mamadou Sy (Wikimedia Commons), CC BY 2.0 fr"
       },
       "about": "Rice cooked in a tomato sauce with fish and vegetables, from the Wolof tradition of the Senegal river valley and the coast. It is the best-known dish in the cities and is shared from one big bowl.",
       "image": {
@@ -833,7 +835,7 @@
         "audio": "MRT/audio/word-e3cff1.m4a",
         "audioBy": "Computer voice (Microsoft)"
       },
-      "about": "Millet couscous or porridge served with sour milk (zrig, when diluted with water), a food of the herders and a drink for hot afternoons, usually from a wooden bowl.",
+      "about": "Sweet millet porridge served with sour milk or yoghurt, eaten above all in the south along the Senegal river. Zrig, sour milk mixed with water and sugar, is a separate drink.",
       "image": {
         "commons": "File:Lakh - araw millet porridge 4. platter.jpg",
         "file": "MRT/lakh-araw-millet-porridge-4-platter-8b4066.webp",
@@ -855,7 +857,7 @@
     "asOf": "December 2026",
     "items": [
       "Government: Prime Minister Moctar Ould Djay resigned in October 2026 after power cuts in Nouakchott and was reappointed the same day (Sahara Reporters, 9 October 2026)",
-      "National dialogue: a roadmap for a dialogue between the president's majority and the opposition coalition was agreed on 23 July 2026, after 16 months of talks. The agenda includes slavery, the humanitarian legacy of the 1989 events, the electoral framework, corruption and the rule of law; parts of the opposition remain doubtful (Le360, AllAfrica)",
+      "National dialogue: a roadmap for a dialogue between the president's majority and the opposition coalition was agreed by July 2026, after 16 months of talks. The agenda includes slavery, the humanitarian legacy of the 1989 events, the electoral framework, corruption and the rule of law; parts of the opposition remain doubtful (Le360, AllAfrica)",
       "Politics: opposition groups accused the ruling party of a campaign for a third term for President Ghazouani in September 2026, and a critic was arrested in Nouakchott on 7 December 2026; the Islamist party Tawassoul called the arrest a violation of free expression (Rio Times, reporting). Mauritania's constitution limits a president to two terms",
       "Gas: the Grand Tortue Ahmeyim field, shared with Senegal, shipped its first cargo in April 2025; on 1 July 2026 Mauritania signed with ACWA Power for its first gas power plant (230 MW), and on 15 December 2026 Mauritania and Senegal signed 15 cooperation texts in Dakar (Financial Afrik, Rio Times)"
     ]

@@ -48,7 +48,7 @@
       "population": 1278469,
       "year": 2023,
       "location": "at the tip of the Cap-Vert peninsula, the westernmost point of mainland Africa, on the Atlantic coast",
-      "about": "Dakar is the political, business and cultural centre. The French made it the capital of French West Africa in 1902, and it became Senegal's capital at independence in 1960. It has the country's main port, the IFAN museum of African arts, the Sandaga market and the ferry to Gorée Island. The African Renaissance Monument stands on a hill above it. The new Blaise Diagne airport lies about 45 km to the east. The figure is the 2023 census count for the Dakar department, which is the city itself (19 districts). The wider Dakar region, with Pikine, Guédiawaye, Keur Massar and Rufisque, had 4,004,427 people.",
+      "about": "Dakar is the political, business and cultural centre. The French made it the capital of French West Africa in 1902, and it became Senegal's capital at independence in 1960. It has the country's main port, the IFAN museum of African arts and the ferry to Gorée Island. The African Renaissance Monument stands on a hill above it. The new Blaise Diagne airport lies about 45 km to the east. The figure is the 2023 census count for the Dakar department, which is the city itself (19 districts). The wider Dakar region, with Pikine, Guédiawaye, Keur Massar and Rufisque, had 4,004,427 people.",
       "founded": "1857 (French fort and trading post)",
       "media": [
         {
@@ -71,11 +71,11 @@
       "native": {
         "text": "Tuubaa",
         "lang": "wo",
-        "simpleEn": "too-BAA",
-        "simpleRu": "туба́а"
+        "simpleEn": "TOO-baa",
+        "simpleRu": "ту́баа"
       },
-      "lat": 14.8665,
-      "lon": -15.8994,
+      "lat": 14.8646,
+      "lon": -15.876,
       "population": 1120824,
       "year": 2023,
       "location": "in the Diourbel region, in the dry centre-west of the country, about 190 km east of Dakar",
@@ -100,14 +100,14 @@
       "native": {
         "text": "Cees",
         "lang": "wo",
-        "simpleEn": "CHAYS",
+        "simpleEn": "CHEHS",
         "simpleRu": "чэ́эс"
       },
       "lat": 14.7916,
       "lon": -16.9249,
       "population": 391253,
       "year": 2023,
-      "location": "about 70 km east of Dakar, in the Thiès region capital, on the Dakar–Niger railway",
+      "location": "about 70 km east of Dakar, the capital of the Thiès region, on the Dakar–Niger railway",
       "about": "Thiès is a regional capital and rail junction, often called the city of railwaymen. The Dakar–Niger line, built by the French from 1907 to link Dakar with the Niger river in Mali, had its main workshops here, and the great railway strike of 1947–1948 began among its workers. The city is also known for the Manufactures sénégalaises des arts décoratifs, a tapestry workshop founded in 1966 to produce large wall hangings by Senegalese artists. The figure is the 2023 census count for the city.",
       "media": [
         {
@@ -130,8 +130,8 @@
         "simpleEn": "KAW-lakh",
         "simpleRu": "ка́улах"
       },
-      "lat": 14.15,
-      "lon": -16.0833,
+      "lat": 14.1388,
+      "lon": -16.0764,
       "population": 298904,
       "year": 2023,
       "location": "on the Saloum river, about 190 km south-east of Dakar, in the centre of the peanut basin",
@@ -207,8 +207,8 @@
   "anthem": {
     "native": {
       "text": "Pincez tous vos koras, frappez les balafons",
-      "simpleEn": "pan-SAY TOO voh ko-RAS, fra-PAY lay ba-la-FON",
-      "simpleRu": "пансе́ ту во кора́с, фрапе́ ле балафо́н",
+      "simpleEn": "pan-SAY TOO voh ko-RAH, fra-PAY lay ba-la-FON",
+      "simpleRu": "пансе́ ту во кора́, фрапе́ ле балафо́н",
       "audio": "SEN/audio/pincez-tous-vos-koras-frappez-les-balafo-10c155.m4a",
       "audioBy": "Computer voice (Microsoft)"
     },
@@ -220,8 +220,8 @@
     "name": "West African CFA franc",
     "native": {
       "text": "franc CFA",
-      "simpleEn": "FRON say-ay-AH",
-      "simpleRu": "фра́н сеа́",
+      "simpleEn": "frahn say-eff-AH",
+      "simpleRu": "фран сефа́",
       "audio": "SEN/audio/franc-cfa-ef8c5d.m4a",
       "audioBy": "Computer voice (Microsoft)"
     },
@@ -246,38 +246,38 @@
   "drivingSide": "right",
   "exports": [
     {
+      "item": "Crude oil (offshore production began in 2024)",
+      "icon": "🛢️"
+    },
+    {
       "item": "Gold",
       "icon": "🪙"
     },
     {
-      "item": "Crude oil (offshore production began in 2024)",
-      "icon": "🛢️"
+      "item": "Refined petroleum products",
+      "icon": "⛽"
     },
     {
       "item": "Fish and seafood",
       "icon": "🐟"
     },
     {
-      "item": "Phosphates and fertilisers",
+      "item": "Phosphoric acid and fertilisers",
       "icon": "🧪"
-    },
-    {
-      "item": "Peanuts",
-      "icon": "🥜"
     }
   ],
   "economySummary": "A services-led economy that grew steadily for years, with fishing, peanuts, gold, phosphates, tourism and money sent home by Senegalese abroad as its mainstays. Offshore oil production began in 2024 and gas projects shared with Mauritania followed. Farming employs many people but depends on the rains, and the fishing sector is under pressure from overfishing and foreign fleets. Many young Senegalese leave for Europe by sea or by land. Public debt became a central issue after an audit found much higher borrowing than first reported (see Recent).",
   "religion": [
     {
       "name": "Muslim (mostly Sunni, in Sufi brotherhoods: Tijaniyya, Mouride and others)",
-      "percent": 96
+      "percent": 97
     },
     {
       "name": "Christian (mostly Catholic) and traditional beliefs",
-      "percent": 4
+      "percent": 3
     }
   ],
-  "religionYear": 2020,
+  "religionYear": 2022,
   "ethnicGroups": [
     "Wolof",
     "Fula (Pulaar)",
@@ -294,7 +294,7 @@
         "audioBy": "Computer voice (Microsoft)"
       },
       "fact": "648 m",
-      "note": "An unnamed hill on the border with Guinea, in the Kédougou region, in the foothills of the Fouta Djallon; the figure is the one most often given, but older sources say 581 m, and others 638 m or 642 m. Most of Senegal is flat and low. Shared with Guinea.",
+      "note": "A ridge on the border with Guinea, called Baunez in recent reference texts, in the Kédougou region, in the foothills of the Fouta Djallon; the figure is the one most often given, but older sources say 581 m, and others 638 m or 642 m. Most of Senegal is flat and low. Shared with Guinea.",
       "image": null
     },
     "longestRiver": {
@@ -306,8 +306,8 @@
         "audio": "SEN/audio/fleuve-senegal-c2fd33.m4a",
         "audioBy": "Computer voice (Microsoft)"
       },
-      "fact": "about 1,086 km in total (shared)",
-      "note": "Its lower course makes the border with Mauritania, so most of the river lies between the two countries rather than inside Senegal; the exact length of the stretch on the Senegalese side is not published. The Gambia River, about 1,130 km in total, also flows through eastern and southern Senegal before crossing into the Gambia.",
+      "fact": "about 740 km along the border with Mauritania (1,086 km in all)",
+      "note": "Its lower course makes the border with Mauritania, so most of the river lies between the two countries rather than inside Senegal. The Gambia River, about 1,130 km in total, also flows through eastern and southern Senegal before crossing into the Gambia.",
       "image": {
         "commons": "File:Fluss Senegal.jpg",
         "file": "SEN/fluss-senegal-cfe7e7.webp",
@@ -384,7 +384,7 @@
         },
         "years": "1928–2008",
         "knownFor": "Painter and founder of the Dakar School",
-        "about": "Born in Saint-Louis, N'Diaye studied architecture and then painting in Montpellier and Paris. After independence he founded the arts department at the Dakar fine-arts school and taught there until 1966, and with Papa Ibra Tall co-founded the Dakar School. He lived in France from 1967 and returned to Saint-Louis in 2000. He is known for dark, expressive oils of jazz musicians, butchers' stalls and sacrificed sheep. His work is still under copyright.",
+        "about": "Born in Saint-Louis, N'Diaye studied architecture and then painting in Montpellier and Paris. After independence he founded the arts department at the Dakar fine-arts school and taught there until 1966, and with Papa Ibra Tall co-founded the Dakar School. He lived in France from 1967 and died in the Paris area in 2008; in 2000 he returned to Saint-Louis for an exhibition. He is known for dark, expressive oils of jazz musicians, butchers' stalls and sacrificed sheep. His work is still under copyright.",
         "portrait": {
           "commons": "File:Iba N'Diaye (1995).png",
           "file": "SEN/iba-n-diaye-1995-131711.webp",
@@ -423,7 +423,7 @@
         },
         "years": "1935–2015",
         "knownFor": "Painter and tapestry designer, co-founder of the Dakar School",
-        "about": "Born in Tivaouane, Tall studied architecture and fine arts in Paris and returned to Senegal in 1960. With Iba N'Diaye he founded the national fine-arts school in Dakar and shaped the \"Dakar School\", which backed President Senghor's idea of négritude in art. In 1965 he started the Manufactures sénégalaises des arts décoratifs in Thiès, which wove his designs and those of other artists into tapestries. His work is still under copyright.",
+        "about": "Born in Tivaouane, Tall studied architecture and fine arts in Paris and returned to Senegal in 1960. With Iba N'Diaye he founded the national fine-arts school in Dakar and shaped the \"Dakar School\", which backed President Senghor's idea of négritude in art. In 1966 he became the first director of the Manufactures sénégalaises des arts décoratifs in Thiès, which wove his designs and those of other artists into tapestries. His work is still under copyright.",
         "portrait": null,
         "works": [
           {
@@ -446,7 +446,7 @@
         },
         "years": "1906–2001",
         "knownFor": "Poet, thinker of négritude and first president of Senegal",
-        "about": "Born in Joal, Senghor studied in Paris, was a prisoner of war in 1940–1942, and in 1946 became a deputy in the French parliament. With Aimé Césaire and Léon-Gontran Damas he developed négritude, the celebration of black culture. He led Senegal from 1960 to 1980, then retired, and in 1983 became the first African member of the Académie française. His poems, such as the collection Chants d'ombre, are widely taught. Critics note that his government jailed his prime minister Mamadou Dia in 1962 and ran a one-party system from 1966 to 1974.",
+        "about": "Born in Joal, Senghor studied in Paris, was a prisoner of war in 1940–1942, and in 1945 was elected a deputy in the French parliament. With Aimé Césaire and Léon-Gontran Damas he developed négritude, the celebration of black culture. He led Senegal from 1960 to 1980, then retired, and in 1983 became the first African member of the Académie française. His poems, such as the collection Chants d'ombre, are widely taught. Critics note that his government jailed his prime minister Mamadou Dia in 1962 and ran a one-party system from 1966 to 1974.",
         "portrait": {
           "commons": "File:Léopold Sédar Senghor.jpg",
           "file": "SEN/leopold-sedar-senghor-41c2f2.webp",
@@ -486,16 +486,7 @@
         "years": "1929–1981",
         "knownFor": "Novelist of So Long a Letter",
         "about": "Born in Dakar, Bâ trained as a teacher, was married and divorced, and raised nine children. Her first novel, Une si longue lettre (So Long a Letter, 1979), is a letter from a widow to a friend about polygamy, caste and women's roles, and won the first Noma Award for African publishing in 1980. It is one of the most widely read African novels. She died in 1981, just before her second novel, Un chant écarlate, was published.",
-        "portrait": {
-          "commons": "File:Mariama Bâ vers 1958 Unesco Domaine public.jpg",
-          "file": "SEN/mariama-ba-vers-1958-unesco-domaine-public-9bb7d5.webp",
-          "thumb": "SEN/mariama-ba-vers-1958-unesco-domaine-public-9bb7d5-thumb.webp",
-          "width": 300,
-          "height": 400,
-          "license": "Public domain",
-          "author": "Unknown author",
-          "source": "https://commons.wikimedia.org/wiki/File:Mariama_B%C3%A2_vers_1958_Unesco_Domaine_public.jpg"
-        },
+        "portrait": null,
         "works": [
           {
             "title": "Une si longue lettre (So Long a Letter)",
@@ -595,7 +586,7 @@
         },
         "years": "born 1953",
         "knownFor": "Fula singer and songwriter from the Senegal river valley",
-        "about": "Born in Podor, Maal sings in Pulaar and blends the music of Fula griots with guitar and drums. He studied in Dakar and Paris and formed the band Daande Lenol (The Voice of the People) in the 1980s. He became widely known with the albums Djam Leelii (1984), Firin' in Fouta (1994) and Television (2009), tours the world, and is a UN Development Programme goodwill ambassador.",
+        "about": "Born in Podor, Maal sings in Pulaar and blends the music of Fula griots with guitar and drums. He studied in Dakar and Paris and formed the band Daande Lenol (The Voice of the People) in the 1980s. He became widely known with the albums Djam Leelii (recorded 1984, released 1989), Firin' in Fouta (1994) and Television (2009), tours the world, and has been a goodwill ambassador of the UN Convention to Combat Desertification since 2023.",
         "portrait": {
           "commons": "File:Baaba Maal 2.jpg",
           "file": "SEN/baaba-maal-2-c8db88.webp",
@@ -610,7 +601,7 @@
         "works": [
           {
             "title": "Djam Leelii",
-            "year": 1984
+            "year": 1989
           },
           {
             "title": "Firin' in Fouta",
@@ -634,7 +625,7 @@
         },
         "years": "born 1956",
         "knownFor": "Singer-songwriter, called the Bob Dylan of Africa",
-        "about": "Born in Niger and raised in Rufisque, Lô sings in Wolof, French and other languages, usually with an acoustic guitar and harmonica. After the band Super Diamono in the 1980s, he went solo and wrote \"Tajabone\" (1990), his best-known song, which became a hit across Africa and Europe. The Spanish director Pedro Almodóvar used his music in the film Live Flesh (1997).",
+        "about": "Born in Niger and raised in Rufisque, Lô sings in Wolof, French and other languages, usually with an acoustic guitar and harmonica. After the band Super Diamono in the 1980s, he went solo and wrote \"Tajabone\" (1990), his best-known song, which became a hit across Africa and Europe. The Spanish director Pedro Almodóvar used \"Tajabone\" in the film All About My Mother (1999).",
         "portrait": {
           "commons": "File:Ismael Lo.jpg",
           "file": "SEN/ismael-lo-791ef2.webp",
@@ -651,7 +642,7 @@
             "title": "Tajabone"
           },
           {
-            "title": "Dabbah"
+            "title": "Dabah"
           },
           {
             "title": "Jammu Africa"
@@ -854,7 +845,7 @@
       "lat": 14.6669,
       "lon": -17.3983,
       "location": "in the bay of Dakar, a 20-minute ferry ride from the city",
-      "about": "A small car-free island of pastel colonial houses and narrow lanes, with the Maison des Esclaves (House of Slaves), a memorial that thousands of visitors a year, including popes and presidents, have visited. Portuguese, Dutch, English and French in turn held the island from the 15th century and used it as a trading post in the slave trade. Many historians say far fewer enslaved people left from Gorée than the memorial's early claims suggested, while agreeing that the island took part in the trade.",
+      "about": "A small car-free island of pastel colonial houses and narrow lanes, with the Maison des Esclaves (House of Slaves), a memorial that thousands of visitors a year, including Pope John Paul II (1992) and several presidents, have visited. Portuguese, Dutch, English and French in turn held the island from the 15th century and used it as a trading post in the slave trade. Many historians say far fewer enslaved people left from Gorée than the memorial's early claims suggested, while agreeing that the island took part in the trade.",
       "built": "from the 15th century; most buildings 18th–19th century",
       "builtBy": "Portuguese, Dutch, British and French traders",
       "keyFact": null,
@@ -925,8 +916,8 @@
       },
       "type": "oldtown",
       "natural": false,
-      "lat": 16.0179,
-      "lon": -16.5,
+      "lat": 16.0286,
+      "lon": -16.5048,
       "location": "on a narrow island in the Senegal river, close to its mouth, in the far north-west",
       "about": "Founded by the French in 1659, Saint-Louis was the capital of Senegal until 1957 and of French West Africa until 1902. Its island is a grid of wooden balconied houses, a governor's palace and the Faidherbe Bridge, a 1897 iron bridge linking it to the mainland. Fishing boats crowd the Langue de Barbarie sandbar and the island hosts the Saint-Louis Jazz Festival each year.",
       "built": "founded 1659; most buildings 19th century",
@@ -965,10 +956,10 @@
       "lat": 13.0833,
       "lon": -12.7167,
       "location": "in the south-east, in the Tambacounda and Kédougou regions, along the Gambia river",
-      "about": "Senegal's largest national park, about 9,000 km² of savannah, gallery forest and wetlands along the Gambia River. It shelters chimpanzees, lions, elephants, hippos and the giant (Derby) eland, but poaching and mining have cut many populations. UNESCO put it on its danger list in 2007 and removed it in 2024 after a recovery plan. Roads can be hard to pass during the rains.",
+      "about": "Senegal's largest national park, about 9,000 km² of savannah, gallery forest and wetlands along the Gambia River. It shelters chimpanzees, lions, hippos and the giant (Derby) eland, but poaching and mining have cut many populations, and only a handful of elephants are left. UNESCO put it on its danger list in 2007 and removed it in 2024 after a recovery plan. Roads can be hard to pass during the rains.",
       "built": null,
       "builtBy": null,
-      "keyFact": "West Africa's largest national park (about 9,130 km²), with lions, elephants, hippos and chimpanzees; it was put on UNESCO's danger list in 2007 and removed from it in 2024.",
+      "keyFact": "Senegal's largest national park (about 9,130 km²), with lions, hippos and chimpanzees; it was put on UNESCO's danger list in 2007 and removed from it in 2024.",
       "unesco": {
         "listed": true,
         "year": 1981
@@ -1002,10 +993,10 @@
       "lat": 16.4,
       "lon": -16.2333,
       "location": "in the Senegal river delta, about 60 km north of Saint-Louis",
-      "about": "A wetland of lakes, channels and reed beds in the delta, one of the world's richest sites for migrating birds. Over a million birds from Europe winter here each year, among them white pelicans, flamingos, purple herons and ducks, after crossing the Sahara. It is best seen by boat between November and April.",
+      "about": "A wetland of lakes, channels and reed beds in the delta, one of the world's richest sites for migrating birds. Over a million migrating birds, many of them ducks and waders from Europe, winter here each year after crossing the Sahara, beside African birds such as white pelicans, which breed here, and flamingos. It is best seen by boat between November and April.",
       "built": null,
       "builtBy": null,
-      "keyFact": "One of the world's biggest bird refuges: millions of migratory birds winter here, including pelicans and flamingos.",
+      "keyFact": "One of the world's biggest bird refuges: over a million migratory birds winter here, beside pelicans and flamingos.",
       "unesco": {
         "listed": true,
         "year": 1981
@@ -1112,9 +1103,9 @@
       "lat": 14.7213,
       "lon": -17.4944,
       "location": "on a hill in Ouakam, a western district of Dakar",
-      "about": "A bronze statue 49 m tall, set on a hill, that shows a man holding a child and lifting a woman behind him towards the sea. President Abdoulaye Wade ordered it for the 50th anniversary of independence and it was unveiled on 4 April 2010. North Korea's Mansudae Overseas Projects built it. It cost a reported 27 million US dollars and drew criticism from imams, who called it idolatrous, and from critics of its cost and of Wade's claim to part of the income.",
+      "about": "A bronze statue 49 m tall, set on a hill, that shows a man holding a child and lifting a woman behind him towards the sea. President Abdoulaye Wade ordered it for the 50th anniversary of independence and it was unveiled on 3 April 2010. North Korea's Mansudae Overseas Projects built it. It cost a reported 27 million US dollars and drew criticism from imams, who called it idolatrous, and from critics of its cost and of Wade's claim to part of the income.",
       "built": "2010",
-      "builtBy": "designed by Pierre Goudiaby Atepa; built by Mansudae Overseas Projects (North Korea)",
+      "builtBy": "designed and built by Mansudae Overseas Projects (North Korea), from a model by the sculptor Virgil Magherusan",
       "keyFact": null,
       "unesco": {
         "listed": false,
@@ -1178,7 +1169,7 @@
       "native": {
         "text": "Ceebu jën",
         "lang": "wo",
-        "simpleEn": "CHAY-boo JUN",
+        "simpleEn": "CHEH-boo JUN",
         "simpleRu": "чэ́бу джэ́н"
       },
       "about": "Fish cooked in a rich tomato sauce with onions, carrots, cassava, cabbage and aubergine, then served on rice that has taken up the sauce. Often called the national dish, it comes from Saint-Louis. UNESCO added it to its list of intangible cultural heritage in 2021.",
