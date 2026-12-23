@@ -59,11 +59,13 @@ const Pronunciation = z.object({
   script: z.string(), // the name in its own script
   latin: z.string(), // Latin transliteration (same as script for Latin alphabets)
   say: z.string().optional(), // what the speaker reads when the script is ambiguous (kana for Japanese)
-  ipa: z.string(),
+  ipa: z.string().nullable(), // null when no source gives it
   simpleEn: z.string(), // stressed syllable in CAPS: "SWOH-mee"
   simpleRu: z.string(), // stress marked with an acute accent: "СУ́О-ми"
   audioFile: z.string().nullable(),
   audioBy: z.string().optional(),
+  /** As in `Native`: no source gives a stressed syllable (Hausa, Yoruba and Igbo have tones instead). */
+  stressUnknown: z.literal(true).optional(),
 })
 
 /**

@@ -403,9 +403,9 @@ const TOPICS: Topic[] = [
           </p>
           <Facts
             rows={[
-              ['English sounds', n.simpleEn],
+              ['English sounds', n.stressUnknown ? `${n.simpleEn} (stress not known)` : n.simpleEn],
               ['Russian sounds', n.simpleRu],
-              ['IPA', `/${n.ipa}/`],
+              ...(n.ipa ? [['IPA', `/${n.ipa}/`] as [string, string]] : []),
             ]}
           />
         </div>

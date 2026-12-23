@@ -19,7 +19,7 @@ Dated; check each item on or soon after its date, update the files, then delete 
 - **Ongoing:** Iran's situation after the 2026 war (IRN.json timeline says no settled peace by December 2026); also a new Iranian census or Statistical Centre city counts, and the end of the transition to the redenominated rial.
 - **January 2027:** Lebanon: the Hezbollah protests in Beirut, the truce and the talks with Israel (LBN recent block); the protests in Tunisia (TUN); Iranian attacks on Jordan (JOR).
 - **Ongoing:** Gaza, Lebanon and Israel war figures and control lines (ISR, PSE, LBN timelines quote ministry counts of 21 Nov / early Sept 2026); Israel's minority government (new election if it falls).
-- **Ongoing:** Yemen (Houthi advance on Aden, ceasefire proposal of 29 Nov 2026) and the Iran war's effects on the Gulf (OMN, ARE timelines).
+- **Ongoing:** Yemen (Houthi advance on Aden, ceasefire proposal of 29 Nov 2026) and the Iran war's effects on the Gulf (SAU, ARE, OMN recent blocks); the Houthi-Saudi war (SAU, YEM); Iran's step at the UN Security Council against the UAE.
 - **Late Dec 2026:** Cyprus end-2025 population estimate (CYSTAT); CYP.json still uses end-2024.
 - **25 February 2027:** Mongolia's presidential election (gov/MNG.json and the MNG recent block).
 - **2027:** the law fixing the words of San Marino's anthem (SMR anthem note); whether the EU agreement of Andorra and San Marino enters into force (AND, SMR recent blocks); the war between Afghanistan and Pakistan (AFG recent block).
@@ -28,6 +28,8 @@ Dated; check each item on or soon after its date, update the files, then delete 
 - **February 2027:** Myanmar's planned peace conference (Min Aung Hlaing, Nov 2026); MMR recent block.
 - **1 July 2027:** the World Bank's new income groups (16 country files name one: search for "-income").
 - **2027:** Pakse's proposed new name (LAO). Laos 2025 census city figures (LAO cities use 2015); Cambodia/Thailand border and sea-boundary talks (KHM, THA recent blocks); Najib's appeal (MYS).
+- **16 January 2027:** Nigeria's presidential and parliamentary election, governors on 6 February (NGA recent block, gov/NGA.json).
+- **January 2027:** Malaysia: does Anwar keep his majority without Barisan Nasional, and are the new deputy prime minister and ministers sworn in (MYS recent block, gov/MYS.json)? Philippines: Vice President Sotto's oath; Rodrigo Duterte's trial (PHL).
 - **Ongoing:** Hashim Thaçi's appeal at the Kosovo Specialist Chambers (case KSC-CA-2026-04; XKX recent block); the protests in Albania against the Rama government (ALB recent block); Montenegro's EU chapters, 27 of 33 closed on 15 Dec 2026 (MNE recent block).
 - **January 2027:** New Zealand's new government (talks with the Opportunity Party after the 7 Nov 2026 election; gov/NZL.json says caretaker Luxon); Governor-General Kiro's term ends 31 Mar 2027.
 - **June 2027:** Australia's 2026 Census results (AUS population and cities).
@@ -120,6 +122,17 @@ The owner asked (23 Dec 2026) for the remaining audits, the tracing of the 63 ea
 - **Algeria, Fatma N'Soumer:** portrait removed; the engraving shows an unnamed Kabyle woman.
 - **Algeria and Morocco, Western Sahara:** the end of the UN mission on 31 October 2026 and the Polisario Front's general mobilisation of 10 November are under Recent.
 - **Morocco, Gharbaoui:** says plainly that he died by suicide.
+
+### Audit batch 15 (Saudi Arabia, UAE, Philippines, Malaysia, Taiwan, Nigeria)
+- **UAE, timeline:** Iran's attack of 28 February 2026 is no longer in the timeline. It is under Recent, as your rule about recent news asks. An earlier note had kept it in both.
+- **Wars in the Gulf:** Saudi Arabia and the UAE now have items under Recent on Iran's strikes, and Saudi Arabia also on the renewed war with the Houthis (attack on Riyadh's airport, 10 October 2026).
+- **Mandarin stress:** all Chinese words stay stressed on the last syllable, for Taiwan and China alike. It is one published description; other linguists say that Mandarin has no such stress. The source log marks it as doubtful.
+- **Philippines, Banaue and Intramuros:** no longer marked as UNESCO sites. UNESCO lists five other groups of terraces nearby and one church inside Intramuros; the texts say so.
+- **Philippines, vice president:** Vicente "Tito" Sotto III added on the day Congress confirmed him.
+- **Nigeria, tone languages:** Hausa, Yoruba, Igbo and Edo have tones, not a stressed syllable, so these words are now shown without one ("stress not known"). The app can now do this for a country's own name too.
+- **Nigeria, timeline:** the killings between herders and farmers (19,000 to 28,000 since 1999) and by the gangs in the north-west were missing and are added.
+- **Taiwan, White Terror:** both published ranges of figures instead of "tens of thousands" and "thousands".
+- **Saudi Arabia, Empty Quarter:** the old picture was taken in the UAE. The new one is from near Najran; it shows flat sand and a bush, because no free picture of the high dunes on the Saudi side was found among those looked at.
 
 ## Finland (Phase 2 sample)
 
@@ -1965,6 +1978,8 @@ Armenian genocide terminology (Armenia, most historians and 36 states vs Turkey)
 
 ### Saudi Arabia
 
+*Written before the audit of 23 Dec 2026. Where it differs from "Audit batch 15" or the source log, those are right.*
+
 - **City figures (method):** GASTAT 2022 census figures for the city itself, as listed on citypopulation.de ("General Statistics Authority"): Riyadh 6,924,566, Jeddah 3,712,917, Mecca 2,385,509, Medina 1,411,599, Dammam 1,386,166. GASTAT's own city table was not reachable. Other sites give Riyadh 7,009,100 (Wikipedia metropolitan table) and Dammam 1,386,671 or 1,532,300. **Close call:** Medina (1,411,599) is only about 25,000 above Dammam, so the third place depends on the exact figures; if GASTAT's table differs, swap them.
 - **Population:** 35,300,280 (GASTAT mid-2024 estimate, published July 2025). No mid-2025 figure was found. The 2022 census counted 32,175,224 (about 18.8 million Saudis and 13.4 million non-Saudis). Re-check when GASTAT publishes the 2025 estimate.
 - **Area:** 2,149,690 km² is the CIA World Factbook figure (also used by FAO and the UN); no GASTAT figure was found. Other sources go up to about 2,240,000 km² (the south-eastern border with Oman, the UAE and Yemen is not fully demarcated in the open desert).
@@ -2029,6 +2044,8 @@ Armenian genocide terminology (Armenia, most historians and 36 states vs Turkey)
 - **Lead review (12 Dec 2026):** drone strikes confirmed (Duqm 1 and 3 March, Salalah 11 March 2026; press reports blame Iran, Oman has not publicly attributed them). Emblem author set to Government of Oman. `mapBounds` set to [[51.8,16.5],[60,26.5]] so Musandam shows on the country map. Muscat is the governorate (city spread over its wilayats); other cities are 2020 census localities.
 
 ### United Arab Emirates
+
+*Written before the audit of 23 Dec 2026. Where it differs from "Audit batch 15" or the source log, those are right.*
 
 - **City populations (mixed units, mixed years).** Each emirate publishes on its own terms. Abu Dhabi (capital) = "Abu Dhabi Region" 2,823,340 and Al Ain = "Al Ain Region" 986,910, both from the Statistics Centre Abu Dhabi 2024 estimate (the region includes suburbs, islands and villages; the Al Ain city alone was 766,936 in the 2017 census per Wikidata). Dubai = the whole Emirate of Dubai, 4.58 million at the end of 2025 (Dubai Data and Statistics Establishment; no separate city figure is published, and the emirate is almost entirely the city, with the Hatta exclave). Sharjah = Sharjah city 1,899,202 in the 2025 census (emirate 2,135,888). Ranking Dubai > Sharjah > Al Ain is safe on any method; Ajman (about half a million) was not checked for 2025 and is smaller than Al Ain on every figure seen. Years differ (2024 for the Abu Dhabi emirate, 2025 for Dubai and Sharjah). Re-check when SCAD publishes its 2025 numbers.
 - **Total population 12.06 million (2025).** FCSC population register, as reported by Gulf News (14-15 November 2026); the 2024 FCSC figure was 11,294,243. No official FCSC split between citizens and foreigners was found. The "88-89% foreign" comes from the Sharjah 2025 census (89% non-citizens, 11% Emirati) and secondary estimates (Emiratis about 1.3 million, 11.5%); HRW also writes "88 percent". Treat as an estimate.
@@ -2153,6 +2170,8 @@ Owner's rule: recent news (sport results, single events, anything from 2025 on) 
 - Lead review: Jimmy Lai's 20-year sentence (9 Feb 2026) checked on the web; the Everest wonder had the same photo as the highest peak, replaced by "Mount Everest from Rongbuk may 2005.JPG". Sea neighbours follow China's own list (JPN, KOR, TWN, PHL, MYS, BRN, IDN).
 
 ### Taiwan (TWN)
+
+*Written before the audit of 23 Dec 2026. Where it differs from "Audit batch 15" or the source log, those are right.*
 
 - **Name and status wording:** the app's index lists "Taiwan" (status "partial"); the file says plainly that Beijing claims Taiwan, that the Republic of China has been governed separately since 1949, and that about a dozen states (12 per a Reuters factbox of 2 May 2026: Belize, Guatemala, Paraguay, Haiti, St Kitts and Nevis, St Lucia, St Vincent and the Grenadines, Marshall Islands, Palau, Tuvalu, Eswatini, the Vatican) recognise it. The timeline says "about a dozen" so it does not go out of date; the exact count is in `recent`.
 - **Cities:** Ministry of the Interior household-registration figures, end of September 2026 (Demography Quarterly, Autumn 2026): Taipei 2,418,872; New Taipei 4,034,572; Taichung 2,866,367; Kaohsiung 2,705,240 (Taoyuan 2,358,611 and Tainan 1,845,313 are 5th and 6th). All six are special municipalities and ranked by the same figure, as the owner's rule for cities that are themselves the municipality. New Taipei is a ring of 29 districts around Taipei (suburbs, hills and a coast), so it is a "wide municipality" in the sense of the owner's rule, but the MOI publishes no separate urban figure and it is a special municipality in its own right; kept as the city. Population is registered (household registration), not a census count.
@@ -2870,6 +2889,8 @@ Owner's rule: recent news (sport results, single events, anything from 2025 on) 
 - **Close calls left for the owner:** Ghana's Accra Metropolitan figure (284,124) is smaller than Kumasi and Tamale because Ghana splits its cities into many municipal assemblies (the files explain it); Cheryl Dunye (born in Monrovia, raised in the US) as a Liberian director; Cesária Évora among Cape Verde's historical figures.
 
 ### Nigeria (NGA)
+
+*Written before the audit of 23 Dec 2026. Where it differs from "Audit batch 15" or the source log, those are right.*
 
 - **City figures, one method for all (2006 census).** Nigeria's last census was 2006; the 2023 census was postponed and no new date is set (allAfrica, June 2026: "20 years without a census"). All four cities use the 2006 census count for the built-up city as compiled by Wikipedia from the National Population Commission: Lagos 7,099,490, Kano 2,828,861, Ibadan 2,559,853, Abuja 776,298. The Abuja figure (Abuja Municipal Area Council) is far too low today (the FCT was projected at 3.07 million for 2022 by the NBS, per citypopulation.de); it is kept for consistency and the page says so. Other methods give different pictures (UN agglomerations: Lagos about 15 million, Kano about 4.9, Ibadan about 3.6, Abuja about 2.7, quoted by worldometers) but the ranking is the same.
 - **What the figures cover.** Lagos (7,099,490) is footnoted on Wikipedia as 16 of Lagos State's 20 LGAs (Badagry, Epe, Ibeju-Lekki, Ikorodu left out); the 2006 state figure is 9.1 million, and Lagos State's own estimates are far higher. Kano is a sum of 8 LGAs. Ibadan: Wikipedia's table says 2,559,853, Wikidata's 2006 value is 2,550,593; I used the table figure and said it is uncertain by a few thousand. I could not open the NPC census tables themselves, so the LGA lists come from Wikipedia.
@@ -3949,6 +3970,8 @@ Owner's rule: recent news (sport results, single events, anything from 2025 on) 
 
 ### Malaysia (MYS)
 
+*Written before the audit of 23 Dec 2026. Where it differs from "Audit batch 15" or the source log, those are right.*
+
 #### Malaysia
 
 - **Cities (unit, year, rule).** All figures are the 2020 census (DOSM) by local-authority area, via Wikipedia's "List of urban areas in Malaysia by population" (the DOSM table itself was not opened; the key-findings page would not load a table). Ranked all by the same method. Rule applied: suburbs of the capital's continuous urban area skipped, except a first-level (state) capital. Skipped Klang Valley towns: Kajang 1,047,356, Subang Jaya 902,086, Klang 902,025 (also the royal capital, but Selangor's capital is Shah Alam), Petaling Jaya 771,687, Selayang 764,327, Ampang Jaya 531,904. Kept: Shah Alam 812,327 (Selangor's capital). Result: Seberang Perai 946,092, Johor Bahru 858,118, Shah Alam 812,327. Close calls: George Town (Penang's capital, 794,313) is 4th and Ipoh (Perak's capital, 759,952) 5th. Seberang Perai is a very wide city council area (748 km², Butterworth, Bukit Mertajam and rural land, city since 2019) and is not a state capital; if the owner prefers town-level figures, it should be replaced by George Town. Johor Bahru and Iskandar Puteri (575,977) form one conurbation, and Iskandar Puteri is smaller anyway. Kuching's figure (349,147) is a single council area; the combined Kuching North + South is larger and was not checked. citypopulation.de gives much larger "conurbation" numbers (e.g. Johor Bahru 1,994,365), not used.
@@ -3979,6 +4002,8 @@ Owner's rule: recent news (sport results, single events, anything from 2025 on) 
 - Seberang Perai (city status since 2019, a wide council area) is kept as a city by the council-area method used for all Malaysian cities; George Town (Penang Island council) would be 4th. Not a suburb (across the strait from George Town).
 
 ### Philippines (PHL)
+
+*Written before the audit of 23 Dec 2026. Where it differs from "Audit batch 15" or the source log, those are right.*
 
 #### Philippines (PHL)
 
@@ -4445,6 +4470,33 @@ Error check and source tracing in one pass. All three have a complete source log
 - **Morocco:** share of Western Sahara under Moroccan control about 80% (ISS) or 70% (Wikipedia); the lake Aguelmame Sidi Ali 337 to 500 hectares; Essaouira founded in 1760, 1765 or 1769; the Ouzoud falls in the High or Middle Atlas; glass floor in the Hassan II Mosque (left out, sources contradict each other). The spelling of Ahmed Essyad's name rests on Wikidata alone.
 - **Palestine:** Hisham's Palace mosaic 825 to 850 m² (836 used); city figures leave out the refugee camps (Gaza City would be 631,215 with Shati, Khan Yunis 246,307); the court ruling on Battir comes from the village mayor as reported by Wikipedia; the statistics office's own site could not be opened, so its figures come from the news agency WAFA and citypopulation.de. No source for the stress of Mustafa (Egypt and Jordan show two different ones; to be settled in Egypt's audit).
 - UNESCO, Britannica and many news sites refuse automated access, so many facts rest on Wikipedia, opened for each of them.
+
+## Audit batch 15: Saudi Arabia, United Arab Emirates, Philippines, Malaysia, Taiwan and Nigeria (23 Dec 2026)
+
+Error check and source tracing in one pass. All six have a complete source log and are off the backlog list.
+
+| Country | Errors | No source (removed or reworded) | Outdated | Rule breaks | Doubtful |
+|---|---|---|---|---|---|
+| Saudi Arabia | 36 | 24 | 11 | 0 | 2 |
+| United Arab Emirates | 22 | 10 | 6 | 5 | 1 |
+| Philippines | 30 | 11 | 8 | 1 | 1 |
+| Malaysia | 16 | 14 | 3 | 1 | 7 |
+| Taiwan | 19 | 12 | 3 | 2 | 1 |
+| Nigeria | 37 | 26 | 7 | 1 | 7 |
+
+### Found here, checked everywhere
+- **Sound files:** Saudi Arabia had only 3. The missing 35 are now made. All other countries were checked: what is still silent has no computer voice in its language (Armenian, Dzongkha, Dhivehi and others).
+- **Mustafa** is stressed on the first syllable in Arabic: also corrected in Egypt's government file.
+- **"World's largest oil exporter"** was only in the Saudi file.
+
+### Doubts, where sources disagree
+- **Saudi Arabia:** highest point Jabal Sawda (2,998.7 m) or Jabal Ferwa (3,001.8 m), both from one survey of 2018; the page keeps Sawda, as the owner asked, and says that the title is disputed. Tariq Abdulhakim born in 1919 (Saudipedia) or 1918 (Wikipedia). Oil and gas 17.1% or 16.7% of GDP in 2025. No birth year found for Shahad Ameen.
+- **United Arab Emirates:** highest point 1,892 m on Jebel Jais (Wikipedia) or Jabal Bil 'Ays, 1,905 m (CIA Factbook). Qasr Al Hosn from 1761, 1790 or 1793 ("late 1700s" used). The order of exports in 2025 rests on one page. No official figure exists for the city of Al Ain alone; the old "766,936 in the 2017 census" had no source and is gone.
+- **Philippines:** the Cagayan 505 or 520 km; the dates of two paintings by Luna; El Nido's 45 islands (the municipality or the bay); Sotto took office on 23 or 24 December ("December 2026" used). No source for the stress of Tubbataha.
+- **Malaysia:** the Rajang 563, 565 or 770 km; Sepet 2004 or 2005; Abdullah Ariff died in 1960 or 1962. No source for the stress of Negaraku and Tasik Bera.
+- **Nigeria:** the River Niger inside the country, about 1,110 km, rests on one source; the first Benin bronzes 13th or 14th century; Ajani Ogun 1975 or 1976; the Yoruba official name has two forms (the one of the Yoruba Wikipedia is used); no Igbo official name, because the form found is disputed. The auditor's Lagos figure (8,166,223) counted one district too many; the 16 districts add up to 8,048,430.
+- **Taiwan:** Pai Hsien-yung born in Guilin or Nanning; the order of exports 3 to 5 could not be checked.
+- UNESCO, Britannica and many news and government sites refuse automated access, so many facts rest on Wikipedia, opened for each of them.
 
 ## City lists under the suburb rule (20 Dec 2026)
 

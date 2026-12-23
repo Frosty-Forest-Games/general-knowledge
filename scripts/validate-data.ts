@@ -169,10 +169,14 @@ for (const [iso, c] of countries) {
   for (const n of c.names.native) checkSound(iso, { text: n.script, say: n.say, audio: n.audioFile ?? undefined }, `names.native ${n.lang}`, n.lang)
   for (const n of c.names.native) checkStress(iso, n, `names.native ${n.lang}`)
   for (const n of c.names.native) {
+    if (n.stressUnknown) {
+      if (/[A-Z]{2}/.test(n.simpleEn) || /[\u0301]/.test(n.simpleRu)) err(iso, `names.native ${n.lang}: "stressUnknown" but a stressed syllable is marked`)
+      continue
+    }
     if (!/[A-Z]{2,}|^[A-Z][a-z]*$/.test(n.simpleEn) || n.simpleEn === n.simpleEn.toLowerCase())
       err(iso, `${n.lang}: simpleEn "${n.simpleEn}" has no CAPS stressed syllable`)
     if (!n.simpleRu.includes('́')) err(iso, `${n.lang}: simpleRu "${n.simpleRu}" has no stress mark (́)`)
-    if (!n.ipa.includes('ˈ') && n.ipa.split(/[.\s]/).length > 1) warn(iso, `${n.lang}: IPA "${n.ipa}" has no stress mark`)
+    if (n.ipa && !n.ipa.includes('ˈ') && n.ipa.split(/[.\s]/).length > 1) warn(iso, `${n.lang}: IPA "${n.ipa}" has no stress mark`)
   }
 
   // Numbers.

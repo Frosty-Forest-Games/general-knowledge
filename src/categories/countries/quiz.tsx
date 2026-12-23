@@ -58,7 +58,7 @@ const plural = (n: number, one: string, many: string) => (n === 1 ? one : many)
 function spoken(c: Country) {
   return c.names.native.map((n) => ({
     n,
-    native: { text: n.script, latin: n.latin !== n.script ? n.latin : undefined, simpleEn: n.simpleEn, simpleRu: n.simpleRu },
+    native: { text: n.script, latin: n.latin !== n.script ? n.latin : undefined, simpleEn: n.simpleEn, simpleRu: n.simpleRu, stressUnknown: n.stressUnknown },
     audio: n.audioFile ? mediaUrl({ commons: null, file: n.audioFile }) : null,
   }))
 }

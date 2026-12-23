@@ -13,30 +13,34 @@
         "language": "Hausa",
         "script": "Najeriya",
         "latin": "Najeriya (also spelled Nijeriya)",
-        "ipa": "nɐdʒɛˈɾijaː",
-        "simpleEn": "nah-jeh-REE-yah",
-        "simpleRu": "наджери́я",
-        "audioFile": null
+        "ipa": "nàː.dʒéː.rí.jàː",
+        "simpleEn": "nah-jeh-ree-yah",
+        "simpleRu": "наджерия",
+        "audioFile": "NGA/audio/najeriya-58b56b.m4a",
+        "audioBy": "Em-mustapha (Wikimedia Commons), CC0",
+        "stressUnknown": true
       },
       {
         "lang": "yo",
         "language": "Yoruba",
         "script": "Nàìjíríà",
         "latin": "Nàìjíríà",
-        "ipa": "nàì.dʒíˈɾí.à",
-        "simpleEn": "nah-ee-JEE-ree-ah",
-        "simpleRu": "найджи́рия",
-        "audioFile": null
+        "ipa": "nà.ì.dʒí.ɾí.à",
+        "simpleEn": "nah-ee-jee-ree-ah",
+        "simpleRu": "наиджириа",
+        "audioFile": null,
+        "stressUnknown": true
       },
       {
         "lang": "ig",
         "language": "Igbo",
         "script": "Naịjirịa",
         "latin": "Naịjirịa",
-        "ipa": "naɪ̯.dʒi.ɾɪ.a",
-        "simpleEn": "nai-JEE-ree-ah",
-        "simpleRu": "наиджи́риа",
-        "audioFile": null
+        "ipa": null,
+        "simpleEn": "nai-jee-ree-ah",
+        "simpleRu": "наиджириа",
+        "audioFile": null,
+        "stressUnknown": true
       }
     ]
   },
@@ -50,14 +54,16 @@
       "native": {
         "text": "Abuja",
         "simpleEn": "ah-BOO-jah",
-        "simpleRu": "абу́джа"
+        "simpleRu": "абу́джа",
+        "audio": "NGA/audio/abuja-6fee57.m4a",
+        "audioBy": "Vealhurl (Lingua Libre), CC BY-SA 4.0"
       },
       "lat": 9.0556,
       "lon": 7.4914,
       "population": 776298,
       "year": 2006,
       "location": "in the centre of the country, in the Federal Capital Territory, below the granite outcrop of Aso Rock",
-      "about": "Abuja is a planned city, built from the late 1970s to replace Lagos, which was crowded and on the coast; the government moved there on 12 December 1991. It lies in the middle of the country, on neutral ground between the north and the south, with wide avenues, the National Assembly, the Presidential Villa under Aso Rock and the large National Mosque and National Christian Centre. The figure is the 2006 census count for Abuja Municipal Area Council, the same census method used for every city here; it is far out of date. The National Bureau of Statistics projected about 3.07 million for the whole Federal Capital Territory in 2022, and the city has grown quickly since.",
+      "about": "Abuja is a planned city, built mainly in the 1980s to replace Lagos, which was crowded and on the coast; the government moved there on 12 December 1991. It lies in the middle of the country, on neutral ground between the north and the south, with the National Assembly, the Presidential Villa under Aso Rock and the large National Mosque and National Christian Centre. The figure is the 2006 census count for Abuja Municipal Area Council, the same census method used for every city here; it is far out of date. The National Bureau of Statistics projected about 3.07 million for the whole Federal Capital Territory in 2022, and the city has grown quickly since.",
       "founded": "1976 (decision); capital since 1991",
       "media": [
         {
@@ -79,15 +85,17 @@
       "name": "Lagos",
       "native": {
         "text": "Lagos",
-        "simpleEn": "LAH-gos",
-        "simpleRu": "ла́гос"
+        "simpleEn": "LAY-goss",
+        "simpleRu": "ле́йгос",
+        "audio": "NGA/audio/lagos-f1751e.m4a",
+        "audioBy": "Vealhurl (Lingua Libre), CC BY-SA 4.0"
       },
-      "lat": 6.4541,
-      "lon": 3.3947,
-      "population": 7099490,
+      "lat": 6.4561,
+      "lon": 3.3936,
+      "population": 8048430,
       "year": 2006,
       "location": "on the Atlantic coast in the south-west, built on islands and the mainland around Lagos Lagoon",
-      "about": "Lagos was the capital until 1991 and is Nigeria's commercial centre, its biggest port and the largest city in Africa by most counts. The figure is the 2006 census count for the built-up city: 16 of the 20 local government areas of Lagos State (Badagry, Epe, Ibeju-Lekki and Ikorodu are left out). On 20 October 2020, during the #EndSARS protests against police brutality, soldiers and police fired on protesters at the Lekki toll gate. A Lagos State judicial panel found in 2021 that at least 11 were killed and called it a massacre; the army and federal government deny that live ammunition was used on peaceful protesters.",
+      "about": "Lagos was the capital until 1991 and is Nigeria's commercial centre, its biggest port and one of the largest cities in Africa. The figure is the 2006 census count for the built-up city: 16 of the 20 local government areas of Lagos State (Badagry, Epe, Ibeju-Lekki and Ikorodu are left out). On 20 October 2020, during the #EndSARS protests against police brutality, soldiers and police fired on protesters at the Lekki toll gate. A Lagos State judicial panel found in 2021 that at least 11 were killed and called it a massacre; the federal government rejected the report. The army first denied firing at the protesters, then told the panel that its soldiers had carried live as well as blank rounds.",
       "founded": "15th century",
       "media": [
         {
@@ -109,11 +117,13 @@
         "text": "Kano",
         "lang": "ha",
         "simpleEn": "KAH-noh",
-        "simpleRu": "ка́но"
+        "simpleRu": "ка́но",
+        "audio": "NGA/audio/kano-86e5cc.m4a",
+        "audioBy": "Eunice Ameh (Lingua Libre), CC0"
       },
-      "lat": 11.994,
-      "lon": 8.522,
-      "population": 2828861,
+      "lat": 12,
+      "lon": 8.5167,
+      "population": 2826307,
       "year": 2006,
       "location": "in the north, in the dry savanna near the Sahel, on the old trade routes across the Sahara",
       "about": "Kano is the main city of the Hausa people and of northern Nigeria, a trading town for about a thousand years, with an old walled city, the Gidan Makama palace museum, the Kurmi market and the Kofar Mata dye pits. It is the capital of Kano State and the seat of the Emir of Kano. The figure is the 2006 census count for the city, the sum of 8 local government areas of Kano State (the whole state counted 9.4 million). Kano is mostly Muslim, and Kano State, like 11 other northern states, brought in Sharia criminal law in 2000.",
@@ -144,8 +154,8 @@
       "lon": 3.9058,
       "population": 2559853,
       "year": 2006,
-      "location": "in the south-west, inland from Lagos, on a ring of low hills",
-      "about": "Ibadan was founded around 1829 as a war camp of Yoruba armies and grew into one of the largest African cities south of the Sahara, spread over many red-roofed hills. It is the capital of Oyo State and the home of the University of Ibadan (1948), Nigeria's oldest university. The figure is the 2006 census count for the city, the sum of several local government areas.",
+      "location": "in the south-west, inland from Lagos, on several ranges of hills",
+      "about": "Ibadan was founded around 1829 as a war camp of Yoruba armies and grew into one of the largest African cities south of the Sahara, spread over several ranges of hills. It is the capital of Oyo State and the home of the University of Ibadan (1948), Nigeria's oldest university. The figure is the 2006 census count for the city, the sum of several local government areas.",
       "founded": "1829",
       "media": [
         {
@@ -181,7 +191,7 @@
   "timeline": [
     {
       "date": "c. 1500 BC – 1900",
-      "event": "The Nok culture makes terracotta sculpture from about 1500 BC to AD 200; later come the Hausa city-states, the empire of Kanem-Borno, the Yoruba kingdoms of Ife and Oyo and the Kingdom of Benin, famed for its bronzes. The Sokoto Caliphate, founded in 1804 by Usman dan Fodio, rules most of the north. From the 16th to the 19th century millions of people are shipped from Nigerian ports as slaves"
+      "event": "The Nok culture begins about 1500 BC and makes terracotta sculptures, the oldest from about 900 BC; later come the Hausa city-states, the empire of Kanem-Borno, the Yoruba kingdoms of Ife and Oyo and the Kingdom of Benin, famed for its bronzes. The Sokoto Caliphate, founded in 1804 by Usman dan Fodio, rules most of the north. From the 16th to the 19th century about two million people are shipped as slaves from the Slave Coast, which Nigeria shares with its western neighbours; Lagos, Bonny and Calabar are among the main ports"
     },
     {
       "date": "1861–1960",
@@ -193,20 +203,20 @@
     },
     {
       "date": "1970–2015",
-      "event": "Soldiers rule for most of the time until 1999, when Olusegun Obasanjo is elected; the annulled 1993 election, won by Moshood Abiola, is a turning point of the long military era. In 2015 Muhammadu Buhari defeats the sitting president Goodluck Jonathan, the first time an incumbent loses an election"
+      "event": "Soldiers rule for most of the time until 1999, when Olusegun Obasanjo is elected; in 1993 the military ruler Ibrahim Babangida annuls the election that Moshood Abiola had won. In 2015 Muhammadu Buhari defeats the sitting president Goodluck Jonathan, the first time an incumbent loses an election"
     },
     {
       "date": "2009–today",
-      "event": "The Islamist group Boko Haram rises in the north-east in 2009; on 14 April 2014 it kidnaps 276 schoolgirls from Chibok, and the UNDP estimated in 2021 that the conflict had caused about 350,000 deaths by the end of 2020, most of them indirect (hunger and disease). Its offshoot ISWAP and armed gangs in the north-west and centre still kill and kidnap"
+      "event": "The Islamist group Boko Haram rises in the north-east in 2009; on 14 April 2014 it kidnaps 276 schoolgirls from Chibok, and the UNDP estimated in 2021 that the conflict had caused about 350,000 deaths by the end of 2020, most of them indirect (hunger and disease). Its offshoot ISWAP and armed gangs in the north-west still kill and kidnap; the gangs' war has cost at least 12,000 lives since 2011. In the centre, fighting between Fulani herders and farmers has killed at least 19,000 people since 1999, and by higher estimates more than 28,000"
     }
   ],
   "nationalDay": "1 October (Independence Day, 1960)",
   "flag": {
-    "meaning": "Two green stripes with a white stripe between them, vertical. Green stands for the country's agriculture and forests, and white for peace and unity. It was designed by the student Michael Taiwo Akinkunmi in a competition in 1959.",
+    "meaning": "Two green stripes with a white stripe between them, vertical. Green stands for the country's agriculture, and white for peace and unity. It was designed by the student Michael Taiwo Akinkunmi in a competition in 1959.",
     "adopted": "1960"
   },
   "coatOfArms": {
-    "meaning": "A black shield (the fertile soil) with a silver Y-shaped band for the Niger and Benue rivers that meet in the country, held by two white horses (dignity) and topped by an eagle (strength) on a wreath. At the foot are yellow Costus spectabilis flowers, the national flower, on green grass, and a scroll with the motto \"Unity and Faith, Peace and Progress\". It was adopted in 1960.",
+    "meaning": "A black shield (the fertile soil) with a silver Y-shaped band for the Niger and Benue rivers that meet in the country, held by two white horses (dignity) and topped by an eagle (strength) on a wreath. At the foot are yellow Costus spectabilis flowers, the national flower, on green grass, and a scroll with the motto \"Unity and Faith, Peace and Progress\". The arms were adopted in 1960; the motto dates from 1978 and replaced \"Peace, Unity, Freedom\".",
     "image": {
       "commons": "File:Coat of arms of Nigeria.svg",
       "file": "NGA/coat-of-arms-of-nigeria-dd3cde.webp",
@@ -223,10 +233,12 @@
     "native": {
       "text": "Nigeria, We Hail Thee",
       "simpleEn": "nye-JEER-ee-ah, wee HAYL thee",
-      "simpleRu": "найджи́рия, ви хэйл зи́"
+      "simpleRu": "найджи́рия, ви хэ́йл зи",
+      "audio": "NGA/audio/nigeria-we-hail-thee-83036f.m4a",
+      "audioBy": "Computer voice (Microsoft)"
     },
     "en": "Nigeria, We Hail Thee",
-    "note": "The words are by Lillian Jean Williams, a British woman living in Nigeria, and the music by Frances Berda. It was the anthem from independence in 1960 until 1978, when the military government replaced it with \"Arise, O Compatriots\"; President Tinubu signed a law restoring it on 29 May 2024.",
+    "note": "The words are by Lillian Jean Williams, a British woman living in Nigeria, and the music by Frances Benda. It was the anthem from independence in 1960 until 1978, when the military government replaced it with \"Arise, O Compatriots\"; President Tinubu signed a law restoring it on 29 May 2024.",
     "audio": {
       "type": "audio",
       "commons": "File:Nigeria We Hail Thee.ogg",
@@ -241,12 +253,14 @@
     "native": {
       "text": "Naira",
       "simpleEn": "NYE-rah",
-      "simpleRu": "на́йра"
+      "simpleRu": "на́йра",
+      "audio": "NGA/audio/naira-423c98.m4a",
+      "audioBy": "Computer voice (Microsoft)"
     },
     "code": "NGN",
     "symbol": "₦",
     "subunit": "100 kobo",
-    "notesFeature": "Banknotes show national figures, landmarks and crops; coins are small and rarely used. The naira was introduced in 1973 and replaced the Nigerian pound",
+    "notesFeature": "Banknotes show national figures and landmarks such as Zuma Rock. The naira was introduced in 1973 and replaced the Nigerian pound",
     "media": []
   },
   "languages": [
@@ -273,19 +287,19 @@
       "icon": "🔥"
     },
     {
-      "item": "Petroleum products and fertiliser (urea)",
-      "icon": "🧪"
+      "item": "Petroleum products (such as jet fuel)",
+      "icon": "⛽"
     },
     {
       "item": "Cocoa",
       "icon": "🍫"
     },
     {
-      "item": "Sesame seeds",
-      "icon": "🌱"
+      "item": "Urea (fertiliser)",
+      "icon": "🧪"
     }
   ],
-  "economySummary": "One of Africa's largest economies, with a very young and fast-growing population. Oil and gas from the Niger Delta bring in most of the government's income and export earnings, yet much of the oil is stolen or lost to pipeline damage, and the country imported most of its fuel until the Dangote refinery near Lagos (650,000 barrels a day) started production in 2023–24. Farming (cassava, yams, cocoa, sesame) employs many people, and services, telecoms and Nollywood film have grown. In 2023 President Tinubu ended the fuel subsidy and let the naira float, which cut its value sharply and pushed up prices; about 40% of Nigerians were below the national poverty line in the last national survey (2018–19).",
+  "economySummary": "One of Africa's largest economies, with a very young and fast-growing population. Oil and gas from the Niger Delta bring in most of the export earnings and a large part of the government's income, yet some of the oil is stolen from the pipelines, and the country imported most of its fuel until the Dangote refinery near Lagos (built for about 650,000 barrels a day) started production in January 2024. Farming (cassava, yams, cocoa, sesame) employs many people, and services, telecoms and Nollywood film have grown. In 2023 President Tinubu ended the fuel subsidy and let the naira float, which cut its value sharply and pushed up prices; about 40% of Nigerians were below the national poverty line in the last national survey (2018–19).",
   "religion": [
     {
       "name": "Muslim (mostly Sunni, in the north)",
@@ -312,11 +326,12 @@
       "native": {
         "text": "Chappal Waddi",
         "lang": "ff",
-        "simpleEn": "CHAP-pal WAH-dee",
-        "simpleRu": "ча́ппал ва́ди"
+        "simpleEn": "chap-pal wah-dee",
+        "simpleRu": "чаппал вади",
+        "stressUnknown": true
       },
       "fact": "2,419 m",
-      "note": "In the Gotel Mountains of Taraba State, on the edge of Gashaka-Gumti National Park near the Cameroon border; it is also the highest point of West Africa. Sources give 2,419 or 2,420 m. The Fulani name means \"Mountain of Death\".",
+      "note": "On the Mambilla Plateau in Taraba State, on the edge of Gashaka-Gumti National Park near the Cameroon border; it is also the highest point of West Africa. It is also known as the Mountain of Death.",
       "image": {
         "commons": "File:Chappal Wadi.jpg",
         "file": "NGA/chappal-wadi-0a4479.webp",
@@ -334,10 +349,12 @@
       "native": {
         "text": "Niger",
         "simpleEn": "NYE-jer",
-        "simpleRu": "на́йджер"
+        "simpleRu": "на́йджер",
+        "audio": "NGA/audio/niger-3a3fd8.m4a",
+        "audioBy": "Liyah26 (Lingua Libre), CC BY 4.0"
       },
-      "fact": "about 1,400 km inside Nigeria",
-      "note": "The whole river is about 4,200 km long, the third-longest in Africa. It enters Nigeria from Niger in the north-west, is joined by the Benue at Lokoja and flows into the Gulf of Guinea through a vast delta. The in-country length is an approximate figure.",
+      "fact": "about 1,110 km inside Nigeria",
+      "note": "The whole river is about 4,200 km long, the third-longest in Africa. It enters Nigeria from Niger in the north-west, is joined by the Benue at Lokoja and flows into the Gulf of Guinea through a vast delta.",
       "image": {
         "commons": "File:Kogi -Lokoja Confluence.jpg",
         "file": "NGA/kogi-lokoja-confluence-c69280.webp",
@@ -355,7 +372,9 @@
       "native": {
         "text": "Lake Chad",
         "simpleEn": "lake CHAD",
-        "simpleRu": "лейк ча́д"
+        "simpleRu": "лейк ча́д",
+        "audio": "NGA/audio/lake-chad-82e6e7.m4a",
+        "audioBy": "Computer voice (Microsoft)"
       },
       "fact": "about 1,500 km² in total (shared with Chad, Cameroon and Niger)",
       "note": "In the far north-east, where Nigeria meets the three others. The lake has shrunk by about 90% since 1963, when it covered some 26,000 km²; its size varies with the rains. The largest lake wholly inside Nigeria is the Kainji reservoir on the Niger, which is man-made.",
@@ -371,7 +390,7 @@
         "source": "https://commons.wikimedia.org/wiki/File:Waving_fisherman_on_the_lakechad.jpg"
       }
     },
-    "climate": "Hot all year. The south is humid with a long rainy season from March to October, and mangrove swamps and rainforest in the Niger Delta. The centre is wooded savanna, and the far north is dry Sahel, with a single short rainy season. From December to February the dusty harmattan wind blows from the Sahara."
+    "climate": "Hot all year. The south is humid with a long rainy season from March to October, and mangrove swamps and rainforest in the Niger Delta. The centre is wooded savanna, and the far north is dry Sahel, with a single short rainy season. From about late November to mid-March the dusty harmattan wind blows from the Sahara."
   },
   "people": {
     "artists": [
@@ -380,12 +399,15 @@
         "native": {
           "text": "Ben Enwonwu",
           "lang": "ig",
-          "simpleEn": "ben en-WOHN-woo",
-          "simpleRu": "бен энво́нву"
+          "simpleEn": "ben en-wohn-woo",
+          "simpleRu": "бен энвонву",
+          "audio": "NGA/audio/ben-enwonwu-bdf50d.m4a",
+          "audioBy": "Dagentle (Wikimedia Commons), CC0",
+          "stressUnknown": true
         },
         "years": "1917–1994",
         "knownFor": "Nigeria's best-known modern artist, painter and sculptor",
-        "about": "Enwonwu was born in Onitsha and studied art in Nigeria and then at Oxford and London. He made paintings and bronze sculptures that mixed African forms with modern European art, and he was a leading voice for the idea of African modernism. His sculpture of the spirit Anyanwu (1954–55), a slender female figure, stands in Lagos, and a cast of it outside the United Nations headquarters in New York. He made a bronze of Queen Elizabeth II in 1957. His painting Tutu (1974), long missing, was found in a London flat in 2017 and sold for £1.2 million in 2018.",
+        "about": "Enwonwu was born in Onitsha and studied art in Nigeria and then at Oxford and London. He made paintings and bronze sculptures, and his career helped modern African art to be noticed abroad. His sculpture Anyanwu (1954–55), a figure of the Igbo earth goddess Ani, stands at the National Museum in Lagos, and a second version, a gift of 1966, is displayed at the United Nations headquarters in New York. He made a bronze of Queen Elizabeth II in 1957. His painting Tutu (1974), long missing, was found in a London flat in 2017 and sold for £1.2 million in 2018.",
         "portrait": {
           "commons": "File:Ben Enonwu working on a sculpture of Ann Gerrard (1957) (cropped).jpg",
           "file": "NGA/ben-enonwu-working-on-a-sculpture-of-ann-gerrard-1-693aa4.webp",
@@ -403,7 +425,7 @@
           },
           {
             "title": "Sango",
-            "year": 1956
+            "year": 1964
           },
           {
             "title": "Tutu",
@@ -417,17 +439,18 @@
         "native": {
           "text": "Aína Ọnàbọ́lú",
           "lang": "yo",
-          "simpleEn": "ah-EE-nah oh-nah-BOH-loo",
-          "simpleRu": "аи́на онабо́лу"
+          "simpleEn": "ah-ee-nah oh-nah-boh-loo",
+          "simpleRu": "аина онаболу",
+          "stressUnknown": true
         },
         "years": "1882–1963",
         "knownFor": "Pioneer of modern painting in Nigeria and of art teaching in schools",
-        "about": "Onabolu taught himself to paint portraits in the European academic style, then studied in Paris and at the Slade School in London (1920–22). He is regarded as the first Nigerian to paint in this style, and his portraits of Nigerians showed that African sitters could be painted realistically. He campaigned for years to have art taught in schools; the colonial government introduced it in 1922, and many later artists, such as Ben Enwonwu, were his pupils or followed his path.",
+        "about": "Onabolu taught himself to draw and paint, then studied at the Académie Julian in Paris and at St John's Wood Art School in London, where he took his diploma in 1922. His portrait of Mrs Spencer Savage (1906) is counted among the first modern portraits painted in Nigeria. He taught art in Lagos schools and campaigned for art teaching; this led the government to hire Kenneth Murray, who later taught Ben Enwonwu.",
         "portrait": null,
         "works": [
           {
             "title": "Sisi Nurse",
-            "year": "1906"
+            "year": "1922"
           }
         ],
         "media": []
@@ -437,12 +460,13 @@
         "native": {
           "text": "Igun Eronmwon",
           "lang": "bin",
-          "simpleEn": "ee-GOON eh-ROHN-mwon",
-          "simpleRu": "игу́н эро́нмвон"
+          "simpleEn": "ee-goon eh-rohn-mwon",
+          "simpleRu": "игун эронмвон",
+          "stressUnknown": true
         },
-        "years": "13th–19th century",
+        "years": "14th–19th century",
         "knownFor": "The guild of royal brass- and bronze-casters of the Kingdom of Benin",
-        "about": "The Igun Eronmwon guild cast the plaques, heads and figures that decorated the palace of the Oba of Benin from about the 13th century; the best known date from the 16th and 17th centuries. The metal reliefs record court ceremonies, warriors and Portuguese visitors. British troops took the palace in February 1897 and carried off thousands of these works; most are now in museums in Britain, Germany and the United States, and Nigeria has asked for their return. Descendants of the guild still work in Igun Street in Benin City, and individual casters are not known by name.",
+        "about": "The Igun Eronmwon guild cast the plaques, heads and figures that decorated the palace of the Oba of Benin from about the 14th century; most date from the 15th and 16th centuries. The metal reliefs record court ceremonies, warriors and Portuguese visitors. British troops took the palace in February 1897 and carried off thousands of these works; many are still in museums in Britain, Germany and the United States. Nigeria has asked for their return, and since 2022 museums in Germany, the Netherlands, Britain and Switzerland have given some back; the British Museum, with about 900 objects, refuses. Descendants of the guild still work in Igun Street in Benin City.",
         "portrait": null,
         "works": [
           {
@@ -464,7 +488,9 @@
           "text": "Chinua Achebe",
           "lang": "ig",
           "simpleEn": "CHEE-noo-ah ah-CHEH-beh",
-          "simpleRu": "чи́нуа аче́бе"
+          "simpleRu": "чи́нуа аче́бе",
+          "audio": "NGA/audio/chinua-achebe-e40b77.m4a",
+          "audioBy": "Dagentle (Wikimedia Commons), CC0"
         },
         "years": "1930–2013",
         "knownFor": "Author of Things Fall Apart, the most widely read novel of modern Africa",
@@ -540,11 +566,13 @@
           "text": "Chimamanda Ngozi Adichie",
           "lang": "ig",
           "simpleEn": "chee-mah-MAHN-dah n-GOH-zee ah-DEE-chee-eh",
-          "simpleRu": "чимама́нда нго́зи ади́чие"
+          "simpleRu": "чимама́нда нго́зи ади́чие",
+          "audio": "NGA/audio/chimamanda-ngozi-adichie-6a8b7a.m4a",
+          "audioBy": "Timzy D'Great (Wikimedia Commons), CC0"
         },
         "years": "born 1977",
         "knownFor": "Novelist of the war in Biafra and of Nigerians abroad",
-        "about": "Adichie grew up in Nsukka, where Chinua Achebe had once lived, and moved to the United States at 19. Her novels include Purple Hibiscus (2003), Half of a Yellow Sun (2006), about the Biafran war, which won the Orange Prize in 2007, and Americanah (2013), about a Nigerian woman in the US and Nigeria. Her talk and book We Should All Be Feminists (2014) were widely read, and she is one of the best-known African writers of her generation.",
+        "about": "Adichie grew up in Nsukka, where Chinua Achebe had once lived, and moved to the United States at 19. Her novels include Purple Hibiscus (2003), Half of a Yellow Sun (2006), about the Biafran war, which won the Orange Prize in 2007, and Americanah (2013), about a Nigerian woman in the US and Nigeria. Her talk and book We Should All Be Feminists (2014) were widely read, and she is seen as a central figure in postcolonial feminist writing.",
         "portrait": {
           "commons": "File:ChimamandaAdichie.jpg",
           "file": "NGA/chimamandaadichie-2a3ca9.webp",
@@ -576,14 +604,14 @@
       {
         "name": "Fela Kuti",
         "native": {
-          "text": "Fẹ́lá Kútì",
+          "text": "Fẹlá Kútì",
           "lang": "yo",
           "simpleEn": "FEH-lah KOO-tee",
           "simpleRu": "фе́ла ку́ти"
         },
         "years": "1938–1997",
         "knownFor": "Saxophonist and bandleader who created Afrobeat",
-        "about": "Fela Anikulapo Kuti blended Yoruba music, highlife and jazz with funk into Afrobeat, in long songs of ten minutes or more, sung in Pidgin English and Yoruba, that attacked military rule and corruption. His commune, the Kalakuta Republic in Lagos, was raided by about a thousand soldiers in 1977; Fela was beaten and his mother, the activist Funmilayo Ransome-Kuti, was thrown from a window and died of her injuries in 1978. He was arrested many times and died in 1997; the family said the cause was complications of AIDS. His sons Femi and Seun continue his music.",
+        "about": "Fela Anikulapo Kuti blended Yoruba music, highlife and jazz with funk into Afrobeat, in long songs of ten minutes or more, sung in Pidgin English and Yoruba, that attacked military rule and corruption. His commune, the Kalakuta Republic in Lagos, was raided by about a thousand soldiers in 1977; Fela was beaten and his mother, the activist Funmilayo Ransome-Kuti, was thrown from a window and died of her injuries in 1978. He was arrested many times and died in 1997; his brother Olikoye, a doctor, said the cause was heart failure brought on by AIDS. His sons Femi and Seun continue his music.",
         "portrait": {
           "commons": "File:Fela Kuti circa 1986.jpg",
           "file": "NGA/fela-kuti-circa-1986-061c28.webp",
@@ -615,8 +643,9 @@
         "native": {
           "text": "Fẹlá Sowande",
           "lang": "yo",
-          "simpleEn": "FEH-lah soh-WAHN-deh",
-          "simpleRu": "фе́ла сова́нде"
+          "simpleEn": "feh-lah soh-wahn-deh",
+          "simpleRu": "фела сованде",
+          "stressUnknown": true
         },
         "years": "1905–1987",
         "knownFor": "Composer and organist, the father of Nigerian art music",
@@ -644,14 +673,15 @@
       {
         "name": "Usman dan Fodio",
         "native": {
-          "text": "Usman dan Fodiyo",
+          "text": "Usmanu ɗan Fodio",
           "lang": "ha",
-          "simpleEn": "OOS-mahn dahn FOH-dee-yoh",
-          "simpleRu": "у́сман дан фо́дийо"
+          "simpleEn": "oos-mah-noo dahn foh-dee-oh",
+          "simpleRu": "усману дан фодио",
+          "stressUnknown": true
         },
         "years": "1754–1817",
         "knownFor": "Scholar who led the jihad of 1804 and founded the Sokoto Caliphate",
-        "about": "Usman dan Fodio was a Fulani Muslim teacher in the Hausa state of Gobir. He criticised its rulers for heavy taxes, enslaving Muslims and mixing Islam with local customs, and in 1804, after the ruler moved against him, he proclaimed a jihad. His followers overthrew the Hausa kings and built the Sokoto Caliphate, which ruled much of northern Nigeria until the British conquest in 1903. He wrote many books in Arabic, Fulfulde and Hausa, and his caliphate still gives Sokoto its place as a religious centre.",
+        "about": "Usman dan Fodio was a Fulani Muslim teacher in the Hausa state of Gobir. He criticised its rulers for heavy taxes, enslaving people and mixing Islam with local customs, and in 1804, after the ruler moved against him, he proclaimed a jihad. His followers overthrew the Hausa kings and built the Sokoto Caliphate, which ruled much of northern Nigeria until the British conquest in 1903. He wrote many books in Arabic, Fulfulde and Hausa, and his caliphate still gives Sokoto its place as a religious centre.",
         "portrait": null,
         "works": [],
         "media": []
@@ -666,7 +696,7 @@
         },
         "years": "1900–1978",
         "knownFor": "Campaigner for women's rights and against colonial taxes",
-        "about": "Ransome-Kuti, a teacher from Abeokuta, led the Abeokuta Women's Union, which grew to tens of thousands of market women. In the 1940s they protested against taxes on women and against the Alake, the local king, whom the colonial government supported; he left his throne in 1949. She travelled widely, won the Lenin Peace Prize in 1970 and was among the first Nigerian women to drive a car and to serve on national bodies. She was the mother of Fela Kuti and died in 1978 after soldiers threw her from a window of his house.",
+        "about": "Ransome-Kuti, a teacher from Abeokuta, led the Abeokuta Women's Union. In the 1940s it brought up to 10,000 women onto the streets to protest against taxes on women and against the Alake, the local king, whom the colonial government supported; he gave up his throne for a time in 1949. She travelled widely, won the Lenin Peace Prize in 1970, was the first woman in Abeokuta to drive a car and sat in the Western House of Chiefs. She was the mother of Fela Kuti and died in 1978 after soldiers threw her from a window of his house.",
         "portrait": {
           "commons": "File:70 year old Funmilayo Ransome-Kuti on her birthday.png",
           "file": "NGA/70-year-old-funmilayo-ransome-kuti-on-her-birthday-3fec3c.webp",
@@ -691,7 +721,7 @@
         },
         "years": "1904–1996",
         "knownFor": "Independence leader and first President of Nigeria",
-        "about": "Azikiwe, called \"Zik\", was an Igbo journalist who studied in the United States and founded the newspaper West African Pilot (1937), which spread the call for independence. He led the National Council of Nigeria and the Cameroons, became Governor-General of Nigeria at independence in 1960 and the first President (1963–66) when Nigeria became a republic. He was removed in the army coup of January 1966 and served the Biafran side early in the war before backing Nigeria's unity again.",
+        "about": "Azikiwe, called \"Zik\", was an Igbo journalist who studied in the United States and founded the newspaper West African Pilot (1937), which spread the call for independence. He led the National Council of Nigeria and the Cameroons, became Governor-General of Nigeria in November 1960 and the first President (1963–66) when Nigeria became a republic. He was removed in the army coup of January 1966 and served the Biafran side early in the war before backing Nigeria's unity again.",
         "portrait": {
           "commons": "File:Nnamdi Azikiwe PC (cropped).jpg",
           "file": "NGA/nnamdi-azikiwe-pc-cropped-37bb3a.webp",
@@ -712,17 +742,18 @@
         "native": {
           "text": "Ọlá Balógun",
           "lang": "yo",
-          "simpleEn": "OH-lah bah-LOH-goon",
-          "simpleRu": "о́ла бало́гун"
+          "simpleEn": "oh-lah bah-loh-goon",
+          "simpleRu": "ола балогун",
+          "stressUnknown": true
         },
         "years": "born 1945",
         "knownFor": "Pioneer of Nigerian cinema who made Yoruba-language films",
-        "about": "Balogun studied film in Paris and, in the 1970s, made some of the first feature films in Nigeria, among them Ajani Ogun (1976), a folk musical with the juju singer Ebenezer Obey, and Aiyé (1979). Working before video made cheap films possible, he shot on celluloid and wrote about the struggle to distribute African films. His work led the way for Nollywood and for the Yoruba film tradition.",
+        "about": "Balogun studied film in Paris and, in the 1970s, made some of the first feature films in Nigeria, among them Ajani Ogun (1975), a folk musical made with Duro Ladipo's theatre company and starring Ade Love, and Aiyé (1979). The film was a box-office hit and made his name in Nigeria.",
         "portrait": null,
         "works": [
           {
             "title": "Ajani Ogun",
-            "year": 1976
+            "year": 1975
           },
           {
             "title": "Aiyé",
@@ -740,12 +771,13 @@
         "native": {
           "text": "Túndé Kèlání",
           "lang": "yo",
-          "simpleEn": "TOON-deh keh-LAH-nee",
-          "simpleRu": "ту́нде кела́ни"
+          "simpleEn": "toon-deh keh-lah-nee",
+          "simpleRu": "тунде келани",
+          "stressUnknown": true
         },
         "years": "born 1948",
         "knownFor": "Director and cinematographer of Yoruba-language cinema",
-        "about": "Kelani began as a cameraman in the 1970s and founded his own company, Mainframe, in 1991. His films often adapt Nigerian novels and plays and show Yoruba culture and politics, and he works with traditional music and proverbs. Among them are Saworoide (1999), about an unjust king, Thunderbolt (2001), Agogo Eewo (2002) and Maami (2011). He is one of the best-known directors of Nollywood, though he has always stood somewhat apart from its low-budget mass production.",
+        "about": "Kelani worked in the 1970s as a BBC and Reuters correspondent and in Nigerian television, and founded his own company, Mainframe, in 1991. His films often adapt Nigerian novels and plays and show Yoruba culture and politics. Among them are Saworoide (1999), about an unjust king, Thunderbolt (2001), Agogo Eewo (2002) and Maami (2011).",
         "portrait": null,
         "works": [
           {
@@ -768,12 +800,13 @@
         "native": {
           "text": "Kẹ́mi Adétíbà",
           "lang": "yo",
-          "simpleEn": "KEH-mee ah-DEH-tee-bah",
-          "simpleRu": "ке́ми аде́тиба"
+          "simpleEn": "keh-mee ah-deh-tee-bah",
+          "simpleRu": "кеми адетиба",
+          "stressUnknown": true
         },
         "years": "born 1980",
-        "knownFor": "Director of the biggest Nigerian box-office hits of the 2010s",
-        "about": "Adetiba began as a radio host and music-video director. Her first feature, The Wedding Party (2016), a comedy about a Lagos wedding, became the highest-earning Nigerian film of its time. King of Boys (2018) is a crime thriller about a Lagos businesswoman with a mafia past, and she continued the story in a series for Netflix (2021). She is among the leading directors of the new, big-budget wave of Nigerian cinema.",
+        "knownFor": "Director of the biggest Nigerian box-office hit of the 2010s",
+        "about": "Adetiba began as a radio host and music-video director. Her first feature, The Wedding Party (2016), a comedy about a Lagos wedding, became the highest-earning Nigerian film of its time. King of Boys (2018) is a crime thriller about a businesswoman and philanthropist with political ambitions who is drawn into a struggle for power, and she continued the story in a series for Netflix (2021).",
         "portrait": {
           "commons": "File:Kemi Adetiba.png",
           "file": "NGA/kemi-adetiba-215e8d.webp",
@@ -805,15 +838,18 @@
       "name": "Zuma Rock",
       "native": {
         "text": "Zuma Rock",
-        "simpleEn": "ZOO-mah rock",
-        "simpleRu": "зу́ма рок"
+        "simpleEn": "zoo-mah rock",
+        "simpleRu": "зума рок",
+        "audio": "NGA/audio/zuma-rock-f0aac1.m4a",
+        "audioBy": "Computer voice (Microsoft)",
+        "stressUnknown": true
       },
       "type": "mountain",
       "natural": true,
       "lat": 9.1304,
       "lon": 7.2339,
-      "location": "in Niger State, next to the main road from Abuja to Kaduna, about 40 km from the capital",
-      "about": "A huge monolith of granite-type rock that rises about 300 metres above the surrounding plain, with streaks of darker rock that look like a face. It is called the Gateway to Abuja, appears on the 100-naira note, and is held sacred by the local Gwari (Gbagyi) people, who tell legends of the rock.",
+      "location": "in Niger State, next to the main road from Abuja to Kaduna, about 30 km west of the capital",
+      "about": "A huge monolith of granite-type rock that rises about 300 metres above the surrounding plain, with marks left by running water that look like a face. It is called the Gateway to Abuja, appears on the 100-naira note, and is held sacred by the local Gwari (Gbagyi) people, who tell legends of the rock.",
       "built": null,
       "builtBy": null,
       "keyFact": "Rises about 300 m above the plain",
@@ -841,18 +877,19 @@
       "native": {
         "text": "Òṣun-Òṣogbo",
         "lang": "yo",
-        "simpleEn": "OH-shoon oh-SHOG-boh",
-        "simpleRu": "о́шун ошо́гбо"
+        "simpleEn": "oh-shoon oh-shog-boh",
+        "simpleRu": "ошун ошогбо",
+        "stressUnknown": true
       },
       "type": "religious",
       "natural": false,
       "lat": 7.7556,
       "lon": 4.5522,
       "location": "on the Osun River just outside the city of Osogbo, in Osun State",
-      "about": "One of the last pieces of primary forest in southern Nigeria, kept as the home of Osun, the Yoruba goddess of fertility, and a pilgrimage site for thousands of worshippers at the yearly Osun festival. Its shrines, sculptures and palaces were restored from the 1960s by the Austrian-born artist Susanne Wenger, who joined the priests.",
-      "built": "Sacred for about 600 years",
-      "builtBy": "Yoruba priests and kings; restored from 1960s by Susanne Wenger and the Adunni Olorisha",
-      "keyFact": "About 75 hectares of forest, with more than 40 shrines",
+      "about": "One of the last pieces of primary forest in southern Nigeria, kept as the home of Osun, the Yoruba goddess of fertility, and a pilgrimage site for thousands of worshippers at the yearly Osun festival. Its shrines, sculptures and palaces were restored from the 1960s by the Austrian-born artist Susanne Wenger, who became a Yoruba priestess.",
+      "built": "Tradition puts the festival at more than 700 years old",
+      "builtBy": "Yoruba worshippers; restored from about 1960 by Susanne Wenger and the New Sacred Art group",
+      "keyFact": "About 75 hectares of sacred forest",
       "unesco": {
         "listed": true,
         "year": 2005
@@ -876,8 +913,11 @@
       "name": "Sukur Cultural Landscape",
       "native": {
         "text": "Sukur",
-        "simpleEn": "SOO-koor",
-        "simpleRu": "су́кур"
+        "simpleEn": "soo-koor",
+        "simpleRu": "сукур",
+        "audio": "NGA/audio/sukur-8f85c0.m4a",
+        "audioBy": "Computer voice (Microsoft)",
+        "stressUnknown": true
       },
       "type": "ancient",
       "natural": false,
@@ -885,7 +925,7 @@
       "lon": 13.5717,
       "location": "in the Mandara Mountains of Adamawa State, near the Cameroon border",
       "about": "A hilltop settlement of the Sukur people with the palace of the chief (Hidi), stone-paved paths, terraced fields and old iron-smelting sites, which have kept their form for centuries. It was Nigeria's first World Heritage Site, listed in 1999.",
-      "built": "From about the 16th century",
+      "built": "From the 17th century, on a site with older traces",
       "builtBy": "The Sukur people",
       "keyFact": "Nigeria's first World Heritage Site",
       "unesco": {
@@ -908,20 +948,21 @@
     },
     {
       "rank": 4,
-      "name": "Yankari National Park",
+      "name": "Yankari Game Reserve",
       "native": {
         "text": "Yankari",
         "lang": "ha",
-        "simpleEn": "yahn-KAH-ree",
-        "simpleRu": "янка́ри"
+        "simpleEn": "yahn-kah-ree",
+        "simpleRu": "янкари",
+        "stressUnknown": true
       },
       "type": "nature",
       "natural": true,
       "lat": 9.7544,
       "lon": 10.5103,
       "location": "in Bauchi State, in the north-east",
-      "about": "Nigeria's best wildlife park, in dry savanna with elephants, baboons, hippos, buffalo and antelopes, and the Wikki Warm Springs, where the water stays at about 31 °C all year and visitors can swim. The park covers about 2,240 square kilometres and was made a national park in 1991.",
-      "built": "Game reserve 1956; national park 1991",
+      "about": "Nigeria's best wildlife park, in dry savanna with elephants, baboons, hippos, buffalo and antelopes, and the Wikki Warm Springs, where the water stays at about 31 °C all year and visitors can swim. It covers about 2,240 square kilometres. It was a national park from 1991 to 2006, when it went back to Bauchi State as a game reserve.",
+      "built": "Game reserve 1956; national park 1991–2006",
       "builtBy": null,
       "keyFact": "The Wikki Warm Springs stay at about 31 °C",
       "unesco": {
@@ -948,18 +989,19 @@
       "native": {
         "text": "Ganuwar Kano",
         "lang": "ha",
-        "simpleEn": "gah-NOO-war KAH-noh",
-        "simpleRu": "гану́вар ка́но"
+        "simpleEn": "gah-noo-war kah-noh",
+        "simpleRu": "ганувар кано",
+        "stressUnknown": true
       },
       "type": "oldtown",
       "natural": false,
-      "lat": 12,
-      "lon": 8.5167,
+      "lat": 11.9555,
+      "lon": 8.49754,
       "location": "in the centre of Kano",
-      "about": "The old city of Kano, about a thousand years old, is surrounded by mud walls begun in the 11th–12th century and once more than 14 km long, with gates that are still named. Inside are the Emir's palace, the Great Mosque, the Gidan Makama museum, the Kurmi market and the Kofar Mata dye pits, in use for centuries. Kano was an end of the trans-Saharan trade for gold, salt and leather.",
+      "about": "The old city of Kano, about a thousand years old, is surrounded by mud walls begun in the 11th–12th century and about 18 km long in 1903, with gates that are still named. Inside are the Emir's palace, the Great Mosque, the Gidan Makama museum, the Kurmi market and the Kofar Mata dye pits, in use for centuries. Kano was an end of the trans-Saharan trade for gold, salt and leather.",
       "built": "From the 11th–12th century",
       "builtBy": "Hausa rulers of Kano",
-      "keyFact": "Walls once more than 14 km long",
+      "keyFact": "Walls about 18 km long in 1903",
       "unesco": {
         "listed": false,
         "year": null
@@ -984,15 +1026,16 @@
       "native": {
         "text": "Olúmọ",
         "lang": "yo",
-        "simpleEn": "oh-LOO-moh",
-        "simpleRu": "олу́мо"
+        "simpleEn": "oh-loo-moh",
+        "simpleRu": "олумо",
+        "stressUnknown": true
       },
       "type": "mountain",
       "natural": true,
       "lat": 7.1673,
       "lon": 3.3426,
       "location": "in the middle of Abeokuta, Ogun State",
-      "about": "A granite outcrop, 137 metres high, that sheltered the Egba people during the wars of the 19th century and gave the town its name, Abeokuta, \"under the rock\". Stairs and a lift take visitors up to a viewing point over the town and its red roofs, past caves, shrines and sacred trees.",
+      "about": "A granite outcrop, 137 metres above sea level and about 90 metres above the town, that sheltered the Egba people during the wars of the 19th century and gave the town its name, Abeokuta, \"under the rock\". Stairs and a lift take visitors up to a viewing point over the town, past caves and a shrine.",
       "built": "Natural; settled in the 1830s",
       "builtBy": "Natural rock",
       "keyFact": "Abeokuta means \"under the rock\"",
@@ -1020,15 +1063,16 @@
       "native": {
         "text": "Òkè Ìdànrè",
         "lang": "yo",
-        "simpleEn": "OH-keh ee-DAHN-reh",
-        "simpleRu": "о́ке ида́нре"
+        "simpleEn": "oh-keh ee-dahn-reh",
+        "simpleRu": "оке иданре",
+        "stressUnknown": true
       },
       "type": "mountain",
       "natural": true,
       "lat": 7.111,
       "lon": 5.107,
       "location": "in Ondo State, in the south-west",
-      "about": "A range of granite hills about 300 metres above the surrounding forest, reached by a stairway of 660 steps. On top are the ruins of the old Idanre town, which its people left in the 1920s: old palaces, shrines and a footprint said to be that of the god Olofin. The hills are on Nigeria's tentative list for World Heritage.",
+      "about": "A range of rocky hills that rise to about 900 metres above sea level, reached by a stairway of 660 steps. On top are the ruins of the old Idanre town, which its people left in the 1920s: old palaces, shrines and the so-called footprint of Agboogun. The hills are on Nigeria's tentative list for World Heritage.",
       "built": "Settled over several centuries; abandoned in the 1920s",
       "builtBy": "The Idanre people",
       "keyFact": "660 steps lead to the old town",
@@ -1056,16 +1100,18 @@
       "native": {
         "text": "National Mosque",
         "simpleEn": "NASH-nul mosk",
-        "simpleRu": "на́шнал моск"
+        "simpleRu": "на́шнал моск",
+        "audio": "NGA/audio/national-mosque-c0675b.m4a",
+        "audioBy": "Computer voice (Microsoft)"
       },
       "type": "religious",
       "natural": false,
       "lat": 9.0608,
       "lon": 7.4925,
       "location": "in the centre of Abuja",
-      "about": "The national mosque of Nigeria, with a golden dome and four tall minarets, one of the best known buildings of the capital. It was completed in 1984, when Abuja was still being built, and stands in the centre of the city near the National Christian Centre, a sign of the country's large Muslim and Christian populations.",
+      "about": "The national mosque of Nigeria, with two domes and four minarets. It was completed in 1984, when Abuja was still being built, and stands in the centre of the city across from the National Christian Centre.",
       "built": "Completed in 1984",
-      "builtBy": "Government of Nigeria",
+      "builtBy": null,
       "keyFact": "Stands near the National Christian Centre",
       "unesco": {
         "listed": false,
@@ -1092,7 +1138,9 @@
       "native": {
         "text": "Jollof rice",
         "simpleEn": "JOL-off rice",
-        "simpleRu": "джо́лоф райс"
+        "simpleRu": "джо́лоф райс",
+        "audio": "NGA/audio/jollof-rice-05ac0b.m4a",
+        "audioBy": "Computer voice (Microsoft)"
       },
       "about": "Rice cooked in a thick sauce of tomatoes, red peppers, onions and spices, often served at parties with fried plantain, chicken or beef. Nigerians, Ghanaians and Senegalese each claim their own version is the best, in a friendly dispute known as the \"jollof wars\".",
       "image": {
@@ -1112,10 +1160,11 @@
       "native": {
         "text": "Ẹ̀gúsí",
         "lang": "yo",
-        "simpleEn": "eh-GOO-see",
-        "simpleRu": "эгу́си"
+        "simpleEn": "eh-goo-see",
+        "simpleRu": "эгуси",
+        "stressUnknown": true
       },
-      "about": "A thick soup of ground melon seeds with leaf vegetables, palm oil, meat or fish and spices, eaten with a swallow, usually pounded yam, which is dipped in with the fingers. It is common across the south and one of the best known Nigerian dishes.",
+      "about": "A thick soup of ground melon seeds with leaf vegetables, oil, meat or fish and spices, eaten with a swallow, usually pounded yam, which is dipped in with the fingers. It is common throughout the country and one of the best known Nigerian dishes.",
       "image": {
         "commons": "File:Pounded Yam and Egusi Soup.jpg",
         "file": "NGA/pounded-yam-and-egusi-soup-1a1400.webp",
@@ -1136,7 +1185,7 @@
         "simpleEn": "SOO-yah",
         "simpleRu": "су́я"
       },
-      "about": "Thin strips of beef, lamb or chicken on a skewer, rubbed in a spicy peanut mix called yaji and grilled over charcoal, then served with sliced onions and tomato. It comes from the Hausa of the north and is sold on street corners across Nigeria in the evening.",
+      "about": "Thin strips of beef, lamb or chicken on a skewer, rubbed in a spicy peanut mix called yaji and grilled, then served with sliced onions and tomato. It comes from the Hausa of the north and is sold on street corners across Nigeria in the evening.",
       "image": {
         "commons": "File:Suya with sliced tomatoes.jpg",
         "file": "NGA/suya-with-sliced-tomatoes-04b7cf.webp",
@@ -1152,16 +1201,17 @@
   ],
   "extras": {
     "sport": "Football is the national passion. The Super Eagles won the Africa Cup of Nations in 1980, 1994 and 2013 and the Olympic football gold in 1996; the national youth team has won the Under-17 World Cup five times, and the women's Super Falcons are the most successful team in the Women's Africa Cup of Nations, with ten titles. Nigerians have also done well in boxing, athletics and wrestling.",
-    "contribution": "Nigeria's culture is the biggest in Africa. Nollywood makes more films a year than any country except India (UNESCO, 2009), Afrobeat of Fela Kuti and today's Afrobeats are exported worldwide, and Chinua Achebe's Things Fall Apart (1958) is the best-known African novel. Wole Soyinka was the first African to win the Nobel Prize in Literature (1986). The Nok terracottas and the Ife and Benin bronzes are among Africa's great ancient art; Britain looted thousands of Benin works in 1897, and Nigeria is still asking for their return."
+    "contribution": "Nollywood makes more films a year than any country except India (UNESCO, 2009), Afrobeat of Fela Kuti and today's Afrobeats are exported worldwide, and Chinua Achebe's Things Fall Apart (1958) is the best-known African novel. Wole Soyinka was the first African to win the Nobel Prize in Literature (1986). The Nok terracottas and the Ife and Benin bronzes are among Africa's great ancient art; Britain looted thousands of Benin works in 1897, and some have come back since 2022, while the British Museum refuses to return its share."
   },
   "recent": {
     "asOf": "December 2026",
     "items": [
-      "Elections: INEC has set the presidential and National Assembly elections for 16 January 2027 and the governorship elections for 6 February 2027 (first fixed for 20 February and 6 March, then moved after the Electoral Act 2026 came into force)",
-      "Ebola: a foreign visitor who had travelled in Uganda was Nigeria's only confirmed case in October 2026 and was flown to Switzerland, where the patient recovered; Health Minister Muhammad Ali Pate declared Nigeria Ebola-free on 7 December 2026 after 42 days without a new case (Al Jazeera)",
-      "Football: Nigeria lost the African World Cup play-off final to DR Congo on penalties on 16 November 2025 and missed the 2026 World Cup, then took bronze at the Africa Cup of Nations in January 2026 (beat Egypt 4–2 on penalties after a 0–0 draw, having lost the semi-final to Morocco on penalties)",
-      "Chibok: in April 2026, twelve years after the kidnapping, the parents said 87 of the 276 girls were still missing; Bring Back Our Girls said 83",
-      "Economy: the IMF projects growth of 4.1% and average inflation of about 16% for 2026"
+      "Elections: the vote for president and National Assembly is on 16 January 2027; governors are elected on 6 February. The final list has 18 candidates for president, among them Bola Tinubu (APC), Atiku Abubakar (ADC) and Peter Obi (NDC)",
+      "Ebola: Nigeria's only confirmed case, in October 2026, was a visitor who had been to Uganda; she was flown to Switzerland and recovered. The government declared the country Ebola-free on 7 December 2026, after 42 days without a new case (Al Jazeera)",
+      "Football: Nigeria missed the 2026 World Cup, losing the African play-off final to DR Congo on penalties on 16 November 2025. At the Africa Cup of Nations it took bronze in January 2026, beating Egypt 4–2 on penalties after a 0–0 draw",
+      "Chibok: in April 2026, twelve years after the kidnapping, the Murtala Muhammed Foundation said 89 of the 276 girls were still missing and 187 had escaped or been rescued",
+      "Economy: the IMF projects growth of 4.1% and average inflation of about 16% for 2026",
+      "Violence: the monitor ACLED counted more than 15,400 conflict deaths in the twelve months to November 2026, second only to Ukraine. US air strikes began on 25 December 2025; a joint operation in May 2026 killed the Islamic State commander Abu-Bilal al-Minuki"
     ]
   },
   "sources": [
