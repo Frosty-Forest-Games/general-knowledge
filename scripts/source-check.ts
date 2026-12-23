@@ -11,7 +11,7 @@ export const BACKLOG = new Set<string>(JSON.parse(readFileSync(new URL('_backlog
 
 // Filled in by scripts, copied from a checked list, or not a claim.
 const SKIP = new Set(
-  'file thumb width height license licenseUrl source author commons audio audioBy audioFile icon rank type natural lang symbol id'.split(' '),
+  'file thumb width height license licenseUrl source author commons audio audioBy audioFile icon rank type natural lang symbol id stressUnknown'.split(' '),
 )
 const SKIP_TOP = new Set('type iso2 iso3 numericCode region continent speechLang sources seaNeighbours mapBounds'.split(' '))
 const PHONETIC = new Set(['simpleEn', 'simpleRu', 'ipa', 'say'])

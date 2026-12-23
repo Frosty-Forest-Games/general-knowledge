@@ -99,6 +99,7 @@ export function Sounds({ n }: { n: Native }) {
   return (
     <span className={styles.sounds}>
       {n.simpleEn} <span className={styles.dot}>·</span> {n.simpleRu}
+      {n.stressUnknown && ' (stress not known)'}
     </span>
   )
 }

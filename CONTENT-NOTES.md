@@ -17,7 +17,8 @@ Dated; check each item on or soon after its date, update the files, then delete 
 - **Ongoing:** Gaza, Lebanon and Israel war figures and control lines (ISR, PSE, LBN timelines quote ministry counts of 21 Nov / early Sept 2026); Israel's minority government (new election if it falls).
 - **Ongoing:** Yemen (Houthi advance on Aden, ceasefire proposal of 29 Nov 2026) and the Iran war's effects on the Gulf (OMN, ARE timelines).
 - **Late Dec 2026:** Cyprus end-2025 population estimate (CYSTAT); CYP.json still uses end-2024.
-- **Early 2027:** Mongolia's early presidential election (Speaker Byambatsogt acting since Nov 2026; reports say within four months, AP says June 2027): update gov/MNG.json and the MNG recent block.
+- **25 February 2027:** Mongolia's presidential election (gov/MNG.json and the MNG recent block).
+- **2027:** the law fixing the words of San Marino's anthem (SMR anthem note); whether the EU agreement of Andorra and San Marino enters into force (AND, SMR recent blocks); the war between Afghanistan and Pakistan (AFG recent block).
 - **February 2027:** India, Census 2027 population count (first results later); update IND population (now UN WPP 2024) and cities (now 2011 census).
 - **Ongoing:** Indonesia's capital: Jakarta until a presidential decree moves it to Nusantara (Constitutional Court, May 2026); update IDN capitals when one is issued.
 - **February 2027:** Myanmar's planned peace conference (Min Aung Hlaing, Nov 2026); MMR recent block.
@@ -610,13 +611,15 @@ Dated; check each item on or soon after its date, update the files, then delete 
 
 ### Liechtenstein
 
+*Written before the audit of 23 Dec 2026. Where it differs from "Audit batch 9" or the source log, those are right.*
+
 - **Population:** 41,237 (permanent population, 31 December 2025, Amt für Statistik, preliminary). The statistics office's own PDF could not be opened (blocked), so the municipal figures come from citypopulation.de, which quotes the Amt für Statistik for 31 December 2025; its eleven municipalities add up exactly to 41,237. The same release also gives a larger "total population" of 41,722 (including people with short stays); the app shows the permanent population.
 - **Area:** 160.5 km² (Wikidata / Amt für Statistik; some sources say 160 or 160.4).
 - **Cities:** Vaduz (capital) has 6,109. **Schaan (6,297) is bigger than the capital**, so the largest "other" cities are Schaan, Triesen (5,786) and Balzers (4,836). Eschen (4,781) is only 55 people behind Balzers, so the third place is a close call and could change next year. All are municipalities (Gemeinden), which are almost the same as the villages.
 - **Name:** the only own-language name is "Liechtenstein" (German), spelled like the English one, so the app shows only the phonetics, as the rule says. The local Alemannic form is different in speech, but there is no written standard for it.
 - **Head of state:** nothing in the text names a current office holder. Prince Hans-Adam II is the head of state and Hereditary Prince Alois has been regent since 15 August 2004 (web-checked in December 2026; on National Day 2026 the family announced equal succession for firstborn daughters).
 - **Religion (2020 census):** Catholic 69.6%, Protestant about 8%, Muslim about 6%, no religion 9.6%; "Other" (about 6%) is the remainder (Orthodox, other Christians, etc.). The figures I could check were the first census results; final ones may differ slightly.
-- **Ethnic groups:** Liechtenstein does not record ethnicity. About 35% of residents are foreign citizens (14,561 of 41,237, end 2025); I wrote Swiss and Austrians as the biggest foreign groups, from memory of earlier statistics (Germans are also numerous). Not re-checked for 2025.
+- **Ethnic groups:** Liechtenstein does not record ethnicity; see `dev/sources/LIE.json` for the figures used (audit, 23 Dec 2026).
 - **People are thin; this is honest, not padding:**
   - Artists: Ferdinand Nigg, Georg Malin and **Eugen Zotow (Ivan Myasoyedov, 1881–1953)**, added by the lead: born in Kharkiv, son of the painter Grigory Myasoyedov, settled in Vaduz in 1938 and took Liechtenstein citizenship (Wikidata lists Russian and Liechtenstein citizenship); he designed twelve Liechtenstein stamps (Liechtenstein philatelic office, 2021 joint issue with Ukraine) and is buried in Vaduz (grave photos on Commons). Wikidata gives Buenos Aires as his place of death, while the grave is in Vaduz, so the text says only "buried in Vaduz". His two pictures (The Campaign of the Minyans, 1908; Church Dome, Gurzuf, 1910) are from his Russian years; no free picture of his Liechtenstein landscapes was found. Nigg's paintings and tapestries are not on Commons; only two fairy-tale drawings from 1898-99 (public domain) are used. Malin (born 1926, still living in 2026) has sculptures in copyright, so only his portrait is shown; his listed work is the bronze Disentis Cube (1984–86, Kunstmuseum Liechtenstein).
   - Writers: Peter Kaiser (a historian rather than a literary writer), Hermine Rheinberger and Ida Ospelt-Amann. Ida Ospelt-Amann has no free portrait (initials). Michael Donhauser (born 1956, poet) is a living alternative.
@@ -625,10 +628,10 @@ Dated; check each item on or soon after its date, update the files, then delete 
   - Historical: Johann I Joseph, Johann II and Franz Josef II. Princes rather than other figures such as Peter Kaiser (listed under writers), or politicians; Hans-Adam II is alive and left out.
   - Rheinberger's years: born in Vaduz 1839, died in Munich 1901; he is buried in Vaduz (remains moved in 1949, not re-checked).
 - **Peter Kaiser's birth year:** 1793 in most sources (the old German biography says 1795). His book appeared in 1847 (Wikipedia says 1846).
-- **Anthem:** the words are by Jakob Josef Jauch (1850). The music is the tune of "God Save the King"; I did not name a composer, because sources disagree. Official since 1920, shortened in 1963. The recording is the US Navy Band's (public domain).
+- **Anthem:** the words are attributed to Jakob Josef Jauch (1850s; the year differs by source). The recording is the US Navy Band's (public domain).
 - **Flag:** the crown was added in 1937 because the 1936 Olympic Games showed the flag was the same as Haiti's civil flag. The crown's design was changed again in 1957 and 1982; "adopted" says 1937.
-- **Coat of arms:** the list of quarters (Silesia, Kuenring, Troppau, Jägerndorf, Rietberg, East Frisia) is from memory of the greater arms; worth a check against a heraldic source.
-- **Currency:** Swiss franc, no pictures (Swiss banknote and coin designs are not free). "Used since 1920" is from Wikipedia.
+- **Coat of arms:** the quarters are now described from sources on these arms (audit, 23 Dec 2026).
+- **Currency:** Swiss franc, no pictures (Swiss banknote and coin designs are not free). Official currency since 1924; the currency treaty with Switzerland is later (audit, 23 Dec 2026).
 - **Highest point:** the Grauspitz (2,599 m) is on the Swiss border. The Naafkopf, at the triple point with Austria, is a few metres lower. The Rhine is given as the longest river (about 27 km along the border), because no longer river lies inside the country. No lake of note, so `largestLake` is null.
 - **Wonders:** five only (Vaduz Castle, Gutenberg Castle, St Florin Cathedral, Malbun/Saminatal, Triesenberg). The Kunstmuseum Liechtenstein, Schellenberg castle ruins and the Walser museum were left out; the country has no UNESCO sites. Dates for the two castles are given as "12th-13th century" because sources differ (Wikipedia: Vaduz Castle 12th century, others early 1200s). Vaduz Castle is the prince's home and closed to visitors.
 - **Dishes:** Käsknöpfle, Ribel and Hafalaab. Ribel is often written Riebel (Vorarlberg). The Hafalaab description ("soup with ham or bacon and cornmeal dumplings") is from Wikipedia and one tourist source only; sources differ on the recipe. There is no free photo of Hafalaab on Commons, so that dish shows no picture. The Käsknöpfle and Riebel photos were taken in Vorarlberg (Austria) restaurants, where the same dishes are eaten.
@@ -996,16 +999,17 @@ Dated; check each item on or soon after its date, update the files, then delete 
 
 ### Andorra
 
+*Written before the audit of 23 Dec 2026. Where it differs from "Audit batch 9" or the source log, those are right.*
+
 - **Cities are towns (nuclis), by owner's rule.** Town figures at 31 Dec 2025: Andorra la Vella 21,496; Escaldes-Engordany 16,162 (town = whole parish); Encamp 8,817; Sant Julia de Loria 8,312 (La Massana, 6,300, is fifth and dropped out). Source: citypopulation.de's locality table, which credits the "Departament d'Estadistica, Andorra" (and Worldometers repeats 21,496). I could not open a town table on estadistica.ad itself: the official December 2025 bulletin I read gives parishes only (Andorra la Vella 24,836; Escaldes 16,162; Encamp 13,520; La Massana 12,148; Sant Julia 10,256). Each text states the town figure and the parish figure. If the owner insists on figures read straight from estadistica.ad, revert to the parish ranking (Escaldes, Encamp, La Massana).
 - **Area 468 km2** (several sources; citypopulation.de lists 464). Coma Pedrosa 2,942 m (sources: 2,942 / 2,943 / 2,946).
-- **Longest river / largest lake: null.** I found no reliable length (Wikidata gives 24 km for Valira d'Orient, but the Gran Valira may be longer) and Andorra has no natural lake of note.
-- **Religion** 85% Catholic is "more than 85%" from the US 2022 religious freedom report (older reports say about 90%); there is no census by religion.
+- **Longest river / largest lake (audit, 23 Dec 2026):** Valira d'Orient, about 23 km, wholly inside Andorra (English Wikipedia names the Gran Valira instead); Estany de Juclar, 21 ha (another source: 23 ha).
+- **Religion** 85% Catholic is the ARDA estimate for 2020 (85.5%) on Wikipedia; there is no census by religion.
 - **Thin people lists.** No artists, composers or film directors with a verifiable Andorran link were found; left empty. Writers: only two (Fiter i Rossell, Salvado). Historical figures are the two signatories of the 1278 Pariatge (Pere d'Urtx, Roger-Bernat III) and Boris Skossyreff. Pere d'Urtx: Wikidata birth date 1300 is wrong, so only his bishopric dates are given. Skossyreff's birth date is disputed (12 June 1896 on Wikidata, different elsewhere): only the year is given.
-- **Flag "adopted 1866"** is a rough date (the tricolour is attested in the 19th century; current form 1993). Check if the owner wants this exact.
+- **Flag:** what the page says about its date and colours is in `dev/sources/AND.json` (audit, 23 Dec 2026).
 - **Anthem** adoption 8 Sept 1921 (some sources say 1914). The Commons recording is CC0 (instrumental).
-- **Casa de la Vall:** I did not state when parliament stopped meeting there (check). "Antoni Puig, original owner" is from memory of the standard history.
-- **Caldea:** opened 1994; architect Jean-Michel Ruols; water "up to about 70 degrees" are from memory, not checked online.
-- **Dish 3** (bacallà a la llauna) is a Catalan-wide dish, eaten in Andorra; the picture is a restaurant photo from Catalonia.
+- **Casa de la Vall:** built by the Busquets family; seat of parliament 1702–2011 (audit, 23 Dec 2026; the first version named "Antoni Puig" from memory, which was wrong).
+- **Dish 3** is now bacallà a l'andorrana (recipe on the national tourist site); the first version had a Catalan dish. No free picture.
 - **Pictures:** Escaldes-Engordany (street by the river) and Meritxell (only the arches of the sanctuary) are not ideal. The capital picture shows Andorra la Vella and Escaldes together.
 - **Co-princes:** the file names none; gov/AND.json has them (Serrano Pentinat, Macron), not re-checked here.
 - **Euro coins:** Andorra's own euro coins appeared from 2015 (first issued after the 2011 agreement; sources differ between January 2014 and 2015). The file does not give a year.
@@ -1060,17 +1064,18 @@ Dated; check each item on or soon after its date, update the files, then delete 
 
 ### San Marino
 
+*Written before the audit of 23 Dec 2026. Where it differs from "Audit batch 9" or the source log, those are right.*
+
 - **Cities are castelli.** The statistics office publishes the nine castelli, so Serravalle 11,265, Borgo Maggiore 7,006, Domagnano 3,613; the capital (Citta di San Marino castello) 4,158. These are 31 Dec 2025 estimates as shown on citypopulation.de (they add up to the official 34,172). Serravalle includes Dogana, San Marino's largest built-up area; by town, Dogana may be bigger than the capital.
 - **Population 34,172** (31 Dec 2025, Ufficio di Statistica, residents; 35,596 counting non-resident people present). Area 61.2 km2 (Wikipedia 61.19; citypopulation 61.19).
 - **Monte Titano** 749 m on Wikipedia (Wikidata has 739 and 756, a Danish encyclopedia 739): wholly inside San Marino.
 - **Religion** 94% Catholic is the Church's own figure for 2023 (GCatholic); estimates run from 85% to 97%. No census.
-- **Anthem:** Wikipedia says the Consolo hymn, with Carducci's words, was readopted on 26 Sept 2025 as "Terra di Liberta"; I could not confirm this on an official site, so the file uses the old title. The Commons recording is public domain.
-- **Flag:** "early 19th century, standardised 2011" from Wikipedia.
+- **Anthem:** "Terra di Libertà" (audit, 23 Dec 2026). The Commons recording is public domain.
+- **Flag:** adopted 6 April 1862, design fixed by law in 2011 (doubtful: sources differ on the first date).
 - **Thin people lists.** Artists: only Marina Busignani Reffi (no free picture of her work, died 2006). Composers: only Francesco Maria Marini, who was active in San Marino in 1637 but probably born in Pesaro; Cesare Franchini Tassini (1925-2010) was mentioned in sources but I could not find a biography. Directors: only Gianluigi Toccafondo (animator; born in San Marino 1965); his credits "Pinocchio" (1999) and "La piccola Russia" (2004) come from search snippets, not a full filmography. Writers: Fattori and Ercolani; Pio Chiaruzzi and others exist but were not used.
 - **Saint Marinus** dates are tradition (Wikidata gives 275-366); the file gives "traditionally 3rd-4th century".
 - **Dishes:** Bustrengo has a Commons picture that looks more like a slice with custard than a typical cake; the recipe description is general (check). Torta Tre Monti picture shows a boxed pistachio version of a commercial brand. Piadina is shared with all of Romagna. "Nidi di rondine" was considered but no free picture was found.
 - **Guaita / Cesta wonders:** several pictures look alike (all the Three Towers from the ridge).
-- **Cesta museum** "more than 1,500 weapons" and Palazzo Pubblico/Basilica architect details are from Wikipedia memory, not checked on an official site.
 
 ### Vatican City
 
@@ -2104,6 +2109,8 @@ Owner's rule: recent news (sport results, single events, anything from 2025 on) 
 
 ### Mongolia (MNG)
 
+*Written before the audit of 23 Dec 2026. Where it differs from "Audit batch 9" or the source log, those are right.*
+
 - **Population.** The National Statistics Office (ҮСХ) head of the census department said (iKon.mn, 8 May 2026) that the 2025 interim census counted 3,589.8 thousand and the end-2025 population was 3,591 thousand. I used 3,591,000 (2025). Other 2025 figures online (3.50–3.57 million: Knoema, Macrotrends, Wikipedia's 3,572,835) are third-party or older estimates. The NSO site (data.1212.mn / 1212.mn) was not reachable from here, so I could not read the table myself.
 - **Ulaanbaatar 1,796,045 (2025).** This number is from English Wikipedia's infobox, which cites data.1212.mn; I could not open the source. It is the figure for the whole capital-city administrative unit (nine districts, 4,704 km²), which includes outlying districts (Nalaikh, Baganuur, Bagakhangai) that are separate towns. Wikidata's last value is 1,515,593 (2019) and the 2020 census gave 1,395,773 for the city proper in citypopulation.de's table (a different base), so the 2025 figure may be rechecked on 1212.mn.
 - **Other three cities (2021, not 2025).** I did not find the NSO's 2025 settlement figures. Used the NSO 2021 year-end estimates as listed by citypopulation.de: Erdenet 102,141, Darkhan 84,429, Choibalsan 47,153 (next: Mörön 42,423, Ölgii 39,711, Khovd 31,980). So the capital's year (2025) differs from the others (2021); the ranking is not in doubt, but the lead may want to update from 1212.mn. English Wikipedia's Choibalsan infobox (38,537 "2025") is the 2010 census value, not a 2025 figure. Another site's "2026 census" for Erdenet (112,520) is a projection, not a census.
@@ -2183,6 +2190,8 @@ Owner's rule: recent news (sport results, single events, anything from 2025 on) 
 
 ### Bangladesh (BGD)
 
+*Written before the audit of 23 Dec 2026. Where it differs from "Audit batch 9" or the source log, those are right.*
+
 - **Population.** Used the Bangladesh Bureau of Statistics (BBS) Sample Vital Statistics 2023 figure of 172.92 million as reported by Business Post (the page itself could not be fetched, so the BBS document was not seen). The 2022 census counted 169.83 million (adjusted for under-count; 165.16 million unadjusted) and is quoted in the source line. Other figures circulate (UN-based about 173.6 million for 2024; one report of 176.5 million); re-check when BBS publishes a new Sample Vital Statistics.
 - **Area.** 148,460 km² (BBS Statistical Pocketbook and the archived CIA World Factbook: 130,170 km² land + 18,290 km² water). Not checked against the BBS document itself.
 - **Cities.** City-corporation figures from the 2022 census: Dhaka North 5,979,537 + Dhaka South 4,299,345 = 10,278,882 (Prothom Alo; citypopulation.de gives 10,295,786, apparently the adjusted or slightly different South figure); Chattogram 3,230,507; Gazipur 2,677,715; Narayanganj 967,951; Khulna 719,557 is fourth. The Gazipur City Corporation (2013) merges Gazipur and Tongi towns with rural areas, so its figure is much more rural than the others; it still ranks second by the same method. Dhaka is counted as the two corporations together. 
@@ -2212,6 +2221,8 @@ Owner's rule: recent news (sport results, single events, anything from 2025 on) 
 ## South Asia, rest (Phase 8, batch 21)
 
 ### Afghanistan (AFG)
+
+*Written before the audit of 23 Dec 2026. Where it differs from "Audit batch 9" or the source log, those are right.*
 
 - **Who governs / naming:** The file uses "Islamic Emirate of Afghanistan" as `names.official`, as `official/AFG.json` does. The UN seat is still not given to the Taliban (Afghanistan International, 27 Oct 2026; I could not read the UN Credentials Committee record itself). Recognition: Russia (July 2025) is the only state found in August 2026 reports; I found no December 2026 coverage, so re-check before release.
 - **Flag picture:** the app shows the flag-icons file, which is the old black-red-green tricolour of the Republic. The Taliban government flies a white flag with the shahada. The flag text explains both; the lead may want a different picture for the flag (owner's decision).
@@ -2302,6 +2313,8 @@ Owner's rule: recent news (sport results, single events, anything from 2025 on) 
 - Lead review: pictures checked (Gelephu town picture is a plain road, kept). No computer voice exists for Dzongkha, so native words have no sound. Dzongkha spellings need a Dzongkha reader's check.
 
 ### Sri Lanka (LKA)
+
+*Written before the audit of 23 Dec 2026. Where it differs from "Audit batch 9" or the source log, those are right.*
 
 - **Cities, method and a close call.** The 2024 census final report (April 2026) has no city table; the figures are the Municipal Council areas as tabulated by citypopulation.de from the Department of Census and Statistics (Colombo 509,207; Kotte 96,189; Kaduwela 277,918; Dehiwala-Mount Lavinia 181,878; Moratuwa 160,199). Ranking the Municipal Councils gives Kaduwela first, but Kaduwela is a sprawling suburban council, not a recognisable city. Maharagama (196,500) is still an Urban Council, so it is left out by the "same method" rule; if the owner prefers well-known cities, Negombo (137,952), Kandy (94,482), Galle (89,242) and Jaffna (79,177) are the next ones. Kotte in the Municipal Council figure is small because its council area is small; a wider "Colombo urban area" would change every number.
 - **Area.** 67,240 km² is the figure the 2024 census report uses (Survey Department revision of August 2024; the Central Bank lists it as total area with 62,302 km² of land). The older official 65,610 km² is still seen everywhere. Not verified at the Survey Department itself.
@@ -4150,6 +4163,36 @@ A separate auditor per country re-checked every fact. All errors below are fixed
 - **Bahrain:** the rank of crude oil among exports is an estimate. The film Kombars was removed (announced in 2017, no sign that it was made). Who chairs the writers' union now is unknown.
 - **Kuwait:** the 2026 population is rounded (5.31 million; no exact figure found). The Grand Mosque opened in 1986 or 1987. Damage from the December 2026 attacks is not independently confirmed. Jahra shows a photo from 1962, the clearest free one of the town.
 - **Qatar:** census zones are wider than the towns (Al Khor's includes Simaisma). Mesaieed was added as the third city; Al Thakhira's zone (42,662) also holds Ras Laffan's workers' housing, so it was passed over. Religion shares are the CIA's 2020 estimate.
+
+## Audit batch 9: Afghanistan, Bangladesh, Sri Lanka, Mongolia, Andorra, Liechtenstein and San Marino (23 Dec 2026)
+
+The first batch under "No source, no claim". Each country was checked twice: first for errors, then every remaining fact was traced to a page that was opened. All seven now have a complete source log (`dev/sources/`) and are off the backlog list, so the validator checks them strictly. What had no source was removed or replaced by what a page says.
+
+| Country | First check: errors | Outdated | Rule breaks | Doubtful | Tracing: more errors | No source (removed or reworded) |
+|---|---|---|---|---|---|---|
+| Afghanistan | 8 | 4 | 1 | 6 | 35 | 47 |
+| Bangladesh | 19 | 5 | 1 | 4 | 9 | 51 |
+| Sri Lanka | 15 | 3 | 0 | 2 | 42 | 58 |
+| Mongolia | 21 | 6 | 2 | 4 | 10 | 40 |
+| Andorra | 17 | 1 | 1 | 3 | 13 | 24 |
+| Liechtenstein | 14 | 1 | 1 | 4 | 16 | 30 |
+| San Marino | 11 | 1 | 1 | 6 | 18 | 25 |
+
+"More errors" counts single fields: a wrong name is often three or four (script, transliteration, English and Russian sounds). Sri Lanka also had 39 texts reworded to match their page.
+
+### Found here, checked everywhere
+- **Mongolian stress** (ү, ө and double long vowels) is now checked by the validator. Rulers' numbers in Denmark, Norway, Luxembourg, Monaco and Sweden were looked up in dictionaries; Sweden's was dropped (no source could be opened).
+- **"Stress not known":** new. Two Afghan names (Khushal Khattak, Noshaq) have no published stress; the page now says so (`stressUnknown`).
+
+### Decisions and doubts
+- **Afghanistan:** religion is Pew's 2009 range (Sunni 80–85%, Shia 10–15%, others under 0.3%); the old 87/12/1 was in no source. No page ranks the exports, so they follow Wikipedia's order; coal is gone (none exported in Dec 2025 and Jan 2026). Mohammad Omar was taken off the composers list (a rubab player; no source for compositions). The stress of several Persian names rests on the general rule.
+- **Bangladesh:** the longest river is the Padma, 341 km (River Conservation Commission, Sept 2023; it counts the Ganges in Bangladesh too); other counts are in the note.
+- **Sri Lanka:** "semi-presidential" follows Wikipedia (the president heads the government, but the cabinet answers to parliament). Black July 1983: 400 to 3,000 killed (agencies) or 5,638 (Tamil Centre for Human Rights), both given. The first letter of the second word in the official Tamil name is written two ways (ச or ஜ).
+- **Mongolia:** "semi-presidential" (some pages say parliamentary). Published descriptions of Mongolian stress differ: a published transcription is used where one exists, otherwise the first syllable. Khongoryn Els: 180 km (Mongolian article) or 100 km (English one).
+- **Andorra:** longest river Valira d'Orient, about 23 km (English Wikipedia names the Gran Valira); largest lake Juclar, 21 or 23 ha. The altarpiece of Sant Joan de Caselles is dated 1537 by its contract (one museum page says 1527).
+- **Liechtenstein:** religion adds up to 101 through rounding.
+- **San Marino:** the weekly market at Borgo Maggiore rests on travel sites only; the export list is doubtful.
+- Many pages of UNESCO, the UN and Britannica refuse automated access, so most facts rest on Wikipedia, which was opened for each of them.
 
 ## City lists under the suburb rule (20 Dec 2026)
 

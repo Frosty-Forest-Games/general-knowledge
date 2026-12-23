@@ -83,6 +83,8 @@ export const Native = z.object({
   audioBy: z.string().optional(),
   simpleEn: z.string(), // stressed syllable in CAPS: "SWOH-men-lin-nah"
   simpleRu: z.string(), // stress marked with an acute accent: "СУ́О-мен-лин-на"
+  /** No source gives the stress of this word: written without CAPS and without an accent, and the app says so. */
+  stressUnknown: z.literal(true).optional(),
 })
 export type Native = z.infer<typeof Native>
 

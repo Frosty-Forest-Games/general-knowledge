@@ -147,7 +147,7 @@ for (const [iso, c] of countries) {
   if (c.largestCities.length < 3) warn(iso, `only ${c.largestCities.length} cities besides the capital (expected 3)`)
 
   // Pronunciation: stress must be marked, in the country name and in every native word.
-  const natives: { where: string; n: { text: string; simpleEn: string; simpleRu: string } }[] = []
+  const natives: { where: string; n: { text: string; simpleEn: string; simpleRu: string; stressUnknown?: true } }[] = []
   const collect = (node: any, path: string) => {
     if (Array.isArray(node)) node.forEach((v, i) => collect(v, `${path}.${i}`))
     else if (node && typeof node === 'object') {
@@ -157,8 +157,12 @@ for (const [iso, c] of countries) {
   }
   collect(c, '')
   for (const { where, n } of natives) {
-    if (n.simpleEn === n.simpleEn.toLowerCase()) err(iso, `${where}: "${n.simpleEn}" has no CAPS stressed syllable`)
-    if (!n.simpleRu.includes('\u0301')) err(iso, `${where}: "${n.simpleRu}" has no stress mark (́)`)
+    if (n.stressUnknown) {
+      if (/[A-Z]{2}/.test(n.simpleEn) || n.simpleRu.includes('\u0301')) err(iso, `${where}: "stressUnknown" but a stressed syllable is marked`)
+    } else {
+      if (n.simpleEn === n.simpleEn.toLowerCase()) err(iso, `${where}: "${n.simpleEn}" has no CAPS stressed syllable`)
+      if (!n.simpleRu.includes('\u0301')) err(iso, `${where}: "${n.simpleRu}" has no stress mark (́)`)
+    }
     checkSound(iso, n, where, c.speechLang ?? c.names.native[0].lang)
     checkStress(iso, n, where)
   }
