@@ -100,7 +100,7 @@
       "population": 7020,
       "year": 2019,
       "location": "north-west coast of Malaita",
-      "about": "The capital of Malaita Province, the most populous province, is a small port town with a market, a wharf and a hospital. Malaita is home to the Kwaio, Are'are and Lau peoples; the Lau of the artificial islands in Langa Langa and Lau lagoons build islets out of coral and stone. Many Malaitans moved to Honiara, and a Malaitan militia took a leading part in the ethnic conflict of 1998 to 2003.",
+      "about": "The capital of Malaita Province, the most populous province, is a small port town with a market, a wharf and a hospital. Malaita is home to the Kwaio, Are'are, Lau and other peoples; the Lau of Lau Lagoon and the Langa Langa people of the lagoon beside Auki live partly on artificial islands built of coral and stone. Many Malaitans moved to Honiara, and a Malaitan militia took a leading part in the ethnic conflict of 1998 to 2003.",
       "media": [
         {
           "commons": "File:People transport goods from OBM boats to the old market in Auki, Malaita. (10712739765).jpg",
@@ -165,7 +165,7 @@
     },
     {
       "date": "1568",
-      "event": "The Spanish explorer Álvaro de Mendaña sails from Peru and names the islands, hoping they held the gold of King Solomon; Europeans do not settle for centuries"
+      "event": "The Spanish explorer Álvaro de Mendaña arrives from Peru, the first European to reach the islands; they are soon called the Solomon Islands, after the biblical king whose gold people hoped to find there. Europeans do not settle for centuries"
     },
     {
       "date": "1893",
@@ -247,16 +247,16 @@
       "icon": "🪵"
     },
     {
+      "item": "Cocoa and copra",
+      "icon": "🥥"
+    },
+    {
       "item": "Fish (tuna)",
       "icon": "🐟"
     },
     {
       "item": "Palm oil",
       "icon": "🌴"
-    },
-    {
-      "item": "Cocoa and copra",
-      "icon": "🥥"
     }
   ],
   "economySummary": "Most people live in villages and farm, fish and sell copra, cocoa and palm oil. Timber from logging, much of it shipped to China, was the main export for decades and has been falling as forests are cut out. The Gold Ridge mine on Guadalcanal, reopened for exports in 2022, has become the biggest source of export income. The government relies heavily on foreign aid, with Australia the biggest donor.",
@@ -279,11 +279,11 @@
     },
     {
       "name": "United Church",
-      "percent": 10
+      "percent": 9
     },
     {
       "name": "Other Christian, traditional beliefs and other",
-      "percent": 9
+      "percent": 10
     }
   ],
   "religionYear": 2019,
@@ -304,7 +304,7 @@
         "audioBy": "Computer voice (Microsoft)"
       },
       "fact": "2,335 m",
-      "note": "Guadalcanal, wholly in Solomon Islands; some sources give 2,332 m. It is the highest peak in the Pacific islands outside New Guinea and its satellites.",
+      "note": "Guadalcanal, wholly in Solomon Islands; some sources give 2,332 m.",
       "image": null
     },
     "longestRiver": {
@@ -318,7 +318,7 @@
         "audioBy": "Computer voice (Microsoft)"
       },
       "fact": "98.7 km",
-      "note": "Guadalcanal, entirely in Solomon Islands. The figure comes from Wikipedia's article on Guadalcanal; no official list of river lengths was found, and the Lunga River is given as about 80 km.",
+      "note": "Guadalcanal, entirely in Solomon Islands. The next longest, the Lungga River, is about 80 km.",
       "image": null
     },
     "largestLake": {
@@ -403,13 +403,14 @@
           "audio": "SLB/audio/john-saunana-43ed44.m4a",
           "audioBy": "Computer voice (Microsoft)"
         },
-        "years": "died 2013",
+        "years": "1945–2013",
         "knownFor": "Author of The Alternative, usually called the first novel by a Solomon Islander",
-        "about": "Saunana wrote The Alternative, which is described as the first novel by a Solomon Islander, and led the Solomon Islands Creative Writers Association. Rexford Orotaloa's novel Two Time Resurrection is usually called the second. Few details of his life are recorded.",
+        "about": "Saunana wrote The Alternative, which is described as the first novel by a Solomon Islander, and led the Solomon Islands Creative Writers Association. Rexford Orotaloa's novel Two Times Resurrection is usually called the second. Born at Arosi on Makira, he took a degree at the University of Papua New Guinea in 1971, was elected to the Legislative Assembly in 1977 and became Minister for Education and Training in 1978.",
         "portrait": null,
         "works": [
           {
-            "title": "The Alternative"
+            "title": "The Alternative",
+            "year": 1980
           }
         ],
         "media": []
@@ -426,7 +427,7 @@
           "audio": "SLB/audio/panapasa-balekana-eca621.m4a",
           "audioBy": "Computer voice (Microsoft)"
         },
-        "years": "Fijian-born; dates not found",
+        "years": "1929–2009",
         "knownFor": "Composer of the national anthem",
         "about": "Balekana, born in Fiji, won the public competition for the national anthem with his wife Matila, who wrote the words with him. He composed the music of God Save Our Solomon Islands, first sung at independence on 7 July 1978. The Balekanas were paid SI$250 each for the lyrics and music.",
         "portrait": null,
@@ -450,7 +451,7 @@
         },
         "years": "active since 1995",
         "knownFor": "Singer-songwriter in Pijin, a national pop icon",
-        "about": "Born Samson Saeni on Simbo in Western Province, Sharzy began in 1995 with the band 2-4-1 and became a solo star with the album Aloha (2001). He sings in Pijin, Roviana, Simbo, Tok Pisin and English, and wrote the theme song of the 2008 Melanesian Spearhead Group summit, One People, Many Cultures. The Guardian called him one of the islands' 'living national icons'.",
+        "about": "Born Samson Saeni on Simbo in Western Province, Sharzy began in 1995 with the band 2-4-1 and became a solo star with the album Aloha (2001). He sings in Pijin, Roviana, Simbo, Tok Pisin and English, and sang the theme song of the 2008 Melanesian Spearhead Group summit, One People, Many Cultures. The Guardian called him one of the islands' 'living national icons'.",
         "portrait": null,
         "works": [
           {
@@ -503,9 +504,9 @@
           "audio": "SLB/audio/jacob-vouza-c3ecd3.m4a",
           "audioBy": "Computer voice (Microsoft)"
         },
-        "years": "c. 1892–1984",
+        "years": "c. 1900–1984",
         "knownFor": "Police sergeant major and scout who helped the US Marines on Guadalcanal",
-        "about": "A sergeant major in the Protectorate's armed constabulary until 1941, Vouza worked with the coastwatchers and was chief scout for the US Marines on Guadalcanal. Captured by Japanese troops in August 1942 and tortured, he refused to talk, escaped and warned the Marines of an attack. He received the US Silver Star and Legion of Merit and the British George Medal, and was knighted in 1979. He died in Honiara.",
+        "about": "A sergeant major in the Protectorate's armed constabulary until 1939, Vouza worked with the coastwatchers and was chief scout for the US Marines on Guadalcanal. Captured by Japanese troops in August 1942 and tortured, he refused to talk, escaped and warned the Marines of an attack. He received the US Silver Star and Legion of Merit and the British George Medal, and was knighted in 1979. He died in Honiara.",
         "portrait": {
           "commons": "File:Jacob Vouza;USMC-C-Guadalcanal-27.gif",
           "file": "SLB/jacob-vouza-usmc-c-guadalcanal-27-ae9a37.webp",
@@ -530,8 +531,8 @@
           "audioBy": "Computer voice (Microsoft)"
         },
         "years": "c. 1542–1595",
-        "knownFor": "Spanish explorer who named the islands in 1568",
-        "about": "Leading ships from Peru in 1567–68, Mendaña reached Santa Isabel and named the islands after King Solomon, believing they held the source of his gold. He explored for several months before returning. In 1595 he led a second expedition to settle the islands, which failed at Santa Cruz, where he died of fever. The Spanish never returned to settle, and the islands were largely forgotten by Europeans for about two centuries.",
+        "knownFor": "Spanish explorer, the first European to reach the islands, in 1568",
+        "about": "Leading ships from Peru in 1567–68, Mendaña reached Santa Isabel in February 1568. The islands became known as the Solomon Islands after his voyage, from the hope that King Solomon's gold came from there. He explored for several months before returning. In 1595 he led a second expedition to settle the islands, which failed at Santa Cruz, where he died of fever. The Spanish never returned to settle, and the islands were largely forgotten by Europeans for about two centuries.",
         "portrait": null,
         "works": [],
         "media": []
@@ -553,13 +554,13 @@
       },
       "type": "nature",
       "natural": true,
-      "lat": -11.7,
-      "lon": 160.2,
+      "lat": -11.683,
+      "lon": 160.333,
       "location": "Rennell Island, Rennell and Bellona Province",
-      "about": "The southern part of Rennell Island is the world's largest raised coral atoll, with Lake Tegano (Te Nggano), once its lagoon, at sea level and surrounded by limestone cliffs. Its people are Polynesian, in a country that is mostly Melanesian, and many plants and animals live only here. UNESCO listed it in 1998, the first natural site on the list under customary ownership.",
+      "about": "East Rennell is the southern part of Rennell Island, one of the world's largest raised coral atolls, with Lake Tegano (Te Nggano), once its lagoon, at sea level and surrounded by limestone cliffs. Its people are Polynesian, in a country that is mostly Melanesian, and many plants and animals live only here. UNESCO listed it in 1998, the first natural site on the list under customary ownership.",
       "built": null,
       "builtBy": null,
-      "keyFact": "About 37,000 hectares; the largest raised coral atoll in the world",
+      "keyFact": "About 37,000 hectares, on one of the world's largest raised coral atolls",
       "unesco": {
         "listed": true,
         "year": 1998
@@ -669,10 +670,10 @@
       "lat": -9.7036,
       "lon": 160.0619,
       "location": "Southern Guadalcanal",
-      "about": "At 2,335 m, the highest mountain in Solomon Islands, a forested volcanic peak in the interior of Guadalcanal, visible from the hills above Honiara airport. There are few trails; climbs begin in villages on the south side. Its cloud forests are home to species that live only on Guadalcanal.",
+      "about": "At 2,335 m, the highest mountain in Solomon Islands, a forested volcanic peak in the interior of Guadalcanal, visible from the hills above Honiara airport. There are few trails; one route starts at the Gold Ridge mine, north of the mountain. Its cloud forests are home to species that live only on Guadalcanal.",
       "built": null,
       "builtBy": null,
-      "keyFact": "2,335 m, the highest point in the Pacific islands outside New Guinea",
+      "keyFact": "2,335 m, the highest point in Solomon Islands",
       "unesco": {
         "listed": false,
         "year": null
@@ -697,8 +698,8 @@
       "native": {
         "text": "fis wetem kokonat",
         "lang": "pis",
-        "simpleEn": "FIS weh-TEM KOH-koh-nat",
-        "simpleRu": "фи́с вете́м ко́конат"
+        "simpleEn": "FIS WEH-tem KOH-koh-nat",
+        "simpleRu": "фи́с ве́тем ко́конат"
       },
       "about": "Fresh reef fish or tuna cooked in the milk of grated coconut with greens, served with taro, sweet potato or cassava. Fish and root crops are the daily meal of most families.",
       "image": null
@@ -723,8 +724,8 @@
     "asOf": "December 2026",
     "items": [
       "25 November: Prime Minister Matthew Wale and Australia's Prime Minister Anthony Albanese signed a bilateral security treaty in Canberra naming Australia the country's primary security partner and barring foreign military bases; the government said it would not renew the 2022 security agreement with China (AP, Al Jazeera, Reuters).",
-      "May: Jeremiah Manele lost a no-confidence vote 26 to 22 on 7 May; Parliament elected Matthew Wale Prime Minister on 15 May. A no-confidence motion against Wale was filed in early September and withdrawn on 6 September (RNZ, RFA).",
-      "31 July: the country signed a shiprider agreement with the United States (Radio Free Asia).",
+      "May: Jeremiah Manele lost a no-confidence vote 26 to 22 on 7 May; Parliament elected Matthew Wale Prime Minister on 15 May. A no-confidence motion against Wale was filed on 29 August and withdrawn on 6 September (RNZ, RFA).",
+      "28 July: the country signed a shiprider agreement with the United States (Radio Free Asia).",
       "4 December: the country's first national weather radar began operating in Honiara (PINA)."
     ]
   },

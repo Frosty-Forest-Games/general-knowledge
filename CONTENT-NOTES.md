@@ -23,6 +23,7 @@ Dated; check each item on or soon after its date, update the files, then delete 
 - **June 2027:** Australia's 2026 Census results (AUS population and cities).
 - **3 Feb 2027:** Fiji general election and constitutional referendum (gov/FJI.json: PM Rabuka); date announced 18 Dec 2026; the referendum date is disputed and depends on Parliament passing the amendment bill.
 - **2027:** first results of Kiribati's 2025 census and Samoa's 2026 census (KIR, WSM populations); Papua New Guinea's 2024 census town tables (PNG cities now use 2011 urban figures) and religion tables; FSM municipal figures from the 2023 census (FSM cities mix 2010 and 2023).
+- **2027:** Nauru: news reports say its country code will change from NRU to NRO (not confirmed by ISO), and the passport price offer ends 31 Dec 2026; Palau: Pacific leaders' summit in Yokohama, July 2027.
 - **March 2027:** Micronesia (FSM) congressional elections; **1 Feb 2027:** UNESCO state-of-conservation report for Nan Madol (FSM).
 - **Ongoing:** Sudan's war (SDN recent block: front lines, ceasefire talks after the UAE left the Quad on 2 Dec 2026; casualty and displacement figures as of mid-2026); Libya's rival governments and the "4+4" election process (LBY); Western Sahara after MINURSO's mandate lapsed on 31 Oct 2026 (MAR).
 - **2027 or later:** Morocco's possible appeal to the Swiss Federal Supreme Court over the Africa Cup of Nations title (MAR recent block); Tunisia's Ghannouchi appeal (TUN).
@@ -3968,6 +3969,35 @@ Laos, Cambodia, Myanmar, Brunei, Timor-Leste, Maldives, Nepal. Same method as ba
 - **Timor-Leste, longest river:** the Lacló (80 km) as the government and statistics office say; the Loes is given as 123 km elsewhere, without a source. **Area:** 14,950 km² (statistics office). **Borja da Costa:** killed on 7 December 1975 (his brother, ETAN); English Wikipedia says 8 December. **Afonso Araújo:** death in 1979 rests on three accounts that may share one origin. **Exports:** coffee first because the oil field closed in June 2025; in 2024 oil earned far more.
 - **Maldives, second city:** Hithadhoo (13,759), the main town, under the town rule; the whole of Addu City has 25,062. Ibn Battuta's dates (1343–44) don't fit Khadijah's reign (from 1347), so no year is given. Dhivehi stress is unconfirmed. The largest-mosque claim (King Salman Mosque) rests mainly on Wikipedia.
 - **Nepal:** stress on the second syllable of Nepal in both files; no dictionary settles it. The 33% remittance share for 2025/26 is a projection, so the text says about 30%.
+
+## Audit batch 3: small Pacific states (23 Dec 2026)
+
+Kiribati, Marshall Islands, Micronesia, Nauru, Palau, Solomon Islands, Vanuatu. Same method as batches 1 and 2: the lead opened sources for some of the major findings, the rest are from the auditors' sources. All errors, outdated facts and rule breaks were fixed; doubtful points were changed to the better-sourced version unless listed below. Where older notes on these countries say something else, this section wins.
+
+| Country | Errors | of which pronunciation | Major (all kinds) | Outdated | Rule breaks | Doubtful |
+|---|---|---|---|---|---|---|
+| Solomon Islands | 12 | 0 | 3 | 0 | 1 | 4 |
+| Marshall Islands | 18 | 5 | 6 | 0 | 2 | 4 |
+| Vanuatu | 9 | 2 | 6 | 4 | 1 | 3 |
+| Kiribati | 8 | 2 | 2 | 0 | 1 | 4 |
+| Micronesia (FSM) | 14 | 1 | 5 | 3 | 1 | 3 |
+| Palau | 14 | 2 | 6 | 1 | 2 | 5 |
+| Nauru | 13 | 4 | 5 | 4 | 0 | 2 |
+
+### Found here, checked everywhere
+- **Map pins with rounded coordinates.** All 1,691 pins in the finished countries were then compared with Wikipedia's coordinates (1,353 have a matching article). Parks, deserts, lakes and archipelagos differ harmlessly, since they have no single point; 26 real mistakes were corrected, nearly all checked against OpenStreetMap as well, the worst being Jubbah's rock art (SAU, 113 km), Yankari (NGA, 50 km), Waw an Namus (LBY, 48 km), Waza (CMR, 28 km), Rohtas Fort (PAK, 18 km), the Mogao Caves (CHN, 12 km) and Bunce Island (SLE, 9 km). The Belarus pin of the Struve Arc marked none of the listed points and now marks Tupishki. The 338 pins without a matching article are being compared with OpenStreetMap separately.
+- **"not found" remarks** in the text of 11 more countries (dates, areas and lengths "not found"): reworded; the validator now reports them.
+- **El Niño and La Niña** were mixed up in one file; every other mention was checked and is right.
+
+### Decisions and doubts
+- **Stress** in Marshallese, Palauan, Pohnpeian and Nauruan follows each language's general rule or common usage; few names have a dictionary entry. Yaren is stressed on the last syllable by the Nauruan rule; English speakers may say YAH-ren.
+- **Solomon Islands:** the story that Mendaña named the islands after King Solomon's gold is told with caution; Vouza's birth year is given as about 1900; river lengths rest on Wikipedia alone.
+- **Marshall Islands:** whether Rongelap is safe to live on is disputed, and the text says so. Kathy Jetn̄il-Kijiner's birth year rests on one essay.
+- **Vanuatu:** Port Vila 49,034 and Luganville 17,719 (they add up to the census's urban total) instead of 49,528 and 18,062. Ambrym's new eruption began in September 2026.
+- **Kiribati:** South Tarawa 63,072 is the final census figure.
+- **Micronesia:** no final official death toll for Typhoon Sinlaku was found.
+- **Palau:** no official export table was found; the list (fish, scrap metal, re-exported boats and computers) rests on trade summaries. The longest river is the Ngerdorch by drainage area; some sources name the Ngermeskang. Lake Ngardok has about 6 ha of open water; the 500 ha often quoted is the protected site.
+- **Nauru:** ethnic shares are now the census's own ethnic table (94.6% Nauruan); the old 92.1% was the share born in Nauru. Own-language long form "Repubrikin Naoero" (most sources) replaces "Ripublik Naoero" (Russian Wikipedia only); Russian "Республика Наоэро" per Russian news reports; no foreign-ministry source found. Command Ridge: 65, 70 or 71 m by source. The passport price (US$90,000) is a 2026 offer.
 
 ## City lists under the suburb rule (20 Dec 2026)
 

@@ -33,10 +33,10 @@
       },
       "lat": 1.3333,
       "lon": 172.9667,
-      "population": 63439,
+      "population": 63072,
       "year": 2020,
       "location": "in the Gilbert Islands, on the southern and eastern arm of Tarawa Atoll",
-      "about": "South Tarawa is a narrow strip of islets on the rim of Tarawa Atoll, joined by causeways into one long, thin town between the ocean and the lagoon. It is the seat of government and the biggest settlement by far: the 2020 census counted 63,439 people there, over half of the country, packed into about 16 km², mostly less than 3 m above the sea. The government offices and embassies are at Bairiki, the airport at Bonriki, the parliament (Maneaba ni Maungatabu) at Ambo, and the port at Betio, where the Battle of Tarawa was fought in 1943. Crowding, a shortage of fresh water and erosion by the sea are the main troubles. South Tarawa (with Betio) is the country's only urban area; the next biggest place is Kiritimati (Christmas Island), a whole atoll with small villages, which counted 7,369 people in 2020.",
+      "about": "South Tarawa is a narrow strip of islets on the rim of Tarawa Atoll, joined by causeways into one long, thin town between the ocean and the lagoon. It is the seat of government and the biggest settlement by far: the 2020 census counted 63,072 people there, over half of the country, packed into about 16 km², mostly less than 3 m above the sea. The government offices and embassies are at Bairiki, the airport at Bonriki, the parliament (Maneaba ni Maungatabu) at Ambo, and the port at Betio, where the Battle of Tarawa was fought in 1943. Crowding, a shortage of fresh water and erosion by the sea are the main troubles. The census treats only South Tarawa (with Betio) and Kiritimati (Christmas Island) as urban; Kiritimati, a whole atoll with small villages, counted 7,369 people in 2020.",
       "media": [
         {
           "commons": "File:South Tarawa from the air.jpg",
@@ -81,7 +81,7 @@
     },
     {
       "date": "12 July 1979",
-      "event": "Kiribati becomes independent, with Ieremia Tabai as the first president, a year after the Ellice Islands left to form Tuvalu. The date line is moved east in 1995, and Kiribati joins the UN in 1999"
+      "event": "Kiribati becomes independent, with Ieremia Tabai as the first president, a year after the Ellice Islands, separated from the colony in 1975–76, became independent as Tuvalu. The date line is moved east in 1995, and Kiribati joins the UN in 1999"
     },
     {
       "date": "2019",
@@ -145,19 +145,19 @@
   "drivingSide": "left",
   "exports": [
     {
+      "item": "Crude coconut oil",
+      "icon": "🥥"
+    },
+    {
       "item": "Fish (mainly tuna)",
       "icon": "🐟"
     },
     {
-      "item": "Copra (dried coconut)",
-      "icon": "🥥"
-    },
-    {
-      "item": "Seaweed",
-      "icon": "🌿"
+      "item": "Sea cucumber",
+      "icon": "🌊"
     }
   ],
-  "economySummary": "Kiribati has almost no land to farm or mine and lives on the sea. The largest source of government income is the fees paid by foreign fleets (Asian and Pacific) for the right to fish for tuna in its huge waters. Aid from Australia, New Zealand, Japan, Taiwan before 2019 and others, and money sent home by I-Kiribati seafarers working on foreign ships, add to that. Copra and some seaweed are the main farm exports. The government also has a savings fund, the Revenue Equalisation Reserve Fund, built up from the old phosphate royalties. Most people live on small gardens, fishing and wages from the public sector.",
+  "economySummary": "Kiribati has almost no land to farm or mine and lives on the sea. The largest source of government income is the fees paid by foreign fleets (Asian and Pacific) for the right to fish for tuna in its huge waters. Aid from Australia, New Zealand, Japan, Taiwan before 2019 and others, and money sent home by I-Kiribati seafarers working on foreign ships, add to that. Crude coconut oil, pressed from copra, is the largest export, ahead of tuna. The government also has a savings fund, the Revenue Equalisation Reserve Fund, built up from the old phosphate royalties. Most people live on small gardens, fishing and wages from the public sector.",
   "religion": [
     {
       "name": "Catholic",
@@ -194,12 +194,12 @@
         "simpleRu": "бана́ба"
       },
       "fact": "81 m",
-      "note": "Banaba (Ocean Island) is a raised coral island, the only high one in the country; its top is about 81 m above the sea. Every other island is a low atoll: the highest ground on Tarawa is about 3 m, and the Kiritimati figure given by Wikidata is 13 m. Banaba is far from the rest of the country, between Nauru and the Gilbert Islands.",
+      "note": "Banaba (Ocean Island) is a raised coral island, the only high one in the country; its top is about 81 m above the sea. Every other island is a low atoll: the highest ground on Tarawa is about 3 m, and on Kiritimati about 13 m. Banaba is far from the rest of the country, between Nauru and the Gilbert Islands.",
       "image": null
     },
     "longestRiver": null,
     "largestLake": null,
-    "climate": "Hot and humid all year, with temperatures around 28–32°C in the day. The Gilbert Islands are wetter from November to April and drier the rest of the year, while the Line Islands near the equator are often very dry; El Niño years bring severe drought to the Gilbert Islands and heavier rain elsewhere. Cyclones are rare, but the islands are so low that high tides, storm swells and rising seas already flood houses and spoil the fresh-water lens of the islands with salt."
+    "climate": "Hot and humid all year, with temperatures around 28–32°C in the day. The Gilbert Islands are wetter from November to April and drier the rest of the year, while the Line Islands near the equator are often very dry; La Niña years bring severe drought to the Gilbert and Line Islands, while El Niño years bring heavier rain. Cyclones are rare, but the islands are so low that high tides, storm swells and rising seas already flood houses and spoil the fresh-water lens of the islands with salt."
   },
   "people": {
     "artists": [],
@@ -292,7 +292,7 @@
         "text": "Phoenix Islands Protected Area",
         "lang": "en",
         "simpleEn": "FEE-niks EYE-lundz pruh-TEK-tid AIR-ee-ah",
-        "simpleRu": "фи́никс а́йлендз прото́ктид э́рия",
+        "simpleRu": "фи́никс а́йлендз проте́ктид э́рия",
         "audio": "KIR/audio/phoenix-islands-protected-area-adb67e.m4a",
         "audioBy": "Computer voice (Microsoft)"
       },
@@ -405,7 +405,7 @@
       "lat": -0.8594,
       "lon": 169.5369,
       "location": "between Nauru and the Gilbert Islands, the only raised coral island of the country",
-      "about": "A raised coral island with cliffs up to about 80 m, the highest point of Kiribati, with only about 330 people today. Its phosphate was mined from 1900 to 1979 by a British-run company, and large parts of the island are now bare coral pinnacles. Most Banabans were moved to Rabi Island in Fiji in 1945; they sued Britain over the mining in the 1970s and lost, and the island's story is a lasting grievance in Kiribati.",
+      "about": "A raised coral island that rises to about 81 m, the highest point of Kiribati, with only about 330 people today. Its phosphate was mined from 1900 to 1979 by a British-run company, and large parts of the island are now bare coral pinnacles. Most Banabans were moved to Rabi Island in Fiji in 1945; they sued Britain over the mining in the 1970s and lost, and the island's story is a lasting grievance in Kiribati.",
       "built": null,
       "builtBy": null,
       "keyFact": "The highest point of Kiribati, about 81 m, mined for phosphate 1900–1979",
@@ -436,8 +436,8 @@
       },
       "type": "monument",
       "natural": false,
-      "lat": 1.3715,
-      "lon": 173,
+      "lat": 1.3503,
+      "lon": 173.0389,
       "location": "in every village; the parliament, Maneaba ni Maungatabu, stands at Ambo on South Tarawa",
       "about": "A large open hall with a huge thatched roof that almost touches the ground, built from coconut wood and pandanus leaves with no walls. Each family has its own seat along the posts, and the maneaba is where a village decides things, holds feasts and receives guests. The national parliament, the Maneaba ni Maungatabu, takes its name from the same tradition.",
       "built": "traditional (rebuilt over time)",
@@ -506,12 +506,12 @@
   ],
   "extras": {
     "sport": "Weightlifting is the best-known sport. David Katoatau won Kiribati's first Commonwealth Games gold medal in 2014 and became known for dancing after his lifts at the 2016 Olympics to draw attention to climate change; the country has never won an Olympic medal. Football, volleyball and traditional dance competitions between villages are widely followed.",
-    "contribution": "As one of the countries the rising sea threatens first, Kiribati has become a leading voice on climate change and has bought land in Fiji as a precaution. It created the Phoenix Islands Protected Area, which UNESCO listed as a World Heritage Site in 2010, though most of it was opened to commercial fishing again by 2023. Its Millennium Island (formerly Caroline Island) was the first land on Earth to see the dawn of 2000."
+    "contribution": "As one of the countries the rising sea threatens first, Kiribati has become a leading voice on climate change and has bought land in Fiji as a precaution. It created the Phoenix Islands Protected Area, which UNESCO listed as a World Heritage Site in 2010, though most of it was opened to commercial fishing again by 2023. Its Millennium Island (formerly Caroline Island) was among the first land on Earth to see the dawn of 2000 (the US Naval Observatory put the very first sunrise in East Antarctica)."
   },
   "recent": {
     "asOf": "December 2026",
     "items": [
-      "On 23 November 2026 the government ordered everyone living on Kanton, the Phoenix Islands' only inhabited island, moved to Tarawa at a day's notice, citing poor housing, remoteness and El Niño conditions; 1News said residents were told they might be away for years, and noted China's interest in Kanton (1News).",
+      "In late November 2026 the government ordered everyone living on Kanton, the Phoenix Islands' only inhabited island, moved to Tarawa at a day's notice, citing poor housing, remoteness and El Niño conditions; 1News said residents were told they might be away for years, and noted China's interest in Kanton (1News).",
       "On 9 December 2026 parliament passed the second reading of a constitutional amendment limiting Kiribati's diplomatic relations to UN member states, 32 votes to 6. The bill does not name Taiwan, but analysts say it would make it harder for a future government to recognise it; the opposition says it limits future governments (Lowy Institute).",
       "Vice President Teuea Toatu, in office since 2019 and finance minister since 2016, died on 15 November 2026, aged 65 (RNZ, PINA).",
       "On 19 January 2026 New Zealand foreign minister Winston Peters and Kiribati's vice-president signed a statement in Tarawa renewing New Zealand's aid to Kiribati (Wikipedia, 2026 in Kiribati)."

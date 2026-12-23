@@ -33,7 +33,7 @@ function checkSound(iso: string, n: any, where: string, mainLang: string) {
 }
 
 /** Our own working remarks ("was not checked", "I found no…", picture licences) belong in CONTENT-NOTES.md, never in the text readers see. */
-const WORKING_NOTE = /not checked|could not be checked|\bfree[- ]licen[cs]|public-domain recording|\b(we|I) (found|could|did not|have not|couldn)\b|sources (I|we) (found|could)/
+const WORKING_NOTE = /not checked|could not be checked|(year|years|dates|area|length)[^.;]{0,60} (was |were )?not found|\bfree[- ]licen[cs]|public-domain recording|\b(we|I) (found|could|did not|have not|couldn)\b|sources (I|we) (found|could)/
 function checkWorkingNotes(iso: string, node: any, path = '') {
   if (typeof node === 'string') {
     if (WORKING_NOTE.test(node)) err(iso, `${path}: working note in the text: "${node.match(WORKING_NOTE)![0]}"`)
