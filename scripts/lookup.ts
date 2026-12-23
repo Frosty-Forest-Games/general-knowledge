@@ -6,9 +6,10 @@
 //   "Category:Paintings by Vilhelm Hammershøi"   files in a Commons category (paintings, photos)
 //
 // Wikimedia limits automated requests, so this waits a little between calls.
-export {} // (a module, so it may use top-level await)
 
-const UA = 'media-and-facts-fetcher/0.1 (non-commercial; research)'
+import { userAgent } from './user-agent.ts'
+
+const UA = userAgent('research')
 const sleep = (ms: number) => new Promise((r) => setTimeout(r, ms))
 
 async function get(url: string): Promise<any> {

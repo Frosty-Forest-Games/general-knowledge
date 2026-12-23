@@ -5,12 +5,13 @@
 //   npm run data:gov-prefill -- /path/to/gov-drafts.json
 import { readFileSync, writeFileSync, mkdirSync } from 'node:fs'
 import { dirname } from 'node:path'
+import { userAgent } from './user-agent.ts'
 
 const out = process.argv[2]
 if (!out) throw new Error('Usage: npm run data:gov-prefill -- /path/to/gov-drafts.json')
 const index: { iso3: string; en: string }[] = JSON.parse(readFileSync(new URL('../src/categories/countries/data/index.json', import.meta.url), 'utf8'))
 
-const UA = 'media-and-facts-fetcher/0.1 (non-commercial; research)'
+const UA = userAgent('research')
 const sleep = (ms: number) => new Promise((r) => setTimeout(r, ms))
 async function get(url: string, init: RequestInit = {}): Promise<any> {
   for (let attempt = 0; ; attempt++) {

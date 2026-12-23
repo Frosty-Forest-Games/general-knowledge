@@ -32,7 +32,7 @@ Always follow the line above when starting helper agents. The owner switches it 
 
 Research helper: `npm run data:lookup -- "Tivoli Gardens" Q1748 "File:X.jpg" "Category:Paintings by Y"` (Wikidata picture/place/population, a Commons file's licence, a category's files). `data:media` deletes downloads a file no longer uses. Phase 8 helpers follow `dev/COUNTRY-BRIEF.md` (one country each) and leave notes in `dev/batch-notes/{ISO3}.md`, merged into `CONTENT-NOTES.md` per batch. `#/dev/maps?c=NOR,DNK` shows any countries' maps.
 
-Finding pictures: Wikidata's main image (P18) for an item is usually a good, free choice; check its licence. Wikimedia rate-limits requests, so keep a pause between calls. A country's media is ~3.5 MB (the owner chose small pictures to fit all 197 countries in GitHub Pages' 1 GB); watch the total during Phase 8.
+Finding pictures: Wikidata's main image (P18) for an item is usually a good, free choice; check its licence. Wikimedia rate-limits requests, so keep a pause between calls. Every request to Wikimedia gives the app's name and its GitHub Pages address as contact, as their User-Agent policy asks (`scripts/user-agent.ts`; owner's decision, 23 Dec 2026); never an email address. A country's media is ~3.5 MB (the owner chose small pictures to fit all 197 countries in GitHub Pages' 1 GB); watch the total during Phase 8.
 
 ## Decisions made with the owner
 

@@ -15,12 +15,13 @@ import { soundMark } from './sound-mark.ts'
 import { tmpdir } from 'node:os'
 import { join } from 'node:path'
 import { SOUND } from './media-rules.ts'
+import { userAgent } from './user-agent.ts'
 
 const DATA_DIR = new URL('../src/categories/countries/data/', import.meta.url)
 const GOV_DIR = new URL('gov/', DATA_DIR)
 const OFFICIAL_DIR = new URL('official/', DATA_DIR)
 const MEDIA_DIR = new URL('../public/media/countries/', import.meta.url)
-const UA = 'media-and-facts-fetcher/0.1 (non-commercial; audio fetcher)'
+const UA = userAgent('audio fetcher')
 const COMPUTER = 'Computer voice (Microsoft)'
 
 const args = process.argv.slice(2)

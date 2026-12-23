@@ -10,6 +10,7 @@
 // say what still needs an official source. Empty strings ("") mark what is left to write.
 import { readFileSync, writeFileSync, mkdirSync } from 'node:fs'
 import { dirname } from 'node:path'
+import { userAgent } from './user-agent.ts'
 
 const [iso3arg, out] = process.argv.slice(2)
 if (!iso3arg || !out) throw new Error('Usage: npm run data:prefill -- ISO3 /path/to/draft.json')
@@ -22,7 +23,7 @@ if (!entry) throw new Error(`${iso3} is not in index.json`)
 const capitals: any[] = read('./capitals.json')[iso3]
 const natives: [string, string, string?][] = read('./native-names.json')[iso3]
 
-const UA = 'media-and-facts-fetcher/0.1 (non-commercial; research)'
+const UA = userAgent('research')
 const sleep = (ms: number) => new Promise((r) => setTimeout(r, ms))
 async function get(url: string): Promise<any> {
   for (let attempt = 0; ; attempt++) {

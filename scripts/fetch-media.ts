@@ -18,10 +18,11 @@ import { join } from 'node:path'
 import sharp from 'sharp'
 import { RULES, SOUND, SVG_MAX_BYTES, ruleFor } from './media-rules.ts'
 import { shrink } from './shrink-media.ts'
+import { userAgent } from './user-agent.ts'
 
 const DATA_DIR = new URL('../src/categories/countries/data/', import.meta.url)
 const MEDIA_DIR = new URL('../public/media/countries/', import.meta.url)
-const UA = 'media-and-facts-fetcher/0.1 (non-commercial; media fetcher)'
+const UA = userAgent('media fetcher')
 
 // All sizes and qualities come from media-rules.ts.
 const { thumb: THUMB, arms: ARMS, leader: LEADER } = RULES
