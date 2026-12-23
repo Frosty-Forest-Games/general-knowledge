@@ -1,6 +1,6 @@
 # How to write one country (Phase 8)
 
-You are writing the full data file for **one country** of a personal, non-commercial general-knowledge app (a PWA). The owner reads English and Russian and is not a programmer; factual accuracy and plain writing matter more than anything. Other helpers are writing other countries at the same time, so touch only your own country's files.
+You are writing the full data file for **one country** of a personal, non-commercial general-knowledge app (a PWA). The owner reads English and Russian and is not a programmer; factual accuracy and plain writing matter more than anything. Other helpers are writing other countries at the same time, so touch only your own country's files (its data file, `dev/sources/{ISO3}.json`, `dev/batch-notes/{ISO3}.md` and its media folder).
 
 ## Read first
 
@@ -11,11 +11,38 @@ You are writing the full data file for **one country** of a personal, non-commer
 5. The Finland, Georgia and Japan sections of `CONTENT-NOTES.md`: the kind of uncertainty worth noting.
 6. Your country's entries in `scripts/native-names.json` (own-language names, checked by hand) and `scripts/capitals.json` (capital(s) with Russian names). Stay consistent with them; if you believe one is wrong, say so in your report rather than editing those files.
 
+## Source first (owner's rule, 23 Dec 2026)
+
+**Look each fact up before you write it.** Open the source, read what it says, then write the sentence from it. Never write from memory and look for a source afterwards: what you remember tells you what to search for, not what to write.
+
+- **No source, no fact.** Leave it out. If it matters and the sources are weak or disagree, write only what they support, attribute it in the text ("X says…"), mark the entry `doubtful` in the source log and add it to your batch notes. A shorter text or list is fine; a filled gap is not.
+- **This covers everything:** numbers, years, names and spellings, "first / largest / only", who did what, birth and death years, titles and dates of works, what a dish contains, climate, time zone, calling code, driving side.
+- **Open the page.** A search summary only helps you find it. If the page won't open, use another source, or say "search result only" in `says` and mark the entry `doubtful`.
+- **Which sources:** statistics offices, governments, UN bodies, encyclopedias, museums, major news agencies. Wikipedia alone is enough only for simple, undisputed facts.
+- **Pronunciations:** take the IPA or stress from a dictionary or another published source (Wiktionary, Wikipedia's IPA, a national dictionary, a pronunciation guide) and cite it. Only when none exists for that word, use the language's regular rule: write the rule in `rule` and cite where the rule is described. Never go by how it looks.
+- **Map pins:** copy `lat` and `lon` from the place's own Wikipedia, Wikidata or OpenStreetMap entry. Never estimate, round, or read them off a map. For a park, desert or island group, use the entry's own point.
+
+### The source log: `dev/sources/{ISO3}.json`
+
+Write each entry when you write the fact, not at the end. One entry per fact; a text with five facts gets five entries with the same path. Facts read from the same table can share an entry.
+
+```json
+[
+  { "paths": ["capitals.0.population", "capitals.0.year"], "says": "Nairobi City: 4,397,073 (2019 census, table 2.2)", "sources": ["https://www.knbs.or.ke/…"] },
+  { "paths": ["wonders.0.lat", "wonders.0.lon"], "says": "-1.4900, 35.1439", "sources": ["https://en.wikipedia.org/wiki/Maasai_Mara"] },
+  { "paths": ["wonders.0.about"], "says": "made a reserve in 1961", "sources": ["https://…"] },
+  { "paths": ["dishes.1.native.simpleEn", "dishes.1.native.simpleRu"], "says": "no dictionary entry found", "rule": "Swahili stresses the last syllable but one", "sources": ["https://en.wikipedia.org/wiki/Swahili_language"] },
+  { "paths": ["people.writers.2.years"], "says": "born 1938; another source gives 1936", "sources": ["https://…", "https://…"], "doubtful": "two birth years" }
+]
+```
+
+`says` holds what the source itself states (figure, date or a few words), so that someone else can compare it. `python3 dev/source-check.py {ISO3}` lists every value without an entry; it must end with "OK". It can only see that an entry exists, not that it is true or that a text's every sentence is covered: that part is up to you. The log is not shown in the app.
+
 ## What to write: `src/categories/countries/data/{ISO3}.json`
 
 Everything the schema asks for, as in FIN.json. The owner's rules, in short:
 
-- **Names:** `names.native` lists the own-language name(s), main one first, each with standard dictionary IPA, simple English syllables with the stressed syllable in CAPS ("SWOH-mee") and simple Russian syllables with an acute accent on the stressed vowel ("СУ́О-ми"). `names.ru` is the usual Russian name.
+- **Names:** `names.native` lists the own-language name(s), main one first, each with IPA from a dictionary or other published source, simple English syllables with the stressed syllable in CAPS ("SWOH-mee") and simple Russian syllables with an acute accent on the stressed vowel ("СУ́О-ми"). `names.ru` is the usual Russian name.
 - **Stress marks:** the validator needs the combining acute accent (U+0301) in every Russian syllable string, even where ё already shows the stress ("МЁ́НС"), and CAPS for the stressed syllable in every English one.
 - **Every foreign word** (cities, wonders, dishes, people, nature, anthem, currency) gets a `Native` object with the same simple English + Russian phonetics. Write `text` in its own script; add `latin` only for non-Latin scripts. Add `lang` when a word is not in the country's main language (a French name in Belgium: `"fr"`; "Bruxelles / Brussel": `"fr/nl"`, one per part). Japanese: add `say` in kana for every kanji word (徳仁 → なるひと), since kanji have several readings. Don't write `audio`: the lead runs `npm run data:audio`.
 - **Cities:** `capitals` (usually one; several only where `capitals.json` lists several, each with its `role`) plus `largestCities`: the **3 biggest cities not counting the capital(s)**, by the population of the city or town itself from the national statistics office, with the year (see "Owner's standing rules" in CLAUDE.md: town/settlement figures where a municipality is a wider district; municipality only if nothing else exists, and say so; rank all by the same method). **Skip suburbs:** a town that is part of the capital's or another listed city's continuous urban area (Nonthaburi next to Bangkok, Amadora next to Lisbon) does not count as a separate city; take the next real city instead, and name the skipped suburbs in your notes. **Exception:** a town is kept if it is the capital of its own province, state, prefecture or emirate or is itself such a unit (a province-level city: Sharjah, Incheon, Yokohama). Districts, local councils, municipalities and parishes do not count. **Villages are not towns:** where the statistics office counts only the capital as urban (Samoa, Tuvalu, Kiribati), list no cities rather than villages or whole islands, and name the biggest places in the capital's text. The same section has the rules for highest peaks (border peaks count: "shared with X"), areas (most official figure) and people lists (never pad).
@@ -46,16 +73,17 @@ In the file, write a picture only as `{ "commons": "File:…" }` (plus `title`/`
 Keep every temp file (drafts, sheets, lookups) in your own folder, `<scratchpad>/{iso3 in lower case}/`. Other helpers share the scratchpad, and same-named files have overwritten each other.
 
 
-1. Research and write the file.
+1. Research and write the file and its source log together, fact by fact (see "Source first").
 2. `npm run data:media -- {ISO3}`: downloads every picture into `public/media/countries/{ISO3}/` and fills in licence and author. Re-run it after any change (unused files are deleted automatically).
 3. `npm run data:check`: fix **every error for your country** (ignore other countries' lines; "not in index.json / hasData" warnings are expected, because the lead rebuilds the index). Warnings about lengths, messy authors (write the real name by hand in `author`) and missing photos should be fixed too, where possible.
 4. `npm run -s data:sheet -- {ISO3} <your scratchpad>/sheet.png`, then **look at the sheet** (Read the PNG). Check every picture shows what the legend says: the right person, the right painting, the right place, a real dish. Replace any that are wrong, poor or misleading, and repeat steps 2–4.
 5. `du -sh public/media/countries/{ISO3}`: aim for about 3.5 MB, and at most about 5 MB.
-6. Write `dev/batch-notes/{ISO3}.md`: bullet points in the style of `CONTENT-NOTES.md` (a bold topic, then the doubt), for anything uncertain: disagreeing sources, close calls in the lists, pronunciations you are less sure of, pictures that are not ideal.
+6. `python3 dev/source-check.py {ISO3}`: must end with "OK". If you change a fact later, change its entry too.
+7. Write `dev/batch-notes/{ISO3}.md`: bullet points in the style of `CONTENT-NOTES.md` (a bold topic, then the doubt), for anything uncertain: disagreeing sources, close calls in the lists, pronunciations you are less sure of, pictures that are not ideal.
 
 ## Lessons from earlier batches
 
-- Changing facts (office holders, 2026 sport results, recent events) come from a web search, never from memory; write only what you confirmed and note the rest.
+- Changing facts (office holders, 2026 sport results, recent events) need a source from the last few weeks; an older page may be out of date.
 - If `data:media` gets HTTP 429 for more than about 20 minutes, stop it, leave the missing pictures as `{ "commons": … }` in the file, and list them in your report; the lead re-runs it later. Don't wait in a loop.
 - Edit the JSON directly. A build script that regenerates the file overwrites the media fields and later fixes.
 - Common wrong pictures caught in review: a street instead of the named monument, a different dish, a dark museum gallery, a tiny strip panorama. Look closely.
@@ -70,10 +98,10 @@ Keep every temp file (drafts, sheets, lookups) in your own folder, `<scratchpad>
 
 - Edit any other file: no scripts, no `index.json` (don't run `data:index`), no other country, no `CONTENT-NOTES.md`, no `native-names.json`/`capitals.json`.
 - Commit, push, or start a dev server.
-- Guess. If you can't verify a fact, leave it out or note it.
+- Guess, or write anything from memory. If you can't find a source for a fact, leave it out, or mark it doubtful (see "Source first").
 
 ## Report back (short)
 
-Validator result for your country, media size, number of pictures, anything you couldn't find (e.g. no free portrait), suggested changes to `native-names.json`/`capitals.json`, map remarks, and the notes file path.
+Validator result and the `source-check.py` line for your country, how many facts are doubtful, what you left out for lack of a source, media size, number of pictures, anything you couldn't find (e.g. no free portrait), suggested changes to `native-names.json`/`capitals.json`, map remarks, and the notes file path.
 
 **Working remarks stay out of the text.** Never write "was not checked", "I found no source" or why a picture or recording is missing in the country file: readers see it. Put it in your batch notes. The validator reports it as an error.

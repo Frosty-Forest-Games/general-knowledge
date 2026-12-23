@@ -12,6 +12,8 @@ Files: `src/categories/countries/data/{ISO3}.json`, `data/gov/{ISO3}.json`, `dat
 4. **The current rules in `CLAUDE.md`** ("Owner's content rules" and "Owner's standing rules"): city choice and suburbs, highest point, largest natural lake, longest river, areas, several capitals, people lists, attribution of disputed facts, plain wording, recent news only in `recent`. Sea neighbours are generated from `scripts/sea-neighbours.json` (owner's rule): report one only if the zone map itself is wrong.
 5. **Pictures**: look at the contact sheet. Does each one show what it is said to show?
 
+**New countries have a source log**, `dev/sources/{ISO3}.json` (what each fact rests on). Do your own check first, then use the log: open the cited page for every major claim and for anything you could not confirm. A page that does not say what the log claims, or a fact in a text with no entry, is a finding. Finished countries from before 23 Dec 2026 have no log.
+
 ## How to judge
 
 - Use at least one good source per claim: official bodies, national statistics offices, encyclopedias, museums, major news agencies. Before you call something an error, find **two independent sources**, or the one official source, and open the page instead of trusting a search snippet. Wikipedia alone is enough only for undisputed, simple facts.

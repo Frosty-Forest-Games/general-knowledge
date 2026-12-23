@@ -31,3 +31,6 @@ You write `src/categories/countries/data/gov/{ISO3}.json` for each country in yo
 ## Report back (short)
 
 Write `dev/batch-notes/gov-{your batch name}.md`: one bullet per doubt (recent or disputed changes, unclear powers, a portrait you couldn't find, a Russian spelling you're unsure of). Then reply with: countries done, any not done, and the notes file path.
+
+
+**Source first (owner's rule, 23 Dec 2026).** Look each fact up before writing it and give its source in your report or notes. What has no source is left out or marked doubtful, never filled in from memory. Pronunciations come from a dictionary or other published source where one exists.

@@ -45,3 +45,6 @@ Rules:
 - Be factual. If unsure about anything, add an entry to `"_notes": ["…"]` at the top of the object rather than guessing.
 - Use WebSearch to check names you are not sure of (constitutions changed names: Türkiye, Czechia, North Macedonia, Eswatini…).
 - Don't touch any other file.
+
+
+**Source first (owner's rule, 23 Dec 2026).** Look each fact up before writing it and give its source in your report or notes. What has no source is left out or marked doubtful, never filled in from memory. Pronunciations come from a dictionary or other published source where one exists.
