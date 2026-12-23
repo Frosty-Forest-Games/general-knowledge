@@ -37,7 +37,7 @@ Dated; check each item on or soon after its date, update the files, then delete 
 - **2027:** results of Guinea-Bissau's June 2026 census (GNB cities use 2009) and Samoa's late-2026 census.
 - **July 2027:** the World Heritage Committee's new sites: compare with every country's wonders.
 - **March 2027:** Micronesia (FSM) congressional elections; **1 Feb 2027:** UNESCO state-of-conservation report for Nan Madol (FSM).
-- **Ongoing:** Sudan's war (SDN recent block: front lines, ceasefire talks after the UAE left the Quad on 2 Dec 2026; casualty and displacement figures as of mid-2026); Libya's rival governments and the "4+4" election process (LBY); Western Sahara after MINURSO's mandate lapsed on 31 Oct 2026 (MAR).
+- **Ongoing:** Sudan's war (SDN recent block: front lines, ceasefire talks after the UAE left the Quad on 2 Dec 2026; casualty and displacement figures as of mid-2026); Libya's rival governments and the "4+4" election process (LBY); Western Sahara after the UN mission ended on 31 Oct 2026 and the Polisario Front's mobilisation of 10 Nov (MAR, DZA recent blocks).
 - **2027 or later:** Morocco's possible appeal to the Swiss Federal Supreme Court over the Africa Cup of Nations title (MAR recent block).
 - **Ongoing:** Papua New Guinea, the opposition's no-confidence motion filed 1 Dec 2026 against PM Marape (no vote found by 20 Dec); national election due 2027.
 - **26 Jan 2027:** South Korea, Yoon Suk Yeol's insurrection appeal ruling (KOR recent block, gov file).
@@ -109,6 +109,17 @@ The owner asked (23 Dec 2026) for the remaining audits, the tracing of the 63 ea
 - **Tunisia, recent news:** added the protest of 17 October 2026 and the appeal ruling of 15 December 2026 against Rached Ghannouchi, with what his party and the authorities say.
 - **Lebanon, cities:** Lebanon publishes no city populations. Tripoli, Sidon and Tyre now have the UN-Habitat estimates for 2020 (whole built-up city; the texts say so) instead of figures from a ranking website. Beirut keeps the figure for the city itself (433,249); by the UN-Habitat method it would be 1,263,332.
 - **Lebanon, recent news:** all items brought up to December 2026 (war and truces, the ministry's count of 12 October, UNESCO, the World Bank's forecast, the Hezbollah protests).
+
+### Audit batch 14 (Algeria, Morocco, Palestine)
+- **Palestine, government text:** "Control of Gaza … is disputed" replaced by who holds what: Israel has occupied the West Bank and Gaza since 1967, its army holds most of Gaza, Hamas the rest, and the committee backed by the UN has not yet been able to take over.
+- **Palestine, Gaza dead:** the ministry's count (74,933 on 19 December 2026), with what UN agencies and Israel's army say about its reliability and Israel's own figure for fighters.
+- **Palestine, Al-Aqsa compound:** now says that by the long-standing arrangement only Muslims may pray there, although Israeli police now also let some Jews pray (Jerusalem Post, August 2026).
+- **Palestine, Kanafani's killing:** attributed to Mossad, with Israel's statement that it answered the attack on Lod airport.
+- **Palestine, Arafat's death:** the findings of the three teams (Swiss, French, Russian) instead of "Palestinian officials say … Israel denies".
+- **Algeria, Iguerbouchen:** his work for a Nazi propaganda station in Paris is now mentioned.
+- **Algeria, Fatma N'Soumer:** portrait removed; the engraving shows an unnamed Kabyle woman.
+- **Algeria and Morocco, Western Sahara:** the end of the UN mission on 31 October 2026 and the Polisario Front's general mobilisation of 10 November are under Recent.
+- **Morocco, Gharbaoui:** says plainly that he died by suicide.
 
 ## Finland (Phase 2 sample)
 
@@ -1814,6 +1825,8 @@ Georgia was written in Phase 2 (see above). Caspian Sea: the largest lake for Ru
 
 ### Palestine
 
+*Written before the audit of 23 Dec 2026. Where it differs from "Audit batch 14" or the source log, those are right.*
+
 - **Population.** 5,557,096 is PCBS's end-2025 figure (West Bank 3,430,062, Gaza 2,127,034), from "Palestine in Figures 2025" as quoted in search summaries; the PCBS site itself would not open here (certificate error), so the PDF was not read directly. PCBS excludes Israeli settlers. Gaza's figure is a projection and very uncertain after the war. Another PCBS release gives Gaza at about 2,114,301 (mid-2025). A 2026 mid-year PCBS figure was not found.
 - **Area 6,020 km².** PCBS figure (West Bank 5,655 + Gaza 365), taken from Wikipedia's demographics article; not checked against the PCBS area table. Some sources include or exclude East Jerusalem differently.
 - **City figures.** All are PCBS 2017 census (via Wikipedia's city table, PCBS pages unreachable). Ranking: Gaza City 590,481; Khan Yunis 205,125; Hebron 201,063; Jabalia 172,704 (4th) and Rafah 171,899 (5th) are just behind. Khan Yunis and Hebron are close (4,000 apart). Gaza figures are pre-war; much of the population is displaced and the figures are not current.
@@ -3309,6 +3322,8 @@ Owner's rule: recent news (sport results, single events, anything from 2025 on) 
 
 ### Algeria (DZA)
 
+*Written before the audit of 23 Dec 2026. Where it differs from "Audit batch 14" or the source log, those are right.*
+
 - **Population:** 47,435,312 is the UN World Population Prospects 2024 figure for mid-2025. The ONS publishes its own estimate (about 47 million at 1 July 2025 in press reports; Wikidata has 46,164,219 for 2023) but its site could not be read, so no ONS figure is quoted. Replace with the ONS 1 January 2026 figure when it is out.
 - **Cities (method):** the only city tables with a full census are from 2008 (RGPH 2008, ONS "armature urbaine"; no newer city figures exist). Figures are the ONS urban agglomeration of the wilaya capital as listed on citypopulation.de and Wikipedia: Algiers 2,364,230; Oran 803,329; Constantine 448,028; Annaba 342,703. The Oran figure includes its built-up neighbours (the commune alone had 609,940, with Bir El Djir 152,151 and Es Sénia 96,928); I did not count those separately. Ranking is the same by the commune figure for the top two, but by commune alone Batna/Sétif could pass Annaba, so the choice of "agglomeration" matters for third place. Blida (331,779) is 4th by this method and is close to Algiers' conurbation, so skipped by size anyway. All three are wilaya capitals (exception to the suburb rule not even needed).
 - **Capital's figure:** the Algiers figure covers the urban agglomeration of the city in 2008, not the whole wilaya (2,988,145) and not the metro area (often given as 5 million or more).
@@ -3337,6 +3352,8 @@ Owner's rule: recent news (sport results, single events, anything from 2025 on) 
 - Contact sheet reviewed: Dinet's paintings and the Lalla Fatma print are period images; acceptable. Office holders (Tebboune, Ghrieb) current as of Dec 2026 (Ghrieb at the Doha Forum, 4 Dec 2026).
 
 ### Morocco (MAR)
+
+*Written before the audit of 23 Dec 2026. Where it differs from "Audit batch 14" or the source log, those are right.*
 
 - **Western Sahara.** The country file treats Morocco as the internationally recognised territory only (area 446,550 km², map without the Western Sahara part). Positions are attributed in `recent` and in the timeline: Morocco administers about 80% of the territory (west of its sand wall, "the berm") and claims all of it; the Polisario Front / Sahrawi Arab Democratic Republic (proclaimed 1976) claims it and holds the land east of the wall; the UN lists Western Sahara as a non-self-governing territory. The country text does not repeat this at length; the Territories section of the page (from `territories.ts`) should carry the status line. Lead: decide whether the Western Sahara dispute needs one more neutral line in the file (e.g. `economySummary` already says figures include the part Morocco controls).
 - **UN Security Council.** Resolution 2797 (31 Oct 2025): 11-0-3 (China, Russia, Pakistan abstained), renewed MINURSO to 31 Oct 2026 and said autonomy under Moroccan sovereignty "could represent a most feasible outcome". On 30 Oct 2026 the Council failed to renew: a US draft (renaming the mission) got 11 votes for, Russia against, China, Pakistan and Somalia abstaining; a Russian plain-renewal draft got 3 votes for, 1 against (US), 11 abstentions. Sources: Security Council Report, Xinhua, Al Jazeera (all found by web search; the UN's own page returned 403). Kuwait Times wrote that "Russia and the United States vetoed rival resolutions"; the Russian draft failed on votes (no veto) according to Security Council Report. MINURSO "ceased operations on 1 November 2026" is from a search summary of the UN mission site that I could not open; the file only says the mandate ended on 31 October. Worth re-checking.
@@ -4408,6 +4425,26 @@ Error check and source tracing in one pass. All five have a complete source log 
 - **Jordan:** dead of Black September: every figure is given with its range. The Dead Sea lay at 439.78 m below sea level in 2025, while the statistics office still prints 430 m. The drawing of the coat of arms shows the ribbon of King Hussein's time; no free drawing with Abdullah II's name was found. No source settles the stress of al-malaki, al-urduni, Zarqa, Petra and Madaba.
 - **Lebanon:** the Litani's length; Habib Srour's birth in 1860 or 1863; the height of the Cedars grove (about 1,900 m by the local guide, over 2,000 m on Wikipedia); Lake Qaraoun's dam 1959 or 1966; whether today's Yammouneh lake is natural (a low dam has held it since 2009; the note says both). No fixed stress for Labaki and kullunā.
 - UNESCO, Britannica and many government sites refuse automated access, so many facts rest on Wikipedia, opened for each of them.
+
+## Audit batch 14: Algeria, Morocco and Palestine (23 Dec 2026)
+
+Error check and source tracing in one pass. All three have a complete source log and are off the backlog list.
+
+| Country | Errors | No source (removed or reworded) | Outdated | Rule breaks | Doubtful |
+|---|---|---|---|---|---|
+| Algeria | 43 | 19 | 2 | 1 | 1 |
+| Morocco | 21 | 25 | 4 | 1 | 7 |
+| Palestine | 41 | 20 | 10 | 0 | 0 |
+
+### Found here, checked everywhere
+- **Pictures of a dish taken in another country, and old prints shown as today's city** (Palestine: knafeh in Dubai, the Israeli shore of the Dead Sea, Hebron around 1890). The place check only covers pictures with a location on Commons, so auditors read each picture's Commons page.
+- **"Mamlaka" (kingdom)** is stressed on the first syllable: also corrected in the official name of Bahrain; Saudi Arabia is corrected in its own audit.
+
+### Doubts, where sources disagree
+- **Algeria:** Oran founded in 902 or 903; Mount Tahat 2,908, 2,918 or 3,003 m; the Chelif 700, 725 or 733 km; dates of The Winds of the Aurès (1965 or 1966); El Anka's Arabic spelling; the minaret of Qal'a Bani Hammad 20 or 25 m. The dead of the independence war and the civil war are given with who says what. No source for the stress of Iguerbouchen and N'Soumer.
+- **Morocco:** share of Western Sahara under Moroccan control about 80% (ISS) or 70% (Wikipedia); the lake Aguelmame Sidi Ali 337 to 500 hectares; Essaouira founded in 1760, 1765 or 1769; the Ouzoud falls in the High or Middle Atlas; glass floor in the Hassan II Mosque (left out, sources contradict each other). The spelling of Ahmed Essyad's name rests on Wikidata alone.
+- **Palestine:** Hisham's Palace mosaic 825 to 850 m² (836 used); city figures leave out the refugee camps (Gaza City would be 631,215 with Shati, Khan Yunis 246,307); the court ruling on Battir comes from the village mayor as reported by Wikipedia; the statistics office's own site could not be opened, so its figures come from the news agency WAFA and citypopulation.de. No source for the stress of Mustafa (Egypt and Jordan show two different ones; to be settled in Egypt's audit).
+- UNESCO, Britannica and many news sites refuse automated access, so many facts rest on Wikipedia, opened for each of them.
 
 ## City lists under the suburb rule (20 Dec 2026)
 
