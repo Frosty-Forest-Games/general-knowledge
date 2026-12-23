@@ -8,12 +8,14 @@ Dated; check each item on or soon after its date, update the files, then delete 
 
 - **January 2027:** Commons' decision on Mariama Bâ's portrait (put it back if kept; SEN). Côte d'Ivoire's electoral bill of 16 Dec 2026: passed or not (CIV recent block). Niger: the Benin border, and the CNPC and WAPCO dispute (NER).
 - **Early 2027:** Cameroon's 2026 census results (CMR population, cities, religion); Gabon's 2026 census figures for towns (GAB cities use 2013); results of the Central African local elections of 20 Dec 2026 (CAF recent block); Congo-Brazzaville's talks with the IMF (COG).
+- **7 Jan – 5 Feb 2027:** AFC Asian Cup in Saudi Arabia (Yemen's second; results for all Asian countries' sport texts and recent blocks).
+- **Early 2027:** the Derna dams retrial in Benghazi and the "4+4" agreement (LBY); Sudan's street exchange rate and a reported plan to bring back the 1956 flag (SDN); Iran's strikes on Kuwait and shipping near Oman (KWT, OMN recent blocks); Kuwait's exact end-2026 population (PACI).
 - **27 Dec 2026:** Serbia presidential election (gov file: acting president Čupić until then).
 - **Late Dec 2026:** Romania's revised resident population for 1 Jan 2026 (INS; ROU.json uses the provisional 19,041,322).
 - **Ongoing:** Ukraine war status (UKR.json says fighting continues as of December 2026; re-check any ceasefire or settlement, also for RUS).
 - **Ongoing:** Iran's situation after the 2026 war (IRN.json timeline says no settled peace by December 2026); also a new Iranian census or Statistical Centre city counts, and the end of the transition to the redenominated rial.
 - **Ongoing:** Gaza, Lebanon and Israel war figures and control lines (ISR, PSE, LBN timelines quote ministry counts of 21 Nov / early Sept 2026); Israel's minority government (new election if it falls).
-- **Ongoing:** Yemen (Houthi advance on Aden, ceasefire proposal of 30 Nov 2026) and the Iran war's effects on the Gulf (OMN, ARE timelines).
+- **Ongoing:** Yemen (Houthi advance on Aden, ceasefire proposal of 29 Nov 2026) and the Iran war's effects on the Gulf (OMN, ARE timelines).
 - **Late Dec 2026:** Cyprus end-2025 population estimate (CYSTAT); CYP.json still uses end-2024.
 - **Early 2027:** Mongolia's early presidential election (Speaker Byambatsogt acting since Nov 2026; reports say within four months, AP says June 2027): update gov/MNG.json and the MNG recent block.
 - **February 2027:** India, Census 2027 population count (first results later); update IND population (now UN WPP 2024) and cities (now 2011 census).
@@ -1896,7 +1898,7 @@ Armenian genocide terminology (Armenia, most historians and 36 states vs Turkey)
 - **People lists:** artists, writers, historical figures and the director are thin because few Omani names are well documented in English. No composers: Salim Rashid Suri (about 1910-1979) is a singer and oud player, so I left him out rather than pad the category (Wikidata lists him as a singer). Khalid Al Zadjali is the only director I could confirm, and I could not confirm his birth year beyond sources saying 1965. Other possibilities: poet Aisha Al Saifi; Sultan bin Saif al-Ya'rubi (expelled the Portuguese) as a fourth historical figure.
 - **Birth years:** Anwar Sonya (1948, born in Manama) and Hassan Meer (1972) come from one source each. Ahmad bin Said's birth year (about 1694) is approximate.
 - **Said bin Sultan:** the text says the East African slave trade was central to his realm's economy, which historians widely state; the exact figures are disputed.
-- **Pictures not ideal:** Buraimi (the only free picture found is a 2006 border-post photo, which shows the Oman-UAE barrier, not the town); the emblem is under the Omani Open Government Licence (OGL-om); the Muttrah Souq picture is a 640 px public-domain photo, so I used the corniche photo instead. Ahmad bin Said, Anwar Sonya, Hassan Meer, Jokha Alharthi, Saif al-Rahbi and Khalid Al Zadjali have no free portrait found.
+- **Pictures not ideal:** Buraimi now shows the town's main mosque (audit batch 8); the emblem is under the Omani Open Government Licence (OGL-om); the Muttrah Souq picture is a 640 px public-domain photo, so I used the corniche photo instead. Ahmad bin Said, Anwar Sonya, Hassan Meer, Jokha Alharthi, Saif al-Rahbi and Khalid Al Zadjali have no free portrait found.
 - **Sea neighbours:** Iran (Strait of Hormuz and Gulf of Oman; boundary agreements of 1974 and 2015) and Pakistan (the 2000 Muscat agreement on the Arabian Sea boundary). I found no Oman-India maritime boundary agreement. Musandam, the exclave on the Strait of Hormuz, is a separate piece of land belonging to Oman; the map may need a check.
 - **Pronunciations:** Arabic names follow standard Arabic, not local Gulf speech (e.g. Jokha Alharthi is the author's own English spelling of her name; the Arabic is Jūkha).
 - **Lead review (12 Dec 2026):** drone strikes confirmed (Duqm 1 and 3 March, Salalah 11 March 2026; press reports blame Iran, Oman has not publicly attributed them). Emblem author set to Government of Oman. `mapBounds` set to [[51.8,16.5],[60,26.5]] so Musandam shows on the country map. Muscat is the governorate (city spread over its wilayats); other cities are 2020 census localities.
@@ -1961,7 +1963,7 @@ Armenian genocide terminology (Armenia, most historians and 36 states vs Turkey)
 - **Highest point.** Jabal ad-Dukhan, 134 m. No rivers, no natural lakes (null).
 - **People.** Abdul Karim Al-Orrayed: birth year 1934 (Culture Ministry, Wikipedia) or 1936 (Wikipedia's list of Bahraini art); death 25 March 2025 appears only on Wikipedia. Balqees Fakhro: death on 3 October 2026 reported only by News of Bahrain, which gives age 76 though she was born on 23 November 1950 (age 75). Dhahi bin Walid: death year 1941 (most) to 1951; the slavery claim comes from one academic abstract. Mohammed bin Faris 1895-1947 is the University of Bahrain's date. Isa bin Ali: 1923 removal by the British is from memory/Wikipedia, check. No artist paintings are shown (all in copyright, or no free picture); no free portrait for most. Only two directors are listed (no padding); Khalifa Shaheen is called Bahrain's first filmmaker but no film or dates were found. No women writers or composers were verifiable. Ebrahim Al-Arrayedh's works are given without years (the sources had none).
 - **Wonders.** Seven, no padding. Al Fateh Mosque dates (1984-1988), fibreglass-dome claim and 7,000 capacity are from memory/Wikipedia. Al Khamis Mosque date AD 692 is traditional; Wikidata gives 692. Riffa Fort details (1812, Hunayniyah valley) from Wikipedia. Dilmun mounds dates 2200-1750 BC from UNESCO.
-- **Flag, emblem.** Flag adopted 14 February 2002 (28 points at first, eight from 1972, five since 2002); colour meanings are Wikipedia's wording, not an official statement. The picture is the older emblem file without the 2022 royal crown.
+- **Flag, emblem.** Flag adopted 14 February 2002 (28 points at first, eight from 1972, five since 2002); colour meanings are Wikipedia's wording, not an official statement. The picture is the 2022 version with the royal crown (audit batch 8).
 - **Anthem.** Words 1985 by Mohamed Sudqi Ayyash, current words 2002 by Khalid bin Ahmed Al Khalifa (Wikipedia). Recording is the US Navy Band instrumental.
 - **Pictures not ideal.** See the report; the halwa picture shows a halwa maker at a festival in Saudi Arabia; the Hamad Town picture is a mosque in the town; Riffa Fort photo is a small night shot.
 - **Sea neighbours.** SAU, QAT, IRN. SAU.json and IRN.json already list BHR; QAT.json (and KWT is not a sea neighbour) should list BHR; the Qatar-Bahrain boundary was settled by the ICJ in 2001 (Hawar Islands to Bahrain, Zubarah to Qatar).
@@ -3121,7 +3123,7 @@ Owner's rule: recent news (sport results, single events, anything from 2025 on) 
 - **People: close calls.** Composers: only two names, because no third fits the category with a source I could check (Mohammed Wardi is mainly a singer-songwriter; he composed and set poems to music). Historical: Taharqa (the Kushite pharaoh) was the fourth candidate; I took Amanirenas for a woman from the ancient era. Directors: Ibrahim Shaddad (born 1945) and Suzannah Mirghani were left out. Writers: Mohammed al-Fayturi (a Sudanese-Libyan poet) left out because his nationality is mixed. Birth years of Abu Alala and Kordofani are not given because I could not find them ("living").
 - **Artists.** All three are 20th-century artists whose works are under copyright, so there are no paintings and no portraits (no free file found). Kamala Ibrahim Ishag may be unwell or displaced by the war: I found no report on her.
 - **Kordofani's prize.** The Freedom Prize (Cannes, Un Certain Regard, 2023) comes from one source; the other results did not mention it.
-- **Pictures.** Poor or unverified: the Nile picture (a river scene, not the Khartoum confluence); the asida picture is a Flickr photo of aseeda with mulah (some text in the corner); the Deriba picture is a satellite image, not a photo; the ful picture shows beans in a bowl; Sanganeb has only an underwater fish picture. No photo of Nyala's centre beyond a street-and-post-office view from 2012. Gubara's only Wikidata image is a film poster of another man, so he has no portrait. Stele hamadab (Amanirenas) is GPL, so no portrait.
+- **Pictures.** Poor or unverified: the Nile picture (a river scene, not the Khartoum confluence); the asida picture is a Flickr photo of aseeda with mulah (some text in the corner); the Deriba picture is a satellite image, not a photo; the ful picture was replaced in audit batch 8 (it probably showed peanuts); Sanganeb has only an underwater fish picture. No photo of Nyala's centre beyond a street-and-post-office view from 2012. Gubara's only Wikidata image is a film poster of another man, so he has no portrait. Stele hamadab (Amanirenas) is GPL, so no portrait.
 - **Pronunciations.** Arabic names use a standard-Arabic reading; Sudanese speech differs (for example "j" for qaf in some dialects). Kerma (Kirma), Sanganeb and Mogran are the least certain.
 - **Maps.** No mapBounds needed. Hala'ib and Abyei are not drawn specially; the lead may want to check them on #/dev/maps?c=SDN,SSD,EGY.
 - **Re-check list.** Truce talks and the Quad (December 2026); El Obeid and Kordofan front lines; the next UN fact-finding report; the IPC famine classification after February 2026; whether the RSF's Tasis government still exists; any new census or UN population release.
@@ -3143,7 +3145,7 @@ Owner's rule: recent news (sport results, single events, anything from 2025 on) 
 - **City figures are old.** All four city figures are the 2006 census urban-settlement counts (Bureau of Statistics and Census, via citypopulation.de): Tripoli 1,063,571; Benghazi 618,325; Misrata 290,316; Zliten 166,350. A 2020 estimate for the whole Tripoli district is 1,293,016, and Wikipedia gives 1,183,000 (2023) for the capital; these are not comparable, so I kept one method. Janzur (126,025) is part of Tripoli's urban area and skipped; Zawiya (141,653) and Khoms (126,348) come after Zliten. Zliten's Wikipedia page contradicts itself on its present population (203,790 or 65,203).
 - **Derna flood (10–11 Sept 2023).** Timeline gives the OCHA/WHO figure (3,958 dead, more than 9,000 missing, 21 Sept 2023), the 11,300 figure that the Libyan Red Crescent disowned, and the 2024 verdict (12 officials jailed, 9–27 years; Derna court; reports differ on details). Later final tolls (some sources say more than 4,500 dead) were not found in an authoritative source.
 - **No longest river, no largest lake.** Libya has no permanent rivers or large natural lakes; both fields are null, explained under climate.
-- **Highest point.** Bikku Bitti (2,266 or 2,267 m), on the Chad border in the Tibesti. The Arabic name "بيكو بيتي" is my transliteration, not checked. The picture is a satellite image (public domain), which is weak.
+- **Highest point.** Bikku Bitti (2,266 or 2,267 m), on the Chad border in the Tibesti. (Audit batch 8: the summit is just inside Libya, and the Arabic is now قمة بتة, as on Arabic Wikipedia.) The picture is a satellite image (public domain), which is weak.
 - **Coat of arms.** Libya has had no official emblem since 2011 (Wikipedia, Emblem of Libya): image is null and the text says so.
 - **Anthem.** Recording is the US Navy Band instrumental (public domain). Lyrics by al-Bashir al-Arebi, music by Mohamed Abdel Wahab (1951).
 - **Flag colours.** The "red = Fezzan, black = Cyrenaica, green = Tripolitania" reading is the common one but unsourced here; it is worded "often said".
@@ -4120,6 +4122,35 @@ The Central African Republic, Gabon, Congo-Brazzaville, Equatorial Guinea, Camer
 - **DR Congo:** the export order is 2025, when cobalt exports were banned from February to October; in other years cobalt is second. Le Grand Kallé died in Paris or Kinshasa. Mbuji-Mayi was renamed about 1963 (some sources say 1966).
 - **Angola:** the Cunene (about 1,050 km) partly runs along the border, so the Cuanza stays the longest river inside the country. The Cristo Rei statue is 30 m or 14 m high, so no height is given. "Calulu" is stressed on the last syllable by the Portuguese rule (also in São Tomé and Príncipe).
 
+## Audit batch 8: Sudan, Libya, Yemen and the Gulf (23 Dec 2026)
+
+A separate auditor per country re-checked every fact. All errors below are fixed.
+
+| Country | Errors | Outdated | Rule breaks | Doubtful |
+|---|---|---|---|---|
+| Sudan | 14 | 3 | 0 | 6 |
+| Libya | 15 | 5 | 0 | 7 |
+| Yemen | 14 | 4 | 2 | 7 |
+| Oman | 12 | 2 | 2 | 5 |
+| Bahrain | 11 | 4 | 1 | 6 |
+| Kuwait | 17 | 3 | 0 | 5 |
+| Qatar | 13 | 3 | 1 | 2 |
+
+### Found here, checked everywhere
+- **Arabic stress:** all Arabic names were compared with the regular rule (last syllable only when extra long; otherwise a long or closed syllable before it). Corrected in the United Arab Emirates, Saudi Arabia, Lebanon, Iraq, Jordan, Morocco, Syria, Palestine, Somalia, Mauritania and Tunisia as well. "jam-hoo-REE-ya" (republic) became "jum-" in seven official names.
+- **Left as they are:** place names ending in -āʾ (Jahra, Zarqa, Petra, Bahla, Samarra), which everyday speech stresses early although the written form would stress the end; ʿAlī, which is said both ways; Moroccan and Algerian dialect forms.
+- **Mauritania and Israel:** Mauritania recognised Israel in 1999 (broken off 2009–2010), so "third" and "fourth Arab state" were corrected in the United Arab Emirates and Bahrain.
+- **UNESCO's danger list:** every mention was compared with the changes of 2025 and 2026. Ghadames came off in 2025; Tyre and the Mount Amel castles were added in July 2026 (Lebanon's recent block).
+
+### Decisions and doubts
+- **Sudan:** the street rate of 12,700 pounds to the dollar rests on one Radio Dabanga report. Not confirmed: the Centre for Information Resilience report of 10 December and the South Kordofan front. Ahmad Murjan died in 1973 or 1974. The confluence pin follows OpenStreetMap. Ful medames shows an Egyptian serving.
+- **Libya:** no ruling in the Derna retrial was found after 4 October 2026. "Mots d'Amour" is dated 1983 or 1987. Where al-Koni lives now is unclear (Switzerland or Spain). The short vowels of قمة بتة and the stress of ar-Rumayṣ follow the rule only.
+- **Yemen:** exports are the 2024 trade figures; a 2025 list leaves gold out. The area stays 527,968 km² (a Yemeni government paper gives 455,503). Hodeidah's first mention (1454/55) was seen only on Wikipedia. Queen Arwa's mosque is dated 1088 by MIT and 1056–1111 by Wikipedia; the Rock Palace 1786, about 1920 or the 1930s.
+- **Oman:** Muscat stays the whole governorate (the joined towns alone add up to 1,184,765). Ahmad bin Said was elected imam in 1744 or 1749. "Jokha" follows her own spelling.
+- **Bahrain:** the rank of crude oil among exports is an estimate. The film Kombars was removed (announced in 2017, no sign that it was made). Who chairs the writers' union now is unknown.
+- **Kuwait:** the 2026 population is rounded (5.31 million; no exact figure found). The Grand Mosque opened in 1986 or 1987. Damage from the December 2026 attacks is not independently confirmed. Jahra shows a photo from 1962, the clearest free one of the town.
+- **Qatar:** census zones are wider than the towns (Al Khor's includes Simaisma). Mesaieed was added as the third city; Al Thakhira's zone (42,662) also holds Ras Laffan's workers' housing, so it was passed over. Religion shares are the CIA's 2020 estimate.
+
 ## City lists under the suburb rule (20 Dec 2026)
 
 Owner's decision: skip towns that are part of the capital's or another listed city's continuous urban area (suburbs) and take the next real city; exception: a town is kept if it is the capital of its own province, state, prefecture or emirate (first-level division) or is itself such a unit. All finished countries were re-checked.
@@ -4237,7 +4268,7 @@ No change: **Serravalle 11,265, Borgo Maggiore 7,006, Domagnano 3,613** (castell
 
 **QAT (changed, two cities only).** Old: Al Rayyan 826,786, Al Wakrah 265,102, Al Shahaniya 161,240. New: **Al Shahaniya 161,240, Al Khor 140,453** (2020 census, municipality figures, citypopulation.de, same method). Al Rayyan is skipped: Rayyan city is part of Greater Doha (Wikipedia, Doha metropolitan area: the minimum definition includes Al Rayyan city, Education City and the Industrial Area). Al Wakrah is skipped as a close call: Wikipedia puts northern Al Wakrah in the broad definition of the Doha metropolitan area, and the Doha-Wukair-Wakrah corridor is built up. Umm Salal (149,701) is also only in the broad definition (a close call, treated as Doha's northern area, so it is skipped, though it is larger than Al Khor). Al Shahaniya is kept: the town itself is a separate settlement about 35 km west of Doha in the desert; the figure is the whole municipality, 74,576 of them in Rawdat Rashed on Doha's edge. Al Khor is a separate coastal town about 50 km north, not in the Doha area under either definition. Fewer than 3 is accepted. Al Khor's picture is a plain street.
 
-- **Lead note (Qatar):** Al Shahaniya's 161,240 is the whole municipality, nearly half of it in Rawdat Rashed on Doha's edge; the town alone may be smaller than Al Khor. Check the 2020 census zone figures when convenient.
+- **Lead note (Qatar):** Al Shahaniya's 161,240 is the whole municipality, nearly half of it in Rawdat Rashed on Doha's edge; the town alone may be smaller than Al Khor. Done in audit batch 8: zone figures are now used (Al Khor 91,585, Al Shahaniya 67,181, Mesaieed 29,330).
 
 ## Government (data/gov, checked December 2026)
 - **Re-check in January 2027 (in the middle of a change on 11 Dec 2026):** Spain (new government after the 29 Nov election), Serbia (presidential election due; new government after the October election), New Zealand (coalition talks after the 7 Nov election), Indonesia (MPR vote on a new vice president, 11 Dec), Gambia and Cape Verde (December re-elections, provisional), Israel (Eisenkot government sworn in 10 Dec), Venezuela (acting president since January; nothing newer than April found), Belgium (De Wever offered to resign in November), São Tomé and Príncipe (court challenge to the PM's reappointment).
@@ -4400,7 +4431,7 @@ Method note: every country except SRB and ESP (left to the lead) now has a fresh
 - PSE: Abbas reported recovering from a head injury (Dec 2026). Hussein al-Sheikh is Vice President (sources disagree on start date); mentioned in the summary only.
 - YEM: PM Shaya al-Zindani since January 2026 (Wikidata still had bin Braik). No portrait: only a two-person photo was found. PLC size "eight-member" is from memory; Aidarous al-Zubaidi was reported removed from it in 2026, so the number may now be seven.
 - LBY: Reports of a US-backed plan to replace Menfi with Saddam Haftar are unconfirmed; the Tripoli summit dispute is unresolved. Text stays neutral.
-- SDN: Wikidata still listed Hamdok as PM; PM is Kamil Idris (since May 2025). Idris portrait is tiny (172x206). Burhan "since April 2019" is the Sovereignty Council start; his chairmanship was re-formed after the October 2021 coup.
+- SDN: Wikidata still listed Hamdok as PM; PM is Kamil Idris (since May 2025). Idris portrait is tiny (172x206). The Sovereignty Council was formed in August 2019 (April was the earlier Transitional Military Council; corrected in audit batch 8); his chairmanship was re-formed after the October 2021 coup.
 - TUR: Cevdet Yılmaz has no portrait (not looked up). Russian spelling "Реджеп Тайип Эрдоган" is the usual form; Wikidata had "Таййип".
 - Russian spellings I am unsure of: Sifi Ghrieb (Сифи Гриеб), Sarra Zaafrani Zenzri (Сара Заафрани Занзри), Kamil Idris (Камиль Идрис), Shaya al-Zindani (Шая аз-Зиндани), Ali al-Zaidi (Али аз-Зайди).
 - Portrait files taken from the starting list without a licence re-check: all except those I looked up (Zaidi, Idris, Kuwait emir). OMN's licence is "OGL-om 1.0"; JOR's is OGL 3. Lebanon's Aoun photo is a crop from a meeting, check it shows him alone.

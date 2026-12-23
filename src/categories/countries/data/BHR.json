@@ -23,15 +23,15 @@
   },
   "region": "Middle East",
   "continent": "Asia",
-  "hook": "A small island kingdom in the Gulf: ancient Dilmun, pearl divers, the first Gulf oil, and the base of the US Navy's Fifth Fleet",
+  "hook": "A small island kingdom in the Gulf: ancient Dilmun, pearl divers, the first oil found on the Arab side of the Gulf, and the base of the US Navy's Fifth Fleet",
   "capitals": [
     {
       "name": "Manama",
       "native": {
         "text": "المنامة",
         "latin": "al-Manāma",
-        "simpleEn": "mah-NAH-mah",
-        "simpleRu": "ма-НА́-ма",
+        "simpleEn": "al-ma-NAH-mah",
+        "simpleRu": "аль-ма-НА́-ма",
         "audio": "BHR/audio/word-2f92f5.m4a",
         "audioBy": "Fjmustak (Lingua Libre), CC BY-SA 4.0"
       },
@@ -41,7 +41,7 @@
       "year": 2001,
       "location": "north-east of the main island, on the Gulf coast, facing Muharraq island",
       "founded": "first recorded in 1345; the seat of government since the early 20th century",
-      "about": "Manama is a harbour city of towers, souqs and old merchant houses. It holds the diplomatic quarter, the Bahrain Financial Harbour and the Bahrain World Trade Center, whose two towers carry three wind turbines. Bab al-Bahrain, the gate to the old souq, was built in 1945. The US Navy's Fifth Fleet is based at Juffair, in the east of the city. The figure is the urban population of the 2001 census, the last published count for the city itself; the Capital Governorate, a wider area, had about 535,000 residents in the 2020 census tables (iGA).",
+      "about": "Manama is a harbour city of towers, souqs and old merchant houses. It holds the diplomatic quarter, the Bahrain Financial Harbour and the Bahrain World Trade Center, whose two towers carry three wind turbines. Bab al-Bahrain, the gate to the old souq, was designed by the British adviser Charles Belgrave and opened in 1949. The US Navy's Fifth Fleet is based at Juffair, in the east of the city. The figure is the urban population of the 2001 census, the last published count for the city itself; the Capital Governorate, a wider area, had about 535,000 residents in the 2020 census tables (iGA).",
       "media": [
         {
           "commons": "File:Bahrain World trade Center .jpg",
@@ -74,7 +74,7 @@
       "year": 2001,
       "location": "north-east, on Muharraq island, joined to Manama by causeways",
       "founded": "pearling town; capital of Bahrain until 1932",
-      "about": "The island city where Bahrain's rulers lived until the 1930s, and the centre of the pearl trade. Its old streets keep merchants' houses with coral-stone walls and carved wooden doors, along the UNESCO-listed Pearling Path. Bahrain International Airport is on the island. The 2001 census count is used for all the cities, because iGA's published 2020 tables give only governorates and health-centre areas, not towns; Riffa has probably overtaken Muharraq since.",
+      "about": "The island city where Bahrain's rulers lived until the 1930s, and the centre of the pearl trade. Its old streets keep merchants' houses with coral-stone walls and carved wooden doors, along the UNESCO-listed Pearling Path. Bahrain International Airport is on the island. The figure is from the 2001 census, the last that counted towns; Riffa has probably overtaken Muharraq since.",
       "media": [
         {
           "commons": "File:Muharraq Suq.jpg",
@@ -183,7 +183,7 @@
     },
     {
       "date": "15 Sep 2020",
-      "event": "Bahrain signs the Abraham Accords with Israel and the US, the fourth Arab state to recognise Israel"
+      "event": "Bahrain signs the Abraham Accords with Israel and the US, after Egypt, Jordan and the UAE (Mauritania had also recognised Israel, in 1999, but later broke off relations)"
     }
   ],
   "nationalDay": "16 December",
@@ -192,16 +192,17 @@
     "adopted": "14 February 2002 (the points were 28 at first, eight from 1972, five since 2002)"
   },
   "coatOfArms": {
-    "meaning": "A red shield with a white band along its top that has a zigzag edge, like the flag. It was first designed in 1932 by Charles Belgrave, the British adviser to the ruler; the five points since 2002 stand for the five pillars of Islam. Since 2022 the king's own version carries a royal crown.",
+    "meaning": "A red shield with a white band along its top that has a zigzag edge, like the flag. It was first designed in 1932 by Charles Belgrave, the British adviser to the ruler; the five points since 2002 stand for the five pillars of Islam. Since a decree of October 2022 a royal crown with five points stands on top of the shield.",
     "image": {
-      "commons": "File:Emblem of Bahrain.svg",
-      "author": "Government of Bahrain",
-      "file": "BHR/emblem-of-bahrain-8ccfc1.webp",
-      "thumb": "BHR/emblem-of-bahrain-8ccfc1-thumb.webp",
-      "width": 633,
+      "commons": "File:Coat of Arms of The Kingdom of Bahrain.svg",
+      "file": "BHR/coat-of-arms-of-the-kingdom-of-bahrain-a7bb17.webp",
+      "thumb": "BHR/coat-of-arms-of-the-kingdom-of-bahrain-a7bb17-thumb.webp",
+      "width": 600,
       "height": 640,
-      "license": "Public domain",
-      "source": "https://commons.wikimedia.org/wiki/File:Emblem_of_Bahrain.svg"
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "author": "Government of Bahrain",
+      "source": "https://commons.wikimedia.org/wiki/File:Coat_of_Arms_of_The_Kingdom_of_Bahrain.svg"
     }
   },
   "anthem": {
@@ -230,8 +231,8 @@
     "native": {
       "text": "دينار بحريني",
       "latin": "dīnār baḥraynī",
-      "simpleEn": "dee-NAHR bah-ray-NEE",
-      "simpleRu": "ди-НА́Р бах-рай-НИ́",
+      "simpleEn": "dee-NAHR bah-RAY-nee",
+      "simpleRu": "ди-НА́Р бах-РА́Й-ни",
       "audio": "BHR/audio/word-bcfa80.m4a",
       "audioBy": "Computer voice (Microsoft)"
     },
@@ -254,23 +255,27 @@
   "drivingSide": "right",
   "exports": [
     {
-      "item": "Aluminium",
-      "icon": "🔩"
-    },
-    {
       "item": "Refined petroleum",
       "icon": "⛽"
+    },
+    {
+      "item": "Aluminium",
+      "icon": "🔩"
     },
     {
       "item": "Crude oil",
       "icon": "🛢️"
     },
     {
+      "item": "Iron ore pellets",
+      "icon": "⛏️"
+    },
+    {
       "item": "Fertilisers and petrochemicals",
       "icon": "🧪"
     }
   ],
-  "economySummary": "Oil was found in 1932, but Bahrain's reserves are small, and oil and gas gave about 14.5 per cent of GDP in the first half of 2024 (Ministry of Finance report); the state still relies on oil for much of its income. The economy has been widened into aluminium (Alba, the largest single-site smelter outside China), banking, and tourism. Foreign workers, mostly from South Asia, are about 53 per cent of residents (iGA, December 2024). Bahrain depends on help from its Gulf neighbours: Saudi Arabia, the UAE and Kuwait pledged USD 10 billion in 2018.",
+  "economySummary": "Oil was found in 1932, but Bahrain's reserves are small, and oil and gas gave about 14.2 per cent of GDP in 2025, at constant prices (Ministry of Finance report); the state still relies on oil for much of its income. The economy has been widened into aluminium (Alba, the largest single-site smelter outside China), banking, and tourism. Foreign residents, mostly workers from South Asia and their families, are about 53 per cent of the population (iGA, December 2024). Bahrain depends on help from its Gulf neighbours: Saudi Arabia, the UAE and Kuwait pledged USD 10 billion in 2018.",
   "religion": [
     {
       "name": "Muslim (Shia and Sunni)",
@@ -382,8 +387,8 @@
         "native": {
           "text": "بلقيس فخرو",
           "latin": "Balqīs Fakhrū",
-          "simpleEn": "bal-KEES fakh-ROO",
-          "simpleRu": "баль-КИ́С фах-РУ́",
+          "simpleEn": "bal-KEES FAKH-roo",
+          "simpleRu": "баль-КИ́С ФА́Х-ру",
           "audio": "BHR/audio/word-1367bd.m4a",
           "audioBy": "Computer voice (Microsoft)"
         },
@@ -408,7 +413,7 @@
         },
         "years": "1908–2002",
         "knownFor": "The dean of modern Bahraini poetry",
-        "about": "Born in Bombay to a Bahraini family, he taught in Bahrain, worked for the oil company and wrote poems in Arabic, and translated poetry from Persian, Urdu and English. He chaired the Constitutional Council that drafted Bahrain's first constitution in the early 1970s and later served as an ambassador. His old home in Manama is now a poetry house.",
+        "about": "Born in Bombay to a Bahraini family, he taught in Bahrain, worked for the oil company and wrote poems in Arabic, and translated poetry from Persian, Urdu and English. He chaired the Constituent Assembly of 1972–73, which drew up Bahrain's first constitution, and later served as an ambassador. His old home in Manama is now a poetry house.",
         "portrait": null,
         "works": [
           {
@@ -432,7 +437,7 @@
         },
         "years": "born 1948",
         "knownFor": "A leading free-verse poet of the Arab world",
-        "about": "Born in Muharraq, Haddad published his first collection in 1970 and was jailed several times in the 1970s for political activity (about five years in all). He co-founded and chairs the Bahrain Writers' Union. His poems are translated into German, English, French and Italian, and he has won the Al Owais Prize.",
+        "about": "Born in Muharraq, Haddad published his first collection in 1970 and was jailed several times in the 1970s for political activity (about five years in all). He co-founded the Bahrain Writers' Union in 1969 and has chaired it. His poems are translated into German, English, French and Italian, and he has won the Al Owais Prize.",
         "portrait": {
           "commons": "File:2013 Qassim Haddad, Nuenen.jpg",
           "file": "BHR/2013-qassim-haddad-nuenen-647e29.webp",
@@ -504,7 +509,7 @@
         },
         "years": "1895–1947",
         "knownFor": "Founder of Bahraini sawt, the Gulf's urban blues",
-        "about": "Born in Muharraq, bin Faris sang and played the oud, and with Dhahi bin Walid is counted as a founder of sawt, a slow, sung music that came from Bahrain's pearling-era port life and was influenced by African, Indian and Persian music. He recorded in Baghdad in 1932 for His Master's Voice. A music house in Muharraq carries his name. Recordings of this age may still be in copyright, so none is shown.",
+        "about": "Born in Muharraq, bin Faris sang and played the oud, and with Dhahi bin Walid is counted as a founder of the Bahraini style of sawt, an urban song form for voice, oud and small drums that took shape in Kuwait and Bahrain in the 19th century, with African, Indian and Persian influences. He recorded in Baghdad in 1932 for His Master's Voice. A music house in Muharraq carries his name. Recordings of this age may still be in copyright, so none is shown.",
         "portrait": null,
         "works": [],
         "media": []
@@ -538,9 +543,9 @@
           "audio": "BHR/audio/word-c86838.m4a",
           "audioBy": "Computer voice (Microsoft)"
         },
-        "years": "died 1796",
+        "years": "died 1795",
         "knownFor": "Led the Al Khalifa conquest of Bahrain in 1783",
-        "about": "Ahmed, called al-Fateh ('the Conqueror'), led the Al Khalifa from Zubarah in Qatar to take Bahrain in 1783 from the ruler who held it for Persian-linked Bushehr. His family has ruled ever since; the present king is his descendant. A famous mosque in Manama and several navy ships carry his name.",
+        "about": "Ahmed, called al-Fateh ('the Conqueror'), led the Al Khalifa from Zubarah in Qatar to take Bahrain in 1783 from the ruler who held it for Persian-linked Bushehr. His family has ruled ever since; the present king is his descendant. A famous mosque in Manama and a missile boat of the Bahrain navy carry his name.",
         "portrait": null,
         "works": [],
         "media": []
@@ -583,7 +588,7 @@
         },
         "years": "1933–1999",
         "knownFor": "Emir who led Bahrain to independence in 1971",
-        "about": "He became ruler in 1961 and proclaimed independence on 15 August 1971. Under the 1973 constitution Bahrain elected a National Assembly, but he dissolved it in 1975 and ruled by decree for the rest of his life. His son Hamad succeeded him in 1999 and became king in 2002. Bahrain's national day is on the date of his accession.",
+        "about": "He became ruler in 1961 and proclaimed independence on 15 August 1971. Under the 1973 constitution Bahrain elected a National Assembly, but he dissolved it in 1975 and ruled by decree for the rest of his life. His son Hamad succeeded him in 1999 and became king in 2002. Bahrain's national day, 16 December, marks his formal enthronement in 1961; he had become ruler on 2 November, when his father died.",
         "portrait": {
           "commons": "File:Essa bin Salman Al-Khalifa 1998.jpg",
           "file": "BHR/essa-bin-salman-al-khalifa-1998-a906e1.webp",
@@ -651,15 +656,12 @@
         },
         "years": "active since 2006",
         "knownFor": "Director of The Sleeping Tree, among the best-known recent Bahraini films",
-        "about": "Born in Manama and raised in Hidd, BuAli made short films from 2006 and then his first feature, The Sleeping Tree (2014), which won an award at the Cairo International Film Festival. He later directed the feature Kombars. Bahraini cinema is very young, so this list is short and the third name is left out rather than padded.",
+        "about": "Born in Manama and raised in Hidd, BuAli made short films from 2006 and then his first feature, The Sleeping Tree (2014), which won an award at the Cairo International Film Festival.",
         "portrait": null,
         "works": [
           {
             "title": "The Sleeping Tree",
             "year": 2014
-          },
-          {
-            "title": "Kombars"
           }
         ],
         "media": []
@@ -718,8 +720,8 @@
       },
       "type": "oldtown",
       "natural": false,
-      "lat": 26.25,
-      "lon": 50.61,
+      "lat": 26.24128,
+      "lon": 50.61351,
       "location": "Muharraq island",
       "about": "A trail through old Muharraq of 17 buildings (merchants' houses, shops, a mosque, and the Qal'at Bu Mahir fort), with the coast and three offshore oyster beds, all tied to the pearl trade. Bahrain's pearl economy ended in the 1930s, when Japanese cultured pearls destroyed the price. The official UNESCO name is 'Pearling, Testimony of an Island Economy'.",
       "built": "19th and early 20th centuries",
@@ -797,7 +799,7 @@
       "lat": 26.2189,
       "lon": 50.5981,
       "location": "Juffair, Manama",
-      "about": "Bahrain's national mosque, named after Ahmed al-Fateh, the ruler who conquered Bahrain in 1783. It has a very large dome in fibreglass and room for about 7,000 worshippers, and it houses the national library of Islamic books. Non-Muslim visitors can enter on guided tours.",
+      "about": "Bahrain's national mosque, named after Ahmed al-Fateh, the ruler who conquered Bahrain in 1783. It has a very large dome in fibreglass and room for about 7,000 worshippers, and it has a library of about 7,000 Islamic books; the National Library stands next door in the Isa Cultural Centre. Non-Muslim visitors can enter on guided tours.",
       "built": "1984–1988",
       "builtBy": "Government of Bahrain, ordered by Emir Isa bin Salman",
       "keyFact": "One of the largest mosques in the Gulf",
@@ -1005,13 +1007,13 @@
     }
   ],
   "extras": {
-    "sport": "Football is the most popular sport; Bahrain won the Gulf Cup in 2019 and again in the 2024–25 edition. Formula 1 has raced in Bahrain at Sakhir since 2004, the first Grand Prix in the Middle East. Ruth Jebet, born in Kenya, won Bahrain's first Olympic gold medal in 2016, in the 3,000 m steeplechase.",
+    "sport": "Football is the most popular sport; Bahrain won the Gulf Cup in 2019 and again in the 2024–25 edition. Formula 1 has raced in Bahrain at Sakhir since 2004, the first Grand Prix in the Middle East. Bahrain's first Olympic gold is Maryam Yusuf Jamal's in the 1,500 m at London 2012: she finished third and was moved up after the two runners ahead of her were disqualified for doping. Ruth Jebet, born in Kenya, won the 3,000 m steeplechase in 2016.",
     "contribution": "Pearls: for centuries Bahrain's oyster beds made it the Gulf's main pearl centre, until cultured pearls from Japan ended the trade in the 1930s. Oil: in 1932 Bahrain became the first Arab Gulf state to find oil, which started the region's oil age."
   },
   "recent": {
     "asOf": "December 2026",
     "items": [
-      "28 Feb 2026 onwards: after the US and Israel attack Iran, Iran strikes Bahrain repeatedly, including near the US Fifth Fleet headquarters, with further attacks in June and November; in March strikes hit the Alba aluminium smelter.",
+      "28 Feb 2026 onwards: after the US and Israel attack Iran, Iran strikes Bahrain repeatedly, badly damaging the US Fifth Fleet headquarters in Manama; in March strikes hit the Alba aluminium smelter, and after an April ceasefire attacks resume in June, July and November (Al Jazeera).",
       "29 Apr 2026: a royal order extends the current parliament's term by a year, so the election due in November 2026 is put off to about late 2027.",
       "3 Oct 2026: the abstract painter Balqees Fakhro dies.",
       "4 Oct 2026: the Bahrain Grand Prix, cancelled in April because of the war, is run at Sepang in Malaysia and won by Max Verstappen.",
