@@ -4,6 +4,7 @@ import { readFileSync, readdirSync, existsSync, statSync } from 'node:fs'
 import sharp from 'sharp'
 import { RULES, SOUND, ruleFor } from './media-rules.ts'
 import { soundMark } from './sound-mark.ts'
+import { BACKLOG, checkSources } from './source-check.ts'
 import { Country, Government, OfficialName, IndexEntry, FREE_LICENSES, PUBLIC_DOMAIN } from '../src/categories/countries/schema.ts'
 
 const DATA_DIR = new URL('../src/categories/countries/data/', import.meta.url)
@@ -28,16 +29,19 @@ function checkSound(iso: string, n: any, where: string, mainLang: string) {
     err(iso, `${where}: lang "${n.lang}" needs one language per part of "${n.text}"`)
   if (langs[0] === 'ja' && /[\u4e00-\u9fff]/.test(n.text) && !n.say) err(iso, `${where}: "${n.text}" needs \`say\` in kana (kanji have several readings)`)
   if (n.audio && !existsSync(new URL(n.audio, MEDIA_DIR))) err(iso, `${where}: sound file ${n.audio} is missing (run npm run data:audio -- ${iso})`)
-  if (n.audio && !n.audio.endsWith(`-${soundMark(n.text, langs, n.say)}.m4a`)) err(iso, `${where}: sound file ${n.audio} was made for another word (run npm run data:audio -- ${iso})`)
+  if (n.audio && !n.audio.endsWith(`-${soundMark(n.text, langs, n.say)}.m4a`))
+    err(iso, `${where}: sound file ${n.audio} was made for another word (run npm run data:audio -- ${iso})`)
   if (!n.audio) warn(iso, `${where}: "${n.text}" has no sound file yet (npm run data:audio -- ${iso})`)
 }
 
 /** Our own working remarks ("was not checked", "I found no…", picture licences) belong in CONTENT-NOTES.md, never in the text readers see. */
-const WORKING_NOTE = /not checked|could not be checked|(year|years|dates|area|length)[^.;]{0,60} (was |were )?not found|\bfree[- ]licen[cs]|public-domain recording|\b(we|I) (found|could|did not|have not|couldn)\b|sources (I|we) (found|could)/
+const WORKING_NOTE =
+  /not checked|could not be checked|(year|years|dates|area|length)[^.;]{0,60} (was |were )?not found|\bfree[- ]licen[cs]|public-domain recording|\b(we|I) (found|could|did not|have not|couldn)\b|sources (I|we) (found|could)/
 function checkWorkingNotes(iso: string, node: any, path = '') {
   if (typeof node === 'string') {
     if (WORKING_NOTE.test(node)) err(iso, `${path}: working note in the text: "${node.match(WORKING_NOTE)![0]}"`)
-  } else if (node && typeof node === 'object') for (const [k, v] of Object.entries(node)) if (k !== 'sources') checkWorkingNotes(iso, v, path ? `${path}.${k}` : k)
+  } else if (node && typeof node === 'object')
+    for (const [k, v] of Object.entries(node)) if (k !== 'sources') checkWorkingNotes(iso, v, path ? `${path}.${k}` : k)
 }
 
 /** English and Russian phonetics must stress the same syllable, and Russian must have no Latin look-alike letters or stress marks on consonants. */
@@ -60,8 +64,14 @@ function checkStress(iso: string, n: any, where: string) {
     const caps = syllables.flatMap((x, k) => (x === x.toUpperCase() ? [k] : []))
     let k = -1
     const marks: number[] = []
-    for (const ch of words[i]) {
-      if (/[аеиоуыэюя]/i.test(ch)) k++
+    // A long vowel written double (Балду́угийн, -ла́а) is one syllable when the English form has fewer.
+    const count = (words[i].match(/[аеиоуыэюяүө]/gi) ?? []).length
+    const word =
+      count > syllables.length
+        ? words[i].replace(/([аеиоуыэюяүө])(\u0301?)\1(\u0301?)/gi, (_m: string, v: string, s1: string, s2: string) => v + (s1 || s2))
+        : words[i]
+    for (const ch of word) {
+      if (/[аеиоуыэюяүө]/i.test(ch)) k++
       else if (ch === '\u0301') marks.push(k)
     }
     if (/р\u0301/i.test(words[i])) return
@@ -284,6 +294,21 @@ for (const f of existsSync(OFFICIAL_DIR) ? readdirSync(OFFICIAL_DIR).filter((f) 
 }
 if (officials < index.length) warn('ALL', `official names: ${officials} of ${index.length} countries have a file`)
 
+// No source, no claim (the first rule in CLAUDE.md): every fact needs an entry in dev/sources/{ISO3}.json.
+// Countries finished before the rule are on dev/sources/_backlog.json until an audit has traced their facts.
+let unsourced = 0
+let untraced = 0
+for (const iso of known) {
+  const r = checkSources(iso)
+  for (const f of r.faults) err(iso, f)
+  // No country file yet: its government and official-name files from before the rule are traced when it is written.
+  if (BACKLOG.has(iso) || !countries.has(iso)) {
+    unsourced += r.missing.length
+    untraced++
+    warn(iso, `${r.missing.length} facts have no recorded source yet (node scripts/source-check.ts ${iso})`)
+  } else for (const m of r.missing) err(iso, `no recorded source: ${m}`)
+}
+
 // Size rules (scripts/media-rules.ts): warn about any picture or sound over its limit.
 function* mediaIn(node: any, path: string[] = []): Generator<{ m: any; path: string[] }> {
   if (Array.isArray(node)) for (let i = 0; i < node.length; i++) yield* mediaIn(node[i], [...path, String(i)])
@@ -324,5 +349,7 @@ for (const f of docsWithMedia) {
   }
 }
 
+if (untraced)
+  console.log(`\nNo source, no claim: ${untraced} countries with files from before the rule still have ${unsourced} facts without a recorded source.`)
 console.log(`\nChecked ${countries.size} of ${index.length} countries: ${errors} errors, ${warnings} warnings.`)
 if (errors) process.exit(1)

@@ -2,6 +2,17 @@
 
 You are re-checking **one finished country** of a personal, non-commercial general-knowledge app with fresh eyes. Assume nothing in the files is right because it is already there. You **report**; you do not fix. The lead checks every finding before changing anything, so a wrong "correction" is as harmful as a missed error.
 
+## The first rule: no source, no claim
+
+For **every claim**, two questions: does it have a source, and does that source really say it? Open the page and read it in this session. A search summary, an earlier note or your own knowledge is not a source. **A claim without a supporting source is removed, even if it might be true.**
+
+- **Write the source log**, `dev/sources/{ISO3}.json`: one entry per fact, in the format under "The source log" in `dev/COUNTRY-BRIEF.md` (paths, `covers` for the words of a text, `says`, `sources`, `opened`). If a log exists already, open its pages and correct it. Files in `gov/` and `official/` use the prefixes `gov:` and `official:`.
+- **What you can't trace** becomes a finding with verdict `unsourced`: `current` is the exact words, `proposed` the text without them (or "remove"), `why` says where you looked. Try two or three good places before giving up on a fact.
+- **Flags, coats of arms, paintings and other images:** the source must describe that exact item. General knowledge about such emblems, or what the picture seems to show, doesn't count.
+- **Pronunciations:** a dictionary or other published source for that word; otherwise a published description of the language's rule, opened and named in `rule`.
+- Log the text **as it should read after your findings**: for something you propose to change, `covers` quotes the proposed words.
+- At the end run `node scripts/source-check.ts {ISO3}`. What it still lists must be exactly what your findings change or remove.
+
 ## What to check
 
 Files: `src/categories/countries/data/{ISO3}.json`, `data/gov/{ISO3}.json`, `data/official/{ISO3}.json`, and the country's entries in `scripts/native-names.json` and `scripts/capitals.json`. The lead has put a flat list of every value (`claims.txt`, one `path: value` per line, licence fields left out) and a numbered contact sheet of the pictures (`sheet.png`, with `pictures.txt` naming each number) in your scratch folder.
@@ -12,7 +23,7 @@ Files: `src/categories/countries/data/{ISO3}.json`, `data/gov/{ISO3}.json`, `dat
 4. **The current rules in `CLAUDE.md`** ("Owner's content rules" and "Owner's standing rules"): city choice and suburbs, highest point, largest natural lake, longest river, areas, several capitals, people lists, attribution of disputed facts, plain wording, recent news only in `recent`. Sea neighbours are generated from `scripts/sea-neighbours.json` (owner's rule): report one only if the zone map itself is wrong.
 5. **Pictures**: look at the contact sheet. Does each one show what it is said to show?
 
-**New countries have a source log**, `dev/sources/{ISO3}.json` (what each fact rests on). Do your own check first, then use the log: open the cited page for every major claim and for anything you could not confirm. A page that does not say what the log claims, or a fact in a text with no entry, is a finding. Finished countries from before 23 Dec 2026 have no log.
+**New countries come with a source log.** Do your own check first, then open the cited page for every entry. A page that does not say what the log claims, or a fact with no entry, is a finding. Finished countries from before 23 Dec 2026 have no log yet: you write it.
 
 ## How to judge
 
@@ -28,7 +39,7 @@ Write `dev/audit/{ISO3}.json`: a list, with one entry per problem (the same mist
 ```json
 {
   "paths": ["timeline.3.event"],
-  "verdict": "error | outdated | rule | doubtful",
+  "verdict": "error | outdated | rule | doubtful | unsourced",
   "kind": "number | date | name | pronunciation | statement | picture | rule",
   "seriousness": "major | minor",
   "current": "the exact words now in the file",
@@ -38,19 +49,19 @@ Write `dev/audit/{ISO3}.json`: a list, with one entry per problem (the same mist
 }
 ```
 
-- **error**: wrong when it was written. **outdated**: right then, but since changed. **rule**: breaks a rule in CLAUDE.md. **doubtful**: sources disagree or it can't be confirmed.
+- **error**: wrong when it was written. **outdated**: right then, but since changed. **rule**: breaks a rule in CLAUDE.md. **doubtful**: good sources disagree. **unsourced**: no page you opened says it.
 - **major**: a reader would learn something clearly false. **minor**: a small slip.
 
 ## Don't
 
-- Edit any file except your own `dev/audit/{ISO3}.json` and your scratch folder. Don't commit, push, build, or start other agents.
+- Edit any file except your own `dev/audit/{ISO3}.json`, `dev/sources/{ISO3}.json` and your scratch folder. Don't commit, push, build, or start other agents.
 - Pad the list. "No errors found" is a good result. Don't leave out a finding because it is embarrassing or small, either.
 - Stop programs by name. Work around rate limits or refused permissions: say so in the report instead.
 - Put anything about the owner or this project in a web request.
 
 ## Report back (short)
 
-Counts per verdict and kind; the worst findings in one line each; roughly how many claims you checked against a source and which ones you could not check. Be exact about this last point: never say a claim was checked when it wasn't.
+Counts per verdict and kind; the worst findings in one line each; the last line of `source-check.ts`, how many claims are to be removed for lack of a source, and which pages refused access. Never record a page you did not open, and never say a claim was checked when it wasn't.
 
 ## What earlier audits kept finding
 

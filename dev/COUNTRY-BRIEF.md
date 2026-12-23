@@ -13,30 +13,33 @@ You are writing the full data file for **one country** of a personal, non-commer
 
 ## Source first (owner's rule, 23 Dec 2026)
 
+**No source, no claim: the first rule in `CLAUDE.md`, above everything else in this brief.** Every fact comes from a page you opened and read in this session, and that page is recorded with the fact. A shorter page is always better than an invented detail.
+
 **Look each fact up before you write it.** Open the source, read what it says, then write the sentence from it. Never write from memory and look for a source afterwards: what you remember tells you what to search for, not what to write.
 
-- **No source, no fact.** Leave it out. If it matters and the sources are weak or disagree, write only what they support, attribute it in the text ("X says…"), mark the entry `doubtful` in the source log and add it to your batch notes. A shorter text or list is fine; a filled gap is not.
+- **No source, no fact.** Leave it out. If it matters and the sources are weak or disagree, write only what they support, attribute it in the text ("X says…"), mark the entry `doubtful` in the source log (sources disagree; it never means "no source") and add it to your batch notes. A shorter text or list is fine; a filled gap is not.
 - **This covers everything:** numbers, years, names and spellings, "first / largest / only", who did what, birth and death years, titles and dates of works, what a dish contains, climate, time zone, calling code, driving side.
-- **Open the page.** A search summary only helps you find it. If the page won't open, use another source, or say "search result only" in `says` and mark the entry `doubtful`.
+- **Open the page.** A search summary only helps you find it and is never a source. If the page won't open, use another source; if there is none, leave the fact out.
+- **Flags, coats of arms, paintings, photos:** what you say about an image (its parts, colours, meaning, subject, date) comes from a source describing that exact item. Don't describe it from general knowledge or from looking at it.
 - **Which sources:** statistics offices, governments, UN bodies, encyclopedias, museums, major news agencies. Wikipedia alone is enough only for simple, undisputed facts.
-- **Pronunciations:** take the IPA or stress from a dictionary or another published source (Wiktionary, Wikipedia's IPA, a national dictionary, a pronunciation guide) and cite it. Only when none exists for that word, use the language's regular rule: write the rule in `rule` and cite where the rule is described. Never go by how it looks.
+- **Pronunciations:** take the IPA or stress from a dictionary or another published source (Wiktionary, Wikipedia's IPA, a national dictionary, a pronunciation guide) and cite it. Only when none exists for that word, use the language's regular rule: write the rule in `rule` and cite the page, opened by you, that describes it. Never go by how it looks.
 - **Map pins:** copy `lat` and `lon` from the place's own Wikipedia, Wikidata or OpenStreetMap entry. Never estimate, round, or read them off a map. For a park, desert or island group, use the entry's own point.
 
 ### The source log: `dev/sources/{ISO3}.json`
 
-Write each entry when you write the fact, not at the end. One entry per fact; a text with five facts gets five entries with the same path. Facts read from the same table can share an entry.
+Write each entry when you write the fact, not at the end. One entry per fact; a text with five facts gets five entries with the same path, and `covers` quotes the words of the text that each one supports. Every sentence of a text needs at least one. Facts read from the same table can share an entry. `opened` is the day you opened and read the page. Paths in the government and official-name files start with `gov:` and `official:` (`gov:leaders.0.since`).
 
 ```json
 [
-  { "paths": ["capitals.0.population", "capitals.0.year"], "says": "Nairobi City: 4,397,073 (2019 census, table 2.2)", "sources": ["https://www.knbs.or.ke/…"] },
-  { "paths": ["wonders.0.lat", "wonders.0.lon"], "says": "-1.4900, 35.1439", "sources": ["https://en.wikipedia.org/wiki/Maasai_Mara"] },
-  { "paths": ["wonders.0.about"], "says": "made a reserve in 1961", "sources": ["https://…"] },
-  { "paths": ["dishes.1.native.simpleEn", "dishes.1.native.simpleRu"], "says": "no dictionary entry found", "rule": "Swahili stresses the last syllable but one", "sources": ["https://en.wikipedia.org/wiki/Swahili_language"] },
-  { "paths": ["people.writers.2.years"], "says": "born 1938; another source gives 1936", "sources": ["https://…", "https://…"], "doubtful": "two birth years" }
+  { "paths": ["capitals.0.population", "capitals.0.year"], "says": "Nairobi City: 4,397,073 (2019 census, table 2.2)", "sources": ["https://www.knbs.or.ke/…"], "opened": "2026-12-23" },
+  { "paths": ["wonders.0.lat", "wonders.0.lon"], "says": "-1.4900, 35.1439", "sources": ["https://en.wikipedia.org/wiki/Maasai_Mara"], "opened": "2026-12-23" },
+  { "paths": ["wonders.0.about"], "covers": "became a reserve in 1961", "says": "established in 1961 as a wildlife sanctuary", "sources": ["https://…"], "opened": "2026-12-23" },
+  { "paths": ["dishes.1.native.simpleEn", "dishes.1.native.simpleRu"], "says": "no dictionary entry found", "rule": "Swahili stresses the last syllable but one", "sources": ["https://en.wikipedia.org/wiki/Swahili_language"], "opened": "2026-12-23" },
+  { "paths": ["people.writers.2.years"], "says": "born 1938; another source gives 1936", "sources": ["https://…", "https://…"], "opened": "2026-12-23", "doubtful": "two birth years" }
 ]
 ```
 
-`says` holds what the source itself states (figure, date or a few words), so that someone else can compare it. `python3 dev/source-check.py {ISO3}` lists every value without an entry; it must end with "OK". It can only see that an entry exists, not that it is true or that a text's every sentence is covered: that part is up to you. The log is not shown in the app.
+`says` holds what the source itself states (figure, date or a few words), so that someone else can compare it. `node scripts/source-check.ts {ISO3}` lists every value and every sentence without an entry; it must end with "OK", and the validator treats each missing one as an error. It can only see that an entry exists, not that the page really says it, nor that every fact inside a sentence is covered: that part is up to you. The log is not shown in the app.
 
 ## What to write: `src/categories/countries/data/{ISO3}.json`
 
@@ -79,7 +82,7 @@ Keep every temp file (drafts, sheets, lookups) in your own folder, `<scratchpad>
 3. `npm run data:check`: fix **every error for your country** (ignore other countries' lines; "not in index.json / hasData" warnings are expected, because the lead rebuilds the index). Warnings about lengths, messy authors (write the real name by hand in `author`) and missing photos should be fixed too, where possible.
 4. `npm run -s data:sheet -- {ISO3} <your scratchpad>/sheet.png`, then **look at the sheet** (Read the PNG). Check every picture shows what the legend says: the right person, the right painting, the right place, a real dish. Replace any that are wrong, poor or misleading, and repeat steps 2–4.
 5. `du -sh public/media/countries/{ISO3}`: aim for about 3.5 MB, and at most about 5 MB.
-6. `python3 dev/source-check.py {ISO3}`: must end with "OK". If you change a fact later, change its entry too.
+6. `node scripts/source-check.ts {ISO3}`: must end with "OK". If you change a fact later, change its entry too.
 7. Write `dev/batch-notes/{ISO3}.md`: bullet points in the style of `CONTENT-NOTES.md` (a bold topic, then the doubt), for anything uncertain: disagreeing sources, close calls in the lists, pronunciations you are less sure of, pictures that are not ideal.
 
 ## Lessons from earlier batches
@@ -99,10 +102,10 @@ Keep every temp file (drafts, sheets, lookups) in your own folder, `<scratchpad>
 
 - Edit any other file: no scripts, no `index.json` (don't run `data:index`), no other country, no `CONTENT-NOTES.md`, no `native-names.json`/`capitals.json`.
 - Commit, push, or start a dev server.
-- Guess, or write anything from memory. If you can't find a source for a fact, leave it out, or mark it doubtful (see "Source first").
+- Guess, or write anything from memory. If you can't find a source for a fact, leave it out (see "Source first").
 
 ## Report back (short)
 
-Validator result and the `source-check.py` line for your country, how many facts are doubtful, what you left out for lack of a source, media size, number of pictures, anything you couldn't find (e.g. no free portrait), suggested changes to `native-names.json`/`capitals.json`, map remarks, and the notes file path.
+Validator result and the `source-check.ts` line for your country, how many facts are doubtful, what you left out for lack of a source, media size, number of pictures, anything you couldn't find (e.g. no free portrait), suggested changes to `native-names.json`/`capitals.json`, map remarks, and the notes file path.
 
 **Working remarks stay out of the text.** Never write "was not checked", "I found no source" or why a picture or recording is missing in the country file: readers see it. Put it in your batch notes. The validator reports it as an error.
