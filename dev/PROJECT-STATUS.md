@@ -103,6 +103,10 @@ Countries without a full page yet still have a **short page**: flag, names, offi
   - Favourites and settings are remembered on the device.
 - **Content writers:** Phase 8 country pages are drafted by helper agents, one country each (Claude Sonnet up to Central Africa; since then the model set by "Helper model" in CLAUDE.md). The lead (Claude Opus) reviews them, checks every picture, and runs a validator that must show 0 errors.
 - **No source, no claim (owner's first rule, 23 Dec 2026):** every fact comes from a page that was opened and read, recorded in `dev/sources/`. The validator reports any fact without one; countries from before the rule are traced in their audits (`dev/sources/_backlog.json` lists those still open).
+- **Order of the audits (owner, 23 Dec 2026):**
+  1. Audit the remaining finished countries, lesser-known ones first and well-known ones last. Each audit checks for errors and traces every fact in one pass.
+  2. Then **trace the 63 countries audited before the rule** (test audit and batches 1–8). Anything that can't be traced to a source is removed.
+  3. Then the new countries (East Africa first), source first. `dev/sources/_backlog.json` lists what is still untraced; the work is done when it is empty.
 - **Doubtful facts:** written down in `CONTENT-NOTES.md` in the repository.
 
 ## Open questions and things to check later
