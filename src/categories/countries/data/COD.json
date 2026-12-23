@@ -39,7 +39,7 @@
       "year": 2025,
       "location": "west, on the south bank of the Congo River at Malebo Pool, facing Brazzaville",
       "founded": "1881, as the trading post Léopoldville",
-      "about": "Kinshasa is a city and a province in one, with 24 communes, and is by far the biggest city in the country and one of the largest in Africa. It lies on the Congo River just across from Brazzaville, capital of the Republic of the Congo, a few kilometres away. Henry Morton Stanley founded the post of Léopoldville here in 1881 for King Leopold II; it was renamed Kinshasa in 1966. It is the centre of Congolese rumba and of the country's politics. The figure is a UN estimate: there has been no census since 1984, so every city number in this file is approximate.",
+      "about": "Kinshasa is a city and a province in one, with 24 communes, and is by far the biggest city in the country and one of the largest in Africa. It lies on the Congo River just across from Brazzaville, capital of the Republic of the Congo, a few kilometres away. Henry Morton Stanley founded the post of Léopoldville here in 1881 for King Leopold II; it was renamed Kinshasa in 1966. It is the centre of Congolese rumba and of the country's politics. The figure is a UN estimate: there has been no census since 1984, so every city figure for the country is approximate.",
       "media": [
         {
           "commons": "File:La Gombe, Kinshasa, RDC (cropped).jpg",
@@ -70,7 +70,7 @@
       "population": 3605738,
       "year": 2025,
       "location": "centre of the country, capital of Kasaï-Oriental province",
-      "about": "Mbuji-Mayi is the capital of Kasaï-Oriental and the centre of Congo's diamond country. The diamonds of the Kasaï are dug out of river gravel, mostly by hand, and the town grew around the state-linked mining company MIBA (formerly the Société Minière de Bakwanga; the town was called Bakwanga until 1966). The UN lists the figure under the name \"Kasaï-Oriental\"; see the notes.",
+      "about": "Mbuji-Mayi is the capital of Kasaï-Oriental and the centre of Congo's diamond country. The diamonds of the Kasaï are dug out of river gravel, mostly by hand, and the town grew around the state-linked mining company MIBA (formerly the Société Minière de Bakwanga; the town was called Bakwanga until about 1963). The figure is a UN estimate for the built-up area.",
       "founded": "1914",
       "media": [
         {
@@ -189,7 +189,7 @@
   "nationalDay": "30 June (Independence Day, 1960)",
   "flag": {
     "meaning": "A sky-blue field with a red stripe edged in yellow running diagonally and a yellow star in the upper left. Blue stands for peace, red for the blood of the country's martyrs, yellow for its wealth, and the star for a bright future.",
-    "adopted": "20 February 2006"
+    "adopted": "18 February 2006"
   },
   "coatOfArms": {
     "meaning": "The emblem adopted on 18 February 2006: a leopard's head between an elephant tusk and a spear. The leopard stands for the country's strength and the tusk and spear for its natural wealth and defence (the exact meaning is not set in law); the motto reads Justice, Paix, Travail (Justice, Peace, Work).",
@@ -227,7 +227,7 @@
     "code": "CDF",
     "symbol": "FC",
     "subunit": "1 franc = 100 centimes (centimes are no longer used because the franc is worth so little)",
-    "notesFeature": "The franc replaced the Zaïre in 1998, and has lost most of its value since; US dollars are widely used for larger payments.",
+    "notesFeature": "The franc replaced the new zaïre in 1998, and has lost most of its value since; US dollars are widely used for larger payments.",
     "media": []
   },
   "languages": [
@@ -248,43 +248,43 @@
       "icon": "🟠"
     },
     {
-      "item": "Cobalt",
-      "icon": "🔋"
-    },
-    {
       "item": "Gold",
       "icon": "🥇"
     },
     {
-      "item": "Diamonds",
-      "icon": "💎"
-    },
-    {
       "item": "Crude oil",
       "icon": "🛢️"
+    },
+    {
+      "item": "Cobalt",
+      "icon": "🔋"
+    },
+    {
+      "item": "Diamonds",
+      "icon": "💎"
     }
   ],
   "economySummary": "One of the poorest countries in the world, though it holds some of the greatest mineral wealth. It mines roughly three-quarters of the world's cobalt (USGS) and is the world's second-largest copper producer, after Chile. Mining drives growth (the IMF puts growth above 5% a year recently), but most people live from farming and informal work, and the World Bank estimates that around 80% of the population is poor. Armed conflict in the east, corruption and weak roads and power hold the economy back; the Inga dams on the Congo River could one day supply much of Africa.",
   "religion": [
     {
       "name": "Roman Catholic",
-      "percent": 29.7
+      "percent": 29.9
     },
     {
       "name": "Protestant",
-      "percent": 26.8
+      "percent": 26.7
     },
     {
       "name": "Other Christian (including Kimbanguist, 2.8%)",
-      "percent": 36
+      "percent": 39.3
     },
     {
       "name": "Muslim",
       "percent": 1.3
     },
     {
-      "name": "Other (traditional and syncretic beliefs)",
-      "percent": 6.2
+      "name": "Other, none or not stated",
+      "percent": 2.8
     }
   ],
   "religionYear": 2014,
@@ -328,8 +328,8 @@
         "audio": "COD/audio/fleuve-congo-ea3855.m4a",
         "audioBy": "Computer voice (Microsoft)"
       },
-      "fact": "about 4,700 km in total, nearly all in the country",
-      "note": "The Congo (with its upper course, the Lualaba) flows through the country for most of its length, so the stretch inside DR Congo is not given separately; it is Africa's second-longest river and the deepest in the world (over 220 m), and second only to the Amazon in volume of water.",
+      "fact": "about 4,370 km, inside the country or on its border",
+      "note": "Counted with its upper course, the Lualaba, which rises in the south-east of the country; the lower river is the border with the Republic of the Congo and, near the sea, with Angola. It is about 4,700 km if measured from the Chambeshi in Zambia. It is Africa's second-longest river and the deepest in the world (over 220 m), and second only to the Amazon in volume of water.",
       "image": {
         "commons": "File:Aerial view of the Congo River near Kisangani.jpg",
         "file": "COD/aerial-view-of-the-congo-river-near-kisangani-a73659.webp",
@@ -355,18 +355,18 @@
       "fact": "about 32,900 km² in total (shared with Tanzania, Burundi and Zambia)",
       "note": "The longest and second-deepest freshwater lake in the world. DR Congo holds its western shore. Lake Mweru (shared with Zambia) and Lake Albert and Lake Edward (shared with Uganda) are also big.",
       "image": {
-        "commons": "File:View of Kagongo Ward.jpg",
-        "file": "COD/view-of-kagongo-ward-994423.webp",
-        "thumb": "COD/view-of-kagongo-ward-994423-thumb.webp",
+        "commons": "File:Lac Tanganyika, Uvira, Uvira Territory, DR Congo.jpg",
+        "file": "COD/lac-tanganyika-uvira-uvira-territory-dr-congo-0fa002.webp",
+        "thumb": "COD/lac-tanganyika-uvira-uvira-territory-dr-congo-0fa002-thumb.webp",
         "width": 960,
-        "height": 720,
+        "height": 708,
         "license": "CC BY-SA 4.0",
         "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-        "author": "Halidtz",
-        "source": "https://commons.wikimedia.org/wiki/File:View_of_Kagongo_Ward.jpg"
+        "author": "EdwinAlden.1995",
+        "source": "https://commons.wikimedia.org/wiki/File:Lac_Tanganyika,_Uvira,_Uvira_Territory,_DR_Congo.jpg"
       }
     },
-    "climate": "Hot and humid. The equatorial centre has rain nearly all year and the world's second-largest rainforest; north and south of it the climate turns to a wet and dry season, with savanna in the far south and cooler highlands in the east. The Rwenzori and Virunga peaks carry snow and glaciers."
+    "climate": "Hot and humid. The equatorial centre has rain nearly all year and the world's second-largest rainforest; north and south of it the climate turns to a wet and dry season, with savanna in the far south and cooler highlands in the east. The highest Rwenzori peaks carry snow and small, shrinking glaciers."
   },
   "people": {
     "artists": [
@@ -430,12 +430,12 @@
         },
         "years": "born 1947, disappeared 1981",
         "knownFor": "Painter of the history of Zaire as ordinary Congolese remembered it",
-        "about": "Born in Élisabethville (Lubumbashi), Tshibumba painted a series of 101 pictures in 1974-76 on the history of his country, from Leopold II to Lumumba's independence speech and the 1941 Elisabethville massacre of miners. The anthropologist Johannes Fabian, who had commissioned them, used them for his book Remembering the Present (1996); the Tropenmuseum in Amsterdam bought 102 of his paintings in 2000. He disappeared in 1981 and is believed to have been killed in rioting. Photos of the paintings are not free to use, so none is shown.",
+        "about": "Born in Élisabethville (Lubumbashi), Tshibumba painted a series of 101 pictures in 1973-74 on the history of his country, from Leopold II to Lumumba's independence speech and the 1941 Elisabethville massacre of miners. The anthropologist Johannes Fabian, who had commissioned them, used them for his book Remembering the Present (1996); the Tropenmuseum in Amsterdam bought 102 of his paintings in 2000. He disappeared in 1981 and is believed to have been killed in rioting. Photos of the paintings are not free to use, so none is shown.",
         "portrait": null,
         "works": [
           {
             "title": "Histoire du Zaïre (series of 101 paintings)",
-            "year": "1974-76"
+            "year": "1973-74"
           }
         ],
         "media": []
@@ -523,7 +523,7 @@
         },
         "years": "born 1981",
         "knownFor": "Poet and novelist from Lubumbashi",
-        "about": "Born in Lubumbashi and now living in Graz, Austria, Mujila became widely known with his novel Tram 83 (2014), set in a jazz bar in a mining town in an unnamed country in the 1990s. It won the Etisalat Prize for Literature (2016). His later novel La Danse du Vilain appeared in 2020.",
+        "about": "Born in Lubumbashi and now living in Graz, Austria, Mujila became widely known with his novel Tram 83 (2014), set around a nightclub in a mining city that has broken away from an unnamed African country. It won the Etisalat Prize for Literature (2016). His later novel La Danse du Vilain appeared in 2020.",
         "portrait": {
           "commons": "File:Fiston Mwanza Mujila, writer, at the 2024 National Book Awards finalist reading 8 (cropped).jpg",
           "file": "COD/fiston-mwanza-mujila-writer-at-the-2024-national-b-e92788.webp",
@@ -560,7 +560,7 @@
         },
         "years": "1938-1989",
         "knownFor": "Guitarist, bandleader and songwriter, \"Sorcerer of the guitar\"",
-        "about": "Born near Sona Bata, Franco led the band OK Jazz (later TPOK Jazz) from 1956 until his death. His fluid guitar, long songs and sharp lyrics shaped Congolese rumba and soukous; some songs mocked politicians. His 1987 song \"Attention na SIDA\" was an early public warning about AIDS. He died in Namur, Belgium.",
+        "about": "Born in Sona Bata, Franco co-founded the band OK Jazz (later TPOK Jazz) in 1956 and led it alone from 1970 until his death. His fluid guitar, long songs and sharp lyrics shaped Congolese rumba and soukous; some songs mocked politicians. His 1987 song \"Attention na SIDA\" was an early public warning about AIDS. He died in hospital at Mont-Godinne, near Namur in Belgium.",
         "portrait": {
           "commons": "File:Franco Luambo Makiadi.jpg",
           "file": "COD/franco-luambo-makiadi-b0bf33.webp",
@@ -594,7 +594,7 @@
         },
         "years": "1930-1983",
         "knownFor": "Singer and bandleader of African Jazz, father of modern Congolese music",
-        "about": "Born in Matadi, Kabasele led African Jazz, the band that made Congolese rumba a pan-African sound in the 1950s. He took it to the Brussels round-table on independence in 1960, where it wrote the song \"Indépendance Cha Cha\", still played every 30 June. He died in Brussels.",
+        "about": "Born in Pala Bala, near Matadi, Kabasele led African Jazz, the band that made Congolese rumba a pan-African sound in the 1950s. He took it to the Brussels round-table on independence in 1960, where it wrote the song \"Indépendance Cha Cha\", still played every 30 June. He died on 11 February 1983 and is buried in Kinshasa.",
         "portrait": {
           "commons": "File:Joseph Kabasele promotional photo.jpg",
           "file": "COD/joseph-kabasele-promotional-photo-7e0223.webp",
@@ -684,7 +684,7 @@
         },
         "years": "1930-1997",
         "knownFor": "Dictator of Zaire for 32 years",
-        "about": "Born in Lisala, Joseph-Désiré Mobutu was an army chief of staff who took power in a coup in 1965 with Western backing. His rule combined strong control and a cult of personality with the \"authenticity\" campaign (the country became Zaire in 1971, and he took the name Mobutu Sese Seko), and with mass embezzlement: Transparency International (2004) estimated he took about US$5 billion. He fell in May 1997 as Kabila's rebels advanced, and died in exile in Morocco in September 1997.",
+        "about": "Born in Lisala, Joseph-Désiré Mobutu was army chief of staff in 1960 and commanded the army when he took power in a coup in 1965 with Western backing. His rule combined strong control and a cult of personality with the \"authenticity\" campaign (the country became Zaire in 1971, and he took the name Mobutu Sese Seko), and with mass embezzlement: Transparency International (2004) estimated he took about US$5 billion. He fell in May 1997 as Kabila's rebels advanced, and died in exile in Morocco in September 1997.",
         "portrait": {
           "commons": "File:Mobutu (cropped).jpg",
           "file": "COD/mobutu-cropped-06a293.webp",
@@ -704,8 +704,8 @@
         "name": "Mweze Ngangura",
         "native": {
           "text": "Mweze Ngangura",
-          "simpleEn": "MWEH-zeh n-GAHN-goo-rah",
-          "simpleRu": "мве́зе нга́нгура",
+          "simpleEn": "MWEH-zeh n-gahn-GOO-rah",
+          "simpleRu": "мве́зе нгангу́ра",
           "audio": "COD/audio/mweze-ngangura-4085d2.m4a",
           "audioBy": "Computer voice (Microsoft)"
         },
@@ -838,7 +838,7 @@
       "lat": -1.5167,
       "lon": 29.25,
       "location": "Virunga National Park, North Kivu, near Goma",
-      "about": "A volcano of about 3,470 m with one of the world's largest lava lakes in its crater, visible from the rim after a two-day climb. Its very runny lava can race downhill: eruptions in 1977, 2002 and 2021 sent lava into or close to Goma, on Lake Kivu.",
+      "about": "A volcano of about 3,470 m with one of the world's largest lava lakes in its crater, visible from the rim after a climb of four to six hours. Its very runny lava can race downhill: eruptions in 1977, 2002 and 2021 sent lava into or close to Goma, on Lake Kivu.",
       "built": null,
       "builtBy": null,
       "keyFact": "In 1977 its lava ran down the slopes at about 60 km/h, among the fastest ever recorded",
@@ -914,7 +914,7 @@
       "lat": -2.3148,
       "lon": 28.7587,
       "location": "South Kivu, near Bukavu",
-      "about": "Mountain and lowland rainforest around two extinct volcanoes, Kahuzi and Biega, and home to the eastern lowland (Grauer's) gorilla, the largest gorilla. It has been threatened by mining, poaching and fighting; the area around Bukavu has been held by the M23/AFC since February 2025.",
+      "about": "Mountain and lowland rainforest around two extinct volcanoes, Kahuzi and Biega, and home to the eastern lowland (Grauer's) gorilla, the largest gorilla. It has been threatened by mining, poaching and fighting.",
       "built": "1970",
       "builtBy": null,
       "keyFact": "Grauer's gorilla lives only in eastern DR Congo",
@@ -1062,8 +1062,8 @@
       },
       "type": "nature",
       "natural": true,
-      "lat": 4,
-      "lon": 29.2,
+      "lat": 4.1667,
+      "lon": 29.4997,
       "location": "Haut-Uele, in the far north-east, on the border with South Sudan",
       "about": "A savanna park, one of the oldest in Africa, with elephants, giraffes, hippos and the giant eland. The northern white rhino, once the park's emblem, is now extinct in the wild, and poachers and armed groups, including the Lord's Resistance Army, have long hit the park.",
       "built": "1938",
@@ -1166,7 +1166,7 @@
     "items": [
       "Ebola (Bundibugyo strain, no approved vaccine), declared in Ituri in May 2026 and a WHO international emergency since 17 May: 13,392 confirmed cases and 6,710 deaths in eight provinces by 15 December (ECDC), the second-largest Ebola outbreak on record (IRC). WHO says the fighting is derailing the response.",
       "12 October 2026: ex-president Joseph Kabila, sentenced to death in absentia by a Congolese military court for treason and war crimes (he denies the charges), launched the Front for the Refoundation of the Nation in Goma with the AFC/M23. On 30 November 2026 it took Luvungi, about 65 km north of Uvira (AP); the government made no comment.",
-      "Peace tracks: the US-brokered Washington Accords were signed by Tshisekedi and Rwanda's Kagame on 4 December 2025. A separate Doha process between Kinshasa and the AFC/M23 produced a framework in November 2025 and, after talks in Switzerland (17-21 August 2026), a roadmap; analyst Christian Moleka notes six of the seven planned protocols remain unsigned.",
+      "Peace tracks: the US-brokered Washington Accords were signed by Tshisekedi and Rwanda's Kagame on 4 December 2025. A separate Doha process between Kinshasa and the AFC/M23 produced a framework in November 2025 and, after talks in Switzerland (17-21 August 2026), a roadmap; at that point the two sides had agreed three of the eight planned protocols.",
       "East: the M23/AFC holds Goma, Bukavu and much of North and South Kivu, taken in early 2025, and held Uvira from 10 December 2025 to January 2026. UN experts (July 2026) estimated 14,000-18,000 Rwandan troops in the Kivus in late 2025; Rwanda denies backing M23 and says it acts against the FDLR.",
       "26 June 2026: DR Congo filed a case at the International Court of Justice accusing Rwanda of abuses since 1996; Rwanda's foreign minister called it political. Written pleadings are due in 2027-28.",
       "Football: DR Congo beat Jamaica 1-0 in extra time on 31 March 2026 to reach its first World Cup since 1974, drew with Portugal, lost to Colombia and beat Uzbekistan 3-1, and went out 2-1 to England in the round of 32 on 1 July 2026."

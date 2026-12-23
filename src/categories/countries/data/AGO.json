@@ -23,7 +23,7 @@
   },
   "region": "Central Africa",
   "continent": "Africa",
-  "hook": "A vast country on Africa's south-west Atlantic coast, three times the size of Germany: its 27-year civil war ended in 2002, and today it lives from oil and diamonds, with the Kalandula Falls, the Tundavala escarpment, a Portuguese-speaking capital of almost nine million people, and Africa's most successful basketball and handball teams",
+  "hook": "A vast country on Africa's south-west Atlantic coast, three and a half times the size of Germany: its 27-year civil war ended in 2002, and today it lives from oil and diamonds, with the Kalandula Falls, the Tundavala escarpment, a Portuguese-speaking capital of almost nine million people, and Africa's most successful basketball and handball teams",
   "capitals": [
     {
       "name": "Luanda",
@@ -117,31 +117,32 @@
       ]
     },
     {
-      "name": "Uíge",
+      "name": "Cabinda",
       "native": {
-        "text": "Uíge",
-        "simpleEn": "WEE-zhuh",
-        "simpleRu": "уи́же",
-        "audio": "AGO/audio/uige-7fa56a.m4a",
+        "text": "Cabinda",
+        "simpleEn": "kah-BEEN-dah",
+        "simpleRu": "каби́нда",
+        "audio": "AGO/audio/cabinda-b414dc.m4a",
         "audioBy": "Computer voice (Microsoft)"
       },
-      "lat": -7.6087,
-      "lon": 15.0613,
-      "population": 636253,
+      "lat": -5.5576,
+      "lon": 12.1919,
+      "population": 722993,
       "year": 2024,
-      "location": "in the north-west, on hills about 300 km north-east of Luanda, in the coffee-growing region",
-      "about": "Uíge is the capital of the province of the same name and the main town of Angola's north-west, a region of Kikongo-speaking people and Angola's old coffee country. It was called Carmona under Portuguese rule. Fighting in the 1960s independence war began in this area, and the town was partly emptied during the civil war. In 2004–2005 the province was the centre of the largest Marburg virus outbreak recorded up to then. The figure is the urban population of the municipality (INE, 2024 census).",
+      "location": "on the Atlantic coast in the far north, in the exclave of Cabinda, cut off from the rest of Angola by a strip of DR Congo",
+      "about": "Cabinda is the capital of Cabinda province and one of Angola's main oil ports, with large offshore oil fields nearby. The Portuguese had a trading post here from the 17th century and a fort from 1783, and it was the capital of the Portuguese Congo from 1887. A separatist movement has claimed independence for the province since before 1975. The figure is the urban population of the three municipalities that make up the city (Cabinda, Liambo and Ngoio; INE, 2024 census).",
+      "founded": "grew around a Portuguese trading post and the fort of 1783",
       "media": [
         {
-          "commons": "File:Rua Uige.JPG",
-          "file": "AGO/rua-uige-cbb9d2.webp",
-          "thumb": "AGO/rua-uige-cbb9d2-thumb.webp",
-          "width": 600,
-          "height": 800,
-          "license": "CC0",
-          "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-          "author": "Paulo César Santos",
-          "source": "https://commons.wikimedia.org/wiki/File:Rua_Uige.JPG"
+          "commons": "File:Mes voyages 04.jpg",
+          "file": "AGO/mes-voyages-04-41c802.webp",
+          "thumb": "AGO/mes-voyages-04-41c802-thumb.webp",
+          "width": 960,
+          "height": 720,
+          "license": "CC BY 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+          "author": "Le Schéma",
+          "source": "https://commons.wikimedia.org/wiki/File:Mes_voyages_04.jpg"
         }
       ]
     }
@@ -249,12 +250,12 @@
       "icon": "🛢️"
     },
     {
-      "item": "Diamonds",
-      "icon": "💎"
-    },
-    {
       "item": "Liquefied natural gas",
       "icon": "🔥"
+    },
+    {
+      "item": "Diamonds",
+      "icon": "💎"
     },
     {
       "item": "Refined petroleum products",
@@ -320,7 +321,7 @@
         "audioBy": "Computer voice (Microsoft)"
       },
       "fact": "960 km",
-      "note": "Flows wholly inside Angola, from the central plateau to the Atlantic south of Luanda; the kwanza currency is named after it. Longer rivers such as the Cubango, Cuando, Zambezi and Kasai only have part of their course in Angola.",
+      "note": "Flows wholly inside Angola, from the central plateau to the Atlantic south of Luanda; the kwanza currency is named after it. The Cunene is about 1,050 km long, but its last stretch is the border with Namibia. Other long rivers such as the Cubango, Cuando, Zambezi and Kasai only have part of their course in Angola.",
       "image": {
         "commons": "File:Kwanza River.jpg",
         "file": "AGO/kwanza-river-013d90.webp",
@@ -333,7 +334,19 @@
         "source": "https://commons.wikimedia.org/wiki/File:Kwanza_River.jpg"
       }
     },
-    "largestLake": null,
+    "largestLake": {
+      "name": "Lake Dilolo",
+      "native": {
+        "text": "Lago Dilolo",
+        "simpleEn": "LAH-goo dee-LOH-loo",
+        "simpleRu": "ла́гу дило́лу",
+        "audio": "AGO/audio/lago-dilolo-9e21a3.m4a",
+        "audioBy": "Computer voice (Microsoft)"
+      },
+      "fact": "about 19 km²",
+      "note": "A natural lake in Moxico Leste province in the east, just outside Cameia National Park. The reservoirs behind the dams on the Cuanza are bigger; the Laúca reservoir covers about 188 km².",
+      "image": null
+    },
     "climate": "Tropical, with two seasons in most of the country: a rainy season from about October or November to April and a cooler dry season (the Cacimbo) from May to September. The north is hot and humid and the central plateau is milder. The south-west coast is dry, with the Namib desert reaching into the country, because of the cold Benguela current."
   },
   "people": {
@@ -428,7 +441,7 @@
         },
         "years": "born 1935",
         "knownFor": "Writer of stories about Luanda's shanty towns, with Kimbundu-flavoured Portuguese",
-        "about": "Born in Portugal, he grew up in Luanda. He was jailed for his support of the MPLA and wrote his best-known book, Luuanda, in the Tarrafal camp in Cape Verde; the colonial government banned it. He was awarded the Camões Prize in 2006 and declined it.",
+        "about": "Born in Portugal, he grew up in Luanda. He was jailed for his support of the MPLA and wrote his best-known book, Luuanda, in prison in Luanda before he was sent to the Tarrafal camp in Cape Verde; the colonial government banned it. He was awarded the Camões Prize in 2006 and declined it.",
         "portrait": null,
         "works": [
           {
@@ -457,7 +470,7 @@
         },
         "years": "born 1960",
         "knownFor": "Novelist, best known abroad for A General Theory of Oblivion",
-        "about": "Born in Huambo, he lives between Luanda, Lisbon and Rio de Janeiro. His novels mix history, humour and magic and are translated into many languages. A General Theory of Oblivion, about a woman who walls herself in a Luanda flat at independence, won the International Dublin Literary Award in 2017.",
+        "about": "Born in Huambo, he lives on Mozambique Island, off the coast of northern Mozambique. His novels mix history, humour and magic and are translated into many languages. A General Theory of Oblivion, about a woman who walls herself in a Luanda flat at independence, won the International Dublin Literary Award in 2017.",
         "portrait": null,
         "works": [
           {
@@ -484,7 +497,7 @@
         },
         "years": "1919–1994",
         "knownFor": "Guitarist, singer and founder of the group Ngola Ritmos",
-        "about": "Born in Luanda, he founded Ngola Ritmos in 1947. The group sang in Kimbundu and helped to build modern Angolan popular music, the semba, and a sense of national identity. Dias was also an early nationalist and one of the founders of the MPLA, and he spent more than ten years in the Tarrafal camp in Cape Verde.",
+        "about": "Born in Luanda, he founded Ngola Ritmos in 1947. The group sang in Kimbundu and helped to build modern Angolan popular music, the semba, and a sense of national identity. Dias was also an early nationalist and one of the founders of the MPLA, and he was arrested in 1959 and spent about ten years in prison, much of it in the Tarrafal camp in Cape Verde.",
         "portrait": null,
         "works": [
           {
@@ -559,7 +572,7 @@
           "simpleRu": "нджи́нга а мба́нде"
         },
         "years": "c. 1583–1663",
-        "knownFor": "Queen of Ndongo and Matamba who fought the Portuguese for forty years",
+        "knownFor": "Queen of Ndongo and Matamba who fought the Portuguese for about thirty years",
         "about": "Njinga became ruler of Ndongo around 1624 and, after the Portuguese pushed her out, built a new state in Matamba. She allied with the Dutch against the Portuguese (1641–1648), used diplomacy as well as war, and ruled until her death at about 80. She is a national symbol of resistance, although she also took part in the slave trade.",
         "portrait": {
           "commons": "File:Ann Zingha.jpg",
@@ -604,8 +617,8 @@
           "simpleRu": "манду́ме я ндемуфа́йо"
         },
         "years": "c. 1894–1917",
-        "knownFor": "Last king of the Kwanyama, killed resisting Portuguese and South African forces",
-        "about": "Mandume became king of the Kwanyama, who lived on both sides of today's Angola–Namibia border, in 1911. He resisted Portuguese rule in the north and, later, British-led South African forces in the south. He was killed in February 1917 at the age of about 23 and is remembered in both countries.",
+        "knownFor": "Last king of the Kwanyama, who fought the Portuguese and died resisting South African forces",
+        "about": "Mandume became king of the Kwanyama, who lived on both sides of today's Angola–Namibia border, in 1911. He resisted Portuguese rule in the north and, later, British-led South African forces in the south. He died in February 1917, aged about 23, during a South African attack: South African records say he was hit by machine-gun fire, while oral history says he took his own life. He is remembered in both countries.",
         "portrait": null,
         "works": [],
         "media": []
@@ -667,7 +680,7 @@
         "native": {
           "text": "Maria João Ganga",
           "simpleEn": "mah-REE-ah zhwow GANG-gah",
-          "simpleRu": "мари́я жуа́у га́нга",
+          "simpleRu": "мари́я жуа́н га́нга",
           "audio": "AGO/audio/maria-joao-ganga-b0c511.m4a",
           "audioBy": "Computer voice (Microsoft)"
         },
@@ -692,14 +705,14 @@
       "native": {
         "text": "Quedas de Calandula",
         "simpleEn": "KEH-dahsh duh kah-lan-DOO-lah",
-        "simpleRu": "ке́дас де каланду́ла",
+        "simpleRu": "ке́даш де каланду́ла",
         "audio": "AGO/audio/quedas-de-calandula-3c5b00.m4a",
         "audioBy": "Computer voice (Microsoft)"
       },
       "type": "water",
       "natural": true,
-      "lat": -9.0667,
-      "lon": 16,
+      "lat": -9.0741,
+      "lon": 16.0003,
       "location": "on the Lucala river, in Malanje province, about 360 km east of Luanda",
       "about": "One of the largest waterfalls in Africa by volume. The Lucala river drops about 105 m over a rock wall nearly 400 m wide, in a green valley, throwing up a cloud of spray and often a rainbow. The Portuguese called it the Duque de Bragança Falls. A road leads to viewpoints at the top and the bottom, and it is best seen at the end of the rains.",
       "built": null,
@@ -735,8 +748,8 @@
       },
       "type": "mountain",
       "natural": true,
-      "lat": -14.8211,
-      "lon": 13.4,
+      "lat": -14.8181,
+      "lon": 13.3833,
       "location": "on the edge of the Serra da Chela escarpment, about 20 km from Lubango",
       "about": "A sheer cliff on the edge of the Huíla plateau, from which the land drops more than 1,000 m to the dry plain below, with a view that reaches towards the Namib desert on a clear day. It is the most visited natural sight of the south and is part of the Great Escarpment that runs along the edge of southern Africa.",
       "built": null,
@@ -810,7 +823,7 @@
       "lat": -8.808,
       "lon": 13.2233,
       "location": "on a hill above the bay, in the old centre of Luanda",
-      "about": "The Portuguese built it in 1576, the year Luanda was founded, and it guarded the port through the years of the slave trade. It was rebuilt several times, and its walls are decorated with blue tiles (azulejos) telling the story of the colony. It now houses the Museum of the Armed Forces and a view of the old town and the bay.",
+      "about": "The Portuguese built it in 1576, the year Luanda was founded, and it guarded the port through the years of the slave trade. It was rebuilt several times, and its walls are decorated with blue tiles (azulejos) telling the story of the colony. It now houses the National Museum of Military History and has a view of the old town and the bay.",
       "built": "1576",
       "builtBy": "Paulo Dias de Novais (Portuguese)",
       "keyFact": null,
@@ -847,7 +860,7 @@
       "lat": -9.6667,
       "lon": 15.5833,
       "location": "in Malanje province, near the town of Cacuso, about 400 km east of Luanda",
-      "about": "A group of huge, dark rock domes that rise up to 200 m above the plain. In the 17th century the rocks served as a stronghold of Queen Nzinga's Ndongo kingdom and the Portuguese fort of Pungo Andongo was built nearby. A local tradition says that footprint-like marks on one rock were left by Nzinga.",
+      "about": "A group of huge, dark rock domes that rise up to 200 m above the plain. In the 17th century the rocks were the stronghold and last capital of the kingdom of Ndongo, under the rival kings whom the Portuguese had set up against Queen Nzinga. The Portuguese took it after a long siege in 1671 and built a fort there. A local tradition says that footprint-like marks on one rock were left by Nzinga.",
       "built": null,
       "builtBy": null,
       "keyFact": "Dark rock domes rising up to about 200 m above the plain",
@@ -955,10 +968,10 @@
       },
       "type": "religious",
       "natural": false,
-      "lat": -14.9257,
-      "lon": 13.5116,
+      "lat": -14.94,
+      "lon": 13.5118,
       "location": "on a hill above the city of Lubango",
-      "about": "A statue of Christ the King, about 30 m tall, built in 1957 by settlers from Madeira. It was modelled on the Christ the Redeemer statue in Rio de Janeiro and stands on a hill, looking down over the city and the plateau.",
+      "about": "A statue of Christ the King, built in 1957 by settlers from Madeira. It was modelled on the Christ the Redeemer statue in Rio de Janeiro and stands on a hill, looking down over the city and the plateau.",
       "built": "1957",
       "builtBy": "Madeiran settlers in Lubango",
       "keyFact": null,
@@ -992,8 +1005,8 @@
       },
       "type": "mountain",
       "natural": false,
-      "lat": -15.1306,
-      "lon": 13.2486,
+      "lat": -15.0771,
+      "lon": 13.2348,
       "location": "on the road between Lubango and Namibe, on the edge of the Huíla plateau",
       "about": "A mountain road with a long series of hairpin bends that climbs the escarpment from the coastal desert to the plateau at Lubango, built in the colonial period and opened in the 1970s. It is one of the most photographed roads in Africa.",
       "built": "1970s",
@@ -1067,8 +1080,8 @@
       "name": "Calulu",
       "native": {
         "text": "Calulu",
-        "simpleEn": "kah-LOO-loo",
-        "simpleRu": "калу́лу",
+        "simpleEn": "kah-loo-LOO",
+        "simpleRu": "калулу́",
         "audio": "AGO/audio/calulu-d41312.m4a",
         "audioBy": "Computer voice (Microsoft)"
       },
@@ -1087,7 +1100,7 @@
     }
   ],
   "extras": {
-    "sport": "Football is the national passion, but Angola is better known in Africa for other sports. The men's basketball team has won the African championship (AfroBasket) 11 times, the most of any country, and the women's handball team has won the African title 16 times, most recently in 2024. The football team, the Palancas Negras (after the giant sable antelope), played at the 2006 World Cup, its only appearance, and has played in several Africa Cup of Nations.",
+    "sport": "Football is the national passion, but Angola is better known in Africa for other sports. The men's basketball team has won the African championship (AfroBasket) 12 times, the most of any country, and the women's handball team has won the African title 16 times, most recently in 2024. The football team, the Palancas Negras (after the giant sable antelope), played at the 2006 World Cup, its only appearance, and has played in several Africa Cup of Nations.",
     "contribution": "Music and dance. Semba, which grew out of Kimbundu traditions in Luanda, is seen as the root of Brazilian samba; kizomba, a slow couple dance, took shape in Luanda in the 1980s and now has followers across the world; and kuduro, a fast dance and electronic style, comes from Luanda's poor districts. Angolan writers such as Pepetela and Agualusa are among the leading voices of Portuguese-language literature."
   },
   "recent": {

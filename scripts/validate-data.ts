@@ -50,6 +50,8 @@ function checkStress(iso: string, n: any, where: string) {
   if (ru.split(/[\s-]+/).some((w: string) => /[a-z]/i.test(w) && /[а-я]/i.test(w))) err(iso, `${where}: "${n.simpleRu}" mixes Latin and Russian letters`)
   // A stressed р between consonants is a syllable of its own (др́жавна, ср́бия).
   if (/[бвгджзйклмнпстфхцчшщь]\u0301/i.test(ru) || /[аеиоуыэюя]р\u0301/i.test(ru)) err(iso, `${where}: "${n.simpleRu}" has the stress mark on a consonant`)
+  // English readers say "gee" as "jee": a hard g is written "ghee".
+  if (/(^|[\s-])gee/i.test(n.simpleEn ?? '')) warn(iso, `${where}: "${n.simpleEn}": write a hard g as "ghee", a soft one as "jee"`)
   const en = (n.simpleEn ?? '').split(/\s+/)
   const words = ru.split(/\s+/)
   if (en.length !== words.length) return
