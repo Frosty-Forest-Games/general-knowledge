@@ -3,6 +3,7 @@
 import { readFileSync, readdirSync, existsSync, statSync } from 'node:fs'
 import sharp from 'sharp'
 import { RULES, SOUND, ruleFor } from './media-rules.ts'
+import { soundMark } from './sound-mark.ts'
 import { Country, Government, OfficialName, IndexEntry, FREE_LICENSES, PUBLIC_DOMAIN } from '../src/categories/countries/schema.ts'
 
 const DATA_DIR = new URL('../src/categories/countries/data/', import.meta.url)
@@ -27,7 +28,16 @@ function checkSound(iso: string, n: any, where: string, mainLang: string) {
     err(iso, `${where}: lang "${n.lang}" needs one language per part of "${n.text}"`)
   if (langs[0] === 'ja' && /[\u4e00-\u9fff]/.test(n.text) && !n.say) err(iso, `${where}: "${n.text}" needs \`say\` in kana (kanji have several readings)`)
   if (n.audio && !existsSync(new URL(n.audio, MEDIA_DIR))) err(iso, `${where}: sound file ${n.audio} is missing (run npm run data:audio -- ${iso})`)
+  if (n.audio && !n.audio.endsWith(`-${soundMark(n.text, langs, n.say)}.m4a`)) err(iso, `${where}: sound file ${n.audio} was made for another word (run npm run data:audio -- ${iso})`)
   if (!n.audio) warn(iso, `${where}: "${n.text}" has no sound file yet (npm run data:audio -- ${iso})`)
+}
+
+/** Our own working remarks ("was not checked", "I found no…", picture licences) belong in CONTENT-NOTES.md, never in the text readers see. */
+const WORKING_NOTE = /not checked|could not be checked|\bfree[- ]licen[cs]|public-domain recording|\b(we|I) (found|could|did not|have not|couldn)\b|sources (I|we) (found|could)/
+function checkWorkingNotes(iso: string, node: any, path = '') {
+  if (typeof node === 'string') {
+    if (WORKING_NOTE.test(node)) err(iso, `${path}: working note in the text: "${node.match(WORKING_NOTE)![0]}"`)
+  } else if (node && typeof node === 'object') for (const [k, v] of Object.entries(node)) if (k !== 'sources') checkWorkingNotes(iso, v, path ? `${path}.${k}` : k)
 }
 
 /** English and Russian phonetics must stress the same syllable, and Russian must have no Latin look-alike letters or stress marks on consonants. */
@@ -85,6 +95,7 @@ for (const f of files) {
 
 for (const [iso, c] of countries) {
   if (c.iso3 !== iso) err(iso, `file name doesn't match iso3 "${c.iso3}"`)
+  checkWorkingNotes(iso, c)
   if (c.parent && !known.has(c.parent)) err(iso, `parent "${c.parent}" is not a known country`)
   if (c.type === 'country' && c.parent) err(iso, 'a country has no parent (only territories do)')
   if (c.type === 'territory' && !c.parent) err(iso, 'a territory needs a parent country')
@@ -232,6 +243,7 @@ for (const f of existsSync(GOV_DIR) ? readdirSync(GOV_DIR).filter((f) => /^[A-Z]
   govs++
   const g = parsed.data
   if (g.iso3 !== iso || !known.has(iso)) err(iso, `gov: iso3 "${g.iso3}" doesn't match the file or isn't a known country`)
+  checkWorkingNotes(iso, g, 'gov')
   if (words(g.summary) > 80) warn(iso, `gov: summary is ${words(g.summary)} words (aim for 2–3 sentences)`)
   // One head of state and one head of government, except where the office is really shared.
   const SHARED = ['AND', 'BIH', 'NIC', 'SMR']
@@ -242,7 +254,7 @@ for (const f of existsSync(GOV_DIR) ? readdirSync(GOV_DIR).filter((f) => /^[A-Z]
   for (const l of g.leaders) {
     checkMedia(iso, l.portrait, `gov: ${l.name} portrait`)
     if (l.native && !/\u0301/.test(l.native.simpleRu)) err(iso, `gov: ${l.name}: Russian phonetics need a stress mark`)
-    if (l.native) checkSound(iso, l.native, `gov: ${l.name}`, index.find((e) => e.iso3 === iso)?.natives[0]?.lang ?? 'en')
+    if (l.native) checkSound(iso, l.native, `gov: ${l.name}`, countries.get(iso)?.speechLang ?? index.find((e) => e.iso3 === iso)?.natives[0]?.lang ?? 'en')
     if (l.native) checkStress(iso, l.native, `gov: ${l.name}`)
   }
 }

@@ -11,7 +11,7 @@
 // Results: `audio` (+ `audioBy`) on each word; `audioFile` on the country's own names.
 import { readFileSync, writeFileSync, existsSync, mkdirSync, readdirSync, rmSync } from 'node:fs'
 import { execFileSync } from 'node:child_process'
-import { createHash } from 'node:crypto'
+import { soundMark } from './sound-mark.ts'
 import { tmpdir } from 'node:os'
 import { join } from 'node:path'
 import { SOUND } from './media-rules.ts'
@@ -292,10 +292,7 @@ async function makeAudio(iso3: string, text: string, langs: string[], say?: stri
     rmSync(tmp, { recursive: true, force: true })
     return null
   }
-  const name = `${iso3}/audio/${slug(text)}-${createHash('sha1')
-    .update(`${text}|${langs}|${say ?? ''}`)
-    .digest('hex')
-    .slice(0, 6)}.m4a`
+  const name = `${iso3}/audio/${slug(text)}-${soundMark(text, langs, say)}.m4a`
   mkdirSync(new URL(`${iso3}/audio/`, MEDIA_DIR), { recursive: true })
   const inputs = wavs.flatMap((w) => ['-i', w])
   const out = new URL(name, MEDIA_DIR).pathname
@@ -331,12 +328,12 @@ function* words(o: any, path: string[] = []): Generator<{ w: any; path: string[]
   }
 }
 
-/** Whether a word needs (another) sound file in this run. */
-function needed(w: any, own: boolean) {
+/** Whether a word needs (another) sound file in this run: none yet, or one made for an earlier spelling, language or `say`. */
+function needed(w: any, own: boolean, main: string) {
   const file = w[own ? 'audioFile' : 'audio']
   const has = file && existsSync(new URL(file, MEDIA_DIR))
   if (upgrade) return has && w.audioBy?.includes(COMPUTER)
-  return redo || !has
+  return redo || !has || !file.endsWith(`-${soundMark(own ? w.script : w.text, (w.lang ?? main).split('/'), w.say)}.m4a`)
 }
 
 let made = 0
@@ -353,7 +350,7 @@ for (const iso3 of isoList) {
   for (const { data } of docs)
     for (const { w } of words(data)) {
       const own = typeof w.script === 'string'
-      if (w.say || !needed(w, own)) continue
+      if (w.say || !needed(w, own, main)) continue
       const langs: string[] = (w.lang ?? main).split('/')
       ;(own ? w.script : w.text).split(' / ').forEach((word: string, i: number) => pairs.push({ word, lang: langs[Math.min(i, langs.length - 1)] }))
     }
@@ -371,7 +368,7 @@ for (const iso3 of isoList) {
         // Pairs ("A / B") where only some parts have a recording: done once those parts use it.
         if ((w.audioBy ?? '').split('; ').filter((x: string) => x !== COMPUTER).length >= real) continue
       }
-      if (!needed(w, own)) continue
+      if (!needed(w, own, main)) continue
       const text: string = own ? w.script : w.text
       const langs: string[] = (w.lang ?? main).split('/')
       try {

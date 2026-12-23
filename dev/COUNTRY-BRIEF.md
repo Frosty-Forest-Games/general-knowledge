@@ -75,3 +75,5 @@ Keep every temp file (drafts, sheets, lookups) in your own folder, `<scratchpad>
 ## Report back (short)
 
 Validator result for your country, media size, number of pictures, anything you couldn't find (e.g. no free portrait), suggested changes to `native-names.json`/`capitals.json`, map remarks, and the notes file path.
+
+**Working remarks stay out of the text.** Never write "was not checked", "I found no source" or why a picture or recording is missing in the country file: readers see it. Put it in your batch notes. The validator reports it as an error.

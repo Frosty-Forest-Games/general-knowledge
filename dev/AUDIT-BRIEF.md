@@ -61,6 +61,12 @@ Look at these with extra care:
 - **New currencies:** what they really replaced (often a temporary coupon, not the rouble).
 - **Renamed cities, changed emblems, changed national days** in the last ten years.
 - **Surnames in -ov/-ev** in Kazakh, Kyrgyz, Uzbek, Turkmen, Tajik and Azerbaijani: stressed on the syllable before the ending, not by the last-syllable rule.
+- **World Bank income group** ("lower-middle-income…"): check the current list, it changes every July.
+- **Highest denomination, largest mosque/bridge/airport:** often overtaken in the last ten years.
+- **Census figures that add up several towns** under one name; and recent items overtaken by newer counts.
+- **Birth/death details of lesser-known people**, and "born …" for someone who has since died.
+- **Our own working remarks** in the text ("was not checked", "we found no…").
+- **"th"/"ph" in the English phonetics** where the language has a t or p with a puff of air.
 - **Map pins** more than about 1 km off the thing they mark.
 - **Government:** who is tagged head of state or government, and since when in this very post.
 - The leaders' portraits are not on `sheet.png`: open the files named in `data/gov/{ISO3}.json` under `public/media/countries/`.

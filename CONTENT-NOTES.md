@@ -17,7 +17,8 @@ Dated; check each item on or soon after its date, update the files, then delete 
 - **February 2027:** India, Census 2027 population count (first results later); update IND population (now UN WPP 2024) and cities (now 2011 census).
 - **Ongoing:** Indonesia's capital: Jakarta until a presidential decree moves it to Nusantara (Constitutional Court, May 2026); update IDN capitals when one is issued.
 - **February 2027:** Myanmar's planned peace conference (Min Aung Hlaing, Nov 2026); MMR recent block.
-- **2027:** Laos 2025 census city figures (LAO cities use 2015); Cambodia/Thailand border and sea-boundary talks (KHM, THA recent blocks); Najib's appeal (MYS).
+- **1 July 2027:** the World Bank's new income groups (16 country files name one: search for "-income").
+- **2027:** Pakse's proposed new name (LAO). Laos 2025 census city figures (LAO cities use 2015); Cambodia/Thailand border and sea-boundary talks (KHM, THA recent blocks); Najib's appeal (MYS).
 - **January 2027:** New Zealand's new government (talks with the Opportunity Party after the 7 Nov 2026 election; gov/NZL.json says caretaker Luxon); Governor-General Kiro's term ends 31 Mar 2027.
 - **June 2027:** Australia's 2026 Census results (AUS population and cities).
 - **3 Feb 2027:** Fiji general election and constitutional referendum (gov/FJI.json: PM Rabuka); date announced 18 Dec 2026; the referendum date is disputed and depends on Parliament passing the amendment bill.
@@ -2428,7 +2429,7 @@ Owner's rule: recent news (sport results, single events, anything from 2025 on) 
 - **Area** 676,578 km² (official, widely quoted); the UN gives about 676,590.
 - **Highest peak.** Hkakabo Razi 5,881 m is the 1996 first-ascent reading and has never been re-measured; Gamlang Razi (about 5,870 m, on the China border) was GPS-measured in 2013 and sometimes proposed as higher. Wikidata puts Hkakabo at 28.33 N, 97.47 E, close to the Chinese border; sources say it is inside Myanmar. Treated as Myanmar's highest.
 - **Longest river.** Irrawaddy about 2,170 km (Britannica/Wikidata; sources go to about 2,290 km). Salween total about 3,290 km, only about 1,200–1,320 km in Myanmar and Thailand.
-- **Largest lake.** Indawgyi (about 260 km²). I found no reservoir larger than it; not checked against a full list of reservoirs.
+- **Largest lake.** Indawgyi (about 260 km²); the Thaphanseik reservoir (397 km²) is bigger and is named in the note.
 - **Rohingya and the ICJ.** The ICJ judgment of 19 November 2026 (9 votes to 6) is in `recent` (HRW and Al Jazeera, not the court's own text, which I could not open: refworld returned 403). The timeline keeps the 2017 facts (700,000+ fled; UN Fact-Finding Mission's "genocidal intent"; Myanmar's denial). The ICJ's reported order and numbers should be re-read on icj-cij.org. Not mentioned: the ICC prosecutor's November 2024 arrest-warrant request for Min Aung Hlaing (not re-checked).
 - **Control of territory.** Estimates vary a lot (about 21% under the army in a UN Security Council briefing, nearer a third in independent maps, per search summaries of Mappr and Asia Times; I could not open the primary sources). The recent item says "about a fifth to a third". ACLED's figure of over 96,000 dead and the UN's 3.6/3.8 million displaced come from Al Jazeera (April 2026) and OCHA (July 2026).
 - **Election of 2025–26.** Al Jazeera: USDP won "more than 80 percent of the contested seats". Other reports gave 739 of 1,025 seats (72%) and a turnout of about 54–55% (junta claim 54.22%, Reuters about 55%). Presidential vote reported as 429 of 584 (Thairath/AFP said 293: conflicting). Not put in the text.
@@ -3936,6 +3937,37 @@ Same method as the test audit. The lead opened sources for most of the major fin
 - **Azerbaijan:** the Sheki palace is credited to Muhammad Hasan Khan (1790s) or his father (1760s); the page names both. Akhundov's "The Deceived Stars" is 1857 in the file, 1859 in some sources.
 - **Turkmenistan:** the Darvaza crater existed by October 1972 and has burned since September 1987 – February 1988 (Valencia's Polytechnic University, 2026); the year of the collapse is unknown. The anthem recording by the US Navy Band has no date. Sanjar's birth year is 1084, 1085 or 1086. Muhadov's Soviet-era anthem is 1944 or 1946.
 - **Armenia:** 301 is the traditional date (many historians prefer about 314). Haghpat and Sanahin stand on the same side of the Debed, though some guides say opposite sides. "Vanadzor" as "valley of the monasteries" and Noravank's founding in 1105 rest on few sources. Re-exported cars as an export have no figure yet.
+
+## Audit batch 2: Southeast and South Asia (23 Dec 2026)
+
+Laos, Cambodia, Myanmar, Brunei, Timor-Leste, Maldives, Nepal. Same method as batch 1: the lead opened sources for some of the major findings, the rest are from the auditors' sources. All errors, outdated facts and rule breaks were fixed; doubtful points were changed to the better-sourced version unless listed below. Where older notes on these countries say something else, this section wins.
+
+| Country | Errors | of which pronunciation | Major (all kinds) | Outdated | Rule breaks | Doubtful |
+|---|---|---|---|---|---|---|
+| Laos | 9 | 2 | 5 | 1 | 0 | 5 |
+| Cambodia | 10 | 3 | 2 | 1 | 0 | 1 |
+| Myanmar | 11 | 3 | 8 | 4 | 1 | 3 |
+| Brunei | 12 | 3 | 6 | 3 | 0 | 9 |
+| Timor-Leste | 12 | 2 | 8 | 2 | 1 | 7 |
+| Maldives | 13 | 2 | 3 | 6 | 0 | 2 |
+| Nepal | 8 | 1 | 4 | 3 | 2 | 4 |
+
+### Found here, fixed everywhere
+- **World Bank income groups** were out of date in Nepal, and also in Bulgaria and Romania (now high income) and Ukraine, Vietnam and Kosovo (now upper-middle). Checked against the World Bank's own country list for all 16 countries that name a group. The list changes every 1 July.
+- **Our own working remarks in the text** ("was not checked", "I found no…", "no public-domain recording was found", why a banknote picture is missing) were shown to readers in about 30 countries. Removed or reworded; the validator now reports them as errors.
+- **Sound files** were not remade when a word's spelling changed. `data:audio` now does it, and the validator reports a sound made for another word. Only the four Khmer words changed today were affected (checked all 4,536 sounds).
+- **"th" for an aspirated t** (Nepali थ, Bengali and Dhivehi names): written with a plain t, also in the two Tagore names (IND). In Burmese "th" is a real English th and stays.
+
+### Decisions and doubts
+- **Laos, population:** 7,241,770 residents (the bureau's own series, corrected for people missed) instead of the 6,744,701 counted. **Stress:** Lao words are now stressed on the last syllable throughout (general rule, not checked word by word). Copper's place among 2025 exports is unconfirmed.
+- **Laos, names:** in March 2026 the authorities proposed renaming Pakse "Khamtai Siphandone City"; no approval found.
+- **Cambodia, exports:** rice is placed above tyres because of about $1.58bn of unmilled paddy reported by the Rice Federation; milled rice alone ($602m) would come below. Ta Khmau's side of the Bassac rests on the map (OpenStreetMap).
+- **Myanmar, third city:** Bago (254,424, 2014 census) replaces Taunggyi, whose 264,804 added up three towns (the town itself has 168,393). Yangon's 5,160,512 is still the urban part of the whole region; citypopulation.de gives 4,728,524 for the city. Shwedagon's rebuilding is dated 1769, 1774 or 1775.
+- **Brunei, capital:** 266,682 is the urban area with suburbs, kept because the other towns use the same census series; the municipality has 82,437 (said in the text). Minaret of the Omar Ali Saifuddien Mosque: 52 m is usual, 44 m also appears. Malay stress on the last syllable but one is a convention.
+- **Brunei, Tutong photo:** an aerial view of the winding river and coast, filed on Commons under Tutong without a precise description.
+- **Timor-Leste, longest river:** the Lacló (80 km) as the government and statistics office say; the Loes is given as 123 km elsewhere, without a source. **Area:** 14,950 km² (statistics office). **Borja da Costa:** killed on 7 December 1975 (his brother, ETAN); English Wikipedia says 8 December. **Afonso Araújo:** death in 1979 rests on three accounts that may share one origin. **Exports:** coffee first because the oil field closed in June 2025; in 2024 oil earned far more.
+- **Maldives, second city:** Hithadhoo (13,759), the main town, under the town rule; the whole of Addu City has 25,062. Ibn Battuta's dates (1343–44) don't fit Khadijah's reign (from 1347), so no year is given. Dhivehi stress is unconfirmed. The largest-mosque claim (King Salman Mosque) rests mainly on Wikipedia.
+- **Nepal:** stress on the second syllable of Nepal in both files; no dictionary settles it. The 33% remittance share for 2025/26 is a projection, so the text says about 30%.
 
 ## City lists under the suburb rule (20 Dec 2026)
 
