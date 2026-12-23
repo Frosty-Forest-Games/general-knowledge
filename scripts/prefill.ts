@@ -22,7 +22,7 @@ if (!entry) throw new Error(`${iso3} is not in index.json`)
 const capitals: any[] = read('./capitals.json')[iso3]
 const natives: [string, string, string?][] = read('./native-names.json')[iso3]
 
-const UA = 'GeneralKnowledgeApp/0.1 (personal non-commercial learning app; research)'
+const UA = 'media-and-facts-fetcher/0.1 (non-commercial; research)'
 const sleep = (ms: number) => new Promise((r) => setTimeout(r, ms))
 async function get(url: string): Promise<any> {
   for (let attempt = 0; ; attempt++) {

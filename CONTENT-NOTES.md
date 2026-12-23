@@ -35,6 +35,8 @@ Dated; check each item on or soon after its date, update the files, then delete 
 - **16 Jan 2027:** Nigeria presidential and National Assembly elections; **6 Feb 2027:** governorship elections (NGA recent block, gov/NGA.json).
 - **January 2027:** Barrow's inauguration for a third term (GMB); Ghana's anti-LGBTQ bill, signed or not (GHA recent block); Togo's response to the ECOWAS Court judgment (TGO).
 - **Ongoing:** Mali (Kidal, the Bamako blockade), Burkina Faso and Niger conflict items (recent blocks as of Dec 2026); Guinea-Bissau's transition (elections now 26 Nov 2028).
+- **January 2027:** Liberia's bill for a war crimes court (LBR recent block); **by the end of March 2027:** the Norbert Zongo murder trial opens (BFA: Zongo's text).
+- **Early 2027:** result of Guinea's Senate elections of 20 Dec 2026 and the new 50,000-franc note (GIN); Sierra Leone's census, scheduled for December 2026 (SLE population and cities); the new museum at Abomey, due in 2027, and the planned move of Cotonou's Dantokpa market (BEN).
 - **2027 or later:** Nigeria's postponed census (NGA cities use 2006 figures); Niger's next census (cities from 2012); Benin's next census (cities from 2013); Ghana's 2021 census locality tables could replace the municipal-assembly figures.
 - **7 Feb 2027:** Cameroon legislative and municipal elections (CMR recent block); Cameroon's vice-presidency (restored April 2026, still vacant; a decree naming Franck Biya was declared fake): gov/CMR.json if filled.
 - **August 2027:** Angola general election (MPLA candidate Manuel Homem, chosen 10 Dec 2026); gov/AGO.json.
@@ -4030,6 +4032,35 @@ Fiji, Papua New Guinea, Tonga, Samoa, Cape Verde, São Tomé and Príncipe, Guin
 - **São Tomé and Príncipe:** Camilo Domingos was removed from the composers (all sources call him a singer only). Tenreiro's Coração em África: 1982 edition, after his death.
 - **Guinea-Bissau:** highest point 266 m (GPS survey of 2021) instead of 277 m (CIA). The Geba's 350 km inside the country was measured on OpenStreetMap; no published figure was found. The film Mortu Nega is called the first full-length fiction film, because a 1987 feature came before it. The fish-stew photo is now a caldo branco from Guinea-Bissau.
 
+## Audit batch 5: West Africa, first half (23 Dec 2026)
+
+Guinea, The Gambia, Benin, Sierra Leone, Togo, Liberia, Burkina Faso. Same method as before: the lead checked the Bobo-Dioulasso minaret, Talon's election as Senate president and the Sahel summit on the web, and viewed the new pictures; the rest are from the auditors' sources. All errors, outdated facts and rule breaks were fixed; doubtful points were changed to the better-sourced version unless listed below. Where older notes on these countries say something else, this section wins.
+
+| Country | Errors | Outdated | Rule breaks | Doubtful |
+|---|---|---|---|---|
+| Guinea | 19 | 7 | 1 | 6 |
+| The Gambia | 11 | 2 | 1 | 3 |
+| Benin | 15 | 3 | 1 | 5 |
+| Sierra Leone | 16 | 1 | 0 | 2 |
+| Togo | 21 | 5 | 2 | 11 |
+| Liberia | 16 | 1 | 1 | 5 |
+| Burkina Faso | 13 | 7 | 3 | 4 |
+
+### Found here, checked everywhere
+- **"franc CFA"** was written with a spoken c ("frahnk"); the c is silent. Corrected in Burkina Faso, Congo, Niger, Chad, Mali, the Central African Republic and Cameroon.
+- **Rounded map pins:** Togo's Kéran park was 46 km off, because the earlier comparison allowed large parks too much slack. Fifteen more park, lake and mountain pins in twelve countries now use Wikipedia's point. Pins that differ from Wikipedia's middle of a large area but stand on the sight itself (Emi Koussi, the Singing Dune, Epulu for the Okapi reserve) were kept.
+- **Working remarks and stray punctuation** in the text ("the sources found", "could not be confirmed", ",."): removed in Bulgaria, DR Congo, Bangladesh, Ghana, South Korea and Myanmar.
+- **Coats of arms described from memory:** Togo's text described a different emblem. Austria, Iran, Chad and Ghana (the designer) also have a "from memory" note; their audits should look at this first.
+
+### Decisions and doubts
+- **Guinea:** cities use the 2025 census figures for urban communes (preliminary); Siguiri (436,555 in the census document) replaces Kindia, though citypopulation.de gives only 303,000. Religion is from the 2014 census. Sory Kandia Kouyaté was born in 1933 or 1937.
+- **The Gambia:** the benachin photo shows Senegalese thieboudienne, the same dish. Gambian stress has no published source.
+- **Benin:** towns use the 2013 figures for the town, not the commune (Djougou 94,773, Bohicon 93,744). The export order is unconfirmed (the statistics office's site was down). Fon stress has no published source. Mont Sokbaro's rank as highest point is disputed.
+- **Sierra Leone:** the export order is read from a central bank bar chart for 2025. Rokel is stressed on the last syllable after Russian Wikipedia only.
+- **Togo:** Olympio's birthplace is Kpando in most sources, Lomé in some. Eyadéma: 1935 is the official birth year. The stress of Aného and Togoville follows the French rule. The market hall's rebuilding was 60% done in September 2024; nothing newer found.
+- **Liberia:** Olmstead Luca died in 1872 (Trotter, 1878); Wikipedia's article says 1869. The Saint Paul's 280 km inside Liberia was measured on OpenStreetMap; no published figure was found. "BAHNG-guh" for Gbarnga rests on the spellings Gbanga and Gbanka. The Kpatawee pin is a travel site's point that matches the Ramsar sheet.
+- **Burkina Faso:** the Mouhoun's 650 km inside the country is from FAO (an old survey). Lake Bam's 35 km² is from a 2017 press report; 53 km² is the protected wetland. The Bobo-Dioulasso minaret: no report of rebuilding found. "Ouédraogo" is stressed on the last syllable by the French rule. Siriki Ky: one dealer gives 1943 as his birth year. The Sahel summit of 23 December had no reported result yet.
+
 ## City lists under the suburb rule (20 Dec 2026)
 
 Owner's decision: skip towns that are part of the capital's or another listed city's continuous urban area (suburbs) and take the next real city; exception: a town is kept if it is the capital of its own province, state, prefecture or emirate (first-level division) or is itself such a unit. All finished countries were re-checked.
@@ -4169,7 +4200,7 @@ No change: **Serravalle 11,265, Borgo Maggiore 7,006, Domagnano 3,613** (castell
 - NER: Wikidata's Russian "Омар Чиани" is wrong; used "Абдурахман Тчиани". English spelling Tiani vs Tchiani varies. Zeine portrait is from Oct 2024.
 - SEN: Faye sacked Sonko 22 May 2026; PM Ahmadou Al Aminou Lo. Portrait of Lo dates from 2020 (only one found). Russian spelling unsure. Searches ran only to early June 2026 for this; later changes not checked.
 - SLE: Wikidata's "head of government" David Sengeh is the Chief Minister (coordinator), not a PM; left out.
-- TGO: Wikidata shows Savi de Tové as state and Gnassingbé as government, which matches; Gnassingbé marked as main. Savi de Tové portrait is CC BY-SA 3.0 de and shows him in 2020-era consulate setting; check visually.
+- TGO: Wikidata shows Savi de Tové as state and Gnassingbé as government, which matches; Gnassingbé marked as main. Savi de Tové portrait is CC BY-SA 3.0 de and dates from 1970 (he is now 87); no newer free one found.
 - AGO: Vice President Esperança da Costa mentioned in summary only.
 - CMR: No new government named since Biya's October 2025 re-election (as of Oct 2026 reports); Ngute still PM. Vice president office created but unfilled.
 - CAF: Wikidata listed Bozizé as a second head of state (wrong); removed.

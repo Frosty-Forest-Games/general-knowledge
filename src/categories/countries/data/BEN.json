@@ -14,7 +14,7 @@
         "script": "Bénin",
         "latin": "Bénin",
         "ipa": "benɛ̃",
-        "simpleEn": "bay-NEEN",
+        "simpleEn": "bay-NAN",
         "simpleRu": "бенэ́н",
         "audioFile": "BEN/audio/benin-43b1fd.m4a",
         "audioBy": "Computer voice (Microsoft)"
@@ -39,7 +39,7 @@
       "lon": 2.6167,
       "population": 264320,
       "year": 2013,
-      "location": "on the coast, near the Nigerian border, 30 km east of Cotonou on a lagoon",
+      "location": "on a lagoon about 10 km inland from the sea, near the Nigerian border, 30 km north-east of Cotonou",
       "about": "Porto-Novo is the official capital named in the constitution and the seat of the National Assembly, but most government offices and the president's residence are in Cotonou. The Portuguese gave it its name (\"New Port\") for its role in the slave trade; it later became the capital of a kingdom under French protection and of French Dahomey. It holds museums, a Brazilian-style mosque built by returned former slaves and the old royal palace of King Toffa. The figure is the 2013 census count for the commune.",
       "founded": "17th century",
       "media": [
@@ -71,8 +71,8 @@
       "population": 679012,
       "year": 2013,
       "location": "on the Atlantic coast between the sea and Lake Nokoué, in the south",
-      "about": "Cotonou is the biggest city, the main port and the seat of government: the president, ministries and most embassies are here, and the main airport. It grew from a small fishing village under the French after 1890 and handles most of the trade of Benin, including large transit and re-export trade to Nigeria. The Dantokpa market is one of the biggest in West Africa. The figure is the 2013 census count for the commune.",
-      "founded": "late 19th century (French post, 1890s)",
+      "about": "Cotonou is the biggest city, the main port and the seat of government: the president, ministries and most embassies are here, and the main airport. It grew from a small fishing village after the French took it over in the late 19th century and handles most of the trade of Benin, including large transit and re-export trade to Nigeria. The Dantokpa market is one of the biggest in West Africa. The figure is the 2013 census count for the commune.",
+      "founded": "1830 (traditional date, under King Ghezo of Dahomey)",
       "media": [
         {
           "commons": "File:Vue panoramique quartier cadjéhoun-Cotonou au Bénin_1.jpg",
@@ -90,35 +90,6 @@
   ],
   "largestCities": [
     {
-      "name": "Djougou",
-      "native": {
-        "text": "Djougou",
-        "simpleEn": "joo-GOO",
-        "simpleRu": "джугу́",
-        "audio": "BEN/audio/djougou-afb97b.m4a",
-        "audioBy": "Computer voice (Microsoft)"
-      },
-      "lat": 9.7085,
-      "lon": 1.666,
-      "population": 267812,
-      "year": 2013,
-      "location": "in the north-west, in the Atacora hills; capital of the Donga department",
-      "about": "Djougou is the capital of the Donga department and the main town of north-western Benin, a trading town for cotton and cashew on the road between Parakou and Togo. It has a large Muslim community and was historically a stop on the trade routes to the Sahel. The figure is the commune's 2013 census count, which includes villages around the town.",
-      "media": [
-        {
-          "commons": "File:Straßenbild djougou.JPG",
-          "file": "BEN/stra-enbild-djougou-5fdc7f.webp",
-          "thumb": "BEN/stra-enbild-djougou-5fdc7f-thumb.webp",
-          "width": 960,
-          "height": 720,
-          "license": "CC BY-SA 4.0",
-          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-          "author": "Gregor Rom",
-          "source": "https://commons.wikimedia.org/wiki/File:Stra%C3%9Fenbild_djougou.JPG"
-        }
-      ]
-    },
-    {
       "name": "Parakou",
       "native": {
         "text": "Parakou",
@@ -132,7 +103,7 @@
       "population": 255478,
       "year": 2013,
       "location": "in the north-east centre, about 400 km north of Cotonou; capital of the Borgou department",
-      "about": "Parakou is the capital of the Borgou department and the biggest city of the north, an important crossroads on the road and rail line from Cotonou to Niger and Nigeria, with a large university. It grew quickly from a small town in the 20th century. The figure is the commune's 2013 census count.",
+      "about": "Parakou is the capital of the Borgou department and the biggest city of the north, an important crossroads on the road from Cotonou to Niger and Nigeria and the end of the railway from Cotonou, with a large university. It grew quickly from a small town in the 20th century. The figure is the 2013 census count.",
       "media": [
         {
           "commons": "File:Place de la municipalité 10.jpg",
@@ -148,6 +119,35 @@
       ]
     },
     {
+      "name": "Djougou",
+      "native": {
+        "text": "Djougou",
+        "simpleEn": "joo-GOO",
+        "simpleRu": "джугу́",
+        "audio": "BEN/audio/djougou-afb97b.m4a",
+        "audioBy": "Computer voice (Microsoft)"
+      },
+      "lat": 9.7085,
+      "lon": 1.666,
+      "population": 94773,
+      "year": 2013,
+      "location": "in the north-west, in the Atacora hills; capital of the Donga department",
+      "about": "Djougou is the capital of the Donga department and the main town of north-western Benin, a trading town for cotton and cashew on the road between Parakou and Togo. It has a large Muslim community and was historically a stop on the trade routes to the Sahel. The figure is the town's 2013 census count; the whole commune, with the villages around it, had 267,812.",
+      "media": [
+        {
+          "commons": "File:Straßenbild djougou.JPG",
+          "file": "BEN/stra-enbild-djougou-5fdc7f.webp",
+          "thumb": "BEN/stra-enbild-djougou-5fdc7f-thumb.webp",
+          "width": 960,
+          "height": 720,
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "author": "Gregor Rom",
+          "source": "https://commons.wikimedia.org/wiki/File:Stra%C3%9Fenbild_djougou.JPG"
+        }
+      ]
+    },
+    {
       "name": "Bohicon",
       "native": {
         "text": "Bohicon",
@@ -158,10 +158,10 @@
       },
       "lat": 7.1782,
       "lon": 2.0667,
-      "population": 171781,
+      "population": 93744,
       "year": 2013,
       "location": "in the south-centre, about 130 km north of Cotonou, next to Abomey",
-      "about": "Bohicon is a road and rail junction in the Zou department, where the main north–south road meets the road to Togo, and it is a busy market town. It sits beside the old royal city of Abomey, which is the department capital. The figure is the commune's 2013 census count.",
+      "about": "Bohicon is a road and rail junction in the Zou department, where the main north–south road meets the road to Togo, and it is a busy market town. It sits beside the old royal city of Abomey, which is the department capital. The figure is the town's 2013 census count; the whole commune had 171,781.",
       "media": [
         {
           "commons": "File:©DEGAN ( Carrefour Bohicon , statue de l'union fait la force ,8 septembre 2019 )6 (10).jpg",
@@ -240,7 +240,7 @@
       "audioBy": "Computer voice (Microsoft)"
     },
     "en": "The Dawn of a New Day",
-    "note": "Words and music by Gilbert Dagnon, a French priest working in Dahomey, chosen as the anthem at independence in 1960. It was dropped under the Marxist state (1975–1990) and restored in 1990.",
+    "note": "Words and music by Gilbert Dagnon, a French priest working in Dahomey, chosen as the anthem at independence in 1960. It was kept when the country was renamed in 1975, with \"Dahomey\" and \"Dahoméen\" in the words changed to \"Bénin\" and \"Béninois\".",
     "audio": null
   },
   "currency": {
@@ -274,19 +274,19 @@
       "icon": "🧵"
     },
     {
-      "item": "Cashew nuts",
-      "icon": "🌰"
+      "item": "Soybeans and soy products",
+      "icon": "🌱"
     },
     {
-      "item": "Shea, soybeans and other farm goods",
-      "icon": "🌾"
+      "item": "Cashew nuts and shea",
+      "icon": "🌰"
     },
     {
       "item": "Re-exports to Nigeria (used cars, rice, goods)",
       "icon": "🚚"
     }
   ],
-  "economySummary": "Mostly farming and trade. Cotton is the main export crop, Benin being among the biggest cotton growers in Africa, followed by cashew nuts, shea and soybeans. The Port of Cotonou, which serves landlocked Niger and Burkina Faso and lies next to Nigeria, drives a large trade in re-exports and an informal border trade, much of it unrecorded. Income per head is low, and the north has been hit by jihadist violence since 2021.",
+  "economySummary": "Mostly farming and trade. Cotton is the main export crop, Benin being among the biggest cotton growers in Africa, followed by soybeans and cashew nuts. The Port of Cotonou, which serves landlocked Niger and Burkina Faso and lies next to Nigeria, drives a large trade in re-exports and an informal border trade, much of it unrecorded. Income per head is low, and the north has been hit by jihadist violence since 2021.",
   "religion": [
     {
       "name": "Christian (mostly Catholic)",
@@ -386,7 +386,7 @@
         },
         "years": "1939–2012",
         "knownFor": "Painter and sculptor who restored the royal palaces of Abomey",
-        "about": "Born near Abomey, Tokoudagba restored the painted reliefs and sculptures of the royal palaces of Abomey, then began painting the Fon gods and royal symbols in bright colours on canvas. His work was shown at the Paris exhibition \"Magiciens de la terre\" in 1989. His works are under copyright, so none is shown.",
+        "about": "Born in Abomey, Tokoudagba restored the painted reliefs and sculptures of the royal palaces of Abomey, then began painting the Fon gods and royal symbols in bright colours on canvas. His work was shown at the Paris exhibition \"Magiciens de la terre\" in 1989. His works are under copyright, so none is shown.",
         "portrait": null,
         "works": [],
         "media": []
@@ -472,7 +472,7 @@
         },
         "years": "born 1964",
         "knownFor": "Novelist, journalist and playwright",
-        "about": "Born in Benin, Couao-Zotti writes fast-moving novels in French about city life in Cotonou,. He also writes for newspapers and theatre.",
+        "about": "Born in Benin, Couao-Zotti writes fast-moving novels in French about city life in Cotonou. He also writes for newspapers and theatre.",
         "portrait": {
           "commons": "File:Salon du livre de Paris 2011 - Florent Couao-Zotti - 004.jpg",
           "file": "BEN/salon-du-livre-de-paris-2011-florent-couao-zotti-0-e3df79.webp",
@@ -520,7 +520,7 @@
         "native": {
           "text": "Gnonnas Pedro",
           "simpleEn": "NYON-nahs PAY-droh",
-          "simpleRu": "нья́ннас пе́дро",
+          "simpleRu": "ньо́ннас пе́дро",
           "audio": "BEN/audio/gnonnas-pedro-e5e384.m4a",
           "audioBy": "Computer voice (Microsoft)"
         },
@@ -537,12 +537,12 @@
         "name": "Ghezo",
         "native": {
           "text": "Ghézo",
-          "simpleEn": "GAY-zoh",
-          "simpleRu": "ге́зо",
+          "simpleEn": "gay-ZOH",
+          "simpleRu": "гезо́",
           "audio": "BEN/audio/ghezo-f25abf.m4a",
           "audioBy": "Computer voice (Microsoft)"
         },
-        "years": "c. 1797–1858",
+        "years": "c. 1787–1858",
         "knownFor": "Ninth king of Dahomey, who ruled from 1818 to 1858",
         "about": "Ghezo took the throne by overthrowing his brother Adandozan and made Dahomey stronger, freeing it from Oyo's tribute and enlarging the army. His wealth came from the slave trade, which he defended to British envoys who urged him to stop; he is reported to have said the trade was his state's main income, though palm oil trade grew in his reign. He is remembered in Benin as a great warrior king.",
         "portrait": {
@@ -620,7 +620,7 @@
           "audio": "BEN/audio/sylvestre-amoussou-5f2b4c.m4a",
           "audioBy": "Computer voice (Microsoft)"
         },
-        "years": "born 1960",
+        "years": "born 1964",
         "knownFor": "Actor and director of Africa Paradis",
         "about": "Born in Benin, Amoussou worked as an actor in France before directing. His film Africa Paradis (2006) imagines a reversal in which Europe is poor and Africa rich, so that young Europeans try to migrate to Africa.",
         "portrait": null,
@@ -676,9 +676,9 @@
           "audio": "BEN/audio/idrissou-mora-kpai-e005d5.m4a",
           "audioBy": "Computer voice (Microsoft)"
         },
-        "years": "born 1966",
+        "years": "born 1967",
         "knownFor": "Documentary film-maker",
-        "about": "Born in Parakou, Mora-Kpai lives in the United States. His documentary Arlit, deuxième Paris (2005) follows the uranium town of Arlit in Niger and the French company that mines there. He also made Indochina: Traces of a Mother (2012).",
+        "about": "Born in Béroubouay in northern Benin, Mora-Kpai lives in the United States. His documentary Arlit, deuxième Paris (2005) follows the uranium town of Arlit in Niger and the French company that mines there. He also made Indochina: Traces of a Mother (2011).",
         "portrait": null,
         "works": [
           {
@@ -706,7 +706,7 @@
       "lat": 7.1856,
       "lon": 1.9914,
       "location": "in Abomey, about 130 km north of Cotonou",
-      "about": "The palaces of the kings of Dahomey: 12 kings ruled from here between about 1625 and 1900, each building his own palace in the same walled compound. Mud-brick walls are decorated with painted reliefs that show each king's emblem, and the museum holds thrones, weapons and King Ghezo's throne, which rests on four human skulls. The palace of Béhanzin was set on fire in 1892 when the French took Abomey. UNESCO lists them as the best evidence of the Dahomey kingdom.",
+      "about": "The palaces of the kings of Dahomey: 12 kings ruled from here between about 1625 and 1900, nearly all building their palaces in the same walled compound (King Akaba had his own enclosure). Mud-brick walls are decorated with painted reliefs that show each king's emblem, and the museum holds thrones, weapons and King Ghezo's throne, which rests on four human skulls. The palace of Béhanzin was set on fire in 1892 when the French took Abomey. The museum is closed for restoration, and a new one is due to open in 2027. UNESCO lists them as the best evidence of the Dahomey kingdom.",
       "built": "c. 1625–1900",
       "builtBy": "Kings of Dahomey",
       "keyFact": "The reliefs record the kingdom's wars and rulers",
@@ -743,9 +743,9 @@
       "lat": 6.3667,
       "lon": 2.0833,
       "location": "on the coast, about 40 km west of Cotonou",
-      "about": "Ouidah was the chief slave-trading port of the Dahomey kingdom, from which hundreds of thousands of enslaved Africans were shipped to the Americas. A 4 km \"Route of the Slaves\" leads from the old market square to the beach, ending at the Door of No Return, a memorial arch built in 1995. The Portuguese fort of São João Baptista, now a history museum, and the Temple of Pythons, a vodun shrine, stand in the town. Ouidah hosts the national vodun festival every 10 January.",
-      "built": "17th century",
-      "builtBy": "European traders and the kings of Dahomey",
+      "about": "Ouidah was the chief slave-trading port of the Dahomey kingdom, from which hundreds of thousands of enslaved Africans were shipped to the Americas. A 4 km \"Route of the Slaves\" leads from the old market square to the beach, ending at the Door of No Return, a memorial arch built in 1995. The Portuguese fort of São João Baptista, long a history museum and now being rebuilt as part of a new museum of slavery, and the Temple of Pythons, a vodun shrine, stand in the town. Ouidah hosts the national vodun festival every January, around the 10th.",
+      "built": "17th–18th century",
+      "builtBy": "The Kingdom of Whydah and European traders; Dahomey from 1727",
       "keyFact": "Ouidah was a main port for the trade in people from the \"Slave Coast\"",
       "unesco": {
         "listed": false,
@@ -777,10 +777,10 @@
       },
       "type": "oldtown",
       "natural": false,
-      "lat": 6.4667,
-      "lon": 2.4167,
-      "location": "on Lake Nokoué, about 20 km north-west of Cotonou",
-      "about": "A village of several thousand people built on stilts in the lake. The Tofinu people, so the story goes, settled in the water in the 17th and 18th centuries to escape the slave raids of the Dahomey kings, who could not attack on water for religious reasons. Boats serve for transport, school and market. It is on Benin's tentative UNESCO list.",
+      "lat": 6.4677,
+      "lon": 2.3913,
+      "location": "on Lake Nokoué, about 12 km north of Cotonou",
+      "about": "A village of more than 20,000 people built on stilts in the lake. The Tofinu people, so the story goes, settled in the water in the 17th and 18th centuries to escape the slave raids of the Dahomey kings, who could not attack on water for religious reasons. Boats serve for transport, school and market. It is on Benin's tentative UNESCO list.",
       "built": "17th–18th century",
       "builtBy": "Tofinu people",
       "keyFact": "Often called the \"Venice of Africa\"",
@@ -851,16 +851,16 @@
       },
       "type": "oldtown",
       "natural": false,
-      "lat": 10.3,
-      "lon": 1.4,
+      "lat": 10.391,
+      "lon": 1.0602,
       "location": "in the Atacora hills of north-west Benin, near Natitingou",
-      "about": "Fortress-like two-storey clay houses of the Betammaribe (Somba) people, with round towers and straw roofs, built as both a home and a stronghold; livestock live on the ground floor and people above. The same culture continues over the border at Koutammakou in Togo, which is on the UNESCO list.",
+      "about": "Fortress-like two-storey clay houses of the Betammaribe (Somba) people, with round towers and straw roofs, built as both a home and a stronghold; livestock live on the ground floor and people above. The area on both sides of the border, Koutammakou, the Land of the Batammariba, is a UNESCO World Heritage Site: the Togo side was listed in 2004 and the Benin side was added in 2023.",
       "built": "several centuries old",
       "builtBy": "Betammaribe (Somba) builders",
       "keyFact": null,
       "unesco": {
-        "listed": false,
-        "year": null
+        "listed": true,
+        "year": 2023
       },
       "media": [
         {
@@ -946,15 +946,15 @@
     }
   ],
   "extras": {
-    "sport": "Football is the main sport. The national team, the \"Squirrels\" (Écureuils), reached the quarter-finals of the 2019 Africa Cup of Nations, where it knocked out Morocco on penalties in the round of 16; Stéphane Sessègnon is the best-known player of recent years.",
-    "contribution": "Vodun (Voodoo), the religion of the Fon and neighbouring peoples, which has been recognised in Benin since 1996 (10 January is a public holiday) and spread to Haiti, Brazil and the United States with enslaved Africans; the Dahomey kingdom's female soldiers, known in Europe as the \"Amazons\"; and the Poly-Rythmo orchestra and Angélique Kidjo, who made Beninese music known around the world."
+    "sport": "Football is the main sport. The national team, the \"Cheetahs\" (Guépards; until 2022 the \"Squirrels\", Écureuils), reached the quarter-finals of the 2019 Africa Cup of Nations, where it knocked out Morocco on penalties in the round of 16; Stéphane Sessègnon is the best-known player of recent years.",
+    "contribution": "Vodun (Voodoo), the religion of the Fon and neighbouring peoples, which has been recognised in Benin since 1996 (it has a public holiday each January: 10 January until 2024, now the second Friday of the month and the Thursday before it) and spread to Haiti, Brazil and the United States with enslaved Africans; the Dahomey kingdom's female soldiers, known in Europe as the \"Amazons\"; and the Poly-Rythmo orchestra and Angélique Kidjo, who made Beninese music known around the world."
   },
   "recent": {
     "asOf": "December 2026",
     "items": [
       "Politics: on 7 December 2025 soldiers appeared on state television saying they had removed President Talon; the government said loyal troops, helped by Nigerian aircraft and troops, put the attempt down the same day, and reported 14 arrests (PBS, Al Jazeera)",
-      "Election: Romuald Wadagni, Talon's finance minister, won the presidency on 12 April 2026 with about 94% of the vote (provisional 94.27% according to ISS, 94.05% per BellaNaija; turnout 58.8%), against Paul Hounkpè, and was sworn in on 24 May 2026 (Africanews, Al Jazeera)",
-      "Parliament: the Senate, created by a constitutional revision, was installed in July 2026, and on 14 December Wadagni gave his first state of the nation address to the National Assembly, naming security as his first priority (beninwebtv)"
+      "Election: Romuald Wadagni, Talon's finance minister, won the presidency on 12 April 2026 with 94.27% of the vote on a turnout of 63.57%, as confirmed by the Constitutional Court, against Paul Hounkpè, and was sworn in on 24 May 2026 (Africanews, Al Jazeera)",
+      "Parliament: the Senate, created by a constitutional revision, was installed on 30 July 2026 and elected former president Talon as its president on 6 August; on 14 December Wadagni gave his first state of the nation address to the National Assembly, naming security as his first priority (beninwebtv)"
     ]
   },
   "sources": [

@@ -20,7 +20,7 @@ const DATA_DIR = new URL('../src/categories/countries/data/', import.meta.url)
 const GOV_DIR = new URL('gov/', DATA_DIR)
 const OFFICIAL_DIR = new URL('official/', DATA_DIR)
 const MEDIA_DIR = new URL('../public/media/countries/', import.meta.url)
-const UA = 'GeneralKnowledgeApp/0.1 (personal non-commercial learning app; audio fetcher)'
+const UA = 'media-and-facts-fetcher/0.1 (non-commercial; audio fetcher)'
 const COMPUTER = 'Computer voice (Microsoft)'
 
 const args = process.argv.slice(2)

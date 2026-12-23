@@ -8,7 +8,7 @@
 // Wikimedia limits automated requests, so this waits a little between calls.
 export {} // (a module, so it may use top-level await)
 
-const UA = 'GeneralKnowledgeApp/0.1 (personal non-commercial learning app; research)'
+const UA = 'media-and-facts-fetcher/0.1 (non-commercial; research)'
 const sleep = (ms: number) => new Promise((r) => setTimeout(r, ms))
 
 async function get(url: string): Promise<any> {

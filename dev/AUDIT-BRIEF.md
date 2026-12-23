@@ -67,6 +67,10 @@ Look at these with extra care:
 - **Highest denomination, largest mosque/bridge/airport:** often overtaken in the last ten years.
 - **Census figures that add up several towns** under one name; and recent items overtaken by newer counts.
 - **Birth/death details of lesser-known people**, and "born …" for someone who has since died.
+- **Emblems:** read the coat of arms text next to the picture; some were written from memory and describe another emblem.
+- **Renamed regions** (Burkina Faso, 2025) and **"the only national park"**.
+- **Rivers and lakes:** the fact must be the length inside the country; a Ramsar area is not the lake's area.
+- **Town or commune:** does the text call the population figure what it really is?
 - **Our own working remarks** in the text ("was not checked", "we found no…").
 - **"th"/"ph" in the English phonetics** where the language has a t or p with a puff of air.
 - **Map pins** more than about 1 km off the thing they mark.
@@ -76,4 +80,5 @@ Look at these with extra care:
 - **World Heritage:** the committee adds sites every July; check `unesco` against the current list.
 - **People who have died** in the last year or two, still described as alive.
 - **Government:** who is tagged head of state or government, and since when in this very post.
+- **Not a finding:** a sentence saying that an artist's work is in copyright and so not shown. The owner's files keep these on purpose.
 - The leaders' portraits are not on `sheet.png`: open the files named in `data/gov/{ISO3}.json` under `public/media/countries/`.

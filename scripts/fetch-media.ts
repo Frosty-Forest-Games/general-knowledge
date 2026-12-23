@@ -21,7 +21,7 @@ import { shrink } from './shrink-media.ts'
 
 const DATA_DIR = new URL('../src/categories/countries/data/', import.meta.url)
 const MEDIA_DIR = new URL('../public/media/countries/', import.meta.url)
-const UA = 'GeneralKnowledgeApp/0.1 (personal non-commercial learning app; media fetcher)'
+const UA = 'media-and-facts-fetcher/0.1 (non-commercial; media fetcher)'
 
 // All sizes and qualities come from media-rules.ts.
 const { thumb: THUMB, arms: ARMS, leader: LEADER } = RULES
