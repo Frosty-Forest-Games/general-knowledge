@@ -1,0 +1,4420 @@
+[
+  {
+    "paths": [
+      "names.en",
+      "names.official",
+      "official:en"
+    ],
+    "says": "Cyprus, officially the Republic of Cyprus",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Cyprus"
+    ],
+    "opened": "2026-12-23"
+  },
+  {
+    "paths": [
+      "names.ru",
+      "official:ru"
+    ],
+    "says": "Кипр, официальное название Республика Кипр",
+    "sources": [
+      "https://ru.wikipedia.org/wiki/Кипр"
+    ],
+    "opened": "2026-12-23"
+  },
+  {
+    "paths": [
+      "names.native.0.language",
+      "names.native.0.script",
+      "names.native.0.latin",
+      "names.native.1.language",
+      "names.native.1.script",
+      "names.native.1.latin",
+      "languages.0",
+      "languages.1"
+    ],
+    "says": "Official languages Greek and Turkish; Greek Κύπρος, Kýpros; Turkish Kıbrıs",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Cyprus"
+    ],
+    "opened": "2026-12-23"
+  },
+  {
+    "paths": [
+      "names.native.0.ipa",
+      "names.native.0.simpleEn",
+      "names.native.0.simpleRu"
+    ],
+    "says": "Greek [ˈcipros]; Wiktionary /ˈci.pɾos/",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Cyprus",
+      "https://en.wiktionary.org/wiki/Κύπρος"
+    ],
+    "opened": "2026-12-23"
+  },
+  {
+    "paths": [
+      "names.native.1.ipa",
+      "names.native.1.simpleEn",
+      "names.native.1.simpleRu"
+    ],
+    "says": "Turkish [ˈkɯbɾɯs]",
+    "sources": [
+      "https://en.wiktionary.org/wiki/Kıbrıs"
+    ],
+    "opened": "2026-12-23"
+  },
+  {
+    "paths": [
+      "official:native.0.text",
+      "official:native.0.latin"
+    ],
+    "says": "Greek: Κυπριακή Δημοκρατία, Kypriakí Dimokratía",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Cyprus"
+    ],
+    "opened": "2026-12-23"
+  },
+  {
+    "paths": [
+      "official:native.0.simpleEn",
+      "official:native.0.simpleRu"
+    ],
+    "says": "[cipriaˈci ðimokraˈti.a]; δημοκρατία /ði.mo.kɾaˈti.a/",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Cyprus",
+      "https://en.wiktionary.org/wiki/δημοκρατία"
+    ],
+    "opened": "2026-12-23"
+  },
+  {
+    "paths": [
+      "official:native.1.text"
+    ],
+    "says": "Turkish: Kıbrıs Cumhuriyeti",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Cyprus"
+    ],
+    "opened": "2026-12-23"
+  },
+  {
+    "paths": [
+      "official:native.1.simpleEn",
+      "official:native.1.simpleRu"
+    ],
+    "says": "Kıbrıs [ˈkɯbɾɯs]; in most Turkish words the accent comes on the last syllable",
+    "sources": [
+      "https://en.wiktionary.org/wiki/Kıbrıs",
+      "https://en.wikipedia.org/wiki/Turkish_phonology"
+    ],
+    "opened": "2026-12-23",
+    "rule": "Turkish words other than place names are normally stressed on the last syllable",
+    "doubtful": "Wikipedia (Cyprus) marks cumhuriyeti with first-syllable stress"
+  },
+  {
+    "paths": [
+      "hook"
+    ],
+    "covers": "A Mediterranean island",
+    "says": "Cyprus is an island country in the eastern Mediterranean Sea",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Cyprus"
+    ],
+    "opened": "2026-12-23"
+  },
+  {
+    "paths": [
+      "hook"
+    ],
+    "covers": "birthplace of Aphrodite in legend",
+    "says": "Local tradition has Aphrodite come from the sea foam at this rock",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Petra_tou_Romiou"
+    ],
+    "opened": "2026-12-23"
+  },
+  {
+    "paths": [
+      "hook"
+    ],
+    "covers": "villages that are about 9,000 years old",
+    "says": "Khirokitia was founded around 7000 BC; around 20 similar settlements are known on the island",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Khirokitia"
+    ],
+    "opened": "2026-12-23"
+  },
+  {
+    "paths": [
+      "hook"
+    ],
+    "covers": "painted mountain churches",
+    "says": "Ten churches and monasteries in the Troodos Mountains richly decorated with murals",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Painted_Churches_in_the_Troodos_Region"
+    ],
+    "opened": "2026-12-23"
+  },
+  {
+    "paths": [
+      "hook"
+    ],
+    "covers": "the last divided capital in Europe",
+    "says": "It is the last divided capital in Europe",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Nicosia"
+    ],
+    "opened": "2026-12-23"
+  },
+  {
+    "paths": [
+      "capitals.0.name"
+    ],
+    "says": "Nicosia is the capital of Cyprus",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Nicosia"
+    ],
+    "opened": "2026-12-23"
+  },
+  {
+    "paths": [
+      "capitals.0.native.text",
+      "capitals.0.native.latin"
+    ],
+    "says": "Greek Λευκωσία, Lefkosía; Turkish Lefkoşa",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Nicosia"
+    ],
+    "opened": "2026-12-23"
+  },
+  {
+    "paths": [
+      "capitals.0.native.simpleEn",
+      "capitals.0.native.simpleRu"
+    ],
+    "says": "[lefkoˈsi.a]; Turkish [lefˈkoʃa]",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Nicosia"
+    ],
+    "opened": "2026-12-23"
+  },
+  {
+    "paths": [
+      "capitals.0.lat",
+      "capitals.0.lon"
+    ],
+    "says": "35.1725, 33.365",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q3856"
+    ],
+    "opened": "2026-12-23"
+  },
+  {
+    "paths": [
+      "capitals.0.population",
+      "capitals.0.year"
+    ],
+    "says": "Lefkosia municipality, census 1 October 2021: 56,479",
+    "sources": [
+      "https://citypopulation.de/en/cyprus/cities/"
+    ],
+    "opened": "2026-12-23"
+  },
+  {
+    "paths": [
+      "capitals.0.location"
+    ],
+    "covers": "in the middle of the island, on the Mesaoria plain",
+    "says": "The central plain, the Mesaoria, lies between the two mountain ranges; the Pedieos crosses it and flows through Nicosia",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Geography_of_Cyprus",
+      "https://en.wikipedia.org/wiki/Pedieos"
+    ],
+    "opened": "2026-12-23"
+  },
+  {
+    "paths": [
+      "capitals.0.location"
+    ],
+    "covers": "divided by the UN buffer zone (the Green Line)",
+    "says": "The dividing line runs through Nicosia; the buffer zone is also known as the Green Line",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Nicosia",
+      "https://en.wikipedia.org/wiki/United_Nations_Buffer_Zone_in_Cyprus"
+    ],
+    "opened": "2026-12-23"
+  },
+  {
+    "paths": [
+      "capitals.0.about"
+    ],
+    "covers": "Nicosia is the capital of the Republic of Cyprus and the last capital in Europe that is still divided.",
+    "says": "Capital of Cyprus; the last divided capital in Europe",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Nicosia"
+    ],
+    "opened": "2026-12-23"
+  },
+  {
+    "paths": [
+      "capitals.0.about"
+    ],
+    "covers": "The Green Line, a ceasefire line drawn through the city at the end of 1963, became impassable after the Turkish invasion of 1974; crossings reopened in 2003, but the UN still patrols the buffer zone along it.",
+    "says": "Cease-fire line drawn on a map on 30 December 1963; impassable after the July 1974 invasion; crossings eased in April 2003; zone patrolled by the UN force",
+    "sources": [
+      "https://en.wikipedia.org/wiki/United_Nations_Buffer_Zone_in_Cyprus"
+    ],
+    "opened": "2026-12-23"
+  },
+  {
+    "paths": [
+      "capitals.0.about"
+    ],
+    "covers": "the north is run by Turkish Cypriot authorities with Turkish troops present, and only Turkey recognises it as a state",
+    "says": "The northern part is the de facto capital of Northern Cyprus, which only Turkey recognises and where Turkish troops are stationed",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Nicosia",
+      "https://en.wikipedia.org/wiki/Northern_Cyprus"
+    ],
+    "opened": "2026-12-23"
+  },
+  {
+    "paths": [
+      "capitals.0.about"
+    ],
+    "covers": "(in Turkish, Lefkoşa)",
+    "says": "Turkish: Lefkoşa",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Nicosia"
+    ],
+    "opened": "2026-12-23"
+  },
+  {
+    "paths": [
+      "capitals.0.about"
+    ],
+    "covers": "The 16th-century Venetian walls, shaped like a star with 11 bastions, still enclose the old town.",
+    "says": "Venetian walls of 1567 to 1570, a star fort with eleven bastions around the old city",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Walls_of_Nicosia",
+      "https://en.wikipedia.org/wiki/Nicosia"
+    ],
+    "opened": "2026-12-23"
+  },
+  {
+    "paths": [
+      "capitals.0.about"
+    ],
+    "covers": "The population is the 2021 census figure for the municipality in the government-controlled area only; the whole urban area there has about 255,000 people.",
+    "says": "2021 census of the government-controlled area: municipality 56,479, urban area 255,350",
+    "sources": [
+      "https://citypopulation.de/en/cyprus/cities/"
+    ],
+    "opened": "2026-12-23"
+  },
+  {
+    "paths": [
+      "capitals.0.founded"
+    ],
+    "says": "Capital of Cyprus since the 10th century",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Nicosia"
+    ],
+    "opened": "2026-12-23"
+  },
+  {
+    "paths": [
+      "largestCities.0.name"
+    ],
+    "says": "Limassol, also known as Lemesos",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Limassol"
+    ],
+    "opened": "2026-12-23"
+  },
+  {
+    "paths": [
+      "largestCities.0.native.text",
+      "largestCities.0.native.latin"
+    ],
+    "says": "Greek Λεμεσός, Lemesós",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Limassol"
+    ],
+    "opened": "2026-12-23"
+  },
+  {
+    "paths": [
+      "largestCities.0.native.simpleEn",
+      "largestCities.0.native.simpleRu"
+    ],
+    "says": "[lemeˈsos]",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Limassol"
+    ],
+    "opened": "2026-12-23"
+  },
+  {
+    "paths": [
+      "largestCities.0.lat",
+      "largestCities.0.lon"
+    ],
+    "says": "34.675, 33.0442",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Limassol"
+    ],
+    "opened": "2026-12-23"
+  },
+  {
+    "paths": [
+      "largestCities.0.population",
+      "largestCities.0.year"
+    ],
+    "says": "Lemesos municipality, census 2021: 107,970",
+    "sources": [
+      "https://citypopulation.de/en/cyprus/cities/"
+    ],
+    "opened": "2026-12-23"
+  },
+  {
+    "paths": [
+      "largestCities.0.location"
+    ],
+    "covers": "on the south coast, on Akrotiri Bay",
+    "says": "Akrotiri Bay is on the southern coast; the city of Limassol is located on the bay",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Akrotiri_Bay"
+    ],
+    "opened": "2026-12-23"
+  },
+  {
+    "paths": [
+      "largestCities.0.about"
+    ],
+    "covers": "Limassol is the most populous municipality in Cyprus and the island's main port.",
+    "says": "Most populated municipality in Cyprus; hosts the island's main port",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Limassol"
+    ],
+    "opened": "2026-12-23"
+  },
+  {
+    "paths": [
+      "largestCities.0.about"
+    ],
+    "covers": "The port serves both cargo and cruise ships, and tall new towers stand on the seafront.",
+    "says": "Largest port, with commercial traffic and passenger cruises; the Trilogy and One towers stand on the seafront",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Limassol"
+    ],
+    "opened": "2026-12-23"
+  },
+  {
+    "paths": [
+      "largestCities.0.about"
+    ],
+    "covers": "The old town has a medieval castle where, by tradition, Richard the Lionheart married Berengaria of Navarre in 1191.",
+    "says": "According to tradition Richard the Lionheart married Berengaria of Navarre here in 1191",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Limassol_Castle"
+    ],
+    "opened": "2026-12-23"
+  },
+  {
+    "paths": [
+      "largestCities.0.about"
+    ],
+    "covers": "Limassol is known for its annual carnival and for wine villages in the hills behind it.",
+    "says": "Hosts the Carnival and the Wine Festival; its wine companies serve the wine-growing regions on the southern slopes of the Troodos",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Limassol"
+    ],
+    "opened": "2026-12-23"
+  },
+  {
+    "paths": [
+      "largestCities.0.about"
+    ],
+    "covers": "The figure is the 2021 census count for the municipality.",
+    "says": "Municipality figure from the census of 1 October 2021",
+    "sources": [
+      "https://citypopulation.de/en/cyprus/cities/"
+    ],
+    "opened": "2026-12-23"
+  },
+  {
+    "paths": [
+      "largestCities.1.name"
+    ],
+    "says": "Larnaca, also spelled Larnaka",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Larnaca"
+    ],
+    "opened": "2026-12-23"
+  },
+  {
+    "paths": [
+      "largestCities.1.native.text",
+      "largestCities.1.native.latin"
+    ],
+    "says": "Greek Λάρνακα, Lárnaka",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Larnaca"
+    ],
+    "opened": "2026-12-23"
+  },
+  {
+    "paths": [
+      "largestCities.1.native.simpleEn",
+      "largestCities.1.native.simpleRu"
+    ],
+    "says": "[ˈlarnaka]",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Larnaca"
+    ],
+    "opened": "2026-12-23"
+  },
+  {
+    "paths": [
+      "largestCities.1.lat",
+      "largestCities.1.lon"
+    ],
+    "says": "34.9167, 33.6333",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Larnaca"
+    ],
+    "opened": "2026-12-23"
+  },
+  {
+    "paths": [
+      "largestCities.1.population",
+      "largestCities.1.year"
+    ],
+    "says": "Larnaka municipality, census 2021: 52,046",
+    "sources": [
+      "https://citypopulation.de/en/cyprus/cities/"
+    ],
+    "opened": "2026-12-23"
+  },
+  {
+    "paths": [
+      "largestCities.1.location"
+    ],
+    "covers": "on the south-east coast",
+    "says": "City on the south-east coast of Cyprus",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Larnaca"
+    ],
+    "opened": "2026-12-23"
+  },
+  {
+    "paths": [
+      "largestCities.1.location"
+    ],
+    "covers": "the island's main airport just to the south-west",
+    "says": "The main international airport lies 4 km southwest of Larnaca",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Larnaca_International_Airport"
+    ],
+    "opened": "2026-12-23"
+  },
+  {
+    "paths": [
+      "largestCities.1.about"
+    ],
+    "covers": "Larnaca is a seaside town built on the site of ancient Kition, the city of the philosopher Zeno.",
+    "says": "Larnaca is built on the ruins of ancient Citium, birthplace of Zeno",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Larnaca",
+      "https://en.wikipedia.org/wiki/Kition"
+    ],
+    "opened": "2026-12-23"
+  },
+  {
+    "paths": [
+      "largestCities.1.about"
+    ],
+    "covers": "It has the island's main international airport and a palm-lined promenade, Finikoudes.",
+    "says": "Main international airport; Finikoudes is the seafront promenade lined with palm trees",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Larnaca_International_Airport",
+      "https://en.wikipedia.org/wiki/Larnaca"
+    ],
+    "opened": "2026-12-23"
+  },
+  {
+    "paths": [
+      "largestCities.1.about"
+    ],
+    "covers": "The church of Saint Lazarus, from the 9th century, is said to stand over the tomb of Lazarus, who in tradition came to Cyprus after he was raised from the dead.",
+    "says": "Late-9th-century church built over the reputed second tomb of Lazarus, said to have lived thirty more years in Kition",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Church_of_Saint_Lazarus,_Larnaca"
+    ],
+    "opened": "2026-12-23"
+  },
+  {
+    "paths": [
+      "largestCities.1.about"
+    ],
+    "covers": "West of the town lies a large salt lake, where flamingos gather in winter.",
+    "says": "Salt lakes west of the city; 2,000 to 12,000 flamingos spend the winter there",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Larnaca_Salt_Lake"
+    ],
+    "opened": "2026-12-23"
+  },
+  {
+    "paths": [
+      "largestCities.1.about"
+    ],
+    "covers": "The figure is the 2021 census count for the municipality.",
+    "says": "Municipality figure from the census of 1 October 2021",
+    "sources": [
+      "https://citypopulation.de/en/cyprus/cities/"
+    ],
+    "opened": "2026-12-23"
+  },
+  {
+    "paths": [
+      "largestCities.2.name"
+    ],
+    "says": "Paphos, also spelled Pafos",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Paphos"
+    ],
+    "opened": "2026-12-23"
+  },
+  {
+    "paths": [
+      "largestCities.2.native.text",
+      "largestCities.2.native.latin"
+    ],
+    "says": "Greek Πάφος; also spelled Pafos",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Paphos"
+    ],
+    "opened": "2026-12-23"
+  },
+  {
+    "paths": [
+      "largestCities.2.native.simpleEn",
+      "largestCities.2.native.simpleRu"
+    ],
+    "says": "[ˈpafos]",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Paphos"
+    ],
+    "opened": "2026-12-23"
+  },
+  {
+    "paths": [
+      "largestCities.2.lat",
+      "largestCities.2.lon"
+    ],
+    "says": "Paphos: 34.7761, 32.4265",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q180918"
+    ],
+    "opened": "2026-12-23"
+  },
+  {
+    "paths": [
+      "largestCities.2.population",
+      "largestCities.2.year"
+    ],
+    "says": "Pafos municipality, census 2021: 37,991",
+    "sources": [
+      "https://citypopulation.de/en/cyprus/cities/"
+    ],
+    "opened": "2026-12-23"
+  },
+  {
+    "paths": [
+      "largestCities.2.location"
+    ],
+    "says": "Coastal city in southwest Cyprus",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Paphos"
+    ],
+    "opened": "2026-12-23"
+  },
+  {
+    "paths": [
+      "largestCities.2.about"
+    ],
+    "covers": "Paphos is a harbour town beside some of the island's greatest ruins, including the mosaics of Roman villas.",
+    "says": "The archaeological park near the harbour is one of the most important archaeological sites of Cyprus, with mosaics of four Roman villas",
+    "sources": [
+      "https://www.visitcyprus.com/?p=469259"
+    ],
+    "opened": "2026-12-23"
+  },
+  {
+    "paths": [
+      "largestCities.2.about"
+    ],
+    "covers": "In ancient times it was a centre of the cult of Aphrodite and, in Roman times, the capital of Cyprus.",
+    "says": "Old Paphos kept its pre-eminence in the worship of Aphrodite; Nea Paphos was the capital in Roman times",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Paphos",
+      "https://en.wikipedia.org/wiki/Nea_Paphos_(ancient_city)"
+    ],
+    "opened": "2026-12-23"
+  },
+  {
+    "paths": [
+      "largestCities.2.about"
+    ],
+    "covers": "Today it is a popular holiday resort with an airport and a small castle on the harbour.",
+    "says": "Popular tourist resort with an international airport; Paphos Castle stands by the harbour",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Paphos"
+    ],
+    "opened": "2026-12-23"
+  },
+  {
+    "paths": [
+      "largestCities.2.about"
+    ],
+    "covers": "It was a European Capital of Culture in 2017.",
+    "says": "2017: Aarhus and Paphos",
+    "sources": [
+      "https://en.wikipedia.org/wiki/European_Capital_of_Culture"
+    ],
+    "opened": "2026-12-23"
+  },
+  {
+    "paths": [
+      "largestCities.2.about"
+    ],
+    "covers": "The figure is the 2021 census count for the municipality.",
+    "says": "Municipality figure from the census of 1 October 2021",
+    "sources": [
+      "https://citypopulation.de/en/cyprus/cities/"
+    ],
+    "opened": "2026-12-23"
+  },
+  {
+    "paths": [
+      "population.value",
+      "population.year"
+    ],
+    "says": "Population at the end of 2024: 983,000 (government-controlled area)",
+    "sources": [
+      "https://cyprus-mail.com/2025/12/20/cyprus-population-grows-but-continues-to-age-cystat-says",
+      "https://library.cystat.gov.cy/NEW/CYPRUS_IN_FIGURES-2025-EN-121225.pdf"
+    ],
+    "opened": "2026-12-23"
+  },
+  {
+    "paths": [
+      "areaKm2"
+    ],
+    "says": "Cyprus is a small island of 9.251 sq km",
+    "sources": [
+      "https://library.cystat.gov.cy/NEW/CYPRUS_IN_FIGURES-2025-EN-121225.pdf"
+    ],
+    "opened": "2026-12-23"
+  },
+  {
+    "paths": [
+      "timeline.0.date"
+    ],
+    "says": "Radiocarbon dating gives a foundation around 7000 BC",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Khirokitia"
+    ],
+    "opened": "2026-12-23"
+  },
+  {
+    "paths": [
+      "timeline.0.event"
+    ],
+    "covers": "Farmers build the round-house village of Choirokoitia, one of the best-preserved Neolithic settlements in the eastern Mediterranean",
+    "says": "Round houses (tholoi) of a farming community; one of the most important and best preserved prehistoric sites of the eastern Mediterranean",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Khirokitia"
+    ],
+    "opened": "2026-12-23"
+  },
+  {
+    "paths": [
+      "timeline.1.date"
+    ],
+    "says": "British administration from 1878; independence on 16 August 1960",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Cyprus"
+    ],
+    "opened": "2026-12-23"
+  },
+  {
+    "paths": [
+      "timeline.1.event"
+    ],
+    "covers": "The Ottomans, who had ruled since 1571, hand administration of the island to Britain in 1878; it becomes a British colony in 1925.",
+    "says": "Ottoman dominion 1571 to 1878; British administration in 1878; crown colony in 1925",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Cyprus"
+    ],
+    "opened": "2026-12-23"
+  },
+  {
+    "paths": [
+      "timeline.1.event"
+    ],
+    "covers": "Cyprus becomes an independent republic on 16 August 1960, with Archbishop Makarios III as first president",
+    "says": "Independence on 16 August 1960; Makarios III was the first president and took office that day",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Cyprus",
+      "https://en.wikipedia.org/wiki/Makarios_III"
+    ],
+    "opened": "2026-12-23"
+  },
+  {
+    "paths": [
+      "timeline.2.date"
+    ],
+    "says": "Coup on 15 July 1974; Turkish landing on 20 July 1974",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Turkish_invasion_of_Cyprus"
+    ],
+    "opened": "2026-12-23"
+  },
+  {
+    "paths": [
+      "timeline.2.event"
+    ],
+    "covers": "A coup in Nicosia by Greek officers of the National Guard is followed by a Turkish invasion (Turkey calls it a lawful intervention under the 1960 Treaty of Guarantee).",
+    "says": "On 15 July 1974 the National Guard, led by its Greek officers, overthrew the government; Turkey invaded on 20 July, invoking the Treaty of Guarantee",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Turkish_invasion_of_Cyprus"
+    ],
+    "opened": "2026-12-23"
+  },
+  {
+    "paths": [
+      "timeline.2.event"
+    ],
+    "covers": "A second offensive in August leaves Turkey holding about 36–37% of the island.",
+    "says": "Second offensive on 14 August; Turkey occupies 36.2% (37% elsewhere)",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Turkish_invasion_of_Cyprus",
+      "https://en.wikipedia.org/wiki/United_Nations_Buffer_Zone_in_Cyprus"
+    ],
+    "opened": "2026-12-23"
+  },
+  {
+    "paths": [
+      "timeline.2.event"
+    ],
+    "covers": "Greek Cypriots fled or were driven from the north, and Turkish Cypriots moved there from the south",
+    "says": "Greek Cypriots were expelled from the north; Turkish Cypriots were displaced from the south to the north",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Turkish_invasion_of_Cyprus"
+    ],
+    "opened": "2026-12-23"
+  },
+  {
+    "paths": [
+      "timeline.2.event"
+    ],
+    "covers": "UN peacekeepers estimate 165,000 and 45,000 people, the UN refugee agency 200,000 and 65,000.",
+    "says": "UNFICYP estimates 165,000 Greek Cypriots and 45,000 Turkish Cypriots; the UNHCR 200,000 and 65,000",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Cypriot_refugees"
+    ],
+    "opened": "2026-12-23"
+  },
+  {
+    "paths": [
+      "timeline.2.event"
+    ],
+    "covers": "Cyprus's statistics office says about 200,000 Greek Cypriots were displaced.",
+    "says": "About 200.000 Greek Cypriots were displaced",
+    "sources": [
+      "https://library.cystat.gov.cy/NEW/CYPRUS_IN_FIGURES-2025-EN-121225.pdf"
+    ],
+    "opened": "2026-12-23"
+  },
+  {
+    "paths": [
+      "timeline.2.event"
+    ],
+    "covers": "The UN-patrolled buffer zone, first set up in 1964, has divided the whole island ever since",
+    "says": "Zone established on 4 March 1964, extended in 1974 along the ceasefire lines across the island",
+    "sources": [
+      "https://en.wikipedia.org/wiki/United_Nations_Buffer_Zone_in_Cyprus"
+    ],
+    "opened": "2026-12-23"
+  },
+  {
+    "paths": [
+      "timeline.3.date"
+    ],
+    "says": "Declaration of independence on 15 November 1983",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Northern_Cyprus"
+    ],
+    "opened": "2026-12-23"
+  },
+  {
+    "paths": [
+      "timeline.3.event"
+    ],
+    "covers": "The north declares itself the \"Turkish Republic of Northern Cyprus\".",
+    "says": "Declared itself the Turkish Republic of Northern Cyprus on 15 November 1983",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Northern_Cyprus"
+    ],
+    "opened": "2026-12-23"
+  },
+  {
+    "paths": [
+      "timeline.3.event"
+    ],
+    "covers": "The UN Security Council (Resolution 541) called the declaration legally invalid; only Turkey recognises it",
+    "says": "Resolution 541 of 18 November 1983 considered the declaration legally invalid; recognised only by Turkey",
+    "sources": [
+      "https://en.wikipedia.org/wiki/United_Nations_Security_Council_Resolution_541"
+    ],
+    "opened": "2026-12-23"
+  },
+  {
+    "paths": [
+      "timeline.3.event"
+    ],
+    "covers": "Turkish troops remain in the north",
+    "says": "The Turkish Armed Forces keep a large force in Northern Cyprus",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Northern_Cyprus"
+    ],
+    "opened": "2026-12-23"
+  },
+  {
+    "paths": [
+      "timeline.4.date"
+    ],
+    "says": "Cyprus joined the European Union on 1 May 2004",
+    "sources": [
+      "https://library.cystat.gov.cy/NEW/CYPRUS_IN_FIGURES-2025-EN-121225.pdf"
+    ],
+    "opened": "2026-12-23"
+  },
+  {
+    "paths": [
+      "timeline.4.event"
+    ],
+    "covers": "Cyprus joins the European Union, with EU law suspended in the north",
+    "says": "Accepted as a whole, with EU legislation suspended in Northern Cyprus",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Northern_Cyprus"
+    ],
+    "opened": "2026-12-23"
+  },
+  {
+    "paths": [
+      "timeline.4.event"
+    ],
+    "covers": "it adopts the euro on 1 January 2008",
+    "says": "The euro replaced the Cypriot pound on 1 January 2008",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Cypriot_euro_coins"
+    ],
+    "opened": "2026-12-23"
+  },
+  {
+    "paths": [
+      "nationalDay"
+    ],
+    "covers": "1 October (Independence Day, marking independence from Britain in 1960; the republic was formally founded on 16 August 1960).",
+    "says": "Independence Day is on 1 October and celebrates independence from British rule on 16 August 1960",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Independence_Day_(Cyprus)"
+    ],
+    "opened": "2026-12-23"
+  },
+  {
+    "paths": [
+      "nationalDay"
+    ],
+    "covers": "The Turkish Cypriot administration in the north marks 15 November.",
+    "says": "Republic Day, 15 November",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Public_holidays_in_Northern_Cyprus"
+    ],
+    "opened": "2026-12-23"
+  },
+  {
+    "paths": [
+      "flag.meaning"
+    ],
+    "covers": "A copper-coloured outline of the island above two green olive branches on a white field.",
+    "says": "An outline of Cyprus in copper above two green olive branches on a white field",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Flag_of_Cyprus"
+    ],
+    "opened": "2026-12-23"
+  },
+  {
+    "paths": [
+      "flag.meaning"
+    ],
+    "covers": "Copper recalls the metal for which Cyprus was famous in antiquity; the olive branches and the white stand for peace between the Greek and Turkish communities.",
+    "says": "The copper colour stands for the island's copper ore; the branches and the white for peace between Greek and Turkish Cypriots",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Flag_of_Cyprus",
+      "https://en.wikipedia.org/wiki/Copper"
+    ],
+    "opened": "2026-12-23"
+  },
+  {
+    "paths": [
+      "flag.meaning"
+    ],
+    "covers": "The flag deliberately avoids the colours of Greece and Turkey.",
+    "says": "The constitution asks for a neutral design: neither blue nor red, the colours of the flags of Greece and Turkey",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Flag_of_Cyprus"
+    ],
+    "opened": "2026-12-23"
+  },
+  {
+    "paths": [
+      "flag.adopted"
+    ],
+    "says": "Adopted 16 August 1960",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Flag_of_Cyprus"
+    ],
+    "opened": "2026-12-23"
+  },
+  {
+    "paths": [
+      "coatOfArms.meaning"
+    ],
+    "covers": "A white dove carrying an olive branch, a symbol of peace, on a copper-coloured shield, framed by two olive branches.",
+    "says": "A white dove with an olive branch in its beak on a copper-coloured shield, braced by two olive branches; symbols of peace",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Coat_of_arms_of_Cyprus"
+    ],
+    "opened": "2026-12-23"
+  },
+  {
+    "paths": [
+      "coatOfArms.meaning"
+    ],
+    "covers": "The date 1960, the year of independence, is written below.",
+    "says": "Below the dove is the year 1960, the year of independence",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Coat_of_arms_of_Cyprus"
+    ],
+    "opened": "2026-12-23"
+  },
+  {
+    "paths": [
+      "anthem.native.text",
+      "anthem.native.latin",
+      "anthem.en"
+    ],
+    "says": "Ὕμνος εἰς τὴν Ἐλευθερίαν, Hýmnos eis tin Eleftherían, Hymn to Liberty",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Hymn_to_Liberty"
+    ],
+    "opened": "2026-12-23"
+  },
+  {
+    "paths": [
+      "anthem.native.simpleEn",
+      "anthem.native.simpleRu"
+    ],
+    "says": "[ˈimnos is‿tin elefθeˈɾi.an]",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Hymn_to_Liberty"
+    ],
+    "opened": "2026-12-23"
+  },
+  {
+    "paths": [
+      "anthem.note"
+    ],
+    "covers": "The words are a poem written by Dionysios Solomos in 1823 and the music is by Nikolaos Mantzaros (1828).",
+    "says": "Poem by Dionysios Solomos of 1823, set to music by Nikolaos Mantzaros in 1828",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Hymn_to_Liberty"
+    ],
+    "opened": "2026-12-23"
+  },
+  {
+    "paths": [
+      "anthem.note"
+    ],
+    "covers": "Cyprus shares it with Greece and adopted it in 1966.",
+    "says": "National anthem of Greece in 1864 and of Cyprus in 1966",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Hymn_to_Liberty"
+    ],
+    "opened": "2026-12-23"
+  },
+  {
+    "paths": [
+      "currency.name",
+      "currency.code"
+    ],
+    "says": "Currency: Euro, divided into 100 cent (as of January 2008); code EUR",
+    "sources": [
+      "https://library.cystat.gov.cy/NEW/CYPRUS_IN_FIGURES-2025-EN-121225.pdf",
+      "https://en.wikipedia.org/wiki/Cyprus"
+    ],
+    "opened": "2026-12-23"
+  },
+  {
+    "paths": [
+      "currency.subunit"
+    ],
+    "says": "Euro, divided into 100 cent",
+    "sources": [
+      "https://library.cystat.gov.cy/NEW/CYPRUS_IN_FIGURES-2025-EN-121225.pdf"
+    ],
+    "opened": "2026-12-23"
+  },
+  {
+    "paths": [
+      "currency.native.text",
+      "currency.native.latin",
+      "currency.native.simpleEn",
+      "currency.native.simpleRu"
+    ],
+    "says": "ευρώ /eˈvɾo/",
+    "sources": [
+      "https://en.wiktionary.org/wiki/ευρώ"
+    ],
+    "opened": "2026-12-23"
+  },
+  {
+    "paths": [
+      "currency.notesFeature"
+    ],
+    "covers": "Cypriot euro coins have their own designs: the 1, 2 and 5 cent coins show a mouflon (a wild sheep), the 10, 20 and 50 cent coins the ancient Kyrenia ship, and the €1 and €2 coins a cruciform idol from Pomos, about 3000 BC.",
+    "says": "1, 2 and 5 cent: the mouflon; 10, 20 and 50 cent: the Kyrenia ship; €1 and €2: the cross-shaped Idol of Pomos, about 3000 BC",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Cypriot_euro_coins"
+    ],
+    "opened": "2026-12-23"
+  },
+  {
+    "paths": [
+      "currency.notesFeature"
+    ],
+    "covers": "The euro replaced the Cypriot pound on 1 January 2008.",
+    "says": "The euro replaced the Cypriot pound on 1 January 2008",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Cypriot_euro_coins"
+    ],
+    "opened": "2026-12-23"
+  },
+  {
+    "paths": [
+      "languages.2"
+    ],
+    "says": "English is widely spoken",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Cyprus"
+    ],
+    "opened": "2026-12-23"
+  },
+  {
+    "paths": [
+      "timeZones.0"
+    ],
+    "says": "EET +02:00, summer +03:00",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Cyprus"
+    ],
+    "opened": "2026-12-23"
+  },
+  {
+    "paths": [
+      "callingCode",
+      "tld"
+    ],
+    "says": "+357; .cy",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Cyprus"
+    ],
+    "opened": "2026-12-23"
+  },
+  {
+    "paths": [
+      "drivingSide"
+    ],
+    "says": "Vehicles drive on the left-hand side of the road",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Cyprus"
+    ],
+    "opened": "2026-12-23"
+  },
+  {
+    "paths": [
+      "exports.0.item",
+      "exports.1.item",
+      "exports.2.item"
+    ],
+    "says": "Domestic exports in 2025: mineral fuels and oils €2.33bn, halloumi €356.9m, pharmaceuticals €356.2m",
+    "sources": [
+      "https://cyprus-mail.com/2026/03/12/cyprus-trade-deficit-narrows-to-e476m-as-exports-grow"
+    ],
+    "opened": "2026-12-23"
+  },
+  {
+    "paths": [
+      "exports.3.item"
+    ],
+    "says": "Balance of payments, services, last year shown (2024), net, in million euros: travel 1.811,7; transport 916,1; financial services 2.137,2; computer and information services 2.599,2",
+    "sources": [
+      "https://library.cystat.gov.cy/NEW/CYPRUS_IN_FIGURES-2025-EN-121225.pdf"
+    ],
+    "opened": "2026-12-23"
+  },
+  {
+    "paths": [
+      "economySummary"
+    ],
+    "covers": "A services economy: tourism, shipping, banking and business services",
+    "says": "Service-based economy; services including tourism contribute almost 80% to GDP; surplus on travel, transport and financial services",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Economy_of_Cyprus",
+      "https://library.cystat.gov.cy/NEW/CYPRUS_IN_FIGURES-2025-EN-121225.pdf"
+    ],
+    "opened": "2026-12-23"
+  },
+  {
+    "paths": [
+      "economySummary"
+    ],
+    "covers": "a growing IT sector",
+    "says": "Information and communication: value added 1.730,9 to 3.586,2 million euros and 3,0 to 5,4% of jobs across the years shown",
+    "sources": [
+      "https://library.cystat.gov.cy/NEW/CYPRUS_IN_FIGURES-2025-EN-121225.pdf"
+    ],
+    "opened": "2026-12-23"
+  },
+  {
+    "paths": [
+      "economySummary"
+    ],
+    "covers": "provide most jobs and income",
+    "says": "Services give almost 80% of GDP and more than 70% of jobs",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Economy_of_Cyprus"
+    ],
+    "opened": "2026-12-23"
+  },
+  {
+    "paths": [
+      "economySummary"
+    ],
+    "covers": "Goods exports are led by fuels, halloumi cheese and medicines.",
+    "says": "Domestic exports in 2025: mineral fuels and oils €2.33bn, halloumi €356.9m, pharmaceuticals €356.2m",
+    "sources": [
+      "https://cyprus-mail.com/2026/03/12/cyprus-trade-deficit-narrows-to-e476m-as-exports-grow"
+    ],
+    "opened": "2026-12-23"
+  },
+  {
+    "paths": [
+      "economySummary"
+    ],
+    "covers": "Natural gas has been found under the sea south of the island since 2011.",
+    "says": "Exploration in Block 12 near Limassol; discovery announced on 28 December 2011",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Aphrodite_gas_field"
+    ],
+    "opened": "2026-12-23"
+  },
+  {
+    "paths": [
+      "economySummary"
+    ],
+    "covers": "The figures are for the government-controlled area;",
+    "says": "Data refer to the Government controlled area only, unless otherwise stated",
+    "sources": [
+      "https://library.cystat.gov.cy/NEW/CYPRUS_IN_FIGURES-2025-EN-121225.pdf"
+    ],
+    "opened": "2026-12-23"
+  },
+  {
+    "paths": [
+      "economySummary"
+    ],
+    "covers": "the north has a separate economy, closely tied to Turkey.",
+    "says": "Northern Cyprus depends on Turkey for economic, political and military support",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Northern_Cyprus"
+    ],
+    "opened": "2026-12-23"
+  },
+  {
+    "paths": [
+      "religion.0.name",
+      "religion.0.percent",
+      "religion.1.name",
+      "religion.1.percent",
+      "religion.2.name",
+      "religion.2.percent",
+      "religion.3.name",
+      "religion.3.percent",
+      "religionYear"
+    ],
+    "says": "2021 census, government-controlled area: Christian Orthodox 74.52%, Roman Catholic 1.50%, Muslim 2.12%; the remaining 21.86% includes 17.31% not stated",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Religion_in_Cyprus"
+    ],
+    "opened": "2026-12-23"
+  },
+  {
+    "paths": [
+      "ethnicGroups.0",
+      "ethnicGroups.1"
+    ],
+    "says": "Greek Cypriots; Turkish Cypriots, who live mostly in the north since 1974",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Cyprus",
+      "https://en.wikipedia.org/wiki/Demographics_of_Cyprus"
+    ],
+    "opened": "2026-12-23"
+  },
+  {
+    "paths": [
+      "ethnicGroups.2"
+    ],
+    "covers": "Other communities and foreign residents (Maronite, Armenian, Latin, British and others)",
+    "says": "Armenian, Maronite and Latin communities; foreign residents listed by nationality, British among them",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Demographics_of_Cyprus"
+    ],
+    "opened": "2026-12-23"
+  },
+  {
+    "paths": [
+      "nature.highestPeak.name",
+      "nature.highestPeak.native.text",
+      "nature.highestPeak.fact"
+    ],
+    "says": "Mount Olympus or Chionistra (Greek Όλυμπος), 1,952 m, the highest point in Cyprus",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Mount_Olympus_(Cyprus)"
+    ],
+    "opened": "2026-12-23"
+  },
+  {
+    "paths": [
+      "nature.highestPeak.native.latin",
+      "nature.highestPeak.native.simpleEn",
+      "nature.highestPeak.native.simpleRu"
+    ],
+    "says": "Όλυμπος /ˈolimbos/",
+    "sources": [
+      "https://en.wiktionary.org/wiki/Όλυμπος"
+    ],
+    "opened": "2026-12-23"
+  },
+  {
+    "paths": [
+      "nature.highestPeak.note"
+    ],
+    "covers": "In the Troodos mountains; the island's main ski slopes are on its slopes.",
+    "says": "In the Troodos Mountains; the ski resort has the Sun Valley and North Face areas with their own lifts",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Mount_Olympus_(Cyprus)"
+    ],
+    "opened": "2026-12-23"
+  },
+  {
+    "paths": [
+      "nature.highestPeak.note"
+    ],
+    "covers": "Cyprus's statistics office gives 1,953 m.",
+    "says": "Mount Olympus, 1.953 m above sea level",
+    "sources": [
+      "https://library.cystat.gov.cy/NEW/CYPRUS_IN_FIGURES-2025-EN-121225.pdf"
+    ],
+    "opened": "2026-12-23"
+  },
+  {
+    "paths": [
+      "nature.longestRiver.name",
+      "nature.longestRiver.fact"
+    ],
+    "says": "The Pedieos is the longest river in Cyprus, 98 km",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Pedieos"
+    ],
+    "opened": "2026-12-23",
+    "doubtful": "The Greek Wikipedia gives 100 km"
+  },
+  {
+    "paths": [
+      "nature.longestRiver.native.text",
+      "nature.longestRiver.native.latin"
+    ],
+    "says": "Greek: Πεδιαίος",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Pedieos"
+    ],
+    "opened": "2026-12-23"
+  },
+  {
+    "paths": [
+      "nature.longestRiver.native.simpleEn",
+      "nature.longestRiver.native.simpleRu"
+    ],
+    "says": "Greek spelling Πεδιαίος; the acute accent (tonos) indicates stress",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Pedieos",
+      "https://en.wikipedia.org/wiki/Greek_diacritics"
+    ],
+    "opened": "2026-12-23",
+    "rule": "Written Greek accent marks the stressed syllable"
+  },
+  {
+    "paths": [
+      "nature.longestRiver.note"
+    ],
+    "covers": "It rises in the Troodos mountains, flows through Nicosia and reaches the sea near Famagusta, in the north.",
+    "says": "Rises in the Troodos near Machairas Monastery, flows through Nicosia and meets the sea at Famagusta Bay",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Pedieos"
+    ],
+    "opened": "2026-12-23"
+  },
+  {
+    "paths": [
+      "nature.longestRiver.note"
+    ],
+    "covers": "Like all the rivers of Cyprus, it is dry in summer.",
+    "says": "All of the island's rivers are dry in the summer",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Geography_of_Cyprus"
+    ],
+    "opened": "2026-12-23"
+  },
+  {
+    "paths": [
+      "nature.largestLake.name",
+      "nature.largestLake.fact"
+    ],
+    "says": "Limassol Salt Lake, also Akrotiri Salt Lake, 10.65 km², the largest inland body of water on the island",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Limassol_Salt_Lake"
+    ],
+    "opened": "2026-12-23"
+  },
+  {
+    "paths": [
+      "nature.largestLake.native.text",
+      "nature.largestLake.native.latin"
+    ],
+    "says": "Greek: Αλυκή Λεμεσού",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Limassol_Salt_Lake"
+    ],
+    "opened": "2026-12-23"
+  },
+  {
+    "paths": [
+      "nature.largestLake.native.simpleEn",
+      "nature.largestLake.native.simpleRu"
+    ],
+    "says": "Greek spelling Αλυκή Λεμεσού; the acute accent (tonos) indicates stress",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Limassol_Salt_Lake",
+      "https://en.wikipedia.org/wiki/Greek_diacritics"
+    ],
+    "opened": "2026-12-23",
+    "rule": "Written Greek accent marks the stressed syllable"
+  },
+  {
+    "paths": [
+      "nature.largestLake.note"
+    ],
+    "covers": "A shallow salt lake that often dries out in summer, on the Akrotiri peninsula inside the British Western Sovereign Base Area.",
+    "says": "Maximum depth 1 m; dries out in the summer; in the Western Sovereign Base Area at Akrotiri",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Limassol_Salt_Lake"
+    ],
+    "opened": "2026-12-23"
+  },
+  {
+    "paths": [
+      "nature.largestLake.note"
+    ],
+    "covers": "The better-known Larnaca Salt Lake is the second largest.",
+    "says": "Second largest salt lake in Cyprus after the Limassol Salt Lake; one of the most distinctive landmarks of Larnaca",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Larnaca_Salt_Lake"
+    ],
+    "opened": "2026-12-23"
+  },
+  {
+    "paths": [
+      "nature.climate"
+    ],
+    "covers": "Mediterranean: long, hot, dry and sunny summers and mild, rainy winters, with most rain between November and March.",
+    "says": "Hot dry summers, mild wet winters from November to March, abundant sunshine",
+    "sources": [
+      "https://library.cystat.gov.cy/NEW/CYPRUS_IN_FIGURES-2025-EN-121225.pdf"
+    ],
+    "opened": "2026-12-23"
+  },
+  {
+    "paths": [
+      "nature.climate"
+    ],
+    "covers": "Snow falls on the Troodos mountains in winter.",
+    "says": "The Troodos Mountains experience heavy snowfall in winter",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Cyprus"
+    ],
+    "opened": "2026-12-23"
+  },
+  {
+    "paths": [
+      "nature.climate"
+    ],
+    "covers": "The island has no permanent rivers, and droughts are common.",
+    "says": "All rivers are dry in the summer; droughts are frequent and sometimes severe",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Geography_of_Cyprus",
+      "https://en.wikipedia.org/wiki/Climate_of_Cyprus"
+    ],
+    "opened": "2026-12-23"
+  },
+  {
+    "paths": [
+      "people.artists.0.name",
+      "people.artists.0.years",
+      "people.artists.0.knownFor"
+    ],
+    "says": "Theodore Apsevdis, painter of the 12th century, notable work in Cyprus; fresco painter",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Theodore_Apsevdis"
+    ],
+    "opened": "2026-12-23"
+  },
+  {
+    "paths": [
+      "people.artists.0.native.text",
+      "people.artists.0.native.latin"
+    ],
+    "says": "Greek: Θεόδωρος Αψευδής",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Theodore_Apsevdis"
+    ],
+    "opened": "2026-12-23"
+  },
+  {
+    "paths": [
+      "people.artists.0.native.simpleEn",
+      "people.artists.0.native.simpleRu"
+    ],
+    "says": "Greek spelling Θεόδωρος Αψευδής; the acute accent (tonos) indicates stress",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Theodore_Apsevdis",
+      "https://en.wikipedia.org/wiki/Greek_diacritics"
+    ],
+    "opened": "2026-12-23",
+    "rule": "Written Greek accent marks the stressed syllable"
+  },
+  {
+    "paths": [
+      "people.artists.0.about"
+    ],
+    "covers": "Apsevdis (Apseudes) is one of the few Byzantine painters known by name.",
+    "says": "One of the few Byzantine painters known by name",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Theodore_Apsevdis"
+    ],
+    "opened": "2026-12-23"
+  },
+  {
+    "paths": [
+      "people.artists.0.about"
+    ],
+    "covers": "He is thought to have come from Constantinople and to have worked in Cyprus in the late 12th century.",
+    "says": "Assumed to be from Constantinople; the hermitage of Neophytos was painted in 1183 by Theodoros Apseudes",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Theodore_Apsevdis",
+      "https://www.fhw.gr/chronos/09/en/pl/1081/t/main/t23am.html"
+    ],
+    "opened": "2026-12-23"
+  },
+  {
+    "paths": [
+      "people.artists.0.about"
+    ],
+    "covers": "His best-known work is the wall paintings of the hermitage of Saint Neophytos near Paphos, and the murals of Panagia tou Arakos at Lagoudera, dated 1192, are also ascribed to him.",
+    "says": "Main work at the monastery of Saint Neophytos; the 1192 murals of Panagia tou Araka have also been ascribed to him",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Theodore_Apsevdis",
+      "https://en.wikipedia.org/wiki/Panagia_tou_Araka"
+    ],
+    "opened": "2026-12-23"
+  },
+  {
+    "paths": [
+      "people.artists.0.about"
+    ],
+    "covers": "His work influenced later Byzantine painting.",
+    "says": "Apsevdis's work influenced the Palaeologan Renaissance",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Theodore_Apsevdis"
+    ],
+    "opened": "2026-12-23"
+  },
+  {
+    "paths": [
+      "people.artists.0.about"
+    ],
+    "covers": "Almost nothing is known about his life, and the dates of his birth and death are not certain.",
+    "says": "Not much is known about his life; born sometime during the 12th century",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Theodore_Apsevdis"
+    ],
+    "opened": "2026-12-23"
+  },
+  {
+    "paths": [
+      "people.artists.0.works.0.title",
+      "people.artists.0.works.1.title",
+      "people.artists.0.works.1.year"
+    ],
+    "says": "Paintings of the St Neophytos monastery; Panagia tou Arakos murals, 1192",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Theodore_Apsevdis",
+      "https://en.wikipedia.org/wiki/Panagia_tou_Araka"
+    ],
+    "opened": "2026-12-23"
+  },
+  {
+    "paths": [
+      "people.artists.0.media.0.title"
+    ],
+    "says": "File description: Fresco of a Saint; artist Theodore Apsevdis",
+    "sources": [
+      "https://commons.wikimedia.org/wiki/File:Theodore_Apsevdis_Fresco.png"
+    ],
+    "opened": "2026-12-23"
+  },
+  {
+    "paths": [
+      "people.artists.0.media.1.title"
+    ],
+    "says": "Caption: Christ, probably 1192, Panagia tou Araka",
+    "sources": [
+      "https://el.wikipedia.org/wiki/Θεόδωρος_Αψευδής"
+    ],
+    "opened": "2026-12-23"
+  },
+  {
+    "paths": [
+      "people.artists.1.name",
+      "people.artists.1.years"
+    ],
+    "says": "Ioannis Kyprios, known as Zuane Ciprioto; active 1585 to 1593",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Giovanni_Kyprios"
+    ],
+    "opened": "2026-12-23"
+  },
+  {
+    "paths": [
+      "people.artists.1.native.text",
+      "people.artists.1.native.latin"
+    ],
+    "says": "Greek: Ιωάννης Κύπριος",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Giovanni_Kyprios"
+    ],
+    "opened": "2026-12-23"
+  },
+  {
+    "paths": [
+      "people.artists.1.native.simpleEn",
+      "people.artists.1.native.simpleRu"
+    ],
+    "says": "Greek spelling Ιωάννης Κύπριος; the acute accent (tonos) indicates stress",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Giovanni_Kyprios",
+      "https://en.wikipedia.org/wiki/Greek_diacritics"
+    ],
+    "opened": "2026-12-23",
+    "rule": "Written Greek accent marks the stressed syllable"
+  },
+  {
+    "paths": [
+      "people.artists.1.knownFor"
+    ],
+    "covers": "Cypriot painter who worked in Venice and painted the dome of the Greek church there",
+    "says": "Painter from Cyprus living in Venice; most notable work is the dome at San Giorgio dei Greci",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Giovanni_Kyprios"
+    ],
+    "opened": "2026-12-23"
+  },
+  {
+    "paths": [
+      "people.artists.1.about"
+    ],
+    "covers": "Kyprios, also known in Venice as Zuane Ciprioto, was a Greek painter from Cyprus who lived and worked in Venice in the late 16th century.",
+    "says": "Also known as Zuane Ciprioto, a Greek painter from Cyprus living in Venice, active in the second part of the 16th century",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Giovanni_Kyprios"
+    ],
+    "opened": "2026-12-23"
+  },
+  {
+    "paths": [
+      "people.artists.1.about"
+    ],
+    "covers": "He painted in the traditional Byzantine manner, mixed with Venetian influence, and is linked with the circle of Tintoretto.",
+    "says": "Traditional Byzantine style mixed with Venetian painting; associated with Tintoretto",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Giovanni_Kyprios"
+    ],
+    "opened": "2026-12-23"
+  },
+  {
+    "paths": [
+      "people.artists.1.about"
+    ],
+    "covers": "His best-known work is the decoration of the dome of San Giorgio dei Greci, the church of the Greek community in Venice, which he finished in the early 1590s.",
+    "says": "Commissioned for the dome in 1589; the dome was frescoed between 1589 and 1593",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Giovanni_Kyprios",
+      "https://en.wikipedia.org/wiki/San_Giorgio_dei_Greci"
+    ],
+    "opened": "2026-12-23"
+  },
+  {
+    "paths": [
+      "people.artists.1.about"
+    ],
+    "covers": "Eight paintings are attributed to him, and almost nothing is known of his life.",
+    "says": "Eight paintings are attributed to him; few facts of his life are given",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Giovanni_Kyprios"
+    ],
+    "opened": "2026-12-23"
+  },
+  {
+    "paths": [
+      "people.artists.1.works.0.title"
+    ],
+    "says": "Most notable work: the dome at San Giorgio dei Greci",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Giovanni_Kyprios"
+    ],
+    "opened": "2026-12-23"
+  },
+  {
+    "paths": [
+      "people.artists.1.media.0.title"
+    ],
+    "says": "Chiesa di San Giorgio dei Greci, Venice",
+    "sources": [
+      "https://commons.wikimedia.org/wiki/File:Chiesa_di_San_Giorgio_dei_Greci,_Venice_(30482555753).jpg"
+    ],
+    "opened": "2026-12-23"
+  },
+  {
+    "paths": [
+      "people.artists.2.name",
+      "people.artists.2.years"
+    ],
+    "says": "Telemachos Kanthos (24 February 1910 to 18 November 1993)",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Telemachos_Kanthos"
+    ],
+    "opened": "2026-12-23"
+  },
+  {
+    "paths": [
+      "people.artists.2.native.text",
+      "people.artists.2.native.latin"
+    ],
+    "says": "Greek: Τηλέμαχος Κάνθος",
+    "sources": [
+      "https://el.wikipedia.org/wiki/Τηλέμαχος_Κάνθος"
+    ],
+    "opened": "2026-12-23"
+  },
+  {
+    "paths": [
+      "people.artists.2.native.simpleEn",
+      "people.artists.2.native.simpleRu"
+    ],
+    "says": "Greek spelling Τηλέμαχος Κάνθος; the acute accent (tonos) indicates stress",
+    "sources": [
+      "https://el.wikipedia.org/wiki/Τηλέμαχος_Κάνθος",
+      "https://en.wikipedia.org/wiki/Greek_diacritics"
+    ],
+    "opened": "2026-12-23",
+    "rule": "Written Greek accent marks the stressed syllable"
+  },
+  {
+    "paths": [
+      "people.artists.2.knownFor"
+    ],
+    "covers": "Painter and engraver of Cypriot landscapes and village life",
+    "says": "Painting and engraving; landscapes and scenes from the daily life of the village",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Telemachos_Kanthos"
+    ],
+    "opened": "2026-12-23"
+  },
+  {
+    "paths": [
+      "people.artists.2.about"
+    ],
+    "covers": "Born in the village of Alona in the Pitsillia mountains, Kanthos is considered one of the fathers of modern Cypriot art.",
+    "says": "Born in Alona in mountainous Pitsillia; considered one of the fathers of Cypriot art",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Telemachos_Kanthos"
+    ],
+    "opened": "2026-12-23"
+  },
+  {
+    "paths": [
+      "people.artists.2.about"
+    ],
+    "covers": "He worked in oil, watercolour and woodcut, mainly on the island's landscapes and village people, and in 1964 helped to found the Chamber of Fine Arts of Cyprus.",
+    "says": "Painting in oil and watercolour, and engraving; landscapes and people of Cyprus; co-founded the Chamber of Fine Arts EKATE in 1964",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Telemachos_Kanthos"
+    ],
+    "opened": "2026-12-23"
+  },
+  {
+    "paths": [
+      "people.artists.2.about"
+    ],
+    "covers": "After 1974 he made a woodcut series, Hard Times, about the war and its aftermath.",
+    "says": "Woodcut series Hard Times made after 1974; compositions referring to the tragedy of Cyprus after the invasion",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Telemachos_Kanthos"
+    ],
+    "opened": "2026-12-23"
+  },
+  {
+    "paths": [
+      "people.artists.2.about"
+    ],
+    "covers": "His paintings are still under copyright, so none is shown here.",
+    "says": "He died on 18 November 1993",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Telemachos_Kanthos"
+    ],
+    "opened": "2026-12-23"
+  },
+  {
+    "paths": [
+      "people.artists.2.works.0.title",
+      "people.artists.2.works.1.title"
+    ],
+    "says": "Women's Bazaar, one of his last works; Hard Times, a series of woodcuts",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Telemachos_Kanthos"
+    ],
+    "opened": "2026-12-23"
+  },
+  {
+    "paths": [
+      "people.writers.0.name",
+      "people.writers.0.years"
+    ],
+    "says": "Vasilis Michaelides (c. 1849 to 18 December 1917)",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Vasilis_Michaelides"
+    ],
+    "opened": "2026-12-23"
+  },
+  {
+    "paths": [
+      "people.writers.0.knownFor"
+    ],
+    "covers": "National poet of Cyprus, who wrote in the Cypriot dialect",
+    "says": "Considered by many the national poet of Cyprus; wrote poems in Cypriot and other Greek dialects",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Vasilis_Michaelides"
+    ],
+    "opened": "2026-12-23"
+  },
+  {
+    "paths": [
+      "people.writers.0.native.text",
+      "people.writers.0.native.latin"
+    ],
+    "says": "Greek: Βασίλης Μιχαηλίδης",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Vasilis_Michaelides"
+    ],
+    "opened": "2026-12-23"
+  },
+  {
+    "paths": [
+      "people.writers.0.native.simpleEn",
+      "people.writers.0.native.simpleRu"
+    ],
+    "says": "Greek spelling Βασίλης Μιχαηλίδης; the acute accent (tonos) indicates stress",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Vasilis_Michaelides",
+      "https://en.wikipedia.org/wiki/Greek_diacritics"
+    ],
+    "opened": "2026-12-23",
+    "rule": "Written Greek accent marks the stressed syllable"
+  },
+  {
+    "paths": [
+      "people.writers.0.about"
+    ],
+    "covers": "Born in Lefkoniko, Michaelides is widely regarded as the national poet of Cyprus.",
+    "says": "Born in Lefkoniko; considered by many the national poet of Cyprus",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Vasilis_Michaelides"
+    ],
+    "opened": "2026-12-23"
+  },
+  {
+    "paths": [
+      "people.writers.0.about"
+    ],
+    "covers": "His best-known poem, The 9th of July 1821, is in the Cypriot dialect and mourns the execution of Archbishop Kyprianos and other Greek Cypriot leaders by the Ottoman authorities in 1821.",
+    "says": "His most famous work, in the Cypriot dialect, on the execution of the Greek Cypriot leadership, including Archbishop Kyprianos, by the Ottoman rulers",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Vasilis_Michaelides"
+    ],
+    "opened": "2026-12-23"
+  },
+  {
+    "paths": [
+      "people.writers.0.about"
+    ],
+    "covers": "His work helped to make the dialect a language of written poetry.",
+    "says": "Helped establish the Cypriot dialect as a medium for written poetry",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Vasilis_Michaelides"
+    ],
+    "opened": "2026-12-23"
+  },
+  {
+    "paths": [
+      "people.writers.0.about"
+    ],
+    "covers": "He died in Limassol in December 1917, and busts of him stand in Limassol and Strovolos.",
+    "says": "At the Limassol poorhouse by 1915; died on 18 December 1917; busts in Strovolos and in Limassol",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Vasilis_Michaelides"
+    ],
+    "opened": "2026-12-23"
+  },
+  {
+    "paths": [
+      "people.writers.0.works.0.title",
+      "people.writers.0.works.0.year",
+      "people.writers.0.works.1.title",
+      "people.writers.0.works.2.title",
+      "people.writers.0.works.2.year"
+    ],
+    "says": "The Weak Lyre, 1882; The 9th of July 1821; Poems, 1911",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Vasilis_Michaelides"
+    ],
+    "opened": "2026-12-23"
+  },
+  {
+    "paths": [
+      "people.writers.1.name",
+      "people.writers.1.years",
+      "people.writers.1.knownFor"
+    ],
+    "says": "Costas Montis, 18 February 1914 (Famagusta) to 1 March 2004; poet, novelist, playwright",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Costas_Montis"
+    ],
+    "opened": "2026-12-23"
+  },
+  {
+    "paths": [
+      "people.writers.1.native.text",
+      "people.writers.1.native.latin"
+    ],
+    "says": "Greek: Κώστας Μόντης",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Costas_Montis"
+    ],
+    "opened": "2026-12-23"
+  },
+  {
+    "paths": [
+      "people.writers.1.native.simpleEn",
+      "people.writers.1.native.simpleRu"
+    ],
+    "says": "Greek spelling Κώστας Μόντης; the acute accent (tonos) indicates stress",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Costas_Montis",
+      "https://en.wikipedia.org/wiki/Greek_diacritics"
+    ],
+    "opened": "2026-12-23",
+    "rule": "Written Greek accent marks the stressed syllable"
+  },
+  {
+    "paths": [
+      "people.writers.1.about"
+    ],
+    "covers": "Montis was born in Famagusta and died in Nicosia.",
+    "says": "Born in Famagusta, died in Nicosia",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Costas_Montis"
+    ],
+    "opened": "2026-12-23"
+  },
+  {
+    "paths": [
+      "people.writers.1.about"
+    ],
+    "covers": "He wrote poems, stories, plays and the short novel Closed Doors, published in English in 2004.",
+    "says": "Poet, novelist and playwright; short stories; Closed Doors, a novella of 1964, English translation 2004",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Costas_Montis"
+    ],
+    "opened": "2026-12-23"
+  },
+  {
+    "paths": [
+      "people.writers.1.about"
+    ],
+    "covers": "His poetry deals with Cyprus, its history and its division, and he is counted among the most important Cypriot poets of the 20th century.",
+    "says": "One of the most important modern Greek Cypriot poets; his work follows the island through the struggle, independence and the Turkish invasion",
+    "sources": [
+      "https://el.wikipedia.org/wiki/Κώστας_Μόντης"
+    ],
+    "opened": "2026-12-23"
+  },
+  {
+    "paths": [
+      "people.writers.1.works.0.title",
+      "people.writers.1.works.1.title"
+    ],
+    "says": "Closed Doors; Afentis Batistas",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Costas_Montis"
+    ],
+    "opened": "2026-12-23"
+  },
+  {
+    "paths": [
+      "people.writers.2.name",
+      "people.writers.2.years",
+      "people.writers.2.knownFor"
+    ],
+    "says": "Παύλος Λιασίδης (23 March 1901 to 29 September 1985), folk poet in the Cypriot idiom",
+    "sources": [
+      "https://el.wikipedia.org/wiki/Παύλος_Λιασίδης"
+    ],
+    "opened": "2026-12-23"
+  },
+  {
+    "paths": [
+      "people.writers.2.native.text",
+      "people.writers.2.native.latin"
+    ],
+    "says": "Greek: Παύλος Λιασίδης",
+    "sources": [
+      "https://el.wikipedia.org/wiki/Παύλος_Λιασίδης"
+    ],
+    "opened": "2026-12-23"
+  },
+  {
+    "paths": [
+      "people.writers.2.native.simpleEn",
+      "people.writers.2.native.simpleRu"
+    ],
+    "says": "Greek spelling Παύλος Λιασίδης; the acute accent (tonos) indicates stress",
+    "sources": [
+      "https://el.wikipedia.org/wiki/Παύλος_Λιασίδης",
+      "https://en.wikipedia.org/wiki/Greek_diacritics"
+    ],
+    "opened": "2026-12-23",
+    "rule": "Written Greek accent marks the stressed syllable"
+  },
+  {
+    "paths": [
+      "people.writers.2.about"
+    ],
+    "covers": "Liasides was born in the village of Lysi and became an important voice of Cypriot folk poetry in the island's dialect.",
+    "says": "Born in the village of Lysi; an important representative of Cypriot folk idiomatic poetry",
+    "sources": [
+      "https://el.wikipedia.org/wiki/Παύλος_Λιασίδης"
+    ],
+    "opened": "2026-12-23"
+  },
+  {
+    "paths": [
+      "people.writers.2.about"
+    ],
+    "covers": "He published his first collection, Songs of My Island, in 1928 and also wrote eight plays.",
+    "says": "First collection listed: Τραγούδια του νησιού μου (1928); eight plays listed",
+    "sources": [
+      "https://el.wikipedia.org/wiki/Παύλος_Λιασίδης"
+    ],
+    "opened": "2026-12-23"
+  },
+  {
+    "paths": [
+      "people.composers.0.name",
+      "people.composers.0.years"
+    ],
+    "says": "Solon Michaelides, 1905 to 1979",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Solon_Michaelides",
+      "https://encyclopedia.com/arts/dictionaries-thesauruses-pictures-and-press-releases/michaelides-solon"
+    ],
+    "opened": "2026-12-23"
+  },
+  {
+    "paths": [
+      "people.composers.0.native.text",
+      "people.composers.0.native.latin"
+    ],
+    "says": "The foundation is called Ίδρυμα Σόλωνα Μιχαηλίδη (genitive of Σόλων Μιχαηλίδης)",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Solon_Michaelides"
+    ],
+    "opened": "2026-12-23"
+  },
+  {
+    "paths": [
+      "people.composers.0.native.simpleEn",
+      "people.composers.0.native.simpleRu"
+    ],
+    "says": "Greek spelling Σόλων; Μιχαηλίδης is accented on -λί-; the accent indicates stress",
+    "sources": [
+      "https://en.wiktionary.org/wiki/Σόλων",
+      "https://en.wikipedia.org/wiki/Vasilis_Michaelides",
+      "https://en.wikipedia.org/wiki/Greek_diacritics"
+    ],
+    "opened": "2026-12-23",
+    "rule": "Written Greek accent marks the stressed syllable"
+  },
+  {
+    "paths": [
+      "people.composers.0.knownFor"
+    ],
+    "covers": "Composer, conductor and teacher; founder of the Thessaloniki State Orchestra",
+    "says": "Conductor, musicologist and composer; founder of the Thessaloniki State Orchestra",
+    "sources": [
+      "https://encyclopedia.com/arts/dictionaries-thesauruses-pictures-and-press-releases/michaelides-solon",
+      "https://cyprusalive.com/solon-michailidis"
+    ],
+    "opened": "2026-12-23"
+  },
+  {
+    "paths": [
+      "people.composers.0.about"
+    ],
+    "covers": "Michaelides was born in Nicosia and taught himself guitar as a schoolboy.",
+    "says": "Born in Nicosia; taught himself the guitar as a schoolkid",
+    "sources": [
+      "https://encyclopedia.com/arts/dictionaries-thesauruses-pictures-and-press-releases/michaelides-solon",
+      "https://en.wikipedia.org/wiki/Solon_Michaelides"
+    ],
+    "opened": "2026-12-23"
+  },
+  {
+    "paths": [
+      "people.composers.0.about"
+    ],
+    "covers": "He spent about twenty years in Limassol, where he taught and founded a choir.",
+    "says": "Two decades in Limassol; created a choir and taught music there",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Solon_Michaelides"
+    ],
+    "opened": "2026-12-23"
+  },
+  {
+    "paths": [
+      "people.composers.0.about"
+    ],
+    "covers": "In 1957 he became head of the State Conservatoire of Thessaloniki, and he founded the city's State Orchestra, which he conducted from 1959 to 1970.",
+    "says": "Director of the Salonica State Conservatory from 1957; principal conductor of the State Orchestra 1959 to 1970; its founder",
+    "sources": [
+      "https://encyclopedia.com/arts/dictionaries-thesauruses-pictures-and-press-releases/michaelides-solon",
+      "https://cyprusalive.com/solon-michailidis"
+    ],
+    "opened": "2026-12-23"
+  },
+  {
+    "paths": [
+      "people.composers.0.about"
+    ],
+    "covers": "He wrote choral and orchestral music, and also books on harmony and on the music of Cyprus and ancient Greece.",
+    "says": "Works for choir and orchestra; books on modern harmony, Cypriot music and ancient Greek music",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Solon_Michaelides"
+    ],
+    "opened": "2026-12-23"
+  },
+  {
+    "paths": [
+      "people.composers.0.works.0.title"
+    ],
+    "says": "The Music of Ancient Greece: An Encyclopaedia",
+    "sources": [
+      "https://encyclopedia.com/arts/dictionaries-thesauruses-pictures-and-press-releases/michaelides-solon"
+    ],
+    "opened": "2026-12-23"
+  },
+  {
+    "paths": [
+      "people.composers.1.name",
+      "people.composers.1.years",
+      "people.composers.1.knownFor"
+    ],
+    "says": "Marios Tokas (8 June 1954 to 27 April 2008), Greek-Cypriot composer of traditional music; songs",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Marios_Tokas",
+      "https://el.wikipedia.org/wiki/Μάριος_Τόκας"
+    ],
+    "opened": "2026-12-23"
+  },
+  {
+    "paths": [
+      "people.composers.1.native.text",
+      "people.composers.1.native.latin"
+    ],
+    "says": "Greek: Μάριος Τόκας",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Marios_Tokas"
+    ],
+    "opened": "2026-12-23"
+  },
+  {
+    "paths": [
+      "people.composers.1.native.simpleEn",
+      "people.composers.1.native.simpleRu"
+    ],
+    "says": "Greek spelling Μάριος Τόκας; the acute accent (tonos) indicates stress",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Marios_Tokas",
+      "https://en.wikipedia.org/wiki/Greek_diacritics"
+    ],
+    "opened": "2026-12-23",
+    "rule": "Written Greek accent marks the stressed syllable"
+  },
+  {
+    "paths": [
+      "people.composers.1.about"
+    ],
+    "covers": "Born in Limassol, Tokas was active from 1978 until his death in Athens at the age of 53.",
+    "says": "Born in Limassol on 8 June 1954, active 1978 to 2008, died in Athens on 27 April 2008",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Marios_Tokas"
+    ],
+    "opened": "2026-12-23"
+  },
+  {
+    "paths": [
+      "people.composers.1.about"
+    ],
+    "covers": "He wrote songs, theatre music and orchestral pieces, and played the arxitselo, piano and guitar.",
+    "says": "Instruments: arxitselo, piano, guitar; songs, theatre music and orchestral works",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Marios_Tokas",
+      "https://el.wikipedia.org/wiki/Μάριος_Τόκας"
+    ],
+    "opened": "2026-12-23"
+  },
+  {
+    "paths": [
+      "people.composers.1.about"
+    ],
+    "covers": "A music school in Limassol, opened in 2006, bears his name.",
+    "says": "Music School of Limassol \"Marios Tokas\", in operation since September 2006",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Marios_Tokas"
+    ],
+    "opened": "2026-12-23"
+  },
+  {
+    "paths": [
+      "people.composers.2.name",
+      "people.composers.2.years"
+    ],
+    "says": "Manos Loizos (22 October 1937 to 17 September 1982)",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Manos_Loïzos"
+    ],
+    "opened": "2026-12-23"
+  },
+  {
+    "paths": [
+      "people.composers.2.knownFor"
+    ],
+    "covers": "Songwriter and one of the best-loved composers of modern Greek song",
+    "says": "One of the most popular artists in Greek music; composed many well-known songs",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Manos_Loïzos"
+    ],
+    "opened": "2026-12-23"
+  },
+  {
+    "paths": [
+      "people.composers.2.native.text",
+      "people.composers.2.native.latin"
+    ],
+    "says": "Greek: Μάνος Λοΐζος",
+    "sources": [
+      "https://el.wikipedia.org/wiki/Μάνος_Λοΐζος"
+    ],
+    "opened": "2026-12-23"
+  },
+  {
+    "paths": [
+      "people.composers.2.native.simpleEn",
+      "people.composers.2.native.simpleRu"
+    ],
+    "says": "Greek spelling Μάνος Λοΐζος; the acute accent (tonos) indicates stress",
+    "sources": [
+      "https://el.wikipedia.org/wiki/Μάνος_Λοΐζος",
+      "https://en.wikipedia.org/wiki/Greek_diacritics"
+    ],
+    "opened": "2026-12-23",
+    "rule": "Written Greek accent marks the stressed syllable"
+  },
+  {
+    "paths": [
+      "people.composers.2.about"
+    ],
+    "covers": "Loizos, whose father came from Cyprus, was born in Alexandria in Egypt (one account says Larnaca) and moved to Athens at 17.",
+    "says": "Father from Agioi Vavatsinias near Larnaca; born in Alexandria or, by another account, Larnaca; went to Athens at 17",
+    "sources": [
+      "https://el.wikipedia.org/wiki/Μάνος_Λοΐζος",
+      "https://en.wikipedia.org/wiki/Manos_Loïzos"
+    ],
+    "opened": "2026-12-23"
+  },
+  {
+    "paths": [
+      "people.composers.2.about"
+    ],
+    "covers": "Self-taught, he wrote songs for the best-known singers of Greece, including Haris Alexiou and George Dalaras, and worked with Mikis Theodorakis.",
+    "says": "Self-taught, with no formal musical training; worked with Mikis Theodorakis, Haris Alexiou, George Dalaras and others",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Manos_Loïzos"
+    ],
+    "opened": "2026-12-23"
+  },
+  {
+    "paths": [
+      "people.composers.2.about"
+    ],
+    "covers": "Politically on the left, he opposed the military junta of 1967–1974.",
+    "says": "Known for his leftist ideology and outspoken critic of the Greek military junta, which ruled from 1967 to 1974",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Manos_Loïzos",
+      "https://en.wikipedia.org/wiki/Greek_junta"
+    ],
+    "opened": "2026-12-23"
+  },
+  {
+    "paths": [
+      "people.composers.2.about"
+    ],
+    "covers": "After his death in Moscow, a memorial concert in the Athens Olympic Stadium drew more than 50,000 people.",
+    "says": "Died in Moscow; a concert in his memory in the Olympic Stadium was attended by more than 50,000 people",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Manos_Loïzos"
+    ],
+    "opened": "2026-12-23"
+  },
+  {
+    "paths": [
+      "people.composers.2.works.0.title",
+      "people.composers.2.works.0.year",
+      "people.composers.2.works.1.title",
+      "people.composers.2.works.1.year",
+      "people.composers.2.works.2.title",
+      "people.composers.2.works.2.year"
+    ],
+    "says": "O Stathmos 1968; Thalassografies 1970; Ta Negrika 1975",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Manos_Loïzos"
+    ],
+    "opened": "2026-12-23"
+  },
+  {
+    "paths": [
+      "people.historical.0.name",
+      "people.historical.0.years",
+      "people.historical.0.knownFor"
+    ],
+    "says": "Zeno of Citium (c. 334 to c. 262 BC), founder of the Stoic school of philosophy",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Zeno_of_Citium"
+    ],
+    "opened": "2026-12-23"
+  },
+  {
+    "paths": [
+      "people.historical.0.native.text",
+      "people.historical.0.native.latin"
+    ],
+    "says": "Greek: Ζήνων ο Κιτιεύς",
+    "sources": [
+      "https://el.wikipedia.org/wiki/Ζήνων_ο_Κιτιεύς"
+    ],
+    "opened": "2026-12-23"
+  },
+  {
+    "paths": [
+      "people.historical.0.native.simpleEn",
+      "people.historical.0.native.simpleRu"
+    ],
+    "says": "Greek spelling Ζήνων ο Κιτιεύς; the acute accent (tonos) indicates stress",
+    "sources": [
+      "https://el.wikipedia.org/wiki/Ζήνων_ο_Κιτιεύς",
+      "https://en.wikipedia.org/wiki/Greek_diacritics"
+    ],
+    "opened": "2026-12-23",
+    "rule": "Written Greek accent marks the stressed syllable"
+  },
+  {
+    "paths": [
+      "people.historical.0.about"
+    ],
+    "covers": "Born in Kition (today's Larnaca), Zeno was a wealthy merchant before he turned to philosophy.",
+    "says": "From Citium, today Larnaca; became a wealthy merchant",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Zeno_of_Citium",
+      "https://el.wikipedia.org/wiki/Ζήνων_ο_Κιτιεύς"
+    ],
+    "opened": "2026-12-23"
+  },
+  {
+    "paths": [
+      "people.historical.0.about"
+    ],
+    "covers": "He reached Athens after a shipwreck and began to teach around 300 BC in the Stoa Poikile, the \"painted porch\", from which Stoicism took its name.",
+    "says": "Survived a shipwreck, after which he went to Athens; taught in the Stoa Poikile from about 300 BC; Stoicism is named after the painted porch",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Zeno_of_Citium",
+      "https://en.wikipedia.org/wiki/Stoicism"
+    ],
+    "opened": "2026-12-23"
+  },
+  {
+    "paths": [
+      "people.historical.0.about"
+    ],
+    "covers": "He taught that a good life means living in accord with nature and reason and not being ruled by passions.",
+    "says": "Happiness through right reason in accord with universal reason; passion is a disturbance against reason and nature",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Zeno_of_Citium"
+    ],
+    "opened": "2026-12-23"
+  },
+  {
+    "paths": [
+      "people.historical.0.about"
+    ],
+    "covers": "His own writings are lost and survive only in quotations.",
+    "says": "None of his writings have survived except as fragmentary quotations",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Zeno_of_Citium"
+    ],
+    "opened": "2026-12-23"
+  },
+  {
+    "paths": [
+      "people.historical.0.about"
+    ],
+    "covers": "A statue of him stands in Larnaca",
+    "says": "Statue of Zeno of Citium in Larnaca",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Zeno_of_Citium"
+    ],
+    "opened": "2026-12-23"
+  },
+  {
+    "paths": [
+      "people.historical.0.about"
+    ],
+    "covers": "his face once appeared on a Cypriot coin",
+    "says": "Cyprus 20 cents 2001: portrait head of Zeno of Citium",
+    "sources": [
+      "https://www.cachecoins.org/cyprus01.htm"
+    ],
+    "opened": "2026-12-23"
+  },
+  {
+    "paths": [
+      "people.historical.1.name",
+      "people.historical.1.native.text",
+      "people.historical.1.years",
+      "people.historical.1.knownFor"
+    ],
+    "says": "Catherine Cornaro, Italian Caterina Cornaro (25 November 1454 to 10 July 1510), last monarch of the Kingdom of Cyprus",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Catherine_Cornaro"
+    ],
+    "opened": "2026-12-23"
+  },
+  {
+    "paths": [
+      "people.historical.1.native.simpleEn",
+      "people.historical.1.native.simpleRu"
+    ],
+    "says": "Caterìna; the name is also written Cornaro, Corner",
+    "sources": [
+      "https://en.wiktionary.org/wiki/Caterina",
+      "https://en.wikipedia.org/wiki/Catherine_Cornaro"
+    ],
+    "opened": "2026-12-23",
+    "rule": "Italian words are normally stressed on the last syllable but one"
+  },
+  {
+    "paths": [
+      "people.historical.1.about"
+    ],
+    "covers": "Born into a noble Venetian family, Catherine married James II of Cyprus, of the house of Lusignan, in 1472 and became queen.",
+    "says": "Venetian noble family; married James II of Cyprus in person at Famagusta in 1472; queen consort",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Catherine_Cornaro"
+    ],
+    "opened": "2026-12-23"
+  },
+  {
+    "paths": [
+      "people.historical.1.about"
+    ],
+    "covers": "He died the next year; she was regent for their infant son and, when the boy died in 1474, queen in her own right.",
+    "says": "Regent from 10 July 1473 for James III; queen regnant from 26 August 1474 on his death",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Catherine_Cornaro"
+    ],
+    "opened": "2026-12-23"
+  },
+  {
+    "paths": [
+      "people.historical.1.about"
+    ],
+    "covers": "Venice, which dominated the island, ruled through her.",
+    "says": "While she ruled, the island was controlled by Venetian merchants",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Catherine_Cornaro"
+    ],
+    "opened": "2026-12-23"
+  },
+  {
+    "paths": [
+      "people.historical.1.about"
+    ],
+    "covers": "In 1489 she was made to give up the crown to the Venetian republic and was given the town of Asolo, near Venice, where she held a court of writers and artists until war drove her back to Venice in 1509.",
+    "says": "Forced to abdicate in 1489; lady of Asolo, with artists and writers at her court such as Giorgione, Lotto and Bembo; took refuge in Venice in 1509 from the troops of Maximilian I",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Catherine_Cornaro",
+      "https://it.wikipedia.org/wiki/Caterina_Corner"
+    ],
+    "opened": "2026-12-23"
+  },
+  {
+    "paths": [
+      "people.historical.1.about"
+    ],
+    "covers": "The Venetians held Cyprus until 1571.",
+    "says": "Venetian rule ended with the Ottoman conquest of 1571",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Cyprus"
+    ],
+    "opened": "2026-12-23"
+  },
+  {
+    "paths": [
+      "people.historical.2.name",
+      "people.historical.2.years",
+      "people.historical.2.knownFor"
+    ],
+    "says": "Makarios III (13 August 1913 to 3 August 1977), Archbishop and first President of Cyprus",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Makarios_III"
+    ],
+    "opened": "2026-12-23"
+  },
+  {
+    "paths": [
+      "people.historical.2.native.text",
+      "people.historical.2.native.latin"
+    ],
+    "says": "Greek: Μακάριος Γ΄; τρίτος means third",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Makarios_III",
+      "https://en.wiktionary.org/wiki/τρίτος"
+    ],
+    "opened": "2026-12-23"
+  },
+  {
+    "paths": [
+      "people.historical.2.native.simpleEn",
+      "people.historical.2.native.simpleRu"
+    ],
+    "says": "Μακάριος accented on -κά-; τρίτος /ˈtɾitos/",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Makarios_III",
+      "https://en.wiktionary.org/wiki/τρίτος",
+      "https://en.wikipedia.org/wiki/Greek_diacritics"
+    ],
+    "opened": "2026-12-23",
+    "rule": "Written Greek accent marks the stressed syllable"
+  },
+  {
+    "paths": [
+      "people.historical.2.about"
+    ],
+    "covers": "Born Mihail Mouskos in the village of Panayia in the Paphos hills, Makarios became Archbishop of Cyprus in 1950 and led the Greek Cypriot movement against British rule.",
+    "says": "Born Michael Christodoulou Mouskos in Panayia, Paphos District; archbishop from 1950; a leading advocate of union with Greece against British rule",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Makarios_III",
+      "https://en.wikipedia.org/wiki/Pano_Panagia"
+    ],
+    "opened": "2026-12-23"
+  },
+  {
+    "paths": [
+      "people.historical.2.about"
+    ],
+    "covers": "The British exiled him in 1956 and kept him off the island until 1959.",
+    "says": "Exiled on 9 March 1956; released after a year but not allowed back to Cyprus; returned 1 March 1959",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Makarios_III"
+    ],
+    "opened": "2026-12-23"
+  },
+  {
+    "paths": [
+      "people.historical.2.about"
+    ],
+    "covers": "He was elected the first president in December 1959 and took office at independence in August 1960.",
+    "says": "Presidential election on 13 December 1959; took office on 16 August 1960",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Makarios_III"
+    ],
+    "opened": "2026-12-23"
+  },
+  {
+    "paths": [
+      "people.historical.2.about"
+    ],
+    "covers": "He served until his death, apart from a few months after the coup of 15 July 1974 that ousted him.",
+    "says": "Terms: 16 August 1960 to 15 July 1974, and December 1974 to 3 August 1977",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Makarios_III"
+    ],
+    "opened": "2026-12-23"
+  },
+  {
+    "paths": [
+      "people.historical.2.about"
+    ],
+    "covers": "He was also active in the Non-Aligned Movement.",
+    "says": "High-profile member of the Non-Aligned Movement",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Makarios_III"
+    ],
+    "opened": "2026-12-23"
+  },
+  {
+    "paths": [
+      "people.historical.2.about"
+    ],
+    "covers": "He is buried at Throni near Kykkos Monastery.",
+    "says": "Buried on Mount Throni near Kykkos Monastery",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Makarios_III"
+    ],
+    "opened": "2026-12-23"
+  },
+  {
+    "paths": [
+      "people.directors.0.name",
+      "people.directors.0.years",
+      "people.directors.0.knownFor"
+    ],
+    "says": "Michael Cacoyannis (11 June 1921 to 25 July 2011); most notable work Zorba the Greek",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Michael_Cacoyannis"
+    ],
+    "opened": "2026-12-23"
+  },
+  {
+    "paths": [
+      "people.directors.0.native.text",
+      "people.directors.0.native.latin"
+    ],
+    "says": "Greek: Μιχάλης Κακογιάννης",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Michael_Cacoyannis"
+    ],
+    "opened": "2026-12-23"
+  },
+  {
+    "paths": [
+      "people.directors.0.native.simpleEn",
+      "people.directors.0.native.simpleRu"
+    ],
+    "says": "Greek spelling Μιχάλης Κακογιάννης; the acute accent (tonos) indicates stress",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Michael_Cacoyannis",
+      "https://en.wikipedia.org/wiki/Greek_diacritics"
+    ],
+    "opened": "2026-12-23",
+    "rule": "Written Greek accent marks the stressed syllable"
+  },
+  {
+    "paths": [
+      "people.directors.0.about"
+    ],
+    "covers": "Born in Limassol, Cacoyannis studied law in London before turning to film.",
+    "says": "Born in Limassol; sent to London to become a lawyer, graduated from law school",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Michael_Cacoyannis"
+    ],
+    "opened": "2026-12-23"
+  },
+  {
+    "paths": [
+      "people.directors.0.about"
+    ],
+    "covers": "Stella (1955) won a Golden Globe and Electra (1962) was nominated for an Oscar",
+    "says": "Golden Globe for best foreign language film for Stella; Academy Award nomination for Electra (1962)",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Michael_Cacoyannis"
+    ],
+    "opened": "2026-12-23"
+  },
+  {
+    "paths": [
+      "people.directors.0.about"
+    ],
+    "covers": "Zorba the Greek (1964), with Anthony Quinn, earned him Oscar nominations for best director and best picture.",
+    "says": "Nominated for Best Picture, Best Director and Best Adapted Screenplay; it stars Anthony Quinn",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Michael_Cacoyannis",
+      "https://en.wikipedia.org/wiki/Zorba_the_Greek_(film)"
+    ],
+    "opened": "2026-12-23"
+  },
+  {
+    "paths": [
+      "people.directors.0.about"
+    ],
+    "covers": "He later filmed the Greek tragedies The Trojan Women (1971) and Iphigenia (1977), and directed many stage productions.",
+    "says": "The Trojan Women 1971; Iphigenia 1977; directed dozens of stage and opera productions",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Michael_Cacoyannis"
+    ],
+    "opened": "2026-12-23"
+  },
+  {
+    "paths": [
+      "people.directors.0.about"
+    ],
+    "covers": "He died in Athens.",
+    "says": "Died in Athens on 25 July 2011",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Michael_Cacoyannis"
+    ],
+    "opened": "2026-12-23"
+  },
+  {
+    "paths": [
+      "people.directors.0.works.0.title",
+      "people.directors.0.works.0.year",
+      "people.directors.0.works.1.title",
+      "people.directors.0.works.1.year",
+      "people.directors.0.works.2.title",
+      "people.directors.0.works.2.year",
+      "people.directors.0.works.3.title",
+      "people.directors.0.works.3.year",
+      "people.directors.0.works.4.title",
+      "people.directors.0.works.4.year"
+    ],
+    "says": "Filmography: Stella 1955, Electra 1962, Zorba the Greek 1964, The Trojan Women 1971, Iphigenia 1977",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Michael_Cacoyannis"
+    ],
+    "opened": "2026-12-23"
+  },
+  {
+    "paths": [
+      "people.directors.1.name",
+      "people.directors.1.native.text",
+      "people.directors.1.years",
+      "people.directors.1.knownFor"
+    ],
+    "says": "Derviş Zaim (born 1964), Turkish Cypriot filmmaker and novelist",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Derviş_Zaim"
+    ],
+    "opened": "2026-12-23"
+  },
+  {
+    "paths": [
+      "people.directors.1.native.simpleEn",
+      "people.directors.1.native.simpleRu"
+    ],
+    "says": "In most Turkish words the accent comes on the last syllable",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Turkish_phonology"
+    ],
+    "opened": "2026-12-23",
+    "rule": "Turkish words other than place names are normally stressed on the last syllable"
+  },
+  {
+    "paths": [
+      "people.directors.1.about"
+    ],
+    "covers": "Zaim was born in Cyprus in 1964 and studied in Istanbul and in Britain.",
+    "says": "Born in Cyprus in 1964; Bosphorus University, Istanbul, and Warwick University",
+    "sources": [
+      "https://asiapacificscreenawards.com/?p=1268",
+      "https://en.wikipedia.org/wiki/Derviş_Zaim"
+    ],
+    "opened": "2026-12-23"
+  },
+  {
+    "paths": [
+      "people.directors.1.about"
+    ],
+    "covers": "Three of his films are built around traditional Turkish arts",
+    "says": "A trilogy themed around traditional Turkish arts",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Derviş_Zaim"
+    ],
+    "opened": "2026-12-23"
+  },
+  {
+    "paths": [
+      "people.directors.1.about"
+    ],
+    "covers": "he made the documentary Parallel Trips with the Greek Cypriot director Panicos Chrysanthou.",
+    "says": "Parallel Trips (2004), documentary made with Derviş Zaim",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Panicos_Chrysanthou"
+    ],
+    "opened": "2026-12-23"
+  },
+  {
+    "paths": [
+      "people.directors.1.about"
+    ],
+    "covers": "Elephants and Grass (2000) and Dot (2008) each won the Golden Orange for best director.",
+    "says": "Twice won the Golden Orange for Best Director, for Elephants and Grass (2000) and Dot (2008)",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Derviş_Zaim"
+    ],
+    "opened": "2026-12-23"
+  },
+  {
+    "paths": [
+      "people.directors.1.about"
+    ],
+    "covers": "Mud (2003) won the UNESCO Award at the Venice Film Festival.",
+    "says": "Mud (2003) won the UNESCO Award at the Venice Film Festival",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Derviş_Zaim"
+    ],
+    "opened": "2026-12-23"
+  },
+  {
+    "paths": [
+      "people.directors.1.works.0.title",
+      "people.directors.1.works.0.year",
+      "people.directors.1.works.1.title",
+      "people.directors.1.works.1.year"
+    ],
+    "says": "Mud (2003); Dot (2008)",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Derviş_Zaim"
+    ],
+    "opened": "2026-12-23",
+    "doubtful": "The filmography in the same article dates Dot 2007"
+  },
+  {
+    "paths": [
+      "people.directors.2.name",
+      "people.directors.2.years"
+    ],
+    "says": "Panicos Chrysanthou (born 1951), Greek Cypriot filmmaker; listed among living people",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Panicos_Chrysanthou"
+    ],
+    "opened": "2026-12-23"
+  },
+  {
+    "paths": [
+      "people.directors.2.native.text",
+      "people.directors.2.native.latin"
+    ],
+    "says": "Greek: Πανίκος Χρυσάνθου",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Panicos_Chrysanthou"
+    ],
+    "opened": "2026-12-23"
+  },
+  {
+    "paths": [
+      "people.directors.2.native.simpleEn",
+      "people.directors.2.native.simpleRu"
+    ],
+    "says": "Greek spelling Πανίκος Χρυσάνθου; the acute accent (tonos) indicates stress",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Panicos_Chrysanthou",
+      "https://en.wikipedia.org/wiki/Greek_diacritics"
+    ],
+    "opened": "2026-12-23",
+    "rule": "Written Greek accent marks the stressed syllable"
+  },
+  {
+    "paths": [
+      "people.directors.2.knownFor"
+    ],
+    "covers": "Director of Akamas, a Cypriot love story across the divide",
+    "says": "Akamas, a Cypriot feature film about a love affair between a Turkish Cypriot and a Greek Cypriot",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Akamas_(film)"
+    ],
+    "opened": "2026-12-23"
+  },
+  {
+    "paths": [
+      "people.directors.2.about"
+    ],
+    "covers": "Chrysanthou, born in 1951 in the village of Kythrea, made mainly documentaries before his first fiction feature, Akamas (2006).",
+    "says": "Born in Kythrea in 1951; filmmaker and documentarian; Akamas (2006) is his feature-length narrative debut",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Panicos_Chrysanthou"
+    ],
+    "opened": "2026-12-23"
+  },
+  {
+    "paths": [
+      "people.directors.2.about"
+    ],
+    "covers": "It tells of a love affair between a Turkish Cypriot and a Greek Cypriot in the years leading up to the division of the island, and draws partly on his own village childhood.",
+    "says": "Set between the 1950s and 1970s; the subplot draws from the director's own life, his parents' coffee shop in Kythrea",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Akamas_(film)"
+    ],
+    "opened": "2026-12-23"
+  },
+  {
+    "paths": [
+      "people.directors.2.works.0.title",
+      "people.directors.2.works.0.year"
+    ],
+    "says": "Akamas, 2006",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Akamas_(film)"
+    ],
+    "opened": "2026-12-23"
+  },
+  {
+    "paths": [
+      "wonders.0.name",
+      "wonders.0.unesco.listed",
+      "wonders.0.unesco.year"
+    ],
+    "says": "Managed as the Paphos Archaeological Park; World Heritage Site since 1980",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Paphos",
+      "https://en.wikipedia.org/wiki/Nea_Paphos_(ancient_city)"
+    ],
+    "opened": "2026-12-23"
+  },
+  {
+    "paths": [
+      "wonders.0.native.text",
+      "wonders.0.native.latin"
+    ],
+    "says": "ΑΡΧΑΙΟΛΟΓΙΚΟ ΠΑΡΚΟ ΠΑΦΟΥ",
+    "sources": [
+      "https://www.visitcyprus.com/wp-content/uploads/2016/03/Archaeological_Park_of_Paphos_afigisi_gr.pdf"
+    ],
+    "opened": "2026-12-23"
+  },
+  {
+    "paths": [
+      "wonders.0.native.simpleEn",
+      "wonders.0.native.simpleRu"
+    ],
+    "says": "αρχαιολογικός accented on the last syllable; πάρκο /ˈpaɾ.ko/; Πάφος [ˈpafos]",
+    "sources": [
+      "https://en.wiktionary.org/wiki/αρχαιολογικός",
+      "https://en.wiktionary.org/wiki/πάρκο",
+      "https://en.wikipedia.org/wiki/Paphos",
+      "https://en.wikipedia.org/wiki/Greek_diacritics"
+    ],
+    "opened": "2026-12-23",
+    "rule": "Written Greek accent marks the stressed syllable"
+  },
+  {
+    "paths": [
+      "wonders.0.lat",
+      "wonders.0.lon"
+    ],
+    "says": "Nea Paphos 34.760, 32.407",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Nea_Paphos_(ancient_city)"
+    ],
+    "opened": "2026-12-23"
+  },
+  {
+    "paths": [
+      "wonders.0.location"
+    ],
+    "covers": "on the coast at Kato Paphos, in the south-west of the island",
+    "says": "Kato Pafos, near the harbour; Paphos is on the south-west coast",
+    "sources": [
+      "https://www.visitcyprus.com/?p=469301",
+      "https://en.wikipedia.org/wiki/Paphos"
+    ],
+    "opened": "2026-12-23"
+  },
+  {
+    "paths": [
+      "wonders.0.about"
+    ],
+    "covers": "The ruins of Nea Paphos, a Hellenistic and Roman capital of Cyprus, lie scattered between the harbour and the shore.",
+    "says": "Capital through the Hellenistic and Roman eras; the city was moved to a place near the harbour",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Nea_Paphos_(ancient_city)",
+      "https://www.visitcyprus.com/?p=469259"
+    ],
+    "opened": "2026-12-23"
+  },
+  {
+    "paths": [
+      "wonders.0.about"
+    ],
+    "covers": "The star attraction is a group of Roman villas, the Houses of Dionysos, Theseus, Aion and Orpheus, with some of the finest floor mosaics in the Mediterranean, showing scenes from Greek myth.",
+    "says": "The mosaics of the four villas are considered among the finest in the eastern Mediterranean and show scenes from Greek mythology",
+    "sources": [
+      "https://www.visitcyprus.com/?p=469301"
+    ],
+    "opened": "2026-12-23"
+  },
+  {
+    "paths": [
+      "wonders.0.about"
+    ],
+    "covers": "The park also has an odeon, a fort and the Tombs of the Kings, great rock-cut tombs nearby.",
+    "says": "Also the Odeon, the Saranta Kolones Castle and the Tombs of the Kings",
+    "sources": [
+      "https://www.visitcyprus.com/?p=469259"
+    ],
+    "opened": "2026-12-23"
+  },
+  {
+    "paths": [
+      "wonders.0.about"
+    ],
+    "covers": "Together with the sanctuary at Old Paphos (Kouklia), the ruins are a UNESCO World Heritage Site.",
+    "says": "Nea Paphos, the Tombs of the Kings and Palaepaphos in modern Kouklia comprise the World Heritage Site",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Nea_Paphos_(ancient_city)"
+    ],
+    "opened": "2026-12-23"
+  },
+  {
+    "paths": [
+      "wonders.0.built"
+    ],
+    "covers": "founded in the late 4th century BC",
+    "says": "Founded in the late 4th century BC by Nicocles",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Nea_Paphos_(ancient_city)"
+    ],
+    "opened": "2026-12-23"
+  },
+  {
+    "paths": [
+      "wonders.0.built"
+    ],
+    "covers": "the Roman villas are of the 2nd to 5th centuries AD",
+    "says": "Villas of four Roman noblemen that date from the 2nd to the 5th centuries AD",
+    "sources": [
+      "https://www.visitcyprus.com/?p=469301"
+    ],
+    "opened": "2026-12-23"
+  },
+  {
+    "paths": [
+      "wonders.0.builtBy"
+    ],
+    "covers": "King Nicocles of Paphos, later the Ptolemies and Romans",
+    "says": "Founded by Nicocles; later built up under Ptolemaic and Roman administration",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Nea_Paphos_(ancient_city)"
+    ],
+    "opened": "2026-12-23"
+  },
+  {
+    "paths": [
+      "wonders.1.name",
+      "wonders.1.unesco.listed",
+      "wonders.1.unesco.year"
+    ],
+    "says": "World Heritage Site; nine of the churches inscribed in 1985",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Painted_Churches_in_the_Troodos_Region"
+    ],
+    "opened": "2026-12-23"
+  },
+  {
+    "paths": [
+      "wonders.1.native.text",
+      "wonders.1.native.latin"
+    ],
+    "says": "Greek: Τοιχογραφημένοι ναοί στην περιοχή του όρους Τρόοδος",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Painted_Churches_in_the_Troodos_Region"
+    ],
+    "opened": "2026-12-23"
+  },
+  {
+    "paths": [
+      "wonders.1.native.simpleEn",
+      "wonders.1.native.simpleRu"
+    ],
+    "says": "Greek spelling Τοιχογραφημένοι ναοί στην περιοχή του όρους Τρόοδος; the acute accent (tonos) indicates stress",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Painted_Churches_in_the_Troodos_Region",
+      "https://en.wikipedia.org/wiki/Greek_diacritics"
+    ],
+    "opened": "2026-12-23",
+    "rule": "Written Greek accent marks the stressed syllable"
+  },
+  {
+    "paths": [
+      "wonders.1.lat",
+      "wonders.1.lon"
+    ],
+    "says": "34.92027778, 33.09583333",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Painted_Churches_in_the_Troodos_Region"
+    ],
+    "opened": "2026-12-23"
+  },
+  {
+    "paths": [
+      "wonders.1.location"
+    ],
+    "covers": "in villages in the Troodos mountains in the middle of the island",
+    "says": "In the Troodos Mountains of central Cyprus; churches in Kakopetria, Pedoulas, Galata and other villages",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Painted_Churches_in_the_Troodos_Region"
+    ],
+    "opened": "2026-12-23"
+  },
+  {
+    "paths": [
+      "wonders.1.about"
+    ],
+    "covers": "Ten Byzantine churches and monasteries, from small chapels to large monasteries, stand in the Troodos mountains.",
+    "says": "Ten Byzantine churches and monasteries, ranging from small chapels to grand monasteries",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Painted_Churches_in_the_Troodos_Region"
+    ],
+    "opened": "2026-12-23"
+  },
+  {
+    "paths": [
+      "wonders.1.about"
+    ],
+    "covers": "Many have steep wooden roofs, and inside they are covered with wall paintings from the 11th to the 16th centuries, which trace the development of Byzantine painting in Cyprus.",
+    "says": "Steep-pitched wooden roofs; murals; churches of the 11th to the 16th century showing the influences affecting Cyprus over the Byzantine period",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Painted_Churches_in_the_Troodos_Region"
+    ],
+    "opened": "2026-12-23"
+  },
+  {
+    "paths": [
+      "wonders.1.about"
+    ],
+    "covers": "Among the best known are Panagia tou Arakos at Lagoudera, Panagia Phorbiotissa at Asinou, and Agios Nikolaos tis Stegis.",
+    "says": "List includes Agios Nikolaos tis Stegis, Panagia Phorviotissa (Asinou) and Panagia tou Arakou in Lagoudhera",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Painted_Churches_in_the_Troodos_Region"
+    ],
+    "opened": "2026-12-23"
+  },
+  {
+    "paths": [
+      "wonders.1.built"
+    ],
+    "says": "Churches of the 11th to the 16th century",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Painted_Churches_in_the_Troodos_Region"
+    ],
+    "opened": "2026-12-23"
+  },
+  {
+    "paths": [
+      "wonders.2.name",
+      "wonders.2.unesco.listed",
+      "wonders.2.unesco.year",
+      "wonders.2.built",
+      "wonders.2.builtBy"
+    ],
+    "says": "Khirokitia or Choirokoitia, Neolithic farming village founded around 7000 BC; World Heritage Site since 1998",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Khirokitia"
+    ],
+    "opened": "2026-12-23"
+  },
+  {
+    "paths": [
+      "wonders.2.native.text",
+      "wonders.2.native.latin"
+    ],
+    "says": "Greek Χοιροκοιτία, Choirokoitia",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Khirokitia"
+    ],
+    "opened": "2026-12-23"
+  },
+  {
+    "paths": [
+      "wonders.2.native.simpleEn",
+      "wonders.2.native.simpleRu"
+    ],
+    "says": "[çiɾociˈti.a]",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Khirokitia"
+    ],
+    "opened": "2026-12-23"
+  },
+  {
+    "paths": [
+      "wonders.2.lat",
+      "wonders.2.lon"
+    ],
+    "says": "34.796898, 33.343533",
+    "sources": [
+      "https://el.wikipedia.org/wiki/Χοιροκοιτία"
+    ],
+    "opened": "2026-12-23"
+  },
+  {
+    "paths": [
+      "wonders.2.location"
+    ],
+    "covers": "on a hillside above the Maroni river valley",
+    "says": "On the slope of a hill in the valley of the Maroni River",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Khirokitia"
+    ],
+    "opened": "2026-12-23"
+  },
+  {
+    "paths": [
+      "wonders.2.location"
+    ],
+    "covers": "about 6 km from the south coast",
+    "says": "Towards the southern coast of the island, about 6 km from the sea",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Khirokitia"
+    ],
+    "opened": "2026-12-23"
+  },
+  {
+    "paths": [
+      "wonders.2.about"
+    ],
+    "covers": "One of the best-preserved Neolithic settlements in the eastern Mediterranean.",
+    "says": "One of the most important and best preserved prehistoric sites of the eastern Mediterranean",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Khirokitia"
+    ],
+    "opened": "2026-12-23"
+  },
+  {
+    "paths": [
+      "wonders.2.about"
+    ],
+    "covers": "About 9,000 years ago, farmers built a village of round houses with stone lower walls on a steep hill, protected by a wall.",
+    "says": "Founded around 7000 BC; round buildings, lower parts often of stone; strong wall of stones 2.5 m thick; farming",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Khirokitia"
+    ],
+    "opened": "2026-12-23"
+  },
+  {
+    "paths": [
+      "wonders.2.about"
+    ],
+    "covers": "The dead were buried under the house floors.",
+    "says": "The dead were buried just under the floors of the houses",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Khirokitia"
+    ],
+    "opened": "2026-12-23"
+  },
+  {
+    "paths": [
+      "wonders.2.about"
+    ],
+    "covers": "Reconstructions of the round houses can be seen next to the excavated ones.",
+    "says": "Pictures: reconstructed structures at the site",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Khirokitia"
+    ],
+    "opened": "2026-12-23"
+  },
+  {
+    "paths": [
+      "wonders.3.name"
+    ],
+    "says": "Kourion, an ancient city",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Kourion"
+    ],
+    "opened": "2026-12-23"
+  },
+  {
+    "paths": [
+      "wonders.3.native.text",
+      "wonders.3.native.latin"
+    ],
+    "says": "Κούριο",
+    "sources": [
+      "https://el.wikipedia.org/wiki/Κούριο"
+    ],
+    "opened": "2026-12-23"
+  },
+  {
+    "paths": [
+      "wonders.3.native.simpleEn",
+      "wonders.3.native.simpleRu"
+    ],
+    "says": "Greek spelling Κούριο; the accent indicates stress",
+    "sources": [
+      "https://el.wikipedia.org/wiki/Κούριο",
+      "https://en.wikipedia.org/wiki/Greek_diacritics"
+    ],
+    "opened": "2026-12-23",
+    "rule": "Written Greek accent marks the stressed syllable"
+  },
+  {
+    "paths": [
+      "wonders.3.lat",
+      "wonders.3.lon"
+    ],
+    "says": "34.6642, 32.8877",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Kourion"
+    ],
+    "opened": "2026-12-23"
+  },
+  {
+    "paths": [
+      "wonders.3.location"
+    ],
+    "covers": "on a cliff above the sea on the south coast, near Episkopi",
+    "says": "On a limestone promontory nearly 100 m high on the southwestern coast, 1.3 km from Episkopi",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Kourion"
+    ],
+    "opened": "2026-12-23"
+  },
+  {
+    "paths": [
+      "wonders.3.about"
+    ],
+    "covers": "The ruins of a Greek and Roman city stand on a limestone headland, nearly 100 metres high, above the sea.",
+    "says": "Acropolis on a limestone promontory nearly 100 m high along the coast; Greek settlers, later Roman city",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Kourion"
+    ],
+    "opened": "2026-12-23"
+  },
+  {
+    "paths": [
+      "wonders.3.about"
+    ],
+    "covers": "The Greco-Roman theatre, rebuilt in the 2nd century AD, is still used for plays and other summer shows",
+    "says": "Took its current size in the 2nd century AD; today the scene of cultural activities and theatrical performances, especially in summer",
+    "sources": [
+      "https://www.visitcyprus.com/?p=469188"
+    ],
+    "opened": "2026-12-23"
+  },
+  {
+    "paths": [
+      "wonders.3.about"
+    ],
+    "covers": "the floors of the House of Eustolios and the House of Achilles have fine mosaics",
+    "says": "Mosaic floors cover most of the House of Eustolios; the House of Achilles has a mosaic of Achilles revealing his identity to Odysseus",
+    "sources": [
+      "https://visitcyprus.com/wp-content/uploads/2016/03/Archaeological_Site_of_Kourion_afigisi_en.pdf"
+    ],
+    "opened": "2026-12-23"
+  },
+  {
+    "paths": [
+      "wonders.3.about"
+    ],
+    "covers": "The city was damaged by an earthquake in AD 365.",
+    "says": "Earthquakes in the years 365 to 370",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Kourion"
+    ],
+    "opened": "2026-12-23"
+  },
+  {
+    "paths": [
+      "wonders.3.built"
+    ],
+    "says": "Bronze Age settlements in the area, Greek settlers in the 12th century BC; the majority of the remains are Roman and later",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Kourion"
+    ],
+    "opened": "2026-12-23"
+  },
+  {
+    "paths": [
+      "wonders.3.builtBy"
+    ],
+    "says": "Greek settlers from Argos; Roman city",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Kourion"
+    ],
+    "opened": "2026-12-23"
+  },
+  {
+    "paths": [
+      "wonders.4.name"
+    ],
+    "says": "Petra tou Romiou, also known as Aphrodite's Rock",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Petra_tou_Romiou"
+    ],
+    "opened": "2026-12-23"
+  },
+  {
+    "paths": [
+      "wonders.4.native.text",
+      "wonders.4.native.latin"
+    ],
+    "says": "Greek: Πέτρα του Ρωμιού",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Petra_tou_Romiou"
+    ],
+    "opened": "2026-12-23"
+  },
+  {
+    "paths": [
+      "wonders.4.native.simpleEn",
+      "wonders.4.native.simpleRu"
+    ],
+    "says": "Greek spelling Πέτρα του Ρωμιού; the acute accent (tonos) indicates stress",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Petra_tou_Romiou",
+      "https://en.wikipedia.org/wiki/Greek_diacritics"
+    ],
+    "opened": "2026-12-23",
+    "rule": "Written Greek accent marks the stressed syllable"
+  },
+  {
+    "paths": [
+      "wonders.4.lat",
+      "wonders.4.lon"
+    ],
+    "says": "34.663517, 32.62697",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Petra_tou_Romiou"
+    ],
+    "opened": "2026-12-23"
+  },
+  {
+    "paths": [
+      "wonders.4.location"
+    ],
+    "says": "Off the shore along the main road between Paphos and Limassol",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Petra_tou_Romiou"
+    ],
+    "opened": "2026-12-23"
+  },
+  {
+    "paths": [
+      "wonders.4.about"
+    ],
+    "covers": "A large rock, a sea stack, stands just off the shore beside the main road from Limassol to Paphos.",
+    "says": "A sea stack located off the shore along the main road between Paphos and Limassol",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Petra_tou_Romiou"
+    ],
+    "opened": "2026-12-23"
+  },
+  {
+    "paths": [
+      "wonders.4.about"
+    ],
+    "covers": "In legend this is where Aphrodite, the goddess of love, came out of the sea foam.",
+    "says": "Aphrodite was born of the sea foam; the foam from which the maiden arose is tied to this place",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Petra_tou_Romiou"
+    ],
+    "opened": "2026-12-23"
+  },
+  {
+    "paths": [
+      "wonders.4.about"
+    ],
+    "covers": "Its Greek name means \"rock of the Greek\", after Digenis Akritas, a hero of folk tales who is said to have thrown it at Saracen raiders.",
+    "says": "Rock of the Greek; Digenes hurled a huge rock to keep off the invading Saracens",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Petra_tou_Romiou"
+    ],
+    "opened": "2026-12-23"
+  },
+  {
+    "paths": [
+      "wonders.4.keyFact"
+    ],
+    "covers": "Aphrodite is said to have been born from the sea near here",
+    "says": "Local tradition: Aphrodite arose from the foam",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Petra_tou_Romiou"
+    ],
+    "opened": "2026-12-23"
+  },
+  {
+    "paths": [
+      "wonders.5.name"
+    ],
+    "says": "Kykkos Monastery",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Kykkos_Monastery"
+    ],
+    "opened": "2026-12-23"
+  },
+  {
+    "paths": [
+      "wonders.5.native.text",
+      "wonders.5.native.latin"
+    ],
+    "says": "Greek: Ιερά Μονή Κύκκου",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Kykkos_Monastery"
+    ],
+    "opened": "2026-12-23"
+  },
+  {
+    "paths": [
+      "wonders.5.native.simpleEn",
+      "wonders.5.native.simpleRu"
+    ],
+    "says": "Greek spelling Ιερά Μονή Κύκκου; the acute accent (tonos) indicates stress",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Kykkos_Monastery",
+      "https://en.wikipedia.org/wiki/Greek_diacritics"
+    ],
+    "opened": "2026-12-23",
+    "rule": "Written Greek accent marks the stressed syllable"
+  },
+  {
+    "paths": [
+      "wonders.5.lat",
+      "wonders.5.lon"
+    ],
+    "says": "34.984, 32.741",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Kykkos_Monastery"
+    ],
+    "opened": "2026-12-23"
+  },
+  {
+    "paths": [
+      "wonders.5.location"
+    ],
+    "covers": "high in the Troodos mountains, at about 1,200 m",
+    "says": "At an altitude of approximately 1,200 meters, about one kilometre from a peak in the western part of the Troodos range",
+    "sources": [
+      "https://visitcyprus.com/wp-content/uploads/2016/05/Monastery_of_Kykkos_afigisi_en.pdf"
+    ],
+    "opened": "2026-12-23"
+  },
+  {
+    "paths": [
+      "wonders.5.about"
+    ],
+    "covers": "The richest monastery on the island, founded around 1100, and tradition says by the Byzantine emperor Alexios I Komnenos.",
+    "says": "The wealthiest and most lavish on the island; founded around the end of the 11th century by Alexios I Komnenos",
+    "sources": [
+      "https://www.visitcyprus.com/?p=469403",
+      "https://visitcyprus.com/wp-content/uploads/2016/05/Monastery_of_Kykkos_afigisi_en.pdf"
+    ],
+    "opened": "2026-12-23"
+  },
+  {
+    "paths": [
+      "wonders.5.about"
+    ],
+    "covers": "Its holiest object is an icon of the Virgin, said to be painted by Saint Luke, which is kept hidden behind a silver cover.",
+    "says": "Icon of the Virgin reputedly painted by Apostle Luke, covered in silver-gilt; the face is never revealed",
+    "sources": [
+      "https://visitcyprus.com/wp-content/uploads/2016/05/Monastery_of_Kykkos_afigisi_en.pdf"
+    ],
+    "opened": "2026-12-23"
+  },
+  {
+    "paths": [
+      "wonders.5.about"
+    ],
+    "covers": "The buildings, with bright mosaics and wall paintings, have been rebuilt after several fires, and nothing of the original monastery remains.",
+    "says": "Mosaics and frescoes in the courts; no remains of the original monastery, burned down many times",
+    "sources": [
+      "https://visitcyprus.com/wp-content/uploads/2016/05/Monastery_of_Kykkos_afigisi_en.pdf",
+      "https://en.wikipedia.org/wiki/Kykkos_Monastery"
+    ],
+    "opened": "2026-12-23"
+  },
+  {
+    "paths": [
+      "wonders.5.about"
+    ],
+    "covers": "Archbishop Makarios III began his religious life here and is buried at Throni, a hill nearby.",
+    "says": "Makarios III started his ecclesiastical career here; buried on Mount Throni near the monastery",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Kykkos_Monastery",
+      "https://en.wikipedia.org/wiki/Makarios_III"
+    ],
+    "opened": "2026-12-23"
+  },
+  {
+    "paths": [
+      "wonders.5.built"
+    ],
+    "says": "Founded around the end of the 11th century",
+    "sources": [
+      "https://visitcyprus.com/wp-content/uploads/2016/05/Monastery_of_Kykkos_afigisi_en.pdf"
+    ],
+    "opened": "2026-12-23"
+  },
+  {
+    "paths": [
+      "wonders.5.builtBy"
+    ],
+    "says": "Founded by Byzantine Emperor Alexios I Komnenos",
+    "sources": [
+      "https://visitcyprus.com/wp-content/uploads/2016/05/Monastery_of_Kykkos_afigisi_en.pdf"
+    ],
+    "opened": "2026-12-23"
+  },
+  {
+    "paths": [
+      "wonders.6.name",
+      "wonders.6.native.text",
+      "wonders.6.native.latin"
+    ],
+    "says": "Famagusta; Greek Αμμόχωστος, Ammóchostos; Turkish Gazimağusa",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Famagusta"
+    ],
+    "opened": "2026-12-23"
+  },
+  {
+    "paths": [
+      "wonders.6.native.simpleEn",
+      "wonders.6.native.simpleRu"
+    ],
+    "says": "[aˈmoxostos]; [ɡaːzimaˈusa]",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Famagusta"
+    ],
+    "opened": "2026-12-23"
+  },
+  {
+    "paths": [
+      "wonders.6.lat",
+      "wonders.6.lon"
+    ],
+    "says": "35.125, 33.94166667",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Famagusta"
+    ],
+    "opened": "2026-12-23"
+  },
+  {
+    "paths": [
+      "wonders.6.location"
+    ],
+    "covers": "on the east coast of the island, in the area administered by Turkish Cypriot authorities since 1974",
+    "says": "City on the eastern coast, in Northern Cyprus since the invasion of 1974",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Famagusta"
+    ],
+    "opened": "2026-12-23"
+  },
+  {
+    "paths": [
+      "wonders.6.about"
+    ],
+    "covers": "A medieval walled port, once one of the richest cities of the Mediterranean.",
+    "says": "By the mid-14th century said to have the richest citizens in the world; harbour and walls",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Famagusta"
+    ],
+    "opened": "2026-12-23"
+  },
+  {
+    "paths": [
+      "wonders.6.about"
+    ],
+    "covers": "Its Venetian walls, with great bastions, still stand almost complete",
+    "says": "Condition: intact; 14 bastions, part of the Venetian fortifications around the historic centre",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Fortifications_of_Famagusta"
+    ],
+    "opened": "2026-12-23"
+  },
+  {
+    "paths": [
+      "wonders.6.about"
+    ],
+    "covers": "inside are many medieval churches, among them the Gothic Cathedral of Saint Nicholas, built in the French style in the 14th century and used as a mosque since 1571.",
+    "says": "Known as the district of churches; Gothic cathedral like French models, consecrated in 1328, a mosque since 1571",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Famagusta",
+      "https://en.wikipedia.org/wiki/Lala_Mustafa_Pasha_Mosque"
+    ],
+    "opened": "2026-12-23"
+  },
+  {
+    "paths": [
+      "wonders.6.about"
+    ],
+    "covers": "The city fell to the Ottomans in 1571 after a long siege.",
+    "says": "Siege from 17 September 1570 to 5 August 1571, more than ten months; the garrison surrendered",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Siege_of_Famagusta"
+    ],
+    "opened": "2026-12-23"
+  },
+  {
+    "paths": [
+      "wonders.6.about"
+    ],
+    "covers": "Nearby lie the ruins of ancient Salamis.",
+    "says": "Salamis, ancient city 6 km north of modern Famagusta",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Salamis,_Cyprus"
+    ],
+    "opened": "2026-12-23"
+  },
+  {
+    "paths": [
+      "wonders.6.about"
+    ],
+    "covers": "The city is now in the north, administered by Turkish Cypriot authorities.",
+    "says": "City and municipality in Northern Cyprus",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Famagusta"
+    ],
+    "opened": "2026-12-23"
+  },
+  {
+    "paths": [
+      "wonders.6.built",
+      "wonders.6.builtBy"
+    ],
+    "says": "First walls by the Lusignan kingdom; rebuilt by the Venetians in the 15th and 16th centuries",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Fortifications_of_Famagusta"
+    ],
+    "opened": "2026-12-23"
+  },
+  {
+    "paths": [
+      "wonders.7.name"
+    ],
+    "says": "City noted for its historic harbour and castle",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Kyrenia"
+    ],
+    "opened": "2026-12-23"
+  },
+  {
+    "paths": [
+      "wonders.7.native.text",
+      "wonders.7.native.latin"
+    ],
+    "says": "Greek Κερύνεια, Kerýneia; Turkish Girne",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Kyrenia"
+    ],
+    "opened": "2026-12-23"
+  },
+  {
+    "paths": [
+      "wonders.7.native.simpleEn",
+      "wonders.7.native.simpleRu"
+    ],
+    "says": "Greek spelling Κερύνεια; Turkish [ˈɟiɾne]",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Kyrenia",
+      "https://en.wikipedia.org/wiki/Greek_diacritics"
+    ],
+    "opened": "2026-12-23",
+    "rule": "Written Greek accent marks the stressed syllable"
+  },
+  {
+    "paths": [
+      "wonders.7.lat",
+      "wonders.7.lon"
+    ],
+    "says": "35.341389, 33.322222",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Kyrenia_Castle"
+    ],
+    "opened": "2026-12-23"
+  },
+  {
+    "paths": [
+      "wonders.7.location"
+    ],
+    "covers": "on the north coast, in the area administered by Turkish Cypriot authorities since 1974",
+    "says": "City on the northern coast, under the control of Northern Cyprus since the invasion of 1974",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Kyrenia"
+    ],
+    "opened": "2026-12-23"
+  },
+  {
+    "paths": [
+      "wonders.7.about"
+    ],
+    "covers": "A small horseshoe-shaped harbour, ringed by restaurants and bars",
+    "says": "Restaurants and bars surround the horseshoe-shaped Old Harbour",
+    "sources": [
+      "https://www.visitncy.com/?p=1704"
+    ],
+    "opened": "2026-12-23"
+  },
+  {
+    "paths": [
+      "wonders.7.about"
+    ],
+    "covers": "is guarded by a sturdy castle with massive walls, built by the Byzantines and strengthened by the Lusignans and then the Venetians.",
+    "says": "Byzantine castle of the 7th century, enlarged by the Lusignans and in 1540 by the Venetians, with thick walls",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Kyrenia_Castle"
+    ],
+    "opened": "2026-12-23"
+  },
+  {
+    "paths": [
+      "wonders.7.about"
+    ],
+    "covers": "The castle houses a museum with the Kyrenia ship, a Greek merchant ship from the 4th century BC found on the seabed nearby.",
+    "says": "Shipwreck museum with a Greek merchant ship of the 4th century BC, wrecked outside Kyrenia harbour",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Kyrenia_Castle",
+      "https://en.wikipedia.org/wiki/The_Kyrenia_Ship"
+    ],
+    "opened": "2026-12-23"
+  },
+  {
+    "paths": [
+      "wonders.7.about"
+    ],
+    "covers": "Kyrenia lies on the north coast below the Kyrenia mountain range, in the north of the island.",
+    "says": "On the northern coast; the Kyrenia mountain range is outside the town",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Kyrenia"
+    ],
+    "opened": "2026-12-23"
+  },
+  {
+    "paths": [
+      "wonders.7.built",
+      "wonders.7.builtBy"
+    ],
+    "says": "Byzantine castle of the 7th century, enlarged by the Lusignans, given its present look by the Venetians from 1540",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Kyrenia_Castle"
+    ],
+    "opened": "2026-12-23"
+  },
+  {
+    "paths": [
+      "wonders.8.name",
+      "wonders.8.location"
+    ],
+    "says": "Akamas, a promontory and cape at the northwest extremity of Cyprus; peninsula",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Akamas"
+    ],
+    "opened": "2026-12-23"
+  },
+  {
+    "paths": [
+      "wonders.8.native.text",
+      "wonders.8.native.latin"
+    ],
+    "says": "Greek: Ακάμας",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Akamas"
+    ],
+    "opened": "2026-12-23"
+  },
+  {
+    "paths": [
+      "wonders.8.native.simpleEn",
+      "wonders.8.native.simpleRu"
+    ],
+    "says": "Greek spelling Ακάμας; the acute accent (tonos) indicates stress",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Akamas",
+      "https://en.wikipedia.org/wiki/Greek_diacritics"
+    ],
+    "opened": "2026-12-23",
+    "rule": "Written Greek accent marks the stressed syllable"
+  },
+  {
+    "paths": [
+      "wonders.8.lat",
+      "wonders.8.lon"
+    ],
+    "says": "Χερσόνησος Ακάμα: 35.0013622, 32.3227276",
+    "sources": [
+      "https://www.openstreetmap.org/relation/14980373"
+    ],
+    "opened": "2026-12-23"
+  },
+  {
+    "paths": [
+      "wonders.8.about"
+    ],
+    "covers": "A mountainous peninsula with no roads through its heartland.",
+    "says": "Due to its mountainous nature there are no roads through its heartland",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Akamas"
+    ],
+    "opened": "2026-12-23"
+  },
+  {
+    "paths": [
+      "wonders.8.about"
+    ],
+    "covers": "A walking trail leads into the Avakas Gorge, cut through limestone",
+    "says": "The Avakas Gorge Trail; the gorge was eroded into limestone rocks",
+    "sources": [
+      "https://www.visitcyprus.com/?p=468316"
+    ],
+    "opened": "2026-12-23"
+  },
+  {
+    "paths": [
+      "wonders.8.about"
+    ],
+    "covers": "at Lara Bay green and loggerhead turtles come ashore to lay their eggs.",
+    "says": "Lara is a nesting site for both Caretta caretta and Chelonia mydas; turtle hatchery at Lara Bay",
+    "sources": [
+      "https://en.politis.com.cy/opinion/1028119/viewpoint-lara-is-not-just-another-beach",
+      "https://en.wikipedia.org/wiki/Akamas"
+    ],
+    "opened": "2026-12-23"
+  },
+  {
+    "paths": [
+      "wonders.8.about"
+    ],
+    "covers": "The Baths of Aphrodite, a small grotto and pool near Polis, are said to be where the goddess bathed.",
+    "says": "Natural grotto where legend says Aphrodite bathed; near Polis",
+    "sources": [
+      "https://www.visitcyprus.com/?p=469265",
+      "https://en.wikipedia.org/wiki/Akamas"
+    ],
+    "opened": "2026-12-23"
+  },
+  {
+    "paths": [
+      "wonders.8.keyFact"
+    ],
+    "covers": "Lara Bay, on the peninsula, is a nesting beach for green and loggerhead turtles",
+    "says": "Nesting site for both Caretta caretta and Chelonia mydas",
+    "sources": [
+      "https://en.politis.com.cy/opinion/1028119/viewpoint-lara-is-not-just-another-beach"
+    ],
+    "opened": "2026-12-23"
+  },
+  {
+    "paths": [
+      "wonders.9.name"
+    ],
+    "says": "Cape Greco, also known as Capo Greco",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Cape_Greco"
+    ],
+    "opened": "2026-12-23"
+  },
+  {
+    "paths": [
+      "wonders.9.native.text",
+      "wonders.9.native.latin"
+    ],
+    "says": "Greek: Κάβο Γκρέκο",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Cape_Greco"
+    ],
+    "opened": "2026-12-23"
+  },
+  {
+    "paths": [
+      "wonders.9.native.simpleEn",
+      "wonders.9.native.simpleRu"
+    ],
+    "says": "Greek spelling Κάβο Γκρέκο; the acute accent (tonos) indicates stress",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Cape_Greco",
+      "https://en.wikipedia.org/wiki/Greek_diacritics"
+    ],
+    "opened": "2026-12-23",
+    "rule": "Written Greek accent marks the stressed syllable"
+  },
+  {
+    "paths": [
+      "wonders.9.lat",
+      "wonders.9.lon"
+    ],
+    "says": "Κάβο Γκρέκο: 34.9597177, 34.0838064",
+    "sources": [
+      "https://www.openstreetmap.org/node/702807001"
+    ],
+    "opened": "2026-12-23"
+  },
+  {
+    "paths": [
+      "wonders.9.location"
+    ],
+    "covers": "at the south-eastern tip of the island, near Ayia Napa and Protaras",
+    "says": "Headland in the southeastern part of the island, between Ayia Napa and Protaras",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Cape_Greco"
+    ],
+    "opened": "2026-12-23"
+  },
+  {
+    "paths": [
+      "wonders.9.about"
+    ],
+    "covers": "A rocky headland of limestone cliffs and sea caves, with clear water below.",
+    "says": "Rugged limestone cliffs, clear Mediterranean waters and sea caves",
+    "sources": [
+      "https://cyprus-mail.com/2026/07/18/cape-greco"
+    ],
+    "opened": "2026-12-23"
+  },
+  {
+    "paths": [
+      "wonders.9.about"
+    ],
+    "covers": "A national forest park with walking paths covers the cape, and a natural rock bridge and sea caves attract divers and boat trips.",
+    "says": "Forest park with walking paths; natural arch \"Kamara tou Koraka\"; popular with divers; boat trips pass the caves",
+    "sources": [
+      "https://ru.wikipedia.org/wiki/Греко_(мыс)",
+      "https://cyprus-mail.com/2026/07/18/cape-greco"
+    ],
+    "opened": "2026-12-23"
+  },
+  {
+    "paths": [
+      "wonders.9.about"
+    ],
+    "covers": "It is the easternmost point of the government-controlled area, and photographers come for the sunrise.",
+    "says": "Easternmost point under the Republic's control, the island's own being Cape Andreas; sunrise is popular with photographers",
+    "sources": [
+      "https://ru.wikipedia.org/wiki/Греко_(мыс)",
+      "https://cyprus-mail.com/2026/07/18/cape-greco"
+    ],
+    "opened": "2026-12-23"
+  },
+  {
+    "paths": [
+      "wonders.9.keyFact"
+    ],
+    "covers": "A natural rock bridge and sea caves lie along its cliffs",
+    "says": "Natural bridge near Cape Greco; sea caves in the limestone cliffs",
+    "sources": [
+      "https://ru.wikipedia.org/wiki/Греко_(мыс)",
+      "https://en.wikipedia.org/wiki/Cape_Greco"
+    ],
+    "opened": "2026-12-23"
+  },
+  {
+    "paths": [
+      "dishes.0.name",
+      "dishes.0.native.text",
+      "dishes.0.native.latin"
+    ],
+    "says": "Halloumi, Greek χαλλούμι, khalloúmi",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Halloumi"
+    ],
+    "opened": "2026-12-23"
+  },
+  {
+    "paths": [
+      "dishes.0.native.simpleEn",
+      "dishes.0.native.simpleRu"
+    ],
+    "says": "[xaˈlumi]",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Halloumi"
+    ],
+    "opened": "2026-12-23"
+  },
+  {
+    "paths": [
+      "dishes.0.about"
+    ],
+    "covers": "A firm, salty, springy cheese made from sheep's and goat's milk, often with a little mint folded in.",
+    "says": "Semi-hard, elastic, salted cheese of goat and sheep milk, garnished with mint leaves",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Halloumi"
+    ],
+    "opened": "2026-12-23"
+  },
+  {
+    "paths": [
+      "dishes.0.about"
+    ],
+    "covers": "It holds its shape when heated, so it is grilled or fried until golden and eaten in pitta bread with tomato; fresh, it is often served with watermelon.",
+    "says": "Grilled or fried until golden; grilled it is served in pitta with tomato, uncooked with watermelon; fried without melting",
+    "sources": [
+      "https://cyprus-mail.com/2025/12/09/traditional-cypriot-dishes-a-guide-to-the-most-popular-foods-in-cyprus",
+      "https://en.wikipedia.org/wiki/Halloumi"
+    ],
+    "opened": "2026-12-23"
+  },
+  {
+    "paths": [
+      "dishes.0.about"
+    ],
+    "covers": "It has had EU protected status since 2021.",
+    "says": "April 2021: the European Commission registered halloumi as a PDO",
+    "sources": [
+      "https://news.gtp.gr/2021/04/14/eu-registers-halloumi-cypriot-protected-designation-origin-pdo-product/"
+    ],
+    "opened": "2026-12-23"
+  },
+  {
+    "paths": [
+      "dishes.0.about"
+    ],
+    "covers": "Turkish Cypriots call it hellim.",
+    "says": "The Cypriot Turkish name is hellim",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Halloumi"
+    ],
+    "opened": "2026-12-23"
+  },
+  {
+    "paths": [
+      "dishes.1.name",
+      "dishes.1.native.text",
+      "dishes.1.native.latin"
+    ],
+    "says": "Kleftiko, Greek κλέφτικο",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Kleftiko"
+    ],
+    "opened": "2026-12-23"
+  },
+  {
+    "paths": [
+      "dishes.1.native.simpleEn",
+      "dishes.1.native.simpleRu"
+    ],
+    "says": "[ˈkleftiko]",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Kleftiko"
+    ],
+    "opened": "2026-12-23"
+  },
+  {
+    "paths": [
+      "dishes.1.about"
+    ],
+    "covers": "Lamb slow-baked for hours with potatoes, lemon, garlic and oregano, traditionally in a sealed clay oven, until the meat is very tender.",
+    "says": "Slow-roasted lamb with garlic, lemon and oregano, cooked in sealed clay ovens until incredibly tender, served with potatoes from the same oven",
+    "sources": [
+      "https://cyprus-mail.com/2025/12/09/traditional-cypriot-dishes-a-guide-to-the-most-popular-foods-in-cyprus"
+    ],
+    "opened": "2026-12-23"
+  },
+  {
+    "paths": [
+      "dishes.1.about"
+    ],
+    "covers": "The name comes from \"klephts\", the mountain bandits who, according to the story, cooked stolen sheep in a pit so that no smoke would give them away.",
+    "says": "Named after the klephts, guerrillas and outlaws, who cooked meat in a covered pit to avoid detection; root word: to steal",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Kleftiko"
+    ],
+    "opened": "2026-12-23"
+  },
+  {
+    "paths": [
+      "dishes.2.name",
+      "dishes.2.native.text",
+      "dishes.2.native.latin"
+    ],
+    "says": "Souvla, Greek σούβλα",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Souvla"
+    ],
+    "opened": "2026-12-23"
+  },
+  {
+    "paths": [
+      "dishes.2.native.simpleEn",
+      "dishes.2.native.simpleRu"
+    ],
+    "says": "σούβλα /ˈsu.vla/",
+    "sources": [
+      "https://en.wiktionary.org/wiki/σούβλα"
+    ],
+    "opened": "2026-12-23"
+  },
+  {
+    "paths": [
+      "dishes.2.about"
+    ],
+    "covers": "Big pieces of pork, lamb or chicken on a long skewer, cooked slowly over charcoal.",
+    "says": "Large pieces of lamb, pork or chicken on a long skewer over a charcoal barbecue, slow cooked",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Souvla"
+    ],
+    "opened": "2026-12-23"
+  },
+  {
+    "paths": [
+      "dishes.2.about"
+    ],
+    "covers": "It is a staple of family gatherings and holidays such as Easter in Cyprus.",
+    "says": "A staple at family gatherings and festivities; eaten at Christmas and Easter",
+    "sources": [
+      "https://cyprus-mail.com/2025/12/09/traditional-cypriot-dishes-a-guide-to-the-most-popular-foods-in-cyprus",
+      "https://en.wikipedia.org/wiki/Souvla"
+    ],
+    "opened": "2026-12-23"
+  },
+  {
+    "paths": [
+      "extras.sport"
+    ],
+    "covers": "Football is the most popular sport: APOEL of Nicosia became the first Cypriot club to reach the quarter-finals of the Champions League, in 2011-12.",
+    "says": "Football is the most popular sport; APOEL, first Cypriot team in the Champions League quarter-finals, 2011-12",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Sport_in_Cyprus",
+      "https://en.wikipedia.org/wiki/APOEL_FC"
+    ],
+    "opened": "2026-12-23"
+  },
+  {
+    "paths": [
+      "extras.sport"
+    ],
+    "covers": "In 2012 the sailor Pavlos Kontides won silver in the Laser class in London, the first Olympic medal in the history of Cyprus.",
+    "says": "Silver in the Laser class at London 2012, the country's first-ever Olympic medal",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Pavlos_Kontides",
+      "https://en.wikipedia.org/wiki/Sport_in_Cyprus"
+    ],
+    "opened": "2026-12-23"
+  },
+  {
+    "paths": [
+      "extras.contribution"
+    ],
+    "covers": "Copper: the metal that made the island rich in antiquity; the English word \"copper\" comes from the Latin name for it, cyprium.",
+    "says": "From Latin aes cyprium, metal of Cyprus, where much copper was mined",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Copper"
+    ],
+    "opened": "2026-12-23"
+  },
+  {
+    "paths": [
+      "extras.contribution"
+    ],
+    "covers": "Cyprus was also, in Greek myth, the birthplace of Aphrodite",
+    "says": "Local tradition: Aphrodite arose from the sea foam and was brought by the waves to Cyprus",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Petra_tou_Romiou"
+    ],
+    "opened": "2026-12-23"
+  },
+  {
+    "paths": [
+      "extras.contribution"
+    ],
+    "covers": "the home of Zeno, the founder of Stoic philosophy",
+    "says": "Zeno of Citium, Cyprus, founder of the Stoic school",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Zeno_of_Citium"
+    ],
+    "opened": "2026-12-23"
+  },
+  {
+    "paths": [
+      "extras.contribution"
+    ],
+    "covers": "the home of halloumi",
+    "says": "Cheese originating from Cyprus",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Halloumi"
+    ],
+    "opened": "2026-12-23"
+  },
+  {
+    "paths": [
+      "extras.contribution"
+    ],
+    "covers": "of Commandaria, a sweet wine often described as one of the oldest wines still made.",
+    "says": "Sweet dessert wine, the oldest named wine still in production",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Commandaria"
+    ],
+    "opened": "2026-12-23"
+  },
+  {
+    "paths": [
+      "gov:system",
+      "gov:leaders.0.role",
+      "gov:leaders.0.headOf",
+      "gov:leaders.0.main"
+    ],
+    "says": "Full presidential system; the president is head of state and head of government",
+    "sources": [
+      "https://en.wikipedia.org/wiki/President_of_Cyprus"
+    ],
+    "opened": "2026-12-23"
+  },
+  {
+    "paths": [
+      "gov:summary"
+    ],
+    "covers": "Cyprus has a presidential system with no Prime Minister: the President, elected directly for five years, is both head of state and head of government and appoints the ministers.",
+    "says": "Elected for five years by direct ballot; head of state and of government; appoints eleven ministers",
+    "sources": [
+      "https://en.wikipedia.org/wiki/President_of_Cyprus"
+    ],
+    "opened": "2026-12-23"
+  },
+  {
+    "paths": [
+      "gov:summary"
+    ],
+    "covers": "Since 1974 the government has no control over the northern third of the island.",
+    "says": "Northern Cyprus governs the northern third of the island since the invasion of 1974",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Geography_of_Cyprus",
+      "https://en.wikipedia.org/wiki/Northern_Cyprus"
+    ],
+    "opened": "2026-12-23"
+  },
+  {
+    "paths": [
+      "gov:leaders.0.name"
+    ],
+    "says": "Nikos Christodoulides, President of Cyprus; in office on 18 November 2026",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Nikos_Christodoulides",
+      "https://cyprus-mail.com/2026/11/18/christodoulides-calls-for-closer-cyprus-greece-ties-in-the-face-of-global-uncertainty"
+    ],
+    "opened": "2026-12-23"
+  },
+  {
+    "paths": [
+      "gov:leaders.0.ru"
+    ],
+    "says": "Никос Христодулидис",
+    "sources": [
+      "https://ru.wikipedia.org/wiki/Христодулидис,_Никос"
+    ],
+    "opened": "2026-12-23"
+  },
+  {
+    "paths": [
+      "gov:leaders.0.native.text",
+      "gov:leaders.0.native.latin"
+    ],
+    "says": "Greek: Νίκος Χριστοδουλίδης",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Nikos_Christodoulides"
+    ],
+    "opened": "2026-12-23"
+  },
+  {
+    "paths": [
+      "gov:leaders.0.native.simpleEn",
+      "gov:leaders.0.native.simpleRu"
+    ],
+    "says": "Greek spelling Νίκος Χριστοδουλίδης; the acute accent (tonos) indicates stress",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Nikos_Christodoulides",
+      "https://en.wikipedia.org/wiki/Greek_diacritics"
+    ],
+    "opened": "2026-12-23",
+    "rule": "Written Greek accent marks the stressed syllable"
+  },
+  {
+    "paths": [
+      "gov:leaders.0.since"
+    ],
+    "says": "Assumed office 28 February 2023",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Nikos_Christodoulides"
+    ],
+    "opened": "2026-12-23"
+  },
+  {
+    "paths": [
+      "gov:leaders.0.power"
+    ],
+    "covers": "Head of state and of government.",
+    "says": "Head of state and head of government",
+    "sources": [
+      "https://en.wikipedia.org/wiki/President_of_Cyprus"
+    ],
+    "opened": "2026-12-23"
+  },
+  {
+    "paths": [
+      "gov:leaders.0.power"
+    ],
+    "covers": "Appoints the Council of Ministers, leads foreign policy and can veto some laws.",
+    "says": "Appoints the ministers; veto on laws and council decisions on external policy, security and defence",
+    "sources": [
+      "https://en.wikipedia.org/wiki/President_of_Cyprus"
+    ],
+    "opened": "2026-12-23"
+  }
+]

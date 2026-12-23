@@ -11,6 +11,16 @@ A calm, mobile-first app for learning general knowledge, starting with one categ
 - Personal, non-commercial use. Interface in English. Every foreign word also gets Russian sound-spelling, and Russian names are shown, because the owner reads Russian.
 - Built with Vite, React and TypeScript. Country data is in JSON files checked against a schema.
 
+## Owner's standing order (23 December 2026)
+
+Work through this without asking for approval. Decide by the rules in `CLAUDE.md`, write every decision that would normally be a question into `CONTENT-NOTES.md` under "Decisions made without the owner", and publish each batch as soon as it passes the checks:
+
+1. Finish all remaining audit batches.
+2. Trace the 63 earlier-audited countries under "no source, no claim" (remove what can't be traced).
+3. Write the new countries of the next two regions, East Africa and then Southern Africa, with the full process (source first, audit, validator at 0 errors).
+
+Stop and ask only if something could cause real damage (deleting data, breaking the app, a change that can't be undone). At the end, send the owner one summary of everything.
+
 ## Build plan (from the spec) and progress
 
 | Phase | What | Status |

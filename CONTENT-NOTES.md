@@ -24,6 +24,7 @@ Dated; check each item on or soon after its date, update the files, then delete 
 - **February 2027:** Myanmar's planned peace conference (Min Aung Hlaing, Nov 2026); MMR recent block.
 - **1 July 2027:** the World Bank's new income groups (16 country files name one: search for "-income").
 - **2027:** Pakse's proposed new name (LAO). Laos 2025 census city figures (LAO cities use 2015); Cambodia/Thailand border and sea-boundary talks (KHM, THA recent blocks); Najib's appeal (MYS).
+- **Ongoing:** Hashim Thaçi's appeal at the Kosovo Specialist Chambers (case KSC-CA-2026-04; XKX recent block); the protests in Albania against the Rama government (ALB recent block); Montenegro's EU chapters, 27 of 33 closed on 15 Dec 2026 (MNE recent block).
 - **January 2027:** New Zealand's new government (talks with the Opportunity Party after the 7 Nov 2026 election; gov/NZL.json says caretaker Luxon); Governor-General Kiro's term ends 31 Mar 2027.
 - **June 2027:** Australia's 2026 Census results (AUS population and cities).
 - **3 Feb 2027:** Fiji general election and constitutional referendum (gov/FJI.json: PM Rabuka); date announced 18 Dec 2026; the referendum date is disputed and depends on Parliament passing the amendment bill.
@@ -60,6 +61,19 @@ Dated; check each item on or soon after its date, update the files, then delete 
 - **By July 2027:** Uzbekistan's final 2026 census results (UZB.json uses the preliminary 39,047,321).
 - **1 Jan 2028 (also):** Uzbekistan's Usto Mumin and Alexander Volkov (died 1957) can be added as artists.
 - **1 Jan 2031:** artists who died in 1960: Bulgaria's Vladimir Dimitrov-Maystora.
+
+## Decisions made without the owner
+
+The owner asked (23 Dec 2026) for the remaining audits, the tracing of the 63 earlier-audited countries and the next two regions to be done without asking for approval. Every decision that would normally have been a question to the owner is listed here, newest batch last, for a later review.
+
+### Audit batch 10 (Monaco, Malta, Cyprus, Montenegro, North Macedonia, Kosovo, Albania)
+- **Kosovo, recent news:** added the war-crimes conviction of former president Hashim Thaçi (16 Sept 2026, 25 years; under appeal). The text gives the court's findings and says that he denied the charges.
+- **Kosovo, dishes:** fërgesë (a dish of Tirana) replaced by Tavë Prizreni, the regional dish that has a source and a free photo.
+- **Kosovo, war text:** "about 200,000 Serbs, Roma and others left" replaced by the UN refugee agency's count, 210,000 registered as displaced.
+- **Albania, recent news:** added the protests against Prime Minister Rama (May to December 2026), with his own answer to them.
+- **Monaco, religion:** took Pew's 2010 figures instead of a newer estimate whose source could not be opened.
+- **Malta:** the temples of Ħaġar Qim and Mnajdra carry the year they were listed themselves (1992), not the year of the first temple on the list (1980). Same for the Albanian shore of Lake Ohrid (2019, not 1979).
+- **Unknown stress:** names without a published stress (Çavdarbasha, Bogorodica Ljeviška, Daija, Zla Kolata, Spajić) are shown as "stress not known" rather than guessed.
 
 ## Finland (Phase 2 sample)
 
@@ -670,6 +684,8 @@ Dated; check each item on or soon after its date, update the files, then delete 
 
 ### Monaco
 
+*Written before the audit of 23 Dec 2026. Where it differs from "Audit batch 10" or the source log, those are right.*
+
 - **Population:** 38,857 residents (IMSEE, 2025 census). The 2024 figure was 38,423. Monegasque nationals are about 24% (news reports of the census) or 9,959 people (government "facts and figures" page, about 26%); the sources differ, so no percentage is given in the file.
 - **Area:** 2.08 km² (208 ha, IMSEE "Geography of Monaco" page, no year given). Other sources say 2.02 or "about 2" km², and the new Mareterra district (about 6 ha of reclaimed sea, opened 2024) may or may not be counted in each. IMSEE's 2.08 is used.
 - **Capital and cities:** Monaco is one city-state, so `capitals` holds "Monaco" (population = the whole country) and `largestCities` is empty (the validator warns "0 cities besides the capital"; this is expected). The quarters are described in the capital's text. Capital picture is a general harbour view.
@@ -680,7 +696,7 @@ Dated; check each item on or soon after its date, update the files, then delete 
 - **Ethnic groups:** no ethnic statistics. Listed by nationality (2025 census, press reports): Monégasques about 24%, French about 21%, Italians about 19.5%. Figures differ by report (French 8,270 or 8,473, Italians 7,482 to 7,559).
 - **Exports:** Monaco shares a customs union with France, and trade with France is not recorded, so export data are partial. IMSEE's Foreign Trade Observatory names jewellery and fashion, perfumes and cosmetics, pharmaceuticals and plastics among the main categories; motor vehicles lead in some years (mostly trade, not production). The list is approximate.
 - **Euro coins:** designs from the ECB and the European Commission (third series, 2025: Albert II portrait on €1 and €2). The Commission's Spanish page still says "seal" for the 10-50 cent coins; the English page and the ECB say "monogram". No pictures (euro designs are copyrighted).
-- **Anthem:** the melody's history is unclear. Charles Albrecht is credited with the music, with a piano arrangement published in 1896; Théophile Bellando de Castro wrote the first (French) version, dated 1841 or 1848 by different sources; Louis Notari wrote the Monégasque words in 1931. The text says "sources disagree". Recording: "Monaco National Anthem.ogg", instrumental by the US Navy Band (public domain).
+- **Anthem (settled, 23 Dec 2026):** the Prince's Palace says Théophile Bellando de Castro composed the song and Charles Albrecht revised it for its adoption in 1869; Léon Jehin's arrangement of 1914 is used today. Notari's Monégasque words: 1931 (the Palace says 1928). Recording: "Monaco National Anthem.ogg", instrumental by the US Navy Band (public domain).
 - **Timeline:** the capture of the Rock by Francesco Grimaldi on 8 January 1297 is a tradition that some historians dispute (written as "by tradition"). The Genoese fortress is dated 1191 (start) and 1215 (new four-tower fortress). The 1861 treaty (France recognises independence and buys Menton and Roquebrune) is dated by year only.
 - **Palace of the Grimaldis:** "the Grimaldis have held it since 1297" skips the French occupation of 1793 to 1814 and other short breaks.
 - **People: thin lists.** Monaco has few internationally known artists, writers or composers, and no film director that could honestly be called important. Artists: only Bosio (born in Monaco, worked in Paris and France). Writers: only Louis Notari, who has no free portrait. Composers: Léo Ferré (born in Monaco, but a French chansonnier more than a composer) and Charles Albrecht (anthem music; very little is known about him; no portrait). Directors: none listed. Historical: four instead of three (Grimaldi, Albert I, Rainier III, Grace Kelly) because Grace Kelly is the best-known name abroad and Francesco Grimaldi has no portrait.
@@ -723,6 +739,8 @@ Dated; check each item on or soon after its date, update the files, then delete 
 - **Mont Blanc:** 4,807.47 m was measured on 17 September 2026 by the Haute-Savoie surveyors (announced 14 October 2026); 2023 gave 4,805.59 m, 2021 gave 4,807.81 m.
 
 ### Malta
+
+*Written before the audit of 23 Dec 2026. Where it differs from "Audit batch 10" or the source log, those are right.*
 
 - **Population and city figures:** Country 588,254 is the NSO estimate for 31 Dec 2025. City figures come from NSO's end-2024 locality estimates as repeated by Worldometer (NR 122/2025, which I could not open directly): St Paul's Bay 40,204, Birkirkara 29,482, Mosta 25,496 (Sliema is next at about 22,700). Wikipedia quotes slightly different mid-2024 NSO numbers (St Paul's Bay 38,844, Mosta 25,379). Valletta 5,226 is the mid-2024 NSO figure (via Wikipedia); Worldometer and Wikidata give 5,197 (a 2021 census value). Years are marked 2024 for all four. Localities are administrative (local council) areas, not built-up areas, so St Paul's Bay is several resort districts (Buġibba, Qawra, Xemxija).
 - **Area:** 316 km² (Wikidata and common sources; the government's own site says 316 sq km). The NSO site refused automated access in December 2026; other figures are 315.7 km². Kept.
@@ -836,11 +854,14 @@ Dated; check each item on or soon after its date, update the files, then delete 
 - **Lead review (December 2026):** the 2026 World Cup group results in the helper's draft (beat Panama and Ghana, lost 4–2 to England) could not be confirmed, so the text now says only: second in Group L, then lost 2–1 to Portugal in the round of 32 (winner in stoppage time), checked on the web. Split's picture replaced by a view from Marjan; Tomislav now has his Zagreb statue as a picture (his portrait still shows initials).
 
 ### Cyprus
-- **City populations (owner's rule, December 2026):** the 2021 census counts municipalities, which in Cyprus are the towns themselves; ranked by that one method: Limassol 107,970, **Strovolos 70,823 (new)**, Larnaca 52,046. **Paphos dropped out** (37,991); Lakatamia (43,111) is next. Strovolos is a town of its own in Nicosia's built-up area (the open question from the last batch, now settled by the rule).
+
+*Written before the audit of 23 Dec 2026. Where it differs from "Audit batch 10" or the source log, those are right.*
+
+- **City populations:** 2021 census, by municipality: Limassol 107,970, Larnaca 52,046, Paphos 37,991. Strovolos (70,823) and Lakatamia (43,111) are part of Nicosia's built-up area and are skipped under the suburb rule (see "City lists under the suburb rule").
 - **Area:** 9,251 km² is the whole island (CIA: land 9,241, water 10); CYSTAT's page could not be opened in December 2026. The government-controlled area is about 5,896 km² and the north about 3,355 km²; whether the British Sovereign Base Areas (254 km²) sit inside the 5,896 was not checked.
 
 - **Which area the numbers cover.** Population (983,000, end of 2024, CYSTAT) is for the government-controlled areas only: the north and the two British Sovereign Base Areas are not included. Area (9,251 km²) is for the whole island (UN / Wikipedia). City figures are the 2021 census counts for the municipalities (CYSTAT, via citypopulation.de) and also cover only the government-controlled area. The census gave the whole Nicosia urban area about 255,000 and Limassol about 198,000; I used the municipality figures because the owner asked for "city proper". The Turkish Cypriot statistics office gives its own (separate) figures for the north (about 489,000 in a news item; not used, year and method not checked).
-- **Nicosia.** Municipality 56,479 is only the government-controlled part of a divided city. Strovolos (about 70,000) and Lakatamia (about 50,000) are separate municipalities in Nicosia's built-up area and are bigger than Paphos municipality; I treated them as parts of Nicosia and listed Limassol, Larnaca, Paphos as the next three "cities". A different reading could put Strovolos third. Please decide.
+- **Nicosia.** Municipality 56,479 is only the government-controlled part of a divided city.
 - **Capital name.** Native is written "Λευκωσία / Lefkoşa" with `lang` "el/tr" (Greek and Turkish names of the divided city); the audio script will need to handle the "/" form, as with Brussels.
 - **Region and continent.** `region` is "Southern Europe" (as in build-index.ts) and `continent` was first "Europe" (now Asia, see below), for consistency with the EU membership and the index region; geographically Cyprus is in Asia (Georgia has "Asia"). Change if you prefer.
 - **Religion.** 2021 census, government-controlled area: Orthodox 74.5% (688,075), Roman Catholic 1.5%, Muslim 2.1% (figures as quoted by Wikipedia and Cyprus Mail from the census tables; I did not open the CYSTAT table). The 2011 census gave 89.1% Orthodox, so the 2021 figure is much lower; I do not know the reason (question wording, new residents) and did not check. "Other Christian, other religion or none" is the remainder (21.9%) and may include "not stated". The north is not covered.
@@ -861,7 +882,6 @@ Dated; check each item on or soon after its date, update the files, then delete 
 - **Suggested changes elsewhere.** `scripts/native-names.json` and `scripts/capitals.json` are fine. Validator warns "GRC: sea neighbour CYP doesn't list GRC back": I added GRC to Cyprus's seaNeighbours so it matches Greece's file (the two have no agreed maritime border; remove both if you disagree).
 - **Continent:** set to Asia by the lead, following the UN grouping (Western Asia), as for Georgia. Cyprus is an EU member and the app's region is Southern Europe; the field is not shown in the app.
 - **Population:** 983,000 (end 2024) is the latest CYSTAT estimate found; the end-2025 figure is usually published around late December.
-- **Cities and Strovolos:** by municipality (the rule used for Portugal, where Sintra and Gaia were counted), Strovolos (about 70,000) and possibly Lakatamia are bigger than Paphos; they are suburbs inside Nicosia's built-up area, so Limassol, Larnaca and Paphos were kept. A question for the owner.
 - **Famagusta photo:** replaced by the lead with the Cathedral of Saint Nicholas / Lala Mustafa Pasha Mosque (A.Savin, Free Art Licence), because the first photo showed an ordinary street, not the walls or churches the text describes.
 
 
@@ -912,6 +932,9 @@ Dated; check each item on or soon after its date, update the files, then delete 
 - **Lead review (December 2026):** Pogačar's fifth Tour de France (2026) checked on the web; Milan Kučan was still alive and speaking in public in October 2026.
 
 ### Albania
+
+*Written before the audit of 23 Dec 2026. Where it differs from "Audit batch 10" or the source log, those are right.*
+
 - **Area:** 28,748 km² (CIA: land 27,398 + water 1,350; others round to 28,750). No INSTAT area figure could be found in December 2026, so the common figure is kept.
 - **City figures and units.** Wikidata and citypopulation.de give INSTAT 2023 census figures per city: Tirana 389,323, Durrës 101,728, Elbasan 66,834, Vlorë 66,320, Shkodër 61,633. The municipalities are much larger (Tirana 598,176, Durrës 153,614, Elbasan 115,101, Shkodër 102,434, Vlorë 83,683). I used the city figures and wrote both in each `about`. By municipality the third city would be Shkodër, not Vlorë. I could not open INSTAT's own PDFs (timeouts), so the figures come from citypopulation.de/Wikipedia, which cite INSTAT.
 - **Largest cities close calls.** Kashar (89,395) and Kamëz (61,739) are suburbs/separate municipalities beside Tirana; Kashar is an administrative unit of the Tirana area and was not counted as a city. Kamëz (a city of its own) is just below Vlorë.
@@ -952,6 +975,9 @@ Dated; check each item on or soon after its date, update the files, then delete 
 - **Lead review (December 2026):** remaining pictures downloaded and all looked at. Dropped the Kastel fortress photo (only a bare wall) and the Baščaršija wonder's copy of the Sarajevo city photo; burek photo replaced by a plain Sarajevo burek on a tray (the first one showed a pot on a picnic table). 2026 football checked on the web: play-off wins over Wales and Italy (1–1, 4–1 on penalties, Zenica, 31 March), third in Group B, lost 2–0 to the USA in the round of 32.
 
 ### Montenegro
+
+*Written before the audit of 23 Dec 2026. Where it differs from "Audit batch 10" or the source log, those are right.*
+
 - **City populations (owner's rule, December 2026):** now settlement figures, 2023 census (via citypopulation.de, citing MONSTAT; MONSTAT's own settlement tables could not be opened, so worth a re-check): Podgorica 173,024, Cetinje 12,460, Nikšić 54,394, **Budva 20,168 and Pljevlja 16,419 (new)**. Bar (town 15,868) and Bijelo Polje (town 11,635) dropped out; by municipality they were second and third. Budva's citadel and 1979 earthquake rebuilding and Pljevlja's Husein-pasha mosque (1590s) and Holy Trinity monastery were written from general knowledge.
 - **Area (updated December 2026):** 13,883 km², MONSTAT "Crna Gora u brojkama 2025" (revised each year as the cadastre work continues; the CIA and older yearbooks give 13,812).
 - **Capitals:** `scripts/capitals.json` lists two, Podgorica ("capital, seat of government") and Cetinje ("old royal capital"), so both are shown with a `role`. The constitution calls Cetinje the "Old Royal Capital" and the President's official seat is there; government and parliament are in Podgorica.
@@ -1016,6 +1042,8 @@ Dated; check each item on or soon after its date, update the files, then delete 
 
 ### Kosovo
 
+*Written before the audit of 23 Dec 2026. Where it differs from "Audit batch 10" or the source log, those are right.*
+
 - **Status wording:** neutral and consistent with SRB.json: independence declared 17 Feb 2008, recognised by about half of UN members, not by Serbia and several others, not a UN member. "About half" is a round figure; the exact count changes (some states withdrew recognition).
 - **numericCode:** ISO has no numeric code for Kosovo, but the schema needs three characters, so the file uses "000" (index.json has an empty string). The lead may prefer another placeholder.
 - **Borders:** the file lists ALB, MKD, MNE only. The validator rejects SRB because SRB.json does not list XKX (consistent with Serbia's position). Kosovo does have a boundary line with Serbia; the lead decides whether to add XKX to SRB.json borders or accept the omission.
@@ -1042,6 +1070,8 @@ Dated; check each item on or soon after its date, update the files, then delete 
 - **Lead review (December 2026):** borders now list Serbia, and SRB.json lists Kosovo, to match MKD and MNE (which list both) and the map; the line is described neutrally in both texts. `numericCode` is "000" because ISO has none (index.json keeps an empty string). Rexhep Qosja's death on 23 April 2026 was checked on the web.
 
 ### North Macedonia
+
+*Written before the audit of 23 Dec 2026. Where it differs from "Audit batch 10" or the source log, those are right.*
 
 - **City figures (rule: the town itself).** Skopje 422,540, Kumanovo 75,051, Bitola 69,287, Prilep 63,308 are 2021 census settlement figures (citypopulation.de, from the State Statistical Office; Wikidata agrees). Wider units differ: City of Skopje 526,502; Prilep municipality is about 69,000 and the sex totals on citypopulation add to 69,025. I could not open the State Statistical Office tables themselves. Tetovo (63,176) is only 132 behind Prilep, so the 4th place is nearly a tie.
 - **Population.** 1,822,612 is the 2024 estimate as shown by citypopulation.de; the 2021 census counted 1,836,713 and 7.2% (132,260 people) were recorded from administrative sources only, so religion and ethnic shares are of the whole population as published, and are disputed by some parties. "Other, none and not stated" (21.69%) is the remainder after Orthodox 46.14 and Muslim 32.17.
@@ -4193,6 +4223,33 @@ The first batch under "No source, no claim". Each country was checked twice: fir
 - **Liechtenstein:** religion adds up to 101 through rounding.
 - **San Marino:** the weekly market at Borgo Maggiore rests on travel sites only; the export list is doubtful.
 - Many pages of UNESCO, the UN and Britannica refuse automated access, so most facts rest on Wikipedia, which was opened for each of them.
+
+## Audit batch 10: Monaco, Malta, Cyprus, Montenegro, North Macedonia, Kosovo and Albania (23 Dec 2026)
+
+Error check and source tracing in one pass. All seven have a complete source log and are off the backlog list.
+
+| Country | Errors | No source (removed or reworded) | Outdated | Rule breaks | Doubtful |
+|---|---|---|---|---|---|
+| Monaco | 11 | 12 | 2 | 1 | 2 |
+| Malta | 32 | 23 | 1 | 11 | 1 |
+| Cyprus | 25 | 41 | 2 | 4 | 1 |
+| Montenegro | 50 | 40 | 3 | 0 | 3 |
+| North Macedonia | 33 | 26 | 1 | 1 | 0 |
+| Kosovo | 39 | 14 | 2 | 3 | 6 |
+| Albania | 37 | 24 | 1 | 1 | 0 |
+
+### Found here, checked everywhere
+- **Albanian stress** follows a published rule (last syllable but one; the last one when it is closed or ends in open a, i, u). Kosovo's file had the Serbian stress on its own name and towns; Albania's official name was wrong too.
+- **Lake Ohrid's age** is 1.36 million years (sediment cores, published 2021), now the same on the Albanian and North Macedonian pages; older pages say 2 to 5 million.
+- `stressUnknown` now also works in the government and official-name files.
+
+### Doubts, where sources disagree
+- **Monaco:** religion is Pew's 2010 figure (82% Catholic); 90% is an estimate that could not be opened. Highest point about 164 m (161 to 169 m in the sources).
+- **Malta:** Isouard's birth year 1773 or 1775; Valette's 1494, 1495 or 1498; Les Gavroches 1904 or 1907; Briffa's Poeżiji 1960 or 1971; Azopardi's birthplace Rabat or Mdina; the Hypogeum's UNESCO listing 1980 (Heritage Malta: 1981).
+- **North Macedonia:** the Russian spelling of the two leaders (Russian Wikipedia writes Силяновская-Давкова, Мицкоский; a Russian news article uses ours).
+- **Kosovo:** Gadime cave found in 1966 or 1969, 1,200 to 1,500 m long; Ferizaj 48,472 (settlement) or 52,392 (urban); recognitions counted by Kosovo (about 120) and Serbia (about 84), both given. The "Women of Lubeniq" is dated 1996 (documenta) or 1987 (Wikipedia).
+- **Albania:** anthem music about 1883 or 1880; "Broken April" 1980 or 1978; first ballet by Daija or Zadeja; Apollonia 588 or about 600 BC. Edi Rama's stress rests on two pronunciation websites; the length of the Riviera and the Theth walk on travel sites.
+- UNESCO, several statistics offices and Britannica refuse automated access, so many facts rest on Wikipedia, opened for each of them.
 
 ## City lists under the suburb rule (20 Dec 2026)
 

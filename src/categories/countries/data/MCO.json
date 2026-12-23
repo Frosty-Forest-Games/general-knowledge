@@ -38,9 +38,9 @@
       "lon": 7.42,
       "population": 38857,
       "year": 2025,
-      "location": "on the Mediterranean coast of the French Riviera, a few kilometres from the Italian border",
+      "location": "on the Mediterranean coast of the French Riviera, 12 to 15 km from the Italian border",
       "founded": "fortress 1215; Grimaldi rule from 1297",
-      "about": "Monaco is a city-state: the whole country is one built-up city on a steep hillside above the sea. Monaco-Ville, 'the Rock', holds the palace, cathedral and old town. La Condamine surrounds the harbour, and Monte-Carlo, named for Prince Charles III, has the casino and grand hotels. Fontvieille and the new Mareterra district, opened in 2024, were built on land reclaimed from the sea. There is no other city, so Monaco has no list of larger cities.",
+      "about": "Monaco is a city-state: the whole country is one built-up city on a steep hillside above the sea. Monaco-Ville, 'the Rock', holds the palace, cathedral and old town. La Condamine surrounds the harbour, and Monte-Carlo, named for Prince Charles III, has the casino and grand hotels. Fontvieille and the new Mareterra district, opened in 2024, were built on land reclaimed from the sea.",
       "media": [
         {
           "commons": "File:Monaco city and harbour.jpeg",
@@ -116,7 +116,7 @@
       "audioBy": "Computer voice (Microsoft)"
     },
     "en": "Monégasque Anthem",
-    "note": "Music by Charles Albrecht; the French words are by Théophile Bellando de Castro (19th century). The words usually sung, in the Monégasque language, were written by Louis Notari in 1931. Sources disagree about who composed and arranged the melody.",
+    "note": "Théophile Bellando de Castro wrote the original song, with French words, in the 1840s. Charles Albrecht reworked it in 1869, when it became the anthem, and Léon Jehin arranged today's version in 1914. The words now sung, in the Monégasque language, were written by Louis Notari in 1931.",
     "audio": {
       "type": "audio",
       "commons": "File:Monaco National Anthem.ogg",
@@ -139,7 +139,7 @@
     "code": "EUR",
     "symbol": "€",
     "subunit": "1 euro = 100 cents (centimes)",
-    "notesFeature": "Monaco has its own euro coins, minted in small numbers and prized by collectors. Since 2025 the €1 and €2 show Prince Albert II, the 10, 20 and 50 cent coins his monogram and the 1, 2 and 5 cent coins the Grimaldi arms. The euro replaced the French franc in 2002.",
+    "notesFeature": "Monaco has its own euro coins, minted in small numbers. Since 2006 the €1 and €2 have shown Prince Albert II, the 10, 20 and 50 cent coins his monogram and the 1, 2 and 5 cent coins the Grimaldi arms. The euro replaced the French franc in 2002.",
     "media": []
   },
   "languages": [
@@ -156,38 +156,38 @@
   "drivingSide": "right",
   "exports": [
     {
-      "item": "Jewellery & fashion",
+      "item": "Jewellery",
       "icon": "💎"
+    },
+    {
+      "item": "Food products",
+      "icon": "🍽️"
+    },
+    {
+      "item": "Watches & measuring instruments",
+      "icon": "⌚"
     },
     {
       "item": "Perfume & cosmetics",
       "icon": "🧴"
-    },
-    {
-      "item": "Pharmaceuticals",
-      "icon": "💊"
-    },
-    {
-      "item": "Plastic goods",
-      "icon": "🧪"
     }
   ],
-  "economySummary": "A services economy built on finance, real estate, tourism, luxury shopping and events. Most residents pay no personal income tax. Monaco shares a customs union and the euro with France.",
+  "economySummary": "A services economy built on finance, real estate and tourism. Most residents pay no personal income tax. Monaco shares a customs union and the euro with France.",
   "religion": [
     {
       "name": "Roman Catholic",
-      "percent": 90
+      "percent": 82
     },
     {
-      "name": "Protestant",
-      "percent": 2
+      "name": "Other Christian",
+      "percent": 4
     },
     {
       "name": "Other or none",
-      "percent": 8
+      "percent": 14
     }
   ],
-  "religionYear": 2016,
+  "religionYear": 2010,
   "ethnicGroups": [
     "Monégasques",
     "French",
@@ -203,8 +203,8 @@
         "audio": "MCO/audio/chemin-des-revoires-348285.m4a",
         "audioBy": "Computer voice (Microsoft)"
       },
-      "fact": "about 162 m",
-      "note": "Monaco's highest point is a footpath on the lower slope of Mont Agel, whose summit lies in France. Sources give 161 to 164 m.",
+      "fact": "about 164 m",
+      "note": "Monaco's highest point lies by this old mountain path, now built over, on the slope of Mont Agel, whose summit is in France. Sources give 161 to 169 m.",
       "image": {
         "commons": "File:MonacoLibreDeDroits.jpg",
         "file": "MCO/monacolibrededroits-c1968b.webp",
@@ -219,7 +219,7 @@
     },
     "longestRiver": null,
     "largestLake": null,
-    "climate": "Mediterranean: mild, damp winters and hot, dry, sunny summers, softened by the sea and sheltered by the mountains behind. The country has no rivers or lakes, only a few short streams that run after rain."
+    "climate": "Mediterranean: mild, damp winters and hot, dry summers, softened by the sea. The country has no rivers."
   },
   "people": {
     "artists": [
@@ -234,7 +234,7 @@
         },
         "years": "1768–1845",
         "knownFor": "Monaco-born sculptor of Paris monuments",
-        "about": "Born in Monaco, Bosio went to Paris and became the leading sculptor of the Restoration under Louis XVIII and Charles X. He made the bronze four-horse chariot on top of the Arc de Triomphe du Carrousel and the equestrian Louis XIV in Place des Victoires. His graceful nudes, such as Hyacinth and Salmacis, are in the Louvre. He was made a baron in 1825 and died in Paris.",
+        "about": "Born in Monaco, Bosio went to Paris and became the leading sculptor of the Restoration under Louis XVIII and Charles X. He made the bronze four-horse chariot on top of the Arc de Triomphe du Carrousel and the equestrian Louis XIV in Place des Victoires. His marble statues Hyacinth and Salmacis are in the Louvre. He was made a baron in 1825 and died in Paris.",
         "portrait": {
           "commons": "File:François-Joseph Bosio (1768-1845).jpg",
           "file": "MCO/francois-joseph-bosio-1768-1845-906bd2.webp",
@@ -323,7 +323,7 @@
           "audioBy": "Computer voice (Microsoft)"
         },
         "years": "1879–1961",
-        "knownFor": "First great writer in the Monégasque language",
+        "knownFor": "First writer in the Monégasque language",
         "about": "Notari wrote in French and in Monégasque, at a time when the local language was almost only spoken. His legend of Saint Devota (1927) is the best-known text in it, and in 1931 he wrote the Monégasque words of the national anthem. He also worked as an engineer and helped build the Exotic Garden. Monaco's national library is named after him.",
         "portrait": null,
         "works": [
@@ -355,7 +355,7 @@
         },
         "years": "1916–1993",
         "knownFor": "Poet and singer-songwriter of French chanson",
-        "about": "Born in Monaco, Ferré became one of the major voices of French chanson. He set poems by Baudelaire, Verlaine and Aragon to music, and wrote his own, often defiant songs, with a rough, passionate delivery. 'Avec le temps' (1970) is among the best-loved French songs. He also wrote orchestral works and conducted them himself. He spent his last years in Tuscany.",
+        "about": "Born in Monaco, Ferré became one of the major voices of French chanson. He set poems by Baudelaire, Verlaine and Aragon to music, and wrote his own, often defiant songs. 'Avec le temps' (1970) is among the best-loved French songs. He also wrote orchestral works and conducted them himself. He spent his last years in Tuscany.",
         "portrait": {
           "commons": "File:Léo Ferré.jpg",
           "file": "MCO/leo-ferre-c9d6d7.webp",
@@ -372,7 +372,7 @@
             "year": 1957
           },
           {
-            "title": "Léo Ferré chante Aragon",
+            "title": "Les Chansons d'Aragon",
             "year": 1961
           },
           {
@@ -392,8 +392,8 @@
           "audioBy": "Computer voice (Microsoft)"
         },
         "years": "1817–1895",
-        "knownFor": "Composer of the music of the national anthem",
-        "about": "A Monégasque musician who conducted the orchestra of the Cercle des Étrangers, the Monte-Carlo society's club. He is credited with the music of the 'Hymne monégasque'. His piano arrangement was published in Paris in 1896 as the 'Air national de Monaco'. Few details of his life survive.",
+        "knownFor": "Musician who gave the national anthem its form",
+        "about": "A Monégasque musician who conducted the orchestra of the Cercle des Étrangers, the company behind the casino. In 1869 he reworked a patriotic song by Théophile Bellando de Castro, and Prince Charles III made the result the anthem. Albrecht's piano arrangement was published in Paris in 1896 as the 'Air national de Monaco'.",
         "portrait": null,
         "works": [
           {
@@ -457,7 +457,7 @@
         },
         "years": "1923–2005",
         "knownFor": "Prince for 56 years, who built the modern Monaco",
-        "about": "Prince from 1949 to 2005, Rainier III turned a sleepy casino state into a modern one. He widened the economy beyond gambling, reclaimed land from the sea at Fontvieille, and gave the country a new constitution in 1962. Monaco joined the United Nations in 1993. His 1956 wedding to the American film star Grace Kelly made headlines around the world.",
+        "about": "Prince from 1949 to 2005, Rainier III became known as the Builder Prince. He widened the economy beyond gambling, reclaimed land from the sea at Fontvieille, and gave the country a new constitution in 1962. Monaco joined the United Nations in 1993. His 1956 wedding to the American film star Grace Kelly made headlines around the world.",
         "portrait": {
           "commons": "File:Rainier III (JFKWHP-KN-C17888, cropped).jpg",
           "file": "MCO/rainier-iii-jfkwhp-kn-c17888-cropped-229acf.webp",
@@ -530,7 +530,7 @@
       "lat": 43.7314,
       "lon": 7.4203,
       "location": "on the Rock of Monaco, above the harbour",
-      "about": "The home of the Grimaldi family on the cliff-top Rock. It began as a Genoese fortress in 1191, and the Grimaldis have held it since 1297. Its Renaissance and Baroque rooms are open in summer, and the changing of the guard at the gate draws crowds every day. Prince Albert II still lives and works here.",
+      "about": "The home of the Grimaldi family on the cliff-top Rock. It began as a Genoese fortress in 1191, and Francesco Grimaldi captured it in 1297. Its state rooms are open from spring to early autumn, and the changing of the guard at the gate draws crowds every day. Prince Albert II still lives and works here.",
       "built": "from 1191",
       "builtBy": "Genoese; enlarged by the Grimaldi princes",
       "keyFact": null,
@@ -604,7 +604,7 @@
       "lat": 43.7308,
       "lon": 7.4253,
       "location": "on the cliff face of the Rock, above the sea",
-      "about": "A white stone building set into the sheer sea cliff, opened in 1910 by Prince Albert I to show his scientific collections. Its aquarium holds Mediterranean and tropical fish, and the halls display skeletons, models and research ships. The French explorer Jacques Cousteau directed it from 1957 to 1988.",
+      "about": "A white stone building set into the sheer sea cliff, opened in 1910 by Prince Albert I to show his scientific collections. Its aquarium holds Mediterranean and tropical fish, and the halls display sea-animal skeletons and model ships. The French explorer Jacques Cousteau directed it from 1957 to 1988.",
       "built": "1910",
       "builtBy": "Prince Albert I",
       "keyFact": "Façade rises about 85 m above the water",
@@ -632,7 +632,7 @@
       "native": {
         "text": "Cathédrale Notre-Dame-Immaculée",
         "simpleEn": "kah-tay-DRAL noh-truh-DAM ee-mah-kew-LAY",
-        "simpleRu": "ка-те-дра́ль но́-тр-дам и-ма-кю-ле́",
+        "simpleRu": "ка-те-дра́ль нотр-да́м и-ма-кю-ле́",
         "audio": "MCO/audio/cathedrale-notre-dame-immaculee-10e3b1.m4a",
         "audioBy": "Computer voice (Microsoft)"
       },
@@ -641,7 +641,7 @@
       "lat": 43.7302,
       "lon": 7.4227,
       "location": "in Monaco-Ville, near the Prince's Palace",
-      "about": "A white Romanesque Revival church built between 1875 and 1903 and consecrated in 1911. It stands on the site of an older church of Saint Nicholas. It is the burial place of the Grimaldi princes, including Rainier III and Princess Grace. The cathedral holds a late-15th-century altarpiece of Saint Nicholas by Ludovico Brea.",
+      "about": "A white Romanesque Revival church built between 1875 and 1903 and consecrated in 1911. It stands on the site of an older church of Saint Nicholas. It is the burial place of the Grimaldi princes, including Rainier III and Princess Grace. The cathedral holds an altarpiece of Saint Nicholas painted by Ludovico Brea in 1500.",
       "built": "1875–1903",
       "builtBy": null,
       "keyFact": null,
@@ -715,8 +715,8 @@
       "lat": 43.7315,
       "lon": 7.4138,
       "location": "on the cliff above Moneghetti, west of the Rock",
-      "about": "A garden clinging to a steep cliff, famous for its collection of cacti and other succulents from desert regions, with more than a thousand species. Visitors walk along terraces and bridges with sea views, then descend into a prehistoric cave in the rock. Prince Albert I bought the site; the garden opened in the early 1930s.",
-      "built": "opened 1933",
+      "about": "A garden clinging to a steep cliff, famous for its collection of cacti and other succulents from desert regions, with more than a thousand species. Visitors follow a narrow path with footbridges and sea views, then descend into a prehistoric cave in the rock. Prince Albert I bought the site; the garden opened in the early 1930s.",
+      "built": "opened 1931, inaugurated 1933",
       "builtBy": "Prince Albert I, with Louis Notari",
       "keyFact": null,
       "unesco": {
@@ -747,7 +747,7 @@
         "audio": "MCO/audio/barbajuan-7ae1fb.m4a",
         "audioBy": "Computer voice (Microsoft)"
       },
-      "about": "A small fried pastry filled with Swiss chard, ricotta and herbs, traditionally eaten on National Day and at any family feast.",
+      "about": "A small fried pastry filled with Swiss chard, ricotta and herbs, traditionally eaten on National Day and other festive occasions.",
       "image": {
         "commons": "File:Farandole monégasque 5.jpg",
         "file": "MCO/farandole-monegasque-5-9d9493.webp",
@@ -769,7 +769,7 @@
         "audio": "MCO/audio/stocafi-29066a.m4a",
         "audioBy": "Computer voice (Microsoft)"
       },
-      "about": "Dried cod (stockfish) stewed slowly with tomatoes, onions, peppers, olives and potatoes, often served with rice or pasta. A Sunday classic.",
+      "about": "Dried cod (stockfish) stewed with tomato, onions, garlic and black olives, often with potatoes.",
       "image": {
         "commons": "File:Stocafiss.jpg",
         "file": "MCO/stocafiss-51ef53.webp",
@@ -791,7 +791,7 @@
         "audio": "MCO/audio/pissaladiere-38c66f.m4a",
         "audioBy": "Ltrlg (Lingua Libre), CC BY-SA 4.0"
       },
-      "about": "A soft bread base topped with slowly cooked sweet onions, anchovies and black olives. It is shared with Nice and Liguria, and appears on every Monégasque platter.",
+      "about": "A soft bread base topped with slowly cooked sweet onions, anchovies and black olives. It is shared with Nice and Liguria; the Monégasque version often adds tomato.",
       "image": {
         "commons": "File:Farandole monégasque 3.jpg",
         "file": "MCO/farandole-monegasque-3-7d58df.webp",
@@ -814,7 +814,7 @@
     "Gouvernement Princier (gouv.mc): Minister of State and institutions",
     "European Central Bank / European Commission: Monégasque euro coin designs",
     "Wikipedia and Wikidata (history, coordinates, dates, picture choices)",
-    "US State Department religious freedom reports (Catholic share, archdiocese estimate)",
-    "IMSEE Foreign Trade Observatory 2024 (export categories)"
+    "Pew Research Center figures for 2010, quoted by Wikipedia (religion)",
+    "IMSEE Foreign Trade Observatory 2025 (export categories; trade with France is not counted)"
   ]
 }

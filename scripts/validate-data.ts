@@ -269,7 +269,7 @@ for (const f of existsSync(GOV_DIR) ? readdirSync(GOV_DIR).filter((f) => /^[A-Z]
   }
   for (const l of g.leaders) {
     checkMedia(iso, l.portrait, `gov: ${l.name} portrait`)
-    if (l.native && !/\u0301/.test(l.native.simpleRu)) err(iso, `gov: ${l.name}: Russian phonetics need a stress mark`)
+    if (l.native && !l.native.stressUnknown && !/\u0301/.test(l.native.simpleRu)) err(iso, `gov: ${l.name}: Russian phonetics need a stress mark`)
     if (l.native) checkSound(iso, l.native, `gov: ${l.name}`, countries.get(iso)?.speechLang ?? index.find((e) => e.iso3 === iso)?.natives[0]?.lang ?? 'en')
     if (l.native) checkStress(iso, l.native, `gov: ${l.name}`)
   }
@@ -289,8 +289,8 @@ for (const f of existsSync(OFFICIAL_DIR) ? readdirSync(OFFICIAL_DIR).filter((f) 
   const o = parsed.data
   if (o.iso3 !== iso || !known.has(iso)) err(iso, `official: iso3 "${o.iso3}" doesn't match the file or isn't a known country`)
   for (const n of o.native) {
-    if (!/\u0301/.test(n.simpleRu)) err(iso, `official: ${n.text}: Russian phonetics need a stress mark`)
-    if (!/[A-Z]{2}/.test(n.simpleEn)) err(iso, `official: ${n.text}: English phonetics need the stressed syllable in CAPS`)
+    if (!n.stressUnknown && !/\u0301/.test(n.simpleRu)) err(iso, `official: ${n.text}: Russian phonetics need a stress mark`)
+    if (!n.stressUnknown && !/[A-Z]{2}/.test(n.simpleEn)) err(iso, `official: ${n.text}: English phonetics need the stressed syllable in CAPS`)
     if (/[^\p{Script=Latin}\p{M}\p{Lm}\p{P}\p{Z}\d]/u.test(n.text) && !n.latin) err(iso, `official: ${n.text}: needs a Latin spelling`)
     checkSound(iso, n, `official: ${n.text}`, n.lang)
     checkStress(iso, n, `official: ${n.text}`)
