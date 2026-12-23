@@ -49,3 +49,18 @@ Write `dev/audit/{ISO3}.json`: a list, with one entry per problem (the same mist
 ## Report back (short)
 
 Counts per verdict and kind; the worst findings in one line each; roughly how many claims you checked against a source and which ones you could not check. Be exact about this last point: never say a claim was checked when it wasn't.
+
+## What earlier audits kept finding
+
+Look at these with extra care:
+
+- **Exports order and shares:** compare with the statistics office's latest full year; old rankings linger.
+- **"First", "largest", "oldest", "only"** about people, buildings, rivers and films: often one claim too strong.
+- **Works credited to the wrong person**, or to the right person with the wrong year (year of writing, first performance and publication get mixed up).
+- **Birthplaces and family relations** (grandson or great-grandson).
+- **New currencies:** what they really replaced (often a temporary coupon, not the rouble).
+- **Renamed cities, changed emblems, changed national days** in the last ten years.
+- **Surnames in -ov/-ev** in Kazakh, Kyrgyz, Uzbek, Turkmen, Tajik and Azerbaijani: stressed on the syllable before the ending, not by the last-syllable rule.
+- **Map pins** more than about 1 km off the thing they mark.
+- **Government:** who is tagged head of state or government, and since when in this very post.
+- The leaders' portraits are not on `sheet.png`: open the files named in `data/gov/{ISO3}.json` under `public/media/countries/`.

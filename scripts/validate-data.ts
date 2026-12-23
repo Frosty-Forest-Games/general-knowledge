@@ -233,6 +233,12 @@ for (const f of existsSync(GOV_DIR) ? readdirSync(GOV_DIR).filter((f) => /^[A-Z]
   const g = parsed.data
   if (g.iso3 !== iso || !known.has(iso)) err(iso, `gov: iso3 "${g.iso3}" doesn't match the file or isn't a known country`)
   if (words(g.summary) > 80) warn(iso, `gov: summary is ${words(g.summary)} words (aim for 2–3 sentences)`)
+  // One head of state and one head of government, except where the office is really shared.
+  const SHARED = ['AND', 'BIH', 'NIC', 'SMR']
+  for (const h of ['state', 'government'] as const) {
+    const holders = g.leaders.filter((l) => l.headOf === h || l.headOf === 'both')
+    if (holders.length > 1 && !SHARED.includes(iso)) err(iso, `gov: ${holders.map((l) => l.role).join(' and ')} are both tagged head of ${h}`)
+  }
   for (const l of g.leaders) {
     checkMedia(iso, l.portrait, `gov: ${l.name} portrait`)
     if (l.native && !/\u0301/.test(l.native.simpleRu)) err(iso, `gov: ${l.name}: Russian phonetics need a stress mark`)

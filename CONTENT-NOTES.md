@@ -44,6 +44,8 @@ Dated; check each item on or soon after its date, update the files, then delete 
 - **January 2027:** France's population estimate for 1 Jan 2027 (INSEE); new 1 January population figures for most European countries appear between January and June.
 - **1 Jan 2028:** works of artists who died in 1957 enter the public domain: Serbia's Paja Jovanović, Ireland's Jack B. Yeats, Romania's Constantin Brâncuși (ROU has no pictures of his works yet).
 - **1 Jan 2029:** artists who died in 1958: Ireland's Paul Henry, Iceland's Ásgrímur Jónsson.
+- **27 Jan 2027:** Kyrgyzstan presidential election (gov/KGZ.json).
+- **Early 2027:** Georgia's full-year 2026 export figures (Geostat; petroleum may move to second place).
 - **By July 2027:** Uzbekistan's final 2026 census results (UZB.json uses the preliminary 39,047,321).
 - **1 Jan 2028 (also):** Uzbekistan's Usto Mumin and Alexander Volkov (died 1957) can be added as artists.
 - **1 Jan 2031:** artists who died in 1960: Bulgaria's Vladimir Dimitrov-Maystora.
@@ -3907,6 +3909,33 @@ All 171 words whose English and Russian forms stressed different syllables were 
 - Husein Gradaščević and Ivan Crnojević (by the pattern of similar names); Alyaksandr Turchin (Turchín);
 - Oliver N'Goma, Naïla Opiangah, Tchicaya U Tam'si: French final stress, as in the other Gabonese and Congolese names;
 - Kyrgyz and Turkmen surnames in -ов/-ow keep the usual Russian stress (Осмо́нов, Ния́зов).
+
+## Audit batch 1: Central Asia and the Caucasus (23 Dec 2026)
+
+Same method as the test audit. The lead opened sources for most of the major findings; most minor ones rest on the auditors' sources. All errors, outdated facts and rule breaks were fixed; where a point was doubtful the text was changed to the better-sourced or safer wording.
+
+| Country | Errors | of which pronunciation | Major (all kinds) | Outdated | Rule breaks | Doubtful |
+|---|---|---|---|---|---|---|
+| Georgia | 7 | 0 | 2 | 1 | 0 | 1 |
+| Uzbekistan | 10 | 3 | 2 | 1 | 1 | 4 |
+| Kazakhstan | 12 | 4 | 6 | 3 | 0 | 4 |
+| Kyrgyzstan | 12 | 5 | 4 | 1 | 0 | 3 |
+| Azerbaijan | 15 | 6 | 2 | 1 | 0 | 3 |
+| Turkmenistan | 18 | 3 | 6 | 2 | 0 | 6 |
+| Armenia | 19 | 7 | 4 | 0 | 0 | 9 |
+
+### Found here, fixed everywhere
+- **Head of state / head of government labels:** 15 government files gave the label to someone who doesn't hold the office (governors-general of Australia, Canada, New Zealand, Papua New Guinea, Solomon Islands and Tuvalu; vice presidents of Switzerland, Kazakhstan and Gabon; Liechtenstein's hereditary prince; Turkmenistan's council chairman; the prime ministers of South Korea, Sri Lanka and Peru; Belarus's president as head of government). Switzerland's president has none either, because the seven councillors share both roles. The validator now checks this.
+- **Surnames in -ov/-ev** in Kazakh, Kyrgyz, Turkmen and Azerbaijani: stressed on the syllable before the ending. The old "last syllable" stress came from applying the general Turkic rule to Russian-style surnames. For Turkmen, Wikipedia's IPA for Berdimuhamedow stresses the ending; the files follow the encyclopedias' Russian stress instead. No dictionary entry was found for Ojagov, Asadov, Ovezov, Tynystanov and Shamshiev.
+
+### Still uncertain
+- **Georgia:** Pirosmani's "Bear on a Moonlit Night" is 1914 by Georgia's National Parliamentary Library, 1905 by Russian Wikipedia. Exports follow Geostat 2025; petroleum was second in January–July 2026.
+- **Uzbekistan:** Qodiriy was cleared in 1956 or 1957 (the page says "after Stalin's death"). The four city figures match the statistics committee's 2026 table, so that older doubt is closed; the file gives Khazret Sultan as the highest point.
+- **Kazakhstan:** Omirbayev's birthplace (Uyuk or Akkol, not Almaty) is left out. Not checked: famine toll, the export list, areas of Balkhash and the Aral Sea.
+- **Kyrgyzstan:** Jalal-Abad city is Manas since September 2025; the region keeps the old name. Osmonov died of tuberculosis or pneumonia. "Mankurt" premiered in 1985 or 1987.
+- **Azerbaijan:** the Sheki palace is credited to Muhammad Hasan Khan (1790s) or his father (1760s); the page names both. Akhundov's "The Deceived Stars" is 1857 in the file, 1859 in some sources.
+- **Turkmenistan:** the Darvaza crater existed by October 1972 and has burned since September 1987 – February 1988 (Valencia's Polytechnic University, 2026); the year of the collapse is unknown. The anthem recording by the US Navy Band has no date. Sanjar's birth year is 1084, 1085 or 1086. Muhadov's Soviet-era anthem is 1944 or 1946.
+- **Armenia:** 301 is the traditional date (many historians prefer about 314). Haghpat and Sanahin stand on the same side of the Debed, though some guides say opposite sides. "Vanadzor" as "valley of the monasteries" and Noravank's founding in 1105 rest on few sources. Re-exported cars as an export have no figure yet.
 
 ## City lists under the suburb rule (20 Dec 2026)
 

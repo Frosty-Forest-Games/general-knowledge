@@ -14,7 +14,7 @@
         "script": "Oʻzbekiston",
         "latin": "Oʻzbekiston",
         "ipa": "ɵzbekisˈtɔn",
-        "simpleEn": "ooz-beh-kis-TAWN",
+        "simpleEn": "ohz-beh-kis-TAWN",
         "simpleRu": "Узбекисто́н",
         "audioFile": "UZB/audio/o-zbekiston-b26be0.m4a",
         "audioBy": "Computer voice (Microsoft)"
@@ -25,7 +25,7 @@
         "script": "Ўзбекистон",
         "latin": "Oʻzbekiston",
         "ipa": "ɵzbekisˈtɔn",
-        "simpleEn": "ooz-beh-kis-TAWN",
+        "simpleEn": "ohz-beh-kis-TAWN",
         "simpleRu": "Узбекисто́н",
         "audioFile": null
       }
@@ -242,7 +242,7 @@
     "code": "UZS",
     "symbol": "soʻm",
     "subunit": "1 soʻm = 100 tiyin (tiyin coins are no longer used)",
-    "notesFeature": "The soʻm replaced the Soviet rouble in 1994. Prices are in thousands and millions, and the largest note is 200,000 soʻm.",
+    "notesFeature": "The rouble gave way to a temporary soʻm-coupon in November 1993, and today's soʻm replaced the coupon on 1 July 1994. Prices are in thousands and millions, and the largest note is 200,000 soʻm.",
     "media": []
   },
   "languages": [
@@ -262,23 +262,23 @@
       "icon": "🥇"
     },
     {
-      "item": "Natural gas",
-      "icon": "🔥"
-    },
-    {
       "item": "Textiles & cotton yarn",
       "icon": "🧵"
+    },
+    {
+      "item": "Fruit & vegetables",
+      "icon": "🍇"
     },
     {
       "item": "Copper & metals",
       "icon": "🔩"
     },
     {
-      "item": "Fruit & vegetables",
-      "icon": "🍇"
+      "item": "Natural gas",
+      "icon": "🔥"
     }
   ],
-  "economySummary": "The most populous country in Central Asia, opening up its economy since 2017. Gold is the leading export, followed by gas, textiles, metals and fruit, and money sent home by workers abroad is a major income.",
+  "economySummary": "The most populous country in Central Asia, opening up its economy since 2017. Gold is by far the leading export, followed by textiles, fruit and vegetables, and metals, and money sent home by workers abroad is a major income.",
   "religion": [
     {
       "name": "Muslim (mostly Sunni)",
@@ -350,8 +350,8 @@
       "name": "Aral Sea",
       "native": {
         "text": "Orol dengizi",
-        "simpleEn": "oh-ROHL den-GEE-zee",
-        "simpleRu": "Оро́л денги́зи",
+        "simpleEn": "oh-ROHL den-gee-ZEE",
+        "simpleRu": "Оро́л денгизи́",
         "audio": "UZB/audio/orol-dengizi-259c28.m4a",
         "audioBy": "Computer voice (Microsoft)"
       },
@@ -500,7 +500,7 @@
           {
             "commons": "File:Tamara Popova (Benkov, 1920s).jpg",
             "title": "Tamara Popova",
-            "year": 1920,
+            "year": "1920s",
             "file": "UZB/tamara-popova-benkov-1920s-5913c8.webp",
             "thumb": "UZB/tamara-popova-benkov-1920s-5913c8-thumb.webp",
             "width": 661,
@@ -562,7 +562,7 @@
         },
         "years": "1894–1938",
         "knownFor": "Wrote the first Uzbek novel, Oʻtgan kunlar (Bygone Days)",
-        "about": "Qodiriy turned the oral storytelling of the Fergana Valley into a modern novel. Bygone Days, a love story set in the 1850s, was written in 1922 to 1926 and is still the most-read Uzbek novel. He was arrested in 1937, accused of being a nationalist, and shot in 1938. He was cleared of the charges in 1956.",
+        "about": "Born in Tashkent, Qodiriy wrote the first modern novel in Uzbek. Bygone Days, a love story set in the 1850s, was published in parts from 1922 to 1926 and is still the most-read Uzbek novel. He was arrested in 1937, accused of being a nationalist, and shot in 1938. He was cleared of the charges after Stalin's death.",
         "portrait": null,
         "works": [
           {
@@ -580,7 +580,7 @@
         "name": "Cholpon",
         "native": {
           "text": "Choʻlpon",
-          "simpleEn": "chul-PAWN",
+          "simpleEn": "chohl-PAWN",
           "simpleRu": "Чулпо́н",
           "audio": "UZB/audio/cho-lpon-97bf4a.m4a",
           "audioBy": "Computer voice (Microsoft)"
@@ -635,7 +635,7 @@
         },
         "years": "1912–1975",
         "knownFor": "Founded the Uzbek opera and symphonic tradition",
-        "about": "Ashrafi wrote the first Uzbek operas and ballets, such as Dilorom (1958), combining European forms with folk tunes. He also wrote symphonies, songs and music for films and the stage. A house-museum is dedicated to him.",
+        "about": "Ashrafi wrote the first Uzbek opera, Buran (1939), together with his Russian teacher Sergei Vasilenko, and later operas such as Dilorom (1958) and several ballets, combining European forms with folk tunes. He also wrote symphonies, songs and music for films and the stage. A house-museum is dedicated to him.",
         "portrait": null,
         "works": [
           {
@@ -644,7 +644,7 @@
           },
           {
             "title": "The Great Canal",
-            "year": 1940
+            "year": 1941
           }
         ],
         "media": []
@@ -660,7 +660,7 @@
         },
         "years": "1897–1976",
         "knownFor": "Collector of the Shashmaqom, Uzbekistan's classical music",
-        "about": "Born in Tashkent, Rajabiy travelled across Uzbekistan writing down folk songs and the Shashmaqom, a cycle of classical Central Asian suites that until then passed only from teacher to pupil. He also published the music in notation, which helped save the tradition.",
+        "about": "Born in Tashkent, Rajabiy travelled across Uzbekistan writing down folk songs and the Shashmaqom, a cycle of classical Central Asian suites traditionally passed from teacher to pupil. A first notation, made in Bukhara by Viktor Uspensky, had been published in 1924; Rajabiy's own published notation helped save the tradition.",
         "portrait": {
           "commons": "File:Yunus Rajabiy.jpg",
           "file": "UZB/yunus-rajabiy-c1526c.webp",
@@ -787,7 +787,7 @@
         },
         "years": "1931–2018",
         "knownFor": "Director of the comedy-drama The Whole Mahalla Is Talking About It",
-        "about": "Born in Kokand, Abbasov was a leading director of the Uzbek film studio. His comedy The Whole Mahalla Is Talking About It (1960) is a comedy that is among the best-loved films in Uzbekistan. He also acted and wrote plays.",
+        "about": "Born in Kokand, Abbasov was a leading director of the Uzbek film studio. His comedy The Whole Mahalla Is Talking About It (1960) is among the best-loved films in Uzbekistan. He also wrote screenplays and directed for the theatre.",
         "portrait": null,
         "works": [
           {
@@ -801,14 +801,14 @@
         "name": "Ali Khamraev",
         "native": {
           "text": "Ali Hamroyev",
-          "simpleEn": "ah-LEE hahm-raw-YEV",
-          "simpleRu": "Али́ Хамрое́в",
+          "simpleEn": "ah-LEE hahm-RAW-yev",
+          "simpleRu": "Али́ Хамро́ев",
           "audio": "UZB/audio/ali-hamroyev-1ae890.m4a",
           "audioBy": "Computer voice (Microsoft)"
         },
         "years": "born 1937",
         "knownFor": "Made eastern adventures and poetic dramas, from Without Fear to Bo Ba Bu",
-        "about": "Born in Tashkent, Khamraev began with the musical comedy Yor-yor (1964) and then made the Soviet 'eastern' Without Fear (1971) and The Seventh Bullet (1972). He later made more personal films such as I Remember You (1985), and the French-Italian co-production Bo Ba Bu (1998). His documentary about Sergei Parajanov appeared in 2025, when he was 88.",
+        "about": "Born in Tashkent, Khamraev made his first feature in 1961, had a hit with the musical comedy Yor-yor (1964) and then made the Soviet 'eastern' Without Fear (1971) and The Seventh Bullet (1972). He later made more personal films such as I Remember You (1985), and the French-Italian co-production Bo Ba Bu (1998).",
         "portrait": null,
         "works": [
           {
