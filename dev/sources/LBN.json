@@ -1,0 +1,4449 @@
+[
+ {
+  "paths": [
+   "names.en",
+   "names.official"
+  ],
+  "says": "Lebanon, officially the Lebanese Republic",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Lebanon"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "names.ru",
+   "official:ru"
+  ],
+  "says": "Лива́н, официально Лива́нская Респу́блика",
+  "sources": [
+   "https://ru.wikipedia.org/wiki/Ливан"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "official:en",
+   "official:native.0.text",
+   "official:native.0.latin"
+  ],
+  "says": "Lebanese Republic; الجمهورية اللبنانية, al-Jumhūriyyah al-Lubnāniyyah",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Lebanon"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "official:native.0.simpleEn",
+   "official:native.0.simpleRu"
+  ],
+  "says": "al-Jumhūriyyah al-Lubnāniyyah; the page on Arabic phonology gives the stress rule",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Lebanon",
+   "https://en.wiktionary.org/wiki/جمهورية",
+   "https://en.wikipedia.org/wiki/Arabic_phonology"
+  ],
+  "opened": "2026-12-23",
+  "rule": "Standard Arabic (Halpern): a heavy second-to-last syllable (long or closed) is stressed"
+ },
+ {
+  "paths": [
+   "names.native.0.language",
+   "names.native.0.script",
+   "names.native.0.latin"
+  ],
+  "says": "Arabic is the official language; لبنان, Lubnān",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Lebanon",
+   "https://en.wiktionary.org/wiki/لبنان"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "names.native.0.simpleEn",
+   "names.native.0.simpleRu",
+   "names.native.0.ipa"
+  ],
+  "says": "لبنان, /lub.naːn/; the page on Arabic phonology gives the stress rule",
+  "sources": [
+   "https://en.wiktionary.org/wiki/لبنان",
+   "https://en.wikipedia.org/wiki/Arabic_phonology"
+  ],
+  "opened": "2026-12-23",
+  "rule": "Standard Arabic (Halpern): a superheavy last syllable (long vowel plus consonant, or two consonants) is stressed"
+ },
+ {
+  "paths": [
+   "hook"
+  ],
+  "covers": "narrow land of cedars and Roman temples where the mountains meet the sea",
+  "says": "a narrow coastal plain below the Lebanon Mountains; cedars and the Roman temples of Baalbek",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Geography_of_Lebanon",
+   "https://en.wikipedia.org/wiki/Cedars_of_God",
+   "https://en.wikipedia.org/wiki/Baalbek"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "hook"
+  ],
+  "covers": "with 18 officially recognised religious communities",
+  "says": "Lebanon officially recognises 18 religious groups",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Religion_in_Lebanon"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "population.value",
+   "population.year"
+  ],
+  "says": "population of Lebanon in 2025: 5849421",
+  "sources": [
+   "https://api.worldbank.org/v2/country/LBN/indicator/SP.POP.TOTL?format=json&date=2023:2025"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "areaKm2",
+   "borders.0",
+   "borders.1"
+  ],
+  "says": "10,452 km²; borders Syria to the north and east and Israel to the south",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Lebanon"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "nationalDay"
+  ],
+  "says": "On 22 November 1943 the French released the arrested Lebanese leaders and accepted independence; marked as Independence Day",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Greater_Lebanon"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "flag.meaning"
+  ],
+  "covers": "The two red bands stand for sacrifice and strength, and the white band for the snow of the mountains, purity and peace",
+  "says": "white: the snow of the Lebanon mountains, purity, peace; red: sacrifice and strength",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Flag_of_Lebanon"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "flag.meaning"
+  ],
+  "covers": "The green cedar in the middle stands for immortality, steadfastness and hope",
+  "says": "the green cedar stands for immortality, steadfastness and hope",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Flag_of_Lebanon"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "flag.adopted"
+  ],
+  "says": "adopted on 7 December 1943",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Flag_of_Lebanon"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "coatOfArms.meaning"
+  ],
+  "covers": "Lebanon has no formal coat of arms; the green cedar of Lebanon on a white field, as on the flag, serves as the national emblem",
+  "says": "no coat of arms was ever officially adopted; the cedar of the flag is used as the national emblem",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Coat_of_arms_of_Lebanon",
+   "https://en.wikipedia.org/wiki/Flag_of_Lebanon"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "coatOfArms.meaning"
+  ],
+  "covers": "Cedar timber was exported by the Phoenicians",
+  "says": "cedar wood was traded from Phoenicia, above all to Egypt",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Phoenicia",
+   "https://whc.unesco.org/archive/advisory_body_evaluation/295.pdf"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "coatOfArms.meaning"
+  ],
+  "covers": "mentioned many times in the Bible",
+  "says": "the cedar is mentioned 103 times in the Bible",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Cedars_of_God"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "anthem.native.text",
+   "anthem.native.latin"
+  ],
+  "says": "كلنا للوطن, Kullunā li-l-waṭan",
+  "sources": [
+   "https://en.wikipedia.org/wiki/National_Anthem_of_Lebanon"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "anthem.native.simpleEn",
+   "anthem.native.simpleRu"
+  ],
+  "says": "IPA given without stress; waṭan has two syllables; the page on Arabic phonology gives the stress rule",
+  "sources": [
+   "https://en.wikipedia.org/wiki/National_Anthem_of_Lebanon",
+   "https://en.wiktionary.org/wiki/وطن",
+   "https://en.wikipedia.org/wiki/Arabic_phonology"
+  ],
+  "opened": "2026-12-23",
+  "rule": "Standard Arabic (Halpern): a word of two syllables without a superheavy ending is stressed on the first; kullunā has a light second-to-last syllable, for which the source gives no fixed stress, so it is not marked"
+ },
+ {
+  "paths": [
+   "anthem.en"
+  ],
+  "covers": "All of us, for our country, for our glory and flag",
+  "says": "first line: All of us, for our country, for our glory and flag (rendered as \"All for the country, for glory, and the flag\")",
+  "sources": [
+   "https://en.wikipedia.org/wiki/National_Anthem_of_Lebanon",
+   "https://en.wikipedia.org/wiki/Lebanon"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "anthem.note"
+  ],
+  "covers": "Music by Wadih Sabra, words by Rashid Nakhle; adopted in 1927 under the French mandate and kept at independence",
+  "says": "words by Rashid Nakhle, music by Wadih Sabra; adopted on 12 July 1927 during the French mandate and kept after independence in 1943",
+  "sources": [
+   "https://en.wikipedia.org/wiki/National_Anthem_of_Lebanon"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "currency.name",
+   "currency.code"
+  ],
+  "says": "Lebanese pound, code LBP",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Lebanese_pound"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "currency.native.text",
+   "currency.native.latin"
+  ],
+  "says": "الليرة اللبنانية (ليرة لبنانية, līra lubnāniyya)",
+  "sources": [
+   "https://ar.wikipedia.org/wiki/ليرة_لبنانية",
+   "https://en.wikipedia.org/wiki/Lebanese_pound"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "currency.native.simpleEn",
+   "currency.native.simpleRu"
+  ],
+  "says": "ليرة līra, لبناني lubnānī; the page on Arabic phonology gives the stress rule",
+  "sources": [
+   "https://en.wiktionary.org/wiki/ليرة",
+   "https://en.wiktionary.org/wiki/لبناني",
+   "https://en.wikipedia.org/wiki/Arabic_phonology"
+  ],
+  "opened": "2026-12-23",
+  "rule": "Standard Arabic (Halpern): a word of two syllables without a superheavy ending is stressed on the first (līra); Standard Arabic (Halpern): a heavy second-to-last syllable (long or closed) is stressed (lubnāniyya)"
+ },
+ {
+  "paths": [
+   "currency.subunit"
+  ],
+  "says": "divided into 100 piastres in the past; the subunit is discontinued",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Lebanese_pound"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "currency.notesFeature"
+  ],
+  "covers": "The official rate was 1,507.5 pounds to the US dollar from 1997 to January 2023",
+  "says": "fixed at 1,507.5 to the dollar from December 1997 to January 2023",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Lebanese_pound"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "currency.notesFeature"
+  ],
+  "covers": "although the market rate broke away in the crisis of 2019",
+  "says": "the peg held in practice until the crisis from October 2019",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Lebanese_liquidity_crisis"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "currency.notesFeature"
+  ],
+  "covers": "The pound lost about 98% of its value",
+  "says": "devalued by over 98%",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Lebanese_liquidity_crisis"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "currency.notesFeature"
+  ],
+  "covers": "in 2024 the rate became 89,500 to the dollar",
+  "says": "89,500 to the dollar in 2024",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Lebanese_pound"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "currency.notesFeature"
+  ],
+  "covers": "The notes are printed in Arabic and French.",
+  "says": "coins and banknotes are bilingual in Arabic and French",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Lebanese_pound"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "languages.0",
+   "languages.1",
+   "languages.2",
+   "languages.3"
+  ],
+  "says": "Arabic is official; French and English are widely spoken; Western Armenian is spoken by the Armenian community",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Languages_of_Lebanon"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "timeZones.0"
+  ],
+  "says": "UTC+2, summer time UTC+3",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Time_in_Lebanon"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "callingCode"
+  ],
+  "says": "country code +961",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Telephone_numbers_in_Lebanon"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "tld"
+  ],
+  "says": ".lb is the country code top-level domain",
+  "sources": [
+   "https://en.wikipedia.org/wiki/.lb"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "drivingSide"
+  ],
+  "says": "driving side: right",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Lebanon"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "exports.0.item",
+   "exports.1.item",
+   "exports.2.item",
+   "exports.3.item"
+  ],
+  "says": "Lebanese Customs, 2025: pearls, precious stones and metals 34.28% of exports, base metals 14.57%, prepared foodstuffs, beverages and tobacco 12.25%, chemicals 9.86%",
+  "sources": [
+   "https://economics.creditlibanais.com/Article/213129",
+   "https://byblos.byblosbank.com/files/Library/Assets/Gallery/Publications/LebanonThisWeek/Lebanon%20This%20Week%20899.pdf"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "exports.4.item"
+  ],
+  "says": "machinery and electrical equipment, $349.6m in 2025, come next",
+  "sources": [
+   "https://byblos.byblosbank.com/files/Library/Assets/Gallery/Publications/LebanonThisWeek/Lebanon%20This%20Week%20899.pdf"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "economySummary"
+  ],
+  "covers": "A small, service-based economy of banking, trade, tourism and remittances from the large Lebanese diaspora.",
+  "says": "service-oriented; banking, finance, tourism and trade; remittances from Lebanese abroad are a main source of foreign exchange",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Economy_of_Lebanon",
+   "https://en.wikipedia.org/wiki/Lebanese_diaspora"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "economySummary"
+  ],
+  "covers": "It has been in deep crisis since 2019, with a collapsed currency and banking system",
+  "says": "large-scale crisis since 2019 with a banking collapse and the liquidity crisis of the pound",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Economy_of_Lebanon"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "economySummary"
+  ],
+  "covers": "hit again by the 2020 port explosion",
+  "says": "the crisis was made worse by the 2020 Beirut explosion",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Lebanese_liquidity_crisis"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "religion.0.name",
+   "religion.0.percent",
+   "religion.1.name",
+   "religion.1.percent",
+   "religion.2.name",
+   "religion.2.percent",
+   "religion.3.name",
+   "religion.3.percent",
+   "religionYear"
+  ],
+  "says": "Statistics Lebanon, 2023 estimate quoted by the US State Department: Shia 32.2%, Sunni 31.2%, Christian 30.5% (Maronites the largest group, then Greek Orthodox), Druze 5.5%",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Religion_in_Lebanon",
+   "https://en.wikipedia.org/wiki/Demographics_of_Lebanon"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "ethnicGroups.0",
+   "ethnicGroups.1"
+  ],
+  "says": "95% Arab, 4% Armenian (2021)",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Lebanon"
+  ],
+  "opened": "2026-12-23",
+  "doubtful": "The page notes that some Maronite and Melkite Christians reject the label Arab"
+ },
+ {
+  "paths": [
+   "ethnicGroups.2"
+  ],
+  "says": "175,555 Palestinian refugees registered in Lebanon",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Demographics_of_Lebanon",
+   "https://en.wikipedia.org/wiki/Palestinians_in_Lebanon"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "capitals.0.name"
+  ],
+  "says": "Beirut is the capital and largest city",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Beirut"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "capitals.0.lat",
+   "capitals.0.lon"
+  ],
+  "says": "coordinates 33.88694, 35.51306",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q3820"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "capitals.0.native.text",
+   "capitals.0.native.latin"
+  ],
+  "says": "بيروت, Bayrūt",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Beirut",
+   "https://en.wiktionary.org/wiki/بيروت"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "capitals.0.native.simpleEn",
+   "capitals.0.native.simpleRu"
+  ],
+  "says": "bay-ROOT, /bejˈruːt/; the page on Arabic phonology gives the stress rule",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Beirut",
+   "https://en.wiktionary.org/wiki/بيروت",
+   "https://en.wikipedia.org/wiki/Arabic_phonology"
+  ],
+  "opened": "2026-12-23",
+  "rule": "Standard Arabic (Halpern): a superheavy last syllable (long vowel plus consonant, or two consonants) is stressed"
+ },
+ {
+  "paths": [
+   "capitals.0.population",
+   "capitals.0.year"
+  ],
+  "says": "Beirut governorate, 2017 estimate: 433,249",
+  "sources": [
+   "https://www.citypopulation.de/en/lebanon/admin/"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "capitals.0.location"
+  ],
+  "covers": "on a headland of the Mediterranean coast, at the foot of Mount Lebanon",
+  "says": "on a peninsula at the midpoint of the Mediterranean coast, flanked by the Lebanon Mountains",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Beirut"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "capitals.0.founded"
+  ],
+  "says": "settled over 5,000 years ago",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Beirut"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "capitals.0.about"
+  ],
+  "covers": "One of the oldest cities in the world",
+  "says": "inhabited for more than 5,000 years, one of the oldest cities in the world",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Beirut"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "capitals.0.about"
+  ],
+  "covers": "once a Phoenician port and later a Roman centre of law",
+  "says": "a Phoenician port-village; its Roman law school was widely known",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Berytus",
+   "https://en.wikipedia.org/wiki/Law_school_of_Berytus"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "capitals.0.about"
+  ],
+  "covers": "The city was once called the Paris of the Middle East",
+  "says": "before the civil war widely regarded as the Paris of the Middle East",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Beirut"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "capitals.0.about"
+  ],
+  "covers": "divided by the civil war of 1975 to 1990",
+  "says": "divided in the civil war between the Muslim west and the Christian east",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Beirut",
+   "https://en.wikipedia.org/wiki/Lebanese_Civil_War"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "capitals.0.about"
+  ],
+  "covers": "The explosion at its port on 4 August 2020 killed more than 200 people and damaged large parts of the city.",
+  "says": "4 August 2020: at least 218 deaths, 7,000 injured, heavy damage to the city",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2020_Beirut_explosion"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "capitals.0.about"
+  ],
+  "covers": "Israeli strikes hit its southern suburbs, a Hezbollah stronghold, in 2024 and 2026.",
+  "says": "Israel struck the southern suburbs (Dahieh), a Hezbollah stronghold, in 2024 and again from March 2026",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Hezbollah–Israel_conflict_(2023–present)",
+   "https://en.wikipedia.org/wiki/2026_Lebanon_war"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "capitals.0.about"
+  ],
+  "covers": "Beirut is the country's financial, publishing and cultural centre",
+  "says": "many banks and corporations; publishing houses, newspapers and broadcasters are based there; a centre for education and culture",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Beirut"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "capitals.0.about"
+  ],
+  "covers": "Greater Beirut holds around 2.4 million people",
+  "says": "Greater Beirut has a population of 2.4 million as of 2025",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Beirut"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "capitals.0.about"
+  ],
+  "covers": "the figure given is for the city itself",
+  "says": "433,249 is the figure for the Beirut governorate, which is the city",
+  "sources": [
+   "https://www.citypopulation.de/en/lebanon/admin/"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "largestCities.0.name",
+   "largestCities.0.lat",
+   "largestCities.0.lon"
+  ],
+  "says": "Tripoli, coordinates 34.43667, 35.83444",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Tripoli,_Lebanon"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "largestCities.0.native.text",
+   "largestCities.0.native.latin"
+  ],
+  "says": "طرابلس, Ṭarābulus",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Tripoli,_Lebanon",
+   "https://en.wiktionary.org/wiki/طرابلس"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "largestCities.0.native.simpleEn",
+   "largestCities.0.native.simpleRu"
+  ],
+  "says": "Ṭarābulus; the page on Arabic phonology gives the stress rule",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Tripoli,_Lebanon",
+   "https://en.wiktionary.org/wiki/طرابلس",
+   "https://en.wikipedia.org/wiki/Arabic_phonology"
+  ],
+  "opened": "2026-12-23",
+  "rule": "Stress as printed on the page: [tˤaˈraːbulus]"
+ },
+ {
+  "paths": [
+   "largestCities.0.population",
+   "largestCities.0.year"
+  ],
+  "says": "Tripoli: 335,004 (2020 population package, whole built-up city)",
+  "sources": [
+   "https://unhabitat.org/sites/default/files/2022/03/un-habitat_escwa_state_of_the_lebanese_cities_2021_web.pdf"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "largestCities.1.name",
+   "largestCities.1.lat",
+   "largestCities.1.lon"
+  ],
+  "says": "Sidon, coordinates 33.56056, 35.37583",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Sidon"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "largestCities.1.native.text",
+   "largestCities.1.native.latin"
+  ],
+  "says": "صيدا, Ṣaydā, /ˈsˤaj.da/",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Sidon",
+   "https://en.wiktionary.org/wiki/صيدا"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "largestCities.1.native.simpleEn",
+   "largestCities.1.native.simpleRu"
+  ],
+  "says": "Ṣaydā, /ˈsˤaj.da/; the page on Arabic phonology gives the stress rule",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Sidon",
+   "https://en.wiktionary.org/wiki/صيدا",
+   "https://en.wikipedia.org/wiki/Arabic_phonology"
+  ],
+  "opened": "2026-12-23",
+  "rule": "Standard Arabic (Halpern): a word of two syllables without a superheavy ending is stressed on the first"
+ },
+ {
+  "paths": [
+   "largestCities.1.population",
+   "largestCities.1.year"
+  ],
+  "says": "Sidon: 195,095 (2020 population package, whole built-up city)",
+  "sources": [
+   "https://unhabitat.org/sites/default/files/2022/03/un-habitat_escwa_state_of_the_lebanese_cities_2021_web.pdf"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "largestCities.2.name",
+   "largestCities.2.lat",
+   "largestCities.2.lon"
+  ],
+  "says": "Tyre, coordinates 33.27083, 35.19611",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Tyre,_Lebanon"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "largestCities.2.native.text",
+   "largestCities.2.native.latin"
+  ],
+  "says": "صور, Ṣūr",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Tyre,_Lebanon",
+   "https://en.wiktionary.org/wiki/صور"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "largestCities.2.native.simpleEn",
+   "largestCities.2.native.simpleRu"
+  ],
+  "says": "Ṣūr; the page on Arabic phonology gives the stress rule",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Tyre,_Lebanon",
+   "https://en.wiktionary.org/wiki/صور",
+   "https://en.wikipedia.org/wiki/Arabic_phonology"
+  ],
+  "opened": "2026-12-23",
+  "rule": "One syllable, so it carries the stress"
+ },
+ {
+  "paths": [
+   "largestCities.2.population",
+   "largestCities.2.year"
+  ],
+  "says": "Tyre: 124,180 (2020 population package, whole built-up city)",
+  "sources": [
+   "https://unhabitat.org/sites/default/files/2022/03/un-habitat_escwa_state_of_the_lebanese_cities_2021_web.pdf"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "largestCities.0.location"
+  ],
+  "covers": "on the northern coast, about 80 km north of Beirut",
+  "says": "81 km north of Beirut, on the coast",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Tripoli,_Lebanon"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "largestCities.0.founded"
+  ],
+  "says": "established as a Phoenician colony in the 8th century BC",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Tripoli,_Lebanon"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "largestCities.0.about"
+  ],
+  "covers": "Lebanon's second city and its main northern port",
+  "says": "the second-largest city; northernmost seaport",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Tripoli,_Lebanon"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "largestCities.0.about"
+  ],
+  "covers": "It has more Mamluk buildings than any city except Cairo, among them madrasas, mosques and baths.",
+  "says": "the second highest concentration of Mamluk architecture after Cairo; mosques, madrasas, hammams",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Tripoli,_Lebanon"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "largestCities.0.about"
+  ],
+  "covers": "The Crusader-era Citadel of Raymond de Saint-Gilles looks over the town from a hill.",
+  "says": "built at the top of a hill in 1102-1109 on the orders of Raymond de Saint-Gilles",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Citadel_of_Tripoli"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "largestCities.0.about"
+  ],
+  "covers": "Tripoli is famous for its Arab sweets and for the soap-making of its old khans.",
+  "says": "regionally known for its Arabic sweets; the Soap Khan",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Tripoli,_Lebanon"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "largestCities.0.about"
+  ],
+  "covers": "The population is a 2020 estimate published by UN-Habitat for the whole built-up city, including neighbouring towns.",
+  "says": "figures from the 2020 population package for the whole city across municipal borders; there are no official population figures",
+  "sources": [
+   "https://unhabitat.org/sites/default/files/2022/03/un-habitat_escwa_state_of_the_lebanese_cities_2021_web.pdf"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "largestCities.1.location"
+  ],
+  "covers": "on the southern coast, about 40 km south of Beirut",
+  "says": "on the Mediterranean coast, about 40 km from Beirut",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Sidon"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "largestCities.1.about"
+  ],
+  "covers": "A port that traded with Egypt as early as the Middle Bronze Age, Sidon became a great Phoenician city and a rival of Tyre.",
+  "says": "an important port trading with Egypt in the Middle Bronze Age; later Sidon and Tyre competed, each claiming to be the metropolis",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Sidon"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "largestCities.1.about"
+  ],
+  "covers": "Its Sea Castle, built by the Crusaders in 1228 on a small island joined to the shore by a causeway, is the town's landmark.",
+  "says": "built by the Crusaders in 1228 on a small island connected to the mainland",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Sidon_Sea_Castle"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "largestCities.1.about"
+  ],
+  "covers": "Sidon has an old souk, a soap museum and a busy fishing harbour.",
+  "says": "old souks, the soap museum, active fishing",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Sidon",
+   "https://en.wikipedia.org/wiki/Sidon_Soap_Museum"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "largestCities.1.about"
+  ],
+  "covers": "It is the main city of southern Lebanon.",
+  "says": "capital of the South Governorate",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Sidon"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "largestCities.1.about"
+  ],
+  "covers": "The population is a 2020 estimate published by UN-Habitat for the whole built-up city, including neighbouring towns.",
+  "says": "figures from the 2020 population package for the whole city across municipal borders; there are no official population figures",
+  "sources": [
+   "https://unhabitat.org/sites/default/files/2022/03/un-habitat_escwa_state_of_the_lebanese_cities_2021_web.pdf"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "largestCities.2.location"
+  ],
+  "covers": "on the southern coast, about 80 km south of Beirut",
+  "says": "about 80 km south of Beirut, on the coast",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Tyre,_Lebanon"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "largestCities.2.about"
+  ],
+  "covers": "Once the greatest Phoenician city",
+  "says": "by the tenth century BC Tyre became the richest and most powerful Phoenician city-state",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Phoenicia"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "largestCities.2.about"
+  ],
+  "covers": "Tyre founded colonies across the Mediterranean, and by tradition Carthage as well.",
+  "says": "colonies across the Mediterranean; Carthage by the legend of Dido",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Tyre,_Lebanon"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "largestCities.2.about"
+  ],
+  "covers": "Alexander the Great took it in 332 BC after a seven-month siege, building a causeway that turned the island into a peninsula.",
+  "says": "332 BC, siege of seven months, causeway to the island",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Siege_of_Tyre_(332_BC)"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "largestCities.2.about"
+  ],
+  "covers": "Its Roman hippodrome and necropolis are on the UNESCO World Heritage List.",
+  "says": "the World Heritage site (1984) includes the hippodrome and the necropolis of Al-Bass",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Tyre_Hippodrome",
+   "https://whc.unesco.org/archive/advisory_body_evaluation/299.pdf"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "largestCities.2.about"
+  ],
+  "covers": "Today it is a fishing town with long public beaches.",
+  "says": "over 600 fishermen; a sand beach of 1.8 km with a public part",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Tyre,_Lebanon"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "largestCities.2.about"
+  ],
+  "covers": "The population is a 2020 estimate published by UN-Habitat for the whole built-up city, including neighbouring towns.",
+  "says": "figures from the 2020 population package for the whole city across municipal borders; there are no official population figures",
+  "sources": [
+   "https://unhabitat.org/sites/default/files/2022/03/un-habitat_escwa_state_of_the_lebanese_cities_2021_web.pdf"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "timeline.0.date"
+  ],
+  "says": "became a city at the beginning of the third millennium BC",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Byblos"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "timeline.0.event"
+  ],
+  "covers": "Byblos grows into one of the first cities",
+  "says": "a city from the beginning of the third millennium BC, one of the oldest in the world",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Byblos"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "timeline.0.event"
+  ],
+  "covers": "Tyre and Sidon follow, and from about 1050 BC the Phoenicians write with an alphabet that later spreads to Europe",
+  "says": "Tyre and Sidon were among the leading cities; a script of their own around 1050 BC, carried to Anatolia, North Africa and Europe",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Phoenicia"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "timeline.1.date"
+  ],
+  "says": "Greater Lebanon proclaimed on 1 September 1920; independence 22 November 1943",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Greater_Lebanon"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "timeline.1.event"
+  ],
+  "covers": "Greater Lebanon is created under a French mandate; it becomes independent on 22 November 1943",
+  "says": "State of Greater Lebanon under the French mandate from 1920; independence accepted on 22 November 1943",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Greater_Lebanon"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "timeline.2.date"
+  ],
+  "says": "civil war from 1975 to 1990",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Lebanese_Civil_War"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "timeline.2.event"
+  ],
+  "covers": "Civil war, ended by the Taif Agreement, which re-balanced power between religious communities",
+  "says": "the Taif Agreement ended the war; seats shared equally between Christians and Muslims, more power to the Prime Minister",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Taif_Agreement"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "timeline.3.date"
+  ],
+  "says": "4 August 2020",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2020_Beirut_explosion"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "timeline.3.event"
+  ],
+  "covers": "A huge explosion of stored ammonium nitrate at the Beirut port kills more than 200 people, during an economic collapse that began in 2019",
+  "says": "2,750 tonnes of ammonium nitrate; at least 218 deaths; during the economic crisis that began in 2019",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2020_Beirut_explosion",
+   "https://en.wikipedia.org/wiki/Lebanese_liquidity_crisis"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "timeline.4.date"
+  ],
+  "says": "fighting from October 2023, ceasefire on 27 November 2024",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Hezbollah–Israel_conflict_(2023–present)"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "timeline.4.event"
+  ],
+  "covers": "Hezbollah and Israel fight from October 2023; Israel invades the south in October 2024, and a ceasefire follows on 27 Nov 2024",
+  "says": "Hezbollah attacks from 8 October 2023; Israeli invasion in October 2024; ceasefire on 27 November 2024",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Hezbollah–Israel_conflict_(2023–present)",
+   "https://en.wikipedia.org/wiki/2024_Israeli_invasion_of_Lebanon"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "nature.highestPeak.name",
+   "nature.highestPeak.fact",
+   "nature.highestPeak.native.text",
+   "nature.highestPeak.native.latin"
+  ],
+  "says": "Qurnat as Sawdāʾ, القرنة السوداء, 3,088 m",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Qurnat_as_Sawda'"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "nature.highestPeak.native.simpleEn",
+   "nature.highestPeak.native.simpleRu"
+  ],
+  "says": "al-Qurna as-Sawdāʾ; the page on Arabic phonology gives the stress rule",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Qurnat_as_Sawda'",
+   "https://en.wiktionary.org/wiki/سوداء",
+   "https://en.wikipedia.org/wiki/Arabic_phonology"
+  ],
+  "opened": "2026-12-23",
+  "rule": "Standard Arabic (Halpern): a word of two syllables without a superheavy ending is stressed on the first (Qurnat); Standard Arabic (Halpern): a superheavy last syllable (long vowel plus consonant, or two consonants) is stressed (Sawdāʾ)"
+ },
+ {
+  "paths": [
+   "nature.highestPeak.note"
+  ],
+  "covers": "The highest point in Lebanon, in the Mount Lebanon range above the Cedars of God.",
+  "says": "highest point in Lebanon and the Levant, in the Makmel range, Bsharri District; the Cedars of God stand on the slopes of Makmel",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Qurnat_as_Sawda'",
+   "https://en.wikipedia.org/wiki/Cedars_of_God"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "nature.highestPeak.note"
+  ],
+  "covers": "It is wholly inside Lebanon",
+  "says": "in Bsharri District, North Lebanon",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Qurnat_as_Sawda'"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "nature.highestPeak.note"
+  ],
+  "covers": "snow covers it for much of the year",
+  "says": "snow covers the highest peaks for much of the year",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Geography_of_Lebanon"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "nature.longestRiver.name",
+   "nature.longestRiver.native.text",
+   "nature.longestRiver.native.latin"
+  ],
+  "says": "Litani, الليطاني, al-Līṭānī",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Litani_River",
+   "https://en.wiktionary.org/wiki/الليطاني"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "nature.longestRiver.native.simpleEn",
+   "nature.longestRiver.native.simpleRu"
+  ],
+  "says": "al-Līṭānī; the page on Arabic phonology gives the stress rule",
+  "sources": [
+   "https://en.wiktionary.org/wiki/الليطاني",
+   "https://en.wikipedia.org/wiki/Arabic_phonology"
+  ],
+  "opened": "2026-12-23",
+  "rule": "Standard Arabic (Halpern): a heavy second-to-last syllable (long or closed) is stressed"
+ },
+ {
+  "paths": [
+   "nature.longestRiver.fact"
+  ],
+  "says": "the longest river in Lebanon, 170 km",
+  "sources": [
+   "https://litani.gov.lb/en-us/aboutlrb"
+  ],
+  "opened": "2026-12-23",
+  "doubtful": "Wikipedia gives \"exceeding 140 km\" and 174 km on the same page"
+ },
+ {
+  "paths": [
+   "nature.longestRiver.note"
+  ],
+  "covers": "The longest river that flows wholly inside Lebanon.",
+  "says": "the longest river that flows entirely in Lebanon",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Litani_River"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "nature.longestRiver.note"
+  ],
+  "covers": "It rises near Baalbek, runs south through the Beqaa Valley and turns west to the sea north of Tyre.",
+  "says": "rises west of Baalbek in the Beqaa Valley and empties into the sea north of Tyre",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Litani_River",
+   "https://en.wikipedia.org/wiki/Geography_of_Lebanon"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "nature.longestRiver.note"
+  ],
+  "covers": "Lake Qaraoun is a reservoir on it.",
+  "says": "artificial lake made by a dam on the Litani",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Lake_Qaraoun"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "nature.largestLake.name",
+   "nature.largestLake.native.text",
+   "nature.largestLake.native.latin"
+  ],
+  "says": "Yammoune / Yammouneh, بحيرة اليمونة (Buḥayrat al-Yammūna)",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Yammoune",
+   "https://ar.wikipedia.org/wiki/بحيرة_اليمونة"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "nature.largestLake.native.simpleEn",
+   "nature.largestLake.native.simpleRu"
+  ],
+  "says": "بحيرة buḥayra; al-Yammūna; the page on Arabic phonology gives the stress rule",
+  "sources": [
+   "https://en.wiktionary.org/wiki/بحيرة",
+   "https://en.wikipedia.org/wiki/Yammoune",
+   "https://en.wikipedia.org/wiki/Arabic_phonology"
+  ],
+  "opened": "2026-12-23",
+  "rule": "Standard Arabic (Halpern): a heavy second-to-last syllable (long or closed) is stressed"
+ },
+ {
+  "paths": [
+   "nature.largestLake.fact"
+  ],
+  "says": "one seasonal lake near Yammunah; Lake Qaraoun is the only permanent lake",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Geography_of_Lebanon"
+  ],
+  "opened": "2026-12-23",
+  "doubtful": "The Arabic Wikipedia calls today's lake artificial (a low dam built from 2009); the English pages describe a seasonal lake fed by springs"
+ },
+ {
+  "paths": [
+   "nature.largestLake.note"
+  ],
+  "covers": "A small seasonal lake fed by springs on the eastern slopes of the Lebanon Mountains, which at times is almost dry",
+  "says": "a seasonal lake fed by springs on the eastern slopes of the Lebanon Mountains; at times almost dry",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Geography_of_Lebanon",
+   "https://en.wikipedia.org/wiki/Yammoune"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "nature.largestLake.note"
+  ],
+  "covers": "since 2009 a low dam has held part of its water in a pond",
+  "says": "a low dam, built from 2009, stores spring water on 32 hectares",
+  "sources": [
+   "https://ar.wikipedia.org/wiki/بحيرة_اليمونة"
+  ],
+  "opened": "2026-12-23",
+  "doubtful": "The Arabic Wikipedia calls today's lake artificial (a low dam built from 2009); the English pages describe a seasonal lake fed by springs"
+ },
+ {
+  "paths": [
+   "nature.largestLake.note"
+  ],
+  "covers": "Lebanon has no large natural lake: its only permanent lake, Lake Qaraoun (about 12 km²), is a reservoir on the Litani.",
+  "says": "Lake Qaraoun, the only permanent lake, is a reservoir on the Litani of about 12 km²",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Geography_of_Lebanon",
+   "https://en.wikipedia.org/wiki/Lake_Qaraoun",
+   "https://en.wikipedia.org/wiki/Litani_River"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "nature.climate"
+  ],
+  "covers": "Mediterranean: hot, dry summers and mild, rainy winters on the coast",
+  "says": "Mediterranean climate: long, hot, dry summer and cool, rainy winter",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Geography_of_Lebanon"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "nature.climate"
+  ],
+  "covers": "with snow on the mountains from December to April",
+  "says": "snow at the Cedars from mid-December until mid-April; ski season mid-December to April",
+  "sources": [
+   "https://www.cedarsinternationalfestival.org/pdf/The%20Cedars%20of%20God%20%E2%80%93%20A%20legendary%20forest.pdf",
+   "https://en.wikipedia.org/wiki/Skiing_in_Lebanon"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "nature.climate"
+  ],
+  "covers": "one can ski and swim on the same day",
+  "says": "skiing in the morning and swimming in the sea in the afternoon is possible",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Sport_in_Lebanon",
+   "https://en.wikipedia.org/wiki/Skiing_in_Lebanon"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.artists.0.name",
+   "people.artists.0.years",
+   "people.artists.0.knownFor"
+  ],
+  "says": "Daoud Corm, 26 June 1852 – 6 June 1930; a pioneer of modern Lebanese art",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Daoud_Corm"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.artists.0.native.text",
+   "people.artists.0.native.latin"
+  ],
+  "says": "داود قرم, Dāwūd (Qurm/Corm)",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Daoud_Corm"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.artists.0.native.simpleEn",
+   "people.artists.0.native.simpleRu"
+  ],
+  "says": "داود Dāwūd; قرم qurm; the page on Arabic phonology gives the stress rule",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Daoud_Corm",
+   "https://en.wiktionary.org/wiki/داود",
+   "https://en.wiktionary.org/wiki/قرم",
+   "https://en.wikipedia.org/wiki/Arabic_phonology"
+  ],
+  "opened": "2026-12-23",
+  "rule": "Standard Arabic (Halpern): a superheavy last syllable (long vowel plus consonant, or two consonants) is stressed"
+ },
+ {
+  "paths": [
+   "people.artists.0.about"
+  ],
+  "covers": "Born in Ghosta, Corm studied at the Accademia di San Luca in Rome from 1870 and returned to paint religious scenes and portraits of Beirut merchants and aristocrats.",
+  "says": "born in Ghosta; Accademia di San Luca from 1870; religious paintings and portraits for the merchants and aristocrats of Beirut",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Daoud_Corm"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.artists.0.about"
+  ],
+  "covers": "He is often credited with founding the modern Lebanese art movement",
+  "says": "a pioneer who laid the foundations for a modern Lebanese arts movement",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Daoud_Corm"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.artists.0.about"
+  ],
+  "covers": "taught the young Khalil Gibran",
+  "says": "teacher and mentor of the young Khalil Gibran",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Daoud_Corm"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.artists.0.about"
+  ],
+  "covers": "won a prize at the 1900 Paris Exhibition",
+  "says": "Prize of Honor of Excellence at the 1900 Paris Exhibition",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Daoud_Corm"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.artists.0.media.0.title",
+   "people.artists.0.media.0.year"
+  ],
+  "says": "Melons, by Daoud Corm, 1899",
+  "sources": [
+   "https://commons.wikimedia.org/wiki/File:Daoud_Corm_-_Melons_-_Google_Art_Project.jpg"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.artists.0.media.1.title",
+   "people.artists.0.media.1.year"
+  ],
+  "says": "View of Achrafieh, by Daoud Corm, 1881",
+  "sources": [
+   "https://commons.wikimedia.org/wiki/File:View_of_Achrafieh_Daoud_Corm.png"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.artists.0.media.2.title",
+   "people.artists.0.media.2.year"
+  ],
+  "says": "Our Lady of Victory, by Daoud Corm, 1887",
+  "sources": [
+   "https://commons.wikimedia.org/wiki/File:Our_Lady_of_Victory_Daoud_Corm.png"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.artists.0.media.3.title",
+   "people.artists.0.media.3.year"
+  ],
+  "says": "The Madonna of Bikfaya, by Daoud Corm, about the 1890s",
+  "sources": [
+   "https://commons.wikimedia.org/wiki/File:The_Madonna_of_Bikfaya_Daoud_Corm.png"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.artists.0.media.4.title",
+   "people.artists.0.media.4.year"
+  ],
+  "says": "Saint John the Baptist, by Daoud Corm, 1923",
+  "sources": [
+   "https://commons.wikimedia.org/wiki/File:Saint_John_the_Baptist_Daoud_Corm.png"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.artists.1.name",
+   "people.artists.1.years"
+  ],
+  "says": "Khalil Saleeby (1870-1928)",
+  "sources": [
+   "https://www.aub.edu.lb/art_galleries/Pages/KhalilSaleeby.aspx"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.artists.1.knownFor"
+  ],
+  "says": "portraits are the most represented genre; portraits of farmers in traditional dress",
+  "sources": [
+   "https://www.aub.edu.lb/art_galleries/Pages/KhalilSaleeby.aspx",
+   "https://www.thenationalnews.com/arts-culture/art/beirut-gallery-showcases-the-modernist-trailblazer-khalil-saleeby-1.453467"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.artists.1.native.text",
+   "people.artists.1.native.latin"
+  ],
+  "says": "خليل صليبي (Khalīl Ṣalībī)",
+  "sources": [
+   "https://ar.wikipedia.org/wiki/خليل_صليبي",
+   "https://www.wikidata.org/wiki/Q12210826"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.artists.1.native.simpleEn",
+   "people.artists.1.native.simpleRu"
+  ],
+  "says": "خليل ḵalīl; Ṣalībī; the page on Arabic phonology gives the stress rule",
+  "sources": [
+   "https://en.wiktionary.org/wiki/خليل",
+   "https://ar.wikipedia.org/wiki/خليل_صليبي",
+   "https://en.wikipedia.org/wiki/Arabic_phonology"
+  ],
+  "opened": "2026-12-23",
+  "rule": "Standard Arabic (Halpern): a superheavy last syllable (long vowel plus consonant, or two consonants) is stressed (Khalīl); Standard Arabic (Halpern): a heavy second-to-last syllable (long or closed) is stressed (Ṣalībī)"
+ },
+ {
+  "paths": [
+   "people.artists.1.about"
+  ],
+  "covers": "Saleeby was a Lebanese painter of the generation of Daoud Corm, known for portraits and for studies of mountain villagers in traditional dress.",
+  "says": "Lebanese painter, 1870-1928; portraits, among them farmers in the traditional tarboush",
+  "sources": [
+   "https://www.aub.edu.lb/art_galleries/Pages/KhalilSaleeby.aspx",
+   "https://www.thenationalnews.com/arts-culture/art/beirut-gallery-showcases-the-modernist-trailblazer-khalil-saleeby-1.453467"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.artists.1.about"
+  ],
+  "covers": "Many of his works are kept in the art collection of the American University of Beirut.",
+  "says": "the Saleeby collection of the American University of Beirut",
+  "sources": [
+   "https://www.aub.edu.lb/art_galleries/Pages/KhalilSaleeby.aspx"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.artists.1.about"
+  ],
+  "covers": "He is counted among the pioneers of modern Lebanese painting.",
+  "says": "\"A Founder of Modern Art in Lebanon\"",
+  "sources": [
+   "https://www.aub.edu.lb/art_galleries/Pages/KhalilSaleeby.aspx"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.artists.1.media.0.title"
+  ],
+  "says": "Lady With a Rose, by Khalil Saleeby, AUB Art Collection",
+  "sources": [
+   "https://commons.wikimedia.org/wiki/File:Khalil_Saleeby_-_Lady_With_a_Rose_-_AUB_Art_Collection.jpg"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.artists.1.media.1.title"
+  ],
+  "says": "Mountain Dweller from the Chouf in Traditional Apparel, by Khalil Saleeby, AUB Art Collection",
+  "sources": [
+   "https://commons.wikimedia.org/wiki/File:Khalil_Saleeby_-_Mountain_Dweller_from_the_Chouf_in_Traditional_Apparel_-_AUB_Art_Collection.jpg"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.artists.1.media.2.title"
+  ],
+  "says": "Peasant from Btalloun Wearing Typical Mountain Head-dress, by Khalil Saleeby, AUB Art Collection",
+  "sources": [
+   "https://commons.wikimedia.org/wiki/File:Khalil_Saleeby_-_Peasant_from_Btalloun_Wearing_Typical_Mountain_Head-dress_-_AUB_Art_Collection.jpg"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.artists.1.media.3.title"
+  ],
+  "says": "Self-Portrait, by Khalil Saleeby, AUB Art Collection",
+  "sources": [
+   "https://commons.wikimedia.org/wiki/File:Khalil_Saleeby_-_Self-Portrait_-_AUB_Art_Collection.jpg"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.artists.1.media.4.title"
+  ],
+  "says": "The Artist's Cousin, by Khalil Saleeby, AUB Art Collection",
+  "sources": [
+   "https://commons.wikimedia.org/wiki/File:Khalil_Saleeby_-_The_Artist's_Cousin_-_AUB_Art_Collection.jpg"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.artists.2.name",
+   "people.artists.2.years",
+   "people.artists.2.knownFor"
+  ],
+  "says": "Habib Serour (Srour), 1863 Beirut – 1938 Beirut; portraitist",
+  "sources": [
+   "https://mathaf.org.qa/en/encyclopedia/artists-biographies/habib-serour/"
+  ],
+  "opened": "2026-12-23",
+  "doubtful": "Wikidata has both 1860 and 1863 as the year of birth"
+ },
+ {
+  "paths": [
+   "people.artists.2.native.text",
+   "people.artists.2.native.latin"
+  ],
+  "says": "حبيب سرور (Ḥabīb Surūr)",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q131452235"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.artists.2.native.simpleEn",
+   "people.artists.2.native.simpleRu"
+  ],
+  "says": "حبيب ḥabīb, سرور surūr; the page on Arabic phonology gives the stress rule",
+  "sources": [
+   "https://en.wiktionary.org/wiki/حبيب",
+   "https://en.wiktionary.org/wiki/سرور",
+   "https://en.wikipedia.org/wiki/Arabic_phonology"
+  ],
+  "opened": "2026-12-23",
+  "rule": "Standard Arabic (Halpern): a superheavy last syllable (long vowel plus consonant, or two consonants) is stressed"
+ },
+ {
+  "paths": [
+   "people.artists.2.about"
+  ],
+  "covers": "Born in Beirut, Srour studied at the Accademia di San Luca in Rome, spent time in Naples and Cairo, and returned to Beirut around 1890.",
+  "says": "born in Beirut; Accademia di San Luca in Rome; several years in Naples, then Cairo, back in the Levant around 1890",
+  "sources": [
+   "https://mathaf.org.qa/en/encyclopedia/artists-biographies/habib-serour/"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.artists.2.about"
+  ],
+  "covers": "He painted portraits of the city's wealthy families and of the Maronite clergy.",
+  "says": "portraitist for the urban elite and the Maronite clergy",
+  "sources": [
+   "https://mathaf.org.qa/en/encyclopedia/artists-biographies/habib-serour/"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.artists.2.about"
+  ],
+  "covers": "As a teacher he guided the next generation of Lebanese painters, among them Moustafa Farroukh, Omar Onsi and Saliba Douaihy.",
+  "says": "mentor of Moustafa Farroukh, Omar Onsi and Saliba Douaihy",
+  "sources": [
+   "https://mathaf.org.qa/en/encyclopedia/artists-biographies/habib-serour/"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.artists.2.media.0.title"
+  ],
+  "says": "Portrait of Dignitary, by Habib Srour, Agial Art Gallery",
+  "sources": [
+   "https://commons.wikimedia.org/wiki/File:Habib_Srour_-_Portrait_of_Dignitary_-_Agial_Art_Gallery.jpg"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.writers.0.name",
+   "people.writers.0.years"
+  ],
+  "says": "Gibran, 6 January 1883 – 10 April 1931",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Kahlil_Gibran"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.writers.0.knownFor"
+  ],
+  "covers": "Wrote The Prophet, one of the best-selling books of poetry ever",
+  "says": "author of The Prophet, one of the best-selling books of all time",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Kahlil_Gibran",
+   "https://en.wikipedia.org/wiki/The_Prophet_(book)"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.writers.0.native.text",
+   "people.writers.0.native.latin"
+  ],
+  "says": "جبران خليل جبران, Jubrān Khalīl Jubrān",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Kahlil_Gibran"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.writers.0.native.simpleEn",
+   "people.writers.0.native.simpleRu"
+  ],
+  "says": "جبران jubˈrān, خليل ḵalīl; the page on Arabic phonology gives the stress rule",
+  "sources": [
+   "https://en.wiktionary.org/wiki/جبران",
+   "https://en.wiktionary.org/wiki/خليل",
+   "https://en.wikipedia.org/wiki/Arabic_phonology"
+  ],
+  "opened": "2026-12-23",
+  "rule": "Standard Arabic (Halpern): a superheavy last syllable (long vowel plus consonant, or two consonants) is stressed"
+ },
+ {
+  "paths": [
+   "people.writers.0.about"
+  ],
+  "covers": "Born in Bsharri, Gibran emigrated with his family to Boston as a boy, then studied in Paris.",
+  "says": "born in Bsharri; to the United States in 1895, school in Boston; studied art in Paris 1908-10",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Kahlil_Gibran"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.writers.0.about"
+  ],
+  "covers": "He wrote in both Arabic and English and also painted.",
+  "says": "early writings in Arabic, after 1918 mostly in English; also a visual artist",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Kahlil_Gibran"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.writers.0.about"
+  ],
+  "covers": "The Prophet, a book of poetic essays published in 1923, has been translated into over a hundred languages.",
+  "says": "26 prose poetry fables, 1923; translated into more than 100 languages",
+  "sources": [
+   "https://en.wikipedia.org/wiki/The_Prophet_(book)"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.writers.0.about"
+  ],
+  "covers": "From 1911 he lived in New York, and he is still celebrated as a literary hero in Lebanon.",
+  "says": "settled in New York in 1911; \"still celebrated as a literary hero in Lebanon\"",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Kahlil_Gibran"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.writers.0.works.0.title",
+   "people.writers.0.works.0.year",
+   "people.writers.0.works.1.title",
+   "people.writers.0.works.1.year",
+   "people.writers.0.works.2.title",
+   "people.writers.0.works.2.year"
+  ],
+  "says": "The Prophet 1923; Broken Wings 1912; Sand and Foam 1926",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Kahlil_Gibran"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.writers.1.name",
+   "people.writers.1.years"
+  ],
+  "says": "6 July 1931 – 13 March 2018",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Emily_Nasrallah"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.writers.1.knownFor"
+  ],
+  "covers": "Novelist who wrote about village life and women in Lebanon",
+  "says": "themes: family, village life, war, emigration and women's rights",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Emily_Nasrallah"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.writers.1.native.text",
+   "people.writers.1.native.latin"
+  ],
+  "says": "إميلي نصر الله (Imīlī Naṣr Allāh)",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q372035"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.writers.1.native.simpleEn",
+   "people.writers.1.native.simpleRu"
+  ],
+  "says": "Imīlī; نصر الله naṣr allāh; the page on Arabic phonology gives the stress rule",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Emily_Nasrallah",
+   "https://en.wiktionary.org/wiki/نصر",
+   "https://en.wikipedia.org/wiki/Arabic_phonology"
+  ],
+  "opened": "2026-12-23",
+  "rule": "Standard Arabic (Halpern): a heavy second-to-last syllable (long or closed) is stressed (Imīlī); Standard Arabic (Halpern): a superheavy last syllable (long vowel plus consonant, or two consonants) is stressed (Allāh)"
+ },
+ {
+  "paths": [
+   "people.writers.1.about"
+  ],
+  "covers": "Born in the south Lebanon village of Kaukaba, Nasrallah wrote novels and short stories about rural life, migration and the civil war",
+  "says": "born in Kaukaba in South Lebanon; novels and short stories on village life, emigration and war",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Emily_Nasrallah"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.writers.1.about"
+  ],
+  "covers": "campaigned for women's education and rights",
+  "says": "writer and women's rights activist; supported women's rights all her life",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Emily_Nasrallah"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.writers.1.about"
+  ],
+  "covers": "Her novel Birds of September (1962) won three Arabic literary prizes.",
+  "says": "Birds of September, 1962, won three Arabic literary prizes",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Emily_Nasrallah"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.writers.1.works.0.title",
+   "people.writers.1.works.0.year",
+   "people.writers.1.works.1.title",
+   "people.writers.1.works.1.year",
+   "people.writers.1.works.2.title",
+   "people.writers.1.works.2.year"
+  ],
+  "says": "Birds of September 1962; The Island of Illusion 1973; Flight Against Time 1981",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Emily_Nasrallah"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.writers.2.knownFor"
+  ],
+  "covers": "Novelist of the civil war and the Palestinian experience",
+  "says": "novels on the Lebanese civil war and on Palestinian refugees",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Elias_Khoury",
+   "https://www.aljazeera.com/news/2024/9/15/lebanese-novelist-elias-khoury-dies-aged-76"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.writers.2.name",
+   "people.writers.2.years"
+  ],
+  "says": "12 July 1948 – 15 September 2024; novels on the Lebanese civil war and on Palestinian refugees",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Elias_Khoury",
+   "https://www.aljazeera.com/news/2024/9/15/lebanese-novelist-elias-khoury-dies-aged-76"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.writers.2.native.text",
+   "people.writers.2.native.latin"
+  ],
+  "says": "إلياس خوري (Ilyās Khūrī)",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Elias_Khoury"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.writers.2.native.simpleEn",
+   "people.writers.2.native.simpleRu"
+  ],
+  "says": "إلياس ʾilyās; خوري ḵūrī; the page on Arabic phonology gives the stress rule",
+  "sources": [
+   "https://en.wiktionary.org/wiki/إلياس",
+   "https://en.wiktionary.org/wiki/خوري",
+   "https://en.wikipedia.org/wiki/Arabic_phonology"
+  ],
+  "opened": "2026-12-23",
+  "rule": "Standard Arabic (Halpern): a superheavy last syllable (long vowel plus consonant, or two consonants) is stressed (Ilyās); Standard Arabic (Halpern): a word of two syllables without a superheavy ending is stressed on the first (Khūrī)"
+ },
+ {
+  "paths": [
+   "people.writers.2.about"
+  ],
+  "covers": "Born in Beirut, Khoury was a novelist, critic and long-time editor of cultural pages.",
+  "says": "born in Beirut; novels and criticism; editor of the culture section of As-Safir and of Al-Mulhaq 1993-2009",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Elias_Khoury",
+   "https://www.aljazeera.com/news/2024/9/15/lebanese-novelist-elias-khoury-dies-aged-76"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.writers.2.about"
+  ],
+  "covers": "His novel Gate of the Sun (1998) follows Palestinian refugees in Lebanon",
+  "says": "Gate of the Sun, 1998, tells the story of Palestinian refugees",
+  "sources": [
+   "https://www.lrb.co.uk/blog/2024/september/elias-khoury-1948-2024",
+   "https://www.aljazeera.com/news/2024/9/15/lebanese-novelist-elias-khoury-dies-aged-76"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.writers.2.about"
+  ],
+  "covers": "Little Mountain (1977) is set in the civil war",
+  "says": "The Little Mountain, 1977, set during the civil war",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Elias_Khoury"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.writers.2.about"
+  ],
+  "covers": "He was a leading voice of Arab literature.",
+  "says": "\"a leading voice of Arab literature\"",
+  "sources": [
+   "https://www.aljazeera.com/news/2024/9/15/lebanese-novelist-elias-khoury-dies-aged-76"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.writers.2.works.0.title",
+   "people.writers.2.works.0.year",
+   "people.writers.2.works.2.title",
+   "people.writers.2.works.2.year"
+  ],
+  "says": "The Little Mountain 1977; Yalo 2002",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Elias_Khoury"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.writers.2.works.1.title",
+   "people.writers.2.works.1.year"
+  ],
+  "says": "Gate of the Sun, 1998",
+  "sources": [
+   "https://www.lrb.co.uk/blog/2024/september/elias-khoury-1948-2024"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.composers.0.name",
+   "people.composers.0.years",
+   "people.composers.0.knownFor"
+  ],
+  "says": "23 February 1876 – 11 April 1952; composer of the national anthem",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Wadia_Sabra"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.composers.0.native.text",
+   "people.composers.0.native.latin"
+  ],
+  "says": "وديع صبرا, Wadīʿ Ṣabrā",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Wadia_Sabra"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.composers.0.native.simpleEn",
+   "people.composers.0.native.simpleRu"
+  ],
+  "says": "Wadīʿ Ṣabrā; the page on Arabic phonology gives the stress rule",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Wadia_Sabra",
+   "https://en.wiktionary.org/wiki/وديع",
+   "https://en.wikipedia.org/wiki/Arabic_phonology"
+  ],
+  "opened": "2026-12-23",
+  "rule": "Standard Arabic (Halpern): a superheavy last syllable (long vowel plus consonant, or two consonants) is stressed (Wadīʿ); Standard Arabic (Halpern): a word of two syllables without a superheavy ending is stressed on the first (Ṣabrā)"
+ },
+ {
+  "paths": [
+   "people.composers.0.about"
+  ],
+  "covers": "Born in Ain El Jdideh, Sabra studied at the Paris Conservatoire and founded the first school of music in Beirut in 1910; it grew into the National Conservatory.",
+  "says": "born in Ain El Jdideh; Paris Conservatory; first School of Music in Beirut in 1910, National Conservatory from 1929",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Wadia_Sabra"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.composers.0.about"
+  ],
+  "covers": "He wrote the music of the national anthem in 1927, after a national competition.",
+  "says": "anthem adopted on 12 July 1927 after a competition decreed in 1926",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Wadia_Sabra",
+   "https://en.wikipedia.org/wiki/National_Anthem_of_Lebanon"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.composers.0.works.0.title",
+   "people.composers.0.works.0.year"
+  ],
+  "says": "music of the national anthem, adopted in 1927",
+  "sources": [
+   "https://en.wikipedia.org/wiki/National_Anthem_of_Lebanon"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.composers.1.name",
+   "people.composers.1.years"
+  ],
+  "says": "4 May 1923 – 21 June 1986",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Assi_Rahbani"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.composers.1.knownFor"
+  ],
+  "covers": "Composer of the Rahbani Brothers, who gave Lebanon its modern musical sound",
+  "says": "one of the Rahbani Brothers; they revolutionised Lebanese music and shaped the Lebanese style",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Rahbani_brothers",
+   "https://en.wikipedia.org/wiki/Fairuz"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.composers.1.native.text",
+   "people.composers.1.native.latin"
+  ],
+  "says": "عاصي الرحباني (ʿĀṣī ar-Raḥbānī)",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Assi_Rahbani"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.composers.1.native.simpleEn",
+   "people.composers.1.native.simpleRu"
+  ],
+  "says": "ʿĀṣī ar-Raḥbānī; the page on Arabic phonology gives the stress rule",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Assi_Rahbani",
+   "https://en.wikipedia.org/wiki/Arabic_phonology"
+  ],
+  "opened": "2026-12-23",
+  "rule": "Standard Arabic (Halpern): a word of two syllables without a superheavy ending is stressed on the first (ʿĀṣī); Standard Arabic (Halpern): a heavy second-to-last syllable (long or closed) is stressed (Raḥbānī)"
+ },
+ {
+  "paths": [
+   "people.composers.1.about"
+  ],
+  "covers": "With his brother Mansour, Assi wrote the songs and musical plays that made the singer Fairuz famous across the Arab world, blending Western and Arab sounds.",
+  "says": "both brothers composed and wrote lyrics; Fairuz; a fusion of western and Arab sounds",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Assi_Rahbani",
+   "https://en.wikipedia.org/wiki/Rahbani_brothers",
+   "https://en.wikipedia.org/wiki/Fairuz"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.composers.1.about"
+  ],
+  "covers": "Their plays staged at the Baalbek International Festival shaped a modern Lebanese identity.",
+  "says": "performed at the Baalbeck International Festival from 1957; helped reshape the modern Lebanese identity",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Rahbani_brothers",
+   "https://en.wikipedia.org/wiki/Fairuz"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.composers.1.works.0.title",
+   "people.composers.1.works.0.year",
+   "people.composers.1.works.1.title",
+   "people.composers.1.works.1.year"
+  ],
+  "says": "Itab, 1951; Petra, 1977",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Assi_Rahbani",
+   "https://en.wikipedia.org/wiki/Rahbani_brothers",
+   "https://en.wikipedia.org/wiki/Fairuz"
+  ],
+  "opened": "2026-12-23",
+  "doubtful": "The page on Fairuz dates the release of Itab to 1952"
+ },
+ {
+  "paths": [
+   "people.composers.2.knownFor"
+  ],
+  "covers": "Oud player and composer of songs and orchestral works",
+  "says": "composer, singer and oud player; compositions performed by many orchestras",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Marcel_Khalife",
+   "https://www.aub.edu.lb/doctorates/recipients/Pages/khalife.aspx"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.composers.2.name",
+   "people.composers.2.years"
+  ],
+  "says": "born 10 June 1950; composer, singer and oud player; works performed by orchestras",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Marcel_Khalife",
+   "https://www.aub.edu.lb/doctorates/recipients/Pages/khalife.aspx"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.composers.2.native.text",
+   "people.composers.2.native.latin"
+  ],
+  "says": "مارسيل خليفة (Mārsīl Khalīfa)",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q1346218",
+   "https://ar.wikipedia.org/wiki/مارسيل_خليفة"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.composers.2.native.simpleEn",
+   "people.composers.2.native.simpleRu"
+  ],
+  "says": "خليفة ḵalīfa; Mārsīl; the page on Arabic phonology gives the stress rule",
+  "sources": [
+   "https://en.wiktionary.org/wiki/خليفة",
+   "https://en.wikipedia.org/wiki/Marcel_Khalife",
+   "https://en.wikipedia.org/wiki/Arabic_phonology"
+  ],
+  "opened": "2026-12-23",
+  "rule": "Standard Arabic (Halpern): a superheavy last syllable (long vowel plus consonant, or two consonants) is stressed (Mārsīl); Standard Arabic (Halpern): a heavy second-to-last syllable (long or closed) is stressed (Khalīfa)"
+ },
+ {
+  "paths": [
+   "people.composers.2.about"
+  ],
+  "covers": "Born in Amchit, Khalife is a singer, oud player and composer.",
+  "says": "born in Amchit; composer, singer and oud player",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Marcel_Khalife"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.composers.2.about"
+  ],
+  "covers": "His music sets the poems of Mahmoud Darwish and others to melodies for oud and voice, and he has also written music for orchestra.",
+  "says": "songs on poems by Mahmoud Darwish; compositions performed by many orchestras",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Marcel_Khalife",
+   "https://www.aub.edu.lb/doctorates/recipients/Pages/khalife.aspx"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.composers.2.about"
+  ],
+  "covers": "He is considered a folk hero in the Arab world.",
+  "says": "considered a folk hero in the Arab world",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Marcel_Khalife"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.composers.2.works.0.title",
+   "people.composers.2.works.0.year",
+   "people.composers.2.works.1.title",
+   "people.composers.2.works.1.year"
+  ],
+  "says": "Promises of the Storm (1976); Ahmad Al Arabi (1984)",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Marcel_Khalife"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.historical.0.name",
+   "people.historical.0.years",
+   "people.historical.0.knownFor"
+  ],
+  "says": "about 6 August 1572 – 13 April 1635; Druze emir who ruled with considerable autonomy under the Ottomans",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Fakhr_al-Din_II"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.historical.0.native.text",
+   "people.historical.0.native.latin"
+  ],
+  "says": "فخر الدين المعني الثاني (Fakhr ad-Dīn al-Maʿnī ath-Thānī)",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q579354",
+   "https://en.wikipedia.org/wiki/Fakhr_al-Din_II"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.historical.0.native.simpleEn",
+   "people.historical.0.native.simpleRu"
+  ],
+  "says": "فخر faḵr; ad-Dīn; al-Maʿnī; ath-Thānī; the page on Arabic phonology gives the stress rule",
+  "sources": [
+   "https://en.wiktionary.org/wiki/فخر",
+   "https://en.wikipedia.org/wiki/Fakhr_al-Din_II",
+   "https://en.wikipedia.org/wiki/Arabic_phonology"
+  ],
+  "opened": "2026-12-23",
+  "rule": "One syllable, so it carries the stress (Fakhr, Dīn); Standard Arabic (Halpern): a word of two syllables without a superheavy ending is stressed on the first (Maʿnī, Thānī)"
+ },
+ {
+  "paths": [
+   "people.historical.0.about"
+  ],
+  "covers": "As emir of Mount Lebanon he ruled much of today's Lebanon in the early 17th century, trading with Tuscany and opening the coast to Europe, until the Ottomans had him executed in Istanbul in 1635.",
+  "says": "ruler of much of the Levant in the 1620s; alliance with Tuscany; opened his ports to European commerce; executed in Constantinople in 1635",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Fakhr_al-Din_II"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.historical.0.about"
+  ],
+  "covers": "Many Lebanese see him as a forerunner of the modern state.",
+  "says": "regarded by the Lebanese people as the founder of their modern country",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Fakhr_al-Din_II"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.historical.1.name",
+   "people.historical.1.years",
+   "people.historical.1.knownFor"
+  ],
+  "says": "17 August 1894 – 17 July 1951; first prime minister after independence",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Riad_Al_Solh"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.historical.1.native.text",
+   "people.historical.1.native.latin"
+  ],
+  "says": "رياض الصلح (Riyāḍ aṣ-Ṣulḥ)",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Riad_Al_Solh"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.historical.1.native.simpleEn",
+   "people.historical.1.native.simpleRu"
+  ],
+  "says": "Riyāḍ; صلح ṣulḥ; the page on Arabic phonology gives the stress rule",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Riad_Al_Solh",
+   "https://en.wiktionary.org/wiki/صلح",
+   "https://en.wikipedia.org/wiki/Arabic_phonology"
+  ],
+  "opened": "2026-12-23",
+  "rule": "Standard Arabic (Halpern): a superheavy last syllable (long vowel plus consonant, or two consonants) is stressed"
+ },
+ {
+  "paths": [
+   "people.historical.1.about"
+  ],
+  "covers": "A Sunni statesman from Sidon, al-Solh and Bechara El Khoury drew up the unwritten National Pact of 1943, which shares power between Lebanon's religious communities.",
+  "says": "born in Sidon to Sunni parents; with Bechara El Khoury achieved the unwritten National Pact of 1943",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Riad_Al_Solh",
+   "https://en.wikipedia.org/wiki/National_Pact"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.historical.1.about"
+  ],
+  "covers": "He led the government at independence and was assassinated in Amman in 1951.",
+  "says": "prime minister from 25 September 1943; shot in Amman on 17 July 1951",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Riad_Al_Solh"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.historical.2.name",
+   "people.historical.2.years"
+  ],
+  "says": "1 November 1944 – 14 February 2005",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Rafic_Hariri"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.historical.2.knownFor"
+  ],
+  "covers": "Prime minister who led the rebuilding of Beirut after the civil war",
+  "says": "prime minister with a huge role in reconstructing Beirut after the civil war",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Rafic_Hariri"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.historical.2.native.text",
+   "people.historical.2.native.latin"
+  ],
+  "says": "رفيق الحريري, Rafīq al-Ḥarīrī",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Rafic_Hariri"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.historical.2.native.simpleEn",
+   "people.historical.2.native.simpleRu"
+  ],
+  "says": "رفيق rafīq; al-Ḥarīrī; the page on Arabic phonology gives the stress rule",
+  "sources": [
+   "https://en.wiktionary.org/wiki/رفيق",
+   "https://en.wikipedia.org/wiki/Rafic_Hariri",
+   "https://en.wikipedia.org/wiki/Arabic_phonology"
+  ],
+  "opened": "2026-12-23",
+  "rule": "Standard Arabic (Halpern): a superheavy last syllable (long vowel plus consonant, or two consonants) is stressed (Rafīq); Standard Arabic (Halpern): a heavy second-to-last syllable (long or closed) is stressed (Ḥarīrī)"
+ },
+ {
+  "paths": [
+   "people.historical.2.about"
+  ],
+  "covers": "A businessman from Sidon, Hariri was prime minister for most of the years from 1992 to 2004 and led the reconstruction of central Beirut.",
+  "says": "businessman born in Sidon; prime minister 1992-1998 and 2000-2004; reconstruction of Beirut",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Rafic_Hariri"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.historical.2.about"
+  ],
+  "covers": "He was killed by a truck bomb in Beirut on 14 February 2005",
+  "says": "killed on 14 February 2005 in Beirut by a truck bomb",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Assassination_of_Rafic_Hariri"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.historical.2.about"
+  ],
+  "covers": "the UN-backed Special Tribunal for Lebanon later convicted members of Hezbollah in absentia, and Hezbollah denies involvement.",
+  "says": "Salim Ayyash convicted in absentia in 2020, two more Hezbollah members in 2022; Hezbollah denied involvement",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Special_Tribunal_for_Lebanon",
+   "https://en.wikipedia.org/wiki/Assassination_of_Rafic_Hariri"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.directors.0.name",
+   "people.directors.0.years",
+   "people.directors.0.knownFor"
+  ],
+  "says": "born 18 February 1974; director of Capernaum, nominated for an Academy Award",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Nadine_Labaki",
+   "https://en.wikipedia.org/wiki/Capernaum_(film)"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.directors.0.native.text",
+   "people.directors.0.native.latin"
+  ],
+  "says": "نادين لبكي (Nādīn Labakī)",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Nadine_Labaki"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.directors.0.native.simpleEn",
+   "people.directors.0.native.simpleRu"
+  ],
+  "says": "نادين لبكي; the page on Arabic phonology gives the stress rule",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Nadine_Labaki",
+   "https://en.wikipedia.org/wiki/Arabic_phonology"
+  ],
+  "opened": "2026-12-23",
+  "rule": "Standard Arabic (Halpern): a superheavy last syllable (long vowel plus consonant, or two consonants) is stressed (Nādīn); Labakī has a light second-to-last syllable, for which the source gives no fixed stress, so it is not marked"
+ },
+ {
+  "paths": [
+   "people.directors.0.about"
+  ],
+  "covers": "Born in Baabdat in Mount Lebanon, Labaki is a director and actress.",
+  "says": "born in Baabdat, Mount Lebanon Governorate; actress and director",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Nadine_Labaki"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.directors.0.about"
+  ],
+  "covers": "Her first film Caramel (2007) was a worldwide hit",
+  "says": "2007; shown in over 40 countries, about $14 million outside the US",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Caramel_(film)"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.directors.0.about"
+  ],
+  "covers": "Capernaum (2018) won the Jury Prize at Cannes and was nominated for the Academy Award for Best Foreign Language Film.",
+  "says": "Jury Prize at Cannes 2018; nominated for Best Foreign Language Film",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Capernaum_(film)"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.directors.0.works.0.title",
+   "people.directors.0.works.0.year",
+   "people.directors.0.works.1.title",
+   "people.directors.0.works.1.year",
+   "people.directors.0.works.2.title",
+   "people.directors.0.works.2.year"
+  ],
+  "says": "Caramel 2007; Where Do We Go Now? 2011; Capernaum 2018",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Nadine_Labaki",
+   "https://en.wikipedia.org/wiki/Where_Do_We_Go_Now%3F"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.directors.1.name",
+   "people.directors.1.years",
+   "people.directors.1.knownFor"
+  ],
+  "says": "January 21, 1950 – December 10, 1993; known for his portrayal of Lebanon's civil war",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Maroun_Bagdadi"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.directors.1.native.text",
+   "people.directors.1.native.latin"
+  ],
+  "says": "مارون بغدادي, Mārūn Baghdādī",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Maroun_Bagdadi"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.directors.1.native.simpleEn",
+   "people.directors.1.native.simpleRu"
+  ],
+  "says": "Mārūn Baghdādī; the page on Arabic phonology gives the stress rule",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Maroun_Bagdadi",
+   "https://en.wiktionary.org/wiki/بغداد",
+   "https://en.wikipedia.org/wiki/Arabic_phonology"
+  ],
+  "opened": "2026-12-23",
+  "rule": "Standard Arabic (Halpern): a superheavy last syllable (long vowel plus consonant, or two consonants) is stressed (Mārūn); Standard Arabic (Halpern): a heavy second-to-last syllable (long or closed) is stressed (Baghdādī)"
+ },
+ {
+  "paths": [
+   "people.directors.1.about"
+  ],
+  "covers": "Born in Beirut",
+  "says": "place of birth: Beirut",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q3294664"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.directors.1.about"
+  ],
+  "covers": "Bagdadi made films about the war and its effect on ordinary people.",
+  "says": "known for his vivid portrayal of Lebanon's civil war",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Maroun_Bagdadi"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.directors.1.about"
+  ],
+  "covers": "His Little Wars (1982) and Hors la vie (1991) both played at Cannes, where the second, called Out of Life in English, won the Jury Prize.",
+  "says": "Little Wars at Cannes in 1982 (Un Certain Regard); Hors la vie, in English Out of Life, won the Jury Prize in 1991",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Little_Wars_(film)",
+   "https://en.wikipedia.org/wiki/Out_of_Life"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.directors.1.about"
+  ],
+  "covers": "He died in a fall in 1993.",
+  "says": "died on December 10, 1993 after a fall down an elevator shaft at his home in Beirut",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Maroun_Bagdadi"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.directors.1.works.0.title",
+   "people.directors.1.works.0.year",
+   "people.directors.1.works.1.title",
+   "people.directors.1.works.1.year"
+  ],
+  "says": "Little Wars 1982; Hors la vie (Out of Life) 1991",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Little_Wars_(film)",
+   "https://en.wikipedia.org/wiki/Out_of_Life"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.directors.2.name",
+   "people.directors.2.years",
+   "people.directors.2.knownFor"
+  ],
+  "says": "born 7 October 1963; director of The Insult, nominated for an Academy Award",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Ziad_Doueiri",
+   "https://en.wikipedia.org/wiki/The_Insult_(film)"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.directors.2.native.text",
+   "people.directors.2.native.latin"
+  ],
+  "says": "زياد دويري (Ziyād Duwayrī)",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Ziad_Doueiri"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.directors.2.native.simpleEn",
+   "people.directors.2.native.simpleRu"
+  ],
+  "says": "زياد ziyād; Duwayrī; the page on Arabic phonology gives the stress rule",
+  "sources": [
+   "https://en.wiktionary.org/wiki/زياد",
+   "https://en.wikipedia.org/wiki/Ziad_Doueiri",
+   "https://en.wikipedia.org/wiki/Arabic_phonology"
+  ],
+  "opened": "2026-12-23",
+  "rule": "Standard Arabic (Halpern): a superheavy last syllable (long vowel plus consonant, or two consonants) is stressed (Ziyād); Standard Arabic (Halpern): a heavy second-to-last syllable (long or closed) is stressed (Duwayrī)"
+ },
+ {
+  "paths": [
+   "people.directors.2.about"
+  ],
+  "covers": "Born in Beirut, Doueiri worked as a camera assistant on films by Quentin Tarantino before directing.",
+  "says": "born in Beirut; camera assistant and additional cinematographer for Quentin Tarantino",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Ziad_Doueiri"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.directors.2.about"
+  ],
+  "covers": "West Beirut (1998) won a prize at Cannes.",
+  "says": "Prix François Chalais, Cannes 1998",
+  "sources": [
+   "https://en.wikipedia.org/wiki/West_Beirut_(film)"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.directors.2.about"
+  ],
+  "covers": "The Insult (2017), a courtroom drama about a quarrel that grows into a national conflict, was nominated for the Academy Award for Best Foreign Language Film.",
+  "says": "a quarrel leads to a court case and political upheaval; nominated for Best Foreign Language Film at the 90th Academy Awards",
+  "sources": [
+   "https://en.wikipedia.org/wiki/The_Insult_(film)"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.directors.2.works.0.title",
+   "people.directors.2.works.0.year",
+   "people.directors.2.works.1.title",
+   "people.directors.2.works.1.year",
+   "people.directors.2.works.2.title",
+   "people.directors.2.works.2.year"
+  ],
+  "says": "West Beirut 1998; The Attack 2012; The Insult 2017",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Ziad_Doueiri",
+   "https://en.wikipedia.org/wiki/The_Attack_(2012_film)"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.0.name",
+   "wonders.0.native.text",
+   "wonders.0.native.latin"
+  ],
+  "says": "Baalbek, بعلبك, Baʿlabakk",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Baalbek"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.0.native.simpleEn",
+   "wonders.0.native.simpleRu"
+  ],
+  "says": "بعلبك Baʿlabakk; the page on Arabic phonology gives the stress rule",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Baalbek",
+   "https://en.wiktionary.org/wiki/بعلبك",
+   "https://en.wikipedia.org/wiki/Arabic_phonology"
+  ],
+  "opened": "2026-12-23",
+  "rule": "Standard Arabic (Halpern): a superheavy last syllable (long vowel plus consonant, or two consonants) is stressed"
+ },
+ {
+  "paths": [
+   "wonders.0.unesco.listed",
+   "wonders.0.unesco.year"
+  ],
+  "says": "World Heritage Site since 1984",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_World_Heritage_Sites_in_Lebanon"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.0.lat",
+   "wonders.0.lon"
+  ],
+  "says": "Temple of Jupiter, Baalbek: 34.00667, 36.20333",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Temple_of_Jupiter_(Baalbek)"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.0.location"
+  ],
+  "covers": "in the Beqaa Valley, about 67 km north-east of Beirut",
+  "says": "in the Beqaa Valley, about 67 km northeast of Beirut",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Baalbek"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.0.about"
+  ],
+  "covers": "The largest Roman temple complex in the world.",
+  "says": "the temple, the largest in the Roman world",
+  "sources": [
+   "https://www.livius.org/articles/place/heliopolis-baalbek/"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.0.about"
+  ],
+  "covers": "Behind the great court stand the six surviving columns of the Temple of Jupiter, among the tallest of the ancient world, and the well-preserved Temple of Bacchus.",
+  "says": "six columns still stand, 19.9 m, the tallest of any classical temple; the Temple of Bacchus is one of the best preserved Roman temple ruins",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Temple_of_Jupiter_(Baalbek)",
+   "https://en.wikipedia.org/wiki/Temple_of_Bacchus"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.0.about"
+  ],
+  "covers": "Some of the stones in the foundation weigh about 800 tonnes.",
+  "says": "the stones weigh approximately 800 tonnes each",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Temple_of_Jupiter_(Baalbek)"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.0.about"
+  ],
+  "covers": "The site is the setting for the annual Baalbek International Festival.",
+  "says": "annual festival in the ruins",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Baalbek_International_Festival"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.0.built"
+  ],
+  "says": "building of the temple of Jupiter from about 16 BC; propylaea under Caracalla (211-217), hexagonal court renovated under Philip the Arab (244-249)",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Temple_of_Jupiter_(Baalbek)",
+   "https://www.livius.org/articles/place/heliopolis-baalbek/"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.0.builtBy"
+  ],
+  "says": "Roman sanctuary of Jupiter Heliopolitanus",
+  "sources": [
+   "https://www.livius.org/articles/place/heliopolis-baalbek/"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.0.keyFact"
+  ],
+  "covers": "Its Temple of Bacchus is bigger than the Parthenon in Athens",
+  "says": "the Temple of Bacchus is larger than the Parthenon",
+  "sources": [
+   "https://www.livius.org/articles/place/heliopolis-baalbek/baalbek-photos/baalbek-temple-of-bacchus"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.1.name",
+   "wonders.1.native.text",
+   "wonders.1.native.latin"
+  ],
+  "says": "Byblos, جبيل, Jubayl",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Byblos"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.1.native.simpleEn",
+   "wonders.1.native.simpleRu"
+  ],
+  "says": "جبيل jubayl, Lebanese /ʒbajl/; the page on Arabic phonology gives the stress rule",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Byblos",
+   "https://en.wiktionary.org/wiki/جبيل",
+   "https://en.wikipedia.org/wiki/Arabic_phonology"
+  ],
+  "opened": "2026-12-23",
+  "rule": "Standard Arabic (Halpern): a superheavy last syllable (long vowel plus consonant, or two consonants) is stressed"
+ },
+ {
+  "paths": [
+   "wonders.1.unesco.listed",
+   "wonders.1.unesco.year"
+  ],
+  "says": "World Heritage Site since 1984",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_World_Heritage_Sites_in_Lebanon"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.1.lat",
+   "wonders.1.lon"
+  ],
+  "says": "Byblos 34.119501, 35.646846",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q173532"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.1.location"
+  ],
+  "says": "on the coast, 42 km north of Beirut",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Byblos"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.1.about"
+  ],
+  "covers": "One of the oldest continuously inhabited towns in the world, with remains from about 5000 BC.",
+  "says": "continuously inhabited since 5000 BC",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Byblos"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.1.about"
+  ],
+  "covers": "Its Phoenician traders exported cedar to Egypt",
+  "says": "cedar wood exported to Egypt",
+  "sources": [
+   "https://whc.unesco.org/archive/advisory_body_evaluation/295.pdf",
+   "https://en.wikipedia.org/wiki/Phoenicia"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.1.about"
+  ],
+  "covers": "the English word Bible goes back to its Greek name",
+  "says": "the English word Bible ultimately derives from the Greek name of the city",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Byblos"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.1.about"
+  ],
+  "covers": "A Crusader castle, a Roman theatre, ancient temples and a harbour stand close together.",
+  "says": "Crusader castle of the 12th century, Roman theatre of the 3rd century, temples; harbour and town walls",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Byblos"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.1.built"
+  ],
+  "says": "continuously inhabited since 5000 BC",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Byblos"
+  ],
+  "opened": "2026-12-23",
+  "doubtful": "The same page has a first settlement between 8800 and 7000 BC"
+ },
+ {
+  "paths": [
+   "wonders.1.builtBy"
+  ],
+  "says": "a city of the Canaanites and Phoenicians",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Byblos",
+   "https://en.wikipedia.org/wiki/Phoenicia"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.1.keyFact"
+  ],
+  "covers": "The Phoenician alphabet appears here on the Ahiram sarcophagus, c. 1000 BC",
+  "says": "sarcophagus of a king of Byblos, c. 1000 BC, earliest known example of the fully developed Phoenician alphabet",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Ahiram_sarcophagus"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.2.name",
+   "wonders.2.native.text",
+   "wonders.2.native.latin"
+  ],
+  "says": "Qadisha Valley, وادي قاديشا, Wādī Qādīshā",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Kadisha_Valley"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.2.native.simpleEn",
+   "wonders.2.native.simpleRu"
+  ],
+  "says": "وادي wādī; Qādīshā; the page on Arabic phonology gives the stress rule",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Kadisha_Valley",
+   "https://en.wiktionary.org/wiki/واد",
+   "https://en.wikipedia.org/wiki/Arabic_phonology"
+  ],
+  "opened": "2026-12-23",
+  "rule": "Standard Arabic (Halpern): a word of two syllables without a superheavy ending is stressed on the first (Wādī); Standard Arabic (Halpern): a heavy second-to-last syllable (long or closed) is stressed (Qādīshā)"
+ },
+ {
+  "paths": [
+   "wonders.2.unesco.listed",
+   "wonders.2.unesco.year"
+  ],
+  "says": "World Heritage Site since 1998",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_World_Heritage_Sites_in_Lebanon"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.2.lat",
+   "wonders.2.lon"
+  ],
+  "says": "Kadisha Valley 34.25417, 35.95361",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q29384"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.2.location"
+  ],
+  "says": "a gorge in the Bsharri and Zgharta districts of the North Governorate",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Kadisha_Valley"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.2.about"
+  ],
+  "covers": "The Holy Valley is a deep gorge cut into Mount Lebanon, where Christian monks and hermits have lived in caves and monasteries since the early centuries of Christianity.",
+  "says": "sometimes called the Holy Valley; caves used by hermits and monks since the early days of Christianity",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Kadisha_Valley",
+   "https://whc.unesco.org/archive/advisory_body_evaluation/850.pdf"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.2.about"
+  ],
+  "covers": "Chapels and monasteries cling to its cliffs, and the valley was a refuge for the Maronite community.",
+  "says": "monasteries on steep cliffs; Maronites found shelter from persecution there",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Kadisha_Valley",
+   "https://whc.unesco.org/archive/advisory_body_evaluation/850.pdf"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.2.about"
+  ],
+  "covers": "It is listed by UNESCO together with the Cedars of God.",
+  "says": "one World Heritage Site with the Forest of the Cedars of God",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Kadisha_Valley",
+   "https://en.wikipedia.org/wiki/List_of_World_Heritage_Sites_in_Lebanon"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.2.built",
+   "wonders.2.builtBy"
+  ],
+  "says": "some of the earliest Christian monastic settlements in the world; hermits and Maronite monks",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Kadisha_Valley"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.2.keyFact"
+  ],
+  "covers": "Listed by UNESCO together with the Cedars of God in 1998",
+  "says": "Ouadi Qadisha (the Holy Valley) and the Forest of the Cedars of God, listed in 1998",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_World_Heritage_Sites_in_Lebanon"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.3.name",
+   "wonders.3.native.text",
+   "wonders.3.native.latin"
+  ],
+  "says": "Jeita Grotto, مغارة جعيتا (Maghārat Jiʿītā)",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Jeita_Grotto"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.3.native.simpleEn",
+   "wonders.3.native.simpleRu"
+  ],
+  "says": "مغارة maḡāra; Jiʿītā; the page on Arabic phonology gives the stress rule",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Jeita_Grotto",
+   "https://en.wiktionary.org/wiki/مغارة",
+   "https://en.wikipedia.org/wiki/Arabic_phonology"
+  ],
+  "opened": "2026-12-23",
+  "rule": "Standard Arabic (Halpern): a heavy second-to-last syllable (long or closed) is stressed"
+ },
+ {
+  "paths": [
+   "wonders.3.lat",
+   "wonders.3.lon"
+  ],
+  "says": "Jeita Grotto 33.94392, 35.64061",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q1552568"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.3.location"
+  ],
+  "covers": "in the Nahr al-Kalb valley, 18 km north of Beirut",
+  "says": "in the Nahr al-Kalb valley, 18 km north of Beirut",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Jeita_Grotto"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.3.about"
+  ],
+  "covers": "Two linked limestone caves with enormous formations of stalactites and stalagmites.",
+  "says": "two separate but interconnected limestone caves with stalactites and stalagmites",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Jeita_Grotto"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.3.about"
+  ],
+  "covers": "Visitors walk through the upper gallery and glide by boat through the lower cave, along an underground river that supplies water to Beirut.",
+  "says": "walkways in the upper galleries; the lower cave by boat on an underground river that supplies drinking water to Beirut",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Jeita_Grotto"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.3.about"
+  ],
+  "covers": "It was a finalist in the New 7 Wonders of Nature vote of 2011.",
+  "says": "one of 28 finalists of the New 7 Wonders of Nature, 2011",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Jeita_Grotto"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.3.built"
+  ],
+  "covers": "lower cave found in 1836 and opened in 1958",
+  "says": "lower cave rediscovered in 1836; opened to the public in 1958",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Jeita_Grotto"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.3.built"
+  ],
+  "covers": "upper gallery opened in 1969",
+  "says": "upper galleries inaugurated in 1969 (January)",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Jeita_Grotto",
+   "https://ar.wikipedia.org/wiki/مغارة_جعيتا"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.3.builtBy"
+  ],
+  "says": "a natural karst cave system",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Jeita_Grotto"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.3.keyFact"
+  ],
+  "covers": "Its upper gallery holds one of the longest known stalactites in the world, about 8 m long",
+  "says": "the longest known stalactite, 8.2 m, hangs in the White Chamber of the upper gallery",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Jeita_Grotto"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.4.name",
+   "wonders.4.native.text",
+   "wonders.4.native.latin"
+  ],
+  "says": "Tyre, صور, Ṣūr",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Tyre,_Lebanon"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.4.native.simpleEn",
+   "wonders.4.native.simpleRu"
+  ],
+  "says": "صور Ṣūr; the page on Arabic phonology gives the stress rule",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Tyre,_Lebanon",
+   "https://en.wiktionary.org/wiki/صور",
+   "https://en.wikipedia.org/wiki/Arabic_phonology"
+  ],
+  "opened": "2026-12-23",
+  "rule": "One syllable, so it carries the stress"
+ },
+ {
+  "paths": [
+   "wonders.4.unesco.listed",
+   "wonders.4.unesco.year"
+  ],
+  "says": "World Heritage Site since 1984",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_World_Heritage_Sites_in_Lebanon"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.4.lat",
+   "wonders.4.lon"
+  ],
+  "says": "Tyre Hippodrome (Al-Bass site) 33.27222, 35.20972",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Tyre_Hippodrome"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.4.location"
+  ],
+  "says": "city on the southern coast of Lebanon",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Tyre,_Lebanon"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.4.about"
+  ],
+  "covers": "Founded as a Phoenician island city, Tyre grew rich on trade and purple dye.",
+  "says": "island city of the Phoenicians; Tyrian purple is named after it",
+  "sources": [
+   "https://whc.unesco.org/archive/advisory_body_evaluation/299.pdf",
+   "https://en.wikipedia.org/wiki/Tyrian_purple"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.4.about"
+  ],
+  "covers": "The remains today include a Roman hippodrome that could hold 20,000 spectators, one of the largest in the world, a triumphal arch, a colonnaded road and a necropolis, along with Crusader ruins.",
+  "says": "hippodrome for 20,000 spectators, one of the largest of the Roman world; on the mainland a necropolis along a wide monumental way with a triumphal arch of the 2nd century; walls of a Crusader castle and the cathedral",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Tyre_Hippodrome",
+   "https://whc.unesco.org/archive/advisory_body_evaluation/299.pdf"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.4.about"
+  ],
+  "covers": "The Al-Bass site holds the main Roman remains.",
+  "says": "necropolis of Al-Bass, monumental way, arch and hippodrome",
+  "sources": [
+   "https://whc.unesco.org/archive/advisory_body_evaluation/299.pdf",
+   "https://en.wikipedia.org/wiki/Tyre,_Lebanon"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.4.built"
+  ],
+  "says": "founded around 2750 BC by the account of Herodotus",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Tyre,_Lebanon"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.4.builtBy"
+  ],
+  "says": "Phoenician city, later Roman with a hippodrome of the second century AD",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Tyre,_Lebanon",
+   "https://en.wikipedia.org/wiki/Tyre_Hippodrome"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.5.name",
+   "wonders.5.native.text",
+   "wonders.5.native.latin"
+  ],
+  "says": "Cedars of God, أرز الربّ, Arz ar-Rabb",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Cedars_of_God"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.5.native.simpleEn",
+   "wonders.5.native.simpleRu"
+  ],
+  "says": "أرز ʾarz; رب rabb; the page on Arabic phonology gives the stress rule",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Cedars_of_God",
+   "https://en.wiktionary.org/wiki/أرز",
+   "https://en.wiktionary.org/wiki/رب",
+   "https://en.wikipedia.org/wiki/Arabic_phonology"
+  ],
+  "opened": "2026-12-23",
+  "rule": "One syllable, so it carries the stress (both words)"
+ },
+ {
+  "paths": [
+   "wonders.5.unesco.listed",
+   "wonders.5.unesco.year"
+  ],
+  "says": "World Heritage Site since 1998",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_World_Heritage_Sites_in_Lebanon"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.5.lat",
+   "wonders.5.lon"
+  ],
+  "says": "Cedars of God 34.24361, 36.04833",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q60945"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.5.location"
+  ],
+  "says": "in the Kadisha Valley of Bsharri, on the slopes of Mount Makmel",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Cedars_of_God"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.5.about"
+  ],
+  "covers": "A remnant of the great cedar forests that once covered Mount Lebanon; the cedar is the tree on the national flag.",
+  "says": "a vestige of the extensive forests that thrived across Mount Lebanon; the cedar is the symbol of the flag",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Cedars_of_God"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.5.about"
+  ],
+  "covers": "A few of the trees are thought to be well over a thousand years old",
+  "says": "ten trees said to be over 1,000 years old, two over 3,000",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Kadisha_Valley"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.5.about"
+  ],
+  "covers": "the cedar is mentioned frequently in the Bible",
+  "says": "103 times",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Cedars_of_God"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.5.about"
+  ],
+  "covers": "The grove is part of the Qadisha Valley World Heritage Site",
+  "says": "one World Heritage Site with the valley",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_World_Heritage_Sites_in_Lebanon"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.5.about"
+  ],
+  "covers": "Lebanon's oldest ski resort is nearby",
+  "says": "Cedars Ski Resort in Bsharri is the oldest",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Skiing_in_Lebanon"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.5.built",
+   "wonders.5.builtBy"
+  ],
+  "says": "a natural cedar forest, remnant of antiquity",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Cedars_of_God"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.5.keyFact"
+  ],
+  "covers": "The grove stands at around 1,900 m above sea level",
+  "says": "altitude from 1,883 to 1,938 m",
+  "sources": [
+   "https://www.cedarsinternationalfestival.org/pdf/The%20Cedars%20of%20God%20%E2%80%93%20A%20legendary%20forest.pdf"
+  ],
+  "opened": "2026-12-23",
+  "doubtful": "Wikipedia gives more than 2,000 m"
+ },
+ {
+  "paths": [
+   "wonders.6.name",
+   "wonders.6.native.text",
+   "wonders.6.native.latin"
+  ],
+  "says": "Anjar, عنجر, ʿAnjar",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Anjar,_Lebanon"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.6.native.simpleEn",
+   "wonders.6.native.simpleRu"
+  ],
+  "says": "عنجر ʿAnjar; the page on Arabic phonology gives the stress rule",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Anjar,_Lebanon",
+   "https://en.wikipedia.org/wiki/Arabic_phonology"
+  ],
+  "opened": "2026-12-23",
+  "rule": "Standard Arabic (Halpern): a word of two syllables without a superheavy ending is stressed on the first"
+ },
+ {
+  "paths": [
+   "wonders.6.unesco.listed",
+   "wonders.6.unesco.year"
+  ],
+  "says": "World Heritage Site since 1984",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_World_Heritage_Sites_in_Lebanon"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.6.lat",
+   "wonders.6.lon"
+  ],
+  "says": "Umayyad ruins of Anjar 33.73237, 35.93352",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q123302044"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.6.location"
+  ],
+  "says": "in the Bekaa Valley, near the Syrian border",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Anjar,_Lebanon"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.6.about"
+  ],
+  "covers": "The ruins of an Umayyad city, founded in the early 8th century as a palace-city.",
+  "says": "founded at the beginning of the 8th century as a palace-city",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Anjar,_Lebanon",
+   "https://whc.unesco.org/archive/advisory_body_evaluation/293.pdf"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.6.about"
+  ],
+  "covers": "Its walls form a rectangle divided by two main streets which meet at a tetrapylon, with remains of a palace, mosque, baths and shops.",
+  "says": "rectangular wall, two main axes crossing at a tetrapylon; palaces, mosque, baths; about 600 shops",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Anjar,_Lebanon",
+   "https://whc.unesco.org/archive/advisory_body_evaluation/293.pdf"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.6.about"
+  ],
+  "covers": "The city was never finished: it was partly destroyed and abandoned after a battle outside its walls in 744.",
+  "says": "never completed; in 744 the supporters of Ibrahim were defeated outside the walls; afterwards partly destroyed and abandoned",
+  "sources": [
+   "https://whc.unesco.org/archive/advisory_body_evaluation/293.pdf"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.6.built",
+   "wonders.6.builtBy"
+  ],
+  "says": "founded at the beginning of the 8th century by Caliph al-Walid I (705-715)",
+  "sources": [
+   "https://whc.unesco.org/archive/advisory_body_evaluation/293.pdf"
+  ],
+  "opened": "2026-12-23",
+  "doubtful": "Another chronicler names his son al-Abbas (Wikipedia)"
+ },
+ {
+  "paths": [
+   "wonders.7.name",
+   "wonders.7.native.text",
+   "wonders.7.native.latin"
+  ],
+  "says": "Beiteddine Palace, قصر بيت الدين, Qaṣr Bayt ad-Dīn",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Beiteddine_Palace"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.7.native.simpleEn",
+   "wonders.7.native.simpleRu"
+  ],
+  "says": "قصر qaṣr; bayt; ad-dīn; the page on Arabic phonology gives the stress rule",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Beiteddine_Palace",
+   "https://en.wiktionary.org/wiki/قصر",
+   "https://en.wikipedia.org/wiki/Arabic_phonology"
+  ],
+  "opened": "2026-12-23",
+  "rule": "One syllable, so it carries the stress (each word)"
+ },
+ {
+  "paths": [
+   "wonders.7.lat",
+   "wonders.7.lon"
+  ],
+  "says": "Beiteddine Palace 33.69622, 35.57993",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Beiteddine_Palace"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.7.location"
+  ],
+  "covers": "in the town of Beiteddine in the Chouf mountains",
+  "says": "palace in Beiteddine; the town is in the Chouf District",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Beiteddine_Palace",
+   "https://www.wikidata.org/wiki/Q246163"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.7.about"
+  ],
+  "covers": "The great palace of Emir Bashir Shihab II, built around courtyards with arcades, fountains and mosaics.",
+  "says": "built by Emir Bashir II; courtyards, arcades, fountains and fine mosaics",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Beiteddine_Palace"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.7.about"
+  ],
+  "covers": "It is a fine example of Lebanese architecture of the early 19th century, with Italian influences, and hosts the annual Beiteddine Art Festival.",
+  "says": "a fine illustration of Lebanese architecture from the early 19th century, with Italian influences; hosts the annual festival",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Beiteddine_Palace",
+   "https://en.wikipedia.org/wiki/Beiteddine_Festival"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.7.about"
+  ],
+  "covers": "The palace is also used as a summer residence by the president.",
+  "says": "the president's summer residence",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Beiteddine_Palace"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.7.built",
+   "wonders.7.builtBy"
+  ],
+  "says": "built between 1788 and 1818 by Emir Bashir II of the Shihab dynasty",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Beiteddine_Palace"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.8.name",
+   "wonders.8.native.text",
+   "wonders.8.native.latin"
+  ],
+  "says": "Raouche Rocks, صخرة الروشة (Ṣakhrat ar-Rawsha)",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q12219879",
+   "https://en.wikipedia.org/wiki/Raouché"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.8.native.simpleEn",
+   "wonders.8.native.simpleRu"
+  ],
+  "says": "صخرة ṣaḵra; ar-Rawsha; the page on Arabic phonology gives the stress rule",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q12219879",
+   "https://en.wiktionary.org/wiki/صخرة",
+   "https://en.wikipedia.org/wiki/Arabic_phonology"
+  ],
+  "opened": "2026-12-23",
+  "rule": "Standard Arabic (Halpern): a word of two syllables without a superheavy ending is stressed on the first"
+ },
+ {
+  "paths": [
+   "wonders.8.lat",
+   "wonders.8.lon"
+  ],
+  "says": "Raouche Rocks 33.88986, 35.47033",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q12219879"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.8.location"
+  ],
+  "covers": "on the Beirut seafront, at the end of the Corniche",
+  "says": "the Corniche runs along the shore to Raouché",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Raouché",
+   "https://en.wikipedia.org/wiki/Corniche_Beirut"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.8.about"
+  ],
+  "covers": "Two huge limestone sea stacks, one about 60 m high, standing in the water off the west tip of Beirut.",
+  "says": "two limestone sea stacks, 60 and 40 m, off Raouché at the western edge of Beirut",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Raouché",
+   "https://en.wikipedia.org/wiki/Corniche_Beirut"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.8.about"
+  ],
+  "covers": "Sea erosion has carved an arch in the larger of them.",
+  "says": "the larger has a natural arch; sea stack",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Raouché"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.8.about"
+  ],
+  "covers": "The Corniche along the shore is a favourite place for walking, jogging and cycling.",
+  "says": "a common destination for walkers, joggers and bikers",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Corniche_Beirut"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.8.built"
+  ],
+  "says": "natural sea stacks",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Raouché"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.8.keyFact"
+  ],
+  "covers": "The larger rock rises about 60 m from the sea",
+  "says": "60 and 40 metres tall",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Raouché"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.9.name",
+   "wonders.9.native.text",
+   "wonders.9.native.latin"
+  ],
+  "says": "Sidon Sea Castle, قلعة صيدا البحرية (Qalʿat Ṣaydā al-Baḥriyya)",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Sidon_Sea_Castle"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.9.native.simpleEn",
+   "wonders.9.native.simpleRu"
+  ],
+  "says": "قلعة qalʿa; Ṣaydā; al-Baḥriyya; the page on Arabic phonology gives the stress rule",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Sidon_Sea_Castle",
+   "https://en.wiktionary.org/wiki/قلعة",
+   "https://en.wiktionary.org/wiki/صيدا",
+   "https://en.wikipedia.org/wiki/Arabic_phonology"
+  ],
+  "opened": "2026-12-23",
+  "rule": "Standard Arabic (Halpern): a word of two syllables without a superheavy ending is stressed on the first (Qalʿat, Ṣaydā); Standard Arabic (Halpern): a heavy second-to-last syllable (long or closed) is stressed (Baḥriyya)"
+ },
+ {
+  "paths": [
+   "wonders.9.lat",
+   "wonders.9.lon"
+  ],
+  "says": "Sidon Sea Castle 33.567, 35.3711",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q2918974"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.9.location"
+  ],
+  "covers": "on a small island at the harbour of Sidon",
+  "says": "on a small island connected to the mainland at Sidon",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Sidon_Sea_Castle"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.9.about"
+  ],
+  "covers": "A Crusader fortress built in 1228 on a rocky island on the site of an earlier Phoenician temple, joined to the town by a stone causeway.",
+  "says": "built by the Crusaders in 1228 on a small island, site of a temple to Melqart; causeway",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Sidon_Sea_Castle"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.9.about"
+  ],
+  "covers": "It was partly destroyed by the Mamluks when they took the city from the Crusaders, and restored by Fakhr al-Din II in the 17th century.",
+  "says": "partially destroyed by the Mamluks when they took the city from the Crusaders; restored in the 17th century by Fakhreddine II",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Sidon_Sea_Castle"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.9.built",
+   "wonders.9.builtBy"
+  ],
+  "says": "built by the Crusaders in 1228",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Sidon_Sea_Castle"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "dishes.0.name",
+   "dishes.0.native.text",
+   "dishes.0.native.latin"
+  ],
+  "says": "Kibbeh, كبة, kibbe",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Kibbeh",
+   "https://en.wiktionary.org/wiki/كبة"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "dishes.0.native.simpleEn",
+   "dishes.0.native.simpleRu"
+  ],
+  "says": "كبة kibbe; the page on Arabic phonology gives the stress rule",
+  "sources": [
+   "https://en.wiktionary.org/wiki/كبة",
+   "https://en.wikipedia.org/wiki/Arabic_phonology"
+  ],
+  "opened": "2026-12-23",
+  "rule": "Standard Arabic (Halpern): a word of two syllables without a superheavy ending is stressed on the first"
+ },
+ {
+  "paths": [
+   "dishes.0.about"
+  ],
+  "covers": "The national dish: a mixture of finely ground lamb and bulgur wheat, formed into oval shapes and fried, baked, or served raw as kibbeh nayyeh with olive oil and mint.",
+  "says": "national dish of Lebanon and Syria; ground meat (lamb or beef) and bulgur; ovoid, deep-fried, baked or raw; raw with mint leaves and olive oil",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Kibbeh"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "dishes.1.name",
+   "dishes.1.native.text",
+   "dishes.1.native.latin"
+  ],
+  "says": "Tabbouleh, تبولة, tabbūla",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Tabbouleh"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "dishes.1.native.simpleEn",
+   "dishes.1.native.simpleRu"
+  ],
+  "says": "تبولة tabbūla; the page on Arabic phonology gives the stress rule",
+  "sources": [
+   "https://en.wiktionary.org/wiki/تبولة",
+   "https://en.wikipedia.org/wiki/Arabic_phonology"
+  ],
+  "opened": "2026-12-23",
+  "rule": "Standard Arabic (Halpern): a heavy second-to-last syllable (long or closed) is stressed"
+ },
+ {
+  "paths": [
+   "dishes.1.about"
+  ],
+  "covers": "A fresh salad of finely chopped parsley, tomato, mint, onion and fine bulgur, dressed with lemon juice and olive oil; the parsley is the main ingredient, not the wheat.",
+  "says": "finely chopped parsley, bulgur, tomato, mint, onion, olive oil, lemon juice; the Lebanese use more parsley than bulgur",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Tabbouleh"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "dishes.1.about"
+  ],
+  "covers": "It comes with most mezze meals.",
+  "says": "usually served as part of a meze",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Tabbouleh"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "dishes.2.name",
+   "dishes.2.native.text",
+   "dishes.2.native.latin"
+  ],
+  "says": "Manakish, مناقيش, manāqīš",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Manakish",
+   "https://en.wiktionary.org/wiki/مناقيش"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "dishes.2.native.simpleEn",
+   "dishes.2.native.simpleRu"
+  ],
+  "says": "مناقيش manāqīš; the page on Arabic phonology gives the stress rule",
+  "sources": [
+   "https://en.wiktionary.org/wiki/مناقيش",
+   "https://en.wikipedia.org/wiki/Arabic_phonology"
+  ],
+  "opened": "2026-12-23",
+  "rule": "Standard Arabic (Halpern): a superheavy last syllable (long vowel plus consonant, or two consonants) is stressed"
+ },
+ {
+  "paths": [
+   "dishes.2.about"
+  ],
+  "covers": "Flatbread baked with a topping, most often za'atar (thyme and sesame) and olive oil, or with cheese.",
+  "says": "dough topped with za'atar (thyme, sesame) and olive oil, or cheese",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Manakish"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "dishes.2.about"
+  ],
+  "covers": "It is the classic Lebanese breakfast, eaten hot from the corner bakery.",
+  "says": "a breakfast favourite in Levantine cuisine; baked in bakers' ovens (furn)",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Manakish"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "extras.sport"
+  ],
+  "covers": "Football and basketball",
+  "says": "football is the most popular sport, basketball one of the most popular",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Sport_in_Lebanon"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "extras.sport"
+  ],
+  "covers": "Lebanon has qualified for the FIBA Basketball World Cup several times",
+  "says": "five World Cups: 2002, 2006, 2010, 2023, 2027",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Lebanon_men's_national_basketball_team"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "extras.sport"
+  ],
+  "covers": "in spring it is sometimes possible to ski in the morning and swim in the afternoon",
+  "says": "in spring it is sometimes possible to ski in the morning and drive to the coast in the afternoon; skiing and swimming on one day",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Skiing_in_Lebanon",
+   "https://en.wikipedia.org/wiki/Sport_in_Lebanon"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "extras.contribution"
+  ],
+  "covers": "The Phoenician alphabet: the ancestor of the Greek, Latin and Arabic scripts",
+  "says": "parent of the Greek (and so Latin) alphabet and, through Aramaic, of Arabic",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Phoenician_alphabet",
+   "https://en.wikipedia.org/wiki/Ahiram_sarcophagus"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "extras.contribution"
+  ],
+  "covers": "the English word Bible goes back to the Greek name of Byblos",
+  "says": "the English word Bible ultimately derives from the Greek name of the city",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Byblos"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "recent.asOf"
+  ],
+  "says": "state of 23 December 2026",
+  "sources": [
+   "https://koreatimes.co.kr/world/20261223/trump-and-israels-eisenkot-meet-to-discuss-iran-gaza-and-syria-in-their-first-face-to-face-talks"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "recent.items.0"
+  ],
+  "covers": "2 March 2026: Hezbollah attacks Israel after the killing of Iran's Supreme Leader, and Israel invades again.",
+  "says": "attack on 2 March after the killing of Khamenei; Israeli ground operations from March",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2026_Lebanon_war"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "recent.items.0"
+  ],
+  "covers": "Despite truces in April and June, Israeli troops still hold large parts of the south in December, about 300,000 people are displaced, and Hezbollah refuses to disarm.",
+  "says": "April ceasefire and June truce; in December Israeli troops hold large parts of the south, about 300,000 displaced; Hezbollah rejects disarmament",
+  "sources": [
+   "https://koreatimes.co.kr/world/20261223/trump-and-israels-eisenkot-meet-to-discuss-iran-gaza-and-syria-in-their-first-face-to-face-talks",
+   "https://en.wikipedia.org/wiki/2026_Lebanon_war"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "recent.items.1"
+  ],
+  "covers": "12 October 2026: Lebanon's Health Ministry reports 8,956 people killed in Israeli attacks since October 2023, 4,389 of them since 2 March 2026.",
+  "says": "Ministry of Public Health, 12 October 2026: 8,956 killed since 8 October 2023, 4,389 of them since 2 March 2026",
+  "sources": [
+   "https://qna.org.qa/en/News-Area/News/2026-10/13/victims-of-israeli-attacks-on-lebanon-rise-to-8956-killed-30660-injured",
+   "https://www.aljazeera.com/amp/news/2026/9/6/nearly-9000-killed-in-israeli-attacks-on-lebanon-since-2023"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "recent.items.2"
+  ],
+  "covers": "22 July 2026: UNESCO puts Tyre on its list of World Heritage in Danger.",
+  "says": "reported on 22 July 2026",
+  "sources": [
+   "https://thepeninsulaqatar.com/article/22/07/2026/unesco-places-lebanons-tyre-on-world-heritage-in-danger-list",
+   "https://english.aawsat.com/node/5299025"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "recent.items.2"
+  ],
+  "covers": "On 24 July it adds the Mount Amel castles in the south, directly as a site in danger.",
+  "says": "the castles of Mount Amel inscribed on Friday (24 July) on both lists",
+  "sources": [
+   "https://www.arabnews.com/node/2652145/middle-east"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "recent.items.3"
+  ],
+  "covers": "21 August 2026: The World Bank expects Lebanon's economy to shrink by 6.4% in 2026 because of the renewed war.",
+  "says": "World Bank, 21 August 2026: GDP projected to contract by 6.4% in 2026 after the renewed conflict",
+  "sources": [
+   "https://www.worldbank.org/en/news/press-release/2026/08/21/renewed-conflict-derails-lebanon-s-fragile-economic-recovery"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "recent.items.4"
+  ],
+  "covers": "December 2026: Hezbollah supporters protest and block roads in Beirut from 1 December, after the government sends the case of a seized Hezbollah explosives shipment to the Judicial Council.",
+  "says": "protests and road blocks since 1 December after the case of a seized explosives shipment was referred to the Judicial Council",
+  "sources": [
+   "https://aljazeera.com/news/2026/12/9/beirut-roads-reopen-after-ninth-and-largest-day-of-hezbollah-protests",
+   "https://opb.org/article/2026/12/20/hezbollah-supporters-stream-into-beirut-for-anti-government-protest"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "recent.items.4"
+  ],
+  "covers": "On 20 December thousands rally outside the government headquarters.",
+  "says": "thousands near the Grand Serail on 20 December",
+  "sources": [
+   "https://opb.org/article/2026/12/20/hezbollah-supporters-stream-into-beirut-for-anti-government-protest",
+   "https://middleeastmonitor.com/20261220-thousands-of-hezbollah-supporters-protest-outside-government-hq-in-beirut"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "gov:system"
+  ],
+  "says": "parliamentary republic with confessional power-sharing",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Lebanon"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "gov:summary"
+  ],
+  "covers": "Lebanon shares power between its religious communities by custom: the President is a Maronite Christian, the Prime Minister a Sunni Muslim and the Speaker of parliament a Shia Muslim.",
+  "says": "by the unwritten National Pact the president is Maronite, the prime minister Sunni, the speaker Shia",
+  "sources": [
+   "https://en.wikipedia.org/wiki/National_Pact"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "gov:summary"
+  ],
+  "covers": "The cabinet as a whole holds executive power.",
+  "says": "art. 17: executive power is entrusted to the Council of Ministers",
+  "sources": [
+   "https://www.constituteproject.org/constitution/Lebanon_2004"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "gov:summary"
+  ],
+  "covers": "Parliamentary elections due in 2026 were postponed for two years.",
+  "says": "9 March 2026: parliament postponed the May 2026 election by two years",
+  "sources": [
+   "https://www.idea.int/democracytracker/report/lebanon/march-2026",
+   "https://english.aawsat.com/arab-world/5249149-lebanon-postpones-parliamentary-elections-two-years"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "gov:leaders.0.role",
+   "gov:leaders.0.name",
+   "gov:leaders.0.since",
+   "gov:leaders.0.headOf"
+  ],
+  "says": "president since 9 January 2025; still in office on 20 December 2026",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Joseph_Aoun",
+   "https://opb.org/article/2026/12/20/hezbollah-supporters-stream-into-beirut-for-anti-government-protest"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "gov:leaders.0.ru"
+  ],
+  "says": "Жозе́ф Ау́н",
+  "sources": [
+   "https://ru.wikipedia.org/wiki/Аун,_Жозеф"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "gov:leaders.0.native.text",
+   "gov:leaders.0.native.latin"
+  ],
+  "says": "جوزيف عون, Jōzēf ʿAwn",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Joseph_Aoun"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "gov:leaders.0.native.simpleEn",
+   "gov:leaders.0.native.simpleRu"
+  ],
+  "says": "Jōzēf ʿAwn; the page on Arabic phonology gives the stress rule",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Joseph_Aoun",
+   "https://en.wiktionary.org/wiki/عون",
+   "https://en.wikipedia.org/wiki/Arabic_phonology"
+  ],
+  "opened": "2026-12-23",
+  "rule": "Standard Arabic (Halpern): a superheavy last syllable (long vowel plus consonant, or two consonants) is stressed (Jōzēf); ʿAwn is one syllable"
+ },
+ {
+  "paths": [
+   "gov:leaders.0.power"
+  ],
+  "covers": "Head of state, elected by parliament.",
+  "says": "art. 49: head of the state, elected by the Chamber of Deputies",
+  "sources": [
+   "https://www.constituteproject.org/constitution/Lebanon_2004"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "gov:leaders.0.power"
+  ],
+  "covers": "Names the Prime Minister after consulting parliament, signs laws and decrees",
+  "says": "art. 53 and 51: names the prime minister after consultations; promulgates laws and issues decrees",
+  "sources": [
+   "https://www.constituteproject.org/constitution/Lebanon_2004"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "gov:leaders.0.power"
+  ],
+  "covers": "was previously commander of the army",
+  "says": "commander of the Lebanese Armed Forces before his election",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Joseph_Aoun"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "gov:leaders.1.role",
+   "gov:leaders.1.name",
+   "gov:leaders.1.since",
+   "gov:leaders.1.headOf"
+  ],
+  "says": "prime minister since 8 February 2025; still in office on 20 December 2026",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Nawaf_Salam",
+   "https://opb.org/article/2026/12/20/hezbollah-supporters-stream-into-beirut-for-anti-government-protest"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "gov:leaders.1.ru"
+  ],
+  "says": "Наваф Салам",
+  "sources": [
+   "https://ru.wikipedia.org/wiki/Салам,_Наваф"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "gov:leaders.1.native.text",
+   "gov:leaders.1.native.latin"
+  ],
+  "says": "نواف سلام, Nawāf Salām",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Nawaf_Salam"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "gov:leaders.1.native.simpleEn",
+   "gov:leaders.1.native.simpleRu"
+  ],
+  "says": "نواف nawāf; سلام salām /saˈlæːm/; the page on Arabic phonology gives the stress rule",
+  "sources": [
+   "https://en.wiktionary.org/wiki/نواف",
+   "https://en.wiktionary.org/wiki/سلام",
+   "https://en.wikipedia.org/wiki/Arabic_phonology"
+  ],
+  "opened": "2026-12-23",
+  "rule": "Standard Arabic (Halpern): a superheavy last syllable (long vowel plus consonant, or two consonants) is stressed"
+ },
+ {
+  "paths": [
+   "gov:leaders.1.power"
+  ],
+  "covers": "Head of government. Chairs the Council of Ministers, which holds executive power.",
+  "says": "art. 64: the prime minister is head of the government; art. 17: executive power lies with the Council of Ministers",
+  "sources": [
+   "https://www.constituteproject.org/constitution/Lebanon_2004"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "gov:leaders.1.power"
+  ],
+  "covers": "Previously a judge and president of the International Court of Justice.",
+  "says": "judge from 2018 and president of the International Court of Justice in 2024",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Nawaf_Salam"
+  ],
+  "opened": "2026-12-23"
+ }
+]

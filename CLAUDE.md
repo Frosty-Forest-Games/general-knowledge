@@ -41,6 +41,7 @@ Always follow the line above when starting helper agents. The owner switches it 
    - Prepare each auditor's folder: `python3 dev/audit-prep.py <scratchpad> ISO3 …` (claims and picture list) and `data:sheet` into `<scratchpad>/{iso3 in lower case}/sheet.png`.
    - Auditors only report, in `dev/audit/{ISO3}.json` (not committed). The lead checks the findings against sources, fixes the real errors, puts doubtful points in `CONTENT-NOTES.md`, and looks for the same mistake in all other countries.
    - `python3 dev/living-check.py` compares everyone shown as living with Wikidata (all countries, half a minute): run it with every batch and confirm each hit in another source.
+   - `node dev/picture-place-check.mjs ISO3 …` compares where place pictures were taken (Commons) with our pins and outlines: run it for every batch and open the page of each hit.
    - Run `data:check` again (0 errors), then commit and push. Report to the owner how many errors the audit found per country.
 
 Research helper: `npm run data:lookup -- "Tivoli Gardens" Q1748 "File:X.jpg" "Category:Paintings by Y"` (Wikidata picture/place/population, a Commons file's licence, a category's files). `data:media` deletes downloads a file no longer uses. Phase 8 helpers follow `dev/COUNTRY-BRIEF.md` (one country each) and leave notes in `dev/batch-notes/{ISO3}.md`, merged into `CONTENT-NOTES.md` per batch. `#/dev/maps?c=NOR,DNK` shows any countries' maps.

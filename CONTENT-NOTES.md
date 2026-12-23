@@ -17,6 +17,7 @@ Dated; check each item on or soon after its date, update the files, then delete 
 - **9 January 2027:** Ukraine: did the announced pauses (24–26 Dec, 31 Dec–2 Jan, 6–8 Jan) hold, and any ceasefire or settlement (UKR recent block, also for RUS).
 - **Ongoing:** Slovakia's minority government (coalition at 75 of 150 since November 2026; gov/SVK.json); Romania's minority government (about six months of promised support from October 2026; gov/ROU.json); Belarus's prisoner releases (BLR recent block).
 - **Ongoing:** Iran's situation after the 2026 war (IRN.json timeline says no settled peace by December 2026); also a new Iranian census or Statistical Centre city counts, and the end of the transition to the redenominated rial.
+- **January 2027:** Lebanon: the Hezbollah protests in Beirut, the truce and the talks with Israel (LBN recent block); the protests in Tunisia (TUN); Iranian attacks on Jordan (JOR).
 - **Ongoing:** Gaza, Lebanon and Israel war figures and control lines (ISR, PSE, LBN timelines quote ministry counts of 21 Nov / early Sept 2026); Israel's minority government (new election if it falls).
 - **Ongoing:** Yemen (Houthi advance on Aden, ceasefire proposal of 29 Nov 2026) and the Iran war's effects on the Gulf (OMN, ARE timelines).
 - **Late Dec 2026:** Cyprus end-2025 population estimate (CYSTAT); CYP.json still uses end-2024.
@@ -37,7 +38,7 @@ Dated; check each item on or soon after its date, update the files, then delete 
 - **July 2027:** the World Heritage Committee's new sites: compare with every country's wonders.
 - **March 2027:** Micronesia (FSM) congressional elections; **1 Feb 2027:** UNESCO state-of-conservation report for Nan Madol (FSM).
 - **Ongoing:** Sudan's war (SDN recent block: front lines, ceasefire talks after the UAE left the Quad on 2 Dec 2026; casualty and displacement figures as of mid-2026); Libya's rival governments and the "4+4" election process (LBY); Western Sahara after MINURSO's mandate lapsed on 31 Oct 2026 (MAR).
-- **2027 or later:** Morocco's possible appeal to the Swiss Federal Supreme Court over the Africa Cup of Nations title (MAR recent block); Tunisia's Ghannouchi appeal (TUN).
+- **2027 or later:** Morocco's possible appeal to the Swiss Federal Supreme Court over the Africa Cup of Nations title (MAR recent block).
 - **Ongoing:** Papua New Guinea, the opposition's no-confidence motion filed 1 Dec 2026 against PM Marape (no vote found by 20 Dec); national election due 2027.
 - **26 Jan 2027:** South Korea, Yoon Suk Yeol's insurrection appeal ruling (KOR recent block, gov file).
 - **23 Dec 2026:** Alliance of Sahel States summit in Ouagadougou (Tiani expected to take the rotating chair from Traoré): BFA and NER recent blocks say "not yet held".
@@ -98,6 +99,16 @@ The owner asked (23 Dec 2026) for the remaining audits, the tracing of the 63 ea
 - **Belarus, recent news:** all four items replaced (election result, political prisoners, prisoner releases for US sanctions relief, end of the Olympic restrictions).
 - **Bulgaria, recent news:** added the drone attacks on ships in October 2026, with the prime minister's comment that there is no clear evidence of who did it but that the outcome benefits Russia.
 - **New recent blocks or items** for Iceland (EU referendum), Slovakia, Romania and the Vatican.
+
+### Audit batch 13 (Syria, Iraq, Tunisia, Jordan, Lebanon)
+- **Iraq, largest lake:** kept Lake Tharthar, a natural hollow turned into a reservoir. Your rule asks for the largest natural lake; Lake Hammar in the marshes is natural (600–1,350 km²), but it was drained in the 1990s, its present size is unknown and no source calls it the largest natural lake. The note names it and says that Tharthar is man-made.
+- **Iraq, Nebuchadnezzar:** portrait removed (a broken stone on which nobody can be recognised, without a source on Commons).
+- **Syria, coast killings of March 2025:** told in the text on Latakia instead of under Recent, because it is more than a year ago.
+- **Jordan, cities:** the end-2025 figures of the statistics office replace the 2015 census. By them Aqaba (201,739) takes the place of Ramtha (194,421). Sahab (211,590) is treated as a suburb of Amman: 16 km away, in Amman Governorate, not a governorate seat.
+- **Jordan, recent news:** added the Iranian missiles and drones fired at Jordan in the 2026 war.
+- **Tunisia, recent news:** added the protest of 17 October 2026 and the appeal ruling of 15 December 2026 against Rached Ghannouchi, with what his party and the authorities say.
+- **Lebanon, cities:** Lebanon publishes no city populations. Tripoli, Sidon and Tyre now have the UN-Habitat estimates for 2020 (whole built-up city; the texts say so) instead of figures from a ranking website. Beirut keeps the figure for the city itself (433,249); by the UN-Habitat method it would be 1,263,332.
+- **Lebanon, recent news:** all items brought up to December 2026 (war and truces, the ministry's count of 12 October, UNESCO, the World Bank's forecast, the Hezbollah protests).
 
 ## Finland (Phase 2 sample)
 
@@ -1724,6 +1735,8 @@ Georgia was written in Phase 2 (see above). Caspian Sea: the largest lake for Ru
 
 ### Iraq
 
+*Written before the audit of 23 Dec 2026. Where it differs from "Audit batch 13" or the source log, those are right.*
+
 - **City populations:** Baghdad 7,837,463, Mosul 1,529,384, Basra 1,293,052, Kirkuk 1,249,197 (Erbil is next with 1,001,219), all from the November 2024 census as listed on citypopulation.de from COSIT's tables ("urban population of subdistricts"). I could not open COSIT's own table (the PDF moved and the results page had no city data), so the figures are second-hand and the exact boundary behind "city" is not stated. Kirkuk is only about 44,000 behind Basra, so the order of 3rd/4th is sensitive to the method. Governorate totals for comparison: Baghdad 9,780,429, Nineveh 4,261,980, Basra 3,664,168, Kirkuk 2,034,627. Re-check when COSIT publishes its own city tables.
 - **Country population:** 46,118,793 (2024 census). Sources disagree on when the final result was announced (February vs November 2025), so the file only says "published in 2025". The census did not ask about sect or ethnicity, so the religion and ethnic percentages are older estimates (USCIRF 2025: Shia 61–64%, Sunni 29–34%, Muslims 95–98%; Arabs about 75–80%, Kurds about 15–20%). Shia 62, Sunni 33, other 5 is my own rounding of those ranges.
 - **Area:** 438,317 km² (UN / CIA Factbook archive). Wikipedia says Iraq's own reports give 438,446 km² and a US State Dept figure is 434,934 km². I did not find COSIT's table.
@@ -1748,6 +1761,8 @@ Georgia was written in Phase 2 (see above). Caspian Sea: the largest lake for Ru
 - **Lead review:** lake note extended with Lake Hammar (natural, drained in the 1990s, only partly restored).
 
 ### Syria
+
+*Written before the audit of 23 Dec 2026. Where it differs from "Audit batch 13" or the source log, those are right.*
 
 - **Population:** 25.62 million is the UN World Population Prospects 2024 estimate for mid-2025 (as published by StatisticsTimes / Worldometer). Syria has had no census since 2004 (17.9 million), and war deaths, flight abroad and returns since December 2024 make every figure uncertain. Other figures seen: about 26.5 million for mid-2026 (Worldometer, same UN source), 25.3 million (Wikipedia, 2025), 24.7 million (Trading Economics, 2024). The Syrian Central Bureau of Statistics has published no recent figure that was found. Not verified against UN data tables directly.
 - **City populations:** all four are the **2004 census** (city proper): Damascus 1,711,000, Aleppo 2,132,100, Homs 652,609, Latakia 383,786 (Hama 312,994 is fifth). It is the last official count and the only one that ranks all cities the same way. Today's real sizes are different: Aleppo lost many people, Damascus gained (displaced from elsewhere), and Idlib, Raqqa and Deir ez-Zor changed a lot. Worldometer's 2025 urban-area estimates (Damascus 4.3 million, Aleppo 2.9 million, Homs 0.94 million, Latakia 0.59 million, Hama 0.37 million) are broader urban areas, not comparable. Wikidata's 2.7 million for Damascus (2024) has no clear source. The order Aleppo, Homs, Latakia is the 2004 order and may not hold now (Hama could pass Latakia).
@@ -1824,6 +1839,8 @@ Georgia was written in Phase 2 (see above). Caspian Sea: the largest lake for Ru
 
 ### Lebanon
 
+*Written before the audit of 23 Dec 2026. Where it differs from "Audit batch 13" or the source log, those are right.*
+
 - **Population:** Lebanon has had no census since 1932. The file uses the UN World Population Prospects 2024 figure for mid-2025 (5,849,421, as republished by Worldometer / World Bank series). UN projection for 2026 is about 5.90 million. The Central Administration of Statistics published no figure I could find; a 2018–19 household survey is cited around 4.8 million residents, and figures including Syrian and Palestinian refugees run up to about 6.7 million. Re-check when a UN or national update appears.
 - **City populations (all estimates):** there is no official city count. Beirut = city (municipality) 433,249 (UN-Habitat figure for 2017, as given on Wikipedia); older 2012 estimate 361,366; Greater Beirut about 2.4 million (the "Beirut" figure of 2,402,485 in GeoNames-based lists is the metropolitan area, not the city). Tripoli 229,398, Sidon 163,554, Tyre 135,204 are GeoNames-based 2016 estimates, used for all three so they are ranked by one method. Other figures seen: Tripoli 227,857 (Wikidata) up to 530,000 (urban area incl. El Mina and others); Sidon about 80,000 inside municipal limits vs 266,000 metro; Tyre up to 174,000. Close calls for the third place: Jounieh 96,315–115,000, Baalbek 81,052 (2008) or 150,806 (a GeoNames-based list, looks inflated), Nabatieh about 120,000 (varies with neighbouring Habbouch). Tyre was chosen because it is on the same list. Beirut is a mixed method (UN-Habitat vs GeoNames); the difference is a real gap in sources.
 - **Area:** 10,452 km² is the figure widely repeated (Library of Congress country study, 1989 origin), 10,400 km² in some UN tables. No fresh official survey found.
@@ -1847,6 +1864,8 @@ Georgia was written in Phase 2 (see above). Caspian Sea: the largest lake for Ru
 - **Lead review (12 Dec 2026):** war entry rewritten from 2023, with the ministry's 8,920 killed (Oct 2023 – early Sept 2026), 4,358 of them since 2 March 2026 (Al Jazeera, 6 Sept 2026). The ceasefire began 16 or 17 April depending on the source, so the text says mid-April. City figures other than Beirut are GeoNames-based estimates (no census since 1932).
 
 ### Jordan
+
+*Written before the audit of 23 Dec 2026. Where it differs from "Audit batch 13" or the source log, those are right.*
 
 - **Population:** 11,937,000 is the Department of Statistics (DoS) estimate for the end of 2025 (it counts non-Jordanians; DoS projects about 12.14 million by end 2026). Jordan's 2026 census was in progress (third phase ending July 2026); no results were found. Re-check when published.
 - **City populations:** all from the 2015 census (DoS, via citypopulation.de), the latest locality-level figures found; no newer DoS city figures located. Amman uses the Greater Amman Municipality (3,696,734), because the city is administered as that one municipality. The DoS "urban locality" of Amman is only 1,812,059; the governorate is about 4.0 million. Close call. Zarqa 635,160, Irbid 502,714 and Russeifa 472,604 are urban localities/municipalities; ranking is the same either way.
@@ -3265,6 +3284,8 @@ Owner's rule: recent news (sport results, single events, anything from 2025 on) 
 
 ### Tunisia (TUN)
 
+*Written before the audit of 23 Dec 2026. Where it differs from "Audit batch 13" or the source log, those are right.*
+
 - **City figures.** INS 2024 census, commune (baladiya) level, as published by City Population (citypopulation.de) from the INS results; I could not open an INS commune table directly (the INS "Bilan démographique" PDF has governorates only). Tunis 604,599; Sfax 273,506; Sousse 240,321; Bizerte 186,033; Kairouan 172,788. Chosen cities: Sfax, Sousse, Bizerte.
 - **Greater Tunis suburbs skipped.** La Soukra (159,862), Raoued (141,471), Sidi Hassine (129,888), El Mourouj (121,712), Mnihla (116,327) and La Marsa (113,133) are part of the capital's continuous urban area and are not governorate capitals. Ariana (109,693) and Ben Arous (89,571) are capitals of their own governorates, so the exception would keep them, but both are smaller than Kairouan and do not reach the top three anyway.
 - **Bizerte's jump.** Bizerte went from 138,430 (2014 census, commune) to 186,033 (2024), much more than natural growth. The commune boundary was probably enlarged; I did not confirm this. If the owner prefers, Kairouan (172,788) is the next city.
@@ -4366,6 +4387,26 @@ Error check and source tracing in one pass. All eight have a complete source log
 - **Luxembourg:** stress of Bouneschlupp (official dictionary: last syllable; Wiktionary: first); whether Vianden Castle was given or sold to the state in 1977; no source for the stress of six names.
 - **Iceland:** Akureyri's trading post (1602 only on a travel site); the bird in the arms (vulture, eagle or griffin); Strokkur every 6–10 or 5–10 minutes; Gunnarshólmi 1837 or 1838; Þingvallavatn 84 or 82 km². Reynisfjara: Wikipedia says that part of the basalt columns fell in February 2026, a travel site says not; left out.
 - **Vatican:** area 0.44 km² (the state itself) or 0.49; highest point 75 or 78 m; the Sistine Chapel built 1473–81 or 1477–80.
+- UNESCO, Britannica and many government sites refuse automated access, so many facts rest on Wikipedia, opened for each of them.
+
+## Audit batch 13: Syria, Iraq, Tunisia, Jordan and Lebanon (23 Dec 2026)
+
+Error check and source tracing in one pass. All five have a complete source log and are off the backlog list.
+
+| Country | Errors | No source (removed or reworded) | Outdated | Rule breaks | Doubtful |
+|---|---|---|---|---|---|
+| Syria | 23 | 16 | 10 | 0 | 4 |
+| Iraq | 51 | 28 | 4 | 1 | 7 |
+| Tunisia | 40 | 17 | 2 | 1 | 0 |
+| Jordan | 18 | 13 | 6 | 4 | 3 |
+| Lebanon | 21 | 17 | 5 | 2 | 2 |
+
+### Doubts, where sources disagree
+- **Syria:** Damascus is now 1,414,913, the city in the 2004 census (the note below that calls 1,711,000 a census figure is wrong). Farid al-Atrash born in 1910, 1915 or 1917; Dreams of the City 1983 or 1984; Bosra's theatre 15,000 or 17,000 seats; the size of Lake Jabbul. No source for the stress of al-Umawi, Afamiya and Zanubiya.
+- **Iraq:** the start of writing (about 3400 to 3100 BC); Munir Bashir born between 1928 and 1930; Harun al-Rashid 763 or 766; Saïd Effendi 1956 or 1957 and its Moscow showing 1958 or 1959; shares of Sunnis and Shias are midpoints of ranges (the 2024 census did not ask); the ethnic shares go back to a 1987 estimate. Al-Rassam's painting of Taq Kasra is dated 1899 on Commons, when he was about 17: shown without a year.
+- **Tunisia:** founding of Sousse; Yahia Turki's birth year; Hannibal's year of death. The dead of Bizerte in 1961: 630 by the official count, others 1,300 to more than 5,000 (all given).
+- **Jordan:** dead of Black September: every figure is given with its range. The Dead Sea lay at 439.78 m below sea level in 2025, while the statistics office still prints 430 m. The drawing of the coat of arms shows the ribbon of King Hussein's time; no free drawing with Abdullah II's name was found. No source settles the stress of al-malaki, al-urduni, Zarqa, Petra and Madaba.
+- **Lebanon:** the Litani's length; Habib Srour's birth in 1860 or 1863; the height of the Cedars grove (about 1,900 m by the local guide, over 2,000 m on Wikipedia); Lake Qaraoun's dam 1959 or 1966; whether today's Yammouneh lake is natural (a low dam has held it since 2009; the note says both). No fixed stress for Labaki and kullunā.
 - UNESCO, Britannica and many government sites refuse automated access, so many facts rest on Wikipedia, opened for each of them.
 
 ## City lists under the suburb rule (20 Dec 2026)
