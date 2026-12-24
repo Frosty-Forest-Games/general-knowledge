@@ -21,7 +21,7 @@
   },
   "region": "Oceania",
   "continent": "Oceania",
-  "hook": "Nine coral islands with a combined land area of about 26 km² and a highest point of only about 4.6 m above the sea; one of the smallest and lowest countries in the world, and the owner of the .tv internet domain",
+  "hook": "Nine coral islands with a combined land area of about 25 km², on average less than 3 m above the sea; one of the smallest and lowest countries in the world, and the owner of the .tv internet domain",
   "capitals": [
     {
       "name": "Funafuti",
@@ -35,7 +35,7 @@
       "population": 6602,
       "year": 2022,
       "location": "on the atoll of the same name, on the long thin islet of Fongafale",
-      "about": "Funafuti is an atoll of about 30 islets around a lagoon of roughly 275 km², and the government and airport are in the village of Vaiaku on Fongafale, a strip of land that is only a few hundred metres wide in most places. At the 2022 census (Tuvalu Central Statistics Division) 6,602 people lived on the atoll, about 62% of the country, more than ever before as people move in from the outer islands. The airport runway, built by the American forces in the Second World War, is also used as a sports field and gathering place when no plane is due. The land is so low that high tides flood roads and the water in the ground is salty. Tuvalu has no other town: the other islands each have one or two villages, the biggest being Vaitupu (1,007 people in 2022), Nanumea (610) and Nukufetau (581).",
+      "about": "Funafuti is an atoll of about 30 islets around a lagoon of roughly 275 km², and the government and airport are in the village of Vaiaku on Fongafale, a strip of land 12 km long and between 10 and 400 metres wide. At the 2022 census (Tuvalu Central Statistics Division) 6,602 people lived on the atoll, about 62% of the country, up from about 40% in 1991, as people have moved in from the outer islands. The airport runway, built by the American forces in the Second World War, is also used as a sports field and gathering place when no plane is due. The land is so low that the highest tides flood parts of it, and the water in the ground is salty. Tuvalu has no other town: the other islands have only villages, and the most people live on Vaitupu (1,007 in 2022), Nanumea (610) and Nukufetau (581).",
       "media": [
         {
           "commons": "File:Tuvalu Funafuti Atoll from the Airplane.jpg",
@@ -55,9 +55,9 @@
   "population": {
     "value": 10632,
     "year": 2022,
-    "source": "Tuvalu Central Statistics Division, Population and Housing Census 2022 (island figures, via SPC and citypopulation.de; Wikipedia gives 10,643 for the same census)"
+    "source": "Tuvalu Central Statistics Division, Population and Housing Census 2022, final report (residents; 11 non-residents were also counted)"
   },
-  "areaKm2": 26,
+  "areaKm2": 25,
   "borders": [],
   "seaNeighbours": [
     "FJI",
@@ -65,8 +65,8 @@
   ],
   "timeline": [
     {
-      "date": "before 1568",
-      "event": "Polynesian settlers, probably from Samoa and Tonga, reach the atolls, at least some centuries ago. The Spanish navigator Mendaña sights Nui in 1568, the first recorded European contact; American whalers and blackbirders (slave raiders from Peru and elsewhere) visit in the 19th century, and the 1860s raids take many islanders"
+      "date": "1568–1863",
+      "event": "Polynesian settlers, mainly from Samoa and Tonga, reach the atolls long before Europeans. The Spanish navigator Mendaña sights Nui in 1568, the first recorded European contact, and American whalers call in the 19th century. In 1863 slave raiders take 250 people from Nukulaelae and 171 from Funafuti to Peru, by the historian H. E. Maude’s count (the missionary A. W. Murray put it at about 200 and 180); over 90% of the Pacific islanders taken to Peru died"
     },
     {
       "date": "1892–1975",
@@ -87,11 +87,11 @@
   ],
   "nationalDay": "1 October (Independence Day, 1978)",
   "flag": {
-    "meaning": "A light-blue field with the British Union Jack in the upper corner and nine yellow stars. The blue is the Pacific Ocean and the sky, the Union Jack marks the ties with Britain and the Commonwealth, and each star is one of the nine islands, placed as the islands lie on the map. The name Tuvalu is said to mean \"eight standing together\", for the eight islands first settled.",
+    "meaning": "A light-blue field with the British Union Jack in the upper corner and nine yellow stars. The blue is the Pacific Ocean, the Union Jack marks the ties with Britain and the Commonwealth, and each star is one of the nine islands, placed as the islands lie on the map. The name Tuvalu is said to mean \"eight standing together\", for the eight islands first settled.",
     "adopted": "1 October 1978 (restored on 11 April 1997 after a different flag from December 1995)"
   },
   "coatOfArms": {
-    "meaning": "A shield with a gold border of eight mitre shells and eight banana leaves, a blue sky above a maneapa (the Ellice meeting house) on green ground, and the sea below in wavy bars of gold and blue. The motto is \"Tuvalu mo te Atua\", \"Tuvalu for the Almighty\". It was granted by the College of Arms on 3 December 1976.",
+    "meaning": "A shield with a gold border of eight mitre shells and eight banana leaves, a blue sky above a maneapa (the Ellice meeting house) on green ground, and eight wavy bars of gold and blue below. The motto is \"Tuvalu mo te Atua\", \"Tuvalu for the Almighty\". It was granted by the College of Arms on 3 December 1976.",
     "image": {
       "commons": "File:Coat of arms of Tuvalu.svg",
       "title": "Coat of arms of Tuvalu",
@@ -112,15 +112,15 @@
       "simpleRu": "ту-ВА́-лу мо тэ а-ТУ́-а"
     },
     "en": "Tuvalu for the Almighty",
-    "note": "Words and music by Afaese Manoa; adopted at independence in 1978. The only recording found on Commons is a MIDI-based file under a CC BY-SA licence, which the app cannot use (anthem recordings must be public domain).",
+    "note": "Words and music by Afaese Manoa; adopted at independence in 1978.",
     "audio": null
   },
   "currency": {
     "name": "Australian dollar (with Tuvaluan coins)",
     "native": {
       "text": "Tālā",
-      "simpleEn": "TAH-lah",
-      "simpleRu": "ТА́-ла"
+      "simpleEn": "tah-LAH",
+      "simpleRu": "та-ЛА́"
     },
     "code": "AUD",
     "symbol": "$",
@@ -130,8 +130,8 @@
   },
   "languages": [
     "Tuvaluan, the main language, a Polynesian language related to Samoan",
-    "English, official, used in government and schools",
-    "Samoan, used in church and some writing; Kiribati (Gilbertese) is spoken on Nui"
+    "English, official; about nine in ten people aged 15 and over can read and write it",
+    "Samoan was used in church, school and government until the 1950s; on Nui people also speak a form of Kiribati (Gilbertese)"
   ],
   "timeZones": [
     "UTC+12 (Tuvalu Time, no summer time)"
@@ -141,19 +141,19 @@
   "drivingSide": "left",
   "exports": [
     {
-      "item": "Fishing licences sold to foreign fleets (a service export)",
+      "item": "Fishing licences sold to foreign fleets (income from abroad, not goods)",
       "icon": "🎣"
     },
     {
-      "item": ".tv internet domain royalties (a service export)",
+      "item": ".tv internet domain royalties (income from abroad, not goods)",
       "icon": "🌐"
     },
     {
-      "item": "Fish (landed abroad by fishing ships; almost none leaves from Tuvalu itself)",
-      "icon": "🐟"
+      "item": "Re-exported fuel (the main export of goods in most years)",
+      "icon": "⛽"
     }
   ],
-  "economySummary": "Tuvalu has almost no land to farm and hardly any industry, so it lives on money from the sea and from abroad: licences sold to foreign tuna fleets to fish in its huge ocean zone (about 750,000 km², the largest single revenue line in the budget), royalties from the .tv domain (about 9 million Australian dollars in 2023, according to press reports on the budget), grants from Australia, New Zealand and others, income from the Tuvalu Trust Fund (about 191 million Australian dollars in 2022) and money from Tuvaluan sailors working on foreign ships. The government employs about two-thirds of the people with formal jobs. Goods exports are tiny: scrap metal and re-exported fuel in most recent years, by the statistics office’s tables, while copra, once the main export, has almost disappeared; the Australian dollar is the currency, with Tuvaluan coins.",
+  "economySummary": "Tuvalu has little land and poor soil, so it lives on money from the sea and from abroad. In the government’s latest budget the largest lines are support from donors (about 50 million Australian dollars) and licences sold to foreign tuna fleets (about 41 million) to fish in its huge ocean zone of about 750,000 km²; contracts, chiefly for the .tv domain, bring in about 13 million. The Tuvalu Trust Fund, the country’s savings, was worth about 251 million Australian dollars in 2024/25. Far fewer Tuvaluans now work on foreign ships than in the early 2000s, while money sent home from Australia and New Zealand has grown. The government employs about two-thirds of the people with formal jobs. Exports of goods are tiny, in most years mainly re-exported fuel; copra, once an important export, stopped being shipped in 2000. The Australian dollar is the currency, with Tuvaluan coins.",
   "religion": [
     {
       "name": "Church of Tuvalu (Congregational, Calvinist)",
@@ -179,7 +179,7 @@
         "simpleRu": "ниу-ла-КИ́-та"
       },
       "fact": "about 4.6 m",
-      "note": "One of the lowest highest points of any country. Geography of Tuvalu (Wikipedia) gives 4.6 m on Niulakita, the southernmost island; some older sources give 5 m, and no precise survey was found. The highest ground is usually a narrow storm bank of coral rubble on the ocean side, and most of the land is only 1 to 3 m above the sea.",
+      "note": "One of the lowest highest points of any country. The figure usually given is 4.6 m on Niulakita, the southernmost island; 7.2 m on Nanumaga is also given. The highest ground is usually a narrow storm bank on the ocean side, and the land lies on average less than 3 m above the sea.",
       "image": null
     },
     "longestRiver": null,
@@ -199,7 +199,7 @@
         },
         "years": "born 1942",
         "knownFor": "Writer and musician who wrote the words and music of the national anthem",
-        "about": "Afaese Manoa, born in 1942, is a Tuvaluan writer and musician and the author of \"Tuvalu mo te Atua\" (\"Tuvalu for the Almighty\"), the national anthem adopted at independence in 1978. Few other details of his life were found in sources.",
+        "about": "Afaese Manoa, born in 1942, is a Tuvaluan writer and musician and the author of \"Tuvalu mo te Atua\" (\"Tuvalu for the Almighty\"), the national anthem adopted at independence in 1978.",
         "portrait": null,
         "works": [],
         "media": []
@@ -210,8 +210,9 @@
         "name": "Toaripi Lauti",
         "native": {
           "text": "Toaripi Lauti",
-          "simpleEn": "toh-ah-REE-pee LOW-tee",
-          "simpleRu": "то-а-РИ́-пи ЛА́У-ти"
+          "simpleEn": "toh-ah-ree-pee lah-oo-tee",
+          "simpleRu": "то-а-ри-пи ла-у-ти",
+          "stressUnknown": true
         },
         "years": "1928–2014",
         "knownFor": "Led Tuvalu to independence and was its first prime minister",
@@ -228,7 +229,7 @@
           "simpleRu": "то-МА́-си пу-а-ПУ́-а"
         },
         "years": "born 1938",
-        "knownFor": "Prime minister for eight years after independence, later governor-general",
+        "knownFor": "Second prime minister (1981 to 1989), later governor-general",
         "about": "Born on 10 September 1938, Tomasi Puapua was the second prime minister of Tuvalu (1981 to 1989). He later served as governor-general (1998 to 2003) and was knighted.",
         "portrait": null,
         "works": [],
@@ -243,7 +244,7 @@
         },
         "years": "born 1956",
         "knownFor": "Prime minister who took Tuvalu’s climate message to the world",
-        "about": "Born on 10 February 1956, Enele Sopoaga was a diplomat who became prime minister in 2013 and held the post until 2019. As prime minister he was one of the sharpest speakers on rising seas at international meetings, including the 2015 Paris climate conference, and he asked that the 1.5°C limit be written into the agreement.",
+        "about": "Born on 10 February 1956, Enele Sopoaga was a diplomat who became prime minister in 2013 and held the post until 2019. At the 2015 Paris climate conference he was the lead spokesperson for the small island states of the Pacific, and he called for global warming to be kept below 1.5°C.",
         "portrait": {
           "commons": "File:Enele Sopoaga 2015.jpg",
           "file": "TUV/enele-sopoaga-2015-190cf6.webp",
@@ -275,7 +276,7 @@
       "lat": -8.5167,
       "lon": 179.05,
       "location": "on the western side of Funafuti atoll and lagoon",
-      "about": "A marine conservation area of about 33 km² on the western side of the Funafuti lagoon, in force since 1 December 1999, with reef, lagoon, channels and six islets (Tepuka Savilivili, Fualopa, Fuafatu, Vasafua, Fuagea and Tefala). The islets hold native forest and nesting beaches of green turtles, a breeding colony of black noddies on Fualopa and the endemic Tuvalu forest gecko; the reef has reef sharks, rays and groupers at low numbers. Cyclone Pam in 2015 washed the palms off Vasafua, leaving a sand bar. The reserve is called Kogatapu. The picture shows Tepuka, the islet just outside its northern edge.",
+      "about": "A marine conservation area of about 33 km² on the western side of the Funafuti lagoon, in force since 1 December 1999, with reef, lagoon, channels and six islets (Tepuka Savilivili, Fualopa, Fuafatu, Vasafua, Fuagea and Tefala). The islets hold native forest and nesting beaches of green turtles, a breeding colony of black noddies on Fualopa and the endemic Tuvalu forest gecko; large groupers live on the reef, with reef sharks and rays in low numbers. Cyclone Pam in 2015 washed the palms off Vasafua, leaving a sand bar. The reserve is called Kogatapu. The picture shows Tepuka, the islet just outside its northern edge.",
       "built": "1999",
       "builtBy": "Tuvalu government with the Funafuti community",
       "keyFact": "Protects about 33 km² of reef, lagoon and islets",
@@ -310,7 +311,7 @@
       "lat": -8.5167,
       "lon": 179.2,
       "location": "the main islet of Funafuti atoll",
-      "about": "The lagoon of Funafuti, about 275 km², is the largest in Tuvalu, and the main road runs along the thin islet of Fongafale, in places only about 20 metres wide, with the lagoon on one side and the ocean on the other. It is a vivid picture of how thin and low an atoll country is. The airport, the government buildings and most people are here.",
+      "about": "The lagoon of Funafuti, about 275 km², is the largest in Tuvalu. The thin islet of Fongafale runs along its edge, in places only 10 to 20 metres wide, with the lagoon on one side and the ocean on the other. It is a vivid picture of how thin and low an atoll country is. The airport, the government buildings and most people are here.",
       "built": null,
       "builtBy": null,
       "keyFact": "The lagoon covers about 275 km²",
@@ -341,7 +342,7 @@
         "simpleEn": "poo-LAH-kah",
         "simpleRu": "пу-ЛА́-ка"
       },
-      "about": "Pulaka is swamp taro, grown in deep pits of compost dug down to the water below the sand, the only crop that thrives on the poor coral soil. The big corms are always cooked, usually in an earth oven, and eaten with fish; it is the national dish and main starch of every meal and feast.",
+      "about": "Pulaka is swamp taro, grown in large pits of composted soil dug below the water table; it made up most of the islanders’ traditional diet. The big corms are always cooked, usually in an earth oven, and eaten with fish; it is the national dish.",
       "image": null
     },
     {
@@ -351,7 +352,7 @@
         "simpleEn": "feh-KEH-ee",
         "simpleRu": "фэ-КЭ́-и"
       },
-      "about": "Grated pulaka wrapped in pulaka leaves, steamed in the earth oven and mixed with coconut cream into a soft, rich pudding. Women traditionally grated the corm on a piece of coral limestone with holes drilled in it. It is made on every island.",
+      "about": "Grated pulaka wrapped in pulaka leaves, steamed and mixed with coconut cream. Women traditionally grated the corm on a piece of limestone with holes drilled in it. It is made on every island.",
       "image": null
     },
     {
@@ -361,26 +362,30 @@
         "simpleEn": "pah-loo-SAH-mee",
         "simpleRu": "па-лу-СА́-ми"
       },
-      "about": "Taro leaves with coconut cream, lime juice and onion, wrapped and cooked in the earth oven, served with taro or breadfruit. The dish came from Samoa, and Tuvaluans call it \"samoa\".",
+      "about": "Taro leaves with coconut cream, lime juice and onion, served with taro or breadfruit. It is a Samoan dish, and in Tuvalu it is also called \"samoa\".",
       "image": null
     }
   ],
   "extras": {
-    "sport": "Te Ano, a traditional game like volleyball played with two hard balls of woven pandanus leaf that the teams must keep from touching the ground, and kilikiti, a local form of cricket, are the traditional sports. Tuvalu has sent athletes to the Olympic Games since 2008; its best Olympic result is 11th place in weightlifting (Tuau Lapua Lapua, London 2012). It won its first Pacific Games gold medal in 2015, in powerlifting (Telupe Iosefa), and a gold at the 2019 Pacific Games in table tennis (Ioane Hawaii).",
-    "contribution": "Tuvalu has been one of the loudest small voices on climate change: its leaders have told the UN that rising seas threaten the survival of the country, and in 2022 it announced plans to preserve its statehood, culture and records digitally as a \"digital nation\" if the land is lost. Fatele, the Tuvaluan group song and dance, is a living tradition, with each island having its own dances."
+    "sport": "Te Ano, a traditional game like volleyball played with two hard balls of woven pandanus leaf that the teams must keep from touching the ground, and kilikiti, a local form of cricket, are the traditional sports. Tuvalu has sent athletes to the Olympic Games since 2008; its best Olympic result is 11th place in weightlifting (Tuau Lapua Lapua, London 2012). It won its first Pacific Games gold medal in 2015, in powerlifting (Telupe Iosefa), and a gold at the 2019 Pacific Games in para table tennis (Ioane Hawaii).",
+    "contribution": "Tuvalu speaks out on climate change: its leaders have told the UN that rising seas threaten the survival of the country, and in 2022 it announced plans to preserve its statehood, culture and records digitally as a \"digital nation\" if the land is lost. Fatele, the Tuvaluan group song and dance, is a living tradition and a contest, with each island divided into two sides."
   },
   "recent": {
     "asOf": "December 2026",
     "items": [
-      "On 30 September 2026 Temukisa Auina Penehuro Hauma was sworn in as governor-general, the first woman appointed to the post (another woman, Teniku Talesi, had acted in it from 2019 to 2021), for a four-year term, the day before the 48th Independence anniversary; she replaced Sir Tofiga Vaevalu Falani, who served five years (PINA).",
-      "At the Commonwealth Games in Glasgow in July 2026 the boxer Tarona Taafaki won a bronze medal in the women’s 75 kg event, Tuvalu’s first medal at the Games (Wikipedia, Sport in Tuvalu).",
-      "The Falepili Mobility Pathway visa ballot, which gives up to 280 Tuvaluans a year the right to live and work in Australia, held its second online registration from 1 May to 1 June 2026; officials said more than 100 people had already moved to Australia (Australian High Commission, Tuvalu)."
+      "On 13 April 2026 Tuvalu declared a 14-day state of emergency on Funafuti because the war in the Middle East put its fuel and electricity supply at risk (PINA, AFP).",
+      "The second ballot for the Falepili visa, which lets up to 280 Tuvaluans a year live and work in Australia, was open from 1 May to 1 June 2026. More than 100 people had already moved there (Australian High Commission, Tuvalu).",
+      "On 31 July 2026 the boxer Tarona Taafaki won bronze in the women’s 75 kg event at the Commonwealth Games in Glasgow, Tuvalu’s first medal at the Games (Sky Sports).",
+      "On 30 September 2026 Temukisa Auina Penehuro Hauma was sworn in as governor-general for four years, the first woman appointed to the post. She replaced Sir Tofiga Vaevalu Falani, who had served five years (PINA).",
+      "On 6 October 2026 more than a dozen leaders, among them Australia’s prime minister, Anthony Albanese, visited Funafuti ahead of the COP31 climate conference to see the effects of climate change (AFP).",
+      "Taiwan will pay US$1.48 million a year for ten years to run and maintain the Vaka undersea internet cable to Tuvalu, PINA reported on 9 December 2026."
     ]
   },
   "sources": [
-    "Tuvalu Central Statistics Division / SPC: Population and Housing Census 2022 (island populations, via citypopulation.de)",
-    "Wikipedia: Tuvalu, Geography of Tuvalu, Economy of Tuvalu, Religion in Tuvalu, Flag of Tuvalu, Coat of arms of Tuvalu, Tuvaluan cuisine, and the biographies listed above",
-    "Department of Foreign Affairs and Trade (Australia): Falepili Union; PINA (governor-general, 30 September 2026)"
+    "Tuvalu Central Statistics Division: Population and Housing Census 2022 (final report) and international trade tables",
+    "Government of Tuvalu: National Budget 2026–27 and its citizens’ guide",
+    "Wikipedia: Tuvalu, Geography, Economy, History and Religion of Tuvalu, Tuvaluan language, Flag and Coat of arms of Tuvalu, Funafuti, Tuvaluan cuisine, and the biographies",
+    "Te Papa museum (slave raids of 1863); Prime Minister of Australia and Australian High Commission (Falepili Union); PINA, AFP and Sky Sports (events of 2026)"
   ],
   "mapBounds": [
     [

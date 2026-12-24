@@ -1,15 +1,4226 @@
 [
  {
   "paths": [
+   "names.en"
+  ],
+  "says": "country name in English: Turkey",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Turkey"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "names.official",
+   "official:en"
+  ],
+  "says": "Republic of Türkiye is the official name; the UN agreed in 2022 to use Türkiye in English",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Turkey"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "names.ru",
+   "official:ru"
+  ],
+  "says": "Турция; official name Турецкая Республика",
+  "sources": [
+   "https://ru.wikipedia.org/wiki/Турция"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "names.native.0.language",
+   "names.native.0.script",
+   "names.native.0.latin"
+  ],
+  "says": "Turkish name Türkiye; official language Turkish",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Turkey",
+   "https://en.wiktionary.org/wiki/Türkiye"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "names.native.0.ipa",
+   "names.native.0.simpleEn",
+   "names.native.0.simpleRu"
+  ],
+  "says": "Türkiye: IPA with the stress on the first syllable, ˈtyɾ.ci.je",
+  "rule": "respelled from the IPA",
+  "sources": [
+   "https://en.wiktionary.org/wiki/Türkiye"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "official:native.0.text"
+  ],
+  "says": "Türkiye Cumhuriyeti",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Turkey"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "official:native.0.simpleEn",
+   "official:native.0.simpleRu"
+  ],
+  "says": "Türkiye Cumhuriyeti, IPA ˈtyɾcije dʒumˈhuːɾijeti",
+  "rule": "respelled from the IPA",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Turkey",
+   "https://en.wiktionary.org/wiki/Türkiye_Cumhuriyeti"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "hook"
+  ],
+  "covers": "A country on two continents",
+  "says": "Turkey lies in Asia and Europe",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Turkey"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "hook"
+  ],
+  "covers": "home of what is often called the oldest temple in the world",
+  "says": "the structures at Göbekli Tepe are popularly described as the world's first temples",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Göbekli_Tepe"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "capitals.0.name",
+   "capitals.0.native.text"
+  ],
+  "says": "Ankara, capital of Turkey",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Ankara"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "capitals.0.native.simpleEn",
+   "capitals.0.native.simpleRu"
+  ],
+  "says": "Ankara: IPA ˈan.ka.ɾa",
+  "rule": "respelled from the IPA",
+  "sources": [
+   "https://en.wiktionary.org/wiki/Ankara",
+   "https://en.wikipedia.org/wiki/Ankara"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "capitals.0.lat",
+   "capitals.0.lon"
+  ],
+  "says": "coordinates 39°55′44″N 32°51′17″E",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Ankara"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "capitals.0.population",
+   "capitals.0.year"
+  ],
+  "says": "TurkStat's population register for 2025, by province: Ankara 5,910,320",
+  "sources": [
+   "https://www.bloomberght.com/turkiye-nin-nufusu-yuzde-0-5-artisla-86-1-milyon-oldu-3768634"
+  ],
+  "opened": "2026-12-24",
+  "doubtful": "The figure is the whole province. TurkStat gives no separate town figure for the metropolitan provinces; citypopulation.de works one out for the end of 2022."
+ },
+ {
+  "paths": [
+   "largestCities.0.lat",
+   "largestCities.0.lon"
+  ],
+  "says": "coordinates 41°00′49″N 28°57′18″E",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Istanbul"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "largestCities.0.population",
+   "largestCities.0.year"
+  ],
+  "says": "TurkStat's population register for 2025, by province: Istanbul 15,754,053",
+  "sources": [
+   "https://www.bloomberght.com/turkiye-nin-nufusu-yuzde-0-5-artisla-86-1-milyon-oldu-3768634"
+  ],
+  "opened": "2026-12-24",
+  "doubtful": "The figure is the whole province. TurkStat gives no separate town figure for the metropolitan provinces; citypopulation.de works one out for the end of 2022."
+ },
+ {
+  "paths": [
+   "largestCities.1.lat",
+   "largestCities.1.lon"
+  ],
+  "says": "coordinates 38.4244, 27.1322",
+  "sources": [
+   "https://en.wikipedia.org/wiki/İzmir"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "largestCities.1.population",
+   "largestCities.1.year"
+  ],
+  "says": "TurkStat's population register for 2025, by province: İzmir 4,504,185",
+  "sources": [
+   "https://www.bloomberght.com/turkiye-nin-nufusu-yuzde-0-5-artisla-86-1-milyon-oldu-3768634"
+  ],
+  "opened": "2026-12-24",
+  "doubtful": "The figure is the whole province. TurkStat gives no separate town figure for the metropolitan provinces; citypopulation.de works one out for the end of 2022."
+ },
+ {
+  "paths": [
+   "largestCities.2.lat",
+   "largestCities.2.lon"
+  ],
+  "says": "coordinates 40.1972, 29.0622",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Bursa"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "largestCities.2.population",
+   "largestCities.2.year"
+  ],
+  "says": "TurkStat's population register for 2025, by province: Bursa 3,263,011",
+  "sources": [
+   "https://www.bloomberght.com/turkiye-nin-nufusu-yuzde-0-5-artisla-86-1-milyon-oldu-3768634"
+  ],
+  "opened": "2026-12-24",
+  "doubtful": "The figure is the whole province. TurkStat gives no separate town figure for the metropolitan provinces; citypopulation.de works one out for the end of 2022."
+ },
+ {
+  "paths": [
+   "capitals.0.location"
+  ],
+  "says": "in Central Anatolia, on the eastern edge of the Anatolian plateau",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Ankara",
+   "https://www.ebsco.com/research-starters/geography-and-cartography/ankara-turkey"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "capitals.0.founded"
+  ],
+  "says": "became the capital on 13 October 1923",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Ankara"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "capitals.0.about"
+  ],
+  "covers": "Ankara was a modest provincial town when Mustafa Kemal Atatürk made it the base of the national movement in 1919 and the capital of the new republic in 1923",
+  "says": "a small town of no importance before 1923; Mustafa Kemal arrived on 27 December 1919 and led the national movement from there; capital from 1923",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Ankara",
+   "https://en.wikipedia.org/wiki/Timeline_of_Ankara"
+  ],
+  "opened": "2026-12-24",
+  "doubtful": "Wikipedia's Ankara article dates the headquarters to 1920; he arrived on 27 December 1919."
+ },
+ {
+  "paths": [
+   "capitals.0.about"
+  ],
+  "covers": "partly because he wanted the capital to be in the centre of the country",
+  "says": "he believed that the capital should be in the centre of the country",
+  "sources": [
+   "https://www.ebsco.com/research-starters/geography-and-cartography/ankara-turkey"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "capitals.0.about"
+  ],
+  "covers": "Planners built a new city of government offices and wide boulevards next to the old one.",
+  "says": "planned city; new section beside the old, with wide streets, government offices, embassies",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Ankara",
+   "https://www.ebsco.com/research-starters/geography-and-cartography/ankara-turkey"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "capitals.0.about"
+  ],
+  "covers": "Its landmark is Anıtkabir, Atatürk's monumental mausoleum, and it also holds the Museum of Anatolian Civilizations.",
+  "says": "Anıtkabir, Atatürk's mausoleum; Museum of Anatolian Civilizations",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Ankara"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "capitals.0.about"
+  ],
+  "covers": "The population figure covers the whole province; the city itself had an estimated 5.2 million people at the end of 2022.",
+  "says": "provinces are what the 2025 figures count; the city itself: 5,186,002 at the end of 2022",
+  "sources": [
+   "https://www.bloomberght.com/turkiye-nin-nufusu-yuzde-0-5-artisla-86-1-milyon-oldu-3768634",
+   "https://www.citypopulation.de/en/turkey/cities/"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "largestCities.0.about"
+  ],
+  "covers": "The population figure covers the whole province; the city itself had an estimated 15.2 million people at the end of 2022.",
+  "says": "provinces are what the 2025 figures count; the city itself: 15,244,936 at the end of 2022",
+  "sources": [
+   "https://www.bloomberght.com/turkiye-nin-nufusu-yuzde-0-5-artisla-86-1-milyon-oldu-3768634",
+   "https://www.citypopulation.de/en/turkey/cities/"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "largestCities.1.about"
+  ],
+  "covers": "The population figure covers the whole province; the city itself had an estimated 2.9 million people at the end of 2022.",
+  "says": "provinces are what the 2025 figures count; the city itself: 2,948,160 at the end of 2022",
+  "sources": [
+   "https://www.bloomberght.com/turkiye-nin-nufusu-yuzde-0-5-artisla-86-1-milyon-oldu-3768634",
+   "https://www.citypopulation.de/en/turkey/cities/"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "largestCities.2.about"
+  ],
+  "covers": "The population figure covers the whole province; the city itself had an estimated 2.1 million people at the end of 2022.",
+  "says": "provinces are what the 2025 figures count; the city itself: 2,051,464 at the end of 2022",
+  "sources": [
+   "https://www.bloomberght.com/turkiye-nin-nufusu-yuzde-0-5-artisla-86-1-milyon-oldu-3768634",
+   "https://www.citypopulation.de/en/turkey/cities/"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "largestCities.0.name",
+   "largestCities.0.native.text"
+  ],
+  "says": "Istanbul, Turkish İstanbul",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Istanbul"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "largestCities.0.native.simpleEn",
+   "largestCities.0.native.simpleRu"
+  ],
+  "says": "İstanbul: IPA isˈtan.buɫ",
+  "rule": "respelled from the IPA",
+  "sources": [
+   "https://en.wiktionary.org/wiki/İstanbul"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "largestCities.0.location"
+  ],
+  "says": "north-western Turkey, on both sides of the Bosphorus",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Istanbul"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "largestCities.0.founded"
+  ],
+  "says": "founded as Byzantion by settlers from Megara around 660 BC",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Istanbul"
+  ],
+  "opened": "2026-12-24",
+  "doubtful": "Ancient and modern writers give dates from 685 to the 640s BC; 667 and 657 BC are also common."
+ },
+ {
+  "paths": [
+   "largestCities.0.about"
+  ],
+  "covers": "Istanbul lies on two continents, split by the Bosphorus into a European and an Asian side.",
+  "says": "divided between two continents by the Bosphorus",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Istanbul"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "largestCities.0.about"
+  ],
+  "covers": "It was Byzantion, then Constantinople, capital of the Roman, Byzantine and Ottoman empires for about 1,600 years, and it kept the name Istanbul in common use long before it became official in 1930.",
+  "says": "imperial capital for almost 1,600 years: Roman/Byzantine, Latin, Byzantine, Ottoman; İstanbul was used alongside other names by the Ottomans; official on 28 March 1930",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Istanbul"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "largestCities.0.about"
+  ],
+  "covers": "In September 1955 mobs organised with the state's help attacked the city's Greeks; estimates of the dead range from 13 to 37 or more.",
+  "says": "state-sponsored anti-Greek mob attacks, 6-7 September 1955; deaths 13 to 37 or more",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Istanbul_pogrom"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "largestCities.0.about"
+  ],
+  "covers": "It is still the centre of Turkish business and culture, with the Hagia Sophia, the Blue Mosque and the Grand Bazaar in its old peninsula.",
+  "says": "the country's economic, cultural and historical centre; Hagia Sophia, Blue Mosque and Grand Bazaar in Fatih",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Istanbul",
+   "https://en.wikipedia.org/wiki/Grand_Bazaar,_Istanbul",
+   "https://en.wikipedia.org/wiki/Blue_Mosque,_Istanbul"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "largestCities.1.name",
+   "largestCities.1.native.text"
+  ],
+  "says": "İzmir",
+  "sources": [
+   "https://en.wikipedia.org/wiki/İzmir"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "largestCities.1.native.simpleEn",
+   "largestCities.1.native.simpleRu"
+  ],
+  "says": "İzmir: IPA ˈiz.miɾ",
+  "rule": "respelled from the IPA",
+  "sources": [
+   "https://en.wiktionary.org/wiki/İzmir"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "largestCities.1.location"
+  ],
+  "says": "at the head of the Gulf of İzmir, on the Aegean coast",
+  "sources": [
+   "https://en.wikipedia.org/wiki/İzmir"
+  ],
+  "opened": "2026-12-24",
+  "covers": "west coast, at the head of the Gulf of İzmir on the Aegean Sea"
+ },
+ {
+  "paths": [
+   "largestCities.1.founded"
+  ],
+  "says": "earliest settlement about 6500 BC (Yeşilova Mound); ancient Smyrna",
+  "sources": [
+   "https://en.wikipedia.org/wiki/İzmir"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "largestCities.1.about"
+  ],
+  "covers": "Turkey's main Aegean port, known in antiquity as Smyrna, which claimed to be the birthplace of Homer.",
+  "says": "largest metropolitan area on the Aegean, a port; ancient Smyrna; Smyrna and Chios had the strongest claims to Homer",
+  "sources": [
+   "https://en.wikipedia.org/wiki/İzmir",
+   "https://en.wikipedia.org/wiki/Homer"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "largestCities.1.about"
+  ],
+  "covers": "In September 1922, after Turkish forces took the city, a fire destroyed its Greek and Armenian quarters and their people were killed or fled; estimates of the dead range from about 10,000 to 180,000.",
+  "says": "fire 13-22 September 1922, days after Turkish troops entered, destroyed the Greek and Armenian quarters; death estimates 10,000-15,000 (Naimark) to 180,000 (Mansel)",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Burning_of_Smyrna"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "largestCities.1.about"
+  ],
+  "covers": "Most historians blame Turkish soldiers; Turkish sources mostly blame Greeks or Armenians.",
+  "says": "most non-Turkish researchers: Turkish soldiers; Turkish sources mostly: Greeks or Armenians",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Responsibility_for_the_burning_of_Smyrna",
+   "https://en.wikipedia.org/wiki/Burning_of_Smyrna"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "largestCities.1.about"
+  ],
+  "covers": "Today it is known for its relaxed, liberal feel, its seafront promenade, the Kemeraltı bazaar and its International Fair.",
+  "says": "often considered the most liberal city in Turkey; Kordon seafront promenade; Kemeraltı bazaar; İzmir International Fair",
+  "sources": [
+   "https://en.wikipedia.org/wiki/İzmir",
+   "https://en.wikivoyage.org/wiki/Izmir",
+   "https://en.wikipedia.org/wiki/Kemeraltı",
+   "https://en.wikipedia.org/wiki/İzmir_International_Fair"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "largestCities.1.about"
+  ],
+  "covers": "Ephesus and Pergamon, two great ancient cities, lie in the same province.",
+  "says": "Ephesus and Bergama (Pergamon) are in İzmir Province",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Ephesus",
+   "https://en.wikipedia.org/wiki/Bergama"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "largestCities.2.name",
+   "largestCities.2.native.text"
+  ],
+  "says": "Bursa",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Bursa"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "largestCities.2.native.simpleEn",
+   "largestCities.2.native.simpleRu"
+  ],
+  "says": "Bursa: IPA ˈbuɾ.sa",
+  "rule": "respelled from the IPA",
+  "sources": [
+   "https://en.wiktionary.org/wiki/Bursa"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "largestCities.2.location"
+  ],
+  "says": "on the north-western slopes of Uludağ, in the southern Marmara region",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Bursa"
+  ],
+  "opened": "2026-12-24",
+  "covers": "north-west, at the foot of Mount Uludağ, south of the Sea of Marmara"
+ },
+ {
+  "paths": [
+   "largestCities.2.founded"
+  ],
+  "says": "enlarged into a city under Prusias I in the 190s BC; 185 BC in the box",
+  "sources": [
+   "https://tr.wikipedia.org/wiki/Bursa"
+  ],
+  "opened": "2026-12-24",
+  "doubtful": "190s BC in the text, 185 BC in the box of the same page"
+ },
+ {
+  "paths": [
+   "largestCities.2.about"
+  ],
+  "covers": "Bursa was the first major capital of the Ottoman state, after the city fell to Osman's son Orhan in 1326.",
+  "says": "captured in 1326 by Orhan and then the capital; first capital of the Ottoman Empire",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Bursa",
+   "https://en.wikipedia.org/wiki/List_of_World_Heritage_Sites_in_Turkey"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "largestCities.2.about"
+  ],
+  "covers": "Its old mosques, tombs and covered bazaars, the Green Mosque among them, are part of a UNESCO World Heritage site.",
+  "says": "UNESCO site of 2014: bazaar district, sultans' complexes, Cumalıkızık; the Green Mosque belongs to the complex of Mehmed I",
+  "sources": [
+   "https://tr.wikipedia.org/wiki/Bursa",
+   "https://en.wikipedia.org/wiki/Green_Mosque,_Bursa"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "largestCities.2.about"
+  ],
+  "covers": "Today it is also Turkey's centre of the car industry, and it is famous for İskender kebab, chestnut sweets and Uludağ, a winter-sports mountain.",
+  "says": "largest centre of the car industry; known for İskender kebap, chestnut sweets and Uludağ, a winter-sports centre",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Bursa",
+   "https://tr.wikipedia.org/wiki/Bursa"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "population.value",
+   "population.year"
+  ],
+  "says": "86,092,168 on 31 December 2025",
+  "sources": [
+   "https://www.bloomberght.com/turkiye-nin-nufusu-yuzde-0-5-artisla-86-1-milyon-oldu-3768634",
+   "https://en.wikipedia.org/wiki/Turkey"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "areaKm2"
+  ],
+  "says": "783,562 km²",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Turkey"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "borders.0",
+   "borders.1",
+   "borders.2",
+   "borders.3",
+   "borders.4",
+   "borders.5",
+   "borders.6",
+   "borders.7"
+  ],
+  "says": "land borders with Greece, Bulgaria, Georgia, Armenia, Azerbaijan, Iran, Iraq and Syria",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Turkey"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "timeline.0.date"
+  ],
+  "says": "battle on 26 August 1071; Constantinople taken on 29 May 1453",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Battle_of_Manzikert",
+   "https://en.wikipedia.org/wiki/Fall_of_Constantinople"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "timeline.0.event"
+  ],
+  "covers": "The Seljuk Turks defeat the Byzantines at Manzikert in 1071 and begin to settle Anatolia",
+  "says": "Seljuk victory over the Byzantines at Manzikert, 26 August 1071; start of Turkic rule and settlement in Anatolia",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Battle_of_Manzikert"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "timeline.0.event"
+  ],
+  "covers": "the Ottoman state emerges in north-west Anatolia about 1299",
+  "says": "founded c. 1299 by Osman I in north-western Anatolia",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Ottoman_Empire"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "timeline.0.event"
+  ],
+  "covers": "on 29 May 1453 Sultan Mehmed II conquers Constantinople",
+  "says": "captured on 29 May 1453 by Mehmed II",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Fall_of_Constantinople"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "timeline.1.date"
+  ],
+  "says": "genocide from 1915; Republic proclaimed in 1923",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Armenian_genocide",
+   "https://en.wikipedia.org/wiki/Mustafa_Kemal_Atatürk"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "timeline.1.event"
+  ],
+  "covers": "The Ottoman government deports and kills Armenians; estimates of the dead range from 600,000 to 1.5 million.",
+  "says": "about 600,000 to 1.5 million Armenians killed in deportations, massacres, starvation",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Armenian_genocide"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "timeline.1.event"
+  ],
+  "covers": "Nearly all historians outside Turkey and 36 countries call it a genocide; Turkey rejects the term and says the deportations were legitimate.",
+  "says": "36 countries have recognised it as of 2026; consensus of historians outside Turkey; Turkey calls the deportation a legitimate action that cannot be called genocide",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Armenian_genocide",
+   "https://en.wikipedia.org/wiki/Armenian_genocide_recognition",
+   "https://en.wikipedia.org/wiki/Armenian_genocide_denial"
+  ],
+  "opened": "2026-12-24",
+  "doubtful": "Wikipedia's page on recognition still says 34 countries in its introduction."
+ },
+ {
+  "paths": [
+   "timeline.1.event"
+  ],
+  "covers": "Assyrians (250,000 dead by their own delegation's count of 1919) and Greeks (estimates from 300,000 to 1.2 million) are killed too.",
+  "says": "the Assyro-Chaldean delegation of 1919 gave its losses as 250,000 (unverifiable, later 275,000); Greek dead 300,000 to 1,200,000",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Sayfo",
+   "https://en.wikipedia.org/wiki/Greek_genocide"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "timeline.1.event"
+  ],
+  "covers": "In 1923 Greece and Turkey exchange populations: about 1.2 million Orthodox Christians and up to 400,000 Muslims lose their homes.",
+  "says": "1,221,489 Greek Orthodox and 355,000-400,000 Muslims displaced",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Population_exchange_between_Greece_and_Turkey"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "timeline.1.event"
+  ],
+  "covers": "On 29 October 1923 the Republic is proclaimed, with Atatürk as its first president",
+  "says": "Republic proclaimed on 29 October 1923; first president from that day",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Mustafa_Kemal_Atatürk",
+   "https://en.wikipedia.org/wiki/Republic_Day_(Turkey)"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "timeline.2.date"
+  ],
+  "says": "20 July to 18 August 1974",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Turkish_invasion_of_Cyprus"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "timeline.2.event"
+  ],
+  "covers": "Turkey invades northern Cyprus on 20 July, five days after a coup there ordered by the junta in Greece.",
+  "says": "landing on 20 July 1974, five days after a coup ordered by the junta in Greece and staged by the Cypriot National Guard",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Turkish_invasion_of_Cyprus"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "timeline.2.event"
+  ],
+  "covers": "Turkey calls it a lawful intervention under the 1960 Treaty of Guarantee; Cyprus and the EU call it an invasion and occupation.",
+  "says": "Turkey claims Article Four of the Treaty of Guarantee; the occupation is viewed as illegal, on European Union territory",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Turkish_invasion_of_Cyprus",
+   "https://en.wikipedia.org/wiki/Northern_Cyprus"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "timeline.2.event"
+  ],
+  "covers": "About 150,000 people, most of the Greek Cypriots in the north, are driven out or flee.",
+  "says": "around 150,000 people, a third of the Greek Cypriots, were expelled from or fled the north, where they were 80% of the population",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Turkish_invasion_of_Cyprus"
+  ],
+  "opened": "2026-12-24",
+  "doubtful": "The box of the same page has 200,000 displaced."
+ },
+ {
+  "paths": [
+   "timeline.2.event"
+  ],
+  "covers": "Turkish troops remain on about 36% of the island, and only Turkey recognises the state declared in the north in 1983",
+  "says": "36% of the island; declared independence in 1983, recognised only by Turkey",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Turkish_invasion_of_Cyprus",
+   "https://en.wikipedia.org/wiki/Northern_Cyprus"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "timeline.3.date"
+  ],
+  "says": "armed fight since 1984",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Kurdistan_Workers'_Party_insurgency",
+   "https://turkishminute.com/2026/12/02/erdogan-meets-with-pro-kurdish-leaders-seeking-action-on-turkeys-peace-process/"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "timeline.3.event"
+  ],
+  "covers": "The PKK fights the Turkish state, first for an independent Kurdistan and later for autonomy and rights.",
+  "says": "initial aim an independent Kurdistan; in 2010 dropped for autonomy and more political and cultural rights",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Kurdistan_Workers'_Party_insurgency"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "timeline.3.event"
+  ],
+  "covers": "More than 40,000 people are killed, and the army destroys or empties thousands of Kurdish villages",
+  "says": "more than 40,000 killed since 1984; 2,400-4,000 villages destroyed, most evacuated, others burned, bombed or shelled by government forces",
+  "sources": [
+   "https://turkishminute.com/2026/12/02/erdogan-meets-with-pro-kurdish-leaders-seeking-action-on-turkeys-peace-process/",
+   "https://en.wikipedia.org/wiki/Kurdistan_Workers'_Party_insurgency"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "timeline.4.date"
+  ],
+  "says": "6 February 2023",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2023_Turkey–Syria_earthquakes"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "timeline.4.event"
+  ],
+  "says": "7.8 and 7.7; at least 53,537 dead in Turkey, 5,951-8,476 in Syria",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2023_Turkey–Syria_earthquakes"
+  ],
+  "opened": "2026-12-24",
+  "covers": "Earthquakes of magnitude 7.8 and 7.7 hit the south; at least 53,537 people die in Turkey and thousands more in Syria"
+ },
+ {
+  "paths": [
+   "nationalDay"
+  ],
+  "says": "29 October, Republic Day",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Republic_Day_(Turkey)"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "flag.meaning"
+  ],
+  "covers": "A white crescent and star on red. The design goes back to Ottoman flags of the 1800s.",
+  "says": "red with a white star and crescent; design on Ottoman flags from the late 18th or early 19th century, adopted in 1844",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Flag_of_Turkey"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "flag.meaning"
+  ],
+  "covers": "A popular legend says it shows the moon and a star reflected in a pool of soldiers' blood after a battle.",
+  "says": "legend: at midnight the crescent moon and a star were reflected in the blood of the fallen (said to be the battle of Kosovo, 1389)",
+  "sources": [
+   "https://tr.wikipedia.org/wiki/Türk_bayrağı"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "flag.adopted"
+  ],
+  "says": "1844 (Ottoman flag); standardised on 29 May 1936",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Flag_of_Turkey"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "coatOfArms.meaning"
+  ],
+  "covers": "Turkey has no official coat of arms.",
+  "says": "no official national emblem; the crescent and star is used instead",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Emblems_of_Turkey"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "coatOfArms.meaning"
+  ],
+  "covers": "The state uses the red flag with its white crescent and star, and the President has a separate seal showing a sun and sixteen small stars for historic Turkic states.",
+  "says": "presidential emblem: a sun and 16 stars for the 16 Great Turkic Empires",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Presidential_emblem_of_Turkey",
+   "https://en.wikipedia.org/wiki/Emblems_of_Turkey"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "anthem.native.text",
+   "anthem.en"
+  ],
+  "says": "İstiklal Marşı, literally Independence March",
+  "sources": [
+   "https://en.wikipedia.org/wiki/İstiklal_Marşı"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "anthem.native.simpleEn",
+   "anthem.native.simpleRu"
+  ],
+  "says": "IPA isticˈlal maɾˈʃɯ",
+  "rule": "respelled from the IPA",
+  "sources": [
+   "https://en.wikipedia.org/wiki/İstiklal_Marşı"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "anthem.note"
+  ],
+  "covers": "Words by Mehmet Akif Ersoy (1921), music by Osman Zeki Üngör (1930). The lyrics have ten verses, but only the first two are sung",
+  "says": "words by Mehmet Akif Ersoy, adopted on 12 March 1921; music by Osman Zeki Üngör, 1930; ten stanzas, only the first two sung",
+  "sources": [
+   "https://en.wikipedia.org/wiki/İstiklal_Marşı",
+   "https://en.wikipedia.org/wiki/Osman_Zeki_Üngör"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "currency.name",
+   "currency.native.text",
+   "currency.code",
+   "currency.subunit"
+  ],
+  "says": "Turkish lira, Türk lirası, ISO code TRY; one lira is 100 kuruş",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Turkish_lira"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "currency.native.simpleEn",
+   "currency.native.simpleRu"
+  ],
+  "says": "lira: IPA ˈli.ɾa",
+  "rule": "irregular root stress stays on the root when an ending is added",
+  "sources": [
+   "https://en.wiktionary.org/wiki/lira",
+   "https://en.wikipedia.org/wiki/Turkish_phonology"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "currency.notesFeature"
+  ],
+  "covers": "Atatürk's portrait is on the front of the banknotes.",
+  "says": "all notes show Mustafa Kemal Atatürk on the obverse",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Turkish_lira"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "currency.notesFeature"
+  ],
+  "covers": "The lira lost six zeroes in a 2005 redenomination, and the sign ₺ was adopted in 2012.",
+  "says": "six zeros dropped on 1 January 2005; the sign adopted in 2012",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Turkish_lira",
+   "https://tr.wikipedia.org/wiki/Türk_lirası"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "languages.0"
+  ],
+  "says": "official language Turkish",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Turkey"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "languages.1",
+   "languages.2"
+  ],
+  "says": "Kurdish is widespread; Arabic is among the minority languages",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Languages_of_Turkey"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "timeZones.0"
+  ],
+  "says": "UTC+3 all year since September 2016",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Time_in_Turkey"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "callingCode",
+   "tld"
+  ],
+  "says": "+90; .tr",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Turkey"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "drivingSide"
+  ],
+  "says": "right-hand traffic",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Left-_and_right-hand_traffic"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "exports.0.item",
+   "exports.1.item",
+   "exports.2.item",
+   "exports.3.item",
+   "exports.4.item"
+  ],
+  "says": "2025, billion dollars: vehicles 36.7; machinery 25.9; clothing 16.4 plus textiles; iron and steel and articles of them 20.4; electrical equipment 17.7",
+  "sources": [
+   "https://tradingeconomics.com/turkey/exports-by-category",
+   "https://aso.org.tr/uploads/attachments/ASO%202025%20YILI%20%C4%B0HRACAT%20DE%C4%9EERLEND%C4%B0RME%20RAPORU.pdf"
+  ],
+  "opened": "2026-12-24",
+  "doubtful": "The exporters' assembly groups goods differently: there chemicals (31.9) come second, after cars (41.5)."
+ },
+ {
+  "paths": [
+   "economySummary"
+  ],
+  "covers": "A large economy at the meeting point of Europe and Asia, strong in cars, household appliances, textiles and steel.",
+  "says": "among the largest economies; industries include cars, appliances, textiles, steel",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Economy_of_Turkey",
+   "https://en.wikipedia.org/wiki/Turkey"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "economySummary"
+  ],
+  "covers": "It has been in a customs union with the EU since the end of 1995.",
+  "says": "the agreement entered into force on 31 December 1995",
+  "sources": [
+   "https://policy.trade.ec.europa.eu/eu-trade-relationships-country-and-region/countries-and-regions/turkiye_en"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "economySummary"
+  ],
+  "covers": "In 2024 it was the fourth most visited country in the world.",
+  "says": "fourth most visited country in 2024",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Tourism_in_Turkey"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "economySummary"
+  ],
+  "covers": "High inflation has been a problem since the 1970s.",
+  "says": "inflation a perennial challenge since the 1970s; 31% in 2025 (TurkStat)",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Economy_of_Turkey"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "religion.0.name",
+   "religion.0.percent",
+   "religion.1.name",
+   "religion.1.percent",
+   "religion.2.name",
+   "religion.2.percent",
+   "religion.3.name",
+   "religion.3.percent",
+   "religionYear"
+  ],
+  "says": "KONDA survey published in 2021: 88% Sunni Muslim, 6% nonbelievers, 4% Alevi, 2% other",
+  "sources": [
+   "https://www.ecoi.net/en/document/2111578.html"
+  ],
+  "opened": "2026-12-24",
+  "doubtful": "Alevi foundations put the Alevis at 25 to 31% of the population."
+ },
+ {
+  "paths": [
+   "ethnicGroups.0",
+   "ethnicGroups.1"
+  ],
+  "says": "most are ethnic Turks (77% of adults in 2021); Kurds are the largest minority, 12 to 20%",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Turkey"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "ethnicGroups.2"
+  ],
+  "says": "Arabs, Circassians, Zazas are among the minorities",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Turkey",
+   "https://en.wikipedia.org/wiki/Minorities_in_Turkey"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "nature.highestPeak.name",
+   "nature.highestPeak.native.text",
+   "nature.highestPeak.fact"
+  ],
+  "says": "Mount Ararat, Ağrı Dağı, 5,137 m",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Mount_Ararat"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "nature.highestPeak.native.simpleEn",
+   "nature.highestPeak.native.simpleRu"
+  ],
+  "says": "Ağrı: IPA ˈaː.ɾɯ; dağ with the ending -ı is stressed at the end",
+  "rule": "respelled from the IPA; regular final stress of dağı",
+  "sources": [
+   "https://en.wiktionary.org/wiki/Ağrı",
+   "https://en.wiktionary.org/wiki/Ağrı_Dağı",
+   "https://en.wikipedia.org/wiki/Turkish_phonology"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "nature.highestPeak.note"
+  ],
+  "covers": "A dormant volcano in the far east near the borders with Armenia and Iran. The summit is wholly in Turkey.",
+  "says": "dormant volcano in easternmost Turkey, near the borders with Armenia, Iran and Nakhchivan",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Mount_Ararat"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "nature.highestPeak.note"
+  ],
+  "covers": "The Bible places Noah's Ark on \"the mountains of Ararat\".",
+  "says": "Noah's Ark landed on the mountains of Ararat, in Genesis",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Mount_Ararat"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "nature.highestPeak.note"
+  ],
+  "covers": "Some sources give 5,165 m.",
+  "says": "some works give 5,165 m",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Mount_Ararat",
+   "https://ru.wikipedia.org/wiki/Арарат"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "nature.longestRiver.name",
+   "nature.longestRiver.native.text",
+   "nature.longestRiver.fact"
+  ],
+  "says": "Kızılırmak, 1,355 km",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Kızılırmak_River"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "nature.longestRiver.native.simpleEn",
+   "nature.longestRiver.native.simpleRu"
+  ],
+  "says": "IPA kɯˈzɯɫɯɾmak",
+  "rule": "respelled from the IPA",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Kızılırmak_River"
+  ],
+  "opened": "2026-12-24",
+  "doubtful": "Wiktionary stresses the last syllable (kɯ.zɯ.ɫɯɾˈmak)."
+ },
+ {
+  "paths": [
+   "nature.longestRiver.note"
+  ],
+  "covers": "The longest river that lies wholly in Turkey, from the mountains of Sivas to the Black Sea. The name means \"Red River\".",
+  "says": "the longest river entirely within Turkey, from İmranlı in Sivas Province to the Black Sea; \"Red River\"",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Kızılırmak_River"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "nature.longestRiver.note"
+  ],
+  "covers": "The Euphrates has about 1,230 km of its course in Turkey, which is shorter (its full length is over 2,700 km).",
+  "says": "1,230 km in Turkey; about 2,780 km in all, or 3,000 km from the source of the Murat",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Euphrates"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "nature.largestLake.name",
+   "nature.largestLake.native.text"
+  ],
+  "says": "Lake Van, Van Gölü",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Lake_Van"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "nature.largestLake.fact"
+  ],
+  "says": "area 3,755 km²",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Lake_Van",
+   "https://en.wikipedia.org/wiki/List_of_lakes_of_Turkey"
+  ],
+  "opened": "2026-12-24",
+  "doubtful": "The Turkish page has 3,713 km²."
+ },
+ {
+  "paths": [
+   "nature.largestLake.native.simpleEn",
+   "nature.largestLake.native.simpleRu"
+  ],
+  "says": "göl: regular words are stressed on the last syllable, endings included",
+  "rule": "regular final stress",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Turkish_phonology",
+   "https://en.wiktionary.org/wiki/göl"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "nature.largestLake.note"
+  ],
+  "covers": "Turkey's largest lake: a salty soda lake with no outlet.",
+  "says": "the largest lake in Turkey; saline soda lake without an outlet",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Lake_Van",
+   "https://tr.wikipedia.org/wiki/Van_Gölü"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "nature.largestLake.note"
+  ],
+  "covers": "The reservoir behind the Atatürk Dam covers about 817 km².",
+  "says": "reservoir of 817 km²",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Atatürk_Dam"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "nature.climate"
+  ],
+  "covers": "Mediterranean on the Aegean and southern coasts, with hot dry summers and mild wet winters.",
+  "says": "south and west: hot dry summers, mild rainy winters",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Climate_of_Turkey"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "nature.climate"
+  ],
+  "covers": "The Black Sea coast is green and rainy, while the Anatolian plateau has hot summers and cold winters, and the east has long, snowy winters.",
+  "says": "north: cool, often rainy; interior: hot summers, cold snowy winters; high east: frigid, snowy winters",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Climate_of_Turkey"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.artists.0.media.0.title",
+   "people.artists.0.media.0.year"
+  ],
+  "says": "The Tortoise Trainer, 1906 (second version 1907)",
+  "sources": [
+   "https://en.wikipedia.org/wiki/The_Tortoise_Trainer",
+   "https://commons.wikimedia.org/wiki/File:Osman_Hamdi_Bey_-_The_Tortoise_Trainer.jpg"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.artists.0.media.1.title",
+   "people.artists.0.media.1.year"
+  ],
+  "says": "A Young Emir Studying, 1905, Walker Art Gallery",
+  "sources": [
+   "https://commons.wikimedia.org/wiki/File:Osman_Hamdi_(1842-1910)_-_A_Young_Emir_Studying_-_WAG_2953_-_Walker_Art_Gallery.jpg"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.artists.0.media.2.title"
+  ],
+  "says": "Two Young Girls Visiting a Shrine",
+  "sources": [
+   "https://commons.wikimedia.org/wiki/File:OsmanHamdiBeyTwoYoungGirlsVisitingAShrine.jpg"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.artists.0.media.3.title"
+  ],
+  "says": "portrait of a woman, his wife Naile Hanım",
+  "sources": [
+   "https://commons.wikimedia.org/wiki/File:Eşi_Naile_Hanım_-_Osman_Hamdi.jpg"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.artists.0.name",
+   "people.artists.0.native.text",
+   "people.artists.0.years"
+  ],
+  "says": "Osman Hamdi Bey, 1842-1910",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Osman_Hamdi_Bey",
+   "https://tr.wikipedia.org/wiki/Osman_Hamdi_Bey"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.artists.0.native.simpleEn",
+   "people.artists.0.native.simpleRu"
+  ],
+  "says": "Osman: IPA osˈman; Turkish names are stressed at the end unless they are exceptions",
+  "rule": "regular stress on the last syllable",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Osman_Zeki_Üngör",
+   "https://en.wikipedia.org/wiki/Turkish_phonology"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.artists.0.knownFor"
+  ],
+  "says": "painter of Ottoman subjects; founder of the Archaeology Museums and of the Academy of Fine Arts (1882)",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Osman_Hamdi_Bey"
+  ],
+  "opened": "2026-12-24",
+  "covers": "Painted Ottoman scenes, and founded the first Turkish art academy and archaeology museum"
+ },
+ {
+  "paths": [
+   "people.artists.0.about"
+  ],
+  "covers": "Trained in Paris under academic painters, Osman Hamdi is regarded as the founding father of museums, archaeology and the teaching of fine arts in Turkey.",
+  "says": "studied in Paris under Gérôme and Boulanger; founding father of museology, archaeology and fine-arts education in Turkey",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Osman_Hamdi_Bey"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.artists.0.about"
+  ],
+  "covers": "His painting The Tortoise Trainer is usually seen as a satire on slow attempts at reform.",
+  "says": "usually interpreted as a satire on the slow and ineffective attempts at reform",
+  "sources": [
+   "https://en.wikipedia.org/wiki/The_Tortoise_Trainer"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.artists.0.about"
+  ],
+  "covers": "He was also an archaeologist who excavated at Mount Nemrut and Sidon, and he founded the Istanbul Archaeology Museums and the Academy of Fine Arts, which is now Mimar Sinan Fine Arts University.",
+  "says": "dug at Nemrut Dağı and Sidon; founded the Istanbul Archaeology Museums and the Academy, today Mimar Sinan Fine Arts University",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Osman_Hamdi_Bey",
+   "https://en.wikipedia.org/wiki/Istanbul_Archaeology_Museums"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.artists.1.media.0.title"
+  ],
+  "says": "The Forest",
+  "sources": [
+   "https://commons.wikimedia.org/wiki/File:Ahmed-Forest.jpg"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.artists.1.media.1.title"
+  ],
+  "says": "Still-life with Fruit",
+  "sources": [
+   "https://commons.wikimedia.org/wiki/File:Ahmed-Fruit.jpg"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.artists.1.media.2.title"
+  ],
+  "says": "Still-life with Melon",
+  "sources": [
+   "https://commons.wikimedia.org/wiki/File:Ahmed-Melon.jpg"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.artists.1.media.3.title"
+  ],
+  "says": "Still-life with Flowers",
+  "sources": [
+   "https://commons.wikimedia.org/wiki/File:Ahmed-Flowers.jpg"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.artists.1.media.4.title",
+   "people.artists.1.media.4.year"
+  ],
+  "says": "Roe in the Forest, 1891",
+  "sources": [
+   "https://commons.wikimedia.org/wiki/File:Ahmed-Roe.jpg"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.artists.1.name",
+   "people.artists.1.native.text",
+   "people.artists.1.years"
+  ],
+  "says": "Şeker Ahmed Pasha (Paşa), 1841-1907",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Şeker_Ahmed_Pasha",
+   "https://tr.wikipedia.org/wiki/Şeker_Ahmed_Paşa"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.artists.1.native.simpleEn",
+   "people.artists.1.native.simpleRu"
+  ],
+  "says": "şeker ʃeˈcæɾ; Ahmet ahˈmet; paşa: final stress",
+  "rule": "respelled from the IPA",
+  "sources": [
+   "https://en.wiktionary.org/wiki/şeker",
+   "https://en.wikipedia.org/wiki/Ahmet_Adnan_Saygun",
+   "https://en.wiktionary.org/wiki/paşa",
+   "https://en.wikipedia.org/wiki/Turkish_phonology"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.artists.1.knownFor"
+  ],
+  "says": "soldier, official and painter, trained in Paris; forests, fruit, flowers, animals",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Şeker_Ahmed_Pasha"
+  ],
+  "opened": "2026-12-24",
+  "covers": "An army officer trained in Paris who painted forests, fruit and flowers"
+ },
+ {
+  "paths": [
+   "people.artists.1.about"
+  ],
+  "covers": "A military officer, he was sent to Paris by Sultan Abdülaziz to study painting, and trained there under Gustave Boulanger and Jean-Léon Gérôme. Back in Istanbul he painted forests, animals, fruit and flowers. In 1873 he helped to organise one of the first art exhibitions in Istanbul.",
+  "says": "an officer; Sultan Abdülaziz sent him to Paris, where he studied under Boulanger and Gérôme; back in 1871; forests, fruits, flowers, animals; exhibition in 1873",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Şeker_Ahmed_Pasha"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.artists.2.media.0.title"
+  ],
+  "says": "portrait of Mustafa Kemal Atatürk, 1922, now lost",
+  "sources": [
+   "https://commons.wikimedia.org/wiki/File:Atarturk_-_Mihri_Müşfik_Hanım.jpg"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.artists.2.media.1.title"
+  ],
+  "says": "portrait of Thomas Alva Edison, 1931",
+  "sources": [
+   "https://commons.wikimedia.org/wiki/File:Edison_(Mihri_Müşfik_Hanım).jpg"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.artists.2.name",
+   "people.artists.2.native.text",
+   "people.artists.2.years"
+  ],
+  "says": "Mihri Müşfik Hanım, 1886 - c. 1954",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Mihri_Müşfik_Hanım"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.artists.2.native.simpleEn",
+   "people.artists.2.native.simpleRu"
+  ],
+  "says": "regular Turkish words are stressed on the last syllable",
+  "rule": "regular stress on the last syllable",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Turkish_phonology"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.artists.2.knownFor"
+  ],
+  "says": "one of the first and best-known Turkish women painters; Rome, Paris, New York",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Mihri_Müşfik_Hanım"
+  ],
+  "opened": "2026-12-24",
+  "covers": "One of the first Turkish women painters, working in Paris, Rome and New York"
+ },
+ {
+  "paths": [
+   "people.artists.2.about"
+  ],
+  "covers": "Born in Istanbul, the daughter of a doctor who taught anatomy, Mihri left for Rome and then Paris and lived much of her life abroad, painting portraits of well-known people of her time, including Atatürk, Thomas Edison and Tevfik Fikret. She also taught art in Istanbul, and she lived in the United States from the late 1920s until she died in poverty in New York.",
+  "says": "born in Istanbul; Rome, then Paris; portraits of Fikret, Atatürk, Edison and others; taught at the girls' art school in Istanbul; in the USA by 1928; died in New York c. 1954, buried in a paupers' cemetery",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Mihri_Müşfik_Hanım",
+   "https://commons.wikimedia.org/wiki/File:Edison_(Mihri_Müşfik_Hanım).jpg"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.artists.2.about"
+  ],
+  "covers": "She is considered a pioneer of Turkish women's art.",
+  "says": "one of the first and most renowned female painters in Turkey",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Mihri_Müşfik_Hanım"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.writers.0.works.0.title",
+   "people.writers.0.works.1.title"
+  ],
+  "says": "his Dîvân and the Risâletü'n-Nushiyye",
+  "sources": [
+   "https://tr.wikipedia.org/wiki/Yunus_Emre",
+   "https://en.wikipedia.org/wiki/Yunus_Emre"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.writers.0.name",
+   "people.writers.0.native.text",
+   "people.writers.0.years"
+  ],
+  "says": "Yunus Emre, 1238-1320",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Yunus_Emre",
+   "https://tr.wikipedia.org/wiki/Yunus_Emre"
+  ],
+  "opened": "2026-12-24",
+  "doubtful": "The Turkish page has about 1240."
+ },
+ {
+  "paths": [
+   "people.writers.0.native.simpleEn",
+   "people.writers.0.native.simpleRu"
+  ],
+  "says": "IPA juːˈnus emˈɾe",
+  "rule": "respelled from the IPA",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Yunus_Emre"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.writers.0.knownFor"
+  ],
+  "says": "folk poet and Sufi who wrote in the Old Anatolian Turkish of his day; poems of divine love",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Yunus_Emre"
+  ],
+  "opened": "2026-12-24",
+  "covers": "Wrote simple, loving Sufi poems in the everyday Turkish of Anatolia"
+ },
+ {
+  "paths": [
+   "people.writers.0.about"
+  ],
+  "covers": "A wandering Sufi poet of medieval Anatolia, he wrote in plain Turkish at a time when learned people used Persian and Arabic. His poems speak mainly of love for God and of human destiny.",
+  "says": "Turkish folk poet and Sufi; wrote in Turkish when Persian and Arabic were the languages of learned people; divine love and human destiny",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Yunus_Emre",
+   "https://tr.wikipedia.org/wiki/Yunus_Emre"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.writers.0.about"
+  ],
+  "covers": "Little is certain about his life, and several towns claim his tomb. UNESCO named 1991 the Year of Yunus Emre.",
+  "says": "little is known; several places dispute his tomb; 1991 International Yunus Emre Year (UNESCO)",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Yunus_Emre",
+   "https://tr.wikipedia.org/wiki/Yunus_Emre"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.writers.1.works.0.title",
+   "people.writers.1.works.1.title",
+   "people.writers.1.works.2.title"
+  ],
+  "says": "Human Landscapes from My Country; Kuvâyi Milliye; the epic of Sheikh Bedreddin (1936)",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Nâzım_Hikmet",
+   "https://tr.wikipedia.org/wiki/Memleketimden_İnsan_Manzaraları",
+   "https://tr.wikipedia.org/wiki/Simavne_Kadısı_Oğlu_Şeyh_Bedreddin_Destanı"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.writers.1.name",
+   "people.writers.1.native.text",
+   "people.writers.1.years"
+  ],
+  "says": "Nâzım Hikmet, 1902-1963",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Nâzım_Hikmet"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.writers.1.native.simpleEn",
+   "people.writers.1.native.simpleRu"
+  ],
+  "says": "IPA naːˈzɯm hicˈmet",
+  "rule": "respelled from the IPA",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Nâzım_Hikmet"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.writers.1.knownFor"
+  ],
+  "says": "poet who moved to free verse; sentenced to long prison terms, released in 1950",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Nâzım_Hikmet"
+  ],
+  "opened": "2026-12-24",
+  "covers": "Turkey's great modern poet, a pioneer of free verse who spent years in prison"
+ },
+ {
+  "paths": [
+   "people.writers.1.about"
+  ],
+  "covers": "Born in Salonica (now Thessaloniki), he brought free verse into Turkish poetry. As a communist he was imprisoned for about twelve years, and he left Turkey in 1951 and died in exile in Moscow.",
+  "says": "born in Salonica; began to write in free verse; jailed 1938-1950 for \"inciting mutiny\"; fled in June 1951, died in Moscow",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Nâzım_Hikmet"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.writers.1.about"
+  ],
+  "covers": "His citizenship was taken away in 1951 and given back in 2009.",
+  "says": "citizenship taken away on 25 July 1951, restored in January 2009",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Nâzım_Hikmet"
+  ],
+  "opened": "2026-12-24",
+  "doubtful": "Another passage of the page gives 1959 for the loss of citizenship."
+ },
+ {
+  "paths": [
+   "people.writers.1.about"
+  ],
+  "covers": "His poems, such as \"Human Landscapes from My Country\", have been translated into more than fifty languages.",
+  "says": "translated into more than fifty languages",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Nâzım_Hikmet"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.writers.2.works.0.title",
+   "people.writers.2.works.0.year"
+  ],
+  "says": "novel of 1990",
+  "sources": [
+   "https://en.wikipedia.org/wiki/The_Black_Book_(Pamuk_novel)"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.writers.2.works.1.title",
+   "people.writers.2.works.1.year"
+  ],
+  "says": "novel of 1998",
+  "sources": [
+   "https://en.wikipedia.org/wiki/My_Name_Is_Red"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.writers.2.works.2.title",
+   "people.writers.2.works.2.year"
+  ],
+  "says": "novel of 2002",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Snow_(Pamuk_novel)"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.writers.2.works.3.title",
+   "people.writers.2.works.3.year"
+  ],
+  "says": "novel of 2008",
+  "sources": [
+   "https://en.wikipedia.org/wiki/The_Museum_of_Innocence"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.writers.2.name",
+   "people.writers.2.native.text",
+   "people.writers.2.years"
+  ],
+  "says": "Orhan Pamuk, born 7 June 1952",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Orhan_Pamuk"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.writers.2.native.simpleEn",
+   "people.writers.2.native.simpleRu"
+  ],
+  "says": "IPA oɾˈhan paˈmuk",
+  "rule": "respelled from the IPA",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Orhan_Pamuk"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.writers.2.knownFor"
+  ],
+  "says": "novelist; Nobel Prize in Literature 2006",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Orhan_Pamuk"
+  ],
+  "opened": "2026-12-24",
+  "covers": "Novelist, winner of the 2006 Nobel Prize in Literature"
+ },
+ {
+  "paths": [
+   "people.writers.2.about"
+  ],
+  "covers": "Born in Istanbul, he writes about the city, memory and the meeting of East and West. His novels include My Name Is Red, a murder mystery among miniature painters, and Snow.",
+  "says": "born in Istanbul; East and West, memory; My Name Is Red: a murder among miniaturists",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Orhan_Pamuk",
+   "https://en.wikipedia.org/wiki/My_Name_Is_Red"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.writers.2.about"
+  ],
+  "covers": "He won the Nobel Prize in 2006, the first Turkish Nobel laureate. In 2005 he was charged with 'insulting Turkishness' after he spoke of the mass killing of Armenians and Kurds. The charge was dropped in 2006, but in 2011 a court ordered him to pay compensation to five people.",
+  "says": "2005: criminal case after his statement about the Armenian genocide and mass killings of Kurds, charge of \"insulting Turkishness\"; dropped on 22 January 2006; on 27 March 2011 ordered to pay 6,000 liras in compensation to five people",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Orhan_Pamuk"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.writers.2.about"
+  ],
+  "covers": "In 2012 he opened the Museum of Innocence in Istanbul, a real museum built to go with his novel of the same name.",
+  "says": "museum in Istanbul opened in 2012, companion to the novel",
+  "sources": [
+   "https://en.wikipedia.org/wiki/The_Museum_of_Innocence_(museum)"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.composers.0.works.0.title"
+  ],
+  "says": "Neva Kâr",
+  "sources": [
+   "https://tr.wikipedia.org/wiki/Buhûrîzâde_Mustafa_Itrî",
+   "https://tr.wikipedia.org/wiki/Neva_Kâr"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.composers.0.works.1.title"
+  ],
+  "says": "Segâh Kurban Bayramı Tekbiri and Segâh Salât-ı Ümmiye listed among his major works",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Buhurizade_Mustafa_Itri"
+  ],
+  "opened": "2026-12-24",
+  "doubtful": "The Turkish page says that research gives these mosque pieces to other composers."
+ },
+ {
+  "paths": [
+   "people.composers.0.name",
+   "people.composers.0.native.text",
+   "people.composers.0.years"
+  ],
+  "says": "Itri, 1640-1712",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Buhurizade_Mustafa_Itri",
+   "https://tr.wikipedia.org/wiki/Buhûrîzâde_Mustafa_Itrî"
+  ],
+  "opened": "2026-12-24",
+  "doubtful": "The Turkish page puts his birth between 1630 and 1640."
+ },
+ {
+  "paths": [
+   "people.composers.0.native.simpleEn",
+   "people.composers.0.native.simpleRu"
+  ],
+  "says": "regular words are stressed on the last syllable",
+  "rule": "regular stress on the last syllable",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Turkish_phonology"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.composers.0.knownFor"
+  ],
+  "says": "regarded as the master of Turkish classical music",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Buhurizade_Mustafa_Itri"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.composers.0.about"
+  ],
+  "covers": "Buhurizade Mustafa Itri was a musician in Istanbul who sang before Sultan Mehmed IV and lived under five sultans. He is remembered above all for his Neva Kâr.",
+  "says": "sang in the fasıls before Mehmed IV; lived through the times of five sultans; Neva Kâr",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Buhurizade_Mustafa_Itri",
+   "https://tr.wikipedia.org/wiki/Buhûrîzâde_Mustafa_Itrî",
+   "https://tr.wikipedia.org/wiki/Neva_Kâr"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.composers.0.about"
+  ],
+  "covers": "The tunes of the Tekbir and the Salat-ı Ümmiye, sung in mosques, are traditionally credited to him, though there is no proof that he wrote them.",
+  "says": "the mosque pieces were attributed to him in the 20th century without historical proof",
+  "sources": [
+   "https://tr.wikipedia.org/wiki/Buhûrîzâde_Mustafa_Itrî"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.composers.0.about"
+  ],
+  "covers": "Tradition credits him with several hundred or even a thousand works, but only about 20 to 40 survive.",
+  "says": "over a thousand works, about 40 survive (English page); about 400, some 20 survive (Turkish page)",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Buhurizade_Mustafa_Itri",
+   "https://tr.wikipedia.org/wiki/Buhûrîzâde_Mustafa_Itrî"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.composers.1.works.0.title",
+   "people.composers.1.works.0.year"
+  ],
+  "says": "Özsoy, opera, 1934",
+  "sources": [
+   "https://tr.wikipedia.org/wiki/Ahmet_Adnan_Saygun"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.composers.1.works.1.title",
+   "people.composers.1.works.1.year"
+  ],
+  "says": "finished in 1942, first performed in 1946",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Yunus_Emre_Oratorio",
+   "https://tr.wikipedia.org/wiki/Ahmet_Adnan_Saygun"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.composers.1.works.2.title",
+   "people.composers.1.works.2.year"
+  ],
+  "says": "Kerem, opera, 1952",
+  "sources": [
+   "https://tr.wikipedia.org/wiki/Ahmet_Adnan_Saygun"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.composers.1.name",
+   "people.composers.1.native.text",
+   "people.composers.1.years"
+  ],
+  "says": "Ahmed Adnan Saygun, 1907-1991",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Ahmet_Adnan_Saygun"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.composers.1.native.simpleEn",
+   "people.composers.1.native.simpleRu"
+  ],
+  "says": "IPA ahˈmet adˈnan sajˈɡun",
+  "rule": "respelled from the IPA",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Ahmet_Adnan_Saygun"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.composers.1.knownFor"
+  ],
+  "says": "one of the Turkish Five who pioneered Western classical music in Turkey; Yunus Emre Oratorio",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Ahmet_Adnan_Saygun"
+  ],
+  "opened": "2026-12-24",
+  "covers": "A pioneer of Western-style classical music in Turkey, known for the Yunus Emre Oratorio"
+ },
+ {
+  "paths": [
+   "people.composers.1.about"
+  ],
+  "covers": "One of the \"Turkish Five\", a group of composers who pioneered Western-style classical music in the early years of the republic.",
+  "says": "five pioneers of Western classical music in the early years of the Republic",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Turkish_Five",
+   "https://en.wikipedia.org/wiki/Ahmet_Adnan_Saygun"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.composers.1.about"
+  ],
+  "covers": "In 1936 he travelled through Anatolia with Béla Bartók, recording folk songs.",
+  "says": "accompanied Bartók around Turkey in 1936, collecting folk songs",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Ahmet_Adnan_Saygun"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.composers.1.about"
+  ],
+  "covers": "His Yunus Emre Oratorio of 1942, a setting of the medieval poet's verses, has been performed in several countries.",
+  "says": "written in 1942 on verses of Yunus Emre; performed in various countries",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Yunus_Emre_Oratorio"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.composers.2.works.0.title",
+   "people.composers.2.works.0.year"
+  ],
+  "says": "Black Earth, Op. 8, 1997",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Fazıl_Say"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.composers.2.works.1.title",
+   "people.composers.2.works.1.year"
+  ],
+  "says": "oratorio Nâzım, Op. 9, 2001",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Fazıl_Say",
+   "https://tr.wikipedia.org/wiki/Fazıl_Say"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.composers.2.works.2.title",
+   "people.composers.2.works.2.year"
+  ],
+  "says": "İstanbul Senfonisi, 2009",
+  "sources": [
+   "https://tr.wikipedia.org/wiki/Fazıl_Say"
+  ],
+  "opened": "2026-12-24",
+  "doubtful": "First performed in 2010."
+ },
+ {
+  "paths": [
+   "people.composers.2.name",
+   "people.composers.2.native.text",
+   "people.composers.2.years"
+  ],
+  "says": "Fazıl Say, born 14 January 1970",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Fazıl_Say"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.composers.2.native.simpleEn",
+   "people.composers.2.native.simpleRu"
+  ],
+  "says": "IPA faːˈzɯɫ saj",
+  "rule": "respelled from the IPA",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Fazıl_Say"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.composers.2.knownFor"
+  ],
+  "says": "classical concert pianist and composer; melodies often based on Turkish folk music",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Fazıl_Say"
+  ],
+  "opened": "2026-12-24",
+  "covers": "Concert pianist and composer who joins Turkish and Western music"
+ },
+ {
+  "paths": [
+   "people.composers.2.about"
+  ],
+  "covers": "Born in Ankara, he was a child prodigy at the piano and has recorded Mozart and Gershwin. He is also a prolific composer. His music often uses themes from Turkish folk music, and the piano piece \"Black Earth\" brought him international attention.",
+  "says": "born in Ankara; child prodigy; discs of Mozart (1998) and Gershwin (2000); themes from folk music; Black Earth attracted international attention",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Fazıl_Say"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.composers.2.about"
+  ],
+  "covers": "In 2013 a court gave him a suspended ten-month prison sentence for tweets said to insult religion; the appeal court overturned it in 2015.",
+  "says": "charged with publicly insulting religious values over tweets; ten months, suspended, 15 April 2013; reversed by the Supreme Court of Appeals on 26 October 2015",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Fazıl_Say"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.historical.0.name",
+   "people.historical.0.native.text",
+   "people.historical.0.years"
+  ],
+  "says": "Mehmed II, 1432-1481; II. Mehmed in Turkish",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Mehmed_II",
+   "https://tr.wikipedia.org/wiki/II._Mehmed"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.historical.0.native.simpleEn",
+   "people.historical.0.native.simpleRu"
+  ],
+  "says": "IPA icinˈdʒi ˈmehmet",
+  "rule": "respelled from the IPA",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Mehmed_II"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.historical.0.knownFor"
+  ],
+  "says": "conquered Constantinople in 1453 at the age of 21",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Mehmed_II"
+  ],
+  "opened": "2026-12-24",
+  "covers": "Conquered Constantinople in 1453 at the age of 21"
+ },
+ {
+  "paths": [
+   "people.historical.0.about"
+  ],
+  "covers": "Known as Fatih, \"the Conqueror\", he first became sultan at 12, returned to the throne at 18 and took Constantinople on 29 May 1453 after a siege of 53 days, ending the Byzantine Empire; about 4,000 civilians were killed and 30,000 people enslaved.",
+  "says": "sultan at 12 (1444) and again from 1451; the city fell on 29 May 1453 after 53 days; 4,000 civilians killed, 30,000 enslaved",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Mehmed_II",
+   "https://en.wikipedia.org/wiki/Fall_of_Constantinople"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.historical.0.about"
+  ],
+  "covers": "He made the city his capital, rebuilt it, and ordered Muslims, Christians and Jews from across the empire to settle there.",
+  "says": "capital; rebuilt; Muslims, Christians and Jews told to settle there",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Mehmed_II"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.historical.0.about"
+  ],
+  "covers": "He built the Topkapı Palace and the Grand Bazaar, and he spoke several languages and supported scholars and artists.",
+  "says": "Topkapı Palace from 1459; Grand Bazaar from 1455/56; spoke several languages; patron of scholars and artists",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Mehmed_II",
+   "https://en.wikipedia.org/wiki/Topkapı_Palace",
+   "https://en.wikipedia.org/wiki/Grand_Bazaar,_Istanbul"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.historical.1.name",
+   "people.historical.1.years"
+  ],
+  "says": "Suleiman the Magnificent, 1494-1566",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Suleiman_the_Magnificent"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.historical.1.native.text"
+  ],
+  "says": "Kanuni Sultan Süleyman, the name used in Turkey",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Suleiman_the_Magnificent",
+   "https://tr.wikipedia.org/wiki/I._Süleyman"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.historical.1.native.simpleEn",
+   "people.historical.1.native.simpleRu"
+  ],
+  "says": "Süleyman: IPA sylejˈman; sultan: suɫˈtan; kanuni: long final i, stressed",
+  "rule": "respelled from the IPA",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Suleiman_the_Magnificent",
+   "https://en.wikipedia.org/wiki/Hürrem_Sultan",
+   "https://en.wiktionary.org/wiki/kanuni"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.historical.1.knownFor"
+  ],
+  "says": "the empire at the height of its power; reform of the law",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Suleiman_the_Magnificent"
+  ],
+  "opened": "2026-12-24",
+  "covers": "Ruled the Ottoman Empire at its greatest, and reformed its laws"
+ },
+ {
+  "paths": [
+   "people.historical.1.about"
+  ],
+  "covers": "Sultan from 1520 until 1566, he led the empire at the height of its power, from Hungary to Iraq and North Africa.",
+  "says": "sultan 1520-1566; the empire from Hungary to Iraq and North Africa at its height",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Suleiman_the_Magnificent"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.historical.1.about"
+  ],
+  "covers": "In Turkey he is called Kanuni, \"the Lawgiver\", because he reformed the legal system.",
+  "says": "Kanuni, the Lawgiver: he reformed the legal system",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Suleiman_the_Magnificent"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.historical.1.about"
+  ],
+  "covers": "He wrote poetry under the name Muhibbi, and his chief architect Sinan built the great Süleymaniye Mosque in Istanbul for him.",
+  "says": "poems as Muhibbi; Mimar Sinan built the Süleymaniye Mosque for him",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Suleiman_the_Magnificent",
+   "https://en.wikipedia.org/wiki/Süleymaniye_Mosque"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.historical.1.about"
+  ],
+  "covers": "His wife Hürrem Sultan was one of the most powerful women in Ottoman history.",
+  "says": "his wife, among the most powerful and influential women in Ottoman history",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Hürrem_Sultan"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.historical.2.name",
+   "people.historical.2.native.text",
+   "people.historical.2.years"
+  ],
+  "says": "Mustafa Kemal Atatürk, c. 1881-1938",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Mustafa_Kemal_Atatürk"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.historical.2.native.simpleEn",
+   "people.historical.2.native.simpleRu"
+  ],
+  "says": "IPA mustaˈfa ceˈmal aˈtatyɾc",
+  "rule": "respelled from the IPA",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Mustafa_Kemal_Atatürk"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.historical.2.knownFor"
+  ],
+  "says": "founder of the Republic of Turkey (1923) and first president",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Mustafa_Kemal_Atatürk"
+  ],
+  "opened": "2026-12-24",
+  "covers": "Founded the Republic of Turkey in 1923 and was its first president"
+ },
+ {
+  "paths": [
+   "people.historical.2.about"
+  ],
+  "covers": "An Ottoman officer who became famous defending the Dardanelles in 1915, he led the Turkish War of Independence after the First World War and declared the republic in 1923.",
+  "says": "rose to prominence in the defence of Gallipoli; led the War of Independence; Republic 1923",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Mustafa_Kemal_Atatürk"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.historical.2.about"
+  ],
+  "covers": "Under his leadership the sultanate was abolished in 1922, and as president he ended the caliphate in 1924 and brought in a new civil law, the Latin alphabet and votes for women in 1934.",
+  "says": "sultanate abolished in 1922; caliphate abolished in 1924; secular civil code; Latin-based alphabet; women's vote 1934",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Mustafa_Kemal_Atatürk",
+   "https://en.wikipedia.org/wiki/Women's_suffrage_in_Turkey"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.historical.2.about"
+  ],
+  "covers": "The 1934 law gave him the surname Atatürk, \"Father of the Turks\".",
+  "says": "surname given in 1934, \"Father of the Turks\"",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Mustafa_Kemal_Atatürk"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.historical.2.about"
+  ],
+  "covers": "Admired by many, he also ruled as a one-party leader, and he approved the army operation in Dersim in 1937–38, in which thousands of Kurdish Alevis were killed (estimates range from 13,806 to 70,000).",
+  "says": "one-party regime; Dersim operation approved by him and the Council of Ministers; 13,806-70,000 deaths by different estimates",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Mustafa_Kemal_Atatürk",
+   "https://en.wikipedia.org/wiki/Dersim_massacre"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.directors.0.works.0.title",
+   "people.directors.0.works.0.year"
+  ],
+  "says": "Umut (Hope), 1970",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Yılmaz_Güney",
+   "https://en.wikipedia.org/wiki/Umut_(film)"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.directors.0.works.1.title",
+   "people.directors.0.works.1.year"
+  ],
+  "says": "Yol (The Road), 1982",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Yol_(film)"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.directors.0.works.2.title",
+   "people.directors.0.works.2.year"
+  ],
+  "says": "Duvar (The Wall), 1983",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Yılmaz_Güney",
+   "https://en.wikipedia.org/wiki/Duvar_(film)"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.directors.0.name",
+   "people.directors.0.native.text",
+   "people.directors.0.years"
+  ],
+  "says": "Yılmaz Güney, 1937-1984",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Yılmaz_Güney"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.directors.0.native.simpleEn",
+   "people.directors.0.native.simpleRu"
+  ],
+  "says": "yılmaz: jɯɫˈmaz; güney: ɡyˈnej",
+  "rule": "respelled from the IPA",
+  "sources": [
+   "https://en.wiktionary.org/wiki/Yılmaz",
+   "https://tr.wiktionary.org/wiki/Güney"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.directors.0.knownFor"
+  ],
+  "says": "Kurdish director and actor; Palme d'Or for Yol",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Yılmaz_Güney"
+  ],
+  "opened": "2026-12-24",
+  "covers": "Kurdish actor and director from Turkey whose film Yol won the Palme d'Or"
+ },
+ {
+  "paths": [
+   "people.directors.0.about"
+  ],
+  "covers": "A film star known as \"the Ugly King\", he turned to directing socially engaged films about poverty and injustice.",
+  "says": "star nicknamed the Ugly King; realistic films about the hardships of ordinary people",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Yılmaz_Güney"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.directors.0.about"
+  ],
+  "covers": "In 1974 he was convicted of killing a judge, a charge he always denied; he escaped from prison in 1981 and fled to France.",
+  "says": "convicted in 1974 of killing a judge (he denied it); escaped in 1981, fled to France",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Yılmaz_Güney"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.directors.0.about"
+  ],
+  "covers": "While in prison he wrote the script of Yol (The Road, 1982), which a colleague directed under his instructions, and he edited the film in exile. It shared the Palme d'Or at Cannes in 1982.",
+  "says": "he wrote the script in prison, Şerif Gören shot it by his instructions, he edited it in Paris; Palme d'Or 1982, shared with Missing",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Yol_(film)",
+   "https://en.wikipedia.org/wiki/1982_Cannes_Film_Festival"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.directors.0.about"
+  ],
+  "covers": "His films were banned in Turkey for years.",
+  "says": "works banned by the junta in 1980; Yol banned until 1999",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Yılmaz_Güney",
+   "https://en.wikipedia.org/wiki/Yol_(film)"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.directors.1.works.0.title",
+   "people.directors.1.works.0.year"
+  ],
+  "says": "Uzak (Distant), 2002",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Uzak"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.directors.1.works.1.title",
+   "people.directors.1.works.1.year"
+  ],
+  "says": "film of 2011",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Once_Upon_a_Time_in_Anatolia"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.directors.1.works.2.title",
+   "people.directors.1.works.2.year"
+  ],
+  "says": "film of 2014",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Winter_Sleep_(film)"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.directors.1.works.3.title",
+   "people.directors.1.works.3.year"
+  ],
+  "says": "film of 2023",
+  "sources": [
+   "https://en.wikipedia.org/wiki/About_Dry_Grasses"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.directors.1.name",
+   "people.directors.1.native.text",
+   "people.directors.1.years"
+  ],
+  "says": "Nuri Bilge Ceylan, born 26 January 1959",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Nuri_Bilge_Ceylan"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.directors.1.native.simpleEn",
+   "people.directors.1.native.simpleRu"
+  ],
+  "says": "IPA ˈnuːɾi ˈbilɟe ˈdʒejlan",
+  "rule": "respelled from the IPA",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Nuri_Bilge_Ceylan"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.directors.1.knownFor"
+  ],
+  "says": "long takes and long running times; Turkish society; Palme d'Or 2014",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Nuri_Bilge_Ceylan"
+  ],
+  "opened": "2026-12-24",
+  "covers": "Slow, beautiful dramas of Anatolian life; winner of the Palme d'Or in 2014"
+ },
+ {
+  "paths": [
+   "people.directors.1.about"
+  ],
+  "covers": "He studied electrical engineering and worked as a photographer before turning to films. He makes long, quiet, visually striking films about people in small towns and landscapes of Anatolia.",
+  "says": "electrical engineering at Boğaziçi; photographer; long takes",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Nuri_Bilge_Ceylan"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.directors.1.about"
+  ],
+  "covers": "Distant won the Grand Prix at Cannes in 2003, Once Upon a Time in Anatolia won it in 2011, and Winter Sleep won the Palme d'Or in 2014.",
+  "says": "Grand Prix 2003 and 2011, Palme d'Or 2014",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Nuri_Bilge_Ceylan"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.directors.1.about"
+  ],
+  "covers": "In his early films he cast mostly family members and was his own cameraman.",
+  "says": "early features: cast primarily of family, he did the cinematography himself",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Nuri_Bilge_Ceylan"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.directors.2.works.0.title",
+   "people.directors.2.works.0.year"
+  ],
+  "says": "Dry Summer, 1963",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Dry_Summer"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.directors.2.works.1.title",
+   "people.directors.2.works.1.year"
+  ],
+  "says": "Time to Love, 1965",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Time_to_Love_(1965_film)"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.directors.2.name",
+   "people.directors.2.native.text",
+   "people.directors.2.years"
+  ],
+  "says": "Metin Erksan, 1929-2012",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Metin_Erksan"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.directors.2.native.simpleEn",
+   "people.directors.2.native.simpleRu"
+  ],
+  "says": "names of this kind are stressed on the last syllable",
+  "rule": "regular stress on the last syllable",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Turkish_phonology"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.directors.2.knownFor"
+  ],
+  "says": "Golden Bear 1964, the first such prize for a Turkish film",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Dry_Summer",
+   "https://en.wikipedia.org/wiki/Cinema_of_Turkey"
+  ],
+  "opened": "2026-12-24",
+  "covers": "Directed Dry Summer, Turkey's first film to win a major European prize"
+ },
+ {
+  "paths": [
+   "people.directors.2.about"
+  ],
+  "covers": "One of the directors of Turkey's \"Yeşilçam\" cinema of the 1960s.",
+  "says": "Yeşilçam was the heart of Turkish film-making 1955-1975; his films date mostly from then",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Metin_Erksan",
+   "https://en.wikipedia.org/wiki/Cinema_of_Turkey"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.directors.2.about"
+  ],
+  "covers": "His film Dry Summer (Susuz Yaz, 1963), about a man who dams a spring to keep the water for himself, won the Golden Bear at the Berlin Film Festival in 1964.",
+  "says": "a farmer dams the spring on his land; Golden Bear, Berlin 1964",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Dry_Summer"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.directors.2.about"
+  ],
+  "covers": "He worked in many styles, from village dramas to love stories and horror.",
+  "says": "from village stories (Yılanların Öcü) and love stories (Time to Love) to the horror film Şeytan (1974)",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Metin_Erksan",
+   "https://tr.wikipedia.org/wiki/Metin_Erksan"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.0.lat",
+   "wonders.0.lon"
+  ],
+  "says": "coordinates 41.0083 N, 28.98 E",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Hagia_Sophia"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.1.lat",
+   "wonders.1.lon"
+  ],
+  "says": "coordinates 38.6431 N, 34.8289 E, the town at its centre",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Göreme"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.2.lat",
+   "wonders.2.lon"
+  ],
+  "says": "coordinates 41.013 N, 28.984 E",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Topkapı_Palace"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.3.lat",
+   "wonders.3.lon"
+  ],
+  "says": "coordinates 37.9411 N, 27.3419 E",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Ephesus"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.4.lat",
+   "wonders.4.lon"
+  ],
+  "says": "coordinates 41.0054 N, 28.9768 E",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Blue_Mosque,_Istanbul"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.5.lat",
+   "wonders.5.lon"
+  ],
+  "says": "coordinates 37.9239 N, 29.1233 E",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Pamukkale"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.6.lat",
+   "wonders.6.lon"
+  ],
+  "says": "coordinates 37.2231 N, 38.9224 E",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Göbekli_Tepe"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.7.lat",
+   "wonders.7.lon"
+  ],
+  "says": "coordinates 37.9808 N, 38.7407 E",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Mount_Nemrut"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.8.lat",
+   "wonders.8.lon"
+  ],
+  "says": "coordinates 40.69 N, 39.6583 E",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Sumela_Monastery"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.9.lat",
+   "wonders.9.lon"
+  ],
+  "says": "coordinates 39.9575 N, 26.2389 E",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Troy"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.0.unesco.listed",
+   "wonders.0.unesco.year"
+  ],
+  "says": "Historic Areas of Istanbul, listed in 1985",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_World_Heritage_Sites_in_Turkey"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.1.unesco.listed",
+   "wonders.1.unesco.year"
+  ],
+  "says": "Göreme National Park and the Rock Sites of Cappadocia, listed in 1985",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_World_Heritage_Sites_in_Turkey"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.2.unesco.listed",
+   "wonders.2.unesco.year"
+  ],
+  "says": "Historic Areas of Istanbul, listed in 1985",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_World_Heritage_Sites_in_Turkey"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.3.unesco.listed",
+   "wonders.3.unesco.year"
+  ],
+  "says": "Ephesus, listed in 2015",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_World_Heritage_Sites_in_Turkey"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.4.unesco.listed",
+   "wonders.4.unesco.year"
+  ],
+  "says": "Historic Areas of Istanbul, listed in 1985",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_World_Heritage_Sites_in_Turkey"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.5.unesco.listed",
+   "wonders.5.unesco.year"
+  ],
+  "says": "Hierapolis-Pamukkale, listed in 1988",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_World_Heritage_Sites_in_Turkey"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.6.unesco.listed",
+   "wonders.6.unesco.year"
+  ],
+  "says": "Göbekli Tepe, listed in 2018",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_World_Heritage_Sites_in_Turkey"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.7.unesco.listed",
+   "wonders.7.unesco.year"
+  ],
+  "says": "Nemrut Dağ, listed in 1987",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_World_Heritage_Sites_in_Turkey"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.9.unesco.listed",
+   "wonders.9.unesco.year"
+  ],
+  "says": "Archaeological Site of Troy, listed in 1998",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_World_Heritage_Sites_in_Turkey"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.0.builtBy"
+  ],
+  "says": "Hagia Sophia, Ayasofya, in the Fatih district of Istanbul; 532-537, for Justinian I, by Anthemius of Tralles and Isidore of Miletus",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Hagia_Sophia"
+  ],
+  "opened": "2026-12-24",
+  "covers": "Emperor Justinian I, with the architects Anthemius of Tralles and Isidore of Miletus"
+ },
+ {
+  "paths": [
+   "wonders.0.name",
+   "wonders.0.native.text",
+   "wonders.0.location",
+   "wonders.0.built"
+  ],
+  "says": "Hagia Sophia, Ayasofya, in the Fatih district of Istanbul; 532-537, for Justinian I, by Anthemius of Tralles and Isidore of Miletus",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Hagia_Sophia"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.0.native.simpleEn",
+   "wonders.0.native.simpleRu"
+  ],
+  "says": "IPA ɑ.jɑˈsof.jɑ",
+  "rule": "respelled from the IPA",
+  "sources": [
+   "https://en.wiktionary.org/wiki/Ayasofya"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.0.about"
+  ],
+  "covers": "Built as a Christian cathedral in under six years, it was the largest church in the world for more than 500 years.",
+  "says": "cathedral of Constantinople, built 532-537; the largest church for more than five hundred years",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Hagia_Sophia"
+  ],
+  "opened": "2026-12-24",
+  "doubtful": "The Russian page says more than a thousand years."
+ },
+ {
+  "paths": [
+   "wonders.0.about"
+  ],
+  "covers": "Its enormous dome has a ring of forty windows at its base.",
+  "says": "forty windows in the dome",
+  "sources": [
+   "https://tr.wikipedia.org/wiki/Ayasofya"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.0.about"
+  ],
+  "covers": "After the Ottoman conquest in 1453 it became a mosque, in 1935 a museum, and in 2020 a mosque again. Mosaics of Christ and the Virgin Mary can still be seen inside.",
+  "says": "mosque from 1453, museum 1935, mosque again 2020; mosaics of Christ and the Virgin",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Hagia_Sophia"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.0.keyFact"
+  ],
+  "says": "dome 31 m across; height 55.6 m",
+  "sources": [
+   "https://ru.wikipedia.org/wiki/Собор_Святой_Софии_(Константинополь)",
+   "https://tr.wikipedia.org/wiki/Ayasofya"
+  ],
+  "opened": "2026-12-24",
+  "covers": "Its dome is about 31 m wide and 55 m high"
+ },
+ {
+  "paths": [
+   "wonders.1.name",
+   "wonders.1.native.text",
+   "wonders.1.location"
+  ],
+  "says": "Cappadocia, Kapadokya, central Anatolia, largely in Nevşehir and neighbouring provinces",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Cappadocia"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.1.native.simpleEn",
+   "wonders.1.native.simpleRu"
+  ],
+  "says": "place names not of the \"heavy-light\" type are stressed on the last syllable but one",
+  "rule": "Sezer stress of place names",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Turkish_phonology"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.1.about"
+  ],
+  "covers": "A landscape of soft volcanic rock that wind and water have carved into pinnacles called \"fairy chimneys\".",
+  "says": "volcanic rock eroded into \"fairy chimneys\"",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Cappadocia"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.1.about"
+  ],
+  "covers": "People have dug homes, churches and whole underground cities into the stone since ancient times, and the painted rock churches of the Göreme valley date from the Byzantine period.",
+  "says": "rock-cut homes, churches, underground cities; painted churches of the Göreme valley from Byzantine times",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Cappadocia",
+   "https://en.wikipedia.org/wiki/Göreme",
+   "https://en.wikipedia.org/wiki/Derinkuyu_underground_city"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.1.about"
+  ],
+  "covers": "Today visitors come at dawn to watch hot-air balloons rise over the valleys.",
+  "says": "balloon flights around sunrise",
+  "sources": [
+   "https://en.wikivoyage.org/wiki/Cappadocia",
+   "https://en.wikivoyage.org/wiki/G%C3%B6reme",
+   "https://en.wikipedia.org/wiki/Cappadocia"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.1.keyFact"
+  ],
+  "says": "about 85 m deep; large enough for as many as 20,000 people",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Derinkuyu_underground_city"
+  ],
+  "opened": "2026-12-24",
+  "covers": "Derinkuyu underground city goes about 85 m deep and could shelter as many as 20,000 people"
+ },
+ {
+  "paths": [
+   "wonders.2.location"
+  ],
+  "says": "Topkapı Palace, Topkapı Sarayı, on Seraglio Point (Sarayburnu); 1459-1465, ordered by Mehmed II",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Topkapı_Palace"
+  ],
+  "opened": "2026-12-24",
+  "covers": "Sarayburnu, at the tip of the old city of Istanbul"
+ },
+ {
+  "paths": [
+   "wonders.2.name",
+   "wonders.2.native.text",
+   "wonders.2.built",
+   "wonders.2.builtBy"
+  ],
+  "says": "Topkapı Palace, Topkapı Sarayı, on Seraglio Point (Sarayburnu); 1459-1465, ordered by Mehmed II",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Topkapı_Palace"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.2.native.simpleEn",
+   "wonders.2.native.simpleRu"
+  ],
+  "says": "topkapı: stress on the first part of the compound; saray with an ending: final stress",
+  "rule": "respelled from the IPA",
+  "sources": [
+   "https://en.wiktionary.org/wiki/Topkapı",
+   "https://en.wiktionary.org/wiki/saray",
+   "https://en.wikipedia.org/wiki/Turkish_phonology"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.2.about"
+  ],
+  "covers": "For almost 400 years this was the home and administrative centre of the Ottoman sultans, a series of courtyards and pavilions above the Bosphorus and Golden Horn.",
+  "says": "seat of government and home of the sultans for 400 years",
+  "sources": [
+   "https://tr.wikipedia.org/wiki/Topkapı_Sarayı",
+   "https://en.wikipedia.org/wiki/Topkapı_Palace"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.2.about"
+  ],
+  "covers": "Its Harem has hundreds of rooms, and its treasury shows the Spoonmaker's Diamond and the Topkapı Dagger.",
+  "says": "harem with more than 400 rooms; the Spoonmaker's Diamond and the Topkapı Dagger on display",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Topkapı_Palace",
+   "https://en.wikipedia.org/wiki/Spoonmaker's_Diamond",
+   "https://en.wikipedia.org/wiki/Topkapı_Dagger"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.2.about"
+  ],
+  "covers": "The palace became a museum in 1924.",
+  "says": "museum by a decree of 3 April 1924",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Topkapı_Palace"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.2.keyFact"
+  ],
+  "says": "close to 4,000 people once lived in it",
+  "sources": [
+   "https://tr.wikipedia.org/wiki/Topkapı_Sarayı"
+  ],
+  "opened": "2026-12-24",
+  "covers": "Up to about 4,000 people lived and worked here at its height"
+ },
+ {
+  "paths": [
+   "wonders.3.name",
+   "wonders.3.native.text",
+   "wonders.3.location",
+   "wonders.3.built",
+   "wonders.3.builtBy"
+  ],
+  "says": "Ephesus, Efes; south-west of Selçuk, İzmir Province; built in the 10th century BC by Attic and Ionian Greeks; Roman from 129 BC",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Ephesus",
+   "https://tr.wikipedia.org/wiki/Efes"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.3.native.simpleEn",
+   "wonders.3.native.simpleRu"
+  ],
+  "says": "two-syllable place names are stressed on the first syllable",
+  "rule": "Sezer stress of place names",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Turkish_phonology"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.3.about"
+  ],
+  "covers": "One of the largest cities of Roman Asia Minor.",
+  "says": "among the largest cities of Roman Asia Minor",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Ephesus"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.3.about"
+  ],
+  "covers": "It was a great Greek and later Roman port, with a theatre for about 25,000 people and the two-storey façade of the Library of Celsus.",
+  "says": "port; theatre for 25,000 (Turkish page); Library of Celsus with an upper storey",
+  "sources": [
+   "https://tr.wikipedia.org/wiki/Efes",
+   "https://en.wikipedia.org/wiki/Ephesus",
+   "https://en.wikipedia.org/wiki/Library_of_Celsus"
+  ],
+  "opened": "2026-12-24",
+  "doubtful": "The English page has 24,000 seats."
+ },
+ {
+  "paths": [
+   "wonders.3.about"
+  ],
+  "covers": "The Temple of Artemis nearby, one of the Seven Wonders of the Ancient World, is now almost entirely gone.",
+  "says": "Temple of Artemis, one of the Seven Wonders, almost nothing left",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Ephesus",
+   "https://en.wikipedia.org/wiki/Seven_Wonders_of_the_Ancient_World"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.3.about"
+  ],
+  "covers": "Early Christians such as Paul preached here.",
+  "says": "Paul lived and preached there",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Ephesus"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.3.keyFact"
+  ],
+  "says": "25,000 spectators",
+  "sources": [
+   "https://tr.wikipedia.org/wiki/Efes"
+  ],
+  "opened": "2026-12-24",
+  "doubtful": "24,000 on the English page"
+ },
+ {
+  "paths": [
+   "wonders.4.name",
+   "wonders.4.native.text",
+   "wonders.4.location",
+   "wonders.4.builtBy",
+   "wonders.4.keyFact"
+  ],
+  "says": "Blue Mosque, Sultanahmet Camii, by the old Hippodrome, across from Hagia Sophia; architect Sedefkâr Mehmed Ağa, for Ahmed I; six minarets",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Blue_Mosque,_Istanbul"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.4.native.simpleEn",
+   "wonders.4.native.simpleRu"
+  ],
+  "says": "ahˈmet; camii: dʒaːmiˈi",
+  "rule": "respelled from the IPA",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Ahmet_Adnan_Saygun",
+   "https://en.wiktionary.org/wiki/camii"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.4.built"
+  ],
+  "says": "begun 1609, completed 1617",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Blue_Mosque,_Istanbul"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.4.about"
+  ],
+  "covers": "Officially the Sultan Ahmed Mosque, it is called \"Blue\" for the mostly blue tiles and painted patterns of its interior, which has thousands of İznik tiles.",
+  "says": "popular name from the thousands of İznik tiles and painted motifs, mostly blue",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Blue_Mosque,_Istanbul"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.4.about"
+  ],
+  "covers": "Its six slim minarets were unusual at the time, and the cascade of domes is a defining shape of the Istanbul skyline. It is still a working mosque.",
+  "says": "six minarets; cascade of domes; a mosque in use",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Blue_Mosque,_Istanbul"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.5.name",
+   "wonders.5.native.text",
+   "wonders.5.location"
+  ],
+  "says": "Hierapolis-Pamukkale, Denizli Province, south-western Turkey",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Pamukkale"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.5.native.simpleEn",
+   "wonders.5.native.simpleRu"
+  ],
+  "says": "IPA pa.mukˈka.le",
+  "rule": "respelled from the IPA",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Pamukkale"
+  ],
+  "opened": "2026-12-24",
+  "doubtful": "The Russian page stresses the Russian name on the last syllable."
+ },
+ {
+  "paths": [
+   "wonders.5.about"
+  ],
+  "covers": "The name means \"cotton castle\": hot, mineral-rich spring water has built white terraces of travertine, with pools of water, down a hillside.",
+  "says": "\"cotton castle\"; terraces of travertine left by hot spring water",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Pamukkale"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.5.about"
+  ],
+  "covers": "At the top lie the ruins of Hierapolis, a Greek and Roman spa town with a large theatre and a huge necropolis.",
+  "says": "Greek city on top of the formation; theatre, large necropolis; spa since the 2nd century BC",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Pamukkale",
+   "https://en.wikipedia.org/wiki/Hierapolis"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.5.about"
+  ],
+  "covers": "Visitors have bathed here since antiquity, and today walk the terraces barefoot.",
+  "says": "visitors since antiquity; you have to go barefoot",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Pamukkale",
+   "https://en.wikivoyage.org/wiki/Pamukkale"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.5.keyFact"
+  ],
+  "says": "the spring that feeds the terraces: 35.6 °C",
+  "sources": [
+   "https://ru.wikipedia.org/wiki/Памуккале"
+  ],
+  "opened": "2026-12-24",
+  "doubtful": "Other springs nearby reach up to 100 °C."
+ },
+ {
+  "paths": [
+   "wonders.6.name",
+   "wonders.6.location",
+   "wonders.6.built",
+   "wonders.6.builtBy"
+  ],
+  "says": "Göbekli Tepe, near Şanlıurfa in Southeastern Anatolia; inhabited from around 9500 BC by hunter-gatherers",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Göbekli_Tepe"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.6.native.text"
+  ],
+  "says": "Göbeklitepe",
+  "sources": [
+   "https://tr.wikipedia.org/wiki/Göbeklitepe"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.6.native.simpleEn",
+   "wonders.6.native.simpleRu"
+  ],
+  "says": "IPA ɟœbecˈli teˈpe",
+  "rule": "respelled from the IPA",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Göbekli_Tepe"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.6.about"
+  ],
+  "covers": "Circles of huge T-shaped stone pillars, many carved with foxes, snakes and other animals, built by hunter-gatherers about 11,500 years ago.",
+  "says": "circles of T-shaped pillars with carved foxes, snakes and other animals; built by hunter-gatherers from around 9500 BC",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Göbekli_Tepe"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.6.about"
+  ],
+  "covers": "It is about 6,000 years older than Stonehenge and is often called the world's oldest temple, though the present excavators question whether it was only a temple, as people also seem to have lived there.",
+  "says": "Göbekli Tepe c. 9500 BC, Stonehenge from 3100 BC; \"world's first temples\"; later finds show houses, so the reading as only a temple is questioned",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Göbekli_Tepe",
+   "https://en.wikipedia.org/wiki/Stonehenge"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.6.about"
+  ],
+  "covers": "It showed that people could organise to build on this scale before farming and pottery, and it changed ideas about the start of civilisation.",
+  "says": "monumental building before farming and pottery; changed the view of the beginnings of civilisation",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Göbekli_Tepe"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.6.keyFact"
+  ],
+  "says": "c. 9500 BC against 3100 BC",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Göbekli_Tepe",
+   "https://en.wikipedia.org/wiki/Stonehenge"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.7.name",
+   "wonders.7.native.text"
+  ],
+  "says": "Mount Nemrut, Nemrut Dağı",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Mount_Nemrut",
+   "https://tr.wikipedia.org/wiki/Nemrut_Dağı"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.7.location"
+  ],
+  "says": "Adıyaman Province, 2,134 m",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Mount_Nemrut"
+  ],
+  "opened": "2026-12-24",
+  "doubtful": "The text of the same page has 2,150 m."
+ },
+ {
+  "paths": [
+   "wonders.7.built",
+   "wonders.7.builtBy"
+  ],
+  "says": "62 BC, King Antiochus I of Commagene",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Mount_Nemrut"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.7.keyFact"
+  ],
+  "says": "the tumulus is 49 m tall",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Mount_Nemrut"
+  ],
+  "opened": "2026-12-24",
+  "covers": "The mound of stones is about 50 m high"
+ },
+ {
+  "paths": [
+   "wonders.7.native.simpleEn",
+   "wonders.7.native.simpleRu"
+  ],
+  "says": "two-syllable place names stress the first syllable; dağı the last",
+  "rule": "Sezer stress; regular final stress of dağı",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Turkish_phonology"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.7.about"
+  ],
+  "covers": "On this summit King Antiochus I of Commagene built a tomb-sanctuary for himself, with a huge mound of stones and terraces of statues of gods and lions. The giant stone heads of the gods are no longer on their bodies.",
+  "says": "tomb-sanctuary with a tumulus and terraces with statues of gods, lions and eagles; the heads were removed from the bodies",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Mount_Nemrut"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.7.about"
+  ],
+  "covers": "Many people come to watch the sunrise over the heads.",
+  "says": "terraces facing sunrise and sunset; tours for sunrise",
+  "sources": [
+   "https://en.wikivoyage.org/wiki/K%C3%A2hta"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.8.keyFact"
+  ],
+  "says": "Greek Orthodox monastery in the Maçka district of Trabzon, Altındere valley; founded about 386 by tradition, present form in the 13th century; at about 1,200 m",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Sumela_Monastery"
+  ],
+  "opened": "2026-12-24",
+  "doubtful": "The Turkish page gives 1,150 m.",
+  "covers": "It stands at about 1,200 m above sea level"
+ },
+ {
+  "paths": [
+   "wonders.8.name",
+   "wonders.8.native.text",
+   "wonders.8.location",
+   "wonders.8.built",
+   "wonders.8.builtBy"
+  ],
+  "says": "Greek Orthodox monastery in the Maçka district of Trabzon, Altındere valley; founded about 386 by tradition, present form in the 13th century; at about 1,200 m",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Sumela_Monastery"
+  ],
+  "opened": "2026-12-24",
+  "doubtful": "The Turkish page gives 1,150 m."
+ },
+ {
+  "paths": [
+   "wonders.8.native.simpleEn",
+   "wonders.8.native.simpleRu"
+  ],
+  "says": "sounds of the letters ü, ı, e, a, s, l, m, n, r, t",
+  "rule": "letter-to-sound rules; stress not given",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Turkish_phonology"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.8.about"
+  ],
+  "covers": "A Greek Orthodox monastery dedicated to the Virgin Mary, built into a steep cliff above the Altındere valley.",
+  "says": "Greek Orthodox, for the Virgin Mary; steep cliff in the Altındere valley",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Sumela_Monastery"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.8.about"
+  ],
+  "covers": "A tradition says it was founded in the 4th century, and the present buildings come mostly from the 13th century onwards. Frescoes cover the rock church and the walls.",
+  "says": "tradition: AD 386; present form in the 13th century; frescoes inside and outside the rock church",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Sumela_Monastery"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.8.about"
+  ],
+  "covers": "The monks left in 1923 after the population exchange between Greece and Turkey, and it is now a museum with a yearly service.",
+  "says": "abandoned after the population exchange of 1923; museum; liturgy on 15 August since 2010",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Sumela_Monastery"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.9.keyFact"
+  ],
+  "says": "Troy, Truva; a small fortified city around 3000 BC; nine layers",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Troy"
+  ],
+  "opened": "2026-12-24",
+  "covers": "Nine cities are built one on top of another"
+ },
+ {
+  "paths": [
+   "wonders.9.name",
+   "wonders.9.native.text",
+   "wonders.9.built"
+  ],
+  "says": "Troy, Truva; a small fortified city around 3000 BC; nine layers",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Troy"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.9.native.simpleEn",
+   "wonders.9.native.simpleRu"
+  ],
+  "says": "two-syllable place names stress the first syllable",
+  "rule": "Sezer stress of place names",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Turkish_phonology"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.9.location"
+  ],
+  "says": "Çanakkale Province",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Troy"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.9.about"
+  ],
+  "covers": "The hill of Hisarlık holds nine layers of cities built over about 4,000 years, one on top of another.",
+  "says": "nine main layers in 4,000 years; Hisarlık",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Troy"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.9.about"
+  ],
+  "covers": "It is identified with the Troy of Homer's Iliad, though whether the Trojan War took place is unknown.",
+  "says": "identified with Troy of the Iliad; whether there was a historical war is open",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Troy",
+   "https://en.wikipedia.org/wiki/Trojan_War"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.9.about"
+  ],
+  "covers": "Heinrich Schliemann began digging here in 1870, and excavations continue.",
+  "says": "Schliemann dug there in the 1870s; excavations went on in later periods",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Troy",
+   "https://tr.wikipedia.org/wiki/Troya"
+  ],
+  "opened": "2026-12-24",
+  "doubtful": "The English page gives 1871 as the first year of the main dig; soundings were made in 1870."
+ },
+ {
+  "paths": [
+   "wonders.9.about"
+  ],
+  "covers": "The wooden horse from the 2004 film Troy stands in the town of Çanakkale, and a modern museum by the site shows the finds.",
+  "says": "horse of the 2004 film in Çanakkale; Troy Museum opened on 10 October 2018 by the entrance of the site",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Trojan_Horse",
+   "https://tr.wikipedia.org/wiki/Troya_Müzesi"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "dishes.0.name",
+   "dishes.0.native.text"
+  ],
+  "says": "doner kebab, döner kebap",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Doner_kebab"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "dishes.0.native.simpleEn",
+   "dishes.0.native.simpleRu"
+  ],
+  "says": "IPA dœˈnæɾ (ceˈbap)",
+  "rule": "respelled from the IPA",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Doner_kebab"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "dishes.0.about"
+  ],
+  "covers": "Thin slices of lamb, beef or chicken cut from a vertical rotating spit, served in flatbread or on a plate with rice, salad and yoghurt.",
+  "says": "lamb, beef or chicken on a vertical spit; in bread or on a plate; İskender comes with yoghurt",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Doner_kebab",
+   "https://en.wikipedia.org/wiki/İskender_kebap"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "dishes.0.about"
+  ],
+  "covers": "It is known around the world.",
+  "says": "popular around the world",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Doner_kebab"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "dishes.1.name",
+   "dishes.1.native.text"
+  ],
+  "says": "mantı",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Manti_(food)"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "dishes.1.native.simpleEn",
+   "dishes.1.native.simpleRu"
+  ],
+  "says": "IPA manˈtɯ",
+  "rule": "respelled from the IPA",
+  "sources": [
+   "https://en.wiktionary.org/wiki/mantı"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "dishes.1.about"
+  ],
+  "covers": "Tiny dumplings filled with spiced meat, served with garlicky yoghurt and a sauce of melted butter and red pepper.",
+  "says": "small dumplings with spiced meat, yoghurt and garlic, melted butter with red pepper",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Manti_(food)",
+   "https://en.wikipedia.org/wiki/Turkish_cuisine"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "dishes.1.about"
+  ],
+  "covers": "The Kayseri version is the most famous.",
+  "says": "Kayseri became famous for its mantı",
+  "sources": [
+   "https://tr.wikipedia.org/wiki/Mantı",
+   "https://en.wikipedia.org/wiki/Turkish_cuisine"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "dishes.2.name",
+   "dishes.2.native.text"
+  ],
+  "says": "baklava",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Baklava"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "dishes.2.native.simpleEn",
+   "dishes.2.native.simpleRu"
+  ],
+  "says": "regular words are stressed on the last syllable",
+  "rule": "regular stress on the last syllable",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Turkish_phonology",
+   "https://en.wiktionary.org/wiki/baklava"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "dishes.2.about"
+  ],
+  "covers": "Thin layers of pastry filled with crushed pistachios or walnuts and soaked in syrup.",
+  "says": "filo, chopped nuts, syrup; pistachio baklava of Gaziantep; Antep baklava has a protected geographical indication (EU, 2013)",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Baklava"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "dishes.2.about"
+  ],
+  "covers": "The best-known version comes from Gaziantep, which holds a protected geographical indication for it.",
+  "says": "Antep Baklavası: geographical indication in Turkey in 2008 and in the EU in 2013",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Baklava",
+   "https://en.wikipedia.org/wiki/Gaziantep"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "extras.sport"
+  ],
+  "covers": "Football. Turkey finished third at the 2002 World Cup.",
+  "says": "third place at the 2002 World Cup",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Turkey_at_the_FIFA_World_Cup"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "extras.sport"
+  ],
+  "covers": "Oil wrestling at Kırkpınar is a very old tradition.",
+  "says": "held near Edirne since 1360",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Kırkpınar"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "extras.contribution"
+  ],
+  "covers": "Coffee and tulips reached Europe through the Ottomans: the first coffeehouses of Istanbul opened in the 1550s.",
+  "says": "first coffeehouse in Istanbul in 1555; coffee reached western Europe from the Ottoman Empire; first tulip bulbs to Vienna in 1554 from the Ottoman Empire",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Ottoman_coffeehouse",
+   "https://en.wikipedia.org/wiki/Turkish_coffee",
+   "https://en.wikipedia.org/wiki/Tulip_mania"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "extras.contribution"
+  ],
+  "covers": "Göbekli Tepe, built about 11,500 years ago, is often called the world's oldest temple; it was recognised as a Stone Age site in 1994.",
+  "says": "c. 9500 BC; \"world's first temples\"; significance recognised by Klaus Schmidt in 1994",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Göbekli_Tepe"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "recent.asOf"
+  ],
+  "says": "latest report used: 2 December 2026",
+  "sources": [
+   "https://turkishminute.com/2026/12/02/erdogan-meets-with-pro-kurdish-leaders-seeking-action-on-turkeys-peace-process/"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "recent.items.0"
+  ],
+  "covers": "15 April 2026: A 14-year-old opened fire at his school in Kahramanmaraş and killed at least ten people, most of them pupils, a day after a shooting at a school in Şanlıurfa wounded 16.",
+  "says": "15 April: a 14-year-old killed eight pupils and a teacher, a tenth person died in hospital; the day before a gunman wounded 16 at a school in Şanlıurfa",
+  "sources": [
+   "https://www.aljazeera.com/news/2026/4/16/endless-grief-turkey-mourns-victims-of-second-school-shooting-in-a-week",
+   "https://newsonair.gov.in/turkiye-school-shooting-death-toll-rises-to-10/"
+  ],
+  "opened": "2026-12-24",
+  "doubtful": "Wikipedia's page on 2026 in Turkey gives 12 dead."
+ },
+ {
+  "paths": [
    "recent.items.1"
   ],
-  "covers": "7 August 2026: Turkey, Saudi Arabia and Pakistan sign the Mecca defence pact, under which an attack on one counts as an attack on all. In October Turkey and Pakistan agreed to prepare forces for Saudi Arabia, which Yemen's Houthis are attacking.",
-  "says": "signed on 7 August 2026; an attack on one is an attack on all three; in October Turkey and Pakistan agreed to prepare forces for Saudi Arabia, under attack by the Houthis",
+  "covers": "May–June 2026: Galatasaray won the football league for the fourth time in a row. At its first World Cup since 2002, Turkey lost to Australia and Paraguay, beat the USA 3–2 and went out in the group stage.",
+  "says": "champions for the fourth season running (26th title); first World Cup since 2002; defeats by Australia and Paraguay, 3-2 against the United States, out in the group stage",
   "sources": [
-   "https://aljazeera.com/news/2026/11/27/mecca-pact-allies-condemn-heinous-houthi-attacks-on-saudi-arabia",
-   "https://khaleejtimes.com/world/mena/saudi-arabia-turkey-pakistan-makkah-joint-defence-agreement",
-   "https://al-monitor.com/originals/2026/10/turkey-pakistan-deploy-forces-saudi-arabia-amid-houthi-attacks"
+   "https://en.wikipedia.org/wiki/2025–26_Süper_Lig",
+   "https://en.wikipedia.org/wiki/Süper_Lig",
+   "https://en.wikipedia.org/wiki/2026_FIFA_World_Cup_Group_D"
   ],
-  "opened": "2026-12-23"
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "recent.items.2"
+  ],
+  "covers": "7 August 2026: Turkey, Saudi Arabia and Pakistan signed the Mecca pact: an attack on one counts as an attack on all. In October Turkey and Pakistan agreed to prepare forces for Saudi Arabia, attacked by Yemen's Houthis. Turkey's parliament ratified it on 5 November.",
+  "says": "signed on 7 August; an attack on one is an attack on all; in October agreement to prepare forces; parliament ratified on 5 November by 279 to 119",
+  "sources": [
+   "https://khaleejtimes.com/world/mena/saudi-arabia-turkey-pakistan-makkah-joint-defence-agreement",
+   "https://al-monitor.com/originals/2026/10/turkey-pakistan-deploy-forces-saudi-arabia-amid-houthi-attacks",
+   "https://www.aljazeera.com/news/2026/11/6/turkiyes-parliament-ratifies-mecca-defence-agreement",
+   "https://aljazeera.com/news/2026/11/27/mecca-pact-allies-condemn-heinous-houthi-attacks-on-saudi-arabia"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "recent.items.3"
+  ],
+  "covers": "August 2026: Parliament passed a law on the disarmament of the PKK, which had announced its dissolution in May 2025. Its main benefits start only once the state confirms that the group has disarmed; by the end of November it had not.",
+  "says": "passed with 467 votes, in the Official Gazette of 17 August; needs confirmation by the National Security Council; that body did not announce it on 26 November; dissolution announced in May 2025",
+  "sources": [
+   "https://www.hurriyetdailynews.com/turkiye-enacts-legal-framework-for-pkk-disarmament-225744",
+   "https://balkaninsight.com/2026/08/11/turkish-parliament-overwhelmingly-approves-pkk-disarmament-law/bi/",
+   "https://turkishminute.com/2026/12/02/erdogan-meets-with-pro-kurdish-leaders-seeking-action-on-turkeys-peace-process/",
+   "https://en.wikipedia.org/wiki/2025_PKK–Turkey_peace_process"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "recent.items.4"
+  ],
+  "covers": "18 November 2026: Istanbul's mayor Ekrem İmamoğlu, Erdoğan's main rival, in jail since March 2025, was sentenced to two years and one month and banned from politics. He denies the charges. In May a court had removed the leader of his party, the CHP.",
+  "says": "18 November: two years and one month and a political ban over the CHP congress of 2023; jailed since March 2025; denies the charges; in May a court removed Özgür Özel as party leader",
+  "sources": [
+   "https://www.hurriyetdailynews.com/court-hands-prison-term-political-ban-on-imamoglu-over-chp-2023-congress-229598",
+   "https://cyprus-mail.com/2026/11/18/turkish-court-hands-new-sentence-and-political-ban-to-jailed-istanbul-mayor",
+   "https://www.aljazeera.com/news/2026/5/22/turkish-court-ousts-leader-of-main-opposition-party"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "recent.items.5"
+  ],
+  "covers": "22 November 2026: The UN climate summit COP31 in Antalya ended, two days late, without agreement on its main text, the Antalya Pact.",
+  "says": "ended on 22 November after an extension of two days, without the Antalya Pact",
+  "sources": [
+   "https://www.bbva.com/en/sustainability/conclusions-from-cop31-partial-agreements-and-differences-regarding-climate-goals/"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "gov:system"
+  ],
+  "says": "presidential system since the referendum of 2017, in force since 2018",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2017_Turkish_constitutional_referendum",
+   "https://en.wikipedia.org/wiki/Government_of_Turkey"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "gov:summary"
+  ],
+  "covers": "Since the 2018 change of system the directly elected President is both head of state and head of government; there is no Prime Minister.",
+  "says": "head of state and head of government, directly elected; office of prime minister abolished in 2018",
+  "sources": [
+   "https://en.wikipedia.org/wiki/President_of_Turkey",
+   "https://en.wikipedia.org/wiki/2017_Turkish_constitutional_referendum",
+   "https://en.wikipedia.org/wiki/Prime_Minister_of_Turkey"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "gov:summary"
+  ],
+  "covers": "The Grand National Assembly makes laws, but the President appoints the cabinet and the Vice President and can issue decrees.",
+  "says": "legislative power lies with the Grand National Assembly; the president appoints ministers and vice president and issues decrees",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Government_of_Turkey",
+   "https://en.wikipedia.org/wiki/President_of_Turkey",
+   "https://en.wikipedia.org/wiki/2017_Turkish_constitutional_referendum"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "gov:summary"
+  ],
+  "covers": "The army overthrew governments in 1960 and 1980 and forced one out in 1971.",
+  "says": "coup of 27 May 1960, memorandum of 12 March 1971 after which the government resigned, coup of 12 September 1980",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1960_Turkish_coup_d'état",
+   "https://en.wikipedia.org/wiki/1971_Turkish_military_memorandum",
+   "https://en.wikipedia.org/wiki/1980_Turkish_coup_d'état"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "gov:summary"
+  ],
+  "covers": "After a failed coup in July 2016 more than 160,000 public employees were suspended or dismissed.",
+  "says": "failed attempt of 15 July 2016; over 160,000 judges, teachers, police and civil servants suspended or dismissed",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2016_Turkish_coup_d'état_attempt",
+   "https://en.wikipedia.org/wiki/Purges_in_Turkey_following_the_2016_Turkish_coup_attempt"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "gov:leaders.0.role",
+   "gov:leaders.0.name",
+   "gov:leaders.0.native.text",
+   "gov:leaders.0.since",
+   "gov:leaders.0.headOf",
+   "gov:leaders.0.main"
+  ],
+  "says": "Recep Tayyip Erdoğan, President since 28 August 2014, head of state and of government; still President in October 2026",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Recep_Tayyip_Erdoğan",
+   "https://en.wikipedia.org/wiki/President_of_Turkey",
+   "https://www.al-monitor.com/originals/2026/10/turkish-opposition-backs-voters-reject-government-coercion"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "gov:leaders.0.ru"
+  ],
+  "says": "Реджеп Тайип Эрдоган",
+  "sources": [
+   "https://ru.wikipedia.org/wiki/Эрдоган,_Реджеп_Тайип"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "gov:leaders.0.native.simpleEn",
+   "gov:leaders.0.native.simpleRu"
+  ],
+  "says": "Recep: ɾeˈd͡ʒep; Erdoğan: ˈæɾ.do.ɰan; Tayyip: names are regularly stressed at the end",
+  "rule": "respelled from the IPA; regular final stress",
+  "sources": [
+   "https://en.wiktionary.org/wiki/Recep",
+   "https://en.wiktionary.org/wiki/Erdoğan",
+   "https://en.wiktionary.org/wiki/Tayyip",
+   "https://en.wikipedia.org/wiki/Turkish_phonology"
+  ],
+  "opened": "2026-12-24",
+  "doubtful": "Wiktionary stresses Tayyip on the first syllable."
+ },
+ {
+  "paths": [
+   "gov:leaders.0.power"
+  ],
+  "covers": "Head of state and government. Elected for five years; appoints ministers and the Vice President",
+  "says": "head of state and government; five-year term; appoints ministers and vice president",
+  "sources": [
+   "https://en.wikipedia.org/wiki/President_of_Turkey"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "gov:leaders.0.power"
+  ],
+  "covers": "leads the governing AK Party. Was Prime Minister from 2003 to 2014.",
+  "says": "leader of the AK Party since 2017 (and 2001-2014); prime minister from 14 March 2003 to 28 August 2014",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Recep_Tayyip_Erdoğan"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "gov:leaders.1.role",
+   "gov:leaders.1.name",
+   "gov:leaders.1.native.text",
+   "gov:leaders.1.since"
+  ],
+  "says": "Cevdet Yılmaz, Vice President since 4 June 2023; named in that office in the report on the PKK law of August 2026",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Cevdet_Yılmaz",
+   "https://en.wikipedia.org/wiki/Vice_President_of_Turkey",
+   "https://www.hurriyetdailynews.com/turkiye-enacts-legal-framework-for-pkk-disarmament-225744"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "gov:leaders.1.ru"
+  ],
+  "says": "Джевдет Йылмаз",
+  "sources": [
+   "https://ru.wikipedia.org/wiki/Йылмаз,_Джевдет"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "gov:leaders.1.native.simpleEn",
+   "gov:leaders.1.native.simpleRu"
+  ],
+  "says": "Cevdet: d͡ʒevˈdet; Yılmaz: jɯɫˈmaz",
+  "rule": "respelled from the IPA",
+  "sources": [
+   "https://en.wiktionary.org/wiki/Cevdet",
+   "https://en.wiktionary.org/wiki/Yılmaz"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "gov:leaders.1.power"
+  ],
+  "says": "deputy head of state and government; member of the Cabinet, the National Security Council, the Supreme Military Council and the Economic Coordination Council",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Vice_President_of_Turkey"
+  ],
+  "opened": "2026-12-24",
+  "covers": "Deputises for the President and sits in the cabinet, the National Security Council and the Economic Coordination Council."
  }
 ]

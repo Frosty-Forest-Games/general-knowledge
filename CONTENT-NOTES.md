@@ -70,6 +70,10 @@ Dated; check each item on or soon after its date, update the files, then delete 
 - **January 2027:** Equatorial Guinea's capital move: institutions have until January 2027 to move to Ciudad de la Paz (GNQ capitals and roles); a Ciudad de la Paz population figure.
 - **2027 or later:** Chad's 2026 census results (TCD cities from 2009); Congo-Brazzaville's 2023 census city tables from the INS (COG cities from citypopulation.de); a DR Congo census.
 - **Ongoing:** Turkey, the National Security Council's decision that the PKK has disarmed, which starts the benefits of the August 2026 law (TUR recent block).
+- **January 2027:** the EU's visa rules for Georgian officials (extension to 2029) and the protests in Tbilisi (GEO recent block); gas for Transnistria and Moldova's exit from the CIS (MDA).
+- **By September 2027:** the verdict of Georgia's Constitutional Court on banning five opposition groups (GEO recent block).
+- **April 2027:** Japan's lower tax on food starts (JPN recent block).
+- **Ongoing:** the Tajik–Afghan border (TJK recent block); Ekrem İmamoğlu's appeal and the Mecca pact (TUR); political prisoners and deported refugees in Bhutan (BTN).
 - **Early 2027:** Finland's final end-2026 population (FIN uses the final end-2025 figure; the preliminary November 2026 figure is 5,664,457); **18 April 2027:** Finland's parliamentary election (gov/FIN.json).
 - **1 Jan 2027:** works of artists who died in 1956 enter the public domain: Cyprus's Nicos Nicolaides can be added.
 - **January 2027:** governments in the middle of a change on 11 Dec 2026: Spain (investiture after the 29 Nov election; Cortes meets 23 Dec), Serbia (new government after the October election), New Zealand (coalition talks), Gambia and Cape Verde (provisional December re-elections), Israel (Eisenkot government sworn in 10 Dec), Venezuela (acting president; nothing newer than April found), Belgium (De Wever offered to resign in November), São Tomé and Príncipe (court challenge to the PM's reappointment).
@@ -212,6 +216,24 @@ The owner asked (23 Dec 2026) for the remaining audits, the tracing of the 63 ea
 - **India, cities:** all figures are now the final counts of the 2011 census (Hyderabad 6,731,790, New Delhi 257,803). This settles the older doubt about Hyderabad.
 - **India, Bengali names:** Tagore and Satyajit Ray have their Bengali sound, no longer a Hindi one.
 
+### Audit batch 20 (Japan, Moldova, Turkey, Tajikistan, Bhutan, Tuvalu, Georgia)
+- **Hard facts missing from the pages,** now added with who gives the figures:
+  - Japan: the colonies, the war in China, Nanjing, Unit 731, forced labour, the "comfort women", the tolls of 1945, the disaster of 2011.
+  - Moldova: the deportations of 1941 and 1949, the murder of the Jews in 1941–1944, the famine of 1946–47, the dead of 1992.
+  - Turkey: the killing of Assyrians and Greeks, the population exchange of 1923, the 1955 pogrom, Dersim, the coups and the purge after 2016, the earthquakes of 2023.
+  - Tajikistan: Soviet repression and forced resettlement, the ban on the main opposition party, the end of term limits. The lead added the clashes on the Afghan border to Recent.
+  - Bhutan: the arrests, torture and forced departures of the Lhotshampa (Human Rights Watch), and the political prisoners.
+  - Tuvalu: the numbers of the slave raids of 1863.
+  - Georgia: the first republic, the Red Army in 1921, the executions of 1924, the Great Purge, 9 April 1989, the wars of 1991–93 and the expulsion of Georgians from Abkhazia. The government text says that Bidzina Ivanishvili is widely seen as the real ruler, and that he denies it.
+- **Bhutan, population:** the UN's figure for 2026 (802,214). The statistics office's page with 784,043 does not open.
+- **Moldova, population:** the office's provisional figure for 1 January 2026 (2,365,600); the towns keep the 2024 census.
+- **Turkey, cities:** the office publishes only province figures for the four cities. Each text now says so and gives an estimate for the city itself.
+- **Tuvalu, exports:** fishing licences and the .tv income stay in the list, labelled "income from abroad, not goods", because almost nothing else is sold abroad. Area 25 km² (25.14).
+- **Georgia, longest river:** the Alazani, 362 km in Georgia by the statistics office's table; the Mtkvari has 326 km there.
+- **Guessed stress marks removed** in Bhutan (35; Dzongkha is a tone language), Japan and Georgia: the page says "stress not known". Georgian keeps the usual Russian forms where a source prints them.
+- **Japan:** the disputed islands (Senkaku, Takeshima, the southern Kurils) are not on the page.
+- **First Recent blocks:** Japan and Georgia.
+
 ## Finland (Phase 2 sample)
 
 *Written before the audit of 24 Dec 2026. Where it differs from "Audit batch 19" or the source log, those are right.*
@@ -232,6 +254,8 @@ The owner asked (23 Dec 2026) for the remaining audits, the tracing of the 63 ea
 
 ## Georgia (Phase 2 sample)
 
+*Written before the audit of 24 Dec 2026. Where it differs from "Audit batch 20" or the source log, those are right.*
+
 - **Area:** 69,700 km² is Geostat's figure for the whole recognised territory (Environment 2024 publication), including Abkhazia and the Tskhinvali region (about 12,560 km², which Geostat's data do not otherwise cover).
 - **Population:** 3,929,581 from the 2024 census (Geostat, final results published June 2026). It doesn't include Abkhazia and South Ossetia, which Georgia doesn't control. The area (69,700 km²) does include them.
 - **Cities:** Tbilisi (1,331,485) and Batumi (235,668) come from Geostat's census report. Kutaisi (160,971) and Rustavi (132,047) are the 2024 census figures as given on Wikidata; the Geostat summary only gives their growth rates.
@@ -247,6 +271,8 @@ The owner asked (23 Dec 2026) for the remaining audits, the tracing of the 63 ea
 - **Religion and ethnic groups:** 2024 census. "Other or none" is calculated as the remainder.
 
 ## Japan (Phase 2 sample)
+
+*Written before the audit of 24 Dec 2026. Where it differs from "Audit batch 20" or the source log, those are right.*
 
 - **Population:** 122,972,528 from the 2025 census (the preliminary count was 123.05 million).
 - **City populations:**
@@ -1510,6 +1536,8 @@ AUT, DEU, HRV, HUN, CZE, POL, EST, LVA, SVK, FIN, FRA, GBR, IRL, ISL, ITA, JPN, 
 
 ### Moldova
 
+*Written before the audit of 24 Dec 2026. Where it differs from "Audit batch 20" or the source log, those are right.*
+
 - **Transnistria and the numbers:** the 2024 census (National Bureau of Statistics) did not cover Transnistria (the left bank of the Dniester and Bender), so the population (2,409,200 usually resident, estimated after coverage correction; 2,417,700 enumerated), ethnic groups, languages and religion all exclude it. `areaKm2` 33,846 is the whole state including Transnistria (the Bureau's own publications give only "33.8 thousand km²"; Wikipedia gives 33,843; CIA 33,851). Pages describe Transnistria neutrally: outside the government's control since 1992, recognised by no UN member.
 - **Cities and Tiraspol:** the statistics office publishes no figures for Tiraspol or Bender (not enumerated), so by the owner's method they are not ranked. Tiraspol, the largest city of Transnistria, was about 130,000 on the region's own 2015 count (from memory, not re-checked). Ranking used the city itself (Bălți 90,954, Ungheni 26,457, Durlești 26,308; Wikidata figures from the 2024 census, NBS rounds to 100). Chișinău: city 567,038, municipality about 720,100. Close call: Durlești is a separate town but in practice a suburb of Chișinău; Cahul and Orhei have about 22,200 each, so the third place depends on counting Durlești.
 - **Population base:** the Bureau's headline is 2,417,700 enumerated, 2,323,100 usually resident, and an "estimated usually resident population after net coverage" of 2,409,200, which its percentages use. I used 2,409,200; confirm the owner wants that rather than 2,417,700.
@@ -1764,6 +1792,8 @@ Georgia was written in Phase 2 (see above). Caspian Sea: the largest lake for Ru
 
 ### Tajikistan
 
+*Written before the audit of 24 Dec 2026. Where it differs from "Audit batch 20" or the source log, those are right.*
+
 ## Tajikistan (TJK)
 
 - **City populations:** latest town figures found are the Agency on Statistics' Demographic Yearbook 2024 (end of 2023): Khujand 203,800, Bokhtar 130,800, Kulob 110,400 (all "city" rows, so the town itself). Dushanbe is the Agency's about 1.292 million on 1 Jan 2026 (news release, rounded) and is the only 2026 figure. No end-2024 or 2025 city table was findable (the 2025 demographic yearbook URL did not exist yet). Istaravshan (66,600) is far behind, so the ranking is not a close call. The yearbook row "шањри Њисор" (346,800) is really the Hisor district, not the town, so it was ignored.
@@ -1825,6 +1855,8 @@ Georgia was written in Phase 2 (see above). Caspian Sea: the largest lake for Ru
 - **Map: Golan Heights.** Natural Earth draws the Golan as part of Israel. `src/maps/geo.ts` (`CUTS`) now cuts it off along an approximate pre-1967 line (the Jordan and the east shore of the Sea of Galilee) and draws it with Syria, as the UN regards it (Security Council resolution 497), matching the Crimea fix. The line is hand-drawn from coordinates and accurate to about a kilometre, enough for the 50m and 110m maps. (Installing a polygon library for this was refused by the permission system, so the split is a small function of our own.)
 
 ### Turkey
+
+*Written before the audit of 24 Dec 2026. Where it differs from "Audit batch 20" or the source log, those are right.*
 
 - **City populations:** TurkStat's ADNKS 2025 (31 Dec 2025, published 9 Feb 2026) gives only province figures for the 30 metropolitan provinces. Since 2012–14 these provinces cover whole provinces, and TurkStat counts all residents there as living in "il ve ilçe merkezleri", so there is no separate published figure for the urban core. I used the metropolitan province figure for all four (Istanbul 15,754,053; Ankara 5,910,320; İzmir 4,504,185; Bursa 3,263,011), the same method for each. Real urban areas are smaller (Ankara and Bursa include rural districts); UN urban-agglomeration estimates are about 15.0 M, 3.6 M, 2.65 M and 2.28 M. Ranking is the same either way (Antalya is fifth at 2,777,677). Figures were read from news reports of the TurkStat release (NTV, Daily Sabah/AA), not from the TurkStat tables themselves.
 - **Name:** "Türkiye" is the name in `native-names.json`; the UN accepted it in June 2022. English text keeps "Turkey" as the common name; the file calls it "Republic of Türkiye".
@@ -2552,6 +2584,8 @@ Owner's rule: recent news (sport results, single events, anything from 2025 on) 
 - Lead review: the March 2026 election (RSP 182 of 275) and Balendra Shah's swearing-in (27 Mar 2026) checked on the web; no later change of prime minister found. Pictures checked. Two words may get a real recording later (`npm run data:audio -- NPL --upgrade`).
 
 ### Bhutan (BTN)
+
+*Written before the audit of 24 Dec 2026. Where it differs from "Audit batch 20" or the source log, those are right.*
 
 - **Population.** Used the National Statistics Bureau's 2025 projection (784,043, "National Population Projection 2017–47", from its quarterly indicators); the 2017 census counted 727,145. UN World Population Prospects 2024 gives about 797,000 for 2025 (about 12,000 higher). The NSB's own 2025 figure was found only through a search summary of the quarterly bulletin, not by opening the PDF.
 - **Area.** 38,394 km² (the figure usually given; the NSB statistical yearbook was not opened).
@@ -3720,6 +3754,8 @@ Owner's rule: recent news (sport results, single events, anything from 2025 on) 
 
 ### Tuvalu (TUV)
 
+*Written before the audit of 24 Dec 2026. Where it differs from "Audit batch 20" or the source log, those are right.*
+
 #### Tuvalu (Phase 8)
 
 - **Population:** 10,632 from the 2022 census (Tuvalu Central Statistics Division, island table via citypopulation.de and SPC; the nine island figures add up to it). Wikipedia gives 10,643 for the same census; the difference was not explained. The Wikipedia island page lists Vaitupu as 1,077, the other sources as 1,007 (down from 1,555 in 2012); I used 1,007 because it makes the table add up.
@@ -4764,6 +4800,33 @@ Error check and source tracing in one pass. All of them have a complete source l
 - **Finland:** the deaths in the camps of 1918 (some 12,500, or 12,000 to 14,000 with executions). The stress of Edelfelt is in no source, so none is shown.
 - **India:** Nehru's flag at the Red Fort: 16 August 1947 (two opened pages; Wikipedia says the 15th); slum dwellers in Mumbai (42% in the census, about half by wider definitions); the Indus inside India (700 or 1,114 km); Kalidasa's century; the dead of 1984 and 2002, given with the official and other counts. The stress of Chilika, Rahman, Harmandir Sahib and Ellora is in no source, so none is shown.
 - UNESCO, Britannica and several official sites refuse automated access, so many facts rest on Wikipedia, opened for each of them.
+
+## Audit batch 20: Japan, Moldova, Turkey, Tajikistan, Bhutan, Tuvalu and Georgia (24 Dec 2026)
+
+Tracing of countries that had an error check before the rule "no source, no claim". All seven now have a complete source log and are off the backlog list.
+
+| Country | Errors | No source (removed or reworded) | Outdated | Rule breaks | Doubtful |
+|---|---|---|---|---|---|
+| Moldova | 9 | 31 | 2 | 3 | 0 |
+| Japan | 22 | 17 | 2 | 3 | 0 |
+| Bhutan | 28 | 51 | 4 | 0 | 3 |
+| Tuvalu | 11 | 10 | 2 | 8 | 1 |
+| Tajikistan | 26 | 28 | 9 | 0 | 0 |
+| Turkey | 25 | 16 | 1 | 7 | 0 |
+| Georgia | 30 | 28 | 2 | 2 | 5 |
+
+### Found here, checked everywhere
+- **A space lost before ".tv"** in Tuvalu's text came from the lead's own apply script. The script is fixed; no other country was affected.
+
+### Doubts, where sources disagree
+- **Moldova:** the church on the ridge at Old Orhei (1905 or 1915); the Prut as border (681 to 711 km); the Holocaust toll in Transnistria (two ranges from the US Holocaust Memorial Museum); who founded Căpriana.
+- **Japan:** nine stresses (Osaka, Nagoya, Hokusai, Hiroshige, Murasaki, two dishes, Naruhito, Takaichi); karaoke, which the Philippines also claims; Lake Biwa (669 or 670 km²); the victims of Unit 731 (3,000 to 14,000); the deaths of the Kumamoto earthquake (38 or 43).
+- **Bhutan:** no source ranks all lakes (Thorthormi is the largest of the dangerous glacial lakes of the Pho Chhu); the Third King's birth (1928 or 1929); Aku Tongmi (1913 or 1916); Phurba Namgay (1963 or 1964); the walk to the Tiger's Nest (3 to 4 km); the largest dzong (Trongsa or Jakar); the last vowel of ngultrum.
+- **Tuvalu:** the people taken in 1863 (250 and 171 by Maude, 200 and 180 by Murray); the highest point (4.6 m on Niulakita or 7.2 m on Nanumaga); the governor-general's Russian name (Пенехуро or Пенихуро).
+- **Tajikistan:** the civil war's toll (20,000 to 150,000). The newest page naming the Prime Minister is from October 2026.
+- **Turkey:** the dead of Smyrna 1922 (10,000 to 180,000), of the Istanbul pogrom of 1955 (13 to 37 or more) and of Dersim (13,806 to 70,000); the Greek and Assyrian tolls; Ararat (5,137 or 5,165 m); how many works by Itri survive; the order of exports (by customs groups; the exporters' assembly puts chemicals second).
+- **Georgia:** Narikala's ruin in 1827 (explosion or earthquake); the year of Pirosmani's Bear in the Moonlight (none shown); Saint Nino's dates; Martvili's depth (none shown); Rustavi's distance from Tbilisi (11 or 20 km).
+- UNESCO and several statistics offices (Bhutan, Turkey) refuse automated access, so those facts rest on Wikipedia or on news agencies that quote them.
 
 ## City lists under the suburb rule (20 Dec 2026)
 

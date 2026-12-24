@@ -1,23 +1,24 @@
 {
   "iso3": "GEO",
   "system": "Parliamentary republic",
-  "summary": "Georgia's Prime Minister holds the executive power and the ruling Georgian Dream party has governed since 2012. The President, now chosen by an electoral college rather than the people, is a largely ceremonial head of state. Georgian Dream's honorary chairman, Bidzina Ivanishvili, holds no state office. Opposition parties and some foreign governments dispute the 2024 election.",
+  "summary": "Georgia's Prime Minister holds the executive power, and the Georgian Dream party has governed since 2012. The President, now chosen by an electoral college rather than the people, is a largely ceremonial head of state. The billionaire Bidzina Ivanishvili, founder and honorary chairman of Georgian Dream, holds no state office but is widely seen as the real ruler; he denies it. The opposition rejects the 2024 election as rigged, and the European Parliament does not recognise the authorities it produced.",
   "leaders": [
     {
       "role": "President",
       "name": "Mikheil Kavelashvili",
       "ru": "Михаил Кавелашвили",
       "native": {
-        "text": "მიხეილ კაველაშვილი",
-        "latin": "Mikheil Kavelashvili",
-        "simpleEn": "mee-khay-EEL ka-ve-LASH-vee-lee",
-        "simpleRu": "михеи́л кавела́швили",
-        "audio": "GEO/audio/word-29f6b7.m4a",
+        "text": "მიხეილ ყაველაშვილი",
+        "latin": "Mikheil Qavelashvili",
+        "simpleEn": "mee-kheh-eel kah-veh-lahsh-vee-lee",
+        "simpleRu": "михеил кавелашвили",
+        "stressUnknown": true,
+        "audio": "GEO/audio/word-99c4da.m4a",
         "audioBy": "Computer voice (Microsoft)"
       },
       "since": "December 2024",
       "headOf": "state",
-      "power": "Head of state, chosen by an electoral college. Signs laws and represents the country; the previous president, Salome Zourabichvili, disputed his election.",
+      "power": "Head of state, chosen by an electoral college. Represents the country abroad and can grant pardons. The previous president, Salome Zourabichvili, disputed his election.",
       "portrait": {
         "commons": "File:Mikheil Kavelashvili - President of Georgia.jpg",
         "thumb": "GEO/mikheil-kavelashvili-president-of-georgia-13f2c1-leader.webp",
@@ -37,10 +38,11 @@
       "native": {
         "text": "ირაკლი კობახიძე",
         "latin": "Irakli Kobakhidze",
-        "simpleEn": "ee-RAK-lee ko-ba-KHEE-dze",
-        "simpleRu": "ира́кли кобахи́дзе",
+        "simpleEn": "ee-rahk-lee koh-bah-khee-dzeh",
+        "simpleRu": "иракли кобахидзе",
         "audio": "GEO/audio/word-1a1ad2.m4a",
-        "audioBy": "Computer voice (Microsoft)"
+        "audioBy": "Computer voice (Microsoft)",
+        "stressUnknown": true
       },
       "since": "February 2024",
       "headOf": "government",
@@ -61,8 +63,8 @@
   ],
   "checked": "December 2026",
   "sources": [
-    "https://info.imedi.ge/en/politics/10808/georgian-pm-says-mamuka-mdinaradze-deserves-nothing-but-gratitude-after-political-exit",
+    "https://georgiatoday.ge/kavelashvili-i-trust-the-constitutional-court-opposition-actions-aim-to-destabilize-georgia/",
     "https://en.wikipedia.org/wiki/President_of_Georgia",
-    "https://info.imedi.ge/en/politics/10808/georgian-pm-says-mamuka-mdinaradze-deserves-nothing-but-gratitude-after-political-exit"
+    "https://en.wikipedia.org/wiki/Irakli_Kobakhidze"
   ]
 }
