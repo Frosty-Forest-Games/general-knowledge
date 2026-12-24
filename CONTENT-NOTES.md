@@ -25,7 +25,10 @@ Dated; check each item on or soon after its date, update the files, then delete 
 - **2027:** the law fixing the words of San Marino's anthem (SMR anthem note); whether the EU agreement of Andorra and San Marino enters into force (AND, SMR recent blocks); the war between Afghanistan and Pakistan (AFG recent block).
 - **February 2027:** India, Census 2027 population count (first results later); update IND population (now UN WPP 2024) and cities (now 2011 census).
 - **Ongoing:** Indonesia's capital: Jakarta until a presidential decree moves it to Nusantara (Constitutional Court, May 2026); update IDN capitals when one is issued.
-- **February 2027:** Myanmar's planned peace conference (Min Aung Hlaing, Nov 2026); MMR recent block.
+- **5–9 February 2027:** Myanmar's peace conference; also Aung San Suu Kyi's house arrest and what follows the World Court's ruling of 19 November 2026 (MMR recent block).
+- **Ongoing:** the Iran war in the Gulf: strikes, the truce, shipping through Hormuz, gas and oil exports (BHR, KWT, OMN, QAT recent blocks); the appeals of the 64 people sentenced to life in Bahrain; revoked citizenships in Kuwait.
+- **2027:** Timor-Leste's presidential election (gov/TLS.json); Yemen: confirm the prime minister in a dated news page (gov/YEM.json).
+- **December 2027:** Bahrain's postponed parliamentary election (gov/BHR.json). **May 2028:** the end of the suspension of Kuwait's parliament (gov/KWT.json).
 - **1 July 2027:** the World Bank's new income groups (16 country files name one: search for "-income").
 - **2027:** Pakse's proposed new name (LAO). Cambodia/Thailand border and sea-boundary talks (KHM, THA recent blocks); Najib's appeal (MYS).
 - **January 2027:** Pakistan: the war with Afghanistan (PAK, AFG), the Reko Diq mine, the Iran talks; the Mecca pact and new members (PAK, SAU, TUR); Vietnam's tariff talks with the US and the second tour into Sơn Đoòng (VNM).
@@ -245,6 +248,21 @@ The owner asked (23 Dec 2026) for the remaining audits, the tracing of the 63 ea
 - **Cambodia, cities:** 2019 census, population of each municipality (krong). Serei Saophoan (99,019) replaces Ta Khmau, a suburb of Phnom Penh; Poipet (98,934) is just behind it. Phnom Penh is the 2024 survey's figure (2,352,851).
 - **Turkmenistan, pictures:** the river and the highest peak are photographed from the Uzbek side; no free picture from inside was found on 24 December.
 - **Maldives:** added slavery, torture and unfair trials under Gayoom, the 1988 coup attempt, Havaru Thinadhoo, and the treatment of migrant workers. Hithadhoo's text says that Hulhudhoo and Meedhoo left Addu City. Highest point 2.4 m on Villingili; the Thaana spelling of Dhadimagi Kilhi was from memory and is gone.
+
+### Audit batch 22 (Nepal, Myanmar, Brunei, Timor-Leste, Bahrain, Kuwait, Oman, Qatar, Yemen)
+- **Hard facts missing from the pages,** now added with who gives the figures:
+  - The Gulf: slavery and divers' debts in the pearl trade (Bahrain until 1937, Kuwait until 1949, Qatar until 1952, Oman until 1970), the kafala system, banned parties and stripped citizenships, and what the war of 2026 did to each country.
+  - Kuwait: the driving out of most Palestinians around the war of 1991; the stateless Bidoon.
+  - Oman: the protests of 2011. Bahrain: the State Security Law of 1974–2001.
+  - Nepal: slavery until 1924, the Tharu driven out for Chitwan National Park, the flood of August 2026.
+  - Myanmar: the dead of the Japanese occupation and the Death Railway, Cyclone Nargis, the number of Rohingya killed in 2017, both tolls of 1988.
+  - Brunei: the Japanese occupation, the state of emergency since 1962, limits on press, assembly and religion.
+- **Religion shares** now follow Pew's 2020 figures in Bahrain and Oman. Myanmar keeps the 2014 census, because the 2024 census covered only 62.6% of the people.
+- **Myanmar, cities:** 2024 census. **Bahrain, exports:** crude oil is not among them; all of it is refined first.
+- **Stress not known:** 37 Burmese and 24 Nepali words have no published stress, so the marks are gone.
+- **Timor-Leste:** the Manufahi revolt and forced labour, the dead of the Japanese occupation, the full range of deaths counted by the truth commission, the crisis of 2006 and the attack on the president in 2008 are now on the page. The toll of Santa Cruz is given with each source's own number.
+- **Yemen:** slavery (until 1962 and 1967), the forced conversion of Jewish orphans, the departure of the Jews, the southern civil war of 1986, the dead of 1962–70 and 1994, cholera, child soldiers, the protesters shot on 18 March 2011, and the collapse of the truce in July 2026 are now on the page. The summary names those who rule in Sanaa.
+- **Marib picture:** Commons files the first photo under another temple; its place (15.4032, 45.3428) matches the Barran Temple, so it stays.
 
 ## Finland (Phase 2 sample)
 
@@ -2179,6 +2197,8 @@ Armenian genocide terminology (Armenia, most historians and 36 states vs Turkey)
 
 ### Yemen
 
+*Written before the audit of 24 Dec 2026. Where it differs from "Audit batch 22" or the source log, those are right.*
+
 - **Re-check (fast-moving war):** the control picture is as of 12 December 2026, from Al Jazeera (2 December: Houthis took the government's Red Sea coast in September 2026, besiege Taiz, are about 60 km from Aden; 25 and 30 November: Saudi-Houthi strikes, Houthi ceasefire proposal sent via Oman, Saudi side asks for the UN roadmap) and from search summaries (STC takeover of Hadramawt/al-Mahra in December 2025, government forces back in Aden on 7 January 2026, STC "dissolution" announced and disputed, STC later relaunched under another name and rallied in Aden in late November 2026; UAE withdrawal). I could not open the House of Commons Library briefing (HTTP 403), so exact dates for the STC episode (Hadramawt, Saudi strike on Mukalla, Zubaidi's flight) come only from secondary summaries; the file gives only month-level dates. Re-check before launch.
 - **Office holders not in this file** (gov file is the lead's): search results say Shaya al-Zindani became prime minister in January-February 2026 (replacing Salem bin Breik), Rashad al-Alimi chairs the PLC, and a PLC member (Faraj al-Bahsani) was removed in January 2026. Not verified against primary sources.
 - **Houthi-Saudi war 2026:** dates (Houthi "maritime blockade of Saudi Arabia" 20 July, attacks on Yanbu and Jazan 25 July, Saudi crude loading stopped in August, Jizan and Jeddah attacks 25 November) come from search summaries of Long War Journal, Bloomberg, Al Jazeera. The file says only "fighting resumes in July 2026". One search result also mentions an Iran war from 28 February 2026 and Houthi strikes on Israel from 28 March, later paused; left out of the file. An Al Jazeera piece from July 2026 on "resumption of oil exports" was not confirmed, so the file uses the World Bank (April 2026): government oil exports still blocked.
@@ -2200,6 +2220,8 @@ Armenian genocide terminology (Armenia, most historians and 36 states vs Turkey)
 - **Lead review (12 Dec 2026):** war line confirmed against Al Jazeera (30 Nov 2026); added that the Houthis were within about 60 km of Aden in late November. Marib now leads with the Barran (Arsh Bilqis) temple; the dam photo is probably the modern 1986 dam.
 
 ### Oman
+
+*Written before the audit of 24 Dec 2026. Where it differs from "Audit batch 22" or the source log, those are right.*
 
 - **Population:** 5,359,557 at the end of 2025 (NCSI; I could only reach it through Muscat Daily's report of the NCSI figures, not the NCSI table itself). Omanis 3,039,348 (56.7%), expatriates 2,320,209 (43.3%). The NCSI site and later bulletins give slightly different splits (mid-2026: about 5.40 million, 43.25% expatriates).
 - **Area:** 309,500 km² is the commonly given official figure (also the Factbook's); I did not reach an NCSI page that states it, so treat it as "commonly cited".
@@ -2249,6 +2271,8 @@ Armenian genocide terminology (Armenia, most historians and 36 states vs Turkey)
 
 ### Qatar
 
+*Written before the audit of 24 Dec 2026. Where it differs from "Audit batch 22" or the source log, those are right.*
+
 - **Cities (method).** Qatar publishes census figures only for its 8 municipalities (and 90 numbered zones that do not match towns), so all rankings use the 2020 census municipality figure (via citypopulation.de): Doha 1,186,023 (capital), Al Rayyan 826,786, Al Wakrah 265,102, Al Shahaniya 161,240, Umm Salal 149,701, Al Khor 140,453, Al Daayen 100,083, Al Shamal 16,730; state 2,846,118. Third place (Al Shahaniya) is a close call and not a "city" in the usual sense: a huge desert municipality, 74,576 of its people in the Rawdat Rashed zone. Umm Salal and Al Khor (the better-known town) are within about 15% of it. Al Rayyan and Al Wakrah are wider than their towns. Doha municipality includes about 314,000 people in the Industrial Area zone. Coordinates for Al Shahaniya are approximate.
 - **Population.** 3,214,609 at the end of December 2025 (National Planning Council, as reported by The Peninsula, 5 Jan 2026). The same article cites 3,340,858 for the end of November 2025, higher than December, with no explanation: monthly figures swing with workers arriving and leaving. The share of Qataris (about 12%) is from the 2020 census split estimated by the GLMM programme (340,349 Qataris of 2,846,118), not a figure published by Qatar for 2025; other sources say 10.5% to 12%.
 - **Area.** 11,586 km² (CIA World Factbook archive); other sources give 11,437 to 11,607 km². The official figure was not found online.
@@ -2268,6 +2292,8 @@ Armenian genocide terminology (Armenia, most historians and 36 states vs Turkey)
 - **Lead review (13 Dec 2026):** World Cup Group B confirmed (Qatar last with one point; 1–3 to Bosnia). Gov file corrected: the Shura Council has been fully appointed since the 2024 referendum. Cities are municipalities (Qatar publishes nothing smaller).
 
 ### Bahrain
+
+*Written before the audit of 24 Dec 2026. Where it differs from "Audit batch 22" or the source log, those are right.*
 
 - **City populations (biggest doubt).** iGA's published 2020 census tables give governorates and health-centre catchments, not towns, so there is no recent official town figure. All four cities use the 2001 census urban populations (Central Informatics Organisation, via citypopulation.de): Manama 143,035, Muharraq 91,307, Riffa 79,550 (includes Awali), Hamad Town 52,718. Same method and year for all, but 25 years old; by the 2020 health-centre tables Riffa (East Riffa 109,492 plus neighbouring catchments) is almost certainly now bigger than Muharraq, and Hamad Town (49,485 catchment), Isa Town (48,751) and A'ali (39,759) are close to each other, so the third place is a close call. Wikidata/Wikipedia show other numbers (Manama 297,502 in 2012, Riffa 115,495 in 2012, Muharraq 176,583 undated, Hamad Town 133,550 undated) with no clear source or unit; not used. Re-check if iGA publishes locality results.
 - **Capital Governorate 2020.** The MoH/iGA table gives 534,939; Wikipedia gives 548,345. That MoH table totals 1,472,204 while the census total is 1,501,635 (different basis). The file says "about 535,000".
@@ -2290,6 +2316,8 @@ Armenian genocide terminology (Armenia, most historians and 36 states vs Turkey)
 - **Lead review (13 Dec 2026):** Royal order of 29 April 2026 extending parliament's term by a year, Balqees Fakhro's death (3 Oct 2026) and the Bahrain GP at Sepang (4 Oct 2026, Verstappen) confirmed and put in `recent`. City figures are all 2001 census (nothing newer published for towns).
 
 ### Kuwait
+
+*Written before the audit of 24 Dec 2026. Where it differs from "Audit batch 22" or the source log, those are right.*
 
 - **Cities (unit and year):** all four use the Central Statistical Bureau 2021 census, via citypopulation.de: Kuwait City proper 55,159 (the "Al-Kuwayt" locality, i.e. Sharq, Qibla and the other old central districts; the Capital Governorate has 574,839), Salmiya 282,541, Jleeb Al-Shuyoukh 271,168, Farwaniya 250,676. Salmiya, Jleeb and Farwaniya are census districts (areas), not municipalities; Kuwait has no municipal cities. PACI's June 2025 area figures (Salmiya 331,462, Farwaniya 309,871, Jleeb 282,263, Hawalli 242,214, Mahboula 230,854, via Times Kuwait) swap Farwaniya and Jleeb in rank. Jahra and Sabah Al-Salem are smaller as districts (Jahra 68,023 and Sabah Al-Salem 88,904 in 2021). I did not find PACI's figure for Kuwait City proper, hence the census for all.
 - **Jleeb Al-Shuyoukh has no photo:** Commons has nothing for it. Farwaniya's photo (a street with buildings) is weak; Salmiya's is a seafront wall at dusk.
@@ -2580,6 +2608,8 @@ Owner's rule: recent news (sport results, single events, anything from 2025 on) 
 
 ### Nepal (NPL)
 
+*Written before the audit of 24 Dec 2026. Where it differs from "Audit batch 22" or the source log, those are right.*
+
 - **Population.** Used the UN World Population Prospects 2024 mid-2025 estimate (29,618,118, read from Worldometer's copy of the UN table). The 2021 census (National Statistics Office) counted 29,164,578. Some models (Macrotrends, IFs) give about 31.6 million; not used. Re-check when the NSO publishes a new estimate.
 - **City populations (2021 census).** The figures used are the ones listed on citypopulation.de from the Central Bureau of Statistics release (Kathmandu 862,400; Pokhara 513,504; Bharatpur 369,268; Lalitpur 294,098; Birgunj 272,382 is fifth). Wikidata and some Wikipedia tables give a second set (Kathmandu 845,767, Bharatpur 369,377, Lalitpur 299,843, Pokhara 599,504) that appears to come from a different release or to include institutional population; Pokhara's 599,504 cannot be right for the city (Kaski district in total has 600,051). I could not open the NSO report itself, so the ranking (Pokhara, Bharatpur, Lalitpur) is safe but the exact numbers should be checked against the NSO tables.
 - **Area.** 147,181 km² (Survey Department of Nepal, UN-GGIM country report). The figure 147,516 km² that many sources quote is the area including the Kalapani, Lipulekh and Limpiyadhura strip (about 335 km²) that Nepal's 2020 map claims and India administers. The coat of arms shows the 2020 map; the text says India also claims it. A 2020 news report says the Survey Department proposed 148,067 km² after re-measuring; not official.
@@ -2778,6 +2808,8 @@ Owner's rule: recent news (sport results, single events, anything from 2025 on) 
 - MYS and KHM must list THA as a sea neighbour when written.
 
 ### Myanmar (MMR)
+
+*Written before the audit of 24 Dec 2026. Where it differs from "Audit batch 22" or the source log, those are right.*
 
 - **Name Burma / Myanmar.** The country file uses "Myanmar" (UN, ASEAN and the 1989 official English name). The timeline says the junta changed the English name in 1989 and uses "Burma" for the country before that. In Burmese both Bama (spoken) and Myanma (formal) are old words. `native-names.json` gives မြန်မာ with latin "Myanma": fine.
 - **Cities (2014 census, urban population of the town; the 2024 census is partly estimated and has no comparable city table).** From the census Union report (Vol. 2, Table A-3): Yangon 5,160,512 is the urban population of the whole of Yangon Region (the city plus built-up outskirts such as Thanlyin); citypopulation.de gives 4,728,524 for the narrower city. Mandalay 1,225,546 is the sum of its five central townships (Aungmyaythazan, Chanayethazan, Mahaaungmyay, Chanmyathazi, Pyigyitagon); with Amarapura it would be about 1.31 million. Third place is close: Taunggyi 264,804 (urban part of the township), Bago 254,424, Mawlamyine 253,734, Myitkyina 243,031. Taunggyi wins by about 10,000 over Bago, and the choice would change with any other method (citypopulation.de, which counts only a core, ranks Bago and Mawlamyine above Taunggyi at 168,393).
@@ -3981,6 +4013,8 @@ Owner's rule: recent news (sport results, single events, anything from 2025 on) 
 
 ### Brunei (BRN)
 
+*Written before the audit of 24 Dec 2026. Where it differs from "Audit batch 22" or the source log, those are right.*
+
 - **Cities and the suburb rule.** DEPS (via citypopulation.de, 2021 census, urban areas): Bandar Seri Begawan 266,682 (the urban area; the municipality alone is 82,437), Kuala Belait 27,819, Seria 16,340, Tutong 8,596 (next: Lumut 7,640). Suburbs of the capital inside its urban area (Gadong, Berakas, Kiulap, Jerudong and others) are skipped. Seria is only about 15 km from Kuala Belait but is a separate urban area in the census, so it is kept; Tutong is a district capital town but districts are not provinces, so the capital exception was not used. We could not open the DEPS annex tables directly (the PDF could not be read); the figures come from citypopulation.de quoting DEPS.
 - **Population.** 458,600 (mid-2025, DEPS Population Estimates 2025, released April 2026); 76.7% citizens, 5.8% permanent residents, 17.5% temporary residents. Ethnic shares (Malay 73.5, Chinese 9.7, others 16.8) are of the whole population; DEPS counts Malays of other countries as Malay in 2025 but not in 2021.
 - **Religion.** 2021 census: Muslim 82.1% (362,035 of 440,715). The other shares (Christian 6.7, Buddhist 6.3, other 4.9) come from a Wikipedia table of the census, not from the DEPS tables; an ASEAN listing gives 80.7% Muslim for 2023.
@@ -4004,6 +4038,8 @@ Owner's rule: recent news (sport results, single events, anything from 2025 on) 
 ### Timor-Leste (TLS)
 
 #### Timor-Leste (TLS)
+
+*Written before the audit of 24 Dec 2026. Where it differs from "Audit batch 22" or the source log, those are right.*
 
 - **Name and language:** `native-names.json` lists Portuguese first (Timor-Leste, `pt`), then Tetum (Timór Lorosaʼe, `tet`), so the audio script's "main language" is Portuguese. Every Tetum word in the file therefore carries `lang: "tet"` and Portuguese personal names `lang: "pt"`. `edge-tts` has no Tetum voice: Tetum words get a real Lingua Libre recording only if one exists, otherwise the device voice. Tetum IPA and phonetics (batar da'an, ikan sunu, Pante Makasar, Jaku, Ira Lalaru) are less certain than the Portuguese ones.
 - **Population:** 1,341,737 (final 2022 census, INETL, via citypopulation.de). The preliminary report gave 1,340,434; the Wikipedia municipality table still shows the preliminary numbers.
@@ -4888,6 +4924,33 @@ Tracing of countries that had an error check before the rule "no source, no clai
 - **Laos:** the toll of the 2018 dam collapse; Fa Ngum's death; how many seats voters fill; the height of Phou Bia (2,817 to 2,830 m). The largest lake is left out: no source ranks them.
 - **Cambodia:** the shares of small ethnic groups; the dead of the fighting with Thailand in December 2025; the Tonlé Sap in the wet season (12,000 to 26,000 km²); Sinn Sisamouth's birth year.
 - **Maldives:** the highest point (2.4 or 5.1 m); the dead of Havaru Thinadhoo in 1962 (up to 4,000, one estimate, read on Wikipedia only). No source gives the stress of Dhivehi words, so the page says "stress not known" (except for Malé). No date was found for the end of slavery.
+
+## Audit batch 22: Nepal, Myanmar, Brunei, Timor-Leste, Bahrain, Kuwait, Oman, Qatar and Yemen (24 Dec 2026)
+
+Tracing of countries that had an error check before the rule "no source, no claim". All 9 now have a complete source log and are off the backlog list.
+
+| Country | Errors | No source (removed or reworded) | Outdated | Rule breaks | Doubtful |
+|---|---|---|---|---|---|
+| Nepal | 22 | 26 | 1 | 5 | 4 |
+| Myanmar | 13 | 25 | 6 | 3 | 1 |
+| Brunei | 19 | 10 | 0 | 2 | 2 |
+| Timor-Leste | 18 | 33 | 1 | 1 | 1 |
+| Bahrain | 22 | 31 | 3 | 7 | 0 |
+| Kuwait | 6 | 27 | 0 | 2 | 1 |
+| Oman | 15 | 20 | 2 | 0 | 2 |
+| Qatar | 18 | 20 | 2 | 3 | 2 |
+| Yemen | 25 | 29 | 2 | 3 | 2 |
+
+### Doubts, where sources disagree
+- **Nepal:** the 2021 census figures of Kathmandu, Pokhara and Birgunj (Wikipedia's city pages give others; the statistics office's table does not open); the White Pagoda (1279 or 1279–1288); Muna Madan (1930 or 1936); the flood of 26 August 2026 (1,468 bodies and 3,915 declared dead by the government; Wikipedia: 5,366 dead, 1,370 missing).
+- **Myanmar:** the third city: Bago (276,987, counted) is shown, but Myitkyina (312,700, partly an estimate) may be bigger, and the text says so. How many ministers died with Aung San; the death years of Saya Chone and Saw Mya Aye Kyi; the end of the Pyu cities.
+- **Brunei:** the anthem's authors and year; Bukit Pagon (1,841 to 1,850 m); the minaret (50.6 or 52 m); whether Bolkiah was the fifth or sixth sultan (no number shown); whose portrait is on the new 500-dollar note of March 2026.
+- **Bahrain:** city figures are from the 2001 census, because the 2020 census is published only by governorate; where bin Faris recorded (Baghdad or Basra); the founding of the Khamis Mosque. The report on Bahraini strikes inside Iran is the Wall Street Journal's, read second-hand.
+- **Kuwait:** al-Faraj's birth (1898 or 1899); the death of Sabah I (1762 or 1776); how many Palestinians left during the occupation and how many were driven out after it; the 2026 war dead come from Wikipedia only.
+- **Oman:** the imam's election (1744 or 1749); Jebel Shams (3,005 to 3,018 m); the author of the anthem's words; the end of the Dhofar war (1975, 1976 or 1979).
+- **Qatar:** area (11,586 km² kept); Al Khor (zone figure 91,585; a university paper has 61,877 for the town); the year of the film Smicha.
+- **Timor-Leste:** exports: coffee is shown first, because oil exports are now nil, although oil still earned more in the full year 2025. Longest river: Lacló, 80 km (statistics office); Wikipedia contradicts itself (Loes 123 or 80 km, Lacló 80 or 110). The "Palomita Law" bill was dropped, since the only page about it refused access.
+- **Yemen:** the prime minister is named by Wikipedia (24 December) and by a news page of 12 September; no page of December was found. Area (527,968 km², World Bank; Wikipedia 455,503); Sara Ishaq's birth (1984 or 1982); Saleh's birth (1942 or 1947); Socotra's 44,120 people come from a Wikipedia table for 2004. UNESCO's site refused access, so those facts rest on Wikipedia. The film "Karama Has No Walls": one page names two cameramen, another speaks of three.
 
 ## City lists under the suburb rule (20 Dec 2026)
 

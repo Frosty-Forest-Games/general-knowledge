@@ -1,0 +1,3391 @@
+[
+ {
+  "paths": [
+   "names.en",
+   "names.official",
+   "official:en"
+  ],
+  "says": "Oman, officially the Sultanate of Oman",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Oman",
+   "https://www.fm.gov.om/en/about-oman/state/key-facts/"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "names.ru",
+   "official:ru"
+  ],
+  "says": "Ома́н, официальное название — Султана́т Ома́н",
+  "sources": [
+   "https://ru.wikipedia.org/wiki/Оман"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "names.native.0.language",
+   "names.native.0.script",
+   "names.native.0.latin",
+   "names.native.0.ipa"
+  ],
+  "says": "Arabic عُمَان ʿUmān, IPA [ʕʊˈmaːn]; Arabic is the official language",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Oman",
+   "https://ru.wikipedia.org/wiki/Оман"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "names.native.0.simpleEn",
+   "names.native.0.simpleRu"
+  ],
+  "says": "IPA [ʕʊˈmaːn], stress on the last syllable; Russian Ома́н",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Oman",
+   "https://ru.wikipedia.org/wiki/Оман"
+  ],
+  "opened": "2026-12-24",
+  "rule": "respelt from the IPA"
+ },
+ {
+  "paths": [
+   "official:native.0.text",
+   "official:native.0.latin"
+  ],
+  "says": "سلطنة عُمان, Salṭanat ʿUmān",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Oman"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "official:native.0.simpleEn",
+   "official:native.0.simpleRu"
+  ],
+  "says": "Salṭanat has a light second-to-last syllable: the rules are insufficient and speakers differ, so no stress is marked",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Standard_Arabic_phonology"
+  ],
+  "opened": "2026-12-24",
+  "rule": "respelt from the romanisation, without a stress mark"
+ },
+ {
+  "paths": [
+   "hook"
+  ],
+  "covers": "Frankincense",
+  "says": "frankincense in Dhofar",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Land_of_Frankincense"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "hook"
+  ],
+  "covers": "forts and wadis on the Arabian Sea, ruled by a sultan and a quiet mediator between rivals",
+  "says": "forts such as Nizwa and Bahla, wadis, Arabian Sea coast; Sultan is head of state; Oman acts as a quiet diplomatic go-between for Iran and the United States",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Nizwa_Fort",
+   "https://www.fm.gov.om/en/about-oman/state/head-of-state/",
+   "https://www.everycrsreport.com/files/2026-11-04_RS21534_3f8b742f9c05c46f3bbc74c7761c4038ba869090.html"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "capitals.0.name"
+  ],
+  "says": "Capital: Muscat",
+  "sources": [
+   "https://www.fm.gov.om/en/about-oman/state/key-facts/",
+   "https://en.wikipedia.org/wiki/Muscat"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "capitals.0.native.text",
+   "capitals.0.native.latin"
+  ],
+  "says": "مَسْقَط, Masqaṭ",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Muscat"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "capitals.0.native.simpleEn",
+   "capitals.0.native.simpleRu"
+  ],
+  "says": "IPA [ˈmasqatˤ]; Russian Маска́т is a different, Russian stress",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Muscat",
+   "https://ru.wikipedia.org/wiki/Маскат"
+  ],
+  "opened": "2026-12-24",
+  "rule": "respelt from the Arabic IPA, stress on the first syllable"
+ },
+ {
+  "paths": [
+   "capitals.0.lat",
+   "capitals.0.lon"
+  ],
+  "says": "Coordinates of Muscat 23.6139, 58.5922",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q3826"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "capitals.0.population",
+   "capitals.0.year"
+  ],
+  "says": "2020 census: Muscat governorate 1,302,440",
+  "sources": [
+   "https://www.citypopulation.de/en/oman/cities/"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "capitals.0.location"
+  ],
+  "covers": "north-east, on the Gulf of Oman, between the sea and the Hajar Mountains",
+  "says": "On the Gulf of Oman in north-east Oman, with the Hajar Mountains behind the city",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Muscat"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "capitals.0.founded"
+  ],
+  "covers": "ancient port; seat of the Al Said sultans from the late 18th century",
+  "says": "Port known since the 1st century CE; capital moved from Rustaq to Muscat in 1784 by Hamad bin Said of the Al Said and kept there since",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Muscat",
+   "https://en.wikipedia.org/wiki/Hamad_bin_Said"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "capitals.0.about"
+  ],
+  "covers": "Muscat is a long coastal city of white buildings strung along the Gulf of Oman, with mountains behind",
+  "says": "Muscat lies on the Gulf of Oman; low-lying white buildings are typical; the Hajar Mountains dominate the view",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Muscat"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "capitals.0.about"
+  ],
+  "covers": "The figure is the 2020 census count for the whole Muscat Governorate",
+  "says": "2020 census: Muscat governorate 1,302,440; localities Seeb 470,878, Bawshar 362,523, Matrah 230,881, Al Amrat 96,384, Muscat town 24,099. The city area is made up of six wilayats",
+  "sources": [
+   "https://www.citypopulation.de/en/oman/cities/",
+   "https://en.wikipedia.org/wiki/Muscat"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "capitals.0.about"
+  ],
+  "covers": "NCSI, the statistics office, counted 1,542,619 people in the governorate at the end of June 2026",
+  "says": "NCSI bulletin: Muscat Governorate 1,542,619 people by the end of June 2026",
+  "sources": [
+   "https://timesofoman.com/article/175478-total-population-of-oman-exceeds-53-million"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "capitals.0.about"
+  ],
+  "covers": "The Portuguese held the port from 1507 to 1650",
+  "says": "Portuguese took Muscat in 1507 and lost it in 1650",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Muscat"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "capitals.0.about"
+  ],
+  "covers": "the harbour is guarded by two 16th-century forts, Al Jalali and Al Mirani, beside the sultan's palace",
+  "says": "The palace is flanked by the Portuguese-built Al Mirani and Al Jalali forts; Jalali was built in the 1580s",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Al_Alam_Palace",
+   "https://en.wikipedia.org/wiki/Al_Jalali_Fort"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "largestCities.0.name",
+   "largestCities.0.native.text",
+   "largestCities.0.native.latin"
+  ],
+  "says": "Salalah, صَلَالَة, Ṣalālah",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Salalah"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "largestCities.0.native.simpleEn",
+   "largestCities.0.native.simpleRu"
+  ],
+  "says": "Heavy second-to-last syllable (lā) is stressed",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Standard_Arabic_phonology",
+   "https://en.wikipedia.org/wiki/Salalah"
+  ],
+  "opened": "2026-12-24",
+  "rule": "rule for Standard Arabic: stress falls on a heavy second-to-last syllable"
+ },
+ {
+  "paths": [
+   "largestCities.0.lat",
+   "largestCities.0.lon"
+  ],
+  "says": "17.01972, 54.08972",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Salalah"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "largestCities.0.population",
+   "largestCities.0.year"
+  ],
+  "says": "2020 census, locality Ṣalālah: 293,962",
+  "sources": [
+   "https://www.citypopulation.de/en/oman/cities/"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "largestCities.0.location"
+  ],
+  "covers": "far south, on the Arabian Sea coast of Dhofar",
+  "says": "Capital of Dhofar in the south of Oman, on the coast",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Salalah",
+   "https://www.fm.gov.om/en/about-oman/state/geography/"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "largestCities.0.founded"
+  ],
+  "covers": "ancient; capital of Dhofar",
+  "says": "Al Baleed, the medieval city of Zafar in today's Salalah, was built in the 6th century; Salalah was and is the traditional capital of Dhofar",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Al-Baleed_Archaeological_Park",
+   "https://en.wikipedia.org/wiki/Salalah"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "largestCities.0.about"
+  ],
+  "covers": "Oman's second city and the capital of Dhofar region, and the birthplace of Sultan Qaboos",
+  "says": "Salalah, Oman's second largest city, is the main province of Dhofar (Foreign Ministry); birthplace of Sultan Qaboos",
+  "sources": [
+   "https://www.fm.gov.om/en/about-oman/state/oman-by-region/",
+   "https://en.wikipedia.org/wiki/Salalah"
+  ],
+  "opened": "2026-12-24",
+  "doubtful": "Wikipedia calls it the third-largest city; the Foreign Ministry and Wikivoyage say second."
+ },
+ {
+  "paths": [
+   "largestCities.0.about"
+  ],
+  "covers": "Its summer monsoon (khareef), from late June to early September, turns the nearby hills green and brings visitors from across the Gulf",
+  "says": "The khareef lasts roughly from late June to early September, turns the landscape green, and tourists flock there; many visitors come from Qatar, the UAE and Saudi Arabia",
+  "sources": [
+   "https://www.aljazeera.com/news/2016/6/22/omans-monsoon-has-arrived",
+   "https://en.wikipedia.org/wiki/Salalah"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "largestCities.0.about"
+  ],
+  "covers": "Frankincense trees grow in the hinterland, and the old frankincense port of Khor Rori lies nearby",
+  "says": "Boswellia sacra grows north of Salalah; Khor Rori (Sumhuram), the ancient frankincense port, is about 40 km east of Salalah",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Boswellia_sacra",
+   "https://en.wikipedia.org/wiki/Khor_Rori"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "largestCities.0.about"
+  ],
+  "covers": "Salalah has a major container port",
+  "says": "The Port of Salalah is an important transshipment hub for container shipping",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Salalah",
+   "https://en.wikipedia.org/wiki/Port_of_Salalah"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "largestCities.1.name",
+   "largestCities.1.native.text",
+   "largestCities.1.native.latin"
+  ],
+  "says": "Sohar, صُحَار, Ṣuḥār",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Sohar"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "largestCities.1.native.simpleEn",
+   "largestCities.1.native.simpleRu"
+  ],
+  "says": "A superheavy final syllable (ḥār) is stressed",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Standard_Arabic_phonology",
+   "https://en.wikipedia.org/wiki/Sohar"
+  ],
+  "opened": "2026-12-24",
+  "rule": "rule for Standard Arabic: a superheavy final syllable is stressed"
+ },
+ {
+  "paths": [
+   "largestCities.1.lat",
+   "largestCities.1.lon"
+  ],
+  "says": "24.342, 56.729889",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Sohar"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "largestCities.1.population",
+   "largestCities.1.year"
+  ],
+  "says": "2020 census, locality Ṣuḥār: 219,264",
+  "sources": [
+   "https://www.citypopulation.de/en/oman/cities/"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "largestCities.1.location"
+  ],
+  "covers": "north, on the Batinah coast of the Gulf of Oman",
+  "says": "Capital of Al Batinah North, on the Gulf of Oman",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Sohar"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "largestCities.1.founded"
+  ],
+  "covers": "ancient; a major trading port by the 10th century",
+  "says": "By the 10th century Sohar was one of the richest ports of the Gulf",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Sohar"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "largestCities.1.about"
+  ],
+  "covers": "One of the great ports of the Indian Ocean trade in the early Islamic centuries, and the legendary home of Sindbad the Sailor in Omani tradition",
+  "says": "An important early Islamic port, by the 10th century one of the richest of the Persian Gulf; credited as the mythical birthplace of Sinbad the Sailor",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Sohar",
+   "https://www.fm.gov.om/en/about-oman/state/geography/"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "largestCities.1.about"
+  ],
+  "covers": "Today it is a large industrial port and free zone with a steel mill, refinery and aluminium smelter",
+  "says": "Deep-sea port and free zone with metals, aluminium, steel and a refinery",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Port_of_Sohar",
+   "https://en.wikipedia.org/wiki/Sohar"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "largestCities.1.about"
+  ],
+  "covers": "Its white fort overlooks the bay",
+  "says": "The walls of Sohar Fort are completely white; the fort overlooks the bay",
+  "sources": [
+   "https://timesofoman.com/article/106103-we-love-oman-sohar-fort-museum-tells-about-omans-glorious-past",
+   "https://en.wikivoyage.org/wiki/Sohar"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "largestCities.2.name",
+   "largestCities.2.native.text",
+   "largestCities.2.native.latin"
+  ],
+  "says": "Al Buraimi, ٱلْبُرَيْمِي, al-Buraymī",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Al-Buraimi"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "largestCities.2.native.simpleEn",
+   "largestCities.2.native.simpleRu"
+  ],
+  "says": "al-bu-ray-mī: the heavy second-to-last syllable (ray) is stressed",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Standard_Arabic_phonology",
+   "https://en.wikipedia.org/wiki/Al-Buraimi"
+  ],
+  "opened": "2026-12-24",
+  "rule": "rule for Standard Arabic: stress falls on a heavy second-to-last syllable"
+ },
+ {
+  "paths": [
+   "largestCities.2.lat",
+   "largestCities.2.lon"
+  ],
+  "says": "24.25917, 55.78389",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Al-Buraimi"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "largestCities.2.population",
+   "largestCities.2.year"
+  ],
+  "says": "2020 census, locality Al-Buraymī: 92,223",
+  "sources": [
+   "https://www.citypopulation.de/en/oman/cities/",
+   "https://en.wikipedia.org/wiki/Al-Buraimi"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "largestCities.2.location"
+  ],
+  "covers": "north-west, on the border with the United Arab Emirates",
+  "says": "Omani town on the border of the United Arab Emirates",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Al-Buraimi"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "largestCities.2.founded"
+  ],
+  "covers": "ancient oasis",
+  "says": "Iron Age irrigation channels were found in Al Ain and Buraimi; the two form the Buraimi Oasis",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Al_Ain"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "largestCities.2.about"
+  ],
+  "covers": "An oasis town on the border, right beside the Emirati city of Al Ain",
+  "says": "Al Ain is bordered to the east by the Omani town of Al-Buraimi; together they form the Buraimi Oasis",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Al_Ain",
+   "https://en.wikipedia.org/wiki/Al-Buraimi"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "largestCities.2.about"
+  ],
+  "covers": "Control of the Buraimi oases was disputed between Saudi Arabia, Abu Dhabi and Oman until the 1970s",
+  "says": "Buraimi dispute between Saudi Arabia, Abu Dhabi and Oman; settled by the 1974 Treaty of Jeddah",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Buraimi_dispute"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "largestCities.2.about"
+  ],
+  "covers": "The old Al Khandaq fort stands in the town",
+  "says": "Al-Khandaq Fort is one of the town's historical buildings",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Al-Buraimi"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "largestCities.2.media.0.title"
+  ],
+  "covers": "The Sultan Qaboos Grand Mosque in Al Buraimi",
+  "says": "Commons page: used for and filed under the Sultan Qaboos Grand Mosque, Al-Buraimi",
+  "sources": [
+   "https://commons.wikimedia.org/wiki/File:Dunst_Oman_scan0542.jpg"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "population.value",
+   "population.year"
+  ],
+  "says": "5,359,557 (December 2025), citing NCSI",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Demographics_of_Oman"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "areaKm2"
+  ],
+  "says": "Area 309,500 sq km",
+  "sources": [
+   "https://www.fm.gov.om/en/about-oman/state/key-facts/",
+   "https://www.fm.gov.om/en/about-oman/state/geography/"
+  ],
+  "opened": "2026-12-24",
+  "doubtful": "Wikipedia's Oman page gives 315,331; the Foreign Ministry and the census tables give 309,500."
+ },
+ {
+  "paths": [
+   "borders.0",
+   "borders.1",
+   "borders.2"
+  ],
+  "says": "Land borders with Saudi Arabia, the United Arab Emirates and Yemen",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Oman"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "timeline.0.date"
+  ],
+  "says": "Portuguese out in 1650; Al Said dynasty founded in 1744",
+  "sources": [
+   "https://www.fm.gov.om/en/about-oman/state/history/",
+   "https://en.wikipedia.org/wiki/House_of_Busaid"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "timeline.0.event"
+  ],
+  "covers": "Sultan bin Saif al-Ya'rubi drives the Portuguese, who had held Muscat since 1507, out of the port in 1650",
+  "says": "Portuguese in Muscat from 1507; the town fell to the Omanis in January 1650 under Imam Sultan bin Saif of the Yaruba",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Muscat",
+   "https://en.wikipedia.org/wiki/Nizwa_Fort"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "timeline.0.event"
+  ],
+  "covers": "Ahmad bin Said, governor of Sohar, drives out the Persians in the 1740s and is elected imam (in 1744 or 1749, depending on the source); he founds the Al Said dynasty that still rules",
+  "says": "Ahmad bin Said, governor of Sohar from 1737, ended the Persian presence in 1747; elected imam on 9 June 1749 (one page), 20 November 1744 (another); founder of the dynasty that still rules",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Ahmad_bin_Said_al-Busaidi",
+   "https://en.wikipedia.org/wiki/Oman",
+   "https://en.wikipedia.org/wiki/House_of_Busaid",
+   "https://www.fm.gov.om/en/about-oman/state/history/"
+  ],
+  "opened": "2026-12-24",
+  "doubtful": "1744 or 1749 for the election; both are given in the text."
+ },
+ {
+  "paths": [
+   "timeline.1.date"
+  ],
+  "says": "Said bin Sultan died on 19 October 1856; award of 2 April 1861 on the two states",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Said_bin_Sultan,_Sultan_of_Muscat_and_Oman",
+   "https://www.italaw.com/sites/default/files/case-documents/riaa/RIAA-XXVIII-107/italaw19501290%20-%20Settlement%20of%20Differences%20between%20the%20Sultan%20of%20Muscat%20and%20t%20-%20Decision%2C%20April%202%2C%201861.pdf"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "timeline.1.event"
+  ],
+  "covers": "Sultan Said bin Sultan, who had moved his court to Zanzibar, dies in 1856; in 1861 his realm is split in two, with Oman ruled from Muscat and the Zanzibar sultanate separate",
+  "says": "Said died in 1856 having moved his capital to Zanzibar; his realm was divided between his sons; on 2 April 1861 the Governor-General of India settled the dispute and the independence of the two states",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Said_bin_Sultan,_Sultan_of_Muscat_and_Oman",
+   "https://en.wikipedia.org/wiki/Zanzibar",
+   "https://www.italaw.com/sites/default/files/case-documents/riaa/RIAA-XXVIII-107/italaw19501290%20-%20Settlement%20of%20Differences%20between%20the%20Sultan%20of%20Muscat%20and%20t%20-%20Decision%2C%20April%202%2C%201861.pdf"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "timeline.1.event"
+  ],
+  "covers": "The Zanzibar side lived on clove plantations and a slave trade",
+  "says": "Clove plantations depended on slavery; Majid, first sultan of Zanzibar, built his power on the East African slave trade",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Said_bin_Sultan,_Sultan_of_Muscat_and_Oman",
+   "https://en.wikipedia.org/wiki/Zanzibar",
+   "https://en.wikipedia.org/wiki/Slavery_in_Zanzibar"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "timeline.2.date"
+  ],
+  "says": "Coup of 23 July 1970",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1970_Omani_coup_d%27%C3%A9tat"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "timeline.2.event"
+  ],
+  "covers": "On 23 July Qaboos bin Said overthrows his father Said bin Taimur, with British help, ending an isolating rule",
+  "says": "On 23 July 1970 Qaboos overthrew his father Said bin Taimur in a palace coup executed by the British; Said had been isolationist",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1970_Omani_coup_d%27%C3%A9tat"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "timeline.2.event"
+  ],
+  "covers": "Qaboos abolishes slavery, modernises the country",
+  "says": "Slavery was legal in Oman until Qaboos abolished it in 1970; schools, hospitals and roads built",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Slavery_in_Oman",
+   "https://en.wikipedia.org/wiki/1970_Omani_coup_d%27%C3%A9tat",
+   "https://en.wikipedia.org/wiki/Qaboos_bin_Said"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "timeline.2.event"
+  ],
+  "covers": "with British, Jordanian and Iranian support defeats the Dhofar rebellion (1965–1975), a left-wing uprising in the south",
+  "says": "Rebellion in Dhofar from 9 June 1965 by the Dhofar Liberation Front and later left-wing fronts; the sultan had British, Iranian and minor Jordanian support; lasted 1965 to 1975 according to the CRS",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Dhofar_War",
+   "https://www.everycrsreport.com/files/2026-11-04_RS21534_3f8b742f9c05c46f3bbc74c7761c4038ba869090.html"
+  ],
+  "opened": "2026-12-24",
+  "doubtful": "End given as 1975, 1976 or 1979 (last incidents)."
+ },
+ {
+  "paths": [
+   "timeline.3.date"
+  ],
+  "says": "Protests from 17 January to 8 April 2011",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2011_Omani_protests"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "timeline.3.event"
+  ],
+  "covers": "During the Arab Spring, protesters demand jobs, better pay and less corruption",
+  "says": "Part of the Arab Spring; protesters demanded salary increases, more jobs, less corruption",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2011_Omani_protests"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "timeline.3.event"
+  ],
+  "covers": "In Sohar police fire tear gas and rubber bullets at them, and at least one person is killed, by the health minister's count (witnesses said two)",
+  "says": "In Sohar police used tear gas and rubber bullets; the health ministry said one died, witnesses said two; the page's summary box counts more over the whole period",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2011_Omani_protests"
+  ],
+  "opened": "2026-12-24",
+  "doubtful": "The number of deaths differs between sources (from one up to ten in the summary box of the page)."
+ },
+ {
+  "paths": [
+   "timeline.3.event"
+  ],
+  "covers": "The sultan replaces ministers and raises the minimum wage, while many activists are arrested",
+  "says": "Ministers dismissed, minimum wage raised, over 100 detained",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2011_Omani_protests",
+   "https://en.wikipedia.org/wiki/Qaboos_bin_Said"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "timeline.4.date"
+  ],
+  "says": "Qaboos died on 10 January 2020",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Qaboos_bin_Said"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "timeline.4.event"
+  ],
+  "covers": "Sultan Qaboos dies on 10 January after almost 50 years in power",
+  "says": "Qaboos ruled from 23 July 1970 to 10 January 2020",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Qaboos_bin_Said"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "timeline.4.event"
+  ],
+  "covers": "He leaves no heir; the royal family accepts the choice named in his sealed letter, and his cousin Haitham bin Tarik is sworn in as sultan on 11 January",
+  "says": "Qaboos had no children; the family kept to his will; his letter was opened by the Defence Council; his first cousin Haitham took the oath on 11 January 2020",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Haitham_bin_Tariq",
+   "https://en.wikipedia.org/wiki/Qaboos_bin_Said",
+   "https://www.fm.gov.om/en/about-oman/state/head-of-state/"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "timeline.4.event"
+  ],
+  "covers": "In 2021 a decree makes the sultan's eldest son, Theyazin, the first crown prince",
+  "says": "In January 2021 a decree created the post of crown prince for the sultan's eldest son; Theyazin became the first",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Haitham_bin_Tariq",
+   "https://en.wikipedia.org/wiki/Theyazin_bin_Haitham"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "nationalDay"
+  ],
+  "covers": "20 November (public holiday on 20 and 21 November)",
+  "says": "Royal Decree 15/2025: National Day of the Sultanate of Oman, 20 and 21 November; the day itself is 20 November",
+  "sources": [
+   "https://decree.om/2025/rd20250015/",
+   "https://en.wikipedia.org/wiki/National_Day_of_Oman"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "flag.meaning"
+  ],
+  "covers": "Red, white and green",
+  "says": "Bands of white, green and red with a red vertical band",
+  "sources": [
+   "https://www.fm.gov.om/en/about-oman/state/flag-emblem-and-national-anthem/"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "flag.meaning"
+  ],
+  "covers": "White stands for peace, red for the battles fought to defend the country, and green for the Green Mountain (Jebel Akhdar) and fertility",
+  "says": "White: peace; red: the battles fought to drive out foreign invaders; green: Jebel Akhdar and fertility",
+  "sources": [
+   "https://www.fm.gov.om/en/about-oman/state/flag-emblem-and-national-anthem/",
+   "https://en.wikipedia.org/wiki/Flag_of_Oman"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "flag.meaning"
+  ],
+  "covers": "The crossed swords and khanjar dagger in the top left are the national emblem",
+  "says": "The national emblem, crossed swords and a khanjar, is in the canton",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Flag_of_Oman",
+   "https://www.fm.gov.om/en/about-oman/state/flag-emblem-and-national-anthem/"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "flag.adopted"
+  ],
+  "covers": "17 December 1970 (proportions last changed in 2004)",
+  "says": "Adopted by royal decree on 17 December 1970; proportions changed to 4:7 on 22 May 2004",
+  "sources": [
+   "https://www.fm.gov.om/en/about-oman/state/flag-emblem-and-national-anthem/",
+   "https://en.wikipedia.org/wiki/Flag_of_Oman"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "coatOfArms.meaning"
+  ],
+  "covers": "A khanjar, the curved Omani dagger, in its sheath on a belt, over two crossed swords",
+  "says": "A sheathed khanjar and belt over two crossed swords",
+  "sources": [
+   "https://www.fm.gov.om/en/about-oman/state/flag-emblem-and-national-anthem/",
+   "https://en.wikipedia.org/wiki/National_emblem_of_Oman"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "anthem.native.text",
+   "anthem.native.latin"
+  ],
+  "says": "السلام السلطاني, as-Salām as-Sulṭānī, the other name of تحية السلطان; the ministry: \"تحية السلطان هي السلام السلطاني العماني\"",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Salute_to_the_Sultan",
+   "https://www.fm.gov.om/ar/about-oman/state/flag-emblem-and-national-anthem/"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "anthem.native.simpleEn",
+   "anthem.native.simpleRu"
+  ],
+  "says": "salām ends in a superheavy syllable (stressed); sulṭānī has a heavy second-to-last syllable (stressed)",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Standard_Arabic_phonology",
+   "https://en.wikipedia.org/wiki/Salute_to_the_Sultan"
+  ],
+  "opened": "2026-12-24",
+  "rule": "rules for Standard Arabic word stress"
+ },
+ {
+  "paths": [
+   "anthem.en"
+  ],
+  "says": "Salute to the Sultan",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Salute_to_the_Sultan"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "anthem.note"
+  ],
+  "covers": "Adopted on 23 July 1970",
+  "says": "Adopted 23 July 1970",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Salute_to_the_Sultan"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "anthem.note"
+  ],
+  "covers": "Words by Rashid bin Uzayyiz al-Khusaibi (1970); the second verse was changed in 2020 to remove Qaboos's name after his death",
+  "says": "Lyrics by the poet Rashid bin Uzayyiz al-Khusaibi (1970); revised in 2020 when Haitham succeeded Qaboos; the verse with Qaboos's name changed",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Salute_to_the_Sultan",
+   "https://www.fm.gov.om/ar/about-oman/state/flag-emblem-and-national-anthem/",
+   "https://www.alquds.co.uk/سلطان-عُمان-الجديد-يُلغي-كلمات-النشيد/"
+  ],
+  "opened": "2026-12-24",
+  "doubtful": "The same page also names Hafiz bin Salim al-Ghassani as author of the 1970 version."
+ },
+ {
+  "paths": [
+   "anthem.note"
+  ],
+  "covers": "Music by the Briton James Frederick Mills, composed in 1932",
+  "says": "Music composed in December 1932 by the Briton James Frederick Mills",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Salute_to_the_Sultan"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "currency.name",
+   "currency.native.text",
+   "currency.native.latin",
+   "currency.code"
+  ],
+  "says": "Omani rial, ريال عماني, OMR",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Omani_rial",
+   "https://en.wikipedia.org/wiki/Oman"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "currency.native.simpleEn",
+   "currency.native.simpleRu"
+  ],
+  "says": "riyāl ends in a superheavy syllable; ʿumānī has a heavy second-to-last syllable",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Standard_Arabic_phonology",
+   "https://en.wikipedia.org/wiki/Omani_rial"
+  ],
+  "opened": "2026-12-24",
+  "rule": "rules for Standard Arabic word stress"
+ },
+ {
+  "paths": [
+   "currency.subunit"
+  ],
+  "says": "Divided into 1000 baisa",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Omani_rial",
+   "https://www.fm.gov.om/en/about-oman/state/key-facts/"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "currency.notesFeature"
+  ],
+  "covers": "The rial is pegged to the US dollar at 0.3845 rial per dollar (about 2.60 dollars to the rial) since 1986",
+  "says": "Since 1986 1 rial = US$2.6008; 1 USD = 0.3845 OMR",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Omani_rial"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "currency.notesFeature"
+  ],
+  "covers": "It is the third most valuable currency unit in the world, after the Kuwaiti and Bahraini dinars",
+  "says": "Third-highest-valued currency unit in the world after the Kuwaiti and Bahraini dinars",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Oman",
+   "https://en.wikipedia.org/wiki/Omani_rial"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "languages.0",
+   "languages.1"
+  ],
+  "says": "Official language Arabic, with widespread use of English",
+  "sources": [
+   "https://www.fm.gov.om/en/about-oman/state/key-facts/",
+   "https://en.wikipedia.org/wiki/Oman"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "languages.2"
+  ],
+  "covers": "Balochi, Swahili and South Arabian languages such as Mehri and Shehri",
+  "says": "Balochi and Swahili are spoken; Mehri and Jibbali (Shehri) are South Arabian languages of the south",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Oman",
+   "https://en.wikipedia.org/wiki/Shehri_language"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "timeZones.0"
+  ],
+  "says": "UTC+4, no summer time",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Oman",
+   "https://www.fm.gov.om/en/about-oman/state/key-facts/"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "callingCode"
+  ],
+  "says": "+968",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Oman",
+   "https://www.fm.gov.om/en/about-oman/state/key-facts/"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "tld"
+  ],
+  "says": ".om",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Oman"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "drivingSide"
+  ],
+  "says": "Oman: right-hand traffic",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Left-_and_right-hand_traffic"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "exports.0.item",
+   "exports.1.item",
+   "exports.2.item"
+  ],
+  "says": "2025 exports: crude petroleum 36.1%, refined petroleum 20.8%, petroleum gases and LNG 8.9%",
+  "sources": [
+   "https://tradedata.pro/global-trade-data/oman-import-export-data/"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "exports.3.item"
+  ],
+  "says": "Base metals and their products led non-oil exports, over OMR 1 billion; steel and aluminium are made at Sohar",
+  "sources": [
+   "https://timesofoman.com/article/167712-omans-non-oil-exports-grow-by-103-top-omr5-billion",
+   "https://en.wikipedia.org/wiki/Port_of_Sohar"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "economySummary"
+  ],
+  "covers": "An oil and gas economy: hydrocarbons provide most of the government's income, and the state is trying to diversify under Vision 2040 with ports (Duqm, Sohar, Salalah), mining, fishing, tourism and industry",
+  "says": "Oman gets most of its state income from hydrocarbons; Vision 2040 to build up logistics, manufacturing, tourism, mining; fisheries named by the ministry; ports of Duqm, Sohar and Salalah",
+  "sources": [
+   "https://www.everycrsreport.com/files/2026-11-04_RS21534_3f8b742f9c05c46f3bbc74c7761c4038ba869090.html",
+   "https://www.fm.gov.om/en/about-oman/state/economy/",
+   "https://www.trade.gov/country-commercial-guides/oman-market-overview",
+   "https://en.wikipedia.org/wiki/Port_of_Sohar"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "economySummary"
+  ],
+  "covers": "About 43 per cent of residents are foreigners, most of them from South Asia, and they fill about three in four private-sector jobs",
+  "says": "Expatriates 43.25% of the population at the end of June 2026; South Asians are the main migrant groups; August 2026: 1,408,882 expatriates and 445,799 Omanis in private-sector jobs (76%)",
+  "sources": [
+   "https://timesofoman.com/article/175478-total-population-of-oman-exceeds-53-million",
+   "https://en.wikipedia.org/wiki/Demographics_of_Oman",
+   "https://www.omanobserver.om/ampArticle/1196813",
+   "https://www.omanobserver.om/article/1161020/oman/expatriate-workforce-in-oman-reaches-18m"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "economySummary"
+  ],
+  "covers": "Amnesty International says the kafala (sponsorship) system leaves migrant workers, above all domestic workers, open to abuse",
+  "says": "Migrant workers, particularly domestic workers, remained trapped under the abusive kafala (sponsorship) system",
+  "sources": [
+   "https://www.amnesty.org/en/location/middle-east-and-north-africa/oman/report-oman/"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "religion.0.name"
+  ],
+  "says": "Omani Muslims are Ibadi, Sunni and Shia",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Religion_in_Oman"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "religion.0.percent",
+   "religion.1.name",
+   "religion.1.percent",
+   "religion.2.name",
+   "religion.2.percent",
+   "religionYear"
+  ],
+  "says": "Pew Research Center, 2020: Muslims 81.8%, Hindus 9.5%, Christians 8.1%, others 0.4%, unaffiliated 0.1%",
+  "sources": [
+   "https://www.pewresearch.org/future-of-world-religions/country/oman/markdown"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "ethnicGroups.0"
+  ],
+  "covers": "Omani Arabs (about 57% of residents are citizens)",
+  "says": "The population consists chiefly of Omani Arabs; Omanis are 56.75% of residents",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Demographics_of_Oman",
+   "https://timesofoman.com/article/175478-total-population-of-oman-exceeds-53-million"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "ethnicGroups.1"
+  ],
+  "says": "Omanis of Baloch descent and Swahili-speaking Omanis with ties to Zanzibar and East Africa",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Oman",
+   "https://en.wikipedia.org/wiki/Demographics_of_Oman"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "ethnicGroups.2"
+  ],
+  "covers": "South Asian and other expatriates (about 43% of residents)",
+  "says": "South Asians are common among the foreigners, who are 43.25% of residents",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Demographics_of_Oman",
+   "https://timesofoman.com/article/175478-total-population-of-oman-exceeds-53-million"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "nature.highestPeak.name",
+   "nature.highestPeak.native.text",
+   "nature.highestPeak.native.latin",
+   "wonders.4.native.text",
+   "wonders.4.native.latin"
+  ],
+  "says": "Jebel Shams / Jabal Shams, جَبَل شَمْس; highest mountain in Oman",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Jebel_Shams"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "nature.highestPeak.native.simpleEn",
+   "nature.highestPeak.native.simpleRu",
+   "wonders.4.native.simpleEn",
+   "wonders.4.native.simpleRu"
+  ],
+  "says": "A two-syllable word without a superheavy last syllable is stressed on the first syllable",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Standard_Arabic_phonology",
+   "https://en.wikipedia.org/wiki/Jebel_Shams"
+  ],
+  "opened": "2026-12-24",
+  "rule": "rules for Standard Arabic word stress"
+ },
+ {
+  "paths": [
+   "nature.highestPeak.fact"
+  ],
+  "says": "The Ministry of Tourism gives the North Summit as 3,009 m",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Jebel_Shams"
+  ],
+  "opened": "2026-12-24",
+  "doubtful": "Wikipedia's box and Wikidata give 3,018 m, Rough Guides 3,005 m; the text of the same page quotes the ministry's 3,009 m."
+ },
+ {
+  "paths": [
+   "nature.highestPeak.note"
+  ],
+  "covers": "The 'Mountain of the Sun' in the Hajar range",
+  "says": "Arabic 'Mountain of Sun', part of the Hajar range",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Jebel_Shams"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "nature.highestPeak.note"
+  ],
+  "covers": "The true summit, the north peak at about 3,009 m, is inside a military zone and closed to visitors; the south summit, 2,997 m, is the one tourists reach",
+  "says": "The north summit, 3,009 m, is occupied by a military base and restricted; the south summit, 2,997 m, is open to trekkers",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Jebel_Shams"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "nature.highestPeak.note"
+  ],
+  "covers": "Wadi Ghul beside it is a canyon about 1,000 m deep",
+  "says": "Wadi Nakhr / Wadi Ghul, a chasm with kilometre-high cliffs beside Jebel Shams",
+  "sources": [
+   "https://roughguides.com/oman/western-hajar/jebel-shams",
+   "https://en.wikipedia.org/wiki/Jebel_Shams"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "nature.climate"
+  ],
+  "covers": "Hot desert: very hot summers (above 45 °C inland) and mild winters, with little rain, mostly in the north in winter",
+  "says": "More than 50 °C in the interior in summer; winters mild, 15–23 °C; 20–100 mm of rain, mostly in mid and late winter",
+  "sources": [
+   "https://countrystudies.us/persian-gulf-states/45.htm"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "nature.climate"
+  ],
+  "covers": "Water is scarce: in nearly all wadis, the dry valleys of Oman, it flows only for hours or a few days after a storm, and dams such as the one at Wadi Dayqah store it",
+  "says": "Surface water is scarce; in nearly all wadis water runs only for some hours or up to a few days after a storm; the Wadi Dayqah dam stores 100 million cubic metres",
+  "sources": [
+   "https://www.fao.org/4/w4356e/w4356e0n.HTM",
+   "https://en.wikipedia.org/wiki/Wadi_Dayqah_Dam",
+   "https://water.fanack.com/oman/water-resources-oman/"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "nature.climate"
+  ],
+  "covers": "Dhofar in the south catches the summer monsoon (khareef), which makes it green from late June to early September, and the high Hajar Mountains are cooler",
+  "says": "Dhofar benefits from a southwest monsoon; khareef roughly from late June to early September; mean daily maximum on Jebel Shams stays about 22 °C in summer",
+  "sources": [
+   "https://countrystudies.us/persian-gulf-states/45.htm",
+   "https://www.aljazeera.com/news/2016/6/22/omans-monsoon-has-arrived",
+   "https://en.wikipedia.org/wiki/Jebel_Shams"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.artists.0.name",
+   "people.artists.0.native.text",
+   "people.artists.0.native.latin"
+  ],
+  "says": "Anwar Sonya, أنور سونيا (transliterated letter by letter)",
+  "sources": [
+   "https://www.fm.gov.om/en/exhibitions/omanis-everywhere/anwar-sonya/",
+   "https://carnegieendowment.org/ar/sada/2022/12/a-conversation-with-anwar-sonya"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.artists.0.native.simpleEn",
+   "people.artists.0.native.simpleRu"
+  ],
+  "says": "Sūniyā has three syllables with a light second-to-last one: \"rules insufficient\", speakers differ, so no stress is marked",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Standard_Arabic_phonology"
+  ],
+  "opened": "2026-12-24",
+  "rule": "respelt from the Arabic spelling, without stress"
+ },
+ {
+  "paths": [
+   "people.artists.0.years"
+  ],
+  "says": "Born in 1948",
+  "sources": [
+   "https://carnegieendowment.org/sada/2022/12/a-conversation-with-anwar-sonya",
+   "https://nationalgallery.org/artist/anwar-khamis-sonya/"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.artists.0.knownFor"
+  ],
+  "says": "He pioneered the Omani Art Movement; called the \"Godfather of Modern Art\" in Oman",
+  "sources": [
+   "https://www.fm.gov.om/en/exhibitions/omanis-everywhere/anwar-sonya/",
+   "https://carnegieendowment.org/sada/2022/12/a-conversation-with-anwar-sonya"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.artists.0.about"
+  ],
+  "covers": "Born in Manama, Bahrain, to an Omani family, Sonya is often called the founder of the modern Omani art movement",
+  "says": "Born in Manama, Bahrain, in 1948 to an immigrant Omani family; pioneered the Omani Art Movement; called Godfather of Modern Art",
+  "sources": [
+   "https://carnegieendowment.org/sada/2022/12/a-conversation-with-anwar-sonya",
+   "https://www.fm.gov.om/en/exhibitions/omanis-everywhere/anwar-sonya/"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.artists.0.about"
+  ],
+  "covers": "His paintings mix impressionist, pointillist and expressionist styles with Arabic calligraphy and draw on Dhofar and on Omani traditions",
+  "says": "A combination of impressionism, pointillism and expressionism, often with Arabic calligraphy; inspired by Oman's traditions, folklore and geography, in particular Dhofar",
+  "sources": [
+   "https://www.fm.gov.om/en/exhibitions/omanis-everywhere/anwar-sonya/",
+   "https://carnegieendowment.org/sada/2022/12/a-conversation-with-anwar-sonya"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.artists.0.about"
+  ],
+  "covers": "He has taught and mentored a generation of Omani artists",
+  "says": "He mentored many artists, among them Hassan Meer",
+  "sources": [
+   "https://carnegieendowment.org/sada/2022/12/a-conversation-with-anwar-sonya"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.artists.0.about"
+  ],
+  "covers": "His works are in copyright, so none is shown here",
+  "says": "Born 1948 and interviewed in December 2022: a living-memory artist, so his works are not free of copyright",
+  "sources": [
+   "https://carnegieendowment.org/sada/2022/12/a-conversation-with-anwar-sonya"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.artists.1.name",
+   "people.artists.1.native.text",
+   "people.artists.1.native.latin"
+  ],
+  "says": "Hassan Meer, حسن مير",
+  "sources": [
+   "https://www.omanobserver.om/ampArticle/1167080",
+   "https://www.wikidata.org/wiki/Q43134153"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.artists.1.native.simpleEn",
+   "people.artists.1.native.simpleRu"
+  ],
+  "says": "Ḥasan: two syllables, stress on the first; Mīr has one syllable",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Standard_Arabic_phonology"
+  ],
+  "opened": "2026-12-24",
+  "rule": "rules for Standard Arabic word stress"
+ },
+ {
+  "paths": [
+   "people.artists.1.years"
+  ],
+  "says": "Born in Muscat in 1972",
+  "sources": [
+   "https://albareh.com/biography/94"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.artists.1.knownFor"
+  ],
+  "says": "Works in painting, photography, video and installation",
+  "sources": [
+   "https://www.delfinafoundation.com/in-residence/hassan-meer/",
+   "https://www.omanobserver.om/ampArticle/1167080"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.artists.1.about"
+  ],
+  "covers": "Born in Muscat and trained at the Savannah College of Art and Design in the United States, Meer works in painting, photography, video and installation",
+  "says": "Born in Muscat; BA (1999) and MA (2000) from Savannah College of Art and Design; painting, installation, photography and video",
+  "sources": [
+   "https://albareh.com/biography/94",
+   "https://www.delfinafoundation.com/in-residence/hassan-meer/",
+   "https://www.omanobserver.om/ampArticle/1167080"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.artists.1.about"
+  ],
+  "covers": "He founded the Circle Group of contemporary artists in Oman and directs Stal Gallery in Muscat",
+  "says": "Set up the Circle Group in 2000; Artistic Director of Stal Gallery & Studio",
+  "sources": [
+   "https://www.delfinafoundation.com/in-residence/hassan-meer/",
+   "https://www.omanobserver.om/ampArticle/1167080",
+   "https://carnegieendowment.org/sada/2022/12/a-conversation-with-anwar-sonya"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.artists.1.about"
+  ],
+  "covers": "His work has been shown at the Venice Biennale and the Mori Art Museum in Tokyo",
+  "says": "He brought Omani contemporary art to venues such as the Venice Biennale and the Mori Art Museum",
+  "sources": [
+   "https://www.omanobserver.om/ampArticle/1167080"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.artists.1.about"
+  ],
+  "covers": "His works are in copyright, so none is shown here",
+  "says": "Born 1972 and active in 2025, so his works are not free of copyright",
+  "sources": [
+   "https://www.omanobserver.om/ampArticle/1167080",
+   "https://albareh.com/biography/94"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.writers.0.name",
+   "people.writers.0.native.text",
+   "people.writers.0.native.latin"
+  ],
+  "says": "Jokha Alharthi, جوخة الحارثي",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Jokha_Alharthi"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.writers.0.native.simpleEn",
+   "people.writers.0.native.simpleRu"
+  ],
+  "says": "al-Ḥārithī has a light second-to-last syllable: \"rules insufficient\", speakers differ, so no stress is marked",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Standard_Arabic_phonology"
+  ],
+  "opened": "2026-12-24",
+  "rule": "respelt from the Arabic spelling, without stress"
+ },
+ {
+  "paths": [
+   "people.writers.0.years"
+  ],
+  "says": "Born in 1978",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Jokha_Alharthi"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.writers.0.knownFor"
+  ],
+  "covers": "First Arabic-language winner of the International Booker Prize (2019)",
+  "says": "2019 Man Booker International Prize; first Arabic novel to win it",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Jokha_Alharthi",
+   "https://en.wikipedia.org/wiki/Celestial_Bodies",
+   "https://qantara.de/en/article/man-booker-international-award-johka-alharthi-scoops-first-arabic-literature"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.writers.0.about"
+  ],
+  "covers": "A novelist and associate professor of classical Arabic literature at Sultan Qaboos University, Alharthi won the Man Booker International Prize in 2019 for Celestial Bodies (translated by Marilyn Booth), the story of three sisters in a changing Omani village that also touches on slavery",
+  "says": "Associate professor of classical Arabic literature at Sultan Qaboos University; prize in 2019 for Celestial Bodies, translated by Marilyn Booth, on the lives of three sisters; Oman's history of slavery is central to the novel",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Jokha_Alharthi",
+   "https://en.wikipedia.org/wiki/Celestial_Bodies",
+   "https://qantara.de/en/article/man-booker-international-award-johka-alharthi-scoops-first-arabic-literature"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.writers.0.about"
+  ],
+  "covers": "She was the first Omani woman to have a novel translated into English",
+  "says": "First novel by an Omani woman to be translated into English",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Celestial_Bodies"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.writers.0.works.0.title",
+   "people.writers.0.works.0.year"
+  ],
+  "says": "Sayyidat al-Qamar, 2010; English title Celestial Bodies",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Celestial_Bodies",
+   "https://en.wikipedia.org/wiki/Jokha_Alharthi"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.writers.0.works.1.title",
+   "people.writers.0.works.1.year"
+  ],
+  "says": "Narinjah (2016), in English Bitter Orange Tree",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Jokha_Alharthi",
+   "https://qantara.de/en/article/man-booker-international-award-johka-alharthi-scoops-first-arabic-literature"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.writers.1.name",
+   "people.writers.1.native.text",
+   "people.writers.1.native.latin"
+  ],
+  "says": "Saif al-Rahbi, سيف الرحبي",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Saif_al-Rahbi",
+   "https://ar.wikipedia.org/wiki/سيف_الرحبي"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.writers.1.native.simpleEn",
+   "people.writers.1.native.simpleRu"
+  ],
+  "says": "raḥ-bī: two syllables, stress on the first",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Standard_Arabic_phonology"
+  ],
+  "opened": "2026-12-24",
+  "rule": "rules for Standard Arabic word stress"
+ },
+ {
+  "paths": [
+   "people.writers.1.years"
+  ],
+  "says": "Born in 1956",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Saif_al-Rahbi",
+   "https://ar.wikipedia.org/wiki/سيف_الرحبي"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.writers.1.knownFor"
+  ],
+  "says": "An important new voice in Arabic poetry from 1985; founder and editor of Nizwa, Oman's cultural magazine",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Saif_al-Rahbi",
+   "https://qantara.de/en/article/saif-ar-rahbi-howling-wolves-lightning-strikes-our-age"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.writers.1.about"
+  ],
+  "covers": "A poet and essayist from Sumail, al-Rahbi writes free-verse Arabic poetry about travel, exile and the desert",
+  "says": "Born in the village of Suroor in the wilayat of Samail; prose poems on flight, war, travel, homeland, exile and the desert; free of traditional metres",
+  "sources": [
+   "https://ar.wikipedia.org/wiki/سيف_الرحبي",
+   "https://qantara.de/en/article/saif-ar-rahbi-howling-wolves-lightning-strikes-our-age",
+   "https://www.omanobserver.om/ampArticle/1105760"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.writers.1.about"
+  ],
+  "covers": "His third collection, The Bells of Rapture (1985), made his name",
+  "says": "His third collection, The Bells of Rapture (1985), marked his arrival as an important new voice",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Saif_al-Rahbi"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.writers.1.about"
+  ],
+  "covers": "He is a consulting editor for Banipal magazine of modern Arabic literature, and his poems have been translated into several languages",
+  "says": "Consulting editor of Banipal; selections translated into many languages",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Saif_al-Rahbi",
+   "https://ar.wikipedia.org/wiki/سيف_الرحبي"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.writers.1.works.0.title",
+   "people.writers.1.works.0.year"
+  ],
+  "says": "The Bells of Rapture, 1985",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Saif_al-Rahbi"
+  ],
+  "opened": "2026-12-24",
+  "doubtful": "The Arabic Wikipedia list dates it 1984 (Paris)."
+ },
+ {
+  "paths": [
+   "people.historical.0.name",
+   "people.historical.0.native.text",
+   "people.historical.0.native.latin"
+  ],
+  "says": "Ahmad bin Said al-Busaidi, أحمد بن سعيد البوسعيدي",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Ahmad_bin_Said_al-Busaidi",
+   "https://en.wikipedia.org/wiki/House_of_Busaid"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.historical.0.native.simpleEn",
+   "people.historical.0.native.simpleRu"
+  ],
+  "says": "Aḥmad: first syllable; Saʿīd: superheavy last syllable; Būsaʿīdī: heavy second-to-last; IPA [aːl buː sa.ʕiːd]",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Standard_Arabic_phonology",
+   "https://en.wikipedia.org/wiki/House_of_Busaid"
+  ],
+  "opened": "2026-12-24",
+  "rule": "rules for Standard Arabic word stress"
+ },
+ {
+  "paths": [
+   "people.historical.0.years"
+  ],
+  "says": "1694 – 15 December 1783",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Ahmad_bin_Said_al-Busaidi"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.historical.0.knownFor"
+  ],
+  "covers": "Founder of the Al Said dynasty, which still rules",
+  "says": "First ruler of the Al Bu Said dynasty, which has ruled Oman ever since",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Ahmad_bin_Said_al-Busaidi",
+   "https://en.wikipedia.org/wiki/Oman"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.historical.0.about"
+  ],
+  "covers": "Governor of Sohar when a Persian force held much of Oman's coast, Ahmad bin Said led the resistance and drove the Persians out, and was elected imam (in 1744 or 1749, depending on the source)",
+  "says": "Governor of Sohar from 1737; the Persians had occupied large parts of the country; he held Sohar through a nine-month siege and had the last Persian troops killed at Barka in 1747; imam in 1744 or 1749",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Ahmad_bin_Said_al-Busaidi",
+   "https://en.wikipedia.org/wiki/Oman",
+   "https://en.wikipedia.org/wiki/House_of_Busaid"
+  ],
+  "opened": "2026-12-24",
+  "doubtful": "One page says 1744, the other 9 June 1749; both years are in the text."
+ },
+ {
+  "paths": [
+   "people.historical.0.about"
+  ],
+  "covers": "He founded the Al Said (Busaidi) dynasty, whose sultans still rule Oman",
+  "says": "The dynasty he founded has ruled Oman ever since",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Oman",
+   "https://www.fm.gov.om/en/about-oman/state/history/",
+   "https://en.wikipedia.org/wiki/House_of_Busaid"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.historical.0.about"
+  ],
+  "covers": "In 1747 he invited the last Persian soldiers to a banquet at Barka and had them killed",
+  "says": "In 1747 he invited the remaining Persian troops to a banquet in his fort at Barka and had them massacred",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Ahmad_bin_Said_al-Busaidi"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.historical.1.name",
+   "people.historical.1.native.text",
+   "people.historical.1.native.latin"
+  ],
+  "says": "Said bin Sultan, سعيد بن سلطان",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Said_bin_Sultan,_Sultan_of_Muscat_and_Oman",
+   "https://en.wikipedia.org/wiki/List_of_rulers_of_Oman"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.historical.1.native.simpleEn",
+   "people.historical.1.native.simpleRu"
+  ],
+  "says": "Saʿīd and Sulṭān end in superheavy syllables, which are stressed",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Standard_Arabic_phonology"
+  ],
+  "opened": "2026-12-24",
+  "rule": "rules for Standard Arabic word stress"
+ },
+ {
+  "paths": [
+   "people.historical.1.years"
+  ],
+  "says": "5 June 1791 – 19 October 1856",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Said_bin_Sultan,_Sultan_of_Muscat_and_Oman",
+   "https://en.wikipedia.org/wiki/List_of_rulers_of_Oman"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.historical.1.knownFor"
+  ],
+  "covers": "Ruler of an Omani empire reaching from Muscat to Zanzibar",
+  "says": "He moved his capital to Zanzibar while the Omani Empire was at the height of its power; the empire reached from Oman to the East African coast",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Said_bin_Sultan,_Sultan_of_Muscat_and_Oman",
+   "https://en.wikipedia.org/wiki/Omani_Empire"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.historical.1.about"
+  ],
+  "covers": "Ruling from 1806 to 1856, Said bin Sultan built a trading empire that included Zanzibar and the East African coast",
+  "says": "Sole ruler from 1806 to his death in 1856; Zanzibar and the East African coast (Mombasa 1837) were part of his realm",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Said_bin_Sultan,_Sultan_of_Muscat_and_Oman",
+   "https://en.wikipedia.org/wiki/List_of_rulers_of_Oman",
+   "https://en.wikipedia.org/wiki/Omani_Empire"
+  ],
+  "opened": "2026-12-24",
+  "doubtful": "The list of rulers starts his joint reign in November 1804."
+ },
+ {
+  "paths": [
+   "people.historical.1.about"
+  ],
+  "covers": "He moved his court to Zanzibar in the 1840s, where clove plantations worked by enslaved people made him rich; the East African slave trade was central to the economy of his realm",
+  "says": "He moved his capital to Stone Town in 1840 and expanded clove plantations that depended on slavery; Zanzibar was the main slave market of the coast",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Said_bin_Sultan,_Sultan_of_Muscat_and_Oman",
+   "https://en.wikipedia.org/wiki/Zanzibar",
+   "https://en.wikipedia.org/wiki/Oman"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.historical.1.about"
+  ],
+  "covers": "After his death his sons divided the empire into Muscat and Zanzibar",
+  "says": "After his death the empire was divided between his sons Thuwaini and Majid",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Omani_Empire",
+   "https://en.wikipedia.org/wiki/Zanzibar"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.historical.2.name",
+   "people.historical.2.native.text",
+   "people.historical.2.native.latin"
+  ],
+  "says": "Qaboos bin Said, قابوس بن سعيد, IPA [qaː.buːs bin sa.ʕiːd]",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Qaboos_bin_Said"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.historical.2.native.simpleEn",
+   "people.historical.2.native.simpleRu"
+  ],
+  "says": "Qābūs and Saʿīd end in superheavy syllables, which are stressed",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Standard_Arabic_phonology",
+   "https://en.wikipedia.org/wiki/Qaboos_bin_Said"
+  ],
+  "opened": "2026-12-24",
+  "rule": "rules for Standard Arabic word stress"
+ },
+ {
+  "paths": [
+   "people.historical.2.years"
+  ],
+  "says": "18 November 1940 – 10 January 2020",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Qaboos_bin_Said"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.historical.2.knownFor"
+  ],
+  "covers": "Sultan from 1970 to 2020 and the maker of modern Oman",
+  "says": "Sultan from 23 July 1970 to 10 January 2020; modernised the country with oil income",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Qaboos_bin_Said",
+   "https://en.wikipedia.org/wiki/1970_Omani_coup_d%27%C3%A9tat"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.historical.2.about"
+  ],
+  "covers": "Born in Salalah and trained at Sandhurst in Britain, Qaboos took power from his father in 1970 in a palace coup",
+  "says": "Born in Salalah; graduated from the Royal Military Academy Sandhurst; took power in the palace coup of 1970",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Qaboos_bin_Said",
+   "https://en.wikipedia.org/wiki/1970_Omani_coup_d%27%C3%A9tat"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.historical.2.about"
+  ],
+  "covers": "At that time Oman had few schools, hospitals or paved roads",
+  "says": "No secondary schools, one hospital and ten kilometres of paved roads before 1970",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1970_Omani_coup_d%27%C3%A9tat"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.historical.2.about"
+  ],
+  "covers": "He built these, ended the Dhofar rebellion, and kept Oman neutral in regional disputes",
+  "says": "Schools, hospitals and roads built; the Dhofar rebellion defeated; slavery abolished in 1970; Oman stayed out of the war in Yemen and kept neutral",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Qaboos_bin_Said",
+   "https://en.wikipedia.org/wiki/1970_Omani_coup_d%27%C3%A9tat",
+   "https://en.wikipedia.org/wiki/Slavery_in_Oman"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.historical.2.about"
+  ],
+  "covers": "He ruled personally; Oman had no elected government and no legal political parties, and activists were arrested during the 2011 protests",
+  "says": "Both chambers only advise and power rests with the sultan; political parties are illegal; activists arrested in 2011",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Human_rights_in_Oman",
+   "https://en.wikipedia.org/wiki/Qaboos_bin_Said",
+   "https://en.wikipedia.org/wiki/2011_Omani_protests"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.historical.2.about"
+  ],
+  "covers": "He died in January 2020",
+  "says": "Died on 10 January 2020",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Qaboos_bin_Said"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.directors.0.name",
+   "people.directors.0.native.text",
+   "people.directors.0.native.latin"
+  ],
+  "says": "Khalid Al Zadjali, خالد الزدجالي",
+  "sources": [
+   "https://www.elcinema.com/en/person/1110461"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.directors.0.native.simpleEn",
+   "people.directors.0.native.simpleRu"
+  ],
+  "says": "Khālid: first syllable; az-Zadjālī: heavy second-to-last syllable",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Standard_Arabic_phonology",
+   "https://www.elcinema.com/en/person/1110461"
+  ],
+  "opened": "2026-12-24",
+  "rule": "rules for Standard Arabic word stress"
+ },
+ {
+  "paths": [
+   "people.directors.0.years"
+  ],
+  "says": "Born in 1965 in Muscat",
+  "sources": [
+   "https://www.elcinema.com/en/person/1110461"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.directors.0.knownFor"
+  ],
+  "says": "Made the first feature film in the history of the Sultanate",
+  "sources": [
+   "https://www.elcinema.com/en/person/1110461",
+   "https://gulfnews.com/world/gulf/oman/omans-first-feature-film-to-launch-festival-1.221838"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.directors.0.about"
+  ],
+  "covers": "Born in Muscat and trained in Cairo, Al Zadjali directed Al Boom (2006), his first feature and widely described as the first Omani feature film, and Zayana (2019), an Omani–Indian co-production",
+  "says": "Born in Muscat, graduated from the High Cinema Institute in Cairo in 1989; Al Boom (2006) is Oman's first feature film; Zayana (2019), the first Omani-Indian feature film, a co-production",
+  "sources": [
+   "https://www.elcinema.com/en/person/1110461",
+   "https://gulfnews.com/world/gulf/oman/omans-first-feature-film-to-launch-festival-1.221838",
+   "https://www.omanobserver.om/ampArticle/38256"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.directors.0.about"
+  ],
+  "covers": "He has also directed several television series for Oman, Kuwait and Egypt",
+  "says": "He made several TV series for Oman, Kuwait and Egypt",
+  "sources": [
+   "https://bayancollege.blogspot.com/2011/04/dr-khalid-al-zedjali-omani-film-pioneer.html",
+   "https://www.elcinema.com/en/person/1110461"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.directors.0.works.0.title",
+   "people.directors.0.works.0.year"
+  ],
+  "says": "Al Boom, first shown at the Muscat Film Festival in January 2006",
+  "sources": [
+   "https://gulfnews.com/world/gulf/oman/omans-first-feature-film-to-launch-festival-1.221838"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.directors.0.works.1.title",
+   "people.directors.0.works.1.year"
+  ],
+  "says": "Zayana, 2019",
+  "sources": [
+   "https://www.omanobserver.om/ampArticle/38256",
+   "https://www.elcinema.com/en/person/1110461"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.0.name",
+   "wonders.0.native.text",
+   "wonders.0.native.latin"
+  ],
+  "says": "Sultan Qaboos Grand Mosque, جامع السلطان قابوس الأكبر",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Sultan_Qaboos_Grand_Mosque"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.0.native.simpleEn",
+   "wonders.0.native.simpleRu"
+  ],
+  "says": "Jāmiʿ and Akbar: first syllable (two-syllable words); Sulṭān and Qābūs: superheavy last syllable",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Standard_Arabic_phonology",
+   "https://en.wikipedia.org/wiki/Sultan_Qaboos_Grand_Mosque"
+  ],
+  "opened": "2026-12-24",
+  "rule": "rules for Standard Arabic word stress"
+ },
+ {
+  "paths": [
+   "wonders.0.lat",
+   "wonders.0.lon"
+  ],
+  "says": "23.58389, 58.38917",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Sultan_Qaboos_Grand_Mosque"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.0.location"
+  ],
+  "says": "A site at Bausher (Bawshar) in Muscat",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Sultan_Qaboos_Grand_Mosque",
+   "http://sultanqaboosgrandmosque.com"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.0.about"
+  ],
+  "covers": "Muscat's great mosque, in pale sandstone from India, has five minarets, the tallest about 90 m, a main prayer hall for about 6,500 worshippers (the whole complex holds about 20,000), a huge hand-knotted carpet and a Swarovski crystal chandelier",
+  "says": "Indian sandstone; five minarets, the main one 90 m; main hall for over 6,500, 20,000 in all; carpet of 1.7 million knots; Swarovski crystal chandelier",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Sultan_Qaboos_Grand_Mosque",
+   "https://roughguides.com/oman/muscat/sultan-qaboos-grand-mosque"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.0.about"
+  ],
+  "covers": "Sultan Qaboos opened it in 2001 to mark 30 years of his reign",
+  "says": "Inaugurated by the sultan on 4 May 2001 to celebrate 30 years of his reign",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Sultan_Qaboos_Grand_Mosque"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.0.about"
+  ],
+  "covers": "Non-Muslim visitors may enter at set hours",
+  "says": "Non-Muslims may visit every day except Friday from 8:30 to 11:00",
+  "sources": [
+   "http://sultanqaboosgrandmosque.com"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.0.built"
+  ],
+  "says": "Construction began in December 1994; inaugurated on 4 May 2001",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Sultan_Qaboos_Grand_Mosque"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.0.builtBy"
+  ],
+  "says": "Built for and opened by Sultan Qaboos",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Sultan_Qaboos_Grand_Mosque"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.0.keyFact"
+  ],
+  "covers": "Opened in 2001; non-Muslims may visit on every morning except Friday",
+  "says": "Inaugurated 4 May 2001; non-Muslims may visit every morning except Friday",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Sultan_Qaboos_Grand_Mosque",
+   "http://sultanqaboosgrandmosque.com"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.1.name",
+   "wonders.1.native.text",
+   "wonders.1.native.latin"
+  ],
+  "says": "Wahiba Sands, رمال وهيبة, Rimāl Wahībah",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Sharqiya_Sands"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.1.native.simpleEn",
+   "wonders.1.native.simpleRu"
+  ],
+  "says": "Rimāl: superheavy last syllable; Wahība: heavy second-to-last syllable",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Standard_Arabic_phonology",
+   "https://en.wikipedia.org/wiki/Sharqiya_Sands"
+  ],
+  "opened": "2026-12-24",
+  "rule": "rules for Standard Arabic word stress"
+ },
+ {
+  "paths": [
+   "wonders.1.lat",
+   "wonders.1.lon"
+  ],
+  "says": "22, 58.83333",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q1810329"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.1.location"
+  ],
+  "says": "In the former Ash Sharqiyah region in the east, now two governorates",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Sharqiya_Sands",
+   "https://www.fm.gov.om/en/about-oman/state/oman-by-region/"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.1.about"
+  ],
+  "covers": "A sea of dunes about 180 km long and 80 km wide, with ridges up to about 100 m high, home to Bedouin (Bedu) families who breed camels",
+  "says": "180 km north to south and 80 km east to west; dunes up to 100 m; inhabited by Bedouins; known for camel breeding",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Sharqiya_Sands",
+   "https://www.fm.gov.om/en/about-oman/state/oman-by-region/"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.1.about"
+  ],
+  "covers": "Desert camps put up visitors and offer camel rides and drives over the dunes",
+  "says": "Several camps where visitors can stay, ride camels and drive over the dunes",
+  "sources": [
+   "https://en.wikivoyage.org/wiki/Wahiba_Sands"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.1.keyFact"
+  ],
+  "says": "Now called Sharqiya Sands, formerly Wahiba Sands",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Sharqiya_Sands"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.2.name",
+   "wonders.2.native.text"
+  ],
+  "says": "Nizwa Fort, قلعة نزوى",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Nizwa_Fort"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.2.native.latin"
+  ],
+  "says": "قلعة romanised Qalʿat; نزوى romanised Nizwā",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Bahla_Fort",
+   "https://en.wikipedia.org/wiki/Nizwa"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.2.native.simpleEn",
+   "wonders.2.native.simpleRu"
+  ],
+  "says": "Two-syllable words, stress on the first syllable",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Standard_Arabic_phonology",
+   "https://en.wikipedia.org/wiki/Nizwa"
+  ],
+  "opened": "2026-12-24",
+  "rule": "rules for Standard Arabic word stress"
+ },
+ {
+  "paths": [
+   "wonders.2.lat",
+   "wonders.2.lon"
+  ],
+  "says": "22.933333, 57.530278",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q7042280"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.2.location"
+  ],
+  "covers": "Nizwa, in the interior, about 140 km from Muscat",
+  "says": "Nizwa in Ad Dakhiliyah (the interior), about 140 km from Muscat",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Nizwa"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.2.about"
+  ],
+  "covers": "A fort with a huge round tower, about 30 m high, built in the 1650s by Imam Sultan bin Saif al-Ya'rubi, who also expelled the Portuguese",
+  "says": "Drum-like tower 30 m high and 36 m across; built in the 1650s by Imam Sultan bin Saif Al Ya'rubi",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Nizwa_Fort",
+   "https://en.wikipedia.org/wiki/Muscat"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.2.about"
+  ],
+  "covers": "Nizwa was the capital of Oman in the 6th and 7th centuries and again under the imams",
+  "says": "Capital in the 6th and 7th centuries and again from 793, as seat of the imams",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Nizwa",
+   "https://roughguides.com/oman/western-hajar/nizwa"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.2.about"
+  ],
+  "covers": "The fort stands next to the town's souq, which has a Friday goat market",
+  "says": "Near the city's traditional souq; Friday market where goats and cows are auctioned",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Nizwa_Fort",
+   "https://roughguides.com/oman/western-hajar/nizwa"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.2.built",
+   "wonders.2.builtBy"
+  ],
+  "says": "Built in the 1650s by Imam Sultan bin Saif Al Ya'rubi",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Nizwa_Fort"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.3.name",
+   "wonders.3.native.text",
+   "wonders.3.native.latin"
+  ],
+  "says": "Bahla Fort, قلعة بهلاء, Qalʿat Bahlāʾ",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Bahla_Fort"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.3.native.simpleEn",
+   "wonders.3.native.simpleRu"
+  ],
+  "says": "The long last syllable of Bahlāʾ would take the stress by the rule, but the word is usually spoken without its last consonant, which moves the stress; not settled, so unmarked",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Standard_Arabic_phonology",
+   "https://en.wikipedia.org/wiki/Bahla_Fort"
+  ],
+  "opened": "2026-12-24",
+  "rule": "respelt from the romanisation, without stress"
+ },
+ {
+  "paths": [
+   "wonders.3.lat",
+   "wonders.3.lon"
+  ],
+  "says": "22.9644, 57.3007",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q1408909",
+   "https://en.wikipedia.org/wiki/Bahla_Fort"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.3.location"
+  ],
+  "says": "Bahla, at the foot of the Jebel Akhdar highlands in Ad Dakhiliyah; the road from Nizwa leads on to it",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Bahla_Fort",
+   "https://en.wikipedia.org/wiki/List_of_World_Heritage_Sites_in_Oman",
+   "https://roughguides.com/oman/western-hajar/nizwa"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.3.about"
+  ],
+  "covers": "A vast mud-brick fort on stone foundations, with towers and walls, beside an oasis",
+  "says": "Mud-brick buildings on stone foundations; round towers and parapets; beside an oasis settlement",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Nabhani_dynasty",
+   "https://en.wikipedia.org/wiki/List_of_World_Heritage_Sites_in_Oman",
+   "https://en.wikipedia.org/wiki/Bahla_Fort"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.3.about"
+  ],
+  "covers": "The Nabhani dynasty, which ruled Oman from 1154 to 1624, had one of its seats at Bahla",
+  "says": "The Nabhani dynasty ruled Oman from 1154 to 1624; its seat moved between Nizwa, Bahla and Maqniyat",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Nabhani_dynasty"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.3.about"
+  ],
+  "covers": "It was the first site in Oman listed by UNESCO, and it was on the World Heritage in Danger list from 1988 until 2004, while its earth walls were repaired",
+  "says": "Oman's first listed site (1987); on the danger list 1988–2004 because its earth structures were decaying, until rehabilitation",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_World_Heritage_Sites_in_Oman",
+   "https://en.wikipedia.org/wiki/List_of_World_Heritage_in_Danger",
+   "https://en.wikipedia.org/wiki/Bahla_Fort"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.3.built",
+   "wonders.3.builtBy"
+  ],
+  "says": "Built between the 12th and 15th centuries by the Banu Nebhan (Nabhani)",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_World_Heritage_Sites_in_Oman",
+   "https://en.wikipedia.org/wiki/Nabhani_dynasty"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.3.keyFact",
+   "wonders.3.unesco.listed",
+   "wonders.3.unesco.year"
+  ],
+  "says": "The first site listed in Oman was the Bahla Fort in 1987",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_World_Heritage_Sites_in_Oman",
+   "https://en.wikipedia.org/wiki/Bahla_Fort"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.4.name"
+  ],
+  "says": "Jebel Shams and the canyon Wadi Ghul (Wadi Nakhr) beside it",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Jebel_Shams",
+   "https://roughguides.com/oman/western-hajar/jebel-shams"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.4.lat",
+   "wonders.4.lon"
+  ],
+  "says": "23.2373882, 57.2637937",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q1261915"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.4.location"
+  ],
+  "covers": "Hajar Mountains, near Al Hamra",
+  "says": "Al Hajar range, north of the town of Al Hamra",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Jebel_Shams"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.4.about"
+  ],
+  "covers": "Oman's highest mountain, in the Hajar range, called the 'Mountain of the Sun'",
+  "says": "Highest mountain in Oman, part of the Hajar range; 'Mountain of Sun'",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Jebel_Shams"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.4.about"
+  ],
+  "covers": "Beside it lies Wadi Ghul, a canyon about 1,000 m deep known as the Grand Canyon of Arabia",
+  "says": "The canyon with kilometre-high cliffs is nicknamed the Grand Canyon of Arabia",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Jebel_Shams",
+   "https://roughguides.com/oman/western-hajar/jebel-shams"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.4.about"
+  ],
+  "covers": "A ledge trail, the Balcony Walk, follows the canyon wall to the abandoned village of As Sab",
+  "says": "The Balcony Walk winds round the cliffs of Wadi Nakhr to the abandoned village of As Sab",
+  "sources": [
+   "https://roughguides.com/oman/western-hajar/jebel-shams"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.4.keyFact"
+  ],
+  "covers": "Highest point in Oman: about 3,009 m",
+  "says": "Highest mountain in Oman; the ministry gives 3,009 m for the north summit",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Jebel_Shams"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.5.name",
+   "wonders.5.native.text",
+   "wonders.5.native.latin"
+  ],
+  "says": "Land of Frankincense, أرض اللبان, ʾArḍ al-Lubān",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Land_of_Frankincense"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.5.native.simpleEn",
+   "wonders.5.native.simpleRu"
+  ],
+  "says": "Arḍ has one syllable; Lubān has a superheavy last syllable",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Standard_Arabic_phonology",
+   "https://en.wikipedia.org/wiki/Land_of_Frankincense"
+  ],
+  "opened": "2026-12-24",
+  "rule": "rules for Standard Arabic word stress"
+ },
+ {
+  "paths": [
+   "wonders.5.lat",
+   "wonders.5.lon"
+  ],
+  "says": "18.253333, 53.647583",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Land_of_Frankincense"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.5.location"
+  ],
+  "says": "Dhofar governorate, in the south",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Land_of_Frankincense"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.5.about"
+  ],
+  "covers": "Four sites in Dhofar that show the ancient trade in frankincense, the resin of Boswellia sacra trees: the trees of Wadi Dawkah, the old ports of Khor Rori (Sumhuram) and Al Baleed, and the Shisr caravan oasis",
+  "says": "Four sites in Dhofar: Shisr (caravan oasis), Khor Rori, Al Baleed and the frankincense park of Wadi Dawkah with Boswellia sacra trees",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Land_of_Frankincense",
+   "https://en.wikipedia.org/wiki/Khor_Rori",
+   "https://en.wikipedia.org/wiki/Boswellia_sacra"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.5.about"
+  ],
+  "covers": "Frankincense was sent to Rome, Egypt and India",
+  "says": "Trade in frankincense with ancient Egypt and Rome; eastward to India",
+  "sources": [
+   "https://www.fm.gov.om/en/about-oman/state/history/",
+   "https://en.wikipedia.org/wiki/Land_of_Frankincense"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.5.built"
+  ],
+  "covers": "ancient incense trade; ports from antiquity to the 16th century",
+  "says": "The sites date from the 4th century BCE to the 16th century CE",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Land_of_Frankincense"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.5.keyFact"
+  ],
+  "says": "Dhofar and Salalah are still known for growing and trading frankincense, on a smaller scale",
+  "sources": [
+   "https://en.wikivoyage.org/wiki/Salalah",
+   "https://en.wikipedia.org/wiki/Boswellia_sacra"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.5.unesco.listed",
+   "wonders.5.unesco.year"
+  ],
+  "says": "Inscribed in December 2000",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Land_of_Frankincense"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.6.name",
+   "wonders.6.native.text"
+  ],
+  "says": "Wadi Shab, وادي شاب",
+  "sources": [
+   "https://commons.wikimedia.org/wiki/Category:Wadi_Shab",
+   "https://experienceoman.om/destinations/al-sharqiyah-south/wadi-shab"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.6.native.latin"
+  ],
+  "says": "Wādī Shāb, also Wādī ash Shāb",
+  "sources": [
+   "https://commons.wikimedia.org/wiki/Category:Wadi_Shab"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.6.native.simpleEn",
+   "wonders.6.native.simpleRu"
+  ],
+  "says": "Wādī: two syllables, stress on the first; Shāb: one syllable",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Standard_Arabic_phonology",
+   "https://commons.wikimedia.org/wiki/Category:Wadi_Shab"
+  ],
+  "opened": "2026-12-24",
+  "rule": "rules for Standard Arabic word stress"
+ },
+ {
+  "paths": [
+   "wonders.6.lat",
+   "wonders.6.lon"
+  ],
+  "says": "22.839037, 59.245138",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q3409476"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.6.location"
+  ],
+  "covers": "east coast, near Tiwi, about 140 km from Muscat",
+  "says": "South-east coast, just after the village of Tiwi, 140 km from Muscat (airport)",
+  "sources": [
+   "https://www.tripoto.com/oman/places-to-visit/wadi-shab",
+   "https://experienceoman.om/destinations/al-sharqiyah-south/wadi-shab"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.6.about"
+  ],
+  "covers": "A canyon of turquoise pools between rock walls, reached by boat over a creek and a walk of about an hour past palm trees",
+  "says": "A short boat ride over the water at the entrance; a hike of about an hour along the canyon past palms and turquoise pools",
+  "sources": [
+   "https://experienceoman.om/destinations/al-sharqiyah-south/wadi-shab",
+   "https://www.tripoto.com/oman/places-to-visit/wadi-shab"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.6.about"
+  ],
+  "covers": "Visitors swim through narrow gaps to a hidden cave with a waterfall",
+  "says": "Visitors swim through a narrow cave to the hidden waterfall",
+  "sources": [
+   "https://experienceoman.om/destinations/al-sharqiyah-south/wadi-shab",
+   "https://www.tripoto.com/oman/places-to-visit/wadi-shab"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.6.keyFact"
+  ],
+  "covers": "A canyon of pools that visitors can swim in",
+  "says": "Natural pools for swimming",
+  "sources": [
+   "https://experienceoman.om/destinations/al-sharqiyah-south/wadi-shab",
+   "https://www.tripoto.com/oman/places-to-visit/wadi-shab"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.7.name"
+  ],
+  "says": "Muttrah with its corniche and Souq Muttrah",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Muttrah",
+   "https://roughguides.com/oman/muscat/muttrah"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.7.native.text"
+  ],
+  "says": "Muttrah souq: سوق مطرح",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q87834530"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.7.native.latin"
+  ],
+  "says": "مطرح romanised Maṭraḥ; the word مَطْرَح is vowelled with a",
+  "sources": [
+   "https://www.citypopulation.de/en/oman/cities/",
+   "https://en.wiktionary.org/wiki/مطرح"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.7.native.simpleEn",
+   "wonders.7.native.simpleRu"
+  ],
+  "says": "Sūq: one syllable; Maṭraḥ: two syllables, stress on the first",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Standard_Arabic_phonology",
+   "https://en.wiktionary.org/wiki/مطرح"
+  ],
+  "opened": "2026-12-24",
+  "rule": "rules for Standard Arabic word stress"
+ },
+ {
+  "paths": [
+   "wonders.7.lat",
+   "wonders.7.lon"
+  ],
+  "says": "Muttrah souq: 23.61922, 58.5638",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q87834530"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.7.location"
+  ],
+  "says": "Port district of Muscat",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Muttrah",
+   "https://en.wikipedia.org/wiki/Muscat"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.7.about"
+  ],
+  "covers": "A harbour front with a promenade, a white incense burner on a hill and a covered souq of narrow alleys selling silver, frankincense, textiles and spices",
+  "says": "Seafront corniche and harbour; white oversized incense burner on a small hill in Riyam Park; maze of narrow alleys with silver, frankincense, cloth and spices under a wooden roof",
+  "sources": [
+   "https://roughguides.com/oman/muscat/muttrah",
+   "https://en.wikipedia.org/wiki/Muttrah",
+   "https://fromplacetoplace.travel/oman/sights-in-muscat/"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.7.about"
+  ],
+  "covers": "It is an old and much-visited market",
+  "says": "One of the oldest marketplaces in Oman; probably the single most popular tourist attraction in the country",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Muttrah",
+   "https://roughguides.com/oman/muscat/muttrah"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.7.built"
+  ],
+  "covers": "souq about 200 years old",
+  "says": "The souq dates back two hundred years",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Muttrah"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "dishes.0.name",
+   "dishes.0.native.text",
+   "dishes.0.native.latin"
+  ],
+  "says": "Shuwa(a), شواء, means grilled meat",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Omani_cuisine",
+   "https://www.omanobserver.om/ampArticle/38136"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "dishes.0.native.simpleEn",
+   "dishes.0.native.simpleRu"
+  ],
+  "says": "shuwāʾ ends in a superheavy syllable, which is stressed",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Standard_Arabic_phonology",
+   "https://en.wikipedia.org/wiki/Omani_cuisine"
+  ],
+  "opened": "2026-12-24",
+  "rule": "rules for Standard Arabic word stress"
+ },
+ {
+  "paths": [
+   "dishes.0.about"
+  ],
+  "covers": "Lamb or goat marinated in spices, wrapped in banana or palm leaves and slow-cooked for one or two days in an underground sand oven",
+  "says": "Lamb or goat marinated in spices, wrapped in banana or palm leaves, cooked in an underground sand oven for one to two days",
+  "sources": [
+   "https://www.omanobserver.om/ampArticle/38136",
+   "https://www.omanobserver.om/ampArticle/1135512"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "dishes.0.about"
+  ],
+  "covers": "It is the traditional dish of Eid and other special occasions",
+  "says": "Prepared for special occasions, especially Eid",
+  "sources": [
+   "https://www.omanobserver.om/ampArticle/38136",
+   "https://gulfnews.com/food/famed-omani-shuwa-recipe-that-takes-slow-cooking-to-an-elevated-level-1.1620825063835",
+   "https://en.wikipedia.org/wiki/Omani_cuisine"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "dishes.1.name"
+  ],
+  "says": "Omani halwa",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Omani_cuisine",
+   "https://www.omanobserver.om/ampArticle/49847"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "dishes.1.native.text",
+   "dishes.1.native.latin"
+  ],
+  "says": "Halva page: Arabic حلوى ḥalwā; عماني Omani (as in the currency's name), feminine ʿumāniyya",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Halva",
+   "https://en.wikipedia.org/wiki/Omani_rial"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "dishes.1.native.simpleEn",
+   "dishes.1.native.simpleRu"
+  ],
+  "says": "Ḥalwā: two syllables, stress on the first; ʿumāniyya: heavy second-to-last syllable",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Standard_Arabic_phonology",
+   "https://en.wikipedia.org/wiki/Halva"
+  ],
+  "opened": "2026-12-24",
+  "rule": "rules for Standard Arabic word stress"
+ },
+ {
+  "paths": [
+   "dishes.1.about"
+  ],
+  "covers": "A sticky, translucent sweet cooked slowly in big copper pots from starch, sugar, ghee, rose water, saffron, cardamom and nuts, and set into a gel",
+  "says": "Starch, sugar, ghee, rose water, saffron, cardamom and nuts, stirred for at least two hours in a copper vessel",
+  "sources": [
+   "https://www.omanobserver.om/ampArticle/49847",
+   "https://www.middleeasteye.net/discover/sweet-secrets-omans-halwa-national-treasure"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "dishes.1.about"
+  ],
+  "covers": "It is served with coffee to every guest and is the symbol of Omani hospitality",
+  "says": "Served with coffee; the Sultanate's legendary hospitality has been symbolised by halwa",
+  "sources": [
+   "https://www.middleeasteye.net/discover/sweet-secrets-omans-halwa-national-treasure",
+   "https://en.wikipedia.org/wiki/Omani_cuisine"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "dishes.2.name",
+   "dishes.2.native.text",
+   "dishes.2.native.latin"
+  ],
+  "says": "Harees, هريس harīs",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Harees",
+   "https://en.wikipedia.org/wiki/Omani_cuisine"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "dishes.2.native.simpleEn",
+   "dishes.2.native.simpleRu"
+  ],
+  "says": "harīs ends in a superheavy syllable, which is stressed",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Standard_Arabic_phonology",
+   "https://en.wikipedia.org/wiki/Harees"
+  ],
+  "opened": "2026-12-24",
+  "rule": "rules for Standard Arabic word stress"
+ },
+ {
+  "paths": [
+   "dishes.2.about"
+  ],
+  "covers": "A porridge of wheat and meat (usually chicken or lamb), cooked for hours until smooth and served with ghee",
+  "says": "Porridge-like meal of wheat and slow-cooked lamb or chicken with ghee; simmered 3–4 hours",
+  "sources": [
+   "https://www.omanobserver.om/ampArticle/1167329",
+   "https://en.wikipedia.org/wiki/Omani_cuisine",
+   "https://en.wikipedia.org/wiki/Harees"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "dishes.2.about"
+  ],
+  "covers": "It is eaten during Ramadan and at festivals",
+  "says": "Often served during Ramadan and festivals such as Eid al-Fitr",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Harees",
+   "https://www.omanobserver.om/ampArticle/1167329"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "extras.sport"
+  ],
+  "covers": "Football",
+  "says": "Football is played",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Oman",
+   "https://en.wikipedia.org/wiki/19th_Arabian_Gulf_Cup"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "extras.sport"
+  ],
+  "covers": "Oman won the Gulf Cup in 2009 (at home, on penalties against Saudi Arabia) and in 2018 (on penalties against the UAE)",
+  "says": "Gulf Cup 2009 in Muscat, won on penalties against Saudi Arabia; 2017–18 title won on 5 January 2018 on penalties against the UAE",
+  "sources": [
+   "https://en.wikipedia.org/wiki/19th_Arabian_Gulf_Cup",
+   "https://en.wikipedia.org/wiki/23rd_Arabian_Gulf_Cup"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "extras.sport"
+  ],
+  "covers": "Camel racing and dhow racing are traditional sports",
+  "says": "Oman's traditional sports are dhow racing, horse racing, camel racing …",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Oman"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "extras.contribution"
+  ],
+  "covers": "Frankincense: Dhofar's Boswellia sacra trees fed the incense trade of the ancient world, and Omani sailors in dhows carried it, spices and slaves between Arabia, India and East Africa",
+  "says": "Dhofar frankincense (Boswellia sacra) traded to Egypt, Rome and India; Omani maritime trade to Africa and India; Oman a centre of the Indian Ocean slave trade; slave dhows",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Boswellia_sacra",
+   "https://www.fm.gov.om/en/about-oman/state/history/",
+   "https://en.wikipedia.org/wiki/Land_of_Frankincense",
+   "https://en.wikipedia.org/wiki/Slavery_in_Oman",
+   "https://en.wikipedia.org/wiki/Slavery_in_Zanzibar"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "extras.contribution"
+  ],
+  "covers": "The aflaj, hand-dug irrigation channels, also water oases in the interior, and five of them are UNESCO-listed",
+  "says": "Irrigation channels; five aflaj on the UNESCO list since 2006",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Aflaj_Irrigation_Systems_of_Oman"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "recent.asOf"
+  ],
+  "covers": "December 2026",
+  "says": "Newest pages read are dated 15 to 18 December 2026",
+  "sources": [
+   "https://gulfnews.com/world/mena/hormuz-shipping-rattled-as-carrier-struck-by-unidentified-projectile-off-oman-1.500784946",
+   "https://gcaptain.com/gulf-shipping-attacks-reach-wartime-high/"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "recent.items.0"
+  ],
+  "covers": "6 February 2026: Oman hosts indirect US–Iran nuclear talks in Muscat",
+  "says": "Indirect US–Iran talks on the nuclear programme in Muscat on 6 February 2026",
+  "sources": [
+   "https://www.npr.org/2026/02/06/g-s1-108952/iran-and-us-set-for-talks-in-oman-over_nuclear-program",
+   "https://www.euronews.com/2026/02/06/iran-and-us-to-hold-more-nuclear-talks-after-indirect-negotiations-in-oman"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "recent.items.1"
+  ],
+  "covers": "After US-Israeli strikes on Iran begin on 28 February, drones hit Duqm port (1 and 3 March) and Salalah port (11 March), and a drone kills two foreign workers in Sohar (13 March)",
+  "says": "Two alleged Iranian drones hit Duqm on 1 March; a fuel tank there was hit on 3 March; fuel tanks at Salalah on 11 March; drones in Sohar killed two foreign nationals on 13 March",
+  "sources": [
+   "https://airwars.org/civilian-casualties/irom260301e-march-1-2026/",
+   "https://en.wikipedia.org/wiki/2026_Iranian_strikes_on_Oman",
+   "https://www.aljazeera.com/news/2026/3/13/two-killed-in-oman-by-drones-several-also-fired-at-saudi-arabia",
+   "https://airwars.org/?p=454496"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "recent.items.1"
+  ],
+  "covers": "Press reports blame Iran; Iran denies the attack on Salalah",
+  "says": "Drones described as Iranian; Tehran denied a role in the Salalah attack",
+  "sources": [
+   "https://www.aljazeera.com/news/2026/3/13/two-killed-in-oman-by-drones-several-also-fired-at-saudi-arabia",
+   "https://airwars.org/civilian-casualties/irom260301e-march-1-2026/",
+   "https://en.wikipedia.org/wiki/2026_Iranian_strikes_on_Oman"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "recent.items.2"
+  ],
+  "covers": "Pakistan brokers a US–Iran ceasefire in April, and Oman and Iran hold talks on ships passing through the Strait of Hormuz. The ceasefire ends in July",
+  "says": "Ceasefire of 8 April 2026 organised by Pakistan, over on 8 July; on 4 April undersecretaries of Oman and Iran met about smooth passage through the strait",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2026_Iran_war_ceasefire",
+   "https://www.fm.gov.om/en/41479/",
+   "https://www.aljazeera.com/news/2026/4/5/oman-iran-discuss-smooth-transit-in-the-strait-of-hormuz-muscat-says"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "recent.items.2"
+  ],
+  "covers": "In August Iran says the two countries have agreed on a temporary shipping route",
+  "says": "26 August 2026: an Iranian deputy minister said Iran and Oman had agreed a temporary route",
+  "sources": [
+   "https://www.aljazeera.com/economy/2026/8/26/top-official-says-iran-oman-have-agreed-new-temporary-hormuz-route"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "recent.items.3"
+  ],
+  "covers": "Oman lost 0–1 to the UAE in the Gulf Cup semi-final on 3 October 2026",
+  "says": "UAE beat Oman 1–0 on Saturday 3 October 2026 in the Gulf Cup semi-final",
+  "sources": [
+   "https://www.khaleejtimes.com/sports/football/uae-beat-oman-gulf-cup-final-against-saudi-arabia"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "recent.items.3"
+  ],
+  "covers": "In October 2025 it was knocked out of 2026 World Cup qualifying in the fourth round",
+  "says": "Fourth round of Asian qualifying, October 2025: Oman 0–0 Qatar, 1–2 UAE, last in the group",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2026_FIFA_World_Cup_qualification_–_AFC_fourth_round"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "recent.items.4"
+  ],
+  "covers": "By October 2026 Iran had carried out an estimated 66 strikes on Oman since February, with 14 people killed, according to the US Congressional Research Service",
+  "says": "Between February and October 2026 Iran launched an estimated 66 strikes against Oman, over two dozen casualties including 14 dead",
+  "sources": [
+   "https://www.everycrsreport.com/files/2026-11-04_RS21534_3f8b742f9c05c46f3bbc74c7761c4038ba869090.html",
+   "https://en.wikipedia.org/wiki/2026_Iranian_strikes_on_Oman"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "recent.items.4"
+  ],
+  "covers": "President Trump twice threatened military action against Oman over the Strait of Hormuz",
+  "says": "Trump twice threatened military action against Oman if it opposed US efforts to reopen the strait",
+  "sources": [
+   "https://www.everycrsreport.com/files/2026-11-04_RS21534_3f8b742f9c05c46f3bbc74c7761c4038ba869090.html"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "recent.items.5"
+  ],
+  "covers": "Fourteen ships are hit in the Gulf region, and four incidents are reported near Khasab in Oman on 14 December",
+  "says": "14 ships struck over four days (13–16 December); four incidents near Khasab on 14 December",
+  "sources": [
+   "https://gcaptain.com/gulf-shipping-attacks-reach-wartime-high/",
+   "https://gulfnews.com/world/mena/hormuz-shipping-rattled-as-carrier-struck-by-unidentified-projectile-off-oman-1.500784946"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "recent.items.5"
+  ],
+  "covers": "The risk firm Orbital blames Iran; the British monitor UKMTO names no attacker",
+  "says": "Orbital Risk Intelligence attributes the attacks to Iran; UKMTO does not identify those responsible",
+  "sources": [
+   "https://gcaptain.com/gulf-shipping-attacks-reach-wartime-high/",
+   "https://gulfnews.com/world/mena/hormuz-shipping-rattled-as-carrier-struck-by-unidentified-projectile-off-oman-1.500784946"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "recent.items.5"
+  ],
+  "covers": "Hormuz traffic is about 80% below pre-war levels",
+  "says": "Traffic about 80% below pre-conflict levels (UKMTO, 18 December)",
+  "sources": [
+   "https://gcaptain.com/gulf-shipping-attacks-reach-wartime-high/"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "gov:system"
+  ],
+  "says": "Absolute monarchy (hereditary)",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Human_rights_in_Oman",
+   "https://www.fm.gov.om/en/about-oman/state/key-facts/",
+   "https://www.everycrsreport.com/files/2026-11-04_RS21534_3f8b742f9c05c46f3bbc74c7761c4038ba869090.html"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "gov:summary"
+  ],
+  "covers": "The Sultan is head of state and of government and holds final authority over laws and appointments",
+  "says": "The sultan is head of state and prime minister; legislative, executive and judicial power rests with him",
+  "sources": [
+   "https://www.fm.gov.om/en/about-oman/state/head-of-state/",
+   "https://www.fm.gov.om/en/about-oman/government/council-of-ministers/",
+   "https://en.wikipedia.org/wiki/Human_rights_in_Oman"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "gov:summary"
+  ],
+  "covers": "A two-chamber Council of Oman advises, with an elected lower house, but it does not govern",
+  "says": "Council of Oman: State Council appointed by the sultan and Consultative Council elected; both ultimately advisory",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Human_rights_in_Oman",
+   "https://www.everycrsreport.com/files/2026-11-04_RS21534_3f8b742f9c05c46f3bbc74c7761c4038ba869090.html"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "gov:summary"
+  ],
+  "covers": "Political parties are illegal, and Amnesty International says a media law of 2024 gives the state broad powers of censorship",
+  "says": "Political parties are illegal; the Media Law of December 2024 gives the authorities broad powers of censorship",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Human_rights_in_Oman",
+   "https://www.amnesty.org/en/location/middle-east-and-north-africa/oman/report-oman/"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "gov:leaders.0.role",
+   "gov:leaders.0.name",
+   "gov:leaders.0.headOf",
+   "gov:leaders.0.main"
+  ],
+  "says": "Sultan Haitham bin Tarik is head of state and Prime Minister; he issued Royal Decree 123/2026 on 16 December 2026",
+  "sources": [
+   "https://www.fm.gov.om/en/about-oman/state/head-of-state/",
+   "https://www.fm.gov.om/en/about-oman/government/council-of-ministers/",
+   "https://www.omanobserver.om/ampArticle/1201234",
+   "https://timesofoman.com/article/180062-hm-the-sultan-issues-two-royal-decrees-41"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "gov:leaders.0.ru"
+  ],
+  "says": "Хейсам бен Тарик",
+  "sources": [
+   "https://ru.wikipedia.org/wiki/Кабус_бен_Саид",
+   "https://www.wikidata.org/wiki/Q12250314"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "gov:leaders.0.native.text",
+   "gov:leaders.0.native.latin"
+  ],
+  "says": "هيثم بن طارق آل سعيد",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Haitham_bin_Tariq",
+   "https://www.wikidata.org/wiki/Q12250314"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "gov:leaders.0.native.simpleEn",
+   "gov:leaders.0.native.simpleRu"
+  ],
+  "says": "Haytham and Ṭāriq: two syllables, stress on the first; Saʿīd: superheavy last syllable",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Standard_Arabic_phonology",
+   "https://en.wikipedia.org/wiki/House_of_Busaid"
+  ],
+  "opened": "2026-12-24",
+  "rule": "rules for Standard Arabic word stress"
+ },
+ {
+  "paths": [
+   "gov:leaders.0.since"
+  ],
+  "says": "Ascended to the throne on 11 January 2020",
+  "sources": [
+   "https://www.fm.gov.om/en/about-oman/state/head-of-state/"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "gov:leaders.0.power"
+  ],
+  "covers": "Head of state and Prime Minister",
+  "says": "Head of state; Prime Minister, presides over the Council of Ministers",
+  "sources": [
+   "https://www.fm.gov.om/en/about-oman/state/head-of-state/",
+   "https://www.fm.gov.om/en/about-oman/government/council-of-ministers/"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "gov:leaders.0.power"
+  ],
+  "covers": "Appoints ministers, commands the armed forces and issues laws by royal decree",
+  "says": "Supreme Commander of the Armed Forces; the cabinet is appointed by the monarch; laws come as royal decrees",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Haitham_bin_Tariq",
+   "https://en.wikipedia.org/wiki/Human_rights_in_Oman",
+   "https://www.omanobserver.om/ampArticle/1201234"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "gov:leaders.0.power"
+  ],
+  "covers": "Came to the throne after Sultan Qaboos died",
+  "says": "Came to the throne after the death of Sultan Qaboos",
+  "sources": [
+   "https://www.fm.gov.om/en/about-oman/state/head-of-state/"
+  ],
+  "opened": "2026-12-24"
+ }
+]

@@ -13,35 +13,32 @@ A calm, mobile-first app for learning general knowledge, starting with one categ
 
 ## START HERE: where the work stopped (24 December 2026)
 
-**The owner said "resume" on 24 December 2026 (evening).** The standing order below applies: work continuously, without asking for approval between batches, and update this file after each batch. If you are a new chat and the owner asks you to go on, continue from the table below; half-written files of the batch in progress are `dev/audit/ISO.json` and `dev/sources/ISO.json`.
+**Resumed on 24 December 2026 (the owner said "go on").** The standing order below applies: work continuously, without asking for approval between batches, and update this file after each batch. The helpers of batch 23 are running again (Yemen is complete). If you are a new chat and the owner asks you to go on, continue from here.
 
-**In progress: batch 22** (Nepal, Myanmar, Brunei, Timor-Leste, Bahrain, Kuwait, Oman, Qatar: one helper each, started 24 December; Yemen is next in line). Their half-written logs make `npm run data:check` show errors for these countries until their findings are applied; the published pages are not affected.
+**In progress: batch 23** (Fiji, Samoa, Solomon Islands, Vanuatu, Papua New Guinea, Tonga, Kiribati, Marshall Islands: one helper each, running). First reports of the first six, from a pause on 24 December: `dev/lead-tools/paused/batch23/ISO-full.md`, with their saved page texts beside them. Next in line: Micronesia, Nauru, Palau, then Libya and Sudan. Their half-written logs make `npm run data:check` show errors for these countries until their findings are applied; the published pages are not affected. Don't commit those logs.
 
-**Last published:** audit batch 21 (Uzbekistan, Kazakhstan, Kyrgyzstan, Azerbaijan, Turkmenistan, Armenia, Laos, Cambodia, Maldives), live.
+**Last published:** audit batch 22 (Nepal, Myanmar, Brunei, Timor-Leste, Bahrain, Kuwait, Oman, Qatar, Yemen), live.
 
 ### The three steps of the standing order
 
 | Step | What | State |
 |---|---|---|
 | 1 | Finish the remaining audit batches | **Finished** (batch 19 was the last) |
-| 2 | Trace the 63 earlier-audited countries | **17 of 63 done** (Finland, batches 20 and 21). 8 in progress (batch 22), 38 not started |
+| 2 | Trace the 63 earlier-audited countries | **26 of 63 done** (Finland, batches 20 to 22). 8 in progress (batch 23), 29 not started |
 | 3 | Write East Africa (14), then Southern Africa (9) | Not started |
 
 When all three are done: one summary of everything to the owner.
 
-All 197 countries: **93** have a full page with every fact traced, **46** have a full page that is not traced yet, **58** have only the short page. `dev/sources/_backlog.json` is the exact list of the untraced ones; if this file and that list disagree, the list is right.
+All 197 countries: **102** have a full page with every fact traced, **37** have a full page that is not traced yet, **58** have only the short page. `dev/sources/_backlog.json` is the exact list of the untraced ones; if this file and that list disagree, the list is right.
 
 ### If the work was cut off in the middle of a batch
 
 A new chat can't wake the old helpers up: **start a fresh helper for each country of the batch in progress** and point it at `dev/audit/ISO.json` and `dev/sources/ISO.json`, which the old one saved after every 25 facts. The first rule still holds: the new helper opens each page itself before citing it. Uncommitted logs are left there on purpose; don't delete them. `dev/audit/` and `dev/lead-tools/` are git-ignored: they exist **only on the owner's computer**, not on GitHub.
 
-### Still to trace (46)
+### Still to trace (37)
 
-The eight of batch 22 first, then the rest:
+The eight of batch 23 first, then the rest:
 
-- **Middle East (5):** Bahrain (BHR), Kuwait (KWT), Oman (OMN), Qatar (QAT), Yemen (YEM)
-- **South Asia (1):** Nepal (NPL)
-- **Southeast Asia (3):** Brunei (BRN), Myanmar (MMR), Timor-Leste (TLS)
 - **Oceania (11):** Federated States of Micronesia (FSM), Fiji (FJI), Kiribati (KIR), Marshall Islands (MHL), Nauru (NRU), Palau (PLW), Papua New Guinea (PNG), Samoa (WSM), Solomon Islands (SLB), Tonga (TON), Vanuatu (VUT)
 - **North Africa (2):** Libya (LBY), Sudan (SDN)
 - **West Africa (15):** Benin (BEN), Burkina Faso (BFA), Cape Verde (CPV), Ghana (GHA), Guinea (GIN), Guinea-Bissau (GNB), Ivory Coast (CIV), Liberia (LBR), Mali (MLI), Mauritania (MRT), Niger (NER), Senegal (SEN), Sierra Leone (SLE), The Gambia (GMB), Togo (TGO)
@@ -50,12 +47,12 @@ The eight of batch 22 first, then the rest:
 Known points to settle while tracing:
 
 - Official names in rare languages that were written from memory need a source or must go: Senegal (Wolof), some Pacific languages. (Comoros in Comorian: the same, when East Africa is written.)
-- Burkina Faso and Niger: the recent news says the Sahel States' summit of 23 December 2026 was "not yet held". Oman: re-check the item on Iran's strikes.
+- Burkina Faso and Niger: the recent news says the Sahel States' summit of 23 December 2026 was "not yet held".
 - Guinea-Bissau: the city texts name the website citypopulation.de. Samoa: the note on the anthem contains a working remark.
-- Benin, Ghana, Togo: settle the line that says banknotes are copyrighted (it was wrong for Kyrgyzstan and Turkmenistan). Timor-Leste: check the "about 70% … Indonesian forces" wording against its source.
-- Open differences from `living-check.py`: Noura Mint Seymali (MRT), Mdou Moctar (NER), Josephine Abaijah (PNG), Sorious Samura (SLE), Amr Gamal and Sara Ishaq (YEM), Min Bahadur Bham (NPL). Doff (TCD) is a false match.
+- Benin, Ghana, Togo: settle the line that says banknotes are copyrighted (it was wrong for Kyrgyzstan and Turkmenistan).
+- Open differences from `living-check.py`: Noura Mint Seymali (MRT), Mdou Moctar (NER), Josephine Abaijah (PNG), Sorious Samura (SLE). Doff (TCD) is a false match.
 
-### Traced and finished (93)
+### Traced and finished (102)
 
 - **Northern Europe (10):** Denmark (DNK), Estonia (EST), Finland (FIN), Iceland (ISL), Ireland (IRL), Latvia (LVA), Lithuania (LTU), Norway (NOR), Sweden (SWE), United Kingdom (GBR)
 - **Western Europe (9):** Austria (AUT), Belgium (BEL), France (FRA), Germany (DEU), Liechtenstein (LIE), Luxembourg (LUX), Monaco (MCO), Netherlands (NLD), Switzerland (CHE)
@@ -63,10 +60,10 @@ Known points to settle while tracing:
 - **Eastern Europe (10):** Belarus (BLR), Bulgaria (BGR), Czechia (CZE), Hungary (HUN), Moldova (MDA), Poland (POL), Romania (ROU), Russia (RUS), Slovakia (SVK), Ukraine (UKR)
 - **Caucasus (3):** Armenia (ARM), Azerbaijan (AZE), Georgia (GEO)
 - **Central Asia (5):** Kazakhstan (KAZ), Kyrgyzstan (KGZ), Tajikistan (TJK), Turkmenistan (TKM), Uzbekistan (UZB)
-- **Middle East (10):** Iran (IRN), Iraq (IRQ), Israel (ISR), Jordan (JOR), Lebanon (LBN), Palestine (PSE), Saudi Arabia (SAU), Syria (SYR), Turkey (TUR), United Arab Emirates (ARE)
-- **South Asia (7):** Afghanistan (AFG), Bangladesh (BGD), Bhutan (BTN), India (IND), Maldives (MDV), Pakistan (PAK), Sri Lanka (LKA)
+- **Middle East (15):** Bahrain (BHR), Iran (IRN), Iraq (IRQ), Israel (ISR), Jordan (JOR), Kuwait (KWT), Lebanon (LBN), Oman (OMN), Palestine (PSE), Qatar (QAT), Saudi Arabia (SAU), Syria (SYR), Turkey (TUR), United Arab Emirates (ARE), Yemen (YEM)
+- **South Asia (8):** Afghanistan (AFG), Bangladesh (BGD), Bhutan (BTN), India (IND), Maldives (MDV), Nepal (NPL), Pakistan (PAK), Sri Lanka (LKA)
 - **East Asia (6):** China (CHN), Japan (JPN), Mongolia (MNG), North Korea (PRK), South Korea (KOR), Taiwan (TWN)
-- **Southeast Asia (8):** Cambodia (KHM), Indonesia (IDN), Laos (LAO), Malaysia (MYS), Philippines (PHL), Singapore (SGP), Thailand (THA), Vietnam (VNM)
+- **Southeast Asia (11):** Brunei (BRN), Cambodia (KHM), Indonesia (IDN), Laos (LAO), Malaysia (MYS), Myanmar (MMR), Philippines (PHL), Singapore (SGP), Thailand (THA), Timor-Leste (TLS), Vietnam (VNM)
 - **Oceania (3):** Australia (AUS), New Zealand (NZL), Tuvalu (TUV)
 - **North Africa (4):** Algeria (DZA), Egypt (EGY), Morocco (MAR), Tunisia (TUN)
 - **West Africa (1):** Nigeria (NGA)
@@ -91,7 +88,7 @@ East Africa comes next, then Southern Africa. The Americas are not part of the s
 4. **Apply:** `bash $S/doit.sh ISO…`, then `data:media`, `data:audio`, and look at new pictures. `texts.py` prints the texts for reading; `fix.py` changes a text together with its log entry; `reorder.py` reorders the recent news.
 5. **Compare with the cited pages:** `bash $S/cmp.sh ISO…` in the background, result in `$S/v_ISO.txt`.
 6. **Read the page as a reader would.** Add hard facts that are missing (wars, famines, massacres, dictatorships), each from an opened source.
-7. **Finish:** `python3 $S/unlist.py ISO…` (takes the countries off the untraced list), `living-check.py`, `picture-place-check.mjs`, notes in `CONTENT-NOTES.md` (`notes21.py` is the pattern: one section per batch, decisions, re-check dates), `bash $S/reindex.sh`, `data:check`, `npm run build`.
+7. **Finish:** `python3 $S/unlist.py ISO…` (takes the countries off the untraced list), `living-check.py`, `picture-place-check.mjs`, notes in `CONTENT-NOTES.md` (`notes22.py` is the pattern: one section per batch, decisions, re-check dates), `bash $S/reindex.sh`, `data:check`, `npm run build`.
 8. **Publish:** commit only that batch's files, with the right totals in the message, push, and confirm that the deploy succeeded (`gh run watch`).
 9. **Report to the owner** in plain words: errors per country, the biggest corrections, usage, the live link. Update this file.
 
@@ -151,7 +148,7 @@ Stop and ask only if something could cause real damage (deleting data, breaking 
 | 5 | Read screens: list by region / A–Z, random, search, favourites, swipe | Done |
 | 6 | World Map tab: zoomable map, names and capitals toggles | Done |
 | 7 | Quiz Yourself: flip cards, 15 question types, Mixed mode, Flag Gallery, scope picker | Done |
-| 8 | Content, country by country, in batches by region | **In progress: 139 of 197 full pages, 93 of them traced to sources** |
+| 8 | Content, country by country, in batches by region | **In progress: 139 of 197 full pages, 102 of them traced to sources** |
 | 9 | Polish: performance, offline test, design pass, "Coming soon" tile | Not started |
 
 Countries without a full page yet still have a **short page**: flag, names, official name, map, capital(s), region, government and territories.

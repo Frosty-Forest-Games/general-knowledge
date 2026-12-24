@@ -1,0 +1,3968 @@
+[
+ {
+  "paths": [
+   "names.en",
+   "names.official"
+  ],
+  "says": "Qatar, officially the State of Qatar",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Qatar"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "names.ru",
+   "official:ru"
+  ],
+  "says": "Катар; русское название: Государство Катар",
+  "sources": [
+   "https://ru.wikipedia.org/wiki/Катар"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "official:en"
+  ],
+  "says": "State of Qatar (دولة قطر, Dawlat Qaṭar)",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Qatar",
+   "https://crwflags.com/FotW/FLAGS/qa.html"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "names.native.0.script",
+   "names.native.0.latin",
+   "names.native.0.language"
+  ],
+  "says": "Arabic قطر, Qaṭar; Arabic is the official language",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Qatar"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "names.native.0.ipa",
+   "names.native.0.simpleEn",
+   "names.native.0.simpleRu"
+  ],
+  "says": "IPA ˈqɑtˤɑr: first syllable stressed",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Qatar"
+  ],
+  "opened": "2026-12-24",
+  "rule": "Stress as in the IPA on the page"
+ },
+ {
+  "paths": [
+   "official:native.0.text",
+   "official:native.0.latin"
+  ],
+  "says": "دولة قطر, Dawlat Qaṭar",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Qatar"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "official:native.0.simpleEn",
+   "official:native.0.simpleRu"
+  ],
+  "says": "IPA ˈdawlat ˈqɑtˤɑr: first syllable of both words",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Qatar"
+  ],
+  "opened": "2026-12-24",
+  "rule": "Stress as in the IPA on the page"
+ },
+ {
+  "paths": [
+   "hook"
+  ],
+  "covers": "A thumb of desert in the Gulf, one of the world's richest gas exporters, where nine in ten residents are foreign nationals; host of the 2022 World Cup",
+  "says": "A peninsula of mostly flat desert in the Persian Gulf; high income from the third-largest gas reserves, one of the largest LNG exporters; about 12% citizens in 2020 and over 91% migrant workers per Human Rights Watch; host of the 2022 World Cup",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Qatar",
+   "https://en.wikipedia.org/wiki/Geography_of_Qatar",
+   "https://www.hrw.org/world-report/2026/country-chapters/qatar"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "population.value"
+  ],
+  "says": "Population 3,214,609 at the end of December 2025 (National Planning Council)",
+  "sources": [
+   "https://thepeninsulaqatar.com/article/06/01/2026/qatars-population-hits-32-million-in-december-npc",
+   "https://thepeninsulaqatar.com/article/05/01/2026/qatar-population-increases-by-23-in-2025"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "population.year"
+  ],
+  "says": "Figure for the end of December 2025",
+  "sources": [
+   "https://thepeninsulaqatar.com/article/06/01/2026/qatars-population-hits-32-million-in-december-npc"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "areaKm2"
+  ],
+  "says": "Total area 11,586 sq km",
+  "sources": [
+   "https://raw.githubusercontent.com/factbook/factbook.json/master/middle-east/qa.json",
+   "https://water.fanack.com/qatar/"
+  ],
+  "opened": "2026-12-24",
+  "doubtful": "Wikipedia gives 11,581 (Qatar) and 11,571 (Geography of Qatar), the UN biodiversity profile 11,437; 11,586 is the figure most often quoted"
+ },
+ {
+  "paths": [
+   "borders.0"
+  ],
+  "says": "The only land border is with Saudi Arabia",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Qatar"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "nationalDay"
+  ],
+  "says": "National Day is 18 December",
+  "sources": [
+   "https://en.wikipedia.org/wiki/National_Day_(Qatar)",
+   "https://raw.githubusercontent.com/factbook/factbook.json/master/middle-east/qa.json"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "currency.name",
+   "currency.code",
+   "currency.subunit"
+  ],
+  "says": "Qatari riyal, QAR, divided into 100 dirhams",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Qatari_riyal"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "currency.native.text",
+   "currency.native.latin"
+  ],
+  "says": "ريال قطري: ريال (riyāl) and قطري (qaṭarī)",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Qatari_riyal",
+   "https://en.wiktionary.org/wiki/ريال",
+   "https://en.wiktionary.org/wiki/قطري"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "currency.native.simpleEn",
+   "currency.native.simpleRu"
+  ],
+  "says": "riyāl: long final syllable; qaṭarī: first syllable",
+  "sources": [
+   "https://en.wiktionary.org/wiki/ريال",
+   "https://en.wiktionary.org/wiki/قطري",
+   "https://elon.io/grammar/arabic-modern-standard/pronunciation/stress"
+  ],
+  "opened": "2026-12-24",
+  "rule": "Standard Arabic stress: a final superheavy syllable is stressed (a final open long vowel does not count); otherwise a heavy second-last syllable; otherwise the third from the end, or the first of two"
+ },
+ {
+  "paths": [
+   "currency.notesFeature"
+  ],
+  "covers": "Pegged to the US dollar at 3.64 riyals per dollar since 2001.",
+  "says": "Pegged at US$1 = QR 3.64, fixed in law by Royal Decree No. 34 of 9 July 2001",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Qatari_riyal"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "languages.0"
+  ],
+  "covers": "Arabic (official; Qatari Gulf Arabic is the local dialect)",
+  "says": "Arabic is the official language, Qatari Arabic the local dialect",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Qatar"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "languages.1"
+  ],
+  "covers": "English (widely used as the working language of business and among expatriates)",
+  "says": "English is widely used as a second language and lingua franca, especially in commerce",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Qatar"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "languages.2"
+  ],
+  "covers": "Expatriate languages such as Malayalam, Hindi, Urdu, Bengali, Nepali, Tagalog and Tamil",
+  "says": "Many other languages are spoken, including Malayalam, Hindi, Urdu, Bengali, Nepali, Tagalog and Tamil",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Qatar"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "timeZones.0",
+   "callingCode",
+   "tld"
+  ],
+  "says": "UTC+3; calling code +974; internet domain .qa",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Qatar"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "drivingSide"
+  ],
+  "says": "Qatar: right-hand traffic",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Left-_and_right-hand_traffic"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "religion.0.name",
+   "religion.0.percent",
+   "religion.1.name",
+   "religion.1.percent",
+   "religion.2.name",
+   "religion.2.percent",
+   "religion.3.name",
+   "religion.3.percent",
+   "religionYear"
+  ],
+  "says": "2020 estimate: Muslim 65.2%, Hindu 15.9%, Christian 13.7%, Buddhist 3.8%, other and none under 1% each (together with Buddhists the remaining 5.2%)",
+  "sources": [
+   "https://raw.githubusercontent.com/factbook/factbook.json/master/middle-east/qa.json"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "ethnicGroups.0"
+  ],
+  "says": "About 12% of the residents in 2020 were Qatari citizens (340,349 of 2,846,118)",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Qatar",
+   "https://gulfmigration.grc.net/?p=10894"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "ethnicGroups.1"
+  ],
+  "covers": "South Asian workers from India, Nepal, Bangladesh, Pakistan and Sri Lanka",
+  "says": "Indians 650,000, Nepalis 350,000, Bangladeshis 280,000, Sri Lankans 145,000, Pakistanis 125,000",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Qatar"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "ethnicGroups.2"
+  ],
+  "says": "Also Filipinos 260,000, Egyptians 200,000 and many other nationalities",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Qatar"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "exports.0.item"
+  ],
+  "says": "2023 exports in order: natural gas, crude petroleum, refined petroleum, plastics, fertilizers; petroleum gases (LNG, condensates and others) by far the largest group in December 2025",
+  "sources": [
+   "https://raw.githubusercontent.com/factbook/factbook.json/master/middle-east/qa.json",
+   "https://qna.org.qa/en/News-Area/News/2026-01/28/qatars-trade-balance-posts-qar-141-surplus-in-december-2025"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "exports.1.item"
+  ],
+  "says": "Crude petroleum is second after natural gas",
+  "sources": [
+   "https://raw.githubusercontent.com/factbook/factbook.json/master/middle-east/qa.json",
+   "https://qna.org.qa/en/News-Area/News/2026-01/28/qatars-trade-balance-posts-qar-141-surplus-in-december-2025"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "exports.2.item"
+  ],
+  "says": "Refined petroleum is third",
+  "sources": [
+   "https://raw.githubusercontent.com/factbook/factbook.json/master/middle-east/qa.json"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "exports.3.item"
+  ],
+  "says": "Plastics and fertilizers are fourth and fifth",
+  "sources": [
+   "https://raw.githubusercontent.com/factbook/factbook.json/master/middle-east/qa.json"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "capitals.0.name"
+  ],
+  "says": "Doha is the capital",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Doha"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "capitals.0.native.text",
+   "capitals.0.native.latin"
+  ],
+  "says": "الدوحة, ad-Dawḥa",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Doha"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "capitals.0.native.simpleEn",
+   "capitals.0.native.simpleRu"
+  ],
+  "says": "IPA on Wikipedia ædˈdæwħæh, local -ˈdoː-: stress after the article",
+  "sources": [
+   "https://en.wiktionary.org/wiki/الدوحة",
+   "https://en.wiktionary.org/wiki/دوحة",
+   "https://elon.io/grammar/arabic-modern-standard/pronunciation/stress",
+   "https://en.wikipedia.org/wiki/Doha"
+  ],
+  "opened": "2026-12-24",
+  "rule": "Standard Arabic stress: a final superheavy syllable is stressed (a final open long vowel does not count); otherwise a heavy second-last syllable; otherwise the third from the end, or the first of two"
+ },
+ {
+  "paths": [
+   "capitals.0.lat",
+   "capitals.0.lon"
+  ],
+  "says": "25.28611, 51.52944",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q3861",
+   "https://en.wikipedia.org/wiki/Doha"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "capitals.0.population",
+   "capitals.0.year"
+  ],
+  "says": "Doha municipality 1,186,023 at the census of 31 December 2020",
+  "sources": [
+   "https://www.citypopulation.de/en/qatar/admin/"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "capitals.0.location"
+  ],
+  "covers": "east coast, on the Persian Gulf, about halfway down the peninsula",
+  "says": "On the Persian Gulf coast in the central-east of the country",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Doha"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "capitals.0.founded"
+  ],
+  "covers": "small fishing and pearling town from the 1820s; capital of Qatar since independence in 1971",
+  "says": "Founded in the 1820s as an offshoot of Al Bidda; fishing and pearling town; declared capital in 1971 at independence",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Doha"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "capitals.0.about"
+  ],
+  "covers": "The figure is the 2020 census count for Doha municipality (1,186,023)",
+  "says": "Doha municipality 1,186,023 (census 2020, Planning and Statistics Authority)",
+  "sources": [
+   "https://www.citypopulation.de/en/qatar/admin/"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "capitals.0.about"
+  ],
+  "covers": "About 314,000 of them live in the Industrial Area zone",
+  "says": "Zone 57 (Industrial Area) 313,754; employed persons 99.8% of the residents",
+  "sources": [
+   "https://www.citypopulation.de/en/qatar/admin/",
+   "https://en.wikipedia.org/wiki/Industrial_Area_(Doha)"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "capitals.0.about"
+  ],
+  "covers": "The built-up area runs on into the neighbouring municipalities",
+  "says": "The metropolitan area takes in parts of Al Rayyan, Al Daayen and, in wider definitions, Umm Salal and northern Al Wakrah",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Doha_metropolitan_area"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "capitals.0.about"
+  ],
+  "covers": "Until the 1950s Doha was a small pearling and fishing town",
+  "says": "A fishing and pearling town of simple dwellings; oil brought significant income only from the 1950s and 1960s; high-rise West Bay and the Corniche came later",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Doha",
+   "https://en.wikipedia.org/wiki/West_Bay_(Doha)",
+   "https://en.wikipedia.org/wiki/Doha_Corniche"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "capitals.0.about"
+  ],
+  "covers": "Al Rayyan (826,786) and Al Wakrah (265,102)",
+  "says": "Al Rayyan municipality 826,786, Al Wakrah municipality 265,102 (2020); both have parts in the Doha metropolitan area",
+  "sources": [
+   "https://www.citypopulation.de/en/qatar/admin/",
+   "https://en.wikipedia.org/wiki/Doha_metropolitan_area"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "largestCities.0.name"
+  ],
+  "says": "Al Khor, a coastal city in northern Qatar",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Al_Khor_(city)"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "largestCities.0.native.text",
+   "largestCities.0.native.latin"
+  ],
+  "says": "الخور, al-Khawr",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Al_Khor_(city)",
+   "https://en.wiktionary.org/wiki/خور"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "largestCities.0.native.simpleEn",
+   "largestCities.0.native.simpleRu"
+  ],
+  "says": "خور khawr, one syllable; al- is unstressed",
+  "sources": [
+   "https://en.wiktionary.org/wiki/خور",
+   "https://elon.io/grammar/arabic-modern-standard/pronunciation/stress"
+  ],
+  "opened": "2026-12-24",
+  "rule": "Standard Arabic stress: a final superheavy syllable is stressed (a final open long vowel does not count); otherwise a heavy second-last syllable; otherwise the third from the end, or the first of two"
+ },
+ {
+  "paths": [
+   "largestCities.0.lat",
+   "largestCities.0.lon"
+  ],
+  "says": "25.68389, 51.50583",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q311717"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "largestCities.0.population",
+   "largestCities.0.year"
+  ],
+  "says": "Zone 74 (Simaisma, Al Jeryan, Al Khor) 91,585 in 2020",
+  "sources": [
+   "https://www.citypopulation.de/en/qatar/admin/"
+  ],
+  "opened": "2026-12-24",
+  "doubtful": "Wikipedia gives 61,877 for the city (2021) from a Belgian university paper; no official figure for the town alone was found"
+ },
+ {
+  "paths": [
+   "largestCities.0.location"
+  ],
+  "covers": "on the north-east coast, about 50 km north of Doha",
+  "says": "On the coast about 50 km north of Doha",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Al_Khor_(city)"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "largestCities.0.founded"
+  ],
+  "says": "Originally a fishing and pearling village",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Al_Khor_(city)"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "largestCities.0.about"
+  ],
+  "covers": "A coastal town about 50 km north of Doha",
+  "says": "About 50 km north of Doha; khor means creek or inlet; mangroves on Al Khor Island, 420 m offshore",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Al_Khor_(city)",
+   "https://en.wikipedia.org/wiki/Al_Khor_Island"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "largestCities.0.about"
+  ],
+  "covers": "It began as a pearling and fishing village",
+  "says": "Originally a fishing and pearling village; recent growth from the northern oil and gas industry, whose workers live there",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Al_Khor_(city)"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "largestCities.0.about"
+  ],
+  "covers": "Ras Laffan, one of the world's largest LNG export centres",
+  "says": "Ras Laffan Industrial City, 80 km north of Doha, has the world's largest LNG export facility",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Ras_Laffan_Industrial_City",
+   "https://en.wikipedia.org/wiki/Al_Khor_(city)"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "largestCities.0.about"
+  ],
+  "covers": "The Al Bayt Stadium, shaped like a Bedouin tent",
+  "says": "Al Bayt Stadium in Al Khor, modelled on nomads' tents, held the opening match of the 2022 World Cup",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Al_Bayt_Stadium"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "largestCities.0.about"
+  ],
+  "covers": "The figure is the 2020 census count for zone 74",
+  "says": "Zone 74 (Simaisma, Al Jeryan, Al Khor) 91,585; Al Khor municipality 140,453",
+  "sources": [
+   "https://www.citypopulation.de/en/qatar/admin/"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "largestCities.1.name"
+  ],
+  "says": "Al-Shahaniya, a city west of Doha",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Al-Shahaniya_(city)"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "largestCities.1.native.text",
+   "largestCities.1.native.latin"
+  ],
+  "says": "الشيحانية, named after the plant shīḥ",
+  "sources": [
+   "https://ar.wikipedia.org/wiki/الشيحانية",
+   "https://en.wiktionary.org/wiki/شيح"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "largestCities.1.native.simpleEn",
+   "largestCities.1.native.simpleRu"
+  ],
+  "says": "الشيحانية from شيح shīḥ with the ending -āniyya: heavy second-last syllable",
+  "sources": [
+   "https://en.wiktionary.org/wiki/شيح",
+   "https://elon.io/grammar/arabic-modern-standard/pronunciation/stress",
+   "https://ar.wikipedia.org/wiki/الشيحانية"
+  ],
+  "opened": "2026-12-24",
+  "rule": "Standard Arabic stress: a final superheavy syllable is stressed (a final open long vowel does not count); otherwise a heavy second-last syllable; otherwise the third from the end, or the first of two"
+ },
+ {
+  "paths": [
+   "largestCities.1.lat",
+   "largestCities.1.lon"
+  ],
+  "says": "25°22′20″N 51°12′17″E = 25.3722, 51.2047",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Al-Shahaniya_(city)",
+   "https://www.wikidata.org/wiki/Q4120525"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "largestCities.1.population",
+   "largestCities.1.year"
+  ],
+  "says": "Zone 80 (Al Shahaniya) 67,181 in 2020",
+  "sources": [
+   "https://www.citypopulation.de/en/qatar/admin/"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "largestCities.1.location"
+  ],
+  "says": "Inland, about 30 km from Doha on the way to Dukhan",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Al-Shahaniya_(city)"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "largestCities.1.founded"
+  ],
+  "covers": "Bedouin camping ground with a well (described in 1908)",
+  "says": "Described in 1908 as a Bedouin camping ground with a well; now the site of the camel racetrack",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Al-Shahaniya_(city)"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "largestCities.1.about"
+  ],
+  "covers": "A desert town about 30 km west of Doha",
+  "says": "About 30 km from Doha; site of Qatar's best-known camel racetrack; robot jockeys have replaced children, banned in 2005",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Al-Shahaniya_(city)",
+   "https://en.wikipedia.org/wiki/Camel_racing"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "largestCities.1.about"
+  ],
+  "covers": "The figure is the 2020 census count for zone 80",
+  "says": "Zone 80 has 67,181 people, the municipality 161,240, Rawdat Rashed (zone 82) 74,576",
+  "sources": [
+   "https://www.citypopulation.de/en/qatar/admin/"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "largestCities.2.name"
+  ],
+  "says": "Mesaieed, an industrial city",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Mesaieed"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "largestCities.2.native.text",
+   "largestCities.2.native.latin"
+  ],
+  "says": "مسيعيد, Musayʿīd (Wikipedia: Musaī'īd)",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Mesaieed"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "largestCities.2.native.simpleEn",
+   "largestCities.2.native.simpleRu"
+  ],
+  "says": "مسيعيد Musayʿīd: long final syllable closed by a consonant",
+  "sources": [
+   "https://elon.io/grammar/arabic-modern-standard/pronunciation/stress",
+   "https://en.wikipedia.org/wiki/Mesaieed"
+  ],
+  "opened": "2026-12-24",
+  "rule": "Standard Arabic stress: a final superheavy syllable is stressed (a final open long vowel does not count); otherwise a heavy second-last syllable; otherwise the third from the end, or the first of two"
+ },
+ {
+  "paths": [
+   "largestCities.2.lat",
+   "largestCities.2.lon"
+  ],
+  "says": "24.98, 51.55",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Mesaieed",
+   "https://www.wikidata.org/wiki/Q1069900"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "largestCities.2.population",
+   "largestCities.2.year"
+  ],
+  "says": "Zone 92 (Mesaieed) 29,330 in 2020",
+  "sources": [
+   "https://www.citypopulation.de/en/qatar/admin/"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "largestCities.2.location"
+  ],
+  "covers": "on the south-east coast, about 36 km south of Doha",
+  "says": "On the coast 36 km south of Doha",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Mesaieed"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "largestCities.2.founded"
+  ],
+  "says": "Established in 1949 as a tanker terminal",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Mesaieed"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "largestCities.2.about"
+  ],
+  "covers": "An industrial town, once called Umm Said",
+  "says": "Also Umm Sa'id; established in 1949 as a tanker terminal on an uninhabited coast",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Mesaieed"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "largestCities.2.about"
+  ],
+  "covers": "Beside it lies one of Qatar's main industrial areas",
+  "says": "Industrial area with a port, refinery, fertiliser, petrochemical and steel companies",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Mesaieed"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "largestCities.2.about"
+  ],
+  "covers": "South of the town the Sealine beach meets high sand dunes",
+  "says": "Sand dunes in the south of Mesaieed; Sealine Beach Resort and dunes are visitor attractions",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Mesaieed"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "largestCities.2.about"
+  ],
+  "covers": "The figure is the 2020 census count for the town's zone",
+  "says": "Zone 92 (Mesaieed) 29,330",
+  "sources": [
+   "https://www.citypopulation.de/en/qatar/admin/"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "timeline.0.date"
+  ],
+  "says": "1868 agreement with Pelly; treaty of 3 November 1916",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Mohammed_bin_Thani",
+   "https://en.wikipedia.org/wiki/Abdullah_bin_Jassim_Al_Thani"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "timeline.0.event"
+  ],
+  "covers": "After a war with Bahrain, the British envoy Lewis Pelly",
+  "says": "War of 1867–1868 with Bahrain; Pelly's settlement of September 1868 recognised Mohammed bin Thani and treated Qatar as distinct from Bahrain",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Qatari–Bahraini_War",
+   "https://en.wikipedia.org/wiki/Mohammed_bin_Thani",
+   "https://en.wikipedia.org/wiki/History_of_Qatar"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "timeline.0.event"
+  ],
+  "covers": "His son Jassim bin Mohammed wins the Battle of Al Wajbah",
+  "says": "Battle in March 1893, Qatari victory over Ottoman troops",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Battle_of_Al_Wajbah"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "timeline.0.event"
+  ],
+  "covers": "On 3 November 1916 Sheikh Abdullah bin Jassim signs a treaty",
+  "says": "Treaty of 3 November 1916: Britain guarantees protection against attack by sea; Qatar gives up its autonomy in foreign affairs",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Abdullah_bin_Jassim_Al_Thani",
+   "https://en.wikipedia.org/wiki/History_of_Qatar"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "timeline.1.date"
+  ],
+  "says": "Oil at Dukhan 1939–1940; independence on 3 September 1971",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Dukhan",
+   "https://en.wikipedia.org/wiki/History_of_Qatar"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "timeline.1.event"
+  ],
+  "covers": "Oil is found at Dukhan in 1939–40",
+  "says": "First well at Dukhan 1939–1940; exports began in 1949 and transformed the economy",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Dukhan",
+   "https://en.wikipedia.org/wiki/History_of_Qatar"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "timeline.1.event"
+  ],
+  "covers": "Slavery ends only in 1952, under British pressure",
+  "says": "Abolished in March 1952 after British pressure; enslaved Africans and Baluchis dived for pearls; free divers were often entrenched in cycles of debt",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Slavery_in_Qatar",
+   "https://countrystudies.us/persian-gulf-states/75.htm",
+   "https://www.merip.org/2021/08/remembering-slavery-at-the-bin-jelmood-house-in-qatar"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "timeline.1.event"
+  ],
+  "covers": "On 3 September 1971 Qatar becomes independent",
+  "says": "Joined talks in 1968 on a federation of nine emirates, which did not agree; independent on 3 September 1971",
+  "sources": [
+   "https://en.wikipedia.org/wiki/History_of_Qatar"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "timeline.2.date"
+  ],
+  "says": "Coup of 27 June 1995; Al Jazeera launched on 1 November 1996",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1995_Qatari_coup_d'état",
+   "https://en.wikipedia.org/wiki/Al_Jazeera_Media_Network"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "timeline.2.event"
+  ],
+  "covers": "On 27 June 1995 Crown Prince Hamad bin Khalifa takes power",
+  "says": "27 June 1995, with the support of the ruling family, while the emir was in Geneva",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1995_Qatari_coup_d'état"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "timeline.2.event"
+  ],
+  "covers": "He expands gas exports from the North Field and in 1996 founds Al Jazeera",
+  "says": "LNG output raised to 77 million tonnes a year under Hamad; Al Jazeera launched on 1 November 1996, funded by the Qatari government",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Hamad_bin_Khalifa_Al_Thani",
+   "https://en.wikipedia.org/wiki/Al_Jazeera_Media_Network",
+   "https://en.wikipedia.org/wiki/Qatar"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "timeline.3.date"
+  ],
+  "says": "5 June 2017 – 5 January 2021",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Qatar_diplomatic_crisis"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "timeline.3.event"
+  ],
+  "covers": "Saudi Arabia, the UAE, Bahrain and Egypt cut ties",
+  "says": "The four states cut ties over alleged support for terrorism; 13 demands included closing Al Jazeera; Qatar said it had helped some Islamist groups but denied aiding militants linked to al-Qaeda or ISIL",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Qatar_diplomatic_crisis"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "timeline.3.event"
+  ],
+  "covers": "Qatar refuses and finds new trade routes",
+  "says": "Qatar refused all the demands; supply came through extra imports from Iran and Turkey",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Qatar_diplomatic_crisis"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "timeline.3.event"
+  ],
+  "covers": "The blockade ends with the Al-Ula declaration",
+  "says": "Agreement signed on 5 January 2021 at the Gulf summit in al-Ula",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Qatar_diplomatic_crisis"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "timeline.4.date"
+  ],
+  "says": "World Cup of 2022",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2022_FIFA_World_Cup"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "timeline.4.event"
+  ],
+  "covers": "Qatar hosts the men's World Cup (20 November to 18 December 2022)",
+  "says": "Held from 20 November to 18 December 2022, the first World Cup in the Arab world",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2022_FIFA_World_Cup"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "timeline.4.event"
+  ],
+  "covers": "Rights groups say its migrant workforce faced unpaid wages",
+  "says": "Human Rights Watch and Amnesty: wage theft, deaths not investigated, extreme heat; Qatar brought in reforms from 2018",
+  "sources": [
+   "https://www.hrw.org/world-report/2026/country-chapters/qatar",
+   "https://www.amnesty.org/en/location/middle-east-and-north-africa/middle-east/qatar/report-qatar/",
+   "https://www.ilo.org/resource/news/labour-market-mobility-qatar"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "flag.adopted"
+  ],
+  "says": "Officially adopted on 9 July 1971",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Flag_of_Qatar",
+   "https://crwflags.com/FotW/FLAGS/qa.html"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "flag.meaning"
+  ],
+  "covers": "White and maroon, with a serrated border of nine white points",
+  "says": "Maroon with a white serrated band of nine points",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Flag_of_Qatar"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "flag.meaning"
+  ],
+  "covers": "The maroon (the 'Qatar maroon') is said to have come from the dye",
+  "says": "Strong sunlight turned the local red dyes maroon; it stands for the blood shed in Qatar's past wars",
+  "sources": [
+   "https://crwflags.com/FotW/FLAGS/qa.html",
+   "https://raw.githubusercontent.com/factbook/factbook.json/master/middle-east/qa.json"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "flag.meaning"
+  ],
+  "covers": "White stands for peace",
+  "says": "White is for peace",
+  "sources": [
+   "https://crwflags.com/FotW/FLAGS/qa.html"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "flag.meaning"
+  ],
+  "covers": "The nine points are said to mark Qatar as the ninth member",
+  "says": "Nine points: Qatar as the ninth \"reconciled emirate\" after the 1916 treaty with Britain",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Flag_of_Qatar",
+   "https://raw.githubusercontent.com/factbook/factbook.json/master/middle-east/qa.json"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "coatOfArms.meaning"
+  ],
+  "covers": "Two crossed curved swords, and between them a sailing dhow",
+  "says": "Two scimitars, a dhow on waves and two palm trees; the founder's sword, the palm, the sea and the dhow are the four elements",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Emblem_of_Qatar",
+   "https://thepeninsulaqatar.com/article/15/09/2022/four-key-elements-of-qatar-national-emblem-explained"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "coatOfArms.meaning"
+  ],
+  "covers": "This all-maroon version replaced the round emblem of 1976",
+  "says": "Unveiled on 15 September 2022, all in maroon; the earlier circular emblem dated from 1976",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Emblem_of_Qatar"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "anthem.native.text",
+   "anthem.native.latin"
+  ],
+  "says": "السلام الأميري, As-Salām al-Amīrī",
+  "sources": [
+   "https://en.wikipedia.org/wiki/As-Salām_al-Amīrī"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "anthem.native.simpleEn",
+   "anthem.native.simpleRu"
+  ],
+  "says": "as-Salām: long final syllable; al-Amīrī: long second-last syllable. English IPA on Wikipedia agrees",
+  "sources": [
+   "https://en.wiktionary.org/wiki/سلام",
+   "https://en.wiktionary.org/wiki/أمير",
+   "https://elon.io/grammar/arabic-modern-standard/pronunciation/stress",
+   "https://en.wikipedia.org/wiki/As-Salām_al-Amīrī"
+  ],
+  "opened": "2026-12-24",
+  "rule": "Standard Arabic stress: a final superheavy syllable is stressed (a final open long vowel does not count); otherwise a heavy second-last syllable; otherwise the third from the end, or the first of two"
+ },
+ {
+  "paths": [
+   "anthem.en"
+  ],
+  "says": "Peace to the Emir",
+  "sources": [
+   "https://en.wikipedia.org/wiki/As-Salām_al-Amīrī"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "anthem.note"
+  ],
+  "covers": "Adopted on 7 December 1996",
+  "says": "Adopted on 7 December 1996",
+  "sources": [
+   "https://en.wikipedia.org/wiki/As-Salām_al-Amīrī"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "anthem.note"
+  ],
+  "covers": "Words by Sheikh Mubarak bin Saif Al Thani",
+  "says": "Written by Sheikh Mubarak bin Sayf al-Thani, composed by Abdulaziz Nassir al-Ubaydan",
+  "sources": [
+   "https://en.wikipedia.org/wiki/As-Salām_al-Amīrī",
+   "https://raw.githubusercontent.com/factbook/factbook.json/master/middle-east/qa.json"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "economySummary"
+  ],
+  "covers": "A gas economy: Qatar has the world's third-largest natural gas reserves",
+  "says": "Third-largest proven gas reserves; the offshore field is shared by Iran and Qatar; one of the largest LNG exporters",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Qatar",
+   "https://en.wikipedia.org/wiki/South_Pars/North_Dome_Gas-Condensate_field"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "economySummary"
+  ],
+  "covers": "Output per person is about 63,600 US dollars",
+  "says": "GDP per person at current prices, 2026: 63,634 US dollars",
+  "sources": [
+   "https://www.imf.org/external/datamapper/api/v1/NGDPDPC/QAT"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "economySummary"
+  ],
+  "covers": "Most jobs in construction, services and homes are done by foreign workers",
+  "says": "Non-Qataris were 2,505,769 of 2,846,118 residents in 2020 (88%); migrant workers do construction, service and domestic work",
+  "sources": [
+   "https://gulfmigration.grc.net/?p=10894",
+   "https://www.hrw.org/world-report/2026/country-chapters/qatar"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "economySummary"
+  ],
+  "covers": "Under the kafala sponsorship system",
+  "says": "Workers needed the employer's permission to change jobs or leave the country before the reforms",
+  "sources": [
+   "https://www.hrw.org/world-report/2026/country-chapters/qatar",
+   "https://www.ilo.org/resource/news/removal-exit-permits-leave-qatar",
+   "https://www.ilo.org/resource/news/labour-market-mobility-qatar"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "economySummary"
+  ],
+  "covers": "Qatar abolished the exit permit for most private-sector workers in 2018",
+  "says": "Exit permits ended for most private-sector workers in 2018 and for nearly all others on 16 January 2020; no-objection certificate removed by Law 19 of 30 August 2020; minimum wage of 1,000 riyals introduced in 2021",
+  "sources": [
+   "https://www.ilo.org/resource/news/removal-exit-permits-leave-qatar",
+   "https://www.ilo.org/resource/news/exit-permits-consigned-history-almost-all-migrant-workers-qatar",
+   "https://www.ilo.org/resource/news/labour-market-mobility-qatar",
+   "https://www.hrw.org/world-report/2026/country-chapters/qatar"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "economySummary"
+  ],
+  "covers": "Rights groups, including Amnesty International and Human Rights Watch",
+  "says": "Both report continuing wage abuse, an exploitative kafala system and deaths that are not investigated",
+  "sources": [
+   "https://www.hrw.org/world-report/2026/country-chapters/qatar",
+   "https://www.amnesty.org/en/location/middle-east-and-north-africa/middle-east/qatar/report-qatar/"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "nature.highestPeak.name"
+  ],
+  "says": "Qurayn Abu al Bawl, the highest point",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Geography_of_Qatar",
+   "https://en.wikipedia.org/wiki/Qatar"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "nature.highestPeak.native.text",
+   "nature.highestPeak.native.latin"
+  ],
+  "says": "قُرَيْن أَبُو اَلْبَوْل, Qurayn Abū al-Bawl",
+  "sources": [
+   "https://ar.wikipedia.org/wiki/قرين_أبو_البول"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "nature.highestPeak.native.simpleEn",
+   "nature.highestPeak.native.simpleRu"
+  ],
+  "says": "قُرَيْن Qurayn: heavy final syllable; أَبُو Abū: two syllables, first stressed; البَوْل al-Bawl: one syllable",
+  "sources": [
+   "https://en.wiktionary.org/wiki/أبو",
+   "https://en.wiktionary.org/wiki/بول",
+   "https://elon.io/grammar/arabic-modern-standard/pronunciation/stress",
+   "https://ar.wikipedia.org/wiki/قرين_أبو_البول"
+  ],
+  "opened": "2026-12-24",
+  "rule": "Standard Arabic stress: a final superheavy syllable is stressed (a final open long vowel does not count); otherwise a heavy second-last syllable; otherwise the third from the end, or the first of two"
+ },
+ {
+  "paths": [
+   "nature.highestPeak.fact"
+  ],
+  "says": "103 m",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Geography_of_Qatar",
+   "https://raw.githubusercontent.com/factbook/factbook.json/master/middle-east/qa.json"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "nature.highestPeak.note"
+  ],
+  "covers": "A low rise in the south of the peninsula",
+  "says": "Highest point in Qatar at 103 m, in the south of the peninsula near the Saudi border",
+  "sources": [
+   "https://ar.wikipedia.org/wiki/قرين_أبو_البول"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "nature.highestPeak.note"
+  ],
+  "covers": "The country is almost flat",
+  "says": "Mostly flat and barren desert",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Geography_of_Qatar",
+   "https://raw.githubusercontent.com/factbook/factbook.json/master/middle-east/qa.json"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "nature.highestPeak.note"
+  ],
+  "covers": "The hill is also called Tuwayyir al Hamir",
+  "says": "Highest point: Tuwayyir al Hamir, 103 m",
+  "sources": [
+   "https://raw.githubusercontent.com/factbook/factbook.json/master/middle-east/qa.json",
+   "https://en.wikipedia.org/wiki/Geography_of_Qatar"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "nature.climate"
+  ],
+  "covers": "Hot desert: summers are very hot and humid on the coast",
+  "says": "June to August highs around 42/43 °C, up to 50.4 °C; winter highs 22/25 °C, on cool days 15/16 °C; very hot humid summers, mild winters",
+  "sources": [
+   "https://climatestotravel.com/climate/qatar",
+   "https://raw.githubusercontent.com/factbook/factbook.json/master/middle-east/qa.json"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "nature.climate"
+  ],
+  "covers": "Rainfall is tiny, about 80 mm a year",
+  "says": "About 80 mm a year (81 mm in the UN biodiversity profile), confined to the winter months",
+  "sources": [
+   "https://water.fanack.com/qatar/",
+   "https://www.cbd.int/countries/profile/?country=qa",
+   "https://en.wikipedia.org/wiki/Geography_of_Qatar"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "nature.climate"
+  ],
+  "covers": "Qatar has no rivers and no lakes",
+  "says": "There are no rivers or lakes in the country; more than 99% of drinking water comes from desalination",
+  "sources": [
+   "https://www.cbd.int/countries/profile/?country=qa",
+   "https://aljazeera.com/news/2026/3/12/how-much-of-the-gulfs-water-comes-from-desalination-plants",
+   "https://en.wikipedia.org/wiki/Geography_of_Qatar"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "nature.climate"
+  ],
+  "covers": "The north-west wind, the shamal",
+  "says": "Shamal: north-westerly wind over the Gulf states, mostly in summer, that raises dust and sand",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Shamal_(wind)",
+   "https://climatestotravel.com/climate/qatar",
+   "https://en.wikipedia.org/wiki/Geography_of_Qatar"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.artists.0.name",
+   "people.artists.0.years"
+  ],
+  "says": "Yousef Ahmad, born 1 January 1955 in Doha",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Yousef_Ahmad"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.artists.0.native.text",
+   "people.artists.0.native.latin"
+  ],
+  "says": "يوسف أحمد",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Yousef_Ahmad",
+   "https://en.wiktionary.org/wiki/يوسف",
+   "https://en.wiktionary.org/wiki/أحمد"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.artists.0.native.simpleEn",
+   "people.artists.0.native.simpleRu"
+  ],
+  "says": "يُوسُف yūsuf and أَحْمَد ʾaḥmad: first syllables",
+  "sources": [
+   "https://en.wiktionary.org/wiki/يوسف",
+   "https://en.wiktionary.org/wiki/أحمد",
+   "https://elon.io/grammar/arabic-modern-standard/pronunciation/stress"
+  ],
+  "opened": "2026-12-24",
+  "rule": "Standard Arabic stress: a final superheavy syllable is stressed (a final open long vowel does not count); otherwise a heavy second-last syllable; otherwise the third from the end, or the first of two"
+ },
+ {
+  "paths": [
+   "people.artists.0.knownFor"
+  ],
+  "says": "Painter of the hurufiyya (Arabic letters) movement who also paints Qatar's natural landscape",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Yousef_Ahmad"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.artists.0.about"
+  ],
+  "covers": "Born in Doha and trained in Cairo and California",
+  "says": "BA from Helwan University, Cairo, 1976; Master of Fine Arts from Mills College, California, 1982; painter, collector, educator and adviser",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Yousef_Ahmad"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.artists.0.about"
+  ],
+  "covers": "His abstract works use Arabic letters in the hurufiyya style",
+  "says": "In 1977 the first Qatari artist with a solo exhibition of hurufiyya art, in Doha",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Yousef_Ahmad"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.artists.0.about"
+  ],
+  "covers": "art appreciation at Qatar University for over 20 years",
+  "says": "Has taught art appreciation at Qatar University for more than twenty years; worked with Sheikh Hassan, whose collection became Mathaf: Arab Museum of Modern Art",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Yousef_Ahmad"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.artists.0.about"
+  ],
+  "covers": "His works are in copyright",
+  "says": "Living artist, born in 1955, so his works are protected",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Yousef_Ahmad"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.artists.0.works.0.title",
+   "people.artists.0.works.0.year",
+   "people.artists.0.works.1.title",
+   "people.artists.0.works.1.year"
+  ],
+  "says": "Popular Tailor (1973); Local Coffee Shop (1988)",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Yousef_Ahmad"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.artists.1.name",
+   "people.artists.1.years"
+  ],
+  "says": "Hassan Al Mulla, born 1951 in Doha",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Hassan_Al_Mulla"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.artists.1.native.text",
+   "people.artists.1.native.latin"
+  ],
+  "says": "حسن الملا",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Hassan_Al_Mulla",
+   "https://en.wiktionary.org/wiki/حسن",
+   "https://en.wiktionary.org/wiki/ملا"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.artists.1.native.simpleEn",
+   "people.artists.1.native.simpleRu"
+  ],
+  "says": "حَسَن ḥasan and مُلَّا mullā: first syllables",
+  "sources": [
+   "https://en.wiktionary.org/wiki/حسن",
+   "https://en.wiktionary.org/wiki/ملا",
+   "https://elon.io/grammar/arabic-modern-standard/pronunciation/stress"
+  ],
+  "opened": "2026-12-24",
+  "rule": "Standard Arabic stress: a final superheavy syllable is stressed (a final open long vowel does not count); otherwise a heavy second-last syllable; otherwise the third from the end, or the first of two"
+ },
+ {
+  "paths": [
+   "people.artists.1.knownFor"
+  ],
+  "covers": "A pioneer of painting in Qatar, known for surrealist works",
+  "says": "Described as a pioneer in painting in Qatar; his paintings are surrealist",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Hassan_Al_Mulla"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.artists.1.about"
+  ],
+  "covers": "Born in Doha and trained at the College of Fine Arts in Baghdad",
+  "says": "BA in fine arts from the University of Baghdad's College of Fine Arts, 1975; surrealist; themes are childhood memories, traditional Qatari activities and nature",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Hassan_Al_Mulla"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.artists.1.about"
+  ],
+  "covers": "He was a founding member of the Qatari Fine Arts Society in 1980",
+  "says": "One of eighteen founding members in 1980 and its second president; taught painting at Qatar University",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Hassan_Al_Mulla"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.artists.1.about"
+  ],
+  "covers": "His works are in copyright",
+  "says": "Artist born in 1951, no death recorded, so his works are protected",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Hassan_Al_Mulla"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.writers.0.name",
+   "people.writers.0.years"
+  ],
+  "says": "Kaltham Jaber, born 1958 in Doha",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Kaltham_Jaber"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.writers.0.native.text",
+   "people.writers.0.native.latin"
+  ],
+  "says": "كلثم جبر, written Kaltham in English",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Kaltham_Jaber",
+   "https://ar.wikipedia.org/wiki/كلثم_جبر",
+   "https://en.wiktionary.org/wiki/جبر"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.writers.0.native.simpleEn",
+   "people.writers.0.native.simpleRu"
+  ],
+  "says": "Kaltham and Jaber: two-syllable names, first syllable stressed",
+  "sources": [
+   "https://en.wiktionary.org/wiki/جبر",
+   "https://elon.io/grammar/arabic-modern-standard/pronunciation/stress",
+   "https://en.wikipedia.org/wiki/Kaltham_Jaber"
+  ],
+  "opened": "2026-12-24",
+  "rule": "Standard Arabic stress: a final superheavy syllable is stressed (a final open long vowel does not count); otherwise a heavy second-last syllable; otherwise the third from the end, or the first of two"
+ },
+ {
+  "paths": [
+   "people.writers.0.knownFor"
+  ],
+  "covers": "Author of the first short-story collection by a Qatari woman (1978)",
+  "says": "First Qatari woman to author a collection of short stories, in 1978",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Kaltham_Jaber"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.writers.0.about"
+  ],
+  "covers": "Born in Doha, Kaltham Jaber is a writer and poet",
+  "says": "Born in 1958 in Doha; writer and poet; teaches in the Department of Social Sciences at Qatar University",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Kaltham_Jaber"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.writers.0.about"
+  ],
+  "covers": "Her 1978 collection of short stories was the first published by a Qatari woman",
+  "says": "First collection by a Qatari woman, 1978; considered a pioneer among women writers",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Kaltham_Jaber"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.writers.0.about"
+  ],
+  "covers": "She sat on the first board of the National Council",
+  "says": "Member of the first board of directors of the National Council for Culture, Arts and Heritage in 1998",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Kaltham_Jaber"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.writers.0.works.0.title",
+   "people.writers.0.works.0.year",
+   "people.writers.0.works.1.title",
+   "people.writers.0.works.1.year"
+  ],
+  "says": "Ania wa Ghabat as-Samt wa at-Taraddud (stories, 1978); The Face of An Arab Woman (short story, 1993)",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Kaltham_Jaber"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.writers.1.name",
+   "people.writers.1.years"
+  ],
+  "says": "Dalal Khalifa, living; Wikipedia lists her birth year as missing",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Dalal_Khalifa"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.writers.1.native.text",
+   "people.writers.1.native.latin"
+  ],
+  "says": "دلال خليفة",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Dalal_Khalifa",
+   "https://en.wiktionary.org/wiki/دلال",
+   "https://en.wiktionary.org/wiki/خليفة"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.writers.1.native.simpleEn",
+   "people.writers.1.native.simpleRu"
+  ],
+  "says": "دَلَال dalāl: final syllable; خَلِيفَة ḵalīfa: second-last syllable",
+  "sources": [
+   "https://en.wiktionary.org/wiki/دلال",
+   "https://en.wiktionary.org/wiki/خليفة",
+   "https://elon.io/grammar/arabic-modern-standard/pronunciation/stress"
+  ],
+  "opened": "2026-12-24",
+  "rule": "Standard Arabic stress: a final superheavy syllable is stressed (a final open long vowel does not count); otherwise a heavy second-last syllable; otherwise the third from the end, or the first of two"
+ },
+ {
+  "paths": [
+   "people.writers.1.knownFor"
+  ],
+  "says": "Novelist and playwright, one of the first writers in Qatar to publish novels",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Dalal_Khalifa"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.writers.1.about"
+  ],
+  "covers": "From Doha, Dalal Khalifa and her sister Shu'a",
+  "says": "Native of Doha; she and her sister Shu'a' were the first two Qatari novelists to publish, in 1993",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Dalal_Khalifa",
+   "https://en.wikipedia.org/wiki/Qatari_literature"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.writers.1.about"
+  ],
+  "covers": "She also wrote plays, led the women's cultural forum Marasina",
+  "says": "Published three plays in one volume in 1995; led the women's cultural forum Marasina; at one time head of the Foreign Publications Unit",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Dalal_Khalifa"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.writers.1.works.0.title",
+   "people.writers.1.works.0.year"
+  ],
+  "says": "Insan fi hayz al-wujud, three plays in one volume, 1995",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Dalal_Khalifa"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.writers.2.name",
+   "people.writers.2.years"
+  ],
+  "says": "Mohammed al-Ajami, born 24 December 1975",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Mohammed_al-Ajami"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.writers.2.native.text",
+   "people.writers.2.native.latin"
+  ],
+  "says": "محمد العجمي",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Mohammed_al-Ajami",
+   "https://en.wiktionary.org/wiki/محمد",
+   "https://en.wiktionary.org/wiki/عجمي"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.writers.2.native.simpleEn",
+   "people.writers.2.native.simpleRu"
+  ],
+  "says": "مُحَمَّد muḥammad: second syllable; عَجَمِيّ ʿajamī: first syllable",
+  "sources": [
+   "https://en.wiktionary.org/wiki/محمد",
+   "https://en.wiktionary.org/wiki/عجمي",
+   "https://elon.io/grammar/arabic-modern-standard/pronunciation/stress"
+  ],
+  "opened": "2026-12-24",
+  "rule": "Standard Arabic stress: a final superheavy syllable is stressed (a final open long vowel does not count); otherwise a heavy second-last syllable; otherwise the third from the end, or the first of two"
+ },
+ {
+  "paths": [
+   "people.writers.2.knownFor"
+  ],
+  "says": "Jailed over a poem and pardoned in March 2016",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Mohammed_al-Ajami",
+   "https://www.aljazeera.com/news/2016/3/16/qatari-poet-pardoned-after-5-years-in-jail"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.writers.2.about"
+  ],
+  "covers": "Known as Ibn al-Dheeb, al-Ajami is best known for 'Tunisian Jasmine'",
+  "says": "Also called Ibn al-Dheeb; the poem Tunisian Jasmine praised the Arab uprisings and criticised governments across the region",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Mohammed_al-Ajami",
+   "https://arablit.org/2016/03/16/qatari-poet-muhammad-al-ajami-in-jail-on-15-year-sentence-pardoned-by-emir/"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.writers.2.about"
+  ],
+  "covers": "He was arrested in November 2011 after a poem on Arab rulers was posted online",
+  "says": "Arrested on 16 November 2011; charged with insulting the emir and inciting to overthrow the ruling system; life sentence on 29 November 2012 in a secret trial; cut to 15 years in February 2013",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Mohammed_al-Ajami",
+   "https://www.amnesty.org/en/latest/press-release/2016/03/release-of-qatari-poet-long-overdue-good-news/"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.writers.2.about"
+  ],
+  "covers": "Experts employed by two ministries told the court",
+  "says": "Three poetry experts employed by ministries testified that the poem insulted the emir; Amnesty and Human Rights Watch called the case a violation of free expression",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Mohammed_al-Ajami",
+   "https://www.hrw.org/news/2012/12/04/qatar-poets-conviction-violates-free-expression",
+   "https://www.amnesty.org/en/latest/press-release/2016/03/release-of-qatari-poet-long-overdue-good-news/"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.writers.2.about"
+  ],
+  "covers": "He was pardoned in March 2016",
+  "says": "Pardoned by the emir in March 2016",
+  "sources": [
+   "https://www.aljazeera.com/news/2016/3/16/qatari-poet-pardoned-after-5-years-in-jail",
+   "https://www.amnesty.org/en/latest/press-release/2016/03/release-of-qatari-poet-long-overdue-good-news/"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.composers.0.name",
+   "people.composers.0.years"
+  ],
+  "says": "Abdulaziz Nasser Al Obaidan, born in Doha on 1 January 1952, died 22 July 2016",
+  "sources": [
+   "https://www.albayan.ae/opinions/articles/239869",
+   "https://www.okaz.com.sa/specialized-corners/na/2205317"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.composers.0.native.text",
+   "people.composers.0.native.latin"
+  ],
+  "says": "عبد العزيز ناصر العبيدان; in Latin letters Abdulaziz Nassir al-Ubaydan",
+  "sources": [
+   "https://www.albayan.ae/opinions/articles/239869",
+   "https://www.okaz.com.sa/specialized-corners/na/2205317",
+   "https://en.wikipedia.org/wiki/As-Salām_al-Amīrī",
+   "https://en.wiktionary.org/wiki/عبد_العزيز",
+   "https://en.wiktionary.org/wiki/ناصر",
+   "https://en.wiktionary.org/wiki/عبيد"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.composers.0.native.simpleEn",
+   "people.composers.0.native.simpleRu"
+  ],
+  "says": "ʿabd al-ʿazīz: long final syllable; nāṣir: first; al-ʿUbaydān: long final syllable",
+  "sources": [
+   "https://en.wiktionary.org/wiki/عبد_العزيز",
+   "https://en.wiktionary.org/wiki/ناصر",
+   "https://en.wiktionary.org/wiki/عبيد",
+   "https://elon.io/grammar/arabic-modern-standard/pronunciation/stress"
+  ],
+  "opened": "2026-12-24",
+  "rule": "Standard Arabic stress: a final superheavy syllable is stressed (a final open long vowel does not count); otherwise a heavy second-last syllable; otherwise the third from the end, or the first of two"
+ },
+ {
+  "paths": [
+   "people.composers.0.knownFor"
+  ],
+  "covers": "Composer of the national anthem and founder of Qatar's first music troupe",
+  "says": "Composer of the anthem; founded the Al Adwaa troupe with friends in 1966, the first in Qatar",
+  "sources": [
+   "https://en.wikipedia.org/wiki/As-Salām_al-Amīrī",
+   "https://en.wikipedia.org/wiki/Music_of_Qatar",
+   "https://www.albayan.ae/opinions/articles/239869"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.composers.0.about"
+  ],
+  "covers": "Born in Doha, Al Obaidan founded Al Adwaa",
+  "says": "Founded Al Adwaa with a group of friends in 1966, aged about 14; the first troupe in Qatar",
+  "sources": [
+   "https://www.albayan.ae/opinions/articles/239869",
+   "https://www.okaz.com.sa/specialized-corners/na/2205317",
+   "https://en.wikipedia.org/wiki/Music_of_Qatar"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.composers.0.about"
+  ],
+  "covers": "He graduated from the Arabic Music Institute in Cairo in 1977",
+  "says": "Degree from the Arabic Music Institute in Cairo in 1977; composed the national anthem adopted in 1996",
+  "sources": [
+   "https://www.albayan.ae/opinions/articles/239869",
+   "https://en.wikipedia.org/wiki/As-Salām_al-Amīrī"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.composers.0.works.0.title",
+   "people.composers.0.works.0.year"
+  ],
+  "says": "As-Salām al-Amīrī, anthem adopted on 7 December 1996",
+  "sources": [
+   "https://en.wikipedia.org/wiki/As-Salām_al-Amīrī"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.historical.0.name",
+   "people.historical.0.years"
+  ],
+  "says": "Jassim bin Mohammed Al Thani, c. 1825 – 17 July 1913",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Jassim_bin_Mohammed_Al_Thani"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.historical.0.native.text",
+   "people.historical.0.native.latin"
+  ],
+  "says": "جاسم بن محمد آل ثاني",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Jassim_bin_Mohammed_Al_Thani",
+   "https://en.wiktionary.org/wiki/جاسم",
+   "https://en.wiktionary.org/wiki/آل",
+   "https://en.wiktionary.org/wiki/ثاني"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.historical.0.native.simpleEn",
+   "people.historical.0.native.simpleRu"
+  ],
+  "says": "jāsim, muḥammad, ṯānī: first, second and first syllable",
+  "sources": [
+   "https://en.wiktionary.org/wiki/جاسم",
+   "https://en.wiktionary.org/wiki/بن",
+   "https://en.wiktionary.org/wiki/محمد",
+   "https://en.wiktionary.org/wiki/آل",
+   "https://en.wiktionary.org/wiki/ثاني",
+   "https://elon.io/grammar/arabic-modern-standard/pronunciation/stress"
+  ],
+  "opened": "2026-12-24",
+  "rule": "Standard Arabic stress: a final superheavy syllable is stressed (a final open long vowel does not count); otherwise a heavy second-last syllable; otherwise the third from the end, or the first of two"
+ },
+ {
+  "paths": [
+   "people.historical.0.knownFor"
+  ],
+  "says": "Founder of the State of Qatar",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Jassim_bin_Mohammed_Al_Thani"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.historical.0.about"
+  ],
+  "covers": "Son of Mohammed bin Thani, he became leader in 1878",
+  "says": "Took power on 18 December 1878; National Day marks it",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Jassim_bin_Mohammed_Al_Thani",
+   "https://en.wikipedia.org/wiki/National_Day_(Qatar)"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.historical.0.about"
+  ],
+  "covers": "He defeated an Ottoman force at Al Wajbah in 1893",
+  "says": "March 1893, Qatari victory; independence from the Ottoman Empire only in 1915",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Battle_of_Al_Wajbah",
+   "https://en.wikipedia.org/wiki/Jassim_bin_Mohammed_Al_Thani"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.historical.0.about"
+  ],
+  "covers": "He died in 1913 and was followed by his son Abdullah",
+  "says": "Died 17 July 1913; succeeded by Abdullah bin Jassim",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Jassim_bin_Mohammed_Al_Thani"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.historical.0.about"
+  ],
+  "covers": "He is called the founder of modern Qatar",
+  "says": "Also known as \"The Founder\"",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Jassim_bin_Mohammed_Al_Thani"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.historical.1.name",
+   "people.historical.1.years"
+  ],
+  "says": "Hamad bin Khalifa Al Thani, 1 January 1952 – 12 July 2026",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Hamad_bin_Khalifa_Al_Thani",
+   "https://www.aljazeera.com/news/2026/7/12/former-emir-of-qatar-sheikh-hamad-bin-khalifa-al-thani-dies-at-74"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.historical.1.native.text",
+   "people.historical.1.native.latin"
+  ],
+  "says": "حمد بن خليفة آل ثاني",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Hamad_bin_Khalifa_Al_Thani",
+   "https://en.wiktionary.org/wiki/حمد",
+   "https://en.wiktionary.org/wiki/خليفة"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.historical.1.native.simpleEn",
+   "people.historical.1.native.simpleRu"
+  ],
+  "says": "ḥamad: first syllable; ḵalīfa: second; ṯānī: first",
+  "sources": [
+   "https://en.wiktionary.org/wiki/حمد",
+   "https://en.wiktionary.org/wiki/بن",
+   "https://en.wiktionary.org/wiki/خليفة",
+   "https://en.wiktionary.org/wiki/آل",
+   "https://en.wiktionary.org/wiki/ثاني",
+   "https://elon.io/grammar/arabic-modern-standard/pronunciation/stress"
+  ],
+  "opened": "2026-12-24",
+  "rule": "Standard Arabic stress: a final superheavy syllable is stressed (a final open long vowel does not count); otherwise a heavy second-last syllable; otherwise the third from the end, or the first of two"
+ },
+ {
+  "paths": [
+   "people.historical.1.knownFor"
+  ],
+  "covers": "Emir 1995–2013; made Qatar a gas power and a global broker",
+  "says": "Emir from 27 June 1995 to 25 June 2013; largest LNG exporter; the Doha Agreement of 2008 and the Fatah–Hamas Doha Agreement were made in his reign",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Hamad_bin_Khalifa_Al_Thani",
+   "https://www.aljazeera.com/news/2026/7/12/former-emir-of-qatar-sheikh-hamad-bin-khalifa-al-thani-dies-at-74"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.historical.1.about"
+  ],
+  "covers": "Hamad took power from his father Khalifa in 1995",
+  "says": "27 June 1995, while his father was in Geneva",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1995_Qatari_coup_d'état"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.historical.1.about"
+  ],
+  "covers": "During his rule Qatar developed the North Field",
+  "says": "LNG output of 77 million tonnes a year; Al Jazeera launched 1996; constitution after the 2003 referendum; World Cup awarded in 2010",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Hamad_bin_Khalifa_Al_Thani",
+   "https://en.wikipedia.org/wiki/Al_Jazeera_Media_Network",
+   "https://en.wikipedia.org/wiki/2022_FIFA_World_Cup",
+   "https://en.wikipedia.org/wiki/Qatar"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.historical.1.about"
+  ],
+  "covers": "Qatar stayed an absolute monarchy without political parties",
+  "says": "Ruled as an absolute monarch; no political parties were allowed",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Hamad_bin_Khalifa_Al_Thani"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.historical.1.about"
+  ],
+  "covers": "He handed the throne to his son Tamim on 25 June 2013",
+  "says": "Abdicated on 25 June 2013",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Hamad_bin_Khalifa_Al_Thani",
+   "https://en.wikipedia.org/wiki/Tamim_bin_Hamad_Al_Thani"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.historical.1.about"
+  ],
+  "covers": "He died on 12 July 2026, aged 74",
+  "says": "Died on the morning of Sunday 12 July 2026, aged 74",
+  "sources": [
+   "https://www.aljazeera.com/news/2026/7/12/former-emir-of-qatar-sheikh-hamad-bin-khalifa-al-thani-dies-at-74",
+   "https://www.euronews.com/2026/07/12/former-qatar-ruler-sheikh-hamad-bin-khalifa-al-thani-dies-aged-74"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.historical.2.name",
+   "people.historical.2.years"
+  ],
+  "says": "Moza bint Nasser al-Misnad, born 8 August 1959",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Moza_bint_Nasser"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.historical.2.native.text",
+   "people.historical.2.native.latin"
+  ],
+  "says": "موزا بنت ناصر",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Moza_bint_Nasser",
+   "https://ar.wikipedia.org/wiki/موزا_المسند",
+   "https://en.wiktionary.org/wiki/بنت",
+   "https://en.wiktionary.org/wiki/ناصر"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.historical.2.native.simpleEn",
+   "people.historical.2.native.simpleRu"
+  ],
+  "says": "two-syllable names Mōzā and nāṣir: first syllable",
+  "sources": [
+   "https://en.wiktionary.org/wiki/موزة",
+   "https://en.wiktionary.org/wiki/بنت",
+   "https://en.wiktionary.org/wiki/ناصر",
+   "https://elon.io/grammar/arabic-modern-standard/pronunciation/stress",
+   "https://ar.wikipedia.org/wiki/موزا_المسند"
+  ],
+  "opened": "2026-12-24",
+  "rule": "Standard Arabic stress: a final superheavy syllable is stressed (a final open long vowel does not count); otherwise a heavy second-last syllable; otherwise the third from the end, or the first of two"
+ },
+ {
+  "paths": [
+   "people.historical.2.knownFor"
+  ],
+  "says": "Co-founder and chair of the Qatar Foundation; works for education",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Moza_bint_Nasser"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.historical.2.about"
+  ],
+  "covers": "One of the three wives of the former emir Hamad bin Khalifa",
+  "says": "One of three consorts of Sheikh Hamad (died 12 July 2026) and mother of the present emir",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Moza_bint_Nasser",
+   "https://www.aljazeera.com/news/2026/7/12/former-emir-of-qatar-sheikh-hamad-bin-khalifa-al-thani-dies-at-74"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.historical.2.about"
+  ],
+  "covers": "She co-founded and chairs the Qatar Foundation",
+  "says": "Co-founded in 1995 and chairs the Qatar Foundation; major role in bringing US universities to Education City; UNESCO special envoy 2003–2023",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Moza_bint_Nasser",
+   "https://en.wikipedia.org/wiki/Education_City"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.directors.0.name",
+   "people.directors.0.years",
+   "people.directors.0.knownFor"
+  ],
+  "says": "Ahmed Al Baker, film-maker, today leads Katara Studios as CEO; no birth year given",
+  "sources": [
+   "https://www.dohafilm.com/mentor/345D0E9A-AE89-4274-9197-9AC44125D0B5"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.directors.0.native.text",
+   "people.directors.0.native.latin"
+  ],
+  "says": "أحمد الباكر",
+  "sources": [
+   "https://www.dohafilm.com/ar/mentor/345D0E9A-AE89-4274-9197-9AC44125D0B5",
+   "https://ar.wikipedia.org/wiki/السينما_في_قطر",
+   "https://en.wiktionary.org/wiki/باكر"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.directors.0.native.simpleEn",
+   "people.directors.0.native.simpleRu"
+  ],
+  "says": "ʾaḥmad: first syllable; bākir: first syllable",
+  "sources": [
+   "https://en.wiktionary.org/wiki/أحمد",
+   "https://en.wiktionary.org/wiki/باكر",
+   "https://elon.io/grammar/arabic-modern-standard/pronunciation/stress"
+  ],
+  "opened": "2026-12-24",
+  "rule": "Standard Arabic stress: a final superheavy syllable is stressed (a final open long vowel does not count); otherwise a heavy second-last syllable; otherwise the third from the end, or the first of two"
+ },
+ {
+  "paths": [
+   "people.directors.0.about"
+  ],
+  "covers": "A Qatari film-maker and chief executive of Katara Studios",
+  "says": "CEO of Katara Studios; directed Lockdown: Red Moon Escape with Mohammed Al Ibrahim (shown in 2012); showrunner and director of Medinah; Katara Studios produced Sa3oud Wainah?",
+  "sources": [
+   "https://www.dohafilm.com/mentor/345D0E9A-AE89-4274-9197-9AC44125D0B5",
+   "https://thepeninsulaqatar.com/article/08/11/2012/a-thriller-made-in-qatar-lockdown-red-moon-escape",
+   "https://www.screendaily.com/features/why-mohammed-al-ibrahim-wanted-to-make-qatars-first-thriller-sa3oud-wainah/5211358.article"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.directors.0.works.0.title",
+   "people.directors.0.works.0.year"
+  ],
+  "says": "Lockdown: Red Moon Escape, Doha Tribeca Film Festival 2012",
+  "sources": [
+   "https://thepeninsulaqatar.com/article/08/11/2012/a-thriller-made-in-qatar-lockdown-red-moon-escape"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.directors.1.name",
+   "people.directors.1.years",
+   "people.directors.1.knownFor"
+  ],
+  "says": "Hamida AlKuwari (Hamida Issa), Qatari maker of short films and a documentary; no birth year given",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Cinema_of_Qatar",
+   "https://www.soas.ac.uk/about/blogs/careers-soas-changed-my-life-and-really-affected-me-filmmaker"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.directors.1.native.text",
+   "people.directors.1.native.latin"
+  ],
+  "says": "حميدة الكواري",
+  "sources": [
+   "https://ar.wikipedia.org/wiki/السينما_في_قطر",
+   "https://en.wikipedia.org/wiki/Cinema_of_Qatar",
+   "https://en.wiktionary.org/wiki/حميدة"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.directors.1.native.simpleEn",
+   "people.directors.1.native.simpleRu"
+  ],
+  "says": "ḥamīda: long second-last syllable; al-Kuwārī: long second-last syllable",
+  "sources": [
+   "https://en.wiktionary.org/wiki/حميدة",
+   "https://elon.io/grammar/arabic-modern-standard/pronunciation/stress",
+   "https://ar.wikipedia.org/wiki/السينما_في_قطر"
+  ],
+  "opened": "2026-12-24",
+  "rule": "Standard Arabic stress: a final superheavy syllable is stressed (a final open long vowel does not count); otherwise a heavy second-last syllable; otherwise the third from the end, or the first of two"
+ },
+ {
+  "paths": [
+   "people.directors.1.about"
+  ],
+  "covers": "A Qatari director, also credited as Hamida Issa",
+  "says": "15 Heartbeats (2011); Elevate (2017); first feature documentary about a trip to Antarctica, shown in 2023 as Places of the Soul by Hamida Issa and supported by the Doha Film Institute",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Cinema_of_Qatar",
+   "https://www.soas.ac.uk/about/blogs/careers-soas-changed-my-life-and-really-affected-me-filmmaker",
+   "https://www.ji-hlava.com/filmy/mista-duse",
+   "https://thepeninsulaqatar.com/article/20/10/2023/places-of-the-soul-is-first-qatari-film-to-compete-at-jihlava-film-fest"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.directors.1.works.0.title",
+   "people.directors.1.works.0.year",
+   "people.directors.1.works.1.title",
+   "people.directors.1.works.1.year",
+   "people.directors.1.works.2.title",
+   "people.directors.1.works.2.year"
+  ],
+  "says": "15 Heartbeats (2011), Elevate (2017), Places of the Soul (2023)",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Cinema_of_Qatar",
+   "https://www.ji-hlava.com/filmy/mista-duse"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.directors.2.name",
+   "people.directors.2.years",
+   "people.directors.2.knownFor"
+  ],
+  "says": "Amal Al-Muftah, Qatari film-maker and director of short films; no birth year given",
+  "sources": [
+   "https://www.dohafilm.com/mentor/E6C285C7-63F4-49C6-8210-017057B8E5AB",
+   "https://en.wikipedia.org/wiki/Cinema_of_Qatar"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.directors.2.native.text",
+   "people.directors.2.native.latin"
+  ],
+  "says": "أمل المفتاح",
+  "sources": [
+   "https://www.dohafilm.com/ar/mentor/E6C285C7-63F4-49C6-8210-017057B8E5AB",
+   "https://en.wiktionary.org/wiki/أمل",
+   "https://en.wiktionary.org/wiki/مفتاح"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.directors.2.native.simpleEn",
+   "people.directors.2.native.simpleRu"
+  ],
+  "says": "ʾamal: first syllable; miftāḥ: long final syllable",
+  "sources": [
+   "https://en.wiktionary.org/wiki/أمل",
+   "https://en.wiktionary.org/wiki/مفتاح",
+   "https://elon.io/grammar/arabic-modern-standard/pronunciation/stress"
+  ],
+  "opened": "2026-12-24",
+  "rule": "Standard Arabic stress: a final superheavy syllable is stressed (a final open long vowel does not count); otherwise a heavy second-last syllable; otherwise the third from the end, or the first of two"
+ },
+ {
+  "paths": [
+   "people.directors.2.about"
+  ],
+  "covers": "A Qatari director of short films",
+  "says": "Al Kora (2013) made in a Doha Film Institute workshop, Al Hamali (2014), Sh'hab (2018), Smicha",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Cinema_of_Qatar",
+   "https://www.dohafilm.com/mentor/E6C285C7-63F4-49C6-8210-017057B8E5AB",
+   "https://thepeninsulaqatar.com/article/04/07/2020/Qatari-film-on-enduring-power-of-love-is-DFI%E2%80%99s-Short-of-the-Week"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.directors.2.works.0.title",
+   "people.directors.2.works.0.year",
+   "people.directors.2.works.1.title",
+   "people.directors.2.works.1.year"
+  ],
+  "says": "Al Kora (2013), Al Hamali (2014)",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Cinema_of_Qatar"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.0.name",
+   "wonders.0.builtBy"
+  ],
+  "says": "Museum of Islamic Art, architect I. M. Pei",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Museum_of_Islamic_Art,_Doha"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.0.native.text",
+   "wonders.0.native.latin"
+  ],
+  "says": "متحف الفن الإسلامي",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Museum_of_Islamic_Art,_Doha",
+   "https://en.wiktionary.org/wiki/متحف",
+   "https://en.wiktionary.org/wiki/فن",
+   "https://en.wiktionary.org/wiki/إسلامي"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.0.native.simpleEn",
+   "wonders.0.native.simpleRu"
+  ],
+  "says": "matḥaf: first syllable; fann: one syllable; islāmī: long second-last syllable",
+  "sources": [
+   "https://en.wiktionary.org/wiki/متحف",
+   "https://en.wiktionary.org/wiki/فن",
+   "https://en.wiktionary.org/wiki/إسلامي",
+   "https://elon.io/grammar/arabic-modern-standard/pronunciation/stress"
+  ],
+  "opened": "2026-12-24",
+  "rule": "Standard Arabic stress: a final superheavy syllable is stressed (a final open long vowel does not count); otherwise a heavy second-last syllable; otherwise the third from the end, or the first of two"
+ },
+ {
+  "paths": [
+   "wonders.0.lat",
+   "wonders.0.lon"
+  ],
+  "says": "25.29502, 51.53927",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q1148353"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.0.location"
+  ],
+  "says": "On an artificial island off the Corniche",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Museum_of_Islamic_Art,_Doha",
+   "https://www.architecturalrecord.com/articles/8189-museum-of-islamic-art"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.0.about"
+  ],
+  "covers": "A pale limestone building of stacked blocks by the architect I. M. Pei",
+  "says": "Blocks of creamy limestone in severe, stepped forms; on its own artificial island 60 m from the shore",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Museum_of_Islamic_Art,_Doha",
+   "https://www.architecturalrecord.com/articles/8189-museum-of-islamic-art"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.0.about"
+  ],
+  "covers": "Inside are Islamic manuscripts, ceramics, metalwork and textiles from Spain to India",
+  "says": "Manuscripts, textiles, ceramics and metalwork from Spain, Egypt, Iran, Iraq, Turkey, India and Central Asia, spanning 1,400 years",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Museum_of_Islamic_Art,_Doha"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.0.about"
+  ],
+  "covers": "It has become a landmark of the city",
+  "says": "Called an iconic landmark of Doha",
+  "sources": [
+   "https://www.aljazeera.com/features/2019/5/25/simple-iconic-how-i-m-peis-museum-of-islamic-art-reshaped-qatar"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.0.built"
+  ],
+  "says": "Construction began shortly after the island was made in December 2003; finished in late 2008",
+  "sources": [
+   "https://www.architecturalrecord.com/articles/8189-museum-of-islamic-art"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.0.keyFact"
+  ],
+  "says": "Opened on 22 November 2008",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Museum_of_Islamic_Art,_Doha"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.1.name",
+   "wonders.1.location"
+  ],
+  "says": "Souq Waqif, a marketplace in Doha",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Souq_Waqif"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.1.native.text",
+   "wonders.1.native.latin"
+  ],
+  "says": "سوق واقف, Sūq Wāqif",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Souq_Waqif"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.1.native.simpleEn",
+   "wonders.1.native.simpleRu"
+  ],
+  "says": "sūq: one syllable; wāqif: first syllable",
+  "sources": [
+   "https://en.wiktionary.org/wiki/سوق",
+   "https://en.wiktionary.org/wiki/واقف",
+   "https://elon.io/grammar/arabic-modern-standard/pronunciation/stress"
+  ],
+  "opened": "2026-12-24",
+  "rule": "Standard Arabic stress: a final superheavy syllable is stressed (a final open long vowel does not count); otherwise a heavy second-last syllable; otherwise the third from the end, or the first of two"
+ },
+ {
+  "paths": [
+   "wonders.1.lat",
+   "wonders.1.lon"
+  ],
+  "says": "25.287384, 51.533206",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q4117959"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.1.about"
+  ],
+  "covers": "The 'standing market', a maze of lanes",
+  "says": "The name means the standing market; sells garments, spices, handicrafts and souvenirs; restaurants; a falcon souq and the Souq Waqif Falcon Hospital",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Souq_Waqif",
+   "https://gulfnews.com/world/gulf/qatar/ancient-souq-back-in-business-1.153736",
+   "https://arabnews.com/node/2049976"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.1.about"
+  ],
+  "covers": "It was rebuilt in the old style from 2004",
+  "says": "Restoration began in 2004 and was completed in 2008, after a fire in 2003; Bedouin and locals traded livestock goods here",
+  "sources": [
+   "https://gulfnews.com/world/gulf/qatar/ancient-souq-back-in-business-1.153736",
+   "https://the.akdn/en/how-we-work/our-agencies/aga-khan-trust-culture/akaa/souk-waqif",
+   "https://en.wikipedia.org/wiki/Souq_Waqif"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.1.built"
+  ],
+  "says": "Building from the late 19th or early 20th century; restoration from 2004, completed 2008",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Souq_Waqif",
+   "https://gulfnews.com/world/gulf/qatar/ancient-souq-back-in-business-1.153736",
+   "https://the.akdn/en/how-we-work/our-agencies/aga-khan-trust-culture/akaa/souk-waqif"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.1.keyFact"
+  ],
+  "says": "The Souq Waqif Falcon Hospital treats only falcons",
+  "sources": [
+   "https://arabnews.com/node/2049976"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.2.name",
+   "wonders.2.location"
+  ],
+  "says": "Khor Al Adaid, known as the Inland Sea, in the south-east on the Saudi border",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Khor_Al_Adaid"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.2.native.text",
+   "wonders.2.native.latin"
+  ],
+  "says": "خور العديد, Khawr al-ʿUdayd",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Khor_Al_Adaid",
+   "https://en.wiktionary.org/wiki/خور",
+   "https://en.wiktionary.org/wiki/عديد"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.2.native.simpleEn",
+   "wonders.2.native.simpleRu"
+  ],
+  "says": "khawr: one syllable; al-ʿUdayd: heavy final syllable",
+  "sources": [
+   "https://en.wiktionary.org/wiki/خور",
+   "https://elon.io/grammar/arabic-modern-standard/pronunciation/stress",
+   "https://en.wikipedia.org/wiki/Khor_Al_Adaid"
+  ],
+  "opened": "2026-12-24",
+  "rule": "Standard Arabic stress: a final superheavy syllable is stressed (a final open long vowel does not count); otherwise a heavy second-last syllable; otherwise the third from the end, or the first of two"
+ },
+ {
+  "paths": [
+   "wonders.2.lat",
+   "wonders.2.lon"
+  ],
+  "says": "24.63, 51.296",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q1068443",
+   "https://en.wikipedia.org/wiki/Khor_Al_Adaid"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.2.about"
+  ],
+  "covers": "A winding inlet of the Gulf that runs about 10 km inland",
+  "says": "Winding channel about 10 km long opening into a lagoon, among sand dunes; the sea reaches deep into the desert",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Khor_Al_Adaid",
+   "https://en.wikipedia.org/wiki/List_of_World_Heritage_Sites_in_Qatar"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.2.about"
+  ],
+  "covers": "It has been a nature reserve since 2007",
+  "says": "Declared a nature reserve in 2007",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Khor_Al_Adaid"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.2.about"
+  ],
+  "covers": "Qatar has put it on its tentative list",
+  "says": "On UNESCO's tentative list",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Khor_Al_Adaid",
+   "https://en.wikipedia.org/wiki/List_of_World_Heritage_Sites_in_Qatar"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.2.keyFact"
+  ],
+  "says": "Inlet known as the Inland Sea, with sand dunes",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Khor_Al_Adaid"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.3.name",
+   "wonders.3.keyFact",
+   "wonders.3.unesco.listed",
+   "wonders.3.unesco.year"
+  ],
+  "says": "Al Zubarah Archaeological Site, listed in 2013, Qatar's only World Heritage Site",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_World_Heritage_Sites_in_Qatar"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.3.native.text",
+   "wonders.3.native.latin"
+  ],
+  "says": "موقع الزبارة الأثري",
+  "sources": [
+   "https://ar.wikipedia.org/wiki/قائمة_مواقع_التراث_العالمي_في_قطر",
+   "https://en.wikipedia.org/wiki/Zubarah"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.3.native.simpleEn",
+   "wonders.3.native.simpleRu"
+  ],
+  "says": "مَوْقِع mawqiʿ: first syllable; الزبارة az-Zubāra: long second-last syllable; أَثَرِيّ ʾaṯarī: first syllable",
+  "sources": [
+   "https://en.wiktionary.org/wiki/موقع",
+   "https://en.wiktionary.org/wiki/أثري",
+   "https://elon.io/grammar/arabic-modern-standard/pronunciation/stress",
+   "https://ar.wikipedia.org/wiki/قائمة_مواقع_التراث_العالمي_في_قطر"
+  ],
+  "opened": "2026-12-24",
+  "rule": "Standard Arabic stress: a final superheavy syllable is stressed (a final open long vowel does not count); otherwise a heavy second-last syllable; otherwise the third from the end, or the first of two"
+ },
+ {
+  "paths": [
+   "wonders.3.lat",
+   "wonders.3.lon"
+  ],
+  "says": "25.98339, 51.02722",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q2727469"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.3.location"
+  ],
+  "covers": "north-west coast of the peninsula, about 100 km from Doha",
+  "says": "North-west coast, about 105 km from Doha",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Zubarah"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.3.about"
+  ],
+  "covers": "The ruins of a walled pearl-trading town",
+  "says": "Walled pearling and trading town of the late 18th and early 19th centuries with palaces, mosques, a harbour, a sea canal and Qal'at Murair fort",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Zubarah",
+   "https://en.wikipedia.org/wiki/List_of_World_Heritage_Sites_in_Qatar"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.3.about"
+  ],
+  "covers": "It was founded in the 1760s by merchant families from Kuwait",
+  "says": "Settled by the Bani Utbah from Kuwait, probably in the 1760s; soon one of the main ports of the region",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Zubarah",
+   "https://en.wikipedia.org/wiki/List_of_World_Heritage_Sites_in_Qatar"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.3.about"
+  ],
+  "covers": "It was sacked in the early 19th century and later abandoned",
+  "says": "Destroyed in 1811, abandoned in the early 1900s",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_World_Heritage_Sites_in_Qatar"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.3.about"
+  ],
+  "covers": "It is Qatar's only UNESCO World Heritage site",
+  "says": "Only World Heritage Site in Qatar, 2013",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_World_Heritage_Sites_in_Qatar"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.3.built",
+   "wonders.3.builtBy"
+  ],
+  "says": "Founded in the mid-18th century, probably in the 1760s, by merchants from Kuwait",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Zubarah",
+   "https://en.wikipedia.org/wiki/List_of_World_Heritage_Sites_in_Qatar"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.4.name",
+   "wonders.4.builtBy"
+  ],
+  "says": "National Museum of Qatar, designed by Jean Nouvel",
+  "sources": [
+   "https://en.wikipedia.org/wiki/National_Museum_of_Qatar"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.4.native.text",
+   "wonders.4.native.latin"
+  ],
+  "says": "متحف قطر الوطني",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Old_Amiri_Palace",
+   "https://en.wiktionary.org/wiki/متحف",
+   "https://en.wiktionary.org/wiki/وطني"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.4.native.simpleEn",
+   "wonders.4.native.simpleRu"
+  ],
+  "says": "matḥaf, qaṭar and waṭanī: first syllables",
+  "sources": [
+   "https://en.wiktionary.org/wiki/متحف",
+   "https://en.wiktionary.org/wiki/قطر",
+   "https://en.wiktionary.org/wiki/وطني",
+   "https://elon.io/grammar/arabic-modern-standard/pronunciation/stress"
+  ],
+  "opened": "2026-12-24",
+  "rule": "Standard Arabic stress: a final superheavy syllable is stressed (a final open long vowel does not count); otherwise a heavy second-last syllable; otherwise the third from the end, or the first of two"
+ },
+ {
+  "paths": [
+   "wonders.4.lat",
+   "wonders.4.lon"
+  ],
+  "says": "25.288469, 51.549263",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q3084218"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.4.location"
+  ],
+  "says": "At the south end of Doha's Corniche",
+  "sources": [
+   "https://en.wikipedia.org/wiki/National_Museum_of_Qatar"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.4.about"
+  ],
+  "covers": "A cluster of curved discs inspired by the desert rose",
+  "says": "Jean Nouvel's design of interlocking discs was inspired by the desert rose crystal found in Qatar",
+  "sources": [
+   "https://en.wikipedia.org/wiki/National_Museum_of_Qatar",
+   "https://qm.org.qa/en/stories/all-stories/our-buildings/"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.4.about"
+  ],
+  "covers": "It wraps around the restored palace of Sheikh Abdullah bin Jassim Al Thani",
+  "says": "Built around the early-20th-century palace of Sheikh Abdullah bin Jassim Al Thani, refurbished in 2015; shows Bedouin life, the founding of the state and the age of oil",
+  "sources": [
+   "https://en.wikipedia.org/wiki/National_Museum_of_Qatar",
+   "https://en.wikipedia.org/wiki/Old_Amiri_Palace"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.4.built"
+  ],
+  "says": "Building contract with Hyundai in 2011; opened on 28 March 2019",
+  "sources": [
+   "https://en.wikipedia.org/wiki/National_Museum_of_Qatar"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.4.keyFact"
+  ],
+  "says": "Opened on 28 March 2019",
+  "sources": [
+   "https://en.wikipedia.org/wiki/National_Museum_of_Qatar"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.5.name",
+   "wonders.5.location"
+  ],
+  "says": "The Corniche runs along Doha Bay from West Bay in the north to Al Khulaifat in the south",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Doha_Corniche",
+   "https://en.wikipedia.org/wiki/West_Bay_(Doha)"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.5.native.text",
+   "wonders.5.native.latin"
+  ],
+  "says": "كورنيش الدوحة",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Doha_Corniche",
+   "https://ar.wikipedia.org/wiki/كورنيش_الدوحة"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.5.native.simpleEn",
+   "wonders.5.native.simpleRu"
+  ],
+  "says": "kūrnīsh: long final syllable; ad-Dawḥa: after the article",
+  "sources": [
+   "https://en.wiktionary.org/wiki/دوحة",
+   "https://elon.io/grammar/arabic-modern-standard/pronunciation/stress",
+   "https://ar.wikipedia.org/wiki/كورنيش_الدوحة"
+  ],
+  "opened": "2026-12-24",
+  "rule": "Standard Arabic stress: a final superheavy syllable is stressed (a final open long vowel does not count); otherwise a heavy second-last syllable; otherwise the third from the end, or the first of two"
+ },
+ {
+  "paths": [
+   "wonders.5.lat",
+   "wonders.5.lon"
+  ],
+  "says": "West Bay 25.324606, 51.530723",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q7984405",
+   "https://en.wikipedia.org/wiki/West_Bay_(Doha)"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.5.about"
+  ],
+  "covers": "A curved bay lined with a seaside promenade, the Corniche, about 7 km long",
+  "says": "Promenade of 7 km along the crescent-shaped Doha Bay; most of Qatar's tallest skyscrapers stand in West Bay, for example from 2009, 2011 and 2023",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Doha_Corniche",
+   "https://en.wikipedia.org/wiki/West_Bay_(Doha)",
+   "https://en.wikipedia.org/wiki/List_of_tallest_buildings_in_Qatar"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.5.about"
+  ],
+  "covers": "Traditional wooden dhows float in the foreground",
+  "says": "A dhow sailing with West Bay behind it; dhow harbour near the Museum of Islamic Art",
+  "sources": [
+   "https://commons.wikimedia.org/wiki/File:Dhow_with_West_Bay_skyline_in_the_background.jpg",
+   "https://en.wikipedia.org/wiki/Museum_of_Islamic_Art,_Doha"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.5.built"
+  ],
+  "says": "The tallest West Bay towers date from 2009, 2011 and 2023",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_tallest_buildings_in_Qatar"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.6.name",
+   "wonders.6.location"
+  ],
+  "says": "Katara Cultural Village, on the coast between West Bay and the Pearl",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Katara_Cultural_Village"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.6.native.text",
+   "wonders.6.native.latin"
+  ],
+  "says": "كتارا",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Katara_Cultural_Village",
+   "https://www.wikidata.org/wiki/Q6375126"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.6.native.simpleEn",
+   "wonders.6.native.simpleRu"
+  ],
+  "says": "كتارا Katāra: long second-last syllable",
+  "sources": [
+   "https://elon.io/grammar/arabic-modern-standard/pronunciation/stress",
+   "https://en.wikipedia.org/wiki/Katara_Cultural_Village"
+  ],
+  "opened": "2026-12-24",
+  "rule": "Standard Arabic stress: a final superheavy syllable is stressed (a final open long vowel does not count); otherwise a heavy second-last syllable; otherwise the third from the end, or the first of two"
+ },
+ {
+  "paths": [
+   "wonders.6.lat",
+   "wonders.6.lon"
+  ],
+  "says": "25.3603257, 51.5263631",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q6375126"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.6.about"
+  ],
+  "covers": "A cultural district opened in 2010 and built to look like a traditional town",
+  "says": "Established in 2010, designed to resemble a traditional Qatari village; amphitheatre, galleries, theatres, two mosques and a 1.5 km beach",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Katara_Cultural_Village"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.6.about"
+  ],
+  "covers": "Katara is an old name for Qatar",
+  "says": "\"Katara\" became the usual spelling of the country's name after the 18th century",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Qatar"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.6.about"
+  ],
+  "covers": "The district hosts festivals and film events",
+  "says": "Festivals all year; opened during the Doha Tribeca Film Festival; home of the Doha Film Institute",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Katara_Cultural_Village"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.6.built"
+  ],
+  "says": "Opened in October 2010",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Katara_Cultural_Village"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.7.name",
+   "wonders.7.location"
+  ],
+  "says": "Lusail Stadium in Lusail, a city about 23 km north of the centre of Doha",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Lusail_Stadium",
+   "https://en.wikipedia.org/wiki/Lusail"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.7.native.text",
+   "wonders.7.native.latin"
+  ],
+  "says": "استاد لوسيل, Istād Lūsayl",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Lusail_Stadium"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.7.native.simpleEn",
+   "wonders.7.native.simpleRu"
+  ],
+  "says": "istād: long final syllable; Lūsayl: heavy final syllable",
+  "sources": [
+   "https://en.wiktionary.org/wiki/استاد",
+   "https://elon.io/grammar/arabic-modern-standard/pronunciation/stress",
+   "https://en.wikipedia.org/wiki/Lusail_Stadium"
+  ],
+  "opened": "2026-12-24",
+  "rule": "Standard Arabic stress: a final superheavy syllable is stressed (a final open long vowel does not count); otherwise a heavy second-last syllable; otherwise the third from the end, or the first of two"
+ },
+ {
+  "paths": [
+   "wonders.7.lat",
+   "wonders.7.lon"
+  ],
+  "says": "25.420861, 51.490389",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q1186333"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.7.about"
+  ],
+  "covers": "The stadium for almost 89,000 spectators",
+  "says": "Capacity 88,966; final on 18 December 2022, Argentina beat France 4–2 on penalties after 3–3",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Lusail_Stadium",
+   "https://en.wikipedia.org/wiki/2022_FIFA_World_Cup_final"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.7.about"
+  ],
+  "covers": "It stands in Lusail, a new city planned from 2005",
+  "says": "Plans for Lusail City were announced in 2005",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Lusail"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.7.about"
+  ],
+  "covers": "The Guardian counted over 6,500 deaths of South Asian migrants",
+  "says": "More than 6,500 migrant workers from India, Pakistan, Nepal, Bangladesh and Sri Lanka died in Qatar 2010–2020; not sorted by occupation or place of work",
+  "sources": [
+   "https://www.theguardian.com/global-development/2021/feb/23/revealed-migrant-worker-deaths-qatar-fifa-world-cup-2022"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.7.about"
+  ],
+  "covers": "Qatar's Supreme Committee reported three work-related and 37 non-work-related deaths",
+  "says": "Three work-related and 37 other deaths at stadium sites; al-Thawadi said between 400 and 500; the committee then gave 414 work-related deaths in all sectors, 2014–2020",
+  "sources": [
+   "https://constructiondive.com/news/qatar-officials-walk-back-statement-world-cup-worker-deaths/637754",
+   "https://www.nbcnews.com/news/world/qatar-world-cup-chief-400-migrant-worker-deaths-rcna59319",
+   "https://www.cbsnews.com/news/qatar-world-cup-worker-deaths-between-400-500"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.7.about"
+  ],
+  "covers": "Human Rights Watch and Amnesty say many deaths were never investigated",
+  "says": "Deaths neither investigated nor compensated (Human Rights Watch); no meaningful investigations (Amnesty)",
+  "sources": [
+   "https://www.hrw.org/world-report/2026/country-chapters/qatar",
+   "https://www.amnesty.org/en/location/middle-east-and-north-africa/middle-east/qatar/report-qatar/"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.7.built",
+   "wonders.7.builtBy"
+  ],
+  "says": "Ground broken on 11 April 2017, opened on 21 November 2021; Foster + Partners with Populous",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Lusail_Stadium"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.7.keyFact"
+  ],
+  "says": "Hosted the 2022 World Cup final",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Lusail_Stadium"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "dishes.0.name"
+  ],
+  "says": "Machboos (machbous)",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Qatari_cuisine",
+   "https://en.wikipedia.org/wiki/Kabsa"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "dishes.0.native.text",
+   "dishes.0.native.latin"
+  ],
+  "says": "مجبوس; English pages write مچبوس, machbūs",
+  "sources": [
+   "https://ar.wikipedia.org/wiki/كبسة",
+   "https://en.wikipedia.org/wiki/Kabsa"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "dishes.0.native.simpleEn",
+   "dishes.0.native.simpleRu"
+  ],
+  "says": "IPA mətʃˈbuːs: last syllable stressed",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Kabsa"
+  ],
+  "opened": "2026-12-24",
+  "rule": "Stress as in the IPA on the page"
+ },
+ {
+  "paths": [
+   "dishes.0.about"
+  ],
+  "covers": "Spiced rice cooked with lamb, chicken or fish",
+  "says": "Rice with meat, onions and tomatoes and spices such as black lime; chicken, lamb, fish and other meats",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Qatari_cuisine",
+   "https://en.wikipedia.org/wiki/Kabsa"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "dishes.0.about"
+  ],
+  "covers": "It is the dish most often called Qatar's national dish",
+  "says": "Machbous is the national dish of Qatar; it is a form of kabsa, eaten across the Arabian Peninsula",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Qatari_cuisine",
+   "https://en.wikipedia.org/wiki/Kabsa"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "dishes.1.name"
+  ],
+  "says": "Harees",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Qatari_cuisine",
+   "https://en.wikipedia.org/wiki/Harees"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "dishes.1.native.text",
+   "dishes.1.native.latin"
+  ],
+  "says": "هريس, harīs",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Harees",
+   "https://en.wiktionary.org/wiki/هريس"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "dishes.1.native.simpleEn",
+   "dishes.1.native.simpleRu"
+  ],
+  "says": "harīs: long final syllable",
+  "sources": [
+   "https://en.wiktionary.org/wiki/هريس",
+   "https://elon.io/grammar/arabic-modern-standard/pronunciation/stress"
+  ],
+  "opened": "2026-12-24",
+  "rule": "Standard Arabic stress: a final superheavy syllable is stressed (a final open long vowel does not count); otherwise a heavy second-last syllable; otherwise the third from the end, or the first of two"
+ },
+ {
+  "paths": [
+   "dishes.1.about"
+  ],
+  "covers": "A smooth porridge of crushed wheat and meat",
+  "says": "Cracked wheat simmered with meat and beaten; in Qatar mixed with ghee",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Harees",
+   "https://en.wikipedia.org/wiki/Qatari_cuisine"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "dishes.1.about"
+  ],
+  "covers": "A Ramadan and festival dish across the Gulf",
+  "says": "Eaten in the Gulf states in Ramadan, at festivals such as Eid and at weddings",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Harees"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "dishes.2.name"
+  ],
+  "says": "Balaleet",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Balaleet"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "dishes.2.native.text",
+   "dishes.2.native.latin"
+  ],
+  "says": "بلاليط",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Balaleet",
+   "https://ar.wikipedia.org/wiki/بلاليط"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "dishes.2.native.simpleEn",
+   "dishes.2.native.simpleRu"
+  ],
+  "says": "بلاليط balālīṭ: long final syllable",
+  "sources": [
+   "https://elon.io/grammar/arabic-modern-standard/pronunciation/stress",
+   "https://ar.wikipedia.org/wiki/بلاليط"
+  ],
+  "opened": "2026-12-24",
+  "rule": "Standard Arabic stress: a final superheavy syllable is stressed (a final open long vowel does not count); otherwise a heavy second-last syllable; otherwise the third from the end, or the first of two"
+ },
+ {
+  "paths": [
+   "dishes.2.about"
+  ],
+  "covers": "Sweet vermicelli noodles cooked with sugar, saffron, cardamom and rose water",
+  "says": "Vermicelli with sugar, cardamom, rose water and saffron, served with an egg omelette on top",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Balaleet",
+   "https://en.wikipedia.org/wiki/Qatari_cuisine"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "dishes.2.about"
+  ],
+  "covers": "A sweet-and-savoury breakfast across the Gulf",
+  "says": "Popular breakfast in the Gulf countries, including Qatar; served at Eid al-Fitr and in Ramadan",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Balaleet",
+   "https://ar.wikipedia.org/wiki/بلاليط"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "extras.sport"
+  ],
+  "covers": "Qatar hosted the 2022 men's World Cup, where it lost all three group games",
+  "says": "Hosts in 2022, lost every game; won the Asian Cup in 2019 and 2023",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Qatar_national_football_team"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "extras.sport"
+  ],
+  "covers": "Falconry and camel racing are traditional sports",
+  "says": "Camel racing is a centuries-old sport with a main track at Al-Shahaniya; falconry is still handed down in Qatar",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Camel_racing",
+   "https://arabnews.com/node/2049976",
+   "https://en.wikipedia.org/wiki/Al-Shahaniya_(city)"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "extras.sport"
+  ],
+  "covers": "Football.",
+  "says": "Football team of Qatar, twice Asian champions",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Qatar_national_football_team"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "extras.contribution"
+  ],
+  "covers": "Al Jazeera, founded in Doha in 1996",
+  "says": "Launched on 1 November 1996; first in the Arab world by nightly viewers in 2000; funded mainly by the Qatari government",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Al_Jazeera_Media_Network",
+   "https://en.wikipedia.org/wiki/Al_Jazeera_Arabic"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "extras.contribution"
+  ],
+  "covers": "Governments including Saudi Arabia and the UAE called for its closure in 2017",
+  "says": "Closing Al Jazeera was one of the 13 demands of 2017; the network and the government say that it is independent",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Qatar_diplomatic_crisis",
+   "https://en.wikipedia.org/wiki/Al_Jazeera_Media_Network"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "extras.contribution"
+  ],
+  "covers": "Qatar is also a go-between: it has hosted a Hamas political office since 2012",
+  "says": "Hamas leadership in Doha from 2012, at a US request; Israeli leaders accused Qatar of sponsoring terrorism; ceasefires brokered by Qatar, Egypt and the US; US–Taliban agreement signed in Doha on 29 February 2020, where the Taliban had an office",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Qatari_support_for_Hamas",
+   "https://en.wikipedia.org/wiki/Israel–Qatar_relations",
+   "https://en.wikipedia.org/wiki/United_States–Taliban_deal",
+   "https://en.wikipedia.org/wiki/Taliban_activities_in_Qatar"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "recent.asOf"
+  ],
+  "says": "News of December 2026 on Qatar",
+  "sources": [
+   "https://www.euronews.com/2026/12/16/qatar-appears-to-restart-nearly-all-undamaged-lng-units-as-another-tanker-is-hit-in-hormuz",
+   "https://qna.org.qa/en/News-Area/News/2026-12/18/hh-the-amir-attends-qatar-national-day-parade"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "recent.items.0"
+  ],
+  "covers": "Israel strikes a Hamas leadership meeting in Doha",
+  "says": "9 September 2025: six killed, among them a son of al-Hayya, his office director, three bodyguards and a Qatari corporal; entire Hamas leadership survived",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Israeli_attack_on_Doha",
+   "https://www.hrw.org/world-report/2026/country-chapters/qatar"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "recent.items.0"
+  ],
+  "covers": "Hamas says its top leaders survived",
+  "says": "The intended targets survived",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Israeli_attack_on_Doha"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "recent.items.0"
+  ],
+  "covers": "Qatar calls the strike a violation of international law",
+  "says": "Qatar described it as a cowardly violation of international law",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Israeli_attack_on_Doha"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "recent.items.1"
+  ],
+  "covers": "28 Feb 2026: Iran, at war with the US and Israel, begins missile and drone attacks",
+  "says": "First strikes on 28 February 2026",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2026_Iranian_strikes_on_Qatar"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "recent.items.1"
+  ],
+  "covers": "LNG production stops on 2 March",
+  "says": "2 March: drones hit Ras Laffan and Mesaieed, QatarEnergy stops production",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2026_Iranian_strikes_on_Qatar"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "recent.items.1"
+  ],
+  "covers": "A strike on Ras Laffan on 18 March disables 17% of LNG exports",
+  "says": "18 March: 17% of LNG exports disrupted, 3–5 years to repair according to Saad al-Kaabi",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2026_Iranian_strikes_on_Qatar"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "recent.items.2"
+  ],
+  "covers": "A blast at the Barzan gas plant in Ras Laffan",
+  "says": "Sunday 21 June: 13 killed, all Indian and Pakistani, 66 injured; the plant had been restarted two days before",
+  "sources": [
+   "https://aljazeera.com/economy/2026/6/22/qatar-lng-factory-explosion-injures-54-leaves-18-missing-govt-says",
+   "https://www.thenationalnews.com/news/2026/06/22/qatar-says-ras-laffan-lng-complex-blast-killed-13-injured-66/"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "recent.items.2"
+  ],
+  "covers": "The energy minister calls it an accident",
+  "says": "An accident and not sabotage (al-Kaabi)",
+  "sources": [
+   "https://aljazeera.com/economy/2026/6/22/qatar-lng-factory-explosion-injures-54-leaves-18-missing-govt-says",
+   "https://www.thenationalnews.com/news/2026/06/22/qatar-says-ras-laffan-lng-complex-blast-killed-13-injured-66/"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "recent.items.3"
+  ],
+  "covers": "24 June 2026: Qatar, which had qualified for the World Cup on merit for the first time, finishes last in Group B with one point: 1–1 with Switzerland, 0–6 against Canada, 1–3 against Bosnia and Herzegovina.",
+  "says": "Qatar 1–1 Switzerland (13 June), Canada 6–0 Qatar (18 June), Bosnia and Herzegovina 3–1 Qatar (24 June); last with one point; host in 2022, first qualification through matches in October 2025",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2026_FIFA_World_Cup_Group_B",
+   "https://en.wikipedia.org/wiki/Qatar_national_football_team"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "recent.items.4"
+  ],
+  "covers": "Sheikh Hamad bin Khalifa Al Thani, emir from 1995 to 2013, dies aged 74",
+  "says": "Died on the morning of 12 July 2026, aged 74",
+  "sources": [
+   "https://www.aljazeera.com/news/2026/7/12/former-emir-of-qatar-sheikh-hamad-bin-khalifa-al-thani-dies-at-74",
+   "https://www.euronews.com/2026/07/12/former-qatar-ruler-sheikh-hamad-bin-khalifa-al-thani-dies-aged-74"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "recent.items.4"
+  ],
+  "covers": "The same morning Iran, whose truce with the US has collapsed",
+  "says": "Two waves of missiles at Qatar on Sunday morning, 12 July, after the collapse of the ceasefire",
+  "sources": [
+   "https://www.euronews.com/2026/07/12/iran-launches-attacks-on-qatar-uae-bahrain-kuwait-following-us-strikes",
+   "https://euronews.com/2026/07/17/qatars-air-defence-intercepts-fresh-iranian-missile-barrage-over-doha"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "recent.items.4"
+  ],
+  "covers": "On 17 July falling shrapnel injures a child in Doha",
+  "says": "One child injured by falling shrapnel",
+  "sources": [
+   "https://euronews.com/2026/07/17/qatars-air-defence-intercepts-fresh-iranian-missile-barrage-over-doha"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "recent.items.5"
+  ],
+  "covers": "At least 11 of the 12 undamaged LNG units appear to be running",
+  "says": "At least 11 of 12 usable units active; about two cargoes a day in December against three before the war",
+  "sources": [
+   "https://www.euronews.com/2026/12/16/qatar-appears-to-restart-nearly-all-undamaged-lng-units-as-another-tanker-is-hit-in-hormuz"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "recent.items.5"
+  ],
+  "covers": "Tankers are still being hit near the Strait of Hormuz",
+  "says": "Umm Slal hit on 7 December; Al Kharsaah hit in the strait on a Monday in mid-December",
+  "sources": [
+   "https://aljazeera.com/news/2026/12/8/qatar-strongly-condemns-irans-attacks-on-gas-carrier-umm",
+   "https://www.euronews.com/2026/12/16/qatar-appears-to-restart-nearly-all-undamaged-lng-units-as-another-tanker-is-hit-in-hormuz"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "recent.items.5"
+  ],
+  "covers": "Qatar mediates between the US and Iran",
+  "says": "The prime minister said on 18 December that Qatar continues its mediation between the US and Iran",
+  "sources": [
+   "https://qna.org.qa/en/News-Area/News/2026-12/18/prime-minister-and-minister-of-foreign-affairs-to-qna-we-cherish-qatars-development-renaissance-international-status-achieved-under-hh-the-amirs-wise-leadership"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "gov:system"
+  ],
+  "says": "An emirate that scholars call an absolute monarchy; the emir holds all executive and legislative authority",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Politics_of_Qatar",
+   "https://en.wikipedia.org/wiki/Hamad_bin_Khalifa_Al_Thani"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "gov:summary"
+  ],
+  "covers": "The Emir, from the Al Thani family, holds final authority",
+  "says": "Emir is head of state, holds all executive and legislative authority and appoints the prime minister",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Politics_of_Qatar"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "gov:summary"
+  ],
+  "covers": "Parties are banned and criticising the Emir is a crime",
+  "says": "Political parties remain banned; the penal code criminalises criticism of the emir",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Politics_of_Qatar",
+   "https://www.hrw.org/world-report/2026/country-chapters/qatar"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "gov:summary"
+  ],
+  "covers": "In the only election to the Shura Council, in 2021",
+  "says": "2 October 2021; people whose ancestors settled after 1930 barred; Al Murrah protested; at least 15 arrested according to members of the tribe",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2021_Qatari_general_election",
+   "https://www.hrw.org/news/2021/09/09/qatar-election-law-exposes-discriminatory-citizenship",
+   "https://en.wikipedia.org/wiki/Politics_of_Qatar"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "gov:summary"
+  ],
+  "covers": "A 2024 referendum ended elections",
+  "says": "Referendum of 5 November 2024; all 45 members appointed by the emir",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2024_Qatari_constitutional_referendum",
+   "https://en.wikipedia.org/wiki/Shura_Council_of_Qatar"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "gov:summary"
+  ],
+  "covers": "Human Rights Watch says Al Murrah families have lost their citizenship",
+  "says": "Since 1996 families of the Ghufran clan of the Al Murra have lost their citizenship, some becoming stateless",
+  "sources": [
+   "https://www.hrw.org/news/2021/09/09/qatar-election-law-exposes-discriminatory-citizenship",
+   "https://www.hrw.org/world-report/2026/country-chapters/qatar"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "gov:leaders.0.role",
+   "gov:leaders.0.name",
+   "gov:leaders.0.headOf",
+   "gov:leaders.0.main"
+  ],
+  "says": "HH the Amir Sheikh Tamim bin Hamad Al Thani attended the National Day parade on 18 December 2026; the emir is head of state",
+  "sources": [
+   "https://qna.org.qa/en/News-Area/News/2026-12/18/hh-the-amir-attends-qatar-national-day-parade",
+   "https://www.qatar-tribune.com/article/270401/latest-news/amir-attends-qatar-national-day-parade",
+   "https://en.wikipedia.org/wiki/Politics_of_Qatar"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "gov:leaders.0.ru"
+  ],
+  "says": "Тамим бин Хамад Аль-Тани",
+  "sources": [
+   "https://qna.org.qa/ru-RU/News-Area/News/2026-12/20/0006-эмир-направил-поздравления-эмиру-кувеита"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "gov:leaders.0.native.text",
+   "gov:leaders.0.native.latin"
+  ],
+  "says": "تميم بن حمد آل ثاني, Tamīm bin Ḥamad",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Tamim_bin_Hamad_Al_Thani",
+   "https://en.wiktionary.org/wiki/تميم",
+   "https://en.wiktionary.org/wiki/حمد"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "gov:leaders.0.native.simpleEn",
+   "gov:leaders.0.native.simpleRu"
+  ],
+  "says": "tamīm: long final syllable; ḥamad and ṯānī: first syllables",
+  "sources": [
+   "https://en.wiktionary.org/wiki/تميم",
+   "https://en.wiktionary.org/wiki/بن",
+   "https://en.wiktionary.org/wiki/حمد",
+   "https://en.wiktionary.org/wiki/آل",
+   "https://en.wiktionary.org/wiki/ثاني",
+   "https://elon.io/grammar/arabic-modern-standard/pronunciation/stress"
+  ],
+  "opened": "2026-12-24",
+  "rule": "Standard Arabic stress: a final superheavy syllable is stressed (a final open long vowel does not count); otherwise a heavy second-last syllable; otherwise the third from the end, or the first of two"
+ },
+ {
+  "paths": [
+   "gov:leaders.0.since"
+  ],
+  "says": "Emir since 25 June 2013",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Tamim_bin_Hamad_Al_Thani"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "gov:leaders.0.power"
+  ],
+  "covers": "Head of state and commander of the armed forces",
+  "says": "Head of state, chief executive and commander-in-chief of the armed forces",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Politics_of_Qatar"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "gov:leaders.0.power"
+  ],
+  "covers": "Appoints the Prime Minister and the cabinet and approves laws",
+  "says": "Holds all executive and legislative authority; appoints the prime minister and ministers",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Politics_of_Qatar",
+   "https://ru.wikipedia.org/wiki/Катар"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "gov:leaders.0.power"
+  ],
+  "covers": "Took over from his father",
+  "says": "His father Hamad bin Khalifa abdicated in 2013",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Tamim_bin_Hamad_Al_Thani"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "gov:leaders.1.role",
+   "gov:leaders.1.name",
+   "gov:leaders.1.headOf"
+  ],
+  "says": "HE Sheikh Mohammed bin Abdulrahman bin Jassim Al-Thani, Prime Minister and Minister of Foreign Affairs, 18 December 2026; the prime minister is head of government",
+  "sources": [
+   "https://qna.org.qa/en/News-Area/News/2026-12/18/prime-minister-and-minister-of-foreign-affairs-to-qna-we-cherish-qatars-development-renaissance-international-status-achieved-under-hh-the-amirs-wise-leadership",
+   "https://qna.org.qa/en/News-Area/News/2026-12/18/hh-the-amir-attends-qatar-national-day-parade",
+   "https://en.wikipedia.org/wiki/Politics_of_Qatar"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "gov:leaders.1.ru"
+  ],
+  "says": "Мохаммед бин Абдулрахман бин Джассим Аль-Тани, премьер-министр и министр иностранных дел (20 декабря 2026)",
+  "sources": [
+   "https://qna.org.qa/ru-RU/News-Area/News/2026-12/20/0008-премьер-министр-поздравил-эмира-кувеита",
+   "https://ru.wikipedia.org/wiki/Мохаммед_бин_Абдулрахман_бин_Джассим_Аль_Тани"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "gov:leaders.1.native.text",
+   "gov:leaders.1.native.latin"
+  ],
+  "says": "محمد بن عبد الرحمن آل ثاني",
+  "sources": [
+   "https://ru.wikipedia.org/wiki/Мохаммед_бин_Абдулрахман_бин_Джассим_Аль_Тани",
+   "https://www.wikidata.org/wiki/Q23020336",
+   "https://en.wiktionary.org/wiki/محمد",
+   "https://en.wiktionary.org/wiki/عبد_الرحمن"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "gov:leaders.1.native.simpleEn",
+   "gov:leaders.1.native.simpleRu"
+  ],
+  "says": "muḥammad: second syllable; ʿabd ar-raḥmān: long final syllable; ṯānī: first",
+  "sources": [
+   "https://en.wiktionary.org/wiki/محمد",
+   "https://en.wiktionary.org/wiki/بن",
+   "https://en.wiktionary.org/wiki/عبد_الرحمن",
+   "https://en.wiktionary.org/wiki/آل",
+   "https://en.wiktionary.org/wiki/ثاني",
+   "https://elon.io/grammar/arabic-modern-standard/pronunciation/stress"
+  ],
+  "opened": "2026-12-24",
+  "rule": "Standard Arabic stress: a final superheavy syllable is stressed (a final open long vowel does not count); otherwise a heavy second-last syllable; otherwise the third from the end, or the first of two"
+ },
+ {
+  "paths": [
+   "gov:leaders.1.since"
+  ],
+  "says": "Prime Minister since 7 March 2023",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Mohammed_bin_Abdulrahman_bin_Jassim_Al_Thani"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "gov:leaders.1.power"
+  ],
+  "covers": "Head of government, also Foreign Minister",
+  "says": "Prime minister since March 2023 and foreign minister since January 2016",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Mohammed_bin_Abdulrahman_bin_Jassim_Al_Thani",
+   "https://qna.org.qa/en/News-Area/News/2026-12/18/prime-minister-and-minister-of-foreign-affairs-to-qna-we-cherish-qatars-development-renaissance-international-status-achieved-under-hh-the-amirs-wise-leadership"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "gov:leaders.1.power"
+  ],
+  "covers": "Leads the cabinet and is a prominent mediator in regional talks",
+  "says": "Chairs the Council of Ministers; Qatar works to restore an agreement between the US and Iran, he said in December 2026",
+  "sources": [
+   "https://ru.wikipedia.org/wiki/Катар",
+   "https://aljazeera.com/news/2026/12/6/qatar-pm-says-middle-east-security-must-come-from-within-the-region",
+   "https://qna.org.qa/en/News-Area/News/2026-12/18/prime-minister-and-minister-of-foreign-affairs-to-qna-we-cherish-qatars-development-renaissance-international-status-achieved-under-hh-the-amirs-wise-leadership"
+  ],
+  "opened": "2026-12-24"
+ }
+]
