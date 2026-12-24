@@ -36,6 +36,10 @@ Dated; check each item on or soon after its date, update the files, then delete 
 - **January 2027:** Malaysia: does Anwar keep his majority without Barisan Nasional, and are the new deputy prime minister and ministers sworn in (MYS recent block, gov/MYS.json)? Philippines: Vice President Sotto's oath; Rodrigo Duterte's trial (PHL).
 - **Ongoing:** Hashim Thaçi's appeal at the Kosovo Specialist Chambers (case KSC-CA-2026-04; XKX recent block); the protests in Albania against the Rama government (ALB recent block); Montenegro's EU chapters, 27 of 33 closed on 15 Dec 2026 (MNE recent block).
 - **January 2027:** New Zealand's new government (talks with the Opportunity Party after the 7 Nov 2026 election; gov/NZL.json says caretaker Luxon); Governor-General Kiro's term ends 31 Mar 2027.
+- **30 January 2027:** Germany elects its Federal President (Ilse Aigner is the favourite; term from 18 March 2027; gov/DEU.json, DEU recent block).
+- **End of December 2026:** North Korea's assembly session: is Ju Chang-il confirmed as head of its Standing Committee (PRK recent block)?
+- **Spring 2027:** Greece's parliamentary election and the appeal in the Predator affair (GRC recent block, gov/GRC.json).
+- **Ongoing:** Sweden's minority government (gov/SWE.json) and Poland's dispute over the Constitutional Tribunal (POL recent block).
 - **June 2027:** Australia's 2026 Census results (AUS population and cities).
 - **3 Feb 2027:** Fiji general election and constitutional referendum (gov/FJI.json: PM Rabuka); date announced 18 Dec 2026; the referendum date is disputed and depends on Parliament passing the amendment bill.
 - **2027:** first results of Kiribati's 2025 census and Samoa's 2026 census (KIR, WSM populations); Papua New Guinea's 2024 census town tables (PNG cities now use 2011 urban figures) and religion tables; FSM municipal figures from the 2023 census (FSM cities mix 2010 and 2023).
@@ -47,6 +51,7 @@ Dated; check each item on or soon after its date, update the files, then delete 
 - **2027 or later:** Morocco's possible appeal to the Swiss Federal Supreme Court over the Africa Cup of Nations title (MAR recent block).
 - **Ongoing:** Papua New Guinea, the opposition's no-confidence motion filed 1 Dec 2026 against PM Marape (no vote found by 20 Dec); national election due 2027.
 - **26 Jan 2027:** South Korea, Yoon Suk Yeol's insurrection appeal ruling (KOR recent block, gov file).
+- **By June 2027:** South Korea, the Constitutional Court's ruling on the impeached Chief Justice Jo Hee-de (180 days from 10 Dec 2026; KOR recent block).
 - **23 Dec 2026:** Alliance of Sahel States summit in Ouagadougou (Tiani expected to take the rotating chair from Traoré): BFA and NER recent blocks say "not yet held".
 - **16 Jan 2027:** Nigeria presidential and National Assembly elections; **6 Feb 2027:** governorship elections (NGA recent block, gov/NGA.json).
 - **January 2027:** Barrow's inauguration for a third term (GMB); Ghana's anti-LGBTQ bill, signed or not (GHA recent block); Togo's response to the ECOWAS Court judgment (TGO).
@@ -163,6 +168,21 @@ The owner asked (23 Dec 2026) for the remaining audits, the tracing of the 63 ea
 - **Norway, Recent:** the death of King Harald V and the new King Haakon VIII are added.
 - **Switzerland:** the film director Ursula Meier's name is now read as German, not French.
 - **New Recent blocks** for Denmark (including the Greenland dispute and the agreement of 22 September 2026), Ireland, Switzerland and the Netherlands.
+
+### Audit batch 18 (Greece, Australia, New Zealand, Sweden, Poland, Germany, South Korea, North Korea)
+- **Hard facts missing from timelines** (five items at most, so some older ones were joined):
+  - Greece: the wartime famine (about 300,000 dead), the murder of the Greek Jews and the colonels' dictatorship; the fall of Constantinople (1453) and the revolution of 1821 now share an item.
+  - Poland: the Katyn murders and the toll of the German occupation, from the Institute of National Remembrance.
+  - Germany: the Holocaust's six million Jews and the genocide of the Herero and Nama in Namibia; the Berlin Wall has its place in the item on the two states. Luther's text now says plainly what he wrote against the Jews.
+- **New Recent blocks or items:** Germany (the first AfD premier of a state, the election of the Federal President, the heat record), Sweden (the minority government and its dependence on the Sweden Democrats), Poland (the Constitutional Tribunal, the Kraków shooting, Gdynia on UNESCO's list), Greece (the Predator affair), Australia (the Victoria election). In New Zealand's block the English Language Act takes the place of the Treaty Principles Bill.
+- **Poland, sport:** Iga Świątek's six Grand Slam titles moved to the lasting text.
+- **New Zealand:** a new photo of Christchurch (New Regent Street); the old one showed only a river and trees.
+- **North Korea, largest lake:** the coastal lagoon Kwangpo is bigger than Heaven Lake and takes its place, without a picture. Heaven Lake is still among the wonders (Mount Paektu).
+- **North Korea, exports:** the old list named goods banned by UN sanctions. The new one follows South Korean trade figures for 2025.
+- **North Korea, flag:** the country shortened its flag in March 2026. Our flag pictures all have one shape (4 to 3), so nothing changes there; the text mentions it.
+- **North Korea, noodles:** the photo showed a bowl in South Korea. The new one is from the Okryu restaurant in Pyongyang.
+- **South Korea, timeline:** the Jeju killings of 1948–49 are added inside the item on the war; the forced labour, the "comfort women" and Gwangju now have their full ranges.
+- **South Korea, Recent:** the first impeachment of a chief justice (10 December 2026) took the place of the World Cup item, because the block holds six.
 
 ## Finland (Phase 2 sample)
 
@@ -461,6 +481,8 @@ The owner asked (23 Dec 2026) for the remaining audits, the tracing of the 63 ea
 
 ### Sweden
 
+*Written before the audit of 24 Dec 2026. Where it differs from "Audit batch 18" or the source log, those are right.*
+
 - **City populations (owner's rule, December 2026):** now urban-area (tätort) figures for 2025, SCB (released 26 Nov 2026): Göteborg 684,932 (bigger than its municipality, as the tätort reaches into Mölndal and Partille), Malmö 344,906, Uppsala 181,881. Stockholm keeps its municipality figure (1,003,052; the tätort is 1,674,720, a metro area), and its text says so.
 - **Population:** 10,621,725 on 30 September 2026 (Statistics Sweden, SCB, monthly table BE0101G/MBefStatRegionCKM, published 11 November 2026). The figure on 31 December 2025 was 10,605,529.
 - **Area:** 450,020 km² = land 409,629 + lakes and rivers 40,390 (including the four big lakes, 8,870) on 1 January 2026 (SCB, MI0802/Areal2025). SCB's "total" of 531,925 km² also counts Sweden's sea waters (81,905 km²) and is not used. The CIA World Factbook and older sources give 450,295 km².
@@ -639,6 +661,8 @@ The owner asked (23 Dec 2026) for the remaining audits, the tracing of the 63 ea
 - **Pictures that are not ideal:** Jean Renoir's portrait is a 1955 Studio Harcourt photo marked public domain on Commons; that status is doubtful for a French studio photo of 1955, so the lead may prefer `portrait: null`. Simone de Beauvoir's photo (1967, Moshe Milner) is CC BY-SA. Ravel's portrait is a 1925 photo by an unknown photographer (BnF). Several city and Mont Blanc photos on Commons are very wide panoramas; less wide ones were chosen (Marseille's Old Port is still about 2.6:1). The pot-au-feu photo shows the broth and the meat and vegetables served separately, as is usual. The anthem recording is the public-domain US Navy Band version (1 min 19 s).
 
 ### Germany
+
+*Written before the audit of 24 Dec 2026. Where it differs from "Audit batch 18" or the source log, those are right.*
 
 - **Population:** 83,298,787 on 30 June 2026 (Destatis, quarterly table "Bevölkerung nach Nationalität und Geschlecht", published 22 September 2026). The figure on 31 December 2025 was 83,467,117; the population fell by about 110,000 in 2025 and by 168,000 in the first half of 2026. All Destatis figures since 2024 are based on the 2022 census, which found about 1.4 million fewer people than the old estimates; UN estimates (e.g. 83.6 million) are higher.
 - **Area:** 357,684 km² (Destatis, Länder table, 31 December 2024: 357,684.22 km²; the municipal directory for 2025 adds up to the same figure). Older sources and the CIA World Factbook give 357,022 or 357,588–357,596 km².
@@ -1004,6 +1028,8 @@ The owner asked (23 Dec 2026) for the remaining audits, the tracing of the 63 ea
 
 
 ### Greece
+
+*Written before the audit of 24 Dec 2026. Where it differs from "Audit batch 18" or the source log, those are right.*
 - **City populations (owner's rule, December 2026):** now 2021 census settlement figures (ELSTAT, via Wikipedia's list of cities and towns): Athens 643,452, Thessaloniki 309,617 (municipality about 319,000), Patras 170,755 (municipality about 216,000), **Piraeus 168,151 (new)**. **Heraklion dropped out** (149,501), and Larissa (146,595) is next. Close call: Patras and Piraeus differ by only about 2,600, and Piraeus lies inside the Athens built-up area but is its own city and settlement.
 - **Pictures to check on the sheet:** the Athens city picture is "Akropolis 2015" (mostly the Acropolis; a real skyline would be better). Kazantzakis portrait (1956 photo) may not be free: replace with `portrait: null` if the licence fails. Lake Trichonida and Haliacmon photos are Wikidata main images, not looked at. Santorini, Knossos, Mount Olympus and Samaria have only one picture each.
 - **Municipality figures (2021 census):** Athens 643,452 (Wikidata, the municipality; urban area about 3.15 million). Thessaloniki 319,045 (Wikidata). Patras 215,922 and Heraklion 179,302 (Wikipedia, from ELSTAT); Wikipedia's Heraklion page itself gives 211,370 for the "urban area" and shows it inconsistently, and Wikidata has other figures for settlements (Patras 173,600, Heraklion 145,440). I used municipality (dimos) values throughout. Peristeri (about 140,000) and Larissa (about 162,000) are close behind Heraklion; I did not check their exact 2021 values.
@@ -1312,6 +1338,8 @@ The owner asked (23 Dec 2026) for the remaining audits, the tracing of the 63 ea
 - **Lead review (December 2026):** the Balaton wonder repeated the nature photo; replaced with an aerial of Tihany Abbey (named in the text). The Tisza is shown as longest river because it is longer inside Hungary than the Danube; see the open question on rivers and lakes.
 
 ### Poland
+
+*Written before the audit of 24 Dec 2026. Where it differs from "Audit batch 18" or the source log, those are right.*
 
 - **Population:** 37,242,958 on 30 June 2026 (sum of the 16 voivodeships, GUS "Population. Size and structure ... as of 30 June", published 15 Oct 2026). At 31 Dec 2025 it was 37,332,510. GUS's separate experimental estimate (administrative "traces of life", about 38.8 million at end-2025, including about 2.3 million foreigners) is higher and was not used.
 - **Area:** 313,937 km² = land plus inland waters (GUS, area as of 1 Jan 2026). Wikipedia gives 312,696 km² (the older, commonly quoted figure). The 1 Jan 2026 GUS number is used because it is the most official.
@@ -2249,6 +2277,8 @@ Owner's rule: recent news (sport results, single events, anything from 2025 on) 
 
 ### South Korea (KOR)
 
+*Written before the audit of 24 Dec 2026. Where it differs from "Audit batch 18" or the source log, those are right.*
+
 - **City populations (method).** KOSIS/MOIS resident-registration figures for November 2026 (Seoul 9,267,084; Busan 3,224,242; Incheon 3,072,459; Daegu 2,344,141). These count registered residents only (no foreign residents), unlike the national figure below. The 2025 census city tables (register-based, 1 November 2025) were not reachable by search, so I used the monthly register for all four cities. Seoul, Busan, Incheon and Daegu are all cities in their own right (special / metropolitan cities), so no town-versus-municipality issue. Re-check when the census city tables are easy to read.
 - **National population.** 51,817,000 (2025 census, register-based, 1 November 2025, published 28 July 2026; includes about 2.11 million foreign residents). Resident registration alone gives about 51.1 million (end 2025), because it excludes foreigners. The statistics office was renamed "Ministry of Data and Statistics" (formerly Statistics Korea); the source text uses the new name.
 - **Area.** 100,472.4 km² (Ministry of Land, cadastral statistics, end of 2025, announced 30 March 2026; registered land only, so it grows slightly each year with reclamation). The same series gave 100,459.9 km² for end of 2024 and an earlier first release of 100,449.4 km². Rounded to 100,472.
@@ -2271,6 +2301,8 @@ Owner's rule: recent news (sport results, single events, anything from 2025 on) 
 - Lead review: Yoon Suk Yeol's life sentence (19 Feb 2026) and the obstruction case (raised to 7 years on appeal, upheld by the Supreme Court on 9 July 2026) checked on the web. Hwajinpo is a weak "largest lake" (South Korea has almost no natural lakes). The anthem's copyright was donated to the state in 2005 (re-check).
 
 ### North Korea (PRK)
+
+*Written before the audit of 24 Dec 2026. Where it differs from "Audit batch 18" or the source log, those are right.*
 
 - **Population:** the last census was in 2008 (UN-assisted). The current figure (26,571,036, mid-2025) is the UN World Population Prospects 2024 estimate, read from worldometers.info; the UN's 2026 revision did not seem to be out. Other sites show slightly different numbers from the same series.
 - **Area:** 120,538 km² is the archived CIA Factbook total (120,408 land + 130 water). I did not find the UN Demographic Yearbook figure. Some sources round to 120,540.
@@ -3903,6 +3935,8 @@ Owner's rule: recent news (sport results, single events, anything from 2025 on) 
 
 ### Australia (AUS)
 
+*Written before the audit of 24 Dec 2026. Where it differs from "Audit batch 18" or the source log, those are right.*
+
 - **Cities (method).** All four figures are ABS "Significant Urban Areas" (the built-up urban area, not the wider Greater Capital City Statistical Area, which includes rural fringe), estimated resident population at 30 June 2025 (ABS Regional population 2024-25; read through the .id (informed decisions) summary table, not the ABS spreadsheet itself). Melbourne 5,328,274, Sydney 5,219,674, Brisbane 2,745,086, Canberra–Queanbeyan 521,049. By the Greater Capital City measure the order of the first two flips (Sydney 5,638,830, Melbourne 5,435,590, Brisbane 2,833,524 at 30 June 2025); the urban-area measure puts Melbourne first. Both give the same three cities. Perth (SUA 2,430,757) is 4th.
 - **Canberra.** The SUA is "Canberra–Queanbeyan" and includes the New South Wales town of Queanbeyan (a few tens of thousands of people), so the Canberra figure is slightly high for "the city itself". ABS has no separate published SUA figure I could find for the ACT part. The ACT as a whole was 490,200 at 30 June 2026.
 - **Suburbs skipped.** None needed: no town among the top candidates is a suburb of Sydney, Melbourne or Brisbane that would rank above them. Gold Coast–Tweed Heads (SUA 761,634, 6th) is separate from Brisbane (separate ABS urban area, though the built-up areas almost touch) and is not in the top three anyway; Newcastle–Maitland (541,634) also.
@@ -3938,6 +3972,8 @@ Owner's rule: recent news (sport results, single events, anything from 2025 on) 
 - Map: Macquarie Island (part of Tasmania) made the city map stretch far south; mapBounds set to mainland + Tasmania.
 
 ### New Zealand (NZL)
+
+*Written before the audit of 24 Dec 2026. Where it differs from "Audit batch 18" or the source log, those are right.*
 
 #### New Zealand (NZL)
 
@@ -4619,6 +4655,36 @@ Error check and source tracing in one pass. All eight have a complete source log
 - **Portugal:** Fernando Lopes-Graça born in 1906 (the Portuguese Wikipedia also has 1908); deaths in the 1755 earthquake; fifth place in the exports; the Pateira de Fermentelos, 2.6 to 5 km², may be larger than the Sete Cidades lake.
 - **Switzerland:** the Aletsch glacier, 20 or about 23 km long.
 - UNESCO, Britannica and several museums refuse automated access, so many facts rest on Wikipedia, opened for each of them.
+
+## Audit batch 18: Greece, Australia, New Zealand, Sweden, Poland, Germany, South Korea and North Korea (24 Dec 2026)
+
+Error check and source tracing in one pass. All of them have a complete source log and are off the backlog list.
+
+| Country | Errors | No source (removed or reworded) | Outdated | Rule breaks | Doubtful |
+|---|---|---|---|---|---|
+| Greece | 27 | 5 | 3 | 1 | 4 |
+| Australia | 15 | 22 | 5 | 1 | 1 |
+| New Zealand | 29 | 17 | 4 | 10 | 8 |
+| Sweden | 12 | 2 | 2 | 2 | 3 |
+| Poland | 22 | 10 | 4 | 2 | 3 |
+| Germany | 11 | 9 | 2 | 6 | 0 |
+| South Korea | 27 | 16 | 4 | 2 | 1 |
+| North Korea | 13 | 18 | 7 | 2 | 4 |
+
+### Found here, checked everywhere
+- Poland: the Russian sounds for Polish ł and ó were wrong in places. No other country has the mistake.
+- Korean names: every form in the North Korea file was stressed on the first syllable without a source. A published study says that Korean has no word stress at all. Both Koreas now show a stress only where a dictionary or encyclopedia marks it for that word (Pyongyang, Hamhung, Kim Jong Un, Jeju); the other names show none.
+
+### Doubts, where sources disagree
+- **Greece:** Michael Cacoyannis born in 1921 or 1922; the dates of Venetian Heraklion; which part of Lake Prespa counts for the largest lake.
+- **Australia:** the first people's arrival, 47,000 to 65,000 years ago; William Barak's birth year; when the Bungle Bungle range became widely known; Oodgeroo Noonuccal's birthplace; the number injured at Bondi. The stress of Sculthorpe, Glanville-Hicks and Purnululu is in no source, so none is shown.
+- **New Zealand:** whether Hōne Heke was the first to sign the Treaty; Taika Waititi's birthplace; Kate Sheppard born in 1847 or 1848; Rutherford's splitting of the atom (1917 or later); the stress of Rotorua, Piopiotahi and Lilburn. The population, 5,357,300, was read on Stats NZ's own page.
+- **Sweden:** two stresses for Kebnekaise; the Stockholm archipelago's size (24,000 or 30,000 islands); the length of the Dalälven; the Muslim share (an estimate of 8.1% for 2016 against 2.1% registered members).
+- **Poland:** the Vistula, 1,022 or 1,047 km; the war dead; the number of Silesians; the dates of Malczewski's Thanatos and Penderecki's Threnody; Chopin's cause of death; the order of the exports.
+- **Germany:** the Muslim share (4 to 6.7%), the Rhine's length (1,230 to 1,238 km), the year of Friedrich's Wanderer (1817 or 1818), the area (357,684 or 357,022 km²).
+- **South Korea:** the Hwajinpo lagoon, 2.37 to 2.39 km²; the Han River, 494 to 514 km; the number of printing blocks at Haeinsa (81,258 or 81,352); the forced-labour victims: a commission documented 798,043 people taken to Japan, while a 2012 report registered about 226,000.
+- **North Korea:** the deaths in the war and the famine, now each with its source; the 2020 religion figures rest on Wikipedia; Pohyon Temple founded in 1042 or 1024; the size of the lagoon Kwangpo (11.36 or 13.77 km²).
+- UNESCO, Britannica, Pew and several museums refuse automated access, so many facts rest on Wikipedia, opened for each of them.
 
 ## City lists under the suburb rule (20 Dec 2026)
 

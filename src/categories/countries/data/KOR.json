@@ -30,10 +30,11 @@
       "native": {
         "text": "서울",
         "latin": "Seoul",
-        "simpleEn": "SUH-ool",
-        "simpleRu": "СО́-ул",
+        "simpleEn": "suh-ool",
+        "simpleRu": "со-ул",
         "audio": "KOR/audio/word-7ce8e4.m4a",
-        "audioBy": "호로조 (Lingua Libre), CC0"
+        "audioBy": "호로조 (Lingua Libre), CC0",
+        "stressUnknown": true
       },
       "lat": 37.5665,
       "lon": 126.978,
@@ -41,7 +42,7 @@
       "year": 2026,
       "location": "north-west of the country, on the Han River, 50 km from the border with North Korea",
       "founded": "1394 (capital of Joseon)",
-      "about": "Seoul has been a capital for over 600 years: King Taejo made it the capital of the Joseon dynasty in 1394 and surrounded it with a fortress wall, parts of which still stand. Japan ruled it as 'Keijō' from 1910 to 1945. In June 1950 North Korean troops took it within three days, and it changed hands four times in the Korean War. It was rebuilt into a city of palaces, skyscrapers, Samsung and Hyundai head offices, With its metropolitan area it holds about half of all South Koreans.",
+      "about": "Seoul has been a capital for over 600 years: King Taejo made it the capital of the Joseon dynasty in 1394 and surrounded it with a fortress wall, parts of which still stand. Japan ruled it as 'Keijō' from 1910 to 1945. In June 1950 North Korean troops took it within three days, and it changed hands four times in the Korean War. It was rebuilt into a city of palaces and skyscrapers. Samsung, LG and Hyundai have their head offices in the capital area, which holds about half of all South Koreans.",
       "media": [
         {
           "commons": "File:Seoul Skyline Night 2018.jpg",
@@ -63,10 +64,11 @@
       "native": {
         "text": "부산",
         "latin": "Busan",
-        "simpleEn": "BOO-sahn",
-        "simpleRu": "ПУ́-сан",
+        "simpleEn": "boo-sahn",
+        "simpleRu": "пу-сан",
         "audio": "KOR/audio/word-ed4f73.m4a",
-        "audioBy": "Computer voice (Microsoft)"
+        "audioBy": "Computer voice (Microsoft)",
+        "stressUnknown": true
       },
       "lat": 35.1796,
       "lon": 129.0756,
@@ -74,7 +76,7 @@
       "year": 2026,
       "location": "on the south-east coast, at the mouth of the Nakdong River",
       "founded": "a port since the 15th century",
-      "about": "Busan is South Korea's second city and one of the world's busiest container ports. It opened to Japanese trade in 1876 and became the temporary capital in the Korean War, when the defenders held the 'Busan Perimeter' here in 1950 and refugees filled the hills. Its colourful hillside villages, beaches, the huge Jagalchi fish market and the Busan International Film Festival (since 1996) draw visitors from all over Asia.",
+      "about": "Busan is South Korea's second city and one of the world's busiest container ports. It opened to Japanese trade in 1876 and became the temporary capital in the Korean War, when the defenders held the 'Busan Perimeter' here in 1950 and refugees filled the hills. Its colourful hillside villages, beaches, the huge Jagalchi fish market and the Busan International Film Festival (since 1996) draw visitors.",
       "media": [
         {
           "commons": "File:Gamcheon Culture Village Busan (30809158777).jpg",
@@ -94,18 +96,19 @@
       "native": {
         "text": "인천",
         "latin": "Incheon",
-        "simpleEn": "IN-chun",
-        "simpleRu": "И́Н-чон",
+        "simpleEn": "in-chun",
+        "simpleRu": "ин-чхон",
         "audio": "KOR/audio/word-01fdb4.m4a",
-        "audioBy": "Computer voice (Microsoft)"
+        "audioBy": "Computer voice (Microsoft)",
+        "stressUnknown": true
       },
       "lat": 37.4563,
       "lon": 126.7052,
       "population": 3072459,
       "year": 2026,
-      "location": "on the Yellow Sea coast, 30 km west of Seoul",
+      "location": "on the Yellow Sea coast, about 35 km west of Seoul",
       "founded": "opened as a treaty port in 1883",
-      "about": "Incheon opened to foreign trade in 1883 and is now South Korea's gateway: its international airport is one of the busiest in Asia and its port serves Seoul. In September 1950 US General Douglas MacArthur's amphibious landing here turned the Korean War and led to the recapture of Seoul. The Songdo district was built from reclaimed land as a new business city, and Incheon has Korea's oldest Chinatown.",
+      "about": "Incheon opened to foreign trade in 1883 and is now South Korea's gateway: its international airport is one of the busiest in Asia and its port serves Seoul. In September 1950 US General Douglas MacArthur's amphibious landing here turned the Korean War and led to the recapture of Seoul. The Songdo district was built from reclaimed land as a new business city, and Incheon has Korea's only official Chinatown, which dates from 1884.",
       "media": [
         {
           "commons": "File:Songdo IBD Incheon 2014 HDR.jpg",
@@ -125,17 +128,18 @@
       "native": {
         "text": "대구",
         "latin": "Daegu",
-        "simpleEn": "DEH-goo",
-        "simpleRu": "ТЭ́-гу",
+        "simpleEn": "deh-goo",
+        "simpleRu": "тэ-гу",
         "audio": "KOR/audio/word-3d6592.m4a",
-        "audioBy": "Computer voice (Microsoft)"
+        "audioBy": "Computer voice (Microsoft)",
+        "stressUnknown": true
       },
       "lat": 35.8714,
       "lon": 128.6014,
       "population": 2344141,
       "year": 2026,
       "location": "in the south-east, in a basin ringed by mountains",
-      "founded": "a walled town since the Joseon era",
+      "founded": "an ancient walled town, called Daegu since 757",
       "about": "Daegu is an inland city in a hot, basin-shaped valley, long known for its textile industry, apples and its medicinal-herb market (Yangnyeongsi), a centre of traditional Korean medicine since the 17th century. It lay inside the 'Pusan Perimeter', the last line the South held in 1950, and never fell. Several of South Korea's presidents, including Park Chung-hee, came from the region.",
       "media": [
         {
@@ -173,19 +177,19 @@
     },
     {
       "date": "1910–1945",
-      "event": "Japan annexes Korea and rules it as a colony; Koreans are made to take Japanese names, and many are sent to work in Japanese mines and factories. Historians' estimates of the Korean and other Asian women forced into Japanese military brothels ('comfort women') run from tens of thousands to about 200,000. Japan's government says wartime claims were settled by the 1965 treaty; the question is still disputed"
+      "event": "Japan annexes Korea and rules it as a colony; Koreans are pressed to take Japanese names, and a South Korean commission documented 798,043 people sent to Japan by force to work in 1939–45, many of them in mines and factories. Most historians' estimates of the Korean and other Asian women forced into Japanese military brothels ('comfort women') run from 20,000 to 200,000; one Chinese study says up to 410,000. Japan's government says wartime claims were settled by the 1965 treaty; the question is still disputed"
     },
     {
       "date": "1950–1953",
-      "event": "After the peninsula was split in 1945–48 into a Soviet-backed North and a US-backed South, North Korea invades the South. UN forces led by the USA fight for the South and China for the North. At least a million civilians die, and estimates of all deaths run from about 2 to 3 million. It ends in an armistice, not a peace treaty"
+      "event": "The peninsula is split in 1945–48 into a Soviet-backed North and a US-backed South. In the South, troops and police crush a revolt on Jeju Island in 1948–49; a government inquiry put the civilian dead at 25,000 to 30,000. North Korea then invades the South. UN forces led by the USA fight for the South and China for the North. About a million soldiers die in the war; estimates of the civilian dead run from 1.5 to 3 million. It ends in an armistice, not a peace treaty"
     },
     {
       "date": "1961–1987",
-      "event": "Generals rule for most of this period: Park Chung-hee (coup 1961, assassinated 1979) and Chun Doo-hwan (power 1979–80). Industry grows at great speed. In May 1980 soldiers crush an uprising in Gwangju; the official toll is about 165 dead, and local groups say several hundred or more"
+      "event": "Generals rule for most of this period: Park Chung-hee (coup 1961, assassinated 1979) and Chun Doo-hwan (power 1979–80). Industry grows at great speed. In May 1980 soldiers crush an uprising in Gwangju; the official toll is about 165 dead, and scholars' estimates run from 600 to 2,300"
     },
     {
       "date": "1987–1988",
-      "event": "Mass street protests force the military-backed government to allow direct presidential elections in 1987; the Seoul Olympics in 1988 present the new democracy to the world"
+      "event": "Mass street protests force the military-backed government to allow direct presidential elections in 1987; Seoul hosts the Summer Olympics in 1988"
     }
   ],
   "nationalDay": "15 August (Liberation Day: the end of Japanese rule in 1945, and the founding of the Republic in 1948)",
@@ -215,7 +219,7 @@
       "audioBy": "Computer voice (Microsoft)"
     },
     "en": "The Patriotic Song",
-    "note": "The words date from the 1890s–1900s and their author is uncertain (often given as Yun Chi-ho or An Chang-ho). The music is by Ahn Eak-tai (1935); before that the words were sung to 'Auld Lang Syne'. It has been used as the anthem since 1948; sources differ on whether a law formally names it.",
+    "note": "The words date from the 1890s–1900s and their author is uncertain (often given as Yun Chi-ho or An Chang-ho). The music is by Ahn Eak-tai (1935); before that the words were sung to 'Auld Lang Syne'. It has been used as the anthem since 1948.",
     "audio": {
       "type": "audio",
       "commons": "File:National Anthem of Republic of Korea 2018 Orchestral (1 Verse Version).ogg",
@@ -261,19 +265,19 @@
       "icon": "🚗"
     },
     {
+      "item": "Machinery",
+      "icon": "⚙️"
+    },
+    {
       "item": "Refined oil",
       "icon": "⛽"
     },
     {
-      "item": "Ships",
-      "icon": "🚢"
-    },
-    {
-      "item": "Screens & phones",
-      "icon": "📱"
+      "item": "Petrochemicals",
+      "icon": "🧪"
     }
   ],
-  "economySummary": "One of Asia's largest economies, though in 1960 the country was among the poorest in the world. Its big family-run groups (chaebol) such as Samsung, Hyundai and SK sell memory chips, cars, ships, batteries and screens all over the world. It has almost no oil or gas of its own, and one of the lowest birth rates and fastest-ageing populations in the world.",
+  "economySummary": "One of Asia's largest economies, though in the 1950s the country was among the poorest in the world. Its big family-run groups (chaebol) such as Samsung, Hyundai and SK sell memory chips, cars, ships, batteries and screens all over the world. It has almost no oil or gas of its own, and one of the lowest birth rates and fastest-ageing populations in the world.",
   "religion": [
     {
       "name": "No religion",
@@ -298,7 +302,7 @@
   ],
   "religionYear": 2025,
   "ethnicGroups": [
-    "Koreans (about 96%)",
+    "South Korean citizens (about 96%)",
     "Foreign residents (4.1% in 2025), mostly from China and Vietnam"
   ],
   "nature": {
@@ -313,7 +317,7 @@
         "audioBy": "Computer voice (Microsoft)"
       },
       "fact": "1,947 m",
-      "note": "A dormant volcano that makes up most of Jeju Island and holds a crater lake, Baengnokdam, at its top; the last recorded eruption was in 1007. The highest point on the Korean peninsula is Baekdusan in North Korea (2,744 m).",
+      "note": "A volcano that makes up most of Jeju Island and holds a crater lake, Baengnokdam, at its top; the last recorded eruption was in 1007. The highest point on the Korean peninsula is Baekdusan in North Korea (2,744 m).",
       "image": {
         "commons": "File:Winter Hallasan Summit.jpg",
         "file": "KOR/winter-hallasan-summit-4482ea.webp",
@@ -331,10 +335,11 @@
       "native": {
         "text": "낙동강",
         "latin": "Nakdonggang",
-        "simpleEn": "NAHK-dong-gahng",
-        "simpleRu": "НА́К-дон-ган",
+        "simpleEn": "nahk-dong-gahng",
+        "simpleRu": "нак-тон-ган",
         "audio": "KOR/audio/word-ec9739.m4a",
-        "audioBy": "Computer voice (Microsoft)"
+        "audioBy": "Computer voice (Microsoft)",
+        "stressUnknown": true
       },
       "fact": "510 km",
       "note": "The longest river wholly inside South Korea. It rises in the Taebaek Mountains, flows past Daegu and reaches the sea at Busan; its delta is a winter home for migratory birds. The Han River (about 494 km) is shorter. The Amnok (Yalu) River, at about 790 km the longest on the peninsula, forms the border of North Korea and China.",
@@ -355,13 +360,14 @@
       "native": {
         "text": "화진포",
         "latin": "Hwajinpo",
-        "simpleEn": "HWAH-jin-poh",
-        "simpleRu": "ХВА́-джин-по",
+        "simpleEn": "hwah-jin-poh",
+        "simpleRu": "хва-джин-пхо",
         "audio": "KOR/audio/word-12274c.m4a",
-        "audioBy": "Computer voice (Microsoft)"
+        "audioBy": "Computer voice (Microsoft)",
+        "stressUnknown": true
       },
-      "fact": "about 2.3 km²",
-      "note": "South Korea has very few natural lakes; this coastal lagoon in the north-east is the largest; sources differ slightly (2.3–2.4 km²). Man-made reservoirs are much bigger, such as Lake Soyang.",
+      "fact": "about 2.4 km²",
+      "note": "South Korea has very few natural lakes; this coastal lagoon in the north-east is the largest. Man-made reservoirs are much bigger, such as Lake Soyang.",
       "image": {
         "commons": "File:Hwajinpo Lake.jpg",
         "file": "KOR/hwajinpo-lake-e23c0b.webp",
@@ -374,7 +380,7 @@
         "source": "https://commons.wikimedia.org/wiki/File:Hwajinpo_Lake.jpg"
       }
     },
-    "climate": "Four distinct seasons: cold, dry winters with snow in the north-east, a hot, humid summer with the rainy season (jangma) in late June and July, typhoons in late summer and bright, mild spring and autumn. Jeju Island in the south is subtropical. About 70% of the country is mountainous."
+    "climate": "Four distinct seasons: cold, dry winters, a hot, humid summer with the rainy season (jangma) in late June and July, typhoons in late summer and a short, pleasant spring and autumn. Jeju Island in the south is subtropical. About 70% of the country is mountainous."
   },
   "people": {
     "artists": [
@@ -383,14 +389,15 @@
         "native": {
           "text": "정선",
           "latin": "Jeong Seon",
-          "simpleEn": "JUNG-sun",
-          "simpleRu": "ЧО́Н-сон",
+          "simpleEn": "jung-sun",
+          "simpleRu": "чон-сон",
           "audio": "KOR/audio/word-08b298.m4a",
-          "audioBy": "Computer voice (Microsoft)"
+          "audioBy": "Computer voice (Microsoft)",
+          "stressUnknown": true
         },
         "years": "1676–1759",
         "knownFor": "Painted real Korean mountains instead of imagined Chinese ones",
-        "about": "Jeong Seon, who signed as Gyeomjae, broke with the Chinese-style landscape painting of his day. He climbed the Diamond Mountains and walked the Han River to paint what he saw, in a bold style called 'true-view landscape'. His ink painting of Mount Inwang after rain is a national treasure. He held court posts into his eighties and is thought of as the greatest Joseon landscape painter.",
+        "about": "Jeong Seon, who signed as Gyeomjae, broke with the Chinese-style landscape painting of his day. He travelled to the Diamond Mountains and painted the Han River as he saw them, in a style called 'true-view landscape'. His ink painting of Mount Inwang after rain is a national treasure. He was given high court titles at about 78 and 80 and is thought of as the leading painter of the late Joseon period.",
         "portrait": null,
         "works": [],
         "media": [
@@ -436,21 +443,22 @@
         "native": {
           "text": "김홍도",
           "latin": "Kim Hong-do",
-          "simpleEn": "KIM HONG-doh",
-          "simpleRu": "КИ́М ХО́Н-до",
+          "simpleEn": "kim hong-doh",
+          "simpleRu": "ким хон-до",
           "audio": "KOR/audio/word-709487.m4a",
-          "audioBy": "Computer voice (Microsoft)"
+          "audioBy": "Computer voice (Microsoft)",
+          "stressUnknown": true
         },
         "years": "1745–c. 1806",
         "knownFor": "The great painter of everyday Joseon life, in warm, witty scenes",
-        "about": "Kim Hong-do, called Danwon, was a royal court painter who made portraits of kings and also painted farmers, wrestlers, schoolboys and blacksmiths with humour and warmth. His album of 25 genre paintings shows the daily life of ordinary people around 1800 and is the most loved of Joseon art. He also painted landscapes and Buddhist scenes for King Jeongjo.",
+        "about": "Kim Hong-do, called Danwon, was a royal court painter who made portraits of kings and also painted farmers, wrestlers, schoolboys and blacksmiths with humour and warmth. His album of 25 genre paintings shows the daily life of ordinary people in the late 1700s. He also painted landscapes and Buddhist scenes, and King Jeongjo gave him many commissions.",
         "portrait": null,
         "works": [],
         "media": [
           {
             "commons": "File:Danwon Ssireum.jpg",
             "title": "Ssireum (Wrestling)",
-            "year": "c. 1790",
+            "year": "late 1700s",
             "file": "KOR/danwon-ssireum-308be6.webp",
             "thumb": "KOR/danwon-ssireum-308be6-thumb.webp",
             "width": 798,
@@ -462,7 +470,7 @@
           {
             "commons": "File:Danwon-Daejanggan.jpg",
             "title": "Daejanggan (The Blacksmith)",
-            "year": "c. 1790",
+            "year": "late 1700s",
             "file": "KOR/danwon-daejanggan-f987c4.webp",
             "thumb": "KOR/danwon-daejanggan-f987c4-thumb.webp",
             "width": 598,
@@ -474,7 +482,7 @@
           {
             "commons": "File:Danwon-Mudong.jpg",
             "title": "Mudong (The Dancing Boy)",
-            "year": "c. 1790",
+            "year": "late 1700s",
             "file": "KOR/danwon-mudong-1abd19.webp",
             "thumb": "KOR/danwon-mudong-1abd19-thumb.webp",
             "width": 601,
@@ -490,10 +498,11 @@
         "native": {
           "text": "신사임당",
           "latin": "Sin Saimdang",
-          "simpleEn": "shin sah-EEM-dahng",
-          "simpleRu": "ШИ́Н са-И́М-дан",
+          "simpleEn": "shin sah-im-dahng",
+          "simpleRu": "син са-им-дан",
           "audio": "KOR/audio/word-615fe6.m4a",
-          "audioBy": "Computer voice (Microsoft)"
+          "audioBy": "Computer voice (Microsoft)",
+          "stressUnknown": true
         },
         "years": "1504–1551",
         "knownFor": "Painter of plants and insects, poet and calligrapher; mother of Yi I",
@@ -503,8 +512,8 @@
         "media": [
           {
             "commons": "File:Shin.Saimdang-Chochungdo-01.jpg",
-            "title": "Chochungdo (Plants and Insects)",
-            "year": "c. 1550",
+            "title": "Chochungdo (Plants and Insects), attributed to her",
+            "year": "early 1500s",
             "file": "KOR/shin-saimdang-chochungdo-01-072dc5.webp",
             "thumb": "KOR/shin-saimdang-chochungdo-01-072dc5-thumb.webp",
             "width": 425,
@@ -515,8 +524,8 @@
           },
           {
             "commons": "File:Shin.Saimdang-Chochungdo-02.jpg",
-            "title": "Chochungdo (Plants and Insects, second leaf)",
-            "year": "c. 1550",
+            "title": "Chochungdo (Plants and Insects, second leaf), attributed to her",
+            "year": "early 1500s",
             "file": "KOR/shin-saimdang-chochungdo-02-0dc4a4.webp",
             "thumb": "KOR/shin-saimdang-chochungdo-02-0dc4a4-thumb.webp",
             "width": 550,
@@ -534,14 +543,15 @@
         "native": {
           "text": "허균",
           "latin": "Heo Gyun",
-          "simpleEn": "HUH GYOON",
-          "simpleRu": "ХО́ ГЮ́Н",
+          "simpleEn": "huh gyoon",
+          "simpleRu": "хо гюн",
           "audio": "KOR/audio/word-a13c35.m4a",
-          "audioBy": "Computer voice (Microsoft)"
+          "audioBy": "Computer voice (Microsoft)",
+          "stressUnknown": true
         },
         "years": "1569–1618",
         "knownFor": "Credited with 'The Tale of Hong Gildong', traditionally the first novel in Hangul",
-        "about": "Heo Gyun was a scholar-official and poet from a famous family; his sister Heo Nanseolheon was a celebrated poet too. His story of Hong Gildong, the illegitimate son of a nobleman who becomes a bandit hero fighting corrupt officials, is traditionally credited as the first novel written in the Korean alphabet rather than in Chinese characters. He was executed for treason in 1618 after a political purge.",
+        "about": "Heo Gyun was a scholar-official and poet from a noble family; his sister Heo Nanseolheon was a poet too. The story of Hong Gildong, the illegitimate son of a nobleman who becomes a bandit hero fighting corrupt officials, is traditionally credited to him as the first novel written in the Korean alphabet, but scholars now question this: the text we have dates from the 1800s. After years of political feuds he was executed for treason in 1618.",
         "portrait": null,
         "works": [
           {
@@ -556,14 +566,15 @@
         "native": {
           "text": "윤동주",
           "latin": "Yun Dong-ju",
-          "simpleEn": "YOON DONG-joo",
-          "simpleRu": "Ю́Н ДО́Н-джу",
+          "simpleEn": "yoon dong-joo",
+          "simpleRu": "юн дон-джу",
           "audio": "KOR/audio/word-c5a140.m4a",
-          "audioBy": "Computer voice (Microsoft)"
+          "audioBy": "Computer voice (Microsoft)",
+          "stressUnknown": true
         },
         "years": "1917–1945",
         "knownFor": "Poet whose gentle, honest poems became a symbol of Korea under Japanese rule",
-        "about": "Yun Dong-ju grew up among ethnic Koreans in Manchuria and wrote in Korean at a time when the colonial authorities pressed Koreans to use Japanese. Studying in Kyoto, he was arrested in 1943 for 'thought crimes' and died in a Fukuoka prison at 27, in February 1945, months before liberation. His poems 'Prologue' and 'Counting the Stars at Night' appeared in a book printed after his death and are learned by heart in schools.",
+        "about": "Yun Dong-ju grew up among ethnic Koreans in Manchuria and wrote in Korean at a time when the colonial authorities pressed Koreans to use Japanese. Studying in Kyoto, he was arrested in 1943 for 'thought crimes' and died in a Fukuoka prison at 27, in February 1945, months before liberation. His poems 'Prologue' and 'Counting the Stars at Night' appeared in a book printed after his death.",
         "portrait": {
           "commons": "File:Yun Dong-ju.jpg",
           "file": "KOR/yun-dong-ju-37bae7.webp",
@@ -591,10 +602,11 @@
         "native": {
           "text": "한강",
           "latin": "Han Gang",
-          "simpleEn": "HAHN GAHNG",
-          "simpleRu": "ХА́Н ГА́Н",
+          "simpleEn": "hahn gahng",
+          "simpleRu": "хан ган",
           "audio": "KOR/audio/word-2d7ed5.m4a",
-          "audioBy": "Computer voice (Microsoft)"
+          "audioBy": "Computer voice (Microsoft)",
+          "stressUnknown": true
         },
         "years": "born 1970",
         "knownFor": "The first Korean to win the Nobel Prize in Literature (2024)",
@@ -633,14 +645,15 @@
         "native": {
           "text": "윤이상",
           "latin": "Yun I-sang",
-          "simpleEn": "YOON ee-SAHNG",
-          "simpleRu": "Ю́Н И-СА́Н",
+          "simpleEn": "yoon ee-sahng",
+          "simpleRu": "юн и-сан",
           "audio": "KOR/audio/word-f81f1b.m4a",
-          "audioBy": "Computer voice (Microsoft)"
+          "audioBy": "Computer voice (Microsoft)",
+          "stressUnknown": true
         },
         "years": "1917–1995",
         "knownFor": "Joined Korean sounds with the Western avant-garde; lived in Germany",
-        "about": "Yun Isang studied in Japan, France and Germany and settled in West Berlin, where he wrote music for orchestra and opera that bends single notes like the strings of a Korean zither. In 1967 the South Korean secret service kidnapped him in West Berlin on a charge of spying for North Korea; after an international outcry he was freed in 1969 and he never lived in South Korea again.",
+        "about": "Yun Isang studied in Japan, France and Germany and settled in West Berlin, where he wrote music for orchestra and opera with the slides, vibrato and ornaments of traditional Korean music. In 1967 the South Korean secret service kidnapped him in West Berlin on a charge of spying for North Korea; after an international outcry he was freed in 1969 and he never lived in South Korea again.",
         "portrait": {
           "commons": "File:Isang Yun (1959).jpg",
           "file": "KOR/isang-yun-1959-03cb4a.webp",
@@ -672,10 +685,11 @@
         "native": {
           "text": "안익태",
           "latin": "An Ik-tae",
-          "simpleEn": "AHN EEK-teh",
-          "simpleRu": "А́Н И́К-тхэ",
+          "simpleEn": "ahn ik-teh",
+          "simpleRu": "ан ик-тхэ",
           "audio": "KOR/audio/word-58e069.m4a",
-          "audioBy": "Computer voice (Microsoft)"
+          "audioBy": "Computer voice (Microsoft)",
+          "stressUnknown": true
         },
         "years": "1906–1965",
         "knownFor": "Composed the music of the South Korean anthem; conducted in Europe",
@@ -707,14 +721,15 @@
         "native": {
           "text": "진은숙",
           "latin": "Jin Eun-suk",
-          "simpleEn": "JIN UN-sook",
-          "simpleRu": "ЧИ́Н Ы́Н-сук",
+          "simpleEn": "jin un-sook",
+          "simpleRu": "чин ын-сук",
           "audio": "KOR/audio/word-5b19a3.m4a",
-          "audioBy": "Computer voice (Microsoft)"
+          "audioBy": "Computer voice (Microsoft)",
+          "stressUnknown": true
         },
         "years": "born 1961",
-        "knownFor": "Writes shimmering orchestral and opera music; Grawemeyer Award winner",
-        "about": "Unsuk Chin was born in Seoul and studied in Seoul and then in Hamburg under György Ligeti, and now works in Berlin. Her violin concerto won the Grawemeyer Award in 2004, and her opera 'Alice in Wonderland' opened the Munich Opera Festival in 2007.",
+        "knownFor": "Writes orchestral and opera music; Grawemeyer Award winner",
+        "about": "Unsuk Chin was born in Seoul and studied in Seoul and then in Hamburg under György Ligeti, and now works in Berlin. Her violin concerto won the Grawemeyer Award in 2004, and her opera 'Alice in Wonderland' was first staged at the Munich Opera Festival in 2007.",
         "portrait": {
           "commons": "File:Unsuk Chin (2021).jpg",
           "file": "KOR/unsuk-chin-2021-15650c.webp",
@@ -745,8 +760,8 @@
         "native": {
           "text": "세종대왕",
           "latin": "Sejong Daewang",
-          "simpleEn": "seh-JONG deh-WAHNG",
-          "simpleRu": "СЭ-ЧО́Н ТЭ-ВА́Н",
+          "simpleEn": "SEH-jong DEH-wahng",
+          "simpleRu": "СЭ́-джон ТЭ́-ван",
           "audio": "KOR/audio/word-13d174.m4a",
           "audioBy": "Computer voice (Microsoft)"
         },
@@ -767,14 +782,15 @@
         "native": {
           "text": "이순신",
           "latin": "I Sun-sin",
-          "simpleEn": "ee SOON-shin",
-          "simpleRu": "И СУ́Н-син",
+          "simpleEn": "ee soon-shin",
+          "simpleRu": "и сун-син",
           "audio": "KOR/audio/word-1563ea.m4a",
-          "audioBy": "Computer voice (Microsoft)"
+          "audioBy": "Computer voice (Microsoft)",
+          "stressUnknown": true
         },
         "years": "1545–1598",
         "knownFor": "Admiral who defeated Japan's navy, using his 'turtle ships'",
-        "about": "In the Japanese invasions of 1592–1598, Admiral Yi Sun-sin won 23 battles without a defeat, at Hansando and others, cutting Japanese supply lines by sea. At Myeongnyang in 1597 he beat about 130 Japanese ships with 13 of his own, according to Korean records. He was imprisoned once on a false charge and was killed by a bullet at the last battle, Noryang, in December 1598. His statue stands in the middle of Seoul.",
+        "about": "In the Japanese invasions of 1592–1598, Admiral Yi Sun-sin won 23 battles without a defeat, at Hansando and others, cutting Japanese supply lines by sea. At Myeongnyang in 1597 he beat about 130 Japanese ships with 13 of his own, according to Korean records. He was twice stripped of his command, jailed and tortured on false charges, and was killed by a bullet at the last battle, Noryang, in December 1598. His statue stands in the middle of Seoul.",
         "portrait": null,
         "works": [
           {
@@ -789,10 +805,11 @@
         "native": {
           "text": "유관순",
           "latin": "Yu Gwan-sun",
-          "simpleEn": "yoo GWAHN-soon",
-          "simpleRu": "Ю КВА́Н-сун",
+          "simpleEn": "yoo gwahn-soon",
+          "simpleRu": "ю гван-сун",
           "audio": "KOR/audio/word-caf7d8.m4a",
-          "audioBy": "Computer voice (Microsoft)"
+          "audioBy": "Computer voice (Microsoft)",
+          "stressUnknown": true
         },
         "years": "1902–1920",
         "knownFor": "Teenage leader of the 1919 March 1st independence protests",
@@ -817,14 +834,15 @@
         "native": {
           "text": "김기영",
           "latin": "Kim Gi-yeong",
-          "simpleEn": "KIM KEE-yung",
-          "simpleRu": "КИ́М КИ́-ён",
+          "simpleEn": "kim kee-yung",
+          "simpleRu": "ким ки-ён",
           "audio": "KOR/audio/word-bc324a.m4a",
-          "audioBy": "Computer voice (Microsoft)"
+          "audioBy": "Computer voice (Microsoft)",
+          "stressUnknown": true
         },
         "years": "1919–1998",
-        "knownFor": "Made 'The Housemaid', a cult horror-melodrama of the 1960s",
-        "about": "Kim Ki-young trained as a dentist before making films. His black-and-white thriller 'The Housemaid' (1960), in which a maid takes over a middle-class family, is considered one of the best Korean films ever made, although it was forgotten until it was restored in 2008. He made more than 30 films, many of them strange and lurid, and influenced younger directors such as Bong Joon-ho.",
+        "knownFor": "Made 'The Housemaid', a cult horror-melodrama of 1960",
+        "about": "Kim Ki-young trained as a dentist before making films. His black-and-white thriller 'The Housemaid' (1960), in which a maid takes over a middle-class family, is considered one of the best Korean films ever made. His work was rediscovered in the 1990s, and the film was restored in 2008. He made more than 30 films, many of them strange and lurid, and influenced younger directors such as Bong Joon-ho.",
         "portrait": null,
         "works": [
           {
@@ -843,14 +861,15 @@
         "native": {
           "text": "박찬욱",
           "latin": "Bak Chan-uk",
-          "simpleEn": "PAHK CHAHN-ook",
-          "simpleRu": "ПА́К ЧХА́Н-ук",
+          "simpleEn": "pahk chahn-ook",
+          "simpleRu": "пак чхан-ук",
           "audio": "KOR/audio/word-b72418.m4a",
-          "audioBy": "Computer voice (Microsoft)"
+          "audioBy": "Computer voice (Microsoft)",
+          "stressUnknown": true
         },
         "years": "born 1963",
         "knownFor": "Made 'Oldboy', a worldwide cult revenge thriller",
-        "about": "Park Chan-wook studied philosophy and became known with 'Joint Security Area' (2000) before 'Oldboy' (2003) won the Grand Prix at Cannes. His 'Vengeance Trilogy' is among the most influential Korean films, and 'The Handmaiden' (2016) won a BAFTA. 'Decision to Leave' (2022) won him the Best Director prize at Cannes.",
+        "about": "Park Chan-wook studied philosophy and became known with 'Joint Security Area' (2000) before 'Oldboy' (2003) won the Grand Prix at Cannes. 'Oldboy' belongs to his 'Vengeance Trilogy', and 'The Handmaiden' (2016) won a BAFTA. 'Decision to Leave' (2022) won him the Best Director prize at Cannes.",
         "portrait": {
           "commons": "File:Park Chan-wook at the 2025 Toronto International Film Festival.jpg",
           "file": "KOR/park-chan-wook-at-the-2025-toronto-international-f-967dae.webp",
@@ -887,10 +906,11 @@
         "native": {
           "text": "봉준호",
           "latin": "Bong Jun-ho",
-          "simpleEn": "BONG JOON-hoh",
-          "simpleRu": "БО́Н ДЖУ́Н-хо",
+          "simpleEn": "bong joon-hoh",
+          "simpleRu": "пон чун-хо",
           "audio": "KOR/audio/word-ad0189.m4a",
-          "audioBy": "Computer voice (Microsoft)"
+          "audioBy": "Computer voice (Microsoft)",
+          "stressUnknown": true
         },
         "years": "born 1969",
         "knownFor": "Directed 'Parasite', first non-English film to win the Best Picture Oscar",
@@ -931,18 +951,19 @@
       "native": {
         "text": "경복궁",
         "latin": "Gyeongbokgung",
-        "simpleEn": "GYUNG-bok-goong",
-        "simpleRu": "КЁ́Н-бок-кун",
+        "simpleEn": "gyung-bok-koong",
+        "simpleRu": "кён-бок-кун",
         "audio": "KOR/audio/word-011c1c.m4a",
-        "audioBy": "Computer voice (Microsoft)"
+        "audioBy": "Computer voice (Microsoft)",
+        "stressUnknown": true
       },
       "type": "castle",
       "natural": false,
       "lat": 37.5796,
       "lon": 126.977,
       "location": "in the middle of Seoul, behind Gwanghwamun Gate",
-      "about": "The largest and grandest of Seoul's five Joseon palaces, with the throne hall Geunjeongjeon, the pavilion of Gyeonghoeru on a lake, and a changing-of-the-guard ceremony in colourful costume. It was burned down in the Japanese invasion of 1592 and left in ruins for 270 years, then rebuilt in 1867. The Japanese colonial government demolished most of its buildings in the 1910s–20s and built its headquarters in front of the throne hall; that building was removed in 1995–96 and the palace is being restored.",
-      "built": "1395; rebuilt 1867",
+      "about": "The main one of Seoul's five Joseon palaces, with the throne hall Geunjeongjeon, the pavilion of Gyeonghoeru on a lake, and a changing-of-the-guard ceremony in colourful costume. It was burned down in the Japanese invasion of 1592 and left in ruins for 270 years, then rebuilt from 1865 to 1868. The Japanese colonial government demolished most of its buildings and built its headquarters in front of the throne hall; that building was removed in 1995–96 and the palace is being restored.",
+      "built": "1395; rebuilt 1865–1868",
       "builtBy": "King Taejo, the first Joseon king",
       "keyFact": "The Japanese colonial government demolished most of its buildings; the restoration is still going on",
       "unesco": {
@@ -969,17 +990,18 @@
       "native": {
         "text": "불국사와 석굴암",
         "latin": "Bulguksa wa Seokguram",
-        "simpleEn": "BOOL-gook-sah wah SUK-goo-rahm",
-        "simpleRu": "БУ́Л-гук-са ва СО́К-гу-рам",
+        "simpleEn": "bool-gook-sah wah suk-goo-rahm",
+        "simpleRu": "пуль-гук-са ва сок-ку-рам",
         "audio": "KOR/audio/word-437be5.m4a",
-        "audioBy": "Computer voice (Microsoft)"
+        "audioBy": "Computer voice (Microsoft)",
+        "stressUnknown": true
       },
       "type": "religious",
       "natural": false,
       "lat": 35.79,
       "lon": 129.332,
       "location": "on Mount Toham, near Gyeongju in the south-east",
-      "about": "The temple of Bulguksa, 'Temple of the Buddha-Land', was built in the Silla kingdom with stone terraces, pagodas and bridges that are among the oldest and finest in East Asia. A path up the mountain leads to the Seokguram Grotto, a man-made stone chamber holding a large granite Buddha gazing at the sunrise over the sea. The wooden buildings of Bulguksa were burned in the 1590s invasion and rebuilt in the 20th century; the stonework is original.",
+      "about": "The temple of Bulguksa, 'Temple of the Buddha-Land', was built in the Silla kingdom with stone terraces, pagodas and bridges. On the same mountain, about 3 km away, is the Seokguram Grotto, a man-made stone chamber holding a large granite Buddha gazing at the sunrise over the sea. The wooden buildings of Bulguksa were burned in the 1590s invasion, rebuilt from 1604 on and restored in 1969–73; the stonework is original.",
       "built": "751 (Silla period)",
       "builtBy": "Kim Dae-seong, minister of the Silla kingdom",
       "keyFact": "The twin pagodas Dabotap and Seokgatap are older than the temple halls around them",
@@ -1014,10 +1036,10 @@
       },
       "type": "nature",
       "natural": true,
-      "lat": 33.3617,
-      "lon": 126.5339,
-      "location": "a volcanic island 90 km off the south coast",
-      "about": "A volcanic island with South Korea's highest peak, Hallasan (1,947 m), about 360 small volcanic cones (oreum), the sea cliff and crater of Seongsan Ilchulbong, and lava tubes such as Manjanggul. The traditional women divers, the haenyeo, dive without oxygen for seafood; they are on UNESCO's intangible heritage list. It is a favourite honeymoon and holiday spot.",
+      "lat": 33.38,
+      "lon": 126.53,
+      "location": "a volcanic island about 80 km off the south coast",
+      "about": "A volcanic island with South Korea's highest peak, Hallasan (1,947 m), about 360 small volcanic cones (oreum), the sea cliff and crater of Seongsan Ilchulbong, and lava tubes such as Manjanggul. The traditional women divers, the haenyeo, dive without oxygen for seafood; they are on UNESCO's intangible heritage list. It is a favourite holiday spot.",
       "built": null,
       "builtBy": null,
       "keyFact": "Hallasan, Seongsan Ilchulbong and the Geomunoreum lava-tube system are listed as a World Heritage Site",
@@ -1045,17 +1067,18 @@
       "native": {
         "text": "창덕궁",
         "latin": "Changdeokgung",
-        "simpleEn": "CHAHNG-duk-goong",
-        "simpleRu": "ЧХА́Н-док-кун",
+        "simpleEn": "chahng-duk-koong",
+        "simpleRu": "чхан-док-кун",
         "audio": "KOR/audio/word-8b0343.m4a",
-        "audioBy": "Computer voice (Microsoft)"
+        "audioBy": "Computer voice (Microsoft)",
+        "stressUnknown": true
       },
       "type": "castle",
       "natural": false,
       "lat": 37.5794,
       "lon": 126.991,
       "location": "in central Seoul, east of Gyeongbokgung",
-      "about": "The best-kept royal palace of Seoul, home to most Joseon kings for some 270 years. Unlike the straight, symmetrical Chinese layouts, its halls follow the natural slope of the land. Behind it lies the Huwon, the 'Secret Garden', with ponds, pavilions and old trees where the kings walked. UNESCO calls it an outstanding example of Far Eastern palace architecture.",
+      "about": "One of the best-kept royal palaces of Seoul, the seat of the Joseon kings for about 260 years. Unlike most palaces, its halls follow the natural slope of the land. Behind it lies the Huwon, the 'Secret Garden', with ponds, pavilions and old trees where the kings walked. UNESCO calls it an outstanding example of Far Eastern palace architecture.",
       "built": "1405",
       "builtBy": "King Taejong",
       "keyFact": null,
@@ -1083,17 +1106,18 @@
       "native": {
         "text": "비무장지대",
         "latin": "Bimujangjidae",
-        "simpleEn": "bee-moo-JAHNG-jee-deh",
-        "simpleRu": "би-му-ЧА́Н-джи-дэ",
+        "simpleEn": "bee-moo-jahng-jee-deh",
+        "simpleRu": "пи-му-джан-джи-дэ",
         "audio": "KOR/audio/word-ff143a.m4a",
-        "audioBy": "Computer voice (Microsoft)"
+        "audioBy": "Computer voice (Microsoft)",
+        "stressUnknown": true
       },
       "type": "monument",
       "natural": false,
       "lat": 37.9559,
       "lon": 126.6773,
       "location": "along the border with North Korea, 50 km north of Seoul",
-      "about": "A 250 km strip, about 4 km wide, that has split the peninsula since the 1953 armistice, often called one of the most heavily armed borders in the world. Inside it, at Panmunjom, soldiers of the UN Command and North Korea stand face to face at the Joint Security Area, where blue huts straddle the dividing line. Barred to the public for 70 years, much of the zone has turned into a refuge for rare cranes and other wildlife. Visits are by organised tours and may be suspended.",
+      "about": "A 250 km strip, about 4 km wide, that has split the peninsula since the 1953 armistice, often called one of the most heavily armed borders in the world. Inside it, at Panmunjom, soldiers of South and North Korea stand face to face at the Joint Security Area, where blue huts straddle the dividing line. Almost empty of people for 70 years, much of the zone has turned into a refuge for rare cranes and other wildlife. Tours to Panmunjom were stopped in July 2023, when a US soldier ran across to the North, and have since been open only to selected guests.",
       "built": "1953",
       "builtBy": "The armistice of the Korean War",
       "keyFact": "No peace treaty ended the war; only an armistice",
@@ -1121,17 +1145,18 @@
       "native": {
         "text": "설악산",
         "latin": "Seoraksan",
-        "simpleEn": "SUH-rahk-sahn",
-        "simpleRu": "СО́-рак-сан",
+        "simpleEn": "suh-rahk-sahn",
+        "simpleRu": "со-рак-сан",
         "audio": "KOR/audio/word-0872d8.m4a",
-        "audioBy": "Computer voice (Microsoft)"
+        "audioBy": "Computer voice (Microsoft)",
+        "stressUnknown": true
       },
       "type": "mountain",
       "natural": true,
       "lat": 38.1195,
       "lon": 128.4655,
       "location": "in the Taebaek Mountains on the north-east coast",
-      "about": "Jagged granite peaks, waterfalls and temples in a park that is a UNESCO Biosphere Reserve, popular for hiking in autumn when the maples turn red. The highest peak, Daecheongbong, is 1,708 m. A cable car takes visitors to the Gwongeumseong fortress, and the Sinheungsa temple has a huge bronze Buddha near the entrance.",
+      "about": "Jagged granite peaks, waterfalls and temples in a park that is a UNESCO Biosphere Reserve, popular for hiking. The highest peak, Daecheongbong, is 1,708 m. A cable car takes visitors to the Gwongeumseong fortress, and the Sinheungsa temple has a huge bronze Buddha.",
       "built": null,
       "builtBy": null,
       "keyFact": "Daecheongbong, at 1,708 m, is the third highest peak in South Korea",
@@ -1159,17 +1184,18 @@
       "native": {
         "text": "수원 화성",
         "latin": "Suwon Hwaseong",
-        "simpleEn": "SOO-won HWAH-sung",
-        "simpleRu": "СУ́-вон ХВА́-сон",
+        "simpleEn": "soo-won hwah-sung",
+        "simpleRu": "су-вон хва-сон",
         "audio": "KOR/audio/word-b3a930.m4a",
-        "audioBy": "Computer voice (Microsoft)"
+        "audioBy": "Computer voice (Microsoft)",
+        "stressUnknown": true
       },
       "type": "castle",
       "natural": false,
       "lat": 37.287,
       "lon": 127.011,
       "location": "in Suwon, 30 km south of Seoul",
-      "about": "A fortress town built by King Jeongjo to honour his father, Prince Sado, and as a model city. Its 5.7 km of walls, with gates, watchtowers, bastions and an archery tower, mix Korean, Chinese and European military ideas; the builders used a crane designed by Jeong Yak-yong. It was heavily damaged in the Korean War and carefully rebuilt using the detailed Hwaseong Seongyeok Uigwe construction record.",
+      "about": "A fortress town built by King Jeongjo to honour his father, Prince Sado, and as a possible new capital. Its 5.7 km of walls, with gates, watchtowers, bastions and an archery tower, mix Korean, Chinese and European military ideas; the builders used a crane designed by Jeong Yak-yong. It was heavily damaged in the Korean War and carefully rebuilt using the detailed Hwaseong Seongyeok Uigwe construction record.",
       "built": "1794–1796",
       "builtBy": "King Jeongjo",
       "keyFact": "The full 1801 building record helped the 1970s reconstruction",
@@ -1197,17 +1223,18 @@
       "native": {
         "text": "해인사",
         "latin": "Haeinsa",
-        "simpleEn": "HEH-in-sah",
-        "simpleRu": "ХЭ́-ин-са",
+        "simpleEn": "heh-in-sah",
+        "simpleRu": "хэ-ин-са",
         "audio": "KOR/audio/word-f30138.m4a",
-        "audioBy": "Computer voice (Microsoft)"
+        "audioBy": "Computer voice (Microsoft)",
+        "stressUnknown": true
       },
       "type": "religious",
       "natural": false,
       "lat": 35.8014,
       "lon": 128.0987,
       "location": "on Mount Gaya in the south-east",
-      "about": "A mountain Buddhist temple that keeps the Tripitaka Koreana: 81,258 wooden printing blocks carved in the 13th century, with the whole Buddhist canon, in the world's oldest complete set. Kept in two long halls built in the 15th century, whose natural ventilation has preserved the blocks for 600 years without damage. The blocks were carved to ask the Buddha for protection against the Mongol invasions.",
+      "about": "A mountain Buddhist temple that keeps the Tripitaka Koreana: 81,258 wooden printing blocks carved in the 13th century, with the whole Buddhist canon, in the world's oldest complete set. Kept in two long halls built in the 15th century, whose natural ventilation has kept most of the blocks in very good condition for 600 years. The blocks were carved to ask the Buddha for protection against the Mongol invasions.",
       "built": "802 (blocks carved 1236–1251)",
       "builtBy": "Monks Suneung and Ijeong; King Gojong of Goryeo ordered the blocks",
       "keyFact": "The blocks have around 52 million characters",
@@ -1235,17 +1262,18 @@
       "native": {
         "text": "하회마을",
         "latin": "Hahoe Maeul",
-        "simpleEn": "HAH-hweh MAH-ool",
-        "simpleRu": "ХА́-хве МА́-ул",
+        "simpleEn": "hah-hweh mah-ool",
+        "simpleRu": "ха-хве ма-ыль",
         "audio": "KOR/audio/word-6bb85b.m4a",
-        "audioBy": "Computer voice (Microsoft)"
+        "audioBy": "Computer voice (Microsoft)",
+        "stressUnknown": true
       },
       "type": "oldtown",
       "natural": false,
       "lat": 36.5395,
       "lon": 128.5186,
       "location": "in a bend of the Nakdong River near Andong",
-      "about": "A living village where members of the Pungsan Ryu clan have lived for some 600 years, in tile-roofed noble houses and thatched farmhouses laid out inside a loop of the Nakdong River. It is famed for its masked dance-drama, the Hahoe Byeolsin Gut. Queen Elizabeth II visited in 1999. It was listed by UNESCO with the nearby village of Yangdong in 2010.",
+      "about": "A living village where members of the Pungsan Ryu clan have lived for some 600 years, in tile-roofed noble houses and thatched farmhouses laid out inside a loop of the Nakdong River. It is famed for its masked dance-drama, the Hahoe Byeolsin Gut. Queen Elizabeth II visited in 1999. It was listed by UNESCO with the village of Yangdong in 2010.",
       "built": "14th–15th century",
       "builtBy": "the Pungsan Ryu clan",
       "keyFact": "The name Hahoe means \"river-encircled\"",
@@ -1274,12 +1302,13 @@
       "native": {
         "text": "김치",
         "latin": "kimchi",
-        "simpleEn": "KIM-chee",
-        "simpleRu": "КИ́М-чи",
+        "simpleEn": "kim-chee",
+        "simpleRu": "ким-чхи",
         "audio": "KOR/audio/word-a00bb9.m4a",
-        "audioBy": "Computer voice (Microsoft)"
+        "audioBy": "Computer voice (Microsoft)",
+        "stressUnknown": true
       },
-      "about": "Cabbage or radish salted and mixed with red chilli, garlic, ginger and fish sauce, then left to ferment. There are hundreds of kinds, and nearly every Korean meal has some; families make a year's supply together in the 'kimjang' season, a UNESCO intangible heritage tradition.",
+      "about": "Cabbage or radish salted and mixed with red chilli, garlic, ginger and fish sauce, then left to ferment. There are hundreds of kinds, and nearly every Korean meal has some; families make a winter's supply together in the 'kimjang' season, a UNESCO intangible heritage tradition.",
       "image": {
         "commons": "File:Korean Kimchi.jpg",
         "file": "KOR/korean-kimchi-3085f7.webp",
@@ -1297,12 +1326,13 @@
       "native": {
         "text": "비빔밥",
         "latin": "bibimbap",
-        "simpleEn": "BEE-beem-bahp",
-        "simpleRu": "БИ́-бим-пап",
+        "simpleEn": "bee-bim-bahp",
+        "simpleRu": "пи-бим-пап",
         "audio": "KOR/audio/word-b86870.m4a",
-        "audioBy": "Computer voice (Microsoft)"
+        "audioBy": "Computer voice (Microsoft)",
+        "stressUnknown": true
       },
-      "about": "'Mixed rice': a bowl of warm rice topped with seasoned vegetables, minced beef and an egg, stirred with spicy gochujang paste. The best-known version comes from the city of Jeonju; some are served in a hot stone pot so that the rice crisps at the bottom.",
+      "about": "'Mixed rice': a bowl of warm rice topped with seasoned vegetables, beef and an egg, stirred with spicy gochujang paste. The best-known version comes from the city of Jeonju; some are served in a hot stone pot so that the rice crisps at the bottom.",
       "image": {
         "commons": "File:Korean cuisine-Bibimbap-08.jpg",
         "file": "KOR/korean-cuisine-bibimbap-08-e5a24f.webp",
@@ -1320,10 +1350,11 @@
       "native": {
         "text": "불고기",
         "latin": "bulgogi",
-        "simpleEn": "BOOL-goh-ghee",
-        "simpleRu": "ПУ́Л-го-ги",
+        "simpleEn": "bool-goh-ghee",
+        "simpleRu": "пуль-го-ги",
         "audio": "KOR/audio/word-eb0306.m4a",
-        "audioBy": "Computer voice (Microsoft)"
+        "audioBy": "Computer voice (Microsoft)",
+        "stressUnknown": true
       },
       "about": "Thin slices of beef marinated in soy sauce, sugar, garlic, sesame oil and pear, then grilled or pan-cooked and eaten wrapped in lettuce leaves with rice. The name means 'fire meat'.",
       "image": {
@@ -1341,17 +1372,17 @@
   ],
   "extras": {
     "sport": "Taekwondo, the Korean martial art, is the national sport and an Olympic sport since 2000. South Korea dominates Olympic archery and short-track speed skating, and its women golfers are among the best in the world. Football and baseball are the most popular spectator sports, and video-game e-sports is a national obsession. The country hosted the 1988 Summer Olympics (Seoul), the 2002 football World Cup together with Japan, where the team reached the semi-finals, and the 2018 Winter Olympics (Pyeongchang). Figure skater Kim Yuna won Olympic gold in 2010.",
-    "contribution": "Hangul, the Korean alphabet (1446), is often praised as one of the most scientific writing systems. Korea also printed the world's oldest surviving book made with movable metal type, the Jikji (1377), and today's 'Korean Wave' of K-pop, K-drama and film has gone global with BTS, 'Squid Game' and 'Parasite'."
+    "contribution": "Hangul, the Korean alphabet (1446), is widely praised by linguists. Korea also printed the world's oldest surviving book made with movable metal type, the Jikji (1377), and today's 'Korean Wave' of K-pop, K-drama and film has gone global with BTS, 'Squid Game' and 'Parasite'."
   },
   "recent": {
     "asOf": "December 2026",
     "items": [
       "Lee Jae-myung of the Democratic Party won the snap presidential election of 3 June 2025 and took office the next day, after President Yoon Suk Yeol was removed for declaring martial law on 3 December 2024 (the Constitutional Court's ruling was 4 April 2025).",
       "On 19 February 2026 the Seoul Central District Court sentenced Yoon to life in prison for leading an insurrection; prosecutors had asked for the death penalty. Yoon appealed; the Seoul High Court has said it will rule on 26 January 2027.",
-      "In a separate case, obstructing his own arrest in January 2025, Yoon's sentence was raised on appeal from five to seven years (29 April 2026), and the Supreme Court upheld it on 9 July 2026 (Korea Times).",
       "In the local elections of 3 June 2026 the Democratic Party won 12 of 16 mayoral and governor races, but the People Power Party's Oh Se-hoon won Seoul with 49.2% (Korea Times, Reuters).",
-      "South Korea was knocked out in the group stage of the 2026 World Cup, and coach Hong Myung-bo resigned (Seoul Economic Daily, Newsweek).",
-      "The 2025 census, published on 28 July 2026, counted 51.82 million people, up 0.02%, only because the foreign population grew by about 70,000 while the number of Korean citizens fell by about 50,000."
+      "The 2025 census, published on 28 July 2026, counted 51.82 million people, up 0.02%. The number of foreigners grew by 3.2% to 2.11 million, while the number of South Korean citizens fell by 0.1% to 49.71 million.",
+      "For obstructing his own arrest, Yoon's sentence of seven years was made final by the Supreme Court on 9 July 2026. In another case, over drones sent into North Korea, an appeal court cut his term from 30 to 23 years on 4 December 2026.",
+      "On 10 December 2026 the National Assembly impeached Chief Justice Jo Hee-de by 169 votes over his handling of the martial-law cases, the first time this has happened to a chief justice. He is suspended; the Constitutional Court has 180 days to decide."
     ]
   },
   "sources": [

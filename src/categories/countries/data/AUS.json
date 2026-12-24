@@ -102,7 +102,7 @@
       "year": 2025,
       "location": "south-east coast, around Sydney Harbour (Port Jackson)",
       "founded": "1788",
-      "about": "Sydney is Australia's oldest European settlement. The First Fleet, led by Captain Arthur Phillip, landed at Sydney Cove on 26 January 1788 to found a penal colony, on the land of the Eora people, including the Gadigal. It grew into the country's main port and, by the ABS Greater Capital City measure, its biggest city. The Opera House and the Harbour Bridge frame the harbour, and Bondi Beach is a short ride from the centre. Sydney hosted the 2000 Olympic Games.",
+      "about": "Sydney is Australia's oldest European settlement. The First Fleet, led by Captain Arthur Phillip, landed at Sydney Cove on 26 January 1788 to found a penal colony, on the land of the Eora people, including the Gadigal. It grew into the country's biggest city by the ABS Greater Capital City measure. The Opera House and the Harbour Bridge frame the harbour, and Bondi Beach is a short ride from the centre. Sydney hosted the 2000 Olympic Games.",
       "media": [
         {
           "commons": "File:Sydney skyline at dusk - Dec 2008.jpg",
@@ -153,7 +153,7 @@
     "year": 2026,
     "source": "Australian Bureau of Statistics, National, state and territory population, June 2026 (preliminary, released 17 December 2026)"
   },
-  "areaKm2": 7692024,
+  "areaKm2": 7688287,
   "borders": [],
   "seaNeighbours": [
     "IDN",
@@ -187,7 +187,7 @@
   "nationalDay": "26 January (Australia Day, the anniversary of the First Fleet landing; many Aboriginal Australians call it Invasion Day or Survival Day)",
   "flag": {
     "meaning": "A Blue Ensign with the Union Jack in the corner for ties to Britain, the seven-pointed Commonwealth Star under it for the six states and the territories, and the Southern Cross constellation on the right.",
-    "adopted": "1901 (current version 1954)"
+    "adopted": "1901 (current design 1908; national flag since 1954)"
   },
   "coatOfArms": {
     "meaning": "A kangaroo and an emu hold a shield with the badges of the six states, topped by the seven-pointed Federation Star over a wreath, with golden wattle (the national floral emblem) behind. The arms were granted by King George V in 1912.",
@@ -211,7 +211,7 @@
       "audioBy": "Computer voice (Microsoft)"
     },
     "en": "Advance Australia Fair",
-    "note": "Words and music by Peter Dodds McCormick (1878). It became the national anthem in 1984 after a 1977 plebiscite replaced 'God Save the Queen'. On 1 January 2021 'For we are young and free' was changed to 'For we are one and free'. The recording is by Peter Dawson, 1927.",
+    "note": "Words and music by Peter Dodds McCormick (1878). It won a 1977 plebiscite and replaced 'God Save the Queen' as national anthem in 1984. On 1 January 2021 'For we are young and free' was changed to 'For we are one and free'. The recording is by Peter Dawson, 1927.",
     "audio": {
       "type": "audio",
       "commons": "File:Advance Australia Fair (1927).ogg",
@@ -256,16 +256,16 @@
       "icon": "⛏️"
     },
     {
+      "item": "Gold",
+      "icon": "🥇"
+    },
+    {
       "item": "Coal",
       "icon": "🪨"
     },
     {
       "item": "Natural gas (LNG)",
       "icon": "🔥"
-    },
-    {
-      "item": "Gold",
-      "icon": "🥇"
     },
     {
       "item": "Beef",
@@ -296,7 +296,7 @@
     },
     {
       "name": "Other religions",
-      "percent": 2
+      "percent": 1.7
     },
     {
       "name": "Not stated",
@@ -305,9 +305,9 @@
   ],
   "religionYear": 2021,
   "ethnicGroups": [
-    "English ancestry (33% of responses)",
+    "English ancestry (33% of people, who could name two)",
     "Australian ancestry (30%)",
-    "Irish ancestry"
+    "Irish ancestry (9.5%)"
   ],
   "nature": {
     "highestPeak": {
@@ -379,7 +379,7 @@
         "source": "https://commons.wikimedia.org/wiki/File:Aerial_view_of_Lake_Eyre.jpg"
       }
     },
-    "climate": "Mostly arid or semi-arid; the centre is red desert. The north is tropical, with a wet season from November to April and cyclones, the south-east and south-west are temperate, and the Snowy Mountains and Tasmania see snow. Summer is December to February. Droughts, floods and bushfires are recurring hazards."
+    "climate": "Mostly arid or semi-arid; the centre is red desert. The north is tropical, with a wet season from about November to March and cyclones, the south-east and south-west are temperate, and the Snowy Mountains and Tasmania see snow. Summer is December to February. Droughts, floods and bushfires are recurring hazards."
   },
   "people": {
     "artists": [
@@ -394,7 +394,7 @@
         },
         "years": "1856–1931",
         "knownFor": "Painted the shearers and pioneers of the 1890s, the face of 'Australian' art",
-        "about": "Born in England, Roberts came to Melbourne aged 13 and returned from studies in London and Spain convinced that Australian light and Australian life deserved their own art. In 1885 he and Arthur Streeton, Frederick McCubbin and others founded open-air painters' camps at Box Hill and Heidelberg: the 'Heidelberg School'. His Shearing the Rams, painted on a station near Brocklesby in 1888–90, made the shearing shed a national symbol. He also painted the 1901 opening of Parliament in Melbourne, the 'Big Picture'.",
+        "about": "Born in England, Roberts came to Melbourne in 1869 and studied at the Royal Academy in London from 1881 to 1884; on a trip to Spain he learned about impressionism and painting outdoors. In 1885 he, Frederick McCubbin and Louis Abrahams set up an open-air painters' camp at Box Hill. Arthur Streeton and others joined later, and the group became known as the 'Heidelberg School' after the site of a later camp. His Shearing the Rams (1890), based on sketches made from 1888 at the Brocklesby sheep station in New South Wales, is one of the best-known images in Australian art. He also painted the 1901 opening of Parliament in Melbourne, the 'Big Picture'.",
         "portrait": {
           "commons": "File:Tom Roberts - Self-portrait, 1924.jpg",
           "file": "AUS/tom-roberts-self-portrait-1924-31de86.webp",
@@ -497,7 +497,7 @@
         },
         "years": "1855–1917",
         "knownFor": "Painted the lonely bush settlers of Victoria",
-        "about": "A Melbourne baker's son, McCubbin trained at the National Gallery school and joined the Heidelberg School painters' camps. His large canvases of lost children, bush burials and struggling selectors, such as Lost (1886), Down on His Luck (1889) and A Bush Burial (1890), turned the loneliness of the bush into a theme of Australian art. His best-known work, The Pioneer (1904), is a triptych of settler life. He taught at the National Gallery school for over 30 years.",
+        "about": "A Melbourne baker's son, McCubbin trained at the National Gallery school and joined the Heidelberg School painters' camps. His large canvases of lost children, bush burials and struggling selectors, such as Lost (1886), Down on His Luck (1889) and A Bush Burial (1890), turned the loneliness of the bush into a theme of Australian art. The Pioneer (1904), another of his well-known works, is a triptych of settler life. He taught at the National Gallery school for over 30 years.",
         "portrait": {
           "commons": "File:Mccubbin self.jpg",
           "file": "AUS/mccubbin-self-d99452.webp",
@@ -600,7 +600,7 @@
         },
         "years": "c. 1824–1903",
         "knownFor": "Wurundjeri elder who recorded his people's ceremonies in drawings",
-        "about": "Barak was a Wurundjeri man of the Kulin nation, who as a boy saw John Batman's party arrive at the site of Melbourne in 1835. After the colonists took his people's land he became a leader at the Coranderrk Aboriginal station, where he campaigned for the right to farm it. In his last 20 years he drew and painted corroborees and ceremonial life in ochre and charcoal on paper and bark, preserving a record of a culture under pressure. His work is now held in major Australian collections.",
+        "about": "Barak was a Wurundjeri man of the Kulin nation, who as a boy saw John Batman's party arrive at the site of Melbourne in 1835. After the colonists took his people's land he became a leader at the Coranderrk Aboriginal station, where he campaigned for the right to farm it. In his last 20 years he drew and painted corroborees and ceremonial life in ochre, charcoal and watercolour on paper, preserving a record of a culture under pressure. His work is now held in major Australian collections.",
         "portrait": {
           "commons": "File:William Barak, 1902.jpg",
           "file": "AUS/william-barak-1902-e61dc7.webp",
@@ -673,7 +673,7 @@
         },
         "years": "1867–1922",
         "knownFor": "Wrote the short stories and verse of the bush in a plain voice",
-        "about": "Born on the New South Wales goldfields, Lawson wrote about drovers, swagmen and bush wives in short, hard, dryly humorous stories. The Drover's Wife (1892) is the best known. His poems appeared in the Sydney Bulletin, and he was the 'poet of the people', though poverty and drink marked his life. He died in 1922 and was given a state funeral in Sydney.",
+        "about": "Born on the New South Wales goldfields, Lawson wrote about drovers, swagmen and bush wives in short, hard, dryly humorous stories. The Drover's Wife (1892) is regarded as one of the finest. His poems appeared in the Sydney Bulletin, and he was the 'poet of the people', though poverty and drink marked his life. He died in 1922 and was given a state funeral in Sydney.",
         "portrait": {
           "commons": "File:Henry Lawson photograph 1902.jpg",
           "file": "AUS/henry-lawson-photograph-1902-05f113.webp",
@@ -711,7 +711,7 @@
         },
         "years": "1912–1990",
         "knownFor": "Won the Nobel Prize in Literature in 1973, the first Australian to do so",
-        "about": "Born in London to a wealthy pastoral family and raised partly in New South Wales, White served in the RAF in the Second World War and then settled near Sydney. His dense, spiritual novels, among them The Tree of Man (1955), Voss (1957) and The Eye of the Storm (1973), set out to give Australian life a serious literary voice. The Swedish Academy awarded him the Nobel Prize in Literature in 1973 'for an epic and psychological narrative art'. He gave the prize money to set up the Patrick White Award for neglected writers.",
+        "about": "Born in London to a wealthy pastoral family and raised partly in New South Wales, White served in the RAF in the Second World War and then settled near Sydney. His dense, spiritual novels, among them The Tree of Man (1955), Voss (1957) and The Eye of the Storm (1973), showed that an Australian novel could explore deep spiritual and psychological questions. The Swedish Academy awarded him the Nobel Prize in Literature in 1973 'for an epic and psychological narrative art'. He gave the prize money to set up the Patrick White Award for neglected writers.",
         "portrait": {
           "commons": "File:Patrick White writer.jpg",
           "file": "AUS/patrick-white-writer-4d3db5.webp",
@@ -746,14 +746,14 @@
         "name": "Oodgeroo Noonuccal",
         "native": {
           "text": "Oodgeroo Noonuccal",
-          "simpleEn": "OOJ-uh-roo NOO-nuh-kul",
-          "simpleRu": "У́ДЖ-а-ру НУ́-на-кал",
+          "simpleEn": "OOD-guh-roo NOO-nuh-kul",
+          "simpleRu": "У́Д-га-ру НУ́-на-кал",
           "audio": "AUS/audio/oodgeroo-noonuccal-c6252f.m4a",
           "audioBy": "Computer voice (Microsoft)"
         },
         "years": "1920–1993",
         "knownFor": "Published the first book of poetry by an Aboriginal Australian",
-        "about": "Born on Minjerribah (North Stradbroke Island) and then known as Kath Walker, she served in the army in the Second World War and worked as a domestic worker. Her first book, We Are Going (1964), was the first book of verse by an Aboriginal Australian. She was a leader of the campaign for the 1967 referendum, which let the national government make laws for Aboriginal people and counted them in the census. In 1988, during the Bicentenary, she took the name Oodgeroo of the Noonuccal tribe and returned her MBE in protest.",
+        "about": "A Noonuccal woman who grew up on Minjerribah (North Stradbroke Island) and was long known as Kath Walker, she served in the army in the Second World War and worked as a domestic worker. Her first book, We Are Going (1964), was the first book of verse by an Aboriginal Australian. She was a leader of the campaign for the 1967 referendum, which let the national government make laws for Aboriginal people and counted them in the census. In December 1987, in protest at the coming Bicentenary of 1988, she announced that she would return her MBE and take the name Oodgeroo of the Noonuccal tribe.",
         "portrait": {
           "commons": "File:Oodgeroo Noonuccal 1970 (cropped).jpg",
           "file": "AUS/oodgeroo-noonuccal-1970-cropped-9194bd.webp",
@@ -794,7 +794,7 @@
         },
         "years": "1882–1961",
         "knownFor": "Composer and pianist: 'Country Gardens' and a restless collector of folk song",
-        "about": "Born in Melbourne, Grainger was a child prodigy who made his career in London and, from 1914, in the United States. He recorded English folk singers on wax cylinders, turned their songs into piano and band pieces such as Country Gardens (1918), Molly on the Shore and Shepherd's Hey, and wrote 'free music' for machines before electronic music existed. He gave his papers and instruments to the Grainger Museum in Melbourne, which opened in 1938.",
+        "about": "Born in Melbourne, Grainger was a child prodigy who made his career in London and, from 1914, in the United States. He recorded English folk singers on wax cylinders, turned their songs into piano and band pieces such as Country Gardens (1918), Molly on the Shore and Shepherd's Hey, and later built machines to play his 'free music' without human performers. He set up the Grainger Museum in Melbourne, which opened in 1938, as a record of his life and work.",
         "portrait": {
           "commons": "File:Percy Grainger portrait (cropped).jpg",
           "file": "AUS/percy-grainger-portrait-cropped-c97953.webp",
@@ -827,10 +827,11 @@
         "name": "Peter Sculthorpe",
         "native": {
           "text": "Peter Sculthorpe",
-          "simpleEn": "PEE-ter SKULTH-orp",
-          "simpleRu": "ПИ́-та СКО́ЛТ-хорп",
+          "simpleEn": "pee-ter skul-thorp",
+          "simpleRu": "пи-та скал-торп",
           "audio": "AUS/audio/peter-sculthorpe-1f42e4.m4a",
-          "audioBy": "Computer voice (Microsoft)"
+          "audioBy": "Computer voice (Microsoft)",
+          "stressUnknown": true
         },
         "years": "1929–2014",
         "knownFor": "Gave Australian concert music its own sound from landscape, Aboriginal and Asian music",
@@ -860,14 +861,15 @@
         "name": "Peggy Glanville-Hicks",
         "native": {
           "text": "Peggy Glanville-Hicks",
-          "simpleEn": "PEG-ee GLAN-vil HIKS",
-          "simpleRu": "ПЭ́-ги ГЛЭ́Н-вил ХИ́КС",
+          "simpleEn": "peg-ee glan-vil hiks",
+          "simpleRu": "пэ-ги глэн-вил хикс",
           "audio": "AUS/audio/peggy-glanville-hicks-b6b32b.m4a",
-          "audioBy": "Computer voice (Microsoft)"
+          "audioBy": "Computer voice (Microsoft)",
+          "stressUnknown": true
         },
         "years": "1912–1990",
         "knownFor": "Composer of operas and chamber music, and a critic in New York",
-        "about": "Born in Melbourne, she studied in London with Ralph Vaughan Williams and Arthur Benjamin and Nadia Boulanger in Paris, and lived in New York in the 1940s and 50s as a critic for the Herald Tribune and composer. Her operas The Transposed Heads (1954) and Nausicaa, written for the Athens Festival, drew on Eastern and Greek modes. She lived in Greece from 1959 and returned to Sydney in 1975.",
+        "about": "Born in Melbourne, she studied in London with Ralph Vaughan Williams and Arthur Benjamin and Nadia Boulanger in Paris, and lived in New York in the 1940s and 50s as a critic for the Herald Tribune and composer. Her operas The Transposed Heads (1954) and Nausicaa, first performed at the Athens Festival in 1961, drew on Indian and Greek music. From the early 1960s she lived mainly in Greece, and in 1975 she returned to Australia.",
         "portrait": {
           "commons": "File:Peggy Glanville-Hicks 1948.png",
           "file": "AUS/peggy-glanville-hicks-1948-f8c282.webp",
@@ -1060,7 +1062,7 @@
         },
         "years": "born 1962",
         "knownFor": "Flamboyant, colourful musical films: Moulin Rouge! and Elvis",
-        "about": "Born Mark Anthony Luhrmann in Sydney, he made Strictly Ballroom (1992), Romeo + Juliet (1996) and Moulin Rouge! (2001), forming a self-styled 'Red Curtain' trilogy of stylised, music-driven romances. He later directed The Great Gatsby (2013) and Elvis (2022). He often works with his wife, the designer Catherine Martin, who has won Oscars for costume and production design.",
+        "about": "Born Mark Anthony Luhrmann in Sydney, he made Strictly Ballroom (1992), Romeo + Juliet (1996) and Moulin Rouge! (2001), together known as the 'Red Curtain' trilogy of stylised, music-driven romances. He later directed The Great Gatsby (2013) and Elvis (2022). He often works with his wife, the designer Catherine Martin, who has won Oscars for costume and production design.",
         "portrait": {
           "commons": "File:Baz Luhrmann.jpg",
           "file": "AUS/baz-luhrmann-e98401.webp",
@@ -1110,7 +1112,7 @@
       "lat": -33.8571,
       "lon": 151.2149,
       "location": "on Bennelong Point, Sydney Harbour",
-      "about": "The white sail-like roof shells of the Opera House are the best-known image of modern Australia. The Danish architect Jørn Utzon won the 1957 design competition, but he resigned in 1966 after a dispute over costs and the building was finished by Australian architects. It opened in 1973, ten years late and far over budget. It holds several theatres and concert halls and hosts thousands of performances a year.",
+      "about": "The white sail-like roof shells of the Opera House are the best-known image of modern Australia. The Danish architect Jørn Utzon won the 1957 design competition, but he resigned in 1966 after a dispute over costs and the building was finished by Australian architects. It opened in 1973, ten years late and far over budget. It holds several theatres and concert halls and hosts over 1,800 performances a year.",
       "built": "1959–1973",
       "builtBy": "Jørn Utzon (design); finished by Peter Hall and others",
       "keyFact": null,
@@ -1144,10 +1146,10 @@
       },
       "type": "water",
       "natural": true,
-      "lat": -18.2871,
-      "lon": 147.6992,
+      "lat": -18.2833,
+      "lon": 147.7,
       "location": "off the Queensland coast, in the Coral Sea",
-      "about": "The world's largest coral reef system, a chain of almost 3,000 separate reefs and about 900 islands stretching over 2,300 km along the Queensland coast, home to thousands of species of fish, coral and molluscs. It is a World Heritage Site and a marine park. Mass coral bleaching from marine heatwaves has hit it repeatedly since 1998, including in 2016, 2017, 2020, 2022 and 2024, according to the Great Barrier Reef Marine Park Authority.",
+      "about": "The world's largest coral reef system, a chain of almost 3,000 separate reefs and about 900 islands stretching over 2,300 km along the Queensland coast, home to thousands of species of fish, coral and molluscs. It is a World Heritage Site and a marine park. Mass coral bleaching from marine heatwaves has hit it repeatedly since 1998, including in 2016, 2017, 2020, 2022, 2024 and 2025, according to the Great Barrier Reef Marine Park Authority.",
       "built": null,
       "builtBy": null,
       "keyFact": "visible from space",
@@ -1221,7 +1223,7 @@
       "lat": -13.0055,
       "lon": 132.5195,
       "location": "Top End of the Northern Territory, east of Darwin",
-      "about": "Australia's largest national park, about 20,000 km² of wetlands, escarpments, floodplains and rainforest in Arnhem Land, with thousands of rock-art sites made over many thousands of years by the Bininj/Mungguy people, who still own much of the land and jointly manage the park. Saltwater crocodiles, migratory birds and huge seasonal floods characterise the wet season.",
+      "about": "Australia's second-largest national park, about 20,000 km² of wetlands, escarpments, floodplains and rainforest beside Arnhem Land, with thousands of rock-art sites made over many thousands of years by the Bininj/Mungguy people, who still own much of the land and jointly manage the park. Saltwater crocodiles and more than 280 kinds of bird live here, and the floodplains are under water for several months each year.",
       "built": null,
       "builtBy": null,
       "keyFact": "rock art up to about 20,000 years old",
@@ -1255,13 +1257,13 @@
       },
       "type": "water",
       "natural": true,
-      "lat": -38.6624,
-      "lon": 143.1046,
+      "lat": -38.6658,
+      "lon": 143.1044,
       "location": "Great Ocean Road, Port Campbell National Park, Victoria",
-      "about": "Limestone stacks standing up to 45 m high out of the Southern Ocean beside the Great Ocean Road, shaped by waves eating into the cliffs. Only eight remain: one collapsed in 2005. The road, built by returned soldiers from 1919 to 1932, is a war memorial in its own right.",
+      "about": "Limestone stacks standing up to about 50 m high out of the Southern Ocean beside the Great Ocean Road, shaped by waves eating into the cliffs. Seven of nine remain: one collapsed in 2005 and another in 2009. The road, built by returned soldiers from 1919 to 1932, is a war memorial in its own right.",
       "built": null,
       "builtBy": null,
-      "keyFact": "limestone about 10–20 million years old",
+      "keyFact": "limestone about 8.6 to 14 million years old",
       "unesco": {
         "listed": false,
         "year": null
@@ -1292,10 +1294,10 @@
       },
       "type": "mountain",
       "natural": true,
-      "lat": -33.732,
-      "lon": 150.312,
+      "lat": -33.6,
+      "lon": 150.35,
       "location": "west of Sydney, New South Wales",
-      "about": "A deeply cut sandstone plateau with eucalyptus forests, canyons and waterfalls, about 90 km west of Sydney. The blue haze comes from oil vapour from the trees. The Three Sisters rock formation at Katoomba is the best-known view. European settlers took 25 years to cross it, until 1813. The Greater Blue Mountains Area is a World Heritage Site and home to over 100 types of eucalypt and the Wollemi pine, discovered in 1994.",
+      "about": "A deeply cut sandstone plateau with eucalyptus forests, canyons and waterfalls; its foothills begin about 50 km west of Sydney. The blue haze comes from oil vapour from the trees. The Three Sisters rock formation at Katoomba is the best-known view. European settlers took 25 years to cross it, until 1813. The Greater Blue Mountains Area is a World Heritage Site and home to over 100 types of eucalypt and the Wollemi pine, discovered in 1994.",
       "built": null,
       "builtBy": null,
       "keyFact": "about 1 million hectares",
@@ -1403,10 +1405,10 @@
       },
       "type": "oldtown",
       "natural": false,
-      "lat": -43.1441,
-      "lon": 147.8549,
+      "lat": -43.1478,
+      "lon": 147.85,
       "location": "Tasman Peninsula, south-east Tasmania",
-      "about": "A penal settlement for convicts from 1830 to 1877, known for harsh punishments and for its 'Separate Prison', built on silence and isolation. Its sandstone ruins are one of 11 Australian Convict Sites on the World Heritage list, together recording the transport of about 160,000 convicts to Australia between 1788 and 1868. In April 1996 a gunman killed 35 people at the site; the massacre led to Australia's national gun laws.",
+      "about": "A penal settlement for convicts from 1830 to 1877, known for harsh punishments and for its 'Separate Prison', built on silence and isolation. Its sandstone ruins are one of 11 Australian Convict Sites on the World Heritage list, together recording the transport of about 160,000 convicts to Australia between 1788 and 1868. In April 1996 a gunman killed 35 people at the site and nearby; the massacre led to Australia's national gun laws.",
       "built": "1830",
       "builtBy": "British colonial government (convict labour)",
       "keyFact": null,
@@ -1433,20 +1435,21 @@
       "name": "Purnululu National Park",
       "native": {
         "text": "Purnululu National Park",
-        "simpleEn": "per-nuh-LOO-loo NASH-uh-nul PARK",
-        "simpleRu": "пер-ну-ЛУ́-лу НЭ́-шэ-нел ПА́К",
+        "simpleEn": "boor-noo-loo-loo nash-uh-nul park",
+        "simpleRu": "бур-ну-лу-лу нэ-шэ-нел парк",
         "audio": "AUS/audio/purnululu-national-park-fe6c11.m4a",
-        "audioBy": "Computer voice (Microsoft)"
+        "audioBy": "Computer voice (Microsoft)",
+        "stressUnknown": true
       },
       "type": "mountain",
       "natural": true,
       "lat": -17.4488,
       "lon": 128.5461,
       "location": "Kimberley region, Western Australia",
-      "about": "The Bungle Bungle Range, a maze of beehive-shaped sandstone domes banded in orange and black, some 250 m high, in the remote Kimberley. The Kija and Jaru peoples have known it for millennia; it became widely known to outsiders only in 1983 after a television film crew flew over it. The banding comes from layers of cyanobacteria and iron oxides.",
+      "about": "The Bungle Bungle Range, a maze of beehive-shaped sandstone domes banded in orange and black, some 250 m high, in the remote Kimberley. The Kija and Jaru peoples are among its traditional owners; it became widely known to outsiders only in 1983, through a television programme and press articles. The banding comes from layers of cyanobacteria and iron oxides.",
       "built": null,
       "builtBy": null,
-      "keyFact": "sandstone about 350 million years old",
+      "keyFact": "sandstone about 360 million years old",
       "unesco": {
         "listed": true,
         "year": 2003
@@ -1476,7 +1479,7 @@
         "audio": "AUS/audio/meat-pie-548227.m4a",
         "audioBy": "Computer voice (Microsoft)"
       },
-      "about": "A hand-sized baked pie of minced beef in gravy, eaten from a paper bag at the footy, often topped with tomato sauce.",
+      "about": "A hand-sized baked pie of minced beef in gravy, eaten by hand, often at football matches, and usually topped with tomato sauce.",
       "image": {
         "commons": "File:Meat pie from Milang Bakery, South Australia.jpg",
         "file": "AUS/meat-pie-from-milang-bakery-south-australia-784060.webp",
@@ -1520,7 +1523,7 @@
         "audio": "AUS/audio/vegemite-f53607.m4a",
         "audioBy": "Computer voice (Microsoft)"
       },
-      "about": "A thin scrape of Vegemite, a dark salty yeast-extract spread first made in Melbourne in 1922, on buttered toast. Many Australians eat it daily; many visitors dislike it.",
+      "about": "A thin scrape of Vegemite, a dark salty yeast-extract spread first made in Melbourne in 1922, on buttered toast. It tastes strong and salty, so a little is enough.",
       "image": {
         "commons": "File:Vegemiteontoast large.jpg",
         "file": "AUS/vegemiteontoast-large-5da8a6.webp",
@@ -1541,10 +1544,11 @@
   "recent": {
     "asOf": "December 2026",
     "items": [
-      "14 Dec 2025: two gunmen attacked a Hanukkah event at Bondi Beach, Sydney; 16 people died (15 at the event), 57 were injured (Reuters). A royal commission led by Virginia Bell made 14 interim recommendations in April 2026, including nationally consistent gun laws, and delivered its final report on 18 Dec 2026 (Reuters, SBS).",
-      "6 Feb 2026: Albanese and Indonesia's Prabowo Subianto sign the Australia–Indonesia Treaty on Common Security in Jakarta, committing both to consult on common security matters.",
+      "14 Dec 2025: two gunmen attacked a Hanukkah event at Bondi Beach, Sydney; 16 people died, one of them in November 2026, and 57 were injured (Reuters). A royal commission urged consistent gun laws in April; its final report on 18 Dec made 74 recommendations.",
       "Jan 2026: Australia beat England 4–1 in the 2025–26 Ashes series (Starc player of the series).",
+      "6 Feb 2026: Albanese and Indonesia's Prabowo Subianto sign the Australia–Indonesia Treaty on Common Security in Jakarta, committing both to consult on common security matters.",
       "Jun–Jul 2026: Socceroos finished second in World Cup Group D (2–0 win over Türkiye, 0–2 loss to the USA, 0–0 with Paraguay) and lost to Egypt 4–2 on penalties in the round of 32 on 3 July.",
+      "28 Nov 2026: the Liberal–National Coalition won Victoria's state election in a landslide, ending 12 years of Labor government. Liberal leader Jess Wilson was sworn in as premier on 30 November.",
       "17 Dec 2026: ABS puts the population at 27,990,900 on 30 June 2026, up 1.4% in a year."
     ]
   },

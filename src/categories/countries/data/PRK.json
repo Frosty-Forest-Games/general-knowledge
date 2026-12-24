@@ -13,11 +13,12 @@
         "language": "Korean",
         "script": "조선",
         "latin": "Chosŏn",
-        "ipa": "ˈtɕo.sʌn",
-        "simpleEn": "CHOH-suhn",
-        "simpleRu": "ЧО́-сон",
+        "ipa": "tɕo.sʰʌn",
+        "simpleEn": "choh-suhn",
+        "simpleRu": "чо-сон",
         "audioFile": "PRK/audio/word-d4728e.m4a",
-        "audioBy": "CHK2605 (Lingua Libre), CC0"
+        "audioBy": "CHK2605 (Lingua Libre), CC0",
+        "stressUnknown": true
       }
     ]
   },
@@ -29,9 +30,9 @@
       "name": "Pyongyang",
       "native": {
         "text": "평양",
-        "latin": "Pyŏngyang",
-        "simpleEn": "PYUHNG-yahng",
-        "simpleRu": "ПХЕ́НЬ-ян",
+        "latin": "P'yŏngyang",
+        "simpleEn": "pyuhng-YAHNG",
+        "simpleRu": "пхень-Я́Н",
         "audio": "PRK/audio/word-de7dc1.m4a",
         "audioBy": "Computer voice (Microsoft)"
       },
@@ -63,8 +64,8 @@
       "native": {
         "text": "함흥",
         "latin": "Hamhŭng",
-        "simpleEn": "HAHM-hoong",
-        "simpleRu": "ХА́М-хын",
+        "simpleEn": "hahm-HOONG",
+        "simpleRu": "хам-ХЫ́Н",
         "audio": "PRK/audio/word-bf684f.m4a",
         "audioBy": "Computer voice (Microsoft)"
       },
@@ -73,7 +74,7 @@
       "population": 703610,
       "year": 2008,
       "location": "east coast, capital of South Hamgyong Province",
-      "about": "North Korea's second-largest city is an industrial centre, with chemical, machine-building and textile works. Its port district Hungnam was built up by the Japanese in the 1930s as one of Asia's largest chemical complexes. In December 1950, during the Korean War, about 100,000 UN soldiers and roughly as many civilian refugees were evacuated by sea from Hungnam as Chinese forces advanced. The city gives its name to Hamhung naengmyeon, a noodle dish.",
+      "about": "North Korea's second-largest city is an industrial centre, with chemical, machine-building and textile works. In its port district, Hungnam, a Japanese company began to build a huge chemical complex in 1927. In December 1950, during the Korean War, about 100,000 UN soldiers and roughly as many civilian refugees were evacuated by sea from Hungnam as Chinese forces advanced. The city gives its name to Hamhung raengmyon, a noodle dish.",
       "media": [
         {
           "commons": "File:Hamhung-north-korea-september-2015.jpg",
@@ -93,10 +94,11 @@
       "native": {
         "text": "청진",
         "latin": "Ch'ŏngjin",
-        "simpleEn": "CHUHNG-jin",
-        "simpleRu": "ЧО́Н-джин",
+        "simpleEn": "chuhng-jin",
+        "simpleRu": "чхон-джин",
         "audio": "PRK/audio/word-4b43de.m4a",
-        "audioBy": "Computer voice (Microsoft)"
+        "audioBy": "Computer voice (Microsoft)",
+        "stressUnknown": true
       },
       "lat": 41.7833,
       "lon": 129.7833,
@@ -123,8 +125,8 @@
       "native": {
         "text": "신의주",
         "latin": "Sinŭiju",
-        "simpleEn": "SHIN-ee-joo",
-        "simpleRu": "СИ́Н-ыи-джу",
+        "simpleEn": "shin-ee-JOO",
+        "simpleRu": "син-ый-ДЖУ́",
         "audio": "PRK/audio/word-6be568.m4a",
         "audioBy": "Computer voice (Microsoft)"
       },
@@ -133,7 +135,7 @@
       "population": 334031,
       "year": 2008,
       "location": "north-west, on the Yalu River opposite Dandong, China",
-      "about": "Sinuiju lies on the Yalu River, facing the Chinese city of Dandong. Much of North Korea's official trade with China passes through here, over the Sino-Korean Friendship Bridge, which was completed in 1943 under Japanese rule. The city has chemical, textile and paper industries. Its riverfront gives visitors on the Chinese side a rare close view of everyday North Korean life.",
+      "about": "Sinuiju lies on the Yalu River, facing the Chinese city of Dandong. Much of North Korea's official trade with China passes through here, over the Sino-Korean Friendship Bridge, which was completed in 1943 under Japanese rule. The city has chemical, textile and paper industries. Excursion boats from Dandong take tourists close to its shore.",
       "media": [
         {
           "commons": "File:Aerial view of Downtown Sinuiju.jpg",
@@ -168,11 +170,11 @@
     },
     {
       "date": "25 Jun 1950 – 27 Jul 1953",
-      "event": "Korean War: North Korea invades the South, a US-led UN force and later China join in, and the fighting ends in an armistice with no peace treaty. An estimated 2 to 4 million people died, most of them civilians (estimates vary)."
+      "event": "Korean War: North Korea invades the South, a US-led UN force and later China join in, and the fighting ends in an armistice with no peace treaty. (North Korea claims that the South attacked first.) About a million soldiers and an estimated 1.5 to 3 million civilians died."
     },
     {
       "date": "1994–1998",
-      "event": "Famine after the Soviet collapse and floods. Estimates of deaths range from about 220,000 (a 1999 North Korean official figure) to a million or more (demographers' studies, which differ widely)."
+      "event": "Famine after the Soviet collapse and floods. Estimates of deaths run from about 220,000 (a North Korean official, 1999) and 240,000–420,000 (the demographers Spoorenberg and Schwekendiek) to 600,000–1 million (researchers in 2001 and 2007) and 2–3 million (Andrew Natsios, a former US aid official, and others)."
     },
     {
       "date": "2006–2017",
@@ -185,11 +187,11 @@
   ],
   "nationalDay": "9 September (Foundation Day, 1948)",
   "flag": {
-    "meaning": "Red for the revolutionary tradition and patriotism, blue for sovereignty, peace and friendship, white for purity and unity, and the red star for socialism (the usual official explanations).",
+    "meaning": "In North Korea's own explanation, red stands for the blood shed by anti-Japanese fighters, white for loyalty to the ruling party and the leader, and blue for independence, peace and friendship. White used to stand for the purity of the Korean people. The red star stands for socialism. In March 2026 the flag was shortened from 1:2 to 1:1.65.",
     "adopted": "8 September 1948"
   },
   "coatOfArms": {
-    "meaning": "A hydroelectric dam beneath Mount Paektu, with a red star shining over it, framed by ears of rice tied with a red ribbon that bears the country's full name. The dam stands for industry and the rice for farming. The present design dates from the early 1990s.",
+    "meaning": "A hydroelectric dam beneath Mount Paektu, with a red star shining over it, framed by ears of rice tied with a red ribbon that bears the country's full name. The dam stands for making the country's own electricity. The present design dates from the early 1990s.",
     "image": {
       "commons": "File:Emblem of North Korea.svg",
       "author": "Redrawn as SVG by DasREDeemr (State emblem of North Korea)",
@@ -203,15 +205,16 @@
   },
   "anthem": {
     "native": {
-      "text": "애국가",
-      "latin": "Aegukka",
-      "simpleEn": "EH-gook-kah",
-      "simpleRu": "Э́-гук-ка",
-      "audio": "PRK/audio/word-5b750d.m4a",
-      "audioBy": "Computer voice (Microsoft)"
+      "text": "조선민주주의인민공화국 국가",
+      "latin": "Chosŏn Minjujuŭi Inmin Konghwaguk Kukka",
+      "simpleEn": "choh-suhn min-joo-joo-ee in-meen kong-hwah-gook kook-kah",
+      "simpleRu": "чо-сон мин-джу-джу-и ин-мин кон-хва-гук кук-ка",
+      "audio": "PRK/audio/word-975b90.m4a",
+      "audioBy": "Computer voice (Microsoft)",
+      "stressUnknown": true
     },
-    "en": "Patriotic Song",
-    "note": "Words by Pak Se-yong, music by Kim Won-gyun; in use since 1947. South Korea's anthem has the same title, 'Aegukga', but is a different song.",
+    "en": "National Anthem of the Democratic People's Republic of Korea",
+    "note": "Words by Pak Se-yong, music by Kim Won-gyun; in use since 1947. Until 2024 it was called 'Aegukka' (Patriotic Song), the same title as South Korea's different anthem. North Korea then renamed it and cut the words that meant the whole Korean peninsula.",
     "audio": null
   },
   "currency": {
@@ -227,7 +230,7 @@
     "code": "KPW",
     "symbol": "₩",
     "subunit": "1 won = 100 chon (전)",
-    "notesFeature": "The won is not freely exchangeable, and the official exchange rate is far from the street rate. In 2009 the state replaced 100 old won with 1 new won.",
+    "notesFeature": "The street rate is far below the official one. In 2009 the state replaced 100 old won with 1 new won and limited how much each household could change.",
     "media": []
   },
   "languages": [
@@ -241,39 +244,47 @@
   "drivingSide": "right",
   "exports": [
     {
-      "item": "Coal & ores",
+      "item": "Feathers & down (processed)",
+      "icon": "🪶"
+    },
+    {
+      "item": "Minerals & ores",
       "icon": "⛏️"
     },
     {
-      "item": "Textiles & garments",
-      "icon": "👕"
-    },
-    {
-      "item": "Seafood",
-      "icon": "🐟"
-    },
-    {
-      "item": "Metals",
+      "item": "Steel",
       "icon": "🔩"
+    },
+    {
+      "item": "Mineral fuels",
+      "icon": "🔥"
+    },
+    {
+      "item": "Watches & watch parts",
+      "icon": "⌚"
     }
   ],
-  "economySummary": "A centrally planned state economy that publishes almost no official statistics. Mining, heavy industry, textiles and weapons make up most output, and most official trade is with China. UN Security Council sanctions in 2016–17 banned exports of coal, iron, seafood and textiles, and the UN reports widespread undernutrition. Outside estimates come mainly from the Bank of Korea in South Korea.",
+  "economySummary": "A centrally planned state economy, among the most isolated in the world. Its industries include weapons, machines, chemicals, mining, metals and textiles, and almost all official trade is with China. UN Security Council sanctions in 2016–17 banned exports of coal, iron, seafood and textiles. The UN's expert on human rights there reported that 45.5% of the people were undernourished in 2020–22. Estimates of its output come from outside, mainly from the Bank of Korea in South Korea.",
   "religion": [
     {
-      "name": "No religious affiliation",
+      "name": "No religion",
       "percent": 72.9
     },
     {
-      "name": "Other (Chondoism, folk religion; not split out)",
-      "percent": 25.2
+      "name": "Chondoism (Korean faith)",
+      "percent": 13
+    },
+    {
+      "name": "Folk religion (shamanism)",
+      "percent": 12
     },
     {
       "name": "Buddhist",
       "percent": 1.5
     },
     {
-      "name": "Christian",
-      "percent": 0.4
+      "name": "Other, including Christian",
+      "percent": 0.5
     }
   ],
   "religionYear": 2020,
@@ -286,8 +297,8 @@
       "native": {
         "text": "백두산",
         "latin": "Paektusan",
-        "simpleEn": "PAIK-doo-sahn",
-        "simpleRu": "ПЭ́К-ту-сан",
+        "simpleEn": "pehk-too-SAHN",
+        "simpleRu": "пэк-ту-СА́Н",
         "audio": "PRK/audio/word-2370c7.m4a",
         "audioBy": "Computer voice (Microsoft)"
       },
@@ -310,8 +321,8 @@
       "native": {
         "text": "압록강",
         "latin": "Amnokkang",
-        "simpleEn": "AHM-nok-kahng",
-        "simpleRu": "А́М-нок-кан",
+        "simpleEn": "ahm-nohk-KAHNG",
+        "simpleRu": "ам-нок-КА́Н",
         "audio": "PRK/audio/word-8292b0.m4a",
         "audioBy": "Computer voice (Microsoft)"
       },
@@ -330,30 +341,21 @@
       }
     },
     "largestLake": {
-      "name": "Heaven Lake (Chonji)",
+      "name": "Kwangpo",
       "native": {
-        "text": "천지",
-        "latin": "Ch'ŏnji",
-        "simpleEn": "CHUHN-jee",
-        "simpleRu": "ЧО́Н-джи",
-        "audio": "PRK/audio/word-9c5058.m4a",
-        "audioBy": "Computer voice (Microsoft)"
+        "text": "광포",
+        "latin": "Kwangp'o",
+        "simpleEn": "kwahng-poh",
+        "simpleRu": "кван-пхо",
+        "audio": "PRK/audio/word-f1d166.m4a",
+        "audioBy": "Computer voice (Microsoft)",
+        "stressUnknown": true
       },
-      "fact": "9.82 km²",
-      "note": "A crater lake on top of Mount Paektu, shared with China (where it is called Tianchi). The largest lake in the country is the Sup'ung reservoir on the Yalu, also shared with China and much bigger, but it is man-made.",
-      "image": {
-        "commons": "File:Changbaishan Tianchi view south from northern rim.jpg",
-        "file": "PRK/changbaishan-tianchi-view-south-from-northern-rim-f7966f.webp",
-        "thumb": "PRK/changbaishan-tianchi-view-south-from-northern-rim-f7966f-thumb.webp",
-        "width": 960,
-        "height": 720,
-        "license": "CC BY-SA 4.0",
-        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-        "author": "Dcpeets",
-        "source": "https://commons.wikimedia.org/wiki/File:Changbaishan_Tianchi_view_south_from_northern_rim.jpg"
-      }
+      "fact": "about 11 km²",
+      "note": "A coastal lagoon near Hamhung. It is bigger than the famous Heaven Lake on Mount Paektu (9.82 km², shared with China). The Sup'ung reservoir on the Yalu, also shared with China, is much bigger (274 km²), but it is man-made.",
+      "image": null
     },
-    "climate": "Continental: long, cold, dry winters and hot, humid summers, with most of the rain falling in July and August. The north and the mountains are much colder than the south-west coast."
+    "climate": "Continental: long, cold, dry winters and hot, humid summers, with most of the rain falling from June to September. Winters are harshest in the northern mountains."
   },
   "people": {
     "artists": [],
@@ -363,14 +365,15 @@
         "native": {
           "text": "김소월",
           "latin": "Kim Sowŏl",
-          "simpleEn": "KIM SOH-wuhl",
-          "simpleRu": "КИ́М СО́-вол",
+          "simpleEn": "kim soh-wuhl",
+          "simpleRu": "ким со-воль",
           "audio": "PRK/audio/word-8b54fa.m4a",
-          "audioBy": "Computer voice (Microsoft)"
+          "audioBy": "Computer voice (Microsoft)",
+          "stressUnknown": true
         },
         "years": "1902–1934",
         "knownFor": "Poet of \"Azaleas\", Korea's best-loved poem",
-        "about": "Born in North Pyongan Province, Kim Sowol wrote simple, folk-song-like poems of love, parting and longing for home. His only collection in his lifetime, 'Azaleas' (1925), contains the title poem 'Azaleas', learned by heart by generations of schoolchildren in both Koreas. He died at 32, reportedly by suicide. In 2007 the Korean Poets' Association named him among the ten most important modern Korean poets.",
+        "about": "Born in North Pyongan Province, Kim Sowol wrote simple, folk-song-like poems of love, parting and longing for home. His only collection in his lifetime, 'Azaleas' (1925), contains the title poem 'Azaleas', which has been ranked as the poem Koreans love most. He died at 32, reportedly by suicide. In 2007 the Korean Poets' Association named him among the ten most important modern Korean poets.",
         "portrait": {
           "commons": "File:Kim Sowol.jpg",
           "file": "PRK/kim-sowol-978ad4.webp",
@@ -394,10 +397,11 @@
         "native": {
           "text": "백석",
           "latin": "Paek Sŏk",
-          "simpleEn": "PAIK-suhk",
-          "simpleRu": "ПЭ́К-сок",
+          "simpleEn": "pehk-suhk",
+          "simpleRu": "пэк-сок",
           "audio": "PRK/audio/word-605a43.m4a",
-          "audioBy": "Computer voice (Microsoft)"
+          "audioBy": "Computer voice (Microsoft)",
+          "stressUnknown": true
         },
         "years": "1912–1996",
         "knownFor": "Poet of rural life, among the most admired of modern Korea",
@@ -425,14 +429,15 @@
         "native": {
           "text": "리기영",
           "latin": "Ri Kiyŏng",
-          "simpleEn": "ree KEE-yuhng",
-          "simpleRu": "РИ КИ́-ён",
+          "simpleEn": "ree kee-yuhng",
+          "simpleRu": "ри ги-ён",
           "audio": "PRK/audio/word-eb3471.m4a",
-          "audioBy": "Computer voice (Microsoft)"
+          "audioBy": "Computer voice (Microsoft)",
+          "stressUnknown": true
         },
         "years": "1895–1984",
-        "knownFor": "Proletarian novelist, a pillar of official North Korean literature",
-        "about": "Born in the South, Ri Ki-yong joined the left-wing KAPF writers' movement in 1925 and wrote the novel 'Hometown' (1934) about peasant life under Japanese rule. He moved north after 1945 and became a leading figure in the state writers' union and the Supreme People's Assembly. Land reform is the subject of his novel 'Land' (1949). His birth and death dates differ between sources.",
+        "knownFor": "Proletarian novelist who led the North Korean writers' federation",
+        "about": "Born in the South, Ri Ki-yong joined the left-wing KAPF writers' movement in 1925 and wrote the novel 'Hometown' (1934) about peasant life under Japanese rule. He moved north after 1945, led the North Korean Federation of Literature and Arts and sat in the Supreme People's Assembly. Land reform is the subject of his novel 'Land' (1948–49). His birth and death dates differ between sources.",
         "portrait": {
           "commons": "File:리기영_Lee-Gi-yeong_Ri-Ki-yong_1946Nov.tif",
           "file": "PRK/lee-gi-yeong-ri-ki-yong-1946nov-989226.webp",
@@ -462,14 +467,15 @@
         "native": {
           "text": "김원균",
           "latin": "Kim Wŏn'gyun",
-          "simpleEn": "KIM WUHN-gyoon",
-          "simpleRu": "КИ́М ВО́Н-гюн",
+          "simpleEn": "kim wuhn-gyoon",
+          "simpleRu": "ким вон-гюн",
           "audio": "PRK/audio/word-26b4e3.m4a",
-          "audioBy": "Computer voice (Microsoft)"
+          "audioBy": "Computer voice (Microsoft)",
+          "stressUnknown": true
         },
         "years": "1917–2002",
         "knownFor": "Composer of the national anthem",
-        "about": "Born in Wonsan, Kim Won-gyun was a self-taught musician who moved north after the division. His 'Song of General Kim Il Sung' (1946) was the first work to praise Kim Il Sung by name, and the state promoted him afterwards. He set the anthem 'Aegukka' to music and led the Korean Musicians' Union and the Pyongyang conservatory, which now carries his name.",
+        "about": "Born in Wonsan, Kim Won-gyun first taught himself music and later studied in Moscow. His 'Song of General Kim Il Sung' (1946) was the first work to praise Kim Il Sung by name, and the state promoted him afterwards. He set the anthem, then called 'Aegukka', to music and led the Korean Musicians' Union and the Pyongyang conservatory, which now carries his name.",
         "portrait": null,
         "works": [
           {
@@ -490,14 +496,15 @@
         "native": {
           "text": "왕건",
           "latin": "Wang Kŏn",
-          "simpleEn": "WAHNG-guhn",
-          "simpleRu": "ВА́Н-кон",
+          "simpleEn": "wahng-guhn",
+          "simpleRu": "ван-гон",
           "audio": "PRK/audio/word-23b898.m4a",
-          "audioBy": "Computer voice (Microsoft)"
+          "audioBy": "Computer voice (Microsoft)",
+          "stressUnknown": true
         },
         "years": "877–943",
         "knownFor": "Founder of the Goryeo dynasty, from which the name \"Korea\" comes",
-        "about": "Born in Songak, today's Kaesong, Wang Geon was a merchant family's son who became a general. In 918 he founded the kingdom of Goryeo with its capital at Kaesong, and in 936 he united the peninsula by defeating the last rival kingdom. The name 'Korea' comes from Goryeo. His tomb near Kaesong is part of the town's UNESCO-listed sites.",
+        "about": "Born in Songak, today's Kaesong, Wang Geon was a merchant family's son who became a general. In 918 he founded the kingdom of Goryeo, which had its capital at Kaesong from 919, and in 936 he united the peninsula by defeating the last rival kingdom. The name 'Korea' comes from Goryeo. His tomb near Kaesong is part of the town's UNESCO-listed sites.",
         "portrait": {
           "commons": "File:Taejo Wangkun.jpg",
           "file": "PRK/taejo-wangkun-20583b.webp",
@@ -523,7 +530,7 @@
         },
         "years": "1912–1994",
         "knownFor": "Founder and first leader of North Korea",
-        "about": "Born near Pyongyang, Kim led anti-Japanese guerrilla units in the 1930s and was installed as leader by Soviet forces in 1945. He ruled from 1948 until his death, launched the invasion of South Korea in June 1950 with Soviet approval and Chinese backing, and built the Juche ideology and a personality cult around himself. He is named 'Eternal President'. Power passed to his son Kim Jong Il in 1994.",
+        "about": "Born near Pyongyang, Kim led anti-Japanese guerrilla units in the 1930s and was installed as leader by Soviet forces in 1945. He ruled from 1948 until his death, launched the invasion of South Korea in June 1950 with Soviet approval and Chinese backing, and built the Juche ideology and a personality cult around himself. After his death he was declared 'Eternal President'. Power passed to his son Kim Jong Il in 1994.",
         "portrait": {
           "commons": "File:Kim il sung.jpg",
           "file": "PRK/kim-il-sung-bdf1f7.webp",
@@ -542,14 +549,14 @@
         "native": {
           "text": "을지문덕",
           "latin": "Ŭlchi Mundŏk",
-          "simpleEn": "UL-chee MOON-duhk",
-          "simpleRu": "Ы́Л-чи МУ́Н-док",
+          "simpleEn": "ul-CHEE moon-DUHK",
+          "simpleRu": "ыль-ЧИ́ мун-ДО́К",
           "audio": "PRK/audio/word-6ed2d7.m4a",
           "audioBy": "Computer voice (Microsoft)"
         },
         "years": "active c. 612",
         "knownFor": "Goguryeo general who defeated the Sui invasion",
-        "about": "Ulchi Mundeok commanded the army of the kingdom of Goguryeo (Koguryo) during the huge invasion by China's Sui dynasty in 612. According to Korean and Chinese chronicles, he lured the invaders deep into the country and then destroyed them at the Salsu River (now the Chongchon), where only a small fraction of the Sui army escaped. Both Koreas honour him as a national hero.",
+        "about": "Ulchi Mundeok commanded the army of the kingdom of Goguryeo (Koguryo) during the huge invasion by China's Sui dynasty in 612. According to Korean and Chinese chronicles, he lured the invaders deep into the country and then destroyed them at the Salsu River (now the Chongchon), where only a small fraction of the Sui army escaped. Koreans count him among their greatest heroes, and South Korea's second-highest military decoration is named after him.",
         "portrait": null,
         "works": [],
         "media": []
@@ -561,10 +568,11 @@
         "native": {
           "text": "나운규",
           "latin": "Na Un'gyu",
-          "simpleEn": "NAH OON-gyoo",
-          "simpleRu": "НА У́Н-гю",
+          "simpleEn": "nah oon-gyoo",
+          "simpleRu": "на ун-гю",
           "audio": "PRK/audio/word-e81a18.m4a",
-          "audioBy": "Computer voice (Microsoft)"
+          "audioBy": "Computer voice (Microsoft)",
+          "stressUnknown": true
         },
         "years": "1902–1937",
         "knownFor": "Wrote, directed and starred in \"Arirang\" (1926)",
@@ -596,14 +604,15 @@
         "native": {
           "text": "신상옥",
           "latin": "Sin Sangok",
-          "simpleEn": "SHIN SAHNG-ohk",
-          "simpleRu": "СИ́Н СА́Н-ок",
+          "simpleEn": "shin sahng-ohk",
+          "simpleRu": "син сан-ок",
           "audio": "PRK/audio/word-6b2496.m4a",
-          "audioBy": "Computer voice (Microsoft)"
+          "audioBy": "Computer voice (Microsoft)",
+          "stressUnknown": true
         },
         "years": "1926–2006",
         "knownFor": "Director of \"A Flower in Hell\"; kidnapped to North Korea in 1978",
-        "about": "Born in Chongjin, Shin became the most successful South Korean film-maker of the 1950s and 1960s. In 1978 he was abducted in Hong Kong and taken to North Korea, reportedly on the orders of Kim Jong Il (North Korea denies this), where he made seven films, including the monster film 'Pulgasari' (1985). He escaped in Vienna in 1986. His birth year is given as 1925 or 1926.",
+        "about": "Born in Chongjin, Shin was a leading film-maker of South Korea's 'Golden Age' in the 1950s and 1960s. In 1978 he was abducted in Hong Kong and taken to North Korea, reportedly on the orders of Kim Jong Il (North Korea denies this), where he made seven films, including the monster film 'Pulgasari' (1985). He escaped in Vienna in 1986. His birth year is given as 1925 or 1926.",
         "portrait": {
           "commons": "File:19660529申相玉.jpg",
           "file": "PRK/19660529-875624.webp",
@@ -635,14 +644,15 @@
         "native": {
           "text": "최익규",
           "latin": "Ch'oe Ikkyu",
-          "simpleEn": "CHWEH IK-kyoo",
-          "simpleRu": "ЧХЭ́ И́К-кю",
+          "simpleEn": "chweh ik-kyoo",
+          "simpleRu": "чхве ик-кю",
           "audio": "PRK/audio/word-87bc0d.m4a",
-          "audioBy": "Computer voice (Microsoft)"
+          "audioBy": "Computer voice (Microsoft)",
+          "stressUnknown": true
         },
         "years": "born 1934",
-        "knownFor": "Director of \"The Flower Girl\", the best-known North Korean film",
-        "about": "Born in Hwadae County, Choe Ik-gyu headed the Korea Film Studio from the age of 22 and worked closely with Kim Jong Il on film. His 'Sea of Blood' (1968) and 'The Flower Girl' (1972) were turned into stage operas and counted among the 'immortal classics' of the state. He later held senior posts, including Minister of Culture (2003–2006). His films are made to praise the leadership and the state.",
+        "knownFor": "Director of \"The Flower Girl\", a classic of North Korean film",
+        "about": "Born in Hwadae County, Choe Ik-gyu headed the Korea Film Studio from the age of 22 and worked closely with Kim Jong Il on film. His 'Sea of Blood' (1968) and 'The Flower Girl' (1972) were turned into stage operas and counted among the 'immortal classics' of the state. He later held senior posts, including Minister of Culture (2003–2006). He was also a leading official of the Party's Propaganda and Agitation Department.",
         "portrait": null,
         "works": [
           {
@@ -669,8 +679,8 @@
       "native": {
         "text": "백두산",
         "latin": "Paektusan",
-        "simpleEn": "PAIK-doo-sahn",
-        "simpleRu": "ПЭ́К-ту-сан",
+        "simpleEn": "pehk-too-SAHN",
+        "simpleRu": "пэк-ту-СА́Н",
         "audio": "PRK/audio/word-2370c7.m4a",
         "audioBy": "Computer voice (Microsoft)"
       },
@@ -707,10 +717,11 @@
       "native": {
         "text": "금강산",
         "latin": "Kŭmgangsan",
-        "simpleEn": "KUM-gahng-sahn",
-        "simpleRu": "КЫ́М-ган-сан",
+        "simpleEn": "kum-gahng-sahn",
+        "simpleRu": "кым-ган-сан",
         "audio": "PRK/audio/word-27a0f2.m4a",
-        "audioBy": "Computer voice (Microsoft)"
+        "audioBy": "Computer voice (Microsoft)",
+        "stressUnknown": true
       },
       "type": "mountain",
       "natural": true,
@@ -745,17 +756,18 @@
       "native": {
         "text": "고구려 고분군",
         "latin": "Koguryŏ kobun'gun",
-        "simpleEn": "KOH-goo-ryuh KOH-boon-goon",
-        "simpleRu": "КО́-гу-рё КО́-бун-гун",
+        "simpleEn": "koh-goo-ryuh koh-boon-goon",
+        "simpleRu": "ко-гу-рё ко-бун-гун",
         "audio": "PRK/audio/word-2371df.m4a",
-        "audioBy": "Computer voice (Microsoft)"
+        "audioBy": "Computer voice (Microsoft)",
+        "stressUnknown": true
       },
       "type": "ancient",
       "natural": false,
       "lat": 38.8631,
       "lon": 125.415,
       "location": "around Pyongyang and Nampo",
-      "about": "Koguryo was a kingdom that ruled northern Korea and much of Manchuria until AD 668. Its kings and nobles were buried in stone chambers covered by earth mounds, and many walls are painted with scenes of daily life, hunting, and the four guardian spirits. The murals are among the oldest large paintings in East Asia. UNESCO listed the tombs in 2004.",
+      "about": "Koguryo was a kingdom that ruled northern Korea and much of Manchuria until AD 668. Its kings and nobles were buried in stone chambers covered by earth mounds, and many walls are painted with scenes of daily life, hunting, and the four guardian spirits. The oldest dated tomb, with a painted procession and kitchen, is from AD 357. UNESCO listed the tombs in 2004.",
       "built": "4th–7th century",
       "builtBy": "Kings and nobles of Koguryo",
       "keyFact": null,
@@ -783,17 +795,18 @@
       "native": {
         "text": "개성 역사 유적",
         "latin": "Kaesŏng yŏksa yujŏk",
-        "simpleEn": "KEH-suhng YUHK-sah yoo-JUHK",
-        "simpleRu": "КЭ́-сон ЁК-са ю-ДЖО́К",
+        "simpleEn": "keh-suhng yuhk-sah yoo-juhk",
+        "simpleRu": "кэ-сон ёк-са ю-джок",
         "audio": "PRK/audio/word-9146bd.m4a",
-        "audioBy": "Computer voice (Microsoft)"
+        "audioBy": "Computer voice (Microsoft)",
+        "stressUnknown": true
       },
       "type": "oldtown",
       "natural": false,
       "lat": 37.9717,
       "lon": 126.5528,
       "location": "Kaesong, just north of the border with South Korea",
-      "about": "Kaesong was the capital of the Goryeo dynasty from 918 to 1392. UNESCO lists a group of sites that include the Manwoldae palace site, the old city gate, the Koryo Songgyungwan (the old state academy), Sonjuk Bridge, and royal tombs including that of Wang Geon. Kaesong also had a joint North–South industrial zone, which South Korea shut down in 2016.",
+      "about": "Kaesong was the capital of the Goryeo dynasty from 919 to 1392. UNESCO lists a group of sites that include the Manwoldae palace site, the old city gate, the Koryo Songgyungwan (the old state academy), Sonjuk Bridge, and royal tombs including that of Wang Geon. Kaesong also had a joint North–South industrial zone, which South Korea shut down in 2016.",
       "built": "10th–14th century",
       "builtBy": "Kings of Goryeo",
       "keyFact": null,
@@ -821,17 +834,18 @@
       "native": {
         "text": "묘향산",
         "latin": "Myohyangsan",
-        "simpleEn": "MYOH-hyahng-sahn",
-        "simpleRu": "МЁ́-хян-сан",
+        "simpleEn": "myoh-hyahng-sahn",
+        "simpleRu": "мё-хян-сан",
         "audio": "PRK/audio/word-694071.m4a",
-        "audioBy": "Computer voice (Microsoft)"
+        "audioBy": "Computer voice (Microsoft)",
+        "stressUnknown": true
       },
       "type": "mountain",
       "natural": true,
       "lat": 40.0186,
       "lon": 126.3331,
-      "location": "north-west of Pyongyang",
-      "about": "A wooded range of rocky peaks and waterfalls, 1,909 m at the top. Pohyon Temple, founded in 1042, is one of the oldest Buddhist temples in the country, and it is among the few that visitors are shown. The mountain is also the site of the International Friendship Exhibition, which displays gifts given to the Kim family by foreign leaders.",
+      "location": "north of Pyongyang",
+      "about": "A wooded granite mountain, 1,909 m at the top. Pohyon Temple, founded in 1042, was one of the great centres of Buddhism in the north of Korea and is now the head temple of North Korean Buddhism. The mountain is also the site of the International Friendship Exhibition, which displays gifts given to the Kim family by foreign leaders.",
       "built": null,
       "builtBy": null,
       "keyFact": "Pohyon Temple, founded in 1042",
@@ -859,8 +873,8 @@
       "native": {
         "text": "금수산태양궁전",
         "latin": "Kŭmsusan T'aeyang Kungjŏn",
-        "simpleEn": "KUM-soo-sahn TEH-yahng KOONG-juhn",
-        "simpleRu": "КЫ́М-су-сан ТЭ́-ян КУ́Н-джон",
+        "simpleEn": "kum-soo-SAHN teh-YAHNG koong-JUHN",
+        "simpleRu": "кым-су-СА́Н тхэ-Я́Н кун-ДЖО́Н",
         "audio": "PRK/audio/word-40982e.m4a",
         "audioBy": "Computer voice (Microsoft)"
       },
@@ -869,7 +883,7 @@
       "lat": 39.0633,
       "lon": 125.7891,
       "location": "north-east of the centre of Pyongyang",
-      "about": "Built in 1976 as Kim Il Sung's official residence, the palace became his mausoleum after his death in 1994. The embalmed bodies of Kim Il Sung and, since 2011, Kim Jong Il lie here, and the grounds are one of the main places of state ceremony. Visitors must follow a strict dress code and route.",
+      "about": "Built in 1976 as Kim Il Sung's official residence, the palace became his mausoleum after his death in 1994. The embalmed bodies of Kim Il Sung and, since his death in 2011, Kim Jong Il lie here, and Kim Jong Un comes to pay his respects on important national days. Visitors must follow a strict dress code and route.",
       "built": "1976 (mausoleum from 1994)",
       "builtBy": "North Korean state",
       "keyFact": null,
@@ -897,8 +911,8 @@
       "native": {
         "text": "판문점",
         "latin": "P'anmunjŏm",
-        "simpleEn": "PAHN-moon-juhm",
-        "simpleRu": "ПХА́Н-мун-джом",
+        "simpleEn": "pahn-moon-JUHM",
+        "simpleRu": "пхан-мун-ДЖО́М",
         "audio": "PRK/audio/word-8cd691.m4a",
         "audioBy": "Computer voice (Microsoft)"
       },
@@ -907,7 +921,7 @@
       "lat": 37.9556,
       "lon": 126.6778,
       "location": "on the border with South Korea, in the Demilitarized Zone",
-      "about": "The armistice that ended the Korean War was signed here on 27 July 1953. The Military Demarcation Line runs through the blue meeting huts, where North and South Korean soldiers stand face to face. The Demilitarized Zone around it is 4 km wide and one of the most heavily armed borders in the world. Visitors can reach it from either side, though tours differ.",
+      "about": "The armistice that ended the fighting in the Korean War was signed on 27 July 1953 in the village of Panmunjom, about 1 km west of here. The Military Demarcation Line runs through the blue meeting huts, where North and South Korean soldiers stand face to face. The Demilitarized Zone around it is 4 km wide and one of the most heavily armed borders in the world. Public tours from the South stopped in July 2023, when a US soldier ran across the line.",
       "built": "1953 (armistice signed 27 July)",
       "builtBy": null,
       "keyFact": null,
@@ -935,17 +949,18 @@
       "native": {
         "text": "주체사상탑",
         "latin": "Chuch'e Sasang T'ap",
-        "simpleEn": "JOO-cheh SAH-sahng-tahp",
-        "simpleRu": "ЧХУ́-че СА́-сан-тхап",
+        "simpleEn": "joo-cheh sah-sahng-tahp",
+        "simpleRu": "чу-чхе са-сан-тхап",
         "audio": "PRK/audio/word-1a9558.m4a",
-        "audioBy": "Computer voice (Microsoft)"
+        "audioBy": "Computer voice (Microsoft)",
+        "stressUnknown": true
       },
       "type": "monument",
       "natural": false,
       "lat": 39.0176,
       "lon": 125.7636,
       "location": "on the east bank of the Taedong River, Pyongyang",
-      "about": "A 170 m granite tower, topped by a 20 m red torch, built to honour Juche, the state ideology of 'self-reliance' taught by Kim Il Sung. It was finished in 1982 for his 70th birthday and has 25,550 blocks, one for each day of his 70 years. A lift takes visitors up to a viewing platform above Pyongyang.",
+      "about": "A 170 m granite tower, topped by a 20 m metal torch that is always lit, built to honour Juche, the state ideology of 'self-reliance' taught by Kim Il Sung. It was finished in 1982 for his 70th birthday and has 25,550 blocks, one for each day of his 70 years. A lift takes visitors up to a viewing platform above Pyongyang.",
       "built": "1982",
       "builtBy": "North Korean state",
       "keyFact": "170 m high, built with 25,550 granite blocks",
@@ -973,10 +988,11 @@
       "native": {
         "text": "류경호텔",
         "latin": "Ryugyŏng hot'el",
-        "simpleEn": "RYOO-gyuhng HOH-tel",
-        "simpleRu": "РЮ́-гён ХО́-тел",
+        "simpleEn": "ryoo-gyuhng hoh-tel",
+        "simpleRu": "рю-гён хо-тхель",
         "audio": "PRK/audio/word-5d0a71.m4a",
-        "audioBy": "Computer voice (Microsoft)"
+        "audioBy": "Computer voice (Microsoft)",
+        "stressUnknown": true
       },
       "type": "monument",
       "natural": false,
@@ -984,7 +1000,7 @@
       "lon": 125.7308,
       "location": "central Pyongyang",
       "about": "A 105-storey, pyramid-shaped tower, 330 m tall, which dominates the Pyongyang skyline. Construction began in 1987, stopped in 1992 when the Soviet Union collapsed and money ran out, and resumed in 2008 with an Egyptian firm, Orascom, which fitted the glass outside. The inside is largely unfinished, and outside reports say that it has not opened to guests.",
-      "built": "1987–1992, 2008–2012 (outside)",
+      "built": "1987–1992, 2008–2011 (outside)",
       "builtBy": "North Korean state; Orascom (Egypt) fitted the facade",
       "keyFact": "105 floors, about 330 m",
       "unesco": {
@@ -1011,17 +1027,18 @@
       "native": {
         "text": "개선문",
         "latin": "Kaesŏnmun",
-        "simpleEn": "KEH-suhn-moon",
-        "simpleRu": "КЭ́-сон-мун",
+        "simpleEn": "keh-suhn-moon",
+        "simpleRu": "кэ-сон-мун",
         "audio": "PRK/audio/word-c19d70.m4a",
-        "audioBy": "Computer voice (Microsoft)"
+        "audioBy": "Computer voice (Microsoft)",
+        "stressUnknown": true
       },
       "type": "monument",
       "natural": false,
       "lat": 39.0447,
       "lon": 125.7532,
       "location": "Pyongyang, at the foot of Moran Hill",
-      "about": "A granite arch, 60 m high, completed in 1982 for Kim Il Sung's 70th birthday. It commemorates the Korean resistance to Japanese rule and Kim's return to Korea in 1945, and it is deliberately taller than the Arc de Triomphe in Paris, which is 50 m. The Pyongyang marathon starts and ends nearby.",
+      "about": "A granite arch, 60 m high, completed in 1982 for Kim Il Sung's 70th birthday. It commemorates the Korean resistance to Japanese rule (1925–45) and Kim Il Sung's part in it, and it is taller than the Arc de Triomphe in Paris, which is 50 m. The Pyongyang marathon runs past it.",
       "built": "1982",
       "builtBy": "North Korean state",
       "keyFact": "60 m high, taller than the Arc de Triomphe in Paris",
@@ -1048,24 +1065,25 @@
     {
       "name": "Pyongyang cold noodles",
       "native": {
-        "text": "평양냉면",
-        "latin": "P'yŏngyang naengmyŏn",
-        "simpleEn": "PYUHNG-yahng NAYNG-myuhn",
-        "simpleRu": "ПХЕ́НЬ-ян НЭ́Н-мён",
-        "audio": "PRK/audio/word-f9b7e2.m4a",
-        "audioBy": "Computer voice (Microsoft)"
+        "text": "평양랭면",
+        "latin": "P'yŏngyang raengmyŏn",
+        "simpleEn": "pyuhng-yahng rehng-myuhn",
+        "simpleRu": "пхень-ян рэн-мён",
+        "audio": "PRK/audio/word-daf6d6.m4a",
+        "audioBy": "Computer voice (Microsoft)",
+        "stressUnknown": true
       },
-      "about": "Thin buckwheat noodles in a chilled beef-and-radish-kimchi broth, topped with sliced pear, egg and meat. It is the best-known dish of the north, and the 'national dish' of Pyongyang.",
+      "about": "Thin buckwheat noodles in a chilled beef-and-radish-kimchi broth, topped with sliced pear, egg and meat. It is Pyongyang's own local dish and the most popular dish that comes from the north.",
       "image": {
-        "commons": "File:Mulnaengmyeon 20221210 001.jpg",
-        "file": "PRK/mulnaengmyeon-20221210-001-3c6796.webp",
-        "thumb": "PRK/mulnaengmyeon-20221210-001-3c6796-thumb.webp",
+        "commons": "File:Cold Noodles at Famous Okryu Restaurant (10108835864).jpg",
+        "file": "PRK/cold-noodles-at-famous-okryu-restaurant-1010883586-6a7070.webp",
+        "thumb": "PRK/cold-noodles-at-famous-okryu-restaurant-1010883586-6a7070-thumb.webp",
         "width": 960,
-        "height": 640,
-        "license": "CC BY-SA 4.0",
-        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-        "author": "Mobius6",
-        "source": "https://commons.wikimedia.org/wiki/File:Mulnaengmyeon_20221210_001.jpg"
+        "height": 720,
+        "license": "CC BY-SA 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+        "author": "Uri Tours",
+        "source": "https://commons.wikimedia.org/wiki/File:Cold_Noodles_at_Famous_Okryu_Restaurant_(10108835864).jpg"
       }
     },
     {
@@ -1073,10 +1091,11 @@
       "native": {
         "text": "김치",
         "latin": "kimch'i",
-        "simpleEn": "KIM-chee",
-        "simpleRu": "КИ́М-чхи",
+        "simpleEn": "kim-chee",
+        "simpleRu": "ким-чхи",
         "audio": "PRK/audio/word-a00bb9.m4a",
-        "audioBy": "Computer voice (Microsoft)"
+        "audioBy": "Computer voice (Microsoft)",
+        "stressUnknown": true
       },
       "about": "Cabbage or radish fermented with salt and chilli, eaten at nearly every meal. Northern kimchi is usually less spicy and less salty than in the south.",
       "image": {
@@ -1096,12 +1115,12 @@
       "native": {
         "text": "만두",
         "latin": "mandu",
-        "simpleEn": "MAHN-doo",
-        "simpleRu": "МА́Н-ду",
+        "simpleEn": "mahn-DOO",
+        "simpleRu": "ман-ДУ́",
         "audio": "PRK/audio/word-037dc3.m4a",
         "audioBy": "Computer voice (Microsoft)"
       },
-      "about": "Dumplings filled with pork, tofu and vegetables, steamed or boiled in soup. The north is known for large, plain dumplings; they are eaten at the New Year and in the cold months.",
+      "about": "Dumplings filled with pork, tofu and vegetables, steamed or boiled in soup. The north is known for large dumplings; they are eaten at the New Year and in winter.",
       "image": {
         "commons": "File:Jjinmandu (steamed dumplings).jpg",
         "file": "PRK/jjinmandu-steamed-dumplings-10cf21.webp",
@@ -1123,11 +1142,11 @@
     "asOf": "December 2026",
     "items": [
       "19–25 February 2026: the Workers' Party held its Ninth Congress and re-elected Kim Jong Un as general secretary; the parliament elected on 15 March re-elected him chairman of the State Affairs Commission.",
-      "2026: a revised constitution, adopted on 23 March and published on 6 May, drops all references to reunification with South Korea (reported by South Korea's Unification Ministry and news agencies).",
+      "2026: a revised constitution, adopted on 23 March, drops all mention of reunification with South Korea and treats it as a neighbouring state. The text became known in Seoul on 6 May; North Korea published it on 13 November.",
+      "Troops for Russia: since October 2024 North Korea has sent soldiers against Ukraine, about 15,000 according to South Korea's intelligence service. From the names on a memorial opened in Pyongyang on 26 April 2026, the BBC puts the dead at about 2,300.",
       "8 June 2026: Xi Jinping visited Pyongyang; on 1–2 December Kim Jong Un made his first state visit to China.",
-      "Troops for Russia: from October 2024 North Korea sent about 13,000–15,000 soldiers to fight for Russia against Ukraine (South Korean intelligence and Ukraine). Pyongyang and Moscow confirmed it on 28 April 2025. Seoul's intelligence service said in 2025 that about 2,000 had been killed. A memorial museum opened in Pyongyang on 27 April 2026.",
-      "9–10 December 2026: North Korea fired short-range ballistic missiles on two days, according to South Korea's military and Japan.",
-      "27 September 2026: the women's Under-20 team lost the World Cup final to Spain on penalties (0–0, 3–4)."
+      "27 September 2026: the women's Under-20 team lost the World Cup final to Spain on penalties (0–0, 3–4).",
+      "December 2026: North Korea fired ballistic missiles three times, on 9 and 10 December and a week later, according to South Korea's military. On 21 December Kim Jong Un told a party meeting of further steps to strengthen its nuclear forces."
     ]
   },
   "sources": [

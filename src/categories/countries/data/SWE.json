@@ -40,7 +40,7 @@
       "year": 2026,
       "location": "east coast, where Lake Mälaren meets the Baltic Sea",
       "founded": "first mentioned in 1252",
-      "about": "Stockholm is built on 14 islands where Lake Mälaren flows into the Baltic Sea. It was first mentioned in 1252, and its medieval old town, Gamla stan, still surrounds the Royal Palace. In the 17th century it became the capital of a European great power. Today it is known for its waterside setting, design and music, and for tech companies such as Spotify. The Nobel Prizes are presented here every 10 December, and in 2026 the city passed one million inhabitants. The population figure is for the municipality, not the larger urban area.",
+      "about": "Stockholm is built on 14 islands where Lake Mälaren flows into the Baltic Sea. It was first mentioned in 1252, and its medieval old town, Gamla stan, still surrounds the Royal Palace. In the 17th century it became the capital of a European great power. Today it is known for its waterside setting, design and music, and for tech companies such as Spotify. Every 10 December the Nobel Prizes, all but the Peace Prize, are presented here. The population figure is for the municipality, not the larger urban area.",
       "media": [
         {
           "commons": "File:Skeppsbrokajen Gamla Stan from Skeppsholmen Stockholm 2016 01.jpg",
@@ -96,8 +96,8 @@
         "audio": "SWE/audio/malmo-f7775a.m4a",
         "audioBy": "Moonhouse (Lingua Libre), CC0"
       },
-      "lat": 55.605,
-      "lon": 13.0038,
+      "lat": 55.604823,
+      "lon": 13.005069,
       "population": 344906,
       "year": 2025,
       "location": "far south, on the Öresund strait facing Copenhagen",
@@ -126,8 +126,8 @@
         "audio": "SWE/audio/uppsala-182288.m4a",
         "audioBy": "Moonhouse (Lingua Libre), CC0"
       },
-      "lat": 59.8586,
-      "lon": 17.6389,
+      "lat": 59.858056,
+      "lon": 17.644722,
       "population": 181881,
       "year": 2025,
       "location": "70 km north of Stockholm, on the Fyris river",
@@ -190,7 +190,7 @@
   ],
   "nationalDay": "6 June (National Day), the day Gustav Vasa was elected king in 1523",
   "flag": {
-    "meaning": "A golden Nordic cross on blue. The colours come from the coat of arms, three golden crowns on blue. The flag has been used since the 16th century; its exact design was fixed by law in 1906.",
+    "meaning": "A golden Nordic cross on blue. Its colours are believed to come from the coat of arms, three golden crowns on blue. The flag has been used since the 16th century; its exact design was fixed by law in 1906.",
     "adopted": "1906 (in use since the 16th century)"
   },
   "coatOfArms": {
@@ -262,12 +262,12 @@
       "icon": "🚚"
     },
     {
-      "item": "Medicines",
-      "icon": "💊"
-    },
-    {
       "item": "Paper, pulp & timber",
       "icon": "🌲"
+    },
+    {
+      "item": "Medicines",
+      "icon": "💊"
     },
     {
       "item": "Iron ore & steel",
@@ -281,11 +281,11 @@
       "percent": 51
     },
     {
-      "name": "Other Christian",
+      "name": "Other Christian (2021)",
       "percent": 6
     },
     {
-      "name": "Muslim (estimate)",
+      "name": "Muslim (2016 estimate)",
       "percent": 8
     },
     {
@@ -332,8 +332,8 @@
         "audio": "SWE/audio/dalalven-951af4.m4a",
         "audioBy": "Computer voice (Microsoft)"
       },
-      "fact": "about 520 km",
-      "note": "Formed at Djurås where the Österdalälven and Västerdalälven meet, it flows through Dalarna to the Baltic Sea near Gävle; sources give 520–541 km. The Klarälven–Göta älv (about 720 km counting Lake Vänern) is longer overall, but part of it is in Norway and only about 390 km of river lie in Sweden. The Torne älv (about 510–520 km, partly on the Finnish border) is nearly as long.",
+      "fact": "557 km",
+      "note": "Formed at Djurås where the Österdalälven and Västerdalälven meet, it flows through Dalarna to the Baltic Sea near Gävle; 557 km is the national water agency's figure, counted from the source of its longest branch; other sources give 520–542 km. The Klarälven–Göta älv (746 km counting Lake Vänern) is longer overall, but part of it is in Norway and only about 390 km of river lie in Sweden. The Torne älv (544 km, partly on the Finnish border) is nearly as long.",
       "image": {
         "commons": "File:2006maj09 dalalven sedd fran riksvag 70 mellan avesta och hedemora.jpg",
         "file": "SWE/2006maj09-dalalven-sedd-fran-riksvag-70-mellan-ave-2d87b3.webp",
@@ -369,7 +369,7 @@
         "source": "https://commons.wikimedia.org/wiki/File:East_bank_of_the_V%C3%A4nern_lake_in_Sweden_02.jpg"
       }
     },
-    "climate": "Mild summers and cold winters, much harsher in the north. Lapland, north of the Arctic Circle, has the midnight sun in summer and weeks without sunrise in winter."
+    "climate": "Mild summers and cold winters, much harsher in the north. Northern Lapland, beyond the Arctic Circle, has the midnight sun in summer and weeks without sunrise in winter."
   },
   "people": {
     "artists": [
@@ -625,8 +625,8 @@
         "name": "August Strindberg",
         "native": {
           "text": "August Strindberg",
-          "simpleEn": "OW-gust STRIND-bairy",
-          "simpleRu": "А́У-густ СТРИ́НД-бэрй",
+          "simpleEn": "OH-gust STRIND-bairy",
+          "simpleRu": "О́-густ СТРИ́НД-бэрй",
           "audio": "SWE/audio/august-strindberg-5f9db2.m4a",
           "audioBy": "Moonhouse (Lingua Libre), CC0"
         },
@@ -817,14 +817,15 @@
         "name": "Elfrida Andrée",
         "native": {
           "text": "Elfrida Andrée",
-          "simpleEn": "el-FREE-dah ahn-DRAY",
-          "simpleRu": "эль-ФРИ́-да ан-ДРЕ́",
+          "simpleEn": "el-free-dah ahn-dray",
+          "simpleRu": "эль-фри-да ан-дре",
           "audio": "SWE/audio/elfrida-andree-a62ea3.m4a",
-          "audioBy": "Computer voice (Microsoft)"
+          "audioBy": "Computer voice (Microsoft)",
+          "stressUnknown": true
         },
         "years": "1841–1929",
         "knownFor": "Composer and organist who opened doors for Swedish women",
-        "about": "When Andrée was young, unmarried women in Sweden could not hold a post as church organist; parliament changed the law in 1861 after she and her father campaigned for it. In 1867 she became organist of Gothenburg Cathedral, a post she held for 62 years, until her death. In 1897 she became the first Swedish woman to conduct a symphony orchestra. Her works include symphonies, chamber music and the opera Fritiof's Saga, with a libretto by Selma Lagerlöf.",
+        "about": "When Andrée was young, unmarried women in Sweden could not hold a post as church organist; parliament changed the law in 1861 after she and her father campaigned for it. In 1867 she became organist of Gothenburg Cathedral, a post she held for 62 years, until her death. She was also the first woman in Sweden to conduct an orchestra, and from 1897 she led popular concerts at the Workers' Institute in Gothenburg. Her works include symphonies, chamber music and the opera Fritiof's Saga, with a libretto by Selma Lagerlöf.",
         "portrait": {
           "commons": "File:Elfrida Andrée svensk tonsättare.png",
           "file": "SWE/elfrida-andree-svensk-tonsattare-a4fd2e.webp",
@@ -847,7 +848,7 @@
           },
           {
             "title": "Fritiof's Saga (opera)",
-            "year": 1899
+            "year": 1895
           }
         ],
         "media": []
@@ -891,7 +892,7 @@
         },
         "years": "1626–1689",
         "knownFor": "Queen who gave up her throne and moved to Rome",
-        "about": "The only surviving child of King Gustavus Adolphus, Christina became queen at six when her father was killed in battle in 1632. Brilliantly educated, she invited scholars such as the philosopher René Descartes to Stockholm and made her court a centre of learning. In 1654 she shocked Europe by giving up the throne, becoming a Catholic and moving to Rome, where she was a great patron of art and music. She is one of only three women buried in St Peter's Basilica.",
+        "about": "The only surviving child of King Gustavus Adolphus, Christina became queen at five when her father was killed in battle in 1632. Brilliantly educated, she invited scholars such as the philosopher René Descartes to Stockholm and made her court a centre of learning. In 1654 she shocked Europe by giving up the throne, becoming a Catholic and moving to Rome, where she was a great patron of art and music. She is one of the few women buried in St Peter's Basilica.",
         "portrait": {
           "commons": "File:Queen Christina (Sébastien Bourdon) - Nationalmuseum - 18075FXD.jpg",
           "file": "SWE/queen-christina-sebastien-bourdon-nationalmuseum-1-c049da.webp",
@@ -916,7 +917,7 @@
         },
         "years": "1833–1896",
         "knownFor": "Invented dynamite and founded the Nobel Prizes",
-        "about": "A chemist and inventor, Nobel found a way to make the dangerous explosive nitroglycerine safe to handle and patented it as dynamite in 1867. Explosives for mines, tunnels, railways and war made him one of the richest men in Europe; he held 355 patents and owned the arms maker Bofors. In his will he left most of his fortune to fund prizes for those who had brought the greatest benefit to humankind. The Nobel Prizes were first awarded in 1901, on 10 December, the day of his death.",
+        "about": "A chemist and inventor, Nobel found a way to make the dangerous explosive nitroglycerine safe to handle and patented it as dynamite in 1867. Explosives for mines, tunnels, railways and war made him one of the wealthiest men of his day; he held 355 patents and owned the arms maker Bofors. In his will he left most of his fortune to fund prizes for those who had brought the greatest benefit to humankind. The Nobel Prizes were first awarded in 1901, on 10 December, the day of his death.",
         "portrait": {
           "commons": "File:AlfredNobel2.jpg",
           "file": "SWE/alfrednobel2-3d3454.webp",
@@ -1108,7 +1109,7 @@
       "lat": 59.3281,
       "lon": 18.0914,
       "location": "on the island of Djurgården in Stockholm",
-      "about": "The warship Vasa, built for King Gustavus Adolphus's navy, heeled over and sank in Stockholm harbour in 1628, about 1,300 metres into her first voyage. Cold, brackish water preserved her, and in 1961 she was raised almost intact. She is the only surviving 17th-century ship in the world, about 98% original, with hundreds of carved sculptures. The museum built around her opened in 1990 and is the most visited museum in Scandinavia.",
+      "about": "The warship Vasa, built for King Gustavus Adolphus's navy, heeled over and sank in Stockholm harbour in 1628, about 1,300 metres into her first voyage. Cold, brackish water preserved her, and in 1961 she was raised almost intact. She is the best-preserved 17th-century ship in the world, about 98% original, with hundreds of carved sculptures. The museum built around her opened in 1990 and is one of the most visited museums in Scandinavia.",
       "built": "Ship 1626–1628; museum opened 1990",
       "builtBy": "Dutch shipwright Henrik Hybertsson, for King Gustavus Adolphus",
       "keyFact": null,
@@ -1145,7 +1146,7 @@
       "lat": 59.3217,
       "lon": 17.8864,
       "location": "on the island of Lovön in Lake Mälaren, 10 km west of central Stockholm",
-      "about": "Inspired by Versailles, Drottningholm is the best-preserved royal palace in Sweden and the private home of the royal family since 1981. Its formal French gardens lead to a rococo Chinese Pavilion. The court theatre of 1766 is one of very few 18th-century theatres in the world still using its original stage machinery, and operas are performed there every summer.",
+      "about": "Inspired by Versailles, Drottningholm is Sweden's best-preserved royal palace of the 17th century and the private home of the royal family since 1981. Its formal French gardens lead to a rococo Chinese Pavilion. The court theatre of 1766 is one of very few 18th-century theatres in Europe still using its original stage machinery, and operas are performed there every summer.",
       "built": "1662 onwards (theatre 1766)",
       "builtBy": "Nicodemus Tessin the Elder, for Queen Dowager Hedvig Eleonora",
       "keyFact": null,
@@ -1497,7 +1498,7 @@
   ],
   "extras": {
     "sport": "Football and ice hockey are the most popular; Sweden is also strong in skiing, handball and floorball",
-    "contribution": "The three-point seat belt, designed by Volvo engineer Nils Bohlin in 1959. Volvo let every carmaker use the patent for free, and it has saved more than a million lives"
+    "contribution": "The three-point seat belt, designed by Volvo engineer Nils Bohlin in 1959. Volvo let every carmaker use the patent for free, and it is credited with saving at least a million lives"
   },
   "sources": [
     "Statistics Sweden (SCB), table BE0101G/MBefStatRegionCKM: population 30 September 2026 for Sweden and municipalities (https://www.statistikdatabasen.scb.se)",
@@ -1510,5 +1511,14 @@
     "Wikidata (coordinates, inception dates, picture choices)",
     "Wikipedia (cross-checking)",
     "https://www.statistikdatabasen.scb.se/ (Localities 2025, table LandarealTatortN)"
-  ]
+  ],
+  "recent": {
+    "asOf": "December 2026",
+    "items": [
+      "At the Winter Olympics in Italy in February 2026 Sweden won 18 medals, 8 of them gold: its best Winter Games so far.",
+      "In May 2026 Stockholm municipality passed one million inhabitants for the first time.",
+      "At the football World Cup, Sweden lost 3–0 to France in the round of 32 on 30 June 2026.",
+      "13 September 2026: the centre-left opposition narrowly won the election but could not agree on a government. On 30 November parliament re-elected Prime Minister Ulf Kristersson. His minority government of Moderates, Centre Party, Christian Democrats and Liberals needs the Sweden Democrats' votes for some laws."
+    ]
+  }
 }

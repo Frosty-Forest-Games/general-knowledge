@@ -68,8 +68,8 @@
         "audio": "GRC/audio/word-75594b.m4a",
         "audioBy": "Geraki (Wikimedia Commons), CC BY-SA 4.0"
       },
-      "lat": 40.6401,
-      "lon": 22.9444,
+      "lat": 40.640278,
+      "lon": 22.935556,
       "population": 309617,
       "year": 2021,
       "location": "in the north, at the head of the Thermaic Gulf on the Aegean Sea",
@@ -105,7 +105,7 @@
       "year": 2021,
       "location": "in the north-west of the Peloponnese, on the Gulf of Patras",
       "founded": "ancient city of Patrai",
-      "about": "Greece's main port for ferries to Italy, and the capital of the western Peloponnese. Tradition says the Apostle Andrew was crucified here, and the huge church of Saint Andrew is one of the largest in Greece. The city has a university and a famous carnival every winter. The Rio–Antirrio cable-stayed bridge (2004), about 10 km away, joins the Peloponnese to the mainland. The figure is the city itself (census settlement); the whole municipality has about 216,000 people.",
+      "about": "Greece's main port for ferries to Italy, and the capital of the Western Greece region. Tradition says the Apostle Andrew was crucified here, and the huge church of Saint Andrew is one of the largest in Greece. The city has a university and a famous carnival every winter. The Rio–Antirrio cable-stayed bridge (2004), about 10 km away, joins the Peloponnese to the mainland. The figure is the city itself (census settlement); the whole municipality has about 216,000 people.",
       "media": [
         {
           "commons": "File:Patras from the fortress.jpg",
@@ -130,13 +130,13 @@
         "audio": "GRC/audio/word-20c74b.m4a",
         "audioBy": "Geraki (Wikimedia Commons), CC BY-SA 4.0"
       },
-      "lat": 35.3387,
-      "lon": 25.1442,
+      "lat": 35.340278,
+      "lon": 25.134444,
       "population": 149501,
       "year": 2021,
       "location": "on the north coast of Crete",
       "founded": "824 AD (the Arab town); an older port lay here",
-      "about": "The largest city of Crete. Under Venetian rule (1211–1669) it was called Candia and was ringed by huge walls, which still stand, along with the sea fortress of Koules. Its Archaeological Museum holds the best collection of Minoan art in the world, and the palace of Knossos is only 5 km away. The writer Nikos Kazantzakis was born here and is buried on the walls.",
+      "about": "The largest city of Crete. Under Venetian rule (from the early 13th century to 1669) it was called Candia and was ringed by huge walls, which still stand, along with the sea fortress of Koules. Its Archaeological Museum holds the best collection of Minoan art in the world, and the palace of Knossos is only 5 km away. The writer Nikos Kazantzakis was born here and is buried on the walls.",
       "media": [
         {
           "commons": "File:20090415 Hrakleio Krhth Limani Koules 1.jpg",
@@ -153,9 +153,9 @@
     }
   ],
   "population": {
-    "value": 10372335,
-    "year": 2025,
-    "source": "ELSTAT, resident population estimate at 1 January 2025 (2021 census: 10,482,487)"
+    "value": 10366586,
+    "year": 2026,
+    "source": "Eurostat, population on 1 January 2026 (2021 census: 10,482,487)"
   },
   "areaKm2": 131957,
   "borders": [
@@ -176,16 +176,16 @@
       "event": "Cleisthenes' reforms bring the first democracy to Athens; the classical age follows"
     },
     {
-      "date": "1453–1821",
-      "event": "Constantinople falls to the Ottomans; most Greek lands are under Ottoman rule for about 350 years"
+      "date": "1453–1832",
+      "event": "Constantinople falls to the Ottomans in 1453 and most Greek lands come under Ottoman rule; the War of Independence begins in 1821 and an independent kingdom follows in 1830–32"
     },
     {
-      "date": "25 Mar 1821",
-      "event": "The War of Independence begins; the kingdom becomes independent in 1830–32"
+      "date": "1941–44",
+      "event": "Germany, Italy and Bulgaria occupy Greece. An estimated 300,000 people die in the famine, and over 80% of the country's nearly 72,000 Jews are murdered (US Holocaust Memorial Museum)"
     },
     {
-      "date": "1974",
-      "event": "The military junta falls and democracy is restored; the monarchy is abolished by referendum"
+      "date": "1967–74",
+      "event": "A military junta jails, tortures and exiles its opponents; it falls in 1974, democracy returns and voters abolish the monarchy"
     },
     {
       "date": "1981",
@@ -194,7 +194,7 @@
   ],
   "nationalDay": "25 March (Independence Day, marking the start of the 1821 revolution); 28 October is Ohi Day",
   "flag": {
-    "meaning": "Nine blue and white stripes, said to match the nine syllables of the cry 'Eleftheria i Thanatos' (Freedom or Death), and a white cross on blue for the Orthodox faith. The blue is the colour of the sea and sky.",
+    "meaning": "Nine blue and white stripes, said to match the nine syllables of the cry 'Eleftheria i Thanatos' (Freedom or Death), and a white cross on blue for the Orthodox faith. The blue is often said to stand for the sea and sky.",
     "adopted": "1822 (current form 1978)"
   },
   "coatOfArms": {
@@ -236,7 +236,7 @@
     "code": "EUR",
     "symbol": "€",
     "subunit": "1 euro = 100 cents (λεπτά, lepta)",
-    "notesFeature": "Greece adopted the euro on 1 January 2001 (cash from 2002), replacing the drachma, one of the oldest currency names in the world. Greek euro coins carry their own designs, such as the owl of Athena on the 1-euro coin. Euro banknote and coin designs are not free of copyright, so no pictures are shown.",
+    "notesFeature": "Greece adopted the euro on 1 January 2001 (cash from 2002), replacing the drachma, whose name goes back to ancient Greece. Greek euro coins carry their own designs, such as the owl of Athena on the 1-euro coin. Euro banknote and coin designs are not free of copyright, so no pictures are shown.",
     "media": []
   },
   "languages": [
@@ -259,16 +259,16 @@
       "icon": "💊"
     },
     {
-      "item": "Olive oil",
-      "icon": "🫒"
-    },
-    {
       "item": "Aluminium",
       "icon": "🔩"
     },
     {
-      "item": "Fruit & vegetables",
-      "icon": "🍊"
+      "item": "Cheese",
+      "icon": "🧀"
+    },
+    {
+      "item": "Electricity",
+      "icon": "⚡"
     }
   ],
   "economySummary": "A service economy built on tourism, which brings in more than 30 million visitors a year, and shipping: Greek owners control one of the largest merchant fleets in the world. After a severe debt crisis from 2009 to 2018 the economy has been growing again.",
@@ -288,9 +288,9 @@
   ],
   "religionYear": 2017,
   "ethnicGroups": [
-    "Greek citizens (93%)",
-    "Albanian citizens (about 3%)",
-    "Other nationalities (about 4%)"
+    "Greek citizens (92.7%)",
+    "Albanian citizens (3.6%)",
+    "Other nationalities (3.7%)"
   ],
   "nature": {
     "highestPeak": {
@@ -322,8 +322,8 @@
       "native": {
         "text": "Αλιάκμονας",
         "latin": "Aliákmonas",
-        "simpleEn": "ah-LYAHK-moh-nahs",
-        "simpleRu": "а-ЛЬЯ́К-мо-нас",
+        "simpleEn": "ah-lee-AHK-moh-nahs",
+        "simpleRu": "а-ли-А́К-мо-нас",
         "audio": "GRC/audio/word-f75206.m4a",
         "audioBy": "Computer voice (Microsoft)"
       },
@@ -351,7 +351,7 @@
         "audioBy": "Computer voice (Microsoft)"
       },
       "fact": "259 km² in all, about 36 km² in Greece",
-      "note": "Shared with Albania and North Macedonia; Greece holds only the south-western corner. The largest natural lake wholly in Greece is Trichonida (95.8 km²), and the shared Lake Doiran (about 43 km²) is smaller.",
+      "note": "Shared with Albania and North Macedonia; Greece holds only the south-eastern corner. The largest natural lake wholly in Greece is Trichonida (95.8 km²), and the shared Lake Doiran (about 43 km²) is smaller.",
       "image": {
         "commons": "File:View of Megaln Prespa Lake.JPG",
         "file": "GRC/view-of-megaln-prespa-lake-868928.webp",
@@ -379,7 +379,7 @@
           "audioBy": "Computer voice (Microsoft)"
         },
         "years": "c. 480–430 BC",
-        "knownFor": "The greatest sculptor of ancient Greece; led the work on the Parthenon",
+        "knownFor": "One of the greatest sculptors of ancient Greece; led the work on the Parthenon",
         "about": "Phidias was a friend of Pericles and was put in charge of the sculptures of the Parthenon. His two most famous works were lost: the 12-metre gold-and-ivory Athena in the Parthenon, and the huge seated Zeus at Olympia, one of the Seven Wonders of the Ancient World. We know them from copies and descriptions. The Parthenon marbles in the photos were carved by his team under his direction; which parts he carved himself is not known.",
         "portrait": null,
         "works": [
@@ -431,7 +431,7 @@
         },
         "years": "1541–1614",
         "knownFor": "Cretan-born painter of Toledo, with long, flame-like figures and strange colours",
-        "about": "Born in Crete, then ruled by Venice, Doménikos Theotokópoulos trained as an icon painter, studied in Venice and Rome, and settled in Toledo in 1577. The Spaniards called him simply 'the Greek'. His elongated figures, cold colours and glowing skies were unlike anything else in his time, and were rediscovered by painters of the 20th century. He signed his works in Greek letters.",
+        "about": "Born in Crete, then ruled by Venice, Doménikos Theotokópoulos trained as an icon painter, studied in Venice and Rome, and settled in Toledo in 1577. He got his nickname, 'the Greek', in Italy. His elongated figures, cold colours and glowing skies were unlike anything else in his time, and were rediscovered by painters of the 20th century. He signed his works in Greek letters.",
         "portrait": {
           "commons": "File:El Greco - Portrait of a Man - WGA10554.jpg",
           "file": "GRC/el-greco-portrait-of-a-man-wga10554-444ab6.webp",
@@ -528,7 +528,7 @@
         },
         "years": "1842–1901",
         "knownFor": "Greece's best-known painter of the 19th century, who worked in Munich",
-        "about": "Born on the island of Tinos, Gyzis studied in Athens and then in Munich, where he lived for most of his life and became a professor at the Academy. He painted scenes of Greek life, such as a bride's blessing, and allegories. His most loved painting is 'The Secret School', showing a priest teaching children in secret during Ottoman rule. He is counted among the leading painters of the Munich School.",
+        "about": "Born on the island of Tinos, Gyzis studied in Athens and then in Munich, where he lived for most of his life and became a professor at the Academy. He painted scenes of Greek life, such as an engagement ceremony, and allegories. 'The Secret School', once on the 200-drachma banknote, shows a priest teaching children in secret during Ottoman rule, a story that many historians call a myth. He is counted among the leading painters of the Munich School.",
         "portrait": {
           "commons": "File:Nikolaos Gyzis (1842–1901).png",
           "file": "GRC/nikolaos-gyzis-1842-1901-399ffd.webp",
@@ -542,18 +542,18 @@
         "works": [
           {
             "title": "The Secret School",
-            "year": "1886"
+            "year": "1885–86"
           },
           {
             "title": "The Art and Its Spirits",
-            "year": "1888"
+            "year": "1876"
           }
         ],
         "media": [
           {
             "commons": "File:Gizis kryfo skoleio.jpg",
             "title": "The Secret School",
-            "year": 1886,
+            "year": "1885–86",
             "file": "GRC/gizis-kryfo-skoleio-5138dc.webp",
             "thumb": "GRC/gizis-kryfo-skoleio-5138dc-thumb.webp",
             "width": 960,
@@ -576,7 +576,7 @@
           {
             "commons": "File:Gysis Nikolaos Art and its Spirits.jpg",
             "title": "The Art and Its Spirits",
-            "year": 1888,
+            "year": 1876,
             "file": "GRC/gysis-nikolaos-art-and-its-spirits-fab51e.webp",
             "thumb": "GRC/gysis-nikolaos-art-and-its-spirits-fab51e-thumb.webp",
             "width": 750,
@@ -692,7 +692,7 @@
         },
         "years": "1883–1957",
         "knownFor": "Author of Zorba the Greek, born in Heraklion on Crete",
-        "about": "Kazantzakis was a novelist, poet and philosopher who travelled widely in Europe and Asia. Zorba the Greek (1946) tells of an Englishman and a life-loving Cretan; the 1964 film and Theodorakis's music made it famous worldwide. His novel The Last Temptation of Christ was banned by the Church, which also refused him a church burial; he lies on the Venetian walls of Heraklion. He was nominated for the Nobel Prize several times.",
+        "about": "Kazantzakis was a novelist, poet and philosopher who travelled widely in Europe and Asia. Zorba the Greek (1946) tells of a young Greek intellectual and the life-loving Alexis Zorba; the 1964 film and Theodorakis's music made it famous worldwide. The Catholic and Greek Orthodox Churches condemned his novel The Last Temptation of Christ, and the Archbishop of Athens would not let his body lie in state there; he is buried on the Venetian walls of Heraklion. He was nominated for the Nobel Prize several times.",
         "portrait": {
           "commons": "File:Nikos Kazantzakis (1956).jpg",
           "file": "GRC/nikos-kazantzakis-1956-45aedc.webp",
@@ -734,7 +734,7 @@
         },
         "years": "1795–1872",
         "knownFor": "Composed the music of the national anthem",
-        "about": "Born on Corfu, then under British protection, Mantzaros studied in Italy and became the central figure of the Ionian Islands' 'Heptanese school' of music, which wrote in the Italian style. In 1828 he set Dionysios Solomos's poem Hymn to Liberty to music, and it became the national anthem of Greece in 1865. He founded the Philharmonic Society of Corfu in 1840.",
+        "about": "Born on Corfu, then ruled by Venice, Mantzaros visited Italy regularly from 1819 and became the central figure of the Ionian Islands' 'Heptanese school' of music, which wrote in the Italian style. In 1828 he set Dionysios Solomos's poem Hymn to Liberty to music, and it became the national anthem of Greece in 1865. He founded the Philharmonic Society of Corfu in 1840.",
         "portrait": {
           "commons": "File:MantzarosNikolaos.jpg",
           "file": "GRC/mantzarosnikolaos-d6b33c.webp",
@@ -805,7 +805,7 @@
         },
         "years": "1925–1994",
         "knownFor": "Composer who won an Oscar for the song of 'Never on Sunday'",
-        "about": "Born in Xanthi, Hadjidakis grew up in Athens. He wrote for films, theatre and the concert hall, and brought together Greek folk music, Western classical music and popular song. 'Child of Piraeus', from the film Never on Sunday (1960), won the Academy Award for Best Original Song, the first Greek win. He also founded the Orchestra of Colours and directed the Third Programme of Greek radio.",
+        "about": "Born in Xanthi, Hadjidakis grew up in Athens. He wrote for films, theatre and the concert hall, and brought together Greek folk music, Western classical music and popular song. 'Child of Piraeus', from the film Never on Sunday (1960), won the Academy Award for Best Original Song. He also founded the Orchestra of Colours and directed the Third Programme of Greek radio.",
         "portrait": {
           "commons": "File:Hatzidakis Nicopolis 1987.jpg",
           "file": "GRC/hatzidakis-nicopolis-1987-926a8c.webp",
@@ -861,7 +861,7 @@
         "name": "Alexander the Great",
         "native": {
           "text": "Μέγας Αλέξανδρος",
-          "latin": "Mégas Alexandros",
+          "latin": "Mégas Aléxandros",
           "simpleEn": "MEH-gahs ah-LEK-sahn-dros",
           "simpleRu": "МЕ́-гас а-ЛЕ́К-сан-дрос",
           "audio": "GRC/audio/word-0d7ca1.m4a",
@@ -869,7 +869,7 @@
         },
         "years": "356–323 BC",
         "knownFor": "King of Macedon who built an empire from Greece to India",
-        "about": "Alexander became king of Macedon at 20, after the murder of his father Philip II. He had been taught by Aristotle. In 13 years he conquered the Persian Empire, Egypt and lands as far as the Indus, and never lost a major battle. He died in Babylon at 32. His empire fell apart, but Greek language and culture spread across the Middle East for centuries after him. He was born in Pella, in the kingdom of Macedon in northern Greece, and spoke Greek.",
+        "about": "Alexander became king of Macedon at 20, after the murder of his father Philip II. He had been taught by Aristotle. In 13 years he conquered the Persian Empire, Egypt and lands as far as the Indus, and never lost a major battle. He died in Babylon at 32. His empire fell apart, but Greek language and culture spread across the Middle East for centuries after him. He was born in Pella, in the kingdom of Macedon in northern Greece; most scholars see ancient Macedonian as a form of Greek.",
         "portrait": {
           "commons": "File:Alexander the Great mosaic (cropped).jpg",
           "file": "GRC/alexander-the-great-mosaic-cropped-b8b2c6.webp",
@@ -887,7 +887,7 @@
         "name": "Eleftherios Venizelos",
         "native": {
           "text": "Ελευθέριος Βενιζέλος",
-          "latin": "Eleftherios Venizélos",
+          "latin": "Elefthérios Venizélos",
           "simpleEn": "eh-lef-THEH-ree-os veh-nee-ZEH-los",
           "simpleRu": "э-леф-ТЕ́-ри-ос ве-ни-ЗЕ́-лос",
           "audio": "GRC/audio/word-56a9ca.m4a",
@@ -895,7 +895,7 @@
         },
         "years": "1864–1936",
         "knownFor": "Cretan statesman and several times prime minister, who greatly enlarged Greece",
-        "about": "Born in Crete, then part of the Ottoman Empire, Venizelos led the island's union with Greece in 1913. As prime minister between 1910 and 1933 he reformed the army and state, led Greece through the Balkan Wars and the First World War, and won large new territories at the peace conferences. His struggle with King Constantine I split the country. After the defeat in Asia Minor in 1922 he signed the Treaty of Lausanne. He is still admired by many and criticised by others.",
+        "about": "Born in Crete, then part of the Ottoman Empire, Venizelos led the island's union with Greece in 1913. As prime minister between 1910 and 1933 he reformed the army and state, led Greece through the Balkan Wars and the First World War, and won large new territories at the peace conferences. His struggle with King Constantine I split the country. After the defeat in Asia Minor in 1922 he signed the Treaty of Lausanne. The quarrel between his supporters and the royalists lasted for decades.",
         "portrait": {
           "commons": "File:Ελευθέριος Βενιζέλος.jpg",
           "file": "GRC/file-75b013.webp",
@@ -961,9 +961,9 @@
           "audio": "GRC/audio/word-e24ea4.m4a",
           "audioBy": "Computer voice (Microsoft)"
         },
-        "years": "1922–2011",
+        "years": "1921–2011",
         "knownFor": "Directed Zorba the Greek and film versions of Greek tragedies",
-        "about": "Born in Cyprus and trained in London, Cacoyannis became the first Greek director known worldwide. 'Zorba the Greek' (1964), with Anthony Quinn, was nominated for seven Academy Awards, including Best Director, and won three. He also filmed Euripides: Electra, The Trojan Women and Iphigenia, and later directed opera and stage productions.",
+        "about": "Born in Cyprus and trained in London, Cacoyannis moved to Athens in 1952 to make films. 'Zorba the Greek' (1964), with Anthony Quinn, was nominated for seven Academy Awards, including Best Director, and won three. He also filmed Euripides: Electra, The Trojan Women and Iphigenia, and later directed opera and stage productions.",
         "portrait": null,
         "works": [
           {
@@ -1089,7 +1089,7 @@
       "lat": 38.4824,
       "lon": 22.501,
       "location": "on the slopes of Mount Parnassus, central Greece",
-      "about": "The ancient Greeks thought Delphi was the centre of the world. Here the priestess Pythia gave the oracle of Apollo, and rulers from Greece, Lydia and Persia sent gifts and asked about wars and colonies. The site has the Temple of Apollo, a theatre and a stadium above it, and the round Tholos. The 'Charioteer', a bronze statue in the museum, is one of the masterpieces of Greek art.",
+      "about": "The ancient Greeks thought Delphi was the centre of the world. Here the priestess Pythia gave the oracle of Apollo, and rulers from as far away as Lydia sent gifts and asked about wars and colonies. The site has the Temple of Apollo, a theatre and a stadium above it, and the round Tholos. The 'Charioteer', a bronze statue in the museum, is one of the masterpieces of Greek art.",
       "built": "8th century BC onward",
       "builtBy": null,
       "keyFact": "Games called the Pythian Games were held here every four years",
@@ -1135,10 +1135,10 @@
       },
       "type": "religious",
       "natural": false,
-      "lat": 39.7217,
-      "lon": 21.6306,
+      "lat": 39.714167,
+      "lon": 21.631111,
       "location": "near Kalambaka, Thessaly, in the north of central Greece",
-      "about": "Monasteries built on top of tall, smooth sandstone pillars, up to 400 m high. Hermits lived in the caves from the 11th century, and monks built monasteries from the 14th century to escape danger; supplies were once pulled up in baskets and on rope ladders. Of the 24 that were built, six are still home to monks and nuns today. The name means 'in the air'.",
+      "about": "Monasteries built on top of tall, smooth sandstone pillars, up to 400 m high. Hermits lived in the caves from the 11th century, and monks built monasteries from the 14th century to escape danger; supplies and people were once hauled up in nets. Of the 24 that were built, six are still home to monks and nuns today. The name means 'in the air'.",
       "built": "14th–16th century",
       "builtBy": null,
       "keyFact": "Six of the monasteries are still active",
@@ -1187,7 +1187,7 @@
       "lat": 36.4167,
       "lon": 25.4333,
       "location": "Cyclades, in the south Aegean Sea",
-      "about": "A ring of cliffs around a flooded volcanic crater (caldera), formed when a huge eruption blew the island apart around 1600 BC. The white villages of Fira and Oia perch on the rim, 300 m above the sea, with blue-domed churches. The eruption buried the Bronze Age town of Akrotiri under ash, and some think it harmed the Minoan civilisation. It is also the origin of the legend of Atlantis, in some people's view.",
+      "about": "A ring of cliffs around a flooded volcanic crater (caldera), formed when a huge eruption blew the island apart around 1600 BC. The white villages of Fira and Oia perch on the rim, high above the sea, with blue-domed churches. The eruption buried the Bronze Age town of Akrotiri under ash, and some think it harmed the Minoan civilisation. It is also the origin of the legend of Atlantis, in some people's view.",
       "built": null,
       "builtBy": null,
       "keyFact": "The volcano is still active; the last eruption was in 1950",
@@ -1225,7 +1225,7 @@
       "lat": 35.298,
       "lon": 25.163,
       "location": "5 km south-east of Heraklion, Crete",
-      "about": "The palace of the Minoan kings, the centre of the first advanced civilisation in Europe. With its hundreds of rooms around a central courtyard, it may have inspired the myth of the Labyrinth and the Minotaur. The British archaeologist Arthur Evans dug it up from 1900 and rebuilt parts in concrete, in bright colours, which is still debated. Visitors see the throne room and copies of the colourful frescoes.",
+      "about": "The palace of the Minoan kings, the centre of the first advanced civilisation in Europe. With its many rooms around a central courtyard, it may have inspired the myth of the Labyrinth and the Minotaur. The British archaeologist Arthur Evans dug it up from 1900 and rebuilt parts in concrete, in bright colours, which is still debated. Visitors see the throne room and copies of the colourful frescoes.",
       "built": "c. 1900 BC (first palace)",
       "builtBy": null,
       "keyFact": "Part of the Minoan Palatial Centres, listed by UNESCO in 2025",
@@ -1266,7 +1266,7 @@
       "about": "The sanctuary of Zeus where the Olympic Games were held every four years from 776 BC (by tradition) until the late 4th century AD, when they were banned. The temple of Zeus held Phidias's giant statue, one of the Seven Wonders; the stadium still has its starting line. Earthquakes and floods buried the site, and it was dug up from 1875. The flame for the modern Olympic Games is still lit here with a mirror and the sun.",
       "built": "10th–4th century BC",
       "builtBy": null,
-      "keyFact": "The flame of every modern Olympic Games starts here",
+      "keyFact": "The flame for the Summer Olympics has been lit here since 1936",
       "unesco": {
         "listed": true,
         "year": 1989
@@ -1315,7 +1315,7 @@
       "about": "A fortress city that gave its name to the Mycenaean civilisation, which ruled Greece in the late Bronze Age. In myth it was the kingdom of Agamemnon, leader of the Greeks at Troy. The Lion Gate, the huge stones of the walls and the beehive tombs are the sights. In 1876 Heinrich Schliemann found rich shaft graves with gold masks, one of which he called 'the mask of Agamemnon'; it dates from about 300 years before any Trojan War.",
       "built": "c. 1350–1200 BC",
       "builtBy": null,
-      "keyFact": "The Lion Gate is often called the oldest monumental sculpture in Europe",
+      "keyFact": "The Lion Gate carries the only surviving monumental sculpture of the Mycenaeans",
       "unesco": {
         "listed": true,
         "year": 1999
@@ -1361,7 +1361,7 @@
       "lat": 40.0859,
       "lon": 22.3584,
       "location": "on the border of Thessaly and Macedonia, near the Aegean coast",
-      "about": "The highest mountain in Greece, whose peaks were said to be the home of the twelve Olympian gods, with Zeus on the highest. The massif rises almost directly from the sea to 2,917 m, in rock, gorges and forests of beech and pine. Mount Olympus was Greece's first national park (1938) and is a UNESCO biosphere reserve; its wider area is also a World Heritage Site. Many walkers climb it from Litochoro, usually in summer.",
+      "about": "The highest mountain in Greece, whose peaks were said to be the home of the twelve Olympian gods, with Zeus's throne on the peak called Stefani. The massif rises almost directly from the sea to 2,917 m, in rock, gorges and forests of beech and pine. Mount Olympus was Greece's first national park (1938) and is a UNESCO biosphere reserve; its wider area is also a World Heritage Site. Many walkers climb it from the town of Litochoro.",
       "built": null,
       "builtBy": null,
       "keyFact": "Greece's first national park, 1938",
@@ -1399,10 +1399,10 @@
       "lat": 36.443,
       "lon": 28.227,
       "location": "on the north tip of the island of Rhodes, in the Dodecanese",
-      "about": "One of the best-preserved medieval towns in Europe. The Knights of Saint John made it their stronghold from 1309 to 1522, and built the walls, the Street of the Knights and the Palace of the Grand Master. After the Ottoman conquest of 1522 it gained mosques and baths. Rhodes was given to Italy in 1912, and joined Greece in 1947. The ancient Colossus of Rhodes stood in the harbour.",
+      "about": "One of the best-preserved medieval towns in Europe. The Knights of Saint John made it their stronghold from 1309 to 1522, and built the walls, the Street of the Knights and the Palace of the Grand Master. After the Ottoman conquest of 1522 it gained mosques and baths. Italian troops took Rhodes in 1912, and it joined Greece in 1947. The ancient Colossus of Rhodes is thought to have stood near the harbour, but the exact place is disputed.",
       "built": "1309–1522 (Knights' town)",
       "builtBy": "Knights of Saint John",
-      "keyFact": "One of the largest inhabited medieval towns in Europe",
+      "keyFact": "The Knights of Saint John held it for more than 200 years",
       "unesco": {
         "listed": true,
         "year": 1988
@@ -1445,8 +1445,8 @@
       },
       "type": "nature",
       "natural": true,
-      "lat": 35.259,
-      "lon": 23.957,
+      "lat": 35.271111,
+      "lon": 23.961389,
       "location": "in the White Mountains, south-west Crete",
       "about": "One of the longest gorges in Europe, about 16 km on foot from the plateau of Omalos down to the Libyan Sea at Agia Roumeli. Walls of rock rise up to 500 m, and at the 'Iron Gates' the cliffs are only a few metres apart. The gorge is a national park (1962) and home of the Cretan wild goat, the kri-kri. It is open from about May to October.",
       "built": null,
@@ -1505,7 +1505,7 @@
         "audio": "GRC/audio/word-1dec9c.m4a",
         "audioBy": "Computer voice (Microsoft)"
       },
-      "about": "Small pieces of grilled meat, usually pork, on a skewer, sold at street grills. It comes on its own or wrapped in a warm pitta with tomato, onion and tzatziki. In Athens the wrap is itself often called souvlaki, while in the north it is 'kalamaki' for the skewer.",
+      "about": "Small pieces of grilled meat, usually pork, on a skewer, sold at street grills. It comes on its own or wrapped in a warm pitta with tomato, onion and tzatziki. In Athens the wrap is itself often called souvlaki and the skewer 'kalamaki', while in the north souvlaki means the skewer.",
       "image": {
         "commons": "File:Souvlaki 457.jpg",
         "file": "GRC/souvlaki-457-bca98e.webp",
@@ -1523,8 +1523,8 @@
       "native": {
         "text": "Χωριάτικη σαλάτα",
         "latin": "Choriátiki saláta",
-        "simpleEn": "hoh-ree-AH-tee-kee sah-LAH-tah",
-        "simpleRu": "хо-ри-А́-ти-ки са-ЛА́-та",
+        "simpleEn": "hoh-RYAH-tee-kee sah-LAH-tah",
+        "simpleRu": "хо-РЬЯ́-ти-ки са-ЛА́-та",
         "audio": "GRC/audio/word-5bc246.m4a",
         "audioBy": "Computer voice (Microsoft)"
       },
@@ -1549,11 +1549,12 @@
   "recent": {
     "asOf": "December 2026",
     "items": [
-      "May 2026: Olympiacos won the men's EuroLeague."
+      "May 2026: Olympiacos won the men's EuroLeague.",
+      "December 2026: The founder of the firm behind the Predator spyware told a court that Greece's intelligence service bought and ran it. A court counted at least 87 victims in February. Prime Minister Mitsotakis rules out early elections; the vote is due in spring 2027."
     ]
   },
   "sources": [
-    "ELSTAT (statistics.gr): resident population 1 January 2025; Population-Housing Census 2021 results by municipality",
+    "Eurostat (demo_gind): population on 1 January 2026; ELSTAT 2021 census",
     "ELSTAT: Statistical Yearbook of Greece (area 131,957 km²)",
     "Wikidata and Wikipedia (coordinates, dates, picture choices, cross-checks)",
     "UNESCO World Heritage List (whc.unesco.org), including the Minoan Palatial Centres, 2025",

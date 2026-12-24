@@ -1,0 +1,5153 @@
+[
+ {
+  "paths": [
+   "names.en",
+   "names.official",
+   "names.native.0.script",
+   "names.native.0.latin",
+   "names.native.0.language",
+   "official:en",
+   "official:native.0.text",
+   "official:native.0.latin"
+  ],
+  "says": "Greece, officially the Hellenic Republic; Ελλάδα, Elláda; Ελληνική Δημοκρατία, Ellinikí Dimokratía; official language Greek",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Greece"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "names.ru",
+   "official:ru"
+  ],
+  "says": "Греция, официальное название Греческая Республика",
+  "sources": [
+   "https://ru.wikipedia.org/wiki/Греция"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "names.native.0.ipa",
+   "names.native.0.simpleEn",
+   "names.native.0.simpleRu"
+  ],
+  "says": "eˈlaða",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Greece",
+   "https://en.wiktionary.org/wiki/Ελλάδα"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "official:native.0.simpleEn",
+   "official:native.0.simpleRu"
+  ],
+  "says": "ελληνικός and δημοκρατία with their pronunciation (ðimokraˈtia); the feminine Ελληνική carries the accent on the last syllable",
+  "sources": [
+   "https://el.wiktionary.org/wiki/ελληνικός",
+   "https://el.wiktionary.org/wiki/δημοκρατία",
+   "https://en.wiktionary.org/wiki/δημοκρατία",
+   "https://en.wikipedia.org/wiki/Greek_language"
+  ],
+  "opened": "2026-12-23",
+  "rule": "In Greek spelling the written accent (tonos) marks the stressed vowel; the sounds follow the regular values of the letters."
+ },
+ {
+  "paths": [
+   "hook"
+  ],
+  "covers": "Where democracy, theatre and the Olympic Games began",
+  "says": "Greece is the birthplace of democracy, theatre and the Olympic Games",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Greece"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "hook"
+  ],
+  "covers": "a land of mountains and more than 200 inhabited islands",
+  "says": "one of the most mountainous countries in Europe; 227 inhabited islands by the count most used (others count 166 to 169)",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Greece",
+   "https://en.wikipedia.org/wiki/Geography_of_Greece",
+   "https://en.wikipedia.org/wiki/Climate_of_Greece"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "capitals.0.name",
+   "capitals.0.native.text"
+  ],
+  "says": "Athens (Αθήνα) is the capital and largest city",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Athens",
+   "https://el.wiktionary.org/wiki/Αθήνα"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "capitals.0.native.latin"
+  ],
+  "says": "The Greek name in the source, written in Latin letters with the accent of the Greek spelling",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Athens"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "capitals.0.native.simpleEn",
+   "capitals.0.native.simpleRu"
+  ],
+  "says": "aˈθina",
+  "sources": [
+   "https://en.wiktionary.org/wiki/Αθήνα",
+   "https://en.wikipedia.org/wiki/Athens"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "capitals.0.lat",
+   "capitals.0.lon"
+  ],
+  "says": "37.98417, 23.72806",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Athens",
+   "https://www.wikidata.org/wiki/Q1524"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "capitals.0.population",
+   "capitals.0.year"
+  ],
+  "says": "ELSTAT 2021 census, settlement of Athens: 643,452",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_cities_and_towns_in_Greece",
+   "https://en.wikipedia.org/wiki/Athens"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "capitals.0.location"
+  ],
+  "covers": "in Attica, on a plain between mountains, a few kilometres from the Saronic Gulf",
+  "says": "In Attica; the basin is bounded by four large mountains; the Saronic Gulf lies to the south-west",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Athens"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "capitals.0.founded"
+  ],
+  "says": "Inhabited continuously for at least 5,000 years",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Athens"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "capitals.0.about"
+  ],
+  "covers": "Named after the goddess Athena, Athens is one of the oldest cities in the world.",
+  "says": "Named after the goddess Athena; one of the world's oldest cities",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Athens"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "capitals.0.about"
+  ],
+  "covers": "In the 5th century BC, under Pericles, it was the home of democracy, theatre and philosophy, and built the Parthenon.",
+  "says": "Classical Athens, the centre of democracy, philosophy and theatre; the Parthenon was built under Pericles",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Athens",
+   "https://en.wikipedia.org/wiki/Pericles",
+   "https://en.wikipedia.org/wiki/Parthenon",
+   "https://en.wikipedia.org/wiki/Theatre_of_ancient_Greece"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "capitals.0.about"
+  ],
+  "covers": "It became the capital of modern Greece in 1834, when it was a village of a few thousand people.",
+  "says": "Capital in 1834, then a town of about 4,000 people",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Athens"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "capitals.0.about"
+  ],
+  "covers": "The figure given is the census settlement of Athens (the same as the municipality); the whole built-up area around it holds about 3.1 million people, nearly a third of Greece.",
+  "says": "Municipality and settlement 643,452; urban area 3,059,764 people in 2021; Greece 10,482,487 at the census",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Athens",
+   "https://en.wikipedia.org/wiki/List_of_cities_and_towns_in_Greece",
+   "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/cens_21ctz_r3?geo=EL&age=TOTAL&sex=T"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "largestCities.0.name",
+   "largestCities.0.native.text"
+  ],
+  "says": "Thessaloniki (Θεσσαλονίκη), second largest city",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Thessaloniki"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "largestCities.0.native.latin"
+  ],
+  "says": "The Greek name in the source, written in Latin letters with the accent of the Greek spelling",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Thessaloniki"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "largestCities.0.native.simpleEn",
+   "largestCities.0.native.simpleRu"
+  ],
+  "says": "θesaloˈnici",
+  "sources": [
+   "https://en.wiktionary.org/wiki/Θεσσαλονίκη"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "largestCities.0.lat",
+   "largestCities.0.lon"
+  ],
+  "says": "40.640278, 22.935556",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q17151"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "largestCities.0.population",
+   "largestCities.0.year"
+  ],
+  "says": "ELSTAT 2021 census, settlement: 309,617",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_cities_and_towns_in_Greece"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "largestCities.0.location"
+  ],
+  "covers": "in the north, at the head of the Thermaic Gulf on the Aegean Sea",
+  "says": "In northern Greece on the Thermaic Gulf, at the north-west corner of the Aegean Sea",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Thessaloniki"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "largestCities.0.founded"
+  ],
+  "says": "Founded in 315 BC",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Thessaloniki",
+   "https://en.wikipedia.org/wiki/Cassander"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "largestCities.0.about"
+  ],
+  "covers": "Founded by King Cassander of Macedon, who named it after his wife Thessalonike, a half-sister of Alexander the Great.",
+  "says": "Founded by Cassander of Macedon and named after his wife Thessalonike, half-sister of Alexander the Great",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Thessaloniki",
+   "https://en.wikipedia.org/wiki/Thessalonike_of_Macedon",
+   "https://en.wikipedia.org/wiki/Cassander"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "largestCities.0.about"
+  ],
+  "covers": "It was the second city of the Byzantine Empire and part of the Ottoman Empire from 1430 to 1912.",
+  "says": "Second city of the Byzantine Empire; Ottoman from 1430; Greek since 1912",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Thessaloniki"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "largestCities.0.about"
+  ],
+  "covers": "A great fire in 1917 destroyed much of the centre, which was rebuilt on a new plan.",
+  "says": "The fire of 1917 destroyed two thirds of the city; it was rebuilt to a plan led by Ernest Hébrard",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Great_Thessaloniki_Fire_of_1917"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "largestCities.0.about"
+  ],
+  "covers": "The White Tower on the waterfront is its symbol, and the wider urban area has about a million people.",
+  "says": "The White Tower on the waterfront is the symbol of the city; metropolitan area 1,006,112",
+  "sources": [
+   "https://en.wikipedia.org/wiki/White_Tower_of_Thessaloniki",
+   "https://en.wikipedia.org/wiki/Thessaloniki"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "largestCities.0.about"
+  ],
+  "covers": "The figure is the city itself (census settlement); the municipality has about 319,000.",
+  "says": "Settlement 309,617; municipality 319,045",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_cities_and_towns_in_Greece",
+   "https://en.wikipedia.org/wiki/Thessaloniki"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "largestCities.1.name",
+   "largestCities.1.native.text"
+  ],
+  "says": "Patras (Πάτρα), Greece's third largest city",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Patras",
+   "https://el.wikipedia.org/wiki/Πάτρα"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "largestCities.1.native.latin"
+  ],
+  "says": "The Greek name in the source, written in Latin letters with the accent of the Greek spelling",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Patras"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "largestCities.1.native.simpleEn",
+   "largestCities.1.native.simpleRu"
+  ],
+  "says": "ˈpatra",
+  "sources": [
+   "https://en.wiktionary.org/wiki/Πάτρα"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "largestCities.1.lat",
+   "largestCities.1.lon"
+  ],
+  "says": "38.246383, 21.734911",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q133123",
+   "https://el.wikipedia.org/wiki/Πάτρα"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "largestCities.1.population",
+   "largestCities.1.year"
+  ],
+  "says": "ELSTAT 2021 census, settlement: 170,755",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_cities_and_towns_in_Greece"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "largestCities.1.location"
+  ],
+  "covers": "in the north-west of the Peloponnese, on the Gulf of Patras",
+  "says": "In the northern Peloponnese, overlooking the Gulf of Patras, 215 km west of Athens",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Patras"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "largestCities.1.founded"
+  ],
+  "says": "The ancient city of Patrai (Latin Patrae)",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Patras"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "largestCities.1.about"
+  ],
+  "covers": "Greece's main port for ferries to Italy, and the capital of the Western Greece region.",
+  "says": "Gate to the West: a busy port for trade and traffic with Italy; capital of Western Greece",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Patras"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "largestCities.1.about"
+  ],
+  "covers": "Tradition says the Apostle Andrew was crucified here, and the huge church of Saint Andrew is one of the largest in Greece.",
+  "says": "By Christian tradition Saint Andrew was martyred here; his cathedral is considered the largest church in Greece, though others name a church in Acharnai",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Patras",
+   "https://en.wikipedia.org/wiki/Cathedral_of_Saint_Andrew,_Patras"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "largestCities.1.about"
+  ],
+  "covers": "The city has a university and a famous carnival every winter.",
+  "says": "Three public universities; one of Europe's largest carnivals, every February",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Patras",
+   "https://en.wikipedia.org/wiki/Patras_Carnival"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "largestCities.1.about"
+  ],
+  "covers": "The Rio–Antirrio cable-stayed bridge (2004), about 10 km away, joins the Peloponnese to the mainland.",
+  "says": "Cable-stayed bridge opened in August 2004 between Rio on the Peloponnese and Antirrio on the mainland; Antirrio is 10 km north of Patras",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Rio–Antirrio_Bridge",
+   "https://en.wikipedia.org/wiki/Antirrio"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "largestCities.1.about"
+  ],
+  "covers": "The figure is the city itself (census settlement); the whole municipality has about 216,000 people.",
+  "says": "Settlement 170,755; municipality 215,922",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_cities_and_towns_in_Greece",
+   "https://en.wikipedia.org/wiki/Patras"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "largestCities.2.name",
+   "largestCities.2.native.text"
+  ],
+  "says": "Heraklion (Ηράκλειο), largest city of Crete",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Heraklion"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "largestCities.2.native.latin"
+  ],
+  "says": "The Greek name in the source, written in Latin letters with the accent of the Greek spelling",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Heraklion"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "largestCities.2.native.simpleEn",
+   "largestCities.2.native.simpleRu"
+  ],
+  "says": "iˈraklio",
+  "sources": [
+   "https://en.wiktionary.org/wiki/Ηράκλειο"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "largestCities.2.lat",
+   "largestCities.2.lon"
+  ],
+  "says": "35.340278, 25.134444",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q160544"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "largestCities.2.population",
+   "largestCities.2.year"
+  ],
+  "says": "ELSTAT 2021 census, settlement: 149,501; next is Larissa with 146,595; Piraeus is part of the Athens urban area",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_cities_and_towns_in_Greece",
+   "https://en.wikipedia.org/wiki/Athens"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "largestCities.2.location"
+  ],
+  "says": "On the north coast of Crete",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Heraklion"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "largestCities.2.founded"
+  ],
+  "covers": "824 AD (the Arab town); an older port lay here",
+  "says": "Arabs founded the town in 824; the ancient port of Heracleum served Knossos before",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Heraklion"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "largestCities.2.about"
+  ],
+  "covers": "The largest city of Crete.",
+  "says": "Largest city of Crete",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Heraklion"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "largestCities.2.about"
+  ],
+  "covers": "Under Venetian rule (from the early 13th century to 1669) it was called Candia and was ringed by huge walls, which still stand, along with the sea fortress of Koules.",
+  "says": "Bought by Venice in 1204, conquest of the island 1205–1212, Ottoman from 1669; called Candia; the walls and the sea fortress of Koules survive",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Heraklion",
+   "https://en.wikipedia.org/wiki/Kingdom_of_Candia",
+   "https://en.wikipedia.org/wiki/Fortifications_of_Heraklion",
+   "https://en.wikipedia.org/wiki/Koules_Fortress"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "largestCities.2.about"
+  ],
+  "covers": "Its Archaeological Museum holds the best collection of Minoan art in the world",
+  "says": "The most complete collection of Minoan art in the world",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Heraklion_Archaeological_Museum"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "largestCities.2.about"
+  ],
+  "covers": "the palace of Knossos is only 5 km away",
+  "says": "Knossos lies about 5 km south-east of Heraklion",
+  "sources": [
+   "https://el.wikipedia.org/wiki/Ηράκλειο"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "largestCities.2.about"
+  ],
+  "covers": "The writer Nikos Kazantzakis was born here and is buried on the walls.",
+  "says": "Kazantzakis was born in the city, now Heraklion, and is buried on the Martinengo bastion of its walls",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Nikos_Kazantzakis",
+   "https://en.wikipedia.org/wiki/Heraklion"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "population.value",
+   "population.year"
+  ],
+  "says": "Population on 1 January 2026: 10,366,586",
+  "sources": [
+   "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/demo_gind?geo=EL&indic_de=JAN&sinceTimePeriod=2023"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "areaKm2"
+  ],
+  "says": "131,957 km²",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Geography_of_Greece",
+   "https://theodora.com/world_fact_book_2024/greece/greece_geography.html"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "borders.0",
+   "borders.1",
+   "borders.2",
+   "borders.3"
+  ],
+  "says": "Land borders with Albania, North Macedonia, Bulgaria and Turkey",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Greece",
+   "https://theodora.com/world_fact_book_2024/greece/greece_geography.html"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "timeline.0.date"
+  ],
+  "says": "508 BC",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Cleisthenes"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "timeline.0.event"
+  ],
+  "covers": "Cleisthenes' reforms bring the first democracy to Athens; the classical age follows",
+  "says": "Cleisthenes reformed the constitution in 508 BC and set Athens on a democratic footing; the classical age followed in the 5th century",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Cleisthenes",
+   "https://en.wikipedia.org/wiki/Athenian_democracy",
+   "https://en.wikipedia.org/wiki/Ancient_Greece"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "timeline.1.date"
+  ],
+  "says": "Fall of Constantinople 1453; independence recognised in 1830 and 1832",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Fall_of_Constantinople",
+   "https://en.wikipedia.org/wiki/Greek_War_of_Independence"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "timeline.1.event"
+  ],
+  "covers": "Constantinople falls to the Ottomans in 1453 and most Greek lands come under Ottoman rule; the War of Independence begins in 1821 and an independent kingdom follows in 1830–32",
+  "says": "Constantinople fell in 1453; Ottoman rule from the mid-15th century; the revolution began in 1821; the London Protocol of 1830 and the treaty of 1832 made Greece an independent kingdom",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Fall_of_Constantinople",
+   "https://en.wikipedia.org/wiki/Ottoman_Greece",
+   "https://en.wikipedia.org/wiki/Greek_War_of_Independence"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "timeline.2.date"
+  ],
+  "says": "April 1941 to October 1944 on the mainland",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Axis_occupation_of_Greece"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "timeline.2.event"
+  ],
+  "covers": "Germany, Italy and Bulgaria occupy Greece.",
+  "says": "Germany, Italy and Bulgaria divided the country into three zones",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Axis_occupation_of_Greece"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "timeline.2.event"
+  ],
+  "covers": "An estimated 300,000 people die in the famine",
+  "says": "Estimated 300,000 deaths; a Nazi claim at the time gave about 70,000",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Great_Famine_(Greece)"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "timeline.2.event"
+  ],
+  "covers": "over 80% of the country's nearly 72,000 Jews are murdered",
+  "says": "Nearly 72,000 Jews in 1941, more than 80 per cent murdered",
+  "sources": [
+   "https://encyclopedia.ushmm.org/content/en/article/greece",
+   "https://en.wikipedia.org/wiki/The_Holocaust_in_Greece"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "timeline.3.date"
+  ],
+  "says": "Coup of 21 April 1967; the regime fell in 1974",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Greek_junta"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "timeline.3.event"
+  ],
+  "covers": "A military junta jails, tortures and exiles its opponents; it falls in 1974, democracy returns and voters abolish the monarchy",
+  "says": "Imprisonment, torture and exile of political opponents; the fall of the junta in 1974; 69.2% voted for a republic on 8 December 1974",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Greek_junta",
+   "https://en.wikipedia.org/wiki/1974_Greek_republic_referendum",
+   "https://en.wikipedia.org/wiki/Third_Hellenic_Republic"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "timeline.4.date"
+  ],
+  "says": "1981",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Greece"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "timeline.4.event"
+  ],
+  "covers": "Joins the European Community; adopts the euro in 2001",
+  "says": "Tenth member of what is now the European Union in 1981; euro from 2001",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Greece",
+   "https://en.wikipedia.org/wiki/Greek_euro_coins"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "nationalDay"
+  ],
+  "covers": "25 March (Independence Day, marking the start of the 1821 revolution)",
+  "says": "Independence Day on 25 March, the traditional start of the War of Independence in 1821",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Public_holidays_in_Greece",
+   "https://en.wikipedia.org/wiki/Greek_War_of_Independence"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "nationalDay"
+  ],
+  "covers": "28 October is Ohi Day",
+  "says": "Ohi Day, 28 October, recalls the refusal of the Italian ultimatum of 1940",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Ohi_Day",
+   "https://en.wikipedia.org/wiki/Public_holidays_in_Greece"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "flag.meaning"
+  ],
+  "covers": "Nine blue and white stripes, said to match the nine syllables of the cry",
+  "says": "Nine stripes, by popular interpretation the nine syllables of the cry Freedom or Death",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Flag_of_Greece"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "flag.meaning"
+  ],
+  "covers": "a white cross on blue for the Orthodox faith",
+  "says": "The cross stands for Greek Orthodoxy, the established religion",
+  "sources": [
+   "https://theodora.com/world_fact_book_2024/greece/greece_government.html",
+   "https://en.wikipedia.org/wiki/Flag_of_Greece"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "flag.meaning"
+  ],
+  "covers": "The blue is often said to stand for the sea and sky.",
+  "says": "Blue and white might stand for the sky and the sea; there is no official meaning",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Flag_of_Greece"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "flag.adopted"
+  ],
+  "says": "First adopted in 1822; the present form since 1978",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Flag_of_Greece"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "coatOfArms.meaning"
+  ],
+  "covers": "A white cross on a blue shield, surrounded by two laurel branches. It is the coat of arms of the Third Hellenic Republic, used in this form since 1975, after the monarchy was abolished.",
+  "says": "White cross on a blue escutcheon between two laurel branches; the emblem of the Third Hellenic Republic, set by law on 7 June 1975",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Coat_of_arms_of_Greece",
+   "https://en.wikipedia.org/wiki/Third_Hellenic_Republic"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "anthem.native.text",
+   "anthem.native.latin",
+   "anthem.en"
+  ],
+  "says": "Hymn to Liberty, Ύμνος εις την Ελευθερίαν",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Hymn_to_Liberty"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "anthem.native.simpleEn",
+   "anthem.native.simpleRu"
+  ],
+  "says": "ˈimnos is‿tin elefθeˈɾi.an",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Hymn_to_Liberty"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "anthem.note"
+  ],
+  "covers": "Words by Dionysios Solomos (1823), written during the War of Independence; music by Nikolaos Mantzaros (1828).",
+  "says": "Poem by Dionysios Solomos, 1823; set to music by Nikolaos Mantzaros in 1828",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Hymn_to_Liberty",
+   "https://en.wikipedia.org/wiki/Dionysios_Solomos"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "anthem.note"
+  ],
+  "covers": "The poem has 158 stanzas; the first two are sung.",
+  "says": "158 stanzas; the first two are the anthem",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Hymn_to_Liberty"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "anthem.note"
+  ],
+  "covers": "Adopted as the anthem in 1865.",
+  "says": "Adopted in 1864 as the royal anthem and on 28 June 1865 as the national anthem",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Nikolaos_Mantzaros"
+  ],
+  "opened": "2026-12-23",
+  "doubtful": "The article on the anthem gives 1864; the article on the composer explains 1864 and 1865"
+ },
+ {
+  "paths": [
+   "currency.name",
+   "currency.code",
+   "currency.native.text",
+   "currency.native.latin"
+  ],
+  "says": "Greece uses the euro (EUR); Greek ευρώ",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Greece",
+   "https://en.wikipedia.org/wiki/Greek_euro_coins",
+   "https://en.wiktionary.org/wiki/ευρώ"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "currency.native.simpleEn",
+   "currency.native.simpleRu"
+  ],
+  "says": "eˈvro",
+  "sources": [
+   "https://en.wiktionary.org/wiki/ευρώ"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "currency.subunit"
+  ],
+  "says": "100 cents, on the Greek coins called lepta (ΛΕΠΤΑ)",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Greek_euro_coins"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "currency.notesFeature"
+  ],
+  "covers": "Greece adopted the euro on 1 January 2001 (cash from 2002)",
+  "says": "The euro replaced the drachma on 1 January 2001; notes and coins followed in 2002",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Modern_drachma",
+   "https://en.wikipedia.org/wiki/Greek_euro_coins"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "currency.notesFeature"
+  ],
+  "covers": "replacing the drachma, whose name goes back to ancient Greece",
+  "says": "The drachma was already a currency unit in ancient Greece",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Ancient_drachma",
+   "https://en.wikipedia.org/wiki/Modern_drachma"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "currency.notesFeature"
+  ],
+  "covers": "Greek euro coins carry their own designs, such as the owl of Athena on the 1-euro coin.",
+  "says": "The 1 euro coin shows an owl from an Athenian 4-drachma coin of the 5th century BC",
+  "sources": [
+   "https://economy-finance.ec.europa.eu/euro/euro-coins-and-notes/euro-coins/national-sides-euro-coins/greece_en",
+   "https://en.wikipedia.org/wiki/Greek_euro_coins"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "languages.0"
+  ],
+  "says": "Greek is the official language",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Greece",
+   "https://en.wikipedia.org/wiki/Languages_of_Greece"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "languages.1"
+  ],
+  "says": "Turkish is spoken by part of the Muslim minority in Western Thrace",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Languages_of_Greece",
+   "https://en.wikipedia.org/wiki/Muslim_minority_of_Greece"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "timeZones.0",
+   "callingCode",
+   "tld"
+  ],
+  "says": "UTC+2, in summer UTC+3; +30; .gr",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Greece"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "drivingSide"
+  ],
+  "says": "Traffic keeps to the right, by law since 1926",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Left-_and_right-hand_traffic"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "exports.0.item",
+   "exports.1.item",
+   "exports.2.item",
+   "exports.3.item",
+   "exports.4.item"
+  ],
+  "says": "2025: refined petroleum 21.8%, medicaments 5.4%, aluminium plates 2.9%, cheese 2.2%, electricity 2.0%, olive oil 1.9%",
+  "sources": [
+   "https://www.lloydsbanktrade.com/en/market-potential/greece/trade-profile",
+   "https://www.worldports.org/did-you-know-what-the-most-important-export-products-of-greece-are/"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "economySummary"
+  ],
+  "covers": "A service economy built on tourism, which brings in more than 30 million visitors a year",
+  "says": "Services are the largest part of the economy; 40.7 million travellers in 2024",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Economy_of_Greece",
+   "https://en.wikipedia.org/wiki/Tourism_in_Greece"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "economySummary"
+  ],
+  "covers": "Greek owners control one of the largest merchant fleets in the world",
+  "says": "The Greek-owned merchant fleet is the largest in the world, about 21% of capacity",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Economy_of_Greece",
+   "https://en.wikipedia.org/wiki/Greek_shipping"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "economySummary"
+  ],
+  "covers": "After a severe debt crisis from 2009 to 2018 the economy has been growing again.",
+  "says": "The debt crisis ran from late 2009 to August 2018; growth returned afterwards",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Greek_government-debt_crisis",
+   "https://en.wikipedia.org/wiki/Greece"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "religion.0.name",
+   "religion.0.percent",
+   "religion.1.name",
+   "religion.1.percent",
+   "religion.2.name",
+   "religion.2.percent",
+   "religionYear"
+  ],
+  "says": "Pew survey published in 2017: 90% Orthodox; about 2% Muslim; the rest is the remainder",
+  "sources": [
+   "https://www.pewresearch.org/religion/2017/05/10/religious-affiliation/",
+   "https://en.wikipedia.org/wiki/Religion_in_Greece"
+  ],
+  "opened": "2026-12-23",
+  "doubtful": "Surveys range from 81% to 90% Orthodox"
+ },
+ {
+  "paths": [
+   "ethnicGroups.0",
+   "ethnicGroups.1",
+   "ethnicGroups.2"
+  ],
+  "says": "Census 2021 by citizenship: 10,482,487 people, of whom 9,716,893 Greek and 374,927 Albanian citizens",
+  "sources": [
+   "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/cens_21ctz_r3?geo=EL&age=TOTAL&sex=T"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "nature.highestPeak.name",
+   "nature.highestPeak.native.text",
+   "nature.highestPeak.native.latin",
+   "nature.highestPeak.fact"
+  ],
+  "says": "Mytikas (Μύτικας), 2,917.727 m, the highest peak of Olympus and of Greece",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Mount_Olympus"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "nature.highestPeak.native.simpleEn",
+   "nature.highestPeak.native.simpleRu"
+  ],
+  "says": "The written accent marks the stressed syllable: Μύτικας; each letter has a regular sound",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Greek_language",
+   "https://en.wikipedia.org/wiki/Modern_Greek_phonology"
+  ],
+  "opened": "2026-12-23",
+  "rule": "In Greek spelling the written accent (tonos) marks the stressed vowel; the sounds follow the regular values of the letters."
+ },
+ {
+  "paths": [
+   "nature.highestPeak.note"
+  ],
+  "covers": "The highest peak of the Olympus massif, in the ancient myths the home of the twelve gods.",
+  "says": "Mytikas is the highest peak; in Greek mythology Olympus is the home of the gods",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Mount_Olympus"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "nature.highestPeak.note"
+  ],
+  "covers": "First climbed in 1913.",
+  "says": "First modern ascent on 2 August 1913",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Mount_Olympus"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "nature.longestRiver.name",
+   "nature.longestRiver.native.text",
+   "nature.longestRiver.native.latin",
+   "nature.longestRiver.fact"
+  ],
+  "says": "Haliacmon (Αλιάκμονας), 297 km, the longest river of Greece",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Haliacmon",
+   "https://el.wikipedia.org/wiki/Αλιάκμονας"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "nature.longestRiver.native.simpleEn",
+   "nature.longestRiver.native.simpleRu"
+  ],
+  "says": "aliˈakmonas",
+  "sources": [
+   "https://el.wiktionary.org/wiki/Αλιάκμονας"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "nature.longestRiver.note"
+  ],
+  "covers": "The longest river inside Greece; it rises near the Albanian border and flows to the Thermaic Gulf.",
+  "says": "The longest river flowing wholly in Greece, from near the Albanian border to the Thermaic Gulf",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Haliacmon",
+   "https://el.wikipedia.org/wiki/Αλιάκμονας"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "nature.longestRiver.note"
+  ],
+  "covers": "The Evros (Maritsa) is longer overall (about 480 km) but only its lower course, along the Turkish border, is Greek.",
+  "says": "The Maritsa or Evros is 480 km long; its lower course forms the border between Greece and Turkey",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Maritsa"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "nature.largestLake.name",
+   "nature.largestLake.native.text"
+  ],
+  "says": "Great Prespa Lake, Μεγάλη Πρέσπα",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Lake_Prespa"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "nature.largestLake.native.simpleEn",
+   "nature.largestLake.native.simpleRu"
+  ],
+  "says": "Μεγάλη and Πρέσπα (ˈprespa), both with a written accent",
+  "sources": [
+   "https://el.wiktionary.org/wiki/Πρέσπα",
+   "https://el.wiktionary.org/wiki/μεγάλος"
+  ],
+  "opened": "2026-12-23",
+  "rule": "In Greek spelling the written accent (tonos) marks the stressed vowel; the sounds follow the regular values of the letters."
+ },
+ {
+  "paths": [
+   "nature.largestLake.fact"
+  ],
+  "covers": "259 km² in all, about 36 km² in Greece",
+  "says": "259 km², of which 36.4 km² in Greece",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Lake_Prespa"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "nature.largestLake.note"
+  ],
+  "covers": "Shared with Albania and North Macedonia",
+  "says": "Divided among North Macedonia, Albania and Greece",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Lake_Prespa"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "nature.largestLake.note"
+  ],
+  "covers": "Greece holds only the south-eastern corner",
+  "says": "The Greek national park covers the south-eastern part of the lake; 36.4 of 259 km² is Greek",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Prespa_National_Park_(Greece)",
+   "https://en.wikipedia.org/wiki/Lake_Prespa"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "nature.largestLake.note"
+  ],
+  "covers": "The largest natural lake wholly in Greece is Trichonida (95.8 km²)",
+  "says": "The largest natural lake in Greece, 95.8 km²",
+  "sources": [
+   "https://el.wikipedia.org/wiki/Τριχωνίδα",
+   "https://en.wikipedia.org/wiki/Lake_Trichonida"
+  ],
+  "opened": "2026-12-23",
+  "doubtful": "The English article gives 98.6 km²"
+ },
+ {
+  "paths": [
+   "nature.largestLake.note"
+  ],
+  "covers": "the shared Lake Doiran (about 43 km²) is smaller",
+  "says": "43.1 km², shared with North Macedonia",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Doiran_Lake"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "nature.climate"
+  ],
+  "covers": "Mediterranean: hot, dry summers and mild, wetter winters, with snow in the mountains.",
+  "says": "Mainly Mediterranean: hot, dry summers and mild, wet winters; abundant snow in the high mountains",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Climate_of_Greece"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "nature.climate"
+  ],
+  "covers": "The north is cooler",
+  "says": "The north has a transitional climate, more continental than the south",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Climate_of_Greece"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "nature.climate"
+  ],
+  "covers": "in summer the dry meltemi wind blows over the Aegean islands",
+  "says": "Strong, dry north winds of the Aegean from mid-May to mid-September, in Greek meltemi",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Etesian"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.artists.0.name",
+   "people.artists.0.native.text"
+  ],
+  "says": "Phidias, Greek Φειδίας",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Phidias"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.artists.0.native.latin"
+  ],
+  "says": "The Greek name in the source, written in Latin letters with the accent of the Greek spelling",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Phidias"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.artists.0.native.simpleEn",
+   "people.artists.0.native.simpleRu"
+  ],
+  "says": "The written accent marks the stressed syllable: Φειδίας; each letter has a regular sound",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Greek_language",
+   "https://en.wikipedia.org/wiki/Modern_Greek_phonology"
+  ],
+  "opened": "2026-12-23",
+  "rule": "In Greek spelling the written accent (tonos) marks the stressed vowel; the sounds follow the regular values of the letters."
+ },
+ {
+  "paths": [
+   "people.artists.0.years"
+  ],
+  "says": "c. 480 to 430 BC",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Phidias"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.artists.0.knownFor"
+  ],
+  "covers": "One of the greatest sculptors of ancient Greece; led the work on the Parthenon",
+  "says": "One of the greatest ancient Greek sculptors; in charge of the Parthenon sculptures",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Phidias",
+   "https://en.wikipedia.org/wiki/Parthenon"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.artists.0.about"
+  ],
+  "covers": "Phidias was a friend of Pericles and was put in charge of the sculptures of the Parthenon.",
+  "says": "Plutarch tells of his friendship with Pericles; he directed the sculpture of the Parthenon",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Phidias",
+   "https://en.wikipedia.org/wiki/Parthenon"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.artists.0.about"
+  ],
+  "covers": "His two most famous works were lost: the 12-metre gold-and-ivory Athena in the Parthenon, and the huge seated Zeus at Olympia, one of the Seven Wonders of the Ancient World.",
+  "says": "Athena Parthenos of gold and ivory, about 11.5 to 13 m high; the seated Zeus at Olympia, one of the Seven Wonders; both lost",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Athena_Parthenos",
+   "https://en.wikipedia.org/wiki/Statue_of_Zeus_at_Olympia"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.artists.0.about"
+  ],
+  "covers": "We know them from copies and descriptions.",
+  "says": "Known from Roman copies, coins and descriptions",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Phidias",
+   "https://en.wikipedia.org/wiki/Statue_of_Zeus_at_Olympia",
+   "https://en.wikipedia.org/wiki/Athena_Parthenos"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.artists.0.about"
+  ],
+  "covers": "The Parthenon marbles in the photos were carved by his team under his direction; which parts he carved himself is not known.",
+  "says": "The frieze was carved under his direction; no surviving original can be given to him with certainty",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Parthenon_Frieze",
+   "https://en.wikipedia.org/wiki/Phidias"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.artists.0.works.0.title",
+   "people.artists.0.works.0.year"
+  ],
+  "says": "Athena Parthenos, dedicated in 438 BC",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Athena_Parthenos"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.artists.0.works.1.title",
+   "people.artists.0.works.1.year"
+  ],
+  "says": "Statue of Zeus at Olympia, about 435 BC",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Statue_of_Zeus_at_Olympia"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.artists.0.media.0.title",
+   "people.artists.0.media.0.year",
+   "people.artists.0.media.1.title",
+   "people.artists.0.media.1.year"
+  ],
+  "says": "The Parthenon frieze shows a cavalcade on the west and south sides; carved between about 443 and 437 BC",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Parthenon_Frieze"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.artists.1.name",
+   "people.artists.1.native.text"
+  ],
+  "says": "El Greco, Doménikos Theotokópoulos (Δομήνικος Θεοτοκόπουλος)",
+  "sources": [
+   "https://en.wikipedia.org/wiki/El_Greco"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.artists.1.native.latin"
+  ],
+  "says": "The Greek name in the source, written in Latin letters with the accent of the Greek spelling",
+  "sources": [
+   "https://en.wikipedia.org/wiki/El_Greco"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.artists.1.native.simpleEn",
+   "people.artists.1.native.simpleRu"
+  ],
+  "says": "ðoˈminikos θeotoˈkopulos",
+  "sources": [
+   "https://en.wikipedia.org/wiki/El_Greco"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.artists.1.years"
+  ],
+  "says": "1541 to 1614",
+  "sources": [
+   "https://en.wikipedia.org/wiki/El_Greco"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.artists.1.knownFor"
+  ],
+  "covers": "Cretan-born painter of Toledo, with long, flame-like figures and strange colours",
+  "says": "Born on Crete, worked in Toledo; known for tortuously elongated figures and fantastic colours",
+  "sources": [
+   "https://en.wikipedia.org/wiki/El_Greco"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.artists.1.about"
+  ],
+  "covers": "Born in Crete, then ruled by Venice, Doménikos Theotokópoulos trained as an icon painter, studied in Venice and Rome, and settled in Toledo in 1577.",
+  "says": "Born in Venetian Crete, a master of Post-Byzantine art; to Venice at 26, Rome in 1570, Toledo in 1577",
+  "sources": [
+   "https://en.wikipedia.org/wiki/El_Greco"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.artists.1.about"
+  ],
+  "covers": "He got his nickname, 'the Greek', in Italy.",
+  "says": "He acquired the name El Greco in Italy",
+  "sources": [
+   "https://en.wikipedia.org/wiki/El_Greco"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.artists.1.about"
+  ],
+  "covers": "His elongated figures, cold colours and glowing skies were unlike anything else in his time, and were rediscovered by painters of the 20th century.",
+  "says": "So individual that he belongs to no conventional school; appreciated again in the 20th century, a forerunner of Expressionism and Cubism",
+  "sources": [
+   "https://en.wikipedia.org/wiki/El_Greco"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.artists.1.about"
+  ],
+  "covers": "He signed his works in Greek letters.",
+  "says": "He normally signed with his full name in Greek letters",
+  "sources": [
+   "https://en.wikipedia.org/wiki/El_Greco"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.artists.1.works.0.title",
+   "people.artists.1.works.0.year",
+   "people.artists.1.media.0.title",
+   "people.artists.1.media.0.year"
+  ],
+  "says": "Painted 1586 to 1588",
+  "sources": [
+   "https://en.wikipedia.org/wiki/The_Burial_of_the_Count_of_Orgaz"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.artists.1.works.1.title",
+   "people.artists.1.works.1.year",
+   "people.artists.1.media.1.title",
+   "people.artists.1.media.1.year"
+  ],
+  "says": "About 1596 to 1600",
+  "sources": [
+   "https://en.wikipedia.org/wiki/View_of_Toledo"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.artists.1.media.2.title",
+   "people.artists.1.media.2.year"
+  ],
+  "says": "About 1610 to 1614",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Laocoön_(El_Greco)"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.artists.1.media.3.title",
+   "people.artists.1.media.3.year"
+  ],
+  "says": "1577 to 1579",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Holy_Trinity_(El_Greco)"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.artists.1.media.4.title",
+   "people.artists.1.media.4.year"
+  ],
+  "says": "1608 to 1614, also called the Vision of Saint John",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Opening_of_the_Fifth_Seal"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.artists.2.name",
+   "people.artists.2.native.text"
+  ],
+  "says": "Nikolaos Gyzis, Νικόλαος Γύζης",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Nikolaos_Gyzis"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.artists.2.native.latin"
+  ],
+  "says": "The Greek name in the source, written in Latin letters with the accent of the Greek spelling",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Nikolaos_Gyzis"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.artists.2.native.simpleEn",
+   "people.artists.2.native.simpleRu"
+  ],
+  "says": "niˈko.la.os ˈʝi.zis",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Nikolaos_Gyzis"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.artists.2.years"
+  ],
+  "says": "1842 to 1901",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Nikolaos_Gyzis"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.artists.2.knownFor"
+  ],
+  "covers": "Greece's best-known painter of the 19th century, who worked in Munich",
+  "says": "One of Greece's most important 19th-century painters; professor in Munich",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Nikolaos_Gyzis"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.artists.2.about"
+  ],
+  "covers": "Born on the island of Tinos, Gyzis studied in Athens and then in Munich, where he lived for most of his life and became a professor at the Academy.",
+  "says": "Born on Tinos; Athens School of Arts, Munich from 1865; professor at the Munich academy",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Nikolaos_Gyzis",
+   "https://www.nationalgallery.gr/en/artist/gyzis-nikolaos/"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.artists.2.about"
+  ],
+  "covers": "He painted scenes of Greek life, such as an engagement ceremony, and allegories.",
+  "says": "Genre scenes, such as the Engagement Ceremony, and later allegories",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Nikolaos_Gyzis",
+   "https://www.nationalgallery.gr/en/artist/gyzis-nikolaos/"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.artists.2.about"
+  ],
+  "covers": "'The Secret School', once on the 200-drachma banknote, shows a priest teaching children in secret during Ottoman rule, a story that many historians call a myth.",
+  "says": "The Secret School was on the 200-drachma note; many historians view the secret schools as a national myth",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Nikolaos_Gyzis",
+   "https://en.wikipedia.org/wiki/Underground_education"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.artists.2.about"
+  ],
+  "covers": "He is counted among the leading painters of the Munich School.",
+  "says": "The major representative of the Munich School",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Nikolaos_Gyzis"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.artists.2.works.0.title",
+   "people.artists.2.works.0.year",
+   "people.artists.2.media.0.title",
+   "people.artists.2.media.0.year"
+  ],
+  "says": "The Secret School, oil on canvas, 1885–86",
+  "sources": [
+   "https://www.19thc-artworldwide.org/autumn02/nikolaos-gyziss-the-secret-school-and-an-ongoing-national-discourse",
+   "https://en.wikipedia.org/wiki/Underground_education"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.artists.2.works.1.title",
+   "people.artists.2.works.1.year",
+   "people.artists.2.media.2.title",
+   "people.artists.2.media.2.year"
+  ],
+  "says": "Art and its Spirits, 1876",
+  "sources": [
+   "https://www.nationalgallery.gr/en/?p=13048"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.artists.2.media.1.title",
+   "people.artists.2.media.3.title"
+  ],
+  "says": "After the Destruction of Psara; Eros and the Painter",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Nikolaos_Gyzis"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.writers.0.name",
+   "people.writers.0.native.text"
+  ],
+  "says": "Homer, modern Greek Όμηρος",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Homer",
+   "https://en.wiktionary.org/wiki/Όμηρος"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.writers.0.native.latin"
+  ],
+  "says": "The Greek name in the source, written in Latin letters with the accent of the Greek spelling",
+  "sources": [
+   "https://en.wiktionary.org/wiki/Όμηρος"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.writers.0.native.simpleEn",
+   "people.writers.0.native.simpleRu"
+  ],
+  "says": "The written accent marks the stressed syllable: Όμηρος; each letter has a regular sound",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Greek_language",
+   "https://en.wikipedia.org/wiki/Modern_Greek_phonology"
+  ],
+  "opened": "2026-12-23",
+  "rule": "In Greek spelling the written accent (tonos) marks the stressed vowel; the sounds follow the regular values of the letters."
+ },
+ {
+  "paths": [
+   "people.writers.0.years"
+  ],
+  "says": "Possibly born about the 8th century BC",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Homer"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.writers.0.knownFor"
+  ],
+  "covers": "Traditionally the poet of the Iliad and the Odyssey, the first great works of European literature",
+  "says": "Traditionally credited as the author of the Iliad and the Odyssey, foundation works of ancient Greek literature",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Homer"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.writers.0.about"
+  ],
+  "covers": "Almost nothing certain is known about Homer; the Greeks believed he was a blind poet from Ionia, and several towns claimed his birth.",
+  "says": "Most widespread ancient story: a blind bard from Ionia, now thought legendary; Chios and Smyrna were both named as his home",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Homer"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.writers.0.about"
+  ],
+  "covers": "The Iliad tells of a few weeks in the Trojan War and the anger of Achilles",
+  "says": "The last weeks of the war; the wrath of Achilles",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Iliad"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.writers.0.about"
+  ],
+  "covers": "the Odyssey tells how Odysseus took ten years to return home to Ithaca",
+  "says": "The journey home from Troy lasts ten years",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Odyssey"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.writers.0.about"
+  ],
+  "covers": "They were passed on by singers before being written down.",
+  "says": "Most researchers believe the poems were first passed on orally",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Homer"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.writers.0.about"
+  ],
+  "covers": "Scholars still debate whether one poet or several made them.",
+  "says": "Whether the poems have one author or several is the Homeric Question",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Homeric_Question",
+   "https://en.wikipedia.org/wiki/Homer"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.writers.0.works.0.title",
+   "people.writers.0.works.1.title"
+  ],
+  "says": "Iliad and Odyssey",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Homer"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.writers.1.name",
+   "people.writers.1.native.text"
+  ],
+  "says": "Constantine P. Cavafy, Κωνσταντίνος Καβάφης",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Constantine_P._Cavafy"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.writers.1.native.latin"
+  ],
+  "says": "The Greek name in the source, written in Latin letters with the accent of the Greek spelling",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Constantine_P._Cavafy"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.writers.1.native.simpleEn",
+   "people.writers.1.native.simpleRu"
+  ],
+  "says": "konstanˈdinos; kaˈvafis",
+  "sources": [
+   "https://el.wiktionary.org/wiki/Κωνσταντίνος",
+   "https://en.wikipedia.org/wiki/Constantine_P._Cavafy"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.writers.1.years"
+  ],
+  "says": "1863 to 1933",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Constantine_P._Cavafy"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.writers.1.knownFor"
+  ],
+  "covers": "Poet of Alexandria who wrote 'Ithaka' and was little known in his lifetime",
+  "says": "Greek poet from Alexandria, author of Ithaca; hardly known in Greece until late in life",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Constantine_P._Cavafy",
+   "https://en.wikipedia.org/wiki/Ithaca_(poem)",
+   "https://poets.org/poet/c-p-cavafy"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.writers.1.about"
+  ],
+  "covers": "Cavafy was born into a Greek family in Alexandria, Egypt, and worked there for most of his life as a clerk in the Irrigation Service.",
+  "says": "Born in Alexandria to Greek parents; clerk in the Irrigation Service for thirty years",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Constantine_P._Cavafy",
+   "https://poets.org/poet/c-p-cavafy"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.writers.1.about"
+  ],
+  "covers": "He printed his poems privately and gave them to friends.",
+  "says": "He had his poems printed privately as pamphlets and gave them to friends",
+  "sources": [
+   "https://poets.org/poet/c-p-cavafy",
+   "https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/constantine-p-cavafy"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.writers.1.about"
+  ],
+  "covers": "His short, clear poems on history, memory and desire (many about the ancient and Byzantine worlds) made him one of the most important modern Greek poets.",
+  "says": "Concise poems, sorted into historical, philosophical and sensual; a major figure of modern Greek literature, sometimes considered the most distinguished Greek poet of the 20th century",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Constantine_P._Cavafy",
+   "https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/constantine-p-cavafy"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.writers.1.about"
+  ],
+  "covers": "'Ithaka' tells readers to value the journey more than the arrival.",
+  "says": "The poem stresses the journey over the destination",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Ithaca_(poem)"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.writers.1.works.0.title",
+   "people.writers.1.works.0.year"
+  ],
+  "says": "Waiting for the Barbarians, published in 1904",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Constantine_P._Cavafy"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.writers.1.works.1.title",
+   "people.writers.1.works.1.year"
+  ],
+  "says": "Ithaca, 1911",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Ithaca_(poem)",
+   "https://en.wikipedia.org/wiki/Constantine_P._Cavafy"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.writers.2.name",
+   "people.writers.2.native.text"
+  ],
+  "says": "Nikos Kazantzakis, Νίκος Καζαντζάκης",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Nikos_Kazantzakis"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.writers.2.native.latin"
+  ],
+  "says": "The Greek name in the source, written in Latin letters with the accent of the Greek spelling",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Nikos_Kazantzakis"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.writers.2.native.simpleEn",
+   "people.writers.2.native.simpleRu"
+  ],
+  "says": "ˈnikos kazanˈdzakis",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Nikos_Kazantzakis"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.writers.2.years"
+  ],
+  "says": "1883 to 1957",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Nikos_Kazantzakis"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.writers.2.knownFor"
+  ],
+  "covers": "Author of Zorba the Greek, born in Heraklion on Crete",
+  "says": "Author of Zorba the Greek, born in what is now Heraklion",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Nikos_Kazantzakis"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.writers.2.about"
+  ],
+  "covers": "Kazantzakis was a novelist, poet and philosopher who travelled widely in Europe and Asia.",
+  "says": "Novelist, poet and philosopher; stayed in Paris, Berlin, Italy, Russia, Spain, Egypt, China and Japan, among other places",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Nikos_Kazantzakis"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.writers.2.about"
+  ],
+  "covers": "Zorba the Greek (1946) tells of a young Greek intellectual and the life-loving Alexis Zorba",
+  "says": "Published in 1946; a young Greek intellectual escapes his bookish life with the help of Alexis Zorba",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Zorba_the_Greek"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.writers.2.about"
+  ],
+  "covers": "the 1964 film and Theodorakis's music made it famous worldwide",
+  "says": "The film was a considerable critical and commercial success and popularised the dance sirtaki; the instrumental is by Mikis Theodorakis",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Zorba_the_Greek_(film)",
+   "https://en.wikipedia.org/wiki/Zorba's_Dance",
+   "https://en.wikipedia.org/wiki/Nikos_Kazantzakis"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.writers.2.about"
+  ],
+  "covers": "The Catholic and Greek Orthodox Churches condemned his novel The Last Temptation of Christ",
+  "says": "Condemned by both Churches on publication",
+  "sources": [
+   "https://en.wikipedia.org/wiki/The_Last_Temptation_of_Christ_(novel)"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.writers.2.about"
+  ],
+  "covers": "the Archbishop of Athens would not let his body lie in state there",
+  "says": "The Archbishop of Athens refused; the ceremony was held in Heraklion",
+  "sources": [
+   "https://www.patrickcomerford.com/2017/10/kazantzakis-remains-international.html?m=0",
+   "https://www.iefimerida.gr/kosmos/kideia-nikos-kazantzakis-eikones"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.writers.2.about"
+  ],
+  "covers": "he is buried on the Venetian walls of Heraklion",
+  "says": "Buried on the Martinengo bastion",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Nikos_Kazantzakis"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.writers.2.about"
+  ],
+  "covers": "He was nominated for the Nobel Prize several times.",
+  "says": "Nominated in nine different years",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Nikos_Kazantzakis"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.writers.2.works.0.title",
+   "people.writers.2.works.0.year"
+  ],
+  "says": "Zorba the Greek, 1946",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Zorba_the_Greek"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.writers.2.works.1.title",
+   "people.writers.2.works.1.year"
+  ],
+  "says": "The Last Temptation of Christ, 1955",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Nikos_Kazantzakis"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.writers.2.works.2.title",
+   "people.writers.2.works.2.year"
+  ],
+  "says": "Captain Michalis, in English Freedom or Death, 1953",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Captain_Michalis"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.composers.0.name",
+   "people.composers.0.native.text"
+  ],
+  "says": "Nikolaos Mantzaros, Νικόλαος Μάντζαρος",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Nikolaos_Mantzaros"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.composers.0.native.latin"
+  ],
+  "says": "The Greek name in the source, written in Latin letters with the accent of the Greek spelling",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Nikolaos_Mantzaros"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.composers.0.native.simpleEn",
+   "people.composers.0.native.simpleRu"
+  ],
+  "says": "niˈkolaos ˈmandzaros",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Nikolaos_Mantzaros"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.composers.0.years"
+  ],
+  "says": "1795 to 1872",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Nikolaos_Mantzaros"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.composers.0.knownFor"
+  ],
+  "says": "Composer of the music of the Greek national anthem",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Nikolaos_Mantzaros",
+   "https://en.wikipedia.org/wiki/Hymn_to_Liberty"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.composers.0.about"
+  ],
+  "covers": "Born on Corfu, then ruled by Venice, Mantzaros visited Italy regularly from 1819",
+  "says": "Born in Corfu in 1795; the island was Venetian until 1797; regular visits to Italy from 1819",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Nikolaos_Mantzaros",
+   "https://en.wikipedia.org/wiki/Corfu"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.composers.0.about"
+  ],
+  "covers": "became the central figure of the Ionian Islands' 'Heptanese school' of music, which wrote in the Italian style",
+  "says": "Founder and major representative of the Ionian school (Επτανησιακή Σχολή), inspired mainly by Italian music",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Nikolaos_Mantzaros",
+   "https://en.wikipedia.org/wiki/Ionian_school_(music)"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.composers.0.about"
+  ],
+  "covers": "In 1828 he set Dionysios Solomos's poem Hymn to Liberty to music, and it became the national anthem of Greece in 1865.",
+  "says": "Set to music in 1828; national anthem on 28 June 1865",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Nikolaos_Mantzaros",
+   "https://en.wikipedia.org/wiki/Hymn_to_Liberty"
+  ],
+  "opened": "2026-12-23",
+  "doubtful": "Other pages give 1864, when it became the royal anthem"
+ },
+ {
+  "paths": [
+   "people.composers.0.about"
+  ],
+  "covers": "He founded the Philharmonic Society of Corfu in 1840.",
+  "says": "Founded on 12 September 1840 by Mantzaros",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Philharmonic_Society_of_Corfu"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.composers.0.works.0.title",
+   "people.composers.0.works.0.year"
+  ],
+  "says": "Music of the Hymn to Liberty, 1828",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Hymn_to_Liberty"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.composers.1.name",
+   "people.composers.1.native.text"
+  ],
+  "says": "Mikis Theodorakis, Μίκης Θεοδωράκης",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Mikis_Theodorakis"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.composers.1.native.latin"
+  ],
+  "says": "The Greek name in the source, written in Latin letters with the accent of the Greek spelling",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Mikis_Theodorakis"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.composers.1.native.simpleEn",
+   "people.composers.1.native.simpleRu"
+  ],
+  "says": "ˈmicis θeoðoˈracis",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Mikis_Theodorakis"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.composers.1.years"
+  ],
+  "says": "1925 to 2021",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Mikis_Theodorakis"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.composers.1.knownFor"
+  ],
+  "covers": "Composer of Zorba the Greek, who set great Greek poetry to popular music",
+  "says": "Scored Zorba the Greek; set Greek poetry to popular song",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Mikis_Theodorakis"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.composers.1.about"
+  ],
+  "covers": "Theodorakis wrote symphonic works, film scores and songs.",
+  "says": "More than 1,000 works: symphonies, ballets, film music, songs",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Mikis_Theodorakis"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.composers.1.about"
+  ],
+  "covers": "He set poems by Seferis, Elytis and Ritsos to music and brought them into everyday life, with bouzouki and folk rhythms.",
+  "says": "Epiphania (Seferis), Axion Esti (Elytis), Romiossini (Ritsos); popular style with the bouzouki",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Mikis_Theodorakis",
+   "https://www.npr.org/2021/09/02/702716101/greek-composer-and-politician-mikis-theodorakis-has-died-at-the-age-of-96"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.composers.1.about"
+  ],
+  "covers": "He wrote the music for Zorba the Greek (1964) and the film Z.",
+  "says": "Film music for Zorba the Greek (1964) and Z (1969)",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Mikis_Theodorakis"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.composers.1.about"
+  ],
+  "covers": "During the military junta (1967–74) he was jailed and his music banned; protests abroad helped free him.",
+  "says": "The junta banned his music and jailed him; a solidarity movement led by Shostakovich, Bernstein and others demanded his release; exile in 1970",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Mikis_Theodorakis",
+   "https://www.npr.org/2021/09/02/702716101/greek-composer-and-politician-mikis-theodorakis-has-died-at-the-age-of-96"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.composers.1.about"
+  ],
+  "covers": "He later served as a member of parliament.",
+  "says": "Member of parliament in 1981–86 and 1989–93, and before the junta",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Mikis_Theodorakis"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.composers.1.works.0.title",
+   "people.composers.1.works.0.year"
+  ],
+  "says": "First performance of the oratorio Axion Esti in late 1964",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Odysseas_Elytis",
+   "https://el.wikipedia.org/wiki/Μίκης_Θεοδωράκης"
+  ],
+  "opened": "2026-12-23",
+  "doubtful": "Composed in 1960, first performed in 1964"
+ },
+ {
+  "paths": [
+   "people.composers.1.works.1.title",
+   "people.composers.1.works.1.year",
+   "people.composers.1.works.2.title",
+   "people.composers.1.works.2.year"
+  ],
+  "says": "Zorba the Greek 1964; Z 1969",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Mikis_Theodorakis"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.composers.2.name",
+   "people.composers.2.native.text"
+  ],
+  "says": "Manos Hatzidakis (Hadjidakis), Μάνος Χατζιδάκις",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Manos_Hatzidakis",
+   "https://el.wikipedia.org/wiki/Μάνος_Χατζιδάκις"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.composers.2.native.latin"
+  ],
+  "says": "The Greek name in the source, written in Latin letters with the accent of the Greek spelling",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Manos_Hatzidakis"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.composers.2.native.simpleEn",
+   "people.composers.2.native.simpleRu"
+  ],
+  "says": "The written accent marks the stressed syllable: Μάνος Χατζιδάκις; each letter has a regular sound",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Greek_language",
+   "https://en.wikipedia.org/wiki/Modern_Greek_phonology"
+  ],
+  "opened": "2026-12-23",
+  "rule": "In Greek spelling the written accent (tonos) marks the stressed vowel; the sounds follow the regular values of the letters."
+ },
+ {
+  "paths": [
+   "people.composers.2.years"
+  ],
+  "says": "1925 to 1994",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Manos_Hatzidakis"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.composers.2.knownFor"
+  ],
+  "covers": "Composer who won an Oscar for the song of 'Never on Sunday'",
+  "says": "Academy Award for the song of Never on Sunday",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Manos_Hatzidakis",
+   "https://en.wikipedia.org/wiki/Never_on_Sunday"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.composers.2.about"
+  ],
+  "covers": "Born in Xanthi, Hadjidakis grew up in Athens.",
+  "says": "Born in Xanthi; moved to Athens with his mother in 1932",
+  "sources": [
+   "https://el.wikipedia.org/wiki/Μάνος_Χατζιδάκις",
+   "https://en.wikipedia.org/wiki/Manos_Hatzidakis"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.composers.2.about"
+  ],
+  "covers": "He wrote for films, theatre and the concert hall, and brought together Greek folk music, Western classical music and popular song.",
+  "says": "Music for the Art Theatre, films and concerts; joined art music with the popular song tradition",
+  "sources": [
+   "https://el.wikipedia.org/wiki/Μάνος_Χατζιδάκις",
+   "https://en.wikipedia.org/wiki/Manos_Hatzidakis"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.composers.2.about"
+  ],
+  "covers": "'Child of Piraeus', from the film Never on Sunday (1960), won the Academy Award for Best Original Song.",
+  "says": "The song won the Academy Award for Best Original Song",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Manos_Hatzidakis",
+   "https://en.wikipedia.org/wiki/Never_on_Sunday",
+   "https://el.wikipedia.org/wiki/Μάνος_Χατζιδάκις"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.composers.2.about"
+  ],
+  "covers": "He also founded the Orchestra of Colours and directed the Third Programme of Greek radio.",
+  "says": "Orchestra of Colours, 1989; director of the Third Programme 1975–82",
+  "sources": [
+   "https://el.wikipedia.org/wiki/Μάνος_Χατζιδάκις",
+   "https://en.wikipedia.org/wiki/Manos_Hatzidakis"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.composers.2.works.0.title",
+   "people.composers.2.works.0.year"
+  ],
+  "says": "Τα Παιδιά του Πειραιά from Never on Sunday, 1960",
+  "sources": [
+   "https://el.wikipedia.org/wiki/Μάνος_Χατζιδάκις",
+   "https://en.wikipedia.org/wiki/Never_on_Sunday"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.composers.2.works.1.title",
+   "people.composers.2.works.1.year"
+  ],
+  "says": "Magnus Eroticus, 1972",
+  "sources": [
+   "https://el.wikipedia.org/wiki/Μάνος_Χατζιδάκις"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.historical.0.name",
+   "people.historical.0.native.text"
+  ],
+  "says": "Pericles, Περικλής",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Pericles",
+   "https://el.wiktionary.org/wiki/Περικλής"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.historical.0.native.latin"
+  ],
+  "says": "The Greek name in the source, written in Latin letters with the accent of the Greek spelling",
+  "sources": [
+   "https://el.wiktionary.org/wiki/Περικλής"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.historical.0.native.simpleEn",
+   "people.historical.0.native.simpleRu"
+  ],
+  "says": "The written accent marks the stressed syllable: Περικλής; each letter has a regular sound",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Greek_language",
+   "https://en.wikipedia.org/wiki/Modern_Greek_phonology"
+  ],
+  "opened": "2026-12-23",
+  "rule": "In Greek spelling the written accent (tonos) marks the stressed vowel; the sounds follow the regular values of the letters."
+ },
+ {
+  "paths": [
+   "people.historical.0.years"
+  ],
+  "says": "c. 495 to 429 BC",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Pericles"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.historical.0.knownFor"
+  ],
+  "covers": "Led Athens at the height of its glory; the Parthenon was built under him",
+  "says": "Leading statesman in the golden age of Athens; started the building of the Parthenon",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Pericles"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.historical.0.about"
+  ],
+  "covers": "Pericles was the leading statesman of Athens for about 30 years.",
+  "says": "The Age of Pericles, about 461 to 429 BC",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Pericles"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.historical.0.about"
+  ],
+  "covers": "He extended democracy by paying citizens to serve on juries",
+  "says": "He introduced pay for jurors",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Pericles",
+   "https://livius.org/articles/person/pericles",
+   "https://www.history.com/articles/pericles"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.historical.0.about"
+  ],
+  "covers": "he used the money of the Delian League to rebuild the Acropolis",
+  "says": "The league treasury was moved to Athens and paid for the buildings on the Acropolis",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Delian_League",
+   "https://en.wikipedia.org/wiki/Pericles",
+   "https://www.history.com/articles/pericles"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.historical.0.about"
+  ],
+  "covers": "His friends included Phidias, Sophocles and the philosopher Anaxagoras.",
+  "says": "His circle included Phidias, Sophocles and Anaxagoras",
+  "sources": [
+   "https://livius.org/articles/person/pericles",
+   "https://www.history.com/articles/pericles",
+   "https://en.wikipedia.org/wiki/Pericles"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.historical.0.about"
+  ],
+  "covers": "He led Athens in the first years of the Peloponnesian War against Sparta and died in the plague of 429 BC.",
+  "says": "Led Athens in the first two years of the war; died in the plague in 429 BC",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Pericles"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.historical.0.about"
+  ],
+  "covers": "The period is called the Age of Pericles.",
+  "says": "The period is called the Age of Pericles",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Pericles"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.historical.1.name",
+   "people.historical.1.native.text"
+  ],
+  "says": "Alexander the Great, Μέγας Αλέξανδρος",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Alexander_the_Great",
+   "https://el.wiktionary.org/wiki/Αλέξανδρος"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.historical.1.native.latin"
+  ],
+  "says": "The Greek name in the source, written in Latin letters with the accent of the Greek spelling",
+  "sources": [
+   "https://el.wiktionary.org/wiki/Αλέξανδρος",
+   "https://el.wiktionary.org/wiki/μεγάλος"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.historical.1.native.simpleEn",
+   "people.historical.1.native.simpleRu"
+  ],
+  "says": "aˈleksanðros; Μέγας has its accent on the first syllable",
+  "sources": [
+   "https://el.wiktionary.org/wiki/Αλέξανδρος",
+   "https://en.wikipedia.org/wiki/Greek_language",
+   "https://en.wikipedia.org/wiki/Modern_Greek_phonology"
+  ],
+  "opened": "2026-12-23",
+  "rule": "In Greek spelling the written accent (tonos) marks the stressed vowel; the sounds follow the regular values of the letters."
+ },
+ {
+  "paths": [
+   "people.historical.1.years"
+  ],
+  "says": "356 to 323 BC",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Alexander_the_Great"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.historical.1.knownFor"
+  ],
+  "covers": "King of Macedon who built an empire from Greece to India",
+  "says": "King of Macedon; his empire stretched from Greece to north-western India",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Alexander_the_Great"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.historical.1.about"
+  ],
+  "covers": "Alexander became king of Macedon at 20, after the murder of his father Philip II. He had been taught by Aristotle.",
+  "says": "King at 20 after the murder of Philip II; taught by Aristotle until the age of 16",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Alexander_the_Great"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.historical.1.about"
+  ],
+  "covers": "In 13 years he conquered the Persian Empire, Egypt and lands as far as the Indus, and never lost a major battle.",
+  "says": "He conquered the Achaemenid Empire and Egypt and reached the Indus; undefeated in battle; king from 336 to 323 BC",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Alexander_the_Great"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.historical.1.about"
+  ],
+  "covers": "He died in Babylon at 32.",
+  "says": "Died in Babylon aged 32",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Alexander_the_Great"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.historical.1.about"
+  ],
+  "covers": "His empire fell apart, but Greek language and culture spread across the Middle East for centuries after him.",
+  "says": "His empire broke up in wars between his generals; Greek culture and language spread in the Hellenistic age",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Alexander_the_Great"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.historical.1.about"
+  ],
+  "covers": "He was born in Pella, in the kingdom of Macedon in northern Greece",
+  "says": "Born in Pella, the capital of Macedon",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Alexander_the_Great"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.historical.1.about"
+  ],
+  "covers": "most scholars see ancient Macedonian as a form of Greek",
+  "says": "Usually classified as a dialect of Northwest Greek",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Ancient_Macedonians",
+   "https://en.wikipedia.org/wiki/Ancient_Macedonian_language"
+  ],
+  "opened": "2026-12-23",
+  "doubtful": "A minority see it as a separate, related language"
+ },
+ {
+  "paths": [
+   "people.historical.2.name",
+   "people.historical.2.native.text"
+  ],
+  "says": "Eleftherios Venizelos, Ελευθέριος Βενιζέλος",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Eleftherios_Venizelos"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.historical.2.native.latin"
+  ],
+  "says": "The Greek name in the source, written in Latin letters with the accent of the Greek spelling",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Eleftherios_Venizelos"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.historical.2.native.simpleEn",
+   "people.historical.2.native.simpleRu"
+  ],
+  "says": "elefˈθeri.os veniˈzelos",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Eleftherios_Venizelos"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.historical.2.years"
+  ],
+  "says": "1864 to 1936",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Eleftherios_Venizelos"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.historical.2.knownFor"
+  ],
+  "covers": "Cretan statesman and several times prime minister, who greatly enlarged Greece",
+  "says": "Cretan statesman, prime minister several times; Greece doubled its area and population",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Eleftherios_Venizelos"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.historical.2.about"
+  ],
+  "covers": "Born in Crete, then part of the Ottoman Empire, Venizelos led the island's union with Greece in 1913.",
+  "says": "Born on Crete under Ottoman rule; union with Greece in 1913",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Eleftherios_Venizelos",
+   "https://en.wikipedia.org/wiki/Cretan_State"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.historical.2.about"
+  ],
+  "covers": "As prime minister between 1910 and 1933 he reformed the army and state, led Greece through the Balkan Wars and the First World War, and won large new territories at the peace conferences.",
+  "says": "Prime minister 1910–1920 and 1928–33; reforms of army and state; Balkan Wars, First World War, gains by the peace treaties",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Eleftherios_Venizelos"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.historical.2.about"
+  ],
+  "covers": "His struggle with King Constantine I split the country.",
+  "says": "The conflict with King Constantine I led to the National Schism",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Eleftherios_Venizelos"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.historical.2.about"
+  ],
+  "covers": "After the defeat in Asia Minor in 1922 he signed the Treaty of Lausanne.",
+  "says": "He represented Greece at the negotiations for the Treaty of Lausanne after the defeat in Asia Minor",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Eleftherios_Venizelos"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.historical.2.about"
+  ],
+  "covers": "The quarrel between his supporters and the royalists lasted for decades.",
+  "says": "The struggle polarised royalists and Venizelists for decades",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Eleftherios_Venizelos"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.directors.0.name",
+   "people.directors.0.native.text"
+  ],
+  "says": "Theodoros (Theo) Angelopoulos, Θόδωρος Αγγελόπουλος",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Theo_Angelopoulos"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.directors.0.native.latin"
+  ],
+  "says": "The Greek name in the source, written in Latin letters with the accent of the Greek spelling",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Theo_Angelopoulos"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.directors.0.native.simpleEn",
+   "people.directors.0.native.simpleRu"
+  ],
+  "says": "The written accent marks the stressed syllable: Θόδωρος Αγγελόπουλος; each letter has a regular sound",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Greek_language",
+   "https://en.wikipedia.org/wiki/Modern_Greek_phonology"
+  ],
+  "opened": "2026-12-23",
+  "rule": "In Greek spelling the written accent (tonos) marks the stressed vowel; the sounds follow the regular values of the letters."
+ },
+ {
+  "paths": [
+   "people.directors.0.years"
+  ],
+  "says": "1935 to 2012",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Theo_Angelopoulos"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.directors.0.knownFor"
+  ],
+  "covers": "Made slow, poetic films about Greek history; won the Palme d'Or",
+  "says": "Slow films with long takes on 20th-century Greek history; Palme d’Or 1998",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Theo_Angelopoulos",
+   "https://en.wikipedia.org/wiki/Eternity_and_a_Day"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.directors.0.about"
+  ],
+  "covers": "Angelopoulos made films with very long takes and moving cameras, in which Greek history of the 20th century is seen through wandering travellers, exiles and borders.",
+  "says": "Long takes and slight movement; recurring themes are migration, flight from home and return, and the history of 20th-century Greece; a Trilogy of Borders",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Theo_Angelopoulos"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.directors.0.about"
+  ],
+  "covers": "'The Travelling Players' (1975), four hours long, follows a theatre troupe from 1939 to 1952.",
+  "says": "1975, 230 minutes, Greece from 1939 to 1952",
+  "sources": [
+   "https://en.wikipedia.org/wiki/The_Travelling_Players"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.directors.0.about"
+  ],
+  "covers": "'Eternity and a Day' won the Palme d'Or at Cannes in 1998.",
+  "says": "Palme d’Or at the Cannes festival of 1998",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Eternity_and_a_Day"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.directors.0.about"
+  ],
+  "covers": "He died in 2012 on the set of his last film, struck by a motorcycle.",
+  "says": "Hit by a motorcycle in January 2012 while filming The Other Sea",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Theo_Angelopoulos"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.directors.0.works.0.title",
+   "people.directors.0.works.0.year"
+  ],
+  "says": "The Travelling Players, 1975",
+  "sources": [
+   "https://en.wikipedia.org/wiki/The_Travelling_Players"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.directors.0.works.1.title",
+   "people.directors.0.works.1.year"
+  ],
+  "says": "Landscape in the Mist, 1988",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Landscape_in_the_Mist"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.directors.0.works.2.title",
+   "people.directors.0.works.2.year"
+  ],
+  "says": "Eternity and a Day, 1998",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Eternity_and_a_Day"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.directors.1.name",
+   "people.directors.1.native.text"
+  ],
+  "says": "Michael Cacoyannis, Μιχάλης Κακογιάννης",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Michael_Cacoyannis"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.directors.1.native.latin"
+  ],
+  "says": "The Greek name in the source, written in Latin letters with the accent of the Greek spelling",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Michael_Cacoyannis"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.directors.1.native.simpleEn",
+   "people.directors.1.native.simpleRu"
+  ],
+  "says": "The written accent marks the stressed syllable: Μιχάλης Κακογιάννης; each letter has a regular sound",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Greek_language",
+   "https://en.wikipedia.org/wiki/Modern_Greek_phonology"
+  ],
+  "opened": "2026-12-23",
+  "rule": "In Greek spelling the written accent (tonos) marks the stressed vowel; the sounds follow the regular values of the letters."
+ },
+ {
+  "paths": [
+   "people.directors.1.years"
+  ],
+  "says": "11 June 1921 to 25 July 2011",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Michael_Cacoyannis",
+   "https://el.wikipedia.org/wiki/Μιχάλης_Κακογιάννης"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.directors.1.knownFor"
+  ],
+  "covers": "Directed Zorba the Greek and film versions of Greek tragedies",
+  "says": "Best known for Zorba the Greek; filmed Electra, The Trojan Women and Iphigenia",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Michael_Cacoyannis"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.directors.1.about"
+  ],
+  "covers": "Born in Cyprus and trained in London, Cacoyannis moved to Athens in 1952 to make films.",
+  "says": "Born in Limassol; London from 1939, acting at the Old Vic; moved to Athens in 1952 to work in film",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Michael_Cacoyannis"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.directors.1.about"
+  ],
+  "covers": "'Zorba the Greek' (1964), with Anthony Quinn, was nominated for seven Academy Awards, including Best Director, and won three.",
+  "says": "Seven nominations in the table, among them Best Director; three awards won",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Zorba_the_Greek_(film)"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.directors.1.about"
+  ],
+  "covers": "He also filmed Euripides: Electra, The Trojan Women and Iphigenia, and later directed opera and stage productions.",
+  "says": "Electra (1962), The Trojan Women and Iphigenia (1977) after Euripides; dozens of plays and operas on stage",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Michael_Cacoyannis",
+   "https://en.wikipedia.org/wiki/Iphigenia_(film)"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.directors.1.works.0.title",
+   "people.directors.1.works.0.year"
+  ],
+  "says": "Stella, 1955",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Stella_(1955_film)"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.directors.1.works.1.title",
+   "people.directors.1.works.1.year"
+  ],
+  "says": "Zorba the Greek, 1964",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Zorba_the_Greek_(film)"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.directors.1.works.2.title",
+   "people.directors.1.works.2.year"
+  ],
+  "says": "Iphigenia, 1977",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Iphigenia_(film)"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.directors.2.name",
+   "people.directors.2.native.text"
+  ],
+  "says": "Yorgos Lanthimos, Γιώργος Λάνθιμος",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Yorgos_Lanthimos"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.directors.2.native.latin"
+  ],
+  "says": "The Greek name in the source, written in Latin letters with the accent of the Greek spelling",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Yorgos_Lanthimos"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.directors.2.native.simpleEn",
+   "people.directors.2.native.simpleRu"
+  ],
+  "says": "The written accent marks the stressed syllable: Γιώργος Λάνθιμος; each letter has a regular sound",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Greek_language",
+   "https://en.wikipedia.org/wiki/Modern_Greek_phonology"
+  ],
+  "opened": "2026-12-23",
+  "rule": "In Greek spelling the written accent (tonos) marks the stressed vowel; the sounds follow the regular values of the letters."
+ },
+ {
+  "paths": [
+   "people.directors.2.years"
+  ],
+  "says": "Born 23 September 1973",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Yorgos_Lanthimos"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.directors.2.knownFor"
+  ],
+  "covers": "Greek director of strange, darkly funny films such as Poor Things",
+  "says": "Greek director of absurdist dark comedies, among them Poor Things",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Yorgos_Lanthimos",
+   "https://en.wikipedia.org/wiki/Poor_Things_(film)"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.directors.2.about"
+  ],
+  "covers": "Born in Athens, Lanthimos began with advertisements and music videos.",
+  "says": "Born in Athens; began in experimental theatre, advertising and music videos",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Yorgos_Lanthimos"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.directors.2.about"
+  ],
+  "covers": "His film 'Dogtooth' (2009) was nominated for the Academy Award for Best International Feature (then 'Foreign Language Film') for Greece, and led a wave called the 'Greek Weird Wave'.",
+  "says": "Dogtooth (2009) was nominated for Best Foreign Language Film; the Greek Weird Wave",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Dogtooth_(film)",
+   "https://en.wikipedia.org/wiki/Yorgos_Lanthimos",
+   "https://en.wikipedia.org/wiki/Cinema_of_Greece"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.directors.2.about"
+  ],
+  "covers": "He has since made English-language films: 'The Lobster', 'The Favourite' and 'Poor Things', which won the Golden Lion in Venice in 2023 and four Oscars.",
+  "says": "The Lobster, The Favourite, Poor Things: Golden Lion in 2023 and four Academy Awards",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Yorgos_Lanthimos",
+   "https://en.wikipedia.org/wiki/Poor_Things_(film)"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.directors.2.works.0.title",
+   "people.directors.2.works.0.year",
+   "people.directors.2.works.1.title",
+   "people.directors.2.works.1.year",
+   "people.directors.2.works.2.title",
+   "people.directors.2.works.2.year"
+  ],
+  "says": "Dogtooth 2009, The Favourite 2018, Poor Things 2023",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Yorgos_Lanthimos"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.0.name",
+   "wonders.0.native.text"
+  ],
+  "says": "Acropolis of Athens, Ακρόπολη",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Acropolis_of_Athens",
+   "https://el.wiktionary.org/wiki/ακρόπολη"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.0.native.latin"
+  ],
+  "says": "The Greek name in the source, written in Latin letters with the accent of the Greek spelling",
+  "sources": [
+   "https://el.wiktionary.org/wiki/ακρόπολη"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.0.native.simpleEn",
+   "wonders.0.native.simpleRu"
+  ],
+  "says": "aˈkropoli",
+  "sources": [
+   "https://el.wiktionary.org/wiki/ακρόπολη"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.0.lat",
+   "wonders.0.lon"
+  ],
+  "says": "Parthenon 37.9715, 23.7266; Acropolis 37.971667, 23.726111",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Parthenon",
+   "https://en.wikipedia.org/wiki/Acropolis_of_Athens"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.0.location"
+  ],
+  "covers": "on a rocky hill above the centre of Athens",
+  "says": "On a rocky outcrop above the city of Athens",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Acropolis_of_Athens"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.0.about"
+  ],
+  "covers": "The 'high city' of Athens, crowned by the Parthenon, a temple to Athena built in marble.",
+  "says": "From akron, highest point, and polis, city; the Parthenon is a temple of Athena in marble",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Acropolis_of_Athens",
+   "https://en.wikipedia.org/wiki/Parthenon"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.0.about"
+  ],
+  "covers": "Pericles's rebuilding in the 5th century BC also gave it the Propylaea gateway, the small temple of Athena Nike and the Erechtheion with its Caryatid statues.",
+  "says": "Pericles's programme of the 5th century BC: Parthenon, Propylaea, Erechtheion, temple of Athena Nike",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Acropolis_of_Athens"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.0.about"
+  ],
+  "covers": "The site is the best-known symbol of ancient Greece and of democracy.",
+  "says": "The Parthenon is an enduring symbol of ancient Greece, democracy and Western civilisation",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Parthenon"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.0.about"
+  ],
+  "covers": "Many original sculptures are in the Acropolis Museum at its foot",
+  "says": "The museum by the south-eastern slope holds the finds of the Acropolis, with the Parthenon marbles on the top floor",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Acropolis_Museum"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.0.about"
+  ],
+  "covers": "the British Museum also holds a large part of the Parthenon marbles, which Greece asks to be returned",
+  "says": "Held in the British Museum; Greece formally asked for their return in 1983",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Elgin_Marbles"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.0.built"
+  ],
+  "says": "Building of the Parthenon began in 447 BC; decoration went on until 432 BC",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Parthenon"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.0.builtBy"
+  ],
+  "covers": "Pericles, with the architects Iktinos and Kallikrates and the sculptor Phidias",
+  "says": "Iktinos and Kallikrates were the architects, Phidias directed the sculpture, Pericles began the project",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Parthenon",
+   "https://en.wikipedia.org/wiki/Pericles"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.0.keyFact"
+  ],
+  "covers": "Visited by millions every year",
+  "says": "More than 4.6 million visitors in 2025 according to ELSTAT",
+  "sources": [
+   "https://kuwaittimes.com/article/54675/lifestyle/acropolis-upgrades-fail-to-sway-overtourism-critics/"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.0.keyFact"
+  ],
+  "covers": "the Parthenon was a church and a mosque before a Venetian shell blew up the roof in 1687",
+  "says": "Church, then mosque; on 26 September 1687 a Venetian bombardment set off the gunpowder stored inside",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Parthenon"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.0.unesco.listed",
+   "wonders.0.unesco.year"
+  ],
+  "says": "Acropolis, Athens: 1987",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_World_Heritage_Sites_in_Greece"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.1.name",
+   "wonders.1.native.text"
+  ],
+  "says": "Delphi, Δελφοί",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Delphi",
+   "https://en.wiktionary.org/wiki/Δελφοί"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.1.native.latin"
+  ],
+  "says": "The Greek name in the source, written in Latin letters with the accent of the Greek spelling",
+  "sources": [
+   "https://en.wiktionary.org/wiki/Δελφοί"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.1.native.simpleEn",
+   "wonders.1.native.simpleRu"
+  ],
+  "says": "ðelˈfi",
+  "sources": [
+   "https://en.wiktionary.org/wiki/Δελφοί"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.1.lat",
+   "wonders.1.lon"
+  ],
+  "says": "38.4823, 22.5013",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Delphi"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.1.location"
+  ],
+  "says": "On the slope of Mount Parnassus in central Greece",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Delphi"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.1.about"
+  ],
+  "covers": "The ancient Greeks thought Delphi was the centre of the world.",
+  "says": "The Greeks took Delphi for the centre of the world",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Delphi"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.1.about"
+  ],
+  "covers": "Here the priestess Pythia gave the oracle of Apollo, and rulers from as far away as Lydia sent gifts and asked about wars and colonies.",
+  "says": "The Pythia spoke for Apollo; consulted before wars and the founding of colonies; Croesus of Lydia sent rich gifts",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Delphi",
+   "https://en.wikipedia.org/wiki/Pythia",
+   "https://en.wikipedia.org/wiki/Croesus"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.1.about"
+  ],
+  "covers": "The site has the Temple of Apollo, a theatre and a stadium above it, and the round Tholos.",
+  "says": "Theatre up the hill from the temple, the stadium higher still; the circular Tholos",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Delphi"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.1.about"
+  ],
+  "covers": "The 'Charioteer', a bronze statue in the museum, is one of the masterpieces of Greek art.",
+  "says": "Bronze statue in the museum, one of the finest works of the Severe style",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Charioteer_of_Delphi"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.1.built"
+  ],
+  "says": "The Pythia was established by the 8th century BC at the latest",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Pythia"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.1.keyFact"
+  ],
+  "covers": "Games called the Pythian Games were held here every four years",
+  "says": "The Pythian Games took place every four years",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Delphi"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.1.unesco.listed",
+   "wonders.1.unesco.year"
+  ],
+  "says": "Delphi: 1987",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_World_Heritage_Sites_in_Greece"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.2.name",
+   "wonders.2.native.text"
+  ],
+  "says": "Meteora, Μετέωρα",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Meteora"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.2.native.latin"
+  ],
+  "says": "The Greek name in the source, written in Latin letters with the accent of the Greek spelling",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Meteora"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.2.native.simpleEn",
+   "wonders.2.native.simpleRu"
+  ],
+  "says": "meˈteora",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Meteora"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.2.lat",
+   "wonders.2.lon"
+  ],
+  "says": "39°42′51″ N, 21°37′52″ E",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Meteora"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.2.location"
+  ],
+  "covers": "near Kalambaka, Thessaly, in the north of central Greece",
+  "says": "Between Kalabaka and Kastraki at the north-western edge of the Plain of Thessaly",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Meteora"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.2.about"
+  ],
+  "covers": "Monasteries built on top of tall, smooth sandstone pillars, up to 400 m high.",
+  "says": "Monasteries on sandstone pillars, more than 400 m high",
+  "sources": [
+   "https://worldheritageoutlook.iucn.org/node/1032",
+   "https://en.wikipedia.org/wiki/Meteora"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.2.about"
+  ],
+  "covers": "Hermits lived in the caves from the 11th century, and monks built monasteries from the 14th century to escape danger",
+  "says": "Monks in the caves by the 11th century; monasteries from the 1300s, when the monks looked for a refuge from Turkish attacks",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Meteora",
+   "https://worldheritageoutlook.iucn.org/node/1032"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.2.about"
+  ],
+  "covers": "supplies and people were once hauled up in nets",
+  "says": "Large nets hauled up goods and people",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Meteora"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.2.about"
+  ],
+  "covers": "Of the 24 that were built, six are still home to monks and nuns today.",
+  "says": "24 built, six still active, four for monks and two for nuns",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Meteora"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.2.about"
+  ],
+  "covers": "The name means 'in the air'.",
+  "says": "Suspended in the air",
+  "sources": [
+   "https://worldheritageoutlook.iucn.org/node/1032"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.2.built"
+  ],
+  "says": "Monasteries from the 14th to the 16th century",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Meteora"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.2.keyFact"
+  ],
+  "says": "Six are still active",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Meteora"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.2.unesco.listed",
+   "wonders.2.unesco.year"
+  ],
+  "says": "Meteora: 1988",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_World_Heritage_Sites_in_Greece",
+   "https://en.wikipedia.org/wiki/Meteora"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.3.name",
+   "wonders.3.native.text"
+  ],
+  "says": "Santorini, Σαντορίνη",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Santorini"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.3.native.latin"
+  ],
+  "says": "The Greek name in the source, written in Latin letters with the accent of the Greek spelling",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Santorini"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.3.native.simpleEn",
+   "wonders.3.native.simpleRu"
+  ],
+  "says": "sa(n)doˈrini",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Santorini"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.3.lat",
+   "wonders.3.lon"
+  ],
+  "says": "36.415, 25.4325",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Santorini"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.3.location"
+  ],
+  "says": "Island of the Cyclades in the southern Aegean",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Santorini"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.3.about"
+  ],
+  "covers": "A ring of cliffs around a flooded volcanic crater (caldera), formed when a huge eruption blew the island apart around 1600 BC.",
+  "says": "A flooded caldera left by the Minoan eruption of about 1600 BC",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Santorini",
+   "https://en.wikipedia.org/wiki/Minoan_eruption"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.3.about"
+  ],
+  "covers": "The white villages of Fira and Oia perch on the rim, high above the sea, with blue-domed churches.",
+  "says": "Fira on the edge of the 400 m caldera; Oia with white houses and blue-domed churches",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Fira",
+   "https://en.wikipedia.org/wiki/Oia,_Greece"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.3.about"
+  ],
+  "covers": "The eruption buried the Bronze Age town of Akrotiri under ash",
+  "says": "Destroyed in the eruption and buried in ash",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Akrotiri_(prehistoric_city)"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.3.about"
+  ],
+  "covers": "some think it harmed the Minoan civilisation",
+  "says": "One theory links the eruption to the decline of the Minoans",
+  "sources": [
+   "https://courses.ems.psu.edu/earth107/node/1611",
+   "https://en.wikipedia.org/wiki/Minoan_eruption"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.3.about"
+  ],
+  "covers": "It is also the origin of the legend of Atlantis, in some people's view.",
+  "says": "It has been suggested that the eruption is the source of the legend of Atlantis",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Santorini"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.3.keyFact"
+  ],
+  "covers": "The volcano is still active; the last eruption was in 1950",
+  "says": "Active volcano; the latest eruption was in 1950",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Santorini",
+   "https://en.wikipedia.org/wiki/Nea_Kameni"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.4.name",
+   "wonders.4.native.text"
+  ],
+  "says": "Knossos, Κνωσός",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Knossos",
+   "https://el.wiktionary.org/wiki/Κνωσός"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.4.native.latin"
+  ],
+  "says": "The Greek name in the source, written in Latin letters with the accent of the Greek spelling",
+  "sources": [
+   "https://el.wiktionary.org/wiki/Κνωσός"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.4.native.simpleEn",
+   "wonders.4.native.simpleRu"
+  ],
+  "says": "knoˈsos",
+  "sources": [
+   "https://el.wiktionary.org/wiki/Κνωσός"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.4.lat",
+   "wonders.4.lon"
+  ],
+  "says": "35.29806, 25.16306",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Knossos"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.4.location"
+  ],
+  "says": "About 5 km south-east of Heraklion",
+  "sources": [
+   "https://el.wikipedia.org/wiki/Ηράκλειο",
+   "https://en.wikipedia.org/wiki/Knossos"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.4.about"
+  ],
+  "covers": "The palace of the Minoan kings, the centre of the first advanced civilisation in Europe.",
+  "says": "Largest and best-known centre of the Minoan civilisation, often regarded as the first in Europe",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Knossos",
+   "https://en.wikipedia.org/wiki/Minoan_civilization"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.4.about"
+  ],
+  "covers": "With its many rooms around a central courtyard, it may have inspired the myth of the Labyrinth and the Minotaur.",
+  "says": "About 130 rooms around a central court; later Greek tradition remembered the complex plan as the Labyrinth",
+  "sources": [
+   "https://library.biblicalarchaeology.org/?p=10232",
+   "https://www.livescience.com/27955-knossos-palace-of-the-minoans.html",
+   "https://en.wikipedia.org/wiki/Knossos"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.4.about"
+  ],
+  "covers": "The British archaeologist Arthur Evans dug it up from 1900 and rebuilt parts in concrete, in bright colours, which is still debated.",
+  "says": "Large-scale excavation from 1900; reconstructions in reinforced concrete and colour, criticised for going beyond the evidence",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Knossos"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.4.about"
+  ],
+  "covers": "Visitors see the throne room and copies of the colourful frescoes.",
+  "says": "The Throne Room is one of the most visited areas; the griffin and dolphin frescoes on the site are reconstructions",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Knossos",
+   "https://www.livescience.com/27955-knossos-palace-of-the-minoans.html"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.4.built"
+  ],
+  "says": "First palace about 1900 BC",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Knossos"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.4.keyFact"
+  ],
+  "covers": "Part of the Minoan Palatial Centres, listed by UNESCO in 2025",
+  "says": "Listed in 2025 as part of the Minoan Palatial Centres",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Knossos",
+   "https://en.wikipedia.org/wiki/List_of_World_Heritage_Sites_in_Greece"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.4.unesco.listed",
+   "wonders.4.unesco.year"
+  ],
+  "says": "Minoan Palatial Centres: 2025",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_World_Heritage_Sites_in_Greece",
+   "https://en.wikipedia.org/wiki/Knossos"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.5.name",
+   "wonders.5.native.text"
+  ],
+  "says": "Olympia, Archaia Olympia (Ancient Olympia), Αρχαία Ολυμπία",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Olympia,_Greece"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.5.native.latin"
+  ],
+  "says": "The Greek name in the source, written in Latin letters with the accent of the Greek spelling",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Olympia,_Greece"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.5.native.simpleEn",
+   "wonders.5.native.simpleRu"
+  ],
+  "says": "arˈçeos, feminine arˈçea; olimˈbia",
+  "sources": [
+   "https://el.wiktionary.org/wiki/αρχαίος",
+   "https://el.wiktionary.org/wiki/Ολυμπία"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.5.lat",
+   "wonders.5.lon"
+  ],
+  "says": "37.63833, 21.63",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Olympia,_Greece"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.5.location"
+  ],
+  "says": "In Elis, in the western Peloponnese",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Olympia,_Greece"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.5.about"
+  ],
+  "covers": "The sanctuary of Zeus where the Olympic Games were held every four years from 776 BC (by tradition) until the late 4th century AD, when they were banned.",
+  "says": "Sanctuary of Zeus; games every four years, by tradition from 776 BC, until the ban under Theodosius in the 390s",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Olympia,_Greece",
+   "https://en.wikipedia.org/wiki/Ancient_Olympic_Games"
+  ],
+  "opened": "2026-12-23",
+  "doubtful": "The last recorded games were in AD 393; some games may have been held later, until Theodosius II"
+ },
+ {
+  "paths": [
+   "wonders.5.about"
+  ],
+  "covers": "The temple of Zeus held Phidias's giant statue, one of the Seven Wonders",
+  "says": "The temple housed the statue of Zeus by Phidias",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Temple_of_Zeus,_Olympia",
+   "https://en.wikipedia.org/wiki/Statue_of_Zeus_at_Olympia"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.5.about"
+  ],
+  "covers": "the stadium still has its starting line",
+  "says": "The stadium has start and end lines marked by stone kerbs",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Olympia,_Greece"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.5.about"
+  ],
+  "covers": "Earthquakes and floods buried the site, and it was dug up from 1875.",
+  "says": "Earthquakes and floods; up to 8 m of river deposits; German excavations from 1875",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Olympia,_Greece",
+   "https://en.wikipedia.org/wiki/Temple_of_Zeus,_Olympia"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.5.about"
+  ],
+  "covers": "The flame for the modern Olympic Games is still lit here with a mirror and the sun.",
+  "says": "The flame is lit with a parabolic mirror and the rays of the sun",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Olympic_flame"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.5.built"
+  ],
+  "says": "Offerings from the 10th century BC; temples and buildings up to the 4th century BC",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Olympia,_Greece"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.5.keyFact"
+  ],
+  "covers": "The flame for the Summer Olympics has been lit here since 1936",
+  "says": "First lighting on 20 July 1936 for the Games in Berlin",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Olympic_flame"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.5.unesco.listed",
+   "wonders.5.unesco.year"
+  ],
+  "says": "Olympia: 1989",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_World_Heritage_Sites_in_Greece"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.6.name",
+   "wonders.6.native.text"
+  ],
+  "says": "Mycenae, Μυκήνες",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Mycenae",
+   "https://en.wiktionary.org/wiki/Μυκήνες"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.6.native.latin"
+  ],
+  "says": "The Greek name in the source, written in Latin letters with the accent of the Greek spelling",
+  "sources": [
+   "https://en.wiktionary.org/wiki/Μυκήνες"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.6.native.simpleEn",
+   "wonders.6.native.simpleRu"
+  ],
+  "says": "miˈcines",
+  "sources": [
+   "https://en.wiktionary.org/wiki/Μυκήνες"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.6.lat",
+   "wonders.6.lon"
+  ],
+  "says": "37.730833, 22.756111",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Mycenae",
+   "https://www.wikidata.org/wiki/Q132564"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.6.location"
+  ],
+  "says": "In the north-eastern Peloponnese, 11 km north of Argos",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Mycenae"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.6.about"
+  ],
+  "covers": "A fortress city that gave its name to the Mycenaean civilisation, which ruled Greece in the late Bronze Age.",
+  "says": "A military stronghold that dominated much of southern Greece; the period from about 1600 to 1100 BC is named after it",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Mycenae",
+   "https://en.wikipedia.org/wiki/Mycenaean_Greece"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.6.about"
+  ],
+  "covers": "In myth it was the kingdom of Agamemnon, leader of the Greeks at Troy.",
+  "says": "Agamemnon, king of Mycenae, leads the Greeks against Troy",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Trojan_War",
+   "https://en.wikipedia.org/wiki/Mycenae"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.6.about"
+  ],
+  "covers": "The Lion Gate, the huge stones of the walls and the beehive tombs are the sights.",
+  "says": "Lion Gate, Cyclopean walls, tholos tombs such as the Treasury of Atreus",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Mycenae"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.6.about"
+  ],
+  "covers": "In 1876 Heinrich Schliemann found rich shaft graves with gold masks, one of which he called 'the mask of Agamemnon'; it dates from about 300 years before any Trojan War.",
+  "says": "Schliemann found the shaft graves in 1876; the mask is more than 300 years older than the supposed date of the Trojan War",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Mycenae",
+   "https://en.wikipedia.org/wiki/Mask_of_Agamemnon"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.6.built"
+  ],
+  "says": "Citadel at its height in 1350 BC; Lion Gate about 1250 BC; walls and palace of the 14th and 13th centuries",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Mycenae",
+   "https://en.wikipedia.org/wiki/Lion_Gate"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.6.keyFact"
+  ],
+  "covers": "The Lion Gate carries the only surviving monumental sculpture of the Mycenaeans",
+  "says": "The sole surviving monumental piece of Mycenaean sculpture",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Lion_Gate"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.6.unesco.listed",
+   "wonders.6.unesco.year"
+  ],
+  "says": "Archaeological Sites of Mycenae and Tiryns: 1999",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_World_Heritage_Sites_in_Greece"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.7.name",
+   "wonders.7.native.text"
+  ],
+  "says": "Mount Olympus, Όλυμπος",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Mount_Olympus"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.7.native.latin"
+  ],
+  "says": "The Greek name in the source, written in Latin letters with the accent of the Greek spelling",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Mount_Olympus"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.7.native.simpleEn",
+   "wonders.7.native.simpleRu"
+  ],
+  "says": "ˈoli(m)bos",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Mount_Olympus",
+   "https://en.wiktionary.org/wiki/Όλυμπος"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.7.lat",
+   "wonders.7.lon"
+  ],
+  "says": "40.08556, 22.35861",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Mount_Olympus"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.7.location"
+  ],
+  "covers": "on the border of Thessaly and Macedonia, near the Aegean coast",
+  "says": "On the border between Thessaly and Macedonia, near the Thermaic Gulf of the Aegean",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Mount_Olympus"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.7.about"
+  ],
+  "covers": "The highest mountain in Greece, whose peaks were said to be the home of the twelve Olympian gods, with Zeus's throne on the peak called Stefani.",
+  "says": "Highest mountain in Greece, home of the Greek gods in myth; the peak Stefani is called the Throne of Zeus",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Mount_Olympus"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.7.about"
+  ],
+  "covers": "The massif rises almost directly from the sea to 2,917 m, in rock, gorges and forests of beech and pine.",
+  "says": "The sea is 18 km from Litochoro; an isolated massif almost 3,000 m high with gorges and forests of beech, fir and pine",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Mount_Olympus"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.7.about"
+  ],
+  "covers": "Mount Olympus was Greece's first national park (1938) and is a UNESCO biosphere reserve; its wider area is also a World Heritage Site.",
+  "says": "First national park of Greece, 1938; biosphere reserve; the wider area listed in July 2026",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Mount_Olympus"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.7.about"
+  ],
+  "covers": "Many walkers climb it from the town of Litochoro.",
+  "says": "Most climbs start from Litochoro",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Mount_Olympus"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.7.keyFact"
+  ],
+  "says": "National park since 1938, the first in Greece",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Mount_Olympus"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.7.unesco.listed",
+   "wonders.7.unesco.year"
+  ],
+  "says": "Wider Area of Mount Olympus, mixed site, July 2026",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Mount_Olympus"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.8.name",
+   "wonders.8.location"
+  ],
+  "says": "The medieval old town of the city of Rhodes, at the northern tip of the island, in the Dodecanese",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Medieval_City_of_Rhodes",
+   "https://en.wikipedia.org/wiki/Rhodes_(city)"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.8.native.text",
+   "wonders.8.native.latin"
+  ],
+  "says": "Ρόδος, genitive Ρόδου; παλιά πόλη means old town",
+  "sources": [
+   "https://en.wiktionary.org/wiki/Ρόδος",
+   "https://en.wikipedia.org/wiki/Rhodes_(city)"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.8.native.simpleEn",
+   "wonders.8.native.simpleRu"
+  ],
+  "says": "The written accent marks the stressed syllable: Παλιά Πόλη της Ρόδου; each letter has a regular sound",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Greek_language",
+   "https://en.wikipedia.org/wiki/Modern_Greek_phonology"
+  ],
+  "opened": "2026-12-23",
+  "rule": "In Greek spelling the written accent (tonos) marks the stressed vowel; the sounds follow the regular values of the letters."
+ },
+ {
+  "paths": [
+   "wonders.8.lat",
+   "wonders.8.lon"
+  ],
+  "says": "36.443058, 28.226937",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q876685"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.8.about"
+  ],
+  "covers": "One of the best-preserved medieval towns in Europe.",
+  "says": "One of the best-preserved medieval towns in Europe",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Rhodes_(city)"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.8.about"
+  ],
+  "covers": "The Knights of Saint John made it their stronghold from 1309 to 1522, and built the walls, the Street of the Knights and the Palace of the Grand Master.",
+  "says": "The Knights Hospitaller held Rhodes from 1309 to 1522; walls, Street of the Knights, Grand Master's Palace",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Medieval_City_of_Rhodes",
+   "https://en.wikipedia.org/wiki/Rhodes_(city)",
+   "https://en.wikipedia.org/wiki/Palace_of_the_Grand_Master_of_the_Knights_of_Rhodes"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.8.about"
+  ],
+  "covers": "After the Ottoman conquest of 1522 it gained mosques and baths.",
+  "says": "New mosques, public baths and mansions in the Ottoman era",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Rhodes_(city)"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.8.about"
+  ],
+  "covers": "Italian troops took Rhodes in 1912, and it joined Greece in 1947.",
+  "says": "Italian troops took the island in 1912; the Dodecanese joined Greece in 1947",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Rhodes_(city)",
+   "https://en.wikipedia.org/wiki/Dodecanese"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.8.about"
+  ],
+  "covers": "The ancient Colossus of Rhodes is thought to have stood near the harbour, but the exact place is disputed.",
+  "says": "The place is in dispute: near the harbour entrance or on a breakwater",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Colossus_of_Rhodes"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.8.built",
+   "wonders.8.builtBy"
+  ],
+  "says": "Built by the Knights Hospitaller (of Saint John) from about 1309; they left in 1522",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Medieval_City_of_Rhodes",
+   "https://en.wikipedia.org/wiki/Rhodes_(city)",
+   "https://en.wikipedia.org/wiki/Knights_Hospitaller"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.8.keyFact"
+  ],
+  "covers": "The Knights of Saint John held it for more than 200 years",
+  "says": "The knights held the town from 1309 to 1522",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Rhodes_(city)"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.8.unesco.listed",
+   "wonders.8.unesco.year"
+  ],
+  "says": "Medieval City of Rhodes: 1988",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_World_Heritage_Sites_in_Greece",
+   "https://en.wikipedia.org/wiki/Medieval_City_of_Rhodes"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.9.name",
+   "wonders.9.native.text"
+  ],
+  "says": "Samaria Gorge, Φαράγγι Σαμαριάς",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Samaria_Gorge"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.9.native.latin"
+  ],
+  "says": "The Greek name in the source, written in Latin letters with the accent of the Greek spelling",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Samaria_Gorge"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.9.native.simpleEn",
+   "wonders.9.native.simpleRu"
+  ],
+  "says": "The written accent marks the stressed syllable: Φαράγγι της Σαμαριάς; each letter has a regular sound",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Greek_language",
+   "https://en.wikipedia.org/wiki/Modern_Greek_phonology"
+  ],
+  "opened": "2026-12-23",
+  "rule": "In Greek spelling the written accent (tonos) marks the stressed vowel; the sounds follow the regular values of the letters."
+ },
+ {
+  "paths": [
+   "wonders.9.lat",
+   "wonders.9.lon"
+  ],
+  "says": "35.271111, 23.961389",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q1128366"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.9.location"
+  ],
+  "says": "In south-west Crete, in the White Mountains",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Samaria_Gorge"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.9.about"
+  ],
+  "covers": "One of the longest gorges in Europe, about 16 km on foot from the plateau of Omalos down to the Libyan Sea at Agia Roumeli.",
+  "says": "One of the longest ravines in Europe, 16 km from the Omalos plateau to Agia Roumeli on the Libyan Sea",
+  "sources": [
+   "https://interkriti.org/crete/hania/samaria.html",
+   "https://en.wikipedia.org/wiki/Samaria_Gorge"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.9.about"
+  ],
+  "covers": "Walls of rock rise up to 500 m, and at the 'Iron Gates' the cliffs are only a few metres apart.",
+  "says": "Walls up to 500 m; the Gates are three to four metres wide",
+  "sources": [
+   "https://www.argophilia.com/news/samaria-gorge-2/234161",
+   "https://interkriti.org/crete/hania/samaria.html",
+   "https://en.wikipedia.org/wiki/Samaria_Gorge"
+  ],
+  "opened": "2026-12-23",
+  "doubtful": "Wikipedia gives almost 300 m for the walls at the Gates; 500 m is the figure for the gorge as a whole"
+ },
+ {
+  "paths": [
+   "wonders.9.about"
+  ],
+  "covers": "The gorge is a national park (1962) and home of the Cretan wild goat, the kri-kri.",
+  "says": "National park since 1962, a refuge of the kri-kri",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Samaria_Gorge"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.9.about"
+  ],
+  "covers": "It is open from about May to October.",
+  "says": "Open from 1 May to 31 October",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Samaria_Gorge"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.9.keyFact"
+  ],
+  "says": "Refuge for the rare kri-kri, the Cretan goat",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Samaria_Gorge",
+   "https://en.wikipedia.org/wiki/Kri-kri"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "dishes.0.name",
+   "dishes.0.native.text"
+  ],
+  "says": "Moussaka, μουσακάς",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Moussaka",
+   "https://en.wiktionary.org/wiki/μουσακάς"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "dishes.0.native.latin"
+  ],
+  "says": "The Greek name in the source, written in Latin letters with the accent of the Greek spelling",
+  "sources": [
+   "https://en.wiktionary.org/wiki/μουσακάς"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "dishes.0.native.simpleEn",
+   "dishes.0.native.simpleRu"
+  ],
+  "says": "musaˈkas",
+  "sources": [
+   "https://en.wiktionary.org/wiki/μουσακάς"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "dishes.0.about"
+  ],
+  "covers": "Layers of fried aubergine, minced meat in tomato sauce and a thick béchamel, baked until golden.",
+  "says": "Fried aubergine, minced meat with tomato, béchamel on top, baked",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Moussaka"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "dishes.0.about"
+  ],
+  "covers": "The version known today was shaped by the chef Nikolaos Tselementes in the 1920s.",
+  "says": "The modern Greek version was created in the 1920s by Nikolaos Tselementes",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Moussaka",
+   "https://en.wikipedia.org/wiki/Nikolaos_Tselementes"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "dishes.1.name",
+   "dishes.1.native.text"
+  ],
+  "says": "Souvlaki, σουβλάκι",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Souvlaki"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "dishes.1.native.latin"
+  ],
+  "says": "The Greek name in the source, written in Latin letters with the accent of the Greek spelling",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Souvlaki"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "dishes.1.native.simpleEn",
+   "dishes.1.native.simpleRu"
+  ],
+  "says": "suˈvlaci",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Souvlaki"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "dishes.1.about"
+  ],
+  "covers": "Small pieces of grilled meat, usually pork, on a skewer, sold at street grills.",
+  "says": "Small pieces of meat grilled on a skewer, in Greece usually pork; fast food",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Souvlaki"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "dishes.1.about"
+  ],
+  "covers": "It comes on its own or wrapped in a warm pitta with tomato, onion and tzatziki.",
+  "says": "Eaten from the skewer or in pitta with tomato, onion and tzatziki",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Souvlaki"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "dishes.1.about"
+  ],
+  "covers": "In Athens the wrap is itself often called souvlaki and the skewer 'kalamaki', while in the north souvlaki means the skewer.",
+  "says": "Kalamaki is the word for the skewer in Athens and the south; in the north, as in Thessaloniki, it is souvlaki",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Souvlaki"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "dishes.2.name",
+   "dishes.2.native.text"
+  ],
+  "says": "Greek salad, χωριάτικη σαλάτα",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Greek_salad"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "dishes.2.native.latin"
+  ],
+  "says": "The Greek name in the source, written in Latin letters with the accent of the Greek spelling",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Greek_salad"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "dishes.2.native.simpleEn",
+   "dishes.2.native.simpleRu"
+  ],
+  "says": "xorˈʝatici saˈlata",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Greek_salad"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "dishes.2.about"
+  ],
+  "covers": "The 'village salad': ripe tomatoes, cucumber, onion, green pepper and olives, with a slab of feta on top, olive oil and oregano.",
+  "says": "Village or peasant salad: tomatoes, cucumber, onion, feta, olives, often green pepper, with oregano and olive oil",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Greek_salad"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "dishes.2.about"
+  ],
+  "covers": "There is no lettuce.",
+  "says": "The original dish is marked by the absence of lettuce",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Greek_salad"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "extras.sport"
+  ],
+  "covers": "Football and basketball.",
+  "says": "Football and basketball are the most popular sports",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Sport_in_Greece"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "extras.sport"
+  ],
+  "covers": "Greece surprised the world by winning the 2004 European football championship",
+  "says": "Greece won Euro 2004, a tournament full of upsets",
+  "sources": [
+   "https://en.wikipedia.org/wiki/UEFA_Euro_2004",
+   "https://en.wikipedia.org/wiki/Sport_in_Greece"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "extras.sport"
+  ],
+  "covers": "won basketball's EuroBasket in 1987 and 2005",
+  "says": "EuroBasket gold in 1987 and 2005",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Greece_men's_national_basketball_team"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "extras.sport"
+  ],
+  "covers": "Giannis Antetokounmpo, born in Athens, was NBA Most Valuable Player twice and won the 2021 NBA title.",
+  "says": "Born in Athens; MVP in 2019 and 2020; NBA champion in 2021",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Giannis_Antetokounmpo"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "extras.sport"
+  ],
+  "covers": "The first modern Olympic Games were held in Athens in 1896, and the city hosted them again in 2004.",
+  "says": "Athens hosted the first modern Games in 1896 and the Games of 2004",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1896_Summer_Olympics",
+   "https://en.wikipedia.org/wiki/2004_Summer_Olympics"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "extras.contribution"
+  ],
+  "covers": "Democracy, philosophy, theatre and the Olympic Games.",
+  "says": "Birthplace of democracy, Western philosophy, theatre and the Olympic Games",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Greece"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "extras.contribution"
+  ],
+  "covers": "The ideas of Socrates, Plato and Aristotle, the tragedies of Aeschylus, Sophocles and Euripides, Herodotus's history, Euclid's geometry and Hippocrates's medicine all came from the Greek world.",
+  "says": "Philosophers, the three tragedians, Herodotus, Euclid and Hippocrates in one overview",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Culture_of_Greece",
+   "https://en.wikipedia.org/wiki/Ancient_Greece"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "extras.contribution"
+  ],
+  "covers": "Many words in English, such as democracy, theatre and philosophy, are Greek.",
+  "says": "English words from Greek include democracy, philosophy and theatre",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Greek_language"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "recent.asOf"
+  ],
+  "says": "The latest event in the block is from December 2026",
+  "sources": [
+   "https://www.tovima.com/politics/mitsotakis-leaves-big-questions-unanswered-in-parliament-speech/"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "recent.items.0"
+  ],
+  "says": "Olympiacos beat Real Madrid in the final in Athens, 24 May 2026",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2026_EuroLeague_Final_Four"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "recent.items.1"
+  ],
+  "covers": "December 2026: The founder of the firm behind the Predator spyware told a court that Greece's intelligence service bought and ran it.",
+  "says": "Tal Dilian of Intellexa told an appeals court in December 2026 that the EYP bought and operated Predator",
+  "sources": [
+   "https://www.occrp.org/en/news/spyware-company-founder-says-greek-intelligence-service-bought-predator-software",
+   "https://al-monitor.com/originals/2026/12/court-sees-evidence-greek-spyware-deal-phone-hack-scandal"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "recent.items.1"
+  ],
+  "covers": "A court counted at least 87 victims in February.",
+  "says": "The February judgment found at least 87 verified victims",
+  "sources": [
+   "https://www.occrp.org/en/news/spyware-company-founder-says-greek-intelligence-service-bought-predator-software"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "recent.items.1"
+  ],
+  "covers": "Prime Minister Mitsotakis rules out early elections; the vote is due in spring 2027.",
+  "says": "Elections in the spring; early elections ruled out",
+  "sources": [
+   "https://www.tovima.com/politics/mitsotakis-leaves-big-questions-unanswered-in-parliament-speech/"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "gov:system"
+  ],
+  "says": "Unitary parliamentary republic",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Greece"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "gov:summary"
+  ],
+  "covers": "Greece's Prime Minister, leader of the party with a majority in Parliament, holds the real power.",
+  "says": "The prime minister is head of government and leads the cabinet; the president appoints the leader of the party with an absolute majority of seats",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Prime_Minister_of_Greece"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "gov:summary"
+  ],
+  "covers": "The President, elected by Parliament for five years, is head of state with mostly ceremonial duties.",
+  "says": "Elected by Parliament for five years; mainly ceremonial since 1986",
+  "sources": [
+   "https://en.wikipedia.org/wiki/President_of_Greece"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "gov:leaders.0.role",
+   "gov:leaders.0.name",
+   "gov:leaders.0.native.text",
+   "gov:leaders.0.native.latin",
+   "gov:leaders.0.since",
+   "gov:leaders.0.headOf"
+  ],
+  "says": "Konstantinos Tasoulas (Κωνσταντίνος Τασούλας), president since 13 March 2025",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Konstantinos_Tasoulas",
+   "https://en.wikipedia.org/wiki/President_of_Greece",
+   "https://en.protothema.gr/2026/05/20/mitsotakis-to-tasoulas-elections-in-one-year-political-reshuffle-does-not-concern-us/"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "gov:leaders.0.ru"
+  ],
+  "says": "Константинос Тасулас, президент с 13 марта 2025 года",
+  "sources": [
+   "https://ru.wikipedia.org/wiki/Тасулас,_Константинос"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "gov:leaders.0.native.simpleEn",
+   "gov:leaders.0.native.simpleRu"
+  ],
+  "says": "konstaˈdinos taˈsulas",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Konstantinos_Tasoulas"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "gov:leaders.0.power"
+  ],
+  "covers": "Head of state. Represents the country, signs laws and gives the mandate to form a government.",
+  "says": "Head of state; represents the state, promulgates laws, gives the mandate to form a government",
+  "sources": [
+   "https://en.wikipedia.org/wiki/President_of_Greece"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "gov:leaders.1.role",
+   "gov:leaders.1.name",
+   "gov:leaders.1.native.text",
+   "gov:leaders.1.native.latin",
+   "gov:leaders.1.since",
+   "gov:leaders.1.headOf",
+   "gov:leaders.1.main"
+  ],
+  "says": "Kyriakos Mitsotakis (Κυριάκος Μητσοτάκης), prime minister since 8 July 2019, except for a caretaker government in May and June 2023",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Kyriakos_Mitsotakis",
+   "https://en.wikipedia.org/wiki/Prime_Minister_of_Greece",
+   "https://en.protothema.gr/2026/12/04/between-the-cost-of-living-squeeze-and-the-2027-election-mitsotakiss-strategy-and-the-difficult-arithmetic-of-an-outright-majority/"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "gov:leaders.1.ru"
+  ],
+  "says": "Кириакос Мицотакис",
+  "sources": [
+   "https://ru.wikipedia.org/wiki/Мицотакис,_Кириакос"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "gov:leaders.1.native.simpleEn",
+   "gov:leaders.1.native.simpleRu"
+  ],
+  "says": "cirˈʝakos mitsoˈtacis",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Kyriakos_Mitsotakis",
+   "https://el.wiktionary.org/wiki/Κυριάκος"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "gov:leaders.1.power"
+  ],
+  "covers": "Head of government.",
+  "says": "Head of government",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Prime_Minister_of_Greece"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "gov:leaders.1.power"
+  ],
+  "covers": "Leads the cabinet and sets policy",
+  "says": "Chairs the cabinet and directs its policy",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Prime_Minister_of_Greece"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "gov:leaders.1.power"
+  ],
+  "covers": "he has said elections are due in 2027",
+  "says": "Elections in 2027",
+  "sources": [
+   "https://en.protothema.gr/2026/05/20/mitsotakis-to-tasoulas-elections-in-one-year-political-reshuffle-does-not-concern-us/",
+   "https://en.protothema.gr/2026/12/04/between-the-cost-of-living-squeeze-and-the-2027-election-mitsotakiss-strategy-and-the-difficult-arithmetic-of-an-outright-majority/",
+   "https://www.tovima.com/politics/mitsotakis-leaves-big-questions-unanswered-in-parliament-speech/"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.artists.2.media.4.title"
+  ],
+  "says": "Girl from Megara, by Nikolaos Gyzis",
+  "sources": [
+   "https://artsandculture.google.com/asset/JAGxyGmNT9tufw"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.8.location"
+  ],
+  "covers": "on the north tip of the island of Rhodes, in the Dodecanese",
+  "says": "The city of Rhodes lies at the northern tip of the island, which belongs to the Dodecanese",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Rhodes",
+   "https://en.wikipedia.org/wiki/Rhodes_(city)"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "currency.notesFeature"
+  ],
+  "covers": "Euro banknote and coin designs are not free of copyright, so no pictures are shown.",
+  "says": "Euro banknotes are copyright of the European Central Bank; copyright of the common side of the coins lies with the European Union; both may be reproduced only under conditions",
+  "sources": [
+   "https://commons.wikimedia.org/wiki/Commons:Currency"
+  ],
+  "opened": "2026-12-24"
+ }
+]
