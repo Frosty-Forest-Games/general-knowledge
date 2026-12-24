@@ -1,7 +1,7 @@
 {
   "iso3": "BFA",
   "system": "Military government",
-  "summary": "Burkina Faso has been led by a military government since the coups of 2022. Captain Ibrahim Traoré, who holds the title President of Faso, is head of state and holds most power; the Prime Minister, whom he appoints and can dismiss, runs the government day to day.",
+  "summary": "Burkina Faso has been led by a military government since the coups of 2022. Captain Ibrahim Traoré, who holds the title President of Faso, is head of state and holds the power; he chairs the cabinet and appoints the Prime Minister by decree. The elected parliament was dissolved in the coup of January 2022, and a transitional assembly took its place; the electoral commission was abolished in 2025.",
   "leaders": [
     {
       "role": "President of Faso (head of the military government)",
@@ -17,7 +17,7 @@
       "since": "October 2022",
       "headOf": "state",
       "main": true,
-      "power": "Head of state and leader of the armed forces. Took power in a coup; appoints and dismisses the Prime Minister and the ministers.",
+      "power": "Head of state and leader of the ruling junta. Took power in a coup in September 2022; chairs the cabinet and appoints the Prime Minister by decree.",
       "portrait": {
         "commons": "File:Capitaine Ibrahim Traoré.jpg",
         "thumb": "BFA/capitaine-ibrahim-traore-8f5534-leader.webp",
@@ -33,7 +33,7 @@
     {
       "role": "Prime Minister",
       "name": "Jean Emmanuel Ouédraogo",
-      "ru": "Жан Эммануэль Уэдраого",
+      "ru": "Жан Эмманюэль Уэдраого",
       "native": {
         "text": "Jean Emmanuel Ouédraogo",
         "simpleEn": "zhahn eh-ma-NWEL weh-drah-oh-GOH",
@@ -43,7 +43,7 @@
       },
       "since": "December 2024",
       "headOf": "government",
-      "power": "Head of government. Appointed by Traoré after his predecessor was dismissed; a former communications minister who runs the cabinet.",
+      "power": "Head of government. Appointed by Traoré in December 2024, a day after the previous government was dissolved; before that communications minister.",
       "portrait": {
         "commons": "File:Jean Emmanuel Ouédraogo - 2023 (cropped).jpg",
         "thumb": "BFA/jean-emmanuel-ouedraogo-2023-cropped-1d24d8-leader.webp",
@@ -59,7 +59,7 @@
   ],
   "checked": "December 2026",
   "sources": [
-    "https://www.cia.gov/resources/world-leaders/historical-data/2026-july/burkina-faso/",
+    "https://lefaso.net/Burkina-Faso-Compte-rendu-du-conseil-des-ministres-du-jeudi-17-decembre-2026",
     "https://www.africanews.com/2024/12/08/burkina-faso-leader-names-new-premier-after-dissolving-government/"
   ]
 }

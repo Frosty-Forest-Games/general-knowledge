@@ -30,6 +30,8 @@ Dated; check each item on or soon after its date, update the files, then delete 
 - **Ongoing:** Vanuatu's World Court case against France needs France's consent; newest page naming President Vurobaravu is of 10 August 2026 (VUT). Kiribati's new vice president, the amendment on Taiwan and the state of the Phoenix Islands site (KIR). Nauru's country code may change from NRU to NRO.
 - **28 December 2026:** Saddam Haftar takes his oath as commander in eastern Libya (LBY gov and recent block). **17 February 2027:** the date by which Libya's elections are meant to be held (LBY).
 - **Ongoing:** Sudan's truce talks and front line, and whether Meroë is on the danger list (SDN). The Marshall Islands' Constitutional Convention, open since 28 October 2026 (MHL). Palau: the plan to shrink its no-fishing zone, and the Senate's lawsuit about deportees from the USA (PLW). Benin: are Reckya Madougou and Joël Aïvo still in prison? Last confirmed 22 July 2026 (BEN). Cape Verde: the case against Prime Minister Carvalho; the Tarrafal camp's World Heritage dossier is due by 29 January 2027 (CPV).
+- **4 January 2027:** Guinea's 50,000-franc note comes out (GIN currency). **January 2027:** ECOWAS experts visit Guinea-Bissau (GNB recent block).
+- **Ongoing:** any election date in Burkina Faso (BFA). Final result of Guinea's Senate vote (GIN). Guinea-Bissau's elections, set for 26 November 2028 (GNB). Mauritania's national dialogue and the question of a third term (MRT).
 - **5–9 February 2027:** Myanmar's peace conference; also Aung San Suu Kyi's house arrest and what follows the World Court's ruling of 19 November 2026 (MMR recent block).
 - **Ongoing:** the Iran war in the Gulf: strikes, the truce, shipping through Hormuz, gas and oil exports (BHR, KWT, OMN, QAT recent blocks); the appeals of the 64 people sentenced to life in Bahrain; revoked citizenships in Kuwait.
 - **2027:** Timor-Leste's presidential election (gov/TLS.json); Yemen: confirm the prime minister in a dated news page (gov/YEM.json).
@@ -64,7 +66,7 @@ Dated; check each item on or soon after its date, update the files, then delete 
 - **2027:** Papua New Guinea's national election (voting planned 26 June to 9 July); Bougainville's own dates, 1 September 2027 (self-government) and 1 September 2030 (independence). The no-confidence motion of 1 December 2026 noted here earlier was found on no page in three searches (24 Dec 2026).
 - **26 Jan 2027:** South Korea, Yoon Suk Yeol's insurrection appeal ruling (KOR recent block, gov file).
 - **By June 2027:** South Korea, the Constitutional Court's ruling on the impeached Chief Justice Jo Hee-de (180 days from 10 Dec 2026; KOR recent block).
-- **23 Dec 2026:** Alliance of Sahel States summit in Ouagadougou (Tiani expected to take the rotating chair from Traoré): BFA and NER recent blocks say "not yet held".
+- **23 Dec 2026:** Alliance of Sahel States summit in Ouagadougou (Tiani expected to take the rotating chair from Traoré): held; BFA is up to date, NER is being traced.
 - **16 Jan 2027:** Nigeria presidential and National Assembly elections; **6 Feb 2027:** governorship elections (NGA recent block, gov/NGA.json).
 - **January 2027:** Barrow's inauguration for a third term (GMB); Ghana's anti-LGBTQ bill, signed or not (GHA recent block); Togo's response to the ECOWAS Court judgment (TGO).
 - **Ongoing:** Mali (Kidal, the Bamako blockade), Burkina Faso and Niger conflict items (recent blocks as of Dec 2026); Guinea-Bissau's transition (elections now 26 Nov 2028).
@@ -287,6 +289,14 @@ The owner asked (23 Dec 2026) for the remaining audits, the tracing of the 63 ea
 - **Benin:** religion now follows the 2013 census. The line that said banknotes are copyrighted is gone: Commons itself is unsure.
 - **Cape Verde:** called semi-presidential, not parliamentary. The coat of arms dates from 1992, not 1999. The exports are those of 2025 (fish, postage stamps, clothing).
 - **Hard facts added:** kidnappings of islanders in the 1870s, the wartime dead, Rongelap and the cancer estimate (Marshall Islands); epidemics, forced labour and the dead at Truk (Micronesia); the population collapse, forced labour, the dead of Angaur and President Salii's death (Palau); the slave trade, the Italian camps, the killings of Jews in 1945 and 1948, Abu Salim, Tarhuna, the civilians killed by NATO and the treatment of migrants (Libya); the slave trade, Karari, the dead of the southern wars, the famine of 1998, 3 June 2019, El Geneina, El Fasher and who supplies the arms (Sudan); the people shipped as slaves, human sacrifice, the war of 1892 to 1894 and jailed opponents (Benin); the famines with their dead, the contract labour on São Tomé, the Tarrafal camp and one-party rule until 1990 (Cape Verde).
+
+### Audit batch 26 (Burkina Faso, Ghana, Guinea, Guinea-Bissau, Mauritania)
+- **Guinea-Bissau, cities:** the towns now have the statistics office's own 2009 counts (Gabú 41,612, Bafatá 28,298, Canchungo 11,600), not the figures citypopulation.de had recalculated. The population is the first result of the 2026 census.
+- **Guinea, cities:** urban communes of the 2025 census. Kintinian (317,203), a gold-mining commune that the census does not mark as urban, is not counted.
+- **Ghana, cities:** the four metropolitan assemblies (2021); no town figures were found. Names in Akan, Ewe and Ga carry no stress, because these are tone languages and no dictionary gives one.
+- **Mauritania** is called a semi-presidential republic.
+- **Working remarks** such as "still under copyright, so no picture is shown" are removed from the texts about artists. The remark on Ghana's banknotes stays: the copyright act and the central bank's rules support it.
+- **Hard facts added:** the Volta-Bani war, the burning of Ouagadougou, who killed the 1,800 civilians of 2023 to 2025 (Burkina Faso); the numbers of the slave trade, the burning of Kumasi, the detention law and one-party state, the coups, expulsions and executions, illegal gold mining (Ghana); slavery in Fouta Djallon, France's reprisals of 1958, the dead under Touré, genital cutting, the dead of the protests (Guinea); the executed African soldiers, the executions of 1986, the civil war's dead, genital cutting (Guinea-Bissau); the killings of 1989 to 1991 and today's slavery (Mauritania).
 
 ## Finland (Phase 2 sample)
 
@@ -3173,6 +3183,8 @@ Owner's rule: recent news (sport results, single events, anything from 2025 on) 
 
 ### Ghana (GHA)
 
+*Written before the audit of 24 Dec 2026. Where it differs from "Audit batch 26" or the source log, those are right.*
+
 #### Ghana (GHA)
 
 - **City figures and method:** all four are the 2021 census (Ghana Statistical Service) counts of the city's own metropolitan assembly: Accra Metropolitan 284,124; Kumasi Metropolitan 443,981; Tamale Metropolitan 374,744; Sekondi-Takoradi Metropolitan 245,382. Taken from the GSS district table as republished on citypopulation.de (the GSS website's PDFs would not download). Ghana's assemblies split the built-up cities into many separate municipalities, so Accra and Kumasi look small next to what a visitor sees (Greater Accra Region: 5,455,692). Same method for all, said in each city text. Accra being smaller than Kumasi and Tamale is a result of this method, not a mistake.
@@ -3297,6 +3309,8 @@ Owner's rule: recent news (sport results, single events, anything from 2025 on) 
 
 ### Guinea (GIN)
 
+*Written before the audit of 24 Dec 2026. Where it differs from "Audit batch 26" or the source log, those are right.*
+
 - **Population:** the figure is the INS preliminary result of the 2025 census (17.5 million, published 25 February 2026); I found it only through an RFI article (AllAfrica), not the INS report itself. The UN estimate for 2024 is lower (about 14 million). The Conakry city figure used for the capital is the 2014 census (1,660,973), kept for the same method as the other cities; the 2025 preliminary figure for the whole Conakry region is about 3.4 million.
 - **Cities (2014 census, RGPH3):** Nzérékoré 195,027, Kankan 190,722, Kindia 138,695, taken from Wikipedia's table (which cites the INS) and cross-checked with citypopulation.de and Atlasocio; I did not open the INS tables. Skipped as parts of the Conakry urban area: Manéah (167,354) and Dubréka (157,017). Close call: Dubréka is the capital of a prefecture, but a Guinean prefecture is a second-level unit (the first level is the region), so I applied the suburb rule; if the owner wants prefectures to count, Dubréka would replace Kindia. Siguiri (127,492) is next.
 - **2009 stadium massacre:** the file uses the UN figures (at least 156 killed, 109 women and girls sexually assaulted, UN News 2024). The coordinator's brief said 157; HRW and Amnesty said "at least 150". Camara's 20-year sentence (31 July 2024) and Doumbouya's pardon (28 March 2025) are in `recent`.
@@ -3317,6 +3331,8 @@ Owner's rule: recent news (sport results, single events, anything from 2025 on) 
 - **Mapping:** no `mapBounds` needed.
 
 ### Guinea-Bissau (GNB)
+
+*Written before the audit of 24 Dec 2026. Where it differs from "Audit batch 26" or the source log, those are right.*
 
 - **Population:** UN World Population Prospects 2024 projection for mid-2025 (about 2.25 million, round 2,250,000). The last census was in 2009 (1,520,830, INE); a new census (RGPH4) was in preparation and I found no results. The CIA figure quoted on Wikipedia (2,132,325) is lower and older.
 - **Towns (2009 census, INE):** the capital is Bissau (the whole Autonomous Sector of Bissau, 387,909). The other places are small; citypopulation.de lists INE's 2009 figures "adjusted by regional factors to estimate omissions" (it does not say whether INE's own published tables show exactly the same numbers; I did not open them). I listed the three biggest real towns: Gabú (43,556), Bafatá (29,556), Canchungo (12,044). Close call: Canchungo is a district centre, not a regional capital, but it is the only place above 12,000 after Gabú and Bafatá and the main town of the Manjaco; if the owner prefers "regional capitals only" the list would end at two (Bafatá and Gabú). Others under 10,000: Bula, Bissorã, Farim, Ingoré, Buba. Regional capitals Bolama (5,026) and Catió (5,081) and Cacheu (5,891) are too small.
@@ -3408,6 +3424,8 @@ Owner's rule: recent news (sport results, single events, anything from 2025 on) 
 
 ### Mauritania (MRT)
 
+*Written before the audit of 24 Dec 2026. Where it differs from "Audit batch 26" or the source log, those are right.*
+
 - **Population:** 4,927,532, fifth census (RGPH-5, ANSADE), fieldwork 25 December 2023 – 8 January 2024 (figure via Wikipedia's census article and Tunisie Numérique; I did not open the ANSADE report). Earlier UN-based estimates were lower (about 4.5 million for 2023).
 - **Towns (2023 census, ANSADE, via citypopulation.de):** Nouakchott 1,446,761 (three regions: Nord 614,465, Sud 627,415, Ouest 204,881); Nouadhibou 173,525; Kiffa 71,680; Zouérat 62,380; the next are Kaédi 57,672 and Rosso 42,670 (the Mbera refugee camp, 41,256, is not a town). Commons' Kiffa category gives 84,101 for the commune (wider than the town), so I used the town figure per the owner's rule. All three are regional capitals, so no suburb question. Nouadhibou is the "economic capital"; Nouakchott has no suburb listed separately.
 - **Slavery:** the file says Mauritania abolished slavery in 1981 (the date is on the owner's brief; my searches did not confirm it; it is well known as the last country to abolish), criminalised it in 2007, and made it a crime against humanity in 2015 (doubled the penalty to 20 years; Justiceinfo). The persistence claim is attributed in the timeline to "UN rapporteurs and human-rights groups": Gulnara Shahinian's 2009 mission found de facto slavery, the Special Rapporteur Tomoya Obokata's 2022 visit report welcomed progress but called for enforcement, and the Haratin groups (IRA, UNPO) say it continues. A special tribunal replaced the three regional anti-slavery courts in February 2025 (US Trafficking in Persons report 2025). I found no 2025 rapporteur statement.
@@ -3444,6 +3462,8 @@ Owner's rule: recent news (sport results, single events, anything from 2025 on) 
 - **Emblem.** Uses "National coat of arms of Mali.svg" (Mali's emblem is a seal with the Djenné mosque); no motto check beyond Wikipedia.
 
 ### Burkina Faso (BFA)
+
+*Written before the audit of 24 Dec 2026. Where it differs from "Audit batch 26" or the source log, those are right.*
 
 - **City figures.** 2019 census (INSD) commune figures as listed by citypopulation.de: Ouagadougou 2,415,266; Bobo-Dioulasso 904,920; Koudougou 160,239; Ouahigouya 124,587. Saaba (136,011) is next to Ouagadougou and is skipped as a suburb; Kaya (121,970) is below Ouahigouya. Seven communes in the 2019 census were wholly estimated and 31 partly (not said which); the INSD volumes were not opened directly.
 - **Population.** UN 2024 medium projection for 2026 (24.6 million); the census counted 20,505,155 on 16 November 2019. Area 274,200 km² (round figure; Wikipedia/CIA say 274,223, the UN land area is 273,800).
@@ -5065,6 +5085,25 @@ Tracing of countries that had an error check before the rule "no source, no clai
 
 ### Pictures replaced on Wikimedia Commons by somebody else's photo
 On Commons a file can be overwritten with a different picture under the same name; ours then carries the wrong name or credit. All 4,655 pictures were checked (`dev/lead-tools/overwritten.py`). Replaced: Kwajalein (MHL), Douala (CMR), Khujand (TJK), Leila Aboulela (SDN). Credit corrected: the portrait of O'Carolan (IRL), now "Unknown artist".
+
+## Audit batch 26: Burkina Faso, Ghana, Guinea, Guinea-Bissau and Mauritania (24 Dec 2026)
+
+Tracing of countries that had an error check before the rule "no source, no claim". All five now have a complete source log and are off the backlog list.
+
+| Country | Errors | No source (removed or reworded) | Outdated | Rule breaks | Doubtful |
+|---|---|---|---|---|---|
+| Burkina Faso | 19 | 43 | 3 | 3 | 1 |
+| Ghana | 28 | 48 | 1 | 2 | 0 |
+| Guinea | 37 | 24 | 5 | 2 | 1 |
+| Guinea-Bissau | 28 | 22 | 5 | 3 | 2 |
+| Mauritania | 37 | 25 | 2 | 1 | 8 |
+
+### Doubts, where sources disagree
+- **Burkina Faso:** Nazi Boni's birth and death; Yennenga's dates; "Un certain matin" (1991 or 1992); the age of Loropéni (9th or 11th century) and of the Bobo-Dioulasso mosque (1812 to 1832, about 1880, or early 20th century); who founded Tiébélé; Lake Bam 20 to 30 km².
+- **Ghana:** the flag's change (1962 or 1964); Leklata 900 or 907 m; Mole 4,840 or 4,577 km²; "Life and Living It" (2007 or 2009); the Larabanga mosque (1421 by tradition, early 1600s by the national park). No source gives the Volta's length inside Ghana. The area is the World Bank's figure for 2022; Wikipedia has three others.
+- **Guinea:** the coat of arms (1993 or 1997); Mount Loura 1,515 or 1,573 m; Sory Kandia Kouyaté's birth (1933 or 1937); Diallo Telli as first or second OAU Secretary-General; the dead under Sékou Touré (5,000 to 50,000, both attributed). citypopulation.de gives Siguiri about 303,000; the census document 436,555. No page of December 2026 naming Prime Minister Bah was found; he was kept in the reshuffle of 28 July. Two of the dish pictures were taken in Côte d'Ivoire.
+- **Guinea-Bissau:** groundnuts or timber as third export; whether Bijagó society is matriarchal; the highest hill (266, 277 or 262 m); the 7,447 executed soldiers rest on Wikipedia (other pages confirm the executions, not the number). The photo of President Inta-A is named by Wikipedia, not by its Commons page.
+- **Mauritania:** Lake R'Kiz as the largest lake (no page ranks them); Med Hondo's birth (1935 or 1936); Ma al-Aynin's (1830 or 1831); where Dimi Mint Abba died (Rabat or Casablanca). Wikidata's birth year 1950 for Noura Mint Seymali is only a placeholder: she was born in 1978.
 
 ## City lists under the suburb rule (20 Dec 2026)
 
