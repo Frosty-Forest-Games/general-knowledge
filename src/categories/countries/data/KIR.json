@@ -13,7 +13,7 @@
         "language": "Gilbertese (Taetae ni Kiribati)",
         "script": "Kiribati",
         "latin": "Kiribati",
-        "ipa": "ˈkiɾibas",
+        "ipa": "kiɾibas",
         "simpleEn": "KEER-ih-bahss",
         "simpleRu": "Ки́рибас",
         "audioFile": null
@@ -22,21 +22,22 @@
   },
   "region": "Oceania",
   "continent": "Oceania",
-  "hook": "A country of 33 low coral islands scattered over about 3.5 million km² of the Pacific, the only one that lies in all four hemispheres, with the date line bent around it so that its eastern islands see each new day first",
+  "hook": "A country of 33 low coral islands scattered over about 3.5 million km² of the Pacific, the only one that lies in all four hemispheres, with the date line bent around it so that each new date begins first in its eastern islands",
   "capitals": [
     {
       "name": "South Tarawa",
       "native": {
         "text": "Tarawa Teinainano",
-        "simpleEn": "TAH-rah-wah teh-ee-nah-ee-NAH-noh",
-        "simpleRu": "Та́рава теинаина́но"
+        "simpleEn": "tah-rah-wah teh-ee-nah-ee-nah-noh",
+        "simpleRu": "тарава теинаинано",
+        "stressUnknown": true
       },
-      "lat": 1.3491,
-      "lon": 173.0387,
+      "lat": 1.3503,
+      "lon": 173.0389,
       "population": 63072,
       "year": 2020,
       "location": "in the Gilbert Islands, on the southern and eastern arm of Tarawa Atoll",
-      "about": "South Tarawa is a narrow strip of islets on the rim of Tarawa Atoll, joined by causeways into one long, thin town between the ocean and the lagoon. It is the seat of government and the biggest settlement by far: the 2020 census counted 63,072 people there, over half of the country, packed into about 16 km², mostly less than 3 m above the sea. The government offices and embassies are at Bairiki, the airport at Bonriki, the parliament (Maneaba ni Maungatabu) at Ambo, and the port at Betio, where the Battle of Tarawa was fought in 1943. Crowding, a shortage of fresh water and erosion by the sea are the main troubles. The census treats only South Tarawa (with Betio) and Kiritimati (Christmas Island) as urban; Kiritimati, a whole atoll with small villages, counted 7,369 people in 2020.",
+      "about": "South Tarawa is a narrow strip of islets on the rim of Tarawa Atoll, joined by causeways into one long, thin town between the ocean and the lagoon. It is the seat of government and the biggest settlement by far: the 2020 census counted 63,072 people there, over half of the country, packed into about 16 km², mostly less than 3 m above the sea. The government offices and embassies are at Bairiki, the airport at Bonriki, the parliament (Maneaba ni Maungatabu) at Ambo, and the port at Betio, where the Battle of Tarawa was fought in 1943. Crowding, a shortage of fresh water and erosion by the sea are the main troubles. Kiritimati (Christmas Island), a whole atoll with a few villages, counted 7,369 people in 2020.",
       "media": [
         {
           "commons": "File:South Tarawa from the air.jpg",
@@ -68,24 +69,24 @@
   ],
   "timeline": [
     {
-      "date": "1892–1979",
-      "event": "Britain declares a protectorate over the Gilbert Islands in 1892 (joined with the Ellice Islands, now Tuvalu) and adds Banaba in 1900 after phosphate is found there. The mining on Banaba, which went on until 1979, is the colony's main income and leaves the island stripped; the Banabans were moved to Rabi Island in Fiji in 1945"
+      "date": "1845–1979",
+      "event": "More than 9,000 islanders are taken abroad between 1845 and 1895 in the often coercive labour trade known as blackbirding, and most never return. Britain declares a protectorate over the Gilbert Islands in 1892 (joined with the Ellice Islands, now Tuvalu) and adds Banaba in 1900 after phosphate is found there. The mining on Banaba, which goes on until 1979, is the colony's main export and strips the island; most Banabans are moved to Rabi Island in Fiji in 1945"
     },
     {
-      "date": "20–23 November 1943",
-      "event": "After Japan occupies the Gilbert Islands in December 1941, US Marines land on Betio in the Battle of Tarawa. The US side lost about 1,000 dead and 2,000 wounded in 76 hours; of the roughly 4,500 Japanese and Korean defenders, 17 Japanese and 129 Korean labourers were taken alive (US figures)"
+      "date": "1941–1945",
+      "event": "Japan occupies the Gilbert Islands in December 1941 and in October 1942 executes 22 coastwatchers and civilians on Tarawa. On 20–23 November 1943 US Marines take Betio in the Battle of Tarawa: about 1,000 of them die and more than 2,000 are wounded in 76 hours, and 4,690 defenders are killed; only 17 Japanese and 129 Korean labourers are taken alive (US figures). On Banaba, Japanese troops kill 150 to 200 islanders on 20 August 1945, five days after Japan's surrender"
     },
     {
       "date": "1957–1962",
-      "event": "Britain explodes hydrogen bombs near Malden Island and Kiritimati in 1957–58 and the United States tests nuclear weapons near Kiritimati in 1962. Islanders and veterans say they were exposed to fallout; the effects remain disputed"
+      "event": "Britain explodes nine nuclear bombs, hydrogen bombs among them, near Malden Island and Kiritimati in 1957–58, and the United States tests more near Kiritimati in 1962. Up to 500 islanders were living on Kiritimati, and during most of the American tests they were not taken away. Islanders and veterans say they were exposed to fallout; the effects remain disputed"
     },
     {
       "date": "12 July 1979",
       "event": "Kiribati becomes independent, with Ieremia Tabai as the first president, a year after the Ellice Islands, separated from the colony in 1975–76, became independent as Tuvalu. The date line is moved east in 1995, and Kiribati joins the UN in 1999"
     },
     {
-      "date": "2019",
-      "event": "On 20 September Kiribati switches its recognition from Taiwan to the People's Republic of China (it had also recognised Taiwan since 2003). Taiwan's government said China offered aircraft and ferries as an inducement; Kiribati's government gave other reasons"
+      "date": "2019–2022",
+      "event": "On 20 September 2019 Kiribati switches its recognition from Taiwan, its partner since 2003, to the People's Republic of China. Taiwan's government says China offered aircraft and ferries as an inducement; Kiribati's president says the change serves the national interest and that Taiwan had done little for the country's development. In 2022 the government suspends the Chief Justice, another High Court judge and all the judges of the Court of Appeal; law societies in Australia and New Zealand and Commonwealth lawyers condemn it, while the government says it followed the constitution"
     }
   ],
   "nationalDay": "12 July (Independence Day, 1979)",
@@ -108,15 +109,16 @@
   "anthem": {
     "native": {
       "text": "Teirake kaini Kiribati",
-      "simpleEn": "teh-ee-RAH-keh KAH-ee-nee KEER-ih-bahss",
-      "simpleRu": "теира́ке ка́ини ки́рибас"
+      "simpleEn": "teh-ee-rah-keh kah-ee-nee kee-ree-bahss",
+      "simpleRu": "теираке каини кирибас",
+      "stressUnknown": true
     },
     "en": "Stand up, Kiribati (official title: Kunan Kiribati, 'Song of Kiribati')",
     "note": "Words and music by Ioteba Tamuera Uriam, adopted at independence in 1979.",
     "audio": null
   },
   "currency": {
-    "name": "Australian dollar (Kiribati also issues its own coins)",
+    "name": "Australian dollar (Kiribati also has coins of its own, now rare)",
     "native": {
       "text": "Australian dollar",
       "lang": "en",
@@ -133,7 +135,7 @@
   },
   "languages": [
     "Gilbertese (I-Kiribati), the national language, spoken by nearly everyone",
-    "English, official, used in government and schools"
+    "English, also official, but little used outside the capital"
   ],
   "timeZones": [
     "UTC+12 (Gilbert Islands, including Tarawa)",
@@ -157,7 +159,7 @@
       "icon": "🌊"
     }
   ],
-  "economySummary": "Kiribati has almost no land to farm or mine and lives on the sea. The largest source of government income is the fees paid by foreign fleets (Asian and Pacific) for the right to fish for tuna in its huge waters. Aid from Australia, New Zealand, Japan, Taiwan before 2019 and others, and money sent home by I-Kiribati seafarers working on foreign ships, add to that. Crude coconut oil, pressed from copra, is the largest export, ahead of tuna. The government also has a savings fund, the Revenue Equalisation Reserve Fund, built up from the old phosphate royalties. Most people live on small gardens, fishing and wages from the public sector.",
+  "economySummary": "Kiribati has almost no land to farm or mine and lives on the sea. The largest source of government income is the fees paid by fleets from Asia and the United States for the right to fish for tuna in its huge waters. Aid from Australia, New Zealand, Japan, Taiwan before 2019 and others, and money sent home by I-Kiribati seafarers working on foreign ships, add to that. Crude coconut oil, pressed from copra, is the largest export, ahead of tuna. The government also has a savings fund, the Revenue Equalisation Reserve Fund, built up from the old phosphate royalties. Most people live on small gardens, fishing and wages from the public sector.",
   "religion": [
     {
       "name": "Catholic",
@@ -183,7 +185,7 @@
   "religionYear": 2020,
   "ethnicGroups": [
     "I-Kiribati (Micronesian), 95.7% (2020 census)",
-    "Others, mainly I-Kiribati of mixed descent, Tuvaluans and Europeans, 4.3%"
+    "Others, mainly I-Kiribati of mixed descent and Tuvaluans, 4.3%"
   ],
   "nature": {
     "highestPeak": {
@@ -194,12 +196,12 @@
         "simpleRu": "бана́ба"
       },
       "fact": "81 m",
-      "note": "Banaba (Ocean Island) is a raised coral island, the only high one in the country; its top is about 81 m above the sea. Every other island is a low atoll: the highest ground on Tarawa is about 3 m, and on Kiritimati about 13 m. Banaba is far from the rest of the country, between Nauru and the Gilbert Islands.",
+      "note": "Banaba (Ocean Island) is a raised coral island, the only high one in the country; its top is about 81 m above the sea. Every other island is a low atoll: the highest ground on South Tarawa is about 3 m, and on Kiritimati about 13 m. Banaba is far from the rest of the country, between Nauru and the Gilbert Islands.",
       "image": null
     },
     "longestRiver": null,
     "largestLake": null,
-    "climate": "Hot and humid all year, with temperatures around 28–32°C in the day. The Gilbert Islands are wetter from November to April and drier the rest of the year, while the Line Islands near the equator are often very dry; La Niña years bring severe drought to the Gilbert and Line Islands, while El Niño years bring heavier rain. Cyclones are rare, but the islands are so low that high tides, storm swells and rising seas already flood houses and spoil the fresh-water lens of the islands with salt."
+    "climate": "Hot and humid all year, with about 31°C by day. The Gilbert Islands are wetter from November to April and drier the rest of the year, while the Line Islands near the equator are often very dry; La Niña years bring severe drought to the Gilbert and Line Islands, while El Niño years bring heavier rain. Cyclones are rare, but the islands are so low that high tides, storm swells and rising seas already flood low-lying land and spoil the fresh-water lens of the islands with salt."
   },
   "people": {
     "artists": [],
@@ -208,8 +210,9 @@
         "name": "Teresia Teaiwa",
         "native": {
           "text": "Teresia Teaiwa",
-          "simpleEn": "teh-REH-see-ah teh-ah-EE-wah",
-          "simpleRu": "тере́сия теаи́ва"
+          "simpleEn": "teh-reh-see-ah teh-ah-ee-wah",
+          "simpleRu": "тересиа теаива",
+          "stressUnknown": true
         },
         "years": "1968–2017",
         "knownFor": "Poet and scholar of the Pacific, born to a Banaban-I-Kiribati father",
@@ -238,8 +241,9 @@
         "name": "Ieremia Tabai",
         "native": {
           "text": "Ieremia Tabai",
-          "simpleEn": "yeh-reh-MEE-ah TAH-by",
-          "simpleRu": "иереми́а та́бай"
+          "simpleEn": "yeh-reh-mee-ah tah-by",
+          "simpleRu": "иеремиа табай",
+          "stressUnknown": true
         },
         "years": "born 1949",
         "knownFor": "First president of Kiribati, who led it to independence in 1979",
@@ -261,12 +265,13 @@
         "name": "Teburoro Tito",
         "native": {
           "text": "Teburoro Tito",
-          "simpleEn": "teh-boo-ROH-roh SEE-toh",
-          "simpleRu": "тебуро́ро си́то"
+          "simpleEn": "teh-boo-roh-roh see-toh",
+          "simpleRu": "тебуроро сито",
+          "stressUnknown": true
         },
-        "years": "born 1953",
+        "years": "born 1952 or 1953",
         "knownFor": "Third president, who moved the date line and took Kiribati into the UN",
-        "about": "Born on Tabiteuea North on 25 August 1953, Tito was president from 1 October 1994 to 28 March 2003. In 1995 he moved the International Date Line to follow Kiribati's eastern edge, so the Line Islands share a day with the rest of the country; in 1999 Kiribati joined the United Nations; and he took part in the 2000 millennium celebrations on Caroline Island, renamed Millennium Island. His government ended after a 40–21 vote of no confidence in 2003.",
+        "about": "Born on Tabiteuea North on 25 August in 1952 or 1953 (sources differ), Tito was president from 1 October 1994 to 28 March 2003. In 1995 he moved the International Date Line to follow Kiribati's eastern edge, so the Line Islands share a day with the rest of the country; in 1999 Kiribati joined the United Nations; and he took part in the 2000 millennium celebrations on Caroline Island, renamed Millennium Island. His government ended after a 40–21 vote of no confidence in 2003.",
         "portrait": {
           "commons": "File:Teburoro Tito in Maldives (cropped).jpg",
           "file": "KIR/teburoro-tito-in-maldives-cropped-41bcc8.webp",
@@ -300,8 +305,8 @@
       "natural": true,
       "lat": -3.65,
       "lon": -172.86,
-      "location": "in the Phoenix Islands, about 1,800 km south-east of Tarawa",
-      "about": "A reserve of 408,250 km² of ocean around eight tiny coral islands, almost without people, with coral reefs, at least 14 seamounts and sharks, tuna and nesting seabirds. UNESCO listed it in 2010. Kiribati closed it to commercial fishing on 1 January 2015, but the government announced in November 2021 that it would reopen it to tuna fishing to raise money, and by 2022–2023 most of the area had been opened (IUCN, Wikipedia).",
+      "location": "in the Phoenix Islands, south-east of the Gilbert Islands",
+      "about": "A reserve of 408,250 km² of ocean around eight tiny coral islands, almost without people, with coral reefs, at least 14 seamounts and sharks, tuna and nesting seabirds. UNESCO listed it in 2010. Kiribati closed it to commercial fishing on 1 January 2015, but the government announced in November 2021 that it would reopen it to tuna fishing to raise money, and by 2022–2023 most of the area had been opened.",
       "built": null,
       "builtBy": null,
       "keyFact": "408,250 km², UNESCO World Heritage Site since 2010; most of it reopened to commercial fishing in 2022–23",
@@ -362,15 +367,16 @@
       "name": "Betio and the Tarawa battlefield",
       "native": {
         "text": "Betio",
-        "simpleEn": "BEH-see-oh",
-        "simpleRu": "бе́сио"
+        "simpleEn": "beh-see-oh",
+        "simpleRu": "бесио",
+        "stressUnknown": true
       },
       "type": "monument",
       "natural": false,
       "lat": 1.3563,
       "lon": 172.9316,
       "location": "on Betio, the south-west tip of South Tarawa",
-      "about": "The small island where US Marines fought Japanese and Korean defenders for 76 hours in November 1943. Concrete bunkers, a rusted Sherman tank and the barrels of the Japanese coastal guns still lie along the beaches. Betio today is one of the most crowded places in the Pacific, with about 18,500 people on 1.5 km², and the wrecks sit between houses and the shipping port.",
+      "about": "The small island where US Marines fought Japanese and Korean defenders for 76 hours in November 1943. Concrete bunkers, rusting tanks and big Japanese coastal guns can still be seen there. Betio today is one of the most crowded places in the Pacific, with about 18,400 people on 1.5 km², and it has the main port of Kiribati.",
       "built": "1942–1943 (Japanese defences)",
       "builtBy": "Japanese navy, with Korean labourers",
       "keyFact": "A battle of about 76 hours with about 1,000 US dead",
@@ -405,7 +411,7 @@
       "lat": -0.8594,
       "lon": 169.5369,
       "location": "between Nauru and the Gilbert Islands, the only raised coral island of the country",
-      "about": "A raised coral island that rises to about 81 m, the highest point of Kiribati, with only about 330 people today. Its phosphate was mined from 1900 to 1979 by a British-run company, and large parts of the island are now bare coral pinnacles. Most Banabans were moved to Rabi Island in Fiji in 1945; they sued Britain over the mining in the 1970s and lost, and the island's story is a lasting grievance in Kiribati.",
+      "about": "A raised coral island that rises to about 81 m, the highest point of Kiribati, with only about 330 people today. Its phosphate was mined from 1900 to 1979, first by a British company and from 1919 by the governments of Britain, Australia and New Zealand; it stripped away about 90% of the island's surface. Most Banabans were moved to Rabi Island in Fiji in 1945; they sued Britain over the mining in the 1970s and lost the main case.",
       "built": null,
       "builtBy": null,
       "keyFact": "The highest point of Kiribati, about 81 m, mined for phosphate 1900–1979",
@@ -431,16 +437,17 @@
       "name": "Maneaba (traditional meeting house)",
       "native": {
         "text": "Maneaba",
-        "simpleEn": "mah-neh-AH-bah",
-        "simpleRu": "манеа́ба"
+        "simpleEn": "mah-neh-ah-bah",
+        "simpleRu": "манеаба",
+        "stressUnknown": true
       },
       "type": "monument",
       "natural": false,
       "lat": 1.3503,
       "lon": 173.0389,
       "location": "in every village; the parliament, Maneaba ni Maungatabu, stands at Ambo on South Tarawa",
-      "about": "A large open hall with a huge thatched roof that almost touches the ground, built from coconut wood and pandanus leaves with no walls. Each family has its own seat along the posts, and the maneaba is where a village decides things, holds feasts and receives guests. The national parliament, the Maneaba ni Maungatabu, takes its name from the same tradition.",
-      "built": "traditional (rebuilt over time)",
+      "about": "A large hall with open sides under a low-hanging thatched roof, built from coconut wood and pandanus leaves. Each family has its own place around the edge of the floor, and the maneaba is where a village decides things, holds feasts and receives guests. The national parliament, the Maneaba ni Maungatabu, takes its name from the same tradition.",
+      "built": "traditional; the model for them, on Abaiang, dates from around 1650",
       "builtBy": "village communities",
       "keyFact": "The place where the village governs itself; every family has its own seat",
       "unesco": {
@@ -467,30 +474,33 @@
       "name": "Breadfruit",
       "native": {
         "text": "te mai",
-        "simpleEn": "teh-MY",
-        "simpleRu": "те-ма́й"
+        "simpleEn": "teh my",
+        "simpleRu": "те май",
+        "stressUnknown": true
       },
-      "about": "Breadfruit is the main starchy food of the islands: roasted, boiled or fried as chips, and eaten with fish. It is one of the few crops that grow on the poor coral soil.",
+      "about": "Breadfruit is one of the main starchy foods of the islands: roasted, boiled or fried in coconut oil, and eaten with fish. Breadfruit trees are among the commonest plants there, where the thin coral soil suits few crops.",
       "image": null
     },
     {
-      "name": "Pandanus paste with coconut cream",
+      "name": "Pandanus paste",
       "native": {
-        "text": "te roro",
-        "simpleEn": "teh-ROH-roh",
-        "simpleRu": "те-ро́ро"
+        "text": "te tuae",
+        "simpleEn": "teh too-ah-eh",
+        "simpleRu": "те туаэ",
+        "stressUnknown": true
       },
-      "about": "A sweet dish of dried pandanus-fruit paste (te tuae), folded into sheets and mixed with fresh coconut cream. The paste keeps for months, which made it the food for sea voyages and lean times.",
+      "about": "A sweet paste made from pandanus fruit, which is cooked, spread thin and dried in the sun into sheets that can be rolled up; it is often mixed with coconut cream. The sheets keep for months without a fridge, so they are a dessert, a snack and a food for hard times.",
       "image": null
     },
     {
       "name": "Toddy syrup",
       "native": {
         "text": "te kamaimai",
-        "simpleEn": "teh-kah-MY-my",
-        "simpleRu": "те-кама́ймай"
+        "simpleEn": "teh kah-my-my",
+        "simpleRu": "те камаймай",
+        "stressUnknown": true
       },
-      "about": "The sap of the coconut flower, collected by climbing the palm each morning and evening, is drunk fresh as toddy or boiled down to a thick sweet syrup that is mixed with water or put on bread and pancakes. Left to ferment, it becomes palm wine.",
+      "about": "The sap of the coconut flower, collected by climbing the palm each morning and evening, is drunk fresh as toddy or boiled down to a thick sweet syrup that is mixed with water or eaten with bread or breadfruit. Left to ferment, it becomes palm wine.",
       "image": {
         "commons": "File:Man collects toddy. Kiribati 2007. Photo- Lorrie Graham (10698208676).jpg",
         "file": "KIR/man-collects-toddy-kiribati-2007-photo-lorrie-grah-a1ed50.webp",
@@ -505,22 +515,21 @@
     }
   ],
   "extras": {
-    "sport": "Weightlifting is the best-known sport. David Katoatau won Kiribati's first Commonwealth Games gold medal in 2014 and became known for dancing after his lifts at the 2016 Olympics to draw attention to climate change; the country has never won an Olympic medal. Football, volleyball and traditional dance competitions between villages are widely followed.",
+    "sport": "Football is the most popular sport. The weightlifter David Katoatau won Kiribati's first Commonwealth Games medal, a gold, in 2014 and became known for dancing after his lifts at the 2016 Olympics to draw attention to climate change; the country has never won an Olympic medal.",
     "contribution": "As one of the countries the rising sea threatens first, Kiribati has become a leading voice on climate change and has bought land in Fiji as a precaution. It created the Phoenix Islands Protected Area, which UNESCO listed as a World Heritage Site in 2010, though most of it was opened to commercial fishing again by 2023. Its Millennium Island (formerly Caroline Island) was among the first land on Earth to see the dawn of 2000 (the US Naval Observatory put the very first sunrise in East Antarctica)."
   },
   "recent": {
     "asOf": "December 2026",
     "items": [
-      "In late November 2026 the government ordered everyone living on Kanton, the Phoenix Islands' only inhabited island, moved to Tarawa at a day's notice, citing poor housing, remoteness and El Niño conditions; 1News said residents were told they might be away for years, and noted China's interest in Kanton (1News).",
-      "On 9 December 2026 parliament passed the second reading of a constitutional amendment limiting Kiribati's diplomatic relations to UN member states, 32 votes to 6. The bill does not name Taiwan, but analysts say it would make it harder for a future government to recognise it; the opposition says it limits future governments (Lowy Institute).",
-      "Vice President Teuea Toatu, in office since 2019 and finance minister since 2016, died on 15 November 2026, aged 65 (RNZ, PINA).",
-      "On 19 January 2026 New Zealand foreign minister Winston Peters and Kiribati's vice-president signed a statement in Tarawa renewing New Zealand's aid to Kiribati (Wikipedia, 2026 in Kiribati)."
+      "On 19 January 2026 New Zealand foreign minister Winston Peters and Kiribati's vice-president signed a statement in Tarawa renewing New Zealand's aid to Kiribati.",
+      "Vice President Teuea Toatu, in office since 2019 and finance minister since 2016, died on 15 November 2026, aged 65.",
+      "In late November 2026 the government moved everyone living on Kanton, the Phoenix Islands' only inhabited island, to Tarawa at a day's notice, citing El Niño, poor housing and remoteness. Some were reportedly told they might be away for four years.",
+      "On 9 December 2026 parliament passed the second reading of a constitutional amendment that limits diplomatic relations to UN member states, by 32 votes to 6. It would rule out future ties with Taiwan; the opposition says such choices belong to each government."
     ]
   },
   "sources": [
     "https://en.wikipedia.org/wiki/Kiribati",
     "https://www.citypopulation.de/en/kiribati/cities/ (2020 census figures by island and village, from the Kiribati National Statistics Office)",
-    "https://www.dfat.gov.au/geo/kiribati/kiribati-country-brief",
     "https://en.wikipedia.org/wiki/Phoenix_Islands_Protected_Area",
     "https://worldheritageoutlook.iucn.org/node/1160",
     "https://en.wikipedia.org/wiki/Battle_of_Tarawa",

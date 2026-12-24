@@ -26,6 +26,8 @@ Dated; check each item on or soon after its date, update the files, then delete 
 - **February 2027:** India, Census 2027 population count (first results later); update IND population (now UN WPP 2024) and cities (now 2011 census).
 - **Ongoing:** Indonesia's capital: Jakarta until a presidential decree moves it to Nusantara (Constitutional Court, May 2026); update IDN capitals when one is issued.
 - **3 February 2027:** Fiji's election and constitutional referendum (FJI recent block, gov/FJI.json). **9 February 2027:** Samoa's former prime minister Tuilaʻepa in court (WSM recent block); results of Samoa's 2026 census.
+- **14 January 2027:** does Tonga's drought emergency end? (TON recent block). **April 2027:** the Solomon Islands' security pact with China is due to lapse (SLB). **30 June 2027:** Nauru's reduced passport price ends (NRU economy).
+- **Ongoing:** Vanuatu's World Court case against France needs France's consent; newest page naming President Vurobaravu is of 10 August 2026 (VUT). Kiribati's new vice president, the amendment on Taiwan and the state of the Phoenix Islands site (KIR). Nauru's country code may change from NRU to NRO.
 - **5–9 February 2027:** Myanmar's peace conference; also Aung San Suu Kyi's house arrest and what follows the World Court's ruling of 19 November 2026 (MMR recent block).
 - **Ongoing:** the Iran war in the Gulf: strikes, the truce, shipping through Hormuz, gas and oil exports (BHR, KWT, OMN, QAT recent blocks); the appeals of the 64 people sentenced to life in Bahrain; revoked citizenships in Kuwait.
 - **2027:** Timor-Leste's presidential election (gov/TLS.json); Yemen: confirm the prime minister in a dated news page (gov/YEM.json).
@@ -270,6 +272,12 @@ The owner asked (23 Dec 2026) for the remaining audits, the tracing of the 63 ea
 - **Samoa:** the umu is built above the ground (three sources; a US park page for American Samoa describes a pit).
 - **Hard facts added:** blackbirding (Papua New Guinea, Fiji), forced carriers and the war dead, tribal fighting, violence against women and the Enga landslide (Papua New Guinea), the measles of 1875, the emigration after 1987 and the media decree (Fiji), New Zealand's part in the influenza of 1918 (Samoa).
 - **Stress not known:** most Tok Pisin words have no published stress, so the marks are gone.
+
+### Audit batch 24 (Solomon Islands, Vanuatu, Tonga, Kiribati, Nauru)
+- **Tonga, cities:** the count is now of the village itself: Pangai 1,022 (was 1,736 with Hihifo), ʻOhonua 1,265 (was 1,466 with Taʻanga). Bigger villages on Tongatapu (Vainī 3,295) stay out, as decided earlier. **National day** is 4 November (the official holiday list), not 4 June. The religion shares now come from the census table itself.
+- **Nauru:** the app keeps "Nauru" as the short name; the official name is "Republic of Naoero", said "NOW-eh-roh". Two of the three exports are services and are labelled so.
+- **Vanuatu:** two Bislama dish names and "Blu Hol" were found nowhere, so the dishes and the blue holes carry their English names.
+- **Hard facts added:** the labour trade ("blackbirding") in Solomon Islands, Vanuatu and Kiribati; the reprisals on Malaita in 1927 and the tensions of 1998 to 2003 (Solomon Islands); the bribery convictions of 2015 (Vanuatu); the slave raid on ʻAta in 1863, the influenza of 1918, the dead of 2006 and the ferry Princess Ashika (Tonga); the killings under Japanese occupation and the islanders at the nuclear tests (Kiribati); the clan war, the killing of leprosy patients, the lost trust fund, money laundering and the UN committee's findings on detention (Nauru).
 
 ## Finland (Phase 2 sample)
 
@@ -3679,6 +3687,8 @@ Owner's rule: recent news (sport results, single events, anything from 2025 on) 
 
 ### Solomon Islands (SLB)
 
+*Written before the audit of 24 Dec 2026. Where it differs from "Audit batch 24" or the source log, those are right.*
+
 - **Population:** 813,005 is the National Statistics Office's 2026 projection shown on statistics.gov.sb (no method page found). The last census (2019) counted 721,455. UN/UNFPA/World Bank estimates for 2025 range from about 800,000 to 839,000.
 - **Area:** 28,896 km² is the figure commonly quoted for the national total; no figure from the statistics office itself was found, so please re-check (some sources give about 28,400 km²).
 - **Cities, method:** Honiara 129,569 is the 2019 census count for the city (Honiara City Council area, as in Wikipedia's list of towns; the 2009 figure on the same basis was 64,609). The Statistics Office also publishes 169,721 for "Honiara City" in a press note; this is probably a wider urban figure, and its page contradicts itself (said both "more than 65%" and, by its own figures, about 85% of the urban population). Other towns are 2019 census urban localities (citypopulation.de): Noro 7,204, Auki 7,020, Gizo 4,260, Munda about 3,144.
@@ -3737,6 +3747,8 @@ Owner's rule: recent news (sport results, single events, anything from 2025 on) 
 - Election: 3 February 2027 (re-check list).
 
 ### Vanuatu (VUT)
+
+*Written before the audit of 24 Dec 2026. Where it differs from "Audit batch 24" or the source log, those are right.*
 
 #### Vanuatu (Phase 8)
 
@@ -3798,6 +3810,8 @@ Owner's rule: recent news (sport results, single events, anything from 2025 on) 
 
 ### Tonga (TON)
 
+*Written before the audit of 24 Dec 2026. Where it differs from "Audit batch 24" or the source log, those are right.*
+
 #### Tonga (Phase 8)
 
 - **Population:** 100,179 from the 2021 census (Tonga Statistics Department; Tongatapu 74,320, Vava'u 14,182, Ha'apai 5,665, 'Eua 4,864, Niuas 1,148); the preliminary count (December 2021) gave slightly different totals (100,209 and 100,651 appear in different tables), and 100,651 is the 2016 census figure. Division figures were read from citypopulation.de, not from the Statistics Department's own PDF.
@@ -3858,6 +3872,8 @@ Owner's rule: recent news (sport results, single events, anything from 2025 on) 
 
 ### Kiribati (KIR)
 
+*Written before the audit of 24 Dec 2026. Where it differs from "Audit batch 24" or the source log, those are right.*
+
 - **Population.** 119,438 is the 2020 census count as shown by Wikipedia (the preliminary count was about 119,940). A census was held in late 2025, but no final result had been published when this was written; a Wikipedia infobox shows 73,073 for South Tarawa in a "2026 census", which we could not trace to the statistics office, so it was not used. UN-based estimates for 2025 range from about 127,000 to 136,000.
 - **South Tarawa 63,439 (2020).** This is Wikidata's preferred figure. The two councils added up (Betio Town 18,429 + Teinainano Urban 44,643, as listed by citypopulation.de) give 63,072. South Tarawa is one continuous urban strip. Its native name "Tarawa Teinainano" is our best guess at the official Gilbertese form (the urban council is Teinainano); not checked against a Gilbertese source.
 - **Largest cities: only Kiritimati.** Betio (18,429), Bikenibeu, Teaoraereke, Temwaiku and the other South Tarawa villages are part of the capital's continuous urban area (owner's suburb rule), so they are skipped. Kiribati has no other town: the next largest places are the islands of North Tarawa (7,018), Abaiang (5,815) and North Tabiteuea (4,181), which are rural councils, and the villages of Tabwakea (3,522, on Kiritimati). Kiritimati (island figure 7,369) was used as a single entry; its villages are Tabwakea, London, Banana and Poland.
@@ -3886,6 +3902,8 @@ Owner's rule: recent news (sport results, single events, anything from 2025 on) 
 - **Cities:** Kiritimati removed (same rule as Samoa and Tuvalu): the statistics office counts only South Tarawa and Betio as urban, and Kiritimati is a whole atoll with small villages. The capital's text now mentions it.
 
 ### Nauru (NRU)
+
+*Written before the audit of 24 Dec 2026. Where it differs from "Audit batch 24" or the source log, those are right.*
 
 - **Name changed in 2026.** Parliament voted on 13 May 2026 to change the country's name to Naoero (its Nauruan spelling), no referendum was held after the government said it was unnecessary, the UN was told on 26 June 2026 (Wikipedia), and a NIT report of 3 August calls the state "Republic of Naoero (Repubrikin Naoero)". Sources disagree on the effective date and one headline spells it "Naeoro". We kept `names.en` as "Nauru" (still the common English name, and what index.json and the maps use) and put the new official name in `names.official`. The lead should decide whether `en` should become "Naoero"; if so, the official-name file (`data/official/NRU.json`, "Republic of Nauru") and the gov file's text also need updating. The anthem title is still "Nauru Bwiema" in the sources we saw.
 - **Capital.** The constitution names no capital. We list Yaren (the de facto seat of Parliament, ministries and the airport) as the single capital, as `capitals.json` does, and say so in the name and text. Its population is the 2021 Yaren district figure (803), because Yaren has no separate town figure.
@@ -4979,6 +4997,25 @@ Tracing of countries that had an error check before the rule "no source, no clai
 - **Papua New Guinea:** Josephine Abaijah's birth (1940, 1942 or 1944) and birthplace; the birth years of Akis and Kauage, Eri's death, the date of the film Tukana (1982 to 1984); the dead of the Bougainville war (15,000–20,000 or 1,000–2,000); killings over witchcraft (50–150 or 200 a year); the population (10.2 million counted in 2024, 11.8 million by the UN).
 - **Fiji:** population 2026: 935,285 (the Bureau's population grid, via The Fiji Times) or 902,623 (the Bureau's own home page); both are in the recent block. The dead of the measles of 1875 (a fifth to a third); Nandan's birth (1939 or 1940); the second coup of 1987 (23 or 25 September, so only "September").
 - **Samoa:** the lava field (100, 90 or 50 km²); the longest river (Maliolio, 26 km; no page ranks them); ethnic groups (96% Samoan in 2011, or 92.6% and 7% Euronesian); Sima Urale's birth (1967 or 1969); Sia Figiel's case: no page reports a verdict, so the text gives only the charge, her plea and her death.
+
+## Audit batch 24: Solomon Islands, Vanuatu, Tonga, Kiribati and Nauru (24 Dec 2026)
+
+Tracing of countries that had an error check before the rule "no source, no claim". All five now have a complete source log and are off the backlog list.
+
+| Country | Errors | No source (removed or reworded) | Outdated | Rule breaks | Doubtful |
+|---|---|---|---|---|---|
+| Solomon Islands | 12 | 18 | 0 | 6 | 3 |
+| Vanuatu | 8 | 33 | 2 | 2 | 3 |
+| Tonga | 37 | 13 | 2 | 16 | 0 |
+| Kiribati | 9 | 22 | 1 | 1 | 3 |
+| Nauru | 8 | 10 | 2 | 1 | 2 |
+
+### Doubts, where sources disagree
+- **Solomon Islands:** what the fifth star of the flag stands for; area 28,896 km² or 30,407 (sum of the provinces); Jacob Vouza's birth (about 1900 or 1892); Kenilorea's first term (to 1980 or 1981); people shot after Bell's death in 1927 (27 by the police count, about 60 by historians); the longest river's length rests on Wikipedia alone. East Rennell was kept on the danger list in July 2026 according to a search summary only (UNESCO's page refuses), so the text says just that it was listed in 2013.
+- **Vanuatu:** Walter Lini's birth (1942 or 1941); Cyclone Pam's dead (15 or 16); Roi Mata's date (about 1600 or the 13th century); people affected by the 2024 earthquake (80,000 by the disaster office, 116,000 by OCHA); how often Yasur erupts; the origin of Champagne Beach's name; Ayssav's birth year (one source).
+- **Tonga:** the palace's year (1864, 1865 or 1867); Schmitt's birth (1833 or 1837); when Muʻa became the capital (12th or 13th century); 169 or 171 islands; Kao's height (1,030 to 1,046 m).
+- **Kiribati:** the long own-language name (Ribaberiki Kiribati or ni Kiribati); South Tarawa 63,072 or 63,439; whether the victims on Banaba in 1945 were Banabans or labourers; Tito's birth (1952 or 1953). The Phoenix Islands site: 1News reports it was taken off the World Heritage List, but the Committee still dealt with it as a listed site in July 2026 (decision 48 COM 7B.73), so it stays.
+- **Nauru:** Command Ridge 65 to 71 m; 737 or 745 survivors came home from Chuuk; Japanese landing on 25 or 26 August 1942; the cave photo of 1917 is only "probably" Moqua Well (Commons).
 
 ## City lists under the suburb rule (20 Dec 2026)
 
