@@ -40,6 +40,11 @@ Dated; check each item on or soon after its date, update the files, then delete 
 - **End of December 2026:** North Korea's assembly session: is Ju Chang-il confirmed as head of its Standing Committee (PRK recent block)?
 - **Spring 2027:** Greece's parliamentary election and the appeal in the Predator affair (GRC recent block, gov/GRC.json).
 - **Ongoing:** Sweden's minority government (gov/SWE.json) and Poland's dispute over the Constitutional Tribunal (POL recent block).
+- **From 11 January 2027:** Spain's investiture debate (Alberto Núñez Feijóo is the candidate; gov/ESP.json, ESP recent block).
+- **11 and 25 April 2027:** France's presidential election (gov/FRA.json); also the protests in the FRA recent block.
+- **By 22 December 2027:** Italy's parliamentary election (gov/ITA.json).
+- **Early 2027:** India's trade deal with the US: signed or not (IND recent block).
+- **Ongoing:** Egyptian troops in Saudi Arabia (EGY recent block); Finland's law on nuclear weapons and the object shot down on 23 December (FIN recent block).
 - **June 2027:** Australia's 2026 Census results (AUS population and cities).
 - **3 Feb 2027:** Fiji general election and constitutional referendum (gov/FJI.json: PM Rabuka); date announced 18 Dec 2026; the referendum date is disputed and depends on Parliament passing the amendment bill.
 - **2027:** first results of Kiribati's 2025 census and Samoa's 2026 census (KIR, WSM populations); Papua New Guinea's 2024 census town tables (PNG cities now use 2011 urban figures) and religion tables; FSM municipal figures from the 2023 census (FSM cities mix 2010 and 2023).
@@ -184,7 +189,32 @@ The owner asked (23 Dec 2026) for the remaining audits, the tracing of the 63 ea
 - **South Korea, timeline:** the Jeju killings of 1948–49 are added inside the item on the war; the forced labour, the "comfort women" and Gwangju now have their full ranges.
 - **South Korea, Recent:** the first impeachment of a chief justice (10 December 2026) took the place of the World Cup item, because the block holds six.
 
+### Audit batch 19 (France, United Kingdom, Spain, Italy, Russia, China, India, Egypt, Finland)
+- **Hard facts missing from timelines** (five items at most, so some older ones were joined):
+  - France: the Terror, the slave trade and slavery's return in 1802, Vichy's part in the deportations, the Algerian War.
+  - United Kingdom: the Empire and its end; Glasgow's text names its slavery money.
+  - Spain: the conquest of the Americas, slavery and the expulsion of the Moriscos. The Civil War's killings are now about 150,000 by Franco's side and 49,000 by the Republic's (Paul Preston).
+  - Italy: fascism, the wars in Libya and Ethiopia, the racial laws and the deportations. The economy text names organised crime.
+  - Russia: serfdom, the Red Terror, the famine, the Great Terror, the Gulag, the deportations, the war dead, Chechnya and the arrest warrant against Putin.
+  - Finland: the Civil War and its prison camps, the war beside Nazi Germany, the EU and NATO. The Sámi and the policy of assimilation are now under the ethnic groups.
+- **Russia, population:** 143,569,049, without annexed Crimea. The statistics office's own total, 146,028,325, includes Crimea and is in the source line.
+- **China, religion:** Pew's new figures for 2020 (89.6% without a religion) replace those of 2010. They count only people who say that they belong to a religion.
+- **China, pictures:** two photos of the Qingming scroll showed a modern replica and one of the Admonitions a printed copy. They are replaced by photos of the old scrolls.
+- **China, Recent block:** the figures for 2025 share an item with the Five-Year Plan, to make room for the summit in Shenzhen and the earthquake in Gansu.
+- **Egypt, system:** "semi-presidential republic", because the prime minister needs the confidence of parliament.
+- **Egypt, Madbouly's first name** is back to the Egyptian stress (mos-TA-fa). Batch 15 had changed it to the Standard Arabic form.
+- **Egypt, Abdel Wahab:** Libya's anthem is named; who wrote the Tunisian and Emirati ones is disputed.
+- **United Kingdom, Turner** is shown as William Turner, the name he is known by. Stonehenge has its British stress.
+- **France, cities:** Toulouse now stands before Lyon (figures for 1 January 2025).
+- **First Recent blocks:** United Kingdom, Spain, Italy and Finland. The Winter Olympics in Italy moved there.
+- **India, timeline:** the Bengal famine of 1943 is added. The last item now runs from 1975 to 2002: the Emergency, the killings of Sikhs in 1984, the reforms of 1991 and the Gujarat violence. The Kashmir sentence says who claims and who holds what, as on Pakistan's page.
+- **India, Recent block:** the trade deals with the US and the EU, the change to the constitution (more seats, a third for women) and the Chinakuri mine disaster take the place of the February trade item, the cricket final and the growth figure. India's third T20 title is in the lasting text.
+- **India, cities:** all figures are now the final counts of the 2011 census (Hyderabad 6,731,790, New Delhi 257,803). This settles the older doubt about Hyderabad.
+- **India, Bengali names:** Tagore and Satyajit Ray have their Bengali sound, no longer a Hindi one.
+
 ## Finland (Phase 2 sample)
+
+*Written before the audit of 24 Dec 2026. Where it differs from "Audit batch 19" or the source log, those are right.*
 
 - **Area, cities, religion:** changed in the test audit of 23 Dec 2026 (see that section).
 - **Halti:** 1,324 m is the highest point on the Finnish side. The summit is in Norway; its height is given as 1,361–1,365 m depending on the source, so no number is shown.
@@ -517,6 +547,8 @@ The owner asked (23 Dec 2026) for the remaining audits, the tracing of the 63 ea
 
 ### United Kingdom
 
+*Written before the audit of 24 Dec 2026. Where it differs from "Audit batch 19" or the source log, those are right.*
+
 - **Population:** 69,483,939 for mid-2025 from the ONS (UK mid-year estimates, published 1 October 2026; table MYE5). England 58,834,812, Scotland 5,545,500, Wales 3,175,181, Northern Ireland 1,928,446.
 - **Area:** 243,610 km² (CIA World Factbook, land and water). The ONS table gives 242,494 km² (land only, to mean high water).
 - **Cities: what "city" means here.** All figures are ONS mid-2025 estimates for local-authority (council) areas, the closest the UK has to a "city proper" (Glasgow's figure comes from National Records of Scotland through the same ONS table).
@@ -630,6 +662,8 @@ The owner asked (23 Dec 2026) for the remaining audits, the tracing of the 63 ea
 - **Map:** no far-away territories; no `mapBounds` needed.
 
 ### France
+
+*Written before the audit of 24 Dec 2026. Where it differs from "Audit batch 19" or the source log, those are right.*
 
 - **Scope (population and area):** both figures cover **metropolitan France plus the five overseas departments** (Guadeloupe, Martinique, French Guiana, Réunion, Mayotte), which INSEE calls "France" or "France entière". The overseas collectivities (French Polynesia, New Caledonia, Saint-Martin, Saint-Barthélemy, Saint-Pierre-et-Miquelon, Wallis and Futuna) and the uninhabited territories are not included, as in INSEE's own figures.
 - **Population:** 69,081,996 on 1 January 2026 (INSEE, provisional, table POP1 of the 2025 demographic report); metropolitan France alone 66,792,845 (the source line on the page says so). INSEE rounds these to 69.1 and 66.8 million. Next estimate due in January 2027.
@@ -852,6 +886,8 @@ The owner asked (23 Dec 2026) for the remaining audits, the tracing of the 63 ea
 
 ### Italy
 
+*Written before the audit of 24 Dec 2026. Where it differs from "Audit batch 19" or the source log, those are right.*
+
 - **Population and city figures:** Italy 58,943,000 is ISTAT's provisional figure for 1 January 2026 (final figures follow the permanent census, due December 2026). The four comuni (Rome 2,745,062; Milan 1,362,863; Naples 905,050; Turin 855,654) are ISTAT's preliminary 1 January 2026 values as listed on Wikipedia, not read from ISTAT's own tables. ISTAT's final 31 December 2024 figures were Rome 2,747,290 and Milan 1,365,698.
 - **Area (updated December 2026):** 302,061 km², ISTAT Annuario Statistico Italiano 2024, chapter 1 (the newest national total; earlier yearbooks gave 302,073, 302,068, 302,069). ISTAT's sum of all municipalities (302,109.6 km², 31 Dec 2021) uses a different, map-based method.
 - **Mont Blanc:** French measurement of 4,807.47 m (September 2026, announced 14 October). The summit border between Italy and France is disputed by maps; the note says only that the maps differ. It is in the file as Italy's highest peak because that is the standard answer, but the summit may lie on the French side depending on the map.
@@ -937,6 +973,8 @@ The owner asked (23 Dec 2026) for the remaining audits, the tracing of the 63 ea
 - **Lisbon population:** 658,236 (end 2025) is from INE's revised series (June 2026), found only on howto.pt; INE's municipal profile still shows the old-series 2024 figure of 575,739. The revision raised all city figures (Porto 231,962 in the 2021 census, 273,476 at end 2025 on Wikidata), so the four cities are consistent with each other.
 
 ### Spain
+
+*Written before the audit of 24 Dec 2026. Where it differs from "Audit batch 19" or the source log, those are right.*
 
 - **Population:** 49,618,622 at 1 Jan 2026 is the INE Censo Anual figure (published 24 Nov 2026). INE's quarterly estimate for the same date was revised several times (49,570,725 first, later 49,590,099 and 49,596,376), so the number differs by source. The city figures come from the Padrón (Real Decreto 1089/2026, BOE 3 Dec 2026), which has its own national total.
 - **Third-largest city:** Zaragoza (702,435) beats Seville (700,722) by only about 1,700 people. Next year's Padrón could swap them.
@@ -1548,6 +1586,8 @@ AUT, DEU, HRV, HUN, CZE, POL, EST, LVA, SVK, FIN, FRA, GBR, IRL, ISL, ITA, JPN, 
 - **Lead review:** removed Sergei Loznitsa from the directors (he is on Ukraine's list and usually called Ukrainian), leaving 2 directors; added the 2020 protests and the 2022 use of Belarusian territory to the timeline; Khatyn now shows the chimney memorials; added a Dnieper photo (Mogilev region). Sabalenka's four Grand Slam titles checked (lost the 2026 Australian Open final). Only 4 sound files: Microsoft has no Belarusian voice, so other words have no sound unless Lingua Libre has a recording (as with Luxembourgish). Machanka is shown by a 2024 postage-stamp illustration (no free photo exists); kalduny by a Polish/Lithuanian photo of the same dish. Religion shares (2011 survey via WorldAtlas) not verified from a primary source: Belarus's census has no religion question.
 
 ### Russia
+
+*Written before the audit of 24 Dec 2026. Where it differs from "Audit batch 19" or the source log, those are right.*
 
 - **Borders and recognised territory:** the file uses internationally recognised borders (UN General Assembly 68/262 and ES-11/4). Crimea and Sevastopol are Ukrainian in this file, so no Russian city, wonder or person is placed there, and Aivazovsky's birthplace Feodosia is described as "in Crimea". The 200-ruble banknote (Sevastopol) is mentioned with the remark that Sevastopol is internationally recognised as part of Ukraine.
 - **Population:** 146,028,325 is Rosstat's preliminary estimate for 1 January 2025 (TASS). It includes Crimea and Sevastopol and excludes the four other regions Russia claims; the source line says so. No source was found that gives a figure for the recognised territory only. My own subtraction (Crimea 1,909,499 on 1 January 2024 plus Sevastopol 558,302 in 2025, from Krymstat) gives about 143.6 million; it is in the source line, marked as our own calculation. Rosstat had not published 1 January 2026 by the searches I made. A later "final" figure of 146,119,928 for 1 January 2025 appears in one search summary; I did not find the original. UN WPP gives about 143-144 million for 2026 (Worldometers), a model figure not used.
@@ -2226,6 +2266,8 @@ Owner's rule: recent news (sport results, single events, anything from 2025 on) 
 
 ### China (CHN)
 
+*Written before the audit of 24 Dec 2026. Where it differs from "Audit batch 19" or the source log, those are right.*
+
 - **City populations (method).** China's "cities" (shi) are prefecture-level areas far larger than the built-up city (Chongqing municipality: 32.1 million people on 82,400 km²). All four cities use the urban-district population (城区 chengqu) of the 7th census (1 Nov 2020), from the National Bureau of Statistics table "Basic population of super-large and mega cities" (Qiushi 2021 no. 18). I could not open the original table; the figures come from press reports of it (The Paper, Huxiu, China News Service): Shanghai about 19.87 million, Beijing 17.75 million, Shenzhen 17.44 million, Chongqing 16.34 million (Guangzhou about 14.88 million, derived from "Shenzhen is 2.56 million larger"; Chengdu 13.34 million; Tianjin 10.93 million). All are rounded to 10,000 in the file. The ranking Shanghai > Beijing > Shenzhen > Chongqing > Guangzhou is confirmed by the NBS ranking as reported. Re-check against the NBS original if exact figures matter.
 - **Shenzhen** has almost all of its area counted as urban, so its urban and total figures are close (17.44 vs about 17.5-17.6 million).
 - **Chongqing 16.34 million** is the NBS "urban area" of a municipality that includes many former counties turned districts; a stricter built-up-core figure would be much smaller. Left as the owner's rule (same method) demands; Guangzhou (14.88) is next.
@@ -2364,6 +2406,8 @@ Owner's rule: recent news (sport results, single events, anything from 2025 on) 
 - Lead review: the PM change (30 March 2026) and President Khürelsükh's resignation (announced 17 Nov 2026, accepted by parliament) checked on the web; gov/MNG.json now shows Speaker Sandag Byambatsogt as Acting President (no free portrait). Sources differ on when the new president will be elected (within four months vs June 2027): re-check list. The Olympic item (38th in slalom) was dropped from Recent as too minor. Smaller-town city figures are NSO 2021 estimates via citypopulation.de (1212.mn unreachable).
 
 ### India (IND)
+
+*Written before the audit of 24 Dec 2026. Where it differs from "Audit batch 19" or the source log, those are right.*
 
 - **Area:** 3,287,263 km² is the official Government of India figure. It includes land India claims but does not administer: the parts of Kashmir held by Pakistan (Gilgit-Baltistan and "Azad Kashmir") and by China (Aksai Chin, Shaksgam). Pakistan and China use other maps; no neutral figure exists. Dispute wording is in the 1947 timeline entry, the K2 sentence and the area source.
 - **Borders:** India's maps show a border with Afghanistan (through Pakistan-administered Kashmir). In practice India has no common border with Afghanistan, so AFG is not in `borders`. China also claims most of Arunachal Pradesh, which India administers. Not mentioned in the file beyond the area source; decide whether the app needs a sentence.
@@ -3323,6 +3367,8 @@ Owner's rule: recent news (sport results, single events, anything from 2025 on) 
 - Maps checked by screenshot: Morocco without Western Sahara; Sudan and Egypt (the Hala'ib Triangle is drawn with Egypt, as Natural Earth does; Sudan's text says Sudan claims it).
 
 ### Egypt (EGY)
+
+*Written before the audit of 24 Dec 2026. Where it differs from "Audit batch 19" or the source log, those are right.*
 
 - **Population.** 109,540,965: the CAPMAS population clock on 19 September 2026 (residents in Egypt only; Egyptians abroad not counted). I found no later reading. UN and World Bank estimates differ (the World Bank figure for 2025 is about 118 million in one roundup, probably counting differently).
 - **Area.** 1,010,408 km² (the figure Wikipedia gives, usually traced to CAPMAS). The CIA Factbook archive gives 1,001,450 km². I could not open the CAPMAS publication itself.
@@ -4586,7 +4632,7 @@ Error check and source tracing in one pass. All six have a complete source log a
 
 ### Found here, checked everywhere
 - **Sound files:** Saudi Arabia had only 3. The missing 35 are now made. All other countries were checked: what is still silent has no computer voice in its language (Armenian, Dzongkha, Dhivehi and others).
-- **Mustafa** is stressed on the first syllable in Arabic: also corrected in Egypt's government file.
+- **Mustafa** is stressed on the first syllable in Arabic: also corrected in Egypt's government file. (Undone in batch 19: Egyptian Arabic stresses the second syllable.)
 - **"World's largest oil exporter"** was only in the Saudi file.
 
 ### Doubts, where sources disagree
@@ -4685,6 +4731,39 @@ Error check and source tracing in one pass. All of them have a complete source l
 - **South Korea:** the Hwajinpo lagoon, 2.37 to 2.39 km²; the Han River, 494 to 514 km; the number of printing blocks at Haeinsa (81,258 or 81,352); the forced-labour victims: a commission documented 798,043 people taken to Japan, while a 2012 report registered about 226,000.
 - **North Korea:** the deaths in the war and the famine, now each with its source; the 2020 religion figures rest on Wikipedia; Pohyon Temple founded in 1042 or 1024; the size of the lagoon Kwangpo (11.36 or 13.77 km²).
 - UNESCO, Britannica, Pew and several museums refuse automated access, so many facts rest on Wikipedia, opened for each of them.
+
+## Audit batch 19: France, the United Kingdom, Spain, Italy, Russia, China, India, Egypt and Finland (24 Dec 2026)
+
+Error check and source tracing in one pass. All of them have a complete source log and are off the backlog list. This was the last batch of the audits; Finland is the first of the 63 countries that were audited before the rule "no source, no claim" and are traced afterwards.
+
+| Country | Errors | No source (removed or reworded) | Outdated | Rule breaks | Doubtful |
+|---|---|---|---|---|---|
+| France | 9 | 18 | 4 | 5 | 4 |
+| United Kingdom | 19 | 11 | 0 | 7 | 0 |
+| Spain | 25 | 3 | 1 | 1 | 1 |
+| Italy | 15 | 14 | 5 | 5 | 4 |
+| Russia | 11 | 8 | 3 | 4 | 3 |
+| China | 22 | 15 | 6 | 2 | 2 |
+| India | 33 | 18 | 6 | 3 | 5 |
+| Egypt | 31 | 12 | 6 | 4 | 4 |
+| Finland | 8 | 18 | 2 | 5 | 0 |
+
+### Found here, checked everywhere
+- **Stress on a Russian "у" that stands for a consonant** (English w, Spanish u in "ue"): the mark belongs on the next vowel. Fixed here and in Ireland (Yeats), New Zealand (Wellington), Micronesia (Weno), Cuba (Manuel), the Dominican Republic (Luis) and Togo (Efoui).
+- **Chinese names ending in -n** are soft in Russian (-нь): also fixed in Taiwan (Ang Lee).
+- **Spain and Morocco:** the July 2026 mass crossing into Ceuta is now in both Recent blocks.
+
+### Doubts, where sources disagree
+- **France:** the death toll of the Algerian War; Chambord's rooms (426 or 440); the end of Carcassonne's restoration; the religion survey covers people aged 18 to 59; whether Bizet was 18 or 19 when he won the Prix de Rome.
+- **United Kingdom:** the people carried by British slave ships (3.1 or 3.4 million); the area (244,376 or 243,610 km²); the date of a Gwen John painting; the founding of Leeds.
+- **Spain:** the area (504,755 or 506,050 km²); the Tagus inside Spain (730 to 860 km); the size of the Albufera (22 to 24 km²). Basque names show no stress, because no source marks one.
+- **Italy:** how many paintings by Leonardo survive (about 15 to 25); the year of the Creation of Adam; the Pantheon's date; Etna's height; the border on Mont Blanc.
+- **Russia:** the religion figures come from a 2026 survey; the Lena's length; the date of Rublev's Trinity and who painted the Deesis.
+- **China:** the Yangtze's length; the Li River cruise (83 or 85 km); Shanghai as a county in 1291 or 1292; Cao Xueqin's dates; Abing's birth year; Red Sorghum (1987 or 1988); the tolls of the famine and the Cultural Revolution, given as ranges. The area leaves out Hong Kong, Macau and Taiwan but includes Aksai Chin.
+- **Egypt:** Lake Manzala, 1,260 km² (one study of 2026; other figures vary widely); the Great Pyramid, about 2600 or 2560 BC; the stress of koshary (sources disagree, so none is shown).
+- **Finland:** the deaths in the camps of 1918 (some 12,500, or 12,000 to 14,000 with executions). The stress of Edelfelt is in no source, so none is shown.
+- **India:** Nehru's flag at the Red Fort: 16 August 1947 (two opened pages; Wikipedia says the 15th); slum dwellers in Mumbai (42% in the census, about half by wider definitions); the Indus inside India (700 or 1,114 km); Kalidasa's century; the dead of 1984 and 2002, given with the official and other counts. The stress of Chilika, Rahman, Harmandir Sahib and Ellora is in no source, so none is shown.
+- UNESCO, Britannica and several official sites refuse automated access, so many facts rest on Wikipedia, opened for each of them.
 
 ## City lists under the suburb rule (20 Dec 2026)
 

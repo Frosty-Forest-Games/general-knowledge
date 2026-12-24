@@ -34,7 +34,7 @@
   },
   "region": "Northern Europe",
   "continent": "Europe",
-  "hook": "Land of 168,000 lakes – and around three million saunas",
+  "hook": "Land of 168,000 lakes – and around 2.4 million saunas",
   "capitals": [
     {
       "name": "Helsinki",
@@ -83,7 +83,7 @@
       "year": 2025,
       "location": "inland, between lakes Näsijärvi and Pyhäjärvi",
       "founded": "1779",
-      "about": "Tampere was founded in 1779 by King Gustav III of Sweden beside the Tammerkoski rapids, which link two large lakes. The rapids powered textile mills such as Finlayson, earning it the nickname 'the Manchester of Finland'. Today the old red-brick factories hold museums, cafés and studios, and it is the largest inland city in the Nordic countries. The population figure is for the whole urban area, which reaches into neighbouring Nokia, Kangasala and Ylöjärvi.",
+      "about": "Tampere was founded in 1779 by King Gustav III of Sweden beside the Tammerkoski rapids, which link two large lakes. The rapids powered textile mills such as Finlayson, earning it the nickname 'the Manchester of Finland'. Today the old red-brick factories hold museums, cafés and restaurants, and it is the largest inland city in the Nordic countries. The population figure is for the whole urban area, which reaches into neighbouring Nokia, Kangasala and Ylöjärvi.",
       "media": [
         {
           "commons": "File:Tammerkoski 2021.jpg",
@@ -143,7 +143,7 @@
       "year": 2025,
       "location": "north-west coast, at the mouth of the Oulu river on the Gulf of Bothnia",
       "founded": "1605",
-      "about": "Oulu is the biggest city of northern Finland. King Charles IX of Sweden founded it in 1605 beside Oulu Castle at the mouth of the Oulu river, and for two centuries it grew rich on tar and ships. Today it is known for technology, with a large university and a mobile-phone industry that grew out of Nokia, and for the Air Guitar World Championships held every summer. Its centre has many bridges and cycle paths, and the city is famous for cycling even through the dark, snowy winter. The population figure is for the whole urban area, which reaches into neighbouring Kempele.",
+      "about": "Oulu is the biggest city of northern Finland. King Charles IX of Sweden founded it in 1605 beside Oulu Castle at the mouth of the Oulu river, and in the 19th century it was Finland's biggest exporter of tar. Today it is known for technology, with a large university and a mobile-phone industry that grew out of Nokia, and for the Air Guitar World Championships held every summer. Its centre has many bridges and cycle paths, and the city is famous for cycling even through the dark, snowy winter. The population figure is for the whole urban area, which reaches into neighbouring Kempele.",
       "media": [
         {
           "commons": "File:Oulu City Hall 2018.jpg",
@@ -176,19 +176,23 @@
   "timeline": [
     {
       "date": "c. 1250–1809",
-      "event": "Part of the Kingdom of Sweden"
-    },
-    {
-      "date": "1809",
-      "event": "Becomes the Grand Duchy of Finland, a self-governing part of the Russian Empire"
+      "event": "Part of the Kingdom of Sweden, then (1809) handed to Russia as a self-governing grand duchy"
     },
     {
       "date": "6 Dec 1917",
-      "event": "Declares independence from Russia"
+      "event": "Declares independence from Russia; becomes a republic with its own constitution in 1919"
     },
     {
-      "date": "1919",
-      "event": "Becomes a republic with its first constitution"
+      "date": "1918",
+      "event": "Civil War: the German-backed Whites defeat the Reds. About 38,000 people die, among them some 12,500 Red prisoners in camps, of hunger and disease"
+    },
+    {
+      "date": "1939–1944",
+      "event": "Fights the Soviet Union in the Winter War and, alongside Nazi Germany, in the Continuation War; loses about a tenth of its land"
+    },
+    {
+      "date": "1995–2023",
+      "event": "Joins the European Union (1995) and, after Russia's invasion of Ukraine, NATO (April 2023)"
     }
   ],
   "nationalDay": "6 December (Independence Day)",
@@ -254,10 +258,6 @@
   "drivingSide": "right",
   "exports": [
     {
-      "item": "Paper & pulp",
-      "icon": "📄"
-    },
-    {
       "item": "Machinery",
       "icon": "⚙️"
     },
@@ -266,8 +266,12 @@
       "icon": "🔩"
     },
     {
-      "item": "Timber",
-      "icon": "🪵"
+      "item": "Paper & pulp",
+      "icon": "📄"
+    },
+    {
+      "item": "Electrical equipment",
+      "icon": "🔌"
     },
     {
       "item": "Refined fuels",
@@ -295,9 +299,9 @@
   ],
   "religionYear": 2025,
   "ethnicGroups": [
-    "Finns",
-    "Swedish-speaking Finns",
-    "Russian speakers"
+    "Finns, among them a Swedish-speaking minority (about 5%)",
+    "Russian speakers",
+    "Sámi, the indigenous people of the far north (about 10,000); an assimilation policy long banned their children from speaking Sámi at school"
   ],
   "nature": {
     "highestPeak": {
@@ -384,7 +388,7 @@
         },
         "years": "1865–1931",
         "knownFor": "Painted the heroes of the Kalevala, Finland's national epic",
-        "about": "Born Axel Gallén, he trained in Paris and returned to paint Finnish country life in a bold realist style. In the 1890s he turned to the Kalevala, creating dramatic, flat-coloured scenes such as The Defence of the Sampo. His work shaped how Finns pictured their own myths during the struggle for a national identity. He also designed textiles and furniture, and painted the frescoes of Finland's pavilion at the 1900 Paris World Fair.",
+        "about": "Born Axel Gallén, he trained in Paris and returned to paint Finnish country life in a bold realist style. In the 1890s he turned to the Kalevala, creating dramatic, stylised scenes such as The Defence of the Sampo. His work shaped how Finns pictured their own myths during the struggle for a national identity. He also designed textiles and furniture, and painted the frescoes of Finland's pavilion at the 1900 Paris World Fair.",
         "portrait": {
           "commons": "File:Akseli Gallen-Kallela self-portrait.jpg",
           "file": "FIN/akseli-gallen-kallela-self-portrait-abbab2.webp",
@@ -464,14 +468,14 @@
         "native": {
           "text": "Helene Schjerfbeck",
           "lang": "sv",
-          "simpleEn": "heh-LAYN SHERF-bek",
-          "simpleRu": "хе-ЛЕ́Н ШЕ́РФ-бек",
+          "simpleEn": "heh-LAYN SHERV-bek",
+          "simpleRu": "хе-ЛЕ́Н ШЕ́РВ-бек",
           "audio": "FIN/audio/helene-schjerfbeck-bb7457.m4a",
           "audioBy": "Computer voice (Microsoft)"
         },
         "years": "1862–1946",
         "knownFor": "Modernist painter famous for her searching self-portraits",
-        "about": "A childhood hip injury kept her out of school, but at 11 she was accepted at the Finnish Art Society's drawing school. Her early painting The Convalescent won a bronze medal at the 1889 Paris World Fair. She then spent decades painting quietly in the small town of Hyvinkää. Her style grew ever simpler and bolder, and her self-portraits, painted over some sixty years, are among the most moving in modern art.",
+        "about": "A childhood hip injury kept her out of school, but at 11 she was accepted at the Finnish Art Society's drawing school. Her early painting The Convalescent won a bronze medal at the 1889 Paris World Fair. She then spent decades painting quietly in the small town of Hyvinkää. Her style grew ever simpler and bolder, from realism to almost abstract pictures, and she painted self-portraits for more than sixty years.",
         "portrait": {
           "commons": "File:Schjerfbeck.jpg",
           "file": "FIN/schjerfbeck-48457c.webp",
@@ -552,14 +556,15 @@
         "native": {
           "text": "Albert Edelfelt",
           "lang": "sv",
-          "simpleEn": "AHL-bert AY-del-felt",
-          "simpleRu": "А́Л-берт Э́-дель-фельт",
+          "simpleEn": "ahl-bert ay-del-felt",
+          "simpleRu": "ал-берт э-дель-фельт",
           "audio": "FIN/audio/albert-edelfelt-6bd336.m4a",
-          "audioBy": "Computer voice (Microsoft)"
+          "audioBy": "Computer voice (Microsoft)",
+          "stressUnknown": true
         },
         "years": "1854–1905",
         "knownFor": "Finland's first internationally famous painter",
-        "about": "Edelfelt made his name in Paris, where his history paintings and light-filled outdoor scenes were shown at the Salon. His portrait of Louis Pasteur in his laboratory became one of the best-known images of science. At home he painted Finnish country people with warmth and illustrated Runeberg's Tales of Ensign Stål. He opened the doors of Paris to the young Finnish artists who followed him.",
+        "about": "Edelfelt made his name in Paris, where his history paintings and light-filled outdoor scenes were shown at the Salon. His portrait of Louis Pasteur in his laboratory became the best-known portrait of the scientist. At home he painted the everyday life of Finnish country people and illustrated Runeberg's Tales of Ensign Stål. He opened the doors of Paris to the young Finnish artists who followed him.",
         "portrait": {
           "commons": "File:Albert Edelfelt-Självporträtt.jpg",
           "file": "FIN/albert-edelfelt-sjalvportratt-c2361c.webp",
@@ -647,7 +652,7 @@
         },
         "years": "1834–1872",
         "knownFor": "Wrote Seven Brothers, the first great novel in Finnish",
-        "about": "The son of a village tailor, Kivi wrote in Finnish at a time when the educated classes spoke Swedish. His novel Seven Brothers, about seven unruly brothers who flee to the forest rather than learn to read, is funny, wild and deeply humane. Critics dismissed it at first, and Kivi died poor at 38. He is now Finland's national writer, and 10 October, his birthday, is the Day of Finnish Literature.",
+        "about": "The son of a village tailor, Kivi wrote in Finnish at a time when the educated classes spoke Swedish. His novel Seven Brothers is about seven unruly brothers who flee to the forest rather than learn to read. Critics dismissed it at first, and Kivi died poor at 38. He is now Finland's national writer, and 10 October, his birthday, is the Day of Finnish Literature.",
         "portrait": {
           "commons": "File:Aleksis Kivi.jpg",
           "file": "FIN/aleksis-kivi-80e209.webp",
@@ -757,14 +762,14 @@
         "name": "Jean Sibelius",
         "native": {
           "text": "Jean Sibelius",
-          "simpleEn": "ZHAHN si-BAY-lee-oos",
-          "simpleRu": "ЖА́Н си-БЕ́-ли-ус",
+          "simpleEn": "SHAHN si-BAY-lee-oos",
+          "simpleRu": "ША́Н си-БЕ́-ли-ус",
           "audio": "FIN/audio/jean-sibelius-89d422.m4a",
           "audioBy": "Computer voice (Microsoft)"
         },
         "years": "1865–1957",
         "knownFor": "Wrote Finlandia and seven symphonies",
-        "about": "Sibelius became the musical voice of Finland's national awakening, drawing on the Kalevala and the northern landscape. His tone poem Finlandia, written in 1899 in protest against Russian censorship, became an anthem of independence. He wrote seven symphonies and a famous violin concerto, then fell almost silent for his last thirty years at his home, Ainola, near Lake Tuusula.",
+        "about": "Sibelius became the musical voice of Finland's national awakening, drawing on the Kalevala and the northern landscape. His tone poem Finlandia, written in 1899 in protest against Russian censorship, contains a hymn that is now one of Finland's most important national songs. He wrote seven symphonies and a famous violin concerto, then fell almost silent for his last thirty years at his home, Ainola, near Lake Tuusula.",
         "portrait": {
           "commons": "File:Jean Sibelius in 1890 (cropped).jpg",
           "file": "FIN/jean-sibelius-in-1890-cropped-bdd170.webp",
@@ -806,7 +811,7 @@
         },
         "years": "1928–2016",
         "knownFor": "Wrote Cantus Arcticus, a concerto for birds and orchestra",
-        "about": "Sibelius himself recommended the young Rautavaara for a scholarship to study in the United States. His style moved from strict modernism to a dreamy, mystical romanticism. His best-loved piece, Cantus Arcticus, combines the orchestra with recorded songs of Arctic birds. He wrote eight symphonies and several operas, and was one of the most performed living composers of his time.",
+        "about": "Sibelius himself recommended the young Rautavaara for a scholarship to study in the United States. His style moved from strict modernism to a dreamy, mystical romanticism. His best-loved piece, Cantus Arcticus, combines the orchestra with recorded songs of Arctic birds. He wrote eight symphonies and several operas, and is among the most performed Finnish composers after Sibelius.",
         "portrait": {
           "commons": "File:EinojuhaniRautavaara1950s.jpg",
           "file": "FIN/einojuhanirautavaara1950s-b94687.webp",
@@ -910,7 +915,7 @@
         },
         "years": "1802–1884",
         "knownFor": "Compiled the Kalevala, Finland's national epic",
-        "about": "A country doctor in Kajaani, Lönnrot made long journeys on foot through Karelia to collect old songs from rune singers. He wove the poems into the Kalevala, published in 1835 and expanded in 1849. The epic gave Finns pride in their own language and culture, and inspired artists such as Gallen-Kallela and Sibelius. 28 February, the date of his preface, is celebrated as Kalevala Day.",
+        "about": "A country doctor in Kajaani, Lönnrot made long journeys on foot, on skis and by boat through Karelia to collect old songs from rune singers. He wove the poems into the Kalevala, published in 1835 and expanded in 1849. The epic gave Finns pride in their own language and culture, and inspired artists such as Gallen-Kallela and Sibelius. 28 February, the date of his preface, is celebrated as Kalevala Day.",
         "portrait": {
           "commons": "File:Elias Lönnrot portrait.jpg",
           "file": "FIN/elias-lonnrot-portrait-8460fa.webp",
@@ -936,7 +941,7 @@
         },
         "years": "1867–1951",
         "knownFor": "Marshal who led Finland through its wars, then became President",
-        "about": "Mannerheim served thirty years as an officer in the Russian imperial army before returning to newly independent Finland. He commanded the White forces in the Civil War of 1918 and led the army against the Soviet Union in the Winter War and the Continuation War of 1939–44. As President from 1944 to 1946, he guided Finland out of the war. In 2004 Finns voted him the greatest Finn of all time.",
+        "about": "Mannerheim served almost thirty years as an officer in the Russian imperial army before returning to newly independent Finland. He commanded the German-backed White forces in the Civil War of 1918 and led the army against the Soviet Union in the Winter War and, alongside Nazi Germany, in the Continuation War of 1941–44. As President from 1944 to 1946, he guided Finland out of the war. In 2004 Finns voted him the greatest Finn of all time.",
         "portrait": {
           "commons": "File:Mannerheim1940.jpg",
           "file": "FIN/mannerheim1940-ebff02.webp",
@@ -963,7 +968,7 @@
         },
         "years": "born 1957",
         "knownFor": "Deadpan, melancholy comedies about working-class outsiders",
-        "about": "Finland's best-known director makes dry, melancholy comedies about workers and drifters, full of rock'n'roll, old cars and very few words. The Man Without a Past won the Grand Prix at Cannes in 2002, and Fallen Leaves won the Jury Prize there in 2023. With his brother Mika he founded the Midnight Sun Film Festival in Lapland, where films are shown around the clock.",
+        "about": "Finland's best-known director makes spare, deadpan comedies about working-class people. The Man Without a Past won the Grand Prix at Cannes in 2002, and Fallen Leaves won the Jury Prize there in 2023. With his brother Mika he founded the Midnight Sun Film Festival in Lapland, where films are shown around the clock.",
         "portrait": {
           "commons": "File:Aki Kaurismäki at Berlinale 2017.jpg",
           "file": "FIN/aki-kaurismaki-at-berlinale-2017-61f8d1.webp",
@@ -1005,8 +1010,8 @@
           "audioBy": "Computer voice (Microsoft)"
         },
         "years": "1905–1989",
-        "knownFor": "Directed The Unknown Soldier, Finland's best-loved film",
-        "about": "Laine made the most cherished films in Finnish history. The Unknown Soldier (1955), based on Väinö Linna's novel about ordinary soldiers in the Continuation War, is still shown on television every Independence Day. He followed it with Here, Beneath the North Star, a two-part adaptation of Linna's trilogy about a family of crofters. He was also a leading stage actor and theatre director.",
+        "knownFor": "Directed The Unknown Soldier, the most-watched film ever in Finland",
+        "about": "Laine directed the most-watched film in Finnish history. The Unknown Soldier (1955), based on Väinö Linna's novel about ordinary soldiers in the Continuation War, is still shown on television every Independence Day. He followed it with Here, Beneath the North Star, a two-part adaptation of Linna's trilogy about a family of crofters. He was also a stage actor and one of the best-known theatre directors in Finland.",
         "portrait": {
           "commons": "File:Edvin Laine.jpg",
           "file": "FIN/edvin-laine-b3b922.webp",
@@ -1164,7 +1169,7 @@
       "lat": 61.25,
       "lon": 28.25,
       "location": "south-eastern Finland, around Savonlinna, Lappeenranta and Imatra",
-      "about": "Finland's largest lake is really a maze of connected waters with around 14,000 islands. Its rocky shores, pine forests and summer cottages are the classic Finnish lakeland landscape. It is home to the Saimaa ringed seal, one of the rarest seals in the world, which lives nowhere else.",
+      "about": "Finland's largest lake is really a maze of connected waters with around 14,000 islands. Forested shores and islands with summer cottages are typical of the Finnish lakeland. It is home to the Saimaa ringed seal, one of the rarest seals in the world, which lives nowhere else.",
       "built": null,
       "builtBy": null,
       "keyFact": "About 4,280 km², the fourth-largest natural lake in Europe",
@@ -1238,9 +1243,9 @@
       "lat": 61.1283,
       "lon": 21.5132,
       "location": "the historic centre of Rauma, on the west coast",
-      "about": "The largest unified wooden town in the Nordic countries, with about 600 buildings painted in soft colours. Its lanes follow a medieval street plan around the 15th-century Church of the Holy Cross. Rauma was famous for its bobbin lace, and locals still speak their own distinctive dialect.",
+      "about": "The largest unified wooden town in the Nordic countries, with about 600 buildings. Its lanes follow a medieval street plan around the early 16th-century Church of the Holy Cross. Rauma is known for its lace and has its own dialect.",
       "built": "Mostly 18th–19th centuries (town founded 1442)",
-      "builtBy": "Local merchants and craftsmen",
+      "builtBy": null,
       "keyFact": null,
       "unesco": {
         "listed": true,
@@ -1302,7 +1307,7 @@
       "name": "Koli National Park",
       "native": {
         "text": "Kolin kansallispuisto",
-        "simpleEn": "KOH-lin KAHN-sahl-lis-pwees-toh",
+        "simpleEn": "KOH-lin KAHN-sahl-lis-pooys-toh",
         "simpleRu": "КО́-лин КА́Н-сал-лис-пуйс-то",
         "audio": "FIN/audio/kolin-kansallispuisto-f859fb.m4a",
         "audioBy": "Computer voice (Microsoft)"
@@ -1376,7 +1381,7 @@
       "name": "Pallas–Yllästunturi National Park",
       "native": {
         "text": "Pallas-Yllästunturin kansallispuisto",
-        "simpleEn": "PAHL-lahs ÜL-las-toon-too-rin KAHN-sahl-lis-pwees-toh",
+        "simpleEn": "PAHL-lahs ÜL-las-toon-too-rin KAHN-sahl-lis-pooys-toh",
         "simpleRu": "ПА́Л-лас Ю́Л-ляс-тун-ту-рин КА́Н-сал-лис-пуйс-то",
         "audio": "FIN/audio/pallas-yllastunturin-kansallispuisto-13b15c.m4a",
         "audioBy": "Computer voice (Microsoft)"
@@ -1423,7 +1428,7 @@
       "lat": 62.2501,
       "lon": 25.1839,
       "location": "beside a lake in the village of Petäjävesi, central Finland",
-      "about": "A Lutheran church built entirely of logs by a local master builder. It blends Renaissance and Gothic forms with the Scandinavian tradition of log building. Its steep shingle roof and painted wooden interior survive almost untouched.",
+      "about": "A Lutheran church built entirely of logs by a local master builder. It blends Renaissance and Gothic forms with the Scandinavian tradition of log building. Its steep shingle roof and mostly unpainted log interior survive almost untouched.",
       "built": "1763–1765 (bell tower 1821)",
       "builtBy": "Master builder Jaakko Klemetinpoika Leppänen",
       "keyFact": null,
@@ -1521,5 +1526,15 @@
     "Statistics Finland: table 11ra (population 31 Dec 2025 for the country and Helsinki), table 15k7 (urban areas 31 Dec 2025: Tampere, Turku, Oulu), table 11rx (religion 2025), Finland in Figures 2026 (area, lakes, rivers)",
     "Wikidata (coordinates, inception dates, picture choices)",
     "Wikipedia (cross-checking)"
-  ]
+  ],
+  "recent": {
+    "asOf": "December 2026",
+    "items": [
+      "4 December 2025: a truth commission reported on the state's treatment of the Sámi, including an assimilation policy and boarding schools where children were banned from speaking their own languages. Prime Minister Orpo said an apology must be made.",
+      "31 May 2026: Finland won the ice hockey world championship for the fifth time, beating Switzerland 1–0 in overtime in Zurich.",
+      "17 June 2026: parliament voted 125–61 to lift the total ban on nuclear weapons, so that they may be brought into the country for its defence as a NATO member.",
+      "26 July 2026: thirteen buildings and sites by Alvar Aalto and his wives Aino and Elissa became Finland's eighth World Heritage Site.",
+      "23 December 2026: the Finnish Air Force shot down an unmanned object that had crossed the border from Russia. It came down in a thinly populated area and no one was hurt."
+    ]
+  }
 }

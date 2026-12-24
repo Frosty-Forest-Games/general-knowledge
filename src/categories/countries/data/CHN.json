@@ -39,8 +39,8 @@
       "population": 17750000,
       "year": 2020,
       "location": "in the north of the North China Plain, about 150 km from the Bohai Sea",
-      "founded": "capital since 1267 (as Dadu)",
-      "about": "Beijing has been a capital for most of the last 800 years: of the Mongol Yuan dynasty from 1267, then of the Ming and Qing emperors, who lived in the Forbidden City. Since 1 October 1949 it has been the capital of the People's Republic and the seat of the Communist Party leadership. In June 1989 the army cleared pro-democracy protesters from the streets around Tiananmen Square; the government said nearly 300 people died, soldiers included, while other estimates run from several hundred to several thousand. The subject is censored in China. Beijing hosted the 2008 Summer and the 2022 Winter Olympics. Population: the urban area (2020 census); the whole municipality has 21.9 million.",
+      "founded": "became the Yuan capital in 1272 (as Dadu)",
+      "about": "Beijing has been a capital for most of the last 800 years: of the Mongol Yuan dynasty from 1272, then of the Ming and Qing emperors, who lived in the Forbidden City. Since 1 October 1949 it has been the capital of the People's Republic and the seat of the Communist Party leadership. On the night of 3 June 1989 and into the next day the army opened fire on crowds in the streets leading to Tiananmen Square to end weeks of pro-democracy protests; the government said nearly 300 people died, soldiers included, while other estimates run from several hundred to several thousand. The subject is censored in China. Beijing hosted the 2008 Summer and the 2022 Winter Olympics. Population: the urban area (2020 census); the whole municipality has 21.9 million.",
       "media": [
         {
           "commons": "File:Skyline of Beijing CBD with B-5906 approaching (20211016171955).jpg",
@@ -67,13 +67,13 @@
         "audio": "CHN/audio/word-a9e2bc.m4a",
         "audioBy": "Justinrleung (Wikimedia Commons), CC BY-SA 3.0"
       },
-      "lat": 31.2304,
-      "lon": 121.4737,
+      "lat": 31.2325,
+      "lon": 121.46917,
       "population": 19870000,
       "year": 2020,
       "location": "at the mouth of the Yangtze, on the East China Sea coast",
       "founded": "county town 1291; port opened to foreign trade 1843",
-      "about": "Shanghai was a market town until 1843, when it was opened to foreign trade after the First Opium War, and British, French and American districts grew beside the Chinese city. By the 1930s it was Asia's biggest financial centre. Since the 1990s the Pudong district across the Huangpu river has filled with skyscrapers, among them the 632 m Shanghai Tower, China's tallest building. It has the world's busiest container port. Population: the urban area (2020 census); the whole municipality has 24.9 million.",
+      "about": "Shanghai was a county town until 1843, when it was opened to foreign trade after the First Opium War, and British, French and American districts grew beside the Chinese city. By the 1930s it was one of the main commercial and financial centres of Asia. Since the 1990s the Pudong district across the Huangpu river has filled with skyscrapers, among them the 632 m Shanghai Tower, China's tallest building. It has the world's busiest container port. Population: the urban area (2020 census); the whole municipality has 24.9 million.",
       "media": [
         {
           "commons": "File:20191222陆家嘴.jpg",
@@ -98,8 +98,8 @@
         "audio": "CHN/audio/word-b105e6.m4a",
         "audioBy": "Computer voice (Microsoft)"
       },
-      "lat": 22.5431,
-      "lon": 114.0579,
+      "lat": 22.54667,
+      "lon": 114.05444,
       "population": 17440000,
       "year": 2020,
       "location": "on the Pearl River delta, across the border from Hong Kong",
@@ -129,8 +129,8 @@
         "audio": "CHN/audio/word-0cd0b6.m4a",
         "audioBy": "Computer voice (Microsoft)"
       },
-      "lat": 29.563,
-      "lon": 106.5516,
+      "lat": 29.5637,
+      "lon": 106.5504,
       "population": 16340000,
       "year": 2020,
       "location": "on the Yangtze, where the Jialing river joins it, in the south-west",
@@ -226,8 +226,8 @@
     "native": {
       "text": "义勇军进行曲",
       "latin": "Yìyǒngjūn Jìnxíngqǔ",
-      "simpleEn": "ee-yong-JUN jin-sing-CHOO",
-      "simpleRu": "и-юн-ЦЗЮ́Н цзинь-син-ЧЮ́",
+      "simpleEn": "ee-yong-jun jin-shing-CHOO",
+      "simpleRu": "и-юн-цзюнь цзинь-син-ЦЮ́Й",
       "audio": "CHN/audio/word-9f3f5b.m4a",
       "audioBy": "Computer voice (Microsoft)"
     },
@@ -284,45 +284,41 @@
       "icon": "👕"
     },
     {
-      "item": "Electric vehicles & batteries",
-      "icon": "🔋"
+      "item": "Cars",
+      "icon": "🚗"
     },
     {
-      "item": "Steel",
-      "icon": "🔩"
+      "item": "Plastic goods",
+      "icon": "🧴"
     }
   ],
   "economySummary": "Since market reforms began in 1978, China has become the world's second-largest economy by nominal GDP and its largest manufacturer and exporter of goods. The Communist Party keeps control of key sectors: state-owned firms dominate banking, energy and telecoms, while private companies lead in technology and electric cars. Weak points are heavy debt in the property sector since 2021, youth unemployment and an ageing population that has been shrinking since 2022.",
   "religion": [
     {
       "name": "No religion",
-      "percent": 52
-    },
-    {
-      "name": "Folk religion",
-      "percent": 22
+      "percent": 89.6
     },
     {
       "name": "Buddhist",
-      "percent": 18
+      "percent": 3.7
+    },
+    {
+      "name": "Other (incl. folk religion)",
+      "percent": 3
     },
     {
       "name": "Christian",
-      "percent": 5
+      "percent": 1.8
     },
     {
       "name": "Muslim",
-      "percent": 2
-    },
-    {
-      "name": "Other",
-      "percent": 1
+      "percent": 1.8
     }
   ],
-  "religionYear": 2010,
+  "religionYear": 2020,
   "ethnicGroups": [
     "Han Chinese (91%)",
-    "55 officially recognised minorities (9%), the largest being the Zhuang, Hui, Manchu, Uyghur, Miao, Yi, Tujia, Tibetan and Mongol",
+    "55 officially recognised minorities (9%), the largest being the Zhuang, Uyghur, Hui, Miao, Manchu, Yi, Tujia, Tibetan and Mongol",
     "Uyghurs (11.8 million, mostly in Xinjiang): a 2022 UN human rights office assessment said the mass detention of Uyghurs and other Muslims there 'may constitute international crimes, in particular crimes against humanity'; China rejects this"
   ],
   "nature": {
@@ -379,13 +375,13 @@
       "native": {
         "text": "青海湖",
         "latin": "Qīnghǎi Hú",
-        "simpleEn": "ching-HIGH HOO",
-        "simpleRu": "цин-ХА́Й ХУ́",
+        "simpleEn": "ching-high HOO",
+        "simpleRu": "цин-хай ХУ́",
         "audio": "CHN/audio/word-7d2a13.m4a",
         "audioBy": "Computer voice (Microsoft)"
       },
-      "fact": "about 4,400 km²",
-      "note": "A salt lake on the Tibetan plateau at 3,200 m. Poyang Lake, a freshwater lake, can be larger in the wet season, when its area swells. The area of Qinghai Lake varies by source.",
+      "fact": "about 4,650 km² (2024)",
+      "note": "A salt lake on the Tibetan plateau at 3,200 m that has been growing since 2004. Poyang Lake, the largest freshwater lake, averages about 3,500 km² but swells and shrinks sharply with the seasons.",
       "image": {
         "commons": "File:Qinghai Lake, China (Unsplash).jpg",
         "file": "CHN/qinghai-lake-china-unsplash-d873fc.webp",
@@ -398,7 +394,7 @@
         "source": "https://commons.wikimedia.org/wiki/File:Qinghai_Lake,_China_(Unsplash).jpg"
       }
     },
-    "climate": "Huge and varied: bitterly cold winters in the north-east, humid subtropical heat in the south, monsoon rains in the east, deserts in the north-west and a cold, thin-aired plateau in Tibet. Most people live in the wetter eastern third."
+    "climate": "Huge and varied: bitterly cold winters in the north-east, humid subtropical heat in the south, monsoon rains in the east, deserts in the north-west and a cold, thin-aired plateau in Tibet. Most people live in the wetter eastern half."
   },
   "people": {
     "artists": [
@@ -408,13 +404,13 @@
           "text": "张择端",
           "latin": "Zhāng Zéduān",
           "simpleEn": "jahng dzuh-DWAHN",
-          "simpleRu": "чжан цзэ-ДУА́Н",
+          "simpleRu": "чжан цзэ-ДУА́НЬ",
           "audio": "CHN/audio/word-ecd21a.m4a",
           "audioBy": "Computer voice (Microsoft)"
         },
         "years": "c. 1085–c. 1145",
         "knownFor": "Painted Along the River During the Qingming Festival, the most famous scroll in Chinese art",
-        "about": "Zhang worked as a court painter in the Song dynasty capital Kaifeng. His one surviving masterpiece is a hand scroll over five metres long that follows a river from the quiet countryside into a busy city, with more than 800 people, boats, bridges, shops and carts. It is a rare record of everyday life in 12th-century China, and copies of it were made for centuries. The original is in the Palace Museum in Beijing.",
+        "about": "Zhang worked as a court painter in the Song dynasty capital Kaifeng. His masterpiece is a hand scroll over five metres long that follows a river from the quiet countryside into a busy city, with more than 800 people, boats, bridges, shops and carts. It is a rare record of everyday life in 12th-century China, and copies of it were made for centuries. The original is in the Palace Museum in Beijing.",
         "portrait": null,
         "works": [
           {
@@ -435,28 +431,28 @@
             "source": "https://commons.wikimedia.org/wiki/File:Along_the_River_During_the_Qingming_Festival_(detail_of_original).jpg"
           },
           {
-            "commons": "File:Qingming shanghe tu street life.jpg",
-            "title": "Street scene (detail)",
+            "commons": "File:Promenade au fleuve le jour de la fête de la Pure Lumière (détail (1) par Zhang Zeduan.jpg",
+            "title": "Along the River During the Qingming Festival (second detail)",
             "year": "12th century",
-            "file": "CHN/qingming-shanghe-tu-street-life-b3594d.webp",
-            "thumb": "CHN/qingming-shanghe-tu-street-life-b3594d-thumb.webp",
-            "width": 810,
-            "height": 960,
-            "license": "Public domain",
-            "author": "Immanuel Giel",
-            "source": "https://commons.wikimedia.org/wiki/File:Qingming_shanghe_tu_street_life.jpg"
-          },
-          {
-            "commons": "File:Qingming shanghe tu bridge.jpg",
-            "title": "The Rainbow Bridge (detail)",
-            "year": "12th century",
-            "file": "CHN/qingming-shanghe-tu-bridge-00479a.webp",
-            "thumb": "CHN/qingming-shanghe-tu-bridge-00479a-thumb.webp",
+            "file": "CHN/promenade-au-fleuve-le-jour-de-la-fete-de-la-pure--8256da.webp",
+            "thumb": "CHN/promenade-au-fleuve-le-jour-de-la-fete-de-la-pure--8256da-thumb.webp",
             "width": 960,
-            "height": 615,
+            "height": 326,
             "license": "Public domain",
             "author": "Zhang Zeduan",
-            "source": "https://commons.wikimedia.org/wiki/File:Qingming_shanghe_tu_bridge.jpg"
+            "source": "https://commons.wikimedia.org/wiki/File:Promenade_au_fleuve_le_jour_de_la_f%C3%AAte_de_la_Pure_Lumi%C3%A8re_(d%C3%A9tail_(1)_par_Zhang_Zeduan.jpg"
+          },
+          {
+            "commons": "File:Promenade au fleuve le jour de la fête de la Pure Lumière (détail (2) par Zhang Zeduan.jpg",
+            "title": "Along the River During the Qingming Festival (third detail)",
+            "year": "12th century",
+            "file": "CHN/promenade-au-fleuve-le-jour-de-la-fete-de-la-pure--2703fb.webp",
+            "thumb": "CHN/promenade-au-fleuve-le-jour-de-la-fete-de-la-pure--2703fb-thumb.webp",
+            "width": 960,
+            "height": 282,
+            "license": "Public domain",
+            "author": "Zhang Zeduan",
+            "source": "https://commons.wikimedia.org/wiki/File:Promenade_au_fleuve_le_jour_de_la_f%C3%AAte_de_la_Pure_Lumi%C3%A8re_(d%C3%A9tail_(2)_par_Zhang_Zeduan.jpg"
           }
         ]
       },
@@ -471,8 +467,8 @@
           "audioBy": "Computer voice (Microsoft)"
         },
         "years": "c. 344–c. 406",
-        "knownFor": "Early master of figure painting, called one of the founders of Chinese painting",
-        "about": "Gu Kaizhi served at the court of the Eastern Jin dynasty and was admired as a painter, poet and writer on art. He was known for the lifelike eyes and flowing lines of his figures. No original of his has survived: the works named after him, such as the scroll Admonitions of the Instructress to the Court Ladies, are later copies, probably made in the Tang dynasty.",
+        "knownFor": "Early master of figure painting, one of the most eminent painters before the Tang dynasty",
+        "about": "Gu Kaizhi served at the court of the Eastern Jin dynasty and was admired as a painter, poet and writer on art. He wrote that the eyes matter most in painting a figure. No original of his has survived: the scrolls that carry his name are later works. The oldest Admonitions of the Instructress to the Court Ladies dates from the 5th to 8th century, and the copies of Nymph of the Luo River were made in the Song and Ming dynasties.",
         "portrait": null,
         "works": [
           {
@@ -496,16 +492,16 @@
             "source": "https://commons.wikimedia.org/wiki/File:Admonitions_Scroll_Scene_12_Detail.png"
           },
           {
-            "commons": "File:Admonitions Of The Instructress In The Palace - A Sage Reproving A Lady Of The Court by Ku K'ai ... - Gu Kaizhi - ABDAG012025.jpg",
-            "title": "A Sage Reproving a Lady of the Court (copy)",
+            "commons": "File:Admoniciones de las Institutrices del Palacio de las Damas (detalle) 4.jpg",
+            "title": "Admonitions of the Instructress (another detail, copy)",
             "year": "5th–8th century copy",
-            "file": "CHN/admonitions-of-the-instructress-in-the-palace-a-sa-52a8e7.webp",
-            "thumb": "CHN/admonitions-of-the-instructress-in-the-palace-a-sa-52a8e7-thumb.webp",
-            "width": 500,
-            "height": 755,
+            "file": "CHN/admoniciones-de-las-institutrices-del-palacio-de-l-c4cfdc.webp",
+            "thumb": "CHN/admoniciones-de-las-institutrices-del-palacio-de-l-c4cfdc-thumb.webp",
+            "width": 570,
+            "height": 590,
             "license": "Public domain",
             "author": "Gu Kaizhi",
-            "source": "https://commons.wikimedia.org/wiki/File:Admonitions_Of_The_Instructress_In_The_Palace_-_A_Sage_Reproving_A_Lady_Of_The_Court_by_Ku_K%27ai_..._-_Gu_Kaizhi_-_ABDAG012025.jpg"
+            "source": "https://commons.wikimedia.org/wiki/File:Admoniciones_de_las_Institutrices_del_Palacio_de_las_Damas_(detalle)_4.jpg"
           }
         ]
       },
@@ -514,14 +510,14 @@
         "native": {
           "text": "八大山人",
           "latin": "Bādà Shānrén",
-          "simpleEn": "bah-DAH shahn-RUN",
-          "simpleRu": "ба-ДА́ шань-ЖЭ́НЬ",
+          "simpleEn": "bah-dah shahn-RUN",
+          "simpleRu": "ба-да шань-ЖЭ́НЬ",
           "audio": "CHN/audio/word-491aca.m4a",
           "audioBy": "Computer voice (Microsoft)"
         },
         "years": "1626–c. 1705",
         "knownFor": "Painted birds, fish and lotus with a few bold brush strokes",
-        "about": "Zhu Da was a prince of the fallen Ming dynasty. After the Manchu conquest in 1644 he hid as a Buddhist monk and, it is said, pretended to be mute. As Bada Shanren ('mountain man of the eight greats') he painted fish, birds and flowers with sparse ink lines and the birds' eyes turned sideways in a hostile stare. Later artists such as Qi Baishi admired his work.",
+        "about": "Zhu Da was a prince of the fallen Ming dynasty. After the Manchu conquest in 1644 he hid as a Buddhist monk. One day, it is said, he wrote 'dumb' on his door and stopped speaking. As Bada Shanren he painted fish, birds and flowers with sparse ink lines, the fish and birds often rolling their eyes as if in contempt for the new times. Later artists such as Qi Baishi admired his work.",
         "portrait": {
           "commons": "File:个山小像（局部）.jpg",
           "file": "CHN/file-5bab96.webp",
@@ -599,13 +595,13 @@
           "text": "李白",
           "latin": "Lǐ Bái",
           "simpleEn": "lee BY",
-          "simpleRu": "ли БО́",
+          "simpleRu": "ли БА́Й",
           "audio": "CHN/audio/word-018893.m4a",
           "audioBy": "Computer voice (Microsoft)"
         },
         "years": "701–762",
         "knownFor": "Tang dynasty poet nicknamed the 'Immortal of Poetry'",
-        "about": "Li Bai travelled widely, wrote about wine, friendship, the moon and mountains, and served briefly at the court of Emperor Xuanzong. About a thousand of his poems survive, and his short poem 'Quiet Night Thought' is learned by heart by Chinese schoolchildren. A popular legend says he drowned while trying to embrace the moon's reflection in a river.",
+        "about": "Li Bai travelled widely, wrote about wine, friendship, the moon and mountains, and served briefly at the court of Emperor Xuanzong. About a thousand of his poems survive, and his short poem 'Quiet Night Thought' is learned by Chinese schoolchildren. A popular legend says he drowned while trying to embrace the moon's reflection in a river.",
         "portrait": {
           "commons": "File:李白.png",
           "file": "CHN/file-91eda2.webp",
@@ -638,7 +634,7 @@
         },
         "years": "c. 1715–1763",
         "knownFor": "Wrote Dream of the Red Chamber, often called China's greatest novel",
-        "about": "Cao Xueqin came from a family that had grown rich and powerful under the Qing emperors and then lost everything. He wrote the novel about the decline of a great household, drawing on his own memories, and died poor, leaving it unfinished. It was printed with an ending by another hand in 1791. It has about 400 characters and is one of the Four Great Classical Novels of Chinese literature.",
+        "about": "Cao Xueqin came from a family that had grown rich and powerful under the Qing emperors and then lost everything. He wrote the novel about the decline of a great household, drawing on his own memories, and died poor, leaving it unfinished. It was printed with an ending by another hand in 1791. It has more than 400 characters and is one of the Four Great Classical Novels of Chinese literature.",
         "portrait": null,
         "works": [
           {
@@ -659,8 +655,8 @@
           "audioBy": "Computer voice (Microsoft)"
         },
         "years": "1881–1936",
-        "knownFor": "Father of modern Chinese literature",
-        "about": "Lu Xun trained as a doctor before deciding that China needed a cure for its mind more than its body. His 'A Madman's Diary' (1918) was the first story of note in everyday spoken Chinese rather than classical language, and 'The True Story of Ah Q' mocked national complacency. He was not a Party member, but the Communists made him a symbol, and Mao praised him.",
+        "knownFor": "Leading figure of modern Chinese literature",
+        "about": "Lu Xun studied medicine in Japan but gave it up, deciding that China needed a cure for its mind more than its body. His 'A Madman's Diary' (1918) is often called China's first modern short story, written in everyday Chinese rather than the classical language, and 'The True Story of Ah Q' mocked national complacency. He was not a Party member, but the Communists made him a symbol, and Mao praised him.",
         "portrait": {
           "commons": "File:LuXun1930.jpg",
           "file": "CHN/luxun1930-fe234d.webp",
@@ -714,8 +710,7 @@
             "year": 1935
           },
           {
-            "title": "Song of the Pioneers",
-            "year": 1934
+            "title": "Road-Building Pioneers"
           }
         ],
         "media": []
@@ -725,7 +720,7 @@
         "native": {
           "text": "冼星海",
           "latin": "Xiǎn Xīnghǎi",
-          "simpleEn": "shyen sing-HIGH",
+          "simpleEn": "shyen shing-HIGH",
           "simpleRu": "сянь син-ХА́Й",
           "audio": "CHN/audio/word-784270.m4a",
           "audioBy": "Computer voice (Microsoft)"
@@ -757,13 +752,13 @@
           "text": "华彦钧",
           "latin": "Huà Yànjūn",
           "simpleEn": "hwah yen-JUN",
-          "simpleRu": "хуа янь-ЦЗЮ́Н",
+          "simpleRu": "хуа янь-ЦЗЮ́НЬ",
           "audio": "CHN/audio/word-7bd7c0.m4a",
           "audioBy": "Computer voice (Microsoft)"
         },
-        "years": "1893–1950",
+        "years": "1893 or 1898–1950",
         "knownFor": "Blind street musician who wrote 'The Moon Reflected on the Second Spring'",
-        "about": "Hua Yanjun, known as Abing, lost his sight as a young man and earned his living as a street musician in Wuxi, playing the erhu (a two-stringed fiddle) and the pipa. He is said to have composed hundreds of pieces. Researchers recorded six of them in 1950, a few months before he died, among them 'The Moon Reflected on the Second Spring', now one of the best-known erhu pieces in the world.",
+        "about": "Hua Yanjun, known as Abing, lost his sight in his thirties and earned his living as a street musician in Wuxi, playing the erhu (a two-stringed fiddle) and the pipa. Researchers recorded six of his pieces in 1950, a few months before he died, among them 'The Moon Reflected on the Second Spring', now a classic of the erhu.",
         "portrait": null,
         "works": [
           {
@@ -838,7 +833,7 @@
         },
         "years": "1893–1976",
         "knownFor": "Founder of the People's Republic of China",
-        "about": "Born to a farming family in Hunan, Mao helped found the Communist Party in 1921, led it to victory in the civil war and proclaimed the People's Republic on 1 October 1949. He ruled until his death. His Great Leap Forward (1958–62) caused a famine; scholars estimate 15 to 55 million deaths. He launched the Cultural Revolution (1966–76); estimates of the dead run from several hundred thousand to two million. The Party's 1981 resolution called that period a disaster but still rates Mao's merits above his mistakes.",
+        "about": "Born to a farming family in Hunan, Mao helped found the Communist Party in 1921, led it to victory in the civil war and proclaimed the People's Republic on 1 October 1949. He ruled until his death. His Great Leap Forward (1958–62) caused a famine; scholars estimate 15 to 55 million deaths. He launched the Cultural Revolution (1966–76); estimates of the dead run from several hundred thousand to two million. The Party's 1981 resolution called that period the worst setback since 1949 but put Mao's merits above his mistakes.",
         "portrait": {
           "commons": "File:Mao Tse Tung.jpg",
           "file": "CHN/mao-tse-tung-2d8939.webp",
@@ -875,7 +870,7 @@
         },
         "years": "1906–1951",
         "knownFor": "Made Spring in a Small Town, often voted the best Chinese film",
-        "about": "Fei Mu directed films in Shanghai from the 1930s. His last film, 'Spring in a Small Town' (1948), tells of a woman, her sick husband and an old friend in a ruined garden, in slow, quiet scenes. It was forgotten for decades, then rediscovered, and Hong Kong critics voted it the best Chinese-language film of all time in 2005. He died in Hong Kong in 1951.",
+        "about": "Fei Mu directed films in Shanghai from the 1930s. His best-known film, 'Spring in a Small Town' (1948), tells of a woman, her sick husband and an old friend in a ruined garden, in slow, quiet scenes. It was forgotten for decades, then rediscovered, and Hong Kong critics voted it the best Chinese-language film of all time in 2005. He died in Hong Kong in 1951.",
         "portrait": {
           "commons": "File:费穆 (导演).jpg",
           "file": "CHN/file-5f13c9.webp",
@@ -910,7 +905,7 @@
         },
         "years": "born 1950",
         "knownFor": "Director of Red Sorghum and Raise the Red Lantern",
-        "about": "A leading director of the 'Fifth Generation' that emerged after the Cultural Revolution. His first film, Red Sorghum (1987), won the Golden Bear at Berlin, and Raise the Red Lantern (1991) was nominated for an Oscar. His films were at times banned in China. He later made martial arts epics such as Hero (2002) and directed the opening ceremonies of the 2008 and 2022 Olympics.",
+        "about": "A leading director of the 'Fifth Generation' that emerged after the Cultural Revolution. His first film, Red Sorghum (1988), won the Golden Bear at Berlin, and Raise the Red Lantern (1991) was nominated for an Oscar. His films were at times banned in China. He later made martial arts epics such as Hero (2002) and directed the opening ceremonies of the 2008 and 2022 Olympics.",
         "portrait": {
           "commons": "File:Zhang Yimou from \"Full River Red\" at Red Carpet of the Tokyo International Film Festival 2023 (53347207442) (cropped).jpg",
           "file": "CHN/zhang-yimou-from-full-river-red-at-red-carpet-of-t-e6c855.webp",
@@ -925,7 +920,7 @@
         "works": [
           {
             "title": "Red Sorghum",
-            "year": 1987
+            "year": 1988
           },
           {
             "title": "Raise the Red Lantern",
@@ -990,10 +985,10 @@
       },
       "type": "monument",
       "natural": false,
-      "lat": 40.4319,
-      "lon": 116.5704,
+      "lat": 40.43139,
+      "lon": 116.56444,
       "location": "across northern China; the best-known sections are north of Beijing",
-      "about": "Not one wall but many, built by different states and dynasties to guard the northern frontier. The best-known stone and brick sections, with watchtowers on mountain ridges, were built by the Ming dynasty from the 14th century. China's 2012 survey measured all walls of all periods at 21,196 km; the Ming walls alone are about 8,850 km. It cannot be seen from space with the naked eye, despite the popular claim.",
+      "about": "Not one wall but many, built by different states and dynasties to guard the northern frontier. The best-known stone and brick sections, with watchtowers on mountain ridges, were built by the Ming dynasty from the 14th century. China's 2012 survey measured all walls of all periods at 21,196 km; the Ming walls alone are about 8,850 km. It cannot be seen from the Moon, despite the popular claim, and is barely visible even from low Earth orbit.",
       "built": "7th century BC–17th century AD",
       "builtBy": "Many states and dynasties; the Ming for the best-known sections",
       "keyFact": "21,196 km of walls of all periods (2012 survey)",
@@ -1028,8 +1023,8 @@
       },
       "type": "castle",
       "natural": false,
-      "lat": 39.9163,
-      "lon": 116.3972,
+      "lat": 39.91583,
+      "lon": 116.39083,
       "location": "in the centre of Beijing",
       "about": "The palace of 24 Ming and Qing emperors, who lived behind its red walls until the last emperor left in 1924. Built for the Yongle emperor, it has about 980 buildings in a strict north-south pattern, with golden-tiled roofs and huge courtyards, and was closed to ordinary people for 500 years. Since 1925 it has been the Palace Museum, one of the most visited museums in the world.",
       "built": "1406–1420",
@@ -1066,10 +1061,10 @@
       },
       "type": "ancient",
       "natural": false,
-      "lat": 34.3841,
-      "lon": 109.2785,
+      "lat": 34.385,
+      "lon": 109.27306,
       "location": "near Xi'an, Shaanxi province",
-      "about": "Thousands of life-size clay soldiers, horses and chariots buried to guard the first emperor, Qin Shi Huang, after his death in 210 BC. Farmers digging a well found them in 1974. Every face is different. The emperor's own tomb mound, nearby, has not been opened.",
+      "about": "Thousands of life-size clay soldiers, horses and chariots buried to guard the first emperor, Qin Shi Huang, after his death in 210 BC. Farmers digging a well found them in 1974. The faces look individual, but were built up from about ten basic shapes. The emperor's own tomb mound, nearby, has not been opened.",
       "built": "about 210 BC",
       "builtBy": "Qin Shi Huang",
       "keyFact": "an estimated 8,000 soldiers, only some excavated",
@@ -1179,10 +1174,10 @@
       },
       "type": "nature",
       "natural": true,
-      "lat": 29.3256,
-      "lon": 110.4342,
+      "lat": 29.34992,
+      "lon": 110.43515,
       "location": "in Hunan province",
-      "about": "More than 3,000 narrow pillars of quartz sandstone, some over 200 m high, rise out of mist and forest. Zhangjiajie was China's first national forest park (1982). Its pillars inspired the floating mountains in the film Avatar (2009).",
+      "about": "More than 3,000 narrow pillars of quartz sandstone, some over 200 m high, rise out of mist and forest. Zhangjiajie was China's first national forest park (1982). Its pillars were among the mountains that inspired the floating rocks in the film Avatar (2009).",
       "built": null,
       "builtBy": null,
       "keyFact": "over 3,000 sandstone pillars",
@@ -1217,8 +1212,8 @@
       },
       "type": "water",
       "natural": true,
-      "lat": 24.9,
-      "lon": 110.45,
+      "lat": 24.92333,
+      "lon": 110.35444,
       "location": "near Guilin and Yangshuo, Guangxi",
       "about": "A river winding between steep limestone hills that look like green sugar loaves. Boats cruise 83 km from Guilin to Yangshuo, past farmers and fishermen with cormorants on bamboo rafts. The landscape is on the back of the 20-yuan note.",
       "built": null,
@@ -1258,7 +1253,7 @@
       "lat": 40.0372,
       "lon": 94.8042,
       "location": "near Dunhuang, Gansu, on the old Silk Road",
-      "about": "A cliff face honeycombed with Buddhist cave temples, carved from the 4th century by monks and merchants travelling the Silk Road. 492 caves hold murals and painted statues. In 1900 a sealed library cave was found with some 40,000 manuscripts, among them the Diamond Sutra of 868, the oldest dated printed book.",
+      "about": "A cliff face honeycombed with Buddhist cave temples, carved from the 4th century by monks, with money from rulers, merchants and other donors. 492 caves hold murals and painted statues. In 1900 a sealed library cave was found with some 50,000 manuscripts and other documents, among them the Diamond Sutra of 868, the oldest dated printed book.",
       "built": "from 366 AD",
       "builtBy": "Buddhist monks and patrons along the Silk Road",
       "keyFact": "492 painted caves",
@@ -1296,8 +1291,8 @@
       "lat": 39.8822,
       "lon": 116.4066,
       "location": "in southern Beijing",
-      "about": "Where the emperors of the Ming and Qing dynasties came each year to pray for good harvests. The round Hall of Prayer for Good Harvests, 38 m tall and held up by wooden pillars without nails, stands on three marble terraces. Today the park is where Beijingers practise tai chi and play cards.",
-      "built": "1420",
+      "about": "Where the emperors of the Ming and Qing dynasties came each year to pray for good harvests. The round Hall of Prayer for Good Harvests, 38 m tall and held up by wooden pillars without nails, stands on three marble terraces; it was rebuilt after lightning burned down the first one in 1889. The grounds have been a public park since 1918, used for exercise and games.",
+      "built": "1420; main hall rebuilt after a fire in 1889",
       "builtBy": "Yongle Emperor of the Ming dynasty",
       "keyFact": "Hall of Prayer for Good Harvests, 38 m high",
       "unesco": {
@@ -1325,16 +1320,16 @@
         "text": "三峡大坝",
         "latin": "Sānxiá Dàbà",
         "simpleEn": "sahn-shyah dah-BAH",
-        "simpleRu": "сань-СЯ́ да-БА́",
+        "simpleRu": "сань-ся да-БА́",
         "audio": "CHN/audio/word-f356a7.m4a",
         "audioBy": "Computer voice (Microsoft)"
       },
       "type": "monument",
       "natural": false,
-      "lat": 30.823,
-      "lon": 111.003,
+      "lat": 30.82386,
+      "lon": 111.00367,
       "location": "on the Yangtze near Yichang, Hubei",
-      "about": "The world's largest hydroelectric power station, 2.3 km long and 181 m high, built across the Yangtze to produce electricity, control floods and improve shipping. The reservoir forced about 1.3 million people from their homes (official figure), and the dam has been criticised for its effects on the river and its wildlife.",
+      "about": "The world's largest hydroelectric power station, 2.3 km long and 181 m high, built across the Yangtze to produce electricity, control floods and improve shipping. The reservoir forced between 1.1 and 1.4 million people from their homes, and the dam has been criticised for its effects on the river and its wildlife.",
       "built": "1994–2012",
       "builtBy": "Chinese government",
       "keyFact": "22,500 megawatts of power",
@@ -1409,8 +1404,8 @@
       "native": {
         "text": "麻婆豆腐",
         "latin": "Mápó dòufu",
-        "simpleEn": "MAH-poh DOH-foo",
-        "simpleRu": "МА́-по ДОУ́-фу",
+        "simpleEn": "mah-poh DOH-foo",
+        "simpleRu": "ма-по ДОУ́-фу",
         "audio": "CHN/audio/word-1a2467.m4a",
         "audioBy": "Computer voice (Microsoft)"
       },
@@ -1436,10 +1431,11 @@
     "asOf": "December 2026",
     "items": [
       "February 2026: Jimmy Lai, the Hong Kong publisher found guilty in December 2025 of foreign collusion and sedition under the national security law, was sentenced to 20 years in prison, the longest term under that law; China's foreign ministry called it legitimate.",
-      "February 2026: China won 5 gold, 4 silver and 6 bronze medals at the Milan-Cortina Winter Olympics, its best result at an Olympics held abroad.",
-      "February 2026: The National Bureau of Statistics reported that the population fell by 3.39 million in 2025, to 1.4049 billion, and that GDP grew 5.0%, to 140.19 trillion yuan.",
-      "March 2026: The National People's Congress approved the 15th Five-Year Plan (2026-30) and set a 2026 growth target of 4.5-5%, the lowest since 1991.",
-      "May 2026: US President Donald Trump made a state visit to Beijing (13-15 May); Xi Jinping called Taiwan 'the most important issue' in relations, and China agreed to order 200 Boeing aircraft, according to Trump."
+      "February 2026: China won 5 gold, 4 silver and 6 bronze medals at the Milan-Cortina Winter Olympics, its best result at a Winter Olympics held abroad.",
+      "March 2026: The National People's Congress approved the 15th Five-Year Plan (2026-30) and set a growth target of 4.5-5%, the lowest since 1991. In 2025 the economy had grown 5.0% and the population had fallen by 3.39 million, to 1.4049 billion.",
+      "May 2026: US President Donald Trump made a state visit to Beijing (13-15 May); Xi Jinping called Taiwan 'the most important issue' in relations, and Boeing confirmed that China had committed to buy 200 aircraft.",
+      "November 2026: Xi Jinping hosted Donald Trump and Vladimir Putin in Shenzhen, beside the APEC summit, for the first summit of the three countries. The talks covered nuclear arms and the wars in Ukraine and Iran, and ended without a breakthrough.",
+      "14 December 2026: An earthquake in Huining County, Gansu, killed 62 people, two of them in neighbouring Ningxia, and injured more than 100. China measured magnitude 5.8. It struck before dawn in freezing weather and toppled houses made of stone."
     ]
   },
   "sources": [
@@ -1450,7 +1446,7 @@
     "UNESCO World Heritage List: https://whc.unesco.org/en/list/1248",
     "Great Wall survey 2012 (Xinhua via Bloomberg): https://www.bloomberg.com/news/2012-06-05/china-s-great-wall-found-to-measure-more-than-20-000-kilometers.html",
     "Area: official 'about 9.6 million km²'; CIA World Factbook archive 2023 (9,596,960 km²): https://www.cia.gov/the-world-factbook/about/archives/2023/countries/china",
-    "Religion: Pew Research Center 2010 estimates, as in the CIA World Factbook archive (China publishes no official figures)",
-    "Recent: Al Jazeera 12 March 2026 (NPC), NPR 9 February 2026 (Jimmy Lai), Wikipedia 2026 state visit by Donald Trump to China, China Daily 23 February 2026 (Winter Olympics)"
+    "Religion: Pew Research Center estimates for 2020 (people who say they belong to a religion): https://www.pewresearch.org/religion/2025/06/09/religiously-unaffiliated-population-change/",
+    "Recent: Al Jazeera 12 March 2026 (NPC), NPR 9 February 2026 (Jimmy Lai), Wikipedia 2026 state visit by Donald Trump to China, China Daily 23 February 2026 (Winter Olympics), AP 20 November 2026 (summit in Shenzhen) and 14 December 2026 (earthquake)"
   ]
 }

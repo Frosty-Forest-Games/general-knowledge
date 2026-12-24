@@ -1,0 +1,4911 @@
+[
+ {
+  "paths": [
+   "names.en",
+   "names.official",
+   "official:en"
+  ],
+  "says": "France, officially the French Republic",
+  "sources": [
+   "https://en.wikipedia.org/wiki/France"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "names.ru",
+   "official:ru"
+  ],
+  "says": "Франция, Французская Республика",
+  "sources": [
+   "https://ru.wikipedia.org/wiki/Франция"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "names.native.0.language",
+   "names.native.0.script",
+   "names.native.0.latin",
+   "names.native.0.ipa"
+  ],
+  "says": "French name France, IPA fʁɑ̃s",
+  "sources": [
+   "https://en.wikipedia.org/wiki/France"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "names.native.0.simpleEn",
+   "names.native.0.simpleRu"
+  ],
+  "says": "IPA fʁɑ̃s",
+  "sources": [
+   "https://en.wikipedia.org/wiki/France",
+   "https://en.wikipedia.org/wiki/French_phonology"
+  ],
+  "opened": "2026-12-24",
+  "rule": "In French the stress falls on the last full syllable of a word or phrase."
+ },
+ {
+  "paths": [
+   "official:native.0.text"
+  ],
+  "says": "République française",
+  "sources": [
+   "https://en.wikipedia.org/wiki/France"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "official:native.0.simpleEn",
+   "official:native.0.simpleRu"
+  ],
+  "says": "IPA ʁepyblik fʁɑ̃sɛːz",
+  "sources": [
+   "https://en.wikipedia.org/wiki/France",
+   "https://en.wikipedia.org/wiki/French_phonology"
+  ],
+  "opened": "2026-12-24",
+  "rule": "In French the stress falls on the last full syllable of a word or phrase."
+ },
+ {
+  "paths": [
+   "hook"
+  ],
+  "covers": "The world's most visited country",
+  "says": "France remained the most visited destination in 2025 with 102 million international visitors",
+  "sources": [
+   "https://www.entreprises.gouv.fr/la-dge/actualites/bilan-touristique-2025-la-france-confirme-sa-place-de-premiere-destination",
+   "https://en.wikipedia.org/wiki/Economy_of_France"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "hook"
+  ],
+  "covers": "land of the Eiffel Tower, the Louvre, fine wine and hundreds of cheeses",
+  "says": "Eiffel Tower 6.2 million visitors a year; between 1,000 and 1,600 kinds of French cheese by some estimates; one of the largest wine producers",
+  "sources": [
+   "https://en.wikipedia.org/wiki/France",
+   "https://en.wikipedia.org/wiki/Louvre",
+   "https://en.wikipedia.org/wiki/List_of_French_cheeses",
+   "https://en.wikipedia.org/wiki/French_wine"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "capitals.0.name",
+   "capitals.0.native.text"
+  ],
+  "says": "Paris (same spelling in French)",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Paris"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "capitals.0.native.simpleEn",
+   "capitals.0.native.simpleRu"
+  ],
+  "says": "IPA paʁi",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Paris",
+   "https://en.wikipedia.org/wiki/French_phonology"
+  ],
+  "opened": "2026-12-24",
+  "rule": "In French the stress falls on the last full syllable of a word or phrase."
+ },
+ {
+  "paths": [
+   "capitals.0.lat",
+   "capitals.0.lon"
+  ],
+  "says": "48.8567, 2.3522",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Paris"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "capitals.0.population",
+   "capitals.0.year"
+  ],
+  "says": "Paris: 2,089,752 inhabitants on 1 January 2025 (municipal population)",
+  "sources": [
+   "https://www.insee.fr/fr/statistiques/9195882"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "largestCities.0.name",
+   "largestCities.0.native.text"
+  ],
+  "says": "Marseille (same spelling in French)",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Marseille"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "largestCities.0.native.simpleEn",
+   "largestCities.0.native.simpleRu"
+  ],
+  "says": "IPA maʁsɛj",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Marseille",
+   "https://en.wikipedia.org/wiki/French_phonology"
+  ],
+  "opened": "2026-12-24",
+  "rule": "In French the stress falls on the last full syllable of a word or phrase."
+ },
+ {
+  "paths": [
+   "largestCities.0.lat",
+   "largestCities.0.lon"
+  ],
+  "says": "43.2964, 5.37 (the pin is within 20 m)",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Marseille"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "largestCities.0.population",
+   "largestCities.0.year"
+  ],
+  "says": "Marseille: 891,244 inhabitants on 1 January 2025 (municipal population)",
+  "sources": [
+   "https://www.insee.fr/fr/statistiques/9195882"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "largestCities.2.name",
+   "largestCities.2.native.text"
+  ],
+  "says": "Lyon (same spelling in French)",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Lyon"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "largestCities.2.native.simpleEn",
+   "largestCities.2.native.simpleRu"
+  ],
+  "says": "IPA ljɔ̃",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Lyon",
+   "https://en.wikipedia.org/wiki/French_phonology"
+  ],
+  "opened": "2026-12-24",
+  "rule": "In French the stress falls on the last full syllable of a word or phrase."
+ },
+ {
+  "paths": [
+   "largestCities.2.lat",
+   "largestCities.2.lon"
+  ],
+  "says": "45.7675, 4.835",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Lyon"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "largestCities.2.population",
+   "largestCities.2.year"
+  ],
+  "says": "Lyon: 518,921 inhabitants on 1 January 2025 (municipal population)",
+  "sources": [
+   "https://www.insee.fr/fr/statistiques/9195882"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "largestCities.1.name",
+   "largestCities.1.native.text"
+  ],
+  "says": "Toulouse (same spelling in French)",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Toulouse"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "largestCities.1.native.simpleEn",
+   "largestCities.1.native.simpleRu"
+  ],
+  "says": "IPA tuluz",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Toulouse",
+   "https://en.wikipedia.org/wiki/French_phonology"
+  ],
+  "opened": "2026-12-24",
+  "rule": "In French the stress falls on the last full syllable of a word or phrase."
+ },
+ {
+  "paths": [
+   "largestCities.1.lat",
+   "largestCities.1.lon"
+  ],
+  "says": "43.6045, 1.444",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Toulouse"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "largestCities.1.population",
+   "largestCities.1.year"
+  ],
+  "says": "Toulouse: 523,875 inhabitants on 1 January 2025 (municipal population)",
+  "sources": [
+   "https://www.insee.fr/fr/statistiques/9195882"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "capitals.0.location"
+  ],
+  "covers": "on the river Seine, in the north of the country",
+  "says": "Capital and largest city, on the Seine in northern France",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Paris",
+   "https://en.wikipedia.org/wiki/Seine"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "capitals.0.founded"
+  ],
+  "covers": "3rd century BC (a settlement of the Parisii tribe)",
+  "says": "Between 250 and 225 BC the Parisii settled on the banks of the Seine",
+  "sources": [
+   "https://en.wikipedia.org/wiki/History_of_Paris"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "capitals.0.about"
+  ],
+  "covers": "Paris grew from a Celtic settlement of the Parisii tribe on the Île de la Cité, an island in the Seine that the Romans called Lutetia",
+  "says": "The Parisii, a Gallic tribe, settled by the Seine; a trade route crossed the river on the Île de la Cité; the Roman town was known as Lutetia",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Paris",
+   "https://en.wikipedia.org/wiki/History_of_Paris"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "capitals.0.about"
+  ],
+  "covers": "Clovis, king of the Franks, made it his capital in 508, and today it is the seat of France's government",
+  "says": "Clovis I, King of the Franks, made it his capital in 508; seat of France's national government",
+  "sources": [
+   "https://en.wikipedia.org/wiki/History_of_Paris",
+   "https://en.wikipedia.org/wiki/Paris"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "capitals.0.about"
+  ],
+  "covers": "In the 1850s and 1860s Baron Haussmann rebuilt much of the centre with the wide boulevards seen today",
+  "says": "Public works directed by Georges-Eugène Haussmann between 1853 and 1870: new boulevards and parks",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Haussmann's_renovation_of_Paris"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "capitals.0.about"
+  ],
+  "covers": "One of the world's great centres of art, fashion and food, it hosted the Olympic Games in 1900, 1924 and 2024",
+  "says": "Major centre of culture, fashion and gastronomy; hosted the Summer Olympics in 1900, 1924 and 2024",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Paris"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "largestCities.0.location"
+  ],
+  "says": "Mediterranean port in Provence, southern France",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Marseille",
+   "https://en.wikipedia.org/wiki/Provence"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "largestCities.0.founded"
+  ],
+  "says": "Founded by Greek settlers around 600 BC",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Marseille"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "largestCities.0.about"
+  ],
+  "covers": "France's oldest city was founded around 600 BC by Greek sailors from Phocaea, who called it Massalia",
+  "says": "Oldest city in France; Greek colony of Massalia founded around 600 BC by settlers from Phocaea",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Marseille"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "largestCities.0.about"
+  ],
+  "covers": "Its Old Port has been a busy harbour ever since",
+  "says": "Natural harbour of the city since antiquity",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Old_Port_of_Marseille"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "largestCities.0.about"
+  ],
+  "covers": "Marseille is still the country's biggest commercial port",
+  "says": "The biggest French port, 79 million tons in 2019",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Marseille-Fos_Port"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "largestCities.0.about"
+  ],
+  "covers": "The basilica of Notre-Dame de la Garde watches over the city from a hilltop",
+  "says": "Hills dominated by the basilica of Notre-Dame de la Garde",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Marseille"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "largestCities.0.about"
+  ],
+  "covers": "Marseille gave its name to the national anthem, sung by volunteers from the city as they marched into Paris in 1792",
+  "says": "Named after being sung by volunteers from Marseille, who entered Paris on 30 July 1792",
+  "sources": [
+   "https://en.wikipedia.org/wiki/La_Marseillaise"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "largestCities.2.location"
+  ],
+  "covers": "where the Rhône and Saône rivers meet, in east-central France",
+  "says": "At the confluence of the Rhône and Saône, east-central France",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Lyon"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "largestCities.2.founded"
+  ],
+  "says": "43 BC: the Roman Senate ordered a settlement there",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Lyon"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "largestCities.2.about"
+  ],
+  "covers": "Founded by the Romans in 43 BC as Lugdunum, Lyon became the leading city of Roman Gaul",
+  "says": "Founded in 43 BC, known as Lugdunum; called capital of the Gauls in Roman times",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Lyon"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "largestCities.2.about"
+  ],
+  "covers": "Later it grew rich from silk weaving, and its old quarter is laced with traboules, covered passageways once used to carry silk through the buildings",
+  "says": "Growth driven by the silk trade; traboules pass through buildings and were used by silk manufacturers to move their goods",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Lyon",
+   "https://en.wikipedia.org/wiki/Traboule"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "largestCities.2.about"
+  ],
+  "covers": "It is often called France's capital of food",
+  "says": "Curnonsky called it the gastronomic capital of the world, a claim often repeated",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Lyon"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "largestCities.2.about"
+  ],
+  "covers": "In 1895 the Lumière brothers filmed workers leaving their factory here, one of the very first films",
+  "says": "Workers Leaving the Lumière Factory, 1895, shot in Lyon and often called the first real motion picture",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Workers_Leaving_the_Lumière_Factory"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "largestCities.1.location"
+  ],
+  "says": "On the river Garonne, in southern France",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Toulouse",
+   "https://en.wikipedia.org/wiki/Garonne"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "largestCities.1.about"
+  ],
+  "covers": "Known as 'the Pink City' for its red-brick buildings, Toulouse lies on the Garonne between the Atlantic and the Mediterranean",
+  "says": "La Ville rose, for its terracotta bricks; on the Garonne, 150 km from the Mediterranean and 230 km from the Atlantic",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Toulouse"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "largestCities.1.about"
+  ],
+  "covers": "The Romanesque Basilica of Saint-Sernin was a major stop for pilgrims on the way to Santiago de Compostela",
+  "says": "Romanesque; an important stop for pilgrims on their way to Santiago de Compostela",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Basilica_of_Saint-Sernin,_Toulouse"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "largestCities.1.about"
+  ],
+  "covers": "Today it is the heart of Europe's aerospace industry: Airbus is based here",
+  "says": "'Capital' of the European aerospace industry, with the Airbus headquarters",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Toulouse"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "largestCities.1.about"
+  ],
+  "covers": "Concorde first flew from its airport in 1969",
+  "says": "First flight from Toulouse on 2 March 1969",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Concorde"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "largestCities.1.about"
+  ],
+  "covers": "It has grown from 324,000 inhabitants in 1962 to more than half a million, and has overtaken Lyon as France's third-largest city",
+  "says": "324,000 in 1962; 523,875 on 1 January 2025, ahead of Lyon with 518,921; third most populous commune",
+  "sources": [
+   "https://www.insee.fr/fr/statistiques/9195882"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "population.value",
+   "population.year"
+  ],
+  "says": "69,081,996 inhabitants on 1 January 2026 (table POP1)",
+  "sources": [
+   "https://www.insee.fr/fr/statistiques/fichier/8721185/1_Pop_annu_compo_evol.xlsx",
+   "https://www.insee.fr/fr/statistiques/8719824"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "areaKm2"
+  ],
+  "says": "Metropolitan France and overseas departments: 633109 km² (cadastral area, INSEE); 641184 km² (IGN, geodesic)",
+  "sources": [
+   "https://fr.wikipedia.org/wiki/Superficie_de_la_France"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "borders.0",
+   "borders.1",
+   "borders.2",
+   "borders.3",
+   "borders.4",
+   "borders.5",
+   "borders.6",
+   "borders.7"
+  ],
+  "says": "Land borders with Belgium, Luxembourg, Germany, Switzerland, Italy, Monaco, Andorra and Spain",
+  "sources": [
+   "https://en.wikipedia.org/wiki/France"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "timeline.0.event"
+  ],
+  "covers": "Hugh Capet becomes king; his family and its branches rule France for the next 800 years",
+  "says": "Crowned in 987; his descendants ruled without interruption from 987 to 1792",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Hugh_Capet",
+   "https://en.wikipedia.org/wiki/Capetian_dynasty"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "timeline.0.date"
+  ],
+  "says": "reigned from 987",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Hugh_Capet"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "timeline.1.date"
+  ],
+  "says": "Bastille stormed on 14 July 1789; the Terror ended in July 1794",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Storming_of_the_Bastille",
+   "https://en.wikipedia.org/wiki/France"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "timeline.1.event"
+  ],
+  "covers": "The French Revolution begins with the storming of the Bastille on 14 July 1789; the monarchy is abolished in 1792",
+  "says": "14 July 1789; the Revolution abolished the monarchy in 1792",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Storming_of_the_Bastille",
+   "https://en.wikipedia.org/wiki/Capetian_dynasty"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "timeline.1.event"
+  ],
+  "covers": "In the Terror of 1793–1794 about 17,000 people are officially executed",
+  "says": "17,000 officially executed and perhaps 10,000 dead in prison or without trial; 16,594 death sentences since June 1793",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Reign_of_Terror"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "timeline.2.date"
+  ],
+  "says": "Crowned himself in December 1804",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Napoleon"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "timeline.2.event"
+  ],
+  "covers": "Napoleon Bonaparte, who brought slavery back to the colonies in 1802, crowns himself Emperor",
+  "says": "Reintroduced slavery in May 1802; crowned himself Emperor of the French in December 1804",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Napoleon"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "timeline.2.event"
+  ],
+  "covers": "French ships took about 1.4 million Africans into slavery in all",
+  "says": "1,381,000 Africans loaded onto French ships, of whom 1,165,000 survived the crossing",
+  "sources": [
+   "https://slaveryandremembrance.org/articles/article/?id=A0097"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "timeline.2.event"
+  ],
+  "covers": "France finally abolishes it in 1848",
+  "says": "Decree of 27 April 1848 abolished slavery in the remaining colonies",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Abolitionism"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "timeline.3.date"
+  ],
+  "says": "Armistice of 22 June 1940; Paris liberated on 25 August 1944",
+  "sources": [
+   "https://encyclopedia.ushmm.org/content/en/article/france",
+   "https://en.wikipedia.org/wiki/Liberation_of_Paris"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "timeline.3.event"
+  ],
+  "covers": "Germany defeats and occupies France",
+  "says": "German forces invaded on 10 May 1940; armistice on 22 June 1940; occupation",
+  "sources": [
+   "https://encyclopedia.ushmm.org/content/en/article/france"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "timeline.3.event"
+  ],
+  "covers": "The Vichy government has its police round up Jews for deportation; about 77,000 Jews from France are killed",
+  "says": "French police under the Vichy police chief arrested 13,000 Jews in Paris in July 1942; some 77,000 Jews living on French territory perished",
+  "sources": [
+   "https://encyclopedia.ushmm.org/content/en/article/france",
+   "https://en.wikipedia.org/wiki/The_Holocaust_in_France"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "timeline.3.event"
+  ],
+  "covers": "Paris is liberated on 25 August 1944",
+  "says": "German garrison surrendered on 25 August 1944",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Liberation_of_Paris"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "timeline.4.date"
+  ],
+  "says": "War from 1954 to 1962",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Algerian_War"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "timeline.4.event"
+  ],
+  "covers": "Algeria wins independence in a war of torture and massacres; French historians count at least 400,000 dead, Algeria 1.5 million",
+  "says": "Algerian independence in 1962; massacres and torture; French historians: about 400,000 to 700,000 dead; Algerian historians and presidency: 1.5 million",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Algerian_War",
+   "https://www.newarab.com/news/algeria-says-56-million-died-under-french-colonialism"
+  ],
+  "opened": "2026-12-24",
+  "doubtful": "the death toll is disputed"
+ },
+ {
+  "paths": [
+   "timeline.4.event"
+  ],
+  "covers": "The crisis returns Charles de Gaulle to power, and he founds today's Fifth Republic in 1958",
+  "says": "The May 1958 crisis ended the Fourth Republic; replaced by the Fifth Republic led by de Gaulle",
+  "sources": [
+   "https://en.wikipedia.org/wiki/May_1958_crisis_in_France"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "nationalDay"
+  ],
+  "says": "National day on 14 July, the Fête nationale, called Bastille Day in English",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Bastille_Day"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "flag.meaning"
+  ],
+  "covers": "The tricolour was born in the Revolution of 1789: blue and red, the colours of Paris, around white, the colour of the king",
+  "says": "Blue and red cockades of the Paris militia in 1789; blue and red are the colours of Paris, white the colour of the king",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Flag_of_France"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "flag.meaning"
+  ],
+  "covers": "The restored kings replaced it with a white flag in 1815, but it came back with the July Revolution of 1830 and has been France's flag since",
+  "says": "Royal white flag 1815 to 1830; tricolour brought back after the July Revolution and used since, apart from a few days in 1848",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Flag_of_France"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "flag.adopted"
+  ],
+  "says": "Adopted 15 February 1794; restored in 1830",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Flag_of_France"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "coatOfArms.meaning"
+  ],
+  "covers": "France has no official coat of arms",
+  "says": "No official coat of arms, but an unofficial emblem",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Coat_of_arms_of_France"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "coatOfArms.meaning"
+  ],
+  "covers": "This emblem, drawn by Robert Louis in 1953 for the United Nations",
+  "says": "Drawn by the heraldist Robert Louis after the commission of 3 June 1953, for the UN assembly hall",
+  "sources": [
+   "https://fr.wikipedia.org/wiki/Armoiries_de_la_France"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "coatOfArms.meaning"
+  ],
+  "covers": "shows a Roman fasces – a bundle of rods with an axe, for the unity of the Republic –",
+  "says": "Fasces: a bundle of rods with an axe; in Rome a sign of union and accord with the Republic",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Coat_of_arms_of_France"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "coatOfArms.meaning"
+  ],
+  "covers": "over branches of oak and olive, tied with a ribbon bearing the national motto: Liberty, Equality, Fraternity",
+  "says": "Lictor's fasces on two branches, oak and olive, tied with a ribbon with the motto Liberté, Égalité, Fraternité",
+  "sources": [
+   "https://fr.wikipedia.org/wiki/Armoiries_de_la_France"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "anthem.native.text"
+  ],
+  "says": "La Marseillaise",
+  "sources": [
+   "https://en.wikipedia.org/wiki/La_Marseillaise"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "anthem.native.simpleEn",
+   "anthem.native.simpleRu"
+  ],
+  "says": "IPA la maʁsɛjɛːz",
+  "sources": [
+   "https://en.wikipedia.org/wiki/La_Marseillaise",
+   "https://en.wikipedia.org/wiki/French_phonology"
+  ],
+  "opened": "2026-12-24",
+  "rule": "In French the stress falls on the last full syllable of a word or phrase."
+ },
+ {
+  "paths": [
+   "anthem.en"
+  ],
+  "covers": "The Marseillaise (the song of the volunteers from Marseille)",
+  "says": "Named for the volunteers from Marseille who sang it",
+  "sources": [
+   "https://en.wikipedia.org/wiki/La_Marseillaise"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "anthem.note"
+  ],
+  "covers": "Words and music by Claude Joseph Rouget de Lisle, written in Strasbourg in April 1792 as a war song for the Army of the Rhine",
+  "says": "Written in Strasbourg in 1792, after war was declared on Austria on 20 April, as War Song for the Army of the Rhine",
+  "sources": [
+   "https://en.wikipedia.org/wiki/La_Marseillaise"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "anthem.note"
+  ],
+  "covers": "It became the national anthem in 1795, and again for good in 1879",
+  "says": "Adopted 14 July 1795, reinstated in 1879",
+  "sources": [
+   "https://en.wikipedia.org/wiki/La_Marseillaise"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "currency.name",
+   "currency.code",
+   "currency.native.text"
+  ],
+  "says": "euro, EUR",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Euro"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "currency.native.simpleEn",
+   "currency.native.simpleRu"
+  ],
+  "says": "IPA øʁo",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Euro",
+   "https://en.wikipedia.org/wiki/French_phonology"
+  ],
+  "opened": "2026-12-24",
+  "rule": "In French the stress falls on the last full syllable of a word or phrase."
+ },
+ {
+  "paths": [
+   "currency.subunit"
+  ],
+  "says": "1 euro = 100 cents",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Euro"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "currency.notesFeature"
+  ],
+  "covers": "France's own coins show Marianne, the symbol of the Republic (1–5 cents), Simone Veil, Josephine Baker and Marie Curie (10, 20 and 50 cents, since 2024) and a tree of oak and olive branches (€1 and €2, since 2022)",
+  "says": "Marianne; from 2024 Simone Veil on 10 cents, Josephine Baker on 20, Marie Curie on 50; from 2022 a tree of life of oak and olive branches",
+  "sources": [
+   "https://en.wikipedia.org/wiki/French_euro_coins"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "currency.notesFeature"
+  ],
+  "covers": "The euro replaced the franc in 2002",
+  "says": "Franc in use until 2002; euro coins and notes from 1 January 2002",
+  "sources": [
+   "https://en.wikipedia.org/wiki/French_franc",
+   "https://en.wikipedia.org/wiki/Euro"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "languages.0"
+  ],
+  "says": "French is the sole official language",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Languages_of_France"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "timeZones.0",
+   "timeZones.1",
+   "timeZones.2",
+   "timeZones.3",
+   "timeZones.4"
+  ],
+  "says": "Metropolitan France UTC+1, summer UTC+2; Guadeloupe and Martinique UTC−4; French Guiana UTC−3; Mayotte UTC+3; Réunion UTC+4",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Time_in_France"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "callingCode"
+  ],
+  "says": "+33",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Telephone_numbers_in_France"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "tld"
+  ],
+  "says": ".fr",
+  "sources": [
+   "https://en.wikipedia.org/wiki/.fr"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "exports.0.item",
+   "exports.1.item",
+   "exports.2.item",
+   "exports.3.item",
+   "exports.4.item"
+  ],
+  "says": "Exports in 2025, billion euros: aeronautics and space 67.9; food industry products 64.9 (drinks 18.2); cars 51.0; chemicals 48.3; machines 46.9; pharmaceuticals 41.0",
+  "sources": [
+   "https://lekiosque.finances.gouv.fr/fichiers/etudes/thematiques/A2025.pdf"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "economySummary"
+  ],
+  "covers": "One of the world's largest economies, strong in aircraft (Airbus), luxury goods, farming and wine, tourism and nuclear power",
+  "says": "World's seventh-largest economy by nominal GDP; aerospace, luxury, tourism and farming among the leading sectors",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Economy_of_France",
+   "https://en.wikipedia.org/wiki/Toulouse"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "economySummary"
+  ],
+  "covers": "which makes about two-thirds of its electricity",
+  "says": "About 68% of electricity in 2025; roughly two-thirds",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Nuclear_power_in_France"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "religion.0.percent",
+   "religion.1.name",
+   "religion.1.percent",
+   "religion.2.name",
+   "religion.2.percent",
+   "religion.4.name",
+   "religion.4.percent",
+   "religion.0.percent",
+   "religionYear"
+  ],
+  "says": "2019-2020, ages 18 to 59, metropolitan France: 51% no religion, 29% Catholic, 10% Muslim, 9% other Christian",
+  "sources": [
+   "https://www.insee.fr/fr/statistiques/6793308"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "religion.0.name"
+  ],
+  "covers": "Catholic Christian (all figures: survey of people aged 18–59)",
+  "says": "Survey of people aged 18 to 59 in metropolitan France",
+  "sources": [
+   "https://www.insee.fr/fr/statistiques/6793308"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "religion.3.name",
+   "religion.3.percent"
+  ],
+  "says": "51% no religion, 29% Catholic, 10% Muslim and 9% other Christian make 99%, which leaves about 1%",
+  "sources": [
+   "https://www.insee.fr/fr/statistiques/6793308"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "ethnicGroups.0"
+  ],
+  "says": "The state stopped collecting data on ethnicity",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Demographics_of_France"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "ethnicGroups.1"
+  ],
+  "covers": "Immigrants (11.6% in 2025; largest groups born in Algeria, Morocco and Portugal)",
+  "says": "11.6% of the population in 2025; Algeria 12.6%, Morocco 11.7% and Portugal 7.2% of immigrants",
+  "sources": [
+   "https://www.insee.fr/fr/statistiques/3633212"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "ethnicGroups.2"
+  ],
+  "says": "2019-2020: 7.5 million people, 12% of the population, born in France with at least one immigrant parent",
+  "sources": [
+   "https://www.insee.fr/fr/statistiques/3633212"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "nature.highestPeak.name",
+   "nature.highestPeak.native.text"
+  ],
+  "says": "Mont Blanc",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Mont_Blanc"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "nature.highestPeak.native.simpleEn",
+   "nature.highestPeak.native.simpleRu"
+  ],
+  "says": "IPA mɔ̃ blɑ̃",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Mont_Blanc",
+   "https://en.wikipedia.org/wiki/French_phonology"
+  ],
+  "opened": "2026-12-24",
+  "rule": "In French the stress falls on the last full syllable of a word or phrase."
+ },
+ {
+  "paths": [
+   "nature.highestPeak.fact"
+  ],
+  "says": "4,807.47 metres, announced 14 October 2026",
+  "sources": [
+   "https://www.iloveski.org/en/2026/10/14/mont-blanc-now-stands-at-4807-47-metres/"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "nature.highestPeak.note"
+  ],
+  "covers": "The highest mountain in the Alps",
+  "says": "Highest mountain in the Alps",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Mont_Blanc"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "nature.highestPeak.note"
+  ],
+  "covers": "Its snow cap rises and falls; it was measured at 4,807.47 m in September 2026",
+  "says": "Announced by the Haute-Savoie surveyors on 14 October 2026; 1.88 m higher than in 2023",
+  "sources": [
+   "https://www.iloveski.org/en/2026/10/14/mont-blanc-now-stands-at-4807-47-metres/"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "nature.highestPeak.note"
+  ],
+  "covers": "France and Italy disagree over where the border runs on the summit",
+  "says": "Ownership of the summit area long disputed between France and Italy",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Mont_Blanc"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "nature.longestRiver.name",
+   "nature.longestRiver.native.text"
+  ],
+  "says": "Loire, the longest river in France",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Loire"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "nature.longestRiver.native.simpleEn",
+   "nature.longestRiver.native.simpleRu"
+  ],
+  "says": "IPA lwaʁ",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Loire",
+   "https://en.wikipedia.org/wiki/French_phonology"
+  ],
+  "opened": "2026-12-24",
+  "rule": "In French the stress falls on the last full syllable of a word or phrase."
+ },
+ {
+  "paths": [
+   "nature.longestRiver.fact"
+  ],
+  "says": "1006 km, all in France",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Loire"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "nature.longestRiver.note"
+  ],
+  "covers": "Flows from the Massif Central past the châteaux of the Loire Valley to the Atlantic at Saint-Nazaire",
+  "says": "Source in the Massif Central; mouth at Saint-Nazaire; more than a thousand châteaux in the Loire Valley",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Loire"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "nature.largestLake.name",
+   "nature.largestLake.native.text"
+  ],
+  "says": "Lake Geneva, Lac Léman",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Lake_Geneva"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "nature.largestLake.native.simpleEn",
+   "nature.largestLake.native.simpleRu"
+  ],
+  "says": "IPA lak lemɑ̃",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Lake_Geneva",
+   "https://en.wikipedia.org/wiki/French_phonology"
+  ],
+  "opened": "2026-12-24",
+  "rule": "In French the stress falls on the last full syllable of a word or phrase."
+ },
+ {
+  "paths": [
+   "nature.largestLake.fact"
+  ],
+  "says": "580.03 km²; 234.71 km² in France",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Lake_Geneva"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "nature.largestLake.note"
+  ],
+  "covers": "Shared with Switzerland, which holds about 60% of it; the French shore in Haute-Savoie includes Évian and Thonon",
+  "says": "60% belongs to Switzerland, 40% to France (Haute-Savoie); Évian and Thonon on the French shore",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Lake_Geneva"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "nature.largestLake.note"
+  ],
+  "covers": "The largest natural lake wholly in France is the coastal lake of Hourtin-Carcans (about 57 km²)",
+  "says": "Hourtin-Carcans in Gironde, 56.67 km², is the largest natural lake of all origins",
+  "sources": [
+   "https://fr.wikipedia.org/wiki/Lac_d'Hourtin_et_de_Carcans",
+   "https://fr.wikipedia.org/wiki/Lac_du_Bourget"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "nature.climate"
+  ],
+  "covers": "Mild and wet in the west, with hot, dry summers on the Mediterranean coast and a colder, wetter climate in the mountains",
+  "says": "Oceanic (mild winters, high precipitation), Mediterranean (hot, dry summers), mountain (colder and wetter)",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Climate_of_France"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "nature.climate"
+  ],
+  "covers": "The overseas departments are tropical",
+  "says": "French West Indies tropical maritime, French Guiana equatorial; tropical climate on the islands",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Climate_of_France"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "borders.8",
+   "borders.9"
+  ],
+  "says": "French Guiana has the longest land border France shares, with Brazil, and one with Suriname in the west",
+  "sources": [
+   "https://en.wikipedia.org/wiki/French_Guiana"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "drivingSide"
+  ],
+  "says": "Metro and tramway services usually follow road traffic in driving on the right",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Transport_in_France"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.artists.0.name",
+   "people.artists.0.native.text"
+  ],
+  "says": "Claude Monet",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Claude_Monet"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.artists.0.native.simpleEn",
+   "people.artists.0.native.simpleRu"
+  ],
+  "says": "IPA klod mɔnɛ",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Claude_Monet",
+   "https://en.wikipedia.org/wiki/French_phonology"
+  ],
+  "opened": "2026-12-24",
+  "rule": "In French the stress falls on the last full syllable of a word or phrase."
+ },
+ {
+  "paths": [
+   "people.artists.0.years"
+  ],
+  "says": "1840 to 1926",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Claude_Monet"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.artists.0.knownFor"
+  ],
+  "covers": "Founder of Impressionism, painter of the water lilies at Giverny",
+  "says": "Founder of Impressionism; water lilies in his garden in Giverny",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Claude_Monet"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.artists.0.about"
+  ],
+  "covers": "Monet grew up in Le Havre, where the painter Eugène Boudin taught him to paint outdoors",
+  "says": "Raised in Le Havre; Boudin taught him the en plein air approach",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Claude_Monet"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.artists.0.about"
+  ],
+  "covers": "His painting Impression, Sunrise, shown in 1874, gave the Impressionist movement its name",
+  "says": "Exhibited in 1874 at the First Impressionist Exhibition; the term comes from its title",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Claude_Monet"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.artists.0.about"
+  ],
+  "covers": "He painted the same subjects again and again – haystacks, poplars, Rouen Cathedral – to catch the changing light",
+  "says": "Series on single subjects: haystacks, poplars and Rouen Cathedral, from different points of view and at different times of the day",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Claude_Monet"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.artists.0.about"
+  ],
+  "covers": "From 1883 he lived at Giverny, where his garden and lily pond inspired the huge Water Lilies paintings of his last thirty years",
+  "says": "Lived in Giverny from 1883, with a water-lily pond; the Water Lilies were the main focus of his last 31 years",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Claude_Monet",
+   "https://en.wikipedia.org/wiki/Water_Lilies_(Monet_series)"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.artists.0.media.0.title",
+   "people.artists.0.media.0.year"
+  ],
+  "says": "Painted in 1872",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Impression,_Sunrise"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.artists.0.media.1.year"
+  ],
+  "says": "Painted in 1875",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Woman_with_a_Parasol_–_Madame_Monet_and_Her_Son"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.artists.0.media.1.title"
+  ],
+  "covers": "Woman with a Parasol – Madame Monet and Her Son",
+  "says": "Woman with a Parasol – Madame Monet and Her Son",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Woman_with_a_Parasol_–_Madame_Monet_and_Her_Son"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.artists.1.name",
+   "people.artists.1.native.text"
+  ],
+  "says": "Eugène Delacroix",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Eugène_Delacroix"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.artists.1.native.simpleEn",
+   "people.artists.1.native.simpleRu"
+  ],
+  "says": "IPA øʒɛn dəlakʁwa",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Eugène_Delacroix",
+   "https://en.wikipedia.org/wiki/French_phonology"
+  ],
+  "opened": "2026-12-24",
+  "rule": "In French the stress falls on the last full syllable of a word or phrase."
+ },
+ {
+  "paths": [
+   "people.artists.1.years"
+  ],
+  "says": "1798 to 1863",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Eugène_Delacroix"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.artists.1.knownFor"
+  ],
+  "covers": "Leader of French Romantic painting, painted Liberty Leading the People",
+  "says": "Leader of the French Romantic school; painted Liberty Leading the People",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Eugène_Delacroix"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.artists.1.about"
+  ],
+  "covers": "Delacroix brought passion, movement and rich colour to French painting, in contrast to the cool, precise style of his rival Ingres",
+  "says": "In contrast to the Neoclassical perfectionism of his chief rival Ingres, emphasis on colour and movement rather than clarity of outline",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Eugène_Delacroix"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.artists.1.about"
+  ],
+  "covers": "Liberty Leading the People, painted after the July Revolution of 1830, became an image of the Republic itself",
+  "says": "Commemorates the July Revolution of 1830; Liberty is seen as a symbol of France and the Republic, Marianne",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Liberty_Leading_the_People"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.artists.1.about"
+  ],
+  "covers": "A journey to Morocco and Algeria in 1832 filled his art with North African light and scenes",
+  "says": "Travelled to Morocco and Algiers in 1832; made many paintings and drawings of North African life",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Eugène_Delacroix"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.artists.1.about"
+  ],
+  "covers": "He also painted great murals in Paris churches and in the Louvre, and inspired the Impressionists with his free brushwork",
+  "says": "Saint-Sulpice, Saint-Denis du Saint Sacrement, ceiling of the Galerie d'Apollon in the Louvre; expressive brushstrokes shaped the work of the Impressionists",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Eugène_Delacroix"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.artists.1.media.0.title",
+   "people.artists.1.media.0.year"
+  ],
+  "says": "Painted in 1830",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Liberty_Leading_the_People"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.artists.1.media.1.title",
+   "people.artists.1.media.1.year"
+  ],
+  "says": "Painted in 1827",
+  "sources": [
+   "https://en.wikipedia.org/wiki/The_Death_of_Sardanapalus"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.artists.1.media.2.title",
+   "people.artists.1.media.2.year"
+  ],
+  "says": "Painted in 1824",
+  "sources": [
+   "https://en.wikipedia.org/wiki/The_Massacre_at_Chios"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.artists.1.media.3.title",
+   "people.artists.1.media.3.year"
+  ],
+  "says": "Painted in 1822",
+  "sources": [
+   "https://en.wikipedia.org/wiki/The_Barque_of_Dante"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.artists.2.name",
+   "people.artists.2.native.text"
+  ],
+  "says": "Élisabeth Vigée Le Brun",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Élisabeth_Vigée_Le_Brun"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.artists.2.native.simpleEn",
+   "people.artists.2.native.simpleRu"
+  ],
+  "says": "IPA elizabɛt viʒe lə bʁœ̃",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Élisabeth_Vigée_Le_Brun",
+   "https://en.wikipedia.org/wiki/French_phonology"
+  ],
+  "opened": "2026-12-24",
+  "rule": "In French the stress falls on the last full syllable of a word or phrase."
+ },
+ {
+  "paths": [
+   "people.artists.2.years"
+  ],
+  "says": "1755 to 1842",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Élisabeth_Vigée_Le_Brun"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.artists.2.knownFor"
+  ],
+  "says": "Known for her portraits of Marie Antoinette",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Élisabeth_Vigée_Le_Brun"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.artists.2.about"
+  ],
+  "covers": "The daughter of a portrait painter, she was painting portraits for a living by her early teens",
+  "says": "Father Louis Vigée was a portraitist; painting portraits professionally by her early teens",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Élisabeth_Vigée_Le_Brun"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.artists.2.about"
+  ],
+  "covers": "In 1778 she became Marie Antoinette's official painter, and in 1783 she was admitted to the Royal Academy, one of only a handful of women",
+  "says": "Appointed official artist to the queen in 1778; admitted to the Academy in 1783; one of only 15 women with full membership between 1648 and 1793",
+  "sources": [
+   "https://en.chateauversailles.fr/discover/history/great-characters/elisabeth-louise-vigee-brun",
+   "https://en.wikipedia.org/wiki/Élisabeth_Vigée_Le_Brun"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.artists.2.about"
+  ],
+  "covers": "When the Revolution broke out she fled abroad and worked for twelve years in Italy, Austria and Russia, where she painted the aristocracy of St Petersburg",
+  "says": "12-year absence from France: Italy 1789 to 1792, Austria 1792 to 1795, Russia 1795 to 1801; painted the Russian aristocracy",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Élisabeth_Vigée_Le_Brun"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.artists.2.about"
+  ],
+  "covers": "She painted around 660 portraits in her long career",
+  "says": "660 portraits and 200 landscapes",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Élisabeth_Vigée_Le_Brun"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.artists.2.media.0.title",
+   "people.artists.2.media.0.year"
+  ],
+  "says": "Painted in 1783",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Marie_Antoinette_with_a_Rose"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.artists.2.media.1.title",
+   "people.artists.2.media.1.year"
+  ],
+  "says": "Painted in 1787",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Marie_Antoinette_and_Her_Children"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.artists.2.media.2.title",
+   "people.artists.2.media.2.year"
+  ],
+  "says": "Self-portrait with her daughter Julie, 1786, Louvre",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Élisabeth_Vigée_Le_Brun"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.writers.0.name",
+   "people.writers.0.native.text"
+  ],
+  "says": "Molière",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Molière"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.writers.0.native.simpleEn",
+   "people.writers.0.native.simpleRu"
+  ],
+  "says": "IPA mɔljɛʁ",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Molière",
+   "https://en.wikipedia.org/wiki/French_phonology"
+  ],
+  "opened": "2026-12-24",
+  "rule": "In French the stress falls on the last full syllable of a word or phrase."
+ },
+ {
+  "paths": [
+   "people.writers.0.years"
+  ],
+  "says": "1622 to 1673",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Molière"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.writers.0.knownFor"
+  ],
+  "covers": "One of the greatest writers in French, best known for his comedies",
+  "says": "Playwright widely regarded as one of the greatest writers in the French language; comedies, farces and more",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Molière"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.writers.0.about"
+  ],
+  "covers": "Born Jean-Baptiste Poquelin, the son of a royal upholsterer, he gave up a comfortable future to become an actor",
+  "says": "Jean-Baptiste Poquelin; his father bought the post of keeper of carpets and upholstery to the King in 1631; he left it for the stage",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Molière"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.writers.0.about"
+  ],
+  "covers": "After years of touring the provinces, his troupe won the favour of Louis XIV",
+  "says": "About twelve years in the provinces, then a command performance before the King at the Louvre",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Molière"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.writers.0.about"
+  ],
+  "covers": "His comedies, such as Tartuffe and The Miser, mocked hypocrites, misers, snobs and quack doctors, and some caused scandals",
+  "says": "Tartuffe on religious hypocrisy made his greatest scandal; he depicted physicians as pompous; talent for mockery",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Molière",
+   "https://en.wikipedia.org/wiki/The_Miser"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.writers.0.about"
+  ],
+  "covers": "He collapsed on stage while playing the lead in The Imaginary Invalid and died a few hours later",
+  "says": "Collapsed on stage while playing the hypochondriac Argan in 1673; died a few hours later",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Molière"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.writers.0.about"
+  ],
+  "covers": "French is often called 'the language of Molière'",
+  "says": "French is often referred to as the language of Molière",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Molière"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.writers.0.works.0.title",
+   "people.writers.0.works.0.year"
+  ],
+  "says": "First performed in 1664",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Tartuffe"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.writers.0.works.1.title",
+   "people.writers.0.works.1.year"
+  ],
+  "says": "First performed in 1666",
+  "sources": [
+   "https://en.wikipedia.org/wiki/The_Misanthrope"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.writers.0.works.2.title",
+   "people.writers.0.works.2.year"
+  ],
+  "says": "First performed in 1668",
+  "sources": [
+   "https://en.wikipedia.org/wiki/The_Miser"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.writers.0.works.3.title",
+   "people.writers.0.works.3.year"
+  ],
+  "says": "First performed in 1673",
+  "sources": [
+   "https://en.wikipedia.org/wiki/The_Imaginary_Invalid"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.writers.1.name",
+   "people.writers.1.native.text"
+  ],
+  "says": "Victor Hugo",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Victor_Hugo"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.writers.1.native.simpleEn",
+   "people.writers.1.native.simpleRu"
+  ],
+  "says": "IPA viktɔʁ yɡo",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Victor_Hugo",
+   "https://en.wikipedia.org/wiki/French_phonology"
+  ],
+  "opened": "2026-12-24",
+  "rule": "In French the stress falls on the last full syllable of a word or phrase."
+ },
+ {
+  "paths": [
+   "people.writers.1.years"
+  ],
+  "says": "1802 to 1885",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Victor_Hugo"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.writers.1.knownFor"
+  ],
+  "says": "Most famous for the novels The Hunchback of Notre-Dame (1831) and Les Misérables (1862)",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Victor_Hugo"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.writers.1.about"
+  ],
+  "covers": "Poet, novelist and playwright, Hugo was the leading figure of French Romanticism",
+  "says": "Romantic author, poet and playwright, at the forefront of the Romantic movement",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Victor_Hugo"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.writers.1.about"
+  ],
+  "covers": "A fierce opponent of Emperor Napoleon III, he spent nearly twenty years in exile on the Channel Islands of Jersey and Guernsey; Les Misérables came out while he was living there",
+  "says": "Called Napoleon III a traitor in 1851; Jersey from 1852, Guernsey from October 1855 until 1870; novel published in 1862",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Victor_Hugo",
+   "https://en.wikipedia.org/wiki/Les_Misérables"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.writers.1.about"
+  ],
+  "covers": "All his life he campaigned against the death penalty and poverty",
+  "says": "A lifelong battle to abolish the death penalty; noted speech in 1849 for the end of misery and poverty",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Victor_Hugo"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.writers.1.about"
+  ],
+  "covers": "When he died, around two million people followed his funeral procession to the Panthéon in Paris",
+  "says": "State funeral attended by over two million people; procession to the Panthéon",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Victor_Hugo"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.writers.1.works.0.title",
+   "people.writers.1.works.0.year"
+  ],
+  "says": "Published in 1831",
+  "sources": [
+   "https://en.wikipedia.org/wiki/The_Hunchback_of_Notre-Dame"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.writers.1.works.1.title",
+   "people.writers.1.works.1.year"
+  ],
+  "says": "Published in 1856",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Les_Contemplations"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.writers.1.works.2.title",
+   "people.writers.1.works.2.year"
+  ],
+  "says": "Published in 1862",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Les_Misérables"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.writers.2.name",
+   "people.writers.2.native.text"
+  ],
+  "says": "Simone de Beauvoir",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Simone_de_Beauvoir"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.writers.2.native.simpleEn",
+   "people.writers.2.native.simpleRu"
+  ],
+  "says": "IPA simɔn də bovwaʁ",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Simone_de_Beauvoir",
+   "https://en.wikipedia.org/wiki/French_phonology"
+  ],
+  "opened": "2026-12-24",
+  "rule": "In French the stress falls on the last full syllable of a word or phrase."
+ },
+ {
+  "paths": [
+   "people.writers.2.years"
+  ],
+  "says": "1908 to 1986",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Simone_de_Beauvoir"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.writers.2.knownFor"
+  ],
+  "covers": "Philosopher and novelist; The Second Sex helped found modern feminism",
+  "says": "Philosopher and novelist; The Second Sex is a foundational tract of contemporary feminism",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Simone_de_Beauvoir"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.writers.2.about"
+  ],
+  "covers": "In 1929 she came second in France's hardest philosophy exam, just behind Jean-Paul Sartre, who became her lifelong partner",
+  "says": "1929 agrégation in philosophy, a highly competitive examination: Sartre first, Beauvoir second; lifelong partnership",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Simone_de_Beauvoir"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.writers.2.about"
+  ],
+  "covers": "Her book The Second Sex (1949), with its famous line 'One is not born, but rather becomes, a woman', became a founding text of modern feminism",
+  "says": "1949; \"One is not born, but rather becomes, woman\"; foundational tract of contemporary feminism",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Simone_de_Beauvoir"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.writers.2.about"
+  ],
+  "covers": "Her novel The Mandarins, about intellectuals after the Second World War, won the Prix Goncourt in 1954",
+  "says": "French intellectuals from the end of World War II to the mid-1950s; Prix Goncourt 1954",
+  "sources": [
+   "https://en.wikipedia.org/wiki/The_Mandarins",
+   "https://en.wikipedia.org/wiki/Simone_de_Beauvoir"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.writers.2.about"
+  ],
+  "covers": "She also wrote frank, much-read memoirs",
+  "says": "Her most enduring contribution to literature is her memoirs, notably the first volume (1958)",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Simone_de_Beauvoir"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.writers.2.works.0.title",
+   "people.writers.2.works.0.year"
+  ],
+  "says": "Published in 1949",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Simone_de_Beauvoir"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.writers.2.works.1.title",
+   "people.writers.2.works.1.year"
+  ],
+  "says": "Published in 1954",
+  "sources": [
+   "https://en.wikipedia.org/wiki/The_Mandarins"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.writers.2.works.2.title",
+   "people.writers.2.works.2.year"
+  ],
+  "says": "First volume of her memoirs, 1958",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Simone_de_Beauvoir"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.composers.0.name",
+   "people.composers.0.native.text"
+  ],
+  "says": "Georges Bizet",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Georges_Bizet"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.composers.0.native.simpleEn",
+   "people.composers.0.native.simpleRu"
+  ],
+  "says": "IPA ʒɔʁʒ bizɛ",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Georges_Bizet",
+   "https://en.wikipedia.org/wiki/French_phonology"
+  ],
+  "opened": "2026-12-24",
+  "rule": "In French the stress falls on the last full syllable of a word or phrase."
+ },
+ {
+  "paths": [
+   "people.composers.0.years"
+  ],
+  "says": "1838 to 1875",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Georges_Bizet"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.composers.0.knownFor"
+  ],
+  "covers": "Composed Carmen, one of the most performed operas in the world",
+  "says": "Carmen has become one of the most popular and frequently performed operas",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Georges_Bizet"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.composers.0.about"
+  ],
+  "covers": "A child prodigy, Bizet entered the Paris Conservatoire at nine and won the Prix de Rome in 1857",
+  "says": "Precocious; entered the Conservatoire before his tenth birthday; Prix de Rome in 1857",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Georges_Bizet"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.composers.0.about"
+  ],
+  "covers": "His opera Carmen, about a free-spirited woman in Seville and the soldier who kills her out of jealousy, shocked audiences at its premiere in 1875",
+  "says": "Set in Seville; José kills Carmen in a jealous rage; first performed on 3 March 1875; shocked and scandalised its first audiences",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Carmen"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.composers.0.about"
+  ],
+  "covers": "Bizet died three months later, aged 36, thinking it a failure",
+  "says": "Convinced that the work was a failure; died three months later; born 25 October 1838",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Georges_Bizet"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.composers.0.about"
+  ],
+  "covers": "It soon became one of the most popular operas ever written, and its Habanera and Toreador Song are known all over the world",
+  "says": "One of the most popular and frequently performed operas; the Habanera and Toreador Song are among the best known of all arias",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Carmen"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.composers.0.works.0.title",
+   "people.composers.0.works.0.year"
+  ],
+  "says": "Symphony in C of the same year as his first overture, 1855",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Georges_Bizet"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.composers.0.works.1.title",
+   "people.composers.0.works.1.year"
+  ],
+  "says": "First performed in 1863",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Les_pêcheurs_de_perles"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.composers.0.works.2.title",
+   "people.composers.0.works.2.year"
+  ],
+  "says": "Incidental music, 1872",
+  "sources": [
+   "https://en.wikipedia.org/wiki/L'Arlésienne_(Bizet)"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.composers.0.works.3.title",
+   "people.composers.0.works.3.year"
+  ],
+  "says": "First performed on 3 March 1875",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Carmen"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.composers.1.name",
+   "people.composers.1.native.text"
+  ],
+  "says": "Claude Debussy",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Claude_Debussy"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.composers.1.native.simpleEn",
+   "people.composers.1.native.simpleRu"
+  ],
+  "says": "IPA klod dəbysi",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Claude_Debussy",
+   "https://en.wikipedia.org/wiki/French_phonology"
+  ],
+  "opened": "2026-12-24",
+  "rule": "In French the stress falls on the last full syllable of a word or phrase."
+ },
+ {
+  "paths": [
+   "people.composers.1.years"
+  ],
+  "says": "1862 to 1918",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Claude_Debussy"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.composers.1.knownFor"
+  ],
+  "covers": "Created a new, dreamlike sound in music; wrote Clair de lune",
+  "says": "Own style of harmony and orchestral colour; Newman: lover of vague outlines, of half-lights; Clair de lune is from the Suite bergamasque",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Claude_Debussy"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.composers.1.about"
+  ],
+  "covers": "At the Paris Conservatoire Debussy annoyed his teachers by not following the strict rules of composition, and he went on to develop his own style of harmony and orchestral colour",
+  "says": "Disapproval of the faculty for his failure to follow the orthodox rules; own style of harmony and orchestral colouring",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Claude_Debussy"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.composers.1.about"
+  ],
+  "covers": "The composer Pierre Boulez called his Prelude to the Afternoon of a Faun (1894) the beginning of modern music",
+  "says": "Pierre Boulez considered the score to be the beginning of modern music; first performed in 1894",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Prélude_à_l'après-midi_d'un_faune"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.composers.1.about"
+  ],
+  "covers": "He drew ideas from poetry, painting, the sea and the Javanese gamelan he heard at the 1889 World's Fair in Paris",
+  "says": "Influenced by Symbolist poetry; drew inspiration from Turner and Whistler; La mer; first heard Javanese gamelan in 1889 at the Paris Exposition",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Claude_Debussy",
+   "https://en.wikipedia.org/wiki/La_mer_(Debussy)"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.composers.1.about"
+  ],
+  "covers": "Clair de lune, from his piano suite Suite bergamasque, is one of the most famous pieces of music of all time",
+  "says": "Clair de lune: one of the most famous musical pieces of all time",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Suite_bergamasque"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.composers.1.works.0.title",
+   "people.composers.1.works.0.year"
+  ],
+  "says": "First performed in 1894",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Prélude_à_l'après-midi_d'un_faune"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.composers.1.works.1.title",
+   "people.composers.1.works.1.year"
+  ],
+  "says": "First performed on 30 April 1902",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Pelléas_et_Mélisande_(opera)"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.composers.1.works.2.title",
+   "people.composers.1.works.2.year"
+  ],
+  "says": "First performed in 1905",
+  "sources": [
+   "https://en.wikipedia.org/wiki/La_mer_(Debussy)"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.composers.1.works.3.title",
+   "people.composers.1.works.3.year"
+  ],
+  "says": "Published in 1905; the third movement is Clair de lune",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Suite_bergamasque"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.composers.2.name",
+   "people.composers.2.native.text"
+  ],
+  "says": "Maurice Ravel",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Maurice_Ravel"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.composers.2.native.simpleEn",
+   "people.composers.2.native.simpleRu"
+  ],
+  "says": "IPA mɔʁis ʁavɛl",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Maurice_Ravel",
+   "https://en.wikipedia.org/wiki/French_phonology"
+  ],
+  "opened": "2026-12-24",
+  "rule": "In French the stress falls on the last full syllable of a word or phrase."
+ },
+ {
+  "paths": [
+   "people.composers.2.years"
+  ],
+  "says": "1875 to 1937",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Maurice_Ravel"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.composers.2.knownFor"
+  ],
+  "says": "Boléro is his best-known work",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Maurice_Ravel"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.composers.2.about"
+  ],
+  "covers": "Born in the Basque Country near the Spanish border, Ravel was a perfectionist; Stravinsky called him 'the most perfect of Swiss watchmakers'",
+  "says": "Born in the Basque town of Ciboure, 18 km from the Spanish border; perfectionist; Stravinsky's phrase the most perfect of Swiss watchmakers",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Maurice_Ravel",
+   "https://www.ahsoc.org/blog/the-most-perfect-of-swiss-watchmakers/"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.composers.2.about"
+  ],
+  "covers": "He was a master of the orchestra, and his arrangement of Mussorgsky's Pictures at an Exhibition is the version most often played",
+  "says": "Renowned for his abilities in orchestration; Ravel's version is most often performed and recorded",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Maurice_Ravel",
+   "https://en.wikipedia.org/wiki/Pictures_at_an_Exhibition"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.composers.2.about"
+  ],
+  "covers": "Boléro (1928), two tunes repeated in one long, slow crescendo, became one of the most famous pieces of the 20th century",
+  "says": "1928; two melodies; one very long, gradual crescendo; his most famous composition, recorded several hundred times",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Boléro",
+   "https://en.wikipedia.org/wiki/Maurice_Ravel"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.composers.2.about"
+  ],
+  "covers": "In the First World War he drove an army lorry near the front",
+  "says": "Lorry driver from March 1915, driving munitions under heavy bombardment",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Maurice_Ravel"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.composers.2.works.0.title",
+   "people.composers.2.works.0.year"
+  ],
+  "says": "Piano piece of 1899",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Pavane_pour_une_infante_défunte"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.composers.2.works.1.title",
+   "people.composers.2.works.1.year"
+  ],
+  "says": "First performed in 1912",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Daphnis_et_Chloé"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.composers.2.works.2.title",
+   "people.composers.2.works.2.year"
+  ],
+  "says": "1928",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Boléro"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.composers.2.works.3.title",
+   "people.composers.2.works.3.year"
+  ],
+  "says": "Composed 1929 to 1931",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Piano_Concerto_in_G_major_(Ravel)"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.historical.0.name",
+   "people.historical.0.native.text"
+  ],
+  "says": "Jeanne d'Arc, Joan of Arc",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Joan_of_Arc"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.historical.0.native.simpleEn",
+   "people.historical.0.native.simpleRu"
+  ],
+  "says": "IPA ʒan daʁk",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Joan_of_Arc",
+   "https://en.wikipedia.org/wiki/French_phonology"
+  ],
+  "opened": "2026-12-24",
+  "rule": "In French the stress falls on the last full syllable of a word or phrase."
+ },
+ {
+  "paths": [
+   "people.historical.0.years"
+  ],
+  "says": "c. 1412 to 30 May 1431",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Joan_of_Arc"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.historical.0.knownFor"
+  ],
+  "covers": "Peasant girl who led the French army in the Hundred Years' War",
+  "says": "Peasant family; military leader against the English in the Hundred Years' War",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Joan_of_Arc"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.historical.0.about"
+  ],
+  "covers": "A farmer's daughter from Domrémy in Lorraine, Joan said that the voices of saints told her to drive the English out of France",
+  "says": "Father a peasant farmer; Domrémy is in Lorraine; testified that she was guided by visions of Saint Michael, Saint Margaret and Saint Catherine to save France from English domination",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Joan_of_Arc"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.historical.0.about"
+  ],
+  "covers": "At 17 she persuaded the future Charles VII to send her with an army to relieve the siege of Orléans, which she did in nine days in 1429",
+  "says": "About seventeen, sent to Orléans with a relief army; nine days after her arrival the English abandoned the siege (1429)",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Joan_of_Arc"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.historical.0.about"
+  ],
+  "covers": "She then led him to Reims to be crowned",
+  "says": "Charles was crowned at Reims with Joan at his side",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Joan_of_Arc"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.historical.0.about"
+  ],
+  "covers": "Captured and handed to the English, she was tried for heresy and burned at the stake in Rouen, aged about 19",
+  "says": "Captured by Burgundians and handed to the English; heresy trial in Rouen; burned on 30 May 1431, aged about 19",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Joan_of_Arc"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.historical.0.about"
+  ],
+  "covers": "She was made a saint in 1920",
+  "says": "Canonised on 16 May 1920",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Joan_of_Arc"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.historical.1.name",
+   "people.historical.1.native.text"
+  ],
+  "says": "Napoleon Bonaparte, in French Napoléon Bonaparte",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Napoleon"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.historical.1.native.simpleEn",
+   "people.historical.1.native.simpleRu"
+  ],
+  "says": "IPA napɔleɔ̃ bɔnapaʁt",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Napoleon",
+   "https://en.wikipedia.org/wiki/French_phonology"
+  ],
+  "opened": "2026-12-24",
+  "rule": "In French the stress falls on the last full syllable of a word or phrase."
+ },
+ {
+  "paths": [
+   "people.historical.1.years"
+  ],
+  "says": "1769 to 1821",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Napoleon"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.historical.1.knownFor"
+  ],
+  "covers": "Emperor of the French and one of history's great generals",
+  "says": "Emperor of the French; considered one of the greatest military commanders in history",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Napoleon"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.historical.1.about"
+  ],
+  "covers": "Born in Corsica a year after it became French, Napoleon rose through the army during the Revolution and seized power in 1799",
+  "says": "Corsica ceded to France one year before his birth; rose in the army during the Revolution; coup of November 1799",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Napoleon"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.historical.1.about"
+  ],
+  "covers": "In 1802 he restored slavery in the French colonies",
+  "says": "May 1802: reintroduced slavery in the recovered colonies",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Napoleon",
+   "https://en.wikipedia.org/wiki/Slavery_in_the_British_and_French_Caribbean"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.historical.1.about"
+  ],
+  "covers": "He crowned himself Emperor in 1804 and conquered much of Europe, until his invasion of Russia in 1812 ended in disaster",
+  "says": "Crowned himself in December 1804; launched an invasion of Russia in 1812; catastrophic retreat",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Napoleon"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.historical.1.about"
+  ],
+  "covers": "After his final defeat at Waterloo in 1815, he died in exile on the island of St Helena",
+  "says": "Defeated at Waterloo in June 1815; died on Saint Helena in 1821",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Napoleon"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.historical.1.about"
+  ],
+  "covers": "His Civil Code, the lycées (state high schools) and the Legion of Honour still shape France today",
+  "says": "Civil code of 1804; created lycées; Legion of Honour instituted in 1802; many reforms had a lasting influence on France",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Napoleon"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.historical.2.name",
+   "people.historical.2.native.text"
+  ],
+  "says": "Charles de Gaulle",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Charles_de_Gaulle"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.historical.2.native.simpleEn",
+   "people.historical.2.native.simpleRu"
+  ],
+  "says": "IPA ʃaʁl(ə) də ɡol",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Charles_de_Gaulle",
+   "https://en.wikipedia.org/wiki/French_phonology"
+  ],
+  "opened": "2026-12-24",
+  "rule": "In French the stress falls on the last full syllable of a word or phrase."
+ },
+ {
+  "paths": [
+   "people.historical.2.years"
+  ],
+  "says": "1890 to 1970",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Charles_de_Gaulle"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.historical.2.knownFor"
+  ],
+  "covers": "Led Free France in the Second World War and founded the Fifth Republic",
+  "says": "Led the Free French Forces in World War II; founded the Fifth Republic",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Charles_de_Gaulle"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.historical.2.about"
+  ],
+  "covers": "A career army officer, de Gaulle refused to accept France's surrender to Germany in 1940",
+  "says": "General; refused to accept his government's armistice with Germany",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Charles_de_Gaulle"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.historical.2.about"
+  ],
+  "covers": "On 18 June, in a BBC radio broadcast from London, he called on the French to keep fighting, and he went on to lead the Free French forces",
+  "says": "Appeal of 18 June, broadcast time on the BBC; led the Free French Forces",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Charles_de_Gaulle"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.historical.2.about"
+  ],
+  "covers": "After the liberation of Paris in 1944 he walked down the Champs-Élysées in triumph",
+  "says": "26 August 1944: led a victory parade on foot down the Champs-Élysées",
+  "sources": [
+   "https://www.nationalww2museum.org/war/articles/liberation-paris",
+   "https://origins.osu.edu/milestones/the-liberation-of-paris-wwii"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.historical.2.about"
+  ],
+  "covers": "Called back to power in 1958 during the Algerian crisis, he founded the Fifth Republic and was its president until 1969",
+  "says": "Returned to power in May and June 1958 during the Algerian War; new constitution; president until his resignation on 28 April 1969",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Charles_de_Gaulle"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.directors.0.name",
+   "people.directors.0.native.text"
+  ],
+  "says": "Jean Renoir",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Jean_Renoir"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.directors.0.native.simpleEn",
+   "people.directors.0.native.simpleRu"
+  ],
+  "says": "IPA ʒɑ̃ ʁənwaʁ",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Jean_Renoir",
+   "https://en.wikipedia.org/wiki/French_phonology"
+  ],
+  "opened": "2026-12-24",
+  "rule": "In French the stress falls on the last full syllable of a word or phrase."
+ },
+ {
+  "paths": [
+   "people.directors.0.years"
+  ],
+  "says": "1894 to 1979",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Jean_Renoir"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.directors.0.knownFor"
+  ],
+  "covers": "Directed La Grande Illusion and The Rules of the Game",
+  "says": "Director of La Grande Illusion (1937) and The Rules of the Game (1939)",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Jean_Renoir"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.directors.0.about"
+  ],
+  "covers": "The son of the Impressionist painter Pierre-Auguste Renoir, he turned to film after being wounded in the First World War",
+  "says": "Son of Pierre-Auguste Renoir; a bullet in the leg; interest in cinema developed while he recovered",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Jean_Renoir"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.directors.0.about"
+  ],
+  "covers": "La Grande Illusion (1937), about French prisoners of war, was the first foreign-language film nominated for the Oscar for Best Picture",
+  "says": "French officers who are prisoners of war in World War I; first foreign language film nominated for Best Picture",
+  "sources": [
+   "https://en.wikipedia.org/wiki/La_Grande_Illusion"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.directors.0.about"
+  ],
+  "covers": "The Rules of the Game (1939), a satire of the upper classes, was booed at its premiere but is now often voted one of the greatest films ever made",
+  "says": "Upper-class French society; biting satire; audience booed; now regarded as one of the greatest films",
+  "sources": [
+   "https://en.wikipedia.org/wiki/The_Rules_of_the_Game"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.directors.0.about"
+  ],
+  "covers": "He later worked in Hollywood and received an honorary Oscar in 1975",
+  "says": "Worked in Hollywood; lifetime achievement Academy Award in 1975",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Jean_Renoir"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.directors.0.works.0.title",
+   "people.directors.0.works.0.year"
+  ],
+  "says": "1937",
+  "sources": [
+   "https://en.wikipedia.org/wiki/La_Grande_Illusion"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.directors.0.works.1.title",
+   "people.directors.0.works.1.year"
+  ],
+  "says": "1938",
+  "sources": [
+   "https://en.wikipedia.org/wiki/La_Bête_Humaine_(film)"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.directors.0.works.2.title",
+   "people.directors.0.works.2.year"
+  ],
+  "says": "1939",
+  "sources": [
+   "https://en.wikipedia.org/wiki/The_Rules_of_the_Game"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.directors.0.works.3.title",
+   "people.directors.0.works.3.year"
+  ],
+  "says": "1951",
+  "sources": [
+   "https://en.wikipedia.org/wiki/The_River_(1951_film)"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.directors.1.name",
+   "people.directors.1.native.text"
+  ],
+  "says": "François Truffaut",
+  "sources": [
+   "https://en.wikipedia.org/wiki/François_Truffaut"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.directors.1.native.simpleEn",
+   "people.directors.1.native.simpleRu"
+  ],
+  "says": "IPA fʁɑ̃swa tʁyfo",
+  "sources": [
+   "https://en.wikipedia.org/wiki/François_Truffaut",
+   "https://en.wikipedia.org/wiki/French_phonology"
+  ],
+  "opened": "2026-12-24",
+  "rule": "In French the stress falls on the last full syllable of a word or phrase."
+ },
+ {
+  "paths": [
+   "people.directors.1.years"
+  ],
+  "says": "1932 to 1984",
+  "sources": [
+   "https://en.wikipedia.org/wiki/François_Truffaut"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.directors.1.knownFor"
+  ],
+  "says": "One of the founders of the French New Wave",
+  "sources": [
+   "https://en.wikipedia.org/wiki/François_Truffaut"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.directors.1.about"
+  ],
+  "covers": "A troubled teenager taken under the wing of the critic André Bazin, Truffaut wrote fierce film criticism before making films of his own",
+  "says": "Expelled from several schools; came under the tutelage of André Bazin; called \"The Gravedigger of French Cinema\" as a critic",
+  "sources": [
+   "https://en.wikipedia.org/wiki/François_Truffaut"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.directors.1.about"
+  ],
+  "covers": "His first feature, The 400 Blows (1959), drawn from his own childhood, won the directing prize at Cannes and launched the New Wave, a movement of young directors who worked on tight budgets and rejected the usual ways of making films",
+  "says": "Highly autobiographical; Best Director at Cannes in 1959; marked the beginning of the New Wave; tight budgets; rejection of traditional film-making",
+  "sources": [
+   "https://en.wikipedia.org/wiki/François_Truffaut",
+   "https://en.wikipedia.org/wiki/The_400_Blows",
+   "https://en.wikipedia.org/wiki/French_New_Wave"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.directors.1.about"
+  ],
+  "covers": "He went on to make Jules and Jim and Day for Night, which won the Oscar for Best Foreign Language Film",
+  "says": "Jules and Jim; Day for Night won the Academy Award for Best Foreign Language Film",
+  "sources": [
+   "https://en.wikipedia.org/wiki/François_Truffaut"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.directors.1.about"
+  ],
+  "covers": "He died at 52",
+  "says": "Died on 21 October 1984, aged 52",
+  "sources": [
+   "https://en.wikipedia.org/wiki/François_Truffaut"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.directors.1.works.0.title",
+   "people.directors.1.works.0.year"
+  ],
+  "says": "1959",
+  "sources": [
+   "https://en.wikipedia.org/wiki/The_400_Blows"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.directors.1.works.1.title",
+   "people.directors.1.works.1.year"
+  ],
+  "says": "1962",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Jules_and_Jim"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.directors.1.works.2.title",
+   "people.directors.1.works.2.year"
+  ],
+  "says": "1973",
+  "sources": [
+   "https://en.wikipedia.org/wiki/François_Truffaut"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.directors.1.works.3.title",
+   "people.directors.1.works.3.year"
+  ],
+  "says": "1980",
+  "sources": [
+   "https://en.wikipedia.org/wiki/The_Last_Metro"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.directors.2.name",
+   "people.directors.2.native.text"
+  ],
+  "says": "Agnès Varda",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Agnès_Varda"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.directors.2.native.simpleEn",
+   "people.directors.2.native.simpleRu"
+  ],
+  "says": "IPA aɲɛs vaʁda",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Agnès_Varda",
+   "https://en.wikipedia.org/wiki/French_phonology"
+  ],
+  "opened": "2026-12-24",
+  "rule": "In French the stress falls on the last full syllable of a word or phrase."
+ },
+ {
+  "paths": [
+   "people.directors.2.years"
+  ],
+  "says": "1928 to 2019",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Agnès_Varda"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.directors.2.knownFor"
+  ],
+  "covers": "Pioneer of the New Wave and of personal documentary film",
+  "says": "One of the major voices of the French New Wave; also known as a documentarian, with self-referential films",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Agnès_Varda"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.directors.2.about"
+  ],
+  "covers": "Born in Brussels to a Greek father and a French mother, Varda moved to Sète in the south of France in 1940 and worked as a photographer before making La Pointe Courte (1955), seen as a forerunner of the New Wave",
+  "says": "Born in Ixelles, Brussels; father from a family of Greek refugees, mother from Sète; left for Sète in 1940; still photographer; La Pointe Courte cited as a forerunner of the New Wave",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Agnès_Varda",
+   "https://en.wikipedia.org/wiki/La_Pointe_Courte"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.directors.2.about"
+  ],
+  "covers": "Cléo from 5 to 7 (1962) follows a young singer through Paris, almost in real time, as she waits for the results of a medical test",
+  "says": "A young singer from 5 p.m. to 6:30 p.m., waiting for the results of a biopsy; the film runs 90 minutes",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Cléo_from_5_to_7"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.directors.2.about"
+  ],
+  "covers": "She also made documentaries such as The Gleaners and I, in which she films herself too",
+  "says": "Self-referential footage, such as Varda filming herself combing her hair",
+  "sources": [
+   "https://en.wikipedia.org/wiki/The_Gleaners_and_I"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.directors.2.about"
+  ],
+  "covers": "In 2017 she became the first woman director to receive an honorary Oscar",
+  "says": "2017: first female director to win an Academy Honorary Award",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Agnès_Varda"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.directors.2.works.0.title",
+   "people.directors.2.works.0.year"
+  ],
+  "says": "1955",
+  "sources": [
+   "https://en.wikipedia.org/wiki/La_Pointe_Courte"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.directors.2.works.1.title",
+   "people.directors.2.works.1.year"
+  ],
+  "says": "1962",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Cléo_from_5_to_7"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.directors.2.works.2.title",
+   "people.directors.2.works.2.year"
+  ],
+  "says": "1985",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Vagabond_(1985_film)"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.directors.2.works.3.title",
+   "people.directors.2.works.3.year"
+  ],
+  "says": "2000",
+  "sources": [
+   "https://en.wikipedia.org/wiki/The_Gleaners_and_I"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.artists.0.media.2.title",
+   "people.artists.0.media.2.year"
+  ],
+  "says": "Painting of 1899",
+  "sources": [
+   "https://commons.wikimedia.org/wiki/File:Bridge_Over_a_Pond_of_Water_Lilies,_Claude_Monet_1899.jpg"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.0.name",
+   "wonders.0.native.text"
+  ],
+  "says": "Eiffel Tower, Tour Eiffel",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Eiffel_Tower"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.0.native.simpleEn",
+   "wonders.0.native.simpleRu"
+  ],
+  "says": "IPA tuʁ ɛfɛl",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Eiffel_Tower",
+   "https://en.wikipedia.org/wiki/French_phonology"
+  ],
+  "opened": "2026-12-24",
+  "rule": "In French the stress falls on the last full syllable of a word or phrase."
+ },
+ {
+  "paths": [
+   "wonders.0.lat",
+   "wonders.0.lon"
+  ],
+  "says": "48.8582, 2.2945",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Eiffel_Tower"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.0.location"
+  ],
+  "covers": "on the Champ de Mars, beside the Seine in Paris",
+  "says": "On the Champ de Mars in Paris, by the Seine",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Eiffel_Tower",
+   "https://en.wikipedia.org/wiki/Champ_de_Mars"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.0.unesco.listed",
+   "wonders.0.unesco.year"
+  ],
+  "says": "World Heritage Site since 1991",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Eiffel_Tower"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.0.about"
+  ],
+  "covers": "Built as the entrance arch of the 1889 World's Fair, held for the 100th anniversary of the Revolution, the wrought-iron tower was at first attacked by leading artists as a monstrosity",
+  "says": "Built for the 1889 World's Fair for the centennial of the Revolution, as its monumental entrance; wrought iron; artists protested against the \"useless and monstrous\" tower",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Eiffel_Tower",
+   "https://fr.wikipedia.org/wiki/Tour_Eiffel"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.0.about"
+  ],
+  "covers": "It was the tallest structure in the world until 1930, and it escaped demolition because it proved useful as a radio mast",
+  "says": "Tallest for 41 years until the Chrysler Building in 1930; spared from demolition thanks to radio telegraphy",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Eiffel_Tower"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.0.about"
+  ],
+  "covers": "Today it is the symbol of Paris and of France, and after dark its lights sparkle for a few minutes every hour",
+  "says": "Global cultural icon of France; 20,000 bulbs sparkle for five minutes every hour",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Eiffel_Tower"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.0.built"
+  ],
+  "covers": "1887–1889",
+  "says": "Company designed and built the tower from 1887 to 1889",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Eiffel_Tower"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.0.builtBy"
+  ],
+  "covers": "Gustave Eiffel's company; designed by engineers Maurice Koechlin and Émile Nouguier with architect Stephen Sauvestre",
+  "says": "Eiffel's company; engineers Maurice Koechlin and Émile Nouguier; architect Stephen Sauvestre",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Eiffel_Tower"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.0.keyFact"
+  ],
+  "covers": "330 m tall, held together by about 2.5 million rivets",
+  "says": "330 m tall; 2.5 million rivets",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Eiffel_Tower"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.1.name",
+   "wonders.1.native.text"
+  ],
+  "says": "Louvre Museum, Musée du Louvre",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Louvre"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.1.native.simpleEn",
+   "wonders.1.native.simpleRu"
+  ],
+  "says": "IPA myze dy luvʁ",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Louvre",
+   "https://en.wikipedia.org/wiki/French_phonology"
+  ],
+  "opened": "2026-12-24",
+  "rule": "In French the stress falls on the last full syllable of a word or phrase."
+ },
+ {
+  "paths": [
+   "wonders.1.lat",
+   "wonders.1.lon"
+  ],
+  "says": "48.8611, 2.3358",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Louvre"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.1.location"
+  ],
+  "covers": "on the right bank of the Seine in central Paris",
+  "says": "On the Right Bank of the Seine in the city's 1st arrondissement",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Louvre"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.1.unesco.listed",
+   "wonders.1.unesco.year"
+  ],
+  "says": "Part of the World Heritage Site Paris, Banks of the Seine, listed in 1991",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_World_Heritage_Sites_in_France"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.1.about"
+  ],
+  "covers": "Begun as a fortress by King Philip II around 1190, the Louvre grew into a vast royal palace and opened as a public museum in 1793, during the Revolution",
+  "says": "Louvre Castle begun by Philip II around 1190; later a royal palace; museum opened on 10 August 1793",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Louvre_Palace",
+   "https://en.wikipedia.org/wiki/Louvre"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.1.about"
+  ],
+  "covers": "It is the most visited museum in the world, home to the Mona Lisa, the Venus de Milo and the Winged Victory of Samothrace",
+  "says": "Most visited museum; Mona Lisa, Venus de Milo and Winged Victory",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Louvre"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.1.about"
+  ],
+  "covers": "The glass pyramid designed by I. M. Pei, opened in 1989, serves as its main entrance",
+  "says": "Pei proposed an entrance through a glass pyramid; completed in 1989",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Louvre"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.1.built"
+  ],
+  "covers": "c. 1190 onwards (glass pyramid 1989)",
+  "says": "Construction started in 1190; pyramid completed in 1989",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Louvre_Palace",
+   "https://en.wikipedia.org/wiki/Louvre"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.1.builtBy"
+  ],
+  "covers": "French kings from Philip II to Napoleon III; pyramid by I. M. Pei",
+  "says": "Begun by Philip II; major expansion under Napoleon III; pyramid by I. M. Pei",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Louvre"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.1.keyFact"
+  ],
+  "covers": "About 9 million visitors in 2025, more than any other museum",
+  "says": "9.0 million visitors in 2025, the most of any museum",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Louvre"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.2.name",
+   "wonders.2.native.text"
+  ],
+  "says": "Mont-Saint-Michel",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Mont-Saint-Michel"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.2.native.simpleEn",
+   "wonders.2.native.simpleRu"
+  ],
+  "says": "IPA mɔ̃ sɛ̃ miʃɛl",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Mont-Saint-Michel",
+   "https://en.wikipedia.org/wiki/French_phonology"
+  ],
+  "opened": "2026-12-24",
+  "rule": "In French the stress falls on the last full syllable of a word or phrase."
+ },
+ {
+  "paths": [
+   "wonders.2.lat",
+   "wonders.2.lon"
+  ],
+  "says": "48.636044, −1.511441",
+  "sources": [
+   "https://fr.wikipedia.org/wiki/Le_Mont-Saint-Michel",
+   "https://en.wikipedia.org/wiki/Mont-Saint-Michel"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.2.location"
+  ],
+  "covers": "on a tidal island off the coast of Normandy",
+  "says": "Tidal island in Normandy",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Mont-Saint-Michel"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.2.unesco.listed",
+   "wonders.2.unesco.year"
+  ],
+  "says": "World Heritage Site since 1979",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Mont-Saint-Michel"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.2.about"
+  ],
+  "covers": "A Benedictine abbey crowns this rocky island, which rises from a bay with some of the strongest tides in Europe",
+  "says": "Benedictine abbey since 966; the bay has the greatest tides of continental Europe",
+  "sources": [
+   "https://fr.wikipedia.org/wiki/Le_Mont-Saint-Michel",
+   "https://en.wikipedia.org/wiki/Mont-Saint-Michel"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.2.about"
+  ],
+  "covers": "According to legend, the Archangel Michael appeared to the bishop of nearby Avranches in 708 and told him to build a church here",
+  "says": "Legend: the archangel appeared in 708 to Aubert, bishop of Avranches, and told him to build a church",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Mont-Saint-Michel"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.2.about"
+  ],
+  "covers": "Its walls held out against the English through the Hundred Years' War",
+  "says": "Unconquered during the Hundred Years' War; English forces besieged it twice in vain",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Mont-Saint-Michel"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.2.about"
+  ],
+  "covers": "A bridge opened in 2014 lets the sea flow freely around the island again",
+  "says": "The raised causeway had stopped the tide from clearing the silt; it was removed and replaced by a bridge, opened in July 2014, to make it an island again",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Mont-Saint-Michel"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.2.built"
+  ],
+  "covers": "966 onwards (Gothic abbey buildings 13th century)",
+  "says": "Benedictine abbey founded in 966; rebuilt in the Gothic style with a grant from King Philip Augustus after 1204",
+  "sources": [
+   "https://fr.wikipedia.org/wiki/Le_Mont-Saint-Michel",
+   "https://en.wikipedia.org/wiki/Mont-Saint-Michel"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.2.builtBy"
+  ],
+  "covers": "Benedictine monks",
+  "says": "Benedictines settled there in 966",
+  "sources": [
+   "https://fr.wikipedia.org/wiki/Le_Mont-Saint-Michel"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.2.keyFact"
+  ],
+  "covers": "The tide in the bay can rise and fall by about 14 m",
+  "says": "Tides vary by about 14 m between low and high water",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Mont-Saint-Michel"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.3.name",
+   "wonders.3.native.text"
+  ],
+  "says": "Palace of Versailles, Château de Versailles",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Palace_of_Versailles"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.3.native.simpleEn",
+   "wonders.3.native.simpleRu"
+  ],
+  "says": "IPA ʃɑto d(ə) vɛʁsɑj",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Palace_of_Versailles",
+   "https://en.wikipedia.org/wiki/French_phonology"
+  ],
+  "opened": "2026-12-24",
+  "rule": "In French the stress falls on the last full syllable of a word or phrase."
+ },
+ {
+  "paths": [
+   "wonders.3.lat",
+   "wonders.3.lon"
+  ],
+  "says": "48.8047944, 2.1203722",
+  "sources": [
+   "https://fr.wikipedia.org/wiki/Château_de_Versailles"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.3.location"
+  ],
+  "covers": "in the town of Versailles, about 16 km south-west of Paris",
+  "says": "About 16 km south-west of Paris, in Versailles",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Palace_of_Versailles",
+   "https://fr.wikipedia.org/wiki/Château_de_Versailles"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.3.unesco.listed",
+   "wonders.3.unesco.year"
+  ],
+  "says": "World Heritage Site since 1979",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Palace_of_Versailles"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.3.about"
+  ],
+  "covers": "Louis XIV turned his father's hunting lodge into a vast palace and moved his court and government here in 1682",
+  "says": "Louis XIII built a hunting lodge in 1623; Louis XIV expanded it into a palace; court and government there from 6 May 1682",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Palace_of_Versailles"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.3.about"
+  ],
+  "covers": "Its Hall of Mirrors and its formal gardens by André Le Nôtre set the style for palaces across the continent",
+  "says": "Major influence across Europe on architecture and the decorative arts; gardens by André Le Nôtre",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Palace_of_Versailles"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.3.about"
+  ],
+  "covers": "In October 1789 a crowd forced the royal family back to Paris",
+  "says": "Women's March on 5 October 1789; the King was forced to return to Paris on 6 October",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Palace_of_Versailles"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.3.about"
+  ],
+  "covers": "The treaty that ended the First World War was signed in the Hall of Mirrors in 1919",
+  "says": "Treaty of Versailles signed in the Hall of Mirrors on 28 June 1919",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Hall_of_Mirrors"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.3.built"
+  ],
+  "covers": "1661–1710 (main works)",
+  "says": "Expansion began in 1661; the last campaign under Louis XIV ran from 1699 to 1710",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Palace_of_Versailles",
+   "https://fr.wikipedia.org/wiki/Château_de_Versailles"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.3.builtBy"
+  ],
+  "covers": "Louis XIV; architects Louis Le Vau and Jules Hardouin-Mansart, gardens by André Le Nôtre",
+  "says": "Louis XIV with Louis Le Vau, Jules Hardouin-Mansart and André Le Nôtre",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Palace_of_Versailles"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.3.keyFact"
+  ],
+  "covers": "About 2,300 rooms; the estate covers some 800 hectares",
+  "says": "2,300 rooms; the park covers 815 hectares",
+  "sources": [
+   "https://en.chateauversailles.fr/discover/estate/palace",
+   "https://en.wikipedia.org/wiki/Palace_of_Versailles"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.4.name",
+   "wonders.4.native.text"
+  ],
+  "says": "Notre-Dame de Paris",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Notre-Dame_de_Paris"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.4.native.simpleEn",
+   "wonders.4.native.simpleRu"
+  ],
+  "says": "IPA nɔtʁ(ə) dam də paʁi",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Notre-Dame_de_Paris",
+   "https://en.wikipedia.org/wiki/French_phonology"
+  ],
+  "opened": "2026-12-24",
+  "rule": "In French the stress falls on the last full syllable of a word or phrase."
+ },
+ {
+  "paths": [
+   "wonders.4.lat",
+   "wonders.4.lon"
+  ],
+  "says": "48.853, 2.3498",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q2981"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.4.location"
+  ],
+  "covers": "on the Île de la Cité, in the heart of Paris",
+  "says": "On the Île de la Cité in Paris",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Notre-Dame_de_Paris"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.4.unesco.listed",
+   "wonders.4.unesco.year"
+  ],
+  "says": "World Heritage Site since 1991",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Notre-Dame_de_Paris"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.4.about"
+  ],
+  "covers": "One of the finest Gothic cathedrals, famous for its flying buttresses, rose windows and gargoyles",
+  "says": "One of the finest examples of French Gothic architecture; flying buttress, enormous rose windows; gargoyles and chimeras",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Notre-Dame_de_Paris"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.4.about"
+  ],
+  "covers": "Napoleon was crowned emperor here in 1804, and Victor Hugo's novel The Hunchback of Notre-Dame (1831) helped save the neglected building",
+  "says": "2 December 1804: Napoleon crowns himself Emperor at Notre-Dame; Hugo wrote the novel in 1831 to save Notre-Dame; it led to restoration",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Notre-Dame_de_Paris"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.4.about"
+  ],
+  "covers": "In April 2019 a fire destroyed its roof and spire",
+  "says": "Fire in April 2019 destroyed the spire and most of the roof",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Notre-Dame_de_Paris"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.4.about"
+  ],
+  "covers": "After five years of restoration it reopened in December 2024",
+  "says": "Reopened in December 2024",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Notre-Dame_de_Paris"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.4.builtBy"
+  ],
+  "covers": "Bishop Maurice de Sully and generations of master builders; spire by Eugène Viollet-le-Duc (1859, rebuilt 2024)",
+  "says": "Begun by Bishop Maurice de Sully; Viollet-le-Duc's spire of 1859; rebuilt after the fire by 2024",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Notre-Dame_de_Paris"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.4.built"
+  ],
+  "says": "Built 1163 to 1345",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Notre-Dame_de_Paris"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.5.name",
+   "wonders.5.native.text"
+  ],
+  "says": "Mont Blanc",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Mont_Blanc"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.5.native.simpleEn",
+   "wonders.5.native.simpleRu"
+  ],
+  "says": "IPA mɔ̃ blɑ̃",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Mont_Blanc",
+   "https://en.wikipedia.org/wiki/French_phonology"
+  ],
+  "opened": "2026-12-24",
+  "rule": "In French the stress falls on the last full syllable of a word or phrase."
+ },
+ {
+  "paths": [
+   "wonders.5.lat",
+   "wonders.5.lon"
+  ],
+  "says": "45.83278, 6.865",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Mont_Blanc"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.5.location"
+  ],
+  "covers": "in the Alps on the border with Italy, above Chamonix",
+  "says": "In the Alps, on the border of France and Italy; Chamonix is one of the towns around it",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Mont_Blanc"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.5.about"
+  ],
+  "covers": "The highest mountain in the Alps, its rounded white summit towers over the valley of Chamonix",
+  "says": "Highest in the Alps; the summit is a thick ice-and-snow dome; seen from Chamonix",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Mont_Blanc"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.5.about"
+  ],
+  "covers": "The first ascent, by Jacques Balmat and Michel-Gabriel Paccard in 1786, is often seen as the birth of mountaineering",
+  "says": "8 August 1786, Balmat and Paccard; traditionally marks the start of modern mountaineering",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Mont_Blanc"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.5.about"
+  ],
+  "covers": "A cable car climbs to the Aiguille du Midi, at 3,842 m, for close-up views, and the Mont Blanc Tunnel runs beneath the massif to Italy",
+  "says": "Aiguille du Midi 3,842 m, reached by cable car; 11.6 km tunnel beneath the mountain to Italy",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Aiguille_du_Midi",
+   "https://en.wikipedia.org/wiki/Mont_Blanc"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.5.keyFact"
+  ],
+  "covers": "4,807 m high (measured in September 2026)",
+  "says": "4,807.47 metres, announced on 14 October 2026",
+  "sources": [
+   "https://www.iloveski.org/en/2026/10/14/mont-blanc-now-stands-at-4807-47-metres/"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.6.name",
+   "wonders.6.native.text"
+  ],
+  "says": "Château de Chambord",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Château_de_Chambord"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.6.native.simpleEn",
+   "wonders.6.native.simpleRu"
+  ],
+  "says": "IPA ʃɑto d(ə) ʃɑ̃bɔʁ",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Château_de_Chambord",
+   "https://en.wikipedia.org/wiki/French_phonology"
+  ],
+  "opened": "2026-12-24",
+  "rule": "In French the stress falls on the last full syllable of a word or phrase."
+ },
+ {
+  "paths": [
+   "wonders.6.lat",
+   "wonders.6.lon"
+  ],
+  "says": "47.61611, 1.51722",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Château_de_Chambord"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.6.location"
+  ],
+  "covers": "in the Loire Valley, east of Blois",
+  "says": "Largest château in the Loire Valley, 17 km from Blois; its longitude (1.517 E) lies east of Blois",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Château_de_Chambord",
+   "https://fr.wikipedia.org/wiki/Château_de_Chambord",
+   "https://en.wikipedia.org/wiki/Blois"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.6.unesco.listed",
+   "wonders.6.unesco.year"
+  ],
+  "says": "World Heritage Site since 1981",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Château_de_Chambord"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.6.about"
+  ],
+  "covers": "The largest of the Loire Valley's châteaux was built as a hunting lodge for King Francis I, a great admirer of Italian art",
+  "says": "Largest château in the Loire Valley; hunting lodge for Francis I, who drew many Italian artists to France",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Château_de_Chambord",
+   "https://en.wikipedia.org/wiki/Francis_I_of_France"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.6.about"
+  ],
+  "covers": "Its double-spiral staircase, on which two people can climb without meeting, may have been inspired by Leonardo da Vinci, who spent his last years nearby",
+  "says": "Two spirals that never meet; suggestions that Leonardo designed it, not confirmed; Leonardo lived at Clos Lucé near Amboise from 1516",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Château_de_Chambord",
+   "https://en.wikipedia.org/wiki/Clos_Lucé"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.6.about"
+  ],
+  "covers": "The roof is a forest of towers, chimneys and lanterns",
+  "says": "Roofscape with 11 kinds of towers and three types of chimneys, compared with the skyline of a town",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Château_de_Chambord"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.6.about"
+  ],
+  "covers": "The château stands in a walled forest park, the largest in Europe",
+  "says": "In the largest enclosed forest park in Europe, about 50 km², with a 32 km wall",
+  "sources": [
+   "https://fr.wikipedia.org/wiki/Château_de_Chambord"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.6.built"
+  ],
+  "says": "Built 1519 to 1547",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Château_de_Chambord"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.6.builtBy"
+  ],
+  "says": "Built for Francis I",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Château_de_Chambord"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.6.keyFact"
+  ],
+  "says": "426 rooms and 282 fireplaces",
+  "sources": [
+   "https://www.france.fr/en/article/9-fascinating-facts-about-the-chateau-de-chambord/"
+  ],
+  "opened": "2026-12-24",
+  "doubtful": "English Wikipedia gives 440 rooms"
+ },
+ {
+  "paths": [
+   "wonders.7.name",
+   "wonders.7.native.text"
+  ],
+  "says": "Pont du Gard",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Pont_du_Gard"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.7.lat",
+   "wonders.7.lon"
+  ],
+  "says": "43.9473, 4.5355",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q189764",
+   "https://en.wikipedia.org/wiki/Pont_du_Gard"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.7.location"
+  ],
+  "covers": "over the river Gardon near Nîmes, in the south",
+  "says": "Crosses the river Gardon in southern France; aqueduct to Nîmes",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Pont_du_Gard"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.7.unesco.listed",
+   "wonders.7.unesco.year"
+  ],
+  "says": "World Heritage Site since 1985",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Pont_du_Gard"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.7.native.simpleEn",
+   "wonders.7.native.simpleRu"
+  ],
+  "says": "French spelling Pont du Gard; stress on the last syllable",
+  "sources": [
+   "https://en.wikipedia.org/wiki/French_phonology"
+  ],
+  "opened": "2026-12-24",
+  "rule": "In French the stress falls on the last full syllable of a word or phrase. No IPA for this name was found."
+ },
+ {
+  "paths": [
+   "wonders.7.about"
+  ],
+  "covers": "This three-tiered Roman bridge carried an aqueduct about 50 km long that brought spring water to the city of Nemausus, today's Nîmes",
+  "says": "Three tiers of arches; aqueduct of 50 km to Nemausus (Nîmes), fed by a spring in Uzès",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Pont_du_Gard",
+   "https://pontdugard.fr/en/history"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.7.about"
+  ],
+  "covers": "Built without mortar from huge blocks of local limestone, it is the tallest of all Roman aqueduct bridges",
+  "says": "Shelly limestone blocks of up to six tons, largely without mortar; the highest Roman aqueduct bridge in the world",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Pont_du_Gard",
+   "https://pontdugard.fr/en/history"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.7.about"
+  ],
+  "covers": "After the aqueduct fell out of use, the bridge served travellers for centuries as a crossing over the river",
+  "says": "Remained in use as a toll bridge after the aqueduct fell into disuse",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Pont_du_Gard"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.7.built"
+  ],
+  "says": "Built in the first century AD",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Pont_du_Gard"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.7.builtBy"
+  ],
+  "says": "Ancient Roman",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Pont_du_Gard"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.7.keyFact"
+  ],
+  "covers": "49 m high, the tallest Roman aqueduct bridge",
+  "says": "49 metres high, the highest Roman aqueduct bridge in the world",
+  "sources": [
+   "https://pontdugard.fr/en/history"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.8.name",
+   "wonders.8.native.text"
+  ],
+  "says": "Carcassonne; its citadel is the Cité de Carcassonne",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Carcassonne"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.8.lat",
+   "wonders.8.lon"
+  ],
+  "says": "43.20644, 2.36379",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q389269",
+   "https://fr.wikipedia.org/wiki/Cité_de_Carcassonne"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.8.location"
+  ],
+  "covers": "on a hill above the river Aude, in the south",
+  "says": "On the right bank of the Aude, dominating the valley; on a hilltop; southern France",
+  "sources": [
+   "https://fr.wikipedia.org/wiki/Cité_de_Carcassonne",
+   "https://en.wikipedia.org/wiki/Carcassonne"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.8.unesco.listed",
+   "wonders.8.unesco.year"
+  ],
+  "says": "World Heritage Site since 1997",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Carcassonne"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.8.native.simpleEn",
+   "wonders.8.native.simpleRu"
+  ],
+  "says": "Carcassonne: IPA kaʁkasɔn",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Carcassonne",
+   "https://en.wikipedia.org/wiki/French_phonology"
+  ],
+  "opened": "2026-12-24",
+  "rule": "In French the stress falls on the last full syllable of a word or phrase. No IPA for Cité was found."
+ },
+ {
+  "paths": [
+   "wonders.8.about"
+  ],
+  "covers": "A medieval fortified town ringed by a double line of walls and towers, the largest of its kind in Europe",
+  "says": "Fortified medieval city with double ramparts and 52 towers, the biggest fortress in Europe",
+  "sources": [
+   "https://fr.wikipedia.org/wiki/Cité_de_Carcassonne"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.8.about"
+  ],
+  "covers": "It was a stronghold in the 13th-century crusade against the Cathars",
+  "says": "Stronghold of the Occitan Cathars in the Albigensian Crusades; Cathars expelled in 1209",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Carcassonne"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.8.about"
+  ],
+  "covers": "By the 1800s it was crumbling, and the architect Eugène Viollet-le-Duc restored it, sometimes with more imagination than accuracy, as with its pointed slate roofs",
+  "says": "Fell into such disrepair that demolition was ordered; restored by Viollet-le-Duc, partly controversially; conical slate roofs instead of the flat tiled roofs of the region",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Carcassonne",
+   "https://fr.wikipedia.org/wiki/Cité_de_Carcassonne"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.8.built"
+  ],
+  "covers": "Mostly 12th–13th centuries, on Roman foundations; restored from 1853 into the early 20th century",
+  "says": "Gallo-Roman origins; castle and walls of the 12th and 13th centuries; restoration from 1853, considered finished in 1913",
+  "sources": [
+   "https://fr.wikipedia.org/wiki/Cité_de_Carcassonne",
+   "https://en.wikipedia.org/wiki/Carcassonne"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.8.builtBy"
+  ],
+  "covers": "Viscounts of Carcassonne and French kings; restored by Eugène Viollet-le-Duc",
+  "says": "Viscounts of the Trencavel family, then kings Louis IX and Philip III; restored by Viollet-le-Duc",
+  "sources": [
+   "https://fr.wikipedia.org/wiki/Cité_de_Carcassonne"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.8.keyFact"
+  ],
+  "covers": "3 km of double walls with 52 towers",
+  "says": "3 km of double ramparts with 52 towers",
+  "sources": [
+   "https://fr.wikipedia.org/wiki/Cité_de_Carcassonne"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.9.name",
+   "wonders.9.native.text"
+  ],
+  "says": "Verdon Gorge, Gorges du Verdon",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Verdon_Gorge"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.9.lat",
+   "wonders.9.lon"
+  ],
+  "says": "43.73778, 6.36389",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Verdon_Gorge"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.9.location"
+  ],
+  "covers": "in the hills of Provence, between Castellane and the Lac de Sainte-Croix",
+  "says": "In Provence, between Castellane and the Lac de Sainte-Croix",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Verdon_Gorge"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.9.native.simpleEn",
+   "wonders.9.native.simpleRu"
+  ],
+  "says": "French name Gorges du Verdon; stress on the last syllable",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Verdon_Gorge",
+   "https://en.wikipedia.org/wiki/French_phonology"
+  ],
+  "opened": "2026-12-24",
+  "rule": "In French the stress falls on the last full syllable of a word or phrase. No IPA for this name was found."
+ },
+ {
+  "paths": [
+   "wonders.9.about"
+  ],
+  "covers": "Often compared to the Grand Canyon, the gorge was carved by the Verdon river through limestone plateaus",
+  "says": "Compared to the Grand Canyon; ravine cut by the Verdon through the limestone mass",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Verdon_Gorge"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.9.about"
+  ],
+  "covers": "The water is a striking turquoise-green, coloured by fine particles of rock",
+  "says": "Turquoise-green colour, associated with minerals of rock flour in the water",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Verdon_Gorge"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.9.about"
+  ],
+  "covers": "Visitors can drive around the rim, and climbers come for its sheer walls",
+  "says": "Tourists can drive around the rim; limestone walls several hundred metres high attract many climbers",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Verdon_Gorge"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.9.about"
+  ],
+  "covers": "At its end the river flows into the Lac de Sainte-Croix, and visitors can hire kayaks",
+  "says": "Flows into the Lake of Sainte-Croix at the end of the canyon; tourists rent kayaks",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Verdon_Gorge"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.9.keyFact"
+  ],
+  "covers": "About 25 km long and up to 700 m deep",
+  "says": "About 25 km long and up to 700 metres deep",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Verdon_Gorge"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "dishes.0.name",
+   "dishes.0.native.text"
+  ],
+  "says": "Pot-au-feu",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Pot-au-feu"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "dishes.0.native.simpleEn",
+   "dishes.0.native.simpleRu"
+  ],
+  "says": "IPA pɔt‿o fø",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Pot-au-feu",
+   "https://en.wikipedia.org/wiki/French_phonology"
+  ],
+  "opened": "2026-12-24",
+  "rule": "In French the stress falls on the last full syllable of a word or phrase."
+ },
+ {
+  "paths": [
+   "dishes.1.name",
+   "dishes.1.native.text"
+  ],
+  "says": "Beef bourguignon, bœuf bourguignon",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Beef_bourguignon"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "dishes.1.native.simpleEn",
+   "dishes.1.native.simpleRu"
+  ],
+  "says": "IPA bœf buʁɡiɲɔ̃",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Beef_bourguignon",
+   "https://en.wikipedia.org/wiki/French_phonology"
+  ],
+  "opened": "2026-12-24",
+  "rule": "In French the stress falls on the last full syllable of a word or phrase."
+ },
+ {
+  "paths": [
+   "dishes.2.name",
+   "dishes.2.native.text"
+  ],
+  "says": "Ratatouille",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Ratatouille"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "dishes.2.native.simpleEn",
+   "dishes.2.native.simpleRu"
+  ],
+  "says": "IPA ʁatatuj",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Ratatouille",
+   "https://en.wikipedia.org/wiki/French_phonology"
+  ],
+  "opened": "2026-12-24",
+  "rule": "In French the stress falls on the last full syllable of a word or phrase."
+ },
+ {
+  "paths": [
+   "dishes.0.about"
+  ],
+  "covers": "Beef and marrow bones simmered slowly with carrots, leeks, turnips and onions",
+  "says": "Slowly boiled meat and vegetables, typically carrots, leeks, onions and turnips; several cuts of beef; some recipes add a marrow bone",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Pot-au-feu"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "dishes.0.about"
+  ],
+  "covers": "The broth is often served first, then the meat and vegetables with mustard, coarse salt and gherkins",
+  "says": "Generally the broth is served first; condiments include coarse salt, mustard and pickled gherkins",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Pot-au-feu"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "dishes.0.about"
+  ],
+  "covers": "The chef Raymond Blanc calls it 'the quintessence of French family cuisine'",
+  "says": "Raymond Blanc: the quintessence of French family cuisine",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Pot-au-feu"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "dishes.1.about"
+  ],
+  "covers": "Beef slowly braised in red Burgundy wine with bacon, mushrooms and small onions",
+  "says": "Beef braised in red wine, often Burgundy, with lardons, mushrooms and pearl onions",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Beef_bourguignon"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "dishes.1.about"
+  ],
+  "covers": "Despite its name it is probably not an old regional recipe from Burgundy",
+  "says": "Probably not a regional recipe from Burgundy",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Beef_bourguignon"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "dishes.1.about"
+  ],
+  "covers": "It is one of the dishes in Mastering the Art of French Cooking, the cookbook the American Julia Child wrote with two French cooks",
+  "says": "By the American Julia Child with Simone Beck and Louisette Bertholle, both from France; includes beef bourguignon",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Mastering_the_Art_of_French_Cooking"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "dishes.2.about"
+  ],
+  "covers": "A summer stew of tomatoes, aubergines, courgettes, peppers, onions and garlic, cooked in olive oil with Provençal herbs",
+  "says": "Stew of seasonal summer vegetables cooked in olive oil: tomatoes, onions, garlic, courgettes, aubergines and bell pepper, with Provençal herbs",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Ratatouille"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "dishes.2.about"
+  ],
+  "covers": "It comes from Nice and is eaten hot or cold, as a side dish or a meal on its own",
+  "says": "Particularly associated with Nice; eaten hot or cold, as a side dish or as a main dish",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Ratatouille",
+   "https://fr.wikipedia.org/wiki/Ratatouille"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "extras.sport"
+  ],
+  "covers": "Football: France won the World Cup in 1998 and 2018",
+  "says": "Champions in 1998 and 2018",
+  "sources": [
+   "https://en.wikipedia.org/wiki/France_at_the_FIFA_World_Cup"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "extras.sport"
+  ],
+  "covers": "The Tour de France, the world's most famous cycling race, has been held every summer since 1903, apart from the two world wars",
+  "says": "Held since 1903 except 1915 to 1918 and 1940 to 1946; the oldest and most prestigious of the Grand Tours",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Tour_de_France"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "extras.sport"
+  ],
+  "covers": "Paris hosted the 2024 Olympics",
+  "says": "Hosted the Summer Olympics in 2024",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Paris"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "extras.contribution"
+  ],
+  "covers": "Photography and cinema: Nicéphore Niépce took the oldest surviving photograph in 1826 or 1827, and the Lumière brothers' first paid public film show, in Paris in December 1895, is traditionally seen as the birth of cinema",
+  "says": "Oldest surviving photograph, View from the Window at Le Gras, by Niépce, dated 1826 or 1827; first paid public screening on 28 December 1895, traditionally regarded as the birth of cinema",
+  "sources": [
+   "https://en.wikipedia.org/wiki/View_from_the_Window_at_Le_Gras",
+   "https://en.wikipedia.org/wiki/Nicéphore_Niépce",
+   "https://en.wikipedia.org/wiki/Lumière_brothers"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "recent.asOf"
+  ],
+  "says": "Items dated July to 23 December 2026",
+  "sources": [
+   "https://www.service-public.gouv.fr/particuliers/actualites/A15053?lang=fr"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "recent.items.0"
+  ],
+  "covers": "France finished fourth at the World Cup, losing the match for third place 6–4 to England",
+  "says": "England 6-4 France in the third-place match, 18 July 2026",
+  "sources": [
+   "https://www.aljazeera.com/sports/liveblog/2026/7/18/france-vs-england-live-fifa-world-cup-2026-third-place-playoff"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "recent.items.2"
+  ],
+  "covers": "27 November 2026: the statistics office INSEE reported that the economy had shrunk by 0.2% in the third quarter, after a very slight fall in the second",
+  "says": "Published 27 November 2026: GDP down 0.2% in the third quarter, after a very slight fall in the second",
+  "sources": [
+   "https://www.insee.fr/fr/statistiques/9165918"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "recent.items.2"
+  ],
+  "covers": "That put France in a mild recession",
+  "says": "Mild technical recession",
+  "sources": [
+   "https://www.lalibre.be/dernieres-depeches/2026/11/27/la-france-est-entree-en-recession-VPIGBUNOZBDZZP72UO2NEJCTZQ/"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "recent.items.3"
+  ],
+  "covers": "17 December 2026: INSEE's new official count showed that Toulouse (523,875 people) had overtaken Lyon (518,921) as the third-largest city, the first change in the top three since 1901",
+  "says": "Published 17 December 2026: Toulouse 523,875, Lyon 518,921; first change in the top three since 1901",
+  "sources": [
+   "https://www.insee.fr/fr/statistiques/9195882"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "recent.items.4"
+  ],
+  "covers": "23 December 2026: the presidential election was moved forward a week, to 11 and 25 April 2027",
+  "says": "The Presidency announced on 23 December that the election will be held on 11 and 25 April 2027 instead of 18 April and 2 May",
+  "sources": [
+   "https://www.service-public.gouv.fr/particuliers/actualites/A15053?lang=fr"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "recent.items.4"
+  ],
+  "covers": "The old date for the second round, 2 May, had been criticised because it followed the 1 May demonstrations",
+  "says": "Criticism that the second round fell the day after the 1 May demonstrations",
+  "sources": [
+   "https://www.euronews.com/2026/12/23/france-reschedules-2027-presidential-election-following-may-day-concerns"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "gov:system"
+  ],
+  "says": "Unitary semi-presidential republic",
+  "sources": [
+   "https://en.wikipedia.org/wiki/France"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "gov:summary"
+  ],
+  "covers": "The President, elected by the people for five years, is head of state and the most powerful figure: he appoints the Prime Minister, leads foreign and defence policy and can dissolve the National Assembly",
+  "says": "Executive head of state, directly elected, five-year term; appoints the prime minister; significant authority in national security and foreign policy; may dissolve the National Assembly",
+  "sources": [
+   "https://en.wikipedia.org/wiki/President_of_France"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "gov:summary"
+  ],
+  "covers": "The Prime Minister runs the government day to day and needs the National Assembly's support, since it can bring the government down with a vote of no confidence",
+  "says": "Head of government; the National Assembly can force the government to resign by a motion of no confidence",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Prime_Minister_of_France"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "gov:leaders.0.role",
+   "gov:leaders.0.main",
+   "gov:leaders.0.name",
+   "gov:leaders.0.native.text",
+   "gov:leaders.0.since",
+   "gov:leaders.0.headOf"
+  ],
+  "says": "Emmanuel Macron, president since 14 May 2017",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Emmanuel_Macron",
+   "https://www.elysee.fr/en/emmanuel-macron"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "gov:leaders.0.ru"
+  ],
+  "says": "Эмманюэль Макрон",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q3052772"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "gov:leaders.0.native.simpleEn",
+   "gov:leaders.0.native.simpleRu"
+  ],
+  "says": "IPA emanɥɛl makʁɔ̃",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Emmanuel_Macron",
+   "https://en.wikipedia.org/wiki/French_phonology"
+  ],
+  "opened": "2026-12-24",
+  "rule": "In French the stress falls on the last full syllable of a word or phrase."
+ },
+ {
+  "paths": [
+   "gov:leaders.0.power"
+  ],
+  "covers": "Head of state and commander of the armed forces",
+  "says": "Head of state and commander-in-chief of the armed forces",
+  "sources": [
+   "https://en.wikipedia.org/wiki/President_of_France"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "gov:leaders.0.power"
+  ],
+  "covers": "Appoints the Prime Minister, leads foreign and defence policy and can call referendums",
+  "says": "Appoints the prime minister; authority in national security and foreign policy; may refer laws to referendum",
+  "sources": [
+   "https://en.wikipedia.org/wiki/President_of_France"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "gov:leaders.0.power"
+  ],
+  "covers": "His second and last term ends in 2027",
+  "says": "No more than two consecutive terms; next presidential election on 11 and 25 April 2027",
+  "sources": [
+   "https://en.wikipedia.org/wiki/President_of_France",
+   "https://www.service-public.gouv.fr/particuliers/actualites/A15053?lang=fr"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "gov:leaders.1.role",
+   "gov:leaders.1.name",
+   "gov:leaders.1.native.text",
+   "gov:leaders.1.since",
+   "gov:leaders.1.headOf"
+  ],
+  "says": "Sébastien Lecornu, prime minister since 9 September 2025; still in office on 21 December 2026",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Sébastien_Lecornu",
+   "https://en.wikipedia.org/wiki/Prime_Minister_of_France",
+   "https://www.franceinfo.fr/politique/gouvernement-de-sebastien-lecornu/"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "gov:leaders.1.ru"
+  ],
+  "says": "Себастьен Лекорню",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q20089181"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "gov:leaders.1.native.simpleEn",
+   "gov:leaders.1.native.simpleRu"
+  ],
+  "says": "IPA sebastjɛ̃ ləkɔʁny",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Sébastien_Lecornu",
+   "https://en.wikipedia.org/wiki/French_phonology"
+  ],
+  "opened": "2026-12-24",
+  "rule": "In French the stress falls on the last full syllable of a word or phrase."
+ },
+ {
+  "paths": [
+   "gov:leaders.1.power"
+  ],
+  "covers": "Runs the ministries and steers laws and the budget through Parliament; the National Assembly can remove him",
+  "says": "Leads the government and its ministers; a motion of no confidence in the National Assembly forces the government to resign",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Prime_Minister_of_France"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "gov:leaders.1.power"
+  ],
+  "covers": "Head of government",
+  "says": "Head of government",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Prime_Minister_of_France"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "recent.items.1"
+  ],
+  "covers": "October–December 2026: weeks of protests over living costs and poor school conditions.",
+  "says": "weeks of rallies; nationwide cost-of-living protests; protests over high prices and public services (Reuters)",
+  "sources": [
+   "https://www.euronews.com/2026/12/20/french-cities-clean-up-after-protests-as-shopkeepers-report-50-drop-in-christmas-revenue",
+   "https://www.thestar.com.my/news/world/2026/10/18/france-faces-aftermath-of-worst-unrest-in-years"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "recent.items.1"
+  ],
+  "covers": "On 17 October, one of the worst days of unrest in years, almost 2,500 shops and businesses were damaged and over 1,300 people arrested; clashes on 19 December brought more than 660 arrests.",
+  "says": "17 October, the worst day: almost 2,500 shops and businesses damaged, more than 1,300 arrests; Saturday 19 December: clashes with police, more than 660 arrested",
+  "sources": [
+   "https://www.euronews.com/2026/12/20/french-cities-clean-up-after-protests-as-shopkeepers-report-50-drop-in-christmas-revenue",
+   "https://www.thestar.com.my/news/world/2026/10/18/france-faces-aftermath-of-worst-unrest-in-years"
+  ],
+  "opened": "2026-12-24"
+ }
+]
