@@ -1,6 +1,8 @@
 # General Knowledge app
 
-The full build spec is [dev/General-Knowledge-App-Spec.md](dev/General-Knowledge-App-Spec.md). Read it first.
+**New chat? Read [dev/PROJECT-STATUS.md](dev/PROJECT-STATUS.md) first.** It says where the work stopped, what is half-done and where its notes are, what comes next, and the working rules that are not in this file. Update it after every batch and before every pause.
+
+The full build spec is [dev/General-Knowledge-App-Spec.md](dev/General-Knowledge-App-Spec.md). Read it before changing how the app works.
 
 - The owner is not a programmer: explain in plain words, work one phase at a time (spec section 9), and wait for a "yes" before the next phase.
 - Live app: https://frosty-forest-games.github.io/general-knowledge/ (each push to `main` deploys via `.github/workflows/deploy.yml`).
