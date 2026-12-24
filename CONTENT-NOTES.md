@@ -36,6 +36,8 @@ Dated; check each item on or soon after its date, update the files, then delete 
 - **Ongoing:** Thiam's appeal (CIV). Jewel Howard-Taylor's trial, and Liberia's war crimes court, planned for November 2027 (LBR). Sierra Leone's Supreme Court on the change of the constitution (SLE). The Gambia's Supreme Court on the ban on genital cutting, and town figures from the 2024 census (GMB).
 - **13 January 2027:** the opposition's day of action (TGO). **7 February 2027:** elections to parliament and the councils (CMR). **13 March 2027:** end of the state of emergency in the Savanes region (TGO). **25 March 2027:** verdict in the Bolloré trial (TGO). **August 2027:** general election (AGO).
 - **Ongoing:** first results of Cameroon's 2026 census, the vacant vice-presidency and the new cabinet (CMR). The toll of the Bargny boat, the debt talks and a possible dissolution of parliament (SEN). Commons' decision on the 1970 photo (TGO).
+- **27 July 2027:** Chad's exit from the International Criminal Court takes effect (TCD recent block).
+- **Ongoing:** the Miski gold fighting and Succès Masra's imprisonment (TCD); BNP Paribas trial and Bilie-By-Nze (GAB); the Paris appeal of the president's niece, Mokoko and Okombi Salissa in prison (COG); Wagner and the Africa Corps, court appeals at The Hague (CAF).
 - **5–9 February 2027:** Myanmar's peace conference; also Aung San Suu Kyi's house arrest and what follows the World Court's ruling of 19 November 2026 (MMR recent block).
 - **Ongoing:** the Iran war in the Gulf: strikes, the truce, shipping through Hormuz, gas and oil exports (BHR, KWT, OMN, QAT recent blocks); the appeals of the 64 people sentenced to life in Bahrain; revoked citizenships in Kuwait.
 - **2027:** Timor-Leste's presidential election (gov/TLS.json); Yemen: confirm the prime minister in a dated news page (gov/YEM.json).
@@ -321,6 +323,16 @@ The owner asked (23 Dec 2026) for the remaining audits, the tracing of the 63 ea
 - **Names used in French** are stressed on the last syllable (Cameroon, Senegal, Togo), as decided for the Ivory Coast. The stress is left unmarked for 10 names in Togo, 4 in Senegal, 3 in Angola and 2 in Cameroon.
 - **Copyright remarks** ("his work is under copyright, so none is shown here") are gone from Cameroon, Senegal and Togo's banknotes.
 - **Hard facts added:** the size of the slave trade, forced labour until 1962, the killings of 1961, the Halloween massacre of 1992, landmines, corruption and poverty (Angola); the slave trade, German forced labour, the war of 1955–1971, the executions of 1984, Lake Nyos, a million displaced, a writer's plagiarism conviction, the report for WWF on the Baka (Cameroon); the Thiaroye shootings of 1944, the dead of 2021–2024, the ferry Joola, forced begging of children, deaths on the sea route (Senegal); German forced labour and flogging, the dead of 1991, 1993 and 2017–2018, the constitution changed without a referendum (Togo).
+
+### Audit batch 29 (Central African Republic, Chad, Equatorial Guinea, Gabon, Republic of the Congo)
+- **Equatorial Guinea, cities:** the old figures were our own multiplications. Now City Population's estimates for 2015 (Malabo, Bata, Ebebiyín). The third city is Luba (9,011, census of 2001) instead of Mongomo (5,791): that census is the only count by town.
+- **Chad, Lake Chad:** studies of the last 20 years find that it is no longer shrinking; the page now says so.
+- **Gabon, the islands case:** the World Court found that the title to Mbanié, Cocotiers and Conga lies with Equatorial Guinea; it did not "award" them.
+- **Republic of the Congo, exports:** oil, timber and gas. Copper is left out: it is probably DR Congo's, in transit.
+- **Central African Republic, 2013–2014:** the UN commission did not itself estimate 3,000 to 6,000 dead; it quoted others and called them too low.
+- **Pictures:** Bokassa's coloured portrait is replaced by one cropped from the original photo of 1970; Chad's daraba picture is captioned as what its page says, an okra sauce with flat bread.
+- **Stress left unmarked** where no source gives it: 6 names in the Central African Republic, 7 in Chad, 8 in Equatorial Guinea, 1 in the Republic of the Congo.
+- **Hard facts added:** the Kongo-Wara revolt, forced labour on the Congo–Ocean railway, 417 of 436 mosques destroyed, abuse of children by French soldiers (Central African Republic); French forced cotton and the Bébalem killings of 1952, Habré's victims, child marriage and genital cutting (Chad); forced labour on cocoa plantations, poverty, the Annobón arrests (Equatorial Guinea); the slave trade, forced labour, the dead of 1964, 2009 and 2016, ritual killings, the social media block (Gabon); the slave trade at Loango, the concession companies and Brazza's secret report, property seized in France, abuse of Baka people by park guards (Republic of the Congo).
 
 ## Finland (Phase 2 sample)
 
@@ -2994,6 +3006,8 @@ Owner's rule: recent news (sport results, single events, anything from 2025 on) 
 
 ### Central African Republic (CAF)
 
+*Written before the audit of 25 Dec 2026. Where it differs from "Audit batch 29" or the source log, those are right.*
+
 - **City figures (one method).** The last census was in 2003, so every city uses the 2003 census (ICASEES, via citypopulation.de): Bangui 622,771, Berbérati 76,918, Carnot 45,421, Bambari 41,356. The ICASEES 2021 estimates (Bangui 812,407, Carnot 129,032, Berbérati 103,713) rest on "an incomplete digital mapping" done before the next census, and they change the ranking (Carnot jumps from 4th to 2nd), so they are not used. Villages-are-not-towns rule not needed: all four are real towns.
 - **Suburbs skipped.** Bimbo (124,176 in 2003) and Bégoua (in Bangui's continuous urban area). Bimbo was the capital of Ombella-M'Poko prefecture until December 2020, but it and Bégoua were then moved into Bangui prefecture, so the "capital of its own province" exception does not apply. Next real towns: Berbérati, Carnot, Bambari (Bambari 41,356 vs Bouar 40,353: close, but Bambari ahead).
 - **Population.** 5,698,984 is the UN WPP 2024 medium variant for 2026 (via Worldometer); there is no census since 2003. Macrotrends shows 6.29 million, which does not match the UN.
@@ -3018,6 +3032,8 @@ Owner's rule: recent news (sport results, single events, anything from 2025 on) 
 - **Re-check.** Results of the 20 December 2026 local elections; the Africa Corps/Wagner handover; MINUSCA's drawdown talks (UN Security Council, 2027); the next census (still not scheduled).
 
 ### Chad (TCD)
+
+*Written before the audit of 25 Dec 2026. Where it differs from "Audit batch 29" or the source log, those are right.*
 
 - **City figures.** One method for all: the 2009 census (INSEED, second census, via citypopulation.de): N'Djamena 951,418; Moundou 137,251; Abéché 97,963; Sarh 97,224. They are 17 years old. The third census (RGPH-3) was counted 20 June to 6 August 2026 and no results are out yet: re-check when INSEED publishes. Abéché and Sarh are only 739 apart; Wikidata shows Sarh at 108,061 (2008, probably a provisional figure), which would swap them, so the order depends on the source. Abéché's real size is much larger now with refugees; no estimate used. No suburbs skipped (Kousséri across the river is in Cameroon).
 - **Population and area.** 21,003,705 is the UN WPP 2024 figure for mid-2025 (via Worldometer; UNFPA says 21,000,000). Area 1,284,000 km² is the usual total-area figure; Worldometer lists 1,259,200 km² of land.
@@ -3069,6 +3085,8 @@ Owner's rule: recent news (sport results, single events, anything from 2025 on) 
 
 ### Equatorial Guinea (GNQ)
 
+*Written before the audit of 25 Dec 2026. Where it differs from "Audit batch 29" or the source log, those are right.*
+
 - **Capital:** Decree-Law 1/2026 of 2 January 2026 declares Ciudad de la Paz the capital (shown in the national statistics yearbook of 2026: "Capital: Ciudad de La Paz (desde el día 02 de enero de 2026)"). Institutions have one year (to January 2027) to move; no report says how many have moved, and the decree does not mention embassies. Malabo is therefore listed too, with its role ("seat of government until the move"). Wikipedia's Malabo article claims the designation "became permanent on 20 June 2026"; no source for that was found. Re-check in early 2027.
 - **Ciudad de la Paz population:** no census figure exists (Djibloho was not a province in 2015). The 2,000 (2022) comes from Wikipedia's infobox and is not verified; treat as a placeholder.
 - **City figures (2015 census, INEGE Anuario Estadístico 2026, table 22):** the published figures are for districts, which include villages (Ebibeyín district is only 42% urban). City figures are the district total times the published urban share: Malabo 271,008 x 94.8% = about 256,900; Bata 309,345 x 95.3% = about 294,800; Ebibeyín 94,019 x 42.4% = about 39,900; Mongomo 88,326 x 39.1% = about 34,500 (Evinayong 56,664 x 58.0% = about 32,900 is next). The shares are rounded to 0.1, so figures are rounded to the nearest 100. The method agrees with City Population's rough estimates for Malabo (257,000), but differs for Bata (290,000). The same yearbook quotes "Bata 380,084 (31%)" without a definition, and older yearbooks gave 309,345; we did not use it.
@@ -3094,6 +3112,8 @@ Owner's rule: recent news (sport results, single events, anything from 2025 on) 
 
 ### Gabon (GAB)
 
+*Written before the audit of 25 Dec 2026. Where it differs from "Audit batch 29" or the source log, those are right.*
+
 - **Population:** 3,518,621, the 2026 census (RGPL 2026), approved by the Constitutional Court on 27 August 2026. The figure is debated in Gabon: it is 94% above 2013, and the Court noted areas that were not covered. The 2013 census counted 1,811,079.
 - **City figures (2013 census):** Libreville 703,940 (department = city); Port-Gentil 136,462, Franceville 110,568 and Oyem 60,685 are the sums of the census arrondissement tables (the wider departments, Bendjé 140,747 and Mpassa 129,694, include villages). Same method for all. Skipped as suburbs of Libreville: Owendo (79,300, its own department and port town in the capital's built-up area) and Akanda (34,548). Moanda (59,154) is the next town after Oyem. Ntoum (51,954) is 40 km out and also behind Oyem.
 - **Highest point:** Mont Bengoué (1,070 m) is used (Wikipedia, Wikidata). Many older sources, and Wikipedia's Iboundji article, name Mont Iboundji at about 1,575 m; its article says that height is not supported by SRTM data. Left in the note.
@@ -3115,6 +3135,8 @@ Owner's rule: recent news (sport results, single events, anything from 2025 on) 
 - **Pronunciations:** all simple spellings are by ear/rule; less sure: Nyembwe, Bengoué, Onangué.
 
 ### Republic of the Congo (COG)
+
+*Written before the audit of 25 Dec 2026. Where it differs from "Audit batch 29" or the source log, those are right.*
 
 - **Census and city figures.** The 5th census (RGPH-5) was held on 17 May 2023: 6,142,180 people. The final thematic results were presented on 10 November 2026 (18 reports; press gives a 2026 population of 6,650,650, unemployment 14.4% ILO, multidimensional poverty 40.1%), but I could not reach the INS reports themselves (ins-congo.cg) and found no city table in them. City figures are the INS 2023 census figures as shown by citypopulation.de (Brazzaville 2,138,236; Pointe-Noire 1,398,812; Dolisie 178,172; Nkayi 104,083). These are for the communes; the departments are larger (Brazzaville 2,145,783, Pointe-Noire 1,420,612, French Trésor and Wikidata). The opposition has disputed the 2023 totals (UPADS leader Pascal Tsaty Mabiala, via Journal du Cameroun); not repeated in the file. The population value in the file is the 2023 census count, not the 2026 projection, which only one outlet reports.
 - **Dolisie figure.** citypopulation.de shows 178,172 for 2023, while Wikidata still shows 117,920 for 2018. A jump of that size in five years is plausible but not checked against INS.
@@ -5187,6 +5209,26 @@ Tracing of countries that had an error check before the rule "no source, no clai
 - **Cameroon:** the Prime Minister's Russian name (the article in Russian Wikipedia: Нгют; its list of leaders: Нгуте) and the sound of Ngute; the founding of Yaoundé (1887, 1888 or 1889); the Sanaga's length (918, 603 or 1,067.5 km); the dead of April 1984 (71 to about 1,000). The International Crisis Group's figure comes from a Canadian government page that quotes it.
 - **Senegal:** how many people were shipped from Gorée; the tower of the Touba mosque (87 or 96 m); the Lac de Guiers (170 to 300 km²); the highest point (581, 638 or 642 m); the monument in Dakar (50 or 52 m); the dead of Thiaroye (35 to 400). Census figures come from citypopulation.de, because the statistics office's own site did not open. The Prime Minister's portrait is marked "licence review needed" on Commons.
 - **Togo:** the Mono's length (400, 467 or 530 km); Lake Togo (46 or 64 km²); the stress of Sokodé and Aného; birth years of Kpomassie and Efoui; the year of Les Oubliées.
+- **UNESCO's own pages** refused access, so World Heritage status comes from Wikipedia's lists.
+
+## Audit batch 29: Central African Republic, Chad, Equatorial Guinea, Gabon and the Republic of the Congo (25 Dec 2026)
+
+Tracing of countries that had an error check before the rule "no source, no claim". All five now have a complete source log and are off the backlog list.
+
+| Country | Errors | No source (removed or reworded) | Outdated | Rule breaks | Doubtful |
+|---|---|---|---|---|---|
+| Central African Republic | 24 | 20 | 2 | 3 | 0 |
+| Chad | 26 | 29 | 1 | 1 | 3 |
+| Equatorial Guinea | 15 | 33 | 2 | 2 | 0 |
+| Gabon | 32 | 19 | 1 | 4 | 0 |
+| Republic of the Congo | 16 | 51 | 0 | 1 | 0 |
+
+### Doubts, where sources disagree
+- **Central African Republic:** the death of Yangba Zowe (August 2023, only on Wikidata); Akouissone died on 15 or 17 February 2019; the Russian stress of Bambari; the length of the Kotto. Genital cutting (about 25% on Wikipedia, 22% elsewhere) is left out until a survey page is opened. City figures are from the 2003 census.
+- **Chad:** the meaning of the flag's colours (two accounts); Sarh founded in 1899 or 1897; Les Pêcheurs du Chari 1964 or 1966; the Russian stress of Moundou, Chari, Ennedi and Tibesti; presidential or semi-presidential state. City figures are from the 2009 census.
+- **Equatorial Guinea:** the dead under Macías Nguema; Nsue's birth year; the population of Ciudad de la Paz (about 2,000, no source named on Wikipedia). Reports of an alleged coup in September 2026 disagree, so it is left out.
+- **Gabon:** the 2026 census total of 3,518,621 (+94%) is questioned by the press; Akendengué born in 1942 or 1943; Dabany in 1941 or 1944; film years of Dong and Mory; the Ogooué's length (920 or 1,200 km); the licence of Rawiri's portrait.
+- **Republic of the Congo:** Tchissoukou died on 24 December 1987 (Congolese news agency) or in 1997 (Wikipedia); Kamba's film of 1973 or 1974; the Diosso gorge 20 to 35 km from Pointe-Noire; the dead of the civil wars (14,000 to 25,000). No page calls Lake Télé the country's largest lake, and Mont Nabemba has no published survey.
 - **UNESCO's own pages** refused access, so World Heritage status comes from Wikipedia's lists.
 
 ## City lists under the suburb rule (20 Dec 2026)
