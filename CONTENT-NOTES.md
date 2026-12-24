@@ -29,6 +29,9 @@ Dated; check each item on or soon after its date, update the files, then delete 
 - **1 July 2027:** the World Bank's new income groups (16 country files name one: search for "-income").
 - **2027:** Pakse's proposed new name (LAO). Laos 2025 census city figures (LAO cities use 2015); Cambodia/Thailand border and sea-boundary talks (KHM, THA recent blocks); Najib's appeal (MYS).
 - **January 2027:** Pakistan: the war with Afghanistan (PAK, AFG), the Reko Diq mine, the Iran talks; the Mecca pact and new members (PAK, SAU, TUR); Vietnam's tariff talks with the US and the second tour into Sơn Đoòng (VNM).
+- **1 January 2027:** Switzerland: Ignazio Cassis becomes President and Albert Rösti Vice President (gov/CHE.json: names, Russian form, sound and portrait from sources).
+- **Ongoing:** Belgium: the government fell on 12 Dec 2026; new coalition or early election (BEL recent block, gov/BEL.json).
+- **November 2027:** Ireland's Taoiseach and Tánaiste change places (gov/IRL.json).
 - **16 January 2027:** Nigeria's presidential and parliamentary election, governors on 6 February (NGA recent block, gov/NGA.json).
 - **January 2027:** Malaysia: does Anwar keep his majority without Barisan Nasional, and are the new deputy prime minister and ministers sworn in (MYS recent block, gov/MYS.json)? Philippines: Vice President Sotto's oath; Rodrigo Duterte's trial (PHL).
 - **Ongoing:** Hashim Thaçi's appeal at the Kosovo Specialist Chambers (case KSC-CA-2026-04; XKX recent block); the protests in Albania against the Rama government (ALB recent block); Montenegro's EU chapters, 27 of 33 closed on 15 Dec 2026 (MNE recent block).
@@ -146,6 +149,21 @@ The owner asked (23 Dec 2026) for the remaining audits, the tracing of the 63 ea
 - **Thailand, cities:** "Si Racha" had mixed up a small town with the city beside it. The city, Chaophraya Surasak, takes its place. Nonthaburi stays by your rule for provincial capitals; Hat Yai is in, Surat Thani out. Population figures now come from the 2025 census and register.
 - **Thailand, longest river:** the Chi stays (the longest stretch inside the country); the Mekong's stretch along the border is mentioned.
 
+### Audit batch 17 (Austria, Belgium, Denmark, Ireland, the Netherlands, Norway, Portugal, Switzerland)
+- **Hard facts missing from timelines** (five items at most, so some older ones were joined):
+  - Austria: Austrians' own part in Nazi rule, about 64,000 Jews murdered, 90,000 dead at Mauthausen.
+  - Belgium: both German occupations, with the civilians killed in 1914 and the Jews murdered. The toll of Leopold II's Congo is attributed to its sources.
+  - Denmark: the slave trade and the end of slavery in the Danish West Indies in 1848 (shares an item with the constitution of 1849).
+  - Netherlands: slavery and its abolition, the murder of about 102,000 Jews, the war in Indonesia.
+  - Norway: the occupation and the 742 Jews killed; the state's policy against Sami and Kven languages is under the peoples.
+  - Portugal: the slave trade and the colonial wars.
+- **Portugal, composers:** Amália Rodrigues was a singer, not a composer. Fernando Lopes-Graça takes her place.
+- **Portugal, largest lake:** the Sete Cidades lake stays, with a note about the Pateira de Fermentelos.
+- **Norway, picture removed:** the photo of kjøttkaker showed a plate at Disney's EPCOT park in Florida. No free photo of the dish was found; you could supply one.
+- **Norway, Recent:** the death of King Harald V and the new King Haakon VIII are added.
+- **Switzerland:** the film director Ursula Meier's name is now read as German, not French.
+- **New Recent blocks** for Denmark (including the Greenland dispute and the agreement of 22 September 2026), Ireland, Switzerland and the Netherlands.
+
 ## Finland (Phase 2 sample)
 
 - **Area, cities, religion:** changed in the test audit of 23 Dec 2026 (see that section).
@@ -197,6 +215,8 @@ The owner asked (23 Dec 2026) for the remaining audits, the tracing of the 63 ea
 ## Northern Europe (Phase 8, batch 1)
 
 ### Denmark
+
+*Written before the audit of 23 Dec 2026. Where it differs from "Audit batch 17" or the source log, those are right.*
 
 - **City populations (owner's rule, December 2026):** now urban-area (byområde) figures, DST table BY3, 1 Jan 2026: Aarhus 305,227, Odense 187,558, Aalborg 122,550 (Odense now ahead of Aalborg; by municipality Aalborg was second). Copenhagen keeps its municipality figure (674,381; the byområde "København" is 671,714), and its text says so.
 - **Map:** `mapBounds` is set so the outline keeps Bornholm, far out in the Baltic (the automatic rule dropped it).
@@ -304,6 +324,8 @@ The owner asked (23 Dec 2026) for the remaining audits, the tracing of the 63 ea
 
 ### Ireland
 
+*Written before the audit of 23 Dec 2026. Where it differs from "Audit batch 17" or the source log, those are right.*
+
 - **Country vs island:** the file covers the Republic of Ireland only. Northern Ireland (part of the United Kingdom) is left out of the cities, wonders and nature: Belfast, the Giant's Causeway and Lough Neagh are not listed. Land border: United Kingdom only.
 - **Population:** 5,525,600 from the CSO's Population and Migration Estimates, April 2026 (published 24 August 2026). The 2022 census counted 5,149,139.
 - **Area:** 70,273 km² (CIA World Factbook, land and water). Checked December 2026: no official CSO or Tailte Éireann total could be opened (CSO table F1011 holds it); land alone is about 68,883–68,895 km², so 70,273 is kept as the commonly cited total.
@@ -405,6 +427,8 @@ The owner asked (23 Dec 2026) for the remaining audits, the tracing of the 63 ea
 - **Currency pictures:** none (euro designs are copyrighted).
 
 ### Norway
+
+*Written before the audit of 23 Dec 2026. Where it differs from "Audit batch 17" or the source log, those are right.*
 
 - **City populations (owner's rule, December 2026):** now urban-settlement (tettsted) figures, SSB table 04859, 1 Jan 2026: Bergen 274,589, Trondheim 202,397. Stavanger keeps its municipality figure (151,669, SSB 06913) because SSB counts Stavanger and Sandnes as one tettsted (244,378) with no separate figure; its text says so. Next are Drammen (126,230) and Fredrikstad/Sarpsborg (123,608, also merged). Oslo keeps its municipality figure (731,375, Q3 2026).
 - **Population:** 5,646,598 at the end of the third quarter of 2026 (30 September, Statistics Norway, table 01222). The figure on 1 January 2026 was 5,627,400. SSB counts people registered as living in Norway; Svalbard has no permanent population of its own in these figures.
@@ -518,6 +542,8 @@ The owner asked (23 Dec 2026) for the remaining audits, the tracing of the 63 ea
 
 ### Austria
 
+*Written before the audit of 23 Dec 2026. Where it differs from "Audit batch 17" or the source log, those are right.*
+
 - **Population:** 9,228,795 on 1 October 2026 (Statistics Austria, **provisional** quarterly figure). The final figure for 1 January 2026 is 9,215,956 (press release of 29 June 2026); growth in 2025 was only +18,743 (+0.2%), the lowest since 2009. Final figures for 1 April and 1 July 2026 are due only in June 2027.
 - **Area:** 83,879 km² (Statistics Austria, as quoted in the WKO table of February 2026). Older figures are 83,882.56 or 83,883 km² (older surveys), and 83,871 or 83,878 km² appear elsewhere; the differences come from re-surveying.
 - **City populations:** Statistics Austria, municipalities (Gemeinden) on 1 January 2026: Vienna 2,040,914, Graz 306,971, Linz 214,272, Salzburg 157,834. Innsbruck (132,820) is fifth. The cities' own registers can differ slightly (Graz's own statistics give 307,912).
@@ -538,7 +564,7 @@ The owner asked (23 Dec 2026) for the remaining audits, the tracing of the 63 ea
 - **Historical figures:** Maria Theresa, Franz Joseph I and Bertha von Suttner. Close calls: Rudolf I of Habsburg, Prince Eugene of Savoy, Metternich, Empress Elisabeth ('Sisi', mentioned under Franz Joseph), Karl Renner and Bruno Kreisky. Suttner was born in Prague (then in the Austrian Empire). "She is thought to have encouraged Nobel to create a peace prize" is the usual careful wording. Maria Theresa's "schooling for all children" is the General School Ordinance of 1774 (six years of compulsory school).
 - **Film directors:** Michael Haneke, Billy Wilder and Jessica Hausner. **Billy Wilder** is a judgement call: born in Galicia (Austria-Hungary, now Poland), grew up in Vienna, but made his career in Berlin and Hollywood; he is usually described as Austrian-born American. Swaps if the owner prefers a director whose career was in Austria: Stefan Ruzowitzky (The Counterfeiters, Austria's first foreign-language Oscar, 2008), Ulrich Seidl, or G. W. Pabst. Fritz Lang (born in Vienna) is already in DEU.json. Wilder's portrait is a small crop of a 1989 photo.
 - **Wonders:** Schönbrunn, St Stephen's Cathedral, Salzburg's old town, Hallstatt, the Hofburg, Hohe Tauern National Park, Melk Abbey and the Wachau, the Krimml Waterfalls, the Eisriesenwelt and the Golden Roof in Innsbruck. Left out: the Belvedere (Klimt's The Kiss), the Vienna State Opera, the Prater Ferris wheel, the Semmering Railway (UNESCO 1998), Graz old town (UNESCO, mentioned under Graz), Lake Neusiedl (UNESCO with Hungary, shown under Nature), the Grossglockner (shown under Nature; its road is part of the Hohe Tauern entry) and Hohensalzburg (part of the Salzburg entry). Three Vienna sites already; a fourth (the Belvedere) seemed too many.
-- **Wonder facts:** St Stephen's and the Hofburg are part of the UNESCO site "Historic Centre of Vienna" (2001; placed on the List of World Heritage in Danger in 2017 over a planned high-rise project). Melk is part of "Wachau Cultural Landscape" (2000); Hallstatt of "Hallstatt-Dachstein / Salzkammergut Cultural Landscape" (1997). Hohe Tauern National Park is not a UNESCO site. The original Pummerin bell (1711) was cast from Ottoman cannons; it shattered in the 1945 fire and the present bell (1951) was recast from its metal. Schönbrunn's 1,441 rooms, the cathedral's 230,000 roof tiles, the Golden Roof's 2,657 tiles and the Eisriesenwelt's 42 km are the usual figures. Krimml: 380 m is the usual total drop. Hohe Tauern: 1,856 km². Hallstatt's "7,000 years" of salt mining is the salt-mine company's figure.
+- **Wonder facts:** St Stephen's and the Hofburg are part of the UNESCO site "Historic Centre of Vienna" (2001; on the List of World Heritage in Danger from 2017 until 2026). Melk is part of "Wachau Cultural Landscape" (2000); Hallstatt of "Hallstatt-Dachstein / Salzkammergut Cultural Landscape" (1997). Hohe Tauern National Park is not a UNESCO site. The original Pummerin bell (1711) was cast from Ottoman cannons; it shattered in the 1945 fire and the present bell (1951) was recast from its metal. Schönbrunn's 1,441 rooms, the cathedral's 230,000 roof tiles, the Golden Roof's 2,657 tiles and the Eisriesenwelt's 42 km are the usual figures. Krimml: 380 m is the usual total drop. Hohe Tauern: 1,856 km². Hallstatt's "7,000 years" of salt mining is the salt-mine company's figure.
 - **Dishes:** Wiener Schnitzel, Tafelspitz and Sachertorte. Close calls: Apfelstrudel, Kaiserschmarrn, Goulash (Viennese style), Käsespätzle (west) and Knödel. "Only veal may be called Wiener Schnitzel" follows the Austrian Food Codex. Sachertorte: 1832 for Prince Metternich's court is the usual story.
 - **Sport:** Austria leads the all-time Olympic medal table in alpine skiing (about 128 medals to Switzerland's 75 up to 2022, before the 2026 Games).
 - **Contribution:** psychoanalysis (Freud). Other Austrian candidates: Gregor Mendel's genetics (born in Austrian Silesia, worked in Brno, now Czechia), the snow globe, and Red Bull.
@@ -547,6 +573,8 @@ The owner asked (23 Dec 2026) for the remaining audits, the tracing of the 63 ea
 - **Map:** no far-away territories; no `mapBounds` needed.
 
 ### Belgium
+
+*Written before the audit of 23 Dec 2026. Where it differs from "Audit batch 17" or the source log, those are right.*
 
 - **Population:** 11,867,634 on 1 January 2026 (Statbel): Flanders 6,898,350, Wallonia 3,713,450, Brussels-Capital Region 1,255,834 (only 39 more than a year earlier). The 1 January 2025 figure was 11,825,551.
 - **Cities:** municipal (commune/gemeente) populations on 1 January 2026, Statbel figures. Statbel's own website now shows a captcha to automated readers, so the municipal figures were read from City Population (citypopulation.de), which quotes Statbel: Antwerp 565,615, Ghent 274,042, Charleroi 206,900, City of Brussels 198,674, Liège 198,102. The National Register's count for 1 October 2026 is a little higher for every city (Antwerp 573,836, Ghent 275,774, Charleroi 208,101, Liège 201,504, Brussels 199,852); it counts in a slightly different way.
@@ -640,6 +668,8 @@ The owner asked (23 Dec 2026) for the remaining audits, the tracing of the 63 ea
 
 ### Netherlands
 
+*Written before the audit of 23 Dec 2026. Where it differs from "Audit batch 17" or the source log, those are right.*
+
 - **Highest peak (owner's rule, December 2026):** Mount Scenery (870 m) on Saba, a special municipality of the Netherlands, is the country's highest point and is now shown; the Vaalserberg (322 m), the highest point of the European Netherlands, is named in the note.
 - **Scope:** the European Netherlands only. Bonaire, Sint Eustatius and Saba (the Caribbean Netherlands) are special municipalities of the Netherlands, but CBS counts them separately, and they are not in the population, area or cities. Aruba, Curaçao and Sint Maarten are separate countries within the Kingdom of the Netherlands and are not included either. `names.official` is "Kingdom of the Netherlands", the name of the sovereign state (the UN member). Strictly, "the Netherlands" is the largest of its four constituent countries.
 - **Population:** 18,202,147 is CBS's provisional figure for 31 October 2026 (table 37230ned). The final figure for 1 January 2026 is 18,130,208 (table 03759ned). The Caribbean Netherlands add about 30,000 more people.
@@ -675,6 +705,8 @@ The owner asked (23 Dec 2026) for the remaining audits, the tracing of the 63 ea
 - **Authors written by hand:** Multatuli's portrait (César Mitkiewicz, 1864, according to the Commons description) and the anthem recording (United States Navy Band).
 
 ### Switzerland
+
+*Written before the audit of 23 Dec 2026. Where it differs from "Audit batch 17" or the source log, those are right.*
 
 - **Population:** 9,127,125 permanent residents on 31 December 2025 (BFS, STATPOP, final figures; press release of 20 August 2026 rounds it to 9,127,100). The provisional figure published in April 2026 was 9,124,300. 6,599,008 Swiss citizens (72%) and 2,528,117 foreign nationals (28%). Non-permanent residents (short-term permits, asylum seekers) are not included, as is usual for Swiss statistics.
 - **Area:** 41,291 km² (BFS land-use statistics). Wikidata also lists 41,285 km² (an older swisstopo figure); the CIA World Factbook gives 41,277 km².
@@ -845,6 +877,8 @@ The owner asked (23 Dec 2026) for the remaining audits, the tracing of the 63 ea
 - **Rebecca Cremona:** the Student Emmy for Magdalene (2009) was not re-checked.
 
 ### Portugal
+
+*Written before the audit of 23 Dec 2026. Where it differs from "Audit batch 17" or the source log, those are right.*
 
 - **City populations (owner's rule, December 2026):** now 2021 census figures for the cities themselves (INE "cidades", via citypopulation.de; INE's own table could not be opened): Lisbon 545,796, Porto 231,800, Vila Nova de Gaia 188,421, **Amadora 171,454 (new)**; Braga (146,543) is next. **Sintra dropped out**: it is a large municipality, but the town itself is small (its biggest towns are Agualva-Cacém 81,006 and Queluz 73,047). This replaces the earlier 2025 municipality figures (Lisbon 658,236 etc.) so that all four use the same method; pt.wikipedia's slightly different figures (Gaia 188,443, Braga 148,977) are preliminary.
 - **Population:** 11,424,031 at 31 December 2025 (INE, estimate published 22 June 2026). This is a revised series: the same source gave 10,749,635 for 2024 before the revision, so older figures (and many websites) look about 0.7 million too low.
@@ -4560,6 +4594,31 @@ Error check and source tracing in one pass. All nine have a complete source log 
 - **Czechia:** Kutná Hora's distance from Prague; the size of the November protests (a range is given). Two pages cited for the government (Yahoo, FPRI) refused access at the last check.
 - **Hungary:** Munkácsy's "Christ before Pilate" 1881 or 1882; the Tokaj decree 1737 or 1757.
 - UNESCO, Britannica, Dawn, Reuters and many statistics offices refuse automated access, so many facts rest on Wikipedia, opened for each of them.
+
+## Audit batch 17: Austria, Belgium, Denmark, Ireland, the Netherlands, Norway, Portugal and Switzerland (23 Dec 2026)
+
+Error check and source tracing in one pass. All eight have a complete source log and are off the backlog list.
+
+| Country | Errors | No source (removed or reworded) | Outdated | Rule breaks | Doubtful |
+|---|---|---|---|---|---|
+| Austria | 10 | 5 | 2 | 1 | 3 |
+| Belgium | 11 | 8 | 3 | 1 | 3 |
+| Denmark | 11 | 15 | 4 | 1 | 2 |
+| Ireland | 14 | 11 | 2 | 2 | 1 |
+| Netherlands | 14 | 12 | 1 | 3 | 7 |
+| Norway | 15 | 11 | 1 | 5 | 6 |
+| Portugal | 21 | 13 | 3 | 6 | 4 |
+| Switzerland | 16 | 9 | 1 | 2 | 1 |
+
+### Doubts, where sources disagree
+- **Austria:** Graz's first mention (1128 or another year), the year of the Sachertorte (1832), whether visitors to the Eisriesenwelt get carbide or LED lamps, the title of one Waldmüller painting.
+- **Denmark:** Statistics Denmark's own database did not answer, so Copenhagen's figure is now 671,714 (1 January 2026, the date of the other cities) instead of 674,381 (1 October 2026). The Muslim share is an estimate for 2020 (about 4%). The stress of "Christoffer" in Eckersberg's name is in no source, so none is shown.
+- **Ireland:** Limerick founded in 812 or 922; Brian Boru king of Munster from 977 or 978; the sound of "Loch Coirib". The photo of Limerick's castle carries a wrong place mark on Commons; the picture itself is right.
+- **Netherlands:** the Tjeukemeer as largest natural lake: sources blame storm floods and peat fires, or peat and salt digging, and one lake database calls it man-made. It stays, and the note says so. Its stress is in no dictionary, so none is shown. Erasmus was "said to have been" born in Rotterdam (or Gouda).
+- **Norway:** the length of the Glomma, the size of Mjøsa, the number of houses left at Bryggen, the older names of Trondheim.
+- **Portugal:** Fernando Lopes-Graça born in 1906 (the Portuguese Wikipedia also has 1908); deaths in the 1755 earthquake; fifth place in the exports; the Pateira de Fermentelos, 2.6 to 5 km², may be larger than the Sete Cidades lake.
+- **Switzerland:** the Aletsch glacier, 20 or about 23 km long.
+- UNESCO, Britannica and several museums refuse automated access, so many facts rest on Wikipedia, opened for each of them.
 
 ## City lists under the suburb rule (20 Dec 2026)
 

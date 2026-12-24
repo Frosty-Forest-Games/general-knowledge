@@ -36,7 +36,7 @@
       },
       "lat": 55.6761,
       "lon": 12.5689,
-      "population": 674381,
+      "population": 671714,
       "year": 2026,
       "location": "east coast of Zealand, on the Øresund strait facing Sweden",
       "founded": "fortified 1167",
@@ -72,7 +72,7 @@
       "year": 2026,
       "location": "east coast of Jutland, on Aarhus Bay",
       "founded": "Viking-age town, 8th century",
-      "about": "Aarhus grew from a Viking trading post at the mouth of a river, and is one of the oldest towns in Scandinavia. Its cathedral, begun around 1190, is the longest church in Denmark. The open-air museum Den Gamle By ('The Old Town') gathers historic houses from across the country, and the ARoS art museum is crowned by a circular rainbow-coloured walkway. With its large university it is a young city, and was a European Capital of Culture in 2017.",
+      "about": "Aarhus grew from a Viking trading post at the mouth of a river, and is one of the oldest towns in Denmark. Its cathedral, begun around 1190, is the longest church in Denmark. The open-air museum Den Gamle By ('The Old Town') gathers historic houses from across the country, and the ARoS art museum is crowned by a circular rainbow-coloured walkway. With its large university it is a young city, and was a European Capital of Culture in 2017.",
       "media": [
         {
           "commons": "File:Den Gamle By The Old Town Aarhus - panoramio.jpg",
@@ -132,7 +132,7 @@
       "year": 2026,
       "location": "northern Jutland, on the south bank of the Limfjord",
       "founded": "town charter 1342",
-      "about": "Aalborg grew up around a crossing of the Limfjord, the long sound that cuts across northern Jutland. In the Middle Ages it grew rich on herring, and later it became known for shipbuilding, cement and Aalborg akvavit. Its old centre has the grand Jens Bang's Stone House from 1624. On a hill just north of the city, Lindholm Høje is one of Scandinavia's largest Viking burial grounds, with hundreds of graves, many marked by stones set in the shape of ships.",
+      "about": "Aalborg grew up around a crossing of the Limfjord, the long sound that cuts across northern Jutland. In the Middle Ages it grew rich on herring, and later it became known for shipbuilding, cement and Aalborg akvavit. Its old centre has the grand Jens Bang's Stone House from 1624. On a hill just north of the city, Lindholm Høje is a major Viking burial ground with about 700 graves, many marked by stones set in the shape of ships.",
       "media": [
         {
           "commons": "File:Jens Bangs Stenhus, Østerågade, Aalborg.jpg",
@@ -177,8 +177,8 @@
       "event": "After the Napoleonic Wars, Denmark has to give Norway to Sweden"
     },
     {
-      "date": "5 Jun 1849",
-      "event": "The first constitution ends absolute monarchy"
+      "date": "1848–1849",
+      "event": "Enslaved people in the Danish West Indies rise up and slavery ends there (1848); Danish ships had carried about 120,000 Africans across the Atlantic. The first constitution ends absolute monarchy (5 June 1849)"
     },
     {
       "date": "5 Jun 1953",
@@ -191,7 +191,7 @@
     "adopted": "in use since the 14th century"
   },
   "coatOfArms": {
-    "meaning": "Three crowned blue lions walk across a golden shield scattered with red hearts; the full national arms add the royal crown on top. The design goes back to the seals of the Danish kings of the late 12th century. The 'hearts' were probably water-lily leaves at first.",
+    "meaning": "Three crowned blue lions walk across a golden shield scattered with red hearts; the state version adds the royal crown on top. The design goes back to the seals of the Danish kings of the late 12th century. The 'hearts' were probably water-lily leaves at first.",
     "image": {
       "commons": "File:Coat of arms of Denmark.svg",
       "file": "DNK/coat-of-arms-of-denmark-bbab7d.svg",
@@ -234,7 +234,7 @@
     "code": "DKK",
     "symbol": "kr.",
     "subunit": "1 krone = 100 øre",
-    "notesFeature": "Notes show Danish bridges on the front and landscapes with prehistoric finds on the back, such as the Trundholm Sun Chariot on the 1,000-krone note. Denmark kept the krone when it chose not to adopt the euro; it is pegged to the euro.",
+    "notesFeature": "Notes show Danish bridges on the front and landscapes with prehistoric finds on the back. The 1,000-krone note, with the Trundholm Sun Chariot, stopped being valid after 31 May 2025. Denmark kept the krone when it chose not to adopt the euro; it is pegged to the euro.",
     "media": []
   },
   "languages": [
@@ -252,20 +252,20 @@
       "icon": "💊"
     },
     {
-      "item": "Machinery & wind turbines",
-      "icon": "🌬️"
+      "item": "Machinery",
+      "icon": "⚙️"
     },
     {
-      "item": "Pork & meat",
-      "icon": "🥩"
+      "item": "Electrical equipment",
+      "icon": "🔌"
     },
     {
-      "item": "Fish",
-      "icon": "🐟"
+      "item": "Oil & fuels",
+      "icon": "🛢️"
     },
     {
-      "item": "Dairy products",
-      "icon": "🧀"
+      "item": "Medical & measuring instruments",
+      "icon": "🩺"
     }
   ],
   "economySummary": "A wealthy, open economy with a large welfare state, led by medicines (Novo Nordisk), wind power (Vestas), shipping (Maersk) and efficient farming.",
@@ -275,12 +275,12 @@
       "percent": 70
     },
     {
-      "name": "Muslim",
-      "percent": 5
+      "name": "Muslim (2020 estimate)",
+      "percent": 4
     },
     {
       "name": "Other or none",
-      "percent": 25
+      "percent": 26
     }
   ],
   "religionYear": 2026,
@@ -367,10 +367,11 @@
         "name": "C. W. Eckersberg",
         "native": {
           "text": "Christoffer Wilhelm Eckersberg",
-          "simpleEn": "kris-TOF-fer VIL-helm EK-kers-bair",
-          "simpleRu": "кри-СТО́-фер ВИ́Л-хельм Э́К-керс-бер",
+          "simpleEn": "kris-tof-fer vil-helm ek-kers-bair",
+          "simpleRu": "кри-сто-фер вил-хельм эк-керс-бер",
           "audio": "DNK/audio/christoffer-wilhelm-eckersberg-434595.m4a",
-          "audioBy": "Computer voice (Microsoft)"
+          "audioBy": "Computer voice (Microsoft)",
+          "stressUnknown": true
         },
         "years": "1783–1853",
         "knownFor": "The 'father of Danish painting', who led the Danish Golden Age",
@@ -534,7 +535,7 @@
         },
         "years": "1864–1916",
         "knownFor": "Silent grey interiors, often with a woman seen from behind",
-        "about": "Hammershøi painted stillness: empty rooms, closed doors and pale light falling through windows, often with his wife Ida turned away from the viewer. Many were painted in their apartment at Strandgade 30 in Copenhagen. His muted greys puzzled some critics at home, but he was admired abroad, and the poet Rainer Maria Rilke came to visit him. Almost forgotten after his death, he is now one of the most sought-after Nordic painters.",
+        "about": "Hammershøi painted stillness: empty rooms, closed doors and pale light falling through windows, often with his wife Ida turned away from the viewer. Many were painted in their apartment at Strandgade 30 in Copenhagen. His muted greys puzzled some critics at home, but he was admired abroad, and the poet Rainer Maria Rilke came to visit him. Interest in him revived in the 1980s, and he is now one of the most sought-after Nordic painters.",
         "portrait": {
           "commons": "File:Vilhelm Hammershøi, by Vilhelm Hammershøi.jpg",
           "file": "DNK/vilhelm-hammersh-i-by-vilhelm-hammersh-i-1c7ced.webp",
@@ -610,7 +611,7 @@
         },
         "years": "1805–1875",
         "knownFor": "Fairy tales such as The Little Mermaid and The Ugly Duckling",
-        "about": "The son of a poor shoemaker in Odense, Andersen went to Copenhagen at 14 hoping to become an actor. He failed, but patrons paid for his schooling, and he went on to write novels, plays and travel books. His fame rests on more than 150 fairy tales, among them The Little Mermaid, The Emperor's New Clothes, The Ugly Duckling and The Snow Queen. Translated into well over a hundred languages, they are among the most widely read stories in the world.",
+        "about": "The son of a poor shoemaker in Odense, Andersen went to Copenhagen at 14 hoping to become an actor. He failed, but patrons paid for his schooling, and he went on to write novels, plays and travel books. His fame rests on more than 150 fairy tales, among them The Little Mermaid, The Emperor's New Clothes, The Ugly Duckling and The Snow Queen. Translated into well over a hundred languages, they are among the most translated books in the world.",
         "portrait": {
           "commons": "File:Hans Christian Andersen by Thora Hallager 1869.jpg",
           "file": "DNK/hans-christian-andersen-by-thora-hallager-1869-266709.webp",
@@ -730,7 +731,7 @@
         },
         "years": "1865–1931",
         "knownFor": "Denmark's greatest composer: six symphonies and much-loved songs",
-        "about": "Nielsen grew up poor on Funen, played in a village band and joined a military band as a bugler at 14. He studied in Copenhagen and played the violin in the Royal Danish Orchestra for years while composing. His six symphonies, among them The Inextinguishable, are bold and full of energy, and his comic opera Maskarade is often called Denmark's national opera. Danes know him best for his simple songs, still sung in schools and at family gatherings.",
+        "about": "Nielsen grew up poor on Funen, played at village dances with his father and joined a military band as a bugler at 14. He studied in Copenhagen and played the violin in the Royal Danish Orchestra for years while composing. His six symphonies, among them The Inextinguishable, are bold and full of energy, and his comic opera Maskarade is often called Denmark's national opera. Many of his simple songs have become part of Denmark's national heritage.",
         "portrait": {
           "commons": "File:Carl Nielsen c. 1908 - Restoration.jpg",
           "file": "DNK/carl-nielsen-c-1908-restoration-393931.webp",
@@ -768,7 +769,7 @@
         },
         "years": "1817–1890",
         "knownFor": "The central figure of Danish music in the Romantic era",
-        "about": "When Copenhagen turned down Gade's first symphony, he sent it to Felix Mendelssohn, who conducted it in Leipzig in 1843. Gade became Mendelssohn's assistant at the Gewandhaus Orchestra and led it after Mendelssohn's death. Back home from 1848, he ran Copenhagen's Music Society for forty years and helped found the Royal Danish Academy of Music. The young Carl Nielsen studied at the academy while Gade led it.",
+        "about": "When the first performance of Gade's first symphony was put off in Copenhagen, he sent it to Felix Mendelssohn, who conducted it in Leipzig in 1843. Gade became Mendelssohn's assistant at the Gewandhaus Orchestra and led it after Mendelssohn's death. Back home from 1848, he ran Copenhagen's Music Society for forty years and helped found the Royal Danish Academy of Music. The young Carl Nielsen studied at the academy while Gade led it.",
         "portrait": {
           "commons": "File:Niels Gade by Georg Weinhold.jpg",
           "file": "DNK/niels-gade-by-georg-weinhold-81f0dd.webp",
@@ -799,14 +800,14 @@
         "name": "Hans Christian Lumbye",
         "native": {
           "text": "Hans Christian Lumbye",
-          "simpleEn": "HANS KRES-tyan LOM-bü",
-          "simpleRu": "ХА́НС КРЕ́С-тьян ЛУ́М-бю",
+          "simpleEn": "HANS KRES-tyan lom-BÜ",
+          "simpleRu": "ХА́НС КРЕ́С-тьян лум-БЮ́",
           "audio": "DNK/audio/hans-christian-lumbye-8ac716.m4a",
           "audioBy": "Computer voice (Microsoft)"
         },
         "years": "1810–1874",
         "knownFor": "'The Strauss of the North', who wrote dance music for Tivoli",
-        "about": "Lumbye led the orchestra at Tivoli from the year the gardens opened, 1843, and for three decades filled them with his own waltzes, polkas and galops. His Champagne Galop opens with the pop of a cork, and his Copenhagen Steam Railway Galop imitates a train starting and arriving. Copenhageners called him the Strauss of the North. His music is still played at Tivoli and by the Royal Danish Ballet.",
+        "about": "Lumbye led the orchestra at Tivoli from the year the gardens opened, 1843, and for three decades filled them with his own waltzes, polkas and galops. His Champagne Galop opens with the pop of a cork, and his Copenhagen Steam Railway Galop imitates a train starting and arriving. Copenhageners called him the Strauss of the North. His music is still played at Tivoli.",
         "portrait": {
           "commons": "File:Hans Christian Lumbye.gif",
           "author": "Unknown",
@@ -844,7 +845,7 @@
           "audio": "DNK/audio/harald-blatand-725e0b.m4a",
           "audioBy": "Computer voice (Microsoft)"
         },
-        "years": "c. 910–c. 986",
+        "years": "died c. 986",
         "knownFor": "Viking king who united Denmark and made it Christian",
         "about": "The son of Gorm the Old, Harald ruled Denmark from about 958. He was baptised around 965 and raised the great runestone at Jelling, which says that he 'won all of Denmark and Norway and made the Danes Christian'. Ring-shaped fortresses such as Trelleborg are thought to have been built in his reign. He was driven out by a revolt led by his son, Sweyn Forkbeard. The Bluetooth wireless standard is named after him, and its logo joins his runic initials.",
         "portrait": {
@@ -864,7 +865,7 @@
         "name": "Margaret I",
         "native": {
           "text": "Margrete den Første",
-          "simpleEn": "mar-GRAY-the den FUR-steh",
+          "simpleEn": "mar-GREH-teh den FUR-steh",
           "simpleRu": "мар-ГРЕ́-те ден ФЁР-сте",
           "audio": "DNK/audio/margrete-den-f-rste-52575d.m4a",
           "audioBy": "Computer voice (Microsoft)"
@@ -896,7 +897,7 @@
         },
         "years": "1577–1648",
         "knownFor": "Builder king behind Rosenborg, Frederiksborg and the Round Tower",
-        "about": "Christian IV reigned for 60 years, longer than any other Danish king. He filled Copenhagen with Dutch-style Renaissance buildings, among them Rosenborg Castle, the Round Tower observatory and the Nyboder houses for naval families, and he rebuilt Frederiksborg Castle. His wars against Sweden went badly; in a sea battle in 1644 he lost an eye but carried on fighting. He is still the best-remembered of all Danish kings.",
+        "about": "Christian IV reigned for almost 60 years, longer than any other Danish king. He filled Copenhagen with Dutch-style Renaissance buildings, among them Rosenborg Castle, the Round Tower observatory and the Nyboder houses for naval families, and he rebuilt Frederiksborg Castle. His wars against Sweden went badly; in a sea battle in 1644 he lost an eye but carried on fighting. He is remembered as one of the most popular of all Danish kings.",
         "portrait": {
           "commons": "File:Kristian IV av Danmark, malning av Pieter Isaacsz 1611-1616.jpg",
           "file": "DNK/kristian-iv-av-danmark-malning-av-pieter-isaacsz-1-f4fff4.webp",
@@ -1059,8 +1060,8 @@
       "lat": 55.6799,
       "lon": 12.5904,
       "location": "off Kongens Nytorv square in central Copenhagen",
-      "about": "A 17th-century canal lined with brightly painted townhouses, cafés and old wooden sailing ships. It was dug to bring ships and their cargo right into the heart of the city. Once a rowdy quarter of sailors' bars, it is now Copenhagen's most photographed street. Hans Christian Andersen lived in three of its houses, and wrote his first fairy tales at No. 20.",
-      "built": "1670–1673",
+      "about": "A 17th-century canal lined with brightly painted townhouses, cafés and old wooden sailing ships. It was dug to bring ships and their cargo right into the heart of the city. Once a rowdy quarter of sailors' bars, it is now one of the city's most visited sights. Hans Christian Andersen lived in three of its houses, and wrote his first fairy tales at No. 20.",
+      "built": "1671–1673",
       "builtBy": "King Christian V; partly dug by Swedish prisoners of war",
       "keyFact": null,
       "unesco": {
@@ -1087,7 +1088,7 @@
       "native": {
         "text": "Kronborg",
         "simpleEn": "KROHN-bor",
-        "simpleRu": "КРО́Н-борг",
+        "simpleRu": "КРО́Н-бор",
         "audio": "DNK/audio/kronborg-257cc0.m4a",
         "audioBy": "Computer voice (Microsoft)"
       },
@@ -1133,7 +1134,7 @@
       "lat": 55.6736,
       "lon": 12.5683,
       "location": "beside City Hall Square and the Central Station in Copenhagen",
-      "about": "One of the oldest amusement parks in the world, Tivoli opened in 1843 on the old city ramparts. Its flower gardens, coloured lamps, concert hall, Chinese-style Pantomime Theatre and wooden roller coaster from 1914 have charmed visitors for generations. Hans Christian Andersen was a regular guest, and Walt Disney is said to have visited while planning Disneyland.",
+      "about": "One of the oldest amusement parks in the world, Tivoli opened in 1843 on military land just outside the old city ramparts. Its flower gardens, coloured lamps, concert hall, Chinese-style Pantomime Theatre and wooden roller coaster from 1914 have charmed visitors for generations. Hans Christian Andersen was among its first visitors, and Walt Disney is said to have visited while planning Disneyland.",
       "built": "opened 1843",
       "builtBy": "Georg Carstensen, with permission from King Christian VIII",
       "keyFact": null,
@@ -1170,7 +1171,7 @@
       "lat": 55.935,
       "lon": 12.3008,
       "location": "on three islets in a lake at Hillerød, North Zealand",
-      "about": "The largest Renaissance palace in Scandinavia rises from three small islands in its castle lake. King Christian IV, who was born here, rebuilt it in Dutch Renaissance style, with red brick, sandstone and copper spires. In the age of absolute monarchy Danish kings were anointed in its chapel. After a fire in 1859 it was restored with money from J. C. Jacobsen, founder of the Carlsberg brewery, and it now houses the Museum of National History.",
+      "about": "The largest Renaissance palace in Scandinavia rises from three small islands in its castle lake. King Christian IV, who was born here, rebuilt it in Dutch Renaissance style, with red brick, sandstone and tall spires. In the age of absolute monarchy Danish kings were anointed in its chapel. After a fire in 1859 it was restored with money from J. C. Jacobsen, founder of the Carlsberg brewery, and it now houses the Museum of National History.",
       "built": "1600–1620",
       "builtBy": "King Christian IV; architects Hans and Lourens van Steenwinckel",
       "keyFact": null,
@@ -1272,7 +1273,7 @@
       "native": {
         "text": "Amalienborg",
         "simpleEn": "ah-MAH-lee-en-bor",
-        "simpleRu": "а-МА́-ли-ен-борг",
+        "simpleRu": "а-МА́-ли-ен-бор",
         "audio": "DNK/audio/amalienborg-6061f1.m4a",
         "audioBy": "Computer voice (Microsoft)"
       },
@@ -1281,7 +1282,7 @@
       "lat": 55.684,
       "lon": 12.5932,
       "location": "in the Frederiksstaden district of Copenhagen, near the harbour",
-      "about": "The royal family's winter home is four matching rococo palaces around an eight-sided square, with a statue of King Frederick V on horseback in the middle. They were built as noblemen's mansions; the royal family moved in after Christiansborg Palace burned in 1794. Every day at noon the Royal Life Guards, in tall bearskin hats, change the guard here. The great dome of the Marble Church closes the view to the west.",
+      "about": "The royal family's Copenhagen home is four matching rococo palaces around an eight-sided square, with a statue of King Frederick V on horseback in the middle. They were built as noblemen's mansions; the royal family moved in after Christiansborg Palace burned in 1794. Every day at noon the Royal Life Guards, in tall bearskin hats, change the guard here. The great dome of the Marble Church closes the view to the west.",
       "built": "1750–1760",
       "builtBy": "Architect Nicolai Eigtved, for King Frederick V",
       "keyFact": null,
@@ -1317,11 +1318,11 @@
       "natural": true,
       "lat": 57.7456,
       "lon": 10.6469,
-      "location": "at the northern tip of Jutland, just beyond the town of Skagen",
-      "about": "A long, curving sand spit at the very top of Denmark, where the Skagerrak and the Kattegat meet. Waves from the two seas run into each other, and visitors stand with one foot in each. Seals often rest on the sand. The clear, bright light of nearby Skagen drew a famous colony of painters in the late 19th century, among them P. S. Krøyer and Anna and Michael Ancher.",
+      "location": "near the northern tip of Jutland, just beyond the town of Skagen",
+      "about": "A long, curving sand spit near the very top of Denmark, where the Skagerrak and the Kattegat meet. Waves from the two seas run into each other, and visitors stand with one foot in each. Seals often rest on the sand. The clear, bright light of nearby Skagen drew a famous colony of painters in the late 19th century, among them P. S. Krøyer and Anna and Michael Ancher.",
       "built": null,
       "builtBy": null,
-      "keyFact": "The northernmost point of Denmark",
+      "keyFact": "A curved sandbar about 4 km long, still growing towards Sweden",
       "unesco": {
         "listed": false,
         "year": null
@@ -1389,9 +1390,9 @@
       },
       "type": "water",
       "natural": true,
-      "lat": 55.28,
-      "lon": 8.6,
-      "location": "along the south-west coast of Jutland, from Esbjerg to the German border",
+      "lat": 55.25,
+      "lon": 8.48333,
+      "location": "along the south-west coast of Jutland, from Blåvandshuk to the German border",
       "about": "Twice a day the tide drains away from the vast mudflats of the Wadden Sea, uncovering sandbanks, channels and salt marshes. Millions of migrating birds stop here to feed. In spring and autumn huge flocks of starlings swirl over the marshes at dusk, a sight the Danes call 'black sun'. Seals rest on the sandbanks, and at low tide a tractor-bus drives across the seabed to the island of Mandø.",
       "built": null,
       "builtBy": null,
@@ -1502,5 +1503,15 @@
     "Wikidata (coordinates, inception dates, picture choices)",
     "Wikipedia (cross-checking)",
     "https://statbank.dk/BY3"
-  ]
+  ],
+  "recent": {
+    "asOf": "December 2026",
+    "items": [
+      "In January 2026 US President Trump refused to rule out force to take over Greenland, then dropped the threat. On 22 September the US, Denmark and Greenland signed a defence agreement: Danish sovereignty stays, and new US defence areas are allowed. The Danish parliament approved it on 19 November.",
+      "1 February 2026: Denmark won the men's European handball championship on home ground, beating Germany 34–27 in the final. It now holds the Olympic, world and European titles at once.",
+      "24 March 2026: the Social Democrats came first in the election with 38 of 179 seats, but on their lowest share since 1903. On 3 June Mette Frederiksen began her third term, leading a minority government of four parties.",
+      "27 June 2026: 37.0 °C was measured at Ødum and Beldringe, the highest temperature ever recorded in Denmark. The old record, 36.4 °C, dated from 1975.",
+      "25 July 2026: UNESCO added the fossil cliffs of Hanklit, on the island of Mors, and Knudeklint, on Fur, to the World Heritage List."
+    ]
+  }
 }

@@ -34,8 +34,8 @@
         "audio": "PRT/audio/lisboa-9384a1.m4a",
         "audioBy": "Fernando Ribeiro (native speaker) (Wikimedia Commons), CC BY-SA 3.0"
       },
-      "lat": 38.7223,
-      "lon": -9.1393,
+      "lat": 38.708,
+      "lon": -9.139,
       "population": 545796,
       "year": 2021,
       "location": "west coast, on the north bank of the Tagus estuary, a few kilometres from the Atlantic",
@@ -113,7 +113,7 @@
       "year": 2021,
       "location": "north-west, in the Minho region, about 50 km north-east of Porto",
       "founded": "about 16 BC, as the Roman Bracara Augusta",
-      "about": "Braga is one of the oldest cities in Portugal. The Romans founded it as Bracara Augusta around 16 BC and made it the capital of their province of Gallaecia. It has been the seat of an archbishop since the early Middle Ages, and its cathedral, begun in the 11th century, is the oldest in Portugal. The baroque sanctuary of Bom Jesus do Monte, with its zigzag staircase on a hill above the city, is a UNESCO World Heritage Site. The Holy Week processions draw crowds every spring, and the University of Minho helps give the city one of the youngest populations in Europe.",
+      "about": "Braga is one of the oldest cities in Portugal. The Romans founded it as Bracara Augusta around 16 BC and made it the capital of their province of Gallaecia. It has been the seat of an archbishop, with a long break, since the early Middle Ages, and its cathedral, begun in the 11th century, is the oldest in Portugal. The baroque sanctuary of Bom Jesus do Monte, with its zigzag staircase on a hill above the city, is a UNESCO World Heritage Site. The Holy Week processions draw crowds every spring, and the city, which has a campus of the University of Minho, is described as one of the youngest in Europe.",
       "media": [
         {
           "commons": "File:Arco da porta nova Braga.jpg",
@@ -137,11 +137,11 @@
         "audio": "PRT/audio/coimbra-dd1a61.m4a",
         "audioBy": "Computer voice (Microsoft)"
       },
-      "lat": 40.2056,
-      "lon": -8.4196,
+      "lat": 40.2111,
+      "lon": -8.4289,
       "population": 106655,
       "year": 2021,
-      "location": "centre-west, on the Mondego river, about 200 km north of Lisbon",
+      "location": "centre-west, on the Mondego river, about 180 km north of Lisbon",
       "founded": "Roman town of Aeminium",
       "about": "Coimbra is Portugal's old university city. Its university, one of the oldest in Europe, was founded in 1290 and settled here for good in 1537; its hilltop buildings, including the baroque Joanina Library, are a UNESCO World Heritage Site. Coimbra was the capital of Portugal from 1131 to 1255, and the first kings are buried in the Monastery of Santa Cruz. Students in black capes still sing the local style of fado, which is different from Lisbon's. The city climbs the hill above the Mondego river in a tangle of old streets.",
       "media": [
@@ -174,7 +174,7 @@
   "timeline": [
     {
       "date": "1143",
-      "event": "Treaty of Zamora: Afonso Henriques is recognised as King of Portugal, by his cousin the king of León and Castile; Portugal's borders were largely settled by 1297"
+      "event": "Meeting at Zamora, traditionally called the Treaty of Zamora: Afonso Henriques is recognised as King of Portugal, by his cousin the king of León and Castile; Portugal's borders were largely settled by 1297"
     },
     {
       "date": "1498",
@@ -182,11 +182,11 @@
     },
     {
       "date": "1 Nov 1755",
-      "event": "Earthquake, tsunami and fire destroy much of Lisbon and kill tens of thousands of people"
+      "event": "Earthquake, tsunami and fire destroy much of Lisbon; the historian Álvaro Pereira puts the dead there at 30,000–40,000, other estimates run from 5,000 to 90,000"
     },
     {
       "date": "25 April 1974",
-      "event": "The Carnation Revolution, a nearly bloodless army coup, ends nearly 50 years of dictatorship and leads to democracy"
+      "event": "The Carnation Revolution, an army coup in which the political police shot four civilians dead, ends nearly 50 years of dictatorship and leads to democracy; it also ends 13 years of war against the independence movements in Angola, Guinea and Mozambique"
     },
     {
       "date": "1 Jan 1986",
@@ -217,7 +217,7 @@
       "audio": "PRT/audio/a-portuguesa-16a4d3.m4a",
       "audioBy": "Computer voice (Microsoft)"
     },
-    "en": "The Portuguese Song",
+    "en": "The Portuguese",
     "note": "Music by Alfredo Keil, words by Henrique Lopes de Mendonça. It was written in 1890 as a patriotic protest after Britain's ultimatum over African territory, became a republican anthem, and was made official in 1911.",
     "audio": {
       "type": "audio",
@@ -241,7 +241,7 @@
     "code": "EUR",
     "symbol": "€",
     "subunit": "1 euro = 100 cents (cêntimos)",
-    "notesFeature": "Portugal's euro coins carry its own designs: the 1, 2 and 5 cent coins show the royal seal of 1134, the 10, 20 and 50 cent coins the royal seal of 1142, and the €1 and €2 coins the royal seal of 1144, each ringed by castles and the national shield. The euro replaced the escudo in 2002 (in use 1999 for payments).",
+    "notesFeature": "Portugal's euro coins carry its own designs: the 1, 2 and 5 cent coins show the royal seal of 1134, the 10, 20 and 50 cent coins the royal seal of 1142, and the €1 and €2 coins the royal seal of 1144, each ringed by castles and the national shield. The euro replaced the escudo: for payments without cash in 1999, as notes and coins in 2002.",
     "media": []
   },
   "languages": [
@@ -257,12 +257,16 @@
   "drivingSide": "right",
   "exports": [
     {
+      "item": "Machinery & electrical equipment",
+      "icon": "🔌"
+    },
+    {
       "item": "Vehicles & parts",
       "icon": "🚗"
     },
     {
-      "item": "Machinery & electrical equipment",
-      "icon": "🔌"
+      "item": "Medicines",
+      "icon": "💊"
     },
     {
       "item": "Refined fuels",
@@ -271,13 +275,9 @@
     {
       "item": "Textiles & clothing",
       "icon": "👕"
-    },
-    {
-      "item": "Wine & cork",
-      "icon": "🍷"
     }
   ],
-  "economySummary": "A services economy, led by tourism, trade and transport, with a strong manufacturing base in cars and car parts, machinery, textiles, footwear and food. Portugal is the world's biggest producer of cork and a major exporter of wine. It uses the euro and is a member of the EU and NATO.",
+  "economySummary": "A services economy, in which tourism (11.8% of GDP in 2025) and retail are major industries, with a manufacturing base in cars and car parts, machinery, textiles, footwear and food. Portugal is the world's biggest producer of cork. It uses the euro and is a member of the EU and NATO.",
   "religion": [
     {
       "name": "Catholic",
@@ -285,11 +285,11 @@
     },
     {
       "name": "Other Christian",
-      "percent": 4
+      "percent": 5
     },
     {
       "name": "Other religions",
-      "percent": 2
+      "percent": 1
     },
     {
       "name": "No religion",
@@ -334,8 +334,8 @@
         "audio": "PRT/audio/douro-ec7e4e.m4a",
         "audioBy": "Computer voice (Microsoft)"
       },
-      "fact": "about 322 km in Portugal",
-      "note": "Rises in Spain, where it is called the Duero, and is about 895 km long in all; about 112 km of it form the border with Spain, in a deep gorge. It then crosses northern Portugal past Porto. The Tagus (275 km) and the Guadiana (260 km) are shorter inside Portugal, and the Mondego is the longest river wholly in the country.",
+      "fact": "about 325 km in Portugal, border stretch included",
+      "note": "Rises in Spain, where it is called the Duero, and is about 897 km long in all; about 112 km of it form the border with Spain, in a deep gorge. It then crosses northern Portugal past Porto. The Tagus (275 km) and the Guadiana (about 240 km) are shorter inside Portugal, and the Mondego is the longest river wholly in the country.",
       "image": {
         "commons": "File:The Douro Valley vineyards terraced.jpg",
         "file": "PRT/the-douro-valley-vineyards-terraced-e4ad4d.webp",
@@ -358,7 +358,7 @@
         "audioBy": "Computer voice (Microsoft)"
       },
       "fact": "about 4.4 km²",
-      "note": "A crater lake on São Miguel in the Azores, made of a “blue” and a “green” half joined together; it is the largest natural lake in Portugal. The coastal Lagoa de Óbidos (about 7 km²) is a sea lagoon, and the Alqueva Reservoir (about 250 km²) is man-made.",
+      "note": "A crater lake on São Miguel in the Azores, made of a “blue” and a “green” half joined together; it is the largest natural lake in the Azores. On the mainland, the area of the shallow Pateira de Fermentelos near Aveiro changes with the season; sources give 2.6 to 5 km². The coastal Lagoa de Óbidos (about 7 km²) is a sea lagoon, and the Alqueva Reservoir (about 250 km²) is man-made.",
       "image": {
         "commons": "File:Lagoa das Sete Cidades3.jpg",
         "file": "PRT/lagoa-das-sete-cidades3-ea6167.webp",
@@ -371,17 +371,19 @@
         "source": "https://commons.wikimedia.org/wiki/File:Lagoa_das_Sete_Cidades3.jpg"
       }
     },
-    "climate": "Mild and Mediterranean in the south and along the coast, with hot dry summers and mild, rainy winters. The north and the mountains are cooler and wetter, and the Atlantic keeps the whole west coast fresher than inland Spain. The Azores are green, damp and mild, and Madeira is warm and subtropical."
+    "climate": "Mild and Mediterranean in the south and along the coast, with hot dry summers and mild, rainy winters. The north and the mountains are cooler and wetter. The Azores are green, damp and mild, and Madeira is warm and subtropical."
   },
   "extras": {
-    "sport": "Football: Portugal won the 2016 European Championship, beating France in the final in Paris, and the UEFA Nations League in 2019. Cristiano Ronaldo, born on Madeira, is among the best-known footballers in the world.",
-    "contribution": "The Age of Discovery: Portuguese sailors rounded Africa, reached India in 1498 and Brazil in 1500, and were the first Europeans to trade directly by sea with China and Japan. Fado, the melancholy urban song of Lisbon and Coimbra, is on UNESCO's list of intangible heritage."
+    "sport": "Football: Portugal won the 2016 European Championship, beating France in the final in Paris, and the UEFA Nations League in 2019 and 2025. Cristiano Ronaldo, born on Madeira, is among the best-known footballers in the world.",
+    "contribution": "The Age of Discovery: Portuguese sailors rounded Africa, reached India in 1498 and Brazil in 1500, and were the first Europeans to trade directly by sea with China and Japan. Portuguese ships also carried about 6 million enslaved Africans across the Atlantic between the 15th and the 19th century (figure given by Al Jazeera); Portugal abolished slavery in 1869. Fado, the melancholy urban song of Lisbon and Coimbra, is on UNESCO's list of intangible heritage."
   },
   "recent": {
     "asOf": "December 2026",
     "items": [
-      "2025: Portugal won the UEFA Nations League for the second time.",
-      "2026: Portugal went out to Spain in the World Cup round of 16, Cristiano Ronaldo's last World Cup."
+      "January–February 2026: a run of storms and floods killed at least 16 people and displaced hundreds.",
+      "8 February 2026: António José Seguro was elected President with 67% of the vote in the second round; he took office on 9 March.",
+      "6 July 2026: Portugal lost to Spain in the World Cup round of 16, the last World Cup match of Cristiano Ronaldo.",
+      "5 November 2026: Ronaldo announced his retirement from the national team."
     ]
   },
   "sources": [
@@ -408,7 +410,7 @@
         },
         "years": "active about 1450–1471",
         "knownFor": "Painter of the Saint Vincent Panels",
-        "about": "Court painter to King Afonso V, Gonçalves is the great name of 15th-century Portuguese painting, though little is known about his life. He is credited with the Saint Vincent Panels, painted around 1470: six panels with more than sixty faces, from fishermen and monks to knights and royalty, a living picture of Portugal at the start of the Age of Discovery. Experts still argue about who is who, and about how the panels were originally arranged. They hang in the National Museum of Ancient Art in Lisbon.",
+        "about": "Court painter to King Afonso V, Gonçalves is the great name of 15th-century Portuguese painting, though little is known about his life. He is credited with the Saint Vincent Panels, painted around 1470: six panels with 58 people, from fishermen and monks to knights and royalty, a living picture of Portugal at the start of the Age of Discovery. Experts still argue about who is who, and about how the panels were originally arranged. They hang in the National Museum of Ancient Art in Lisbon.",
         "portrait": null,
         "works": [
           {
@@ -550,7 +552,7 @@
         },
         "years": "1887–1918",
         "knownFor": "Pioneer of modern art in Portugal",
-        "about": "Born near Amarante in the north, he went to Paris in 1906 and became part of the circle around Modigliani, Brancusi and the Delaunays. His paintings mix Cubism, Futurism and folk motifs in bright colours. In 1913 he showed work at the Armory Show in New York, Chicago and Boston. He died of the Spanish flu at 30. Long overlooked, he is now seen as the first great modernist of Portugal.",
+        "about": "Born near Amarante in the north, he went to Paris in 1906 and became part of the circle around Modigliani, Brancusi and the Delaunays. His paintings draw on Cubism, Futurism and Expressionism. In 1913 he showed work at the Armory Show in New York, Chicago and Boston. He died of the Spanish flu at 30. Long overlooked, he now stands out among the first generation of Portuguese modernists.",
         "portrait": {
           "commons": "File:Amadeo de Souza Cardoso with tie and looking right.jpg",
           "file": "PRT/amadeo-de-souza-cardoso-with-tie-and-looking-right-3f0c00.webp",
@@ -761,7 +763,7 @@
         },
         "years": "1704–1742",
         "knownFor": "Baroque keyboard composer",
-        "about": "Born in Coimbra, Seixas became organist of Lisbon Cathedral at only 16 and later served the royal court. His keyboard sonatas, short and quick, in the style of Domenico Scarlatti, who worked in Lisbon at the time, are the finest Portuguese music of the 18th century. He died at 38. Much of his music was lost in the 1755 earthquake, but around a hundred pieces survive and are still played.",
+        "about": "Born in Coimbra, Seixas was organist of its cathedral at 14 and moved to Lisbon in 1720 to play the organ and harpsichord for the royal court. His keyboard sonatas owe something to Domenico Scarlatti, who worked in Lisbon at the time. He died at 38. Much of his music was lost in the 1755 earthquake, but around a hundred pieces survive and are still played.",
         "portrait": null,
         "works": [
           {
@@ -783,8 +785,8 @@
           "audioBy": "Computer voice (Microsoft)"
         },
         "years": "1890–1955",
-        "knownFor": "Founder of musical modernism in Portugal",
-        "about": "A Lisbon composer, teacher and critic, he brought the new music of France and Germany to a country that had followed the old Italian style. His works, such as the symphonic poem Vathek and four symphonies, mix Impressionism with Portuguese melody. He taught at the Lisbon conservatoire for decades, and his pupils helped to shape the next generation of Portuguese composers.",
+        "knownFor": "Leading figure in Portuguese music in the early 20th century",
+        "about": "A Lisbon composer, teacher and critic, he studied in Berlin in 1910 and went to Paris in 1911, where he met Claude Debussy and Impressionism. His works include the symphonic poem Vathek and four symphonies. He taught at the Lisbon conservatoire from 1916, and the composer Joly Braga Santos was one of his pupils.",
         "portrait": {
           "commons": "File:Luiz de Freitas Branco - Serões (Mai1911).png",
           "file": "PRT/luiz-de-freitas-branco-seroes-mai1911-1f9ffe.webp",
@@ -806,36 +808,45 @@
           },
           {
             "title": "Symphony No. 2",
-            "year": 1927
+            "year": "1926–1927"
           }
         ],
         "media": []
       },
       {
-        "name": "Amália Rodrigues",
+        "name": "Fernando Lopes-Graça",
         "native": {
-          "text": "Amália Rodrigues",
-          "simpleEn": "ah-MAH-lyah roh-DREE-gesh",
-          "simpleRu": "ама́лия родри́гиш",
-          "audio": "PRT/audio/amalia-rodrigues-f66c11.m4a",
+          "text": "Fernando Lopes-Graça",
+          "simpleEn": "fer-NAHN-doo LAW-pesh GRAH-sah",
+          "simpleRu": "ферна́нду ло́пиш гра́са",
+          "audio": "PRT/audio/fernando-lopes-graca-1f6dd9.m4a",
           "audioBy": "Computer voice (Microsoft)"
         },
-        "years": "1920–1999",
-        "knownFor": "Queen of fado, the voice of Portugal",
-        "about": "Born in Lisbon to a poor family, Amália sold fruit as a child, before becoming the most celebrated fado singer of all. Her dark, powerful voice took this Lisbon song of longing, called saudade, around the world in the 1950s. She sang poems by Camões and modern poets, sometimes wrote lyrics herself, and recorded in several languages. When she died, the government declared three days of national mourning, and in 2001 she was moved to the National Pantheon.",
-        "portrait": null,
+        "years": "1906–1994",
+        "knownFor": "Composer inspired by Portuguese folk songs",
+        "about": "Born in Tomar, he studied in Lisbon, where Luís de Freitas Branco was one of his teachers, and in Paris with Charles Koechlin. He studied and arranged Portuguese folk songs, and wrote many choral works inspired by them. A communist who opposed the dictator Salazar, he was arrested in 1931 and 1936, and in the 1950s Portugal's national orchestras were forbidden to play his music. In 1979 he completed a Requiem for the Victims of Fascism in Portugal.",
+        "portrait": {
+          "commons": "File:O Maestro Fernando Lopes-Graça (Fundação Mário Soares).png",
+          "file": "PRT/o-maestro-fernando-lopes-graca-fundacao-mario-soar-1e6014.webp",
+          "thumb": "PRT/o-maestro-fernando-lopes-graca-fundacao-mario-soar-1e6014-thumb.webp",
+          "width": 316,
+          "height": 400,
+          "license": "Public domain",
+          "author": "Unknown author",
+          "source": "https://commons.wikimedia.org/wiki/File:O_Maestro_Fernando_Lopes-Gra%C3%A7a_(Funda%C3%A7%C3%A3o_M%C3%A1rio_Soares).png"
+        },
         "works": [
           {
-            "title": "Uma Casa Portuguesa",
-            "year": 1953
+            "title": "Piano Concerto No. 1",
+            "year": 1940
           },
           {
-            "title": "Barco Negro",
-            "year": 1954
+            "title": "In Memoriam Béla Bartók",
+            "year": "1961–1975"
           },
           {
-            "title": "Estranha Forma de Vida",
-            "year": 1962
+            "title": "Requiem for the Victims of Fascism in Portugal",
+            "year": 1979
           }
         ],
         "media": []
@@ -878,7 +889,7 @@
         },
         "years": "1394–1460",
         "knownFor": "Prince who sponsored the first voyages along Africa",
-        "about": "A son of King John I, Prince Henry hardly sailed himself. From the 1420s he paid for and planned ships that explored the Atlantic: Madeira and the Azores were settled and, step by step, Portuguese captains passed Cape Bojador in 1434 and went down the African coast. The idea that he ran a navigators' school at Sagres is a later legend. His work prepared the way for Vasco da Gama's voyage to India.",
+        "about": "A son of King John I, Prince Henry hardly sailed himself. From the 1420s he paid for and planned ships that explored the Atlantic: Madeira and the Azores were settled and, step by step, Portuguese captains passed Cape Bojador in 1434 and went down the African coast. The same voyages opened Portugal's trade in enslaved Africans: 235 captives were sold at Lagos in 1444, and Henry was entitled to a fifth of them. The idea that he ran a navigators' school at Sagres is a later legend. His work prepared the way for Vasco da Gama's voyage to India.",
         "portrait": {
           "commons": "File:Henry the Navigator1.jpg",
           "file": "PRT/henry-the-navigator1-d07716.webp",
@@ -903,7 +914,7 @@
         },
         "years": "about 1460–1524",
         "knownFor": "First European to sail from Europe to India",
-        "about": "Sent by King Manuel I, Gama left Lisbon in July 1497 with four ships, sailed around the Cape of Good Hope and, crossed the Indian Ocean to reach Calicut in May 1498. The sea route to Asia made Portugal rich, and changed world trade. He was made a count, and in 1524 returned to India as viceroy, where he died in Cochin. His tomb is in the Jerónimos Monastery.",
+        "about": "Sent by King Manuel I, Gama left Lisbon in July 1497 with four ships, sailed around the Cape of Good Hope and crossed the Indian Ocean to reach Calicut in May 1498. The sea route to Asia made Portugal rich, and changed world trade. He was made a count, and in 1524 returned to India as viceroy, where he died in Cochin. His tomb is in the Jerónimos Monastery.",
         "portrait": {
           "commons": "File:Gregório Lopes - Vasco da Gama (ca 1524).jpg",
           "file": "PRT/gregorio-lopes-vasco-da-gama-ca-1524-3ccc8c.webp",
@@ -929,8 +940,8 @@
           "audioBy": "Computer voice (Microsoft)"
         },
         "years": "1908–2015",
-        "knownFor": "Oldest working film director in the world",
-        "about": "Born in Porto, Oliveira made his first short film in 1931 and went on making films until the age of 105, in a career of more than eight decades. His slow, formal, literary films about love, faith and Portugal's history made him a favourite of the Cannes and Venice festivals. In his last decades he made a film almost every year.",
+        "knownFor": "In his last years, the world's oldest active film director",
+        "about": "Born in Porto, Oliveira made his first short film in 1931 and went on making films past the age of 100, in a career of more than eight decades. Many of his films are based on books and look openly theatrical. The Cannes and Venice festivals both gave him prizes for his life's work. In his last decades he made a film almost every year.",
         "portrait": {
           "commons": "File:Manoel de Oliveira 01 (cropped).jpg",
           "file": "PRT/manoel-de-oliveira-01-cropped-9d20a4.webp",
@@ -969,7 +980,7 @@
         },
         "years": "1939–2003",
         "knownFor": "Provocative auteur of Portuguese cinema",
-        "about": "Director, writer and actor, Monteiro made a series of strange, funny, often shocking films, many of which he starred in as the lecherous and poetic character João de Deus. His 'God Trilogy' (Recordações da Casa Amarela, A Comédia de Deus, As Bodas de Deus) won prizes at the Venice festival. He is one of the most original and most argued-about figures of Portuguese cinema.",
+        "about": "Director, writer and actor, Monteiro made a series of strange, funny, often shocking films, many of which he starred in as the lecherous and poetic character João de Deus. The first two films of his 'God Trilogy', Recordações da Casa Amarela and A Comédia de Deus, won prizes at the Venice festival; the third is As Bodas de Deus. He is one of the most original and most argued-about figures of Portuguese cinema.",
         "portrait": {
           "commons": "File:Joao Cesar Monteiro.jpg",
           "file": "PRT/joao-cesar-monteiro-252dd7.webp",
@@ -1001,7 +1012,7 @@
         "name": "Miguel Gomes",
         "native": {
           "text": "Miguel Gomes",
-          "simpleEn": "mee-GEL GOH-mesh",
+          "simpleEn": "mee-GHEL GOH-mesh",
           "simpleRu": "миге́л го́миш",
           "audio": "PRT/audio/miguel-gomes-df0073.m4a",
           "audioBy": "Computer voice (Microsoft)"
@@ -1082,7 +1093,7 @@
       "native": {
         "text": "Mosteiro dos Jerónimos",
         "simpleEn": "moosh-TAY-roo doosh zheh-ROH-nee-moosh",
-        "simpleRu": "муште́йру душ же́роними́ш",
+        "simpleRu": "муште́йру душ жеро́нимуш",
         "audio": "PRT/audio/mosteiro-dos-jeronimos-67c8e6.m4a",
         "audioBy": "Computer voice (Microsoft)"
       },
@@ -1091,7 +1102,7 @@
       "lat": 38.6979,
       "lon": -9.2068,
       "location": "Belém, Lisbon",
-      "about": "Manuel I ordered this monastery in 1501 to give thanks for the success of the voyages of discovery, with the money from the spice trade. Its white limestone is carved in the Manueline style, with ropes, shells, coral and exotic plants. Inside lie the tombs of Vasco da Gama and of the poets Camões and Pessoa. The two-storey cloister is one of the most beautiful in Europe.",
+      "about": "Manuel I ordered this monastery in 1501 to give thanks for the success of the voyages of discovery, with the money from the spice trade. Its limestone is carved in the Manueline style, with ropes, shells and plants. Inside lie the tombs of Vasco da Gama and of the poets Camões and Pessoa. The large cloister has two storeys.",
       "built": "1501–about 1600",
       "builtBy": "Diogo de Boitaca, João de Castilho and others",
       "keyFact": "Vasco da Gama, Camões and Pessoa are buried here",
@@ -1128,8 +1139,8 @@
       "lat": 38.7876,
       "lon": -9.3906,
       "location": "on a hilltop in the Serra de Sintra, about 25 km west of Lisbon",
-      "about": "A fairy-tale palace in yellow, red and blue, set on a rocky peak above the forest and often wrapped in mist. King Ferdinand II, husband of Queen Maria II, had it built on the ruins of a monastery as a summer home, mixing Gothic, Moorish and Renaissance forms in the Romantic taste of the time. Nearby are the Moorish Castle, the National Palace and the Quinta da Regaleira.",
-      "built": "1840s–1854",
+      "about": "A fairy-tale palace in red and yellow, set on a rocky peak above the forest and often wrapped in mist. King Ferdinand II, husband of Queen Maria II, had it built on the ruins of a monastery as a summer home, mixing Gothic, Moorish and Renaissance forms in the Romantic taste of the time. Nearby are the Moorish Castle, the National Palace and the Quinta da Regaleira.",
+      "built": "1842–1854",
       "builtBy": "Baron von Eschwege for Ferdinand II",
       "keyFact": "A symbol of Portuguese Romanticism, opened as a museum after the monarchy fell",
       "unesco": {
@@ -1202,8 +1213,8 @@
       "lat": 41.1907,
       "lon": -7.5466,
       "location": "north-east, along the Douro river between Peso da Régua and the Spanish border",
-      "about": "Steep hillsides carved into narrow terraces of vines above a winding river: one of the oldest demarcated wine regions in the world, set up in 1756 for port wine. The grapes are still picked and pressed in the autumn on the family estates (quintas), and traditional boats once carried the barrels down to Porto. A UNESCO cultural landscape, best seen from the train, from a river cruise or from the viewpoints.",
-      "built": "terraces from the 18th century onwards",
+      "about": "Steep hillsides carved into narrow terraces of vines above a winding river: one of the oldest demarcated wine regions in the world, set up in 1756 for port wine. Wine estates (quintas) line the steep slopes, and traditional boats once carried the barrels down to Porto. A UNESCO cultural landscape, which can be seen from the train or from a river cruise.",
+      "built": "wine region marked out from 1756",
       "builtBy": null,
       "keyFact": "Wine has been made here for about 2,000 years; the region was set out in 1756",
       "unesco": {
@@ -1238,8 +1249,8 @@
       "natural": false,
       "lat": 39.6597,
       "lon": -8.8256,
-      "location": "Batalha, in the centre-west, about 120 km north of Lisbon",
-      "about": "King John I vowed to build it if he won the battle of Aljubarrota against Castile in 1385, which secured Portugal's independence, and the monastery (its name means 'battle') took more than 150 years to build. It is a masterpiece of Portuguese Gothic, with tracery, pinnacles and the unfinished chapels at the back, richly carved in the later Manueline style. It holds the tomb of the Unknown Soldier.",
+      "location": "Batalha, in the centre-west, near Leiria",
+      "about": "King John I vowed to build it if he won the battle of Aljubarrota against Castile in 1385, which secured Portugal's independence, and the monastery (its name means 'battle') took more than a century to build. It is a masterpiece of Portuguese Gothic, with tracery, pinnacles and the unfinished chapels at the back, richly carved in the later Manueline style. It holds the tomb of the Unknown Soldier.",
       "built": "1386–about 1517",
       "builtBy": "Master builders Afonso Domingues, Huguet and others, for John I",
       "keyFact": "The Founder's Chapel holds the tombs of John I and his English queen Philippa of Lancaster",
@@ -1276,7 +1287,7 @@
       "lat": 40.2075,
       "lon": -8.4263,
       "location": "on a hilltop above the Mondego river, Coimbra",
-      "about": "One of the oldest universities in Europe, founded in 1290 in Lisbon and settled in Coimbra for good in 1537, in what had been the royal palace. Its sights are the Baroque Joanina Library, with gilded shelves in which bats keep out the insects, the Chapel of São Miguel and the clock tower, called the 'goat'. Students still wear black capes. UNESCO listed the university and its old town in 2013.",
+      "about": "One of the oldest universities in Europe, founded in 1290 in Lisbon and settled in Coimbra for good in 1537, in what had been the royal palace. Its sights are the Baroque Joanina Library, with gilded shelves in which bats keep out the insects, the Chapel of São Miguel and the clock tower with the bell nicknamed the 'goat'. Students still wear black capes. UNESCO listed the university and its old town in 2013.",
       "built": "founded 1290; palace buildings from the Middle Ages; library 1717–1728",
       "builtBy": null,
       "keyFact": "The Joanina Library holds about 60,000 old books",
@@ -1304,7 +1315,7 @@
       "native": {
         "text": "Laurissilva da Madeira",
         "simpleEn": "lau-ree-SEEL-vah dah mah-DAY-rah",
-        "simpleRu": "лаурси́лва да маде́йра",
+        "simpleRu": "лауриси́лва да маде́йра",
         "audio": "PRT/audio/laurissilva-da-madeira-3dadfb.m4a",
         "audioBy": "Computer voice (Microsoft)"
       },
@@ -1419,7 +1430,7 @@
         "audio": "PRT/audio/bacalhau-a-bras-6ffa7b.m4a",
         "audioBy": "Computer voice (Microsoft)"
       },
-      "about": "Shredded salt cod scrambled with fine straw-like fried potatoes, onions and eggs, topped with black olives and parsley. Bacalhau, dried salted cod, is the national food, and Portuguese cooks are said to have a recipe for every day of the year; this is one of the best loved.",
+      "about": "Shredded salt cod scrambled with fine straw-like fried potatoes, onions and eggs, topped with black olives and parsley. Bacalhau, dried salted cod, is the national food, and Portuguese cooks are said to have a recipe for every day of the year.",
       "image": {
         "commons": "File:Bacalhau a Bras.jpg",
         "file": "PRT/bacalhau-a-bras-4fac54.webp",
@@ -1437,11 +1448,11 @@
       "native": {
         "text": "Cozido à Portuguesa",
         "simpleEn": "koo-ZEE-doo ah poor-too-GAY-zah",
-        "simpleRu": "кузи́ду а пурту́ге́за",
+        "simpleRu": "кузи́ду а пуртуге́за",
         "audio": "PRT/audio/cozido-a-portuguesa-0443d1.m4a",
         "audioBy": "Computer voice (Microsoft)"
       },
-      "about": "A big boiled dinner of beef, pork, chicken and several kinds of smoked sausage and blood sausage with cabbage, carrots, turnips, potatoes and rice. A hearty family dish for Sundays and winter days, served in every region.",
+      "about": "A big boiled dinner of beef, pork, chicken and several kinds of smoked sausage and blood sausage with cabbage, carrots, turnips, potatoes and rice. A hearty dish, eaten mainly in winter, with many regional variations.",
       "image": {
         "commons": "File:Cozido a portuguesa 1.JPG",
         "file": "PRT/cozido-a-portuguesa-1-553005.webp",

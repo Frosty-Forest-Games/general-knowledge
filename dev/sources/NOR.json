@@ -1,14 +1,4600 @@
 [
-  {
-    "paths": [
-      "gov:leaders.0.native.simpleEn",
-      "gov:leaders.0.native.simpleRu"
-    ],
-    "says": "Håkon (also Haakon) /ˈhoːkʊn/; åttende 'eighth' [å´t:(ə)nə]",
-    "sources": [
-      "https://en.wiktionary.org/wiki/H%C3%A5kon",
-      "https://naob.no/ordbok/%C3%A5ttende"
-    ],
-    "opened": "2026-12-23"
-  }
+ {
+  "paths": [
+   "gov:leaders.0.native.simpleEn",
+   "gov:leaders.0.native.simpleRu"
+  ],
+  "says": "Håkon (also Haakon) /ˈhoːkʊn/; åttende 'eighth' [å´t:(ə)nə]",
+  "sources": [
+   "https://en.wiktionary.org/wiki/H%C3%A5kon",
+   "https://naob.no/ordbok/%C3%A5ttende"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "names.en",
+   "names.official",
+   "official:en"
+  ],
+  "says": "Norway, officially the Kingdom of Norway",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Norway"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "names.ru",
+   "official:ru"
+  ],
+  "says": "Норвегия, официальное название Королевство Норвегия",
+  "sources": [
+   "https://ru.wikipedia.org/wiki/%D0%9D%D0%BE%D1%80%D0%B2%D0%B5%D0%B3%D0%B8%D1%8F"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "names.native.0.language",
+   "names.native.0.script",
+   "names.native.0.latin",
+   "names.native.1.language",
+   "names.native.1.script",
+   "names.native.1.latin",
+   "official:native.0.text",
+   "official:native.1.text"
+  ],
+  "says": "Norge (Bokmål), Noreg (Nynorsk); Kongeriket Norge, Kongeriket Noreg",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Norway"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "names.native.0.ipa",
+   "names.native.0.simpleEn",
+   "names.native.0.simpleRu"
+  ],
+  "says": "Norge /ˈnɔr.ɡə/, stress on the first syllable",
+  "sources": [
+   "https://en.wiktionary.org/wiki/Norge"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "names.native.1.ipa",
+   "names.native.1.simpleEn",
+   "names.native.1.simpleRu"
+  ],
+  "says": "Nynorsk /ˈnoːrə(ɡ)/, /ˈnorːə(ɡ)/",
+  "sources": [
+   "https://en.wiktionary.org/wiki/Noreg"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "official:native.0.simpleEn",
+   "official:native.0.simpleRu"
+  ],
+  "says": "Norge /ˈnɔr.ɡə/; kongerike has its stress on the first part",
+  "rule": "stress normally on the first syllable; in compounds the main stress is on the first part; exceptions are nearly always loanwords",
+  "sources": [
+   "https://en.wiktionary.org/wiki/Norge",
+   "https://naob.no/ordbok/kongerike",
+   "https://snl.no/norsk"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "official:native.1.simpleEn",
+   "official:native.1.simpleRu"
+  ],
+  "says": "Noreg /ˈnoːrə(ɡ)/; kongerike has its stress on the first part",
+  "rule": "stress normally on the first syllable; in compounds the main stress is on the first part; exceptions are nearly always loanwords",
+  "sources": [
+   "https://en.wiktionary.org/wiki/Noreg",
+   "https://naob.no/ordbok/kongerike",
+   "https://snl.no/norsk"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "hook"
+  ],
+  "covers": "Land of fjords and the midnight sun",
+  "says": "fjords; the sun does not set from late May to late July in the far north",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Norway"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "hook"
+  ],
+  "covers": "to circle the Earth two and a half times",
+  "says": "coastline 28,953 km on the mainland and 71,963 km round the islands, together about 100,915 km; the Equator is about 40,075 km long",
+  "sources": [
+   "https://www.ssb.no/a/english/aarbok/kart/i.html",
+   "https://en.wikipedia.org/wiki/Equator"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "capitals.0.name",
+   "capitals.0.native.text",
+   "capitals.0.location"
+  ],
+  "says": "Oslo, capital, in the south-east at the head (innermost end) of the Oslofjord",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Oslo",
+   "https://snl.no/Oslo"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "capitals.0.native.simpleEn",
+   "capitals.0.native.simpleRu"
+  ],
+  "says": "ˈʊ̂ʂlʊ, ˈʊ̂slʊ",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Oslo"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "capitals.0.lat",
+   "capitals.0.lon"
+  ],
+  "says": "59.91333, 10.73889",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Oslo",
+   "https://www.wikidata.org/wiki/Q585"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "capitals.0.population",
+   "capitals.0.year"
+  ],
+  "says": "Oslo municipality: 731,375 (731375) at the end of the 3rd quarter 2026",
+  "sources": [
+   "https://www.ssb.no/en/statbank/table/01222"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "capitals.0.founded"
+  ],
+  "says": "founded c. 1048/1049 by Harald Hardrada according to the sagas",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Oslo"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "capitals.0.about"
+  ],
+  "covers": "King Harald Hardrada founded Oslo around 1048",
+  "says": "according to the Norse sagas founded around 1049 (1048) by Harald Hardrada",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Oslo"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "capitals.0.about"
+  ],
+  "covers": "it became the capital around 1300",
+  "says": "became the capital around 1300 under Haakon V",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Oslo"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "capitals.0.about"
+  ],
+  "covers": "After a fire in 1624, King Christian IV of Denmark-Norway rebuilt the town beside Akershus Fortress and named it Christiania; the old name returned in 1925.",
+  "says": "destroyed by fire in 1624; new city built closer to Akershus Fortress under Christian IV and named Christiania; the name Oslo restored on 1 January 1925",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Oslo"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "capitals.0.about"
+  ],
+  "covers": "Today it has the Royal Palace, the parliament and the City Hall",
+  "says": "the Royal Palace, the Storting and Oslo City Hall are in the city",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Oslo",
+   "https://en.wikipedia.org/wiki/Oslo_City_Hall"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "capitals.0.about"
+  ],
+  "covers": "where the Nobel Peace Prize is awarded",
+  "says": "the Nobel Peace Prize ceremony is held in the City Hall every 10 December",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Oslo_City_Hall"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "capitals.0.about"
+  ],
+  "covers": "Forests and ski trails are a metro ride from the centre.",
+  "says": "metro line 1 runs from Majorstuen to the recreational area Nordmarka; Frognerseteren is a popular starting point for hiking and skiing",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Holmenkollen_Line",
+   "https://en.wikipedia.org/wiki/Frognerseteren"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "capitals.0.about"
+  ],
+  "covers": "The population figure is for the municipality, not the larger urban area around it.",
+  "says": "the table gives municipalities; the greater urban area had 1,110,887 people in 2025",
+  "sources": [
+   "https://www.ssb.no/en/statbank/table/01222",
+   "https://en.wikipedia.org/wiki/Oslo"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "largestCities.0.name",
+   "largestCities.0.native.text",
+   "largestCities.0.location",
+   "largestCities.0.founded"
+  ],
+  "says": "Bergen, on the west coast, the city of the seven mountains; by tradition founded in 1070 by Olav Kyrre",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Bergen",
+   "https://snl.no/Bergen"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "largestCities.0.native.simpleEn",
+   "largestCities.0.native.simpleRu"
+  ],
+  "says": "ˈbæ̀rɡən",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Bergen"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "largestCities.0.lat",
+   "largestCities.0.lon"
+  ],
+  "says": "60.3925, 5.32333 (Wikidata); 60.3894, 5.33 (Wikipedia)",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q26793",
+   "https://en.wikipedia.org/wiki/Bergen"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "largestCities.0.population",
+   "largestCities.0.year"
+  ],
+  "says": "urban settlement Bergen, 1 January 2026: 274,589 (274589) residents",
+  "sources": [
+   "https://www.ssb.no/en/statbank/table/04859"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "largestCities.0.about"
+  ],
+  "covers": "Founded by King Olav Kyrre in 1070, Bergen was Norway's capital in the 13th century and its biggest city until the 1830s.",
+  "says": "by tradition founded in 1070 by Olav Kyrre; capital in the 13th century; largest city until the 1830s",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Bergen"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "largestCities.0.about"
+  ],
+  "covers": "For some 400 years German merchants of the Hanseatic League ran its trade in dried fish from the wharf of Bryggen.",
+  "says": "Hanseatic Kontor at Bryggen from about 1350 to 1754; trade in stockfish",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Bergen",
+   "https://en.wikipedia.org/wiki/Bryggen"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "largestCities.0.about"
+  ],
+  "covers": "Set between seven mountains and famous for its rain",
+  "says": "surrounded by seven mountains; about 2,500 mm of rain a year",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Bergen",
+   "https://snl.no/Bergen"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "largestCities.0.about"
+  ],
+  "covers": "it is the southern end of the Hurtigruten coastal route, which runs north to Kirkenes",
+  "says": "coastal route between Bergen in the southwest and Kirkenes in the far northeast",
+  "sources": [
+   "https://snl.no/Hurtigruta",
+   "https://en.wikipedia.org/wiki/Hurtigruten"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "largestCities.0.about"
+  ],
+  "covers": "Edvard Grieg was born here.",
+  "says": "born in Bergen",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Edvard_Grieg"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "largestCities.0.about"
+  ],
+  "covers": "The population figure is for the urban settlement, not the whole municipality.",
+  "says": "the table counts urban settlements (tettsteder)",
+  "sources": [
+   "https://www.ssb.no/en/statbank/table/04859"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "largestCities.1.name",
+   "largestCities.1.native.text",
+   "largestCities.1.location",
+   "largestCities.1.founded"
+  ],
+  "says": "Trondheim, in central Norway (Trøndelag) on the south shore of the Trondheimsfjord; founded 997",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Trondheim",
+   "https://snl.no/Trondheim"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "largestCities.1.native.simpleEn",
+   "largestCities.1.native.simpleRu"
+  ],
+  "says": "ˈtrɔ̂nː(h)æɪm",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Trondheim"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "largestCities.1.lat",
+   "largestCities.1.lon"
+  ],
+  "says": "63.43045, 10.39521",
+  "sources": [
+   "https://www.openstreetmap.org/relation/10143487"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "largestCities.1.population",
+   "largestCities.1.year"
+  ],
+  "says": "urban settlement Trondheim, 1 January 2026: 202,397 (202397) residents",
+  "sources": [
+   "https://www.ssb.no/en/statbank/table/04859"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "largestCities.1.about"
+  ],
+  "covers": "Founded in 997 by the Viking king Olav Tryggvason",
+  "says": "founded in 997 as a trading post by Olav Tryggvason, according to the sagas",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Trondheim",
+   "https://snl.no/Trondheim"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "largestCities.1.about"
+  ],
+  "covers": "under the name Nidaros",
+  "says": "was named Kaupangen by Olav Tryggvason, soon called Nidaros",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Trondheim"
+  ],
+  "opened": "2026-12-23",
+  "doubtful": "the article also says it was first called Kaupangen"
+ },
+ {
+  "paths": [
+   "largestCities.1.about"
+  ],
+  "covers": "was the seat of Norway's kings in the Viking Age",
+  "says": "capital of Norway during the Viking Age, until 1217",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Trondheim"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "largestCities.1.about"
+  ],
+  "covers": "For centuries pilgrims came to the grave of St Olav in Nidaros Cathedral",
+  "says": "built over the burial site of St Olav; historically an important destination for pilgrims from all of Northern Europe",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Nidaros_Cathedral"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "largestCities.1.about"
+  ],
+  "covers": "new kings are still blessed there",
+  "says": "the cathedral is the traditional place for the consecration (blessing) of new kings",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Nidaros_Cathedral"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "largestCities.1.about"
+  ],
+  "covers": "Old warehouses line the river Nidelva.",
+  "says": "the river passes the fine wharves with warehouses on both sides",
+  "sources": [
+   "https://snl.no/Nidelva",
+   "https://no.wikipedia.org/wiki/Bryggene_i_Trondheim"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "largestCities.1.about"
+  ],
+  "covers": "home to NTNU, Norway's largest university, and a centre of technology research",
+  "says": "NTNU, the largest university in Norway; SINTEF, the Foundation for Scientific and Industrial Research",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Norwegian_University_of_Science_and_Technology",
+   "https://en.wikipedia.org/wiki/Trondheim"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "largestCities.1.about"
+  ],
+  "covers": "The population figure is for the urban settlement, not the whole municipality.",
+  "says": "the table counts urban settlements (tettsteder)",
+  "sources": [
+   "https://www.ssb.no/en/statbank/table/04859"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "largestCities.2.name",
+   "largestCities.2.native.text",
+   "largestCities.2.location",
+   "largestCities.2.founded"
+  ],
+  "says": "Stavanger, in Rogaland in south-west Norway; the founding is usually tied to the cathedral, begun in 1125",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Stavanger",
+   "https://snl.no/Stavanger"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "largestCities.2.native.simpleEn",
+   "largestCities.2.native.simpleRu"
+  ],
+  "says": "stɑˈvɑ̀ŋːər",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Stavanger"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "largestCities.2.lat",
+   "largestCities.2.lon"
+  ],
+  "says": "58.97, 5.7314",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q25416"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "largestCities.2.population",
+   "largestCities.2.year"
+  ],
+  "says": "Stavanger municipality, 1 January 2026: 151,669 (151669)",
+  "sources": [
+   "https://www.ssb.no/en/statbank/table/06913"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "largestCities.2.about"
+  ],
+  "covers": "One of Norway's oldest towns",
+  "says": "one of Norway's oldest cities",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Stavanger"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "largestCities.2.about"
+  ],
+  "covers": "grew up around its cathedral, begun around 1125",
+  "says": "the founding of the town is usually tied to the building of the cathedral, begun in 1125",
+  "sources": [
+   "https://snl.no/Stavanger"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "largestCities.2.about"
+  ],
+  "covers": "Herring fishing and canning made it grow",
+  "says": "herring, shipping and the canning industry secured its position as a town in the 1800s",
+  "sources": [
+   "https://snl.no/Stavanger"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "largestCities.2.about"
+  ],
+  "covers": "in the 1950s it had more than 50 canneries",
+  "says": "in the 1950s there were over 50 canneries in town",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Stavanger"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "largestCities.2.about"
+  ],
+  "covers": "Since oil was found in the North Sea in 1969 it has been Norway's oil capital and the home of the energy company Equinor.",
+  "says": "in 1969 oil was first discovered in the North Sea; called the oil capital of Norway; Equinor has its headquarters there",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Stavanger"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "largestCities.2.about"
+  ],
+  "covers": "Its old town of white wooden houses",
+  "says": "Old Stavanger (Gamle Stavanger) by the centre has a collection of 18th- and 19th-century wooden houses",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Stavanger"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "largestCities.2.about"
+  ],
+  "covers": "nearby sights such as Preikestolen",
+  "says": "tourists come for Preikestolen, among other sights",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Stavanger"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "largestCities.2.about"
+  ],
+  "covers": "Statistics Norway counts Stavanger and neighbouring Sandnes as one urban settlement, of about 244,000",
+  "says": "urban settlement Stavanger/Sandnes, 1 January 2026: 244,378 (about 244,000)",
+  "sources": [
+   "https://www.ssb.no/en/statbank/table/04859"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "population.value",
+   "population.year"
+  ],
+  "says": "whole country, end of 3rd quarter 2026: 5,646,598 (5646598)",
+  "sources": [
+   "https://www.ssb.no/en/statbank/table/01222"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "areaKm2"
+  ],
+  "says": "2026: land 364,246.04 + fresh water 20,237.09 km²; less Svalbard (59,841 + 458) and Jan Mayen (370.67 + 6.45) = 323,807 (323807) km²",
+  "sources": [
+   "https://www.ssb.no/en/statbank/table/09280"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "borders.0",
+   "borders.1",
+   "borders.2"
+  ],
+  "says": "land borders with Sweden, Finland and Russia",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Geography_of_Norway"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "timeline.0.date"
+  ],
+  "says": "slaget i Hafrsfjord i år 872",
+  "sources": [
+   "https://snl.no/Harald_H%C3%A5rfagre"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "timeline.0.event"
+  ],
+  "covers": "By tradition, Harald Fairhair wins the Battle of Hafrsfjord and unites much of Norway into one kingdom",
+  "says": "traditionally presented as the first king over all Norway after beating his opponents at Hafrsfjord in 872; how far his rule reached is debated",
+  "sources": [
+   "https://snl.no/Harald_H%C3%A5rfagre",
+   "https://en.wikipedia.org/wiki/Harald_Fairhair"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "timeline.1.date"
+  ],
+  "says": "Norway in union with Denmark from 1380 (Olaf IV) until 1814",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Norway",
+   "https://en.wikipedia.org/wiki/Denmark%E2%80%93Norway"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "timeline.1.event"
+  ],
+  "covers": "In union with Denmark, ruled from Copenhagen for most of that time",
+  "says": "royal power was centred in Copenhagen",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Norway",
+   "https://en.wikipedia.org/wiki/Denmark%E2%80%93Norway"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "timeline.2.date"
+  ],
+  "says": "the Constitution was signed on 17 May 1814",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Constitution_of_Norway"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "timeline.2.event"
+  ],
+  "covers": "Constitution signed at Eidsvoll",
+  "says": "signed at Eidsvoll on 17 May 1814",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Constitution_of_Norway"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "timeline.2.event"
+  ],
+  "covers": "later that year Norway enters a union with Sweden under the Swedish king",
+  "says": "the Storting elected Charles XIII of Sweden king of Norway on 4 November 1814",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Union_between_Sweden_and_Norway"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "timeline.3.date"
+  ],
+  "says": "7 June 1905",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Dissolution_of_the_union_between_Norway_and_Sweden"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "timeline.3.event"
+  ],
+  "covers": "Parliament ends the union with Sweden",
+  "says": "the Storting declared the union dissolved on 7 June 1905",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Dissolution_of_the_union_between_Norway_and_Sweden"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "timeline.3.event"
+  ],
+  "covers": "a Danish prince becomes King Haakon VII",
+  "says": "Prince Carl of Denmark was elected king on 18 November 1905 and took the name Haakon VII",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Haakon_VII"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "timeline.4.date"
+  ],
+  "says": "9 April 1940 to 8 May 1945",
+  "sources": [
+   "https://en.wikipedia.org/wiki/German_occupation_of_Norway"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "timeline.4.event"
+  ],
+  "covers": "Nazi Germany occupies Norway, from 9 April 1940 to 8 May 1945",
+  "says": "the occupation began on 9 April 1940 and lasted until the capitulation of 8 May 1945",
+  "sources": [
+   "https://en.wikipedia.org/wiki/German_occupation_of_Norway",
+   "https://snl.no/Norge_under_andre_verdenskrig"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "timeline.4.event"
+  ],
+  "covers": "742 Jews deported from Norway are killed in concentration camps",
+  "says": "at least 775 Jews arrested or deported; 742 killed in concentration camps, 23 more by execution, murder or suicide",
+  "sources": [
+   "https://en.wikipedia.org/wiki/German_occupation_of_Norway"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "nationalDay"
+  ],
+  "says": "17 May, Constitution Day",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Constitution_Day_(Norway)"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "flag.meaning"
+  ],
+  "covers": "A blue Nordic cross edged in white on red, designed by Fredrik Meltzer in 1821.",
+  "says": "red with a blue cross edged in white; proposed by Fredrik Meltzer and passed by the Storting in May 1821",
+  "sources": [
+   "https://snl.no/Norges_flagg"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "flag.meaning"
+  ],
+  "covers": "Red and white recall the Danish flag",
+  "says": "based on the Danish Dannebrog with a blue cross added",
+  "sources": [
+   "https://snl.no/Norges_flagg"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "flag.meaning"
+  ],
+  "covers": "adding blue gave the red, white and blue of France, Britain and the United States, seen as the colours of liberty",
+  "says": "the three colours were those of freedom, as in the French, Dutch, American and British flags",
+  "sources": [
+   "https://snl.no/Norges_flagg"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "flag.adopted"
+  ],
+  "says": "Storting May 1821, royal resolution 13 July 1821",
+  "sources": [
+   "https://snl.no/Norges_flagg"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "coatOfArms.meaning"
+  ],
+  "covers": "A crowned golden lion on red holds an axe with a silver blade.",
+  "says": "a standing golden lion on a red background, bearing a golden crown and an axe with silver blade",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Coat_of_arms_of_Norway"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "coatOfArms.meaning"
+  ],
+  "covers": "The lion has been the arms of Norway's kings since the 13th century",
+  "says": "the arms have their origin in the 13th century, at first just a golden lion on a red shield",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Coat_of_arms_of_Norway"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "coatOfArms.meaning"
+  ],
+  "covers": "the axe, added around 1280, is the weapon of St Olav",
+  "says": "the axe was added about 1280 as the symbol of St Olav",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Coat_of_arms_of_Norway",
+   "https://snl.no/Norges_riksv%C3%A5pen"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "coatOfArms.meaning"
+  ],
+  "covers": "the king killed at Stiklestad in 1030 and Norway's patron saint",
+  "says": "killed in the Battle of Stiklestad on 29 July 1030; patron saint of Norway",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Olaf_Haraldsson"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "anthem.native.text",
+   "anthem.en"
+  ],
+  "says": "Ja, vi elsker dette landet (\"Yes, we love this country\")",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Ja,_vi_elsker_dette_landet"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "anthem.native.simpleEn",
+   "anthem.native.simpleRu"
+  ],
+  "says": "ˈjɑː viː ˈɛ̂lskə ˈɖɛ̂tːə ˈlɑ̀nːə",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Ja,_vi_elsker_dette_landet"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "anthem.note"
+  ],
+  "covers": "Words by Bjørnstjerne Bjørnson, music by Rikard Nordraak; first sung in public on 17 May 1864.",
+  "says": "lyrics by Bjørnstjerne Bjørnson, melody by Rikard Nordraak; first performed publicly on 17 May 1864",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Ja,_vi_elsker_dette_landet"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "anthem.note"
+  ],
+  "covers": "Parliament made it the official anthem in 2019.",
+  "says": "no official national anthem until 11 December 2019, when it was adopted",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Ja,_vi_elsker_dette_landet"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "currency.name",
+   "currency.native.text",
+   "currency.code",
+   "currency.subunit"
+  ],
+  "says": "Norwegian krone, code NOK, kr; divided into 100 øre",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Norwegian_krone"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "currency.native.simpleEn",
+   "currency.native.simpleRu"
+  ],
+  "says": "ˈkrûːnə",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Norwegian_krone"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "currency.notesFeature"
+  ],
+  "covers": "The notes of 2017–2019 are all about the sea: a lighthouse (50), the Gokstad Viking ship (100), a cod (200), a rescue boat (500) and a wave (1,000).",
+  "says": "Series VIII, theme \"The Sea\", issued 2017–2019: Utvær lighthouse (50), Gokstad ship (100), cod (200), rescue boat (500), wave in the sea (1,000)",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Banknotes_of_the_Norwegian_krone",
+   "https://www.norges-bank.no/en/topics/notes-and-coins/legal-tender-notes-coins/On-the-choice-of-theme-and-motifs/"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "languages.0",
+   "languages.1"
+  ],
+  "says": "official languages: Norwegian (written as Bokmål and Nynorsk) and Sámi",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Languages_of_Norway"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "timeZones.0",
+   "callingCode",
+   "tld"
+  ],
+  "says": "UTC+1 (CET), summer UTC+2 (CEST); calling code +47; internet domain .no",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Norway"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "drivingSide"
+  ],
+  "says": "Norway: right-hand traffic",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Left-_and_right-hand_traffic"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "exports.0.item",
+   "exports.1.item",
+   "exports.2.item",
+   "exports.3.item",
+   "exports.4.item"
+  ],
+  "says": "exports 2025, billion NOK: natural gas 570.9; crude oil 439.6; fish 173.9; machinery (SITC 71–77) about 135; iron, steel and other metals (SITC 67–68) 100.2, of which aluminium 52.9",
+  "sources": [
+   "https://www.ssb.no/en/statbank/table/08819"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "economySummary"
+  ],
+  "covers": "One of the world's richest countries, built on North Sea oil and gas, fish and hydropower.",
+  "says": "fourth highest GDP per head in the world; oil, gas, fish and hydropower are the main resources",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Norway",
+   "https://en.wikipedia.org/wiki/Economy_of_Norway"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "economySummary"
+  ],
+  "covers": "Its oil income is saved in the world's largest sovereign wealth fund.",
+  "says": "the world's largest sovereign wealth fund; invests the surplus revenue of the petroleum sector",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Government_Pension_Fund_of_Norway"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "religion.0.name",
+   "religion.0.percent"
+  ],
+  "says": "Church of Norway: 3,431,223 members at the end of 2025, of 5,627,400 people = 61%",
+  "sources": [
+   "https://www.ssb.no/en/statbank/table/06929",
+   "https://www.ssb.no/en/statbank/table/01222"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "religion.1.name",
+   "religion.1.percent",
+   "religion.2.name",
+   "religion.2.percent",
+   "religion.3.name",
+   "religion.3.percent",
+   "religionYear"
+  ],
+  "says": "members of other communities 2026: Christianity 391,292 (7% of 5.63 million), Islam 201,899 (3.6%), philosophy of life 159,275; the rest, 28%, other or none",
+  "sources": [
+   "https://www.ssb.no/en/statbank/table/06326",
+   "https://www.ssb.no/en/statbank/table/01222"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "ethnicGroups.0"
+  ],
+  "says": "Norwegian people 80.0%; 21.8% are immigrants or their Norwegian-born children",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Demographics_of_Norway",
+   "https://www.ssb.no/en/statbank/table/09817"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "ethnicGroups.1"
+  ],
+  "covers": "Immigrants and their children (about 22%; largest groups from Poland, Ukraine and Lithuania)",
+  "says": "1 January 2026: 1,225,627 immigrants and Norwegian-born to immigrant parents = 21.8%; Poland 129,772, Ukraine 88,235, Lithuania 51,467",
+  "sources": [
+   "https://www.ssb.no/en/statbank/table/09817"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "ethnicGroups.2"
+  ],
+  "covers": "Sami and other national minorities",
+  "says": "the Sámi are an indigenous people of northern Norway; the Kvens have had national minority status since 1998",
+  "sources": [
+   "https://en.wikipedia.org/wiki/S%C3%A1mi_people",
+   "https://en.wikipedia.org/wiki/Kvens"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "ethnicGroups.2"
+  ],
+  "covers": "from the 1850s to the 1960s state policy worked to replace the Sami and Kven languages and cultures with Norwegian",
+  "says": "from the 1850s to the 1960s Norway had a targeted policy of Norwegianisation towards the Sami and the Kvens",
+  "sources": [
+   "https://snl.no/fornorsking",
+   "https://en.wikipedia.org/wiki/Norwegianization"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "nature.highestPeak.name",
+   "nature.highestPeak.native.text",
+   "nature.highestPeak.fact"
+  ],
+  "says": "Galdhøpiggen, 2,469 m",
+  "sources": [
+   "https://snl.no/Galdh%C3%B8piggen",
+   "https://en.wikipedia.org/wiki/Galdh%C3%B8piggen"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "nature.highestPeak.note"
+  ],
+  "covers": "In the Jotunheimen mountains; the highest mountain in Scandinavia.",
+  "says": "in Jotunheimen; the highest mountain in Norway, Scandinavia and Northern Europe",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Galdh%C3%B8piggen",
+   "https://en.wikipedia.org/wiki/Scandinavia"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "nature.highestPeak.native.simpleEn",
+   "nature.highestPeak.native.simpleRu"
+  ],
+  "says": "ˈɡɑ̀ɫhøːˌpɪɡːən",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Galdh%C3%B8piggen"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "nature.longestRiver.name",
+   "nature.longestRiver.native.text",
+   "nature.longestRiver.fact"
+  ],
+  "says": "Glomma, Norway's longest river: 601 km",
+  "sources": [
+   "https://www.ssb.no/a/english/aarbok/kart/i.html"
+  ],
+  "opened": "2026-12-23",
+  "doubtful": "Wikipedia gives 621 km and Store norske leksikon 623 km"
+ },
+ {
+  "paths": [
+   "nature.longestRiver.native.simpleEn",
+   "nature.longestRiver.native.simpleRu"
+  ],
+  "says": "/ˈɡlɔmːa/",
+  "sources": [
+   "https://en.wiktionary.org/wiki/Glomma"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "nature.longestRiver.note"
+  ],
+  "covers": "Flows south from near Røros through eastern Norway to the sea at Fredrikstad.",
+  "says": "rises near Røros and reaches the sea at Fredrikstad",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Glomma",
+   "https://snl.no/Glomma"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "nature.largestLake.name",
+   "nature.largestLake.native.text",
+   "nature.largestLake.fact"
+  ],
+  "says": "Mjøsa, Norway's largest lake: 365 km²",
+  "sources": [
+   "https://www.ssb.no/a/english/aarbok/kart/i.html"
+  ],
+  "opened": "2026-12-23",
+  "doubtful": "Store norske leksikon and Wikipedia give 369 km²"
+ },
+ {
+  "paths": [
+   "nature.largestLake.native.simpleEn",
+   "nature.largestLake.native.simpleRu"
+  ],
+  "says": "/ˈmjøː.sa/",
+  "sources": [
+   "https://en.wiktionary.org/wiki/Mj%C3%B8sa"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "nature.largestLake.note"
+  ],
+  "covers": "Lillehammer, host of the 1994 Winter Olympics, lies at its northern end.",
+  "says": "Lillehammer lies at the northern end of Mjøsa and hosted the 1994 Winter Olympics",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Lillehammer"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "nature.climate"
+  ],
+  "covers": "Mild and wet on the coast, warmed by the Gulf Stream",
+  "says": "the Gulf Stream and westerly winds give the coast higher temperatures and more rain",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Norway"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "nature.climate"
+  ],
+  "covers": "colder, snowier winters inland",
+  "says": "the interior has a colder, more continental climate",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Norway",
+   "https://snl.no/Klima_i_Norge"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "nature.climate"
+  ],
+  "covers": "North of the Arctic Circle the sun never sets in midsummer and never rises in midwinter.",
+  "says": "from late May to late July the sun never fully descends beneath the horizon north of the Arctic Circle; from late November to late January it never rises",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Norway"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.artists.0.name",
+   "people.artists.0.native.text",
+   "people.artists.0.years"
+  ],
+  "says": "Edvard Munch, 1863–1944",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Edvard_Munch"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.artists.0.native.simpleEn",
+   "people.artists.0.native.simpleRu"
+  ],
+  "says": "ˈɛ̀dvɑɖ ˈmʊŋk",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Edvard_Munch"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.artists.0.knownFor"
+  ],
+  "covers": "Painted The Scream, the best-known image of modern anxiety",
+  "says": "one of the most iconic images in art; widely seen as standing for the universal anxiety of modern humanity",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Edvard_Munch",
+   "https://en.wikipedia.org/wiki/The_Scream"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.artists.0.about"
+  ],
+  "covers": "Munch's mother and his favourite sister died of tuberculosis when he was a child",
+  "says": "mother died of tuberculosis in 1868; favourite sister Sophie also died of it at 15",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Edvard_Munch"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.artists.0.about"
+  ],
+  "covers": "illness, love, fear and death became the themes of his art",
+  "says": "death, love, sexuality, jealousy and anxiety were central themes",
+  "sources": [
+   "https://snl.no/Edvard_Munch",
+   "https://en.wikipedia.org/wiki/Edvard_Munch"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.artists.0.about"
+  ],
+  "covers": "In the 1890s, mostly in Berlin, he worked on 'The Frieze of Life'",
+  "says": "during his four years in Berlin he sketched out most of the ideas of his major work, The Frieze of Life",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Edvard_Munch"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.artists.0.about"
+  ],
+  "covers": "a series that includes The Scream, Madonna and The Dance of Life",
+  "says": "the Frieze of Life includes The Scream, Madonna and The Dance of Life",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Edvard_Munch",
+   "https://en.wikipedia.org/wiki/The_Dance_of_Life_(Munch)"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.artists.0.about"
+  ],
+  "covers": "His strong colours and swirling lines made him a pioneer of Expressionism.",
+  "says": "a clear style with curved lines and large areas of colour; a leading forerunner of Expressionist art",
+  "sources": [
+   "https://snl.no/Edvard_Munch",
+   "https://www.munch.no/en/edvard-munch/"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.artists.0.about"
+  ],
+  "covers": "He left his works to the city of Oslo",
+  "says": "his remaining works were bequeathed to the city of Oslo",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Edvard_Munch"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.artists.0.about"
+  ],
+  "covers": "the MUNCH museum on the harbour opened in 2021",
+  "says": "in 2021 the museum moved to a new building in Bjørvika",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Munch_Museum"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.artists.0.media.0.title",
+   "people.artists.0.media.0.year"
+  ],
+  "says": "The Scream, 1893",
+  "sources": [
+   "https://www.nasjonalmuseet.no/en/collection/object/NG.M.00939"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.artists.0.media.1.title",
+   "people.artists.0.media.1.year"
+  ],
+  "says": "The Sick Child, 1885–1886",
+  "sources": [
+   "https://www.nasjonalmuseet.no/en/collection/object/NG.M.00839"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.artists.0.media.2.title",
+   "people.artists.0.media.2.year"
+  ],
+  "says": "Madonna, 1894 (Munch Museum version MM.M.00068)",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q18890420",
+   "https://en.wikipedia.org/wiki/Madonna_(Munch)"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.artists.0.media.3.title",
+   "people.artists.0.media.3.year"
+  ],
+  "says": "The Dance of Life, 1899–1900",
+  "sources": [
+   "https://www.nasjonalmuseet.no/en/collection/object/NG.M.00941"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.artists.0.media.4.title",
+   "people.artists.0.media.4.year"
+  ],
+  "says": "The Girls on the Bridge, probably 1901",
+  "sources": [
+   "https://www.nasjonalmuseet.no/en/collection/object/NG.M.00844"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.artists.1.name",
+   "people.artists.1.native.text",
+   "people.artists.1.years"
+  ],
+  "says": "Johan Christian Dahl (J. C. Dahl), 1788–1857",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Johan_Christian_Dahl"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.artists.1.native.simpleEn",
+   "people.artists.1.native.simpleRu"
+  ],
+  "says": "Johan /jʊˈhan/, Christian /ˈkrɪst.jan/; Dahl is one syllable",
+  "rule": "stress normally on the first syllable; in compounds the main stress is on the first part; exceptions are nearly always loanwords",
+  "sources": [
+   "https://en.wiktionary.org/wiki/Johan",
+   "https://en.wiktionary.org/wiki/Christian",
+   "https://snl.no/norsk"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.artists.1.knownFor"
+  ],
+  "says": "often described as \"the father of Norwegian landscape painting\"",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Johan_Christian_Dahl"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.artists.1.about"
+  ],
+  "covers": "Born in Bergen, Dahl spent most of his life in Dresden, where he taught at the Academy and was a friend of Caspar David Friedrich.",
+  "says": "born in Bergen; settled in Dresden, professor at the Academy from 1824; close friend of Caspar David Friedrich",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Johan_Christian_Dahl"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.artists.1.about"
+  ],
+  "covers": "On journeys home he painted Norway's mountains, waterfalls and stormy coasts",
+  "says": "made several journeys to Norway and painted its landscape; the first great romantic painter in Norway, linked with romantic nationalism",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Johan_Christian_Dahl"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.artists.1.about"
+  ],
+  "covers": "He helped found the National Gallery in Oslo and worked to save the medieval stave churches",
+  "says": "a founder of the National Gallery; worked to preserve stave churches",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Johan_Christian_Dahl"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.artists.1.about"
+  ],
+  "covers": "he bought the Vang stave church, which was moved to Karpacz, now in Poland, where it still stands",
+  "says": "Dahl bought the church in January 1841; it was moved and stands in Karpacz, Poland",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Vang_Stave_Church"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.artists.1.media.0.title",
+   "people.artists.1.media.0.year"
+  ],
+  "says": "View of Dresden by Moonlight, 1838",
+  "sources": [
+   "https://www.nasjonalmuseet.no/en/collection/object/NG.M.01243b"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.artists.1.media.1.title",
+   "people.artists.1.media.1.year"
+  ],
+  "says": "Shipwreck on the Coast of Norway, 1832",
+  "sources": [
+   "https://www.nasjonalmuseet.no/en/collection/object/NG.M.01626"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.artists.1.media.2.title",
+   "people.artists.1.media.2.year"
+  ],
+  "says": "View from Stalheim, 1842",
+  "sources": [
+   "https://www.nasjonalmuseet.no/en/collection/object/NG.M.01060"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.artists.1.media.3.title",
+   "people.artists.1.media.3.year"
+  ],
+  "says": "Birch Tree in a Storm, 1849",
+  "sources": [
+   "https://commons.wikimedia.org/wiki/File:Johan_Christian_Dahl_-_Birch_Tree_in_a_Storm_-_Bjerk_i_storm_-_KODE_Art_Museums_and_Composer_Homes_-_BB.M.00539.jpg"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.artists.1.media.4.title",
+   "people.artists.1.media.4.year"
+  ],
+  "says": "Megalith Grave in Winter, 1824–1825",
+  "sources": [
+   "https://commons.wikimedia.org/wiki/File:Johan_Christian_Dahl_-_Megalith_Grave_in_Winter.JPG"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.artists.2.name",
+   "people.artists.2.native.text",
+   "people.artists.2.years"
+  ],
+  "says": "Harriet Backer, 1845–1932",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Harriet_Backer"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.artists.2.native.simpleEn",
+   "people.artists.2.native.simpleRu"
+  ],
+  "says": "no dictionary entry for the whole name; Backer is a Norwegian family name",
+  "rule": "stress normally on the first syllable; in compounds the main stress is on the first part; exceptions are nearly always loanwords",
+  "sources": [
+   "https://snl.no/norsk"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.artists.2.knownFor"
+  ],
+  "says": "best known for detailed interiors with interplay of light and shadow; church interiors",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Harriet_Backer",
+   "https://nbl.snl.no/Harriet_Backer"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.artists.2.about"
+  ],
+  "covers": "One of the first Norwegian women to make a career as a painter",
+  "says": "a pioneer among women artists in the Nordic countries and Europe",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Harriet_Backer"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.artists.2.about"
+  ],
+  "covers": "Backer studied in Munich and lived in Paris for ten years",
+  "says": "Munich 1874–1878, Paris 1878–1888",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Harriet_Backer"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.artists.2.about"
+  ],
+  "covers": "Her favourite subject was interiors: rooms and churches where light falls through the windows on quiet figures.",
+  "says": "best known for her interior scenes with rich colours and the interplay of light and shadow",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Harriet_Backer",
+   "https://nbl.snl.no/Harriet_Backer"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.artists.2.about"
+  ],
+  "covers": "Blue Interior (1883) and Christening in Tanum Church (1892) are among her best-known paintings.",
+  "says": "Blue Interior, 1883, is one of her best known paintings; Christening in Tanum Church, 1892, is a main work",
+  "sources": [
+   "https://www.nasjonalmuseet.no/en/collection/object/NG.M.02582",
+   "https://www.nasjonalmuseet.no/en/collection/object/NG.M.02465",
+   "https://nbl.snl.no/Harriet_Backer"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.artists.2.about"
+  ],
+  "covers": "Back in Kristiania she ran a painting school for more than twenty years.",
+  "says": "from 1889 until 1912 she operated an art school",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Harriet_Backer",
+   "https://nkl.snl.no/Harriet_Backer"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.artists.2.about"
+  ],
+  "covers": "Her sister was the composer Agathe Backer Grøndahl.",
+  "says": "sister of the composer and pianist Agathe Backer Grøndahl",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Harriet_Backer"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.artists.2.media.0.title",
+   "people.artists.2.media.0.year"
+  ],
+  "says": "Blue Interior, 1883",
+  "sources": [
+   "https://www.nasjonalmuseet.no/en/collection/object/NG.M.02582"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.artists.2.media.1.title",
+   "people.artists.2.media.1.year"
+  ],
+  "says": "Christening in Tanum Church, 1892",
+  "sources": [
+   "https://www.nasjonalmuseet.no/en/collection/object/NG.M.02465"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.artists.2.media.2.title",
+   "people.artists.2.media.2.year"
+  ],
+  "says": "Chez moi, 1887",
+  "sources": [
+   "https://www.nasjonalmuseet.no/en/collection/object/NG.M.00356"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.artists.2.media.3.title",
+   "people.artists.2.media.3.year"
+  ],
+  "says": "By Lamplight, 1890",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Harriet_Backer"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.writers.0.name",
+   "people.writers.0.native.text",
+   "people.writers.0.years"
+  ],
+  "says": "Henrik Ibsen, 1828–1906",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Henrik_Ibsen"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.writers.0.native.simpleEn",
+   "people.writers.0.native.simpleRu"
+  ],
+  "says": "ˈhɛ̀nrɪk ˈɪ̀psn̩",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Henrik_Ibsen"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.writers.0.knownFor"
+  ],
+  "covers": "Wrote A Doll's House and Peer Gynt; the father of modern drama",
+  "says": "often called \"the father of modern drama\"; major works include Peer Gynt and A Doll's House",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Henrik_Ibsen"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.writers.0.about"
+  ],
+  "covers": "Ibsen grew up in Skien, trained as a pharmacist's apprentice and ran theatres in Bergen and Christiania",
+  "says": "born in Skien; at fifteen apprentice pharmacist in Grimstad; worked at the theatre in Bergen; creative director of the Christiania Theatre from 1858",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Henrik_Ibsen"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.writers.0.about"
+  ],
+  "covers": "before leaving Norway for 27 years in Italy and Germany",
+  "says": "from 1864 he lived for 27 years in Italy and Germany",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Henrik_Ibsen"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.writers.0.about"
+  ],
+  "covers": "After the verse dramas Brand and Peer Gynt he wrote prose plays that put real social problems on stage",
+  "says": "Brand and Peer Gynt in the 1860s; then realist drama on contemporary society",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Henrik_Ibsen"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.writers.0.about"
+  ],
+  "covers": "A Doll's House shocked audiences in 1879 when Nora walked out on her husband and children",
+  "says": "1879; a \"storm of outraged controversy\"; Nora leaves her keys and wedding ring and goes",
+  "sources": [
+   "https://en.wikipedia.org/wiki/A_Doll's_House"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.writers.0.about"
+  ],
+  "covers": "He is one of the most performed playwrights in the world, second only to Shakespeare by many counts.",
+  "says": "in 2014 considered the most frequently performed dramatist in the world after Shakespeare",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Henrik_Ibsen"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.writers.0.works.0.title",
+   "people.writers.0.works.0.year",
+   "people.writers.0.works.1.title",
+   "people.writers.0.works.1.year",
+   "people.writers.0.works.2.title",
+   "people.writers.0.works.2.year",
+   "people.writers.0.works.3.title",
+   "people.writers.0.works.3.year"
+  ],
+  "says": "Peer Gynt, 1867; A Doll's House, 1879; Ghosts, 1881; Hedda Gabler, 1890",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Henrik_Ibsen"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.writers.1.name",
+   "people.writers.1.native.text",
+   "people.writers.1.years"
+  ],
+  "says": "Knut Hamsun, 1859–1952",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Knut_Hamsun"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.writers.1.native.simpleEn",
+   "people.writers.1.native.simpleRu"
+  ],
+  "says": "Hamsun ˈhɑmsʉn; Knut /knʉːt/",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Knut_Hamsun",
+   "https://en.wiktionary.org/wiki/Knut"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.writers.1.knownFor"
+  ],
+  "covers": "Wrote Hunger and Growth of the Soil; Nobel Prize 1920",
+  "says": "Nobel Prize in Literature 1920; novels Hunger and Growth of the Soil",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Knut_Hamsun"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.writers.1.about"
+  ],
+  "covers": "Hamsun grew up poor in northern Norway and drifted through odd jobs, twice trying his luck in America.",
+  "says": "the family was poor and moved to Hamarøy in Nordland; went to America in 1882 and again some years later, returning in 1888; various jobs",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Knut_Hamsun",
+   "https://nbl.snl.no/Knut_Hamsun"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.writers.1.about"
+  ],
+  "covers": "His novel Hunger (1890), about a starving young writer in Kristiania told from inside his restless mind",
+  "says": "a young writer's descent into near madness through hunger and poverty in Kristiania; stream of consciousness and interior monologue",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Knut_Hamsun"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.writers.1.about"
+  ],
+  "covers": "opened the way for modern fiction",
+  "says": "I. B. Singer: \"The whole modern school of fiction in the twentieth century stems from Hamsun\"",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Knut_Hamsun"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.writers.1.about"
+  ],
+  "covers": "Growth of the Soil won him the Nobel Prize in Literature in 1920.",
+  "says": "Prize \"for his monumental work, Growth of the Soil\"",
+  "sources": [
+   "https://www.nobelprize.org/prizes/literature/1920/hamsun/facts/"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.writers.1.about"
+  ],
+  "covers": "His support for Nazi Germany during the occupation disgraced him: after the war he was heavily fined",
+  "says": "supported the German occupation; ordered to pay the state 325,000 kroner",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Knut_Hamsun",
+   "https://nbl.snl.no/Knut_Hamsun"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.writers.1.about"
+  ],
+  "covers": "his reputation is still debated, though his books are widely read",
+  "says": "there has since been much dispute over the ruling and the whole process; his works influenced many authors and are often adapted",
+  "sources": [
+   "https://nbl.snl.no/Knut_Hamsun",
+   "https://en.wikipedia.org/wiki/Knut_Hamsun"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.writers.1.works.0.title",
+   "people.writers.1.works.0.year",
+   "people.writers.1.works.1.title",
+   "people.writers.1.works.1.year",
+   "people.writers.1.works.2.title",
+   "people.writers.1.works.2.year"
+  ],
+  "says": "Hunger, 1890; Pan, 1894; Growth of the Soil, 1917",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Knut_Hamsun"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.writers.2.name",
+   "people.writers.2.native.text",
+   "people.writers.2.years"
+  ],
+  "says": "Sigrid Undset, 1882–1949",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Sigrid_Undset"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.writers.2.native.simpleEn",
+   "people.writers.2.native.simpleRu"
+  ],
+  "says": "ˈsɪ̂ɡːɾiː ˈʉ̂nːseːt",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Sigrid_Undset"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.writers.2.knownFor"
+  ],
+  "says": "Nobel Prize in Literature 1928; best known for Kristin Lavransdatter",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Sigrid_Undset"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.writers.2.about"
+  ],
+  "covers": "Undset worked ten years as an office secretary before her novels made her famous.",
+  "says": "secretary with an engineering company from the age of 16; about ten years of office work before she could live by writing",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Sigrid_Undset",
+   "https://nbl.snl.no/Sigrid_Undset"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.writers.2.about"
+  ],
+  "covers": "Her trilogy Kristin Lavransdatter follows one woman's life in 14th-century Norway, from girlhood to her death in the Black Death",
+  "says": "life of a Norwegian woman in the 14th century; dies of the plague after the Black Death reaches Norway in 1349",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Kristin_Lavransdatter"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.writers.2.about"
+  ],
+  "covers": "brought the Middle Ages vividly to life",
+  "says": "Nobel Prize for her powerful descriptions of Northern life during the Middle Ages",
+  "sources": [
+   "https://www.nobelprize.org/prizes/literature/1928/undset/facts/"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.writers.2.about"
+  ],
+  "covers": "She won the Nobel Prize in Literature in 1928.",
+  "says": "Nobel Prize in Literature 1928",
+  "sources": [
+   "https://www.nobelprize.org/prizes/literature/1928/undset/facts/"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.writers.2.about"
+  ],
+  "covers": "An outspoken opponent of Nazism, she fled to the United States in 1940 and came home after the war to Bjerkebæk, her house in Lillehammer.",
+  "says": "criticised Hitler from the early 1930s; fled in 1940, to the United States; returned in 1945; home Bjerkebæk in Lillehammer",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Sigrid_Undset",
+   "https://snl.no/Bjerkeb%C3%A6k"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.writers.2.works.0.title",
+   "people.writers.2.works.0.year",
+   "people.writers.2.works.1.title",
+   "people.writers.2.works.1.year",
+   "people.writers.2.works.2.title",
+   "people.writers.2.works.2.year"
+  ],
+  "says": "Jenny, 1911; Kristin Lavransdatter, 1920–22; The Master of Hestviken (Olav Audunssøn), 1925–27",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Sigrid_Undset"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.composers.0.name",
+   "people.composers.0.native.text",
+   "people.composers.0.years"
+  ],
+  "says": "Edvard Grieg, 1843–1907",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Edvard_Grieg"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.composers.0.native.simpleEn",
+   "people.composers.0.native.simpleRu"
+  ],
+  "says": "ˈɛdvaʁd ˈɡʁɪɡː (Bergen pronunciation)",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Edvard_Grieg"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.composers.0.knownFor"
+  ],
+  "covers": "Wrote the Peer Gynt music and the Piano Concerto in A minor",
+  "says": "best known works: the A minor concerto and the music for Peer Gynt",
+  "sources": [
+   "https://snl.no/Edvard_Grieg",
+   "https://en.wikipedia.org/wiki/Edvard_Grieg"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.composers.0.about"
+  ],
+  "covers": "Born in Bergen, Grieg studied in Leipzig and found his own voice in Norwegian folk music, with its songs and dances.",
+  "says": "born in Bergen, studied in Leipzig; wanted to create a new Norwegian music inspired by folk songs and slåtter (dance tunes)",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Edvard_Grieg",
+   "https://snl.no/Edvard_Grieg"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.composers.0.about"
+  ],
+  "covers": "His Piano Concerto in A minor (1868) made him famous across Europe",
+  "says": "composed 1868; with Peer Gynt one of the two works of special importance in establishing his world fame",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Piano_Concerto_(Grieg)",
+   "https://snl.no/Edvard_Grieg"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.composers.0.about"
+  ],
+  "covers": "his music for Ibsen's Peer Gynt includes 'Morning Mood' and 'In the Hall of the Mountain King'",
+  "says": "the stage music for Peer Gynt includes Morning Mood and In the Hall of the Mountain King",
+  "sources": [
+   "https://snl.no/Edvard_Grieg",
+   "https://en.wikipedia.org/wiki/Peer_Gynt_(Grieg)"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.composers.0.about"
+  ],
+  "covers": "He wrote 66 Lyric Pieces for piano.",
+  "says": "66 short pieces for solo piano",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Lyric_Pieces"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.composers.0.about"
+  ],
+  "covers": "He and his wife, the singer Nina Grieg, lived at Troldhaugen near Bergen, now a museum.",
+  "says": "former home of Edvard Grieg and his wife Nina Grieg, in Bergen; now the Edvard Grieg Museum",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Troldhaugen"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.composers.0.works.0.title",
+   "people.composers.0.works.0.year",
+   "people.composers.0.works.1.title",
+   "people.composers.0.works.1.year",
+   "people.composers.0.works.2.title",
+   "people.composers.0.works.2.year",
+   "people.composers.0.works.3.title",
+   "people.composers.0.works.3.year"
+  ],
+  "says": "Piano Concerto in A minor, 1868; Peer Gynt, 1875; Holberg Suite, 1884; Lyric Pieces, 1867–1901",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Edvard_Grieg",
+   "https://snl.no/Edvard_Grieg",
+   "https://en.wikipedia.org/wiki/Holberg_Suite",
+   "https://en.wikipedia.org/wiki/Peer_Gynt_(Grieg)"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.composers.1.name",
+   "people.composers.1.native.text",
+   "people.composers.1.years"
+  ],
+  "says": "Johan Svendsen, 1840–1911",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Johan_Svendsen"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.composers.1.native.simpleEn",
+   "people.composers.1.native.simpleRu"
+  ],
+  "says": "Johan /jʊˈhan/, Svendsen /ˈsʋɛn.sən/",
+  "sources": [
+   "https://en.wiktionary.org/wiki/Johan",
+   "https://en.wiktionary.org/wiki/Svendsen"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.composers.1.knownFor"
+  ],
+  "covers": "Wrote the Romance for violin and four Norwegian Rhapsodies",
+  "says": "the Romance for violin and Norwegian Rhapsodies Nos. 1–4",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Johan_Svendsen"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.composers.1.about"
+  ],
+  "covers": "The son of a military musician in Christiania, Svendsen trained in Leipzig",
+  "says": "born in Christiania; father a music teacher and military bandmaster; studied in Leipzig",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Johan_Svendsen"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.composers.1.about"
+  ],
+  "covers": "one of the finest conductors of his time",
+  "says": "the first Norwegian orchestral conductor of international class",
+  "sources": [
+   "https://nbl.snl.no/Johan_Svendsen"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.composers.1.about"
+  ],
+  "covers": "He wrote colourful orchestral music, including two symphonies, four Norwegian Rhapsodies and his best-loved piece, the Romance for violin and orchestra.",
+  "says": "famous for his skill of orchestration; two symphonies, four Norwegian Rhapsodies, the Romance for violin",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Johan_Svendsen"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.composers.1.about"
+  ],
+  "covers": "From 1883 he spent 25 years as conductor of the Royal Theatre in Copenhagen.",
+  "says": "principal conductor of the Royal Theatre in Copenhagen from 1883 to 1908",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Johan_Svendsen",
+   "https://nbl.snl.no/Johan_Svendsen"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.composers.1.about"
+  ],
+  "covers": "Grieg and Svendsen were friends and the two leading Norwegian composers of their day.",
+  "says": "contemporary and close friend of Grieg; the Storting gave both a composer's salary in 1874",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Johan_Svendsen",
+   "https://nbl.snl.no/Johan_Svendsen"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.composers.1.works.0.title",
+   "people.composers.1.works.0.year",
+   "people.composers.1.works.1.title",
+   "people.composers.1.works.1.year",
+   "people.composers.1.works.2.title",
+   "people.composers.1.works.2.year"
+  ],
+  "says": "Symphony No. 1, 1865–1867; Carnival in Paris, 1872; Romance, 1881",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Johan_Svendsen",
+   "https://en.wikipedia.org/wiki/Symphony_No._1_(Svendsen)"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.composers.2.name",
+   "people.composers.2.native.text",
+   "people.composers.2.years"
+  ],
+  "says": "Agathe Backer Grøndahl, 1847–1907",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Agathe_Backer_Gr%C3%B8ndahl"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.composers.2.native.simpleEn",
+   "people.composers.2.native.simpleRu"
+  ],
+  "says": "German Agathe [aˈɡaːtə]; no entry for the family names",
+  "rule": "stress normally on the first syllable; in compounds the main stress is on the first part; exceptions are nearly always loanwords",
+  "sources": [
+   "https://en.wiktionary.org/wiki/Agathe",
+   "https://no.wikipedia.org/wiki/Norsk",
+   "https://snl.no/norsk"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.composers.2.knownFor"
+  ],
+  "covers": "Celebrated pianist who wrote hundreds of songs and piano pieces",
+  "says": "among the very foremost Norwegian pianists; about 400 pieces",
+  "sources": [
+   "https://snl.no/Agathe_Backer_Gr%C3%B8ndahl",
+   "https://en.wikipedia.org/wiki/Agathe_Backer_Gr%C3%B8ndahl"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.composers.2.about"
+  ],
+  "covers": "A pupil of Hans von Bülow and Franz Liszt, Backer Grøndahl made her debut in 1868 playing Beethoven under Grieg's baton",
+  "says": "debuted in Christiania in 1868 with the \"Emperor\" Concerto under Edvard Grieg; studied with Hans von Bülow in Florence and Franz Liszt in Weimar",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Agathe_Backer_Gr%C3%B8ndahl"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.composers.2.about"
+  ],
+  "covers": "became one of the most admired pianists of her time",
+  "says": "an outstanding career with very great success in London and Paris; among the foremost Norwegian pianists",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Agathe_Backer_Gr%C3%B8ndahl",
+   "https://snl.no/Agathe_Backer_Gr%C3%B8ndahl"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.composers.2.about"
+  ],
+  "covers": "George Bernard Shaw called her one of the century's great piano artists",
+  "says": "proclaimed one of the century's greatest piano artists by George Bernard Shaw",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Agathe_Backer_Gr%C3%B8ndahl"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.composers.2.about"
+  ],
+  "covers": "She wrote about 400 pieces, mostly songs and piano music, and was also a sought-after teacher.",
+  "says": "some 400 pieces in seventy opus numbers, songs and piano music; as a teacher markedly successful and influential",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Agathe_Backer_Gr%C3%B8ndahl"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.composers.2.about"
+  ],
+  "covers": "Her sister was the painter Harriet Backer.",
+  "says": "lived in Berlin with her sister Harriet Backer",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Agathe_Backer_Gr%C3%B8ndahl"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.composers.2.works.0.title",
+   "people.composers.2.works.0.year",
+   "people.composers.2.works.1.title",
+   "people.composers.2.works.1.year",
+   "people.composers.2.works.2.title",
+   "people.composers.2.works.2.year"
+  ],
+  "says": "Six Concert Études, Op. 11, 1881; Fantasy Pieces, Op. 36, 1895; In the Blue Mountain, Op. 44, 1897",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Agathe_Backer_Gr%C3%B8ndahl",
+   "https://snl.no/Agathe_Backer_Gr%C3%B8ndahl"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.historical.0.name",
+   "people.historical.0.native.text",
+   "people.historical.0.years"
+  ],
+  "says": "Olav II Haraldsson (St Olav), c. 995–1030",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Olaf_Haraldsson",
+   "https://snl.no/Olav_den_hellige"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.historical.0.native.simpleEn",
+   "people.historical.0.native.simpleRu"
+  ],
+  "says": "Olav /ˈuːlɑʋ/, Harald /²haːral(d)/",
+  "rule": "stress normally on the first syllable; in compounds the main stress is on the first part; exceptions are nearly always loanwords",
+  "sources": [
+   "https://en.wiktionary.org/wiki/Olav",
+   "https://en.wiktionary.org/wiki/Harald",
+   "https://snl.no/norsk"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.historical.0.knownFor"
+  ],
+  "covers": "Viking king credited with making Norway Christian; its patron saint",
+  "says": "traditionally seen as leading the Christianisation of Norway; patron saint; contributed strongly to it according to Store norske leksikon",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Olaf_Haraldsson",
+   "https://snl.no/Olav_den_hellige"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.historical.0.about"
+  ],
+  "covers": "Olav Haraldsson fought as a Viking in England and France before returning home in 1015 to win the Norwegian throne.",
+  "says": "took part in raids in England and wintered with the Duke of Normandy; returned in 1015 and declared himself king",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Olaf_Haraldsson"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.historical.0.about"
+  ],
+  "covers": "As king he enforced Christianity across the country and is by tradition credited with its first church laws.",
+  "says": "at the assembly at Moster in 1024 Norway probably got a church organisation and Christian law; whether it dates from his time is uncertain",
+  "sources": [
+   "https://snl.no/Olav_den_hellige",
+   "https://en.wikipedia.org/wiki/Olaf_Haraldsson"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.historical.0.about"
+  ],
+  "covers": "Driven out by Cnut the Great of Denmark, he came back with an army and fell at the Battle of Stiklestad in 1030.",
+  "says": "driven into exile by Cnut; killed at Stiklestad on 29 July 1030",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Olaf_Haraldsson"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.historical.0.about"
+  ],
+  "covers": "Within a year he was declared a saint",
+  "says": "canonised at Nidaros one year after his death",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Olaf_Haraldsson"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.historical.0.about"
+  ],
+  "covers": "his grave in Nidaros (Trondheim) became the north's great pilgrimage site",
+  "says": "the cathedral stands over his burial site; important destination for pilgrims from all of Northern Europe",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Olaf_Haraldsson",
+   "https://en.wikipedia.org/wiki/Nidaros_Cathedral"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.historical.0.about"
+  ],
+  "covers": "His day, Olsok, is 29 July.",
+  "says": "Olsok, 29 July",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Olsok"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.historical.1.name",
+   "people.historical.1.native.text",
+   "people.historical.1.years"
+  ],
+  "says": "Fridtjof Nansen, 1861–1930",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Fridtjof_Nansen"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.historical.1.native.simpleEn",
+   "people.historical.1.native.simpleRu"
+  ],
+  "says": "ˈfrɪ̂tːjɔf ˈnɑ̀nsn̩",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Fridtjof_Nansen"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.historical.1.knownFor"
+  ],
+  "says": "explorer, scientist, diplomat and Nobel Peace Prize laureate",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Fridtjof_Nansen"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.historical.1.about"
+  ],
+  "covers": "In 1888 Nansen led the first crossing of the Greenland ice cap, on skis.",
+  "says": "led the team that made the first crossing of the Greenland interior in 1888, on cross-country skis",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Fridtjof_Nansen"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.historical.1.about"
+  ],
+  "covers": "In 1893 he let his ship Fram freeze into the Arctic ice to drift with it towards the North Pole, then set off on skis and reached a record 86°14′ north.",
+  "says": "record northern latitude of 86°14′ during the Fram expedition of 1893–1896",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Fridtjof_Nansen"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.historical.1.about"
+  ],
+  "covers": "he later brought about 450,000 prisoners of war home after the First World War",
+  "says": "repatriated about 450,000 prisoners",
+  "sources": [
+   "https://www.nobelprize.org/prizes/peace/1922/nansen/biographical/"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.historical.1.about"
+  ],
+  "covers": "created the 'Nansen passport' for stateless refugees",
+  "says": "the \"Nansen passport\" for stateless persons",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Fridtjof_Nansen",
+   "https://en.wikipedia.org/wiki/Nansen_passport"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.historical.1.about"
+  ],
+  "covers": "He won the Nobel Peace Prize in 1922.",
+  "says": "Nobel Peace Prize 1922",
+  "sources": [
+   "https://www.nobelprize.org/prizes/peace/1922/nansen/biographical/"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.historical.2.name",
+   "people.historical.2.native.text",
+   "people.historical.2.years"
+  ],
+  "says": "Roald Amundsen, 1872–1928",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Roald_Amundsen"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.historical.2.native.simpleEn",
+   "people.historical.2.native.simpleRu"
+  ],
+  "says": "ˈrùːɑɫ ˈɑ̂mʉnsən",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Roald_Amundsen"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.historical.2.knownFor"
+  ],
+  "covers": "Led the first expedition to reach the South Pole, in 1911",
+  "says": "led the first expedition to reach the South Pole, 14 December 1911",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Roald_Amundsen"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.historical.2.about"
+  ],
+  "covers": "Amundsen led the first voyage through the Northwest Passage (1903–1906).",
+  "says": "led the first expedition to traverse the Northwest Passage by sea, 1903 to 1906",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Roald_Amundsen"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.historical.2.about"
+  ],
+  "covers": "Racing the British explorer Robert Falcon Scott, he reached the South Pole on 14 December 1911 with four companions and their sled dogs, five weeks ahead of Scott",
+  "says": "five men reached the Pole on 14 December 1911; Scott's party came about five weeks later",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Amundsen's_South_Pole_expedition"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.historical.2.about"
+  ],
+  "covers": "using skills learned from the Inuit and from Norwegian skiing",
+  "says": "learned from the Netsilik Inuit to use sled dogs and wear animal skins; Norwegian skiing experience",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Roald_Amundsen",
+   "https://en.wikipedia.org/wiki/Amundsen's_South_Pole_expedition"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.historical.2.about"
+  ],
+  "covers": "In 1926 he flew over the North Pole in the airship Norge.",
+  "says": "the airship Norge reached the Pole on 12 May 1926",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Norge_(airship)"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.historical.2.about"
+  ],
+  "covers": "He disappeared in 1928 over the Barents Sea while flying to rescue the crew of the airship Italia.",
+  "says": "disappeared in June 1928 on a flight to rescue survivors of the airship Italia; the plane is thought to have crashed in the Barents Sea",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Roald_Amundsen"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.directors.0.name",
+   "people.directors.0.native.text",
+   "people.directors.0.years"
+  ],
+  "says": "Joachim Trier, born 1974",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Joachim_Trier"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.directors.0.native.simpleEn",
+   "people.directors.0.native.simpleRu"
+  ],
+  "says": "ˈjùːɑˌkɪm ˈtɾìːəɾ",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Joachim_Trier"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.directors.0.knownFor"
+  ],
+  "covers": "Directed The Worst Person in the World and the Oscar-winning Sentimental Value",
+  "says": "director of The Worst Person in the World (2021) and Sentimental Value (2025), which won the Oscar for Best International Feature",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Joachim_Trier",
+   "https://en.wikipedia.org/wiki/Sentimental_Value"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.directors.0.about"
+  ],
+  "covers": "Born in Copenhagen and raised in Oslo, Trier, a former skateboarder",
+  "says": "born in Copenhagen, raised in Oslo; a former skateboarder",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Joachim_Trier"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.directors.0.about"
+  ],
+  "covers": "makes intimate dramas about love, family and growing up, usually written with Eskil Vogt",
+  "says": "makes films about friendship and family; wrote all of his feature films with Eskil Vogt",
+  "sources": [
+   "https://snl.no/Joachim_Trier"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.directors.0.about"
+  ],
+  "covers": "His 'Oslo trilogy' ends with The Worst Person in the World (2021), which won Renate Reinsve the best actress award at Cannes.",
+  "says": "Reprise, Oslo, August 31st and The Worst Person in the World are regarded as a trilogy; Reinsve won Best Actress at Cannes",
+  "sources": [
+   "https://snl.no/Joachim_Trier",
+   "https://en.wikipedia.org/wiki/The_Worst_Person_in_the_World"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.directors.0.about"
+  ],
+  "covers": "Sentimental Value (2025) won the Grand Prix at Cannes and, in March 2026, Norway's first Oscar for Best International Feature Film.",
+  "says": "Grand Prix at Cannes 2025; the first Norwegian film to win the Academy Award for Best International Feature Film (15 March 2026)",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Sentimental_Value"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.directors.0.works.0.title",
+   "people.directors.0.works.0.year",
+   "people.directors.0.works.1.title",
+   "people.directors.0.works.1.year",
+   "people.directors.0.works.2.title",
+   "people.directors.0.works.2.year",
+   "people.directors.0.works.3.title",
+   "people.directors.0.works.3.year"
+  ],
+  "says": "Reprise, 2006; Oslo, August 31st, 2011; The Worst Person in the World, 2021; Sentimental Value, 2025",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Joachim_Trier",
+   "https://snl.no/Joachim_Trier"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.directors.1.name",
+   "people.directors.1.native.text",
+   "people.directors.1.years"
+  ],
+  "says": "Liv Ullmann, born 1938",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Liv_Ullmann"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.directors.1.native.simpleEn",
+   "people.directors.1.native.simpleRu"
+  ],
+  "says": "no dictionary entry for the family name; Liv is one syllable",
+  "rule": "stress normally on the first syllable; in compounds the main stress is on the first part; exceptions are nearly always loanwords",
+  "sources": [
+   "https://en.wiktionary.org/wiki/Liv",
+   "https://snl.no/norsk"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.directors.1.knownFor"
+  ],
+  "covers": "Star of Ingmar Bergman's films who became a director herself",
+  "says": "acted in many of Bergman's films; later directed films",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Liv_Ullmann"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.directors.1.about"
+  ],
+  "covers": "Born in Tokyo to Norwegian parents, Ullmann became world-famous as the leading actress of the Swedish director Ingmar Bergman, from Persona (1966) to Scenes from a Marriage (1973) and Autumn Sonata (1978).",
+  "says": "born in Tokyo to Norwegian parents; Persona (1966), Scenes from a Marriage (1973), Autumn Sonata (1978)",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Liv_Ullmann"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.directors.1.about"
+  ],
+  "covers": "Kristin Lavransdatter (1995)",
+  "says": "directed: Sofie (1992), Kristin Lavransdatter (1995)",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Liv_Ullmann"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.directors.1.about"
+  ],
+  "covers": "from Sigrid Undset's novel",
+  "says": "1995 film by Liv Ullmann based on the novel",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Kristin_Lavransdatter"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.directors.1.about"
+  ],
+  "covers": "Faithless (2000), written by Bergman, which competed at Cannes",
+  "says": "the Bergman-composed movie Faithless (2000), nominated for the Palme d'Or at the 2000 Cannes Film Festival",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Liv_Ullmann"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.directors.1.about"
+  ],
+  "covers": "She received an honorary Oscar in 2022.",
+  "says": "presented with an Academy Honorary Award on 25 March 2022",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Liv_Ullmann"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.directors.1.works.0.title",
+   "people.directors.1.works.0.year",
+   "people.directors.1.works.1.title",
+   "people.directors.1.works.1.year",
+   "people.directors.1.works.2.title",
+   "people.directors.1.works.2.year",
+   "people.directors.1.works.3.title",
+   "people.directors.1.works.3.year"
+  ],
+  "says": "Sofie, 1992; Kristin Lavransdatter, 1995; Faithless, 2000; Miss Julie, 2014",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Liv_Ullmann"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.directors.2.name",
+   "people.directors.2.native.text",
+   "people.directors.2.years"
+  ],
+  "says": "Arne Skouen, 1913–2003",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Arne_Skouen"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.directors.2.native.simpleEn",
+   "people.directors.2.native.simpleRu"
+  ],
+  "says": "Arne /²ɑːr.nə/; no dictionary entry for Skouen",
+  "rule": "stress normally on the first syllable; in compounds the main stress is on the first part; exceptions are nearly always loanwords",
+  "sources": [
+   "https://en.wiktionary.org/wiki/Arne",
+   "https://snl.no/norsk"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.directors.2.knownFor"
+  ],
+  "covers": "Directed Nine Lives, often called the best Norwegian film ever made",
+  "says": "in 2005 a critics' panel voted it the greatest Norwegian film ever made",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Nine_Lives_(1957_film)"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.directors.2.about"
+  ],
+  "covers": "A journalist and newspaper columnist, Skouen became one of the most important directors in Norwegian film.",
+  "says": "journalist, author and film-maker; columnist in Dagbladet; one of the most significant directors in Norwegian film",
+  "sources": [
+   "https://nbl.snl.no/Arne_Skouen"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.directors.2.about"
+  ],
+  "covers": "Nine Lives (1957) tells the true story of a resistance fighter's escape across the frozen mountains of northern Norway to Sweden in 1943.",
+  "says": "about Jan Baalsrud of the Norwegian resistance, who escaped to neutral Sweden after an operation in 1943",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Nine_Lives_(1957_film)"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.directors.2.about"
+  ],
+  "covers": "It was nominated for an Oscar, and in 2005 critics voted it the greatest Norwegian film ever made.",
+  "says": "nominated in 1958 for Best Foreign Language Film; in 2005 a critics' panel voted it the greatest Norwegian film ever made",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Nine_Lives_(1957_film)"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.directors.2.about"
+  ],
+  "covers": "His other films include Boys from the Streets (1949) and An-Magritt (1969), starring Liv Ullmann.",
+  "says": "Gategutter (1949); An-Magritt (1969) with Liv Ullmann",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Arne_Skouen",
+   "https://en.wikipedia.org/wiki/An-Magritt"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.directors.2.works.0.title",
+   "people.directors.2.works.0.year",
+   "people.directors.2.works.1.title",
+   "people.directors.2.works.1.year",
+   "people.directors.2.works.2.title",
+   "people.directors.2.works.2.year"
+  ],
+  "says": "Boys from the Streets (Gategutter), 1949; Nine Lives, 1957; An-Magritt, 1969",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Arne_Skouen"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.0.name",
+   "wonders.0.native.text",
+   "wonders.0.location"
+  ],
+  "says": "Geirangerfjord (Geirangerfjorden) in Sunnmøre; the Storfjord goes in at Ålesund and Geirangerfjord is its innermost branch",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Geirangerfjord",
+   "https://snl.no/Geirangerfjorden"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.0.native.simpleEn",
+   "wonders.0.native.simpleRu"
+  ],
+  "says": "gæir-anger, traditionally jæir-anger; fjord /fjuːr/",
+  "sources": [
+   "https://snl.no/Geirangerfjorden",
+   "https://en.wiktionary.org/wiki/fjord"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.0.lat",
+   "wonders.0.lon"
+  ],
+  "says": "62.1031443, 7.0988588",
+  "sources": [
+   "https://www.openstreetmap.org/way/351531275"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.0.keyFact"
+  ],
+  "says": "15 km long",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Geirangerfjord"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.0.unesco.listed",
+   "wonders.0.unesco.year"
+  ],
+  "says": "West Norwegian Fjords – Geirangerfjord and Nærøyfjord, inscribed 2005",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_World_Heritage_Sites_in_Norway",
+   "https://en.wikipedia.org/wiki/Geirangerfjord"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.0.about"
+  ],
+  "covers": "A narrow arm of the sea winding between cliffs more than 1,000 m high",
+  "says": "500 to 1500 m wide, ringed by mountains 1400 to 1700 m high (well over 1,000 m)",
+  "sources": [
+   "https://snl.no/Geirangerfjorden"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.0.about"
+  ],
+  "covers": "with waterfalls such as the Seven Sisters tumbling straight into the water",
+  "says": "the Seven Sisters waterfall falls into the fjord",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Geirangerfjord",
+   "https://en.wikipedia.org/wiki/Seven_Sisters_Waterfall"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.0.about"
+  ],
+  "covers": "Abandoned farms cling to ledges along its sides.",
+  "says": "along the sides lie a number of now-abandoned farms",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Geirangerfjord"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.0.about"
+  ],
+  "covers": "Together with the Nærøyfjord, a branch of the Sognefjord, it was listed by UNESCO in 2005 as the classic example of a West Norwegian fjord.",
+  "says": "listed 2005 with the Nærøyfjord; \"classic examples of fjords\"",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_World_Heritage_Sites_in_Norway",
+   "https://en.wikipedia.org/wiki/Geirangerfjord"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.0.about"
+  ],
+  "covers": "Ferries and cruise ships sail it in summer",
+  "says": "the Geiranger–Hellesylt car ferry doubles as a sightseeing trip; many cruise ships",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Geirangerfjord",
+   "https://snl.no/Geirangerfjorden"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.0.about"
+  ],
+  "covers": "the hairpin Eagle Road climbs out of Geiranger village",
+  "says": "Ørnevegen (Eagle Road) has eleven hairpin bends up the steep mountainside between Geiranger and Eidsdal",
+  "sources": [
+   "https://snl.no/%C3%98rnevegen"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.1.name",
+   "wonders.1.native.text"
+  ],
+  "says": "Preikestolen (Pulpit Rock), above the north side of the Lysefjord, about 25 km from Stavanger Airport",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Preikestolen",
+   "https://snl.no/Preikestolen"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.1.location"
+  ],
+  "covers": "above the Lysefjord, about 25 km east of Stavanger",
+  "says": "Preikestolen (Pulpit Rock), above the north side of the Lysefjord, about 25 km from Stavanger Airport",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Preikestolen",
+   "https://snl.no/Preikestolen"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.1.native.simpleEn",
+   "wonders.1.native.simpleRu"
+  ],
+  "says": "compound of preike and stol",
+  "rule": "stress normally on the first syllable; in compounds the main stress is on the first part; exceptions are nearly always loanwords",
+  "sources": [
+   "https://snl.no/norsk"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.1.lat",
+   "wonders.1.lon"
+  ],
+  "says": "58.98666, 6.18748",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Preikestolen"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.1.keyFact"
+  ],
+  "says": "rises 604 m above the Lysefjord",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Preikestolen",
+   "https://snl.no/Preikestolen"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.1.about"
+  ],
+  "covers": "A flat-topped cliff that drops sheer into the Lysefjord.",
+  "says": "juts out 604 m above the fjord and drops vertically; almost flat on top",
+  "sources": [
+   "https://snl.no/Preikestolen"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.1.about"
+  ],
+  "covers": "Its platform, about 25 by 25 metres",
+  "says": "about 25 × 25 metres",
+  "sources": [
+   "https://snl.no/Preikestolen",
+   "https://en.wikipedia.org/wiki/Preikestolen"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.1.about"
+  ],
+  "covers": "was shaped when frost split the rock along cracks at the end of the Ice Age",
+  "says": "about 10,000 years ago water froze in crevices and broke off blocks at the edge of the glacier",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Preikestolen"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.1.about"
+  ],
+  "covers": "A path of about 4 km climbs through woods and bogs and up stone steps to the top",
+  "says": "the walk is 8 km there and back; swampland, forests and stone stairways",
+  "sources": [
+   "https://www.fjordnorway.com/en/attractions/preikestolen",
+   "https://preikestolen365.com/"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.1.about"
+  ],
+  "covers": "it is one of Norway's most popular hikes",
+  "says": "among the most visited natural attractions in Norway",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Preikestolen",
+   "https://snl.no/Preikestolen"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.1.about"
+  ],
+  "covers": "There is no railing at the edge.",
+  "says": "the authorities have opted not to install fencing",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Preikestolen"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.2.name",
+   "wonders.2.native.text"
+  ],
+  "says": "Lofoten, an archipelago in Nordland, north of the Arctic Circle",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Lofoten",
+   "https://snl.no/Lofoten"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.2.location"
+  ],
+  "covers": "off the coast of Nordland, north of the Arctic Circle",
+  "says": "Lofoten, an archipelago in Nordland, north of the Arctic Circle",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Lofoten",
+   "https://snl.no/Lofoten"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.2.native.simpleEn",
+   "wonders.2.native.simpleRu"
+  ],
+  "says": "ˈlùːfuːtn̩",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Lofoten"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.2.lat",
+   "wonders.2.lon"
+  ],
+  "says": "68°20′N 14°40′E (68.3333, 14.6667)",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Lofoten"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.2.keyFact"
+  ],
+  "says": "1,227 km²",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Lofoten"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.2.about"
+  ],
+  "covers": "A chain of mountainous islands where jagged peaks rise straight out of the sea, above beaches and fishermen's cabins.",
+  "says": "dramatic mountains and peaks, open sea, sheltered bays and beaches; fishing villages with cabins (rorbuer)",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Lofoten",
+   "https://snl.no/Lofoten"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.2.about"
+  ],
+  "covers": "Every winter cod come here from the Barents Sea to spawn",
+  "says": "cod migrate from the Barents Sea to spawn in winter; a centre of cod fishing for over 1,000 years",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Lofoten"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.2.about"
+  ],
+  "covers": "for a thousand years the fish have been dried on wooden racks in the open air as stockfish",
+  "says": "unsalted fish, mostly cod, dried by cold air and wind on wooden racks; Lofoten the main producer",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Stockfish",
+   "https://en.wikipedia.org/wiki/Lofoten"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.2.about"
+  ],
+  "covers": "The Gulf Stream keeps the climate surprisingly mild for so far north.",
+  "says": "winters extremely mild for the latitude because of the North Atlantic Current and the Norwegian Current (the continuation of the Gulf Stream)",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Lofoten"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.2.about"
+  ],
+  "covers": "Fishing villages such as Reine and Henningsvær draw many visitors.",
+  "says": "Reine: considerable tourist traffic; Henningsvær: its fishing village architecture draws many tourists",
+  "sources": [
+   "https://snl.no/Reine",
+   "https://en.wikipedia.org/wiki/Henningsv%C3%A6r"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.3.name",
+   "wonders.3.native.text",
+   "wonders.3.location"
+  ],
+  "says": "Bryggen, on the eastern side of Bergen's harbour Vågen",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Bryggen",
+   "https://snl.no/Bryggen_i_Bergen"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.3.native.simpleEn",
+   "wonders.3.native.simpleRu"
+  ],
+  "says": "Tyskebryggen …ˌbrʏɡːn̩; bryggen /²brʏɡːən/",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Bryggen",
+   "https://en.wiktionary.org/wiki/bryggen"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.3.lat",
+   "wonders.3.lon"
+  ],
+  "says": "60.3975, 5.32333",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Bryggen"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.3.built"
+  ],
+  "says": "the first pier dates from about 1100; the front row rebuilt after the fire of 1702",
+  "sources": [
+   "https://snl.no/Bryggen_i_Bergen",
+   "https://en.wikipedia.org/wiki/Bryggen"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.3.builtBy"
+  ],
+  "says": "built and rebuilt by Bergen townspeople and the Hanseatic merchants of the Kontor",
+  "sources": [
+   "https://snl.no/Bryggen_i_Bergen",
+   "https://en.wikipedia.org/wiki/Bryggen"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.3.unesco.listed",
+   "wonders.3.unesco.year"
+  ],
+  "says": "Bryggen, inscribed 1979",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_World_Heritage_Sites_in_Norway"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.3.about"
+  ],
+  "covers": "Bryggen, 'the Wharf', is the row of tall wooden warehouses with pointed gables along Bergen's harbour.",
+  "says": "Bryggen (\"the dock\"), a series of wooden Hanseatic buildings with gables on the harbour",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Bryggen",
+   "https://snl.no/Bryggen_i_Bergen"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.3.about"
+  ],
+  "covers": "From the 14th to the 18th century German merchants of the Hanseatic League ran their trade from here",
+  "says": "Hanseatic Kontor from about 1350 (1360), closed 1754",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Bryggen",
+   "https://en.wikipedia.org/wiki/Bergen"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.3.about"
+  ],
+  "covers": "shipping dried cod from northern Norway to the rest of Europe",
+  "says": "stockfish from northern Norway, and cereal from Europe",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Bryggen"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.3.about"
+  ],
+  "covers": "Fire destroyed the buildings many times, and each time they were rebuilt in the old way",
+  "says": "affected by many fires, but always rebuilt in a traditional style",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_World_Heritage_Sites_in_Norway"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.3.about"
+  ],
+  "covers": "most of the roughly 60 still standing date from after the fire of 1702",
+  "says": "around 60 traditional buildings remain; the front row was rebuilt after the fire of 1702",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_World_Heritage_Sites_in_Norway",
+   "https://snl.no/Bryggen_i_Bergen"
+  ],
+  "opened": "2026-12-23",
+  "doubtful": "61 buildings in Norwegian Wikipedia, 65 in Store norske leksikon"
+ },
+ {
+  "paths": [
+   "wonders.4.name",
+   "wonders.4.native.text"
+  ],
+  "says": "North Cape (Nordkapp), on the island of Magerøya in Finnmark",
+  "sources": [
+   "https://en.wikipedia.org/wiki/North_Cape_(Norway)",
+   "https://snl.no/Nordkapp"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.4.location"
+  ],
+  "covers": "on the island of Magerøya, in Finnmark, far northern Norway",
+  "says": "North Cape (Nordkapp), on the island of Magerøya in Finnmark",
+  "sources": [
+   "https://en.wikipedia.org/wiki/North_Cape_(Norway)",
+   "https://snl.no/Nordkapp"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.4.native.simpleEn",
+   "wonders.4.native.simpleRu"
+  ],
+  "says": "/²nuːrkapː/",
+  "sources": [
+   "https://en.wiktionary.org/wiki/Nordkapp"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.4.lat",
+   "wonders.4.lon"
+  ],
+  "says": "71.1725, 25.78444",
+  "sources": [
+   "https://en.wikipedia.org/wiki/North_Cape_(Norway)"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.4.keyFact"
+  ],
+  "says": "307 m high cliff at 71°10′21″ N",
+  "sources": [
+   "https://en.wikipedia.org/wiki/North_Cape_(Norway)"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.4.about"
+  ],
+  "covers": "A dark cliff rising from the Barents Sea, often called the northernmost point of Europe.",
+  "says": "steep 307 m cliff on the Barents Sea, often referred to as the northernmost point of Europe",
+  "sources": [
+   "https://en.wikipedia.org/wiki/North_Cape_(Norway)"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.4.about"
+  ],
+  "covers": "In summer the midnight sun stays above the horizon here from mid-May to the end of July.",
+  "says": "the midnight sun can be seen from 14 May to 31 July",
+  "sources": [
+   "https://en.wikipedia.org/wiki/North_Cape_(Norway)"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.4.about"
+  ],
+  "covers": "The English sea captain Stephen Borough gave it its name in 1553 while looking for the Northeast Passage.",
+  "says": "named by Steven Borough, captain of the Edward Bonaventure, which sailed past in 1553 in search of the Northeast Passage",
+  "sources": [
+   "https://en.wikipedia.org/wiki/North_Cape_(Norway)",
+   "https://snl.no/Nordkapp"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.4.about"
+  ],
+  "covers": "Strictly, the low headland of Knivskjellodden next to it reaches a little further north",
+  "says": "Knivskjellodden reaches about 1,450 m further north",
+  "sources": [
+   "https://en.wikipedia.org/wiki/North_Cape_(Norway)",
+   "https://en.wikipedia.org/wiki/Knivskjelodden"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.4.about"
+  ],
+  "covers": "the mainland's northernmost point is Cape Nordkinn, further east",
+  "says": "Cape Nordkinn (Kinnarodden) is the northernmost point of mainland Europe",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Cape_Nordkinn",
+   "https://en.wikipedia.org/wiki/North_Cape_(Norway)"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.5.name",
+   "wonders.5.native.text",
+   "wonders.5.location"
+  ],
+  "says": "Nidaros Cathedral (Nidarosdomen) in the centre of Trondheim",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Nidaros_Cathedral",
+   "https://snl.no/Nidarosdomen"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.5.native.simpleEn",
+   "wonders.5.native.simpleRu"
+  ],
+  "says": "domkirke [då´m:-]; Nidarosdomen is a compound of Nidaros and dom",
+  "rule": "stress normally on the first syllable; in compounds the main stress is on the first part; exceptions are nearly always loanwords",
+  "sources": [
+   "https://naob.no/ordbok/domkirke",
+   "https://snl.no/norsk"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.5.lat",
+   "wonders.5.lon"
+  ],
+  "says": "63.4269, 10.3969",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q215023"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.5.built"
+  ],
+  "says": "built from 1070 to about 1300; restoration 1869–2001",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Nidaros_Cathedral",
+   "https://snl.no/Nidarosdomen"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.5.builtBy"
+  ],
+  "covers": "the medieval Church, over the grave of St Olav",
+  "says": "built over the burial site of St Olav; seat of the medieval archbishopric",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Nidaros_Cathedral",
+   "https://snl.no/Nidarosdomen"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.5.about"
+  ],
+  "covers": "One of the largest medieval churches in the Nordic countries",
+  "says": "one of the largest medieval churches in the Nordic countries",
+  "sources": [
+   "https://snl.no/Nidarosdomen"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.5.about"
+  ],
+  "covers": "the northernmost medieval cathedral in the world",
+  "says": "the world's northernmost medieval cathedral",
+  "sources": [
+   "https://www.nidarosdomen.no/en/",
+   "https://en.wikipedia.org/wiki/Nidaros_Cathedral"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.5.about"
+  ],
+  "covers": "built over the grave of St Olav",
+  "says": "built over the burial site of King Olaf II",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Nidaros_Cathedral"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.5.about"
+  ],
+  "covers": "the king credited with making Norway Christian",
+  "says": "traditionally seen as leading the Christianisation of Norway",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Olaf_Haraldsson"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.5.about"
+  ],
+  "covers": "For centuries it was the goal of pilgrims from all over northern Europe",
+  "says": "important destination for pilgrims from all of Northern Europe",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Nidaros_Cathedral"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.5.about"
+  ],
+  "covers": "Norway's kings are still blessed here",
+  "says": "the traditional place for the consecration of new kings",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Nidaros_Cathedral"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.5.about"
+  ],
+  "covers": "Fires left it partly in ruins; a long restoration began in 1869 and was declared finished in 2001.",
+  "says": "the west end stood roofless for over 300 years after the fire of 1531; restoration began in 1869 and was completed in 2001",
+  "sources": [
+   "https://snl.no/Nidarosdomen",
+   "https://en.wikipedia.org/wiki/Nidaros_Cathedral"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.5.about"
+  ],
+  "covers": "Its west front is covered with stone statues of saints and kings.",
+  "says": "rows of sculptures of Old Testament kings and prophets, apostles, saints and kings",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Nidaros_Cathedral_West_Front"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.6.name",
+   "wonders.6.native.text"
+  ],
+  "says": "Borgund Stave Church (Borgund stavkirke) in Lærdal; the old main road between Oslo and Bergen passed the churchyard",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Borgund_Stave_Church",
+   "https://snl.no/Borgund_stavkirke"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.6.location"
+  ],
+  "covers": "in Lærdal, on the old road between Oslo and Bergen",
+  "says": "Borgund Stave Church (Borgund stavkirke) in Lærdal; the old main road between Oslo and Bergen passed the churchyard",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Borgund_Stave_Church",
+   "https://snl.no/Borgund_stavkirke"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.6.native.simpleEn",
+   "wonders.6.native.simpleRu"
+  ],
+  "says": "stavkirke: stress on stav; kirke /çɪrkə/",
+  "rule": "stress normally on the first syllable; in compounds the main stress is on the first part; exceptions are nearly always loanwords",
+  "sources": [
+   "https://naob.no/ordbok/stavkirke",
+   "https://en.wiktionary.org/wiki/kirke",
+   "https://snl.no/norsk"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.6.lat",
+   "wonders.6.lon"
+  ],
+  "says": "61.0472, 7.8122",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Borgund_Stave_Church"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.6.built"
+  ],
+  "says": "dendrochronology: the timber was felled in the winter of 1180–81",
+  "sources": [
+   "https://snl.no/Borgund_stavkirke"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.6.builtBy"
+  ],
+  "says": "the builder is not named",
+  "sources": [
+   "https://snl.no/Borgund_stavkirke",
+   "https://en.wikipedia.org/wiki/Borgund_Stave_Church"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.6.about"
+  ],
+  "covers": "The best preserved of Norway's 28 surviving medieval stave churches, built of wood around 1180.",
+  "says": "regarded as the best preserved of the Norwegian stave churches; timber felled in the winter of 1180–81; 28 medieval stave churches survive",
+  "sources": [
+   "https://snl.no/Borgund_stavkirke",
+   "https://snl.no/stavkirke"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.6.about"
+  ],
+  "covers": "Its tiered roofs, covered with wooden shingles, rise one above another",
+  "says": "tiered, overhanging roofs clad with shingles",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Borgund_Stave_Church"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.6.about"
+  ],
+  "covers": "dragon heads on the gables recall Viking ships",
+  "says": "on each of its four gables is a dragon head; similar to those on the prows of Norse ships",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Borgund_Stave_Church"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.6.about"
+  ],
+  "covers": "Inside it is dark and bare, lit only by a few small openings high in the walls.",
+  "says": "the interior was fairly plain; the only daylight came from small round openings high in the walls",
+  "sources": [
+   "https://snl.no/Borgund_stavkirke",
+   "https://no.wikipedia.org/wiki/Borgund_stavkirke"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.6.about"
+  ],
+  "covers": "Stave churches take their name from the tall corner posts, or staves, that carry the building.",
+  "says": "the name comes from the strong load-bearing corner posts (staves)",
+  "sources": [
+   "https://snl.no/stavkirke"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.7.name",
+   "wonders.7.native.text",
+   "wonders.7.location"
+  ],
+  "says": "Vigeland Sculpture Park (Vigelandsparken), in Frogner Park in the west of Oslo",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Frogner_Park",
+   "https://snl.no/Vigelandsparken"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.7.native.simpleEn",
+   "wonders.7.native.simpleRu"
+  ],
+  "says": "compound; first part stressed",
+  "rule": "stress normally on the first syllable; in compounds the main stress is on the first part; exceptions are nearly always loanwords",
+  "sources": [
+   "https://snl.no/norsk"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.7.lat",
+   "wonders.7.lon"
+  ],
+  "says": "59.92741, 10.69991 (our pin is about 60 m away)",
+  "sources": [
+   "https://no.wikipedia.org/wiki/Vigelandsanlegget"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.7.built"
+  ],
+  "says": "installed mainly in the period 1940–1949",
+  "sources": [
+   "https://www.vigeland.museum.no/en/vigelandpark"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.7.builtBy"
+  ],
+  "says": "Gustav Vigeland's life work",
+  "sources": [
+   "https://www.vigeland.museum.no/en/vigelandpark"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.7.about"
+  ],
+  "covers": "More than 200 sculptures in bronze, granite and iron by Gustav Vigeland",
+  "says": "over 200 sculptures in granite, bronze and wrought iron",
+  "sources": [
+   "https://www.vigeland.museum.no/en/vigelandpark"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.7.about"
+  ],
+  "covers": "showing people of every age, from babies to the very old, laughing, fighting, embracing and grieving",
+  "says": "groups around the stages of life: childhood, youth, adulthood and old age; running, wrestling, dancing, hugging",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Frogner_Park",
+   "https://snl.no/Vigelandsparken"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.7.about"
+  ],
+  "covers": "The centrepiece is the Monolith, a 14-metre column carved from a single block of granite with 121 figures climbing over one another.",
+  "says": "the Monolith, 14.12 m high, carved from one granite block; 121 figures struggling to reach the top",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Frogner_Park",
+   "https://en.wikipedia.org/wiki/Gustav_Vigeland"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.7.about"
+  ],
+  "covers": "The little bronze 'Angry Boy' stamping his foot is one of the park's most popular figures.",
+  "says": "Sinnataggen (Angry Boy), one of the most popular sculptures in the park",
+  "sources": [
+   "https://snl.no/Vigelandsparken",
+   "https://en.wikipedia.org/wiki/Frogner_Park"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.7.about"
+  ],
+  "covers": "It is open day and night, free of charge.",
+  "says": "the park is always open; open to the public at all times",
+  "sources": [
+   "https://www.vigeland.museum.no/en/vigelandpark",
+   "https://en.wikipedia.org/wiki/Frogner_Park"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.8.name",
+   "wonders.8.native.text",
+   "wonders.8.location"
+  ],
+  "says": "Trolltunga, above the north side of the lake Ringedalsvatnet, about 17 km from Odda",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Trolltunga",
+   "https://snl.no/Trolltunga"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.8.native.simpleEn",
+   "wonders.8.native.simpleRu"
+  ],
+  "says": "troll; tunge /²tʊŋːə/",
+  "rule": "stress normally on the first syllable; in compounds the main stress is on the first part; exceptions are nearly always loanwords",
+  "sources": [
+   "https://en.wiktionary.org/wiki/tunge",
+   "https://snl.no/norsk"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.8.lat",
+   "wonders.8.lon"
+  ],
+  "says": "60.13318, 6.75472",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Trolltunga"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.8.keyFact"
+  ],
+  "says": "about 700 m above the lake",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Trolltunga"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.8.about"
+  ],
+  "covers": "The 'Troll's Tongue' is a narrow ledge of rock that juts straight out from a mountainside high above a lake.",
+  "says": "\"Troll tongue\"; juts horizontally out from the mountain, about 700 m above Ringedalsvatnet",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Trolltunga"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.8.about"
+  ],
+  "covers": "Reaching it takes a long, hard hike of about 27 km there and back, usually 10 to 12 hours.",
+  "says": "27 km round trip; 10–12 hours",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Trolltunga"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.8.about"
+  ],
+  "covers": "Photos of people standing on its tip, shared online, made it one of Norway's most famous sights in the 2010s.",
+  "says": "widely publicised photos of people on it; fewer than 800 hikers a year until 2010, more than 80,000 in 2016; a national icon",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Trolltunga"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.8.about"
+  ],
+  "covers": "The hike is only safe without a guide from about June to September.",
+  "says": "summer season 1 June to 30 September; a guided tour is recommended from October to the end of May",
+  "sources": [
+   "https://www.trolltunga.com/"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.9.name",
+   "wonders.9.native.text",
+   "wonders.9.location"
+  ],
+  "says": "Oslo Opera House (Operahuset), in Bjørvika in central Oslo, at the head of the Oslofjord",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Oslo_Opera_House",
+   "https://no.wikipedia.org/wiki/Operahuset_i_Oslo"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.9.native.simpleEn",
+   "wonders.9.native.simpleRu"
+  ],
+  "says": "opera [o:´pəra], hus [hu:s]",
+  "sources": [
+   "https://naob.no/ordbok/opera",
+   "https://naob.no/ordbok/hus"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.9.lat",
+   "wonders.9.lon"
+  ],
+  "says": "59.90694, 10.75361",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Oslo_Opera_House"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.9.built"
+  ],
+  "says": "construction started in 2003; opened on 12 April 2008",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Oslo_Opera_House",
+   "https://no.wikipedia.org/wiki/Operahuset_i_Oslo"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.9.builtBy"
+  ],
+  "says": "architect Snøhetta",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Oslo_Opera_House"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.9.about"
+  ],
+  "covers": "Home of the Norwegian National Opera and Ballet",
+  "says": "home of the Norwegian National Opera and Ballet",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Oslo_Opera_House"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.9.about"
+  ],
+  "covers": "the building rises from the Oslofjord like an iceberg of white marble and granite",
+  "says": "covered with Carrara marble and white granite, appears to rise from the water; the roof resembles an iceberg",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Oslo_Opera_House",
+   "https://no.wikipedia.org/wiki/Operahuset_i_Oslo"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.9.about"
+  ],
+  "covers": "Its sloping roof is open to everyone: people walk up it to look out over the city and the fjord",
+  "says": "the roof angles to ground level, inviting pedestrians to walk up and enjoy the views of Oslo",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Oslo_Opera_House"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.9.about"
+  ],
+  "covers": "Designed by the Oslo architects Snøhetta, it opened in 2008",
+  "says": "Snøhetta, founded in Oslo; opened 12 April 2008",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Oslo_Opera_House",
+   "https://en.wikipedia.org/wiki/Sn%C3%B8hetta_(company)"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.9.about"
+  ],
+  "covers": "won the European Union's top architecture prize, the Mies van der Rohe Award, in 2009",
+  "says": "2009 European Union Prize for Contemporary Architecture (Mies van der Rohe Award)",
+  "sources": [
+   "https://en.wikipedia.org/wiki/European_Union_Prize_for_Contemporary_Architecture"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "dishes.0.name",
+   "dishes.0.native.text"
+  ],
+  "says": "fårikål, \"mutton in cabbage\", a stew",
+  "sources": [
+   "https://en.wikipedia.org/wiki/F%C3%A5rik%C3%A5l"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "dishes.0.native.simpleEn",
+   "dishes.0.native.simpleRu"
+  ],
+  "says": "ˈfòːrɪkɔɫ; [få:´rikål]",
+  "sources": [
+   "https://en.wikipedia.org/wiki/F%C3%A5rik%C3%A5l",
+   "https://naob.no/ordbok/f%C3%A5rik%C3%A5l"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "dishes.0.about"
+  ],
+  "covers": "Lamb or mutton on the bone, simmered for hours with cabbage and whole black peppercorns, served with boiled potatoes.",
+  "says": "mutton with bone, cabbage and whole black pepper, cooked for several hours, served with boiled potatoes",
+  "sources": [
+   "https://en.wikipedia.org/wiki/F%C3%A5rik%C3%A5l",
+   "https://snl.no/f%C3%A5rik%C3%A5l"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "dishes.0.about"
+  ],
+  "covers": "Voted Norway's national dish, it has its own day in September.",
+  "says": "voted national dish in 1972 and 2014; its day is the last Thursday in September",
+  "sources": [
+   "https://snl.no/f%C3%A5rik%C3%A5l",
+   "https://en.wikipedia.org/wiki/F%C3%A5rik%C3%A5l"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "dishes.1.name",
+   "dishes.1.native.text"
+  ],
+  "says": "kjøttkaker, meat cakes, served in brown sauce",
+  "sources": [
+   "https://no.wikipedia.org/wiki/Kj%C3%B8ttkake"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "dishes.1.native.simpleEn",
+   "dishes.1.native.simpleRu"
+  ],
+  "says": "/ˈçœtːˌkɑːkə/",
+  "sources": [
+   "https://en.wiktionary.org/wiki/kj%C3%B8ttkake"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "dishes.1.about"
+  ],
+  "covers": "Large, flattened meatballs in a thick brown gravy, eaten with boiled potatoes, mashed peas and lingonberry jam",
+  "says": "served in brown sauce with boiled potatoes, pea or cabbage stew, often with lingonberry jam",
+  "sources": [
+   "https://no.wikipedia.org/wiki/Kj%C3%B8ttkake"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "dishes.1.about"
+  ],
+  "covers": "everyday home cooking",
+  "says": "many have regarded kjøttkaker as everyday food",
+  "sources": [
+   "https://no.wikipedia.org/wiki/Kj%C3%B8ttkake"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "dishes.2.name",
+   "dishes.2.native.text"
+  ],
+  "says": "lutefisk",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Lutefisk"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "dishes.2.native.simpleEn",
+   "dishes.2.native.simpleRu"
+  ],
+  "says": "ˈlʉ̂ːtəˌfɪsk",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Lutefisk"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "dishes.2.about"
+  ],
+  "covers": "Dried cod soaked in lye until it turns soft and jelly-like, then served at Christmas with bacon, mashed peas and potatoes.",
+  "says": "dried cod pickled in lye, jelly-like; eaten at Christmas with boiled potatoes, mashed green peas and bacon",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Lutefisk",
+   "https://snl.no/lutefisk"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "extras.sport"
+  ],
+  "covers": "Cross-country skiing: Norway has won more Winter Olympic medals than any other present-day country (East and West Germany added to Germany give more).",
+  "says": "cross-country skiing among the popular sports; Norway leads the all-time Winter medal record; with defunct states included, Germany leads, followed by Norway",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Norway",
+   "https://en.wikipedia.org/wiki/Winter_Olympic_Games"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "extras.sport"
+  ],
+  "covers": "Football is the most popular team sport.",
+  "says": "association football is the most popular sport in terms of active membership",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Norway"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "extras.contribution"
+  ],
+  "covers": "The aerosol spray can, for which the engineer Erik Rotheim applied for a patent in 1926",
+  "says": "applied in October 1926; patent granted 24 June 1929",
+  "sources": [
+   "https://snl.no/Erik_Rotheim",
+   "https://snl.no/sprayboks"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "extras.contribution"
+  ],
+  "covers": "the cheese slicer, patented by Thor Bjørklund in 1925",
+  "says": "patented the cheese slicer on 27 February 1925",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Thor_Bj%C3%B8rklund"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "recent.asOf"
+  ],
+  "says": "the newest page used is dated 7 December 2026",
+  "sources": [
+   "https://www.thestar.com.my/news/world/2026/12/07/norway-government-secures-backing-for-its-budget-averting-collapse-norwegian-media-report"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "recent.items.0"
+  ],
+  "covers": "February 2026: Norway topped the Winter Olympics medal table again, with 18 gold medals and 41 in all, both records for one Winter Games.",
+  "says": "Norway first with 18 gold and 41 medals in all, both records",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2026_Winter_Olympics_medal_table",
+   "https://en.wikipedia.org/wiki/Norway_at_the_2026_Winter_Olympics"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "recent.items.2"
+  ],
+  "covers": "28 August 2026: King Harald V died aged 89.",
+  "says": "King Harald V died on 28 August 2026, aged 89",
+  "sources": [
+   "https://www.npr.org/2026/08/28/nx-s1-5947778/norways-king-harald-v-dies-king-haakon-viii",
+   "https://en.wikipedia.org/wiki/Harald_V"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "recent.items.2"
+  ],
+  "covers": "His son became King Haakon VIII and took the oath to the Constitution on 1 September.",
+  "says": "the king swore the oath of allegiance to the Constitution on 1 September 2026",
+  "sources": [
+   "https://www.euronews.com/2026/09/01/so-help-me-god-norways-king-haakon-viii-swears-oath-of-allegiance-to-constitution"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "recent.items.1"
+  ],
+  "covers": "July 2026: the men's football team reached the World Cup quarter-finals for the first time and lost 2–1 to England after extra time.",
+  "says": "first quarter-final; lost 2–1 to England after extra time on 11 July 2026",
+  "sources": [
+   "https://www.npr.org/2026/07/11/nx-s1-5890169/2026-world-cup-fifa-england-norway-quarterfinal",
+   "https://www.thelocal.no/20260712/norway-fall-to-england-in-world-cup-quarter-finals",
+   "https://en.wikipedia.org/wiki/Norway_national_football_team"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "gov:system"
+  ],
+  "says": "constitutional monarchy with a parliamentary system of government",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Norway",
+   "https://en.wikipedia.org/wiki/Politics_of_Norway"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "gov:summary"
+  ],
+  "covers": "The King is head of state with ceremonial duties.",
+  "says": "the functions of the king are mainly ceremonial",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Politics_of_Norway"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "gov:summary"
+  ],
+  "covers": "Real power lies with the Prime Minister and the government, who answer to the Storting (parliament).",
+  "says": "executive power is exercised by the Council of State led by the prime minister, who depends on the confidence of the Storting",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Politics_of_Norway",
+   "https://en.wikipedia.org/wiki/Monarchy_of_Norway"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "gov:summary"
+  ],
+  "covers": "King Harald V died on 28 August 2026 and his son became King Haakon VIII.",
+  "says": "King Harald V died on 28 August 2026; his son became King Haakon VIII",
+  "sources": [
+   "https://www.npr.org/2026/08/28/nx-s1-5947778/norways-king-harald-v-dies-king-haakon-viii",
+   "https://en.wikipedia.org/wiki/Haakon_VIII"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "gov:leaders.0.role",
+   "gov:leaders.0.name",
+   "gov:leaders.0.native.text",
+   "gov:leaders.0.since",
+   "gov:leaders.0.headOf"
+  ],
+  "says": "Haakon VIII, King of Norway since 28 August 2026; head of state",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Haakon_VIII"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "gov:leaders.0.ru"
+  ],
+  "says": "Хокон VIII",
+  "sources": [
+   "https://ru.wikipedia.org/wiki/%D0%A5%D0%BE%D0%BA%D0%BE%D0%BD_VIII"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "gov:leaders.0.power"
+  ],
+  "covers": "Head of state.",
+  "says": "the king serves as the head of state",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Politics_of_Norway"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "gov:leaders.0.power"
+  ],
+  "covers": "opens the Storting",
+  "says": "the King is required by Article 74 of the constitution to preside over the opening of the Storting",
+  "sources": [
+   "https://en.wikipedia.org/wiki/State_Opening_of_Parliament"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "gov:leaders.0.power"
+  ],
+  "covers": "receives the government's decisions in the Council of State and represents Norway abroad",
+  "says": "the Council of State meets under the king's chairmanship; he receives and sends envoys and hosts state visits; his role is ceremonial and representative",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Monarchy_of_Norway",
+   "https://en.wikipedia.org/wiki/Politics_of_Norway"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "gov:leaders.1.role",
+   "gov:leaders.1.name",
+   "gov:leaders.1.native.text",
+   "gov:leaders.1.since",
+   "gov:leaders.1.headOf",
+   "gov:leaders.1.main"
+  ],
+  "says": "Jonas Gahr Støre, Prime Minister since 14 October 2021; still in office in December 2026",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Jonas_Gahr_St%C3%B8re",
+   "https://en.wikipedia.org/wiki/St%C3%B8re_cabinet",
+   "https://www.thestar.com.my/news/world/2026/12/07/norway-government-secures-backing-for-its-budget-averting-collapse-norwegian-media-report"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "gov:leaders.1.ru"
+  ],
+  "says": "Стёре, Йонас Гар",
+  "sources": [
+   "https://ru.wikipedia.org/wiki/%D0%A1%D1%82%D1%91%D1%80%D0%B5,_%D0%99%D0%BE%D0%BD%D0%B0%D1%81_%D0%93%D0%B0%D1%80"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "gov:leaders.1.native.simpleEn",
+   "gov:leaders.1.native.simpleRu"
+  ],
+  "says": "ˈjùːnɑs gɑː ˈʂtø̂ːrə",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Jonas_Gahr_St%C3%B8re"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "gov:leaders.1.power"
+  ],
+  "covers": "Head of government.",
+  "says": "the cabinet is led by the prime minister, who is appointed as the one able to form a government",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Politics_of_Norway"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "gov:leaders.1.power"
+  ],
+  "covers": "Leads the Cabinet and sets policy.",
+  "says": "the prime minister leads the cabinet, which exercises executive power",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Politics_of_Norway"
+  ],
+  "opened": "2026-12-23"
+ }
 ]

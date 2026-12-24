@@ -163,7 +163,7 @@
     "year": 2026,
     "source": "Central Statistics Office (CSO), Population and Migration Estimates, April 2026"
   },
-  "areaKm2": 70273,
+  "areaKm2": 70265,
   "borders": [
     "GBR"
   ],
@@ -175,7 +175,7 @@
     },
     {
       "date": "1845–1852",
-      "event": "The Great Famine: about one million people die while Ireland is part of the UK, and over a million emigrate; the population falls from almost 8.2 million in 1841 to 6.5 million in 1851"
+      "event": "The Great Famine: about one million people die, by most historians' estimates (the range is 775,000 to 1.5 million), while Ireland is part of the UK, and over a million emigrate; the population falls from almost 8.2 million in 1841 to under 6.6 million in 1851"
     },
     {
       "date": "Easter 1916",
@@ -192,7 +192,7 @@
   ],
   "nationalDay": "17 March (St Patrick's Day)",
   "flag": {
-    "meaning": "Green stands for the Gaelic, mostly Catholic tradition and orange for Protestants, followers of William of Orange. The white in the middle stands for a lasting peace between them. It was first flown by the Young Irelanders in 1848.",
+    "meaning": "Green stands for the Gaelic, mostly Catholic tradition and orange for Protestants, followers of William of Orange. The white in the middle stands for a lasting peace between them. The Young Irelanders made it widely known in 1848, but the three colours were already seen together in 1830.",
     "adopted": "1937 (in the constitution; national flag since 1916–19)"
   },
   "coatOfArms": {
@@ -261,16 +261,16 @@
       "icon": "🧪"
     },
     {
-      "item": "Medical devices",
-      "icon": "🩺"
-    },
-    {
       "item": "Computer chips & electronics",
       "icon": "💻"
     },
     {
       "item": "Beef, dairy & drinks",
       "icon": "🐄"
+    },
+    {
+      "item": "Medical devices",
+      "icon": "🩺"
     }
   ],
   "economySummary": "A small, very open economy where many US pharmaceutical and technology companies, such as Pfizer, Apple and Google, have their European bases; farming, food and tourism also matter.",
@@ -281,7 +281,7 @@
     },
     {
       "name": "Other Christian",
-      "percent": 6
+      "percent": 7
     },
     {
       "name": "Muslim",
@@ -289,7 +289,7 @@
     },
     {
       "name": "Other",
-      "percent": 2
+      "percent": 1
     },
     {
       "name": "No religion",
@@ -334,8 +334,8 @@
       "name": "River Shannon",
       "native": {
         "text": "an tSionainn",
-        "simpleEn": "un TYUN-in",
-        "simpleRu": "ан ТЮ́-нин",
+        "simpleEn": "un TYIN-in",
+        "simpleRu": "ан ТИ́-нин",
         "audio": "IRL/audio/an-tsionainn-e89766.m4a",
         "audioBy": "Computer voice (Microsoft)"
       },
@@ -356,8 +356,8 @@
       "name": "Lough Corrib",
       "native": {
         "text": "Loch Coirib",
-        "simpleEn": "lokh KOR-ib",
-        "simpleRu": "лох КО́-риб",
+        "simpleEn": "lokh KER-ib",
+        "simpleRu": "лох КЕ́-риб",
         "audio": "IRL/audio/loch-coirib-1b235f.m4a",
         "audioBy": "Computer voice (Microsoft)"
       },
@@ -375,7 +375,7 @@
         "source": "https://commons.wikimedia.org/wiki/File:View_on_Lough_Corrib,_south_of_Clonbur.jpg"
       }
     },
-    "climate": "Mild, damp and changeable all year, warmed by the Gulf Stream: cool summers, winters that rarely freeze, and frequent rain, especially in the west."
+    "climate": "Mild, damp and changeable all year, warmed by the Gulf Stream: cool summers, winters with frost but seldom severe cold, and frequent rain, especially in the west."
   },
   "people": {
     "artists": [
@@ -383,15 +383,16 @@
         "name": "Daniel Maclise",
         "native": {
           "text": "Daniel Maclise",
-          "simpleEn": "DAN-yul muh-KLEES",
-          "simpleRu": "ДЭ́-ньел ма-КЛИ́С",
+          "simpleEn": "dan-yul muh-klees",
+          "simpleRu": "дэ-ньел ма-клис",
           "lang": "en",
           "audio": "IRL/audio/daniel-maclise-af5f34.m4a",
-          "audioBy": "Computer voice (Microsoft)"
+          "audioBy": "Computer voice (Microsoft)",
+          "stressUnknown": true
         },
         "years": "1806–1870",
         "knownFor": "Victorian history painter of Irish and British legends",
-        "about": "Born in Cork, the son of a Scottish soldier turned shoemaker, Maclise first won attention when a sketch he made of Sir Walter Scott became a popular print. He moved to London and became one of the leading history painters of Victorian Britain and a close friend of Charles Dickens. His huge Marriage of Strongbow and Aoife shows the Norman conquest of Ireland as a national tragedy. He also painted vast murals in the Palace of Westminster, including The Death of Nelson.",
+        "about": "Born in Cork, the son of a Scottish soldier turned shoemaker, Maclise first won attention when a sketch he made of Sir Walter Scott became a popular print. He moved to London and became one of the leading history painters of Victorian Britain and a close friend of Charles Dickens. His huge Marriage of Strongbow and Aoife sets the victorious Normans against the defeated Irish. He also painted vast murals in the Palace of Westminster, including The Death of Nelson.",
         "portrait": {
           "commons": "File:Edward Matthew Ward (1816-1879) - Daniel Maclise - NPG 616 - National Portrait Gallery.jpg",
           "file": "IRL/edward-matthew-ward-1816-1879-daniel-maclise-npg-6-dc8c80.webp",
@@ -470,15 +471,16 @@
         "name": "John Lavery",
         "native": {
           "text": "John Lavery",
-          "simpleEn": "JON LAY-vuh-ree",
-          "simpleRu": "ДЖО́Н ЛЕ́Й-ве-ри",
+          "simpleEn": "jon lay-vuh-ree",
+          "simpleRu": "джон лей-ве-ри",
           "lang": "en",
           "audio": "IRL/audio/john-lavery-9893bb.m4a",
-          "audioBy": "Computer voice (Microsoft)"
+          "audioBy": "Computer voice (Microsoft)",
+          "stressUnknown": true
         },
         "years": "1856–1941",
         "knownFor": "Portrait painter whose wife Hazel became the face of Irish banknotes",
-        "about": "Born in Belfast and orphaned young, Lavery trained in Glasgow and Paris and became one of the most sought-after portrait painters in London. He was an official war artist in the First World War. During the Irish struggle for independence he painted leaders on both sides, including Michael Collins. His portrait of his American wife Hazel as Kathleen Ní Houlihan, a symbol of Ireland, appeared on Irish banknotes for some fifty years.",
+        "about": "Born in Belfast and orphaned young, Lavery trained in Glasgow and Paris and became one of the most sought-after portrait painters in London. He was an official war artist in the First World War. He painted leading figures from opposing sides of Irish politics, among them the unionist Edward Carson and Michael Collins. His portrait of his American wife Hazel as Kathleen Ní Houlihan, a symbol of Ireland, appeared on Irish banknotes for some fifty years.",
         "portrait": {
           "commons": "File:Unknown photographer - Portrait of Sir John Lavery (cropped).jpg",
           "file": "IRL/unknown-photographer-portrait-of-sir-john-lavery-c-0d2665.webp",
@@ -557,11 +559,12 @@
         "name": "Mainie Jellett",
         "native": {
           "text": "Mainie Jellett",
-          "simpleEn": "MAY-nee JEL-it",
-          "simpleRu": "МЕ́Й-ни ДЖЕ́-лет",
+          "simpleEn": "may-nee jel-it",
+          "simpleRu": "мей-ни дже-лет",
           "lang": "en",
           "audio": "IRL/audio/mainie-jellett-36d708.m4a",
-          "audioBy": "Computer voice (Microsoft)"
+          "audioBy": "Computer voice (Microsoft)",
+          "stressUnknown": true
         },
         "years": "1897–1944",
         "knownFor": "Pioneer of abstract, modern art in Ireland",
@@ -595,7 +598,7 @@
           {
             "commons": "File:Achill Horses P6001.jpg",
             "title": "Achill Horses",
-            "year": 1939,
+            "year": "1941",
             "file": "IRL/achill-horses-p6001-dd727f.webp",
             "thumb": "IRL/achill-horses-p6001-dd727f-thumb.webp",
             "width": 960,
@@ -659,7 +662,7 @@
           "audioBy": "Computer voice (Microsoft)"
         },
         "years": "1865–1939",
-        "knownFor": "Ireland's national poet, Nobel Prize 1923",
+        "knownFor": "Poet who led the Irish Literary Revival, Nobel Prize 1923",
         "about": "Yeats grew up between Dublin, London and his mother's county of Sligo, whose lakes and mountains fill his poems. He led the Irish Literary Revival, turning Irish myths and folklore into modern poetry, and with Lady Gregory and others founded the Abbey Theatre, Ireland's national theatre, in 1904. His poem Easter, 1916, with its line 'A terrible beauty is born', marked the Rising. In 1923 he became the first Irish winner of the Nobel Prize in Literature, and he served as a senator of the new Irish Free State.",
         "portrait": {
           "commons": "File:William Butler Yeats by George Charles Beresford.jpg",
@@ -818,7 +821,7 @@
         },
         "years": "1931–1971",
         "knownFor": "Led the revival of Irish traditional music in the 1960s",
-        "about": "Born John Reidy in Cork, Ó Riada changed the sound of Irish music. His orchestral score for the film Mise Éire (1959), built on old Irish airs, became a national sensation. With his group Ceoltóirí Chualann he brought traditional music from the kitchen to the concert hall; its members went on to form The Chieftains. He moved to the Irish-speaking village of Cúil Aodha in County Cork, where his Mass in Irish is still sung. He died at only 40.",
+        "about": "Born John Reidy in Cork, Ó Riada changed the sound of Irish music. His orchestral score for the film Mise Éire (1959), which blended traditional Irish music with the classical orchestra, made him famous. With his group Ceoltóirí Chualann he brought traditional music from the kitchen to the concert hall; its members went on to form The Chieftains. He moved to the Irish-speaking village of Cúil Aodha in County Cork, where his Mass in Irish is still sung. He died at only 40.",
         "portrait": null,
         "works": [
           {
@@ -874,7 +877,7 @@
         },
         "years": "1775–1847",
         "knownFor": "'The Liberator', who won Catholic Emancipation",
-        "about": "A Catholic lawyer from County Kerry, O'Connell built Ireland's first mass political movement, funded by a 'Catholic rent' of a penny a month from ordinary people. His campaign forced the British government to grant Catholic Emancipation in 1829, letting Catholics sit in Parliament. He then campaigned to repeal the Union with Britain through huge peaceful 'monster meetings', and rejected violence all his life. Dublin's main street, O'Connell Street, is named after him.",
+        "about": "A Catholic lawyer from County Kerry, O'Connell built Ireland's first mass political movement, funded by a 'Catholic rent' of a penny a month from ordinary people. His campaign forced the British government to grant Catholic Emancipation in 1829, letting Catholics sit in Parliament. He then campaigned to repeal the Union with Britain through huge peaceful 'monster meetings', and rejected violence as a political weapon. Dublin's main street, O'Connell Street, is named after him.",
         "portrait": {
           "commons": "File:Daniel O'Connell.png",
           "file": "IRL/daniel-o-connell-14f237.webp",
@@ -928,7 +931,7 @@
         },
         "years": "born 1949",
         "knownFor": "Directed My Left Foot and In the Name of the Father",
-        "about": "A Dubliner who started out in theatre, Sheridan made his name with My Left Foot (1989), the true story of the writer and painter Christy Brown, who had cerebral palsy; it won Oscars for Daniel Day-Lewis and Brenda Fricker. In the Name of the Father (1993), about the wrongly convicted Guildford Four, won the Golden Bear in Berlin. His films are known for powerful acting and family stories, and have earned him six Oscar nominations.",
+        "about": "A Dubliner who started out in theatre, Sheridan made his name with My Left Foot (1989), the true story of the writer and painter Christy Brown, who had cerebral palsy; it won Oscars for Daniel Day-Lewis and Brenda Fricker. In the Name of the Father (1993), about the wrongly convicted Guildford Four, won the Golden Bear in Berlin. Several actors have won Oscars or been nominated under his direction, and he has six Oscar nominations himself.",
         "portrait": {
           "commons": "File:Jim Sheridan, personal interview with Pavel Bednařík.jpg",
           "file": "IRL/jim-sheridan-personal-interview-with-pavel-bednari-9961ac.webp",
@@ -1063,10 +1066,10 @@
       },
       "type": "nature",
       "natural": true,
-      "lat": 52.9361,
-      "lon": -9.4708,
+      "lat": 52.9718,
+      "lon": -9.4263,
       "location": "on the Atlantic coast of County Clare, between Doolin and Liscannor",
-      "about": "Sheer cliffs of shale and sandstone rise straight out of the Atlantic for about 14 km along the coast of County Clare. On a clear day you can see the Aran Islands and the mountains of Connemara. O'Brien's Tower, built in 1835 near the highest point, was a viewing point for Victorian visitors. Puffins and other seabirds nest on the ledges. With over a million visitors a year, the cliffs are one of Ireland's most visited sights.",
+      "about": "Sheer cliffs of shale and sandstone rise straight out of the Atlantic for about 14 km along the coast of County Clare. On a clear day you can see the Aran Islands and the mountains of Connemara. O'Brien's Tower, built in 1835 near the highest point, was put up as a viewing point for tourists. Puffins and other seabirds nest on the ledges. With over a million visitors a year, the cliffs are one of Ireland's most visited sights.",
       "built": null,
       "builtBy": null,
       "keyFact": "Up to 214 m high, running for about 14 km",
@@ -1140,7 +1143,7 @@
       "lat": 53.3439,
       "lon": -6.2567,
       "location": "at Trinity College, in the centre of Dublin",
-      "about": "The Book of Kells, made by monks around 800 AD, is a richly decorated Latin copy of the four Gospels and the masterpiece of Celtic art, with swirling knots, animals and figures in brilliant colours. It is displayed at Trinity College, Ireland's oldest university, founded in 1592. Visitors then enter the Long Room of the Old Library, a 65-metre hall lined with some 200,000 old books under a wooden barrel-vaulted ceiling.",
+      "about": "The Book of Kells, made by monks around 800 AD, is a richly decorated Latin copy of the four Gospels and the masterpiece of Celtic art, with swirling knots, animals and figures in brilliant colours. It is displayed at Trinity College, Ireland's oldest university, founded in 1592. Visitors then enter the Long Room of the Old Library, a 65-metre hall under a barrel-vaulted ceiling. It normally holds some 200,000 old books, but most have been taken out while the building is restored.",
       "built": "Book c. 800; Old Library 1712–1732",
       "builtBy": "Monks of St Columba's order; library by architect Thomas Burgh",
       "keyFact": null,
@@ -1261,7 +1264,7 @@
       "lat": 52.021,
       "lon": -9.5066,
       "location": "beside the town of Killarney, County Kerry, on the Ring of Kerry",
-      "about": "Ireland's first national park, created in 1932 when the Muckross estate was given to the nation. Its three lakes lie among mountains, ancient oak and yew woods and waterfalls. It is home to Ireland's only native herd of wild red deer, and the 15th-century Ross Castle and Victorian Muckross House stand on the shores. The park lies on the Ring of Kerry, the country's most famous scenic drive.",
+      "about": "Ireland's first national park, created in 1932 when the Muckross estate was given to the nation. Its three lakes lie among mountains, ancient oak and yew woods and waterfalls. It is home to Ireland's only native herd of wild red deer, and the 15th-century Ross Castle and Victorian Muckross House stand on the shores. The park lies on the Ring of Kerry, a 179 km circular route popular with tourists.",
       "built": null,
       "builtBy": null,
       "keyFact": "About 103 km², with mountains up to 842 m",
@@ -1297,8 +1300,8 @@
       "natural": false,
       "lat": 53.0103,
       "lon": -6.3275,
-      "location": "in a valley of the Wicklow Mountains, about an hour's drive south of Dublin",
-      "about": "In this glacial 'valley of two lakes', St Kevin founded a monastery in the 6th century that became one of Ireland's great centres of learning and pilgrimage. Its ruins include a 30-metre round tower, a cathedral and the little stone church known as St Kevin's Kitchen. The monastery flourished for some six hundred years. Today walking trails lead along the lakes and up into the surrounding hills.",
+      "location": "in a valley of the Wicklow Mountains, about 50 km south of Dublin",
+      "about": "In this glacial 'valley of two lakes', St Kevin founded a monastery in the 6th century that became one of Ireland's great centres of learning and worship. Its ruins include a 30-metre round tower, a cathedral and the little stone church known as St Kevin's Kitchen. The monastery flourished for some six hundred years. Today walking trails lead along the lakes and up into the surrounding hills.",
       "built": "6th century onwards (most ruins 10th–12th centuries)",
       "builtBy": "St Kevin and his monastic community",
       "keyFact": null,
@@ -1417,13 +1420,13 @@
       },
       "type": "nature",
       "natural": true,
-      "lat": 53.5511,
-      "lon": -9.9447,
+      "lat": 53.5,
+      "lon": -9.75,
       "location": "on the Atlantic coast of County Galway, west of Lough Corrib",
       "about": "A wild region of bogs, lakes, rocky shores and the quartzite peaks of the Twelve Bens. Much of it is Gaeltacht, where Irish is still the everyday language. The hardy Connemara pony comes from here, and on a lake shore stands Kylemore Abbey, a Victorian castle that has been home to Benedictine nuns since 1920. Connemara National Park protects part of the mountains and bogland.",
       "built": null,
       "builtBy": null,
-      "keyFact": "Connemara National Park covers about 30 km²",
+      "keyFact": "Connemara National Park covers about 20 km²",
       "unesco": {
         "listed": false,
         "year": null
@@ -1522,15 +1525,22 @@
     }
   ],
   "extras": {
-    "sport": "Gaelic football and hurling, ancient Irish games run by the Gaelic Athletic Association; rugby and football are also very popular",
-    "contribution": "Halloween: its customs grew from Samhain, the old Celtic festival marking the start of winter, and Irish emigrants took them to America"
+    "sport": "Hurling, a game of ancient Irish origin, and Gaelic football, both run by the Gaelic Athletic Association; rugby and football are also very popular",
+    "contribution": "Halloween: many of its customs are thought to come from Samhain, the old Celtic festival marking the start of winter, and Irish and Scottish emigrants took them to North America"
   },
   "sources": [
     "CSO Ireland, Population and Migration Estimates April 2026 (country population)",
     "CSO Census 2022 via citypopulation.de and Wikipedia (Dublin City, Cork City and Galway City council areas; Limerick city and suburbs built-up area)",
     "CSO Census 2022 Profile 5 (religion, ethnic groups), cross-checked with Wikipedia: Religion in the Republic of Ireland",
-    "CIA World Factbook (area)",
+    "CSO Ireland, census table F1011 (area)",
     "Wikidata (coordinates, heights, areas, picture choices)",
     "Wikipedia (cross-checking; Irish IPA for Éire, Dublin, Cork, Limerick, Galway, Carrauntoohil, Rock of Cashel, Skellig Michael, Connemara, colcannon, O'Carolan, Ó Riada, the anthem)"
-  ]
+  ],
+  "recent": {
+    "asOf": "December 2026",
+    "items": [
+      "From 1 July to 31 December 2026 Ireland holds the rotating presidency of the Council of the European Union.",
+      "On 5 December 2026 the women's football team beat Poland 2–0 in Dublin (3–0 over two matches) before a record crowd of 50,549, and qualified for a second World Cup in a row."
+    ]
+  }
 }

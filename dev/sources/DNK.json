@@ -1,14 +1,4092 @@
 [
-  {
-    "paths": [
-      "gov:leaders.0.native.simpleEn",
-      "gov:leaders.0.native.simpleRu"
-    ],
-    "says": "Frederik /freðrek/, [ˈfʁæðˀˌʁæɡ̊]; tiende 'tenth' /tiːənə/",
-    "sources": [
-      "https://en.wiktionary.org/wiki/Frederik",
-      "https://en.wiktionary.org/wiki/tiende"
-    ],
-    "opened": "2026-12-23"
-  }
+ {
+  "paths": [
+   "gov:leaders.0.native.simpleEn",
+   "gov:leaders.0.native.simpleRu"
+  ],
+  "says": "Frederik /freðrek/, [ˈfʁæðˀˌʁæɡ̊]; tiende 'tenth' /tiːənə/",
+  "sources": [
+   "https://en.wiktionary.org/wiki/Frederik",
+   "https://en.wiktionary.org/wiki/tiende"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "names.en",
+   "names.official",
+   "names.native.0.language",
+   "names.native.0.script",
+   "names.native.0.latin",
+   "names.native.0.ipa",
+   "languages.0",
+   "capitals.0.name",
+   "tld",
+   "official:en",
+   "official:native.0.text"
+  ],
+  "says": "Denmark (Danish: Danmark [ˈtænmɑk]), officially the Kingdom of Denmark (Kongeriget Danmark); capital Copenhagen; language Danish; internet .dk",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Denmark"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "names.ru",
+   "official:ru"
+  ],
+  "says": "Дания, официально Королевство Дания",
+  "sources": [
+   "https://ru.wikipedia.org/wiki/%D0%94%D0%B0%D0%BD%D0%B8%D1%8F"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "names.native.0.simpleEn",
+   "names.native.0.simpleRu"
+  ],
+  "says": "Danmark [ˈtænmɑk]",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Denmark"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "official:native.0.simpleEn",
+   "official:native.0.simpleRu"
+  ],
+  "says": "Kongeriget Danmark [ˈkʰɔŋəʁiːð̩ ˈtænmɑk]; kongerige [ˈkʰʌŋəˌʁiːə]",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Denmark",
+   "https://en.wiktionary.org/wiki/kongerige"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "hook"
+  ],
+  "covers": "Land of Vikings, Lego and hygge, where nowhere is more than about 50 km from the sea",
+  "says": "No point in Denmark is more than 52 km from the coast; Denmark is a homeland of the Vikings; the Lego Group is based in Billund; hygge is a word for cosy contentment and a core part of Danish culture",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Geography_of_Denmark",
+   "https://snl.no/Danmarks_geografi",
+   "https://en.wikipedia.org/wiki/Lego",
+   "https://en.wikipedia.org/wiki/Hygge",
+   "https://en.wikipedia.org/wiki/Jelling_stones"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "capitals.0.native.text"
+  ],
+  "says": "Danish: København",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Copenhagen"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "capitals.0.native.simpleEn",
+   "capitals.0.native.simpleRu"
+  ],
+  "says": "København [kʰøpm̩ˈhɑwˀn]",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Copenhagen"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "capitals.0.lat",
+   "capitals.0.lon"
+  ],
+  "says": "55.67611, 12.56889",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q1748"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "capitals.0.population",
+   "capitals.0.year"
+  ],
+  "says": "København 671,714 on 1 January 2026, the figure for Copenhagen Municipality itself; the whole capital area 1,408,575",
+  "sources": [
+   "https://www.bolius.dk/de-10-stoerste-byer-i-danmark-27946",
+   "https://da.wikipedia.org/wiki/Danmarks_største_byer"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "capitals.0.location"
+  ],
+  "covers": "east coast of Zealand, on the Øresund strait facing Sweden",
+  "says": "Situated on the islands of Zealand and Amager, separated from Malmö, Sweden, by the Øresund strait",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Copenhagen"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "capitals.0.founded"
+  ],
+  "says": "Bishop Absalon built a castle in 1167 on a small island",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Christiansborg_Palace",
+   "https://en.wikipedia.org/wiki/Copenhagen"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "capitals.0.about"
+  ],
+  "covers": "Copenhagen began as a fishing village.",
+  "says": "Originally a Viking fishing village established in the 10th century",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Copenhagen"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "capitals.0.about"
+  ],
+  "covers": "In 1167 Bishop Absalon built a castle here, on the islet where Christiansborg Palace, the seat of parliament, now stands.",
+  "says": "Absalon's Castle was built in 1167 on Slotsholmen; Christiansborg Palace, seat of the Danish Parliament, stands on the islet",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Christiansborg_Palace"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "capitals.0.about"
+  ],
+  "covers": "Its name means 'merchants' harbour', and it became the royal capital in the 15th century.",
+  "says": "The name means 'merchants' harbour'; Copenhagen became the capital of Denmark in the early 15th century",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Copenhagen",
+   "https://da.wikipedia.org/wiki/København"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "capitals.0.about"
+  ],
+  "covers": "Today it is known for the colourful old harbour at Nyhavn, Tivoli Gardens, the Little Mermaid statue, its clean harbour baths and its bicycles: cycling is the everyday way to get around.",
+  "says": "Landmarks include Tivoli Gardens, the Little Mermaid statue and Nyhavn; harbour baths; one of the most bicycle-friendly cities in the world",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Copenhagen"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "capitals.0.about"
+  ],
+  "covers": "The population figure is for Copenhagen Municipality only, not the wider built-up area.",
+  "says": "The figure is for Copenhagen Municipality itself; the whole capital area has 1,408,575 inhabitants",
+  "sources": [
+   "https://www.bolius.dk/de-10-stoerste-byer-i-danmark-27946"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "largestCities.0.name",
+   "largestCities.0.native.text"
+  ],
+  "says": "Aarhus",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Aarhus"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "largestCities.0.native.simpleEn",
+   "largestCities.0.native.simpleRu"
+  ],
+  "says": "Aarhus [ˈɒːˌhuˀs]",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Aarhus"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "largestCities.0.lat",
+   "largestCities.0.lon"
+  ],
+  "says": "56.1572, 10.2107",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Aarhus"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "largestCities.0.population",
+   "largestCities.0.year"
+  ],
+  "says": "Aarhus 305,227 on 1 January 2026 (Danmarks Statistik)",
+  "sources": [
+   "https://da.wikipedia.org/wiki/Danmarks_største_byer"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "largestCities.0.location"
+  ],
+  "says": "On the eastern shore of Jutland, on the Bay of Aarhus",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Aarhus"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "largestCities.0.founded"
+  ],
+  "says": "Founded in the early Viking Age; a trading place of the late 8th century",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Aarhus"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "largestCities.0.about"
+  ],
+  "covers": "Aarhus grew from a Viking trading post at the mouth of a river, and is one of the oldest towns in Denmark.",
+  "says": "Founded in the early Viking Age by the mouth of a river, one of the oldest cities in Denmark",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Aarhus"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "largestCities.0.about"
+  ],
+  "covers": "Its cathedral, begun around 1190, is the longest church in Denmark.",
+  "says": "The longest and tallest church in the country, 93 m; begun in the decade after 1190",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Aarhus_Cathedral"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "largestCities.0.about"
+  ],
+  "covers": "The open-air museum Den Gamle By ('The Old Town') gathers historic houses from across the country, and",
+  "says": "75 historical buildings collected from all parts of the country",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Den_Gamle_By"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "largestCities.0.about"
+  ],
+  "covers": "the ARoS art museum is crowned by a circular rainbow-coloured walkway.",
+  "says": "Circular skywalk \"Your rainbow panorama\" with windows in the colours of the rainbow on the roof",
+  "sources": [
+   "https://en.wikipedia.org/wiki/ARoS_Aarhus_Kunstmuseum"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "largestCities.0.about"
+  ],
+  "covers": "With its large university it is a young city, and was a European Capital of Culture in 2017.",
+  "says": "The Danish city with the youngest demographics, home to Scandinavia's largest university; European Capital of Culture in 2017",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Aarhus",
+   "https://da.wikipedia.org/wiki/Aarhus"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "largestCities.1.name",
+   "largestCities.1.native.text"
+  ],
+  "says": "Odense",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Odense"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "largestCities.1.native.simpleEn",
+   "largestCities.1.native.simpleRu"
+  ],
+  "says": "Odense [ˈoðˀn̩sə]",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Odense"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "largestCities.1.lat",
+   "largestCities.1.lon"
+  ],
+  "says": "55°23'45\"N 10°23'19\"E",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Odense"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "largestCities.1.population",
+   "largestCities.1.year"
+  ],
+  "says": "Odense 187,558 on 1 January 2026 (Danmarks Statistik)",
+  "sources": [
+   "https://da.wikipedia.org/wiki/Danmarks_største_byer"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "largestCities.1.location",
+   "largestCities.1.founded"
+  ],
+  "says": "Largest city on the island of Funen; first mentioned in 988",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Odense"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "largestCities.1.about"
+  ],
+  "covers": "One of Denmark's oldest towns, Odense takes its name from the Norse god Odin.",
+  "says": "Odense is one of Denmark's oldest cities; the name means \"Odin's sanctuary\"",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Odense"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "largestCities.1.about"
+  ],
+  "covers": "King Canute IV was killed in a church here in 1086 and later declared a saint; St Canute's Cathedral holds his bones.",
+  "says": "Canute IV was killed in St Alban's Priory, Odense, on 10 July 1086, was canonised in 1101 and is buried in St Canute's Cathedral",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Canute_IV_of_Denmark",
+   "https://en.wikipedia.org/wiki/St._Canute's_Cathedral"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "largestCities.1.about"
+  ],
+  "covers": "The city is best known as the birthplace of Hans Christian Andersen.",
+  "says": "Birthplace of Hans Christian Andersen",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Odense"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "largestCities.1.about"
+  ],
+  "covers": "His childhood home is part of a museum, and statues of his characters are scattered around the old streets.",
+  "says": "His childhood home on Munkemøllestræde is part of the Andersen museum; statues and sculptures of his characters stand throughout the city",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Hans_Christian_Andersen_Museum",
+   "https://en.wikipedia.org/wiki/Odense"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "largestCities.2.name",
+   "largestCities.2.native.text"
+  ],
+  "says": "Aalborg",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Aalborg"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "largestCities.2.native.simpleEn",
+   "largestCities.2.native.simpleRu"
+  ],
+  "says": "Aalborg [ˈʌlˌpɒˀ]",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Aalborg"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "largestCities.2.lat",
+   "largestCities.2.lon"
+  ],
+  "says": "57.05, 9.91667",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q25410"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "largestCities.2.population",
+   "largestCities.2.year"
+  ],
+  "says": "Aalborg 122,550 on 1 January 2026 (Danmarks Statistik); Nørresundby counted separately",
+  "sources": [
+   "https://da.wikipedia.org/wiki/Danmarks_største_byer"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "largestCities.2.location"
+  ],
+  "covers": "northern Jutland, on the south bank of the Limfjord",
+  "says": "In northern Himmerland on the south side of the Limfjord",
+  "sources": [
+   "https://da.wikipedia.org/wiki/Aalborg"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "largestCities.2.founded"
+  ],
+  "says": "In north Jutland on the Limfjord; earliest trading privileges date from 1342 (16 June)",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Aalborg"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "largestCities.2.about"
+  ],
+  "covers": "Aalborg grew up around a crossing of the Limfjord, the long sound that cuts across northern Jutland.",
+  "says": "The settlement lies at the narrowest point of the Limfjord",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Aalborg"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "largestCities.2.about"
+  ],
+  "covers": "In the Middle Ages it grew rich on herring, and",
+  "says": "A thriving herring fishing industry; monopoly on salting Limfjord herring",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Aalborg"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "largestCities.2.about"
+  ],
+  "covers": "later it became known for shipbuilding, cement and Aalborg akvavit.",
+  "says": "Known for cement (Aalborg Portland), shipbuilding (Aalborg Værft) and spirits (De Danske Spritfabrikker, Aalborg snaps)",
+  "sources": [
+   "https://da.wikipedia.org/wiki/Aalborg"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "largestCities.2.about"
+  ],
+  "covers": "Its old centre has the grand Jens Bang's Stone House from 1624.",
+  "says": "Built in 1624 by Jens Bang in Dutch Renaissance style",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Jens_Bang's_House"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "largestCities.2.about"
+  ],
+  "covers": "On a hill just north of the city, Lindholm Høje is a major Viking burial ground with about 700 graves, many marked by stones set in the shape of ships.",
+  "says": "A major Viking burial site north of Aalborg; approximately 700 graves; ship settings",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Lindholm_Høje",
+   "https://da.wikipedia.org/wiki/Lindholm_Høje"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "population.value",
+   "population.year"
+  ],
+  "says": "Population of Denmark 6,044,001 in the third quarter/1 October 2026 (Statistics Denmark)",
+  "sources": [
+   "https://www.economy.com/denmark/population/not-seasonally-adjusted"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "areaKm2"
+  ],
+  "says": "Denmark's area on 1 January 2026: 42,957 km²",
+  "sources": [
+   "https://www.bolius.dk/her-er-de-stoerste-og-mindste-kommuner-i-danmark-40500"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "borders.0"
+  ],
+  "says": "Denmark has a land border with Germany only",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Geography_of_Denmark"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "timeline.0.date"
+  ],
+  "says": "The larger stone was erected around 965",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Harald_Bluetooth",
+   "https://en.wikipedia.org/wiki/Jelling_stones"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "timeline.0.event"
+  ],
+  "covers": "King Harald Bluetooth unites Denmark and makes it Christian, as his runestone at Jelling records",
+  "says": "Harald's stone says he won all Denmark and Norway and made the Danes Christian",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Jelling_stones"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "timeline.1.date"
+  ],
+  "says": "Kalmar Union began 17 June 1397",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Kalmar_Union"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "timeline.1.event"
+  ],
+  "covers": "Queen Margaret I unites Denmark, Norway and Sweden in the Kalmar Union",
+  "says": "Margaret I, founder of the Kalmar Union that joined Denmark, Norway and Sweden",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Margaret_I_of_Denmark"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "timeline.2.date"
+  ],
+  "says": "Treaty of Kiel, 14 January 1814",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Treaty_of_Kiel"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "timeline.2.event"
+  ],
+  "covers": "After the Napoleonic Wars, Denmark has to give Norway to Sweden",
+  "says": "The treaty ended hostilities in the Napoleonic Wars; Denmark ceded Norway to Sweden",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Treaty_of_Kiel"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "timeline.3.date"
+  ],
+  "says": "Slavery in the Danish West Indies lasted until 1848; first constitution in force on 5 June 1849",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Danish_West_Indies",
+   "https://en.wikipedia.org/wiki/Constitution_of_Denmark"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "timeline.3.event"
+  ],
+  "covers": "Enslaved people in the Danish West Indies rise up and slavery ends there (1848); Danish ships had carried about 120,000 Africans across the Atlantic.",
+  "says": "Around 120,000 enslaved Africans were transported to the Caribbean on Danish ships; the enslaved population demanded their freedom in 1848; after a rebellion slavery was abolished",
+  "sources": [
+   "https://en.natmus.dk/historical-knowledge/historical-themes/danish-colonies/the-danish-west-indies/",
+   "https://en.wikipedia.org/wiki/Danish_West_Indies",
+   "https://en.wikipedia.org/wiki/Copenhagen"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "timeline.3.event"
+  ],
+  "covers": "The first constitution ends absolute monarchy (5 June 1849)",
+  "says": "Its adoption in 1849 ended an absolute monarchy; effective 5 June 1849",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Constitution_of_Denmark"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "timeline.4.date"
+  ],
+  "says": "The current constitution took effect on 5 June 1953",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Constitution_of_Denmark"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "timeline.4.event"
+  ],
+  "covers": "Today's constitution; women may now inherit the throne, and Greenland stops being a colony",
+  "says": "The 1953 constitution allowed women to inherit the throne and made Greenland an integral part of Denmark",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Constitution_of_Denmark",
+   "https://en.wikipedia.org/wiki/Danish_Realm"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "nationalDay"
+  ],
+  "covers": "5 June (Constitution Day); Denmark has no official national day",
+  "says": "Constitution Day is observed on 5 June; Denmark has no official national day",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Constitution_Day_(Denmark)"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "flag.meaning"
+  ],
+  "covers": "The Dannebrog ('Danish cloth'): a white cross on red.",
+  "says": "The flag is red with a white Nordic cross; Dannebrog, the Danish cloth",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Dannebrog"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "flag.meaning"
+  ],
+  "covers": "Legend says it fell from the sky during a battle in Estonia in 1219.",
+  "says": "Origin legend: it fell from the sky during the Battle of Lindanise in Estonia, 15 June 1219",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Dannebrog"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "flag.meaning"
+  ],
+  "covers": "It is often called the oldest national flag still in use, and its off-centre cross was copied by all the Nordic countries.",
+  "says": "Guinness record as the oldest continuously used national flag; the design was adopted by Sweden, Norway, Finland, Iceland and the Faroe Islands",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Dannebrog"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "flag.adopted"
+  ],
+  "says": "Attested as used by the kings of Denmark since the 14th century",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Dannebrog"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "coatOfArms.meaning"
+  ],
+  "covers": "Three crowned blue lions walk across a golden shield scattered with red hearts; the state version adds the royal crown on top.",
+  "says": "Three pale blue lions passant wearing crowns, with nine red lily pads shown as hearts, in a golden shield; the state coat of arms has the royal crown on top, the national one is without it",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Coat_of_arms_of_Denmark"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "coatOfArms.meaning"
+  ],
+  "covers": "The design goes back to the seals of the Danish kings of the late 12th century.",
+  "says": "The oldest known depiction is a seal of King Canute VI, c. 1194",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Coat_of_arms_of_Denmark"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "coatOfArms.meaning"
+  ],
+  "covers": "The 'hearts' were probably water-lily leaves at first.",
+  "says": "The \"heart\" shapes originally represented waterlily pads",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Coat_of_arms_of_Denmark"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "anthem.native.text",
+   "anthem.en"
+  ],
+  "says": "Der er et yndigt land, 'There is a lovely country/land'",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Der_er_et_yndigt_land"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "anthem.native.simpleEn",
+   "anthem.native.simpleRu"
+  ],
+  "says": "[tɛɐ̯ ˈɛɐ̯ e̝t ˈøntit ˈlænˀ]",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Der_er_et_yndigt_land"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "anthem.note"
+  ],
+  "covers": "Words by Adam Oehlenschläger (1819), music by Hans Ernst Krøyer (1835).",
+  "says": "Lyrics Adam Oehlenschläger 1819, music Hans Ernst Krøyer 1835",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Der_er_et_yndigt_land"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "anthem.note"
+  ],
+  "covers": "Denmark also has a royal anthem, Kong Christian stod ved højen mast ('King Christian stood by the lofty mast').",
+  "says": "Kong Christian stod ved højen mast, \"King Christian stood by the lofty mast\", the national and de facto royal anthem",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Kong_Christian_stod_ved_højen_mast"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "currency.name",
+   "currency.native.text",
+   "currency.code",
+   "currency.subunit"
+  ],
+  "says": "Danish krone, code DKK, divided into 100 øre",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Danish_krone"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "currency.native.simpleEn",
+   "currency.native.simpleRu"
+  ],
+  "says": "krone [ˈkʰʁoːnə]",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Danish_krone"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "currency.notesFeature"
+  ],
+  "covers": "Notes show Danish bridges on the front and landscapes with prehistoric finds on the back.",
+  "says": "2009 series: the theme is bridges of Denmark, with ancient artefacts found near them on the reverse",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Banknotes_of_Denmark,_2009_series",
+   "https://en.wikipedia.org/wiki/Danish_krone"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "currency.notesFeature"
+  ],
+  "covers": "The 1,000-krone note, with the Trundholm Sun Chariot, stopped being valid after 31 May 2025.",
+  "says": "1000-krone notes of the 2009 series stopped being legal tender at the end of May 2025; the Sun Chariot is on the 1,000-krone note of that series",
+  "sources": [
+   "https://www.nationalbanken.dk/en/news-and-knowledge/publications-and-speeches/news/2026/the-largest-recall-of-danish-banknotes-since-world-war-ii-has-now-ended",
+   "https://en.wikipedia.org/wiki/Trundholm_sun_chariot"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "currency.notesFeature"
+  ],
+  "covers": "Denmark kept the krone when it chose not to adopt the euro; it is pegged to the euro.",
+  "says": "A referendum in 2000 rejected the euro; the krone is pegged to the euro through ERM II",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Danish_krone"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "timeZones.0"
+  ],
+  "says": "CET (UTC+1), in summer CEST (UTC+2)",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Denmark"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "callingCode"
+  ],
+  "says": "Country code +45",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Telephone_numbers_in_Denmark"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "drivingSide"
+  ],
+  "says": "Denmark: right-hand traffic",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Left-_and_right-hand_traffic"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "exports.0.item",
+   "exports.1.item",
+   "exports.2.item",
+   "exports.3.item",
+   "exports.4.item"
+  ],
+  "says": "2025: medicines 24.4–24.75 billion dollars, machinery 19.0–19.1, electrical 10.3–10.4, mineral fuels 7.0–7.4, optical and medical apparatus 5.2",
+  "sources": [
+   "https://tradingeconomics.com/denmark/exports-by-category",
+   "https://www.worldstopexports.com/denmarks-top-10-exports/"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "economySummary"
+  ],
+  "covers": "A wealthy, open economy with a large welfare state, led by medicines (Novo Nordisk), wind power (Vestas), shipping (Maersk) and efficient farming.",
+  "says": "High-income mixed economy with a large welfare state, dependent on foreign trade; Novo Nordisk, Vestas, Maersk; modern agriculture",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Denmark",
+   "https://en.wikipedia.org/wiki/Economy_of_Denmark"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "religion.0.name",
+   "religion.0.percent",
+   "religionYear"
+  ],
+  "says": "Church of Denmark (Lutheran): 4,217,476 members, 70.0% of the population, on 1 January 2026",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Religion_in_Denmark",
+   "https://da.wikipedia.org/wiki/Folkekirken"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "religion.1.name",
+   "religion.1.percent"
+  ],
+  "says": "About 256,000 Muslims, 4.4% of the population, in 2020",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Religion_in_Denmark"
+  ],
+  "opened": "2026-12-23",
+  "doubtful": "Estimates run from about 4% to 5%; no official register"
+ },
+ {
+  "paths": [
+   "religion.2.name",
+   "religion.2.percent"
+  ],
+  "says": "70.0% church members and about 4% Muslims, which leaves 26%",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Religion_in_Denmark"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "ethnicGroups.0",
+   "ethnicGroups.1",
+   "ethnicGroups.2"
+  ],
+  "says": "Immigrants and descendants 1,011,036 of 6,025,603 (16.8%) in 2026, the rest of Danish origin; a German minority of about 15,000 in South Jutland",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Demographics_of_Denmark"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "nature.highestPeak.name",
+   "nature.highestPeak.native.text",
+   "nature.highestPeak.fact"
+  ],
+  "says": "Møllehøj, highest natural point, 170.86 m",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Møllehøj"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "nature.highestPeak.native.simpleEn",
+   "nature.highestPeak.native.simpleRu"
+  ],
+  "says": "[ˈmøləˌhʌjˀ]",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Møllehøj"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "nature.highestPeak.note"
+  ],
+  "covers": "A gentle hill in eastern Jutland, near Skanderborg.",
+  "says": "In the Ejerbjerge hills, Skanderborg municipality",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Møllehøj"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "nature.highestPeak.note"
+  ],
+  "covers": "Nearby Yding Skovhøj is slightly higher only because of a Bronze Age burial mound on top.",
+  "says": "Yding Skovhøj 170.77 m; 172.54 m including a Bronze Age burial mound",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Yding_Skovhøj"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "nature.longestRiver.name",
+   "nature.longestRiver.native.text"
+  ],
+  "says": "Gudenå, the longest river in Denmark",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Gudenå"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "nature.longestRiver.native.simpleEn",
+   "nature.longestRiver.native.simpleRu"
+  ],
+  "says": "[ˈkuˀðn̩ˌɔˀn̩]",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Gudenå"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "nature.longestRiver.fact"
+  ],
+  "says": "158 km",
+  "sources": [
+   "https://lex.dk/Gudenåen"
+  ],
+  "opened": "2026-12-23",
+  "doubtful": "Wikipedia gives 149 km"
+ },
+ {
+  "paths": [
+   "nature.longestRiver.note"
+  ],
+  "covers": "Flows through the lakes of central Jutland, past Silkeborg, to the sea at Randers Fjord.",
+  "says": "Runs through the lakes near Silkeborg; mouth at Randers Fjord",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Gudenå"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "nature.largestLake.name",
+   "nature.largestLake.native.text",
+   "nature.largestLake.fact"
+  ],
+  "says": "Arresø, largest lake in Denmark, 40.72 km²",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Arresø"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "nature.largestLake.native.simpleEn",
+   "nature.largestLake.native.simpleRu"
+  ],
+  "says": "[ˈɑːɑˌsøˀ]",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Arresø"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "nature.largestLake.note"
+  ],
+  "says": "On Zealand, 43 km north-west of Copenhagen",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Arresø"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "nature.climate"
+  ],
+  "covers": "Mild, damp and windy, warmed by the sea.",
+  "says": "Temperate, windy climate with mild winters, west winds and the influence of the sea",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Denmark",
+   "https://en.wikipedia.org/wiki/Geography_of_Denmark"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "nature.climate"
+  ],
+  "covers": "Winters hover around freezing; summers are cool, with very long days in June.",
+  "says": "Mean 1.1 °C in January and 16.5 °C in July; long summer days because of its northern location",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Denmark"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.artists.0.name",
+   "people.artists.0.native.text",
+   "people.artists.0.years"
+  ],
+  "says": "Christoffer Wilhelm Eckersberg (2 January 1783 – 22 July 1853)",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Christoffer_Wilhelm_Eckersberg"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.artists.0.native.simpleEn",
+   "people.artists.0.native.simpleRu"
+  ],
+  "says": "Stress is mainly on the first syllable, but many borrowed words keep it elsewhere; no page gives the stress of Christoffer",
+  "sources": [
+   "https://lex.dk/dansk_udtale"
+  ],
+  "opened": "2026-12-23",
+  "rule": "Vilhelm and Eckersberg follow the first-syllable rule; Christoffer is open, so no stress is shown"
+ },
+ {
+  "paths": [
+   "people.artists.0.knownFor"
+  ],
+  "covers": "The 'father of Danish painting', who led the Danish Golden Age",
+  "says": "Referred to as the \"Father of Danish painting\"; laid the foundation for the Golden Age",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Christoffer_Wilhelm_Eckersberg"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.artists.0.about"
+  ],
+  "covers": "Eckersberg studied in Paris under Jacques-Louis David, then spent three years in Rome painting crisp, sunlit views of the ancient city.",
+  "says": "Pupil of Jacques-Louis David in Paris 1811–12; in Rome 1813–16, where he painted small views in the strong southern light",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Christoffer_Wilhelm_Eckersberg",
+   "https://da.wikipedia.org/wiki/C.W._Eckersberg"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.artists.0.about"
+  ],
+  "covers": "Back in Copenhagen he became a professor at the Royal Danish Academy of Fine Arts in 1818 and taught a whole generation of painters, including Christen Købke.",
+  "says": "Named professor at the Academy in 1818; taught Christen Købke and others",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Christoffer_Wilhelm_Eckersberg",
+   "https://da.wikipedia.org/wiki/C.W._Eckersberg",
+   "https://en.wikipedia.org/wiki/Christen_Købke"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.artists.0.about"
+  ],
+  "covers": "He insisted on working directly from nature, with clear light and careful drawing.",
+  "says": "He introduced direct study from nature into Danish art and studied perspective",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Christoffer_Wilhelm_Eckersberg"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.artists.0.about"
+  ],
+  "covers": "His portraits, city views and calm sea pictures set the style of the Danish Golden Age.",
+  "says": "Portraits, landscapes and marine paintings; he laid the groundwork of the Golden Age",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Christoffer_Wilhelm_Eckersberg"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.artists.0.media.0.title",
+   "people.artists.0.media.0.year",
+   "people.artists.0.media.1.title",
+   "people.artists.0.media.1.year",
+   "people.artists.0.media.2.title",
+   "people.artists.0.media.2.year",
+   "people.artists.0.media.3.title",
+   "people.artists.0.media.3.year"
+  ],
+  "says": "View through three arches of the Colosseum, 1815 or 1816; The Nathanson Family, 1818; Bertel Thorvaldsen, 1814; Russian ship of the line Asow, 1828",
+  "sources": [
+   "https://commons.wikimedia.org/wiki/File:Udsigt_gennem_tre_buer_i_Colosseums_tredje_stokværk.jpg",
+   "https://commons.wikimedia.org/wiki/File:Eckersberg,_CW_-_Familien_Nathanson_-_1818.jpeg",
+   "https://commons.wikimedia.org/wiki/File:Bertel_Thorvaldsen,_Eckersberg,_1814.jpg",
+   "https://commons.wikimedia.org/wiki/File:C.W._Eckersberg_-_The_Russian_Ship_of_the_Line_%22Asow%22_and_a_Frigate_at_Anchor_in_the_Roads_of_Elsinore_-_Google_Art_Project.jpg"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.artists.0.media.0.title"
+  ],
+  "covers": "A View through Three Arches of the Third Storey of the Colosseum",
+  "says": "View through three arches of the Colosseum, 1815 or 1816",
+  "sources": [
+   "https://commons.wikimedia.org/wiki/File:Udsigt_gennem_tre_buer_i_Colosseums_tredje_stokværk.jpg"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.artists.0.media.3.title"
+  ],
+  "covers": "The Russian Ship of the Line Asow and a Frigate at Anchor off Elsinore",
+  "says": "Russian ship of the line Asow, 1828",
+  "sources": [
+   "https://commons.wikimedia.org/wiki/File:C.W._Eckersberg_-_The_Russian_Ship_of_the_Line_%22Asow%22_and_a_Frigate_at_Anchor_in_the_Roads_of_Elsinore_-_Google_Art_Project.jpg"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.artists.1.name",
+   "people.artists.1.native.text",
+   "people.artists.1.years"
+  ],
+  "says": "Peder Severin Krøyer (23 July 1851 – 21 November 1909)",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Peder_Severin_Krøyer"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.artists.1.native.simpleEn",
+   "people.artists.1.native.simpleRu"
+  ],
+  "says": "[ˈpʰe̝ːðɐ ˈse̝vəˌʁiˀn ˈkʰʁʌjˀɐ]",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Peder_Severin_Krøyer"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.artists.1.knownFor"
+  ],
+  "covers": "The leading Skagen painter, famous for blue summer evenings on the beach",
+  "says": "One of the best known of the Skagen painters, inspired by the light of the evening \"blue hour\"",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Skagen_Painters"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.artists.1.about"
+  ],
+  "covers": "Born in Norway and raised in Copenhagen, Krøyer studied in Paris, where he took up the new fashion for painting outdoors.",
+  "says": "Born in Stavanger, Norway, grew up in Copenhagen; studied in Paris under Bonnat; the Skagen group painted en plein air like the French Impressionists",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Peder_Severin_Krøyer",
+   "https://en.wikipedia.org/wiki/Skagen_Painters"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.artists.1.about"
+  ],
+  "covers": "From 1882 he spent his summers at Skagen, the fishing village at Denmark's northern tip, at the heart of an artists' colony that included Anna and Michael Ancher.",
+  "says": "First went to Skagen in 1882 and spent his summers there; the group included Anna and Michael Ancher; Skagen is Denmark's northernmost town",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Peder_Severin_Krøyer",
+   "https://da.wikipedia.org/wiki/P.S._Krøyer",
+   "https://en.wikipedia.org/wiki/Skagen_Painters"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.artists.1.about"
+  ],
+  "covers": "His paintings of friends feasting in the garden and of walks along the beach in the soft blue light of a summer evening are among the best-loved pictures in Denmark.",
+  "says": "Hip, Hip, Hurrah! shows the painters celebrating in the garden; Summer Evening on Skagen's Southern Beach is his best known and best-loved work",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Peder_Severin_Krøyer",
+   "https://en.wikipedia.org/wiki/Hip,_Hip,_Hurrah!",
+   "https://en.wikipedia.org/wiki/Skagen_Painters"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.artists.1.media.0.title",
+   "people.artists.1.media.0.year",
+   "people.artists.1.media.1.title",
+   "people.artists.1.media.1.year",
+   "people.artists.1.media.2.title",
+   "people.artists.1.media.2.year",
+   "people.artists.1.media.3.title",
+   "people.artists.1.media.3.year",
+   "people.artists.1.media.4.title",
+   "people.artists.1.media.4.year"
+  ],
+  "says": "Summer Evening on Skagen's Beach, 1893; Hip, Hip, Hurrah!, 1888; Summer Evening at Skagen, the artist's wife and dog, 1892; Fishermen hauling nets, North Beach, 1883; Midsummer Eve bonfire, 1906",
+  "sources": [
+   "https://commons.wikimedia.org/wiki/File:P.S._Krøyer_-_Summer_evening_on_Skagen's_Beach._Anna_Ancher_and_Marie_Krøyer_walking_together._-_Google_Art_Project.jpg",
+   "https://commons.wikimedia.org/wiki/File:Hipp_hipp_hurra!_Konstnärsfest_på_Skagen_-_Peder_Severin_Krøyer.jpg",
+   "https://commons.wikimedia.org/wiki/File:Summer_evening_at_Skagen_-_P.S._Krøyer_-_Google_Cultural_Institute.jpg",
+   "https://commons.wikimedia.org/wiki/File:Krøyer_fiskere_trækker_vod.jpg",
+   "https://commons.wikimedia.org/wiki/File:Midsummer_Eve_bonfire_on_Skagen's_beach_-_P.S._Krøyer_-_Google_Cultural_Institute.jpg"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.artists.1.media.2.title"
+  ],
+  "covers": "Summer Evening at Skagen: The Artist's Wife and Dog by the Shore",
+  "says": "Summer Evening at Skagen, the artist's wife and dog, 1892",
+  "sources": [
+   "https://commons.wikimedia.org/wiki/File:Summer_evening_at_Skagen_-_P.S._Krøyer_-_Google_Cultural_Institute.jpg"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.artists.2.name",
+   "people.artists.2.native.text",
+   "people.artists.2.years"
+  ],
+  "says": "Vilhelm Hammershøi (15 May 1864 – 13 February 1916)",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Vilhelm_Hammershøi"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.artists.2.native.simpleEn",
+   "people.artists.2.native.simpleRu"
+  ],
+  "says": "In Danish the main rule is stress on the first syllable; -høj is [ˌhʌjˀ] in Møllehøj",
+  "sources": [
+   "https://lex.dk/dansk_udtale",
+   "https://en.wikipedia.org/wiki/Møllehøj"
+  ],
+  "opened": "2026-12-23",
+  "rule": "first-syllable stress"
+ },
+ {
+  "paths": [
+   "people.artists.2.knownFor"
+  ],
+  "covers": "Silent grey interiors, often with a woman seen from behind",
+  "says": "Known for subdued interiors in grey tones, often with his wife seen from behind",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Vilhelm_Hammershøi"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.artists.2.about"
+  ],
+  "covers": "Hammershøi painted stillness: empty rooms, closed doors and pale light falling through windows, often with his wife Ida turned away from the viewer.",
+  "says": "Interiors with muted light, his wife Ida often depicted from behind",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Vilhelm_Hammershøi"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.artists.2.about"
+  ],
+  "covers": "Many were painted in their apartment at Strandgade 30 in Copenhagen.",
+  "says": "Rooms of their flat at Strandgade 30 were the setting of many paintings",
+  "sources": [
+   "https://da.wikipedia.org/wiki/Vilhelm_Hammershøi"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.artists.2.about"
+  ],
+  "covers": "His muted greys puzzled some critics at home, but he was admired abroad, and the poet Rainer Maria Rilke came to visit him.",
+  "says": "Most critics of his lifetime called his grey work boring; Rilke saw his pictures in Germany and visited him in Copenhagen in December 1904; the French critic Duret admired him",
+  "sources": [
+   "https://cphpost.dk/2015-11-25/business-education/the-establishment-found-him-weird-today-he-is-universally-revered",
+   "https://da.wikipedia.org/wiki/Vilhelm_Hammershøi",
+   "https://www.irishtimes.com/culture/art-and-design/visual-art/portrait-of-an-artist-not-of-his-time-1.3933194"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.artists.2.about"
+  ],
+  "covers": "Interest in him revived in the 1980s, and he is now one of the most sought-after Nordic painters.",
+  "says": "The 1980s mark a renaissance for Hammershøi; now one of the best-known artists in Scandinavia, with a record price for a Danish work in 2012",
+  "sources": [
+   "https://da.wikipedia.org/wiki/Vilhelm_Hammershøi",
+   "https://en.wikipedia.org/wiki/Vilhelm_Hammershøi"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.artists.2.media.0.title",
+   "people.artists.2.media.0.year",
+   "people.artists.2.media.1.title",
+   "people.artists.2.media.1.year",
+   "people.artists.2.media.2.title",
+   "people.artists.2.media.2.year",
+   "people.artists.2.media.3.title",
+   "people.artists.2.media.3.year"
+  ],
+  "says": "Dust Motes Dancing in the Sunbeams, 1900; Interior in Strandgade, Sunlight on the Floor, 1901; Interior with Young Woman Seen from the Back, 1903–1904; Rest, 1905",
+  "sources": [
+   "https://commons.wikimedia.org/wiki/File:Hammershøi_Dust_motes_dancing.jpg",
+   "https://commons.wikimedia.org/wiki/File:Vilhelm_Hammershøi_-_A_Room_in_the_Artist's_Home_in_Strandgade,_Copenhagen,_with_the_Artist's_Wife_-_Google_Art_Project.jpg",
+   "https://commons.wikimedia.org/wiki/File:Vilhelm_Hammershoi_-_Interieur_mit_Rueckenansicht_einer_Frau_-_1903-1904_-_Randers_Kunstmuseum.jpg",
+   "https://commons.wikimedia.org/wiki/File:Wilhelm_Hammershøi_-_Rest_-_Google_Art_Project.jpg"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.writers.0.name",
+   "people.writers.0.native.text",
+   "people.writers.0.years"
+  ],
+  "says": "Hans Christian Andersen (2 April 1805 – 4 August 1875)",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Hans_Christian_Andersen"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.writers.0.native.simpleEn",
+   "people.writers.0.native.simpleRu"
+  ],
+  "says": "[ˈhænˀs ˈkʰʁestjæn ˈɑnɐsn̩]",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Hans_Christian_Andersen"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.writers.0.knownFor"
+  ],
+  "covers": "Fairy tales such as The Little Mermaid and The Ugly Duckling",
+  "says": "His fairy tales include The Little Mermaid and The Ugly Duckling",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Hans_Christian_Andersen"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.writers.0.about"
+  ],
+  "covers": "The son of a poor shoemaker in Odense, Andersen went to Copenhagen at 14 hoping to become an actor.",
+  "says": "Son of a shoemaker, born in Odense; at 14 moved to Copenhagen to seek work as an actor",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Hans_Christian_Andersen"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.writers.0.about"
+  ],
+  "covers": "He failed, but patrons paid for his schooling, and he went on to write novels, plays and travel books.",
+  "says": "His voice changed; Jonas Collin sent him to grammar school, with the king paying part; wrote novels, plays and travelogues",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Hans_Christian_Andersen"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.writers.0.about"
+  ],
+  "covers": "His fame rests on more than 150 fairy tales, among them The Little Mermaid, The Emperor's New Clothes, The Ugly Duckling and The Snow Queen.",
+  "says": "156 stories, among them these four",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Hans_Christian_Andersen",
+   "https://en.wikipedia.org/wiki/Hans_Christian_Andersen_bibliography"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.writers.0.about"
+  ],
+  "covers": "Translated into well over a hundred languages, they are among the most translated books in the world.",
+  "says": "Translated into more than 125 languages; 129 languages, near the top of the list of most translated works",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Hans_Christian_Andersen",
+   "https://en.wikipedia.org/wiki/List_of_literary_works_by_number_of_translations"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.writers.0.works.0.title",
+   "people.writers.0.works.0.year",
+   "people.writers.0.works.1.title",
+   "people.writers.0.works.1.year",
+   "people.writers.0.works.2.title",
+   "people.writers.0.works.2.year",
+   "people.writers.0.works.3.title",
+   "people.writers.0.works.3.year"
+  ],
+  "says": "The Little Mermaid 7 April 1837; The Emperor's New Clothes 7 April 1837; The Ugly Duckling 11 November 1843; The Snow Queen 21 December 1844",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Hans_Christian_Andersen_bibliography"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.writers.1.name",
+   "people.writers.1.native.text",
+   "people.writers.1.years"
+  ],
+  "says": "Søren Aabye Kierkegaard (5 May 1813 – 11 November 1855)",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Søren_Kierkegaard"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.writers.1.native.simpleEn",
+   "people.writers.1.native.simpleRu"
+  ],
+  "says": "[ˈsɶːɐn ˈɔˀˌpyˀ ˈkʰiɐ̯kəˌkɒːˀ]",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Søren_Kierkegaard"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.writers.1.knownFor"
+  ],
+  "covers": "Philosopher, often called the father of existentialism",
+  "says": "Widely considered to be the first existentialist philosopher",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Søren_Kierkegaard"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.writers.1.about"
+  ],
+  "covers": "Kierkegaard spent almost all of his short life in Copenhagen, writing a stream of books, many under invented names.",
+  "says": "Born in Copenhagen, studied at its university, walked its streets, died there; a stay in Berlin; early work written under pseudonyms",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Søren_Kierkegaard"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.writers.1.about"
+  ],
+  "covers": "He argued that truth has to be lived, not only reasoned about, and that each person must make their own choices, alone and in anxiety, before God.",
+  "says": "Subjective truth, authenticity, personal choice and commitment, anxiety, the single individual before God",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Søren_Kierkegaard"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.writers.1.about"
+  ],
+  "covers": "In his last years he openly attacked the comfortable official church.",
+  "says": "His final years were taken up with a sustained attack on the Church of Denmark",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Søren_Kierkegaard"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.writers.1.about"
+  ],
+  "covers": "Little read outside Denmark at first, he was rediscovered in the 20th century as the forerunner of existentialism.",
+  "says": "Reception was at first limited to Scandinavia; by the middle of the 20th century his thought had a substantial influence",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Søren_Kierkegaard"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.writers.1.works.0.title",
+   "people.writers.1.works.0.year",
+   "people.writers.1.works.1.title",
+   "people.writers.1.works.1.year",
+   "people.writers.1.works.2.title",
+   "people.writers.1.works.2.year"
+  ],
+  "says": "Either/Or 20 February 1843; Fear and Trembling 16 October 1843; The Sickness unto Death 1849",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Søren_Kierkegaard",
+   "https://en.wikipedia.org/wiki/Fear_and_Trembling",
+   "https://en.wikipedia.org/wiki/The_Sickness_unto_Death"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.writers.2.name",
+   "people.writers.2.native.text",
+   "people.writers.2.years"
+  ],
+  "says": "Karen Blixen (17 April 1885 – 7 September 1962)",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Karen_Blixen"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.writers.2.native.simpleEn",
+   "people.writers.2.native.simpleRu"
+  ],
+  "says": "In Danish the main rule is stress on the first syllable",
+  "sources": [
+   "https://lex.dk/dansk_udtale"
+  ],
+  "opened": "2026-12-23",
+  "rule": "first-syllable stress"
+ },
+ {
+  "paths": [
+   "people.writers.2.knownFor"
+  ],
+  "covers": "Wrote Out of Africa, about her coffee farm in Kenya",
+  "says": "Out of Africa, an account of her life in Kenya, where she had a coffee farm",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Karen_Blixen"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.writers.2.about"
+  ],
+  "covers": "From 1914 to 1931 Blixen ran a coffee farm outside Nairobi in Kenya, until it failed.",
+  "says": "Life in Kenya; the Karen Coffee Company, a farm south-west of Nairobi; failed harvests and the depression; she left in August 1931",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Karen_Blixen",
+   "https://da.wikipedia.org/wiki/Karen_Blixen"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.writers.2.about"
+  ],
+  "covers": "Back in Denmark she wrote, often in English and under the pen name Isak Dinesen.",
+  "says": "Wrote in Danish and English; pen name Isak Dinesen",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Karen_Blixen"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.writers.2.about"
+  ],
+  "covers": "Seven Gothic Tales made her famous in America, and Out of Africa recalls her years in Kenya.",
+  "says": "First book, published in the USA in 1934 and highly praised; noted in the United States for it; Out of Africa is about Kenya",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Karen_Blixen",
+   "https://da.wikipedia.org/wiki/Karen_Blixen"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.writers.2.about"
+  ],
+  "covers": "Her stories inspired two Oscar-winning films, Out of Africa and Babette's Feast.",
+  "says": "Out of Africa won seven Academy Awards; Babette's Feast won the Oscar for best foreign-language film",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Out_of_Africa_(film)",
+   "https://en.wikipedia.org/wiki/Babette's_Feast"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.writers.2.about"
+  ],
+  "covers": "Her home at Rungstedlund, north of Copenhagen, is now a museum.",
+  "says": "Rungstedlund, north of Copenhagen, is the Karen Blixen Museum",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Karen_Blixen",
+   "https://en.wikipedia.org/wiki/Karen_Blixen_Museum"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.writers.2.works.0.title",
+   "people.writers.2.works.0.year",
+   "people.writers.2.works.1.title",
+   "people.writers.2.works.1.year",
+   "people.writers.2.works.2.title",
+   "people.writers.2.works.2.year"
+  ],
+  "says": "Seven Gothic Tales 1934; Out of Africa 1937; Babette's Feast is Dinesen's 1950 story",
+  "sources": [
+   "https://da.wikipedia.org/wiki/Karen_Blixen",
+   "https://en.wikipedia.org/wiki/Out_of_Africa",
+   "https://en.wikipedia.org/wiki/Babette's_Feast"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.composers.0.name",
+   "people.composers.0.native.text",
+   "people.composers.0.years"
+  ],
+  "says": "Carl August Nielsen (9 June 1865 – 3 October 1931)",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Carl_Nielsen"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.composers.0.native.simpleEn",
+   "people.composers.0.native.simpleRu"
+  ],
+  "says": "[ˈkʰɑˀl ˈne̝lsn̩]",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Carl_Nielsen"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.composers.0.knownFor"
+  ],
+  "covers": "Denmark's greatest composer: six symphonies and much-loved songs",
+  "says": "Widely recognised as his country's most prominent composer; six symphonies; many songs part of the national heritage",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Carl_Nielsen"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.composers.0.about"
+  ],
+  "covers": "Nielsen grew up poor on Funen, played at village dances with his father and joined a military band as a bugler at 14.",
+  "says": "Poor but musical parents on Funen; played at dances with his father; bugler in the army band from 1 November 1879",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Carl_Nielsen"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.composers.0.about"
+  ],
+  "covers": "He studied in Copenhagen and played the violin in the Royal Danish Orchestra for years while composing.",
+  "says": "Royal Danish Academy in Copenhagen 1884–86; 16 years as second violinist in the Royal Danish Orchestra",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Carl_Nielsen"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.composers.0.about"
+  ],
+  "covers": "His six symphonies, among them The Inextinguishable, are bold and full of energy, and his comic opera Maskarade is often called Denmark's national opera.",
+  "says": "Six symphonies, the Fourth named The Inextinguishable; Maskarade is regarded as Denmark's national opera",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Carl_Nielsen",
+   "https://en.wikipedia.org/wiki/Maskarade",
+   "https://en.wikipedia.org/wiki/Symphony_No._4_(Nielsen)"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.composers.0.about"
+  ],
+  "covers": "Many of his simple songs have become part of Denmark's national heritage.",
+  "says": "Many of his songs have become an integral part of the national heritage",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Carl_Nielsen"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.composers.0.works.0.title",
+   "people.composers.0.works.0.year",
+   "people.composers.0.works.1.title",
+   "people.composers.0.works.1.year",
+   "people.composers.0.works.2.title",
+   "people.composers.0.works.2.year"
+  ],
+  "says": "Helios Overture 1903; Maskarade 1904–1906; Symphony No. 4 The Inextinguishable 1914–1916",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_compositions_by_Carl_Nielsen",
+   "https://en.wikipedia.org/wiki/Maskarade",
+   "https://en.wikipedia.org/wiki/Symphony_No._4_(Nielsen)"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.composers.1.name",
+   "people.composers.1.native.text",
+   "people.composers.1.years"
+  ],
+  "says": "Niels Wilhelm Gade (22 February 1817 – 21 December 1890)",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Niels_Gade"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.composers.1.native.simpleEn",
+   "people.composers.1.native.simpleRu"
+  ],
+  "says": "Niels [ˈnels]; gade [ˈɡ̊æːð̩]; first-syllable stress is the main rule",
+  "sources": [
+   "https://en.wiktionary.org/wiki/Niels",
+   "https://en.wiktionary.org/wiki/gade",
+   "https://lex.dk/dansk_udtale"
+  ],
+  "opened": "2026-12-23",
+  "rule": "first-syllable stress for Vilhelm"
+ },
+ {
+  "paths": [
+   "people.composers.1.knownFor"
+  ],
+  "covers": "The central figure of Danish music in the Romantic era",
+  "says": "Together with Hartmann the leading Danish musician of his day",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Niels_Gade"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.composers.1.about"
+  ],
+  "covers": "When the first performance of Gade's first symphony was put off in Copenhagen, he sent it to Felix Mendelssohn, who conducted it in Leipzig in 1843.",
+  "says": "The performance was delayed in Copenhagen; sent to Mendelssohn, who conducted it in Leipzig in March 1843",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Niels_Gade",
+   "https://da.wikipedia.org/wiki/Niels_W._Gade"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.composers.1.about"
+  ],
+  "covers": "Gade became Mendelssohn's assistant at the Gewandhaus Orchestra and led it after Mendelssohn's death.",
+  "says": "Assistant conductor of the Gewandhaus Orchestra, chief conductor after Mendelssohn's death in 1847",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Niels_Gade"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.composers.1.about"
+  ],
+  "covers": "Back home from 1848, he ran Copenhagen's Music Society for forty years and helped found the Royal Danish Academy of Music.",
+  "says": "Returned in spring 1848; director of the Musical Society until his death in 1890; joint director of the Conservatory, founded 1867",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Niels_Gade",
+   "https://en.wikipedia.org/wiki/Royal_Danish_Academy_of_Music"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.composers.1.about"
+  ],
+  "covers": "The young Carl Nielsen studied at the academy while Gade led it.",
+  "says": "He taught Carl Nielsen; Nielsen studied at the Academy 1884–86, Gade was its director",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Niels_Gade",
+   "https://en.wikipedia.org/wiki/Carl_Nielsen"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.composers.1.works.0.title",
+   "people.composers.1.works.0.year",
+   "people.composers.1.works.1.title",
+   "people.composers.1.works.1.year",
+   "people.composers.1.works.2.title",
+   "people.composers.1.works.2.year"
+  ],
+  "says": "Echoes of Ossian 1840; Symphony No. 1 1842; Elverskud 1854",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_compositions_by_Niels_Gade",
+   "https://en.wikipedia.org/wiki/Elverskud"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.composers.2.name",
+   "people.composers.2.native.text",
+   "people.composers.2.years"
+  ],
+  "says": "Hans Christian Lumbye (2 May 1810 – 20 March 1874)",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Hans_Christian_Lumbye"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.composers.2.native.simpleEn",
+   "people.composers.2.native.simpleRu"
+  ],
+  "says": "Lumbye [lɔmˈpyː]; Hans Christian [ˈhænˀs ˈkʰʁestjæn]",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Hans_Christian_Lumbye",
+   "https://en.wikipedia.org/wiki/Hans_Christian_Andersen"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.composers.2.knownFor"
+  ],
+  "covers": "'The Strauss of the North', who wrote dance music for Tivoli",
+  "says": "Nickname \"The Strauss of the North\"; music director and composer of Tivoli",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Hans_Christian_Lumbye"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.composers.2.about"
+  ],
+  "covers": "Lumbye led the orchestra at Tivoli from the year the gardens opened, 1843, and for three decades filled them with his own waltzes, polkas and galops.",
+  "says": "Music director and in-house composer of Tivoli 1843–1872; composer of waltzes, polkas, mazurkas and galops",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Hans_Christian_Lumbye"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.composers.2.about"
+  ],
+  "covers": "His Champagne Galop opens with the pop of a cork, and his Copenhagen Steam Railway Galop imitates a train starting and arriving.",
+  "says": "Champagne Galop begins with the pop of a cork; the Railway Galop recreates a train leaving a station and stopping at the next",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Hans_Christian_Lumbye"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.composers.2.about"
+  ],
+  "covers": "Copenhageners called him the Strauss of the North.",
+  "says": "Earned the nickname \"The Strauss of the North\"",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Hans_Christian_Lumbye"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.composers.2.about"
+  ],
+  "covers": "His music is still played at Tivoli.",
+  "says": "The Tivoli Symphony Orchestra still performs many of his works",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Tivoli_Gardens"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.composers.2.works.0.title",
+   "people.composers.2.works.0.year",
+   "people.composers.2.works.1.title",
+   "people.composers.2.works.1.year",
+   "people.composers.2.works.2.title",
+   "people.composers.2.works.2.year"
+  ],
+  "says": "Champagne Galop first played 22 August 1845; Dream Pictures (Drømmebilleder) 1846; Copenhagen Steam Railway Galop 1847",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Champagne_Galop",
+   "https://da.wikipedia.org/wiki/H.C._Lumbye",
+   "https://en.wikipedia.org/wiki/Copenhagen_Steam_Railway_Galop"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.historical.0.name",
+   "people.historical.0.native.text",
+   "people.historical.0.years"
+  ],
+  "says": "Harald \"Bluetooth\" Gormsson (Harald Blåtand), died 985/986",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Harald_Bluetooth",
+   "https://da.wikipedia.org/wiki/Harald_Blåtand"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.historical.0.native.simpleEn",
+   "people.historical.0.native.simpleRu"
+  ],
+  "says": "Blåtand [ˈb̥lʌˌtˢanˀ]; first-syllable stress is the main rule",
+  "sources": [
+   "https://en.wiktionary.org/wiki/Blåtand",
+   "https://lex.dk/dansk_udtale"
+  ],
+  "opened": "2026-12-23",
+  "rule": "first-syllable stress for Harald"
+ },
+ {
+  "paths": [
+   "people.historical.0.knownFor"
+  ],
+  "covers": "Viking king who united Denmark and made it Christian",
+  "says": "Introduced Christianity and consolidated his rule over Denmark",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Harald_Bluetooth"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.historical.0.about"
+  ],
+  "covers": "The son of Gorm the Old, Harald ruled Denmark from about 958.",
+  "says": "Son of Gorm the Old; king from c. 958",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Harald_Bluetooth"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.historical.0.about"
+  ],
+  "covers": "He was baptised around 965 and raised the great runestone at Jelling, which says that he 'won all of Denmark and Norway and made the Danes Christian'.",
+  "says": "Baptised by the priest Poppo; around 965 erected the larger Jelling stone, which credits him with winning all of Denmark and Norway and making the Danes Christian",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Harald_Bluetooth",
+   "https://en.wikipedia.org/wiki/Jelling_stones"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.historical.0.about"
+  ],
+  "covers": "Ring-shaped fortresses such as Trelleborg are thought to have been built in his reign.",
+  "says": "Ring fortresses such as Trelleborg built between about 970 and 980",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Harald_Bluetooth"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.historical.0.about"
+  ],
+  "covers": "He was driven out by a revolt led by his son, Sweyn Forkbeard.",
+  "says": "His son Swein Forkbeard forcibly deposed him",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Harald_Bluetooth"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.historical.0.about"
+  ],
+  "covers": "The Bluetooth wireless standard is named after him, and its logo joins his runic initials.",
+  "says": "The wireless standard is named after him; the logo is a bind rune of his initials",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Bluetooth"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.historical.1.name",
+   "people.historical.1.native.text",
+   "people.historical.1.years"
+  ],
+  "says": "Margaret I (Margrete den Første), March 1353 – 28 October 1412",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Margaret_I_of_Denmark",
+   "https://da.wikipedia.org/wiki/Margrete_1."
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.historical.1.native.simpleEn",
+   "people.historical.1.native.simpleRu"
+  ],
+  "says": "Margrete [mɑˈɡ̊ʁæːˀd̥ə]; første [ˈfɶɐ̯sd̥ə]",
+  "sources": [
+   "https://en.wiktionary.org/wiki/Margrete",
+   "https://en.wiktionary.org/wiki/første"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.historical.1.knownFor"
+  ],
+  "covers": "Queen who united all of Scandinavia in the Kalmar Union",
+  "says": "Founder of the Kalmar Union that joined Denmark, Norway and Sweden",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Margaret_I_of_Denmark"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.historical.1.about"
+  ],
+  "covers": "A daughter of King Valdemar IV, Margaret was married at ten to King Haakon VI of Norway.",
+  "says": "Daughter of Valdemar IV; married Haakon VI in 1363, aged ten",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Margaret_I_of_Denmark"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.historical.1.about"
+  ],
+  "covers": "After the deaths of her husband and her young son she ruled Denmark and Norway herself, and in 1389 her army defeated the king of Sweden.",
+  "says": "Husband died 1380, son Olaf 1387; then queen of Denmark and Norway; on 24 February 1389 her army defeated Albert of Sweden",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Margaret_I_of_Denmark",
+   "https://en.wikipedia.org/wiki/Battle_of_Åsle"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.historical.1.about"
+  ],
+  "covers": "In 1397 her great-nephew Eric of Pomerania was crowned king of all three countries at Kalmar, but Margaret held the real power until her death.",
+  "says": "Eric of Pomerania, her great-nephew, crowned at Kalmar on 17 June 1397; she remained the ruler until her death",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Margaret_I_of_Denmark",
+   "https://en.wikipedia.org/wiki/Erik_of_Pomerania"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.historical.1.about"
+  ],
+  "covers": "The Kalmar Union lasted, on and off, until 1523.",
+  "says": "The union lasted from 1397 to 1523, with interruptions",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Kalmar_Union"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.historical.2.name",
+   "people.historical.2.native.text",
+   "people.historical.2.years"
+  ],
+  "says": "Christian IV (Christian den Fjerde), 12 April 1577 – 28 February 1648",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Christian_IV_of_Denmark",
+   "https://da.wikipedia.org/wiki/Christian_4."
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.historical.2.native.simpleEn",
+   "people.historical.2.native.simpleRu"
+  ],
+  "says": "Christian [ˈkʰʁɛsd̥jan]; fjerde [ˈfjɛːɐ]",
+  "sources": [
+   "https://en.wiktionary.org/wiki/Christian",
+   "https://da.wiktionary.org/wiki/fjerde"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.historical.2.knownFor"
+  ],
+  "covers": "Builder king behind Rosenborg, Frederiksborg and the Round Tower",
+  "says": "He built Rosenborg and the Round Tower and rebuilt Frederiksborg",
+  "sources": [
+   "https://da.wikipedia.org/wiki/Rosenborg_Slot",
+   "https://da.wikipedia.org/wiki/Rundetårn",
+   "https://en.wikipedia.org/wiki/Frederiksborg_Castle"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.historical.2.about"
+  ],
+  "covers": "Christian IV reigned for almost 60 years, longer than any other Danish king.",
+  "says": "Reign of 59 years and 330 days; longest reign of all Danish kings",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Christian_IV_of_Denmark",
+   "https://da.wikipedia.org/wiki/Christian_4."
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.historical.2.about"
+  ],
+  "covers": "He filled Copenhagen with Dutch-style Renaissance buildings, among them Rosenborg Castle, the Round Tower observatory and the Nyboder houses for naval families, and he rebuilt Frederiksborg Castle.",
+  "says": "Many buildings in Dutch Renaissance style; Rosenborg 1606–33, Rundetårn 1637–42 with an observatory, Nyboder from 1631 for families of the navy; Frederiksborg rebuilt",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Christian_IV_of_Denmark",
+   "https://da.wikipedia.org/wiki/Rosenborg_Slot",
+   "https://da.wikipedia.org/wiki/Rundetårn",
+   "https://da.wikipedia.org/wiki/Nyboder",
+   "https://en.wikipedia.org/wiki/Frederiksborg_Castle"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.historical.2.about"
+  ],
+  "covers": "His wars against Sweden went badly; in a sea battle in 1644 he lost an eye but carried on fighting.",
+  "says": "Defeats against Sweden; at Kolberger Heide on 1 July 1644 splinters blinded one eye and threw him to the deck, but he was at once on his feet again",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Christian_IV_of_Denmark",
+   "https://da.wikipedia.org/wiki/Christian_4."
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.historical.2.about"
+  ],
+  "covers": "He is remembered as one of the most popular of all Danish kings.",
+  "says": "Remembered as one of the most popular, ambitious and proactive kings",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Christian_IV_of_Denmark"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.directors.0.name",
+   "people.directors.0.native.text",
+   "people.directors.0.years"
+  ],
+  "says": "Carl Theodor Dreyer (3 February 1889 – 20 March 1968)",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Carl_Theodor_Dreyer"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.directors.0.native.simpleEn",
+   "people.directors.0.native.simpleRu"
+  ],
+  "says": "[ˈkʰɑˀl ˈtsʰe̝ːotɒ ˈtʁɑjˀɐ]",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Carl_Theodor_Dreyer"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.directors.0.knownFor"
+  ],
+  "covers": "Directed The Passion of Joan of Arc, a landmark of silent film",
+  "says": "The Passion of Joan of Arc is considered a landmark of cinema, a silent film of 1928",
+  "sources": [
+   "https://en.wikipedia.org/wiki/The_Passion_of_Joan_of_Arc"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.directors.0.about"
+  ],
+  "covers": "Dreyer worked as a journalist and wrote film captions before he began directing.",
+  "says": "Worked as a journalist and as a writer of title cards for silent films",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Carl_Theodor_Dreyer"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.directors.0.about"
+  ],
+  "covers": "The Passion of Joan of Arc, told almost entirely in huge close-ups of the actors' faces, is regularly listed among the greatest films ever made.",
+  "says": "Shot largely in close-up; consistently considered one of the greatest films ever made",
+  "sources": [
+   "https://en.wikipedia.org/wiki/The_Passion_of_Joan_of_Arc",
+   "https://en.wikipedia.org/wiki/Carl_Theodor_Dreyer"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.directors.0.about"
+  ],
+  "covers": "He followed it with the eerie Vampyr and, after years with little work, the Danish classics Day of Wrath and Ordet, which won the Golden Lion in Venice in 1955.",
+  "says": "Vampyr 1932, Day of Wrath 1943, Ordet 1955; Golden Lion at Venice 1955 for Ordet",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Carl_Theodor_Dreyer",
+   "https://en.wikipedia.org/wiki/Vampyr",
+   "https://en.wikipedia.org/wiki/Ordet"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.directors.0.about"
+  ],
+  "covers": "He made only 14 feature films in fifty years.",
+  "says": "Filmography: 14 feature films from The President (1919) to Gertrud (1964)",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Carl_Theodor_Dreyer"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.directors.0.works.0.title",
+   "people.directors.0.works.0.year",
+   "people.directors.0.works.1.title",
+   "people.directors.0.works.1.year",
+   "people.directors.0.works.2.title",
+   "people.directors.0.works.2.year",
+   "people.directors.0.works.3.title",
+   "people.directors.0.works.3.year"
+  ],
+  "says": "The Passion of Joan of Arc 1928; Vampyr 1932; Day of Wrath 1943; Ordet 1955",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Carl_Theodor_Dreyer"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.directors.1.name",
+   "people.directors.1.native.text",
+   "people.directors.1.years"
+  ],
+  "says": "Lars von Trier (born Lars Trier, 30 April 1956)",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Lars_von_Trier"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.directors.1.native.simpleEn",
+   "people.directors.1.native.simpleRu"
+  ],
+  "says": "In Danish the main rule is stress on the first syllable",
+  "sources": [
+   "https://lex.dk/dansk_udtale"
+  ],
+  "opened": "2026-12-23",
+  "rule": "first-syllable stress"
+ },
+ {
+  "paths": [
+   "people.directors.1.knownFor"
+  ],
+  "covers": "Provocative director and co-founder of the Dogme 95 movement",
+  "says": "Widely known for his provocative style; Dogme 95 founded by Trier and Vinterberg",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Lars_von_Trier",
+   "https://en.wikipedia.org/wiki/Dogme_95"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.directors.1.about"
+  ],
+  "covers": "Von Trier is Denmark's best-known and most controversial director.",
+  "says": "Widely known, provocative and highly polarising; subject of controversies",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Lars_von_Trier"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.directors.1.about"
+  ],
+  "covers": "In 1995 he and Thomas Vinterberg launched Dogme 95, a set of rules for simple, hand-held filmmaking without special effects or added music.",
+  "says": "Dogme 95 rules: hand-held camera, sound and music only from the scene, no special effects; launched in 1995 by von Trier and Thomas Vinterberg",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Dogme_95"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.directors.1.about"
+  ],
+  "covers": "His films, often about women who suffer, divide audiences: Breaking the Waves won the Grand Prix at Cannes, and the musical Dancer in the Dark, starring Björk, won the Palme d'Or in 2000.",
+  "says": "Breaking the Waves won the Grand Prix at Cannes; Dancer in the Dark with Björk won the Palme d'Or in 2000; polarising films; the trilogy with these two is about heroines who keep their golden hearts despite the tragedies they experience",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Lars_von_Trier"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.directors.1.about"
+  ],
+  "covers": "He also made the eerie hospital TV series The Kingdom.",
+  "says": "Miniseries trilogy by Lars von Trier set in Copenhagen's Rigshospitalet, with bizarre and supernatural events",
+  "sources": [
+   "https://en.wikipedia.org/wiki/The_Kingdom_(miniseries)"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.directors.1.works.0.title",
+   "people.directors.1.works.0.year",
+   "people.directors.1.works.1.title",
+   "people.directors.1.works.1.year",
+   "people.directors.1.works.2.title",
+   "people.directors.1.works.2.year",
+   "people.directors.1.works.3.title",
+   "people.directors.1.works.3.year"
+  ],
+  "says": "Breaking the Waves 1996; Dancer in the Dark 2000; Dogville 2003; Melancholia 2011",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Lars_von_Trier"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.directors.2.name",
+   "people.directors.2.native.text",
+   "people.directors.2.years"
+  ],
+  "says": "Susanne Bier (born 15 April 1960)",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Susanne_Bier"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.directors.2.native.simpleEn",
+   "people.directors.2.native.simpleRu"
+  ],
+  "says": "[suˈsænə ˈpiɐ̯ˀ]",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Susanne_Bier"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.directors.2.knownFor"
+  ],
+  "covers": "Oscar-winning director of In a Better World",
+  "says": "In a Better World won the Academy Award for best foreign-language film",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Susanne_Bier"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.directors.2.about"
+  ],
+  "covers": "Bier made her breakthrough with the Dogme film Open Hearts and became known for intense family dramas such as Brothers and After the Wedding, which was nominated for an Oscar.",
+  "says": "Rose to prominence with the Dogme film Open Hearts (2002); Brothers 2004; After the Wedding, nominated for the Oscar",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Susanne_Bier",
+   "https://en.wikipedia.org/wiki/After_the_Wedding_(2006_film)"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.directors.2.about"
+  ],
+  "covers": "In a Better World won both the Oscar and the Golden Globe for best foreign-language film in 2011.",
+  "says": "Won the Golden Globe and the Academy Award for best foreign-language film (2011)",
+  "sources": [
+   "https://en.wikipedia.org/wiki/In_a_Better_World"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.directors.2.about"
+  ],
+  "covers": "She went on to direct the TV series The Night Manager, which won her an Emmy, and the Netflix thriller Bird Box.",
+  "says": "Primetime Emmy for directing The Night Manager; Bird Box 2018",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Susanne_Bier"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.directors.2.works.0.title",
+   "people.directors.2.works.0.year",
+   "people.directors.2.works.1.title",
+   "people.directors.2.works.1.year",
+   "people.directors.2.works.2.title",
+   "people.directors.2.works.2.year",
+   "people.directors.2.works.3.title",
+   "people.directors.2.works.3.year"
+  ],
+  "says": "Open Hearts 2002; After the Wedding 2006; In a Better World 2010; Bird Box 2018",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Susanne_Bier"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.0.name",
+   "wonders.0.native.text"
+  ],
+  "says": "Nyhavn",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Nyhavn"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.0.lat",
+   "wonders.0.lon"
+  ],
+  "says": "55.67987, 12.59041",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q943946"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.0.native.simpleEn",
+   "wonders.0.native.simpleRu"
+  ],
+  "says": "[ˈnyˌhɑwˀn]",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Nyhavn"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.0.location"
+  ],
+  "says": "Stretching from Kongens Nytorv to the harbour front in Copenhagen",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Nyhavn"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.0.about"
+  ],
+  "covers": "A 17th-century canal lined with brightly painted townhouses, cafés and old wooden sailing ships.",
+  "says": "17th-century waterfront and canal lined by brightly coloured townhouses, cafés and historical wooden ships",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Nyhavn"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.0.about"
+  ],
+  "covers": "It was dug to bring ships and their cargo right into the heart of the city.",
+  "says": "A gateway from the sea to the inner city at Kongens Nytorv, where ships handled cargo",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Nyhavn"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.0.about"
+  ],
+  "covers": "Once a rowdy quarter of sailors' bars, it is now one of the city's most visited sights.",
+  "says": "Notorious for beer, sailors and prostitution; now one of the city's most visited sights",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Nyhavn",
+   "https://da.wikipedia.org/wiki/Nyhavn"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.0.about"
+  ],
+  "covers": "Hans Christian Andersen lived in three of its houses, and wrote his first fairy tales at No. 20.",
+  "says": "Lived in three of the houses: nos. 20, 67 and 18; wrote his first fairy tales while living in No. 20",
+  "sources": [
+   "https://da.wikipedia.org/wiki/Nyhavn",
+   "https://en.wikipedia.org/wiki/Nyhavn_20"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.0.built"
+  ],
+  "says": "Dug 1671–73",
+  "sources": [
+   "https://lex.dk/Nyhavn",
+   "https://da.wikipedia.org/wiki/Nyhavn"
+  ],
+  "opened": "2026-12-23",
+  "doubtful": "The English Wikipedia says 1670–1675"
+ },
+ {
+  "paths": [
+   "wonders.0.builtBy"
+  ],
+  "covers": "King Christian V; partly dug by Swedish prisoners of war",
+  "says": "Constructed by King Christian V, dug by Danish soldiers and Swedish prisoners of war",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Nyhavn"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.1.name",
+   "wonders.1.native.text"
+  ],
+  "says": "Kronborg",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Kronborg"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.1.lat",
+   "wonders.1.lon"
+  ],
+  "says": "56.03861, 12.62194",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q189358"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.1.native.simpleEn",
+   "wonders.1.native.simpleRu"
+  ],
+  "says": "[ˈkʰʁoːnˌpɒˀ]",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Kronborg"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.1.location"
+  ],
+  "covers": "on a headland at Helsingør, where the Øresund is only 4 km wide",
+  "says": "At the narrowest point of the Øresund, near Helsingør; the sound is about 4 km wide there",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Kronborg"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.1.about"
+  ],
+  "covers": "This Renaissance castle guards the narrow strait between Denmark and Sweden.",
+  "says": "Renaissance castle at the narrowest point of the sound between Denmark and Sweden",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Kronborg"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.1.about"
+  ],
+  "covers": "For four centuries every passing ship had to stop and pay the Sound Dues here, which made the Danish crown rich.",
+  "says": "Sound Dues introduced in 1429 and in force until 1857, a main income of the crown",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Sound_Dues"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.1.about"
+  ],
+  "covers": "Shakespeare set Hamlet at Elsinore, the English name for Helsingør, and the play is still performed in the courtyard.",
+  "says": "Immortalised as Elsinore in Hamlet; the play is performed at the castle",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Kronborg",
+   "https://en.wikipedia.org/wiki/Hamlet",
+   "https://en.wikipedia.org/wiki/Helsingør"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.1.about"
+  ],
+  "covers": "In the cellars sits a statue of Holger the Dane, who is said to wake if Denmark is ever in danger.",
+  "says": "A statue of the sleeping Ogier (Holger Danske) is in the casemates; legend says he will wake to defend Denmark",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Kronborg"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.1.built"
+  ],
+  "says": "Rebuilt 1574–1585; fire in 1629, then restored",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Kronborg"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.1.builtBy"
+  ],
+  "covers": "King Frederick II; architects Hans van Paeschen and Anthonis van Obbergen",
+  "says": "Frederick II; architects Hans Hendrik van Paesschen and Anthonis van Obbergen",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Kronborg"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.1.unesco.listed",
+   "wonders.1.unesco.year"
+  ],
+  "says": "World Heritage since 2000",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Kronborg",
+   "https://en.wikipedia.org/wiki/List_of_World_Heritage_Sites_in_Denmark"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.2.name",
+   "wonders.2.native.text"
+  ],
+  "says": "Tivoli Gardens (Tivoli)",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Tivoli_Gardens"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.2.lat",
+   "wonders.2.lon"
+  ],
+  "says": "55.67361, 12.56833",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q110289"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.2.native.simpleEn",
+   "wonders.2.native.simpleRu"
+  ],
+  "says": "[ˈtsʰiwoli]",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Tivoli_Gardens"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.2.location"
+  ],
+  "covers": "beside City Hall Square and the Central Station in Copenhagen",
+  "says": "In downtown Copenhagen, next to the Central rail station, by the City Hall Square",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Tivoli_Gardens",
+   "https://en.wikipedia.org/wiki/Copenhagen"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.2.about"
+  ],
+  "covers": "One of the oldest amusement parks in the world, Tivoli opened in 1843 on military land just outside the old city ramparts.",
+  "says": "Opened on 15 August 1843, second-oldest operating amusement park; established on military grounds just outside the ramparts",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Tivoli_Gardens",
+   "https://www.tivoli.dk/en/om/tivolis-historie"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.2.about"
+  ],
+  "covers": "Its flower gardens, coloured lamps, concert hall, Chinese-style Pantomime Theatre and wooden roller coaster from 1914 have charmed visitors for generations.",
+  "says": "Flower gardens, coloured lamps, concert hall, Pantomime Theatre in Chinese style (1874), roller coaster of 1914",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Tivoli_Gardens",
+   "https://www.tivoli.dk/en/om/tivolis-historie"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.2.about"
+  ],
+  "covers": "Hans Christian Andersen was among its first visitors, and Walt Disney is said to have visited while planning Disneyland.",
+  "says": "Andersen was among the visitors when it opened; Walt Disney visited in 1951, before Disneyland opened in 1955, hoping to recreate its atmosphere",
+  "sources": [
+   "https://www.tivoli.dk/en/om/tivolis-historie"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.2.built"
+  ],
+  "says": "Opened on 15 August 1843",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Tivoli_Gardens"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.2.builtBy"
+  ],
+  "covers": "Georg Carstensen, with permission from King Christian VIII",
+  "says": "Founder Georg Carstensen obtained a charter from King Christian VIII",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Tivoli_Gardens"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.3.name",
+   "wonders.3.native.text"
+  ],
+  "says": "Frederiksborg Castle (Frederiksborg Slot)",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Frederiksborg_Castle"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.3.lat",
+   "wonders.3.lon"
+  ],
+  "says": "55.935, 12.30083",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q226103"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.3.native.simpleEn",
+   "wonders.3.native.simpleRu"
+  ],
+  "says": "Frederiksberg [fʁeðʁeksˈpɛɐ̯ˀ]; Christiansborg [kʰʁestjænsˈpɒˀ]; slot [ˈslʌd̥]",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Frederiksberg",
+   "https://en.wikipedia.org/wiki/Christiansborg_Palace",
+   "https://en.wiktionary.org/wiki/slot"
+  ],
+  "opened": "2026-12-23",
+  "rule": "king's name + -borg/-berg is stressed on the last part"
+ },
+ {
+  "paths": [
+   "wonders.3.location"
+  ],
+  "covers": "on three islets in a lake at Hillerød, North Zealand",
+  "says": "On three islets in the castle lake at Hillerød, North Zealand",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Frederiksborg_Castle"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.3.about"
+  ],
+  "covers": "The largest Renaissance palace in Scandinavia rises from three small islands in its castle lake.",
+  "says": "Largest Renaissance residence in Scandinavia, on three islets in the Slotssøen",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Frederiksborg_Castle"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.3.about"
+  ],
+  "covers": "King Christian IV, who was born here, rebuilt it in Dutch Renaissance style, with red brick, sandstone and tall spires.",
+  "says": "Christian IV was born there and rebuilt it; red brick, light sandstone decorations, towering spires",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Frederiksborg_Castle"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.3.about"
+  ],
+  "covers": "In the age of absolute monarchy Danish kings were anointed in its chapel.",
+  "says": "The Chapel was the scene of the anointments of the monarchs from 1671 to 1840",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Frederiksborg_Castle"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.3.about"
+  ],
+  "covers": "After a fire in 1859 it was restored with money from J. C. Jacobsen, founder of the Carlsberg brewery, and it now houses the Museum of National History.",
+  "says": "Fire in December 1859; restored with funds from J. C. Jacobsen of Carlsberg; Museum of National History",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Frederiksborg_Castle"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.3.built"
+  ],
+  "says": "Old castle demolished 1599; new building finished around 1620",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Frederiksborg_Castle"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.3.builtBy"
+  ],
+  "covers": "King Christian IV; architects Hans and Lourens van Steenwinckel",
+  "says": "Christian IV; Hans van Steenwinckel the Elder and his sons Hans and Lorenz",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Frederiksborg_Castle"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.4.name",
+   "wonders.4.native.text"
+  ],
+  "says": "Roskilde Cathedral (Roskilde Domkirke)",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Roskilde_Cathedral"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.4.lat",
+   "wonders.4.lon"
+  ],
+  "says": "55.64267, 12.08031",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q209705"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.4.native.simpleEn",
+   "wonders.4.native.simpleRu"
+  ],
+  "says": "Roskilde [ˈʁʌsˌkilə]; domkirke [ˈd̥ʌmˌkʰiɐ̯ɡ̊ə]",
+  "sources": [
+   "https://en.wiktionary.org/wiki/Roskilde",
+   "https://en.wiktionary.org/wiki/domkirke"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.4.location"
+  ],
+  "covers": "in the old royal town of Roskilde, 30 km west of Copenhagen",
+  "says": "Roskilde is a city 30 km west of Copenhagen, once a royal seat",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Roskilde"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.4.about"
+  ],
+  "covers": "One of the first great Gothic churches built of brick, it spread the style across northern Europe.",
+  "says": "First Gothic cathedral in Scandinavia built of brick; it encouraged the spread of Brick Gothic in northern Europe",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Roskilde_Cathedral"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.4.about"
+  ],
+  "covers": "Since the 15th century it has been the burial church of the Danish royal family, and about 40 kings and queens lie here, from Margaret I onwards.",
+  "says": "Main burial site of Danish monarchs since the 15th century; 40 royal graves",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Roskilde_Cathedral",
+   "https://da.wikipedia.org/wiki/Roskilde_Domkirke"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.4.about"
+  ],
+  "covers": "Its chapels show 800 years of changing tastes in tombs.",
+  "says": "The building shows 800 years of European architectural styles in chapels and tombs",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Roskilde_Cathedral"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.4.about"
+  ],
+  "covers": "In the same town, the Viking Ship Museum displays five ships sunk around 1070 to block the fjord.",
+  "says": "The museum shows the five Skuldelev ships, sunk around 1070 to block the Roskilde fjord",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Viking_Ship_Museum_(Roskilde)",
+   "https://en.wikipedia.org/wiki/Skuldelev_ships"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.4.built"
+  ],
+  "says": "Built in the 12th and 13th centuries, from about 1170 to 1280; chapels added later",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Roskilde_Cathedral"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.4.builtBy"
+  ],
+  "says": "Construction in brick began under Absalon",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Roskilde_Cathedral"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.4.unesco.listed",
+   "wonders.4.unesco.year"
+  ],
+  "says": "World Heritage since 1995",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Roskilde_Cathedral",
+   "https://en.wikipedia.org/wiki/List_of_World_Heritage_Sites_in_Denmark"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.5.name",
+   "wonders.5.native.text"
+  ],
+  "says": "Møns Klint",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Møns_Klint"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.5.lat",
+   "wonders.5.lon"
+  ],
+  "says": "54.96417, 12.55222",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q1517331"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.5.native.simpleEn",
+   "wonders.5.native.simpleRu"
+  ],
+  "says": "Møn [ˈmøˀn]; klint, one syllable",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Møn",
+   "https://en.wiktionary.org/wiki/klint"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.5.location"
+  ],
+  "covers": "on the east coast of the island of Møn, south of Zealand",
+  "says": "Chalk cliffs along the eastern coast of the island of Møn",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Møns_Klint"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.5.about"
+  ],
+  "covers": "Gleaming white chalk cliffs rise straight out of the turquoise Baltic Sea.",
+  "says": "Steep chalk cliffs above the Baltic Sea; the chalk tints the water",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Møns_Klint"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.5.about"
+  ],
+  "covers": "The chalk formed about 70 million years ago from the shells of tiny sea creatures, and ice-age glaciers later pushed it up and folded it.",
+  "says": "Chalk remains of tiny creatures from over 70 million years ago, compacted and pushed upwards by glaciers",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Møns_Klint"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.5.about"
+  ],
+  "covers": "Beech forest grows right to the cliff edge, and fossils lie on the beach below. Long wooden stairways lead down to the shore.",
+  "says": "Beech trees along the top of the cliffs, fossils on the beach, stairways from the top down to the shore",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Møns_Klint"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.5.keyFact"
+  ],
+  "covers": "Cliffs about 6 km long and up to 128 m high",
+  "says": "Stretch some 6 km; the highest point, Dronningestolen, is 128 m above sea level",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Møns_Klint"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.5.unesco.listed",
+   "wonders.5.unesco.year"
+  ],
+  "says": "World Heritage since July 2025",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Møns_Klint",
+   "https://en.wikipedia.org/wiki/List_of_World_Heritage_Sites_in_Denmark"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.6.name",
+   "wonders.6.native.text"
+  ],
+  "says": "Amalienborg",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Amalienborg"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.6.lat",
+   "wonders.6.lon"
+  ],
+  "says": "55.68403, 12.59333",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q211053"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.6.native.simpleEn",
+   "wonders.6.native.simpleRu"
+  ],
+  "says": "[æˈmɛˀljn̩ˌpɒˀ]",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Amalienborg"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.6.location"
+  ],
+  "covers": "in the Frederiksstaden district of Copenhagen, near the harbour",
+  "says": "In the Frederiksstaden district, with the harbour just to the east",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Amalienborg"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.6.about"
+  ],
+  "covers": "The royal family's Copenhagen home is four matching rococo palaces around an eight-sided square, with a statue of King Frederick V on horseback in the middle.",
+  "says": "Four palaces around an octagonal courtyard, with an equestrian statue of Frederick V; the Royal Family resides there when in Copenhagen",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Amalienborg",
+   "https://kongernessamling.dk/en/amalienborg/palacesquare"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.6.about"
+  ],
+  "covers": "They were built as noblemen's mansions; the royal family moved in after Christiansborg Palace burned in 1794.",
+  "says": "Built for noble families; the royal family bought them after Christiansborg burned in 1794",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Amalienborg"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.6.about"
+  ],
+  "covers": "Every day at noon the Royal Life Guards, in tall bearskin hats, change the guard here.",
+  "says": "Daily change of guard by the Royal Life Guards at about 12:00; the guards wear bearskin hats",
+  "sources": [
+   "https://kongehuset.dk/en/palaces-and-the-royal-yacht/changing-of-the-guard",
+   "https://en.wikipedia.org/wiki/Bearskin",
+   "https://www.european-traveler.com/denmark/see-amalienborg-royal-palace-and-changing-of-the-guard-in-copenhagen/"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.6.about"
+  ],
+  "covers": "The great dome of the Marble Church closes the view to the west.",
+  "says": "Frederik's Church, the Marble Church, with its large dome, stands directly west of Amalienborg",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Frederik's_Church"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.6.built"
+  ],
+  "says": "Construction 1750–1760",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Amalienborg"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.6.builtBy"
+  ],
+  "covers": "Architect Nicolai Eigtved, for King Frederick V",
+  "says": "Architect Nicolai Eigtved; Frederiksstaden was built under Frederick V",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Amalienborg"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.7.name",
+   "wonders.7.native.text"
+  ],
+  "says": "Grenen",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Grenen"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.7.lat",
+   "wonders.7.lon"
+  ],
+  "says": "57.7456, 10.6469",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q1537592"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.7.native.simpleEn",
+   "wonders.7.native.simpleRu"
+  ],
+  "says": "gren [ˈɡ̊ʁæˀn], with the unstressed ending -en",
+  "sources": [
+   "https://en.wiktionary.org/wiki/gren"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.7.location"
+  ],
+  "covers": "near the northern tip of Jutland, just beyond the town of Skagen",
+  "says": "Sandbar spit at Skagen Odde, north-east of the town of Skagen",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Grenen"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.7.about"
+  ],
+  "covers": "A long, curving sand spit near the very top of Denmark, where the Skagerrak and the Kattegat meet.",
+  "says": "Long curved sandbar where the Skagerrak and Kattegat meet; the true northern point lies at nearby Nordstrand",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Grenen",
+   "https://en.wikipedia.org/wiki/Skagen_Odde"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.7.about"
+  ],
+  "covers": "Waves from the two seas run into each other, and visitors stand with one foot in each. Seals often rest on the sand.",
+  "says": "Colliding waves of the two seas; people try standing with one foot in the Skagerrak and one in the Kattegat; common seals are very common",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Grenen",
+   "https://da.wikipedia.org/wiki/Grenen"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.7.about"
+  ],
+  "covers": "The clear, bright light of nearby Skagen drew a famous colony of painters in the late 19th century, among them P. S. Krøyer and Anna and Michael Ancher.",
+  "says": "The Skagen Painters gathered there from the late 1870s, drawn by the light; Krøyer, Anna and Michael Ancher",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Skagen_Painters"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.7.keyFact"
+  ],
+  "covers": "A curved sandbar about 4 km long, still growing towards Sweden",
+  "says": "A 4 km long curved sandbar that has grown about 1 km towards Sweden over the last century",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Grenen"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.8.name",
+   "wonders.8.native.text"
+  ],
+  "says": "Jelling",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Jelling_stones"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.8.lat",
+   "wonders.8.lon"
+  ],
+  "says": "55.75657, 9.4196",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q723999"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.8.native.simpleEn",
+   "wonders.8.native.simpleRu"
+  ],
+  "says": "In Danish the main rule is stress on the first syllable",
+  "sources": [
+   "https://lex.dk/dansk_udtale"
+  ],
+  "opened": "2026-12-23",
+  "rule": "first-syllable stress"
+ },
+ {
+  "paths": [
+   "wonders.8.location"
+  ],
+  "covers": "in the village of Jelling, central Jutland, near Vejle",
+  "says": "Jelling lies about 10 km north-west of Vejle in Jutland",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Jelling"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.8.about"
+  ],
+  "covers": "Two huge burial mounds, a small white church and two carved runestones mark the seat of Denmark's first royal family.",
+  "says": "Two burial mounds, a small church and two runestones; seat of King Gorm and his family",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Jelling_stones",
+   "https://en.wikipedia.org/wiki/Jelling"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.8.about"
+  ],
+  "covers": "King Gorm the Old raised the smaller stone in memory of his wife, Thyra.",
+  "says": "The older and smaller stone was raised by Gorm in memory of his wife Thyra",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Jelling_stones"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.8.about"
+  ],
+  "covers": "His son Harald Bluetooth raised the larger one, carved with the oldest image of Christ in Scandinavia, to record that he had won all of Denmark and made the Danes Christian.",
+  "says": "Harald's stone has the oldest image of Christ from Scandinavia and says he won all Denmark and Norway and made the Danes Christian",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Jelling_stones",
+   "https://en.natmus.dk/historical-knowledge/denmark/prehistoric-period-until-1050-ad/the-viking-age/the-monuments-at-jelling/the-jelling-stone/"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.8.about"
+  ],
+  "covers": "Its inscription is often called Denmark's birth certificate.",
+  "says": "Called Denmark's birth certificate",
+  "sources": [
+   "https://en.natmus.dk/historical-knowledge/denmark/prehistoric-period-until-1050-ad/the-viking-age/the-monuments-at-jelling/the-jelling-stone/"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.8.built"
+  ],
+  "says": "10th century: mounds 958–970, larger stone about 965",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Jelling_stones",
+   "https://en.natmus.dk/historical-knowledge/denmark/prehistoric-period-until-1050-ad/the-viking-age/the-monuments-at-jelling/the-jelling-stone/"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.8.builtBy"
+  ],
+  "says": "Raised by King Gorm the Old and by his son Harald Bluetooth",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Jelling_stones"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.8.unesco.listed",
+   "wonders.8.unesco.year"
+  ],
+  "says": "World Heritage since 1994",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Jelling_stones"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.9.name",
+   "wonders.9.native.text"
+  ],
+  "says": "Nationalpark Vadehavet, Wadden Sea National Park",
+  "sources": [
+   "https://da.wikipedia.org/wiki/Nationalpark_Vadehavet"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.9.lat",
+   "wonders.9.lon"
+  ],
+  "says": "55.25, 8.48333",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q3351830"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.9.native.simpleEn",
+   "wonders.9.native.simpleRu"
+  ],
+  "says": "national [naɕoˈnæˀl]; park [pʰɑːɡ̊]; hav [hɑw]; first-syllable stress is the main rule",
+  "sources": [
+   "https://en.wiktionary.org/wiki/national",
+   "https://da.wiktionary.org/wiki/park",
+   "https://en.wiktionary.org/wiki/hav",
+   "https://lex.dk/dansk_udtale"
+  ],
+  "opened": "2026-12-23",
+  "rule": "first-syllable stress for Vadehavet"
+ },
+ {
+  "paths": [
+   "wonders.9.location"
+  ],
+  "covers": "along the south-west coast of Jutland, from Blåvandshuk to the German border",
+  "says": "Along the south-west coast of Jutland, from Blåvandshuk to Rudbøl at the border",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Wadden_Sea_National_Parks"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.9.about"
+  ],
+  "covers": "Twice a day the tide drains away from the vast mudflats of the Wadden Sea, uncovering sandbanks, channels and salt marshes.",
+  "says": "Extensive tidal mud flats, tidal creeks and salt marsh; sand flats that are covered at high water",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Wadden_Sea",
+   "https://da.wikipedia.org/wiki/Vadehavet"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.9.about"
+  ],
+  "covers": "Millions of migrating birds stop here to feed.",
+  "says": "Important resting place for millions of birds; more than 10 million pass twice a year",
+  "sources": [
+   "https://da.wikipedia.org/wiki/Nationalpark_Vadehavet"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.9.about"
+  ],
+  "covers": "In spring and autumn huge flocks of starlings swirl over the marshes at dusk, a sight the Danes call 'black sun'.",
+  "says": "Very large numbers of migrating starlings gather in the marshes in spring and autumn; sort sol, black sun",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Sort_sol"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.9.about"
+  ],
+  "covers": "Seals rest on the sandbanks, and at low tide a tractor-bus drives across the seabed to the island of Mandø.",
+  "says": "Seals stay on the sand flats and breed on the high sands; a tractor-pulled bus crosses the mudflats to Mandø at low tide",
+  "sources": [
+   "https://da.wikipedia.org/wiki/Vadehavet",
+   "https://en.wikipedia.org/wiki/Mandø"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.9.keyFact"
+  ],
+  "covers": "Part of the largest unbroken system of tidal flats in the world, shared with Germany and the Netherlands",
+  "says": "The largest unbroken system of intertidal sand and mud flats in the world; along the coasts of Denmark, Germany and the Netherlands",
+  "sources": [
+   "https://www.waddensea-worldheritage.org/"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.9.unesco.listed",
+   "wonders.9.unesco.year"
+  ],
+  "says": "The Danish part was added to the World Heritage List in June 2014",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Wadden_Sea"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "dishes.0.name",
+   "dishes.0.native.text"
+  ],
+  "says": "Smørrebrød, open-faced sandwiches",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Smørrebrød"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "dishes.0.native.simpleEn",
+   "dishes.0.native.simpleRu"
+  ],
+  "says": "[ˈsmɶɐ̯ˌpʁœðˀ]",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Smørrebrød"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "dishes.0.about"
+  ],
+  "covers": "Dark rye bread spread with butter and piled with toppings such as pickled herring, roast beef, liver pâté or prawns: the classic Danish lunch.",
+  "says": "Buttered dark rye bread topped with pickled herring, cold cuts, liver paste, roast beef, shrimp; eaten at lunch",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Smørrebrød"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "dishes.1.name",
+   "dishes.1.native.text"
+  ],
+  "says": "Stegt flæsk med persillesovs, crisp fried pork with parsley sauce",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Stegt_flæsk"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "dishes.1.native.simpleEn",
+   "dishes.1.native.simpleRu"
+  ],
+  "says": "stegt flæsk [ˈstekt ˈflesk]; med [mɛ(ð)]; persille [pɛɒ̯ˈselə]; sovs [ˈsɒwˀs]",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Stegt_flæsk",
+   "https://en.wiktionary.org/wiki/med",
+   "https://da.wiktionary.org/wiki/persille",
+   "https://en.wiktionary.org/wiki/sovs"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "dishes.1.about"
+  ],
+  "covers": "Thick slices of pork belly fried until crisp, served with boiled potatoes and a creamy parsley sauce.",
+  "says": "Fried slices of pork belly with boiled potatoes and parsley sauce",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Stegt_flæsk"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "dishes.1.about"
+  ],
+  "covers": "Danes voted it their national dish in 2014.",
+  "says": "In a nationwide vote in 2014 it was named Denmark's first official national dish",
+  "sources": [
+   "https://lex.dk/Danmarks_nationalret_og_debatten_om_dansk_madkultur"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "dishes.2.name",
+   "dishes.2.native.text"
+  ],
+  "says": "Frikadeller, flat pan-fried meatballs",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Frikadelle",
+   "https://da.wikipedia.org/wiki/Frikadelle"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "dishes.2.native.simpleEn",
+   "dishes.2.native.simpleRu"
+  ],
+  "says": "[fʁεkəˈtεlə]",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Frikadelle"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "dishes.2.about"
+  ],
+  "covers": "Flattened, pan-fried meatballs of minced pork, onion and egg. They are eaten hot with potatoes and gravy or creamed cabbage, or cold on rye bread.",
+  "says": "Minced pork with onion and egg, pan-fried; with potatoes and brown sauce or creamed cabbage, or on rye bread",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Frikadelle",
+   "https://da.wikipedia.org/wiki/Frikadelle"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "extras.sport"
+  ],
+  "covers": "Football (European champions in 1992); Denmark is also one of the world's strongest handball nations",
+  "says": "European champions in 1992; the men's handball team won four world titles in a row (2019–2025)",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Denmark_national_football_team",
+   "https://en.wikipedia.org/wiki/Denmark_men's_national_handball_team"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "extras.contribution"
+  ],
+  "covers": "LEGO: the plastic bricks come from Billund, where carpenter Ole Kirk Christiansen began making wooden toys in 1932.",
+  "says": "Lego Group based in Billund; carpenter Ole Kirk Christiansen began making wooden toys in 1932",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Lego"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "extras.contribution"
+  ],
+  "covers": "The name is from 'leg godt', 'play well'",
+  "says": "From leg godt, 'play well'",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Lego"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "recent.asOf"
+  ],
+  "says": "Reports dated January to November 2026",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2026_in_Denmark"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "recent.items.2"
+  ],
+  "covers": "24 March 2026: the Social Democrats came first in the election with 38 of 179 seats, but on their lowest share since 1903.",
+  "says": "Social Democrats most seats with 38; 21.9%, their lowest since 1903; 179 seats in parliament",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2026_Danish_general_election"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "recent.items.2"
+  ],
+  "covers": "On 3 June Mette Frederiksen began her third term, leading a minority government of four parties.",
+  "says": "Government of four parties since 3 June 2026; third term, minority coalition",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Frederiksen_III_Cabinet",
+   "https://www.rte.ie/news/world/2026/0602/1576271-denmark-government/"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "recent.items.0"
+  ],
+  "covers": "In January 2026 US President Trump refused to rule out force to take over Greenland, then dropped the threat.",
+  "says": "In early 2026 Trump refused to rule out military force; on 21 January he ruled it out",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Greenland_crisis"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "recent.items.0"
+  ],
+  "covers": "On 22 September the US, Denmark and Greenland signed a defence agreement: Danish sovereignty stays, and new US defence areas are allowed. The Danish parliament approved it on 19 November.",
+  "says": "Signed on 22 September 2026: sovereignty of the Kingdom of Denmark stays; new US defence areas can be set up with the approval of Greenland and Denmark; Danish Parliament approved it on 19 November",
+  "sources": [
+   "https://www.belfercenter.org/2026-us-greenland-defense-agreement-explained"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "recent.items.1"
+  ],
+  "covers": "1 February 2026: Denmark won the men's European handball championship on home ground, beating Germany 34–27 in the final. It now holds the Olympic, world and European titles at once.",
+  "says": "Denmark defeat Germany 34:27 to add the European title to world and Olympic golds; played at home in Herning",
+  "sources": [
+   "https://ehfel.eurohandball.com/news/en/coverage-of-the-mens-ehf-euro-2026-1-february",
+   "https://all-things-nordic.com/2026/02/02/denmark-won-the-mens-ehf-euro-2026/"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "recent.items.3"
+  ],
+  "covers": "27 June 2026: 37.0 °C was measured at Ødum and Beldringe, the highest temperature ever recorded in Denmark. The old record, 36.4 °C, dated from 1975.",
+  "says": "37.0 °C at Ødum and Beldringe on 27 June 2026; old record 36.4 °C from 1975",
+  "sources": [
+   "https://via.ritzau.dk/pressemeddelelse/15017689/",
+   "https://en.wikipedia.org/wiki/2026_European_heatwaves"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "recent.items.4"
+  ],
+  "covers": "25 July 2026: UNESCO added the fossil cliffs of Hanklit, on the island of Mors, and Knudeklint, on Fur, to the World Heritage List.",
+  "says": "Officially added on 25 July 2026: Hanklit on Mors and Knudeklint on Fur",
+  "sources": [
+   "https://www.visitdenmark.com/press/press-room/hanklit-and-knudeklint-named-unesco-world-heritage-site",
+   "https://en.wikipedia.org/wiki/List_of_World_Heritage_Sites_in_Denmark"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "gov:system"
+  ],
+  "says": "Constitutional monarchy, governed through a parliamentary system",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Constitution_of_Denmark"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "gov:summary"
+  ],
+  "covers": "The King is head of state, but his role is ceremonial.",
+  "says": "The constitution limits the monarch, who depends on ministers",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Constitution_of_Denmark"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "gov:summary"
+  ],
+  "covers": "Real power lies with the Prime Minister and the government, who must have the support of the Folketing (parliament).",
+  "says": "The cabinet is responsible to the Folketing",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Constitution_of_Denmark"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "gov:summary"
+  ],
+  "covers": "After the March 2026 election, Mette Frederiksen formed a new minority coalition in June 2026.",
+  "says": "Formed after the 2026 general election, in office since 3 June 2026; a minority coalition",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Frederiksen_III_Cabinet",
+   "https://www.rte.ie/news/world/2026/0602/1576271-denmark-government/"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "gov:leaders.0.role",
+   "gov:leaders.0.name",
+   "gov:leaders.0.native.text",
+   "gov:leaders.0.since",
+   "gov:leaders.0.headOf"
+  ],
+  "says": "Frederik X, King of Denmark, reigning since 14 January 2024",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Frederik_X"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "gov:leaders.0.ru"
+  ],
+  "says": "Фредерик X",
+  "sources": [
+   "https://ru.wikipedia.org/wiki/%D0%A4%D1%80%D0%B5%D0%B4%D0%B5%D1%80%D0%B8%D0%BA_X"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "gov:leaders.0.power"
+  ],
+  "covers": "Largely ceremonial head of state. Opens parliament, signs laws and formally appoints the Prime Minister, acting on the advice of ministers.",
+  "says": "Weak constitutional monarch who depends on ministers for advice; opens parliament, signs acts and appoints the prime minister and ministers",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Constitution_of_Denmark",
+   "https://en.wikipedia.org/wiki/Frederik_X"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "gov:leaders.1.role",
+   "gov:leaders.1.name",
+   "gov:leaders.1.native.text",
+   "gov:leaders.1.since",
+   "gov:leaders.1.headOf",
+   "gov:leaders.1.main"
+  ],
+  "says": "Mette Frederiksen, Prime Minister of Denmark since 27 June 2019",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Mette_Frederiksen"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "gov:leaders.1.ru"
+  ],
+  "says": "Метте Фредериксен",
+  "sources": [
+   "https://ru.wikipedia.org/wiki/%D0%A4%D1%80%D0%B5%D0%B4%D0%B5%D1%80%D0%B8%D0%BA%D1%81%D0%B5%D0%BD,_%D0%9C%D0%B5%D1%82%D1%82%D0%B5"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "gov:leaders.1.native.simpleEn",
+   "gov:leaders.1.native.simpleRu"
+  ],
+  "says": "[ˈmetə ˈfʁeðˀəʁeksn̩]",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Mette_Frederiksen"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "gov:leaders.1.power"
+  ],
+  "covers": "Head of government. Leads the Cabinet and sets policy; her minority government depends on parliament's support.",
+  "says": "Head of the government; the cabinet needs the support of parliament and is a minority coalition",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Constitution_of_Denmark",
+   "https://en.wikipedia.org/wiki/Frederiksen_III_Cabinet"
+  ],
+  "opened": "2026-12-23"
+ }
 ]

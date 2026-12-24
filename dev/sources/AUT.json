@@ -1,0 +1,4228 @@
+[
+ {
+  "paths": [
+   "names.en",
+   "names.official",
+   "names.native.0.script",
+   "names.native.0.latin",
+   "names.native.0.language",
+   "official:en",
+   "official:native.0.text"
+  ],
+  "says": "Austria, formally the Republic of Austria; German Österreich, Republik Österreich",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Austria"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "names.ru",
+   "official:ru"
+  ],
+  "says": "Австрия, официальное название Австрийская Республика",
+  "sources": [
+   "https://ru.wikipedia.org/wiki/Австрия"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "names.native.0.ipa",
+   "names.native.0.simpleEn",
+   "names.native.0.simpleRu"
+  ],
+  "says": "Austrian German ˈøːstɐraɪç; ˈøːstəʁaɪ̯ç in Wiktionary",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Austria",
+   "https://de.wiktionary.org/wiki/Österreich"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "official:native.0.simpleEn",
+   "official:native.0.simpleRu"
+  ],
+  "says": "repuˈbliːk ˈøːstɐraɪç",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Austria"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "hook"
+  ],
+  "covers": "Alpine land of Mozart, waltzes and Sachertorte",
+  "says": "Austria is largely an Alpine country; Sachertorte is a Viennese cake; Strauss, the Waltz King, and Mozart lived in Vienna",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Austria",
+   "https://en.wikipedia.org/wiki/Sachertorte",
+   "https://en.wikipedia.org/wiki/Johann_Strauss_II",
+   "https://en.wikipedia.org/wiki/Wolfgang_Amadeus_Mozart"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "hook"
+  ],
+  "covers": "once the heart of the Habsburg empire",
+  "says": "Austria was the heartland of the Habsburg monarchy",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Austria",
+   "https://en.wikipedia.org/wiki/House_of_Habsburg"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "capitals.0.name"
+  ],
+  "says": "Vienna is the capital and most populous city",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Vienna",
+   "https://en.wikipedia.org/wiki/Austria"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "capitals.0.native.text"
+  ],
+  "says": "Wien",
+  "sources": [
+   "https://de.wikipedia.org/wiki/Wien"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "capitals.0.native.simpleEn",
+   "capitals.0.native.simpleRu"
+  ],
+  "says": "Wien viːn",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Vienna",
+   "https://de.wiktionary.org/wiki/Wien"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "capitals.0.lat",
+   "capitals.0.lon"
+  ],
+  "says": "48.2083, 16.3725",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Vienna"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "capitals.0.population",
+   "capitals.0.year",
+   "largestCities.0.population",
+   "largestCities.0.year",
+   "largestCities.1.population",
+   "largestCities.1.year",
+   "largestCities.2.population",
+   "largestCities.2.year"
+  ],
+  "says": "Population on 1 January 2026: Wien 2040914, Graz 306971, Linz 214272, Salzburg 157834 (Innsbruck 132820 comes next)",
+  "sources": [
+   "https://www.statistik.at/fileadmin/pages/405/Bev_Zeitreihe_Jahresbeginn_Gebietseinheiten.ods"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "capitals.0.location"
+  ],
+  "says": "Vienna is at the eastern edge of the Vienna Woods, the northeasternmost foothills of the Alps, and sits on the Danube",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Vienna"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "capitals.0.founded"
+  ],
+  "says": "Roman camp and fort of Vindobona, built around 100 AD",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Vindobona"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "capitals.0.about"
+  ],
+  "covers": "Vienna grew from the Roman fort of Vindobona on the Danube.",
+  "says": "Vienna goes back to the Roman camp Vindobona on the Danube",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Vindobona",
+   "https://en.wikipedia.org/wiki/Vienna"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "capitals.0.about"
+  ],
+  "covers": "From 1278 it was the seat of the Habsburgs, and for centuries the capital of a great empire",
+  "says": "In 1278 Rudolf I took the Austrian lands; Vienna was the capital of the Austrian Habsburgs, of the Austrian Empire and of Austria-Hungary",
+  "sources": [
+   "https://en.wikipedia.org/wiki/History_of_Vienna"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "capitals.0.about"
+  ],
+  "covers": "it withstood Ottoman sieges in 1529 and 1683 and hosted the Congress of Vienna in 1814–15",
+  "says": "Turkish sieges of 1529 and 1683 beaten off; Congress of Vienna 1814 to 1815",
+  "sources": [
+   "https://de.wikipedia.org/wiki/Wien"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "capitals.0.about"
+  ],
+  "covers": "Haydn, Mozart, Beethoven, Schubert and the Strauss family made it the music capital of Europe.",
+  "says": "Vienna was home to Beethoven, Haydn, Mozart, Schubert, Johann Strauss I and II, and was a leading European music centre",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Vienna"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "capitals.0.about"
+  ],
+  "covers": "Today it is known for its palaces, coffee houses and the grand Ringstrasse",
+  "says": "Baroque palaces, the late-19th-century Ringstrasse; coffee house culture",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Vienna",
+   "https://de.wikipedia.org/wiki/Wien"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "capitals.0.about"
+  ],
+  "covers": "is one of the four main seats of the United Nations",
+  "says": "The UN Office at Vienna is one of the four major office sites of the United Nations",
+  "sources": [
+   "https://en.wikipedia.org/wiki/United_Nations_Office_at_Vienna"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "capitals.0.about"
+  ],
+  "covers": "and regularly ranks among the world's most liveable cities",
+  "says": "Economist ranking: Vienna second in 2026; first in 2018, 2019, 2022, 2023 and 2024",
+  "sources": [
+   "https://www.wien.info/en/livable-vienna/smart-city-vienna/economist-352350"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "largestCities.0.name",
+   "largestCities.0.native.text",
+   "largestCities.0.lat",
+   "largestCities.0.lon"
+  ],
+  "says": "Graz, 47.0708, 15.4386",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Graz"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "largestCities.0.native.simpleEn",
+   "largestCities.0.native.simpleRu"
+  ],
+  "says": "Graz ɡraːts",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Graz",
+   "https://de.wiktionary.org/wiki/Graz"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "largestCities.0.location"
+  ],
+  "says": "Graz lies on the river Mur in the southeast of Austria",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Graz",
+   "https://de.wikipedia.org/wiki/Graz"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "largestCities.0.founded"
+  ],
+  "says": "First recorded in 1128; the city museum calls that date historically controversial",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Graz",
+   "https://360.grazmuseum.at/en/epochen/1128-1600/"
+  ],
+  "opened": "2026-12-23",
+  "doubtful": "The 1128 record is disputed"
+ },
+ {
+  "paths": [
+   "largestCities.0.about"
+  ],
+  "covers": "Austria's second city and the capital of Styria grew up around the Schlossberg, a wooded hill crowned by the 16th-century clock tower that is the city's symbol.",
+  "says": "Capital of Styria and second-largest city; Schlossberg hill with the Uhrturm (clock tower), the symbol of the city, given its present form by 1569",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Graz",
+   "https://de.wikipedia.org/wiki/Grazer_Uhrturm",
+   "https://de.wikipedia.org/wiki/Graz"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "largestCities.0.about"
+  ],
+  "covers": "In the 15th century Emperor Frederick III ruled from here.",
+  "says": "Frederick III built the castle in Graz from 1438 to 1453 as his residence",
+  "sources": [
+   "https://de.wikipedia.org/wiki/Grazer_Burg",
+   "https://de.wikipedia.org/wiki/Friedrich_III._(HRR)"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "largestCities.0.about"
+  ],
+  "covers": "Its red-roofed old town and Eggenberg Palace are a UNESCO World Heritage Site, and the bubble-shaped Kunsthaus, the 'friendly alien', was built when Graz was European Capital of Culture in 2003.",
+  "says": "Old town a World Heritage Site since 1999, extended to Eggenberg Palace in 2010; the Kunsthaus, nicknamed the Friendly Alien, was built for the European Capital of Culture year 2003",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Graz",
+   "https://en.wikipedia.org/wiki/List_of_World_Heritage_Sites_in_Austria",
+   "https://de.wikipedia.org/wiki/Kunsthaus_Graz"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "largestCities.0.about"
+  ],
+  "covers": "With four universities, it is a lively student city.",
+  "says": "Four universities, more than 63,000 students",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Graz"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "largestCities.1.name",
+   "largestCities.1.native.text",
+   "largestCities.1.lat",
+   "largestCities.1.lon"
+  ],
+  "says": "Linz, 48.3058, 14.2864",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Linz"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "largestCities.1.native.simpleEn",
+   "largestCities.1.native.simpleRu"
+  ],
+  "says": "Linz lɪnts",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Linz",
+   "https://de.wiktionary.org/wiki/Linz"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "largestCities.1.location"
+  ],
+  "says": "Far north of Austria, on the Danube",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Linz"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "largestCities.1.founded"
+  ],
+  "says": "Roman settlement Lentia; the name Linz first recorded in 799",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Linz",
+   "https://de.wikipedia.org/wiki/Linz"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "largestCities.1.about"
+  ],
+  "covers": "The capital of Upper Austria began as the Roman fort of Lentia on the Danube.",
+  "says": "Capital of Upper Austria, on the site of the Roman fort Lentia, on the Danube",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Linz",
+   "https://de.wikipedia.org/wiki/Linz"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "largestCities.1.about"
+  ],
+  "covers": "The astronomer Johannes Kepler worked here for fourteen years and finished his Harmonies of the World in Linz.",
+  "says": "Kepler in Linz from 1612 to 1626; Harmonice Mundi finished there in 1618, printed in 1619",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Johannes_Kepler",
+   "https://de.wikipedia.org/wiki/Linz"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "largestCities.1.about"
+  ],
+  "covers": "In the 20th century it became an industrial city, home to the voestalpine steelworks.",
+  "says": "Industrial city; steelmaker voestalpine",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Linz",
+   "https://de.wikipedia.org/wiki/Linz"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "largestCities.1.about"
+  ],
+  "covers": "Today it is known for the Ars Electronica festival of digital art, the Brucknerhaus concert hall named after Anton Bruckner",
+  "says": "Ars Electronica festival; the Brucknerhaus is a concert hall named after Anton Bruckner",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Ars_Electronica",
+   "https://en.wikipedia.org/wiki/Brucknerhaus"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "largestCities.1.about"
+  ],
+  "covers": "and the Linzer torte, one of the oldest known cake recipes",
+  "says": "The oldest surviving handwritten recipe dates from the 17th century",
+  "sources": [
+   "https://de.wikipedia.org/wiki/Linzer_Torte"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "largestCities.2.name",
+   "largestCities.2.native.text",
+   "largestCities.2.lat",
+   "largestCities.2.lon"
+  ],
+  "says": "Salzburg, 47.8, 13.045",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Salzburg",
+   "https://ru.wikipedia.org/wiki/Зальцбург"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "largestCities.2.native.simpleEn",
+   "largestCities.2.native.simpleRu"
+  ],
+  "says": "ˈzaltsbʊʁk",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Salzburg",
+   "https://de.wiktionary.org/wiki/Salzburg"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "largestCities.2.location"
+  ],
+  "says": "On the Salzach; the north-west of the city borders Freilassing in Germany",
+  "sources": [
+   "https://de.wikipedia.org/wiki/Salzburg"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "largestCities.2.founded"
+  ],
+  "says": "St Peter's Abbey founded in 696 by Saint Rupert",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Saint_Peter's_Abbey,_Salzburg",
+   "https://en.wikipedia.org/wiki/Salzburg"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "largestCities.2.about"
+  ],
+  "covers": "Salzburg, the 'salt castle', grew rich on the salt trade.",
+  "says": "The name is made of Salz (salt) and burg; salt extraction and trade were main sources of income",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Salzburg"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "largestCities.2.about"
+  ],
+  "covers": "For centuries it was ruled by prince-archbishops, who built the baroque churches and palaces of the old town beneath the Hohensalzburg Fortress; it came to Austria for good only in 1816.",
+  "says": "Prince-archbishops ruled until 1803; Italian architects rebuilt the centre in the 17th century; Hohensalzburg Fortress; with Austria in 1805, with Bavaria 1810, with Austria for good from 1816",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Salzburg",
+   "https://de.wikipedia.org/wiki/Salzburg"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "largestCities.2.about"
+  ],
+  "covers": "Mozart was born here in 1756.",
+  "says": "Mozart born in Salzburg on 27 January 1756",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Mozart's_birthplace"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "largestCities.2.about"
+  ],
+  "covers": "Every summer the Salzburg Festival, founded in 1920, brings opera, concerts and theatre, and the film The Sound of Music made the city famous around the world.",
+  "says": "Festival held each summer since 1920: opera, drama, concerts; The Sound of Music (1965) set and filmed in Salzburg",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Salzburg_Festival",
+   "https://en.wikipedia.org/wiki/Salzburg"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "population.value",
+   "population.year"
+  ],
+  "says": "Population on 1 October 2026, provisional: 9 228 795",
+  "sources": [
+   "https://www.statistik.at/statistiken/bevoelkerung-und-soziales/bevoelkerung/bevoelkerungsstand/bevoelkerung-zu-jahres-/-quartalsanfang"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "areaKm2"
+  ],
+  "says": "Austria 83.879 km²",
+  "sources": [
+   "https://www.wko.at/oe/statistik/jahrbuch/bevoelkerung-bl.pdf"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "borders.0",
+   "borders.1",
+   "borders.2",
+   "borders.3",
+   "borders.4",
+   "borders.5",
+   "borders.6",
+   "borders.7"
+  ],
+  "says": "Borders Germany, Czechia, Slovakia, Hungary, Slovenia, Italy, Switzerland and Liechtenstein",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Austria"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "timeline.0.date"
+  ],
+  "says": "Ostarrîchi recorded in 996",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Name_of_Austria"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "timeline.0.event"
+  ],
+  "covers": "First written record of the name Ostarrîchi, for a border march ruled by the Babenberg family",
+  "says": "The first record of the name is in a document of 996, for the march ruled by the Babenbergs",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Name_of_Austria",
+   "https://en.wikipedia.org/wiki/House_of_Babenberg"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "timeline.1.date"
+  ],
+  "says": "Habsburg rule from the victory of 1278 until 1918",
+  "sources": [
+   "https://en.wikipedia.org/wiki/House_of_Habsburg",
+   "https://en.wikipedia.org/wiki/History_of_Vienna"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "timeline.1.event"
+  ],
+  "covers": "Ruled by the Habsburgs; heart of the Austrian Empire (from 1804) and of Austria-Hungary (from 1867)",
+  "says": "Austrian Empire founded in 1804, Austria-Hungary from 1867",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Austria"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "timeline.2.date"
+  ],
+  "says": "Republic proclaimed on 12 November 1918",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Republic_of_German-Austria"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "timeline.2.event"
+  ],
+  "covers": "Becomes a republic after Austria-Hungary collapses at the end of the First World War",
+  "says": "The republic was proclaimed on 12 November 1918 as Austria-Hungary fell apart at the end of the First World War",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Republic_of_German-Austria",
+   "https://en.wikipedia.org/wiki/Austria"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "timeline.3.date"
+  ],
+  "says": "Annexed in March 1938; liberated in 1945",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Anschluss",
+   "https://en.wikipedia.org/wiki/Austria"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "timeline.3.event"
+  ],
+  "covers": "Annexed by Nazi Germany (the 'Anschluss').",
+  "says": "Annexation of Austria into Nazi Germany in March 1938",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Anschluss"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "timeline.3.event"
+  ],
+  "covers": "Many Austrians took part in Nazi rule and its crimes",
+  "says": "About 700,000 Austrians belonged to the Nazi party; Austria gave 14% of the SS and 40% of the staff of extermination camps",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Austria_victim_theory"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "timeline.3.event"
+  ],
+  "covers": "more than 64,000 Austrian Jews were murdered (Austrian Resistance archive, DÖW)",
+  "says": "Database of more than 64,000 Austrian Jews who fell victim to the Holocaust; other sources say 60,000 to 65,000",
+  "sources": [
+   "https://www.doew.at/english/austrian-victims-of-the-holocaust",
+   "https://en.wikipedia.org/wiki/The_Holocaust_in_Austria"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "timeline.3.event"
+  ],
+  "covers": "at least 90,000 prisoners died in the Mauthausen camps (Mauthausen Memorial)",
+  "says": "Of about 190,000 prisoners of Mauthausen and its subcamps at least 90,000 died",
+  "sources": [
+   "https://www.mauthausen-memorial.org/en/History/The-Mauthausen-Concentration-Camp-19381945"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "timeline.4.date"
+  ],
+  "says": "State Treaty signed on 15 May 1955; neutrality law of 26 October 1955",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Austrian_State_Treaty",
+   "https://en.wikipedia.org/wiki/Declaration_of_Neutrality"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "timeline.4.event"
+  ],
+  "covers": "The State Treaty ends the Allied occupation and restores full independence; Austria declares permanent neutrality",
+  "says": "The treaty of 1955 ended the Allied occupation and restored a sovereign Austria; parliament then declared permanent neutrality",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Austrian_State_Treaty",
+   "https://en.wikipedia.org/wiki/Declaration_of_Neutrality"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "nationalDay"
+  ],
+  "covers": "26 October (National Day, marking the 1955 law on permanent neutrality)",
+  "says": "26 October: National Day, day of the Declaration of Neutrality (1955)",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Public_holidays_in_Austria",
+   "https://en.wikipedia.org/wiki/Declaration_of_Neutrality"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "flag.adopted"
+  ],
+  "says": "Adopted by the republic in 1918; the colours are recorded from 1230 on",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Flag_of_Austria"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "flag.meaning"
+  ],
+  "covers": "Red-white-red is one of the oldest national flags in the world.",
+  "says": "One of the oldest national symbols still in use",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Flag_of_Austria"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "flag.meaning"
+  ],
+  "covers": "Legend says Duke Leopold V's white tunic was soaked in blood at the siege of Acre in 1191, except under his belt.",
+  "says": "Legend of Leopold V's tunic soaked in blood at Acre, white where his belt had been; siege 1189 to 1191",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Flag_of_Austria",
+   "https://en.wikipedia.org/wiki/Siege_of_Acre_(1189–1191)"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "flag.meaning"
+  ],
+  "covers": "In fact the colours come from the arms of the Babenberg dukes in the 13th century.",
+  "says": "The colours come from the arms of the Babenberg dukes, first seen in 1230",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Flag_of_Austria"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "coatOfArms.meaning"
+  ],
+  "covers": "A black eagle with a red-white-red shield on its breast.",
+  "says": "Black eagle with the red-white-red shield on its breast",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Coat_of_arms_of_Austria",
+   "https://de.wikipedia.org/wiki/Wappen_der_Republik_Österreich"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "coatOfArms.meaning"
+  ],
+  "covers": "Its crown of city walls stands for the townspeople, the sickle for the farmers and the hammer for the workers.",
+  "says": "Mural crown for the townspeople, sickle for the farmers, hammer for the workers",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Coat_of_arms_of_Austria"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "coatOfArms.meaning"
+  ],
+  "covers": "The broken chains on its feet were added in 1945 for Austria's liberation from Nazi rule.",
+  "says": "Broken chains added in 1945 to mark the liberation from Nazi rule",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Coat_of_arms_of_Austria"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "anthem.native.text",
+   "anthem.en"
+  ],
+  "says": "Land der Berge, Land am Strome: Land of the mountains, land by the river",
+  "sources": [
+   "https://en.wikipedia.org/wiki/National_anthem_of_Austria"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "anthem.native.simpleEn",
+   "anthem.native.simpleRu"
+  ],
+  "says": "lant deːɐ̯ ˈbɛʁɡə lant ʔam ˈʃtʁoːmə",
+  "sources": [
+   "https://en.wikipedia.org/wiki/National_anthem_of_Austria"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "anthem.note"
+  ],
+  "covers": "Words by Paula von Preradović, chosen in 1947.",
+  "says": "Text by Paula von Preradović, adopted in February 1947",
+  "sources": [
+   "https://en.wikipedia.org/wiki/National_anthem_of_Austria"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "anthem.note"
+  ],
+  "covers": "The melody was long credited to Mozart (1791); today it is often attributed to his fellow Freemason Johann Holzer.",
+  "says": "Long credited to Mozart (1791), today often to Johann Holzer or Paul Wranitzky; Holzer was in the same lodge as Mozart",
+  "sources": [
+   "https://en.wikipedia.org/wiki/National_anthem_of_Austria",
+   "https://de.wikipedia.org/wiki/Johann_Holzer"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "anthem.note"
+  ],
+  "covers": "Since 2012 the words honour Austria's 'great daughters and sons' instead of only its sons.",
+  "says": "Since 1 January 2012 the text names the great daughters and sons",
+  "sources": [
+   "https://en.wikipedia.org/wiki/National_anthem_of_Austria"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "currency.name",
+   "currency.native.text",
+   "currency.code"
+  ],
+  "says": "Euro (€, EUR)",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Austria"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "currency.native.simpleEn",
+   "currency.native.simpleRu"
+  ],
+  "says": "ˈɔɪ̯ʁo",
+  "sources": [
+   "https://de.wiktionary.org/wiki/Euro",
+   "https://en.wiktionary.org/wiki/Euro"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "currency.subunit"
+  ],
+  "says": "A euro has 100 cents; in German Cent",
+  "sources": [
+   "https://de.wiktionary.org/wiki/Euro"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "currency.notesFeature"
+  ],
+  "covers": "Euro notes are the same in every euro country.",
+  "says": "The design of the banknotes is identical across the whole eurozone",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Euro_banknotes"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "currency.notesFeature"
+  ],
+  "covers": "Austria's own coins show Alpine flowers (1–5 cent), Vienna buildings (10–50 cent: St Stephen's Cathedral, the Belvedere and the Secession), Mozart (€1) and Bertha von Suttner (€2).",
+  "says": "Coins: alpine flowers on 1, 2 and 5 cent, St Stephen's Cathedral 10, Belvedere 20, Secession 50 cent, Mozart €1, Bertha von Suttner €2",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Austrian_euro_coins",
+   "https://de.wikipedia.org/wiki/Österreichische_Euromünzen"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "currency.notesFeature"
+  ],
+  "covers": "The euro replaced the schilling in 2002.",
+  "says": "The schilling was the currency until 2002, replaced by the euro",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Austrian_schilling"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "languages.0"
+  ],
+  "says": "German is the official language",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Austria",
+   "https://en.wikipedia.org/wiki/Languages_of_Austria"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "languages.1"
+  ],
+  "covers": "Burgenland Croatian, Slovene and Hungarian (official regional languages in parts of Burgenland, Carinthia and Styria)",
+  "says": "Burgenland Croatian, Slovene and Hungarian are recognised official languages in parts of Burgenland, Carinthia and Styria",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Languages_of_Austria",
+   "https://en.wikipedia.org/wiki/Austria"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "timeZones.0",
+   "callingCode",
+   "tld"
+  ],
+  "says": "CET (UTC+1), summer CEST (UTC+2); +43; .at",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Austria"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "drivingSide"
+  ],
+  "says": "Austria changed to right-hand traffic region by region, the last part in 1938",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Left-_and_right-hand_traffic"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "exports.0.item",
+   "exports.1.item",
+   "exports.2.item",
+   "exports.3.item",
+   "exports.4.item"
+  ],
+  "says": "Final 2025 exports by goods group in billion euros: machinery about 48; iron and steel 9.49, non-ferrous metals 5.87 and metal goods 9.64 (25.0 together); medicines 17.19; road vehicles 16.74; food and live animals 13.25 and drinks 2.96 (16.2 together); wood, pulp, wood goods and paper 10.6",
+  "sources": [
+   "https://www.wko.at/oe/statistik/extranet/ahstat/ah_12_2025e_bericht.pdf",
+   "https://www.statistik.at/fileadmin/announcement/2026/06/20260630Aussenhandel2025.pdf"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "economySummary"
+  ],
+  "covers": "A wealthy economy of specialised manufacturers, many of them family firms",
+  "says": "Half of all Austrian companies are family firms; eight in ten hidden champions, little-known world or European market leaders in a niche, are family firms",
+  "sources": [
+   "https://www.wko.at/oe/news/wko-analyse-familienunternehmen-4-2020.pdf",
+   "https://www.workinaustria.com/en/employees/your-personal-guide/decoding-austria/austria-is-the-country-of-hidden-champions"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "economySummary"
+  ],
+  "covers": "strong in engineering, steel and car parts, with Alpine tourism",
+  "says": "Machinery, vehicles and parts, metals and tourism among the main industries; tourism the most important part of the economy next to industry",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Economy_of_Austria"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "economySummary"
+  ],
+  "covers": "and Vienna's role as a gateway to Central and Eastern Europe",
+  "says": "Vienna is a location for many regional headquarters; Austria is a hub between the east and west of Europe",
+  "sources": [
+   "https://investinaustria.at/en/austria-more-europe-than-you-think"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "religion.0.name",
+   "religion.0.percent",
+   "religion.1.name",
+   "religion.1.percent",
+   "religion.2.name",
+   "religion.2.percent",
+   "religion.3.name",
+   "religion.3.percent",
+   "religion.4.name",
+   "religion.4.percent",
+   "religion.5.name",
+   "religion.5.percent",
+   "religion.6.name",
+   "religion.6.percent",
+   "religionYear"
+  ],
+  "says": "2021 survey: Catholic 55.2, Orthodox 4.9, Protestant 3.8, other Christian 4.3 (Christians together 68.2), Muslim 8.3, other 1.1, no religion 22.4 (shown as 23 so that the rounded shares add up to 100)",
+  "sources": [
+   "https://www.statistik.at/fileadmin/pages/439/neu__Religion_2021_Bundesland.ods",
+   "https://en.wikipedia.org/wiki/Austria"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "ethnicGroups.0",
+   "ethnicGroups.1"
+  ],
+  "says": "1 881 309 foreign nationals on 1 January 2026, 20.4%; Germans the largest group with 242 272",
+  "sources": [
+   "https://www.statistik.at/fileadmin/announcement/2026/06/20260629DemographieEN.pdf"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "ethnicGroups.1"
+  ],
+  "covers": "Foreign citizens (20% in 2026; Germans are the largest group, about 242,000)",
+  "says": "1 881 309 foreign nationals on 1 January 2026, 20.4%; Germans the largest group with 242 272",
+  "sources": [
+   "https://www.statistik.at/fileadmin/announcement/2026/06/20260629DemographieEN.pdf"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "ethnicGroups.2"
+  ],
+  "covers": "Recognised national minorities: Croats, Slovenes, Hungarians, Czechs, Slovaks and Roma",
+  "says": "Recognised minorities: Croats, Slovenes, Hungarians, Czechs, Slovaks and Roma",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Languages_of_Austria",
+   "https://de.wikipedia.org/wiki/Minderheitensprachen_in_Österreich"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "nature.highestPeak.name",
+   "nature.highestPeak.native.text",
+   "nature.highestPeak.fact"
+  ],
+  "says": "Großglockner, 3,798 m, highest mountain in Austria",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Grossglockner"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "nature.highestPeak.native.simpleEn",
+   "nature.highestPeak.native.simpleRu"
+  ],
+  "says": "ˈɡroːsˌɡlɔknɐ",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Grossglockner",
+   "https://de.wiktionary.org/wiki/Großglockner"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "nature.highestPeak.note"
+  ],
+  "covers": "Austria's highest mountain rises on the border of Carinthia and East Tyrol, above the Pasterze glacier, in the Hohe Tauern National Park.",
+  "says": "On the border of Carinthia and East Tyrol; the Pasterze glacier lies at its foot; in the Hohe Tauern National Park",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Grossglockner",
+   "https://de.wikipedia.org/wiki/Großglockner"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "nature.longestRiver.name",
+   "nature.longestRiver.native.text"
+  ],
+  "says": "Danube, German Donau",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Danube"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "nature.longestRiver.native.simpleEn",
+   "nature.longestRiver.native.simpleRu"
+  ],
+  "says": "ˈdoːnaʊ̯",
+  "sources": [
+   "https://de.wiktionary.org/wiki/Donau",
+   "https://en.wiktionary.org/wiki/Donau"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "nature.longestRiver.fact"
+  ],
+  "says": "About 350 km of the Danube are in Austria",
+  "sources": [
+   "https://www.austria.info/en-gb/regions/danube/",
+   "https://de.wikipedia.org/wiki/Donau"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "nature.longestRiver.note"
+  ],
+  "covers": "Europe's second-longest river (about 2,850 km) crosses northern Austria from the German border at Passau to the Slovak border near Bratislava, past Linz, the Wachau valley and Vienna.",
+  "says": "Second-longest river in Europe, about 2850 km; enters Austria at Passau, passes Linz, the Wachau and Vienna and leaves near Bratislava",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Danube",
+   "https://de.wikipedia.org/wiki/Donau"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "nature.largestLake.name",
+   "nature.largestLake.native.text",
+   "nature.largestLake.fact"
+  ],
+  "says": "Lake Constance, German Bodensee, 536 km²",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Lake_Constance",
+   "https://de.wikipedia.org/wiki/Bodensee"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "nature.largestLake.native.simpleEn",
+   "nature.largestLake.native.simpleRu"
+  ],
+  "says": "ˈboːdn̩ˌzeː",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Lake_Constance",
+   "https://de.wiktionary.org/wiki/Bodensee"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "nature.largestLake.note"
+  ],
+  "covers": "Shared with Germany and Switzerland; Austria has only the short shore at Bregenz, in the south-east.",
+  "says": "Germany, Switzerland and Austria share the lake; Austria has 28 km of shore, around Bregenz at the south-east end",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Lake_Constance",
+   "https://de.wikipedia.org/wiki/Bodensee"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "nature.largestLake.note"
+  ],
+  "covers": "The largest lake mostly in Austria is Lake Neusiedl (about 315 km², shared with Hungary).",
+  "says": "Lake Neusiedl 315 km², 240 of them in Austria, the rest in Hungary",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Lake_Neusiedl"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "nature.climate"
+  ],
+  "covers": "Alpine in the west and south, with snowy winters in the mountains; the lowlands of the east around Vienna are drier, with warm summers and cold winters.",
+  "says": "Alpine climate in the mountains with snowy winters; drier continental climate in the east, with hot summers and cold winters",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Geography_of_Austria",
+   "https://en.wikipedia.org/wiki/Austria"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.artists.0.name",
+   "people.artists.0.native.text",
+   "people.artists.0.years"
+  ],
+  "says": "Gustav Klimt, 14 July 1862 – 6 February 1918",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Gustav_Klimt"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.artists.0.native.simpleEn",
+   "people.artists.0.native.simpleRu"
+  ],
+  "says": "Gustav ˈɡʊstaf; Klimt has one syllable",
+  "sources": [
+   "https://en.wiktionary.org/wiki/Gustav",
+   "https://en.wikipedia.org/wiki/Gustav_Klimt"
+  ],
+  "opened": "2026-12-23",
+  "rule": "One-syllable surname; German stress on the first syllable of Gustav"
+ },
+ {
+  "paths": [
+   "people.artists.0.knownFor"
+  ],
+  "covers": "Leader of the Vienna Secession, famous for golden paintings such as The Kiss",
+  "says": "Founding member and first president of the Vienna Secession; golden phase with The Kiss",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Gustav_Klimt"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.artists.0.about"
+  ],
+  "covers": "The son of a gold engraver, Klimt began by painting ceilings for the new theatres and museums of Vienna's Ringstrasse.",
+  "says": "Son of a gold engraver; painted ceilings of the Burgtheater staircases (1886–1888) and pictures in the Kunsthistorisches Museum (1891–92), both on the Ringstrasse",
+  "sources": [
+   "https://de.wikipedia.org/wiki/Gustav_Klimt",
+   "https://en.wikipedia.org/wiki/Gustav_Klimt",
+   "https://en.wikipedia.org/wiki/Ringstrasse"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.artists.0.about"
+  ],
+  "covers": "In 1897 he led young artists who broke away from the official art world to found the Vienna Secession, under the motto 'To every age its art, to art its freedom'.",
+  "says": "Founded in 1897 with Klimt as first president; motto on the Secession building: to every age its art, to art its freedom",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Gustav_Klimt",
+   "https://en.wikipedia.org/wiki/Vienna_Secession",
+   "https://en.wikipedia.org/wiki/Secession_Building"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.artists.0.about"
+  ],
+  "covers": "His 'golden period' produced The Kiss and the Portrait of Adele Bloch-Bauer I, shimmering with real gold leaf.",
+  "says": "Golden phase; gold leaf in The Kiss and Adele Bloch-Bauer I",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Gustav_Klimt",
+   "https://en.wikipedia.org/wiki/The_Kiss_(Klimt)",
+   "https://en.wikipedia.org/wiki/Portrait_of_Adele_Bloch-Bauer_I"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.artists.0.about"
+  ],
+  "covers": "His sensual pictures of women shocked and fascinated Vienna, and in summer he painted calm, square landscapes by Lake Attersee.",
+  "says": "His university ceiling paintings were attacked as pornographic; summers at the Attersee, where he painted landscapes, all in a square format from 1900 on",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Gustav_Klimt",
+   "https://artsandculture.google.com/story/YgVBq0mWg7exJQ"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.artists.0.media.0.title",
+   "people.artists.0.media.0.year"
+  ],
+  "says": "The Kiss, 1907–1908",
+  "sources": [
+   "https://commons.wikimedia.org/wiki/File:The_Kiss_-_Gustav_Klimt_-_Google_Cultural_Institute.jpg",
+   "https://en.wikipedia.org/wiki/The_Kiss_(Klimt)"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.artists.0.media.1.title",
+   "people.artists.0.media.1.year"
+  ],
+  "says": "Portrait of Adele Bloch-Bauer I, 1907",
+  "sources": [
+   "https://commons.wikimedia.org/wiki/File:Gustav_Klimt,_1907,_Adele_Bloch-Bauer_I,_Neue_Galerie_New_York.jpg",
+   "https://en.wikipedia.org/wiki/Portrait_of_Adele_Bloch-Bauer_I"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.artists.0.media.2.title",
+   "people.artists.0.media.2.year"
+  ],
+  "says": "Death and Life, dated 1910/15",
+  "sources": [
+   "https://commons.wikimedia.org/wiki/File:Gustav_Klimt_-_Death_and_Life_-_Google_Art_Project.jpg",
+   "https://en.wikipedia.org/wiki/Death_and_Life"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.artists.0.media.3.title",
+   "people.artists.0.media.3.year"
+  ],
+  "says": "Unterach am Attersee, 1916",
+  "sources": [
+   "https://commons.wikimedia.org/wiki/File:Klimt-Unterach_am_Attersee.jpg"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.artists.1.name",
+   "people.artists.1.native.text",
+   "people.artists.1.years"
+  ],
+  "says": "Egon Schiele, 12 June 1890 – 31 October 1918",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Egon_Schiele"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.artists.1.native.simpleEn",
+   "people.artists.1.native.simpleRu"
+  ],
+  "says": "ˈeːɡɔn ˈʃiːlə",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Egon_Schiele",
+   "https://de.wiktionary.org/wiki/Schiele"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.artists.1.knownFor"
+  ],
+  "covers": "Expressionist known for raw, twisting portraits and self-portraits",
+  "says": "Expressionist; intense, twisted bodies and many self-portraits",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Egon_Schiele"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.artists.1.about"
+  ],
+  "covers": "Born in Tulln on the Danube, Schiele entered the Vienna Academy of Fine Arts at 16 and soon found a mentor in Klimt.",
+  "says": "Born in Tulln; admitted to the Vienna Academy in 1906 aged 16; Klimt was his mentor",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Egon_Schiele",
+   "https://de.wikipedia.org/wiki/Egon_Schiele"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.artists.1.about"
+  ],
+  "covers": "His paintings and drawings, with angular, twisting bodies and staring eyes, lay bare fear, desire and loneliness; in 1912 he spent 24 days in jail, accused of indecency over his drawings.",
+  "says": "Twisted body shapes, intensity and raw sexuality; arrested in 1912, 24 days in custody, sentenced over drawings judged indecent",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Egon_Schiele",
+   "https://de.wikipedia.org/wiki/Egon_Schiele"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.artists.1.about"
+  ],
+  "covers": "Success came near the end of the First World War, but he died of Spanish flu at 28, three days after his pregnant wife Edith.",
+  "says": "Successful exhibition in 1918; Edith, six months pregnant, died on 28 October 1918 of Spanish flu and Schiele on 31 October, aged 28",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Egon_Schiele"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.artists.1.about"
+  ],
+  "covers": "Vienna's Leopold Museum holds the largest collection of his work.",
+  "says": "The Leopold Museum has the world's largest Egon Schiele collection",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Leopold_Museum"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.artists.1.media.0.title",
+   "people.artists.1.media.0.year"
+  ],
+  "says": "Self-Portrait with Physalis, 1912",
+  "sources": [
+   "https://commons.wikimedia.org/wiki/File:Egon_Schiele_-_Self-Portrait_with_Physalis_-_Google_Art_Project.jpg"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.artists.1.media.1.title",
+   "people.artists.1.media.1.year"
+  ],
+  "says": "Portrait of Wally Neuzil, 1912",
+  "sources": [
+   "https://commons.wikimedia.org/wiki/File:Egon_Schiele_-_Portrait_of_Wally_Neuzil_-_Google_Art_Project.jpg"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.artists.1.media.2.title",
+   "people.artists.1.media.2.year"
+  ],
+  "says": "Tod und Mädchen (Death and the Maiden), 1915",
+  "sources": [
+   "https://commons.wikimedia.org/wiki/File:Egon_Schiele_-_Tod_und_Mädchen_-_3171_-_Österreichische_Galerie_Belvedere.jpg",
+   "https://en.wikipedia.org/wiki/Egon_Schiele"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.artists.1.media.3.title",
+   "people.artists.1.media.3.year"
+  ],
+  "says": "Vier Bäume (Four Trees), 1917",
+  "sources": [
+   "https://commons.wikimedia.org/wiki/File:Egon_Schiele_-_Vier_Bäume_-_3917_-_Österreichische_Galerie_Belvedere.jpg"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.artists.2.name",
+   "people.artists.2.native.text",
+   "people.artists.2.years"
+  ],
+  "says": "Ferdinand Georg Waldmüller, 15 January 1793 – 23 August 1865",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Ferdinand_Georg_Waldmüller"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.artists.2.native.simpleEn",
+   "people.artists.2.native.simpleRu"
+  ],
+  "says": "ˈfɛrdinand ˈɡeːɔrɡ ˈvaldmʏlɐ",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Ferdinand_Georg_Waldmüller"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.artists.2.knownFor"
+  ],
+  "covers": "Leading painter of the Biedermeier age, known for sunlit landscapes and village scenes",
+  "says": "One of the most important Austrian painters of the Biedermeier period; landscapes and village scenes in bright light",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Ferdinand_Georg_Waldmüller",
+   "https://de.wikipedia.org/wiki/Ferdinand_Georg_Waldmüller"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.artists.2.about"
+  ],
+  "covers": "Waldmüller was one of the most important Austrian painters of the Biedermeier era, the quiet decades between the Congress of Vienna and the revolution of 1848.",
+  "says": "One of the most important Austrian painters of the Biedermeier period; the period runs from 1815 to 1848",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Ferdinand_Georg_Waldmüller",
+   "https://en.wikipedia.org/wiki/Biedermeier"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.artists.2.about"
+  ],
+  "covers": "He insisted on painting directly from nature, which brought him into bitter conflict with the Vienna Academy, where he taught.",
+  "says": "Believed that the close study of nature should be the basis of painting; professor at the Academy, with which he fell into conflict",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Ferdinand_Georg_Waldmüller",
+   "https://de.wikipedia.org/wiki/Ferdinand_Georg_Waldmüller"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.artists.2.about"
+  ],
+  "covers": "His portraits are crisp and lifelike, and his scenes of country life glow with bright sunlight, from Vienna Woods meadows to village festivals.",
+  "says": "Portraits, Vienna Woods landscapes and scenes of country life",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Ferdinand_Georg_Waldmüller",
+   "https://de.wikipedia.org/wiki/Ferdinand_Georg_Waldmüller"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.artists.2.about"
+  ],
+  "covers": "Many of his best works hang in the Belvedere in Vienna.",
+  "says": "Many works listed in the Belvedere in Vienna",
+  "sources": [
+   "https://de.wikipedia.org/wiki/Ferdinand_Georg_Waldmüller"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.artists.2.media.0.title",
+   "people.artists.2.media.0.year"
+  ],
+  "says": "Am Fronleichnamsmorgen (On Corpus Christi Morning), 1857",
+  "sources": [
+   "https://commons.wikimedia.org/wiki/File:Ferdinand_Georg_Waldmüller_-_Am_Fronleichnamsmorgen_(1857).jpg",
+   "https://de.wikipedia.org/wiki/Ferdinand_Georg_Waldmüller"
+  ],
+  "opened": "2026-12-23",
+  "doubtful": "German Wikipedia adds that the correct title is Am Morgen der Erstkommunion (First Communion morning)"
+ },
+ {
+  "paths": [
+   "people.artists.2.media.1.title",
+   "people.artists.2.media.1.year"
+  ],
+  "says": "Vorfrühling im Wienerwald (early spring in the Vienna Woods), 1864",
+  "sources": [
+   "https://commons.wikimedia.org/wiki/File:1864_Waldmueller_Vorfruehling_Wiener_Wald_anagoria.JPG"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.artists.2.media.2.title",
+   "people.artists.2.media.2.year"
+  ],
+  "says": "Praterlandschaft (Prater Landscape), about 1830",
+  "sources": [
+   "https://commons.wikimedia.org/wiki/File:Ferdinand_Georg_Waldmüller_-_Praterlandschaft_-_Google_Art_Project.jpg",
+   "https://en.wikipedia.org/wiki/Ferdinand_Georg_Waldmüller"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.artists.2.media.3.title",
+   "people.artists.2.media.3.year"
+  ],
+  "says": "School scene by Waldmüller, 1841",
+  "sources": [
+   "https://commons.wikimedia.org/wiki/File:School's_out,_by_Ferdinand_Georg_Waldmüller.jpg",
+   "https://de.wikipedia.org/wiki/Ferdinand_Georg_Waldmüller"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.writers.0.name",
+   "people.writers.0.native.text",
+   "people.writers.0.years"
+  ],
+  "says": "Franz Grillparzer, 15 January 1791 – 21 January 1872",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Franz_Grillparzer"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.writers.0.native.simpleEn",
+   "people.writers.0.native.simpleRu"
+  ],
+  "says": "ˌfʁant͡s ˈɡʁɪlˌpaʁt͡sɐ",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Franz_Grillparzer",
+   "https://de.wiktionary.org/wiki/Grillparzer"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.writers.0.knownFor"
+  ],
+  "says": "Lauded as the national poet of Austria; dramatist",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Franz_Grillparzer"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.writers.0.about"
+  ],
+  "covers": "Grillparzer is regarded as Austria's greatest dramatist.",
+  "says": "Regarded as Austria's national poet and leading dramatist",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Franz_Grillparzer",
+   "https://de.wikipedia.org/wiki/Franz_Grillparzer"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.writers.0.about"
+  ],
+  "covers": "His tragedies drew on Greek myth, as in the trilogy The Golden Fleece, and on Austrian history, as in King Ottokar's Fortune and Fall, about the rise of the Habsburgs.",
+  "says": "The Golden Fleece trilogy on Greek myth; King Ottokar on the fall of Ottokar II and the rise of Rudolf of Habsburg",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Franz_Grillparzer"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.writers.0.about"
+  ],
+  "covers": "A sensitive, often unhappy man, he worked for decades as a civil servant and never married, though he was engaged to Kathi Fröhlich for most of his life.",
+  "says": "In the civil service from 1813 to 1856; lifelong fiancé of Katharina Fröhlich, never married",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Franz_Grillparzer",
+   "https://de.wikipedia.org/wiki/Franz_Grillparzer"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.writers.0.about"
+  ],
+  "covers": "After his comedy Woe to Him Who Lies failed in 1838, he kept his later plays from the stage.",
+  "says": "The comedy Weh dem, der lügt! failed in 1838; after that he withdrew from the stage",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Franz_Grillparzer",
+   "https://de.wikipedia.org/wiki/Franz_Grillparzer"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.writers.0.about"
+  ],
+  "covers": "His funeral in 1872 was a national event.",
+  "says": "Countless people followed the coffin in 1872, a funeral such as no German poet had had since Klopstock",
+  "sources": [
+   "https://de.wikisource.org/wiki/ADB:Grillparzer,_Franz",
+   "https://en.wikipedia.org/wiki/Franz_Grillparzer"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.writers.0.works.0.title",
+   "people.writers.0.works.0.year",
+   "people.writers.0.works.1.title",
+   "people.writers.0.works.1.year",
+   "people.writers.0.works.2.title",
+   "people.writers.0.works.2.year",
+   "people.writers.0.works.3.title",
+   "people.writers.0.works.3.year"
+  ],
+  "says": "Sappho 1818; The Golden Fleece 1821; King Ottokar 1825; The Waves of the Sea and of Love 1831",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Franz_Grillparzer",
+   "https://de.wikipedia.org/wiki/Franz_Grillparzer"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.writers.1.name",
+   "people.writers.1.native.text",
+   "people.writers.1.years"
+  ],
+  "says": "Stefan Zweig, 28 November 1881 – 23 February 1942",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Stefan_Zweig"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.writers.1.native.simpleEn",
+   "people.writers.1.native.simpleRu"
+  ],
+  "says": "ˈʃtɛfan t͡svaɪ̯k",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Stefan_Zweig",
+   "https://de.wiktionary.org/wiki/Zweig"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.writers.1.knownFor"
+  ],
+  "covers": "Bestselling author of novellas, biographies and The World of Yesterday",
+  "says": "Novellas, biographies and the memoir The World of Yesterday; world success in the 1920s",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Stefan_Zweig",
+   "https://de.wikipedia.org/wiki/Stefan_Zweig"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.writers.1.about"
+  ],
+  "covers": "Born into a wealthy Jewish family in Vienna, Zweig was in the 1920s and 1930s one of the most translated writers in the world, loved for gripping novellas such as Letter from an Unknown Woman and lively biographies such as Marie Antoinette.",
+  "says": "Born in Vienna into a wealthy Jewish family; in the 1920s and 1930s one of the most popular and most translated writers in the world",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Stefan_Zweig",
+   "https://de.wikipedia.org/wiki/Stefan_Zweig"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.writers.1.about"
+  ],
+  "covers": "As the Nazis rose to power he left Austria for Britain, then Brazil.",
+  "says": "Left Austria for England in 1934; later moved to Brazil",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Stefan_Zweig",
+   "https://en.wikipedia.org/wiki/The_World_of_Yesterday"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.writers.1.about"
+  ],
+  "covers": "In exile he wrote The World of Yesterday, a memoir of the lost Europe of his youth, and the Chess Story.",
+  "says": "The World of Yesterday was written in exile between 1934 and 1941, Schachnovelle in Brazil in 1941 and 1942",
+  "sources": [
+   "https://en.wikipedia.org/wiki/The_World_of_Yesterday",
+   "https://de.wikipedia.org/wiki/Die_Welt_von_Gestern",
+   "https://de.wikipedia.org/wiki/Schachnovelle"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.writers.1.about"
+  ],
+  "covers": "In 1942, in despair at the war, he and his wife took their own lives in Petrópolis.",
+  "says": "He and his wife Lotte took their own lives in Petrópolis in February 1942, despairing at the future of Europe; his farewell letter speaks of the destruction of his spiritual home, Europe",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Stefan_Zweig",
+   "https://de.wikipedia.org/wiki/Stefan_Zweig"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.writers.1.works.0.title",
+   "people.writers.1.works.0.year",
+   "people.writers.1.works.1.title",
+   "people.writers.1.works.1.year",
+   "people.writers.1.works.2.title",
+   "people.writers.1.works.2.year",
+   "people.writers.1.works.3.title",
+   "people.writers.1.works.3.year"
+  ],
+  "says": "Letter from an Unknown Woman 1922; Marie Antoinette 1932; Schachnovelle 1942; The World of Yesterday 1942",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Letter_from_an_Unknown_Woman",
+   "https://en.wikipedia.org/wiki/Stefan_Zweig",
+   "https://en.wikipedia.org/wiki/The_World_of_Yesterday",
+   "https://de.wikipedia.org/wiki/Schachnovelle"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.writers.2.name",
+   "people.writers.2.native.text",
+   "people.writers.2.years"
+  ],
+  "says": "Elfriede Jelinek, born 20 October 1946",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Elfriede_Jelinek"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.writers.2.native.simpleEn",
+   "people.writers.2.native.simpleRu"
+  ],
+  "says": "ɛlˈfʁiːdə ˈjɛlinɛk",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Elfriede_Jelinek",
+   "https://de.wiktionary.org/wiki/Elfriede"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.writers.2.knownFor"
+  ],
+  "covers": "Nobel Prize-winning novelist and playwright, author of The Piano Teacher",
+  "says": "Austrian playwright and novelist, Nobel Prize in Literature 2004, author of The Piano Teacher",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Elfriede_Jelinek"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.writers.2.about"
+  ],
+  "covers": "Born in Mürzzuschlag in Styria and raised in Vienna, Jelinek was pushed by her mother into a strict musical training at the Vienna Conservatory, an experience she drew on in her novel The Piano Teacher, later filmed by Michael Haneke.",
+  "says": "Born in Mürzzuschlag, Styria, raised in Vienna; her mother planned a musical career for her; Vienna Conservatory; The Piano Teacher draws on her life and was filmed by Haneke in 2001",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Elfriede_Jelinek",
+   "https://en.wikipedia.org/wiki/The_Piano_Teacher_(film)"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.writers.2.about"
+  ],
+  "covers": "Her novels and plays attack violence, sexism and Austria's reluctance to face its Nazi past, in a dense, sharply ironic style.",
+  "says": "Her work attacks brutality in relationships and the oppression of women; ironic, controlled style; critic of Austria's Nazi past",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Elfriede_Jelinek"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.writers.2.about"
+  ],
+  "covers": "Often controversial at home, she received the Nobel Prize in Literature in 2004 for the 'musical flow of voices and counter-voices' in her work.",
+  "says": "Controversial in Austria; Nobel Prize 2004 for the musical flow of voices and counter-voices in novels and plays",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Elfriede_Jelinek",
+   "https://www.nobelprize.org/prizes/literature/2004/jelinek/facts/"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.writers.2.about"
+  ],
+  "covers": "She did not travel to Stockholm, sending a video lecture instead.",
+  "says": "Her Nobel lecture was recorded beforehand and shown on video on 7 December 2004",
+  "sources": [
+   "https://www.nobelprize.org/prizes/literature/2004/jelinek/lecture/"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.writers.2.works.0.title",
+   "people.writers.2.works.0.year",
+   "people.writers.2.works.1.title",
+   "people.writers.2.works.1.year",
+   "people.writers.2.works.2.title",
+   "people.writers.2.works.2.year"
+  ],
+  "says": "Die Ausgesperrten (Wonderful, Wonderful Times) 1980; The Piano Teacher 1983; Lust 1989",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Elfriede_Jelinek"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.composers.0.name",
+   "people.composers.0.native.text",
+   "people.composers.0.years"
+  ],
+  "says": "Wolfgang Amadeus Mozart, 27 January 1756 – 5 December 1791",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Wolfgang_Amadeus_Mozart"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.composers.0.native.simpleEn",
+   "people.composers.0.native.simpleRu"
+  ],
+  "says": "ˈvɔlfɡaŋ amaˈdeːʊs ˈmoːtsart",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Wolfgang_Amadeus_Mozart",
+   "https://de.wiktionary.org/wiki/Mozart"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.composers.0.knownFor"
+  ],
+  "covers": "Child prodigy who wrote more than 600 works, among them The Magic Flute",
+  "says": "Child prodigy; more than 800 works; The Magic Flute among them",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Wolfgang_Amadeus_Mozart"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.composers.0.about"
+  ],
+  "covers": "Born in Salzburg, Mozart toured Europe as a child prodigy with his father Leopold and his sister Nannerl, playing for kings and empresses.",
+  "says": "Born in Salzburg; toured Europe with his father Leopold and his sister Nannerl and played at courts",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Wolfgang_Amadeus_Mozart"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.composers.0.about"
+  ],
+  "covers": "Unhappy as a court musician of the Archbishop of Salzburg, he moved to Vienna in 1781 to work on his own.",
+  "says": "Dissatisfied as court musician in Salzburg; dismissed in Vienna in 1781 and stayed there as a freelance",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Wolfgang_Amadeus_Mozart"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.composers.0.about"
+  ],
+  "covers": "In ten years there he wrote operas such as The Marriage of Figaro, Don Giovanni and The Magic Flute, as well as symphonies, piano concertos and chamber music of unmatched grace.",
+  "says": "The Marriage of Figaro, Don Giovanni and The Magic Flute, symphonies, concertos and chamber music written in the Vienna years",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Wolfgang_Amadeus_Mozart"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.composers.0.about"
+  ],
+  "covers": "He died at 35, leaving his Requiem unfinished.",
+  "says": "Died at 35 with the Requiem unfinished",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Wolfgang_Amadeus_Mozart"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.composers.0.works.0.title",
+   "people.composers.0.works.0.year",
+   "people.composers.0.works.1.title",
+   "people.composers.0.works.1.year",
+   "people.composers.0.works.2.title",
+   "people.composers.0.works.2.year",
+   "people.composers.0.works.3.title",
+   "people.composers.0.works.3.year",
+   "people.composers.0.works.4.title",
+   "people.composers.0.works.4.year"
+  ],
+  "says": "The Marriage of Figaro 1786; Eine kleine Nachtmusik 1787; Don Giovanni 1787; The Magic Flute 1791; Requiem unfinished in 1791",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Wolfgang_Amadeus_Mozart",
+   "https://en.wikipedia.org/wiki/Eine_kleine_Nachtmusik"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.composers.1.name",
+   "people.composers.1.native.text",
+   "people.composers.1.years"
+  ],
+  "says": "Franz Schubert, 31 January 1797 – 19 November 1828",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Franz_Schubert"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.composers.1.native.simpleEn",
+   "people.composers.1.native.simpleRu"
+  ],
+  "says": "fʁants ˈpeːtɐ ˈʃuːbɐt",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Franz_Schubert",
+   "https://de.wiktionary.org/wiki/Schubert"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.composers.1.knownFor"
+  ],
+  "covers": "Master of song, who wrote more than 600 Lieder",
+  "says": "More than 600 Lieder",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Franz_Schubert"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.composers.1.about"
+  ],
+  "covers": "The son of a Vienna schoolmaster, Schubert sang as a boy in the imperial court chapel choir.",
+  "says": "His father was a parish schoolmaster in Vienna; from 1808 to 1812 he sang as a choirboy in the imperial court chapel",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Franz_Schubert",
+   "https://de.wikipedia.org/wiki/Franz_Schubert"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.composers.1.about"
+  ],
+  "covers": "He composed at astonishing speed: more than 600 songs, among them The Erl-King, the 'Ave Maria' and the cycles The Fair Maid of the Mill and Winter Journey, as well as symphonies, piano music and chamber works like the Trout Quintet.",
+  "says": "More than 600 songs, among them Erlkönig and Ave Maria, the cycles Die schöne Müllerin and Winterreise, symphonies, piano and chamber music such as the Trout Quintet",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Franz_Schubert"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.composers.1.about"
+  ],
+  "covers": "He was little known beyond a circle of friends, who met for musical evenings called 'Schubertiades'.",
+  "says": "Known in his lifetime mainly to a small circle; the gatherings of his friends were called Schubertiads",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Franz_Schubert"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.composers.1.about"
+  ],
+  "covers": "He died at 31, and many of his greatest works were first played only after his death.",
+  "says": "Died at 31; many works were published and first performed after his death",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Franz_Schubert"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.composers.1.works.0.title",
+   "people.composers.1.works.0.year",
+   "people.composers.1.works.1.title",
+   "people.composers.1.works.1.year",
+   "people.composers.1.works.2.title",
+   "people.composers.1.works.2.year",
+   "people.composers.1.works.3.title",
+   "people.composers.1.works.3.year"
+  ],
+  "says": "Erlkönig 1815; Trout Quintet 1819; Unfinished Symphony 1822; Winterreise 1827",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Erlkönig_(Schubert)",
+   "https://en.wikipedia.org/wiki/Trout_Quintet",
+   "https://en.wikipedia.org/wiki/Symphony_No._8_(Schubert)",
+   "https://en.wikipedia.org/wiki/Winterreise"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.composers.2.name",
+   "people.composers.2.native.text",
+   "people.composers.2.years"
+  ],
+  "says": "Johann Strauss II (German Johann Strauß Sohn), 25 October 1825 – 3 June 1899",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Johann_Strauss_II"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.composers.2.native.simpleEn",
+   "people.composers.2.native.simpleRu"
+  ],
+  "says": "ˈjoːhan ˈʃtʁaʊs; Sohn is one syllable",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Johann_Strauss_II",
+   "https://de.wiktionary.org/wiki/Strauß"
+  ],
+  "opened": "2026-12-23",
+  "rule": "Sohn has one syllable, so it carries its own stress"
+ },
+ {
+  "paths": [
+   "people.composers.2.knownFor"
+  ],
+  "says": "Known as the Waltz King; composer of The Blue Danube",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Johann_Strauss_II"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.composers.2.about"
+  ],
+  "covers": "His father, Johann Strauss I, was already Vienna's favourite dance composer and did not want his son to become a musician.",
+  "says": "Strauss I was one of the best loved dance composers in Vienna; he wanted his son to be a banker, not a musician",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Johann_Strauss_I",
+   "https://en.wikipedia.org/wiki/Johann_Strauss_II"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.composers.2.about"
+  ],
+  "covers": "The young Strauss started his own orchestra at 18 and soon outshone his father.",
+  "says": "Made his debut with his own orchestra in October 1844, aged 18, and later became more famous than his father",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Johann_Strauss_II"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.composers.2.about"
+  ],
+  "covers": "He wrote some 500 waltzes, polkas and marches, among them The Blue Danube and Tales from the Vienna Woods, and the operetta Die Fledermaus.",
+  "says": "More than 500 waltzes, polkas, quadrilles and marches, several operettas; The Blue Danube, Tales from the Vienna Woods, Die Fledermaus",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Johann_Strauss_II"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.composers.2.about"
+  ],
+  "covers": "The Blue Danube became Austria's unofficial anthem and is played every New Year's Day at the Vienna Philharmonic's New Year's Concert.",
+  "says": "Called Austria's secret anthem; a fixed encore at the Vienna Philharmonic's New Year's Concert",
+  "sources": [
+   "https://de.wikipedia.org/wiki/An_der_schönen_blauen_Donau",
+   "https://en.wikipedia.org/wiki/Vienna_New_Year's_Concert"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.composers.2.works.0.title",
+   "people.composers.2.works.0.year",
+   "people.composers.2.works.1.title",
+   "people.composers.2.works.1.year",
+   "people.composers.2.works.2.title",
+   "people.composers.2.works.2.year",
+   "people.composers.2.works.3.title",
+   "people.composers.2.works.3.year"
+  ],
+  "says": "The Blue Danube 1867; Tales from the Vienna Woods 1868; Die Fledermaus 1874; Kaiser-Walzer 1889",
+  "sources": [
+   "https://en.wikipedia.org/wiki/The_Blue_Danube",
+   "https://en.wikipedia.org/wiki/Tales_from_the_Vienna_Woods",
+   "https://en.wikipedia.org/wiki/Die_Fledermaus",
+   "https://en.wikipedia.org/wiki/Kaiser-Walzer"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.historical.0.name",
+   "people.historical.0.native.text",
+   "people.historical.0.years"
+  ],
+  "says": "Maria Theresa (Maria Theresia), 13 May 1717 – 29 November 1780",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Maria_Theresa"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.historical.0.native.simpleEn",
+   "people.historical.0.native.simpleRu"
+  ],
+  "says": "Theresia teˈʁeːzi̯a; Maria is stressed on the i, as in Russian Мари́я",
+  "sources": [
+   "https://de.wiktionary.org/wiki/Theresia",
+   "https://ru.wikipedia.org/wiki/Мария_Терезия"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.historical.0.knownFor"
+  ],
+  "covers": "The only woman to rule the Habsburg lands in her own right",
+  "says": "Ruler of the Habsburg dominions from 1740, the only woman to hold the position in her own right",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Maria_Theresa"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.historical.0.about"
+  ],
+  "covers": "When her father, Emperor Charles VI, died in 1740, Maria Theresa inherited the Habsburg lands at 23, and Prussia and other powers at once attacked.",
+  "says": "Charles VI died in October 1740; she was 23; Prussia, Bavaria, France and others attacked",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Maria_Theresa"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.historical.0.about"
+  ],
+  "covers": "She lost Silesia but held the rest of her realm together, then reformed the army, taxes and government, and in 1774 brought in schooling for all children.",
+  "says": "Silesia lost to Prussia; reforms of army, finance and administration; school law of December 1774 for boys and girls",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Maria_Theresa"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.historical.0.about"
+  ],
+  "covers": "She had sixteen children, among them two emperors, Joseph II and Leopold II, and Marie Antoinette, Queen of France.",
+  "says": "Sixteen children, among them the emperors Joseph II and Leopold II and Marie Antoinette, Queen of France",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Maria_Theresa"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.historical.0.about"
+  ],
+  "covers": "Her husband, Francis I, was Holy Roman Emperor.",
+  "says": "Married to Francis I, Holy Roman Emperor",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Maria_Theresa"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.historical.1.name",
+   "people.historical.1.native.text",
+   "people.historical.1.years"
+  ],
+  "says": "Franz Joseph I, 18 August 1830 – 21 November 1916",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Franz_Joseph_I"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.historical.1.native.simpleEn",
+   "people.historical.1.native.simpleRu"
+  ],
+  "says": "Franz fʁant͡s, Joseph ˈjoːzɛf",
+  "sources": [
+   "https://en.wiktionary.org/wiki/Franz",
+   "https://de.wiktionary.org/wiki/Joseph"
+  ],
+  "opened": "2026-12-23",
+  "rule": "\"I.\" is read der Erste, stressed on the first syllable like other native German words"
+ },
+ {
+  "paths": [
+   "people.historical.1.knownFor"
+  ],
+  "covers": "Emperor for 68 years; husband of Empress Elisabeth ('Sisi')",
+  "says": "Reigned from 1848 to 1916, 68 years; married to Elisabeth, called Sisi",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Franz_Joseph_I"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.historical.1.about"
+  ],
+  "covers": "Franz Joseph came to the throne at 18 during the revolution of 1848 and reigned for 68 years, one of the longest reigns in European history.",
+  "says": "Became emperor in December 1848 at 18; reigned nearly 68 years, among the longest reigns in Europe",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Franz_Joseph_I"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.historical.1.about"
+  ],
+  "covers": "In 1867 he agreed to the Compromise that turned his empire into the Dual Monarchy of Austria-Hungary, and under him Vienna's grand Ringstrasse was built.",
+  "says": "Compromise of 1867 created the Dual Monarchy; his decree of 1857 had the city walls pulled down for the Ringstrasse",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Franz_Joseph_I",
+   "https://en.wikipedia.org/wiki/Ringstrasse"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.historical.1.about"
+  ],
+  "covers": "His private life was marked by tragedy: his son Rudolf died at Mayerling and his wife, Empress Elisabeth, known as Sisi, was murdered in Geneva.",
+  "says": "Son Rudolf died at Mayerling in 1889; Empress Elisabeth was murdered in Geneva in 1898",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Franz_Joseph_I"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.historical.1.about"
+  ],
+  "covers": "His declaration of war on Serbia in 1914 began the First World War.",
+  "says": "Declared war on Serbia on 28 July 1914, which led to the First World War",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Franz_Joseph_I"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.historical.2.name",
+   "people.historical.2.native.text",
+   "people.historical.2.years"
+  ],
+  "says": "Bertha von Suttner, 9 June 1843 – 21 June 1914",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Bertha_von_Suttner"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.historical.2.native.simpleEn",
+   "people.historical.2.native.simpleRu"
+  ],
+  "says": "ˈbɛrtaː fɔn ˈzʊtnɐ",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Bertha_von_Suttner"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.historical.2.knownFor"
+  ],
+  "covers": "Peace campaigner; the first woman to win the Nobel Peace Prize",
+  "says": "Austrian pacifist, first woman to win the Nobel Peace Prize",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Bertha_von_Suttner"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.historical.2.about"
+  ],
+  "covers": "Born Countess Kinsky in Prague, she worked briefly as Alfred Nobel's secretary in Paris and stayed his friend for life.",
+  "says": "Born Countess Kinsky in Prague; for a few weeks secretary to Alfred Nobel in Paris; they stayed in contact until he died",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Bertha_von_Suttner",
+   "https://en.wikipedia.org/wiki/Alfred_Nobel"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.historical.2.about"
+  ],
+  "covers": "Her anti-war novel Lay Down Your Arms! (1889) became a bestseller and made her a leader of the peace movement; she founded the Austrian Peace Society in 1891.",
+  "says": "Die Waffen nieder! (1889) made her a leading figure of the peace movement; Austrian peace society 1891",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Bertha_von_Suttner",
+   "https://de.wikipedia.org/wiki/Bertha_von_Suttner"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.historical.2.about"
+  ],
+  "covers": "She is thought to have encouraged Nobel to create a peace prize, which she won in 1905, the first woman to do so.",
+  "says": "Believed to have influenced Nobel's decision to include a peace prize; she won it in 1905 as the first woman",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Bertha_von_Suttner"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.historical.2.about"
+  ],
+  "covers": "She died a week before the shots in Sarajevo that led to the First World War.",
+  "says": "She died on 21 June 1914, a week before the murder of Franz Ferdinand",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Bertha_von_Suttner"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.historical.2.about"
+  ],
+  "covers": "She appears on Austria's €2 coin.",
+  "says": "Shown on the Austrian €2 coin",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Austrian_euro_coins",
+   "https://de.wikipedia.org/wiki/Bertha_von_Suttner"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.historical.2.works.0.title",
+   "people.historical.2.works.0.year"
+  ],
+  "says": "Die Waffen nieder! (Lay Down Your Arms!), 1889",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Bertha_von_Suttner"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.directors.0.name",
+   "people.directors.0.native.text",
+   "people.directors.0.years"
+  ],
+  "says": "Michael Haneke, born 23 March 1942",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Michael_Haneke"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.directors.0.native.simpleEn",
+   "people.directors.0.native.simpleRu"
+  ],
+  "says": "Michael ˈmɪçaːʔeːl, Haneke ˈhaːnəkə",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Michael_Haneke",
+   "https://de.wiktionary.org/wiki/Michael"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.directors.0.knownFor"
+  ],
+  "covers": "Won the Palme d'Or twice, for The White Ribbon and Amour",
+  "says": "Palme d'Or twice, for The White Ribbon and Amour",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Michael_Haneke"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.directors.0.about"
+  ],
+  "covers": "Born in Munich and raised in Wiener Neustadt, Haneke studied philosophy and psychology in Vienna and worked for years in television and theatre before making his first cinema film in his late forties.",
+  "says": "Born in Munich, raised in Wiener Neustadt; studied philosophy, psychology and drama in Vienna; worked in television and theatre; first feature film The Seventh Continent in 1989",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Michael_Haneke"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.directors.0.about"
+  ],
+  "covers": "His cool, unsettling films, such as Funny Games, The Piano Teacher and Caché, ask hard questions about violence and guilt.",
+  "says": "Films about estrangement, violence and guilt: Funny Games, The Piano Teacher, Caché",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Michael_Haneke"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.directors.0.about"
+  ],
+  "covers": "He has won the Palme d'Or at Cannes twice: for The White Ribbon in 2009 and for Amour in 2012, which also won the Oscar for best foreign-language film.",
+  "says": "Palme d'Or 2009 and 2012; Amour won the Academy Award for best foreign language film",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Michael_Haneke",
+   "https://en.wikipedia.org/wiki/Amour_(2012_film)"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.directors.0.works.0.title",
+   "people.directors.0.works.0.year",
+   "people.directors.0.works.1.title",
+   "people.directors.0.works.1.year",
+   "people.directors.0.works.2.title",
+   "people.directors.0.works.2.year",
+   "people.directors.0.works.3.title",
+   "people.directors.0.works.3.year",
+   "people.directors.0.works.4.title",
+   "people.directors.0.works.4.year"
+  ],
+  "says": "Funny Games 1997; The Piano Teacher 2001; Caché 2005; The White Ribbon 2009; Amour 2012",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Michael_Haneke"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.directors.1.name",
+   "people.directors.1.native.text",
+   "people.directors.1.years"
+  ],
+  "says": "Billy Wilder, 22 June 1906 – 27 March 2002",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Billy_Wilder"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.directors.1.native.simpleEn",
+   "people.directors.1.native.simpleRu"
+  ],
+  "says": "Billy Wilder, an English form of name used in Hollywood; both names are stressed on the first syllable",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Billy_Wilder"
+  ],
+  "opened": "2026-12-23",
+  "rule": "English two-syllable names Billy and Wilder: first syllable"
+ },
+ {
+  "paths": [
+   "people.directors.1.knownFor"
+  ],
+  "covers": "Hollywood director of Some Like It Hot and The Apartment",
+  "says": "Director of Some Like It Hot (1959) and The Apartment (1960)",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Billy_Wilder"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.directors.1.about"
+  ],
+  "covers": "Born in Sucha, a small town in Galicia that was then part of Austria-Hungary and is now in Poland, Wilder grew up in Vienna and began as a newspaper reporter there before moving to Berlin to write screenplays.",
+  "says": "Born in Sucha in Galicia, now Poland; moved to Vienna in 1916, worked there as a journalist, then as a screenwriter in Berlin",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Billy_Wilder"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.directors.1.about"
+  ],
+  "covers": "Being Jewish, he fled the Nazis in 1933 and made his career in Hollywood.",
+  "says": "From a Jewish family; left Germany for Paris in 1933 and reached Hollywood in 1934",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Billy_Wilder",
+   "https://de.wikipedia.org/wiki/Billy_Wilder"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.directors.1.about"
+  ],
+  "covers": "He made classics in every genre, from Double Indemnity and Sunset Boulevard to Some Like It Hot, and won three Oscars in one night for The Apartment.",
+  "says": "Double Indemnity, Sunset Boulevard, Some Like It Hot; three Academy Awards for The Apartment as producer, director and writer",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Billy_Wilder"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.directors.1.about"
+  ],
+  "covers": "His mother died in the Holocaust.",
+  "says": "His mother was murdered in the Holocaust, at Plaszów in 1943",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Billy_Wilder"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.directors.1.works.0.title",
+   "people.directors.1.works.0.year",
+   "people.directors.1.works.1.title",
+   "people.directors.1.works.1.year",
+   "people.directors.1.works.2.title",
+   "people.directors.1.works.2.year",
+   "people.directors.1.works.3.title",
+   "people.directors.1.works.3.year"
+  ],
+  "says": "Double Indemnity 1944; Sunset Boulevard 1950; Some Like It Hot 1959; The Apartment 1960",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Billy_Wilder"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.directors.2.name",
+   "people.directors.2.native.text",
+   "people.directors.2.years"
+  ],
+  "says": "Jessica Hausner, born 6 October 1972",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Jessica_Hausner"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.directors.2.native.simpleEn",
+   "people.directors.2.native.simpleRu"
+  ],
+  "says": "Jessica ˈjɛsika; Hausner stressed on the first syllable",
+  "sources": [
+   "https://de.wiktionary.org/wiki/Jessica",
+   "https://en.wikipedia.org/wiki/Standard_German_phonology"
+  ],
+  "opened": "2026-12-23",
+  "rule": "German surnames in -er of two syllables are stressed on the first"
+ },
+ {
+  "paths": [
+   "people.directors.2.knownFor"
+  ],
+  "says": "Director of Lourdes and Little Joe",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Jessica_Hausner"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.directors.2.about"
+  ],
+  "covers": "Born in Vienna, the daughter of the painter Rudolf Hausner, she studied at the Vienna Film Academy and in 1999 co-founded the production company coop99.",
+  "says": "Born in Vienna, daughter of the painter Rudolf Hausner; Film Academy Vienna; co-founder of coop99 in 1999",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Jessica_Hausner",
+   "https://de.wikipedia.org/wiki/Jessica_Hausner"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.directors.2.about"
+  ],
+  "covers": "Her precise, coolly colourful films look at faith, belonging and control: Lourdes follows a woman in a wheelchair on a pilgrimage, Little Joe is about a plant that makes people happy, and Club Zero about a sinister nutrition teacher at a private school.",
+  "says": "Lourdes: a wheelchair user on a pilgrimage; Little Joe: a plant that gives its keepers joy; Club Zero: a teacher at an elite school and her course on conscious eating",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Lourdes_(2009_film)",
+   "https://en.wikipedia.org/wiki/Little_Joe_(film)",
+   "https://en.wikipedia.org/wiki/Club_Zero"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.directors.2.about"
+  ],
+  "covers": "Her films have been shown in competition at Cannes and Venice.",
+  "says": "Lourdes in the main competition at Venice 2009, Little Joe and Club Zero in competition at Cannes",
+  "sources": [
+   "https://en.wikipedia.org/wiki/66th_Venice_International_Film_Festival",
+   "https://en.wikipedia.org/wiki/Little_Joe_(film)",
+   "https://en.wikipedia.org/wiki/Club_Zero"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.directors.2.works.0.title",
+   "people.directors.2.works.0.year",
+   "people.directors.2.works.1.title",
+   "people.directors.2.works.1.year",
+   "people.directors.2.works.2.title",
+   "people.directors.2.works.2.year",
+   "people.directors.2.works.3.title",
+   "people.directors.2.works.3.year"
+  ],
+  "says": "Lovely Rita 2001; Lourdes 2009; Little Joe 2019; Club Zero 2023",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Jessica_Hausner"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.0.name",
+   "wonders.0.native.text"
+  ],
+  "says": "Schönbrunn Palace, Schloss Schönbrunn",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Schönbrunn_Palace"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.0.lat",
+   "wonders.0.lon"
+  ],
+  "says": "48.1845, 16.3119, a few dozen metres from the pin",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Schönbrunn_Palace"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.0.native.simpleEn",
+   "wonders.0.native.simpleRu"
+  ],
+  "says": "ˈʃlɔs ʃøːnˈbʁʊn",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Schönbrunn_Palace",
+   "https://de.wiktionary.org/wiki/Schönbrunn"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.0.unesco.listed",
+   "wonders.0.unesco.year"
+  ],
+  "says": "Palace and Gardens of Schönbrunn, listed 1996",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_World_Heritage_Sites_in_Austria"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.0.location"
+  ],
+  "says": "In Hietzing, the 13th district of Vienna, in the south-west",
+  "sources": [
+   "https://de.wikipedia.org/wiki/Schloss_Schönbrunn"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.0.about"
+  ],
+  "covers": "The Habsburgs' summer palace, with 1,441 rooms, took its present baroque form under Empress Maria Theresa.",
+  "says": "Summer residence of the Habsburgs, 1,441 rooms; present form under Maria Theresa",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Schönbrunn_Palace",
+   "https://de.wikipedia.org/wiki/Schloss_Schönbrunn"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.0.about"
+  ],
+  "covers": "The six-year-old Mozart played for her here in 1762, and Emperor Franz Joseph was both born and died in the palace.",
+  "says": "Mozart, six years old, played for Maria Theresa at Schönbrunn on 13 October 1762; Franz Joseph was born and died in the palace",
+  "sources": [
+   "https://www.habsburger.net/en/items/mozarts-schonbrunn",
+   "https://en.wikipedia.org/wiki/Schönbrunn_Palace"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.0.about"
+  ],
+  "covers": "Its formal gardens climb to the Gloriette, a colonnade with views over Vienna, and hold the Tiergarten, founded in 1752 and the oldest zoo in the world still open.",
+  "says": "Gardens with the Gloriette on the hill; the zoo founded in 1752 is the oldest in the world still open",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Schönbrunn_Palace",
+   "https://en.wikipedia.org/wiki/Schönbrunn_Zoo"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.0.built"
+  ],
+  "says": "Building began in 1696; rebuilt under Maria Theresa from 1742/43 to 1749 and again up to 1763",
+  "sources": [
+   "https://www.schoenbrunn.at/en/about-schoenbrunn/the-palace/history/architectural-history-17th-and-early-18th-century",
+   "https://www.schoenbrunn.at/en/about-schoenbrunn/the-palace/history/architectural-history-18th-century"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.0.builtBy"
+  ],
+  "covers": "Johann Bernhard Fischer von Erlach; rebuilt by Nikolaus Pacassi for Maria Theresa",
+  "says": "Designed by Johann Bernhard Fischer von Erlach; rebuilt by Nikolaus Pacassi for Maria Theresa",
+  "sources": [
+   "https://www.schoenbrunn.at/en/about-schoenbrunn/the-palace/history/architectural-history-17th-and-early-18th-century",
+   "https://www.schoenbrunn.at/en/about-schoenbrunn/the-palace/history/architectural-history-18th-century"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.1.name",
+   "wonders.1.native.text"
+  ],
+  "says": "St Stephen's Cathedral, Stephansdom",
+  "sources": [
+   "https://en.wikipedia.org/wiki/St._Stephen's_Cathedral,_Vienna"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.1.lat",
+   "wonders.1.lon"
+  ],
+  "says": "48.2085, 16.373",
+  "sources": [
+   "https://en.wikipedia.org/wiki/St._Stephen's_Cathedral,_Vienna"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.1.native.simpleEn",
+   "wonders.1.native.simpleRu"
+  ],
+  "says": "ˈʃtɛfansˌdoːm",
+  "sources": [
+   "https://en.wikipedia.org/wiki/St._Stephen's_Cathedral,_Vienna"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.1.unesco.listed",
+   "wonders.1.unesco.year"
+  ],
+  "says": "The cathedral stands in the Historic Centre of Vienna, listed 2001",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_World_Heritage_Sites_in_Austria"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.1.location"
+  ],
+  "says": "Stephansplatz, in the middle of the Inner City of Vienna",
+  "sources": [
+   "https://en.wikipedia.org/wiki/St._Stephen's_Cathedral,_Vienna",
+   "https://de.wikipedia.org/wiki/Stephansdom"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.1.about"
+  ],
+  "covers": "Vienna's Gothic cathedral is the city's best-loved landmark, with a steep roof of about 230,000 glazed tiles laid in zigzags and the imperial double-headed eagle.",
+  "says": "230,000 glazed tiles, in a zigzag pattern over the nave, double-headed eagle over the choir; the cathedral is one of the main symbols of the city",
+  "sources": [
+   "https://en.wikipedia.org/wiki/St._Stephen's_Cathedral,_Vienna",
+   "https://de.wikipedia.org/wiki/Stephansdom"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.1.about"
+  ],
+  "covers": "Its south tower, known as the 'Steffl', rises 136 m.",
+  "says": "South tower 136 m, called Steffl",
+  "sources": [
+   "https://en.wikipedia.org/wiki/St._Stephen's_Cathedral,_Vienna"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.1.about"
+  ],
+  "covers": "The great bell, the Pummerin, was first cast from cannons the Ottoman army left behind in 1683.",
+  "says": "The old Pummerin was cast from Ottoman cannons captured in 1683",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Pummerin"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.1.about"
+  ],
+  "covers": "Mozart was married here, and his funeral was held in one of its chapels.",
+  "says": "Mozart married there in 1782; his funeral was held in a chapel of the cathedral on 6 December 1791",
+  "sources": [
+   "https://en.wikipedia.org/wiki/St._Stephen's_Cathedral,_Vienna",
+   "https://en.wikipedia.org/wiki/Wolfgang_Amadeus_Mozart"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.1.built"
+  ],
+  "covers": "1137 onwards; Gothic rebuilding from the 14th century, south tower finished 1433",
+  "says": "Begun in 1137; Gothic rebuilding from the 14th century; south tower finished in 1433",
+  "sources": [
+   "https://en.wikipedia.org/wiki/St._Stephen's_Cathedral,_Vienna",
+   "https://de.wikipedia.org/wiki/Stephansdom"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.1.builtBy"
+  ],
+  "covers": "Habsburg dukes, above all Rudolf IV; generations of cathedral master builders",
+  "says": "Duke Rudolf IV laid the foundation of the Gothic rebuilding; a line of master builders led the work",
+  "sources": [
+   "https://en.wikipedia.org/wiki/St._Stephen's_Cathedral,_Vienna",
+   "https://de.wikipedia.org/wiki/Stephansdom"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.2.name",
+   "wonders.2.native.text"
+  ],
+  "says": "Historic Centre of the City of Salzburg; Salzburger Altstadt",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_World_Heritage_Sites_in_Austria",
+   "https://de.wikipedia.org/wiki/Salzburg"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.2.lat",
+   "wonders.2.lon"
+  ],
+  "says": "Salzburg Cathedral, in the middle of the old town: 47.79777778, 13.04694444",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Salzburg_Cathedral"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.2.native.simpleEn",
+   "wonders.2.native.simpleRu"
+  ],
+  "says": "Salzburger ˈzalt͡sˌbʊʁɡɐ, Altstadt ˈaltˌʃtat",
+  "sources": [
+   "https://de.wiktionary.org/wiki/Salzburger",
+   "https://de.wiktionary.org/wiki/Altstadt"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.2.unesco.listed",
+   "wonders.2.unesco.year"
+  ],
+  "says": "Historic Centre of the City of Salzburg, listed 1996",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_World_Heritage_Sites_in_Austria"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.2.location"
+  ],
+  "covers": "on the river Salzach, between the Mönchsberg and Kapuzinerberg hills",
+  "says": "The old town lies on the Salzach below the Mönchsberg, with the Kapuzinerberg on the other bank",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Mönchsberg",
+   "https://en.wikipedia.org/wiki/Kapuzinerberg",
+   "https://de.wikipedia.org/wiki/Salzburg"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.2.about"
+  ],
+  "covers": "Salzburg's prince-archbishops turned their city into a 'Rome of the North', with baroque domes and squares by Italian architects.",
+  "says": "Salzburg is called the Rome of the North; the prince-archbishops brought in Italian architects",
+  "sources": [
+   "https://www.salzburg.info/en/salzburg/city-of-churches/rome-of-the-north",
+   "https://www.salzburg.info/en/salzburg/unesco-world-cultural-heritage/baroque-city",
+   "https://en.wikipedia.org/wiki/Salzburg"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.2.about"
+  ],
+  "covers": "Above it stands the Hohensalzburg Fortress, one of the largest medieval castles in Europe.",
+  "says": "One of the largest medieval fortresses in Europe",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Hohensalzburg_Fortress",
+   "https://en.wikipedia.org/wiki/Salzburg"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.2.about"
+  ],
+  "covers": "In the narrow Getreidegasse is the yellow house where Mozart was born in 1756.",
+  "says": "Getreidegasse is narrow; Mozart was born at No. 9 on 27 January 1756; the facade is bright yellow",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Getreidegasse",
+   "https://en.wikipedia.org/wiki/Mozart's_birthplace",
+   "https://mozarteum.at/en/mozart-museums/mozarts-birthplace"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.2.about"
+  ],
+  "covers": "The cathedral, the archbishops' Residenz and St Peter's Abbey, founded around 696, stand side by side below the cliffs.",
+  "says": "Cathedral, Residenz and St Peter's Abbey (founded 696) in the old town at the foot of the Mönchsberg and the fortress hill",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Salzburg_Cathedral",
+   "https://en.wikipedia.org/wiki/Saint_Peter's_Abbey,_Salzburg",
+   "https://de.wikipedia.org/wiki/Salzburg"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.2.built"
+  ],
+  "says": "Fortress begun in 1077; the old town was rebuilt in baroque style in the 17th and 18th centuries",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Hohensalzburg_Fortress",
+   "https://www.salzburg.info/en/salzburg/unesco-world-cultural-heritage/baroque-city"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.2.builtBy"
+  ],
+  "says": "The prince-archbishops had the city rebuilt",
+  "sources": [
+   "https://www.salzburg.info/en/salzburg/unesco-world-cultural-heritage/baroque-city",
+   "https://en.wikipedia.org/wiki/Salzburg"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.3.name",
+   "wonders.3.native.text"
+  ],
+  "says": "Hallstatt",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Hallstatt"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.3.lat",
+   "wonders.3.lon"
+  ],
+  "says": "47.56222222, 13.64972222",
+  "sources": [
+   "https://de.wikipedia.org/wiki/Hallstatt"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.3.native.simpleEn",
+   "wonders.3.native.simpleRu"
+  ],
+  "says": "ˈhalʃtat",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Hallstatt",
+   "https://de.wiktionary.org/wiki/Hallstatt"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.3.unesco.listed",
+   "wonders.3.unesco.year"
+  ],
+  "says": "Hallstatt–Dachstein / Salzkammergut Cultural Landscape, listed 1997",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_World_Heritage_Sites_in_Austria"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.3.location"
+  ],
+  "covers": "on the shore of Lake Hallstatt, in the Salzkammergut lake district",
+  "says": "On the shore of the Hallstätter See, in the Salzkammergut",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Hallstatt"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.3.about"
+  ],
+  "covers": "A village of old houses squeezed between a lake and steep mountains.",
+  "says": "Houses crowd together on the narrow strip between the lake and the steep mountain",
+  "sources": [
+   "https://de.wikipedia.org/wiki/Hallstatt",
+   "https://en.wikipedia.org/wiki/Hallstatt"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.3.about"
+  ],
+  "covers": "Salt has been mined in the mountain above it for some 7,000 years, and the rich Iron Age graves found there gave their name to the 'Hallstatt culture' of early Europe.",
+  "says": "Salt mined for 7,000 years; the prehistoric cemetery gave its name to the Hallstatt culture of the early Iron Age",
+  "sources": [
+   "https://www.salzwelten.at/en/hallstatt/discover-experience",
+   "https://en.wikipedia.org/wiki/Hallstatt"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.3.about"
+  ],
+  "covers": "Because the churchyard is so small, bones were once dug up, painted and stored in a charnel house that can still be visited.",
+  "says": "So little space in the cemetery that bones were dug up; decorated skulls are on show in the ossuary",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Hallstatt",
+   "https://de.wikipedia.org/wiki/Hallstatt"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.3.about"
+  ],
+  "covers": "A copy of the village was built in China in 2012.",
+  "says": "A full-scale copy of the village opened in Guangdong, China, in 2012",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Hallstatt_(China)"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.3.built"
+  ],
+  "covers": "Salt mining for about 7,000 years; town centre rebuilt after a fire in 1750",
+  "says": "Salt mining for 7,000 years; the fire of 20 September 1750 left most of the market town in ruins, and it was rebuilt",
+  "sources": [
+   "https://www.salzwelten.at/en/hallstatt/discover-experience",
+   "https://www.hallstatt.net/about-hallstatt/weltkulturerbe-en-US/themed-trails-and-audio-guide-tour/theme-trail-hallstatt/theme-trail-hallstatt-hallstatt-burns/",
+   "https://de.wikipedia.org/wiki/Hallstatt"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.3.builtBy"
+  ],
+  "says": "After the fire the Salt Administration rebuilt the salt works; the salt offices were directly under the ruling Habsburgs",
+  "sources": [
+   "https://www.hallstatt.net/about-hallstatt/weltkulturerbe-en-US/themed-trails-and-audio-guide-tour/theme-trail-hallstatt/theme-trail-hallstatt-hallstatt-burns/",
+   "https://de.wikipedia.org/wiki/Salzamt"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.4.name",
+   "wonders.4.native.text"
+  ],
+  "says": "Hofburg",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Hofburg"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.4.lat",
+   "wonders.4.lon"
+  ],
+  "says": "48°12′23″ N, 16°21′55″ E",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Hofburg"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.4.native.simpleEn",
+   "wonders.4.native.simpleRu"
+  ],
+  "says": "ˈhoːfbʊʁk",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Hofburg"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.4.unesco.listed",
+   "wonders.4.unesco.year"
+  ],
+  "says": "Part of the Historic Centre of Vienna, listed 2001",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_World_Heritage_Sites_in_Austria"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.4.location"
+  ],
+  "says": "In the centre of Vienna, facing the Heldenplatz by the Ringstrasse",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Hofburg",
+   "https://en.wikipedia.org/wiki/Ringstrasse"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.4.about"
+  ],
+  "covers": "For more than six centuries this sprawling palace was the Habsburgs' winter home and the centre of their empire.",
+  "says": "Principal imperial palace and winter residence of the Habsburgs; seat of government since 1279",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Hofburg"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.4.about"
+  ],
+  "covers": "Its wings, built between the 13th and the early 20th century, hold the imperial apartments, the Sisi Museum, the Imperial Treasury with its crown jewels and the State Hall of the National Library.",
+  "says": "Built from the 13th century, Neue Burg finished in 1913; imperial apartments, Sisi Museum, Treasury with the crown, State Hall of the National Library",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Hofburg",
+   "https://en.wikipedia.org/wiki/Imperial_Treasury,_Vienna",
+   "https://en.wikipedia.org/wiki/Austrian_National_Library"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.4.about"
+  ],
+  "covers": "The Spanish Riding School performs here with its white Lipizzaner horses.",
+  "says": "Spanish Riding School with Lipizzaner horses in the Hofburg",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Spanish_Riding_School",
+   "https://en.wikipedia.org/wiki/Lipizzan"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.4.about"
+  ],
+  "covers": "Today the Hofburg is the seat of the Austrian President.",
+  "says": "Official residence and workplace of the Austrian president since 1946",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Hofburg"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.4.built"
+  ],
+  "says": "13th century; Neue Burg built from 1881 to 1913",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Hofburg"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.4.builtBy"
+  ],
+  "covers": "Habsburg rulers; architects included Johann Bernhard and Joseph Emanuel Fischer von Erlach",
+  "says": "Expanded by the Habsburg rulers; baroque architects include Johann Fischer von Erlach and Joseph Emanuel Fischer von Erlach",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Hofburg"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.5.name",
+   "wonders.5.native.text"
+  ],
+  "says": "Hohe Tauern National Park, Nationalpark Hohe Tauern",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Hohe_Tauern_National_Park",
+   "https://de.wikipedia.org/wiki/Nationalpark_Hohe_Tauern"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.5.lat",
+   "wonders.5.lon"
+  ],
+  "says": "47.09944444, 12.65694444",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Hohe_Tauern_National_Park"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.5.native.simpleEn",
+   "wonders.5.native.simpleRu"
+  ],
+  "says": "Nationalpark nat͡si̯oˈnaːlˌpaʁk; Tauern ˈtaʊ̯ɐn",
+  "sources": [
+   "https://de.wiktionary.org/wiki/Nationalpark",
+   "https://de.wiktionary.org/wiki/Tauern"
+  ],
+  "opened": "2026-12-23",
+  "rule": "Hohe: German two-syllable word ending in a schwa, stressed on the first syllable"
+ },
+ {
+  "paths": [
+   "wonders.5.location"
+  ],
+  "covers": "on the main ridge of the Alps, where Carinthia, Salzburg and Tyrol meet",
+  "says": "On the main ridge of the Eastern Alps, in Carinthia, Salzburg and Tyrol",
+  "sources": [
+   "https://de.wikipedia.org/wiki/Nationalpark_Hohe_Tauern",
+   "https://en.wikipedia.org/wiki/Hohe_Tauern_National_Park"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.5.about"
+  ],
+  "covers": "The largest national park in the Alps protects Austria's highest mountains, glaciers and waterfalls.",
+  "says": "Largest national park in Austria and in the Alps; Austria's highest mountain, largest glacier and the Krimml Waterfalls lie in it",
+  "sources": [
+   "https://de.wikipedia.org/wiki/Nationalpark_Hohe_Tauern",
+   "https://en.wikipedia.org/wiki/Krimml_Waterfalls"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.5.about"
+  ],
+  "covers": "At its heart stands the Grossglockner, Austria's highest peak, above the Pasterze, the country's longest glacier.",
+  "says": "Grossglockner, highest mountain; Pasterze, Austria's longest glacier",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Grossglockner",
+   "https://en.wikipedia.org/wiki/Pasterze_Glacier"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.5.about"
+  ],
+  "covers": "The Grossglockner High Alpine Road, opened in 1935, crosses the range in 36 hairpin bends and reaches 2,504 m.",
+  "says": "Opened on 3 August 1935; 36 bends; Hochtor at 2,504 m",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Grossglockner_High_Alpine_Road",
+   "https://www.grossglockner.at/en"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.5.about"
+  ],
+  "covers": "Ibex and bearded vultures, once wiped out here, live in the park again.",
+  "says": "Bearded vulture reintroduced since 1986, last one in Austria shot in 1906; ibex wiped out in most of the Alps, brought back to Austria from 1924; both live in the park",
+  "sources": [
+   "https://de.wikipedia.org/wiki/Nationalpark_Hohe_Tauern",
+   "https://de.wikipedia.org/wiki/Bartgeier",
+   "https://de.wikipedia.org/wiki/Alpensteinbock",
+   "https://en.wikipedia.org/wiki/Alpine_ibex"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.5.keyFact"
+  ],
+  "covers": "1,856 km², the largest national park in the Alps",
+  "says": "1856 km², largest national park in the Alps",
+  "sources": [
+   "https://de.wikipedia.org/wiki/Nationalpark_Hohe_Tauern"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.6.name",
+   "wonders.6.native.text"
+  ],
+  "says": "Melk Abbey, Stift Melk; the Wachau",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Melk_Abbey",
+   "https://en.wikipedia.org/wiki/Wachau"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.6.lat",
+   "wonders.6.lon"
+  ],
+  "says": "48°13′41″ N, 15°20′02″ E, about 50 m from the pin",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Melk_Abbey"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.6.native.simpleEn",
+   "wonders.6.native.simpleRu"
+  ],
+  "says": "Stift ʃtɪft, Melk mɛlk",
+  "sources": [
+   "https://en.wiktionary.org/wiki/Stift",
+   "https://de.wiktionary.org/wiki/Melk"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.6.unesco.listed",
+   "wonders.6.unesco.year"
+  ],
+  "says": "Wachau Cultural Landscape, listed 2000",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_World_Heritage_Sites_in_Austria"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.6.location"
+  ],
+  "covers": "on a rock above the Danube, at the western end of the Wachau valley",
+  "says": "On a rock above the town of Melk and the Danube, where the Wachau begins",
+  "sources": [
+   "https://de.wikipedia.org/wiki/Stift_Melk",
+   "https://en.wikipedia.org/wiki/Melk_Abbey",
+   "https://en.wikipedia.org/wiki/Wachau"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.6.about"
+  ],
+  "covers": "This golden-yellow Benedictine abbey towers over the Danube.",
+  "says": "Benedictine abbey above the Danube; bright yellow baroque building",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Melk_Abbey",
+   "https://www.afar.com/places/melk-abbey-melk"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.6.about"
+  ],
+  "covers": "Monks have lived here since 1089, and the present baroque buildings, with a twin-towered church, a marble hall and a library of about 100,000 books, date from the early 18th century.",
+  "says": "Founded in 1089; baroque abbey 1702 to 1736; church, marble hall, library of about 100,000 volumes",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Melk_Abbey",
+   "https://de.wikipedia.org/wiki/Stift_Melk"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.6.about"
+  ],
+  "covers": "Downstream runs the Wachau, a valley of vineyards, apricot orchards and castle ruins, among them Dürnstein, where Richard the Lionheart was held prisoner in 1192–93.",
+  "says": "Wachau: vineyards, apricots, castles and ruins; Richard I held at Dürnstein from 1192",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Wachau",
+   "https://en.wikipedia.org/wiki/Dürnstein"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.6.built"
+  ],
+  "says": "Founded 1089; present abbey built 1702 to 1736",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Melk_Abbey"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.6.builtBy"
+  ],
+  "says": "Abbot Berthold Dietmayr; architect Jakob Prandtauer",
+  "sources": [
+   "https://de.wikipedia.org/wiki/Stift_Melk"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.7.name",
+   "wonders.7.native.text"
+  ],
+  "says": "Krimml Waterfalls, Krimmler Wasserfälle",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Krimml_Waterfalls"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.7.lat",
+   "wonders.7.lon"
+  ],
+  "says": "47.19805556, 12.17138889",
+  "sources": [
+   "https://de.wikipedia.org/wiki/Krimmler_Wasserfälle"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.7.native.simpleEn",
+   "wonders.7.native.simpleRu"
+  ],
+  "says": "Wasserfall ˈvasɐˌfal; Krimml, Krimmler",
+  "sources": [
+   "https://de.wiktionary.org/wiki/Wasserfall",
+   "https://de.wikipedia.org/wiki/Krimmler_Wasserfälle"
+  ],
+  "opened": "2026-12-23",
+  "rule": "Krimmler: German word with the ending -er, stressed on the stem"
+ },
+ {
+  "paths": [
+   "wonders.7.location"
+  ],
+  "covers": "at the head of the Salzach valley, in the Hohe Tauern (Salzburg province)",
+  "says": "At Krimml in Salzburg state, in the Hohe Tauern National Park; below the falls the river joins the Salzach",
+  "sources": [
+   "https://de.wikipedia.org/wiki/Krimmler_Wasserfälle",
+   "https://en.wikipedia.org/wiki/Krimml_Waterfalls"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.7.about"
+  ],
+  "covers": "Austria's highest waterfalls plunge 380 m in three great steps.",
+  "says": "Highest waterfalls in Austria, 380 m in three stages",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Krimml_Waterfalls"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.7.about"
+  ],
+  "covers": "They are fed by glaciers, so they are fullest in early summer.",
+  "says": "A glacial stream; the flow is highest in June and July",
+  "sources": [
+   "https://www.wasserfaelle-krimml.at/en/amazement/die-krimmler-wasserfaelle"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.7.about"
+  ],
+  "covers": "A path climbs beside the falls through the forest, with viewpoints at each stage.",
+  "says": "The waterfall trail with many viewing points and pulpits leads from the lowest to the uppermost fall",
+  "sources": [
+   "https://www.wasserfaelle-krimml.at/en/amazement/der-wasserfallweg"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.7.about"
+  ],
+  "covers": "They lie within the Hohe Tauern National Park.",
+  "says": "In the Hohe Tauern National Park",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Krimml_Waterfalls"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.7.keyFact"
+  ],
+  "covers": "380 m in three steps, the highest waterfalls in Austria",
+  "says": "380 m in three stages, highest in Austria",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Krimml_Waterfalls"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.8.name",
+   "wonders.8.native.text"
+  ],
+  "says": "Eisriesenwelt",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Eisriesenwelt"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.8.lat",
+   "wonders.8.lon"
+  ],
+  "says": "47.50294, 13.19025, less than 100 m from the pin",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Eisriesenwelt",
+   "https://de.wikipedia.org/wiki/Eisriesenwelt"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.8.native.simpleEn",
+   "wonders.8.native.simpleRu"
+  ],
+  "says": "Eis aɪ̯s, Riese ˈʁiːzə",
+  "sources": [
+   "https://de.wiktionary.org/wiki/Eis",
+   "https://de.wiktionary.org/wiki/Riese"
+  ],
+  "opened": "2026-12-23",
+  "rule": "German compound: main stress on its first part"
+ },
+ {
+  "paths": [
+   "wonders.8.location"
+  ],
+  "covers": "high in the Tennengebirge mountains above Werfen, south of Salzburg",
+  "says": "In the Tennengebirge above Werfen, 40 km south of Salzburg",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Eisriesenwelt"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.8.about"
+  ],
+  "covers": "The 'World of the Ice Giants' is the largest ice cave in the world.",
+  "says": "World of the Ice Giants, the largest ice cave in the world",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Eisriesenwelt"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.8.about"
+  ],
+  "covers": "Its passages run for about 42 km into the mountain, and the first kilometre is filled with ice up to 25 m high, frozen into columns, curtains and frozen waterfalls.",
+  "says": "42 km long, ice in the first kilometre; ice sculptures up to 25 m high, frozen waterfalls and curtains of icicles; the Posselt Tower stalagmite",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Eisriesenwelt",
+   "https://www.salzburgerland.com/de/magazin/faszinierende-welt-aus-eis/"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.8.about"
+  ],
+  "covers": "Visitors explore it by the light of hand lamps.",
+  "says": "Visitors are given hand lamps: LED copies of carbide lamps in one source, carbide lamps in the other",
+  "sources": [
+   "https://de.wikipedia.org/wiki/Eisriesenwelt",
+   "https://www.salzburgerland.com/de/magazin/faszinierende-welt-aus-eis/"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.8.about"
+  ],
+  "covers": "The naturalist Anton von Posselt-Czorich was the first to explore it, in 1879.",
+  "says": "Anton Posselt, a natural scientist from Salzburg, made the first official discovery in 1879 and went about 200 m in",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Eisriesenwelt",
+   "https://de.wikipedia.org/wiki/Eisriesenwelt"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.8.keyFact"
+  ],
+  "covers": "About 42 km of passages, the largest ice cave in the world",
+  "says": "42 km, largest ice cave in the world",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Eisriesenwelt"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.9.name",
+   "wonders.9.native.text"
+  ],
+  "says": "Goldenes Dachl (Golden Roof) in Innsbruck",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Goldenes_Dachl"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.9.lat",
+   "wonders.9.lon"
+  ],
+  "says": "47.2686, 11.3933",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Goldenes_Dachl"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.9.native.simpleEn",
+   "wonders.9.native.simpleRu"
+  ],
+  "says": "golden ˈɡɔldən; Dachl, dialect word for a small roof",
+  "sources": [
+   "https://en.wiktionary.org/wiki/golden",
+   "https://en.wikipedia.org/wiki/Goldenes_Dachl"
+  ],
+  "opened": "2026-12-23",
+  "rule": "Dachl: diminutive of Dach, stressed on the stem"
+ },
+ {
+  "paths": [
+   "wonders.9.location"
+  ],
+  "says": "In the old town of Innsbruck",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Goldenes_Dachl"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.9.about"
+  ],
+  "covers": "A late-Gothic balcony roofed with 2,657 fire-gilded copper tiles, built for Emperor Maximilian I around 1500.",
+  "says": "Late Gothic oriel with 2,657 fire-gilded copper tiles, made for Maximilian I, finished in 1500",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Goldenes_Dachl",
+   "https://de.wikipedia.org/wiki/Goldenes_Dachl"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.9.about"
+  ],
+  "covers": "From it the emperor and his court watched tournaments and festivals in the square below; its carved reliefs show Maximilian with his two wives and with dancers.",
+  "says": "The emperor and his court watched festivals and tournaments in the square; reliefs show him with his two wives and with morisco dancers",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Goldenes_Dachl",
+   "https://de.wikipedia.org/wiki/Goldenes_Dachl"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.9.about"
+  ],
+  "covers": "It is the symbol of Innsbruck, whose old town lies beneath the high peaks of the Nordkette.",
+  "says": "The city's most famous symbol; the Nordkette is a mountain range just north of Innsbruck",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Goldenes_Dachl",
+   "https://en.wikipedia.org/wiki/Nordkette"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.9.built"
+  ],
+  "says": "Built in 1497/98 to 1500",
+  "sources": [
+   "https://de.wikipedia.org/wiki/Goldenes_Dachl"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.9.builtBy"
+  ],
+  "says": "Niklas Türing the Elder, for Maximilian I",
+  "sources": [
+   "https://de.wikipedia.org/wiki/Goldenes_Dachl",
+   "https://en.wikipedia.org/wiki/Goldenes_Dachl"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "dishes.0.name",
+   "dishes.0.native.text"
+  ],
+  "says": "Wiener Schnitzel",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Wiener_schnitzel"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "dishes.0.native.simpleEn",
+   "dishes.0.native.simpleRu"
+  ],
+  "says": "ˈviːnɐ ˈʃnɪtsl̩",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Wiener_schnitzel"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "dishes.0.about"
+  ],
+  "covers": "A thin slice of veal, breaded and fried golden in butter or lard, served with lemon and potato salad.",
+  "says": "Thin breaded veal cutlet, fried in lard or clarified butter, served with lemon and often potato salad",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Wiener_schnitzel",
+   "https://de.wikipedia.org/wiki/Wiener_Schnitzel"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "dishes.0.about"
+  ],
+  "covers": "Only veal may be called 'Wiener Schnitzel'; the pork version is 'Viennese-style'.",
+  "says": "It must be made of veal; a pork version may be called Schnitzel Wiener Art (Viennese style)",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Wiener_schnitzel",
+   "https://de.wikipedia.org/wiki/Wiener_Schnitzel"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "dishes.1.name",
+   "dishes.1.native.text"
+  ],
+  "says": "Tafelspitz",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Tafelspitz"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "dishes.1.native.simpleEn",
+   "dishes.1.native.simpleRu"
+  ],
+  "says": "ˈtaːfl̩ˌʃpɪt͡s",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Tafelspitz",
+   "https://de.wiktionary.org/wiki/Tafelspitz"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "dishes.1.about"
+  ],
+  "covers": "Beef simmered slowly in broth with root vegetables, served with apple-horseradish and chive sauces.",
+  "says": "Beef simmered in broth with root vegetables, served with apple and horseradish and chives sauce",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Tafelspitz",
+   "https://de.wikipedia.org/wiki/Tafelspitz_(Gericht)"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "dishes.1.about"
+  ],
+  "covers": "It was said to be Emperor Franz Joseph's favourite dish.",
+  "says": "Emperor Franz Joseph was a great lover of Tafelspitz",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Tafelspitz"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "dishes.2.name",
+   "dishes.2.native.text"
+  ],
+  "says": "Sachertorte",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Sachertorte"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "dishes.2.native.simpleEn",
+   "dishes.2.native.simpleRu"
+  ],
+  "says": "ˈzaxɐˌtɔʁtə",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Sachertorte",
+   "https://de.wiktionary.org/wiki/Sachertorte"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "dishes.2.about"
+  ],
+  "covers": "A dense chocolate cake with a thin layer of apricot jam under a dark chocolate glaze, said to have been first made by Franz Sacher in 1832 and served with unsweetened whipped cream.",
+  "says": "Dense chocolate cake with apricot jam and dark chocolate icing, served with unsweetened whipped cream; one story has Franz Sacher inventing it in 1832",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Sachertorte"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "extras.sport"
+  ],
+  "covers": "Alpine skiing: Austria has won more Olympic medals in alpine skiing than any other country, and ski racers such as Hermann Maier and Marcel Hirscher are national heroes.",
+  "says": "After the 2026 Winter Games Austria has 132 Olympic medals in alpine skiing, Switzerland is second with 84; Hermann Maier and Marcel Hirscher are among its great racers",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Alpine_skiing_at_the_Winter_Olympics",
+   "https://en.wikipedia.org/wiki/Hermann_Maier",
+   "https://en.wikipedia.org/wiki/Marcel_Hirscher"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "extras.sport"
+  ],
+  "covers": "Football is the most popular team sport.",
+  "says": "Football is the most popular sport",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Football_in_Austria"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "extras.contribution"
+  ],
+  "covers": "Psychoanalysis: Sigmund Freud developed his 'talking cure' and his ideas about the unconscious mind in Vienna from the 1890s; his flat at Berggasse 19 is now a museum",
+  "says": "Freud first used the term psychoanalysis in 1896; talking cure; he lived and worked at Berggasse 19 in Vienna, now the Sigmund Freud Museum",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Sigmund_Freud",
+   "https://en.wikipedia.org/wiki/Psychoanalysis",
+   "https://en.wikipedia.org/wiki/Sigmund_Freud_Museum_(Vienna)"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "gov:system"
+  ],
+  "says": "Federal republic; by its constitution semi-presidential, in practice it works like a parliamentary republic",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Austria",
+   "https://en.wikipedia.org/wiki/Politics_of_Austria"
+  ],
+  "opened": "2026-12-23",
+  "doubtful": "The constitution makes it semi-presidential; in practice it is parliamentary"
+ },
+ {
+  "paths": [
+   "gov:summary"
+  ],
+  "covers": "The President is head of state, elected by the people, with mostly formal powers.",
+  "says": "The president is head of state, elected by direct popular vote; the office is largely ceremonial",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Politics_of_Austria",
+   "https://en.wikipedia.org/wiki/President_of_Austria"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "gov:summary"
+  ],
+  "covers": "The Chancellor leads the government, which needs the support of the National Council (parliament).",
+  "says": "The chancellor chairs and leads the cabinet; the National Council can remove a government by a vote of no confidence",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Chancellor_of_Austria",
+   "https://en.wikipedia.org/wiki/Politics_of_Austria"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "gov:summary"
+  ],
+  "covers": "Since March 2025 a three-party coalition governs.",
+  "says": "The Stocker government of ÖVP, SPÖ and NEOS has been in office since 3 March 2025",
+  "sources": [
+   "https://de.wikipedia.org/wiki/Bundesregierung_Stocker"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "gov:leaders.0.role",
+   "gov:leaders.0.name",
+   "gov:leaders.0.native.text",
+   "gov:leaders.0.since",
+   "gov:leaders.0.headOf"
+  ],
+  "says": "Alexander Van der Bellen, president of Austria since 26 January 2017",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Alexander_Van_der_Bellen",
+   "https://en.wikipedia.org/wiki/President_of_Austria",
+   "https://www.bundespraesident.at/"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "gov:leaders.0.ru"
+  ],
+  "says": "Александр Ван дер Беллен",
+  "sources": [
+   "https://ru.wikipedia.org/wiki/Ван_дер_Беллен,_Александр"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "gov:leaders.0.native.simpleEn",
+   "gov:leaders.0.native.simpleRu"
+  ],
+  "says": "alɛkˈsandɐ fan deːɐ̯ ˈbɛlən",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Alexander_Van_der_Bellen"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "gov:leaders.0.power"
+  ],
+  "covers": "Head of state. Appoints the Chancellor and ministers, signs laws and is commander-in-chief of the army.",
+  "says": "Head of state; appoints the chancellor and the ministers, signs bills into law, commander-in-chief of the armed forces",
+  "sources": [
+   "https://en.wikipedia.org/wiki/President_of_Austria"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "gov:leaders.1.role",
+   "gov:leaders.1.name",
+   "gov:leaders.1.native.text",
+   "gov:leaders.1.since",
+   "gov:leaders.1.headOf",
+   "gov:leaders.1.main"
+  ],
+  "says": "Christian Stocker, federal chancellor since 3 March 2025; head of government",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Christian_Stocker",
+   "https://en.wikipedia.org/wiki/Chancellor_of_Austria",
+   "https://www.bundeskanzleramt.gv.at/en/federal-chancellery/federal-chancellor-christian-stocker.html"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "gov:leaders.1.ru"
+  ],
+  "says": "Кристиан Штокер",
+  "sources": [
+   "https://ru.wikipedia.org/wiki/Штокер,_Кристиан"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "gov:leaders.1.native.simpleEn",
+   "gov:leaders.1.native.simpleRu"
+  ],
+  "says": "ˈkʁɪsti̯an ˈʃtɔkɐ",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Christian_Stocker"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "gov:leaders.1.power"
+  ],
+  "covers": "Head of government. Leads the Cabinet and sets policy at the head of a coalition.",
+  "says": "Head of government; chairs and leads the cabinet; heads a three-party coalition",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Chancellor_of_Austria",
+   "https://de.wikipedia.org/wiki/Bundesregierung_Stocker"
+  ],
+  "opened": "2026-12-23"
+ }
+]

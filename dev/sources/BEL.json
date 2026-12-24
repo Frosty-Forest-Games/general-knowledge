@@ -1,0 +1,4838 @@
+[
+ {
+  "paths": [
+   "names.en",
+   "names.official",
+   "official:en"
+  ],
+  "says": "Belgium, officially the Kingdom of Belgium",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Belgium"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "names.ru",
+   "official:ru"
+  ],
+  "says": "Бельгия, официально Королевство Бельгия",
+  "sources": [
+   "https://ru.wikipedia.org/wiki/Бельгия"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "names.native.0.language",
+   "names.native.0.script",
+   "names.native.0.latin"
+  ],
+  "says": "Dutch (official language): België",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Belgium"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "names.native.0.ipa"
+  ],
+  "says": "IPA ˈbɛlɣijə",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Belgium",
+   "https://en.wiktionary.org/wiki/België"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "names.native.0.simpleEn",
+   "names.native.0.simpleRu"
+  ],
+  "says": "IPA ˈbɛlɣijə",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Belgium",
+   "https://en.wiktionary.org/wiki/België"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "names.native.1.language",
+   "names.native.1.script",
+   "names.native.1.latin"
+  ],
+  "says": "French (official language): Belgique",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Belgium"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "names.native.1.ipa"
+  ],
+  "says": "IPA bɛlʒik",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Belgium",
+   "https://en.wiktionary.org/wiki/Belgique"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "names.native.1.simpleEn",
+   "names.native.1.simpleRu"
+  ],
+  "says": "IPA bɛlʒik",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Belgium",
+   "https://en.wiktionary.org/wiki/Belgique",
+   "https://en.wikipedia.org/wiki/French_phonology"
+  ],
+  "opened": "2026-12-23",
+  "rule": "French stress falls on the last full syllable (French phonology page)."
+ },
+ {
+  "paths": [
+   "names.native.2.language",
+   "names.native.2.script",
+   "names.native.2.latin"
+  ],
+  "says": "German (official language): Belgien",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Belgium"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "names.native.2.ipa"
+  ],
+  "says": "IPA ˈbɛlɡi̯ən",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Belgium",
+   "https://en.wiktionary.org/wiki/Belgien"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "names.native.2.simpleEn",
+   "names.native.2.simpleRu"
+  ],
+  "says": "IPA ˈbɛlɡi̯ən",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Belgium",
+   "https://en.wiktionary.org/wiki/Belgien"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "official:native.0.text"
+  ],
+  "says": "Koninkrijk België",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Belgium"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "official:native.0.simpleEn",
+   "official:native.0.simpleRu"
+  ],
+  "says": "IPA ˈkoːnɪŋkˌrɛik ˈbɛlɣijə",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Belgium",
+   "https://en.wiktionary.org/wiki/koninkrijk"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "official:native.1.text"
+  ],
+  "says": "Royaume de Belgique",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Belgium"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "official:native.1.simpleEn",
+   "official:native.1.simpleRu"
+  ],
+  "says": "IPA ʁwa.jom də bɛl.ʒik",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Belgium",
+   "https://en.wiktionary.org/wiki/royaume",
+   "https://en.wikipedia.org/wiki/French_phonology"
+  ],
+  "opened": "2026-12-23",
+  "rule": "French stress falls on the last full syllable (French phonology page)."
+ },
+ {
+  "paths": [
+   "official:native.2.text"
+  ],
+  "says": "Königreich Belgien",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Belgium"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "official:native.2.simpleEn",
+   "official:native.2.simpleRu"
+  ],
+  "says": "IPA ˈkøːnɪkˌʁaɪ̯ç ˈbɛlɡi̯ən",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Belgium",
+   "https://en.wiktionary.org/wiki/Königreich"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "hook"
+  ],
+  "covers": "Chocolate, waffles, fries and Tintin",
+  "says": "best known abroad for its chocolate, waffles, fries and beer; Tintin is among the best-known Belgian comics",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Belgium",
+   "https://en.wikipedia.org/wiki/Belgian_cuisine"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "hook"
+  ],
+  "covers": "the main seat of the European Union",
+  "says": "several of the EU's official seats are in Brussels",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Belgium"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "capitals.0.name",
+   "capitals.0.native.text"
+  ],
+  "says": "Brussels; French Bruxelles, Dutch Brussel",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Brussels"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "capitals.0.native.simpleEn",
+   "capitals.0.native.simpleRu"
+  ],
+  "says": "IPA French bʁysɛl, Dutch ˈbrʏsəl",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Brussels",
+   "https://en.wiktionary.org/wiki/Bruxelles",
+   "https://en.wiktionary.org/wiki/Brussel",
+   "https://en.wikipedia.org/wiki/French_phonology"
+  ],
+  "opened": "2026-12-23",
+  "rule": "French stress falls on the last full syllable (French phonology page)."
+ },
+ {
+  "paths": [
+   "capitals.0.lat",
+   "capitals.0.lon"
+  ],
+  "says": "50.846667, 4.351667",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q239"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "capitals.0.population",
+   "capitals.0.year"
+  ],
+  "says": "Bruxelles (the City of Brussels, not the region) on 1 January 2026: 198,674",
+  "sources": [
+   "https://www.citypopulation.de/en/belgium/cities/"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "capitals.0.location"
+  ],
+  "covers": "centre of the country, on the small river Senne",
+  "says": "central Belgium; grew from a settlement on the river Senne",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Brussels"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "capitals.0.founded"
+  ],
+  "says": "the official founding is usually said to be around 979",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Brussels"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "capitals.0.about"
+  ],
+  "covers": "Brussels grew from a settlement on the Senne, traditionally dated to 979, into a rich town of the Dukes of Brabant.",
+  "says": "small settlement on the Senne; founding usually put around 979; the Counts of Leuven became Dukes of Brabant in 1183 and the town grew and prospered",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Brussels"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "capitals.0.about"
+  ],
+  "covers": "rebuilt after a French bombardment in 1695, is one of Europe's finest squares",
+  "says": "mostly destroyed in the 1695 bombardment by French troops and rebuilt; World Heritage Site; Hugo thought it one of the most beautiful squares in the world",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Grand-Place",
+   "https://fr.wikipedia.org/wiki/Grand-Place_de_Bruxelles"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "capitals.0.about"
+  ],
+  "covers": "home to the main institutions of the European Union and to NATO, and it is officially bilingual, French and Dutch",
+  "says": "principal seats of the EU institutions, headquarters of NATO; officially bilingual in French and Dutch",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Brussels"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "capitals.0.about"
+  ],
+  "covers": "The population shown is the City of Brussels itself; the Brussels-Capital Region, 19 municipalities that together form one city, has about 1.26 million people.",
+  "says": "Brussels-Capital Region: 19 municipalities including the City of Brussels; the region had 1,255,834 people on 1 January 2026",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Brussels",
+   "https://bestat.statbel.fgov.be/bestat/api/views/3ebe4ddc-27e6-4d3d-a6c0-3121df828953/result/HTML"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "largestCities.0.name",
+   "largestCities.0.native.text"
+  ],
+  "says": "Antwerp, native name Antwerpen",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Antwerp"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "largestCities.0.native.simpleEn",
+   "largestCities.0.native.simpleRu"
+  ],
+  "says": "IPA ˈɑntˌʋɛrpə(n)",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Antwerp",
+   "https://en.wiktionary.org/wiki/Antwerpen",
+   "https://en.wikipedia.org/wiki/Dutch_phonology"
+  ],
+  "opened": "2026-12-23",
+  "rule": "Native Dutch words are stressed on the root, usually the first syllable; in a compound the first part carries the main stress (Dutch phonology page)."
+ },
+ {
+  "paths": [
+   "largestCities.0.lat",
+   "largestCities.0.lon"
+  ],
+  "says": "51.221111, 4.399722",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q12892"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "largestCities.0.population",
+   "largestCities.0.year"
+  ],
+  "says": "Antwerpen on 1 January 2026: 565,615",
+  "sources": [
+   "https://www.citypopulation.de/en/belgium/cities/"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "largestCities.1.name",
+   "largestCities.1.native.text"
+  ],
+  "says": "Ghent, native name Gent",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Ghent"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "largestCities.1.native.simpleEn",
+   "largestCities.1.native.simpleRu"
+  ],
+  "says": "IPA ɣɛnt",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Ghent",
+   "https://en.wiktionary.org/wiki/Gent",
+   "https://en.wikipedia.org/wiki/Dutch_phonology"
+  ],
+  "opened": "2026-12-23",
+  "rule": "Native Dutch words are stressed on the root, usually the first syllable; in a compound the first part carries the main stress (Dutch phonology page)."
+ },
+ {
+  "paths": [
+   "largestCities.1.lat",
+   "largestCities.1.lon"
+  ],
+  "says": "51.053611, 3.725278",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Ghent"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "largestCities.1.population",
+   "largestCities.1.year"
+  ],
+  "says": "Gent on 1 January 2026: 274,042",
+  "sources": [
+   "https://www.citypopulation.de/en/belgium/cities/"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "largestCities.2.name",
+   "largestCities.2.native.text"
+  ],
+  "says": "Charleroi, native name Charleroi",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Charleroi"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "largestCities.2.native.simpleEn",
+   "largestCities.2.native.simpleRu"
+  ],
+  "says": "IPA ʃaʁ.lə.ʁwa",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Charleroi",
+   "https://en.wiktionary.org/wiki/Charleroi",
+   "https://en.wikipedia.org/wiki/French_phonology"
+  ],
+  "opened": "2026-12-23",
+  "rule": "French stress falls on the last full syllable (French phonology page)."
+ },
+ {
+  "paths": [
+   "largestCities.2.lat",
+   "largestCities.2.lon"
+  ],
+  "says": "50.4116233, 4.4445280",
+  "sources": [
+   "https://www.openstreetmap.org/relation/2113725"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "largestCities.2.population",
+   "largestCities.2.year"
+  ],
+  "says": "Charleroi on 1 January 2026: 206,900",
+  "sources": [
+   "https://www.citypopulation.de/en/belgium/cities/"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "largestCities.0.location"
+  ],
+  "says": "on the river Scheldt, 40 km north of Brussels and 15 km south of the Dutch border",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Antwerp"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "largestCities.1.location"
+  ],
+  "says": "East Flanders, at the confluence of the Scheldt and the Leie (Lys); north-western Belgium by its position",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Ghent",
+   "https://en.wikipedia.org/wiki/Lys_(river)"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "largestCities.2.location"
+  ],
+  "says": "fortress built near the Sambre; Hainaut, Wallonia, in the south of the country",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Charleroi"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "largestCities.2.founded"
+  ],
+  "says": "founded as a fortress in September 1666",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Charleroi"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "largestCities.0.about"
+  ],
+  "covers": "Belgium's most populous municipality was one of Europe's richest cities in the 16th century, when it handled about 40% of world trade.",
+  "says": "the most populous municipality in Belgium; the richest city in Europe at the time; at the beginning of the 16th century it accounted for 40% of world trade",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Antwerp"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "largestCities.0.about"
+  ],
+  "covers": "Peter Paul Rubens lived and worked here, and his altarpieces hang in the Cathedral of Our Lady.",
+  "says": "Rubenshuis is Rubens's former home and studio; four works by Rubens hang in the cathedral",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Rubenshuis",
+   "https://en.wikipedia.org/wiki/Cathedral_of_Our_Lady_(Antwerp)"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "largestCities.0.about"
+  ],
+  "covers": "Its port, now merged with Zeebrugge as the Port of Antwerp-Bruges, is the second-largest in Europe, and the city is a world centre of the diamond trade.",
+  "says": "second in Europe after Rotterdam; hub of the world's diamond trade; the ports of Antwerp and Zeebrugge merged in 2022",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Antwerp",
+   "https://en.wikipedia.org/wiki/Port_of_Antwerp-Bruges"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "largestCities.0.about"
+  ],
+  "covers": "In 2025 the neighbouring municipality of Borsbeek became part of Antwerp.",
+  "says": "Borsbeek became the 10th district of Antwerp on 1 January 2025",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Borsbeek"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "largestCities.1.about"
+  ],
+  "covers": "In the Middle Ages Ghent was one of the largest cities in northern Europe, grown rich on weaving cloth from English wool.",
+  "says": "in the Late Middle Ages one of the largest and richest cities of northern Europe; leading woollen cloth centre; wool imported from Scotland and England",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Ghent"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "largestCities.1.about"
+  ],
+  "covers": "The towers of St Bavo's Cathedral, the Belfry and St Nicholas' Church rise over a centre of canals, guildhalls and the Gravensteen, the castle of the Counts of Flanders.",
+  "says": "tower row of St Nicholas' Church, Belfry and St Bavo's Cathedral; the Gravensteen was the residence of the Counts of Flanders",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Ghent",
+   "https://en.wikipedia.org/wiki/Saint_Nicholas_Church,_Ghent",
+   "https://en.wikipedia.org/wiki/Gravensteen"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "largestCities.1.about"
+  ],
+  "covers": "Emperor Charles V was born here in 1500.",
+  "says": "Charles was born on 24 February 1500 in the Prinsenhof of Ghent",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Charles_V,_Holy_Roman_Emperor"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "largestCities.1.about"
+  ],
+  "covers": "Today it is a lively university city, and the Ghent Altarpiece is its greatest treasure.",
+  "says": "a port and university city; the altarpiece is one of the most renowned and important artworks in European history",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Ghent",
+   "https://en.wikipedia.org/wiki/Ghent_Altarpiece"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "largestCities.2.about"
+  ],
+  "covers": "Charleroi was founded in 1666 as a Spanish fortress and named after King Charles II of Spain.",
+  "says": "the governor of the Spanish Netherlands had a fortress built; renamed Charle-roi in September 1666 in honour of Charles II of Spain",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Charleroi"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "largestCities.2.about"
+  ],
+  "covers": "In the 19th century coal mines, glassworks and steelworks made it a heart of Wallonia's industrial revolution, and its slag heaps, the 'terrils', still mark the landscape.",
+  "says": "prosperity after 1830 based on glass, metallurgy and coal, the Black Country; the slag heaps symbolise the industrial past",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Charleroi"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "largestCities.2.about"
+  ],
+  "covers": "Since the mines closed it has been slowly reinventing itself.",
+  "says": "after its industrial downturn the city is entering a second life and quietly reshaping its reputation",
+  "sources": [
+   "https://www.brusselstimes.com/belgium/1859458/charleroi-europes-ugliest-city-that-tourists-cant-stop-visiting/",
+   "https://en.wikipedia.org/wiki/Charleroi"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "largestCities.2.about"
+  ],
+  "covers": "The comic magazine Spirou was launched in 1938 in Marcinelle, now part of the city, and Brussels South Charleroi Airport lies on its edge.",
+  "says": "Spirou launched by Dupuis on 21 April 1938; Marcinelle is a district of Charleroi and home of Dupuis; the airport is in Gosselies, part of the city",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Spirou_(magazine)",
+   "https://en.wikipedia.org/wiki/Marcinelle",
+   "https://en.wikipedia.org/wiki/Brussels_South_Charleroi_Airport"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "population.value",
+   "population.year"
+  ],
+  "says": "Belgium on 1 January 2026: 11.867.634 = 11867634",
+  "sources": [
+   "https://bestat.statbel.fgov.be/bestat/api/views/3ebe4ddc-27e6-4d3d-a6c0-3121df828953/result/HTML"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "areaKm2"
+  ],
+  "says": "land register 2026: 1,362,594 + 16,242 + 1,690,122 = 3,068,958 hectares, that is 30690 km² (30,690)",
+  "sources": [
+   "https://bestat.statbel.fgov.be/bestat/api/views/7f1b76ed-039e-4ff9-89c2-0d004995e6f9/result/HTML"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "borders.0",
+   "borders.1",
+   "borders.2",
+   "borders.3"
+  ],
+  "says": "borders the Netherlands, Germany, Luxembourg and France",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Belgium"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "timeline.4.event"
+  ],
+  "says": "fully-fledged federal state in 1993; three regions and three communities",
+  "sources": [
+   "https://en.wikipedia.org/wiki/History_of_Belgium",
+   "https://en.wikipedia.org/wiki/State_reform_in_Belgium",
+   "https://en.wikipedia.org/wiki/Belgium"
+  ],
+  "opened": "2026-12-23",
+  "covers": "Becomes a federal state of three regions (Flanders, Wallonia, Brussels) and three language communities"
+ },
+ {
+  "paths": [
+   "timeline.4.date"
+  ],
+  "says": "1993",
+  "sources": [
+   "https://en.wikipedia.org/wiki/History_of_Belgium"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "nationalDay"
+  ],
+  "says": "Belgian National Day is on 21 July",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Belgian_National_Day"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "flag.meaning"
+  ],
+  "covers": "Black, yellow and red come from the arms of the Duchy of Brabant: a golden lion with a red tongue and claws on a black shield.",
+  "says": "colours taken from the arms of the Duchy of Brabant; gold lion with red claws and tongue on a black field",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Flag_of_Belgium",
+   "https://en.wikipedia.org/wiki/Duchy_of_Brabant"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "flag.meaning"
+  ],
+  "covers": "The vertical stripes may be modelled on the French flag.",
+  "says": "the vertical design may be based on the flag of France",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Flag_of_Belgium"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "flag.adopted"
+  ],
+  "says": "adopted 23 January 1831",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Flag_of_Belgium"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "coatOfArms.meaning"
+  ],
+  "covers": "A golden lion on a black shield, the Lion of Belgium, taken from the arms of Brabant.",
+  "says": "sable, a lion or (Leo Belgicus); the lion of Brabant came to stand for the federation",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Coat_of_arms_of_Belgium"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "coatOfArms.meaning"
+  ],
+  "covers": "The motto 'Unity makes strength' is written in French, Dutch and German: L'union fait la force, Eendracht maakt macht, Einigkeit macht stark.",
+  "says": "motto: L'union fait la force; Eendracht maakt macht; Einigkeit macht stark",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Coat_of_arms_of_Belgium",
+   "https://en.wikipedia.org/wiki/Belgium"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "coatOfArms.meaning"
+  ],
+  "covers": "The arms date from 1837.",
+  "says": "adopted 17 March 1837",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Coat_of_arms_of_Belgium"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "anthem.native.text",
+   "anthem.en"
+  ],
+  "says": "La Brabançonne, The Song of Brabant",
+  "sources": [
+   "https://en.wikipedia.org/wiki/La_Brabançonne"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "anthem.native.simpleEn",
+   "anthem.native.simpleRu"
+  ],
+  "says": "IPA la bʁabɑ̃sɔn",
+  "sources": [
+   "https://en.wikipedia.org/wiki/La_Brabançonne",
+   "https://en.wikipedia.org/wiki/French_phonology"
+  ],
+  "opened": "2026-12-23",
+  "rule": "French stress falls on the last full syllable (French phonology page)."
+ },
+ {
+  "paths": [
+   "anthem.note"
+  ],
+  "covers": "Written during the 1830 revolution.",
+  "says": "written in 1830 during the revolution",
+  "sources": [
+   "https://en.wikipedia.org/wiki/La_Brabançonne"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "anthem.note"
+  ],
+  "covers": "Music by François Van Campenhout; the present French words are by Charles Rogier (1860).",
+  "says": "music by François van Campenhout, September 1830; current text by Charles Rogier, 1860",
+  "sources": [
+   "https://en.wikipedia.org/wiki/La_Brabançonne"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "anthem.note"
+  ],
+  "covers": "Sung in French, Dutch (De Brabançonne) and German (Die Brabançonne).",
+  "says": "official in all three languages: La Brabançonne, De Brabançonne, Die Brabançonne",
+  "sources": [
+   "https://en.wikipedia.org/wiki/La_Brabançonne"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "currency.name",
+   "currency.native.text",
+   "currency.code",
+   "currency.subunit"
+  ],
+  "says": "euro (EUR, €) of 100 cents",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Belgium",
+   "https://en.wikipedia.org/wiki/Belgian_euro_coins"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "currency.native.simpleEn",
+   "currency.native.simpleRu"
+  ],
+  "says": "IPA French ø.ʁo, Dutch ˈøːroː",
+  "sources": [
+   "https://en.wiktionary.org/wiki/euro"
+  ],
+  "opened": "2026-12-23",
+  "rule": "Belgium says it both ways: French stresses the last syllable, Dutch the first; the Dutch form is given."
+ },
+ {
+  "paths": [
+   "currency.notesFeature"
+  ],
+  "covers": "Belgian euro coins show King Philippe (since 2014); earlier ones show King Albert II.",
+  "says": "Philippe series from 2014, Albert II before it",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Belgian_euro_coins"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "currency.notesFeature"
+  ],
+  "covers": "The euro replaced the Belgian franc in 2002.",
+  "says": "euro cash replaced the franc in 2002",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Belgian_franc"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "languages.0",
+   "languages.1",
+   "languages.2"
+  ],
+  "says": "three official languages: Dutch, French and German",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Languages_of_Belgium"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "timeZones.0"
+  ],
+  "says": "CET UTC+1, summer CEST UTC+2",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Belgium"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "callingCode"
+  ],
+  "says": "+32",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Telephone_numbers_in_Belgium"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "tld"
+  ],
+  "says": ".be",
+  "sources": [
+   "https://en.wikipedia.org/wiki/.be"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "drivingSide"
+  ],
+  "says": "right-hand traffic",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Left-_and_right-hand_traffic"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "exports.0.item"
+  ],
+  "says": "2025: pharmaceuticals 14.2% of exports, the largest item",
+  "sources": [
+   "https://abh-ace.be/sites/default/files/documents/2026-04/Commerce_ext%C3%A9rieur_belge_2025_ann%C3%A9e_compl%C3%A8te_brochure_0.pdf",
+   "https://www.worldstopexports.com/belgiums-top-exports/"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "exports.1.item"
+  ],
+  "says": "2025: plastics 6.7% and organic chemicals 4.1%; chemicals with medicines 25.3%",
+  "sources": [
+   "https://abh-ace.be/sites/default/files/documents/2026-04/Commerce_ext%C3%A9rieur_belge_2025_ann%C3%A9e_compl%C3%A8te_brochure_0.pdf",
+   "https://www.worldstopexports.com/belgiums-top-exports/"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "exports.2.item"
+  ],
+  "says": "2025: transport equipment 11.6%, vehicles 11.3%",
+  "sources": [
+   "https://abh-ace.be/sites/default/files/documents/2026-04/Commerce_ext%C3%A9rieur_belge_2025_ann%C3%A9e_compl%C3%A8te_brochure_0.pdf",
+   "https://www.worldstopexports.com/belgiums-top-exports/"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "exports.3.item"
+  ],
+  "says": "2025: machinery and electrical equipment 11.2%",
+  "sources": [
+   "https://abh-ace.be/sites/default/files/documents/2026-04/Commerce_ext%C3%A9rieur_belge_2025_ann%C3%A9e_compl%C3%A8te_brochure_0.pdf",
+   "https://www.worldstopexports.com/belgiums-top-exports/"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "exports.4.item"
+  ],
+  "says": "2025: mineral products 10.1%, mineral fuels including oil 9.6%",
+  "sources": [
+   "https://abh-ace.be/sites/default/files/documents/2026-04/Commerce_ext%C3%A9rieur_belge_2025_ann%C3%A9e_compl%C3%A8te_brochure_0.pdf",
+   "https://www.worldstopexports.com/belgiums-top-exports/"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "economySummary"
+  ],
+  "covers": "A wealthy, open trading economy at the crossroads of Europe: chemicals and medicines, the port of Antwerp-Bruges and the diamond trade, with Brussels as the home of the EU and NATO.",
+  "says": "depends heavily on world trade, central location and highly productive workforce; chemicals, pharmaceuticals and diamonds among the products; port of Antwerp-Bruges; EU and NATO in Brussels",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Economy_of_Belgium",
+   "https://abh-ace.be/sites/default/files/documents/2026-04/Commerce_ext%C3%A9rieur_belge_2025_ann%C3%A9e_compl%C3%A8te_brochure_0.pdf",
+   "https://en.wikipedia.org/wiki/Antwerp",
+   "https://en.wikipedia.org/wiki/Brussels"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "religion.0.name",
+   "religion.0.percent"
+  ],
+  "says": "European Social Survey 2023: no religion 59%",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Religion_in_Belgium"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "religion.1.name",
+   "religion.1.percent"
+  ],
+  "says": "European Social Survey 2023: Catholicism 31%",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Religion_in_Belgium"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "religion.2.name",
+   "religion.2.percent"
+  ],
+  "says": "European Social Survey 2023: Protestant 1%, Orthodox 1%, other Christians 1%, together 3%",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Religion_in_Belgium"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "religion.3.name",
+   "religion.3.percent"
+  ],
+  "says": "European Social Survey 2023: Islam 6%",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Religion_in_Belgium"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "religion.4.name",
+   "religion.4.percent"
+  ],
+  "says": "European Social Survey 2023: other religions 1%",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Religion_in_Belgium"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "religionYear"
+  ],
+  "says": "European Social Survey 2023",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Religion_in_Belgium"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "ethnicGroups.0"
+  ],
+  "covers": "Belgians of Belgian origin, about 63%: Flemings (Dutch speakers) in the north and Walloons (French speakers) in the south",
+  "says": "63% of the population has a Belgian background; Dutch-speaking Flemish in the north, French-speaking Walloons in the south",
+  "sources": [
+   "https://www.vrt.be/vrtnws/en/2026/06/11/over-a-third-of-belgiums-population-has-non-belgian-roots/",
+   "https://en.wikipedia.org/wiki/Demographics_of_Belgium"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "ethnicGroups.1"
+  ],
+  "covers": "People of foreign origin, about 37% (largest groups from Morocco, Italy, France, the Netherlands and Turkey)",
+  "says": "22.8% Belgians with foreign background and 13.8% foreign nationals (about 37%); largest foreign origins Morocco, Italy, France, the Netherlands, Turkey",
+  "sources": [
+   "https://www.vrt.be/vrtnws/en/2026/06/11/over-a-third-of-belgiums-population-has-non-belgian-roots/",
+   "https://www.myria.be/files/2026_MYRIA_Population_et_mouvements.pdf"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "ethnicGroups.2"
+  ],
+  "says": "German-speaking Community in the east: 79,479 people on 1 January 2024",
+  "sources": [
+   "https://en.wikipedia.org/wiki/German-speaking_Community_of_Belgium"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "nature.highestPeak.name",
+   "nature.highestPeak.native.text",
+   "nature.highestPeak.fact"
+  ],
+  "says": "Signal de Botrange, highest point in Belgium, 694 m",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Signal_de_Botrange",
+   "https://en.wikipedia.org/wiki/Geography_of_Belgium"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "nature.highestPeak.native.simpleEn",
+   "nature.highestPeak.native.simpleRu"
+  ],
+  "says": "IPA signal si.ɲal; final stress",
+  "sources": [
+   "https://en.wiktionary.org/wiki/signal",
+   "https://en.wikipedia.org/wiki/French_phonology"
+  ],
+  "opened": "2026-12-23",
+  "rule": "French stress falls on the last full syllable (French phonology page)."
+ },
+ {
+  "paths": [
+   "nature.highestPeak.note"
+  ],
+  "covers": "On the High Fens (Hautes Fagnes), a moorland plateau near the German border.",
+  "says": "top of the High Fens (Hautes Fagnes), a plateau straddling eastern Belgium and western Germany",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Signal_de_Botrange",
+   "https://en.wikipedia.org/wiki/High_Fens"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "nature.highestPeak.note"
+  ],
+  "covers": "A 6 m tower built on top in 1923 lets visitors stand at 700 m.",
+  "says": "in 1923 the 6 m Baltia tower was built on the summit to reach 700 m",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Signal_de_Botrange"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "nature.longestRiver.name",
+   "nature.longestRiver.native.text"
+  ],
+  "says": "Scheldt, Dutch Schelde",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Scheldt"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "nature.longestRiver.native.simpleEn",
+   "nature.longestRiver.native.simpleRu"
+  ],
+  "says": "IPA ˈsxɛldə",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Scheldt",
+   "https://en.wiktionary.org/wiki/Schelde"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "nature.longestRiver.fact"
+  ],
+  "says": "Scheldt: 200 km in Belgium, 350 km in total",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Geography_of_Belgium"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "nature.longestRiver.note"
+  ],
+  "covers": "Rises in northern France, flows past Tournai, Ghent and Antwerp and reaches the North Sea in the Netherlands; it is about 350 km long in all.",
+  "says": "350 km, rises at Gouy in northern France, passes near Tournai, Ghent and Antwerp, mouth in the Netherlands",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Scheldt",
+   "https://nl.wikipedia.org/wiki/Schelde_(rivier)"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "nature.longestRiver.note"
+  ],
+  "covers": "The Meuse is longer overall (925 km) but only about 183 km of it lie in Belgium.",
+  "says": "Meuse: 183 km in Belgium, 925 km in total",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Geography_of_Belgium",
+   "https://en.wikipedia.org/wiki/Meuse"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "nature.largestLake.name",
+   "nature.largestLake.native.text",
+   "nature.largestLake.fact"
+  ],
+  "says": "Eau d'Heure lakes (lacs de l'Eau d'Heure), 6.17 km², the largest lake area in Belgium",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Eau_d'Heure_lakes",
+   "https://fr.wikipedia.org/wiki/Lacs_de_l'Eau_d'Heure"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "nature.largestLake.native.simpleEn",
+   "nature.largestLake.native.simpleRu"
+  ],
+  "says": "IPA lac lak, eau o, heure œʁ",
+  "sources": [
+   "https://en.wiktionary.org/wiki/lac",
+   "https://en.wiktionary.org/wiki/eau",
+   "https://en.wiktionary.org/wiki/heure",
+   "https://en.wikipedia.org/wiki/French_phonology"
+  ],
+  "opened": "2026-12-23",
+  "rule": "French stress falls on the last full syllable (French phonology page)."
+ },
+ {
+  "paths": [
+   "nature.largestLake.note"
+  ],
+  "covers": "Five reservoirs made by dams in the 1970s, south of Charleroi.",
+  "says": "complex of five artificial lakes; dams built in the 1970s; south of Charleroi",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Eau_d'Heure_lakes",
+   "https://fr.wikipedia.org/wiki/Lacs_de_l'Eau_d'Heure"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "nature.largestLake.note"
+  ],
+  "covers": "Belgium has few natural lakes, and none of them is large.",
+  "says": "relatively few natural lakes and none of any great size",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Geography_of_Belgium"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "nature.climate"
+  ],
+  "covers": "Mild and damp: cool summers, mild winters and rain spread over the whole year.",
+  "says": "maritime temperate with significant precipitation in all seasons; January about 3 °C, July about 18 °C",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Belgium",
+   "https://www.climatestotravel.com/climate/belgium"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "nature.climate"
+  ],
+  "covers": "The Ardennes hills in the south-east are cooler and get more snow.",
+  "says": "the south-eastern Ardennes are higher and more continental; January average about 0 °C and snow often falls instead of rain",
+  "sources": [
+   "https://www.climatestotravel.com/climate/belgium"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.artists.0.name",
+   "people.artists.0.native.text"
+  ],
+  "says": "Jan van Eyck; Dutch name Jan van Eyck",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Jan_van_Eyck"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.artists.0.years"
+  ],
+  "says": "born around 1380 or 1390, died 9 July 1441",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Jan_van_Eyck"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.artists.0.knownFor"
+  ],
+  "covers": "Master of early oil painting; painted the Ghent Altarpiece",
+  "says": "early Netherlandish master of oil painting; Ghent Altarpiece",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Jan_van_Eyck",
+   "https://en.wikipedia.org/wiki/Ghent_Altarpiece"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.artists.0.native.simpleEn",
+   "people.artists.0.native.simpleRu"
+  ],
+  "says": "IPA ˈjɑɱ vɑn ˈɛik",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Jan_van_Eyck"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.artists.0.about"
+  ],
+  "covers": "Van Eyck was court painter to Philip the Good, Duke of Burgundy, and settled in Bruges.",
+  "says": "court painter to Philip the Good, Duke of Burgundy; moved to Bruges in 1429",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Jan_van_Eyck"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.artists.0.about"
+  ],
+  "covers": "He did not invent oil paint, but he used it with such skill that his pictures show every jewel, fur and reflection in astonishing detail.",
+  "says": "that he invented oil painting is a myth; new level of virtuosity in oil; the Arnolfini Portrait shows furs and single highlights on beads in minute detail",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Jan_van_Eyck",
+   "https://en.wikipedia.org/wiki/Arnolfini_Portrait"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.artists.0.about"
+  ],
+  "covers": "The Ghent Altarpiece, begun with his brother Hubert and finished in 1432, is one of the founding works of European art.",
+  "says": "altarpiece attributed to Hubert and Jan, completed 1432; one of the most important artworks in European history",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Ghent_Altarpiece"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.artists.0.about"
+  ],
+  "covers": "The Arnolfini Portrait, with its tiny convex mirror, is among the most famous paintings in London's National Gallery.",
+  "says": "dated 1434, with a convex mirror, National Gallery, London",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Arnolfini_Portrait"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.artists.0.media.0.title",
+   "people.artists.0.media.0.year"
+  ],
+  "says": "Ghent Altarpiece, or Adoration of the Mystic Lamb, 1432",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Ghent_Altarpiece"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.artists.0.media.1.title",
+   "people.artists.0.media.1.year"
+  ],
+  "says": "Arnolfini Portrait, 1434",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Arnolfini_Portrait"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.artists.0.media.2.title",
+   "people.artists.0.media.2.year"
+  ],
+  "says": "Madonna (Virgin) of Chancellor Rolin, c. 1435",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Madonna_of_Chancellor_Rolin"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.artists.0.media.3.year"
+  ],
+  "says": "Virgin and Child with Canon van der Paele, 1434–1436",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Virgin_and_Child_with_Canon_van_der_Paele"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.artists.0.media.3.title"
+  ],
+  "covers": "The Virgin and Child with Canon van der Paele",
+  "says": "Virgin and Child with Canon van der Paele, 1434–1436",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Virgin_and_Child_with_Canon_van_der_Paele"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.artists.1.name",
+   "people.artists.1.native.text"
+  ],
+  "says": "Pieter Bruegel the Elder; Pieter Bruegel",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Pieter_Bruegel_the_Elder"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.artists.1.years"
+  ],
+  "says": "born c. 1525–1530, died 9 September 1569",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Pieter_Bruegel_the_Elder"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.artists.1.knownFor"
+  ],
+  "says": "known for landscapes and peasant scenes; vivid depiction of village life",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Pieter_Bruegel_the_Elder"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.artists.1.native.simpleEn",
+   "people.artists.1.native.simpleRu"
+  ],
+  "says": "IPA ˈpitər ˈbrøːɣəl",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Pieter_Bruegel_the_Elder",
+   "https://en.wiktionary.org/wiki/Pieter",
+   "https://en.wiktionary.org/wiki/Bruegel"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.artists.1.about"
+  ],
+  "covers": "Bruegel worked in Antwerp and Brussels and crossed the Alps to Italy as a young man.",
+  "says": "lived in Antwerp 1555–1563, then Brussels; travelled to Italy as a young man and crossed the Swiss Alps on the way home",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Pieter_Bruegel_the_Elder",
+   "https://www.theartstory.org/artist/bruegel-the-elder-pieter/"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.artists.1.about"
+  ],
+  "covers": "Unlike most painters of his day, he chose ordinary country people as his subject: weddings, dances, harvests and children's games, full of humour and sharp observation.",
+  "says": "rituals of village life: agriculture, hunts, meals, festivals, dances and games; Children's Games; droll humour",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Pieter_Bruegel_the_Elder",
+   "https://www.theartstory.org/artist/bruegel-the-elder-pieter/"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.artists.1.about"
+  ],
+  "covers": "He was also a pioneer of large landscape paintings, such as his series of the seasons with Hunters in the Snow.",
+  "says": "pioneer in presenting landscapes and peasant scenes as large paintings; well-known set of landscapes of the seasons, with Hunters in the Snow",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Pieter_Bruegel_the_Elder"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.artists.1.about"
+  ],
+  "covers": "His sons Pieter the Younger and Jan carried on the family name.",
+  "says": "sons Pieter Brueghel the Younger and Jan Brueghel the Elder, both well-known painters",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Pieter_Bruegel_the_Elder"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.artists.1.media.0.title",
+   "people.artists.1.media.0.year"
+  ],
+  "says": "The Hunters in the Snow, 1565",
+  "sources": [
+   "https://en.wikipedia.org/wiki/The_Hunters_in_the_Snow"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.artists.1.media.1.title",
+   "people.artists.1.media.1.year"
+  ],
+  "says": "The Tower of Babel in Vienna, c. 1563",
+  "sources": [
+   "https://en.wikipedia.org/wiki/The_Tower_of_Babel_(Bruegel)"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.artists.1.media.2.title",
+   "people.artists.1.media.2.year"
+  ],
+  "says": "The Peasant Wedding, 1567",
+  "sources": [
+   "https://en.wikipedia.org/wiki/The_Peasant_Wedding"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.artists.1.media.3.title",
+   "people.artists.1.media.3.year"
+  ],
+  "says": "Netherlandish Proverbs, 1559",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Netherlandish_Proverbs"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.artists.2.name",
+   "people.artists.2.native.text"
+  ],
+  "says": "Peter Paul Rubens; Peter Paul Rubens",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Peter_Paul_Rubens"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.artists.2.years"
+  ],
+  "says": "28 June 1577 – 30 May 1640",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Peter_Paul_Rubens"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.artists.2.knownFor"
+  ],
+  "says": "Baroque painter of altarpieces full of movement, colour and sensuality",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Peter_Paul_Rubens"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.artists.2.native.simpleEn",
+   "people.artists.2.native.simpleRu"
+  ],
+  "says": "IPA ˈpeːtər pʌul ˈrybəns",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Peter_Paul_Rubens"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.artists.2.about"
+  ],
+  "covers": "Born in Germany to a family from Antwerp, Rubens trained in Antwerp and spent eight years in Italy.",
+  "says": "born in Siegen (now Germany) to an Antwerp family; trained in Antwerp; Italy 1600–1608",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Peter_Paul_Rubens"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.artists.2.about"
+  ],
+  "covers": "Back home he ran a large workshop and painted vast, energetic altarpieces such as The Elevation of the Cross for Antwerp Cathedral, as well as myths, portraits and landscapes.",
+  "says": "large workshop in Antwerp; altarpieces, portraits, landscapes and mythological subjects; The Elevation of the Cross for Antwerp",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Peter_Paul_Rubens",
+   "https://en.wikipedia.org/wiki/The_Elevation_of_the_Cross_(Rubens)"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.artists.2.about"
+  ],
+  "covers": "He was also a diplomat, knighted by the kings of Spain and England for his part in peace talks between them.",
+  "says": "diplomat between Spain and England; knighted by Philip IV of Spain and Charles I of England",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Peter_Paul_Rubens"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.artists.2.about"
+  ],
+  "covers": "His house and studio in Antwerp are now a museum.",
+  "says": "former home and studio, now a museum",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Rubenshuis",
+   "https://en.wikipedia.org/wiki/Antwerp"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.artists.2.media.0.title",
+   "people.artists.2.media.0.year"
+  ],
+  "says": "The Elevation of the Cross, 1610–1611",
+  "sources": [
+   "https://en.wikipedia.org/wiki/The_Elevation_of_the_Cross_(Rubens)"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.artists.2.media.1.title",
+   "people.artists.2.media.1.year"
+  ],
+  "says": "The Descent from the Cross, 1612–1614",
+  "sources": [
+   "https://en.wikipedia.org/wiki/The_Descent_from_the_Cross_(Rubens,_1612–1614)"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.artists.2.media.2.title",
+   "people.artists.2.media.2.year"
+  ],
+  "says": "Portrait of Susanna Lunden (Le Chapeau de Paille), probably about 1622–1625",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Portrait_of_Susanna_Lunden",
+   "https://www.nationalgallery.org.uk/paintings/peter-paul-rubens-portrait-of-susanna-lunden-le-chapeau-de-paille"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.artists.2.media.3.title",
+   "people.artists.2.media.3.year"
+  ],
+  "says": "The Garden of Love, c. 1633",
+  "sources": [
+   "https://en.wikipedia.org/wiki/The_Garden_of_Love_(Rubens)"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.writers.0.name",
+   "people.writers.0.native.text"
+  ],
+  "says": "Hendrik Conscience; Hendrik Conscience",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Hendrik_Conscience"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.writers.0.years"
+  ],
+  "says": "3 December 1812 – 10 August 1883",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Hendrik_Conscience"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.writers.0.knownFor"
+  ],
+  "covers": "Wrote The Lion of Flanders; 'the man who taught his people to read'",
+  "says": "The Lion of Flanders; called the man who taught his people to read",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Hendrik_Conscience",
+   "https://nl.wikipedia.org/wiki/Hendrik_Conscience"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.writers.0.native.simpleEn",
+   "people.writers.0.native.simpleRu"
+  ],
+  "says": "IPA Dutch Hendrik ˈɦɛn.drɪk; the surname is the French word conscience kɔ̃.sjɑ̃s",
+  "sources": [
+   "https://en.wiktionary.org/wiki/Hendrik",
+   "https://en.wiktionary.org/wiki/conscience"
+  ],
+  "opened": "2026-12-23",
+  "rule": "Dutch first name stressed on the first syllable; the surname came from his French father, with French stress on the last syllable."
+ },
+ {
+  "paths": [
+   "people.writers.0.about"
+  ],
+  "covers": "Born in Antwerp to a French father and a Flemish mother, Conscience chose to write in Dutch at a time when French was the language of Belgium's educated classes.",
+  "says": "born in Antwerp, son of a Frenchman and a Flemish mother; wrote in Dutch when French dominated among the upper classes",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Hendrik_Conscience"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.writers.0.about"
+  ],
+  "covers": "His historical novel The Lion of Flanders (1838), about the Flemish victory over French knights at the Battle of the Golden Spurs in 1302, gave Flemings pride in their past and their language.",
+  "says": "The Lion of Flanders, 1838, inspired by the Flemish victory over French knights at the Battle of the Golden Spurs in 1302; contributed strongly to Flemish awareness",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Hendrik_Conscience",
+   "https://nl.wikipedia.org/wiki/Hendrik_Conscience",
+   "https://en.wikipedia.org/wiki/Battle_of_the_Golden_Spurs"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.writers.0.about"
+  ],
+  "covers": "He wrote around a hundred books and is said to have 'taught his people to read'.",
+  "says": "published over 100 novels and novellas; earned the title of the man who taught his people to read",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Hendrik_Conscience",
+   "https://nl.wikipedia.org/wiki/Hendrik_Conscience"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.writers.0.works.0.title",
+   "people.writers.0.works.0.year"
+  ],
+  "says": "The Lion of Flanders, 1838",
+  "sources": [
+   "https://en.wikipedia.org/wiki/The_Lion_of_Flanders_(novel)"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.writers.0.works.1.title",
+   "people.writers.0.works.1.year"
+  ],
+  "says": "De loteling (The Conscript), 1850",
+  "sources": [
+   "https://nl.wikipedia.org/wiki/Hendrik_Conscience",
+   "https://nl.wikipedia.org/wiki/De_loteling"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.writers.0.works.2.title",
+   "people.writers.0.works.2.year"
+  ],
+  "says": "Baes Gansendonck, 1850",
+  "sources": [
+   "https://nl.wikipedia.org/wiki/Hendrik_Conscience"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.writers.1.name",
+   "people.writers.1.native.text"
+  ],
+  "says": "Maurice Maeterlinck; Maurice Maeterlinck",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Maurice_Maeterlinck"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.writers.1.years"
+  ],
+  "says": "29 August 1862 – 6 May 1949",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Maurice_Maeterlinck"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.writers.1.knownFor"
+  ],
+  "covers": "Symbolist playwright of The Blue Bird; Nobel Prize 1911",
+  "says": "Symbolist playwright, The Blue Bird, Nobel Prize in Literature 1911",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Maurice_Maeterlinck",
+   "https://en.wikipedia.org/wiki/The_Blue_Bird_(play)"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.writers.1.native.simpleEn",
+   "people.writers.1.native.simpleRu"
+  ],
+  "says": "IPA in Belgium mɔʁis matɛʁlɛ̃k",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Maurice_Maeterlinck",
+   "https://en.wikipedia.org/wiki/French_phonology"
+  ],
+  "opened": "2026-12-23",
+  "rule": "French stress falls on the last full syllable (French phonology page)."
+ },
+ {
+  "paths": [
+   "people.writers.1.about"
+  ],
+  "covers": "Born in Ghent to a French-speaking Flemish family, Maeterlinck became the leading playwright of the Symbolist movement, with dreamlike, mysterious dramas such as Pelléas and Mélisande, which Debussy turned into an opera.",
+  "says": "born in Ghent to a wealthy French-speaking Flemish family; plays an important part of the Symbolist movement; Debussy's opera of Pelléas",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Maurice_Maeterlinck",
+   "https://en.wikipedia.org/wiki/Pelléas_and_Mélisande"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.writers.1.about"
+  ],
+  "covers": "His fairy play The Blue Bird, about two children searching for happiness, was first staged by Stanislavski at the Moscow Art Theatre in 1908.",
+  "says": "premiered 30 September 1908 at Stanislavski's Moscow Art Theatre; a girl and her brother seek happiness",
+  "sources": [
+   "https://en.wikipedia.org/wiki/The_Blue_Bird_(play)"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.writers.1.about"
+  ],
+  "covers": "In 1911 he became the only Belgian so far to win the Nobel Prize in Literature.",
+  "says": "Nobel Prize in Literature 1911; the list shows one laureate from Belgium",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Maurice_Maeterlinck",
+   "https://en.wikipedia.org/wiki/List_of_Nobel_laureates_in_Literature"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.writers.1.works.0.title",
+   "people.writers.1.works.0.year"
+  ],
+  "says": "Pelléas and Mélisande: published 1892, first performed 1893",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Maurice_Maeterlinck",
+   "https://en.wikipedia.org/wiki/Pelléas_and_Mélisande"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.writers.1.works.1.title",
+   "people.writers.1.works.1.year"
+  ],
+  "says": "The Life of the Bee, 1901",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Maurice_Maeterlinck"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.writers.1.works.2.title",
+   "people.writers.1.works.2.year"
+  ],
+  "says": "The Blue Bird, 1908",
+  "sources": [
+   "https://en.wikipedia.org/wiki/The_Blue_Bird_(play)"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.writers.2.name",
+   "people.writers.2.native.text"
+  ],
+  "says": "Georges Simenon; Georges Simenon",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Georges_Simenon"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.writers.2.years"
+  ],
+  "says": "1903 (Liège) – 1989 (Lausanne)",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Georges_Simenon"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.writers.2.knownFor"
+  ],
+  "says": "created the fictional detective Jules Maigret of Paris",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Georges_Simenon",
+   "https://en.wikipedia.org/wiki/Jules_Maigret"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.writers.2.native.simpleEn",
+   "people.writers.2.native.simpleRu"
+  ],
+  "says": "IPA ʒɔʁʒ simnɔ̃",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Georges_Simenon",
+   "https://en.wikipedia.org/wiki/French_phonology"
+  ],
+  "opened": "2026-12-23",
+  "rule": "French stress falls on the last full syllable (French phonology page)."
+ },
+ {
+  "paths": [
+   "people.writers.2.about"
+  ],
+  "covers": "Born in Liège, Simenon left school at 15 to become a local newspaper reporter.",
+  "says": "born in Liège; left school in June 1918; junior reporter at a Liège newspaper in January 1919, aged 15",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Georges_Simenon"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.writers.2.about"
+  ],
+  "covers": "He wrote at legendary speed, often finishing a novel in a week or two, and published nearly 200 novels under his own name and many more under pen names.",
+  "says": "completed most of his novels in ten or eleven days; planned eight days for writing and three for correction; 192 novels under his own name, about 400 in all under 17 pen names",
+  "sources": [
+   "https://www.penguin.co.uk/discover/articles/how-georges-simenon-and-maigret-reinvented-the-detective-novel",
+   "https://www.penguin.co.uk/discover/articles/georges-simenon",
+   "https://en.wikipedia.org/wiki/Georges_Simenon"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.writers.2.about"
+  ],
+  "covers": "His 75 novels about the pipe-smoking Paris detective Jules Maigret have been translated into dozens of languages and filmed many times.",
+  "says": "75 Maigret novels, translated into more than 50 languages and adapted over 300 times for film, television and other media; Maigret smokes a pipe",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Jules_Maigret"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.writers.2.about"
+  ],
+  "covers": "He also wrote darker 'hard novels' about ordinary people pushed over the edge.",
+  "says": "literary novels he called romans durs, hard novels",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Georges_Simenon"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.writers.2.works.0.title",
+   "people.writers.2.works.0.year"
+  ],
+  "says": "Pietr the Latvian: serial 1930, book 1931",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Georges_Simenon",
+   "https://en.wikipedia.org/wiki/Pietr_the_Latvian"
+  ],
+  "opened": "2026-12-23",
+  "doubtful": "The page on the novel gives 1930, the serial; the book came out in 1931."
+ },
+ {
+  "paths": [
+   "people.writers.2.works.1.title",
+   "people.writers.2.works.1.year"
+  ],
+  "says": "The Man Who Watched Trains Go By, 1938",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Georges_Simenon"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.writers.2.works.2.title",
+   "people.writers.2.works.2.year"
+  ],
+  "says": "La neige était sale (Dirty Snow), 1948",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Georges_Simenon"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.composers.0.name",
+   "people.composers.0.native.text"
+  ],
+  "says": "Orlande de Lassus (Orlando di Lasso); French form Orlande de Lassus",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Orlando_di_Lasso"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.composers.0.years"
+  ],
+  "says": "c. 1532 – 14 June 1594",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Orlando_di_Lasso"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.composers.0.knownFor"
+  ],
+  "says": "late Renaissance composer of over 2,000 works",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Orlando_di_Lasso"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.composers.0.native.simpleEn",
+   "people.composers.0.native.simpleRu"
+  ],
+  "says": "French vowels and spelling rules; no IPA published on the pages read",
+  "sources": [
+   "https://en.wikipedia.org/wiki/French_phonology",
+   "https://en.wikipedia.org/wiki/French_phonology"
+  ],
+  "opened": "2026-12-23",
+  "rule": "French stress falls on the last full syllable (French phonology page)."
+ },
+ {
+  "paths": [
+   "people.composers.0.about"
+  ],
+  "covers": "Born in Mons, Lassus was taken to Italy as a boy chorister; legend says he was kidnapped three times for his beautiful voice.",
+  "says": "born in Mons; left the Low Countries at twelve with Ferrante Gonzaga for Italy; the story of three kidnappings for his voice is uncorroborated",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Orlando_di_Lasso"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.composers.0.about"
+  ],
+  "covers": "He spent most of his career as music director at the Bavarian court in Munich.",
+  "says": "worked in Munich for the Bavarian court from 1556, as master of the chapel from 1563, until his death",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Orlando_di_Lasso",
+   "https://www.encyclopedia.com/people/literature-and-arts/music-history-composers-and-performers-biographies/orlando-di-lasso"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.composers.0.about"
+  ],
+  "covers": "He wrote more than 2,000 works, including masses, motets, madrigals and songs in Latin, Italian, French and German, and was famous throughout Europe.",
+  "says": "over 2,000 works in Latin, French, Italian and German: masses, motets, madrigals, chansons, lieder; famous throughout Europe",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Orlando_di_Lasso",
+   "https://www.encyclopedia.com/people/literature-and-arts/music-history-composers-and-performers-biographies/orlando-di-lasso"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.composers.0.about"
+  ],
+  "covers": "Italians know him as Orlando di Lasso.",
+  "says": "Italian name Orlando di Lasso",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Orlando_di_Lasso"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.composers.0.works.0.title",
+   "people.composers.0.works.0.year"
+  ],
+  "says": "Prophetiae Sibyllarum: dated 1550–52 or 1555–60, printed 1600",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Prophetiae_Sibyllarum"
+  ],
+  "opened": "2026-12-23",
+  "doubtful": "Scholars disagree: Boetticher 1550–52, Einstein 1555–60."
+ },
+ {
+  "paths": [
+   "people.composers.0.works.1.title",
+   "people.composers.0.works.1.year"
+  ],
+  "says": "setting of the seven Penitential Psalms, 1584",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Orlando_di_Lasso",
+   "https://en.wikipedia.org/wiki/Penitential_psalm"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.composers.0.works.2.title",
+   "people.composers.0.works.2.year"
+  ],
+  "says": "Lagrime di San Pietro, 1594",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Lagrime_di_San_Pietro"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.composers.1.name",
+   "people.composers.1.native.text"
+  ],
+  "says": "César Franck; César Franck",
+  "sources": [
+   "https://en.wikipedia.org/wiki/César_Franck"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.composers.1.years"
+  ],
+  "says": "10 December 1822 – 8 November 1890",
+  "sources": [
+   "https://en.wikipedia.org/wiki/César_Franck"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.composers.1.knownFor"
+  ],
+  "covers": "Wrote the Violin Sonata and the Symphony in D minor",
+  "says": "best known works include the Symphony in D minor and the Violin Sonata",
+  "sources": [
+   "https://en.wikipedia.org/wiki/César_Franck"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.composers.1.native.simpleEn",
+   "people.composers.1.native.simpleRu"
+  ],
+  "says": "IPA sezaʁ fʁɑ̃k",
+  "sources": [
+   "https://en.wikipedia.org/wiki/César_Franck",
+   "https://en.wikipedia.org/wiki/French_phonology"
+  ],
+  "opened": "2026-12-23",
+  "rule": "French stress falls on the last full syllable (French phonology page)."
+ },
+ {
+  "paths": [
+   "people.composers.1.about"
+  ],
+  "covers": "Born in Liège, Franck was pushed by his father into a career as a child piano prodigy and moved to Paris in 1835, aged 12.",
+  "says": "born in Liège; his father wanted a young prodigy pianist; taken to Paris in 1835, when he was 12",
+  "sources": [
+   "https://en.wikipedia.org/wiki/César_Franck"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.composers.1.about"
+  ],
+  "covers": "He became organist of the church of Sainte-Clotilde and a much-loved teacher at the Paris Conservatoire, and took French citizenship in 1873.",
+  "says": "organist of Sainte-Clotilde for life; professor at the Paris Conservatoire from 1872, with devoted pupils; French nationality regularised in 1873",
+  "sources": [
+   "https://en.wikipedia.org/wiki/César_Franck"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.composers.1.about"
+  ],
+  "covers": "Fame came late: his best-known works, the Violin Sonata, the Symphony in D minor and the Prelude, Chorale and Fugue, were all written in his last decade.",
+  "says": "Prelude, Chorale and Fugue 1884, Violin Sonata 1886, Symphony 1888; he died in 1890",
+  "sources": [
+   "https://en.wikipedia.org/wiki/César_Franck",
+   "https://en.wikipedia.org/wiki/Violin_Sonata_(Franck)",
+   "https://en.wikipedia.org/wiki/Symphony_in_D_minor_(Franck)",
+   "https://en.wikipedia.org/wiki/Prélude,_Choral_et_Fugue_(Franck)"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.composers.1.works.0.title",
+   "people.composers.1.works.0.year"
+  ],
+  "says": "Panis angelicus, 1872",
+  "sources": [
+   "https://en.wikipedia.org/wiki/César_Franck"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.composers.1.works.1.title",
+   "people.composers.1.works.1.year"
+  ],
+  "says": "Prélude, Choral et Fugue, 1884",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Prélude,_Choral_et_Fugue_(Franck)"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.composers.1.works.2.title",
+   "people.composers.1.works.2.year"
+  ],
+  "says": "Violin Sonata in A, 1886",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Violin_Sonata_(Franck)"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.composers.1.works.3.title",
+   "people.composers.1.works.3.year"
+  ],
+  "says": "Symphony in D minor, completed 22 August 1888",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Symphony_in_D_minor_(Franck)"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.composers.2.name",
+   "people.composers.2.native.text"
+  ],
+  "says": "Jacques Brel; Jacques Brel",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Jacques_Brel"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.composers.2.years"
+  ],
+  "says": "8 April 1929 – 9 October 1978",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Jacques_Brel"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.composers.2.knownFor"
+  ],
+  "says": "singer who composed and performed theatrical songs, among them Ne me quitte pas and Amsterdam",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Jacques_Brel",
+   "https://en.wikipedia.org/wiki/Ne_me_quitte_pas",
+   "https://en.wikipedia.org/wiki/Amsterdam_(Jacques_Brel_song)"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.composers.2.native.simpleEn",
+   "people.composers.2.native.simpleRu"
+  ],
+  "says": "IPA ʒɑk bʁɛl",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Jacques_Brel",
+   "https://en.wikipedia.org/wiki/French_phonology"
+  ],
+  "opened": "2026-12-23",
+  "rule": "French stress falls on the last full syllable (French phonology page)."
+ },
+ {
+  "paths": [
+   "people.composers.2.about"
+  ],
+  "covers": "Brel grew up in Brussels, where his father ran a cardboard factory, and left for Paris in 1953 to sing in small cabarets.",
+  "says": "grew up in Schaerbeek, Brussels; father co-director of a cardboard company; moved to Paris in autumn 1953 and sang in cabarets",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Jacques_Brel"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.composers.2.about"
+  ],
+  "covers": "His intense, theatrical songs made him one of the great names of French chanson, and Ne me quitte pas has been recorded by singers around the world.",
+  "says": "theatrical songs; a master of the modern chanson; Ne me quitte pas recorded by many artists in several languages",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Jacques_Brel",
+   "https://en.wikipedia.org/wiki/Ne_me_quitte_pas"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.composers.2.about"
+  ],
+  "covers": "He gave up concerts in 1967, later sailed to the Marquesas Islands in the Pacific, and is buried there, near the painter Paul Gauguin.",
+  "says": "last concert at Roubaix on 16 May 1967; sailed to the Marquesas; buried at Atuona a few yards from Paul Gauguin",
+  "sources": [
+   "https://fr.wikipedia.org/wiki/Jacques_Brel",
+   "https://en.wikipedia.org/wiki/Jacques_Brel"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.composers.2.works.0.title",
+   "people.composers.2.works.0.year"
+  ],
+  "says": "Quand on n'a que l'amour, recorded and released 1956",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Jacques_Brel",
+   "https://fr.wikipedia.org/wiki/Quand_on_n'a_que_l'amour"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.composers.2.works.1.title",
+   "people.composers.2.works.1.year"
+  ],
+  "says": "Ne me quitte pas, 1959",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Ne_me_quitte_pas"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.composers.2.works.2.title",
+   "people.composers.2.works.2.year"
+  ],
+  "says": "Le Plat Pays, 1962",
+  "sources": [
+   "https://fr.wikipedia.org/wiki/Le_Plat_Pays"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.composers.2.works.3.title",
+   "people.composers.2.works.3.year"
+  ],
+  "says": "Amsterdam, 1964",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Amsterdam_(Jacques_Brel_song)"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.historical.0.name",
+   "people.historical.0.native.text"
+  ],
+  "says": "Charles V; Keizer Karel (Dutch), Charles Quint (French)",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Charles_V,_Holy_Roman_Emperor"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.historical.0.years"
+  ],
+  "says": "24 February 1500 – 21 September 1558",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Charles_V,_Holy_Roman_Emperor"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.historical.0.knownFor"
+  ],
+  "covers": "Holy Roman Emperor and King of Spain, born in Ghent",
+  "says": "Holy Roman Emperor and King of Spain, born in Ghent",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Charles_V,_Holy_Roman_Emperor"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.historical.0.native.simpleEn",
+   "people.historical.0.native.simpleRu"
+  ],
+  "says": "IPA Dutch ˈkɛi̯.zər ˈkaːrəl; French ʃaʁl kɛ̃",
+  "sources": [
+   "https://en.wiktionary.org/wiki/keizer",
+   "https://en.wiktionary.org/wiki/Karel",
+   "https://en.wiktionary.org/wiki/Charles",
+   "https://en.wiktionary.org/wiki/quint"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.historical.0.about"
+  ],
+  "covers": "Born in Ghent and raised in Mechelen, Charles inherited the Low Countries, Spain with its American empire, and the Habsburg lands in Austria, and in 1519 he was elected Holy Roman Emperor.",
+  "says": "born in Ghent, lived in Mechelen in childhood; heir to the Low Countries, Spain and its American territories, and Habsburg Austria; emperor from 28 June 1519",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Charles_V,_Holy_Roman_Emperor"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.historical.0.about"
+  ],
+  "covers": "His realm was called an empire on which the sun never set.",
+  "says": "the empire on which the sun never sets",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Charles_V,_Holy_Roman_Emperor"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.historical.0.about"
+  ],
+  "covers": "He spent his reign fighting France, the Ottoman Turks and the Protestant Reformation.",
+  "says": "wars with France, the Ottoman Empire and the Protestant Reformation",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Charles_V,_Holy_Roman_Emperor"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.historical.0.about"
+  ],
+  "covers": "Worn out, he gave up his crowns in a ceremony in Brussels in 1555 and retired to a monastery in Spain.",
+  "says": "exhausted his revenues; public abdication before the States General in Brussels on 25 October 1555; retired to the Monastery of Yuste",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Charles_V,_Holy_Roman_Emperor"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.historical.1.name",
+   "people.historical.1.native.text"
+  ],
+  "says": "Leopold II; Léopold II",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Leopold_II_of_Belgium"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.historical.1.years"
+  ],
+  "says": "9 April 1835 – 17 December 1909",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Leopold_II_of_Belgium"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.historical.1.knownFor"
+  ],
+  "covers": "King who ruled the Congo as his private colony",
+  "says": "sovereign of the Congo Free State, his personal property, 1885–1908",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Leopold_II_of_Belgium",
+   "https://en.wikipedia.org/wiki/Congo_Free_State"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.historical.1.native.simpleEn",
+   "people.historical.1.native.simpleRu"
+  ],
+  "says": "IPA le.ɔ.pɔl(d)",
+  "sources": [
+   "https://en.wiktionary.org/wiki/Léopold",
+   "https://en.wikipedia.org/wiki/French_phonology"
+  ],
+  "opened": "2026-12-23",
+  "rule": "French stress falls on the last full syllable (French phonology page)."
+ },
+ {
+  "paths": [
+   "people.historical.1.about"
+  ],
+  "covers": "King of the Belgians from 1865, Leopold II reshaped Brussels with grand avenues and buildings such as the Cinquantenaire arch.",
+  "says": "king from 1865; called the Builder King; commissioned the Avenue de Tervueren; Cinquantenaire park and arch",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Leopold_II_of_Belgium",
+   "https://en.wikipedia.org/wiki/Avenue_de_Tervueren",
+   "https://en.wikipedia.org/wiki/Cinquantenaire"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.historical.1.about"
+  ],
+  "covers": "In 1885 he made the vast Congo Free State in Central Africa his personal possession.",
+  "says": "Congo Free State from 1885, his personal property",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Congo_Free_State",
+   "https://en.wikipedia.org/wiki/Leopold_II_of_Belgium"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.historical.1.about"
+  ],
+  "covers": "Its rubber and ivory trade was built on forced labour, enforced by hostage-taking, mutilation and killing, and the population fell sharply.",
+  "says": "ivory and rubber; forced labour, hostages, mutilation and killing; the population fell",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Congo_Free_State",
+   "https://en.wikipedia.org/wiki/Leopold_II_of_Belgium",
+   "https://en.wikipedia.org/wiki/Atrocities_in_the_Congo_Free_State"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.historical.1.about"
+  ],
+  "covers": "The toll is disputed, as there was no census before 1924: the writer Adam Hochschild gives about 10 million, the demographer Jean-Paul Sanderson 1 to 5 million.",
+  "says": "Hochschild about 10 million; Sanderson (2020) one to five million; first census in 1924",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Atrocities_in_the_Congo_Free_State"
+  ],
+  "opened": "2026-12-23",
+  "doubtful": "Estimates of the fall in population run from about 1 million to 10 or even 15 million."
+ },
+ {
+  "paths": [
+   "people.historical.1.about"
+  ],
+  "covers": "After an international outcry, Belgium took over the colony in 1908.",
+  "says": "international criticism; annexed by Belgium on 15 November 1908",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Congo_Free_State",
+   "https://en.wikipedia.org/wiki/Leopold_II_of_Belgium"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.historical.1.about"
+  ],
+  "covers": "He is now one of the most criticised figures in Belgian history.",
+  "says": "criticism of his rule in the Congo and dispute over his statues",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Leopold_II_of_Belgium"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.historical.2.name",
+   "people.historical.2.native.text"
+  ],
+  "says": "Father Damien; Pater Damiaan",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Father_Damien"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.historical.2.years"
+  ],
+  "says": "3 January 1840 – 15 April 1889",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Father_Damien"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.historical.2.knownFor"
+  ],
+  "covers": "Priest who cared for people with leprosy in Hawaii; a saint",
+  "says": "priest who served people with leprosy in Hawaii; canonised 2009",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Father_Damien"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.historical.2.native.simpleEn",
+   "people.historical.2.native.simpleRu"
+  ],
+  "says": "IPA pater ˈpaː.tər; Dutch words ending in a heavy syllable such as -aan take the stress there (valeriaan)",
+  "sources": [
+   "https://en.wiktionary.org/wiki/pater",
+   "https://www.dbnl.org/tekst/trom001klem01_01/trom001klem01_01_0005.php"
+  ],
+  "opened": "2026-12-23",
+  "rule": "Dutch stress falls on a final 'superheavy' syllable (long vowel + consonant), as in valeriáán (Trommelen & Zonneveld, chapter 4)."
+ },
+ {
+  "paths": [
+   "people.historical.2.about"
+  ],
+  "covers": "Born Jozef De Veuster, a farmer's son from Tremelo, he joined a missionary order and was sent to Hawaii.",
+  "says": "born Jozef De Veuster at Tremelo in a farming family; joined the Congregation of the Sacred Hearts; sent to Hawaii",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Father_Damien",
+   "https://nl.wikipedia.org/wiki/Pater_Damiaan"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.historical.2.about"
+  ],
+  "covers": "In 1873 he volunteered to serve the leprosy settlement on the island of Molokaʻi, where sick people were sent into isolation.",
+  "says": "arrived at Kalawao on Molokaʻi on 10 May 1873, one of four volunteers, in the settlement for people with leprosy",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Father_Damien"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.historical.2.about"
+  ],
+  "covers": "He built homes, a church and a hospital and cared for the patients himself, until he caught the disease and died of it at 49.",
+  "says": "built houses, church and hospitals and cared for the sick; died of leprosy at 49",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Father_Damien"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.historical.2.about"
+  ],
+  "covers": "He was declared a saint in 2009, and in 2005 Flemish television viewers voted him the Greatest Belgian.",
+  "says": "canonised on 11 October 2009; winner of De Grootste Belg on the Flemish channel Canvas, 1 December 2005",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Father_Damien",
+   "https://en.wikipedia.org/wiki/De_Grootste_Belg"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.directors.0.name",
+   "people.directors.0.native.text"
+  ],
+  "says": "Chantal Akerman; Chantal Akerman",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Chantal_Akerman"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.directors.0.years"
+  ],
+  "says": "6 June 1950 – 5 October 2015",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Chantal_Akerman"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.directors.0.knownFor"
+  ],
+  "covers": "Made Jeanne Dielman, voted the greatest film of all time in 2022",
+  "says": "Jeanne Dielman came first in the 2022 Sight and Sound critics' poll",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Chantal_Akerman",
+   "https://en.wikipedia.org/wiki/Jeanne_Dielman,_23_quai_du_Commerce,_1080_Bruxelles"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.directors.0.native.simpleEn",
+   "people.directors.0.native.simpleRu"
+  ],
+  "says": "IPA ʃɑ̃tal akɛʁman",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Chantal_Akerman",
+   "https://en.wikipedia.org/wiki/French_phonology"
+  ],
+  "opened": "2026-12-23",
+  "rule": "French stress falls on the last full syllable (French phonology page)."
+ },
+ {
+  "paths": [
+   "people.directors.0.about"
+  ],
+  "covers": "Born in Brussels, the daughter of a Polish-Jewish mother who survived Auschwitz, Akerman made her first short film at 18.",
+  "says": "born in Brussels to Polish-Jewish parents; her mother survived Auschwitz; first short film Saute ma ville in 1968, aged 18",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Chantal_Akerman"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.directors.0.about"
+  ],
+  "covers": "Jeanne Dielman, 23 quai du Commerce, 1080 Bruxelles (1975) follows a widowed mother through three days of household routine in long, still shots.",
+  "says": "1975; long static shots; routine of a widowed mother over three days",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Jeanne_Dielman,_23_quai_du_Commerce,_1080_Bruxelles"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.directors.0.about"
+  ],
+  "covers": "Long admired by critics, it topped Sight and Sound's 2022 poll of the greatest films ever made, the first film by a woman to do so.",
+  "says": "first in the 2022 Sight and Sound poll, the first film by a woman to do so; considered one of the greatest films",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Jeanne_Dielman,_23_quai_du_Commerce,_1080_Bruxelles",
+   "https://en.wikipedia.org/wiki/Chantal_Akerman"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.directors.0.about"
+  ],
+  "covers": "She also made documentaries and experimental films.",
+  "says": "made documentaries; long takes and structuralist techniques",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Chantal_Akerman"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.directors.0.works.0.title",
+   "people.directors.0.works.0.year"
+  ],
+  "says": "Jeanne Dielman, 1975",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Jeanne_Dielman,_23_quai_du_Commerce,_1080_Bruxelles"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.directors.0.works.1.title",
+   "people.directors.0.works.1.year"
+  ],
+  "says": "News from Home, released 1977",
+  "sources": [
+   "https://fr.wikipedia.org/wiki/News_from_Home"
+  ],
+  "opened": "2026-12-23",
+  "doubtful": "The English page gives 1976, the French page 1977."
+ },
+ {
+  "paths": [
+   "people.directors.0.works.2.title",
+   "people.directors.0.works.2.year"
+  ],
+  "says": "Les Rendez-vous d'Anna, 1978",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Les_Rendez-vous_d'Anna"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.directors.0.works.3.title",
+   "people.directors.0.works.3.year"
+  ],
+  "says": "No Home Movie, 2015",
+  "sources": [
+   "https://en.wikipedia.org/wiki/No_Home_Movie"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.directors.1.name",
+   "people.directors.1.native.text"
+  ],
+  "says": "Jean-Pierre and Luc Dardenne; the Dardenne brothers, Jean-Pierre and Luc",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Dardenne_brothers"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.directors.1.years"
+  ],
+  "says": "born 21 April 1951 and 10 March 1954",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Dardenne_brothers"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.directors.1.knownFor"
+  ],
+  "covers": "Brothers who have twice won the Palme d'Or at Cannes",
+  "says": "won the Palme d'Or in 1999 and 2005",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Dardenne_brothers"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.directors.1.native.simpleEn",
+   "people.directors.1.native.simpleRu"
+  ],
+  "says": "IPA ʒɑ̃.pjɛʁ, lyk, daʁdɛn",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Dardenne_brothers",
+   "https://en.wiktionary.org/wiki/Jean-Pierre",
+   "https://en.wiktionary.org/wiki/Luc",
+   "https://en.wikipedia.org/wiki/French_phonology"
+  ],
+  "opened": "2026-12-23",
+  "rule": "French stress falls on the last full syllable (French phonology page)."
+ },
+ {
+  "paths": [
+   "people.directors.1.about"
+  ],
+  "covers": "The brothers grew up near Seraing, an industrial town outside Liège, and began by making documentaries about workers' lives.",
+  "says": "grew up at Engis in the industrial suburbs of Liège; about sixty documentaries, first militant videos about workers' districts",
+  "sources": [
+   "https://fr.wikipedia.org/wiki/Frères_Dardenne",
+   "https://en.wikipedia.org/wiki/Dardenne_brothers",
+   "https://en.wikipedia.org/wiki/Rosetta_(film)"
+  ],
+  "opened": "2026-12-23",
+  "doubtful": "The English page says they grew up in Seraing itself, the French page in nearby Engis."
+ },
+ {
+  "paths": [
+   "people.directors.1.about"
+  ],
+  "covers": "Their dramas, filmed with a hand-held camera that stays close to the characters, tell of people struggling on the edges of society.",
+  "says": "hand-held camera; young people at the fringes of society",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Dardenne_brothers"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.directors.1.about"
+  ],
+  "covers": "Rosetta (1999) and The Child (2005) both won the Palme d'Or, making them one of only a handful of directors to win Cannes' top prize twice.",
+  "says": "Rosetta 1999 and L'Enfant 2005; at the time one of only seven filmmakers to win twice",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Dardenne_brothers",
+   "https://en.wikipedia.org/wiki/Palme_d'Or"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.directors.1.about"
+  ],
+  "covers": "They write, direct and produce all their films together.",
+  "says": "write, produce and direct their films together",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Dardenne_brothers"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.directors.1.works.0.title",
+   "people.directors.1.works.0.year"
+  ],
+  "says": "Rosetta, 1999",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Rosetta_(film)"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.directors.1.works.1.title",
+   "people.directors.1.works.1.year"
+  ],
+  "says": "The Son, 2002",
+  "sources": [
+   "https://en.wikipedia.org/wiki/The_Son_(2002_film)"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.directors.1.works.2.title",
+   "people.directors.1.works.2.year"
+  ],
+  "says": "L'Enfant (The Child), 2005",
+  "sources": [
+   "https://en.wikipedia.org/wiki/L'Enfant_(film)"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.directors.1.works.3.title",
+   "people.directors.1.works.3.year"
+  ],
+  "says": "The Kid with a Bike, 2011",
+  "sources": [
+   "https://en.wikipedia.org/wiki/The_Kid_with_a_Bike"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.directors.2.name",
+   "people.directors.2.native.text"
+  ],
+  "says": "Jaco Van Dormael; Jaco Van Dormael",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Jaco_Van_Dormael"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.directors.2.years"
+  ],
+  "says": "born 9 February 1957",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Jaco_Van_Dormael"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.directors.2.knownFor"
+  ],
+  "says": "Toto the Hero and Mr. Nobody",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Jaco_Van_Dormael"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.directors.2.native.simpleEn",
+   "people.directors.2.native.simpleRu"
+  ],
+  "says": "French-speaking director; no IPA on the pages read",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Jaco_Van_Dormael",
+   "https://en.wikipedia.org/wiki/French_phonology"
+  ],
+  "opened": "2026-12-23",
+  "rule": "French stress falls on the last full syllable (French phonology page)."
+ },
+ {
+  "paths": [
+   "people.directors.2.about"
+  ],
+  "covers": "Van Dormael worked as a circus clown and directed children's theatre before turning to film.",
+  "says": "circus clown, then director of children's theatre",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Jaco_Van_Dormael"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.directors.2.about"
+  ],
+  "covers": "His first feature, Toto the Hero (1991), about an old man convinced he was swapped at birth, won the Caméra d'Or for the best first film at Cannes.",
+  "says": "Toto le héros, 1991: a man believes he was switched as a baby; Caméra d'Or at Cannes",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Jaco_Van_Dormael",
+   "https://en.wikipedia.org/wiki/Toto_the_Hero"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.directors.2.about"
+  ],
+  "covers": "In The Eighth Day (1996), Daniel Auteuil and Pascal Duquenne, an actor with Down syndrome, shared the Cannes prize for best actor.",
+  "says": "Best Actor at Cannes 1996 given jointly to Daniel Auteuil and Pascal Duquenne",
+  "sources": [
+   "https://en.wikipedia.org/wiki/The_Eighth_Day_(1996_film)",
+   "https://en.wikipedia.org/wiki/Jaco_Van_Dormael"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.directors.2.about"
+  ],
+  "covers": "Later came the English-language Mr. Nobody and The Brand New Testament, a comedy in which God lives in a Brussels flat.",
+  "says": "Mr. Nobody, first English-language film; in The Brand New Testament God lives in an apartment in Brussels",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Jaco_Van_Dormael",
+   "https://en.wikipedia.org/wiki/Mr._Nobody_(film)",
+   "https://en.wikipedia.org/wiki/The_Brand_New_Testament"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.directors.2.works.0.title",
+   "people.directors.2.works.0.year"
+  ],
+  "says": "Toto the Hero, 1991",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Toto_the_Hero"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.directors.2.works.1.title",
+   "people.directors.2.works.1.year"
+  ],
+  "says": "The Eighth Day, 1996",
+  "sources": [
+   "https://en.wikipedia.org/wiki/The_Eighth_Day_(1996_film)"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.directors.2.works.2.title",
+   "people.directors.2.works.2.year"
+  ],
+  "says": "Mr. Nobody, 2009",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Mr._Nobody_(film)"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "people.directors.2.works.3.title",
+   "people.directors.2.works.3.year"
+  ],
+  "says": "The Brand New Testament, 2015",
+  "sources": [
+   "https://en.wikipedia.org/wiki/The_Brand_New_Testament"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.0.name",
+   "wonders.0.native.text"
+  ],
+  "says": "Grand-Place; Grote Markt: central square of Brussels",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Grand-Place"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.0.native.simpleEn",
+   "wonders.0.native.simpleRu"
+  ],
+  "says": "IPA ɡʁɑ̃ plas; ˌɣroːtə ˈmɑr(ə)kt",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Grand-Place"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.0.lat",
+   "wonders.0.lon"
+  ],
+  "says": "50.846667, 4.3525",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Grand-Place"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.0.location"
+  ],
+  "says": "the central square of Brussels",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Grand-Place"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.0.about"
+  ],
+  "covers": "Brussels' central square is framed by the Gothic Town Hall, with its 96 m tower, and the richly gilded Baroque houses of the city's guilds.",
+  "says": "Flamboyant Gothic Town Hall with a 96 m tower; opulent Baroque guildhalls",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Grand-Place",
+   "https://en.wikipedia.org/wiki/Brussels_Town_Hall"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.0.about"
+  ],
+  "covers": "Most of the guildhouses were rebuilt within a few years after a French army bombarded the city in 1695.",
+  "says": "bombarded by French troops in 1695; rebuilt in the following years by the guilds",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Grand-Place"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.0.about"
+  ],
+  "covers": "Victor Hugo, who lodged in one of the houses, thought it one of the most beautiful squares in the world.",
+  "says": "he considered it one of the most beautiful squares in the world; he lodged at Le Pigeon",
+  "sources": [
+   "https://fr.wikipedia.org/wiki/Grand-Place_de_Bruxelles",
+   "https://en.wikipedia.org/wiki/Grand-Place"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.0.about"
+  ],
+  "covers": "Every two years, in August, a huge carpet of flowers covers the cobbles.",
+  "says": "immense flower carpet in August of every even year, of begonias or dahlias",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Grand-Place"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.0.built"
+  ],
+  "says": "Town Hall built between 1401 and 1455; guildhalls rebuilt after 1695",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Grand-Place",
+   "https://en.wikipedia.org/wiki/Brussels_Town_Hall",
+   "https://fr.wikipedia.org/wiki/Hôtel_de_ville_de_Bruxelles"
+  ],
+  "opened": "2026-12-23",
+  "doubtful": "The French page on the square gives 1402 for the start of the Town Hall."
+ },
+ {
+  "paths": [
+   "wonders.0.builtBy"
+  ],
+  "covers": "City of Brussels and its guilds; Town Hall tower by Jan van Ruysbroeck",
+  "says": "guildhalls built by the guilds; tower the work of Jan van Ruysbroek",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Grand-Place",
+   "https://en.wikipedia.org/wiki/Brussels_Town_Hall"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.0.unesco.listed",
+   "wonders.0.unesco.year"
+  ],
+  "says": "World Heritage Site since 1998",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Grand-Place",
+   "https://fr.wikipedia.org/wiki/Grand-Place_de_Bruxelles"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.1.name",
+   "wonders.1.native.text"
+  ],
+  "says": "Historic Centre of Bruges; Brugge: World Heritage Site",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Bruges"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.1.native.simpleEn",
+   "wonders.1.native.simpleRu"
+  ],
+  "says": "IPA ˈbrʏɣə",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Bruges",
+   "https://en.wiktionary.org/wiki/Brugge"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.1.lat",
+   "wonders.1.lon"
+  ],
+  "says": "51.208889, 3.224167",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Bruges"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.1.location"
+  ],
+  "covers": "in north-west Belgium, linked to the North Sea by a 12 km canal",
+  "says": "in the north-west of Belgium; a 12 km canal links Zeebrugge to the centre",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Bruges",
+   "https://en.wikipedia.org/wiki/Zeebrugge"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.1.about"
+  ],
+  "covers": "Bruges was one of the great trading cities of medieval Europe, linked to the sea by a tidal inlet, the Zwin.",
+  "says": "golden age as a trading city, 12th–15th centuries; the Zwin, a tidal inlet, gave access to the sea",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Bruges"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.1.about"
+  ],
+  "covers": "The inlet slowly silted up and was unusable by about 1500; trade moved to Antwerp and the city declined.",
+  "says": "silting from the late 13th century, unusable from around 1500; trade moved to Antwerp; decline after 1500",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Zwin",
+   "https://en.wikipedia.org/wiki/Bruges",
+   "https://en.wikipedia.org/wiki/Antwerp"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.1.about"
+  ],
+  "covers": "Its medieval centre, with canals and almshouses, is still largely intact.",
+  "says": "medieval architecture mostly intact; canals; old almshouses (godshuizen)",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Bruges",
+   "https://nl.wikipedia.org/wiki/Brugge"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.1.about"
+  ],
+  "covers": "The 83 m Belfry towers over the Markt, and the city's museums hold masterpieces by Jan van Eyck and Hans Memling.",
+  "says": "belfry 83 m on the Markt; works by van Eyck; Memling museum",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Belfry_of_Bruges",
+   "https://en.wikipedia.org/wiki/Bruges"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.1.about"
+  ],
+  "covers": "Today it draws millions of visitors a year.",
+  "says": "some eight million tourists a year",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Bruges"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.1.built"
+  ],
+  "says": "golden age 12th–15th centuries",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Bruges"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.1.builtBy"
+  ],
+  "covers": "Merchants, guilds and the Counts of Flanders and Dukes of Burgundy",
+  "says": "capital of the County of Flanders, court of Philip the Good of Burgundy, city of merchants",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Bruges"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.1.unesco.listed",
+   "wonders.1.unesco.year"
+  ],
+  "says": "World Heritage Site since 2000",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Bruges"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.2.name",
+   "wonders.2.native.text"
+  ],
+  "says": "Atomium; Atomium: landmark of Brussels",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Atomium"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.2.native.simpleEn",
+   "wonders.2.native.simpleRu"
+  ],
+  "says": "IPA French atɔmjɔm; Dutch aːˈtoːmijəm",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Atomium"
+  ],
+  "opened": "2026-12-23",
+  "rule": "The stress of the Dutch form, aːˈtoːmijəm, is given."
+ },
+ {
+  "paths": [
+   "wonders.2.lat",
+   "wonders.2.lon"
+  ],
+  "says": "50.895, 4.34139",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q180901"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.2.location"
+  ],
+  "says": "on the Heysel plateau in Laeken, the northern part of the City of Brussels",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Atomium"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.2.about"
+  ],
+  "covers": "Built for the 1958 World's Fair, Expo 58, the Atomium shows the unit cell of an iron crystal enlarged 165 billion times: nine steel spheres, each 18 m across, joined by tubes holding escalators and stairs.",
+  "says": "main pavilion of the 1958 World's Fair (Expo 58); nine steel-clad spheres of 18 m; unit cell of an iron crystal magnified 165 billion times; tubes with stairs and escalators",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Atomium"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.2.about"
+  ],
+  "covers": "It was meant to stand for only six months but became a symbol of Brussels.",
+  "says": "designed to last six months; major element of Brussels' landscape",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Atomium"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.2.about"
+  ],
+  "covers": "Restored in 2004–2006 with shining stainless steel, it holds exhibitions, and the top sphere has a restaurant with views over the city.",
+  "says": "renovated 2004–2006, aluminium replaced by stainless steel; exhibition halls; restaurant with panoramic view in the top sphere",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Atomium"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.2.built"
+  ],
+  "says": "designed and built 1956–1958",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Atomium"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.2.builtBy"
+  ],
+  "covers": "Engineer André Waterkeyn, with architects André and Jean Polak",
+  "says": "engineer André Waterkeyn, architects André and Jean Polak",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Atomium"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.2.keyFact"
+  ],
+  "says": "102 m tall",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Atomium"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.3.name",
+   "wonders.3.native.text"
+  ],
+  "says": "St Bavo's Cathedral with the Ghent Altarpiece; Sint-Baafskathedraal: cathedral in Ghent",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Saint_Bavo's_Cathedral,_Ghent"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.3.native.simpleEn",
+   "wonders.3.native.simpleRu"
+  ],
+  "says": "IPA sint sɪnt, kathedraal kɑteːˈdraːl",
+  "sources": [
+   "https://en.wiktionary.org/wiki/sint",
+   "https://en.wiktionary.org/wiki/kathedraal",
+   "https://en.wikipedia.org/wiki/Dutch_phonology"
+  ],
+  "opened": "2026-12-23",
+  "rule": "Native Dutch words are stressed on the root, usually the first syllable; in a compound the first part carries the main stress (Dutch phonology page)."
+ },
+ {
+  "paths": [
+   "wonders.3.lat",
+   "wonders.3.lon"
+  ],
+  "says": "51.053, 3.727",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Saint_Bavo's_Cathedral,_Ghent"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.3.location"
+  ],
+  "says": "in the city of Ghent, part of the tower row of the centre",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Saint_Bavo's_Cathedral,_Ghent",
+   "https://en.wikipedia.org/wiki/Ghent"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.3.about"
+  ],
+  "covers": "Ghent's Gothic cathedral holds one of the most important paintings in the world: the Ghent Altarpiece, or Adoration of the Mystic Lamb, finished by Jan van Eyck in 1432.",
+  "says": "Gothic cathedral with the Ghent Altarpiece (Adoration of the Mystic Lamb), completed 1432, one of the most important artworks in European history",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Saint_Bavo's_Cathedral,_Ghent",
+   "https://en.wikipedia.org/wiki/Ghent_Altarpiece"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.3.about"
+  ],
+  "covers": "Its panels have been stolen, sold and carried off in wars; French troops took the central panels to Paris in 1794, and the Nazis hid the altarpiece in an Austrian salt mine.",
+  "says": "victim of many crimes and thefts; central panels taken to Paris by French troops in 1794; kept by the Nazis in the Altaussee salt mine",
+  "sources": [
+   "https://visit.gent.be/en/adventures-ghent-altarpiece",
+   "https://en.wikipedia.org/wiki/Ghent_Altarpiece"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.3.about"
+  ],
+  "covers": "One panel, the Just Judges, stolen in 1934, has never been found.",
+  "says": "stolen in 1934 and never found",
+  "sources": [
+   "https://en.wikipedia.org/wiki/The_Just_Judges"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.3.about"
+  ],
+  "covers": "The cathedral also holds a Rubens altarpiece.",
+  "says": "holds Rubens's painting of Saint Bavo entering the convent",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Saint_Bavo's_Cathedral,_Ghent"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.3.built"
+  ],
+  "covers": "Mainly 14th–16th centuries, on the site of an older church",
+  "says": "Gothic work of the 14th to 16th centuries on the site of an older church",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Saint_Bavo's_Cathedral,_Ghent"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.3.builtBy"
+  ],
+  "says": "altarpiece by Hubert and Jan van Eyck",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Ghent_Altarpiece"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.4.name",
+   "wonders.4.native.text"
+  ],
+  "says": "Cathedral of Our Lady; Onze-Lieve-Vrouwekathedraal: in Antwerp",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Cathedral_of_Our_Lady_(Antwerp)",
+   "https://nl.wikipedia.org/wiki/Onze-Lieve-Vrouwekathedraal_(Antwerpen)"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.4.native.simpleEn",
+   "wonders.4.native.simpleRu"
+  ],
+  "says": "IPA onze ˈɔnzə, lief lif, vrouw vrɑu̯, kathedraal kɑteːˈdraːl",
+  "sources": [
+   "https://en.wiktionary.org/wiki/onze",
+   "https://en.wiktionary.org/wiki/lief",
+   "https://en.wiktionary.org/wiki/vrouw",
+   "https://en.wiktionary.org/wiki/kathedraal",
+   "https://en.wikipedia.org/wiki/Dutch_phonology"
+  ],
+  "opened": "2026-12-23",
+  "rule": "Native Dutch words are stressed on the root, usually the first syllable; in a compound the first part carries the main stress (Dutch phonology page)."
+ },
+ {
+  "paths": [
+   "wonders.4.lat",
+   "wonders.4.lon"
+  ],
+  "says": "51.2202905, 4.4013555",
+  "sources": [
+   "https://www.openstreetmap.org/way/26495164"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.4.location"
+  ],
+  "covers": "in the old centre of Antwerp, close to the Scheldt",
+  "says": "in the old city of Antwerp",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Cathedral_of_Our_Lady_(Antwerp)",
+   "https://en.wikipedia.org/wiki/Antwerp"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.4.about"
+  ],
+  "covers": "Belgium's largest Gothic church took almost 170 years to build.",
+  "says": "largest Gothic church in Belgium; built 1352–1521, nearly 170 years",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Cathedral_of_Our_Lady_(Antwerp)",
+   "https://nl.wikipedia.org/wiki/Onze-Lieve-Vrouwekathedraal_(Antwerpen)"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.4.about"
+  ],
+  "covers": "Its lacy north tower, 123 m high, is the tallest church tower in the Low Countries and rules the Antwerp skyline.",
+  "says": "finished spire 123 m, the tallest church tower in the Low Countries",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Cathedral_of_Our_Lady_(Antwerp)",
+   "https://nl.wikipedia.org/wiki/Onze-Lieve-Vrouwekathedraal_(Antwerpen)"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.4.about"
+  ],
+  "covers": "Only one tower was ever finished: a fire in 1533 and a lack of money stopped work on the second.",
+  "says": "south tower never finished: the fire of 1533 delayed it, and the repairs took labour and money",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Cathedral_of_Our_Lady_(Antwerp)",
+   "https://nl.wikipedia.org/wiki/Onze-Lieve-Vrouwekathedraal_(Antwerpen)"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.4.about"
+  ],
+  "covers": "Inside hang four altarpieces by Rubens, including The Elevation of the Cross and The Descent from the Cross.",
+  "says": "four works by Rubens: The Raising of the Cross, The Descent from the Cross, The Resurrection, The Assumption",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Cathedral_of_Our_Lady_(Antwerp)",
+   "https://nl.wikipedia.org/wiki/Onze-Lieve-Vrouwekathedraal_(Antwerpen)"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.4.built"
+  ],
+  "says": "1352–1521",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Cathedral_of_Our_Lady_(Antwerp)",
+   "https://nl.wikipedia.org/wiki/Onze-Lieve-Vrouwekathedraal_(Antwerpen)"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.4.builtBy"
+  ],
+  "says": "architects Jan and Pieter Appelmans, among others",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Cathedral_of_Our_Lady_(Antwerp)",
+   "https://nl.wikipedia.org/wiki/Onze-Lieve-Vrouwekathedraal_(Antwerpen)"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.4.unesco.listed",
+   "wonders.4.unesco.year"
+  ],
+  "says": "its belfry is in the listing of 1999",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Belfries_of_Belgium_and_France",
+   "https://en.wikipedia.org/wiki/Cathedral_of_Our_Lady_(Antwerp)"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.5.name",
+   "wonders.5.native.text"
+  ],
+  "says": "Manneken Pis; Manneken Pis: fountain sculpture in Brussels",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Manneken_Pis"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.5.native.simpleEn",
+   "wonders.5.native.simpleRu"
+  ],
+  "says": "IPA ˌmɑnəkə(m) ˈpɪs",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Manneken_Pis"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.5.lat",
+   "wonders.5.lon"
+  ],
+  "says": "50.8449861, 4.3499932",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Manneken_Pis"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.5.location"
+  ],
+  "covers": "on a street corner a few minutes from the Grand-Place, Brussels",
+  "says": "on a street corner in central Brussels, near the Grand-Place",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Manneken_Pis"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.5.about"
+  ],
+  "covers": "This little bronze statue of a boy peeing into a fountain basin is only about 55 cm tall, yet it is one of Brussels' best-loved symbols.",
+  "says": "bronze, 55.5 cm, a boy urinating into the fountain's basin; one of the best-known symbols of Brussels",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Manneken_Pis"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.5.about"
+  ],
+  "covers": "A fountain figure stood here from the 15th century; the present design is by the sculptor Jérôme Duquesnoy the Elder (1619).",
+  "says": "a fountain is known from the mid-15th century; bronze by Jérôme Duquesnoy the Elder, 1619",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Manneken_Pis"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.5.about"
+  ],
+  "covers": "The statue on the corner is a copy, and the original is kept in the Brussels City Museum.",
+  "says": "replica since 1965; original in the Brussels City Museum",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Manneken_Pis"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.5.about"
+  ],
+  "covers": "The boy is often dressed in costumes, and his wardrobe now holds more than 1,000 outfits.",
+  "says": "regularly dressed up; the 1000th costume was reached in 2018",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Manneken_Pis"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.5.built"
+  ],
+  "says": "put in place in 1619",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Manneken_Pis"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.5.builtBy"
+  ],
+  "says": "Jérôme Duquesnoy the Elder",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Manneken_Pis"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.6.name",
+   "wonders.6.native.text"
+  ],
+  "says": "Waterloo battlefield with the Lion's Mound; Butte du Lion: at Braine-l'Alleud",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Lion's_Mound",
+   "https://fr.wikipedia.org/wiki/Butte_du_Lion"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.6.native.simpleEn",
+   "wonders.6.native.simpleRu"
+  ],
+  "says": "IPA butte byt, lion ljɔ̃",
+  "sources": [
+   "https://en.wiktionary.org/wiki/butte",
+   "https://en.wiktionary.org/wiki/lion",
+   "https://en.wikipedia.org/wiki/French_phonology"
+  ],
+  "opened": "2026-12-23",
+  "rule": "French stress falls on the last full syllable (French phonology page)."
+ },
+ {
+  "paths": [
+   "wonders.6.lat",
+   "wonders.6.lon"
+  ],
+  "says": "50.678333, 4.404722",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Lion's_Mound",
+   "https://fr.wikipedia.org/wiki/Butte_du_Lion"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.6.location"
+  ],
+  "covers": "on the battlefield of Waterloo, about 15 km south of Brussels",
+  "says": "battlefield about 15 km south of Brussels",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Battle_of_Waterloo"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.6.about"
+  ],
+  "covers": "On 18 June 1815 the armies of Wellington and Blücher defeated Napoleon here, ending his rule for good.",
+  "says": "fought on 18 June 1815; Napoleon defeated by Wellington and Blücher; his second and final abdication followed",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Battle_of_Waterloo"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.6.about"
+  ],
+  "covers": "A few years later King William I of the Netherlands had a cone of earth raised on the spot where his son, the Prince of Orange, is thought to have been wounded in the battle.",
+  "says": "built at the behest of King William I where his son is presumed to have been wounded",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Lion's_Mound",
+   "https://fr.wikipedia.org/wiki/Butte_du_Lion"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.6.about"
+  ],
+  "covers": "A 28-tonne cast-iron lion stands on top, facing France.",
+  "says": "cast-iron lion of 28 tonnes on top; it looks towards France",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Lion's_Mound",
+   "https://fr.wikipedia.org/wiki/Butte_du_Lion"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.6.about"
+  ],
+  "covers": "Visitors climb 226 steps for a view over the fields, and a museum and a panorama painting of the battle stand at the foot.",
+  "says": "226 steps; museum at the foot; Waterloo Panorama painting",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Lion's_Mound"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.6.built"
+  ],
+  "says": "1823–1826",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Lion's_Mound"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.6.builtBy"
+  ],
+  "covers": "King William I of the Netherlands; architect Charles Vander Straeten",
+  "says": "at the behest of King William I; designed by the royal architect Charles Vander Straeten",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Lion's_Mound",
+   "https://fr.wikipedia.org/wiki/Butte_du_Lion"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.6.keyFact"
+  ],
+  "says": "43 m high, 226 steps",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Lion's_Mound"
+  ],
+  "opened": "2026-12-23",
+  "doubtful": "The French page gives 41 m."
+ },
+ {
+  "paths": [
+   "wonders.7.name",
+   "wonders.7.native.text"
+  ],
+  "says": "Menin Gate, Ypres; Menenpoort: memorial at Ypres",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Menin_Gate",
+   "https://nl.wikipedia.org/wiki/Menenpoort"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.7.native.simpleEn",
+   "wonders.7.native.simpleRu"
+  ],
+  "says": "IPA Menen ˈmeːnə(n), poort poːrt",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Menen",
+   "https://en.wiktionary.org/wiki/poort",
+   "https://en.wikipedia.org/wiki/Dutch_phonology"
+  ],
+  "opened": "2026-12-23",
+  "rule": "Native Dutch words are stressed on the root, usually the first syllable; in a compound the first part carries the main stress (Dutch phonology page)."
+ },
+ {
+  "paths": [
+   "wonders.7.lat",
+   "wonders.7.lon"
+  ],
+  "says": "50.85211, 2.89169",
+  "sources": [
+   "https://nl.wikipedia.org/wiki/Menenpoort"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.7.location"
+  ],
+  "covers": "at the eastern entrance to the old town of Ypres (Ieper), West Flanders",
+  "says": "at the eastern exit of the town of Ypres, West Flanders",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Menin_Gate",
+   "https://nl.wikipedia.org/wiki/Menenpoort"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.7.about"
+  ],
+  "covers": "This great memorial arch bears the names of more than 54,000 soldiers of the British Empire who died in the battles around Ypres in the First World War and have no known grave.",
+  "says": "54,896 soldiers of the Commonwealth killed in the Ypres Salient with no known grave",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Menin_Gate"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.7.about"
+  ],
+  "covers": "It stands where troops marched out of the town towards the front.",
+  "says": "on the road that led Allied soldiers to the front line",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Menin_Gate"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.7.about"
+  ],
+  "covers": "Every evening since 1928, apart from the years of German occupation in the Second World War, buglers play the Last Post beneath the arch.",
+  "says": "Last Post since 2 July 1928, not during the German occupation of the Second World War",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Menin_Gate",
+   "https://nl.wikipedia.org/wiki/Menenpoort"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.7.about"
+  ],
+  "covers": "Many war cemeteries lie in the fields around the town.",
+  "says": "many cemeteries of the war in West Flanders are in the World Heritage listing",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Funerary_and_memory_sites_of_the_First_World_War_(Western_Front)"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.7.built"
+  ],
+  "says": "1923–1927; unveiled 24 July 1927",
+  "sources": [
+   "https://nl.wikipedia.org/wiki/Menenpoort",
+   "https://en.wikipedia.org/wiki/Menin_Gate"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.7.builtBy"
+  ],
+  "covers": "Sir Reginald Blomfield, for the Imperial (now Commonwealth) War Graves Commission",
+  "says": "designed by Sir Reginald Blomfield, built by the Imperial, now Commonwealth, War Graves Commission",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Menin_Gate"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.7.unesco.listed",
+   "wonders.7.unesco.year"
+  ],
+  "says": "listed on 20 September 2023; the Menin Gate is one of the sites",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Funerary_and_memory_sites_of_the_First_World_War_(Western_Front)"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.8.name",
+   "wonders.8.native.text"
+  ],
+  "says": "Caves of Han; Grottes de Han: at Han-sur-Lesse",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Caves_of_Han-sur-Lesse",
+   "https://fr.wikipedia.org/wiki/Grottes_de_Han"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.8.native.simpleEn",
+   "wonders.8.native.simpleRu"
+  ],
+  "says": "IPA grotte ɡʁɔt; a silent h and nasal vowel in Han",
+  "sources": [
+   "https://en.wiktionary.org/wiki/grotte",
+   "https://en.wikipedia.org/wiki/French_phonology"
+  ],
+  "opened": "2026-12-23",
+  "rule": "French stress falls on the last full syllable (French phonology page)."
+ },
+ {
+  "paths": [
+   "wonders.8.lat",
+   "wonders.8.lon"
+  ],
+  "says": "50.125, 5.18944",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q571145"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.8.location"
+  ],
+  "covers": "under a hill in the Ardennes, at Han-sur-Lesse, south-east of Dinant",
+  "says": "under a hill at Han-sur-Lesse, in the Ardennes; south-east of Dinant by their positions",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Caves_of_Han-sur-Lesse",
+   "https://en.wikipedia.org/wiki/Dinant"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.8.about"
+  ],
+  "covers": "The river Lesse has carved a great network of caves through the limestone of the Ardennes.",
+  "says": "the Lesse passes under a limestone hill and has made the cave complex",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Caves_of_Han-sur-Lesse"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.8.about"
+  ],
+  "covers": "A guided walk of a little over an hour leads past stalactites and stalagmites through vast underground halls, the largest of them the Salle du Dôme.",
+  "says": "cave tour 1 h 15, 1.6 km; the Salle du Dôme is the largest room",
+  "sources": [
+   "https://grotte-de-han.be/file/pdf/han_lowdef-depliant-groupe-2026_non-pro_fr_20260126_zd.pdf",
+   "https://en.wikipedia.org/wiki/Caves_of_Han-sur-Lesse"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.8.about"
+  ],
+  "covers": "The caves were first explored in the 18th century and have long been one of Belgium's favourite day trips; a wildlife park next to them keeps European animals such as bison, bears and wolves.",
+  "says": "first recorded exploration 1771; hundreds of thousands of visitors a year; wildlife park with wolves, bison, lynx and brown bears",
+  "sources": [
+   "https://showcaves.com/english/be/showcaves/Han.html",
+   "https://grotte-de-han.be/file/pdf/han_lowdef-depliant-groupe-2026_non-pro_fr_20260126_zd.pdf"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.8.keyFact"
+  ],
+  "covers": "The Lesse flows underground through the hill for more than 1 km",
+  "says": "forces its way under the hill for over 1 km",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Caves_of_Han-sur-Lesse"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.9.name",
+   "wonders.9.native.text"
+  ],
+  "says": "Dinant; Dinant: town on the Meuse",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Dinant"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.9.native.simpleEn",
+   "wonders.9.native.simpleRu"
+  ],
+  "says": "IPA dinɑ̃",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Dinant",
+   "https://en.wikipedia.org/wiki/French_phonology"
+  ],
+  "opened": "2026-12-23",
+  "rule": "French stress falls on the last full syllable (French phonology page)."
+ },
+ {
+  "paths": [
+   "wonders.9.lat",
+   "wonders.9.lon"
+  ],
+  "says": "church at 50.261012, 4.912; town 50.25639, 4.91361",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Collegiate_Church_of_Our_Lady,_Dinant",
+   "https://fr.wikipedia.org/wiki/Dinant"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.9.location"
+  ],
+  "covers": "on the river Meuse in the Ardennes, about 30 km south of Namur",
+  "says": "on the Meuse, 30 km south of Namur",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Dinant"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.9.about"
+  ],
+  "covers": "Dinant squeezes into a narrow strip between the Meuse and tall limestone cliffs.",
+  "says": "town between the Meuse and limestone cliffs",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Dinant"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.9.about"
+  ],
+  "covers": "The onion-shaped bell tower of its Collegiate Church of Our Lady stands right below the citadel, which visitors reach by cable car or by 408 steps.",
+  "says": "16th-century bulb-shaped bell tower; 408 steps and a cable car from the church to the citadel",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Collegiate_Church_of_Our_Lady,_Dinant",
+   "https://fr.wikipedia.org/wiki/Collégiale_Notre-Dame_de_Dinant",
+   "https://en.wikipedia.org/wiki/Dinant",
+   "https://fr.wikipedia.org/wiki/Citadelle_de_Dinant"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.9.about"
+  ],
+  "covers": "Adolphe Sax, the inventor of the saxophone, was born here in 1814, and giant saxophones line the bridge across the river.",
+  "says": "Sax born in Dinant on 6 November 1814; giant saxophones stand on the Charles de Gaulle bridge",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Adolphe_Sax",
+   "https://www.lavenir.net/regions/namur/namur/2018/02/06/le-sax-geant-nest-plus-qua-un-souffle-de-la-nouvelle-orleans-F2KEEMXT3ZHKXNU4LN32P23VAU/"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.9.about"
+  ],
+  "covers": "Just upstream stands the Bayard Rock, a needle of rock said to have been split by the hoof of a legendary horse.",
+  "says": "needle of rock on the Meuse between Dinant and Anseremme, said to have been split by the hoof of the giant horse Bayard",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Dinant",
+   "https://fr.wikipedia.org/wiki/Rocher_Bayard"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "wonders.9.built"
+  ],
+  "says": "church 13th century; citadel 1818–1821",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Collegiate_Church_of_Our_Lady,_Dinant",
+   "https://fr.wikipedia.org/wiki/Citadelle_de_Dinant"
+  ],
+  "opened": "2026-12-23",
+  "doubtful": "The English page on the citadel gives 1815."
+ },
+ {
+  "paths": [
+   "wonders.9.builtBy"
+  ],
+  "covers": "Citadel built under the United Kingdom of the Netherlands",
+  "says": "built in the Dutch period, for the United Kingdom of the Netherlands",
+  "sources": [
+   "https://fr.wikipedia.org/wiki/Citadelle_de_Dinant",
+   "https://en.wikipedia.org/wiki/Dinant"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "dishes.0.name",
+   "dishes.0.native.text"
+  ],
+  "says": "mussels and fries; moules-frites, Dutch mosselen-friet",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Moules-frites"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "dishes.0.native.simpleEn",
+   "dishes.0.native.simpleRu"
+  ],
+  "says": "IPA mul.fʁit; mossel ˈmɔ.səl",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Moules-frites",
+   "https://en.wiktionary.org/wiki/moules-frites",
+   "https://en.wiktionary.org/wiki/mossel"
+  ],
+  "opened": "2026-12-23",
+  "rule": "French stress on the last syllable; the Dutch compound has its stresses on mosselen and on friet."
+ },
+ {
+  "paths": [
+   "dishes.0.about"
+  ],
+  "covers": "A pot of mussels steamed with celery, onion and white wine or beer, served with a bowl of fries and mayonnaise.",
+  "says": "mussels steamed with celery, onion and butter, or cooked with white wine or beer; served with fries, to which mayonnaise can be added",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Moules-frites",
+   "https://en.wikipedia.org/wiki/Belgian_cuisine"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "dishes.1.name",
+   "dishes.1.native.text"
+  ],
+  "says": "Flemish stew; Dutch stoofvlees, French carbonade flamande",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Flemish_stew"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "dishes.1.native.simpleEn",
+   "dishes.1.native.simpleRu"
+  ],
+  "says": "IPA ˈstoːfleːs; flamande fla.mɑ̃d; carbonade with French final stress",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Flemish_stew",
+   "https://en.wiktionary.org/wiki/stoofvlees",
+   "https://en.wiktionary.org/wiki/flamande",
+   "https://en.wikipedia.org/wiki/French_phonology"
+  ],
+  "opened": "2026-12-23",
+  "rule": "French stress falls on the last full syllable (French phonology page)."
+ },
+ {
+  "paths": [
+   "dishes.1.about"
+  ],
+  "covers": "Beef stewed slowly in dark Belgian beer with onions and a slice of bread spread with mustard, usually eaten with fries.",
+  "says": "beef stewed for a long time in brown beer with onions, mustard and bread; often served with fries",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Flemish_stew",
+   "https://nl.wikipedia.org/wiki/Vlaams_Stoofvlees",
+   "https://en.wikipedia.org/wiki/Belgian_cuisine"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "dishes.2.name",
+   "dishes.2.native.text"
+  ],
+  "says": "Liège waffle, gaufre de Liège",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Liège_waffle",
+   "https://fr.wikipedia.org/wiki/Gaufre_de_Liège"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "dishes.2.native.simpleEn",
+   "dishes.2.native.simpleRu"
+  ],
+  "says": "IPA gaufre ɡofʁ, Liège ljɛʒ",
+  "sources": [
+   "https://en.wiktionary.org/wiki/gaufre",
+   "https://en.wiktionary.org/wiki/Liège",
+   "https://en.wikipedia.org/wiki/French_phonology"
+  ],
+  "opened": "2026-12-23",
+  "rule": "French stress falls on the last full syllable (French phonology page)."
+ },
+ {
+  "paths": [
+   "dishes.2.about"
+  ],
+  "covers": "A dense, chewy waffle made from yeast dough with lumps of pearl sugar that caramelise on the iron, eaten warm from street stalls.",
+  "says": "dense brioche-like yeast dough with pearl sugar that caramelises; chewy; sold warm by street vendors",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Liège_waffle",
+   "https://fr.wikipedia.org/wiki/Gaufre_de_Liège"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "extras.sport"
+  ],
+  "covers": "Cycling and football.",
+  "says": "football is the most popular sport; cycling also very popular",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Belgium"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "extras.sport"
+  ],
+  "covers": "Eddy Merckx, 'the Cannibal', won the Tour de France five times, and spring races such as the Tour of Flanders are national events.",
+  "says": "nicknamed the Cannibal; five Tours de France; Tour of Flanders held every spring, the most important race in Flanders",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Eddy_Merckx",
+   "https://en.wikipedia.org/wiki/Tour_of_Flanders_(men's_race)"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "extras.sport"
+  ],
+  "covers": "The men's football team, the Red Devils, topped FIFA's world ranking from 2018 to 2022.",
+  "says": "the Red Devils; ranked first September 2018 – March 2022",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Belgium_national_football_team"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "extras.contribution"
+  ],
+  "covers": "The saxophone, invented by Adolphe Sax of Dinant and patented in 1846; and the Big Bang theory, first proposed by the Leuven priest and physicist Georges Lemaître in 1927–1931",
+  "says": "saxophone patented 28 June 1846 by Adolphe Sax, born in Dinant; Lemaître, Catholic priest and professor at Louvain (Leuven), 1927 paper and the 1931 'primeval atom', the first form of the Big Bang theory",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Adolphe_Sax",
+   "https://en.wikipedia.org/wiki/Georges_Lemaître"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "recent.asOf"
+  ],
+  "says": "government resignation accepted on 12 December 2026",
+  "sources": [
+   "https://brusselssignal.eu/2026/12/belgian-government-collapses-over-budget-deadlock-yet-coalition-partners-eye-immediate-relaunch/"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "recent.items.0"
+  ],
+  "covers": "12 December 2026: Prime Minister Bart De Wever's five-party coalition resigned after months of failed talks on budget cuts of about €10 billion",
+  "says": "five-party coalition resigned on 12 December after months of talks over a 10 billion euro budget plan",
+  "sources": [
+   "https://brusselssignal.eu/2026/12/belgian-government-collapses-over-budget-deadlock-yet-coalition-partners-eye-immediate-relaunch/",
+   "https://bdnews24.com/world/europe/azgzen7oz7"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "recent.items.0"
+  ],
+  "covers": "The King accepted, and the government stays on as a caretaker while early elections are being explored.",
+  "says": "King accepted the resignation; day-to-day business only; experts met about early elections",
+  "sources": [
+   "https://www.brusselstimes.com/belgium/2458977/government-experts-meet-on-monday-to-explore-early-elections",
+   "https://bdnews24.com/world/europe/azgzen7oz7"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "gov:system"
+  ],
+  "says": "constitutional monarchy and federal parliamentary democracy",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Belgium"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "gov:summary"
+  ],
+  "covers": "The King is head of state with a mostly ceremonial role.",
+  "says": "the King is head of state with limited prerogatives",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Belgium"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "gov:summary"
+  ],
+  "covers": "Real power lies with the Prime Minister and the federal government, who need the support of the Chamber of Representatives.",
+  "says": "the prime minister heads the federal government; ministers need the confidence of the Chamber of Representatives",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Belgium",
+   "https://en.wikipedia.org/wiki/Prime_Minister_of_Belgium"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "gov:summary"
+  ],
+  "covers": "In December 2026 the coalition failed to agree on a budget.",
+  "says": "budget talks failed after months",
+  "sources": [
+   "https://brusselssignal.eu/2026/12/belgian-government-collapses-over-budget-deadlock-yet-coalition-partners-eye-immediate-relaunch/",
+   "https://bdnews24.com/world/europe/azgzen7oz7"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "gov:summary"
+  ],
+  "covers": "The King accepted its resignation on 12 December, and the government stays on only as a caretaker.",
+  "says": "resignation accepted on 12 December 2026; caretaker cabinet handles day-to-day business",
+  "sources": [
+   "https://brusselssignal.eu/2026/12/belgian-government-collapses-over-budget-deadlock-yet-coalition-partners-eye-immediate-relaunch/",
+   "https://www.brusselstimes.com/belgium/2458977/government-experts-meet-on-monday-to-explore-early-elections",
+   "https://en.wikipedia.org/wiki/Prime_Minister_of_Belgium"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "gov:leaders.0.role",
+   "gov:leaders.0.name",
+   "gov:leaders.0.native.text",
+   "gov:leaders.0.since"
+  ],
+  "says": "Philippe, King of the Belgians since 21 July 2013",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Philippe_of_Belgium",
+   "https://en.wikipedia.org/wiki/Monarchy_of_Belgium"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "gov:leaders.0.ru"
+  ],
+  "says": "Филипп",
+  "sources": [
+   "https://ru.wikipedia.org/wiki/Филипп_(король_Бельгии)"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "gov:leaders.0.headOf"
+  ],
+  "says": "the King is the head of state",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Belgium"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "gov:leaders.0.native.simpleEn",
+   "gov:leaders.0.native.simpleRu"
+  ],
+  "says": "IPA fi.lip",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Philippe_of_Belgium",
+   "https://en.wiktionary.org/wiki/Philippe",
+   "https://en.wikipedia.org/wiki/French_phonology"
+  ],
+  "opened": "2026-12-23",
+  "rule": "French stress falls on the last full syllable (French phonology page)."
+ },
+ {
+  "paths": [
+   "gov:leaders.0.power"
+  ],
+  "covers": "Ceremonial head of state.",
+  "says": "head of state with limited prerogatives",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Belgium",
+   "https://en.wikipedia.org/wiki/Monarchy_of_Belgium"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "gov:leaders.0.power"
+  ],
+  "covers": "Appoints the government after elections and signs laws, acting on ministers' advice.",
+  "says": "appoints ministers who have the confidence of the Chamber; promulgates laws; needs a minister's countersignature",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Belgium",
+   "https://en.wikipedia.org/wiki/Monarchy_of_Belgium"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "gov:leaders.1.role",
+   "gov:leaders.1.name",
+   "gov:leaders.1.native.text",
+   "gov:leaders.1.since"
+  ],
+  "says": "Bart De Wever, Prime Minister since 3 February 2025",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Bart_De_Wever",
+   "https://en.wikipedia.org/wiki/Prime_Minister_of_Belgium"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "gov:leaders.1.ru"
+  ],
+  "says": "Барт Де Вевер",
+  "sources": [
+   "https://ru.wikipedia.org/wiki/Бельгия"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "gov:leaders.1.headOf",
+   "gov:leaders.1.main"
+  ],
+  "says": "the prime minister is head of government",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Prime_Minister_of_Belgium"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "gov:leaders.1.native.simpleEn",
+   "gov:leaders.1.native.simpleRu"
+  ],
+  "says": "IPA ˈbɑrt də ˈʋeːvər",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Bart_De_Wever"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "gov:leaders.1.power"
+  ],
+  "covers": "Head of government.",
+  "says": "head of the federal government; the five-party coalition resigned on 12 December 2026 and stays on as caretaker",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Prime_Minister_of_Belgium",
+   "https://brusselssignal.eu/2026/12/belgian-government-collapses-over-budget-deadlock-yet-coalition-partners-eye-immediate-relaunch/",
+   "https://www.brusselstimes.com/belgium/2458977/government-experts-meet-on-monday-to-explore-early-elections"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "gov:leaders.1.power"
+  ],
+  "covers": "His five-party coalition resigned on 12 December 2026; he and the Cabinet stay on as caretakers.",
+  "says": "head of the federal government; the five-party coalition resigned on 12 December 2026 and stays on as caretaker",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Prime_Minister_of_Belgium",
+   "https://brusselssignal.eu/2026/12/belgian-government-collapses-over-budget-deadlock-yet-coalition-partners-eye-immediate-relaunch/",
+   "https://www.brusselstimes.com/belgium/2458977/government-experts-meet-on-monday-to-explore-early-elections"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "timeline.0.event"
+  ],
+  "covers": "France annexes the Austrian Netherlands and the Prince-Bishopric of Liège in 1795. After Napoleon's defeat at Waterloo in 1815 they become part of the United Kingdom of the Netherlands",
+  "says": "both annexed by France in 1795; part of the United Kingdom of the Netherlands from 1815, after Napoleon's defeat",
+  "sources": [
+   "https://en.wikipedia.org/wiki/History_of_Belgium",
+   "https://en.wikipedia.org/wiki/United_Kingdom_of_the_Netherlands",
+   "https://en.wikipedia.org/wiki/Battle_of_Waterloo"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "timeline.0.date"
+  ],
+  "says": "both annexed by France in 1795; part of the United Kingdom of the Netherlands from 1815, after Napoleon's defeat",
+  "sources": [
+   "https://en.wikipedia.org/wiki/History_of_Belgium",
+   "https://en.wikipedia.org/wiki/United_Kingdom_of_the_Netherlands",
+   "https://en.wikipedia.org/wiki/Battle_of_Waterloo"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "timeline.1.event"
+  ],
+  "covers": "Belgium declares independence from the Netherlands on 4 October 1830 (recognised by the Dutch in 1839). On 21 July 1831 Leopold I is sworn in as the first King of the Belgians",
+  "says": "independence declared on 4 October 1830, accepted by the Dutch in 1839; Leopold I took the oath on 21 July 1831",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Belgian_Revolution",
+   "https://en.wikipedia.org/wiki/Belgium",
+   "https://en.wikipedia.org/wiki/Belgian_National_Day"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "timeline.1.date"
+  ],
+  "says": "independence declared on 4 October 1830, accepted by the Dutch in 1839; Leopold I took the oath on 21 July 1831",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Belgian_Revolution",
+   "https://en.wikipedia.org/wiki/Belgium",
+   "https://en.wikipedia.org/wiki/Belgian_National_Day"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "timeline.2.event"
+  ],
+  "covers": "Germany invades neutral Belgium in August 1914 and occupies it until 1918. German soldiers kill over 6,000 civilians",
+  "says": "invasion in violation of Belgian neutrality, August 1914 to November 1918; German soldiers murdered over 6,000 Belgian civilians",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Rape_of_Belgium"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "timeline.2.date"
+  ],
+  "says": "invasion in violation of Belgian neutrality, August 1914 to November 1918; German soldiers murdered over 6,000 Belgian civilians",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Rape_of_Belgium"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "timeline.3.event"
+  ],
+  "covers": "Germany occupies Belgium again from 28 May 1940. About 28,000 of the country's 66,000 Jews are murdered in the Holocaust. Allied troops free the country between September 1944 and February 1945",
+  "says": "occupied from 28 May 1940 until its liberation between September 1944 and February 1945; about 66,000 Jews in May 1940, around 28,000 murdered",
+  "sources": [
+   "https://en.wikipedia.org/wiki/German_occupation_of_Belgium_during_World_War_II",
+   "https://en.wikipedia.org/wiki/The_Holocaust_in_Belgium"
+  ],
+  "opened": "2026-12-23"
+ },
+ {
+  "paths": [
+   "timeline.3.date"
+  ],
+  "says": "occupied from 28 May 1940 until its liberation between September 1944 and February 1945; about 66,000 Jews in May 1940, around 28,000 murdered",
+  "sources": [
+   "https://en.wikipedia.org/wiki/German_occupation_of_Belgium_during_World_War_II",
+   "https://en.wikipedia.org/wiki/The_Holocaust_in_Belgium"
+  ],
+  "opened": "2026-12-23"
+ }
+]

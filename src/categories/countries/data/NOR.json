@@ -24,9 +24,9 @@
         "language": "Norwegian (Nynorsk)",
         "script": "Noreg",
         "latin": "Noreg",
-        "ipa": "ˈnûːrɛɡ",
-        "simpleEn": "NOO-reg",
-        "simpleRu": "НУ́-рег",
+        "ipa": "ˈnoːrə(ɡ)",
+        "simpleEn": "NOH-reg",
+        "simpleRu": "НО́-рег",
         "audioFile": "NOR/audio/noreg-0be2fe.m4a",
         "audioBy": "Computer voice (Microsoft)"
       }
@@ -51,7 +51,7 @@
       "year": 2026,
       "location": "south-east, at the head of the Oslofjord",
       "founded": "c. 1048",
-      "about": "The sagas say King Harald Hardrada founded Oslo around 1048, and it became the capital around 1300. After a fire in 1624, King Christian IV of Denmark-Norway rebuilt the town beside Akershus Fortress and named it Christiania; the old name returned in 1925. Today it is one of Europe's fastest-growing capitals, with the Royal Palace, the parliament and the City Hall, where the Nobel Peace Prize is awarded. Forests and ski trails are a metro ride from the centre. The population figure is for the municipality, not the larger urban area around it.",
+      "about": "The sagas say King Harald Hardrada founded Oslo around 1048, and it became the capital around 1300. After a fire in 1624, King Christian IV of Denmark-Norway rebuilt the town beside Akershus Fortress and named it Christiania; the old name returned in 1925. Today it has the Royal Palace, the parliament and the City Hall, where the Nobel Peace Prize is awarded. Forests and ski trails are a metro ride from the centre. The population figure is for the municipality, not the larger urban area around it.",
       "media": [
         {
           "commons": "File:Oslofjorden - Oslo rådhus og Akershus Festning.jpg",
@@ -83,7 +83,7 @@
       "year": 2026,
       "location": "west coast, among seven mountains",
       "founded": "1070",
-      "about": "Founded by King Olav Kyrre in 1070, Bergen was Norway's capital in the 13th century and its biggest city until the 1830s. For some 400 years German merchants of the Hanseatic League ran its trade in dried fish from the wharf of Bryggen. Set between seven mountains and famous for its rain, it is the gateway to the western fjords and the home port of the Hurtigruten coastal ships. Edvard Grieg was born here.",
+      "about": "Founded by King Olav Kyrre in 1070, Bergen was Norway's capital in the 13th century and its biggest city until the 1830s. For some 400 years German merchants of the Hanseatic League ran its trade in dried fish from the wharf of Bryggen. Set between seven mountains and famous for its rain, it is the southern end of the Hurtigruten coastal route, which runs north to Kirkenes. Edvard Grieg was born here. The population figure is for the urban settlement, not the whole municipality.",
       "media": [
         {
           "commons": "File:00 4400 View over the store Lungegårdsvann - Bergen (Norway).jpg",
@@ -113,7 +113,7 @@
       "year": 2026,
       "location": "central Norway, on the Trondheimsfjord",
       "founded": "997",
-      "about": "Founded in 997 by the Viking king Olav Tryggvason under the name Nidaros, Trondheim was the seat of Norway's kings in the Viking Age. For centuries pilgrims came to the grave of St Olav in Nidaros Cathedral, and new kings are still blessed there. Colourful old warehouses on stilts line the river Nidelva. Today it is a lively student city, home to NTNU, Norway's largest university, and a centre of technology research.",
+      "about": "Founded in 997 by the Viking king Olav Tryggvason under the name Nidaros, Trondheim was the seat of Norway's kings in the Viking Age. For centuries pilgrims came to the grave of St Olav in Nidaros Cathedral, and new kings are still blessed there. Old warehouses line the river Nidelva. Today it is a lively student city, home to NTNU, Norway's largest university, and a centre of technology research. The population figure is for the urban settlement, not the whole municipality.",
       "media": [
         {
           "commons": "File:Overview of Trondheim 2008 03.jpg",
@@ -143,7 +143,7 @@
       "year": 2026,
       "location": "south-west coast, in Rogaland",
       "founded": "c. 1125",
-      "about": "One of Norway's oldest towns, Stavanger grew up around its cathedral, begun around 1125. Herring fishing and canning made it rich, and its tinned sardines were sold around the world. Since oil was found in the North Sea in 1969 it has been Norway's oil capital and the home of the energy company Equinor. Its old town of white wooden houses, and nearby sights such as Preikestolen, draw many visitors. The population figure is for the municipality: Statistics Norway counts Stavanger and neighbouring Sandnes as one urban settlement, of about 244,000.",
+      "about": "One of Norway's oldest towns, Stavanger grew up around its cathedral, begun around 1125. Herring fishing and canning made it grow, and in the 1950s it had more than 50 canneries. Since oil was found in the North Sea in 1969 it has been Norway's oil capital and the home of the energy company Equinor. Its old town of white wooden houses, and nearby sights such as Preikestolen, draw many visitors. The population figure is for the municipality: Statistics Norway counts Stavanger and neighbouring Sandnes as one urban settlement, of about 244,000.",
       "media": [
         {
           "commons": "File:Stavanger Sentrum-Airphoto-modf.jpg",
@@ -178,7 +178,7 @@
   "timeline": [
     {
       "date": "c. 872",
-      "event": "Harald Fairhair unites much of Norway into one kingdom"
+      "event": "By tradition, Harald Fairhair wins the Battle of Hafrsfjord and unites much of Norway into one kingdom"
     },
     {
       "date": "1380–1814",
@@ -191,6 +191,10 @@
     {
       "date": "7 Jun 1905",
       "event": "Parliament ends the union with Sweden; a Danish prince becomes King Haakon VII"
+    },
+    {
+      "date": "1940–1945",
+      "event": "Nazi Germany occupies Norway, from 9 April 1940 to 8 May 1945; 742 Jews deported from Norway are killed in concentration camps"
     }
   ],
   "nationalDay": "17 May (Constitution Day)",
@@ -268,12 +272,12 @@
       "icon": "🐟"
     },
     {
-      "item": "Aluminium & metals",
-      "icon": "🔩"
-    },
-    {
       "item": "Machinery",
       "icon": "⚙️"
+    },
+    {
+      "item": "Aluminium & metals",
+      "icon": "🔩"
     }
   ],
   "economySummary": "One of the world's richest countries, built on North Sea oil and gas, fish and hydropower. Its oil income is saved in the world's largest sovereign wealth fund.",
@@ -299,7 +303,7 @@
   "ethnicGroups": [
     "Norwegians",
     "Immigrants and their children (about 22%; largest groups from Poland, Ukraine and Lithuania)",
-    "Sami and other national minorities"
+    "Sami and other national minorities; from the 1850s to the 1960s state policy worked to replace the Sami and Kven languages and cultures with Norwegian"
   ],
   "nature": {
     "highestPeak": {
@@ -384,7 +388,7 @@
         },
         "years": "1863–1944",
         "knownFor": "Painted The Scream, the best-known image of modern anxiety",
-        "about": "Munch's mother and his favourite sister died of tuberculosis when he was a child, and illness, love, fear and death became the themes of his art. In the 1890s, mostly in Berlin, he worked on 'The Frieze of Life', a series that includes The Scream, Madonna and The Dance of Life. His strong colours and swirling lines made him a founder of Expressionism. He left his works to the city of Oslo, and the MUNCH museum on the harbour opened in 2021.",
+        "about": "Munch's mother and his favourite sister died of tuberculosis when he was a child, and illness, love, fear and death became the themes of his art. In the 1890s, mostly in Berlin, he worked on 'The Frieze of Life', a series that includes The Scream, Madonna and The Dance of Life. His strong colours and swirling lines made him a pioneer of Expressionism. He left his works to the city of Oslo, and the MUNCH museum on the harbour opened in 2021.",
         "portrait": {
           "commons": "File:Edvard Munch - Self-Portrait with Cigarette - NG.M.00470 - National Museum of Art, Architecture and Design.jpg",
           "file": "NOR/edvard-munch-self-portrait-with-cigarette-ng-m-004-74e323.webp",
@@ -424,7 +428,7 @@
           {
             "commons": "File:Edvard Munch - Madonna - Google Art Project.jpg",
             "title": "Madonna",
-            "year": "1894–1895",
+            "year": "1894",
             "file": "NOR/edvard-munch-madonna-google-art-project-84d6e4.webp",
             "thumb": "NOR/edvard-munch-madonna-google-art-project-84d6e4-thumb.webp",
             "width": 728,
@@ -486,7 +490,7 @@
           {
             "commons": "File:Johan Christian Dahl - View of Dresden by Moonlight - NG.M.01243b - National Museum of Art, Architecture and Design.jpg",
             "title": "View of Dresden by Moonlight",
-            "year": 1839,
+            "year": "1838",
             "file": "NOR/johan-christian-dahl-view-of-dresden-by-moonlight--c2fe43.webp",
             "thumb": "NOR/johan-christian-dahl-view-of-dresden-by-moonlight--c2fe43-thumb.webp",
             "width": 960,
@@ -556,7 +560,7 @@
         },
         "years": "1845–1932",
         "knownFor": "Painted quiet, light-filled rooms and country churches",
-        "about": "One of the first Norwegian women to make a career as a painter, Backer studied in Munich and lived in Paris for ten years. Her favourite subject was interiors: rooms and churches where light falls through the windows on quiet figures. Blue Interior (1883) and Christening in Tanum Church (1892) are among the best-loved paintings in Norway's National Museum. Back in Kristiania she ran a painting school for twenty years. Her sister was the composer Agathe Backer Grøndahl.",
+        "about": "One of the first Norwegian women to make a career as a painter, Backer studied in Munich and lived in Paris for ten years. Her favourite subject was interiors: rooms and churches where light falls through the windows on quiet figures. Blue Interior (1883) and Christening in Tanum Church (1892) are among her best-known paintings. Back in Kristiania she ran a painting school for more than twenty years. Her sister was the composer Agathe Backer Grøndahl.",
         "portrait": {
           "commons": "File:Eilif Peterssen - Portrait of the Painter Harriet Backer - NG.M.00824 - National Museum of Art, Architecture and Design.jpg",
           "file": "NOR/eilif-peterssen-portrait-of-the-painter-harriet-ba-2dbcc5.webp",
@@ -752,7 +756,7 @@
         },
         "years": "1843–1907",
         "knownFor": "Wrote the Peer Gynt music and the Piano Concerto in A minor",
-        "about": "Born in Bergen, Grieg studied in Leipzig and found his own voice in Norwegian folk music, with its dances, fiddle tunes and drones. His Piano Concerto in A minor (1868) made him famous across Europe, and his music for Ibsen's Peer Gynt includes 'Morning Mood' and 'In the Hall of the Mountain King'. He wrote 66 Lyric Pieces for piano. He and his wife, the singer Nina Grieg, lived at Troldhaugen near Bergen, now a museum.",
+        "about": "Born in Bergen, Grieg studied in Leipzig and found his own voice in Norwegian folk music, with its songs and dances. His Piano Concerto in A minor (1868) made him famous across Europe, and his music for Ibsen's Peer Gynt includes 'Morning Mood' and 'In the Hall of the Mountain King'. He wrote 66 Lyric Pieces for piano. He and his wife, the singer Nina Grieg, lived at Troldhaugen near Bergen, now a museum.",
         "portrait": {
           "commons": "File:Edvard Grieg (1888) by Elliot and Fry - 02.jpg",
           "file": "NOR/edvard-grieg-1888-by-elliot-and-fry-02-23e2d2.webp",
@@ -832,7 +836,7 @@
         },
         "years": "1847–1907",
         "knownFor": "Celebrated pianist who wrote hundreds of songs and piano pieces",
-        "about": "A pupil of Hans von Bülow and Franz Liszt, Backer Grøndahl made her debut in 1868 playing Beethoven under Grieg's baton and became one of the most admired pianists of her time; George Bernard Shaw called her one of the century's great piano artists. She wrote about 400 pieces, mostly songs and piano music in a lyrical Romantic style, and was also a sought-after teacher. Her sister was the painter Harriet Backer.",
+        "about": "A pupil of Hans von Bülow and Franz Liszt, Backer Grøndahl made her debut in 1868 playing Beethoven under Grieg's baton and became one of the most admired pianists of her time; George Bernard Shaw called her one of the century's great piano artists. She wrote about 400 pieces, mostly songs and piano music, and was also a sought-after teacher. Her sister was the painter Harriet Backer.",
         "portrait": {
           "commons": "File:Agathe Backer Grøndahl.jpg",
           "file": "NOR/agathe-backer-gr-ndahl-69aaa7.webp",
@@ -871,8 +875,8 @@
           "audioBy": "Computer voice (Microsoft)"
         },
         "years": "c. 995–1030",
-        "knownFor": "Viking king who made Norway Christian; its patron saint",
-        "about": "Olav Haraldsson fought as a Viking in England and France before returning home in 1015 to win the Norwegian throne. As king he enforced Christianity across the country and gave it its first church laws. Driven out by Cnut the Great of Denmark, he came back with an army and fell at the Battle of Stiklestad in 1030. Within a year he was declared a saint, and his grave in Nidaros (Trondheim) became the north's great pilgrimage site. His day, Olsok, is 29 July.",
+        "knownFor": "Viking king credited with making Norway Christian; its patron saint",
+        "about": "Olav Haraldsson fought as a Viking in England and France before returning home in 1015 to win the Norwegian throne. As king he enforced Christianity across the country and is by tradition credited with its first church laws. Driven out by Cnut the Great of Denmark, he came back with an army and fell at the Battle of Stiklestad in 1030. Within a year he was declared a saint, and his grave in Nidaros (Trondheim) became the north's great pilgrimage site. His day, Olsok, is 29 July.",
         "portrait": {
           "commons": "File:Olof Overselo.jpg",
           "file": "NOR/olof-overselo-5e5f6f.webp",
@@ -1035,7 +1039,7 @@
         },
         "years": "1913–2003",
         "knownFor": "Directed Nine Lives, often called the best Norwegian film ever made",
-        "about": "A journalist and newspaper columnist, Skouen became the leading Norwegian film director of the post-war years. Nine Lives (1957) tells the true story of a resistance fighter's escape across the frozen mountains of northern Norway to Sweden in 1943. It was nominated for an Oscar, and in 2005 critics voted it the greatest Norwegian film ever made. His other films include Boys from the Streets (1949) and An-Magritt (1969), starring Liv Ullmann.",
+        "about": "A journalist and newspaper columnist, Skouen became one of the most important directors in Norwegian film. Nine Lives (1957) tells the true story of a resistance fighter's escape across the frozen mountains of northern Norway to Sweden in 1943. It was nominated for an Oscar, and in 2005 critics voted it the greatest Norwegian film ever made. His other films include Boys from the Streets (1949) and An-Magritt (1969), starring Liv Ullmann.",
         "portrait": {
           "commons": "File:Arne Skouen.jpg",
           "file": "NOR/arne-skouen-b08bfa.webp",
@@ -1078,8 +1082,8 @@
       },
       "type": "water",
       "natural": true,
-      "lat": 62.1044,
-      "lon": 7.0806,
+      "lat": 62.1031443,
+      "lon": 7.0988588,
       "location": "in Sunnmøre, western Norway, inland from Ålesund",
       "about": "A narrow arm of the sea winding between cliffs more than 1,000 m high, with waterfalls such as the Seven Sisters tumbling straight into the water. Abandoned farms cling to ledges along its sides. Together with the Nærøyfjord, a branch of the Sognefjord, it was listed by UNESCO in 2005 as the classic example of a West Norwegian fjord. Ferries and cruise ships sail it in summer, and the hairpin Eagle Road climbs out of Geiranger village.",
       "built": null,
@@ -1118,7 +1122,7 @@
       "lat": 58.9867,
       "lon": 6.1875,
       "location": "above the Lysefjord, about 25 km east of Stavanger",
-      "about": "A flat-topped cliff that drops sheer into the Lysefjord. Its platform, about 25 by 25 metres, was shaped when frost split the rock along cracks at the end of the Ice Age. A path of about 4 km climbs through woods and over bare rock to the top, and it is one of Norway's most popular hikes. There is no railing at the edge.",
+      "about": "A flat-topped cliff that drops sheer into the Lysefjord. Its platform, about 25 by 25 metres, was shaped when frost split the rock along cracks at the end of the Ice Age. A path of about 4 km climbs through woods and bogs and up stone steps to the top, and it is one of Norway's most popular hikes. There is no railing at the edge.",
       "built": null,
       "builtBy": null,
       "keyFact": "604 m above the fjord",
@@ -1152,10 +1156,10 @@
       },
       "type": "nature",
       "natural": true,
-      "lat": 67.9323,
-      "lon": 13.0886,
+      "lat": 68.3333,
+      "lon": 14.6667,
       "location": "off the coast of Nordland, north of the Arctic Circle",
-      "about": "A chain of mountainous islands where jagged peaks rise straight out of the sea, above white beaches and red fishermen's cabins. Every winter cod come here from the Barents Sea to spawn, and for a thousand years the fish have been dried on wooden racks in the open air as stockfish. The Gulf Stream keeps the climate surprisingly mild for so far north. Villages such as Reine and Henningsvær are among Norway's most photographed views.",
+      "about": "A chain of mountainous islands where jagged peaks rise straight out of the sea, above beaches and fishermen's cabins. Every winter cod come here from the Barents Sea to spawn, and for a thousand years the fish have been dried on wooden racks in the open air as stockfish. The Gulf Stream keeps the climate surprisingly mild for so far north. Fishing villages such as Reine and Henningsvær draw many visitors.",
       "built": null,
       "builtBy": null,
       "keyFact": "about 1,200 km² of islands",
@@ -1192,7 +1196,7 @@
       "lat": 60.3975,
       "lon": 5.3233,
       "location": "on the east side of Bergen's harbour",
-      "about": "Bryggen, 'the Wharf', is the row of tall wooden warehouses with pointed gables along Bergen's harbour. From the 14th to the 18th century German merchants of the Hanseatic League ran their trade from here, shipping dried cod from northern Norway to the rest of Europe. Fire destroyed the buildings many times, and each time they were rebuilt in the old way; most of the 62 still standing date from after the fire of 1702.",
+      "about": "Bryggen, 'the Wharf', is the row of tall wooden warehouses with pointed gables along Bergen's harbour. From the 14th to the 18th century German merchants of the Hanseatic League ran their trade from here, shipping dried cod from northern Norway to the rest of Europe. Fire destroyed the buildings many times, and each time they were rebuilt in the old way; most of the roughly 60 still standing date from after the fire of 1702.",
       "built": "from the 1100s; mostly rebuilt after 1702",
       "builtBy": "Bergen merchants and the German Hanseatic traders",
       "keyFact": null,
@@ -1229,7 +1233,7 @@
       "lat": 71.1725,
       "lon": 25.7844,
       "location": "on the island of Magerøya, in Finnmark, far northern Norway",
-      "about": "A dark cliff rising from the Barents Sea, often called the northernmost point of Europe. In summer the midnight sun stays above the horizon here from mid-May to the end of July. The English sea captain Richard Chancellor gave it its name in 1553. Strictly, the low headland of Knivskjellodden next to it reaches a little further north, and the mainland's northernmost point is Cape Nordkinn, further east.",
+      "about": "A dark cliff rising from the Barents Sea, often called the northernmost point of Europe. In summer the midnight sun stays above the horizon here from mid-May to the end of July. The English sea captain Stephen Borough gave it its name in 1553 while looking for the Northeast Passage. Strictly, the low headland of Knivskjellodden next to it reaches a little further north, and the mainland's northernmost point is Cape Nordkinn, further east.",
       "built": null,
       "builtBy": null,
       "keyFact": "307 m high cliff at 71°10′ N",
@@ -1266,7 +1270,7 @@
       "lat": 63.4269,
       "lon": 10.3969,
       "location": "in the centre of Trondheim",
-      "about": "Scandinavia's largest medieval building and the northernmost medieval cathedral in the world, built over the grave of St Olav, the king who made Norway Christian. For centuries it was the goal of pilgrims from all over northern Europe, and Norway's kings are still blessed here. Fires left it partly in ruins; a long restoration began in 1869 and was declared finished in 2001. Its west front is covered with stone statues of saints and kings.",
+      "about": "One of the largest medieval churches in the Nordic countries and the northernmost medieval cathedral in the world, built over the grave of St Olav, the king credited with making Norway Christian. For centuries it was the goal of pilgrims from all over northern Europe, and Norway's kings are still blessed here. Fires left it partly in ruins; a long restoration began in 1869 and was declared finished in 2001. Its west front is covered with stone statues of saints and kings.",
       "built": "c. 1070–1300; restored 1869–2001",
       "builtBy": "the medieval Church, over the grave of St Olav",
       "keyFact": null,
@@ -1303,7 +1307,7 @@
       "lat": 61.0472,
       "lon": 7.8122,
       "location": "in Lærdal, on the old road between Oslo and Bergen",
-      "about": "The best preserved of Norway's 28 surviving medieval stave churches, built entirely of wood around 1180 and hardly changed since. Its tiered roofs, covered with wooden shingles, rise like a pagoda, and dragon heads on the gables recall Viking ships. Inside it is dark and bare, lit only by a few small openings high in the walls. Stave churches take their name from the tall corner posts, or staves, that carry the building.",
+      "about": "The best preserved of Norway's 28 surviving medieval stave churches, built of wood around 1180. Its tiered roofs, covered with wooden shingles, rise one above another, and dragon heads on the gables recall Viking ships. Inside it is dark and bare, lit only by a few small openings high in the walls. Stave churches take their name from the tall corner posts, or staves, that carry the building.",
       "built": "c. 1180",
       "builtBy": "unknown medieval carpenters",
       "keyFact": null,
@@ -1340,8 +1344,8 @@
       "lat": 59.9277,
       "lon": 10.6989,
       "location": "in Frogner Park, west Oslo",
-      "about": "More than 200 sculptures in bronze, granite and iron by Gustav Vigeland, showing people of every age, from babies to the very old, laughing, fighting, embracing and grieving. The centrepiece is the Monolith, a 14-metre column carved from a single block of granite with 121 figures climbing over one another. The little bronze 'Angry Boy' stamping his foot is the park's favourite. It is open day and night, free of charge.",
-      "built": "mostly 1939–1949",
+      "about": "More than 200 sculptures in bronze, granite and iron by Gustav Vigeland, showing people of every age, from babies to the very old, laughing, fighting, embracing and grieving. The centrepiece is the Monolith, a 14-metre column carved from a single block of granite with 121 figures climbing over one another. The little bronze 'Angry Boy' stamping his foot is one of the park's most popular figures. It is open day and night, free of charge.",
+      "built": "mostly 1940–1949",
       "builtBy": "Gustav Vigeland",
       "keyFact": null,
       "unesco": {
@@ -1374,8 +1378,8 @@
       },
       "type": "mountain",
       "natural": true,
-      "lat": 60.1242,
-      "lon": 6.74,
+      "lat": 60.13318,
+      "lon": 6.75472,
       "location": "above Lake Ringedalsvatnet, near Odda in Hardanger",
       "about": "The 'Troll's Tongue' is a narrow ledge of rock that juts straight out from a mountainside high above a lake. Reaching it takes a long, hard hike of about 27 km there and back, usually 10 to 12 hours. Photos of people standing on its tip, shared online, made it one of Norway's most famous sights in the 2010s. The hike is only safe without a guide from about June to September.",
       "built": null,
@@ -1404,8 +1408,8 @@
       "name": "Oslo Opera House",
       "native": {
         "text": "Operahuset",
-        "simpleEn": "oo-PAY-rah-hoo-seh",
-        "simpleRu": "у-ПЕ́-ра-хю-се",
+        "simpleEn": "OO-peh-rah-hoo-seh",
+        "simpleRu": "У́-пе-ра-хю-се",
         "audio": "NOR/audio/operahuset-b36618.m4a",
         "audioBy": "Computer voice (Microsoft)"
       },
@@ -1414,7 +1418,7 @@
       "lat": 59.9069,
       "lon": 10.7536,
       "location": "on the waterfront of central Oslo",
-      "about": "Home of the Norwegian National Opera and Ballet, the building rises from the Oslofjord like a glacier of white marble and granite. Its sloping roof is open to everyone: people walk up it to look out over the city and the fjord, or sit there in the sun. Designed by the Oslo architects Snøhetta, it opened in 2008 and won the European Union's top architecture prize, the Mies van der Rohe Award, in 2009.",
+      "about": "Home of the Norwegian National Opera and Ballet, the building rises from the Oslofjord like an iceberg of white marble and granite. Its sloping roof is open to everyone: people walk up it to look out over the city and the fjord, or sit there in the sun. Designed by the Oslo architects Snøhetta, it opened in 2008 and won the European Union's top architecture prize, the Mies van der Rohe Award, in 2009.",
       "built": "2003–2008",
       "builtBy": "Snøhetta (architects)",
       "keyFact": null,
@@ -1470,17 +1474,7 @@
         "audioBy": "Computer voice (Microsoft)"
       },
       "about": "Large, flattened meatballs in a thick brown gravy, eaten with boiled potatoes, mashed peas and lingonberry jam: everyday home cooking.",
-      "image": {
-        "commons": "File:Traditional Kjøttkaker.jpg",
-        "file": "NOR/traditional-kj-ttkaker-1af6b9.webp",
-        "thumb": "NOR/traditional-kj-ttkaker-1af6b9-thumb.webp",
-        "width": 960,
-        "height": 640,
-        "license": "CC BY 2.0",
-        "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
-        "author": "Edward Russell",
-        "source": "https://commons.wikimedia.org/wiki/File:Traditional_Kj%C3%B8ttkaker.jpg"
-      }
+      "image": null
     },
     {
       "name": "Lutefisk",
@@ -1491,7 +1485,7 @@
         "audio": "NOR/audio/lutefisk-fccbe8.m4a",
         "audioBy": "Computer voice (Microsoft)"
       },
-      "about": "Dried cod soaked in lye until it turns soft and jelly-like, then served at Christmas with bacon, mashed peas and potatoes. People either love it or hate it.",
+      "about": "Dried cod soaked in lye until it turns soft and jelly-like, then served at Christmas with bacon, mashed peas and potatoes.",
       "image": {
         "commons": "File:Lutefisk.jpg",
         "file": "NOR/lutefisk-cb2255.webp",
@@ -1505,13 +1499,15 @@
     }
   ],
   "extras": {
-    "sport": "Cross-country skiing: Norway has won more Winter Olympic medals than any other country. Football is the most popular team sport.",
-    "contribution": "The aerosol spray can, patented by the engineer Erik Rotheim in 1927, and the cheese slicer, patented by Thor Bjørklund in 1925"
+    "sport": "Cross-country skiing: Norway has won more Winter Olympic medals than any other present-day country (East and West Germany added to Germany give more). Football is the most popular team sport.",
+    "contribution": "The aerosol spray can, for which the engineer Erik Rotheim applied for a patent in 1926, and the cheese slicer, patented by Thor Bjørklund in 1925"
   },
   "recent": {
     "asOf": "December 2026",
     "items": [
-      "2026: Norway topped the Winter Olympics medal table again."
+      "February 2026: Norway topped the Winter Olympics medal table again, with 18 gold medals and 41 in all, both records for one Winter Games.",
+      "July 2026: the men's football team reached the World Cup quarter-finals for the first time and lost 2–1 to England after extra time.",
+      "28 August 2026: King Harald V died aged 89. His son became King Haakon VIII and took the oath to the Constitution on 1 September."
     ]
   },
   "mapBounds": [
