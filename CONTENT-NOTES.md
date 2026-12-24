@@ -34,6 +34,8 @@ Dated; check each item on or soon after its date, update the files, then delete 
 - **Ongoing:** any election date in Burkina Faso (BFA). Final result of Guinea's Senate vote (GIN). Guinea-Bissau's elections, set for 26 November 2028 (GNB). Mauritania's national dialogue and the question of a third term (MRT).
 - **31 December 2026:** Niger's deadline for the Mahamid Arabs to leave (NER). **January 2027:** Commons' decision on Ouattara's portrait (gov/CIV.json); Barrow's swearing-in (GMB).
 - **Ongoing:** Thiam's appeal (CIV). Jewel Howard-Taylor's trial, and Liberia's war crimes court, planned for November 2027 (LBR). Sierra Leone's Supreme Court on the change of the constitution (SLE). The Gambia's Supreme Court on the ban on genital cutting, and town figures from the 2024 census (GMB).
+- **13 January 2027:** the opposition's day of action (TGO). **7 February 2027:** elections to parliament and the councils (CMR). **13 March 2027:** end of the state of emergency in the Savanes region (TGO). **25 March 2027:** verdict in the Bolloré trial (TGO). **August 2027:** general election (AGO).
+- **Ongoing:** first results of Cameroon's 2026 census, the vacant vice-presidency and the new cabinet (CMR). The toll of the Bargny boat, the debt talks and a possible dissolution of parliament (SEN). Commons' decision on the 1970 photo (TGO).
 - **5–9 February 2027:** Myanmar's peace conference; also Aung San Suu Kyi's house arrest and what follows the World Court's ruling of 19 November 2026 (MMR recent block).
 - **Ongoing:** the Iran war in the Gulf: strikes, the truce, shipping through Hormuz, gas and oil exports (BHR, KWT, OMN, QAT recent blocks); the appeals of the 64 people sentenced to life in Bahrain; revoked citizenships in Kuwait.
 - **2027:** Timor-Leste's presidential election (gov/TLS.json); Yemen: confirm the prime minister in a dated news page (gov/YEM.json).
@@ -309,6 +311,16 @@ The owner asked (23 Dec 2026) for the remaining audits, the tracing of the 63 ea
 - **Favourite sport:** wrestling, not football, in Niger and The Gambia.
 - **Stress left unmarked** for 11 names in Liberia, 14 in Sierra Leone, 17 in The Gambia and 18 in Niger: tone languages, or no dictionary gives it.
 - **Hard facts added:** the conquest and forced labour, secret trials, the killings at Guébié and Duékoué, child labour in cocoa (Ivory Coast); the settlers' deaths, no vote for the indigenous majority until 1951, forced labour of 1930, executions of 1980, the evictions for Firestone (Liberia); the empires' slave trade, forced labour, slavery by descent, genital cutting, rapes at Moura (Mali); the massacres of 1899, the executions of 1917, Tchintabaraden, slavery, uranium waste (Niger); the Hut Tax War's burnt villages and hangings, the dead of August 2022, genital cutting (Sierra Leone); the slave trade, the dead of 1981 and 2000, the murdered migrants of 2005, the false HIV cure, the children killed by cough syrup (The Gambia).
+
+### Audit batch 28 (Angola, Cameroon, Senegal, Togo; highest points in Benin, Liberia and Sierra Leone)
+- **Togo, highest point:** Mount Atilakoutsè, 991.7 m (GPS survey of December 2021, published in 2025). It replaces Mont Agou, which three older military surveys had put higher.
+- **Benin, highest point:** Kotopounga, 669 m (GPS survey of 24 January 2026, agrees with satellite data). It replaces Mount Sokbaro, 658 m.
+- **Sierra Leone and Liberia:** the same surveyors measured Bintumani at 1,942.4 m and Mount Wuteve at 1,448.5 m in January 2026; both are in the notes. Uzbekistan stays Khazret Sultan (Alpomish rests on hand-level sights) and Saudi Arabia stays Jabal Sawda (owner's decision).
+- **Togo, the President's portrait** is removed: the photo of 1970 probably shows a brother of Jean-Lucien Savi de Tové (deletion request on Commons, September 2026).
+- **Angola's highest peak** is now spelt Morro do Moco, as on the English and Portuguese pages.
+- **Names used in French** are stressed on the last syllable (Cameroon, Senegal, Togo), as decided for the Ivory Coast. The stress is left unmarked for 10 names in Togo, 4 in Senegal, 3 in Angola and 2 in Cameroon.
+- **Copyright remarks** ("his work is under copyright, so none is shown here") are gone from Cameroon, Senegal and Togo's banknotes.
+- **Hard facts added:** the size of the slave trade, forced labour until 1962, the killings of 1961, the Halloween massacre of 1992, landmines, corruption and poverty (Angola); the slave trade, German forced labour, the war of 1955–1971, the executions of 1984, Lake Nyos, a million displaced, a writer's plagiarism conviction, the report for WWF on the Baka (Cameroon); the Thiaroye shootings of 1944, the dead of 2021–2024, the ferry Joola, forced begging of children, deaths on the sea route (Senegal); German forced labour and flogging, the dead of 1991, 1993 and 2017–2018, the constitution changed without a referendum (Togo).
 
 ## Finland (Phase 2 sample)
 
@@ -2937,6 +2949,8 @@ Owner's rule: recent news (sport results, single events, anything from 2025 on) 
 
 ### Angola (AGO)
 
+*Written before the audit of 24 Dec 2026. Where it differs from "Audit batch 28" or the source log, those are right.*
+
 - **Census and population.** The 2024 census (reference date 19 September 2024) gave 36,604,681 people; final results were presented on 20 November 2025 (INE report, which also has religion, mother tongue and ethnic-group tables used in the file). Area 1,246,700 km² is the usual national and UN figure, not re-checked against an INE page.
 - **City figures, one method.** Every figure is the urban population of the municipality (or, for Luanda, of the province) in the 2024 census, as tabulated by citypopulation.de from INE tables: Luanda 8,642,051; Lubango 805,272; Huambo 736,220; Uíge 636,253. citypopulation's own "cities" page shows different numbers for some towns (Cabinda 722,993 and Saurimo 589,792, Huambo 710,000 marked as an estimate) that do not match the municipality tables, so they were not used. The INE's own urban/rural tables per municipality should be checked by the lead if possible. **Changed in audit batch 7:** Cabinda (722,993, the sum of Cabinda, Liambo and Ngoio, split in 2024) is third, not Uíge.
 - **Luanda.** Luanda province was reduced in 2024 (Icolo e Bengo became a separate province); its 16 municipalities (Kilamba Kiaxi, Cacuaco, Viana, Cazenga, Belas, Talatona, Maianga…) are all treated as the capital. Zango (636,522) and Sequele (352,283) in Icolo e Bengo are suburbs of Luanda and skipped under the suburb rule. Cabinda (urban population of the municipality 573,274) and Cuito (485,148) are next in size but smaller than the three chosen.
@@ -2958,6 +2972,8 @@ Owner's rule: recent news (sport results, single events, anything from 2025 on) 
 - **Possible issue in `capitals.json`.** None; Luanda coordinates in the file are slightly different (-8.8383, 13.2344, the city centre) from capitals.json (-8.815, 13.23).
 
 ### Cameroon (CMR)
+
+*Written before the audit of 24 Dec 2026. Where it differs from "Audit batch 28" or the source log, those are right.*
 
 - **City figures.** Cameroon's last census was in 2005 (BUCREP / INS). One method for all four cities: the 2005 census count (Yaoundé 1,817,524; Douala 1,906,962; Bamenda 269,530; Bafoussam 239,287), via citypopulation.de. They are 21 years old and the Anglophone war has moved people out of Bamenda, so real figures differ a lot. citypopulation.de shows 2025 projections of about 3.8 million each for Douala and Yaoundé, and Wikidata has 480,000 (2024) for Bafoussam; both were left out as unsourced estimates. Garoua (235,996 in 2005) is only just behind Bafoussam. No suburbs skipped (Douala and Yaoundé have none of the 'neighbouring town' kind in the top list). A new census (RGPH-4) was reported to have begun in April 2026 by a single secondary source; not confirmed, so the re-check is worth doing.
 - **Population and area.** 29,879,337 is the UN WPP 2024 figure for mid-2025. Area 475,650 km² is the commonly used official figure; the CIA Factbook archive gives 475,440 km² and Worldometer 472,710 km² of land.
@@ -3221,6 +3237,8 @@ Owner's rule: recent news (sport results, single events, anything from 2025 on) 
 
 ### Togo (TGO)
 
+*Written before the audit of 24 Dec 2026. Where it differs from "Audit batch 28" or the source log, those are right.*
+
 #### Togo (TGO)
 
 - **City figures:** Lomé 2,188,376 is INSEED's 2022 census count for "Grand Lomé" (Golfe 1,305,681 + Agoè-Nyivé 882,695 prefectures), the only urban figure in INSEED's leaflet. The others (Kara 158,090, Dapaong 117,675, Sokodé 115,442; then Atakpamé 98,193, Kpalimé 87,478, Tsévié 76,861) are the 2022 city figures as listed on citypopulation.de, attributed there to the census; the INSEED leaflet itself shows only a bubble map for towns, so they were not checked against an INSEED table. Dapaong above Sokodé is a surprise (Sokodé was long the second city); the gap is 2,233. All three are regional capitals. Tsévié (76,861, a commuter town near Lomé) would be a suburb-rule case but is not in the top three anyway.
@@ -3369,6 +3387,8 @@ Owner's rule: recent news (sport results, single events, anything from 2025 on) 
 - **Map:** no `mapBounds` needed.
 
 ### Senegal (SEN)
+
+*Written before the audit of 24 Dec 2026. Where it differs from "Audit batch 28" or the source log, those are right.*
 
 - **Cities, one method (ANSD RGPH-5, census of 18 August 2023, via citypopulation.de, which republishes the ANSD tables).** Dakar 1,278,469 is the Dakar *department* (= the city of Dakar, 19 communes d'arrondissement); the whole Dakar region is 4,004,427. Touba 1,120,824 (commune of Touba Mosquée), Thiès 391,253, Kaolack 298,904. I could not open the ANSD's own commune tables, so the three city figures come from the aggregator and should be checked against the ANSD regional reports (Diourbel, Thiès, Kaolack, April 2026) if the lead wants a second source.
 - **Suburbs skipped (owner's rule).** Pikine (764,597 as a department), Guédiawaye (372,708), Keur Massar (770,314) and Rufisque (295,459 for the town) are part of Dakar's continuous urban area and are departments, not regions. Rufisque would have been 5th anyway (after Kaolack, before Mbour 284,189). Mbour (284,189) and Saint-Louis (254,171) fall just outside the top three.
@@ -5149,6 +5169,24 @@ Tracing of countries that had an error check before the rule "no source, no clai
 - **Niger:** Mdou Moctar's birth (1984, 1985 or 1986); Zinder as capital of Damagaram from 1736 or 1812; the highest peak 2,022 m (its own article says 2,002 m); the new anthem adopted on 22 or 23 June 2023. One page still calls the Benin border closed in December 2026; the newest news report read is of June.
 - **Sierra Leone:** Sorious Samura's birth (1963 or 1964) and Aminatta Forna's (1964 or 1965); the area 71,740 km² (others: 71,620 to 73,252); the Rokel about 400 km (FAO: under 300); Bintumani 1,948 or 1,945 m; Lake Mape is a coastal lagoon, Lake Sonfon the largest inland lake. Koidu's stress comes only from Russian Wikipedia. No picture of Gola.
 - **The Gambia:** "5,000 to 6,000 people a year" shipped as slaves rests on one local history page; Banjul is stressed on the first syllable (American dictionaries) or the second (British, Russian); the hill Sare Firasu lies on the border, and maps differ on the side. The picture of benachin shows Senegalese thieboudienne.
+- **UNESCO's own pages** refused access, so World Heritage status comes from Wikipedia's lists.
+
+## Audit batch 28: Angola, Cameroon, Senegal and Togo (24 Dec 2026)
+
+Tracing of countries that had an error check before the rule "no source, no claim". All four now have a complete source log and are off the backlog list.
+
+| Country | Errors | No source (removed or reworded) | Outdated | Rule breaks | Doubtful |
+|---|---|---|---|---|---|
+| Angola | 8 | 43 | 0 | 3 | 4 |
+| Cameroon | 32 | 39 | 1 | 4 | 1 |
+| Senegal | 35 | 26 | 2 | 0 | 0 |
+| Togo | 42 | 33 | 4 | 3 | 4 |
+
+### Doubts, where sources disagree
+- **Angola:** the dead after the coup attempt of 1977 (2,000 to 70,000, Wikipedia only); when the ribbon of the coat of arms changed (1990 or 1992); the start of the fort in Luanda (1575 or 1576); the president's Russian name (Лоуренсу or Лоренсу). "30,000 dead" in Cabinda is marked as unsourced on Wikipedia and was not used. Mbanza Kongo as the only World Heritage Site rests on a list "as of 2023".
+- **Cameroon:** the Prime Minister's Russian name (the article in Russian Wikipedia: Нгют; its list of leaders: Нгуте) and the sound of Ngute; the founding of Yaoundé (1887, 1888 or 1889); the Sanaga's length (918, 603 or 1,067.5 km); the dead of April 1984 (71 to about 1,000). The International Crisis Group's figure comes from a Canadian government page that quotes it.
+- **Senegal:** how many people were shipped from Gorée; the tower of the Touba mosque (87 or 96 m); the Lac de Guiers (170 to 300 km²); the highest point (581, 638 or 642 m); the monument in Dakar (50 or 52 m); the dead of Thiaroye (35 to 400). Census figures come from citypopulation.de, because the statistics office's own site did not open. The Prime Minister's portrait is marked "licence review needed" on Commons.
+- **Togo:** the Mono's length (400, 467 or 530 km); Lake Togo (46 or 64 km²); the stress of Sokodé and Aného; birth years of Kpomassie and Efoui; the year of Les Oubliées.
 - **UNESCO's own pages** refused access, so World Heritage status comes from Wikipedia's lists.
 
 ## City lists under the suburb rule (20 Dec 2026)

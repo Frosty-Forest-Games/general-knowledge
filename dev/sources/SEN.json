@@ -1,0 +1,4459 @@
+[
+ {
+  "paths": [
+   "names.en",
+   "names.official",
+   "official:en"
+  ],
+  "says": "Senegal, officially the Republic of Senegal",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Senegal"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "names.ru",
+   "official:ru"
+  ],
+  "says": "Сенегал, полная официальная форма Республика Сенегал",
+  "sources": [
+   "https://ru.wikipedia.org/wiki/Сенегал"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "names.native.0.language",
+   "names.native.0.script",
+   "names.native.0.latin",
+   "official:native.0.text"
+  ],
+  "says": "Sénégal; République du Sénégal; French is the official language",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Senegal",
+   "https://fr.wikipedia.org/wiki/Sénégal"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "names.native.0.ipa",
+   "names.native.0.simpleEn",
+   "names.native.0.simpleRu",
+   "official:native.0.simpleEn",
+   "official:native.0.simpleRu"
+  ],
+  "says": "French [seneˈgal], République du Sénégal [ʁe.py.bˈlik dy seneˈgal]",
+  "rule": "In French the stress falls on the last full syllable of a word or phrase.",
+  "sources": [
+   "https://ru.wikipedia.org/wiki/Сенегал",
+   "https://fr.wiktionary.org/wiki/Sénégal",
+   "https://en.wikipedia.org/wiki/French_phonology"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "names.native.1.language",
+   "names.native.1.script",
+   "names.native.1.latin",
+   "official:native.1.text"
+  ],
+  "says": "Wolof: Senegaal; Réewum Senegaal",
+  "sources": [
+   "https://wo.wikipedia.org/wiki/Senegaal",
+   "https://fr.wikipedia.org/wiki/Sénégal"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "names.native.1.simpleEn",
+   "names.native.1.simpleRu",
+   "official:native.1.simpleEn",
+   "official:native.1.simpleRu"
+  ],
+  "says": "Spelling Senegaal, Réewum Senegaal; Wolof stresses the first syllable",
+  "rule": "Wolof puts the main stress on the first syllable of a word; on the second only when that one has a long vowel and the first does not.",
+  "sources": [
+   "https://zenodo.org/records/3731718/files/WPCPL_15_Bell.pdf",
+   "https://en.wikipedia.org/wiki/Wolof_language",
+   "https://wo.wikipedia.org/wiki/Senegaal"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "hook"
+  ],
+  "covers": "The westernmost country of mainland Africa: Wolof 'teranga' hospitality, the Mouride pilgrimage city of Touba, the old slave-trade island of Gorée, and changes of president at the ballot box in 2000, 2012 and 2024",
+  "says": "Senegal is the westernmost country of the African mainland; teranga is a Wolof word usually translated as hospitality; Touba is the holy city and pilgrimage place of the Mourides; Gorée was a slave-trading island; power changed hands by election in 2000, 2012 and 2024",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Senegal",
+   "https://radarafrica.com/discover/senegal-land-of-teranga/",
+   "https://en.wikipedia.org/wiki/Magal_of_Touba",
+   "https://en.wikipedia.org/wiki/Gorée",
+   "https://en.wikipedia.org/wiki/Bassirou_Diomaye_Faye"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "capitals.0.name",
+   "capitals.0.native.text"
+  ],
+  "says": "Dakar; Wolof Ndakaaru",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Dakar",
+   "https://wo.wikipedia.org/wiki/Senegaal"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "capitals.0.native.simpleEn",
+   "capitals.0.native.simpleRu"
+  ],
+  "says": "Spelling Ndakaaru: the second syllable has the only long vowel, so it takes the stress",
+  "rule": "Wolof puts the main stress on the first syllable of a word; on the second only when that one has a long vowel and the first does not.",
+  "sources": [
+   "https://zenodo.org/records/3731718/files/WPCPL_15_Bell.pdf",
+   "https://en.wikipedia.org/wiki/Wolof_language",
+   "https://wo.wikipedia.org/wiki/Senegaal"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "capitals.0.lat",
+   "capitals.0.lon"
+  ],
+  "says": "Dakar 14.67256, -17.432",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q3718"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "capitals.0.population",
+   "capitals.0.year"
+  ],
+  "says": "Dakar department: 1,278,469 at the 2023 census",
+  "sources": [
+   "https://www.citypopulation.de/en/senegal/admin/",
+   "https://en.wikipedia.org/wiki/Dakar"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "capitals.0.location"
+  ],
+  "covers": "at the tip of the Cap-Vert peninsula, the westernmost point of mainland Africa, on the Atlantic coast",
+  "says": "Dakar lies on the Cap-Vert peninsula, the westernmost point of mainland Africa, on the Atlantic",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Dakar"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "capitals.0.about"
+  ],
+  "covers": "Dakar is the political, business and cultural centre.",
+  "says": "Capital and largest city; centre of government, business and culture",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Dakar"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "capitals.0.about"
+  ],
+  "covers": "The French made it the capital of French West Africa in 1902, and it became Senegal's capital at independence in 1960.",
+  "says": "Capital of French West Africa from 1902; capital of Senegal after independence in 1960",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Dakar"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "capitals.0.about"
+  ],
+  "covers": "It has the country's main port, the IFAN museum of African arts and the ferry to Gorée Island.",
+  "says": "The port of Dakar is the largest in the country; the Théodore Monod museum of African art belongs to IFAN; the Gorée ferry leaves from Dakar",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Dakar",
+   "https://fr.wikipedia.org/wiki/Dakar",
+   "https://goree-island.org/"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "capitals.0.about"
+  ],
+  "covers": "The African Renaissance Monument stands on a hill above it.",
+  "says": "The monument stands on one of the hills called Mamelles outside Dakar",
+  "sources": [
+   "https://en.wikipedia.org/wiki/African_Renaissance_Monument"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "capitals.0.about"
+  ],
+  "covers": "The new Blaise Diagne airport lies about 45 km to the east.",
+  "says": "Blaise Diagne International Airport is 43 km east of the centre and opened on 7 December 2017",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Dakar",
+   "https://en.wikipedia.org/wiki/Blaise_Diagne_International_Airport"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "capitals.0.about"
+  ],
+  "covers": "The figure is the 2023 census count for the Dakar department, which is the city itself (19 districts).",
+  "says": "Dakar department 1,278,469 at the 2023 census; the city is divided into 19 communes d’arrondissement",
+  "sources": [
+   "https://www.citypopulation.de/en/senegal/admin/",
+   "https://en.wikipedia.org/wiki/Dakar"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "capitals.0.about"
+  ],
+  "covers": "The wider Dakar region, with Pikine, Guédiawaye, Keur Massar and Rufisque, had 4,004,427 people.",
+  "says": "Dakar region: 4,004,427 at the 2023 census; it includes the Pikine, Guédiawaye, Keur Massar and Rufisque departments",
+  "sources": [
+   "https://www.citypopulation.de/en/senegal/admin/"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "capitals.0.founded"
+  ],
+  "says": "The French set up a post at Dakar in 1857",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Dakar"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "largestCities.0.name",
+   "largestCities.0.native.text"
+  ],
+  "says": "Touba, in Wolof Tuubaa",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Touba",
+   "https://wo.wikipedia.org/wiki/Tuubaa"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "largestCities.0.native.simpleEn",
+   "largestCities.0.native.simpleRu"
+  ],
+  "says": "Spelling Tuubaa; first syllable stressed",
+  "rule": "Wolof puts the main stress on the first syllable of a word; on the second only when that one has a long vowel and the first does not.",
+  "sources": [
+   "https://zenodo.org/records/3731718/files/WPCPL_15_Bell.pdf",
+   "https://en.wikipedia.org/wiki/Wolof_language",
+   "https://en.wikipedia.org/wiki/Touba"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "largestCities.0.lat",
+   "largestCities.0.lon"
+  ],
+  "says": "Touba 14.86654, -15.89943",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q657072"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "largestCities.0.population",
+   "largestCities.0.year"
+  ],
+  "says": "Touba (Touba Mosquée): 1,120,824 at the 2023 census",
+  "sources": [
+   "https://www.citypopulation.de/en/senegal/cities/"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "largestCities.0.location"
+  ],
+  "covers": "in the Diourbel region, in the dry centre-west of the country, about 190 km east of Dakar",
+  "says": "Touba lies in the Diourbel region, in the centre-west, 194 km east of Dakar",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Touba",
+   "https://fr.wikipedia.org/wiki/Touba_(Sénégal)"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "largestCities.0.about"
+  ],
+  "covers": "Touba is the holy city of the Mouride Sufi brotherhood.",
+  "says": "Touba is the holy city of Mouridism",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Touba"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "largestCities.0.about"
+  ],
+  "covers": "Cheikh Ahmadou Bamba founded it in 1887 and is buried in its Great Mosque.",
+  "says": "Founded in 1887 by Ahmadou Bamba, who was interred inside the Great Mosque",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Touba",
+   "https://en.wikipedia.org/wiki/Great_Mosque_of_Touba"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "largestCities.0.about"
+  ],
+  "covers": "The Mourides are among Senegal's most influential groups, with a large role in peanut farming, trade and the diaspora economy.",
+  "says": "The order has great political and economic influence, grows a large share of the peanuts, and has many traders among Senegalese abroad who send money back",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Mouride"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "largestCities.0.about"
+  ],
+  "covers": "Every year the Grand Magal pilgrimage fills the city.",
+  "says": "The Grand Magal is a yearly pilgrimage to Touba that draws millions",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Magal_of_Touba"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "largestCities.0.about"
+  ],
+  "covers": "Touba has a special status, with its own administration, and bans alcohol and tobacco.",
+  "says": "Touba has a special status in the hands of the Mouride leadership; alcohol and tobacco are forbidden",
+  "sources": [
+   "https://fr.wikipedia.org/wiki/Touba_(Sénégal)",
+   "https://en.wikipedia.org/wiki/Touba"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "largestCities.0.about"
+  ],
+  "covers": "It is not a regional capital, but it is the country's second-largest city.",
+  "says": "Second most populous city of Senegal, in the Diourbel region, whose capital is Diourbel",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Touba",
+   "https://fr.wikipedia.org/wiki/Touba_(Sénégal)"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "largestCities.0.about"
+  ],
+  "covers": "The figure is the 2023 census count for the commune of Touba Mosquée.",
+  "says": "Census 2023: Touba Mosquée 1,120,824",
+  "sources": [
+   "https://www.citypopulation.de/en/senegal/cities/"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "largestCities.0.founded"
+  ],
+  "says": "Founded in 1887",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Touba"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "largestCities.1.name",
+   "largestCities.1.native.text"
+  ],
+  "says": "Thiès; Wolof Cees",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Thiès",
+   "https://wo.wikipedia.org/wiki/Cees"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "largestCities.1.native.simpleEn",
+   "largestCities.1.native.simpleRu"
+  ],
+  "says": "Spelling Cees, one syllable; c stands for a palatal stop close to English ch",
+  "rule": "A word of one syllable carries the stress on that syllable.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Wolof_language",
+   "https://wo.wikipedia.org/wiki/Cees"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "largestCities.1.lat",
+   "largestCities.1.lon"
+  ],
+  "says": "Thiès 14.79164, -16.92494",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q600693"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "largestCities.1.population",
+   "largestCities.1.year"
+  ],
+  "says": "Thiès: 391,253 at the 2023 census",
+  "sources": [
+   "https://www.citypopulation.de/en/senegal/cities/",
+   "https://en.wikipedia.org/wiki/Thiès"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "largestCities.1.location"
+  ],
+  "covers": "about 70 km east of Dakar, the capital of the Thiès region, on the Dakar–Niger railway",
+  "says": "Capital of the Thiès region, 72 km (French page: 70 km) east of Dakar, on the Dakar–Niger line",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Thiès",
+   "https://fr.wikipedia.org/wiki/Thiès"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "largestCities.1.about"
+  ],
+  "covers": "Thiès is a regional capital and rail junction, often called the rail capital.",
+  "says": "Regional capital, junction of the lines to Dakar, Saint-Louis and Bamako; often called the rail capital (capitale du rail)",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Thiès",
+   "https://fr.wikipedia.org/wiki/Thiès"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "largestCities.1.about"
+  ],
+  "covers": "The Dakar–Niger line, built by the French from 1907 to link Dakar with the Niger river in Mali, had repair workshops here, and its workers played a key part in the great railway strike of 1947–1948.",
+  "says": "The Thiès–Kayes section was built from 1907; the line joins Dakar with the Niger at Koulikoro; repair workshops stood in Thiès; the city was an important place in the strike of 1947–1948",
+  "sources": [
+   "https://fr.wikipedia.org/wiki/Chemin_de_fer_Dakar-Niger",
+   "https://fr.wikipedia.org/wiki/Thiès",
+   "https://en.wikipedia.org/wiki/Thiès"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "largestCities.1.about"
+  ],
+  "covers": "The city is also known for the Manufactures sénégalaises des arts décoratifs, a tapestry workshop founded in 1966 to produce large wall hangings by Senegalese artists.",
+  "says": "The Manufactures nationales de tapisserie, now Manufactures sénégalaises des arts décoratifs, opened in Thiès in 1966 and weave tapestries after Senegalese artists",
+  "sources": [
+   "https://fr.wikipedia.org/wiki/Manufactures_sénégalaises_des_arts_décoratifs",
+   "https://fr.wikipedia.org/wiki/Thiès"
+  ],
+  "opened": "2026-12-24",
+  "doubtful": "An English page on Papa Ibra Tall gives 1965"
+ },
+ {
+  "paths": [
+   "largestCities.1.about"
+  ],
+  "covers": "The figure is the 2023 census count for the city.",
+  "says": "Census 2023: Thiès 391,253",
+  "sources": [
+   "https://www.citypopulation.de/en/senegal/cities/"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "largestCities.2.name",
+   "largestCities.2.native.text"
+  ],
+  "says": "Kaolack; Wolof Kawlax",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Kaolack"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "largestCities.2.native.simpleEn",
+   "largestCities.2.native.simpleRu"
+  ],
+  "says": "Spelling Kawlax; first syllable stressed",
+  "rule": "Wolof puts the main stress on the first syllable of a word; on the second only when that one has a long vowel and the first does not.",
+  "sources": [
+   "https://zenodo.org/records/3731718/files/WPCPL_15_Bell.pdf",
+   "https://en.wikipedia.org/wiki/Wolof_language",
+   "https://en.wikipedia.org/wiki/Kaolack"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "largestCities.2.lat",
+   "largestCities.2.lon"
+  ],
+  "says": "Kaolack 14.13889, -16.07639",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q847677"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "largestCities.2.population",
+   "largestCities.2.year"
+  ],
+  "says": "Kaolack: 298,904 at the 2023 census",
+  "sources": [
+   "https://www.citypopulation.de/en/senegal/cities/"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "largestCities.2.location"
+  ],
+  "covers": "on the Saloum river, about 190 km south-east of Dakar, in the centre of the peanut basin",
+  "says": "On the north bank of the Saloum, 189–192 km south-east of Dakar, in the peanut basin",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Kaolack",
+   "https://fr.wikipedia.org/wiki/Kaolack"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "largestCities.2.about"
+  ],
+  "covers": "Kaolack is a regional capital and an inland river port on the Saloum.",
+  "says": "Capital of the Kaolack region with a river port on the Saloum",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Kaolack",
+   "https://fr.wikipedia.org/wiki/Kaolack"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "largestCities.2.about"
+  ],
+  "covers": "It grew up around the peanut trade, and the crop long dominated the country's farming; the city also has big salt works on the river.",
+  "says": "The town boomed as a peanut processing and export centre; the peanut long held the place of single crop in Senegal; salt pans across the river",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Kaolack",
+   "https://fr.wikipedia.org/wiki/Économie_du_Sénégal",
+   "https://fr.wikipedia.org/wiki/Kaolack"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "largestCities.2.about"
+  ],
+  "covers": "Médina Baye is the seat of a large branch of the Tijaniyya Sufi brotherhood and draws many pilgrims every year.",
+  "says": "Médina Baye is the centre of the Ibrahimiyya branch of the Tijaniyya; at the Prophet’s birthday it draws a great number of faithful each year",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Kaolack",
+   "https://fr.wikipedia.org/wiki/Kaolack"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "largestCities.2.about"
+  ],
+  "covers": "The figure is the 2023 census count for the commune.",
+  "says": "Census 2023: Kaolack 298,904",
+  "sources": [
+   "https://www.citypopulation.de/en/senegal/cities/"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "population.value",
+   "population.year"
+  ],
+  "says": "18,126,390 people at the census of 18 August 2023",
+  "sources": [
+   "https://www.citypopulation.de/en/senegal/cities/"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "areaKm2"
+  ],
+  "says": "Total area 196,712 km² (CIA figure, quoted on the page)",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Geography_of_Senegal"
+  ],
+  "opened": "2026-12-24",
+  "doubtful": "The page on Senegal gives 196,722 km²"
+ },
+ {
+  "paths": [
+   "borders.0",
+   "borders.1",
+   "borders.2",
+   "borders.3",
+   "borders.4"
+  ],
+  "says": "Senegal borders Mauritania, Mali, Guinea, Guinea-Bissau and the Gambia",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Senegal",
+   "https://en.wikipedia.org/wiki/Geography_of_Senegal"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "timeline.0.date"
+  ],
+  "says": "Saint-Louis founded in 1659; Dakar capital of French West Africa in 1902",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Saint-Louis,_Senegal",
+   "https://en.wikipedia.org/wiki/Dakar"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "timeline.0.event"
+  ],
+  "covers": "The French found Saint-Louis in 1659 and take Gorée in 1677; both become posts of the Atlantic slave trade, and later of the peanut trade.",
+  "says": "Saint-Louis was founded in 1659 and Gorée taken from the Dutch in 1677; both served the slave trade, then the trade in peanuts",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Saint-Louis,_Senegal",
+   "https://en.wikipedia.org/wiki/Gorée",
+   "https://fr.wikipedia.org/wiki/Île_de_Gorée",
+   "https://en.wikipedia.org/wiki/Peanut"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "timeline.0.event"
+  ],
+  "covers": "From 1854 governor Faidherbe conquers inland kingdoms by force; the Wolof king Lat Dior is killed fighting French rule in 1886.",
+  "says": "Faidherbe, governor from 1854, conquered the kingdoms inland; Lat Jor was killed in 1886",
+  "sources": [
+   "https://en.wikipedia.org/wiki/French_conquest_of_Senegal",
+   "https://en.wikipedia.org/wiki/Louis_Faidherbe",
+   "https://en.wikipedia.org/wiki/Lat_Jor"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "timeline.0.event"
+  ],
+  "covers": "Dakar becomes capital of French West Africa in 1902",
+  "says": "The capital of French West Africa moved from Saint-Louis to Dakar in 1902",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Dakar",
+   "https://en.wikipedia.org/wiki/Saint-Louis,_Senegal"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "timeline.1.date"
+  ],
+  "says": "1 December 1944",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Thiaroye_massacre",
+   "https://www.aljazeera.com/news/2025/10/17/french-massacre-of-wwii-african-riflemen-premeditated-covered-up-report"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "timeline.1.event"
+  ],
+  "covers": "On 1 December French troops at the Thiaroye camp near Dakar shoot West African soldiers, freed prisoners of war who are demanding their unpaid wages.",
+  "says": "French forces killed West African riflemen, former prisoners of war, who were demanding back pay at the Thiaroye camp on 1 December 1944",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Thiaroye_massacre",
+   "https://www.aljazeera.com/news/2025/10/17/french-massacre-of-wwii-african-riflemen-premeditated-covered-up-report"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "timeline.1.event"
+  ],
+  "covers": "France first counted 35 dead, later 70; a report given to Senegal's president in 2025 says 300 to 400 and calls the killing planned",
+  "says": "French toll first 35, later 70; the 2025 report puts it at 300 to 400 and says it was premeditated",
+  "sources": [
+   "https://www.aljazeera.com/news/2025/10/17/french-massacre-of-wwii-african-riflemen-premeditated-covered-up-report",
+   "https://en.wikipedia.org/wiki/Thiaroye_massacre"
+  ],
+  "opened": "2026-12-24",
+  "doubtful": "The toll is disputed; all figures are given with their source"
+ },
+ {
+  "paths": [
+   "timeline.2.date"
+  ],
+  "says": "Independence in 1960",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Mali_Federation"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "timeline.2.event"
+  ],
+  "covers": "Senegal and French Sudan (Mali) become independent together as the Mali Federation on 20 June 1960; Senegal leaves it on 20 August 1960 and the poet Léopold Sédar Senghor becomes the first president.",
+  "says": "The Mali Federation became independent on 20 June 1960; Senegal left it on 20 August 1960; Senghor became the first president",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Mali_Federation",
+   "https://en.wikipedia.org/wiki/Léopold_Sédar_Senghor"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "timeline.2.event"
+  ],
+  "covers": "He steps down voluntarily in 1980",
+  "says": "Senghor resigned on 31 December 1980",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Léopold_Sédar_Senghor"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "timeline.3.date"
+  ],
+  "says": "The conflict began in December 1982",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Casamance_conflict"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "timeline.3.event"
+  ],
+  "covers": "The separatist MFDC starts an armed rebellion in the southern Casamance in December 1982; about 5,000 people have died in the conflict.",
+  "says": "The MFDC movement in Casamance; the conflict began in December 1982; 5,000 killed in total since 1982",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Casamance_conflict"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "timeline.3.event"
+  ],
+  "covers": "After a 2022 deal with one faction, a further peace agreement was signed in Bissau in February 2025, but not every faction has settled.",
+  "says": "In 2022 the Badiatte faction signed a deal; an agreement was signed in Bissau in February 2025; the page still calls the conflict low-level and ongoing, with factions apart",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Casamance_conflict",
+   "https://www.africanews.com/2025/02/25/senegal-signs-historic-peace-deal-with-casamance-separatists/"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "timeline.3.event"
+  ],
+  "covers": "In 2002 the ferry Joola, sailing from Ziguinchor to Dakar, sank with at least 1,863 dead",
+  "says": "The ferry Le Joola capsized on 26 September 2002 on the way from Ziguinchor to Dakar: 1,863 deaths, 64 survivors",
+  "sources": [
+   "https://en.wikipedia.org/wiki/MV_Le_Joola"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "timeline.4.date"
+  ],
+  "says": "Elections of 2000, 2012 and 2024",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Senegal"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "timeline.4.event"
+  ],
+  "covers": "Abdoulaye Wade beats President Abdou Diouf in 2000, the first change of ruling party at the ballot box; Macky Sall beats Wade in 2012.",
+  "says": "Wade beat Diouf in March 2000, the first transfer from one party to another; Sall beat Wade in 2012",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Senegal",
+   "https://en.wikipedia.org/wiki/2000_Senegalese_presidential_election",
+   "https://en.wikipedia.org/wiki/2012_Senegalese_presidential_election"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "timeline.4.event"
+  ],
+  "covers": "In protests from 2021 to 2024 at least 65 people are killed (Amnesty International; a ministry count says 79).",
+  "says": "At least 65 people killed between March 2021 and February 2024; the ministry’s count is 79",
+  "sources": [
+   "https://www.amnesty.org/en/latest/news/2025/03/senegal-authorities-must-deliver-justice-to-victims-of-violent-repression-of-protests-since-2021/"
+  ],
+  "opened": "2026-12-24",
+  "doubtful": "Two counts, both given with their source"
+ },
+ {
+  "paths": [
+   "timeline.4.event"
+  ],
+  "covers": "In March 2024 Bassirou Diomaye Faye wins the presidency in the first round, after a court overturned Sall's delay of the vote",
+  "says": "Faye won on 24 March 2024 with 54.28% in the first round; on 15 February the Constitutional Council had overturned the postponement",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2024_Senegalese_presidential_election",
+   "https://en.wikipedia.org/wiki/Bassirou_Diomaye_Faye"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "nationalDay"
+  ],
+  "covers": "4 April (Independence Day, marking the 1960 agreement by which France handed over sovereignty; the Mali Federation became independent on 20 June 1960 and Senegal alone on 20 August 1960)",
+  "says": "4 April is Independence Day; the Mali Federation became independent on 20 June 1960 and Senegal alone on 20 August 1960",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Public_holidays_in_Senegal",
+   "https://en.wikipedia.org/wiki/Mali_Federation",
+   "https://en.wikipedia.org/wiki/Flag_of_Senegal",
+   "https://en.wikipedia.org/wiki/Senegal"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "flag.meaning"
+  ],
+  "covers": "Three vertical bands of green, yellow and red with a green five-pointed star in the middle of the yellow band.",
+  "says": "Vertical green, yellow and red tricolour with a green five-pointed star in the centre",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Flag_of_Senegal"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "flag.meaning"
+  ],
+  "covers": "The colours are the Pan-African colours, also used by many other African states.",
+  "says": "Green, yellow and red are the colours of the Pan-Africanist movement, used by other African countries",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Flag_of_Senegal"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "flag.meaning"
+  ],
+  "covers": "Green is commonly linked with hope and Islam, yellow with wealth and red with life and sacrifice; the star stands for hope and, with its five points, for openness to the five continents.",
+  "says": "Green: Islam for Muslims, hope for Christians; yellow: wealth; red: life and sacrifice; star: hope, five points for the five continents",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Flag_of_Senegal",
+   "https://fr.wikipedia.org/wiki/Drapeau_du_Sénégal"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "flag.meaning"
+  ],
+  "covers": "It replaced the stylised human figure (kanaga) of the 1959 Mali Federation flag.",
+  "says": "The Mali Federation flag of 1959 had a stylised human being, a kanaga, in the middle; the green star replaced it",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Flag_of_Senegal"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "flag.adopted"
+  ],
+  "says": "Adopted on 20 August 1960",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Flag_of_Senegal"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "coatOfArms.meaning"
+  ],
+  "covers": "A shield split in two: on the left a gold lion on red, on the right a baobab tree on gold, above a green wavy band that stands for the Senegal river.",
+  "says": "Per pale: gold lion on red; baobab on gold with a green wavy band for the Senegal river",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Coat_of_arms_of_Senegal",
+   "https://fr.wikipedia.org/wiki/Armoiries_du_Sénégal"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "coatOfArms.meaning"
+  ],
+  "covers": "Above it is the green star from the flag, below it the star of the National Order of the Lion, and palm leaves frame the sides.",
+  "says": "Green star above, star of the National Order of the Lion below, palm leaves as supporters",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Coat_of_arms_of_Senegal"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "coatOfArms.meaning"
+  ],
+  "covers": "The motto is \"Un peuple, un but, une foi\" (One people, one goal, one faith).",
+  "says": "Motto: Un peuple, un but, une foi",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Coat_of_arms_of_Senegal",
+   "https://fr.wikipedia.org/wiki/Armoiries_du_Sénégal"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "coatOfArms.meaning"
+  ],
+  "covers": "Adopted in 1965; the lion stands for power and the baobab for the meeting place of the village.",
+  "says": "Adopted in 1965; lion as symbol of power; baobab as place of village meetings",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Coat_of_arms_of_Senegal",
+   "https://fr.wikipedia.org/wiki/Armoiries_du_Sénégal"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "anthem.native.text",
+   "anthem.en"
+  ],
+  "says": "Pincez tous vos koras, frappez les balafons; Everyone strum your koras, strike the balafons",
+  "sources": [
+   "https://en.wikipedia.org/wiki/National_anthem_of_Senegal"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "anthem.native.simpleEn",
+   "anthem.native.simpleRu"
+  ],
+  "says": "French words, two word groups",
+  "rule": "In French the stress falls on the last full syllable of a word or phrase.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/French_phonology"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "anthem.note"
+  ],
+  "covers": "The words are by the president and poet Léopold Sédar Senghor; the music is by Herbert Pepper.",
+  "says": "Words by Senghor, music by Herbert Pepper",
+  "sources": [
+   "https://en.wikipedia.org/wiki/National_anthem_of_Senegal"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "anthem.note"
+  ],
+  "covers": "It was adopted at independence in 1960.",
+  "says": "Adopted in 1960",
+  "sources": [
+   "https://en.wikipedia.org/wiki/National_anthem_of_Senegal"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "anthem.note"
+  ],
+  "covers": "The koras and balafons are traditional West African instruments.",
+  "says": "Kora and balafon are instruments of West Africa",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Kora_(instrument)",
+   "https://en.wikipedia.org/wiki/Balafon"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "currency.name",
+   "currency.native.text",
+   "currency.code",
+   "currency.subunit"
+  ],
+  "says": "West African CFA franc (franc CFA), XOF, divided into 100 centimes that were never issued",
+  "sources": [
+   "https://en.wikipedia.org/wiki/West_African_CFA_franc"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "currency.native.simpleEn",
+   "currency.native.simpleRu"
+  ],
+  "says": "French words; the letters C-F-A form one group",
+  "rule": "In French the stress falls on the last full syllable of a word or phrase.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/French_phonology",
+   "https://en.wikipedia.org/wiki/West_African_CFA_franc"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "currency.notesFeature"
+  ],
+  "covers": "Shared by the members of the West African Economic and Monetary Union and issued by the regional central bank, the BCEAO, in Dakar.",
+  "says": "Used by the member states of the West African Economic and Monetary Union and issued by the BCEAO in Dakar",
+  "sources": [
+   "https://en.wikipedia.org/wiki/West_African_CFA_franc"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "currency.notesFeature"
+  ],
+  "covers": "It is pegged to the euro at 655.957 francs, guaranteed by the French treasury.",
+  "says": "Fixed at 655.957 francs to the euro; the French Treasury guarantees the convertibility",
+  "sources": [
+   "https://en.wikipedia.org/wiki/CFA_franc",
+   "https://en.wikipedia.org/wiki/West_African_CFA_franc"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "currency.notesFeature"
+  ],
+  "covers": "Banknotes come in values of 500 to 10,000 francs.",
+  "says": "Notes of 500, 1,000, 2,000, 5,000 and 10,000 francs",
+  "sources": [
+   "https://en.wikipedia.org/wiki/West_African_CFA_franc"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "languages.0",
+   "languages.1",
+   "languages.2",
+   "languages.3",
+   "languages.4"
+  ],
+  "says": "French is official; main language at the 2023 census: Wolof 53.5%, Pulaar 26.3%, Serer 9.6%, Joola 2.8%, Mandinka 2.8%; Soninke is also a national language",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Languages_of_Senegal"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "ethnicGroups.0",
+   "ethnicGroups.1",
+   "ethnicGroups.2"
+  ],
+  "says": "Wolof, Fula (Pular) and Serer are the three largest groups",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Demographics_of_Senegal"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "timeZones.0",
+   "callingCode",
+   "tld",
+   "drivingSide"
+  ],
+  "says": "UTC±0, +221, .sn, drives on the right",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Senegal"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "exports.0.item"
+  ],
+  "says": "Crude petroleum was the first export of 2025 (1,528.0 billion francs); offshore production began in June 2024",
+  "sources": [
+   "https://fr.allafrica.com/stories/202608050546.html",
+   "https://www.vie-publique.sn/docs/b36a9c73-24a2-4680-b8b8-a34fd6acace5/bulletin-mensuel-statistiques-commerce-exterieur-bmsce-octobre-2025-ansd.pdf",
+   "https://en.wikipedia.org/wiki/Economy_of_Senegal"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "exports.1.item",
+   "exports.2.item",
+   "exports.3.item",
+   "exports.4.item"
+  ],
+  "says": "January to October 2025, million francs: other petroleum products 836,379; gold 675,239; fish and seafood about 303,900; phosphoric acid and fertilisers about 252,000. Whole of 2025: gold second with 978.0 billion",
+  "sources": [
+   "https://www.vie-publique.sn/docs/b36a9c73-24a2-4680-b8b8-a34fd6acace5/bulletin-mensuel-statistiques-commerce-exterieur-bmsce-octobre-2025-ansd.pdf",
+   "https://fr.allafrica.com/stories/202608050546.html"
+  ],
+  "opened": "2026-12-24",
+  "doubtful": "Gold and refined products change places between the ten-month and the full-year table"
+ },
+ {
+  "paths": [
+   "economySummary"
+  ],
+  "covers": "A services-led economy that grew steadily for years, with fishing, peanuts, gold, phosphates, tourism and money sent home by Senegalese abroad as its mainstays.",
+  "says": "Services make up about half of output; growth averaged over 5% a year after 1993; fishing, peanuts, gold, phosphates and tourism are the main earners; remittances were 9.8% of GDP in 2022",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Economy_of_Senegal",
+   "https://www.trade.gov/country-commercial-guides/senegal-market-overview"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "economySummary"
+  ],
+  "covers": "Offshore oil production began in 2024 and gas projects shared with Mauritania followed.",
+  "says": "Offshore oil since 2024; the first gas cargo from the Greater Tortue Ahmeyim field, shared with Mauritania, was loaded in 2025",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Economy_of_Senegal",
+   "https://shippingtelegraph.com/lng-amp-amp-lpg-news/bp-has-loaded-first-lng-cargo-from-greater-tortue-ahmeyim-lng-project/"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "economySummary"
+  ],
+  "covers": "Farming employs many people but depends on the rains, and the fishing sector is under pressure from overfishing and foreign fleets.",
+  "says": "Farming is the main work in the countryside and is exposed to changes in rainfall; foreign trawlers are exhausting the fish stocks",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Economy_of_Senegal",
+   "https://en.wikipedia.org/wiki/Senegal",
+   "https://e360.yale.edu/digest/overfishing-senegal-migration"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "economySummary"
+  ],
+  "covers": "Many young Senegalese leave for Europe, and many die on the sea route to the Canary Islands.",
+  "says": "Migrants, most of them from Senegal and the Gambia, leave for the Canary Islands by boat; boats of November and December 2026 sank or drifted with many dead",
+  "sources": [
+   "https://www.euronews.com/2026/12/02/at-least-150-migrants-dead-as-boat-carrying-300-capsizes-off-mauritania-officials-say",
+   "https://www.france24.com/en/africa/20261202-at-least-100-dead-as-migrant-boat-attempts-crossing-to-europe-from-senegal"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "economySummary"
+  ],
+  "covers": "Human Rights Watch estimated in 2019 that over 100,000 children in Quranic schools were forced to beg.",
+  "says": "Estimate: more than 100,000 talibés living in boarding Quranic schools are forced to beg (report of June 2019)",
+  "sources": [
+   "https://www.hrw.org/report/2019/06/11/there-enormous-suffering/serious-abuses-against-talibe-children-senegal-2017-2018"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "economySummary"
+  ],
+  "covers": "Public debt became a central issue after an audit found much higher borrowing than first reported (see Recent).",
+  "says": "Audits found debt far above the reported figure: 105.4% instead of 71.5% of GDP at the end of 2023",
+  "sources": [
+   "https://www.timeslive.co.za/news/africa/2026-12-22-senegal-secures-2bn-imf-rescue-paving-way-for-debt-restructuring/",
+   "https://www.miragenews.com/imf-approves-2-billion-credit-facility-for-1799027/"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "religion.0.name",
+   "religion.0.percent"
+  ],
+  "says": "97.2% Muslim; most are Sunni and belong to Sufi brotherhoods such as the Tijaniyya and the Mourides (figures for 2022)",
+  "sources": [
+   "https://www.ecoi.net/en/document/2091930.html",
+   "https://en.wikipedia.org/wiki/Mouride"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "religion.1.name",
+   "religion.1.percent"
+  ],
+  "says": "2.7% Christian, among them Catholics and groups that mix Christian and indigenous beliefs",
+  "sources": [
+   "https://www.ecoi.net/en/document/2091930.html"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "religionYear"
+  ],
+  "says": "2022 report: population in the middle of 2022",
+  "sources": [
+   "https://www.ecoi.net/en/document/2091930.html"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "nature.highestPeak.name",
+   "nature.highestPeak.native.text"
+  ],
+  "says": "The highest point is a ridge near Nepen Diakha",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Nepen_Diakha",
+   "https://en.wikipedia.org/wiki/Senegal"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "nature.highestPeak.native.simpleEn",
+   "nature.highestPeak.native.simpleRu"
+  ],
+  "says": "Spelling Nepen Diakha; no pronunciation given",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Nepen_Diakha"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "nature.highestPeak.fact"
+  ],
+  "says": "648 m",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Nepen_Diakha",
+   "https://en.wikipedia.org/wiki/Senegal"
+  ],
+  "opened": "2026-12-24",
+  "doubtful": "Other figures: 638 m and 642 m"
+ },
+ {
+  "paths": [
+   "nature.highestPeak.note"
+  ],
+  "covers": "A ridge on the border with Guinea, called Baunez, in the Kédougou region, in the foothills of the Fouta Djallon; the figure is the one most often given, but others say 638 m or 642 m.",
+  "says": "Baunez ridge on the border with Guinea, Kédougou region, 648 m; SRTM data 642 m; a list gives 638 m; foothills of the Fouta Djallon in the south-east",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Nepen_Diakha",
+   "https://en.wikipedia.org/wiki/Geography_of_Senegal",
+   "https://en.wikipedia.org/wiki/List_of_elevation_extremes_by_country"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "nature.highestPeak.note"
+  ],
+  "covers": "Most of Senegal is flat and low.",
+  "says": "Mostly low, rolling plains, with foothills in the south-east",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Geography_of_Senegal",
+   "https://en.wikipedia.org/wiki/Senegal"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "nature.highestPeak.note"
+  ],
+  "covers": "Shared with Guinea.",
+  "says": "The ridge lies on the border with Guinea",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Nepen_Diakha"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "nature.longestRiver.name",
+   "nature.longestRiver.native.text"
+  ],
+  "says": "Senegal River, French: Fleuve Sénégal",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Senegal_River"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "nature.longestRiver.native.simpleEn",
+   "nature.longestRiver.native.simpleRu"
+  ],
+  "says": "French words; Sénégal [seneˈgal]",
+  "rule": "In French the stress falls on the last full syllable of a word or phrase.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/French_phonology",
+   "https://ru.wikipedia.org/wiki/Сенегал"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "nature.longestRiver.fact"
+  ],
+  "says": "1,086 km long; the border with Mauritania, which follows the river, is 742 km long",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Senegal_River",
+   "https://en.wikipedia.org/wiki/Mauritania–Senegal_border"
+  ],
+  "opened": "2026-12-24",
+  "doubtful": "The geography page gives 813 km for the border"
+ },
+ {
+  "paths": [
+   "nature.longestRiver.note"
+  ],
+  "covers": "In Senegal it runs along the border with Mauritania, so it lies between the two countries rather than inside Senegal.",
+  "says": "The border follows the river from the Atlantic side to the tripoint with Mali",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Senegal_River",
+   "https://en.wikipedia.org/wiki/Mauritania–Senegal_border"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "nature.longestRiver.note"
+  ],
+  "covers": "The Gambia River, about 1,120 km in total, also flows through eastern and southern Senegal before crossing into the Gambia.",
+  "says": "1,120 km; from the Fouta Djallon through eastern Senegal and the Niokolo-Koba park into the Gambia",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Gambia_River",
+   "https://en.wikipedia.org/wiki/Niokolo-Koba_National_Park"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "nature.largestLake.name",
+   "nature.largestLake.native.text"
+  ],
+  "says": "Lac de Guiers, the largest lake of Senegal",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Lac_de_Guiers",
+   "https://fr.wikipedia.org/wiki/Lac_de_Guiers",
+   "https://fr.wikipedia.org/wiki/Géographie_du_Sénégal"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "nature.largestLake.native.simpleEn",
+   "nature.largestLake.native.simpleRu"
+  ],
+  "says": "Russian name Гьер; French word of one syllable",
+  "rule": "In French the stress falls on the last full syllable of a word or phrase.",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q1553762",
+   "https://en.wikipedia.org/wiki/French_phonology"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "nature.largestLake.fact"
+  ],
+  "says": "170 km² (17,000 ha); 200, 240 and 300 km² depending on the water level",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Lac_de_Guiers",
+   "https://fr.wikipedia.org/wiki/Lac_de_Guiers"
+  ],
+  "opened": "2026-12-24",
+  "doubtful": "Sources differ with the water level"
+ },
+ {
+  "paths": [
+   "nature.largestLake.note"
+  ],
+  "covers": "A shallow freshwater lake in the north, fed by the Senegal river through a canal; it is one of the main sources of drinking water for Dakar.",
+  "says": "Mean depth 1.3 m; joined to the Senegal river by the canalised Taouey; gives 30% of the water of Dakar",
+  "sources": [
+   "https://fr.wikipedia.org/wiki/Lac_de_Guiers",
+   "https://en.wikipedia.org/wiki/Lac_de_Guiers"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "nature.largestLake.note"
+  ],
+  "covers": "Sources disagree on the size: BirdLife gives 170 km², others 200 km², and at its highest it reaches about 300 km².",
+  "says": "BirdLife: 17,000 ha; French page: 200 km², 300 km² at a level of +2 m",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Lac_de_Guiers",
+   "https://fr.wikipedia.org/wiki/Lac_de_Guiers"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "nature.climate"
+  ],
+  "covers": "Tropical and dry-wet.",
+  "says": "Tropical climate with a dry and a rainy season",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Climate_of_Senegal",
+   "https://en.wikipedia.org/wiki/Senegal"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "nature.climate"
+  ],
+  "covers": "The rainy season runs from June to October, with most rain in the south (over 1,000 mm a year in the Casamance) and very little in the Sahelian north.",
+  "says": "Rain from June to October; more than 1,500 mm a year in the south, little in the Sahelian north",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Senegal",
+   "https://en.wikipedia.org/wiki/Climate_of_Senegal",
+   "https://fr.wikipedia.org/wiki/Sénégal"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "nature.climate"
+  ],
+  "covers": "From December to April the dry harmattan wind blows from the Sahara.",
+  "says": "Dry season from December to April with the harmattan, a dry wind from the desert",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Senegal",
+   "https://en.wikipedia.org/wiki/Climate_of_Senegal"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "nature.climate"
+  ],
+  "covers": "The coast near Dakar is cooler and breezier, thanks to the Canary current.",
+  "says": "The cold Canary current cools the coast; 16 to 30 °C there",
+  "sources": [
+   "https://fr.wikipedia.org/wiki/Sénégal"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.artists.0.name",
+   "people.artists.0.native.text",
+   "people.artists.0.years"
+  ],
+  "says": "Ousmane Sow, born in Dakar on 10 October 1935, died there on 1 December 2016",
+  "sources": [
+   "https://fr.wikipedia.org/wiki/Ousmane_Sow"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.artists.0.native.simpleEn",
+   "people.artists.0.native.simpleRu"
+  ],
+  "says": "French spelling Ousmane; Sow is one syllable",
+  "rule": "In French the stress falls on the last full syllable of a word or phrase.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/French_phonology",
+   "https://fr.wikipedia.org/wiki/Ousmane_Sow"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.artists.0.knownFor"
+  ],
+  "says": "Sculptor who learned by himself and made sculpture his full-time work at fifty; large figures",
+  "sources": [
+   "https://fr.wikipedia.org/wiki/Ousmane_Sow"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.artists.0.about"
+  ],
+  "covers": "Born in Dakar, Sow worked as a physiotherapist and began sculpting seriously only in his fifties.",
+  "says": "Physiotherapist; made sculpture his full-time work at fifty",
+  "sources": [
+   "https://fr.wikipedia.org/wiki/Ousmane_Sow"
+  ],
+  "opened": "2026-12-24",
+  "doubtful": "The page says at the age of fifty"
+ },
+ {
+  "paths": [
+   "people.artists.0.about"
+  ],
+  "covers": "He built large, lifelike figures of Nuba wrestlers, Maasai, Fulani and the Battle of Little Bighorn from a material of his own, with soaked straw, jute and cloth over a metal frame.",
+  "says": "Series: Nouba wrestlers (1984), Masaï (1988), Zoulou, Peul (1993), Little Big Horn; steel-mesh frame, soaked straw, jute, cloth",
+  "sources": [
+   "https://fr.wikipedia.org/wiki/Ousmane_Sow",
+   "https://www.kunstforum.de/en/article/ousmane-sow/"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.artists.0.about"
+  ],
+  "covers": "His open-air show on the Pont des Arts in Paris in 1999 drew huge crowds.",
+  "says": "Pont des Arts exhibition of 1999: more than three million visitors",
+  "sources": [
+   "https://fr.wikipedia.org/wiki/Ousmane_Sow"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.artists.0.about"
+  ],
+  "covers": "In 2013 he became the first black African member of the Académie des Beaux-Arts in Paris.",
+  "says": "Elected in April 2012, received on 11 December 2013, first black member of the Académie des Beaux-Arts",
+  "sources": [
+   "https://fr.wikipedia.org/wiki/Ousmane_Sow"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.artists.0.works.0.title",
+   "people.artists.0.works.1.title",
+   "people.artists.0.works.2.title"
+  ],
+  "says": "Les Nouba, Les Masaï, La Bataille de Little Big Horn",
+  "sources": [
+   "https://fr.wikipedia.org/wiki/Ousmane_Sow"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.artists.1.name",
+   "people.artists.1.native.text",
+   "people.artists.1.years"
+  ],
+  "says": "Iba N'Diaye, born in Saint-Louis in 1928, died in the Paris area in October 2008",
+  "sources": [
+   "https://fr.wikipedia.org/wiki/Iba_N'Diaye",
+   "https://en.wikipedia.org/wiki/Iba_N'Diaye"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.artists.1.native.simpleEn",
+   "people.artists.1.native.simpleRu"
+  ],
+  "says": "Wolof name; Iba has its stress on the first syllable, N'Diaye is one syllable",
+  "rule": "Wolof puts the main stress on the first syllable of a word; on the second only when that one has a long vowel and the first does not.",
+  "sources": [
+   "https://zenodo.org/records/3731718/files/WPCPL_15_Bell.pdf",
+   "https://en.wikipedia.org/wiki/Wolof_language",
+   "https://fr.wikipedia.org/wiki/Iba_N'Diaye"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.artists.1.knownFor"
+  ],
+  "says": "Painter, one of the founders of the School of Dakar",
+  "sources": [
+   "https://fr.wikipedia.org/wiki/Iba_N'Diaye",
+   "https://en.wikipedia.org/wiki/Iba_N'Diaye"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.artists.1.about"
+  ],
+  "covers": "Born in Saint-Louis, N'Diaye studied architecture and then painting in Montpellier and Paris.",
+  "says": "Born in Saint-Louis; architecture in Montpellier and Paris, then painting at the Grande Chaumière",
+  "sources": [
+   "https://fr.wikipedia.org/wiki/Iba_N'Diaye",
+   "https://en.wikipedia.org/wiki/Iba_N'Diaye"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.artists.1.about"
+  ],
+  "covers": "After independence he founded the arts department at the Dakar fine-arts school and taught there until 1966, and with Papa Ibra Tall co-founded the Dakar School.",
+  "says": "Helped create the arts school in Dakar and taught there until 1966; founder of the School of Dakar with Papa Ibra Tall",
+  "sources": [
+   "https://fr.wikipedia.org/wiki/Iba_N'Diaye",
+   "https://en.wikipedia.org/wiki/Iba_N'Diaye",
+   "https://en.wikipedia.org/wiki/Papa_Ibra_Tall"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.artists.1.about"
+  ],
+  "covers": "He lived in France from 1967 and died in the Paris area in 2008; in 2000 he returned to Saint-Louis for an exhibition.",
+  "says": "Moved to France in 1967; died in October 2008; exhibition in Saint-Louis in January 2000",
+  "sources": [
+   "https://fr.wikipedia.org/wiki/Iba_N'Diaye",
+   "https://en.wikipedia.org/wiki/Iba_N'Diaye"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.artists.1.about"
+  ],
+  "covers": "He is known for dark, expressive oils of jazz musicians, butchers' stalls and sacrificed sheep.",
+  "says": "Oils on jazz, the sacrifice of the sheep (Tabaski) and butchery",
+  "sources": [
+   "https://fr.wikipedia.org/wiki/Iba_N'Diaye",
+   "https://en.wikipedia.org/wiki/Iba_N'Diaye"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.artists.1.works.0.title",
+   "people.artists.1.works.0.year",
+   "people.artists.1.works.1.title",
+   "people.artists.1.works.1.year",
+   "people.artists.1.works.2.title",
+   "people.artists.1.works.2.year"
+  ],
+  "says": "Tabaski la ronde à qui le tour (1970), Jazz in Manhattan (1984), Hommage à Bessie Smith (1987)",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Iba_N'Diaye",
+   "https://fr.wikipedia.org/wiki/Iba_N'Diaye"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.artists.2.name",
+   "people.artists.2.native.text",
+   "people.artists.2.years"
+  ],
+  "says": "Papa Ibra Tall, born in Tivaouane in 1935, died on 26 July 2015",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Papa_Ibra_Tall",
+   "https://fr.wikipedia.org/wiki/Papa_Ibra_Tall"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.artists.2.native.simpleEn",
+   "people.artists.2.native.simpleRu"
+  ],
+  "says": "Wolof name; first syllables stressed",
+  "rule": "Wolof puts the main stress on the first syllable of a word; on the second only when that one has a long vowel and the first does not.",
+  "sources": [
+   "https://zenodo.org/records/3731718/files/WPCPL_15_Bell.pdf",
+   "https://en.wikipedia.org/wiki/Wolof_language",
+   "https://en.wikipedia.org/wiki/Papa_Ibra_Tall"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.artists.2.knownFor"
+  ],
+  "says": "Painter, weaver of tapestries, co-founder of the School of Dakar",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Papa_Ibra_Tall"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.artists.2.about"
+  ],
+  "covers": "Born in Tivaouane, Tall studied architecture and fine arts in Paris and returned to Senegal in 1960.",
+  "says": "Born in Tivaouane; studied architecture and art in Paris; returned in 1960",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Papa_Ibra_Tall"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.artists.2.about"
+  ],
+  "covers": "With Iba N'Diaye he founded the national fine-arts school in Dakar and shaped the \"Dakar School\", which backed President Senghor's idea of négritude in art.",
+  "says": "With Iba N'Diaye at the arts school of Dakar; the School of Dakar followed Senghor's négritude",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Papa_Ibra_Tall",
+   "https://en.wikipedia.org/wiki/Dakar_School"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.artists.2.about"
+  ],
+  "covers": "In 1966 he became the first director of the Manufactures sénégalaises des arts décoratifs in Thiès, which wove his designs and those of other artists into tapestries.",
+  "says": "First director of the tapestry works in Thiès, opened in 1966; they weave after the designs of Senegalese artists",
+  "sources": [
+   "https://fr.wikipedia.org/wiki/Manufactures_sénégalaises_des_arts_décoratifs",
+   "https://en.wikipedia.org/wiki/Papa_Ibra_Tall"
+  ],
+  "opened": "2026-12-24",
+  "doubtful": "The English page gives 1965"
+ },
+ {
+  "paths": [
+   "people.artists.2.works.0.title",
+   "people.artists.2.works.0.year"
+  ],
+  "says": "Vin noir, 1964",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Papa_Ibra_Tall",
+   "https://fr.wikipedia.org/wiki/Papa_Ibra_Tall"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.writers.0.name",
+   "people.writers.0.native.text",
+   "people.writers.0.years",
+   "people.writers.0.knownFor"
+  ],
+  "says": "Léopold Sédar Senghor, 9 October 1906 – 20 December 2001, poet, theorist of négritude, first president of Senegal",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Léopold_Sédar_Senghor"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.writers.0.native.simpleEn",
+   "people.writers.0.native.simpleRu"
+  ],
+  "says": "French [leɔpɔl sedaʁ sɑ̃ɡɔʁ]",
+  "rule": "In French the stress falls on the last full syllable of a word or phrase.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Léopold_Sédar_Senghor",
+   "https://en.wikipedia.org/wiki/French_phonology"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.writers.0.about"
+  ],
+  "covers": "Born in Joal, Senghor studied in Paris, was a prisoner of war in 1940–1942, and in 1945 was elected a deputy in the French parliament.",
+  "says": "Born in Joal; studied in Paris; two years a prisoner of war from 1940; elected to the French assembly in 1945",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Léopold_Sédar_Senghor",
+   "https://fr.wikipedia.org/wiki/Léopold_Sédar_Senghor"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.writers.0.about"
+  ],
+  "covers": "With Aimé Césaire and Léon-Gontran Damas he developed négritude, the celebration of black culture.",
+  "says": "Négritude was developed with Aimé Césaire and Léon Damas",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Léopold_Sédar_Senghor",
+   "https://en.wikipedia.org/wiki/Négritude"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.writers.0.about"
+  ],
+  "covers": "He led Senegal from 1960 to 1980, then retired, and in 1983 became the first African member of the Académie française.",
+  "says": "President from 1960 to 31 December 1980; elected to the Académie française in 1983 as its first African member",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Léopold_Sédar_Senghor"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.writers.0.about"
+  ],
+  "covers": "His first collection of poems, Chants d'ombre, came out in 1945.",
+  "says": "Chants d'ombre, 1945",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Léopold_Sédar_Senghor",
+   "https://fr.wikipedia.org/wiki/Léopold_Sédar_Senghor"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.writers.0.about"
+  ],
+  "covers": "Critics note that his government jailed his prime minister Mamadou Dia in 1962 and ran a one-party system from 1966 until 1976.",
+  "says": "Dia was arrested in December 1962 and held for twelve years; one party from 1966; other parties allowed in 1976",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Léopold_Sédar_Senghor",
+   "https://en.wikipedia.org/wiki/Mamadou_Dia"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.writers.0.works.0.title",
+   "people.writers.0.works.0.year",
+   "people.writers.0.works.1.title",
+   "people.writers.0.works.1.year",
+   "people.writers.0.works.2.title",
+   "people.writers.0.works.2.year"
+  ],
+  "says": "Chants d'ombre (1945), Hosties noires (1948), Éthiopiques (1956)",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Léopold_Sédar_Senghor",
+   "https://fr.wikipedia.org/wiki/Léopold_Sédar_Senghor"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.writers.1.name",
+   "people.writers.1.native.text",
+   "people.writers.1.years",
+   "people.writers.1.knownFor"
+  ],
+  "says": "Mariama Bâ, 17 April 1929 – 17 August 1981, author of So Long a Letter",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Mariama_Bâ"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.writers.1.native.simpleEn",
+   "people.writers.1.native.simpleRu"
+  ],
+  "says": "Spelling of the name; no stress given",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Mariama_Bâ"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.writers.1.about"
+  ],
+  "covers": "Born in Dakar, Bâ trained as a teacher, was married and divorced, and raised nine children.",
+  "says": "Born in Dakar; École normale in Rufisque, teacher; divorced, nine children",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Mariama_Bâ",
+   "https://fr.wikipedia.org/wiki/Mariama_Bâ"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.writers.1.about"
+  ],
+  "covers": "Her first novel, Une si longue lettre (So Long a Letter, 1979), is a letter from a widow to a friend about polygamy, caste and women's roles, and won the first Noma Award for African publishing in 1980.",
+  "says": "Une si longue lettre, 1979: letter of a widow to her friend, on polygamy and caste; first Noma Award in 1980",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Mariama_Bâ",
+   "https://en.wikipedia.org/wiki/So_Long_a_Letter"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.writers.1.about"
+  ],
+  "covers": "Her two novels have been translated into more than a dozen languages.",
+  "says": "Both novels translated into more than a dozen languages",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Mariama_Bâ"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.writers.1.about"
+  ],
+  "covers": "She died in 1981, shortly before her second novel, Un chant écarlate, was published.",
+  "says": "She died of cancer before her second novel came out",
+  "sources": [
+   "https://fr.wikipedia.org/wiki/Mariama_Bâ"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.writers.1.works.0.title",
+   "people.writers.1.works.0.year",
+   "people.writers.1.works.1.title",
+   "people.writers.1.works.1.year"
+  ],
+  "says": "So Long a Letter (1979); Scarlet Song (1981)",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Mariama_Bâ"
+  ],
+  "opened": "2026-12-24",
+  "doubtful": "The French page dates Un chant écarlate to 1982"
+ },
+ {
+  "paths": [
+   "people.writers.2.name",
+   "people.writers.2.native.text",
+   "people.writers.2.years",
+   "people.writers.2.knownFor"
+  ],
+  "says": "Cheikh Hamidou Kane, born in Matam in 1928, died in October 2026 aged 98; author of L'Aventure ambiguë",
+  "sources": [
+   "https://fr.wikipedia.org/wiki/Cheikh_Hamidou_Kane",
+   "https://www.ewn.co.za/2026/10/04/senegalese-author-cheikh-hamidou-kane-dies-aged-98"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.writers.2.native.simpleEn",
+   "people.writers.2.native.simpleRu"
+  ],
+  "says": "French spelling",
+  "rule": "In French the stress falls on the last full syllable of a word or phrase.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/French_phonology",
+   "https://fr.wikipedia.org/wiki/Cheikh_Hamidou_Kane"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.writers.2.about"
+  ],
+  "covers": "Born in Matam, Kane studied in Dakar and Paris and later served as a minister of planning and cooperation.",
+  "says": "Born in Matam; studies in Dakar and Paris; minister of planning and cooperation",
+  "sources": [
+   "https://fr.wikipedia.org/wiki/Cheikh_Hamidou_Kane",
+   "https://en.wikipedia.org/wiki/Cheikh_Hamidou_Kane",
+   "https://www.ewn.co.za/2026/10/04/senegalese-author-cheikh-hamidou-kane-dies-aged-98"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.writers.2.about"
+  ],
+  "covers": "His novel L'Aventure ambiguë (Ambiguous Adventure, 1961) follows a young man from a Muslim Fulani family sent to study in Paris, caught between two worlds.",
+  "says": "L'Aventure ambiguë (1961): a young Fulani Muslim sent to study in France, torn between two cultures",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Cheikh_Hamidou_Kane",
+   "https://fr.wikipedia.org/wiki/Cheikh_Hamidou_Kane",
+   "https://www.ewn.co.za/2026/10/04/senegalese-author-cheikh-hamidou-kane-dies-aged-98"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.writers.2.about"
+  ],
+  "covers": "It won the Grand prix littéraire d'Afrique noire in 1962 and has been translated into about forty languages.",
+  "says": "Grand prix littéraire d’Afrique noire 1962; translated into some 40 languages",
+  "sources": [
+   "https://fr.wikipedia.org/wiki/Cheikh_Hamidou_Kane",
+   "https://www.ewn.co.za/2026/10/04/senegalese-author-cheikh-hamidou-kane-dies-aged-98"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.writers.2.about"
+  ],
+  "covers": "His second novel, Les Gardiens du temple, came out in 1995.",
+  "says": "Les Gardiens du temple, 1995",
+  "sources": [
+   "https://fr.wikipedia.org/wiki/Cheikh_Hamidou_Kane"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.writers.2.about"
+  ],
+  "covers": "He died in Dakar in October 2026, aged 98.",
+  "says": "Died in Dakar in October 2026 aged 98",
+  "sources": [
+   "https://www.ewn.co.za/2026/10/04/senegalese-author-cheikh-hamidou-kane-dies-aged-98",
+   "https://fr.wikipedia.org/wiki/Cheikh_Hamidou_Kane"
+  ],
+  "opened": "2026-12-24",
+  "doubtful": "3 October (news report) or 4 October (French page)"
+ },
+ {
+  "paths": [
+   "people.writers.2.works.0.title",
+   "people.writers.2.works.0.year",
+   "people.writers.2.works.1.title",
+   "people.writers.2.works.1.year"
+  ],
+  "says": "L'Aventure ambiguë (1961), Les Gardiens du temple (1995)",
+  "sources": [
+   "https://fr.wikipedia.org/wiki/Cheikh_Hamidou_Kane",
+   "https://en.wikipedia.org/wiki/Cheikh_Hamidou_Kane"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.composers.0.name",
+   "people.composers.0.native.text",
+   "people.composers.0.years",
+   "people.composers.0.knownFor"
+  ],
+  "says": "Youssou N'Dour, born in Dakar on 1 October 1959, singer who developed mbalax",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Youssou_N'Dour",
+   "https://en.wikipedia.org/wiki/Mbalax"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.composers.0.native.simpleEn",
+   "people.composers.0.native.simpleRu"
+  ],
+  "says": "Wolof [juːsu ⁿduːɾ]",
+  "rule": "Wolof puts the main stress on the first syllable of a word; on the second only when that one has a long vowel and the first does not.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Youssou_N'Dour",
+   "https://zenodo.org/records/3731718/files/WPCPL_15_Bell.pdf"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.composers.0.about"
+  ],
+  "covers": "Born in Dakar, N'Dour has a mother from a griot family and became a star in the 1980s with the band Super Étoile de Dakar, which played mbalax, a mix of Wolof sabar drumming with electric instruments and Cuban music.",
+  "says": "Born in Dakar to a mother from a griot family; star with Super Étoile de Dakar; mbalax mixes sabar drumming, electric instruments and Afro-Cuban music",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Youssou_N'Dour",
+   "https://en.wikipedia.org/wiki/Mbalax"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.composers.0.about"
+  ],
+  "covers": "He sang with Peter Gabriel and Paul Simon, and had a world hit with \"7 Seconds\" (1994), a duet with Neneh Cherry.",
+  "says": "Worked with Peter Gabriel and Paul Simon; 7 Seconds with Neneh Cherry, 1994",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Youssou_N'Dour"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.composers.0.about"
+  ],
+  "covers": "He has written songs on social issues and runs his own media and music companies; he was Senegal's tourism minister in 2012–2013.",
+  "says": "Songs on social issues; head of the media group Futurs Médias; minister of tourism from April 2012 to September 2013",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Youssou_N'Dour"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.composers.0.works.0.title",
+   "people.composers.0.works.0.year",
+   "people.composers.0.works.1.title",
+   "people.composers.0.works.1.year",
+   "people.composers.0.works.2.title",
+   "people.composers.0.works.2.year"
+  ],
+  "says": "7 Seconds (1994), Set (1990), Egypt (2004)",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Youssou_N'Dour",
+   "https://en.wikipedia.org/wiki/Egypt_(album)"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.composers.1.name",
+   "people.composers.1.native.text",
+   "people.composers.1.years",
+   "people.composers.1.knownFor"
+  ],
+  "says": "Baaba Maal, born in Podor on 13 June 1953, singer in Pulaar",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Baaba_Maal"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.composers.1.native.simpleEn",
+   "people.composers.1.native.simpleRu"
+  ],
+  "says": "Spelling of the name; no stress given",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Baaba_Maal",
+   "https://slam.lin.ufl.edu/wp-content/uploads/sites/106/2020/01/2017-MLaughlin-and-Wiltshire-SyllableWeight.pdf"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.composers.1.about"
+  ],
+  "covers": "Born in Podor, Maal sings in Pulaar and blends the music of Fula griots with guitar and drums.",
+  "says": "Born in Podor; sings in Pulaar; mixes tradition with modern instruments",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Baaba_Maal",
+   "https://fr.wikipedia.org/wiki/Baaba_Maal"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.composers.1.about"
+  ],
+  "covers": "He studied in Dakar and Paris and after his return performed with his band Daande Lenol (The Voice of the People).",
+  "says": "Studied music in Dakar and at the Conservatoire in Paris; band Daande Lenol, \"voice of the people\"",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Baaba_Maal"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.composers.1.about"
+  ],
+  "covers": "He became widely known with the albums Djam Leelii (recorded 1984, released 1989), Firin' in Fouta (1994) and Television (2009), tours the world, and has been a goodwill ambassador of the UN Convention to Combat Desertification since 2023.",
+  "says": "Djam Leelii recorded in 1984 and released in 1989; Firin’ in Fouta 1994; Television 2009; goodwill ambassador of the UNCCD since April 2023",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Djam_Leelii",
+   "https://en.wikipedia.org/wiki/Baaba_Maal"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.composers.1.works.0.title",
+   "people.composers.1.works.0.year",
+   "people.composers.1.works.1.title",
+   "people.composers.1.works.1.year",
+   "people.composers.1.works.2.title",
+   "people.composers.1.works.2.year"
+  ],
+  "says": "Djam Leelii (1989), Firin' in Fouta (1994), Television (2009)",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Baaba_Maal",
+   "https://en.wikipedia.org/wiki/Djam_Leelii"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.composers.2.name",
+   "people.composers.2.native.text",
+   "people.composers.2.years",
+   "people.composers.2.knownFor"
+  ],
+  "says": "Ismaël Lô, born on 30 August 1956, called the Bob Dylan of Africa",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Ismaël_Lô"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.composers.2.native.simpleEn",
+   "people.composers.2.native.simpleRu"
+  ],
+  "says": "French spelling",
+  "rule": "In French the stress falls on the last full syllable of a word or phrase.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/French_phonology",
+   "https://en.wikipedia.org/wiki/Ismaël_Lô"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.composers.2.about"
+  ],
+  "covers": "Born in Niger and raised in Rufisque, Lô sings in Wolof, French and other languages, usually with an acoustic guitar and harmonica.",
+  "says": "Born in Dogondoutchi in Niger, family moved to Rufisque; guitar and harmonica; sings in Wolof and French",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Ismaël_Lô"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.composers.2.about"
+  ],
+  "covers": "After the band Super Diamono in the 1980s, he went solo and wrote \"Tajabone\" (1990), his best-known song, which became a hit across Africa and Europe.",
+  "says": "Left Super Diamono in 1984 for a solo career; Tajabone (1990) was a hit in Africa and Europe",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Ismaël_Lô"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.composers.2.about"
+  ],
+  "covers": "The Spanish director Pedro Almodóvar used \"Tajabone\" in the film All About My Mother (1999).",
+  "says": "Tajabone is on the soundtrack of All About My Mother (1999) by Pedro Almodóvar",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Ismaël_Lô"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.composers.2.works.0.title",
+   "people.composers.2.works.1.title",
+   "people.composers.2.works.2.title"
+  ],
+  "says": "Tajabone, Dabah, Jammu Africa",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Ismaël_Lô"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.historical.0.name",
+   "people.historical.0.native.text",
+   "people.historical.0.years",
+   "people.historical.0.knownFor"
+  ],
+  "says": "Cheikh Ahmadou Bamba, 1853–1927, founder of the Mouride brotherhood",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Amadou_Bamba"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.historical.0.native.simpleEn",
+   "people.historical.0.native.simpleRu"
+  ],
+  "says": "Wolof name in French spelling",
+  "rule": "Wolof puts the main stress on the first syllable of a word; on the second only when that one has a long vowel and the first does not.",
+  "sources": [
+   "https://zenodo.org/records/3731718/files/WPCPL_15_Bell.pdf",
+   "https://en.wikipedia.org/wiki/Wolof_language",
+   "https://en.wikipedia.org/wiki/Amadou_Bamba"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.historical.0.about"
+  ],
+  "covers": "Born near Mbacké, Bamba was a Sufi teacher and poet who preached hard work, prayer and peaceful resistance to French colonial rule.",
+  "says": "Taught work, prayer and non-violence against French rule; family of Mbacké",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Amadou_Bamba",
+   "https://en.wikipedia.org/wiki/Mouride"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.historical.0.about"
+  ],
+  "covers": "The French saw his growing following as a threat and exiled him to Gabon in 1895 and to Mauritania in 1903, and later kept him under house arrest in Senegal until 1927.",
+  "says": "Exiled to Gabon in 1895 (until 1902) and to Mauritania in 1903 (until 1907), then under house arrest, at the end in Diourbel, until his death in 1927",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Amadou_Bamba",
+   "https://en.wikipedia.org/wiki/Mouride"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.historical.0.about"
+  ],
+  "covers": "His movement, the Mourides, became a major force in the peanut economy.",
+  "says": "The Mourides grow a large share of the peanut crop",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Mouride",
+   "https://en.wikipedia.org/wiki/Amadou_Bamba"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.historical.0.about"
+  ],
+  "covers": "He founded Touba in 1887, and the few surviving photographs of him are venerated and widely reproduced.",
+  "says": "Touba founded in 1887; several photographs survive and are venerated and reproduced",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Amadou_Bamba",
+   "https://en.wikipedia.org/wiki/Touba"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.historical.0.about"
+  ],
+  "covers": "His name is often shortened to Serigne Touba.",
+  "says": "Known as Serigne Touba, \"holy man of Touba\"",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Amadou_Bamba"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.historical.1.name",
+   "people.historical.1.native.text",
+   "people.historical.1.years",
+   "people.historical.1.knownFor"
+  ],
+  "says": "Lat Jor (Lat Dior), about 1842–1886, damel of Cayor, fought the French",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Lat_Jor"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.historical.1.native.simpleEn",
+   "people.historical.1.native.simpleRu"
+  ],
+  "says": "Lat Joor: two words of one syllable",
+  "rule": "A word of one syllable carries the stress on that syllable.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Lat_Jor",
+   "https://en.wikipedia.org/wiki/Wolof_language"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.historical.1.about"
+  ],
+  "covers": "Lat Dior was the damel (king) of Cayor, a Wolof state between Dakar and Saint-Louis.",
+  "says": "Damel of Cayor, a Wolof kingdom between the Senegal river mouth and Dakar",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Lat_Jor",
+   "https://en.wikipedia.org/wiki/Cayor"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.historical.1.about"
+  ],
+  "covers": "Installed in 1862, he fought French efforts to annex his land and to build a railway through it, and was twice driven out.",
+  "says": "Majojo was installed in 1861; his opponents defeated him the next year and installed the young Lat Jor; forced to flee Cayor in January 1864; opposed the railway",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Lat_Jor"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.historical.1.about"
+  ],
+  "covers": "After a deal with the French he was recognised as damel in 1870, but in 1883 he rebelled against the Dakar–Saint-Louis railway.",
+  "says": "Recognised as damel on 15 July 1870, treaty early in 1871; rebellion against the Dakar to Saint-Louis railway from 1883",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Lat_Jor"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.historical.1.about"
+  ],
+  "covers": "He was killed at the Battle of Dekhélé in 1886, when Cayor lost its independence.",
+  "says": "Killed at Dekhele in 1886; Cayor was annexed",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Lat_Jor"
+  ],
+  "opened": "2026-12-24",
+  "doubtful": "October or December 1886"
+ },
+ {
+  "paths": [
+   "people.historical.1.about"
+  ],
+  "covers": "He is a national hero.",
+  "says": "National hero of Senegal",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Lat_Jor"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.historical.2.name",
+   "people.historical.2.native.text",
+   "people.historical.2.years",
+   "people.historical.2.knownFor"
+  ],
+  "says": "Aline Sitoé Diatta, about 1920 – 22 May 1944, Jola spiritual leader against French rule",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Aline_Sitoe_Diatta"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.historical.2.native.simpleEn",
+   "people.historical.2.native.simpleRu"
+  ],
+  "says": "French spelling",
+  "rule": "In French the stress falls on the last full syllable of a word or phrase.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/French_phonology",
+   "https://en.wikipedia.org/wiki/Aline_Sitoe_Diatta"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.historical.2.about"
+  ],
+  "covers": "Born in Kabrousse in the Casamance, Diatta worked as a servant in Dakar before returning home and, in 1942, performing a rain ritual after a drought that was followed by rain.",
+  "says": "Born in Kabrousse; servant in Dakar; returned; rain ritual in 1942 followed by rain",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Aline_Sitoe_Diatta"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.historical.2.about"
+  ],
+  "covers": "She told her fellow Jola to refuse colonial taxes, forced rice deliveries and conscription.",
+  "says": "Rejected colonial cash crops, taxes, rice requisitions and conscription",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Aline_Sitoe_Diatta"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.historical.2.about"
+  ],
+  "covers": "The French arrested her in 1943 and exiled her to Timbuktu (now in Mali), where she died of scurvy on 22 May 1944.",
+  "says": "Arrested in 1943; died of scurvy in the camp of Timbuktu on 22 May 1944",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Aline_Sitoe_Diatta"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.historical.2.about"
+  ],
+  "covers": "Her death was not made public until 1983.",
+  "says": "Death made public in 1983",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Aline_Sitoe_Diatta"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.historical.2.about"
+  ],
+  "covers": "She is honoured as an anti-colonial heroine.",
+  "says": "Celebrated as a heroine of the resistance",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Aline_Sitoe_Diatta"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.directors.0.name",
+   "people.directors.0.native.text",
+   "people.directors.0.years",
+   "people.directors.0.knownFor"
+  ],
+  "says": "Ousmane Sembène, 1923–2007, often called the father of African film",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Ousmane_Sembène"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.directors.0.native.simpleEn",
+   "people.directors.0.native.simpleRu"
+  ],
+  "says": "French [usman sɑ̃bɛn]",
+  "rule": "In French the stress falls on the last full syllable of a word or phrase.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Ousmane_Sembène",
+   "https://en.wikipedia.org/wiki/French_phonology"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.directors.0.about"
+  ],
+  "covers": "Born in Ziguinchor, Sembène was a dockworker in Marseille and a novelist before turning to film so as to reach people who could not read French.",
+  "says": "Born in Ziguinchor; dock worker in Marseille; novelist who turned to film to reach a wider African audience",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Ousmane_Sembène"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.directors.0.about"
+  ],
+  "covers": "La Noire de... (Black Girl, 1966) is the first feature by a sub-Saharan African director to win wide international attention.",
+  "says": "Black Girl (1966), often considered the first film by a director from sub-Saharan Africa to receive international attention",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Black_Girl_(1966_film)"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.directors.0.about"
+  ],
+  "covers": "Later films include Mandabi (1968), Xala (1975), Ceddo (1977, heavily censored in Senegal) and Moolaadé (2004), which won a prize at Cannes and deals with female genital cutting.",
+  "says": "Mandabi 1968, Xala 1975, Ceddo 1977 (heavily censored in Senegal), Moolaadé 2004: Prix Un Certain Regard, on female genital mutilation",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Ousmane_Sembène",
+   "https://en.wikipedia.org/wiki/Moolaadé"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.directors.0.works.0.title",
+   "people.directors.0.works.0.year",
+   "people.directors.0.works.1.title",
+   "people.directors.0.works.1.year",
+   "people.directors.0.works.2.title",
+   "people.directors.0.works.2.year"
+  ],
+  "says": "Black Girl (La Noire de…) 1966, Xala 1975, Moolaadé 2004",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Ousmane_Sembène",
+   "https://en.wikipedia.org/wiki/Black_Girl_(1966_film)",
+   "https://en.wikipedia.org/wiki/Moolaadé"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.directors.1.name",
+   "people.directors.1.native.text",
+   "people.directors.1.years",
+   "people.directors.1.knownFor"
+  ],
+  "says": "Djibril Diop Mambéty, 23 January 1945 – 23 July 1998, director of Touki Bouki",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Djibril_Diop_Mambéty"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.directors.1.native.simpleEn",
+   "people.directors.1.native.simpleRu"
+  ],
+  "says": "French spelling",
+  "rule": "In French the stress falls on the last full syllable of a word or phrase.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/French_phonology",
+   "https://en.wikipedia.org/wiki/Djibril_Diop_Mambéty"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.directors.1.about"
+  ],
+  "covers": "Born in Colobane, a district of Dakar, Mambéty began as a stage actor.",
+  "says": "Born in Colobane, Dakar; stage actor at the Daniel Sorano theatre",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Djibril_Diop_Mambéty"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.directors.1.about"
+  ],
+  "covers": "His film Touki Bouki (Journey of the Hyena, 1973) follows two young Dakar lovers dreaming of leaving for Paris. Its fast rhythm and jump cuts set it apart from most African films of its time, and critics in the 2022 Sight and Sound poll ranked it the 66th greatest film ever made. The World Cinema Foundation restored it in 2008.",
+  "says": "A couple in Dakar who dream of Paris; frenetic rhythm uncharacteristic of most African films, jump cuts; 66th greatest film in the Sight and Sound critics' poll of 2022; restored in 2008 by the World Cinema Foundation",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Djibril_Diop_Mambéty",
+   "https://en.wikipedia.org/wiki/Touki_Bouki"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.directors.1.about"
+  ],
+  "covers": "His other main feature is Hyènes (1992), after a Dürrenmatt play.",
+  "says": "Hyènes (1992), second and last feature film, after The Visit by Friedrich Dürrenmatt",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Djibril_Diop_Mambéty"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.directors.1.about"
+  ],
+  "covers": "He died in Paris in 1998.",
+  "says": "Died of lung cancer in Paris in 1998",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Djibril_Diop_Mambéty"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.directors.1.works.0.title",
+   "people.directors.1.works.0.year",
+   "people.directors.1.works.1.title",
+   "people.directors.1.works.1.year",
+   "people.directors.1.works.2.title",
+   "people.directors.1.works.2.year"
+  ],
+  "says": "Touki Bouki (1973), Hyènes (1992), La Petite Vendeuse de Soleil (1999)",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Djibril_Diop_Mambéty"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.directors.2.name",
+   "people.directors.2.native.text",
+   "people.directors.2.years",
+   "people.directors.2.knownFor"
+  ],
+  "says": "Mati Diop, born on 22 June 1982; Grand Prix at Cannes 2019, Golden Bear 2024",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Mati_Diop"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.directors.2.native.simpleEn",
+   "people.directors.2.native.simpleRu"
+  ],
+  "says": "French name",
+  "rule": "In French the stress falls on the last full syllable of a word or phrase.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/French_phonology",
+   "https://en.wikipedia.org/wiki/Mati_Diop"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.directors.2.about"
+  ],
+  "covers": "Born in Paris to a Senegalese father, the musician Wasis Diop, and a French mother, Diop is the niece of Djibril Diop Mambéty.",
+  "says": "Born in Paris; father Wasis Diop, Senegalese musician; mother Christine Brossard, French; niece of Djibril Diop Mambéty",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Mati_Diop"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.directors.2.about"
+  ],
+  "covers": "Her first feature, Atlantique (Atlantics, 2019), about young men lost at sea while migrating and the women they leave behind, won the Grand Prix at Cannes; she was the first black woman to have a film in the main competition.",
+  "says": "Atlantics (2019), Grand Prix; first black woman to direct a film in competition at Cannes",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Mati_Diop"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.directors.2.about"
+  ],
+  "covers": "Her documentary Dahomey (2024), about the return of looted royal treasures to Benin, won the Golden Bear at Berlin.",
+  "says": "Dahomey (2024), documentary on the return of royal treasures to Benin, Golden Bear",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Mati_Diop",
+   "https://en.wikipedia.org/wiki/Dahomey_(film)"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.directors.2.works.0.title",
+   "people.directors.2.works.0.year",
+   "people.directors.2.works.1.title",
+   "people.directors.2.works.1.year"
+  ],
+  "says": "Atlantics (2019), Dahomey (2024)",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Mati_Diop"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.0.name",
+   "wonders.0.native.text"
+  ],
+  "says": "Gorée Island, French: Île de Gorée",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Gorée",
+   "https://fr.wikipedia.org/wiki/Île_de_Gorée"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.0.native.simpleEn",
+   "wonders.0.native.simpleRu"
+  ],
+  "says": "French words",
+  "rule": "In French the stress falls on the last full syllable of a word or phrase.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/French_phonology",
+   "https://fr.wikipedia.org/wiki/Île_de_Gorée"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.0.lat",
+   "wonders.0.lon"
+  ],
+  "says": "Gorée 14.66694, -17.39833",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q244347"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.0.location"
+  ],
+  "covers": "in the bay of Dakar, a 20-minute ferry ride from the city",
+  "says": "Island off Dakar, about 20 minutes by ferry",
+  "sources": [
+   "https://safarisenegal.com/en/destinations/goree",
+   "https://en.wikipedia.org/wiki/Gorée"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.0.about"
+  ],
+  "covers": "A small car-free island of pastel colonial houses and narrow lanes, with the Maison des Esclaves (House of Slaves), a memorial visited by Pope John Paul II (1992) and several presidents.",
+  "says": "No cars or bicycles; pastel façades; the House of Slaves, museum since 1962, visited by John Paul II in 1992 and by heads of state",
+  "sources": [
+   "https://fr.wikipedia.org/wiki/Île_de_Gorée",
+   "https://en.wikipedia.org/wiki/House_of_Slaves",
+   "https://en.wikipedia.org/wiki/Gorée"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.0.about"
+  ],
+  "covers": "Portuguese, Dutch, English and French in turn held the island from the 15th century and used it as a trading post in the slave trade.",
+  "says": "Portuguese from 1444, then Dutch, English, and French from 1677; slaves were shipped through Gorée",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Gorée"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.0.about"
+  ],
+  "covers": "How many enslaved people were shipped from Gorée is disputed: the memorial's first curator spoke of 20 million, while the historian Philip Curtin counted at most 200 to 300 in a busy year, and other historians 26,000 recorded in all.",
+  "says": "Ndiaye claimed 20 million; Curtin: never more than 200 to 300 a year in important years; some historians: only 26,000 recorded",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Gorée",
+   "https://en.wikipedia.org/wiki/House_of_Slaves"
+  ],
+  "opened": "2026-12-24",
+  "doubtful": "The numbers are disputed; each is given with its author"
+ },
+ {
+  "paths": [
+   "wonders.0.built",
+   "wonders.0.builtBy"
+  ],
+  "says": "Portuguese traders from 1444, then Dutch, British and French; houses of the 18th and 19th centuries",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Gorée",
+   "https://fr.wikipedia.org/wiki/Île_de_Gorée"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.0.unesco.listed",
+   "wonders.0.unesco.year"
+  ],
+  "says": "World Heritage Site since 1978",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Gorée"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.1.name",
+   "wonders.1.native.text"
+  ],
+  "says": "Great Mosque of Touba, Grande Mosquée de Touba",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Great_Mosque_of_Touba",
+   "https://fr.wikipedia.org/wiki/Grande_mosquée_de_Touba"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.1.native.simpleEn",
+   "wonders.1.native.simpleRu"
+  ],
+  "says": "French words",
+  "rule": "In French the stress falls on the last full syllable of a word or phrase.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/French_phonology",
+   "https://fr.wikipedia.org/wiki/Grande_mosquée_de_Touba"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.1.lat",
+   "wonders.1.lon"
+  ],
+  "says": "Great Mosque of Touba 14.86347, -15.87475",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q3114987"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.1.location"
+  ],
+  "covers": "in the middle of Touba, the holy city of the Mouride brotherhood",
+  "says": "The mosque stands in the centre of Touba, holy city of the Mourides",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Great_Mosque_of_Touba",
+   "https://en.wikipedia.org/wiki/Touba"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.1.about"
+  ],
+  "covers": "One of the largest mosques in sub-Saharan Africa, with seven minarets; the tallest, the Lamp Fall tower, is about 87 m high (some sources say 96 m).",
+  "says": "One of sub-Saharan Africa's largest mosques; seven minarets; Lamp Fall 86.80 m (French page) or 96 m (English page)",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Amadou_Bamba",
+   "https://en.wikipedia.org/wiki/Great_Mosque_of_Touba",
+   "https://fr.wikipedia.org/wiki/Grande_mosquée_de_Touba"
+  ],
+  "opened": "2026-12-24",
+  "doubtful": "Two heights, both given"
+ },
+ {
+  "paths": [
+   "wonders.1.about"
+  ],
+  "covers": "Cheikh Ahmadou Bamba's tomb lies inside.",
+  "says": "Bamba was interred inside the mosque",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Great_Mosque_of_Touba"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.1.about"
+  ],
+  "covers": "It is the centre of the annual Grand Magal pilgrimage.",
+  "says": "Place of the Grand Magal",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Great_Mosque_of_Touba",
+   "https://en.wikipedia.org/wiki/Magal_of_Touba"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.1.about"
+  ],
+  "covers": "The project was decided in 1926, building began in the early 1930s, and the Mourides built it themselves; it was inaugurated on 7 June 1963.",
+  "says": "Decided in 1926; first stone on 4 March 1932; built by the Mourides; inaugurated on 7 June 1963",
+  "sources": [
+   "https://fr.wikipedia.org/wiki/Grande_mosquée_de_Touba",
+   "https://en.wikipedia.org/wiki/Amadou_Bamba"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.1.built",
+   "wonders.1.builtBy"
+  ],
+  "says": "Decided in 1926, first stone in 1932, inaugurated in 1963; built by the Mourides",
+  "sources": [
+   "https://fr.wikipedia.org/wiki/Grande_mosquée_de_Touba",
+   "https://en.wikipedia.org/wiki/Amadou_Bamba"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.2.name",
+   "wonders.2.native.text"
+  ],
+  "says": "Island of Saint-Louis, French: île de Saint-Louis",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Island_of_Saint-Louis",
+   "https://fr.wikipedia.org/wiki/Saint-Louis_(Sénégal)"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.2.native.simpleEn",
+   "wonders.2.native.simpleRu"
+  ],
+  "says": "French [sɛ̃ lwi]",
+  "rule": "In French the stress falls on the last full syllable of a word or phrase.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/French_phonology",
+   "https://en.wikipedia.org/wiki/Saint-Louis,_Senegal"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.2.lat",
+   "wonders.2.lon"
+  ],
+  "says": "Island of Saint-Louis 16.02778, -16.50444",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q1114640"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.2.location"
+  ],
+  "covers": "on a narrow island in the Senegal river, close to its mouth, in the far north-west",
+  "says": "Island at the mouth of the Senegal river, in the north-west of the country",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Island_of_Saint-Louis",
+   "https://en.wikipedia.org/wiki/Saint-Louis,_Senegal"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.2.about"
+  ],
+  "covers": "Founded by the French in 1659, Saint-Louis was the capital of Senegal until 1957 and of French West Africa until 1902.",
+  "says": "Founded in 1659; capital of the colony of Senegal; capital of French West Africa 1895–1902, when it moved to Dakar; important until 1957",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Saint-Louis,_Senegal",
+   "https://fr.wikipedia.org/wiki/Saint-Louis_(Sénégal)"
+  ],
+  "opened": "2026-12-24",
+  "doubtful": "One page names 1902 as the end of its role for the colony; it stayed the capital of Senegal and Mauritania afterwards"
+ },
+ {
+  "paths": [
+   "wonders.2.about"
+  ],
+  "covers": "The island has a regular street plan, old houses with wooden balconies and a governor's palace, and the iron Faidherbe Bridge of 1897 links it to the mainland.",
+  "says": "Regular town plan; houses with wooden balconies; Governor's Palace; Faidherbe Bridge, iron, 1897",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Island_of_Saint-Louis",
+   "https://fr.wikipedia.org/wiki/Saint-Louis_(Sénégal)",
+   "https://en.wikipedia.org/wiki/Saint-Louis,_Senegal",
+   "https://fr.wikipedia.org/wiki/Pont_Faidherbe"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.2.about"
+  ],
+  "covers": "Fishing boats crowd the Langue de Barbarie sandbar and the island hosts the Saint-Louis Jazz Festival each year.",
+  "says": "Fishing quarter Guet Ndar on the Langue de Barbarie; jazz festival every year since the early 1990s",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Saint-Louis,_Senegal",
+   "https://fr.wikipedia.org/wiki/Saint-Louis_(Sénégal)"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.2.built",
+   "wonders.2.builtBy"
+  ],
+  "says": "Founded in 1659 by the French; town plan and buildings of the 19th century",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Saint-Louis,_Senegal",
+   "https://en.wikipedia.org/wiki/Island_of_Saint-Louis",
+   "https://fr.wikipedia.org/wiki/Saint-Louis_(Sénégal)"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.2.unesco.listed",
+   "wonders.2.unesco.year"
+  ],
+  "says": "World Heritage Site since 2000",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Saint-Louis,_Senegal"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.3.name",
+   "wonders.3.native.text"
+  ],
+  "says": "Niokolo-Koba National Park, Parc national du Niokolo-Koba",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Niokolo-Koba_National_Park",
+   "https://fr.wikipedia.org/wiki/Parc_national_du_Niokolo-Koba"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.3.native.simpleEn",
+   "wonders.3.native.simpleRu"
+  ],
+  "says": "French words",
+  "rule": "In French the stress falls on the last full syllable of a word or phrase.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/French_phonology",
+   "https://fr.wikipedia.org/wiki/Parc_national_du_Niokolo-Koba"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.3.lat",
+   "wonders.3.lon"
+  ],
+  "says": "Niokolo-Koba National Park 13.07417, -12.72222",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q679891"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.3.location"
+  ],
+  "covers": "in the south-east, in the Tambacounda and Kédougou regions, along the Gambia river",
+  "says": "In the south-east, mainly in the Tambacounda region, near Kédougou, on the Gambia river",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Niokolo-Koba_National_Park",
+   "https://fr.wikipedia.org/wiki/Parc_national_du_Niokolo-Koba"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.3.about"
+  ],
+  "covers": "Senegal's largest national park, about 9,000 km² of savannah, gallery forest and wetlands along the Gambia River.",
+  "says": "9,130 km², the largest in the list of national parks; savannah, gallery forest, wetlands on the Gambia river",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Niokolo-Koba_National_Park",
+   "https://fr.wikipedia.org/wiki/Parc_national_du_Niokolo-Koba",
+   "https://en.wikipedia.org/wiki/List_of_national_parks_of_Senegal"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.3.about"
+  ],
+  "covers": "It shelters chimpanzees, lions, hippos and the giant (Derby) eland, but poaching and drought have cut many populations, and few elephants, if any, are left.",
+  "says": "Chimpanzees, lions, hippopotamuses, giant eland; poaching and drought; perhaps still a few elephants",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Niokolo-Koba_National_Park",
+   "https://fr.wikipedia.org/wiki/Parc_national_du_Niokolo-Koba"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.3.about"
+  ],
+  "covers": "UNESCO put it on its danger list in 2007 and removed it in 2024 because its condition had improved.",
+  "says": "On the danger list from 2007 to 2024",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Niokolo-Koba_National_Park",
+   "https://fr.wikipedia.org/wiki/Parc_national_du_Niokolo-Koba"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.3.about"
+  ],
+  "covers": "Parts of its plains turn to marsh in the rainy season.",
+  "says": "Vast plains, partly marshy in the rainy season",
+  "sources": [
+   "https://fr.wikipedia.org/wiki/Parc_national_du_Niokolo-Koba"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.3.keyFact"
+  ],
+  "covers": "Senegal's largest national park (about 9,130 km²), with lions, hippos and chimpanzees; it was put on UNESCO's danger list in 2007 and removed from it in 2024.",
+  "says": "9,130 km²; lions, hippos, chimpanzees; danger list 2007–2024",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Niokolo-Koba_National_Park",
+   "https://fr.wikipedia.org/wiki/Parc_national_du_Niokolo-Koba",
+   "https://en.wikipedia.org/wiki/List_of_national_parks_of_Senegal"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.3.unesco.listed",
+   "wonders.3.unesco.year"
+  ],
+  "says": "World Heritage Site since 1981",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Niokolo-Koba_National_Park"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.4.name",
+   "wonders.4.native.text"
+  ],
+  "says": "Djoudj National Bird Sanctuary, Parc national des oiseaux du Djoudj",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Djoudj_National_Bird_Sanctuary",
+   "https://fr.wikipedia.org/wiki/Parc_national_des_oiseaux_du_Djoudj"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.4.native.simpleEn",
+   "wonders.4.native.simpleRu"
+  ],
+  "says": "French words; Djoudj [d͡ʒud͡ʒ]",
+  "rule": "In French the stress falls on the last full syllable of a word or phrase.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/French_phonology",
+   "https://fr.wikipedia.org/wiki/Parc_national_des_oiseaux_du_Djoudj"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.4.lat",
+   "wonders.4.lon"
+  ],
+  "says": "Djoudj National Bird Sanctuary 16.35849, -16.2741",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q733676"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.4.location"
+  ],
+  "covers": "in the Senegal river delta, north-east of Saint-Louis",
+  "says": "In the Senegal river delta, north-east of Saint-Louis",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Djoudj_National_Bird_Sanctuary",
+   "https://fr.wikipedia.org/wiki/Parc_national_des_oiseaux_du_Djoudj"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.4.about"
+  ],
+  "covers": "A wetland of lakes, channels and reed beds in the delta, one of the largest bird sanctuaries in the world.",
+  "says": "Wetland of 16,000 hectares with a large lake, streams, ponds and backwaters; third largest bird sanctuary in the world",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Djoudj_National_Bird_Sanctuary",
+   "https://fr.wikipedia.org/wiki/Parc_national_des_oiseaux_du_Djoudj"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.4.about"
+  ],
+  "covers": "About three million migrating birds of some 350 species come here, many of them after crossing the Sahara; pelicans and flamingos are the easiest to see.",
+  "says": "About three million migrating birds of 350 species; many have just crossed the Sahara; pelicans and flamingos are the most visible",
+  "sources": [
+   "https://fr.wikipedia.org/wiki/Parc_national_des_oiseaux_du_Djoudj",
+   "https://en.wikipedia.org/wiki/Djoudj_National_Bird_Sanctuary"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.4.about"
+  ],
+  "covers": "The park is open from November to April and is usually visited by boat.",
+  "says": "Open from the beginning of November to the end of April; usually visited by pirogue",
+  "sources": [
+   "https://fr.wikipedia.org/wiki/Parc_national_des_oiseaux_du_Djoudj"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.4.keyFact"
+  ],
+  "covers": "One of the world's biggest bird refuges: about three million migratory birds come here, among them pelicans and flamingos.",
+  "says": "Third largest bird sanctuary in the world; about three million migrating birds",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Djoudj_National_Bird_Sanctuary",
+   "https://fr.wikipedia.org/wiki/Parc_national_des_oiseaux_du_Djoudj"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.4.unesco.listed",
+   "wonders.4.unesco.year"
+  ],
+  "says": "World Heritage Site since 1981",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Djoudj_National_Bird_Sanctuary",
+   "https://fr.wikipedia.org/wiki/Parc_national_des_oiseaux_du_Djoudj"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.5.name",
+   "wonders.5.native.text"
+  ],
+  "says": "Saloum Delta, Delta du Saloum",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Saloum_Delta",
+   "https://fr.wikipedia.org/wiki/Delta_du_Saloum"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.5.native.simpleEn",
+   "wonders.5.native.simpleRu"
+  ],
+  "says": "French words",
+  "rule": "In French the stress falls on the last full syllable of a word or phrase.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/French_phonology",
+   "https://fr.wikipedia.org/wiki/Delta_du_Saloum"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.5.lat",
+   "wonders.5.lon"
+  ],
+  "says": "Saloum Delta 13.83528, -16.49861",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q559363",
+   "https://en.wikipedia.org/wiki/Saloum_Delta"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.5.location"
+  ],
+  "covers": "on the Atlantic coast between Dakar and the Gambian border",
+  "says": "Coastal area north of the Gambia, at the mouth of the Saloum",
+  "sources": [
+   "https://fr.wikipedia.org/wiki/Parc_national_du_delta_du_Saloum",
+   "https://en.wikipedia.org/wiki/Saloum_Delta"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.5.about"
+  ],
+  "covers": "A maze of creeks, mangroves and over 200 islands where the Saloum and Sine rivers reach the sea.",
+  "says": "Brackish channels, mangrove forest, over 200 islands and islets; mouth of the Saloum, Sine-Saloum delta",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Saloum_Delta",
+   "https://fr.wikipedia.org/wiki/Parc_national_du_delta_du_Saloum"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.5.about"
+  ],
+  "covers": "Its shell mounds, heaped up over centuries by people eating shellfish, and the burial mounds on them, show long settlement.",
+  "says": "218 shellfish mounds, burial mounds on 28 of them, with objects found in them",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Saloum_Delta"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.5.about"
+  ],
+  "covers": "Part of it has been a national park since 1976, and many birds breed or winter there.",
+  "says": "National park since 1976; birds that breed or winter there",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Saloum_Delta_National_Park",
+   "https://en.wikipedia.org/wiki/Saloum_Delta"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.5.keyFact"
+  ],
+  "covers": "A maze of tidal channels and mangrove islands where the Saloum and Sine rivers meet the Atlantic; UNESCO listed it in 2011.",
+  "says": "Channels, mangroves and islands; World Heritage Site since 2011",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Saloum_Delta",
+   "https://en.wikipedia.org/wiki/Saloum_Delta_National_Park"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.5.unesco.listed",
+   "wonders.5.unesco.year"
+  ],
+  "says": "World Heritage Site since 2011",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Saloum_Delta",
+   "https://en.wikipedia.org/wiki/Saloum_Delta_National_Park"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.6.name",
+   "wonders.6.native.text"
+  ],
+  "says": "Lake Retba, also Lac Rose, \"pink lake\"",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Lake_Retba"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.6.native.simpleEn",
+   "wonders.6.native.simpleRu"
+  ],
+  "says": "French words",
+  "rule": "In French the stress falls on the last full syllable of a word or phrase.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/French_phonology",
+   "https://en.wikipedia.org/wiki/Lake_Retba"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.6.lat",
+   "wonders.6.lon"
+  ],
+  "says": "Lake Retba 14.83889, -17.23444",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q1522557"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.6.location"
+  ],
+  "covers": "on the coast about 35 km north-east of Dakar, behind a strip of dunes",
+  "says": "35 km north-east of Dakar, behind a narrow strip of dunes",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Lake_Retba"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.6.about"
+  ],
+  "covers": "A very salty lake that turns pink in the dry season because of salt-loving algae; a flood in 2022 turned it green, and the pink has only partly come back.",
+  "says": "Dunaliella salina algae make the water pink, most of all in the dry season; the 2022 floods turned it green; the pink has partly returned",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Lake_Retba"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.6.about"
+  ],
+  "covers": "Workers wade into the water, rub shea butter on their skin as protection and rake out salt by hand.",
+  "says": "Salt is collected by hand from the bottom; workers protect the skin with shea butter",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Lake_Retba",
+   "https://fr.wikipedia.org/wiki/Lac_Rose"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.6.about"
+  ],
+  "covers": "The lake was often the finish of the Paris–Dakar Rally, before the race left Africa, and draws visitors for its colour, the salt work and trips into the dunes.",
+  "says": "Finishing point of the Dakar Rally before it moved to South America in 2009; visitors watch the salt work and tour the dunes",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Lake_Retba",
+   "https://fr.wikipedia.org/wiki/Lac_Rose"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.6.keyFact"
+  ],
+  "covers": "The water is very salty, and algae can colour it pink; workers dig the salt by hand.",
+  "says": "Salt content up to 40%; algae; salt harvested by hand",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Lake_Retba"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.7.name",
+   "wonders.7.native.text"
+  ],
+  "says": "African Renaissance Monument, Monument de la Renaissance africaine",
+  "sources": [
+   "https://en.wikipedia.org/wiki/African_Renaissance_Monument",
+   "https://fr.wikipedia.org/wiki/Monument_de_la_Renaissance_africaine"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.7.native.simpleEn",
+   "wonders.7.native.simpleRu"
+  ],
+  "says": "French words",
+  "rule": "In French the stress falls on the last full syllable of a word or phrase.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/French_phonology",
+   "https://fr.wikipedia.org/wiki/Monument_de_la_Renaissance_africaine"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.7.lat",
+   "wonders.7.lon"
+  ],
+  "says": "African Renaissance Monument 14.72222, -17.495",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q470763"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.7.location"
+  ],
+  "covers": "on a hill in Ouakam, a western district of Dakar",
+  "says": "On one of the Mamelles hills in Ouakam, Dakar",
+  "sources": [
+   "https://en.wikipedia.org/wiki/African_Renaissance_Monument",
+   "https://fr.wikipedia.org/wiki/Monument_de_la_Renaissance_africaine"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.7.about"
+  ],
+  "covers": "A bronze statue about 50 m tall, set on a hill, that shows a man carrying a child on one arm and holding a woman by the waist with the other.",
+  "says": "50 m (French page: 52 m), bronze; a man carries his child on his arm and holds his wife by the waist",
+  "sources": [
+   "https://en.wikipedia.org/wiki/African_Renaissance_Monument",
+   "https://fr.wikipedia.org/wiki/Monument_de_la_Renaissance_africaine"
+  ],
+  "opened": "2026-12-24",
+  "doubtful": "50 m or 52 m"
+ },
+ {
+  "paths": [
+   "wonders.7.about"
+  ],
+  "covers": "President Abdoulaye Wade ordered it for the 50th anniversary of independence and it was unveiled on 3 April 2010.",
+  "says": "Ordered by President Wade; unveiled on 3 April 2010 for the 50th anniversary of independence",
+  "sources": [
+   "https://en.wikipedia.org/wiki/African_Renaissance_Monument",
+   "https://fr.wikipedia.org/wiki/Monument_de_la_Renaissance_africaine"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.7.about"
+  ],
+  "covers": "North Korea's Mansudae Overseas Projects built it.",
+  "says": "Built by Mansudae Overseas Projects of North Korea",
+  "sources": [
+   "https://en.wikipedia.org/wiki/African_Renaissance_Monument"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.7.about"
+  ],
+  "covers": "It cost a reported 27 million US dollars and drew criticism from imams, who called it idolatrous, and from critics of its cost and of Wade's claim to part of the income.",
+  "says": "Cost given as 27 million US dollars; imams called it idolatrous; Wade claimed 35 percent of the income",
+  "sources": [
+   "https://en.wikipedia.org/wiki/African_Renaissance_Monument"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.7.built",
+   "wonders.7.builtBy"
+  ],
+  "says": "Finished in 2010; designed and built by Mansudae Overseas Projects after a model by Virgil Magherusan",
+  "sources": [
+   "https://en.wikipedia.org/wiki/African_Renaissance_Monument",
+   "https://fr.wikipedia.org/wiki/Monument_de_la_Renaissance_africaine"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.7.builtBy"
+  ],
+  "covers": "designed and built by Mansudae Overseas Projects (North Korea), from a model by the sculptor Virgil Magherusan",
+  "says": "Designed and built by Mansudae Overseas Projects, a North Korean company, after a first model by Virgil Magherusan",
+  "sources": [
+   "https://en.wikipedia.org/wiki/African_Renaissance_Monument"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.8.name",
+   "wonders.8.native.text"
+  ],
+  "says": "Stone circles of Senegambia: Sine Ngayène and Wanar in Senegal",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Senegambian_stone_circles",
+   "https://fr.wikipedia.org/wiki/Cercles_mégalithiques_de_Sénégambie"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.8.native.simpleEn",
+   "wonders.8.native.simpleRu"
+  ],
+  "says": "French words",
+  "rule": "In French the stress falls on the last full syllable of a word or phrase.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/French_phonology",
+   "https://fr.wikipedia.org/wiki/Cercles_mégalithiques_de_Sénégambie"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.8.lat",
+   "wonders.8.lon"
+  ],
+  "says": "Senegambian stone circles 13.69111, -15.5225",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q846901"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.8.location"
+  ],
+  "covers": "in the Kaolack and Kaffrine regions of central Senegal",
+  "says": "Kaolack region (Sine Ngayène) and Kaffrine (Wanar)",
+  "sources": [
+   "https://fr.wikipedia.org/wiki/Cercles_mégalithiques_de_Sénégambie",
+   "https://en.wikipedia.org/wiki/Senegambian_stone_circles"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.8.about"
+  ],
+  "covers": "Circles of upright laterite pillars, up to about 2.5 m high, some of them forked like a lyre, set beside burial mounds.",
+  "says": "Circles of 8 to 14 upright laterite stones; tallest 2.59 m; lyre stones; burial mounds",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Senegambian_stone_circles",
+   "https://fr.wikipedia.org/wiki/Cercles_mégalithiques_de_Sénégambie"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.8.about"
+  ],
+  "covers": "The sites in Senegal are Sine Ngayène (52 circles) and Wanar (21); in the Gambia, Wassu and Kerbatch hold the rest of the 93 on UNESCO's list.",
+  "says": "93 circles: 52 at Sine Ngayène, 21 at Wanar, 11 at Wassu, 9 at Kerbatch",
+  "sources": [
+   "https://fr.wikipedia.org/wiki/Cercles_mégalithiques_de_Sénégambie"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.8.about"
+  ],
+  "covers": "Excavations suggest they were built between the 3rd century BC and the 16th century AD, and there are graves among them.",
+  "says": "Generally accepted range: 3rd century BC to 16th century AD; burials at Sine Ngayène and Wanar",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Senegambian_stone_circles"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.8.about"
+  ],
+  "covers": "Who built them is still unknown.",
+  "says": "No agreement on who built them",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Senegambian_stone_circles"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.8.builtBy"
+  ],
+  "says": "No consensus on the builders",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Senegambian_stone_circles"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.8.built"
+  ],
+  "covers": "between the 3rd century BC and the 16th century AD",
+  "says": "3rd century BC to 16th century AD",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Senegambian_stone_circles"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.8.unesco.listed",
+   "wonders.8.unesco.year"
+  ],
+  "says": "World Heritage Site since 2006",
+  "sources": [
+   "https://fr.wikipedia.org/wiki/Cercles_mégalithiques_de_Sénégambie",
+   "https://en.wikipedia.org/wiki/Senegambian_stone_circles"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "dishes.0.name",
+   "dishes.0.native.text"
+  ],
+  "says": "Thieboudienne, Wolof ceebu jën",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Thieboudienne"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "dishes.0.native.simpleEn",
+   "dishes.0.native.simpleRu"
+  ],
+  "says": "Wolof [ˈcɛːbu ˈɟən]",
+  "rule": "Wolof puts the main stress on the first syllable of a word; on the second only when that one has a long vowel and the first does not.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Thieboudienne",
+   "https://en.wikipedia.org/wiki/Wolof_language"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "dishes.0.about"
+  ],
+  "covers": "Fish cooked in a rich tomato sauce with onions, carrots, cassava, cabbage and aubergine, then served on rice that has taken up the sauce.",
+  "says": "Fish, broken rice and tomato sauce with onions, carrots, cassava, cabbage, eggplant, cooked in one pot",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Thieboudienne"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "dishes.0.about"
+  ],
+  "covers": "Often called the national dish, it comes from Saint-Louis.",
+  "says": "National dish of Senegal, attributed to Saint-Louis",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Thieboudienne"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "dishes.0.about"
+  ],
+  "covers": "UNESCO added it to its list of intangible cultural heritage in 2021.",
+  "says": "Put on the UNESCO list of intangible heritage on 15 December 2021",
+  "sources": [
+   "https://teranganews.sn/2021/12/le-ceebu-jen-classe-au-patrimoine-mondial-immateriel-de-lhumanite/",
+   "https://en.wikipedia.org/wiki/Thieboudienne"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "dishes.1.name",
+   "dishes.1.native.text"
+  ],
+  "says": "Yassa",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Yassa_(food)"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "dishes.1.native.simpleEn",
+   "dishes.1.native.simpleRu"
+  ],
+  "says": "Spelling yassa; first syllable stressed in Wolof",
+  "rule": "Wolof puts the main stress on the first syllable of a word; on the second only when that one has a long vowel and the first does not.",
+  "sources": [
+   "https://zenodo.org/records/3731718/files/WPCPL_15_Bell.pdf",
+   "https://en.wikipedia.org/wiki/Wolof_language",
+   "https://en.wikipedia.org/wiki/Yassa_(food)"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "dishes.1.about"
+  ],
+  "covers": "Chicken (or fish, or lamb) marinated in lemon juice and mustard and cooked slowly with a large quantity of onions.",
+  "says": "Marinated poultry, fish or lamb with lemon, mustard and a large quantity of onions",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Yassa_(food)"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "dishes.1.about"
+  ],
+  "covers": "It comes from the Casamance and is eaten with white rice.",
+  "says": "Originated with the Jola people, common in Casamance; served with plain white rice",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Senegalese_cuisine",
+   "https://en.wikipedia.org/wiki/Yassa_(food)"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "dishes.2.name",
+   "dishes.2.native.text"
+  ],
+  "says": "Maafe (mafé)",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Maafe"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "dishes.2.native.simpleEn",
+   "dishes.2.native.simpleRu"
+  ],
+  "says": "French spelling mafé",
+  "rule": "In French the stress falls on the last full syllable of a word or phrase.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/French_phonology",
+   "https://en.wikipedia.org/wiki/Maafe"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "dishes.2.about"
+  ],
+  "covers": "A stew of meat, usually beef or lamb, in a thick peanut and tomato sauce with sweet potatoes, carrots and cabbage, served over rice.",
+  "says": "Meat (lamb, beef or chicken), peanuts, tomatoes, onions, cabbage, root vegetables; eaten with rice",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Maafe"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "dishes.2.about"
+  ],
+  "covers": "It comes from Senegal; peanut stews like it are a staple food across West Africa.",
+  "says": "Peanut stew is a staple in West Africa; maafe originated in Senegal",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Maafe"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "extras.sport"
+  ],
+  "covers": "Football and traditional wrestling (lutte sénégalaise) are the two big sports.",
+  "says": "Wrestling is a national sport; football is widely followed",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Senegalese_wrestling",
+   "https://en.wikipedia.org/wiki/Senegal"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "extras.sport"
+  ],
+  "covers": "The wrestling matches fill stadiums, with fighters drawing on songs, charms and drummers, and the best earn large fees.",
+  "says": "Wrestlers wear gris-gris, sing their praises and dance to the drums; purses of tens of millions of francs; stadium of 20,000 seats",
+  "sources": [
+   "https://fr.wikipedia.org/wiki/Lutte_sénégalaise",
+   "https://en.wikipedia.org/wiki/Senegalese_wrestling"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "extras.sport"
+  ],
+  "covers": "Senegal reached the 2002 World Cup quarter-final in its first appearance, beating the defending champions France in the opening match, and won the Africa Cup of Nations for the first time in 2022, after losing the finals of 2002 and 2019.",
+  "says": "Quarter-final in 2002 after beating France; finals lost in 2002 and 2019; Africa Cup 2021, final played on 6 February 2022",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Senegal_national_football_team",
+   "https://en.wikipedia.org/wiki/2021_Africa_Cup_of_Nations_final"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "extras.sport"
+  ],
+  "covers": "Sadio Mané and Kalidou Koulibaly were among its stars.",
+  "says": "Koulibaly captain; Mané top scorer",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Senegal_national_football_team"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "extras.contribution"
+  ],
+  "covers": "Mbalax music and the voice of Youssou N'Dour; the négritude movement of Senghor; the novel So Long a Letter; the films of Ousmane Sembène, called the father of African cinema; the Dakar Biennale of contemporary art; and the Paris–Dakar rally, named after the city.",
+  "says": "N'Dour and mbalax; Senghor and négritude; So Long a Letter; Sembène; Dak'Art, biennial of contemporary African art; the rally from Paris to Dakar",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Youssou_N'Dour",
+   "https://en.wikipedia.org/wiki/Mbalax",
+   "https://en.wikipedia.org/wiki/Négritude",
+   "https://en.wikipedia.org/wiki/Mariama_Bâ",
+   "https://en.wikipedia.org/wiki/Ousmane_Sembène",
+   "https://en.wikipedia.org/wiki/Dakar_Biennale",
+   "https://en.wikipedia.org/wiki/Dakar_Rally"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "extras.contribution"
+  ],
+  "covers": "The country is also known for teranga (hospitality) and for its griots, keepers of oral history.",
+  "says": "Often called the land of teranga, a Wolof word for hospitality; griots keep history alive in words and music",
+  "sources": [
+   "https://radarafrica.com/discover/senegal-land-of-teranga/",
+   "https://en.wikipedia.org/wiki/Senegal",
+   "https://en.wikipedia.org/wiki/Griot"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "recent.asOf"
+  ],
+  "says": "Pages of 14 to 23 December 2026 read for this block",
+  "sources": [
+   "https://www.aljazeera.com/news/2026/12/15/senegals-faye-bypasses-parliament-to-enact-2027-budget-for-imf-bailout",
+   "https://www.aljazeera.com/economy/2026/12/23/imf-approves-2bn-loan-for-senegal-as-olympic-workers-await-pay"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "recent.items.0"
+  ],
+  "covers": "Law: on 11 March 2026 parliament raised the maximum prison term for same-sex acts from five to ten years, and President Faye signed the law on 30 March.",
+  "says": "Passed on 11 March 2026 with 135 votes; prison of five to ten years instead of one to five; signed by President Faye on 30 March",
+  "sources": [
+   "https://monitor.civicus.org/explore/draconian-anti-lgbtqi-amendment-adopted-doubling-prison-sentences-for-unnatural-acts-and-criminalising-promotion-and-support/",
+   "https://www.africanews.com/amp/2026/03/31/senegal-doubles-prison-sentence-length-for-same-sex-relations/"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "recent.items.0"
+  ],
+  "covers": "\"Promoting\" homosexuality now brings three to seven years",
+  "says": "Three to seven years in prison for promotion",
+  "sources": [
+   "https://monitor.civicus.org/explore/draconian-anti-lgbtqi-amendment-adopted-doubling-prison-sentences-for-unnatural-acts-and-criminalising-promotion-and-support/",
+   "https://www.africanews.com/amp/2026/03/31/senegal-doubles-prison-sentence-length-for-same-sex-relations/"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "recent.items.1"
+  ],
+  "covers": "Politics: President Faye dismissed Prime Minister Ousmane Sonko on 22 May 2026 and named economist Ahmadou Al Aminou Lo on 25 May.",
+  "says": "Sonko dismissed on 22 May 2026; Lo, economist, prime minister since 25 May",
+  "sources": [
+   "https://www.aljazeera.com/news/2026/5/23/senegals-president-faye-sacks-pm-sonko-and-dissolves-government",
+   "https://en.wikipedia.org/wiki/Prime_Minister_of_Senegal",
+   "https://en.wikipedia.org/wiki/Ahmadou_Al_Aminou_Lo"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "recent.items.1"
+  ],
+  "covers": "Parliament, where Sonko's Pastef holds 130 of 165 seats, elected Sonko Speaker on 26 May.",
+  "says": "Sonko elected Speaker on 26 May; Pastef holds 130 of 165 seats",
+  "sources": [
+   "https://aljazeera.com/news/2026/5/26/senegal-lawmakers-elect-ousted-pm-sonko-as-new-parliament-speaker",
+   "https://foreignpolicy.com/2026/12/02/senegal-political-deadlock-imf-negotiations-debt-faye-sonko/",
+   "https://en.wikipedia.org/wiki/2024_Senegalese_parliamentary_election"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "recent.items.1"
+  ],
+  "covers": "Faye started his own party, Kiiraay, in July",
+  "says": "Faye launched the party Kiiraay in July",
+  "sources": [
+   "https://foreignpolicy.com/2026/12/02/senegal-political-deadlock-imf-negotiations-debt-faye-sonko/",
+   "https://en.wikipedia.org/wiki/Bassirou_Diomaye_Faye"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "recent.items.2"
+  ],
+  "covers": "Youth Olympics: Dakar hosted the first Olympic event ever held in Africa from 31 October to 13 November 2026, with about 2,650 young athletes.",
+  "says": "31 October to 13 November 2026, about 2,650 athletes, first Olympic event in Africa",
+  "sources": [
+   "https://en.people.cn/n3/2026/1114/c90000-20519007.html",
+   "https://www.aljazeera.com/sports/2026/11/15/dakar-youth-olympics-2026-senegal-games-come-to-an-end"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "recent.items.2"
+  ],
+  "covers": "Senegal won five gold medals",
+  "says": "Senegal: five gold and seven bronze medals",
+  "sources": [
+   "https://beninwebtv.bj/en/dakar-2026-youth-olympic-games-five-african-nations-in-top-10-senegal-sixth/",
+   "https://www.aljazeera.com/sports/2026/11/15/dakar-youth-olympics-2026-senegal-games-come-to-an-end"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "recent.items.3"
+  ],
+  "covers": "Football: after a walk-off in the January 2026 final, CAF gave Senegal's Africa Cup title to Morocco in March; the Court of Arbitration for Sport gave it back on 24 November.",
+  "says": "Final of 18 January 2026; walk-off in stoppage time; CAF gave Morocco a 3–0 win in March; CAS reinstated Senegal on 24 November",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2025_Africa_Cup_of_Nations_final",
+   "https://www.aljazeera.com/sports/2026/11/24/senegal-reinstated-as-2025-africa-cup-of-nations-winners-over-morocco"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "recent.items.3"
+  ],
+  "covers": "At the World Cup Belgium beat Senegal 3–2 in the round of 32",
+  "says": "Belgium 3–2 Senegal after extra time, 1 July 2026, Seattle",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2026_FIFA_World_Cup_knockout_stage"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "recent.items.4"
+  ],
+  "covers": "Migrant boats: a boat that left Bargny for Spain on 19 November 2026 reached Mauritania after days without food.",
+  "says": "Left Bargny on 19 November with 395 people (local official); reached Nouadhibou with 176 or 177 on board; ran out of water and food",
+  "sources": [
+   "https://www.france24.com/en/africa/20261202-at-least-100-dead-as-migrant-boat-attempts-crossing-to-europe-from-senegal",
+   "https://www.euronews.com/2026/12/02/at-least-150-migrants-dead-as-boat-carrying-300-capsizes-off-mauritania-officials-say"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "recent.items.4"
+  ],
+  "covers": "Senegalese officials said 224 people died; the UN migration agency counted at least 100.",
+  "says": "Officials: 224 dead; IOM: at least 100",
+  "sources": [
+   "https://www.euronews.com/2026/12/02/at-least-150-migrants-dead-as-boat-carrying-300-capsizes-off-mauritania-officials-say",
+   "https://www.france24.com/en/africa/20261202-at-least-100-dead-as-migrant-boat-attempts-crossing-to-europe-from-senegal"
+  ],
+  "opened": "2026-12-24",
+  "doubtful": "The toll is not final; both counts are given with their source"
+ },
+ {
+  "paths": [
+   "recent.items.4"
+  ],
+  "covers": "Another boat had sunk off Senegal on 8 November, killing 39",
+  "says": "Boat sank off Senegal on 8 November 2026; at least 39 dead",
+  "sources": [
+   "https://www.aljazeera.com/news/2026/11/9/senegal-human-rights-group-demands-government-action-after-deadly-sinking"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "recent.items.5"
+  ],
+  "covers": "Debt: on 21 December 2026 the IMF approved a three-year loan of about $2 billion, after audits showed that public debt had been far under-reported.",
+  "says": "IMF board, 21 December 2026: 36-month Extended Credit Facility of about US$2.0 billion; audits found hidden debt",
+  "sources": [
+   "https://www.miragenews.com/imf-approves-2-billion-credit-facility-for-1799027/",
+   "https://www.timeslive.co.za/news/africa/2026-12-22-senegal-secures-2bn-imf-rescue-paving-way-for-debt-restructuring/",
+   "https://www.aljazeera.com/economy/2026/12/23/imf-approves-2bn-loan-for-senegal-as-olympic-workers-await-pay"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "recent.items.5"
+  ],
+  "covers": "Faye had enacted the 2027 budget by decree because parliament did not adopt it; Speaker Sonko rejects the debt restructuring",
+  "says": "2027 budget put into force by decree on 14 December after the assembly had not adopted it for two months; Sonko opposes the restructuring",
+  "sources": [
+   "https://www.aljazeera.com/news/2026/12/15/senegals-faye-bypasses-parliament-to-enact-2027-budget-for-imf-bailout",
+   "https://www.aljazeera.com/economy/2026/12/23/imf-approves-2bn-loan-for-senegal-as-olympic-workers-await-pay"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "gov:system"
+  ],
+  "says": "Republic with a strong president who appoints the prime minister",
+  "sources": [
+   "https://www.constituteproject.org/constitution/Senegal_2016",
+   "https://ru.wikipedia.org/wiki/Сенегал"
+  ],
+  "opened": "2026-12-24",
+  "doubtful": "The English page on Senegal says semi-presidential"
+ },
+ {
+  "paths": [
+   "gov:summary"
+  ],
+  "covers": "The President is head of state and holds the main power, appointing and dismissing the Prime Minister by decree.",
+  "says": "The president determines the policy of the nation and appoints and dismisses the prime minister",
+  "sources": [
+   "https://www.constituteproject.org/constitution/Senegal_2016"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "gov:summary"
+  ],
+  "covers": "In May 2026 President Faye dismissed Prime Minister Ousmane Sonko, who then became Speaker of the National Assembly, and named Ahmadou Al Aminou Lo in his place.",
+  "says": "Sonko dismissed on 22 May, Lo appointed on 25 May, Sonko elected Speaker on 26 May 2026",
+  "sources": [
+   "https://www.aljazeera.com/news/2026/5/23/senegals-president-faye-sacks-pm-sonko-and-dissolves-government",
+   "https://aljazeera.com/news/2026/5/26/senegal-lawmakers-elect-ousted-pm-sonko-as-new-parliament-speaker",
+   "https://en.wikipedia.org/wiki/Prime_Minister_of_Senegal"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "gov:leaders.0.role",
+   "gov:leaders.0.name",
+   "gov:leaders.0.native.text",
+   "gov:leaders.0.since",
+   "gov:leaders.0.headOf",
+   "gov:leaders.0.main"
+  ],
+  "says": "Bassirou Diomaye Faye, president since 2 April 2024",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Bassirou_Diomaye_Faye",
+   "https://en.wikipedia.org/wiki/Prime_Minister_of_Senegal"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "gov:leaders.0.ru"
+  ],
+  "says": "Бассиру Диомай Фай",
+  "sources": [
+   "https://ru.wikipedia.org/wiki/Президент_Сенегала"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "gov:leaders.0.native.simpleEn",
+   "gov:leaders.0.native.simpleRu"
+  ],
+  "says": "Spelling of the name and Russian form Бассиру Диомай Фай; no stress given",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Bassirou_Diomaye_Faye",
+   "https://ru.wikipedia.org/wiki/Президент_Сенегала"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "gov:leaders.0.power"
+  ],
+  "covers": "Head of state and commander of the armed forces.",
+  "says": "The president is supreme chief of the armies",
+  "sources": [
+   "https://www.constituteproject.org/constitution/Senegal_2016"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "gov:leaders.0.power"
+  ],
+  "covers": "Appoints the Prime Minister and cabinet and can dissolve the National Assembly.",
+  "says": "The president appoints the prime minister and, on his proposal, the ministers; he may dissolve the National Assembly after two years of its term",
+  "sources": [
+   "https://www.constituteproject.org/constitution/Senegal_2016"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "gov:leaders.1.role",
+   "gov:leaders.1.name",
+   "gov:leaders.1.native.text",
+   "gov:leaders.1.since",
+   "gov:leaders.1.headOf"
+  ],
+  "says": "Ahmadou Al Aminou (Mohamed) Lo, prime minister since 25 May 2026; still named as such on the office’s own site and in the council of ministers of 16 December 2026",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Ahmadou_Al_Aminou_Lo",
+   "https://en.wikipedia.org/wiki/Prime_Minister_of_Senegal",
+   "https://www.primature.sn/"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "gov:leaders.1.ru"
+  ],
+  "says": "Ахмаду Аль Амину Ло",
+  "sources": [
+   "https://ru.wikipedia.org/wiki/Премьер-министр_Сенегала"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "gov:leaders.1.native.simpleEn",
+   "gov:leaders.1.native.simpleRu"
+  ],
+  "says": "French spelling of the name",
+  "rule": "In French the stress falls on the last full syllable of a word or phrase.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/French_phonology",
+   "https://en.wikipedia.org/wiki/Ahmadou_Al_Aminou_Lo"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "gov:leaders.1.power"
+  ],
+  "covers": "Head of government, an economist and former state minister.",
+  "says": "Prime minister, head of government; economist, long at the central bank BCEAO, minister in the government from April 2024",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Ahmadou_Al_Aminou_Lo",
+   "https://en.wikipedia.org/wiki/Prime_Minister_of_Senegal"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "gov:leaders.1.power"
+  ],
+  "covers": "Leads the cabinet; worked for many years at the regional central bank, the BCEAO.",
+  "says": "The prime minister leads the government; Lo worked at the BCEAO from 1987",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Ahmadou_Al_Aminou_Lo",
+   "https://www.constituteproject.org/constitution/Senegal_2016"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "currency.subunit"
+  ],
+  "covers": "no subunit in use (1 franc = 100 centimes, none issued)",
+  "says": "Divided into 100 centimes, but no centime coins or notes were ever issued",
+  "sources": [
+   "https://en.wikipedia.org/wiki/West_African_CFA_franc"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "religion.0.name"
+  ],
+  "covers": "Muslim (mostly Sunni, in Sufi brotherhoods: Tijaniyya, Mouride and others)",
+  "says": "Most Muslims are Sunni and belong to one of several Sufi brotherhoods",
+  "sources": [
+   "https://www.ecoi.net/en/document/2091930.html",
+   "https://en.wikipedia.org/wiki/Mouride"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "nature.longestRiver.fact"
+  ],
+  "covers": "about 740 km along the border with Mauritania (1,086 km in all)",
+  "says": "1,086 km long; the border with Mauritania along the river is 742 km long",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Senegal_River",
+   "https://en.wikipedia.org/wiki/Mauritania–Senegal_border"
+  ],
+  "opened": "2026-12-24",
+  "doubtful": "The geography page gives 813 km for the border"
+ },
+ {
+  "paths": [
+   "people.artists.2.knownFor"
+  ],
+  "covers": "Painter and tapestry designer, co-founder of the Dakar School",
+  "says": "Painter, tapestry designer, co-founder of the School of Dakar",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Papa_Ibra_Tall",
+   "https://en.wikipedia.org/wiki/Dakar_School"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.writers.0.knownFor"
+  ],
+  "covers": "Poet, thinker of négritude and first president of Senegal",
+  "says": "Poet, theorist of négritude, first president of Senegal",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Léopold_Sédar_Senghor"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.composers.1.knownFor"
+  ],
+  "covers": "Fula singer and songwriter from the Senegal river valley",
+  "says": "Singer and guitarist from Podor on the Senegal river, sings in Pulaar",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Baaba_Maal"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.directors.2.knownFor"
+  ],
+  "covers": "Director and actress; Golden Bear and Cannes Grand Prix winner",
+  "says": "Film director and actress; Grand Prix at Cannes 2019; Golden Bear 2024",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Mati_Diop"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.1.built"
+  ],
+  "covers": "planned 1926; built from the early 1930s; inaugurated 1963",
+  "says": "Decided in 1926, first stone in March 1932, inaugurated on 7 June 1963",
+  "sources": [
+   "https://fr.wikipedia.org/wiki/Grande_mosquée_de_Touba"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.historical.0.works.0.title"
+  ],
+  "says": "Masâlik al-Jinân, \"The paths of paradise\", a book on Sufism",
+  "sources": [
+   "https://fr.wikipedia.org/wiki/Ahmadou_Bamba"
+  ],
+  "opened": "2026-12-24"
+ }
+]
