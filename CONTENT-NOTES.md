@@ -38,6 +38,8 @@ Dated; check each item on or soon after its date, update the files, then delete 
 - **Ongoing:** first results of Cameroon's 2026 census, the vacant vice-presidency and the new cabinet (CMR). The toll of the Bargny boat, the debt talks and a possible dissolution of parliament (SEN). Commons' decision on the 1970 photo (TGO).
 - **27 July 2027:** Chad's exit from the International Criminal Court takes effect (TCD recent block).
 - **Ongoing:** the Miski gold fighting and Succès Masra's imprisonment (TCD); BNP Paribas trial and Bilie-By-Nze (GAB); the Paris appeal of the president's niece, Mokoko and Okombi Salissa in prison (COG); Wagner and the Africa Corps, court appeals at The Hague (CAF).
+- **January 2027:** the new judges of São Tomé's Constitutional Court (due within eight days of 24 December 2026); **by about April 2027:** the court's ruling on the prime minister's decree; the trial over the deaths of November 2022 has no date yet (STP recent block, gov/STP.json).
+- **Ongoing:** DR Congo: Ebola figures, the front near Uvira (Sange), the referendum law and the constitution, the case at the World Court (COD recent block).
 - **5–9 February 2027:** Myanmar's peace conference; also Aung San Suu Kyi's house arrest and what follows the World Court's ruling of 19 November 2026 (MMR recent block).
 - **Ongoing:** the Iran war in the Gulf: strikes, the truce, shipping through Hormuz, gas and oil exports (BHR, KWT, OMN, QAT recent blocks); the appeals of the 64 people sentenced to life in Bahrain; revoked citizenships in Kuwait.
 - **2027:** Timor-Leste's presidential election (gov/TLS.json); Yemen: confirm the prime minister in a dated news page (gov/YEM.json).
@@ -333,6 +335,16 @@ The owner asked (23 Dec 2026) for the remaining audits, the tracing of the 63 ea
 - **Pictures:** Bokassa's coloured portrait is replaced by one cropped from the original photo of 1970; Chad's daraba picture is captioned as what its page says, an okra sauce with flat bread.
 - **Stress left unmarked** where no source gives it: 6 names in the Central African Republic, 7 in Chad, 8 in Equatorial Guinea, 1 in the Republic of the Congo.
 - **Hard facts added:** the Kongo-Wara revolt, forced labour on the Congo–Ocean railway, 417 of 436 mosques destroyed, abuse of children by French soldiers (Central African Republic); French forced cotton and the Bébalem killings of 1952, Habré's victims, child marriage and genital cutting (Chad); forced labour on cocoa plantations, poverty, the Annobón arrests (Equatorial Guinea); the slave trade, forced labour, the dead of 1964, 2009 and 2016, ritual killings, the social media block (Gabon); the slave trade at Loango, the concession companies and Brazza's secret report, property seized in France, abuse of Baka people by park guards (Republic of the Congo).
+
+### Audit batch 30 (DR Congo, São Tomé and Príncipe)
+- **DR Congo, cities:** Kananga stays the third city although the UN's list puts Beni higher (1.9 million): the UN itself rates that figure as of low plausibility and Kananga's as moderate. The page says so.
+- **DR Congo, exports:** cocoa beans replace diamonds (2025 figures).
+- **DR Congo, money:** since 9 April 2026 cash payments must be made in francs, so "US dollars widely used" is gone.
+- **Lumumba:** the pages now say that a Belgian officer commanded the firing squad.
+- **São Tomé and Príncipe, oil:** the well of 2022 found signs of oil, not enough to be worth producing; "oil has been found" is gone.
+- **São Tomé and Príncipe, coups:** those of 1995 and 2003 toppled the government for some days; they were not mere attempts.
+- **Stress left unmarked** where no source gives it: 16 names in DR Congo, and "Sundy".
+- **Hard facts added:** the range of estimates for the Congo Free State (1.2 to 10 million), the massacres of Rwandan Hutu refugees, Ituri, the UN's findings on rape, the Ebola outbreak of 2018–2020, child labour in cobalt mines, the dead of the Kasaï rebellion and of Nyiragongo's eruptions, 175 rangers killed in Virunga, the eviction of the Batwa (DR Congo); slavery and forced contract labour, the islands' part in the slave trade, the toll of Batepá with who counts it, four dead in military custody in 2022 (São Tomé and Príncipe).
 
 ## Finland (Phase 2 sample)
 
@@ -3056,6 +3068,8 @@ Owner's rule: recent news (sport results, single events, anything from 2025 on) 
 
 ### Democratic Republic of the Congo (COD)
 
+*Written before the audit of 25 Dec 2026. Where it differs from "Audit batch 30" or the source log, those are right.*
+
 - **City figures (one method for all).** There has been no census since 1984. All four cities use the UN World Urbanization Prospects 2025 revision, 2025 figures (urban areas by satellite-based definition; read via statisticstimes.com). Kinshasa 10,943,641; Lubumbashi 2,832,853; Kananga 1,504,370. The UN list names the second-largest area "Kasaï-Oriental" (3,605,738), which is a province name; I took it to be the Mbuji-Mayi urban area (Wikidata gives Mbuji-Mayi 2.9 million for 2023). Please re-check. Older sets: the 1984 census and 2004 UN-MONUC estimates (citypopulation.de) give the same top order (Lubumbashi, Mbuji-Mayi, Kananga), with Kinshasa at 7.27 million in 2004.
 - **Beni skipped.** The UN 2025 list also gives "Beni" 1,923,700 (would be 4th overall). That is a wide built-up cluster of many settlements in Beni territory, not one town (Butembo is listed separately at 454,857), so I left it out and took Kananga. Close calls after that: Tshikapa (1.05 million), Bukavu (949,000), Kisangani (900,000), Goma (810,000). No suburbs of Kinshasa were an issue (Kinshasa is one city-province).
 - **Country population.** UN WPP 2024, medium variant, 1 July 2025: 112,832,473 (the 109 million figure often quoted is the 2024 value). Area 2,344,858 km² is the UN Statistics Division / usual figure; I did not find a national-statistics figure.
@@ -3166,6 +3180,8 @@ Owner's rule: recent news (sport results, single events, anything from 2025 on) 
 - **Re-check.** IMF programme talks; the INS thematic reports (city tables, definitive 2026 population); the March 2026 term (to 2031); Pool region security.
 
 ### São Tomé and Príncipe (STP)
+
+*Written before the audit of 25 Dec 2026. Where it differs from "Audit batch 30" or the source log, those are right.*
 
 - **Census.** The 5th census (INE, reference date 15 November 2024) counted 209,607 legal residents (212,017 people present). The 2012 census had 178,739. UN estimates for 2024 are about 12% higher (about 235,000); the INE figure is used. Area 1,001 km² is the INE's figure.
 - **City figures, one method.** The 2024 census report has district totals only, so the locality (urban area) figures of the 2012 census (INE, via citypopulation.de) are used for all four places: São Tomé 66,888; Neves 8,391; Santana 7,445; Trindade 6,685. The 2024 district figure for Água-Grande (80,647, entirely urban) is in the capital's text. The INE counts about 140,800 people as urban in 2024.
@@ -5230,6 +5246,20 @@ Tracing of countries that had an error check before the rule "no source, no clai
 - **Gabon:** the 2026 census total of 3,518,621 (+94%) is questioned by the press; Akendengué born in 1942 or 1943; Dabany in 1941 or 1944; film years of Dong and Mory; the Ogooué's length (920 or 1,200 km); the licence of Rawiri's portrait.
 - **Republic of the Congo:** Tchissoukou died on 24 December 1987 (Congolese news agency) or in 1997 (Wikipedia); Kamba's film of 1973 or 1974; the Diosso gorge 20 to 35 km from Pointe-Noire; the dead of the civil wars (14,000 to 25,000). No page calls Lake Télé the country's largest lake, and Mont Nabemba has no published survey.
 - **UNESCO's own pages** refused access, so World Heritage status comes from Wikipedia's lists.
+
+## Audit batch 30: DR Congo and São Tomé and Príncipe (25 Dec 2026)
+
+The last two countries that had an error check before the rule "no source, no claim". Every full page now has a complete source log, and the backlog list holds only countries without a full page.
+
+| Country | Errors | No source (removed or reworded) | Outdated | Rule breaks | Doubtful |
+|---|---|---|---|---|---|
+| DR Congo | 43 | 51 | 7 | 4 | 5 |
+| São Tomé and Príncipe | 34 | 21 | 2 | 1 | 0 |
+
+### Doubts, where sources disagree
+- **DR Congo:** Kinshasa has 10.9 million people (UN) or up to 18.5 million; the UN rates its own figures for Mbuji-Mayi and Beni as of low plausibility; area 2,344,858 or 2,345,409 km²; highest point 5,109 or 5,110 m; war dead 5.4 million (range 3 to 7.6), critics say about half; Mobutu's wealth $50 million to $5 billion; the Congo's rank by volume of water; Tshibumba's series 1973–74 or 1974–76; "Sorcière, la vie!" 2004 or 2006; the provinces of Salonga; the Okapi Reserve listed in 1996 or 1997; Lake Kivu 89 or 42 km long on the same page. The statistics office's site did not open.
+- **São Tomé and Príncipe:** Fort São Sebastião 1566 or 1575; the town founded in 1485 or 1493; Pico do Príncipe 948 or 947 m; 60 or more than 70 sugar mills destroyed in 1595; "Coração em África" 1982 or 1962; "Ilha de" or "Ilha do Nome Santo"; first cocoa plantation at Sundy 1822 or first grown tree 1824; the prime minister appointed on 12 or 14 January 2025. No river length and no largest lake was found, so both stay empty. The picture of Trindade dates from 1941–42.
+- **UNESCO's own pages** refused access, so World Heritage status comes from Wikipedia's lists and news reports.
 
 ## City lists under the suburb rule (20 Dec 2026)
 

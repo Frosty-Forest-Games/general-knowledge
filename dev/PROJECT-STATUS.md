@@ -15,38 +15,32 @@ A calm, mobile-first app for learning general knowledge, starting with one categ
 
 **Resumed on 24 December 2026 (the owner said "go on").** The standing order below applies: work continuously, without asking for approval between batches, and update this file after each batch. If you are a new chat and the owner asks you to go on, continue from here.
 
-**In progress:** (1) the last two tracings, DR Congo and São Tomé and Príncipe (one helper each, running; don't commit their half-written logs, `dev/sources/COD.json` and `STP.json`, until their findings are applied); (2) East Africa, step 3: the first six countries are being written (Kenya, Tanzania, Uganda, Rwanda, Ethiopia, Burundi), one writer each, following `dev/lead-tools/writer.txt`. Still to start: Comoros, Djibouti, Eritrea, Madagascar, Mauritius, Seychelles, Somalia, South Sudan. After the writer, each new country gets a separate auditor. Unfinished country files, logs, pictures and `dev/batch-notes/` are not committed.
+**In progress: East Africa (step 3).** Being written, one helper each, following `dev/lead-tools/writer.txt`: Kenya, Tanzania, Uganda, Rwanda, Ethiopia, Burundi, Comoros, Djibouti. Still to start: Eritrea, Madagascar, Mauritius, Seychelles, Somalia, South Sudan. After the writer, each new country gets a separate auditor, then the lead applies the findings and publishes in batches of about 4 to 6. Unfinished country files, logs, pictures and `dev/batch-notes/` are not committed.
 
-**Last published:** audit batch 29 (Central African Republic, Chad, Equatorial Guinea, Gabon, Republic of the Congo), live.
+**Last published:** audit batch 30 (DR Congo, São Tomé and Príncipe), live. With it, every full page is traced.
 
 ### The three steps of the standing order
 
 | Step | What | State |
 |---|---|---|
 | 1 | Finish the remaining audit batches | **Finished** (batch 19 was the last) |
-| 2 | Trace the 63 earlier-audited countries | **61 of 63 done** (Finland, batches 20 to 29). 2 in progress (COD, STP) |
-| 3 | Write East Africa (14), then Southern Africa (9) | East Africa: first six being written |
+| 2 | Trace the 63 earlier-audited countries | **Finished** (Finland, batches 20 to 30) |
+| 3 | Write East Africa (14), then Southern Africa (9) | East Africa: first eight being written |
 
 When all three are done: one summary of everything to the owner.
 
-All 197 countries: **137** have a full page with every fact traced, **2** have a full page that is not traced yet, **58** have only the short page. `dev/sources/_backlog.json` is the exact list of the untraced ones; if this file and that list disagree, the list is right.
+All 197 countries: **139** have a full page with every fact traced, **58** have only the short page. `dev/sources/_backlog.json` (full pages not traced yet) is empty and must stay empty.
 
 ### If the work was cut off in the middle of a batch
 
 A new chat can't wake the old helpers up: **start a fresh helper for each country of the batch in progress** and point it at `dev/audit/ISO.json` and `dev/sources/ISO.json`, which the old one saved after every 25 facts. The first rule still holds: the new helper opens each page itself before citing it. Uncommitted logs are left there on purpose; don't delete them. `dev/audit/` and `dev/lead-tools/` are git-ignored: they exist **only on the owner's computer**, not on GitHub.
 
-### Still to trace (2)
-
-Both are in progress:
-
-- **Central Africa (2):** Democratic Republic of the Congo (COD), São Tomé and Príncipe (STP)
-
-Known points to settle while tracing:
+### Known points to settle
 
 - When East Africa is written: the official name of the Comoros in Comorian was written from memory; it needs a source or must go.
 - `living-check.py`: Doff (TCD) is a false match; Momodou Ceesay (GMB), Mdou Moctar (NER) and Sorious Samura (SLE) are settled in `CONTENT-NOTES.md`.
 
-### Traced and finished (137)
+### Traced and finished (139)
 
 - **Northern Europe (10):** Denmark (DNK), Estonia (EST), Finland (FIN), Iceland (ISL), Ireland (IRL), Latvia (LVA), Lithuania (LTU), Norway (NOR), Sweden (SWE), United Kingdom (GBR)
 - **Western Europe (9):** Austria (AUT), Belgium (BEL), France (FRA), Germany (DEU), Liechtenstein (LIE), Luxembourg (LUX), Monaco (MCO), Netherlands (NLD), Switzerland (CHE)
@@ -61,7 +55,7 @@ Known points to settle while tracing:
 - **Oceania (14):** Australia (AUS), Federated States of Micronesia (FSM), Fiji (FJI), Kiribati (KIR), Marshall Islands (MHL), Nauru (NRU), New Zealand (NZL), Palau (PLW), Papua New Guinea (PNG), Samoa (WSM), Solomon Islands (SLB), Tonga (TON), Tuvalu (TUV), Vanuatu (VUT)
 - **North Africa (6):** Algeria (DZA), Egypt (EGY), Libya (LBY), Morocco (MAR), Sudan (SDN), Tunisia (TUN)
 - **West Africa (16):** Benin (BEN), Burkina Faso (BFA), Cape Verde (CPV), Ghana (GHA), Guinea (GIN), Guinea-Bissau (GNB), Ivory Coast (CIV), Liberia (LBR), Mali (MLI), Mauritania (MRT), Niger (NER), Nigeria (NGA), Senegal (SEN), Sierra Leone (SLE), The Gambia (GMB), Togo (TGO)
-- **Central Africa (7):** Angola (AGO), Cameroon (CMR), Central African Republic (CAF), Chad (TCD), Equatorial Guinea (GNQ), Gabon (GAB), Republic of the Congo (COG)
+- **Central Africa (9):** Angola (AGO), Cameroon (CMR), Central African Republic (CAF), Chad (TCD), Democratic Republic of the Congo (COD), Equatorial Guinea (GNQ), Gabon (GAB), Republic of the Congo (COG), São Tomé and Príncipe (STP)
 
 ### Not written yet (58)
 
@@ -83,7 +77,7 @@ East Africa comes next, then Southern Africa. The Americas are not part of the s
 4. **Apply:** `bash $S/doit.sh ISO…`, then `data:media`, `data:audio`, and look at new pictures. `texts.py` prints the texts for reading; `fix.py` changes a text together with its log entry; `reorder.py` reorders the recent news.
 5. **Compare with the cited pages:** `bash $S/cmp.sh ISO…` in the background, result in `$S/v_ISO.txt`.
 6. **Read the page as a reader would.** Add hard facts that are missing (wars, famines, massacres, dictatorships), each from an opened source.
-7. **Finish:** `python3 $S/unlist.py ISO…` (takes the countries off the untraced list), `living-check.py`, `picture-place-check.mjs`, notes in `CONTENT-NOTES.md` (`notes29.py` is the pattern: one section per batch, decisions, re-check dates), `bash $S/reindex.sh`, `data:check`, `npm run build`.
+7. **Finish:** `python3 $S/unlist.py ISO…` (takes the countries off the untraced list), `living-check.py`, `picture-place-check.mjs`, notes in `CONTENT-NOTES.md` (`notes30.py` is the pattern: one section per batch, decisions, re-check dates), `bash $S/reindex.sh`, `data:check`, `npm run build`.
 8. **Publish:** commit only that batch's files, with the right totals in the message, push, and confirm that the deploy succeeded (`gh run watch`).
 9. **Report to the owner** in plain words: errors per country, the biggest corrections, usage, the live link. Update this file.
 
@@ -143,7 +137,7 @@ Stop and ask only if something could cause real damage (deleting data, breaking 
 | 5 | Read screens: list by region / A–Z, random, search, favourites, swipe | Done |
 | 6 | World Map tab: zoomable map, names and capitals toggles | Done |
 | 7 | Quiz Yourself: flip cards, 15 question types, Mixed mode, Flag Gallery, scope picker | Done |
-| 8 | Content, country by country, in batches by region | **In progress: 139 of 197 full pages, 137 of them traced to sources** |
+| 8 | Content, country by country, in batches by region | **In progress: 139 of 197 full pages, all of them traced to sources** |
 | 9 | Polish: performance, offline test, design pass, "Coming soon" tile | Not started |
 
 Countries without a full page yet still have a **short page**: flag, names, official name, map, capital(s), region, government and territories.

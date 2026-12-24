@@ -1,0 +1,4215 @@
+[
+ {
+  "paths": [
+   "names.en",
+   "official:en",
+   "official:native.0.text"
+  ],
+  "says": "The Democratic Republic of the Congo; French: République démocratique du Congo",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Democratic_Republic_of_the_Congo",
+   "https://raw.githubusercontent.com/factbook/factbook.json/master/africa/cg.json"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "names.ru"
+  ],
+  "says": "Демократическая Республика Конго, сокращённо ДР Конго, ДРК",
+  "sources": [
+   "https://ru.wikipedia.org/wiki/Демократическая_Республика_Конго"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "names.native.0.language",
+   "names.native.0.script",
+   "names.native.0.latin"
+  ],
+  "says": "French is the official language; short form RDC, RD Congo for République démocratique du Congo",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Democratic_Republic_of_the_Congo",
+   "https://raw.githubusercontent.com/factbook/factbook.json/master/africa/cg.json"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "names.native.0.ipa",
+   "names.native.0.simpleEn",
+   "names.native.0.simpleRu"
+  ],
+  "says": "RDC ɛʁ de se, Congo kɔ̃.ɡo",
+  "sources": [
+   "https://fr.wiktionary.org/wiki/RDC",
+   "https://fr.wiktionary.org/wiki/Congo",
+   "https://en.wikipedia.org/wiki/Stress_(linguistics)"
+  ],
+  "opened": "2026-12-24",
+  "rule": "French words said alone are stressed on the last syllable"
+ },
+ {
+  "paths": [
+   "official:native.0.simpleEn",
+   "official:native.0.simpleRu"
+  ],
+  "says": "république ʁe.py.blik, démocratique de.mɔ.kʁa.tik, du dy, Congo kɔ̃.ɡo",
+  "sources": [
+   "https://fr.wiktionary.org/wiki/république",
+   "https://fr.wiktionary.org/wiki/démocratique",
+   "https://fr.wiktionary.org/wiki/du",
+   "https://fr.wiktionary.org/wiki/Congo",
+   "https://en.wikipedia.org/wiki/Stress_(linguistics)"
+  ],
+  "opened": "2026-12-24",
+  "rule": "French words said alone are stressed on the last syllable"
+ },
+ {
+  "paths": [
+   "hook"
+  ],
+  "covers": "The Congo River and the world's second-largest rainforest, a land of gorillas, volcanoes, cobalt and copper",
+  "says": "The Congo rainforest is the second-largest in the world after the Amazon; the country holds gorillas, active volcanoes, cobalt and copper",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Democratic_Republic_of_the_Congo",
+   "https://en.wikipedia.org/wiki/List_of_World_Heritage_Sites_in_the_Democratic_Republic_of_the_Congo",
+   "https://www.worldbank.org/ext/en/country/drc"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "hook"
+  ],
+  "covers": "wars that have cost millions of lives since 1996",
+  "says": "First Congo War from 24 October 1996; 5.4 million deaths in the 1998-2007 surveys, critics say half",
+  "sources": [
+   "https://en.wikipedia.org/wiki/First_Congo_War",
+   "https://www.nbcnews.com/id/wbna34958903"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "capitals.0.name",
+   "capitals.0.native.text"
+  ],
+  "says": "Kinshasa is the capital and largest city of the Democratic Republic of the Congo",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Kinshasa"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "capitals.0.native.simpleEn",
+   "capitals.0.native.simpleRu"
+  ],
+  "says": "English /kɪnˈʃɑːsə/; Russian Кинша́са",
+  "sources": [
+   "https://en.wiktionary.org/wiki/Kinshasa",
+   "https://ru.wiktionary.org/wiki/Киншаса"
+  ],
+  "opened": "2026-12-24",
+  "rule": "Stress as marked in the dictionaries"
+ },
+ {
+  "paths": [
+   "capitals.0.lat",
+   "capitals.0.lon"
+  ],
+  "says": "-4.3219, 15.3119",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q3838"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "capitals.0.population",
+   "capitals.0.year"
+  ],
+  "says": "UN World Urbanization Prospects 2025: Kinshasa 10 943 641 in 2025",
+  "sources": [
+   "https://population.un.org/wup/assets/Download/Cities/WUP2025-DB-DEGURBA-Cities-Population-Surface-Data.csv.gz",
+   "https://www.worldometers.info/fr/population/plus-grandes-villes-en-republique-democratique-du-congo/"
+  ],
+  "opened": "2026-12-24",
+  "doubtful": "The UN counts the built-up area; Wikipedia gives 18.5 million for 2026"
+ },
+ {
+  "paths": [
+   "capitals.0.location"
+  ],
+  "covers": "west, on the south bank of the Congo River at Malebo Pool, facing Brazzaville",
+  "says": "Kinshasa stretches along the southern shores of the Pool Malebo on the Congo River; across the river sits Brazzaville",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Kinshasa"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "capitals.0.founded"
+  ],
+  "says": "The city was established as a trading post by Henry Morton Stanley in 1881 and named Léopoldville",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Kinshasa"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "capitals.0.about"
+  ],
+  "covers": "Kinshasa is a city and a province in one, with 24 communes, and is by far the biggest city in the country and one of the largest in Africa.",
+  "says": "Kinshasa is one of the 26 provinces and is divided into 24 communes; largest city of the country and third-largest metropolitan area in Africa",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Kinshasa"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "capitals.0.about"
+  ],
+  "covers": "just across from Brazzaville, capital of the Republic of the Congo, a few kilometres away.",
+  "says": "Brazzaville, capital of the Republic of the Congo, lies across a four-kilometre-wide stretch of the Congo River",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Kinshasa"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "capitals.0.about"
+  ],
+  "covers": "Henry Morton Stanley founded the post of Léopoldville here in 1881 for King Leopold II; it was renamed Kinshasa in 1966.",
+  "says": "Established as a trading post by Henry Morton Stanley in 1881, named in honour of his employer King Leopold II; the name was changed to Kinshasa in 1966",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Kinshasa"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "capitals.0.about"
+  ],
+  "covers": "It is the centre of Congolese rumba and of the country's politics.",
+  "says": "Kinshasa is the leading economic and political centre; Congolese rumba comes from the cities of Kinshasa and Brazzaville",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Kinshasa",
+   "https://en.wikipedia.org/wiki/Congolese_rumba"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "capitals.0.about"
+  ],
+  "covers": "The figure is a UN estimate for the built-up area; other estimates go up to 18.5 million.",
+  "says": "UN: 10 943 641 in 2025; Wikipedia: an estimated 18.5 million in 2026",
+  "sources": [
+   "https://www.worldometers.info/fr/population/plus-grandes-villes-en-republique-democratique-du-congo/",
+   "https://en.wikipedia.org/wiki/Kinshasa"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "capitals.0.about"
+  ],
+  "covers": "There has been no census since 1984",
+  "says": "The first and so far only census conducted in DR Congo dates from 1984",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Demographics_of_the_Democratic_Republic_of_the_Congo"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "largestCities.0.name",
+   "largestCities.0.native.text"
+  ],
+  "says": "Mbuji-Mayi is a city and the capital of Kasai-Oriental Province",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Mbuji-Mayi"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "largestCities.0.native.simpleEn",
+   "largestCities.0.native.simpleRu"
+  ],
+  "says": "The page gives the name Mbuji-Mayi without a pronunciation",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Mbuji-Mayi"
+  ],
+  "opened": "2026-12-24",
+  "rule": "No dictionary or published rule for the stress was found, so no syllable is marked"
+ },
+ {
+  "paths": [
+   "largestCities.0.lat",
+   "largestCities.0.lon"
+  ],
+  "says": "-6.1261, 23.5997",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q319660"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "largestCities.0.population",
+   "largestCities.0.year"
+  ],
+  "says": "UN World Urbanization Prospects 2025: 3 605 738 in 2025, listed under the name Kasaï-Oriental and centred on -6.123, 23.600, which is Mbuji-Mayi; plausibility rated low",
+  "sources": [
+   "https://population.un.org/wup/assets/Download/Cities/WUP2025-DB-DEGURBA-Cities-Population-Surface-Data.csv.gz",
+   "https://www.worldometers.info/fr/population/plus-grandes-villes-en-republique-democratique-du-congo/"
+  ],
+  "opened": "2026-12-24",
+  "doubtful": "The UN rates the figure as of low plausibility"
+ },
+ {
+  "paths": [
+   "largestCities.0.location"
+  ],
+  "covers": "centre of the country, capital of Kasaï-Oriental province",
+  "says": "Capital of Kasai-Oriental Province in the south-central Democratic Republic of Congo",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Mbuji-Mayi"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "largestCities.0.founded"
+  ],
+  "says": "Founded 1914",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Mbuji-Mayi",
+   "https://www.wikidata.org/wiki/Q319660"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "largestCities.0.about"
+  ],
+  "covers": "Mbuji-Mayi is the capital of Kasaï-Oriental and the centre of Congo's diamond country.",
+  "says": "Capital of Kasai-Oriental Province; the traditional centre of industrial diamond mining in Congo",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Mbuji-Mayi"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "largestCities.0.about"
+  ],
+  "covers": "It grew around the mines of the company MIBA and was called Bakwanga until the end of 1962.",
+  "says": "Known until end-1962 as Bakwanga; a mining camp of the Société minière de Bakwanga (MIBA) grew into the city",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Mbuji-Mayi"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "largestCities.0.about"
+  ],
+  "covers": "In 1979 Mobutu's troops massacred hundreds of diamond diggers here; since the early 1980s small-scale miners have been allowed to dig all around the city.",
+  "says": "En 1979, des centaines de chercheurs de diamants sont massacrés par les troupes d'élite du président Mobutu; from the early 1980s artisanal mines opened all over the city and around it",
+  "sources": [
+   "https://fr.wikipedia.org/wiki/Mbujimayi"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "largestCities.0.about"
+  ],
+  "covers": "The figure is a UN estimate that the UN itself rates as of low plausibility; estimates from 2004 put Lubumbashi slightly ahead.",
+  "says": "UN file: plausibility low. 2004 estimates: Lubumbashi 1,283,380, Mbuji-Mayi 1,213,726",
+  "sources": [
+   "https://population.un.org/wup/assets/Download/Cities/WUP2025-DB-DEGURBA-Cities-Population-Surface-Data.csv.gz",
+   "https://www.citypopulation.de/en/drcongo/cities/"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "largestCities.1.name",
+   "largestCities.1.native.text"
+  ],
+  "says": "Lubumbashi, formerly Élisabethville",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Lubumbashi"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "largestCities.1.native.simpleEn",
+   "largestCities.1.native.simpleRu"
+  ],
+  "says": "/ˌluːbuːmˈbɑːʃi/, LOO-boom-BAH-shee",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Lubumbashi"
+  ],
+  "opened": "2026-12-24",
+  "rule": "Stress as marked in the IPA on the page"
+ },
+ {
+  "paths": [
+   "largestCities.1.lat",
+   "largestCities.1.lon"
+  ],
+  "says": "-11.6642, 27.4828",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q187593"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "largestCities.1.population",
+   "largestCities.1.year"
+  ],
+  "says": "UN World Urbanization Prospects 2025: Lubumbashi 2 832 853 in 2025",
+  "sources": [
+   "https://population.un.org/wup/assets/Download/Cities/WUP2025-DB-DEGURBA-Cities-Population-Surface-Data.csv.gz",
+   "https://www.worldometers.info/fr/population/plus-grandes-villes-en-republique-democratique-du-congo/"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "largestCities.1.location"
+  ],
+  "covers": "south-east, near the Zambian border, capital of Haut-Katanga province",
+  "says": "In the southeasternmost part of the country, near the border with Zambia; capital of Haut-Katanga Province",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Lubumbashi"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "largestCities.1.founded"
+  ],
+  "says": "Founded 1910 as Élisabethville",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Lubumbashi"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "largestCities.1.about"
+  ],
+  "covers": "Lubumbashi is the country's mining capital, in the copper region of Katanga, and many of its biggest mining companies are based here.",
+  "says": "Lubumbashi, the mining capital of the DRC, is a base for many of the country's biggest mining companies; it prospered with a regional copper mining industry in Katanga",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Lubumbashi"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "largestCities.1.about"
+  ],
+  "covers": "It was founded in 1910 as Élisabethville, named after the Belgian queen, and was the capital of the breakaway State of Katanga in 1960-63.",
+  "says": "Founded as Élisabethville in 1910, named in honour of Queen Elisabeth; capital of the secessionist state of Katanga during 1960-1963",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Lubumbashi"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "largestCities.1.about"
+  ],
+  "covers": "It has the University of Lubumbashi and the football club TP Mazembe.",
+  "says": "The University of Élisabethville is now the University of Lubumbashi; TP Mazembe is a football club based in Lubumbashi",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Lubumbashi",
+   "https://en.wikipedia.org/wiki/TP_Mazembe"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "largestCities.2.name",
+   "largestCities.2.native.text"
+  ],
+  "says": "Kananga, formerly Luluabourg, capital of Kasai-Central Province",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Kananga"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "largestCities.2.native.simpleEn",
+   "largestCities.2.native.simpleRu"
+  ],
+  "says": "ka.naŋ.ɡa",
+  "sources": [
+   "https://fr.wiktionary.org/wiki/Kananga",
+   "https://en.wikipedia.org/wiki/Stress_(linguistics)"
+  ],
+  "opened": "2026-12-24",
+  "rule": "French words said alone are stressed on the last syllable"
+ },
+ {
+  "paths": [
+   "largestCities.2.lat",
+   "largestCities.2.lon"
+  ],
+  "says": "-5.8961, 22.4167",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q205327"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "largestCities.2.population",
+   "largestCities.2.year"
+  ],
+  "says": "UN World Urbanization Prospects 2025: Kananga 1 504 370 in 2025",
+  "sources": [
+   "https://population.un.org/wup/assets/Download/Cities/WUP2025-DB-DEGURBA-Cities-Population-Surface-Data.csv.gz",
+   "https://www.worldometers.info/fr/population/plus-grandes-villes-en-republique-democratique-du-congo/"
+  ],
+  "opened": "2026-12-24",
+  "doubtful": "The same list gives Beni 1 923 700, rated as of low plausibility"
+ },
+ {
+  "paths": [
+   "largestCities.2.location"
+  ],
+  "says": "Capital of Kasai-Central Province, at 5.9° south, 22.4° east",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Kananga",
+   "https://www.wikidata.org/wiki/Q205327"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "largestCities.2.about"
+  ],
+  "covers": "Kananga is the capital of Kasaï-Central, in the savanna of the Kasaï region, and was called Luluabourg until 1966.",
+  "says": "Capital of Kasai-Central; tropical savanna climate; in 1966 Luluabourg became Kananga",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Kananga"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "largestCities.2.about"
+  ],
+  "covers": "The UN list puts Beni in North Kivu higher, with 1.9 million, but rates that figure as of low plausibility.",
+  "says": "Beni 1 923 700 in 2025, plausibility low; Kananga 1 504 370, plausibility moderate",
+  "sources": [
+   "https://www.worldometers.info/fr/population/plus-grandes-villes-en-republique-democratique-du-congo/",
+   "https://population.un.org/wup/assets/Download/Cities/WUP2025-DB-DEGURBA-Cities-Population-Surface-Data.csv.gz"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "largestCities.2.about"
+  ],
+  "covers": "It is a commercial centre near the Lulua River, on the railway from Ilebo to Lubumbashi.",
+  "says": "The city lies near the Lulua River and the Ilebo-Lubumbashi railway; an important commercial and administrative centre",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Kananga"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "largestCities.2.about"
+  ],
+  "covers": "From August 2016 to about 2019 fighting between the Kamwina Nsapu militia and state forces devastated the Kasaï: the UN estimated about 5,000 dead, and some 1.09 million people had to flee inside the country.",
+  "says": "8 August 2016 - c. 2019, militia against state security forces in Kasaï-Central, Kasaï, Kasaï-Oriental, Lomami and Sankuru; c. 5,000 killed (UN estimate by August 2018); 1.09 million displaced internally",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Kamwina_Nsapu_rebellion"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "population.value",
+   "population.year"
+  ],
+  "says": "2025: 112,832,473 (UN World Population Prospects 2024)",
+  "sources": [
+   "https://www.worldometers.info/world-population/democratic-republic-of-the-congo-population/"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "areaKm2"
+  ],
+  "says": "Total area 2,344,858 sq km (CIA World Factbook archive)",
+  "sources": [
+   "https://raw.githubusercontent.com/factbook/factbook.json/master/africa/cg.json"
+  ],
+  "opened": "2026-12-24",
+  "doubtful": "Wikipedia gives 2,345,409 km²"
+ },
+ {
+  "paths": [
+   "borders.0",
+   "borders.1",
+   "borders.2",
+   "borders.3",
+   "borders.4",
+   "borders.5",
+   "borders.6",
+   "borders.7",
+   "borders.8"
+  ],
+  "says": "Bordered by the Republic of the Congo, the Central African Republic, South Sudan, Uganda, Rwanda, Burundi, Tanzania (across Lake Tanganyika), Zambia and Angola",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Democratic_Republic_of_the_Congo"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "nationalDay"
+  ],
+  "says": "June 30, Independence Day, from Belgium, 1960",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Public_holidays_in_the_Democratic_Republic_of_the_Congo"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "flag.meaning"
+  ],
+  "covers": "A sky-blue field with a red stripe edged in yellow running diagonally and a yellow star in the upper left.",
+  "says": "Sky-blue flag with a yellow star in the upper left canton and cut diagonally by a red stripe with a yellow border",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Flag_of_the_Democratic_Republic_of_the_Congo"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "flag.meaning"
+  ],
+  "covers": "Blue stands for peace, red for the blood of the country's martyrs, yellow for its wealth, and the star for a bright future.",
+  "says": "Blue represents peace, red the blood of the country's martyrs, yellow its wealth, the star a radiant future",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Flag_of_the_Democratic_Republic_of_the_Congo",
+   "https://raw.githubusercontent.com/factbook/factbook.json/master/africa/cg.json"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "flag.adopted"
+  ],
+  "says": "It was adopted on 18 February 2006",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Flag_of_the_Democratic_Republic_of_the_Congo"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "coatOfArms.meaning"
+  ],
+  "covers": "The emblem adopted on 18 February 2006: a leopard's head between an elephant tusk and a spear, all resting on a rock.",
+  "says": "Adopted on 18 February 2006: a leopard head, elephant tusk to the left and spear to the right, resting on a rock",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Emblem_of_the_Democratic_Republic_of_the_Congo",
+   "https://fr.wikipedia.org/wiki/Armoiries_de_la_république_démocratique_du_Congo",
+   "https://www.constituteproject.org/constitution/Democratic_Republic_of_the_Congo_2011"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "coatOfArms.meaning"
+  ],
+  "covers": "The motto reads Justice, Paix, Travail (Justice, Peace, Work).",
+  "says": "Motto: Justice, Paix, Travail (Justice, Peace, Work)",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Emblem_of_the_Democratic_Republic_of_the_Congo",
+   "https://www.constituteproject.org/constitution/Democratic_Republic_of_the_Congo_2011"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "anthem.native.text",
+   "anthem.en"
+  ],
+  "says": "Debout Congolais (Arise, Congolese) is the national anthem",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Debout_Congolais"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "anthem.native.simpleEn",
+   "anthem.native.simpleRu"
+  ],
+  "says": "dəbu kɔ̃ɡɔlɛ",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Debout_Congolais",
+   "https://fr.wiktionary.org/wiki/debout",
+   "https://fr.wiktionary.org/wiki/congolais",
+   "https://en.wikipedia.org/wiki/Stress_(linguistics)"
+  ],
+  "opened": "2026-12-24",
+  "rule": "French words said alone are stressed on the last syllable"
+ },
+ {
+  "paths": [
+   "anthem.note"
+  ],
+  "covers": "Words by Joseph Lutumba, music by Simon-Pierre Boka di Mpasi Londi.",
+  "says": "Lyrics by Joseph Lutumba, music by the Jesuit father Simon-Pierre Boka",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Debout_Congolais"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "anthem.note"
+  ],
+  "covers": "It was the anthem at independence in 1960, was replaced under Mobutu in 1971 by \"La Zaïroise\", and was restored in 1997.",
+  "says": "Adopted in 1960 upon independence, replaced by La Zaïroise in 1971, reinstated in 1997",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Debout_Congolais"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "currency.name",
+   "currency.native.text",
+   "currency.code"
+  ],
+  "says": "The Congolese franc (franc congolais), ISO code CDF, symbol FC",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Congolese_franc"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "currency.native.simpleEn",
+   "currency.native.simpleRu"
+  ],
+  "says": "franc fʁɑ̃, congolais kɔ̃.ɡɔ.lɛ",
+  "sources": [
+   "https://fr.wiktionary.org/wiki/franc",
+   "https://fr.wiktionary.org/wiki/congolais",
+   "https://en.wikipedia.org/wiki/Stress_(linguistics)"
+  ],
+  "opened": "2026-12-24",
+  "rule": "French words said alone are stressed on the last syllable"
+ },
+ {
+  "paths": [
+   "currency.subunit"
+  ],
+  "says": "Subdivided into 100 centimes; centimes no longer have a practical value and are no longer used",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Congolese_franc"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "currency.notesFeature"
+  ],
+  "covers": "The franc replaced the new zaïre in 1998.",
+  "says": "Introduced on 1 July 1998, replacing the new zaïre",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Congolese_franc"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "currency.notesFeature"
+  ],
+  "covers": "Most bank savings and many rents are still in US dollars, but since April 2026 cash payments must be made in francs.",
+  "says": "Most bank savings accounts are denominated in dollars and rents are often set in dollars; new rules from April 9 2026 require Congolese francs for cash transactions",
+  "sources": [
+   "https://www.zawya.com/en/economy/why-drc-central-bank-is-banning-dollar-use-349399",
+   "https://africa.com/global-south-world/drc-says-de-dollarisation-will-curb-laundering-m23-funding"
+  ],
+  "opened": "2026-12-25"
+ },
+ {
+  "paths": [
+   "languages.0"
+  ],
+  "says": "The official language is French",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Languages_of_the_Democratic_Republic_of_the_Congo"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "languages.1"
+  ],
+  "covers": "Lingala, Swahili, Kikongo and Tshiluba (the four national languages)",
+  "says": "Four national languages: Kikongo-Kituba, Lingala, Swahili and Tshiluba",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Languages_of_the_Democratic_Republic_of_the_Congo"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "languages.2"
+  ],
+  "says": "An estimated total of 242 languages; Ethnologue lists 215",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Languages_of_the_Democratic_Republic_of_the_Congo"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "timeZones.0",
+   "timeZones.1"
+  ],
+  "says": "UTC+01:00 (Kinshasa) and UTC+02:00 (Lubumbashi)",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Time_in_the_Democratic_Republic_of_the_Congo"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "callingCode",
+   "tld"
+  ],
+  "says": "Calling code +243; internet domain .cd",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Democratic_Republic_of_the_Congo",
+   "https://raw.githubusercontent.com/factbook/factbook.json/master/africa/cg.json"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "drivingSide"
+  ],
+  "says": "Democratic Republic of the Congo: right-hand traffic",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Left-_and_right-hand_traffic"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "timeline.0.date"
+  ],
+  "says": "The Congo Free State, 1885-1908, privately owned by King Leopold II",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Congo_Free_State"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "timeline.0.event"
+  ],
+  "covers": "Leopold II rules the Congo Free State as his private possession.",
+  "says": "It was privately owned by King Leopold II",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Congo_Free_State"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "timeline.0.event"
+  ],
+  "covers": "Forced labour for rubber and ivory, killings and mutilations by his officials and company agents drew an international campaign (Casement report, 1904).",
+  "says": "Forced labour, mass killings and mutilations by the Force Publique and concessionary companies for rubber and ivory; the severing of hands was reported by missionaries; Casement's report was forwarded in February 1904; the campaign led Belgium to annex the territory",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Atrocities_in_the_Congo_Free_State"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "timeline.0.event"
+  ],
+  "covers": "Nobody was counted before 1924, so historians disagree on the losses from killing, hunger and disease: estimates of the fall in population run from 1.2 to 10 million.",
+  "says": "Modern estimates of the population decline range from 1.2 million to 10 million; the first census was taken in 1924; disease, famine and violence",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Atrocities_in_the_Congo_Free_State"
+  ],
+  "opened": "2026-12-24",
+  "doubtful": "1.2 million (lowest estimate) to 10 million (Hochschild)"
+ },
+ {
+  "paths": [
+   "timeline.0.event"
+  ],
+  "covers": "A Belgian government commission said in 1919 that about half the population had been lost.",
+  "says": "The 1919 Belgian government commission: roughly half the population perished during the Free State period",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Atrocities_in_the_Congo_Free_State"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "timeline.0.event"
+  ],
+  "covers": "Belgium took the colony over in 1908.",
+  "says": "In 1908 Belgium formally annexed the territory, creating the Belgian Congo",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Atrocities_in_the_Congo_Free_State",
+   "https://en.wikipedia.org/wiki/Congo_Free_State"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "timeline.1.date"
+  ],
+  "says": "Independence from Belgium 30 June 1960",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Democratic_Republic_of_the_Congo"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "timeline.1.event"
+  ],
+  "covers": "Independence from Belgium, with Joseph Kasa-Vubu as president and Patrice Lumumba as prime minister.",
+  "says": "Independence on 30 June 1960; Joseph Kasa-Vubu president, Patrice Lumumba first prime minister",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Democratic_Republic_of_the_Congo",
+   "https://en.wikipedia.org/wiki/Congo_Crisis",
+   "https://en.wikipedia.org/wiki/Patrice_Lumumba"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "timeline.1.event"
+  ],
+  "covers": "Within days the army mutinied and Katanga seceded.",
+  "says": "In the first week of July 1960 a mutiny broke out in the army; Katanga and South Kasai seceded",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Congo_Crisis"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "timeline.1.event"
+  ],
+  "covers": "Lumumba was deposed, then shot on 17 January 1961 in breakaway Katanga by a firing squad under a Belgian officer; a Belgian parliamentary commission found in 2001 that Belgium bore moral responsibility, and the government apologised in 2002.",
+  "says": "Assassinated on January 17, 1961 in Katanga by a firing squad commanded by the Belgian officer Julien Gat; the November 2001 report of the parliamentary commission found a \"moral responsibility\"; formal apology in February 2002",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Assassination_of_Patrice_Lumumba"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "timeline.2.date"
+  ],
+  "says": "President from 24 November 1965",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Mobutu_Sese_Seko"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "timeline.2.event"
+  ],
+  "covers": "General Joseph-Désiré Mobutu, later called Mobutu Sese Seko, takes power in a coup.",
+  "says": "Took power in a second coup in 1965",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Mobutu_Sese_Seko"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "timeline.2.event"
+  ],
+  "covers": "He ruled until 1997 as a one-party dictator, with military help from Belgium, France and the United States, renamed the country Zaire in 1971, and became a byword for corruption: Transparency International (2004) estimated he embezzled about US$5 billion.",
+  "says": "Sole legal party from 1967; totalitarian regime; Belgium and France sent troops with United States logistical support in 1978; Zaire from 1971; notorious for corruption. Transparency International 2004: Mobutu, President of Zaire 1965-97, $5 billion allegedly embezzled",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Mobutu_Sese_Seko",
+   "https://www.worldhunger.org/articles/04/global/gcr_2004.htm"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "timeline.3.date"
+  ],
+  "says": "First Congo War from 24 October 1996; Second Congo War until 18 July 2003",
+  "sources": [
+   "https://en.wikipedia.org/wiki/First_Congo_War",
+   "https://en.wikipedia.org/wiki/Second_Congo_War"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "timeline.3.event"
+  ],
+  "covers": "Two wars.",
+  "says": "Two wars: 1996-1997 and 1998-2003",
+  "sources": [
+   "https://en.wikipedia.org/wiki/First_Congo_War",
+   "https://en.wikipedia.org/wiki/Second_Congo_War"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "timeline.3.event"
+  ],
+  "covers": "A Rwandan- and Ugandan-backed rebellion under Laurent-Désiré Kabila overthrew Mobutu in May 1997; as many as 200,000 Rwandan Hutu refugees were massacred on the way, according to Amnesty International.",
+  "says": "AFDL under Laurent-Désiré Kabila, with Rwanda and Uganda, overthrew Mobutu, who fled Kinshasa on 16 May 1997; Amnesty International said as many as 200,000 Rwandese Hutu refugees were massacred by them and the Rwandan forces",
+  "sources": [
+   "https://en.wikipedia.org/wiki/First_Congo_War"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "timeline.3.event"
+  ],
+  "covers": "War returned in August 1998 and drew in nine African countries.",
+  "says": "Began on 2 August 1998 and drew in nine African nations",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Second_Congo_War"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "timeline.3.event"
+  ],
+  "covers": "The International Rescue Committee estimated 5.4 million deaths above normal from 1998 to 2007, mostly from hunger and disease; the Human Security Report Project says proper surveys would halve that number.",
+  "says": "International Rescue Committee: 5.4 million deaths, primarily due to disease and malnutrition (1998-2007); the Human Security Report Project says proper survey techniques would cut the number in half; the IRC gives a range of 3 to 7.6 million",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Second_Congo_War",
+   "https://www.nbcnews.com/id/wbna34958903"
+  ],
+  "opened": "2026-12-24",
+  "doubtful": "IRC 5.4 million (range 3 to 7.6 million); critics about half"
+ },
+ {
+  "paths": [
+   "timeline.3.event"
+  ],
+  "covers": "In Ituri alone about 60,000 people were killed between 1998 and 2006.",
+  "says": "60,000 killed in 1998-2006",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Ituri_conflict"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "timeline.3.event"
+  ],
+  "covers": "A UN report of 2010 found massacres and an apparently systematic use of rape by all the fighting forces.",
+  "says": "UN report of 1 October 2010 on 1993-2003: tens of thousands killed in massacres; apparent systematic use of rape and sexual assault by all combatant forces",
+  "sources": [
+   "https://news.un.org/en/story/2010/10/354522"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "timeline.4.date"
+  ],
+  "says": "Ebola outbreak declared 1 August 2018; election of 20 December 2023",
+  "sources": [
+   "https://www.who.int/news/item/25-06-2020-10th-ebola-outbreak-in-the-democratic-republic-of-the-congo-declared-over-vigilance-against-flare-ups-and-support-for-survivors-must-continue",
+   "https://en.wikipedia.org/wiki/2023_Democratic_Republic_of_the_Congo_general_election"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "timeline.4.event"
+  ],
+  "covers": "After the disputed election of December 2018, Félix Tshisekedi takes office in January 2019 in the first peaceful transfer of power since independence; the runner-up and Catholic Church observers challenge the result.",
+  "says": "Sworn in on 24 January 2019, the first peaceful transition of power since independence in 1960; Martin Fayulu, who came second, and the Catholic Church, with 40,000 election monitors, disputed the result",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2018_Democratic_Republic_of_the_Congo_general_election"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "timeline.4.event"
+  ],
+  "covers": "He is re-elected in December 2023.",
+  "says": "20 December 2023: Félix Tshisekedi re-elected with 73.47%",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2023_Democratic_Republic_of_the_Congo_general_election",
+   "https://en.wikipedia.org/wiki/Félix_Tshisekedi"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "timeline.4.event"
+  ],
+  "covers": "In the east, an Ebola outbreak from August 2018 to June 2020, then the second largest the world had seen, kills 2,287 people.",
+  "says": "Declared in North Kivu on 1 August 2018, over on 25 June 2020; second largest in the world; 3470 cases, 2287 deaths",
+  "sources": [
+   "https://www.who.int/news/item/25-06-2020-10th-ebola-outbreak-in-the-democratic-republic-of-the-congo-declared-over-vigilance-against-flare-ups-and-support-for-survivors-must-continue"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "exports.0.item",
+   "exports.1.item",
+   "exports.2.item",
+   "exports.3.item",
+   "exports.4.item"
+  ],
+  "says": "2025: refined copper 70.2%, gold 7.2%, copper ores 7.0%, unrefined copper 4.2%, crude oil 3.5%, cobalt oxides and hydroxides 2.5%, cocoa beans 1.7%",
+  "sources": [
+   "https://www.lloydsbanktrade.com/en/market-potential/democratic-republic-of-congo/trade-profile",
+   "https://www.worldstopexports.com/democratic-republic-of-the-congos-top-10-exports/"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "economySummary"
+  ],
+  "covers": "One of the poorest countries in the world, though it holds some of the greatest mineral wealth.",
+  "says": "Among the five poorest nations in the world; endowed with exceptional natural resources, including cobalt and copper",
+  "sources": [
+   "https://www.worldbank.org/ext/en/country/drc"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "economySummary"
+  ],
+  "covers": "It mines roughly three-quarters of the world's cobalt (USGS) and is the world's second-largest copper producer, after Chile.",
+  "says": "Congo (Kinshasa) accounted for an estimated 73% of world cobalt mine output in 2025; copper mine output 2025: Chile 5,300, Congo 3,200, Peru 2,700 thousand tons",
+  "sources": [
+   "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-cobalt.pdf",
+   "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-copper.pdf"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "economySummary"
+  ],
+  "covers": "Children work in the small hand-dug cobalt mines, some as young as seven (Amnesty International); estimates run from 5,000 to 35,000 of them.",
+  "says": "Estimates indicate between 5,000 and 35,000 children work as artisanal cobalt miners; Amnesty International: children as young as seven",
+  "sources": [
+   "https://www.dol.gov/sites/dolgov/files/ILAB/child_labor_reports/tda2021/Congo-Democratic-Republic-of-the.pdf",
+   "https://www.amnesty.org/en/latest/news/2016/01/child-labour-behind-smart-phone-and-electric-car-batteries/"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "economySummary"
+  ],
+  "covers": "Mining drives growth (above 5% a year, says the World Bank), but most people live from farming and informal work, and about 81% of the population lives on less than $3 a day.",
+  "says": "GDP growth 5.5% in 2025 and 5.1% on average in 2026-2028, with mining growing fastest; 81.1% live on less than $3 a day; 65% are in subsistence agriculture and most jobs are informal",
+  "sources": [
+   "https://www.worldbank.org/ext/en/country/drc",
+   "https://en.wikipedia.org/wiki/Democratic_Republic_of_the_Congo"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "economySummary"
+  ],
+  "covers": "Decades of corruption, war and political instability have held the economy back.",
+  "says": "Decades of corruption, war, and political instability have been a severe detriment to further growth",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Economy_of_the_Democratic_Republic_of_the_Congo"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "economySummary"
+  ],
+  "covers": "The Grand Inga dam planned on the Congo River would be the largest power station in the world, but it has been delayed for years.",
+  "says": "If built as planned, the 40-70 GW project would be the largest power station in the world; the project has been delayed for years",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Grand_Inga_Dam"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "religion.0.name",
+   "religion.0.percent",
+   "religion.1.name",
+   "religion.1.percent",
+   "religion.3.name",
+   "religion.3.percent",
+   "religionYear"
+  ],
+  "says": "2014 est.: Roman Catholic 29.9%, Protestant 26.7%, Muslim 1.3%",
+  "sources": [
+   "https://raw.githubusercontent.com/factbook/factbook.json/master/africa/cg.json",
+   "https://en.wikipedia.org/wiki/Religion_in_the_Democratic_Republic_of_the_Congo"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "religion.2.name",
+   "religion.2.percent"
+  ],
+  "says": "2014 est.: other Christian 36.5%, Kimbanguist 2.8% (together 39.3%)",
+  "sources": [
+   "https://raw.githubusercontent.com/factbook/factbook.json/master/africa/cg.json",
+   "https://en.wikipedia.org/wiki/Religion_in_the_Democratic_Republic_of_the_Congo"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "religion.4.name",
+   "religion.4.percent"
+  ],
+  "says": "2014 est.: other 1.2%, none 1.3%, unspecified 0.2% (together 2.7%)",
+  "sources": [
+   "https://raw.githubusercontent.com/factbook/factbook.json/master/africa/cg.json"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "ethnicGroups.0"
+  ],
+  "covers": "More than 200 ethnic groups, most of them Bantu-speaking; the biggest are the Luba, Mongo and Kongo peoples",
+  "says": "More than 200 African ethnic groups of which the majority are Bantu; the largest are Mongo, Luba, Kongo and the Mangbetu-Azande",
+  "sources": [
+   "https://raw.githubusercontent.com/factbook/factbook.json/master/africa/cg.json"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "ethnicGroups.1"
+  ],
+  "says": "Azande: north-eastern DR Congo; Mangbetu: north-eastern province of Haut-Uele",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Azande_people",
+   "https://en.wikipedia.org/wiki/Mangbetu_people"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "ethnicGroups.2"
+  ],
+  "covers": "Pygmy peoples of the forests, such as the Mbuti and the Twa: about 600,000 people",
+  "says": "About 600,000 Pygmies live in the DRC; the Mbuti live in the Ituri forest",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Democratic_Republic_of_the_Congo",
+   "https://en.wikipedia.org/wiki/Mbuti_people",
+   "https://en.wikipedia.org/wiki/Twa"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "nature.highestPeak.name",
+   "nature.highestPeak.native.text",
+   "nature.highestPeak.fact"
+  ],
+  "says": "Mount Stanley, highest peak Margherita, 5,109 m; CIA: Pic Marguerite on Mont Ngaliema (Mount Stanley)",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Mount_Stanley",
+   "https://raw.githubusercontent.com/factbook/factbook.json/master/africa/cg.json"
+  ],
+  "opened": "2026-12-24",
+  "doubtful": "The CIA gives 5,110 m"
+ },
+ {
+  "paths": [
+   "nature.highestPeak.native.simpleEn",
+   "nature.highestPeak.native.simpleRu"
+  ],
+  "says": "pic pik, Marguerite maʁ.ɡə.ʁit",
+  "sources": [
+   "https://fr.wiktionary.org/wiki/pic",
+   "https://fr.wiktionary.org/wiki/Marguerite",
+   "https://en.wikipedia.org/wiki/Stress_(linguistics)"
+  ],
+  "opened": "2026-12-24",
+  "rule": "French words said alone are stressed on the last syllable"
+ },
+ {
+  "paths": [
+   "nature.highestPeak.note"
+  ],
+  "covers": "The highest summit of the Rwenzori Mountains, on the border with Uganda (shared with Uganda).",
+  "says": "Mount Stanley is in the Rwenzori range; highest mountain of both the DRC and Uganda, on the border",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Mount_Stanley"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "nature.highestPeak.note"
+  ],
+  "covers": "Mount Stanley is Africa's third-highest mountain, after Kilimanjaro and Mount Kenya.",
+  "says": "The third-tallest independent mountain in Africa; list: Kilimanjaro, Mount Kenya, (Mawenzi), Mount Stanley",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Mount_Stanley",
+   "https://en.wikipedia.org/wiki/List_of_highest_major_summits_of_Africa"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "nature.longestRiver.name",
+   "nature.longestRiver.native.text"
+  ],
+  "says": "Congo River; French: le Congo, fleuve d'Afrique centrale",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Congo_River",
+   "https://fr.wikipedia.org/wiki/Congo_(fleuve)"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "nature.longestRiver.native.simpleEn",
+   "nature.longestRiver.native.simpleRu"
+  ],
+  "says": "fleuve flœv, Congo kɔ̃.ɡo",
+  "sources": [
+   "https://fr.wiktionary.org/wiki/fleuve",
+   "https://fr.wiktionary.org/wiki/Congo",
+   "https://en.wikipedia.org/wiki/Stress_(linguistics)"
+  ],
+  "opened": "2026-12-24",
+  "rule": "French words said alone are stressed on the last syllable"
+ },
+ {
+  "paths": [
+   "nature.longestRiver.fact"
+  ],
+  "covers": "about 4,370 km, inside the country or on its border",
+  "says": "Measured with the Lualaba, 4,370 km; the Lualaba flows entirely within the DRC; the river serves as border with the Republic of the Congo and Angola",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Congo_River",
+   "https://en.wikipedia.org/wiki/Lualaba_River",
+   "https://fr.wikipedia.org/wiki/Congo_(fleuve)"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "nature.longestRiver.note"
+  ],
+  "covers": "Counted with its upper course, the Lualaba, which rises in the south-east of the country; the lower river is the border with the Republic of the Congo and, near the sea, with Angola.",
+  "says": "The Lualaba rises on the Katanga plateau in the far south-eastern corner; the Congo sert de frontière entre la RDC, la république du Congo et l'Angola",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Lualaba_River",
+   "https://fr.wikipedia.org/wiki/Congo_(fleuve)"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "nature.longestRiver.note"
+  ],
+  "covers": "It is about 4,700 km if measured from the Chambeshi in Zambia.",
+  "says": "Congo-Lualaba-Luvua-Luapula-Chambeshi: 4,700 km",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Congo_River"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "nature.longestRiver.note"
+  ],
+  "covers": "It is Africa's second-longest river and the deepest in the world (over 220 m), and only the Amazon has a larger basin.",
+  "says": "Second-longest river in Africa after the Nile; the world's deepest recorded river, around 220 m; second-largest drainage basin, behind the Amazon",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Congo_River"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "nature.largestLake.name",
+   "nature.largestLake.native.text"
+  ],
+  "says": "Lake Tanganyika (French: lac Tanganyika)",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Lake_Tanganyika",
+   "https://fr.wiktionary.org/wiki/Tanganyika"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "nature.largestLake.native.simpleEn",
+   "nature.largestLake.native.simpleRu"
+  ],
+  "says": "lac lak, Tanganyika tɑ̃.ɡa.nji.ka",
+  "sources": [
+   "https://fr.wiktionary.org/wiki/lac",
+   "https://fr.wiktionary.org/wiki/Tanganyika",
+   "https://en.wikipedia.org/wiki/Stress_(linguistics)"
+  ],
+  "opened": "2026-12-24",
+  "rule": "French words said alone are stressed on the last syllable"
+ },
+ {
+  "paths": [
+   "nature.largestLake.fact"
+  ],
+  "covers": "about 32,900 km² in total (shared with Tanzania, Burundi and Zambia)",
+  "says": "Area 32,900 km²; shared among Tanzania, the DRC, Burundi and Zambia",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Lake_Tanganyika"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "nature.largestLake.note"
+  ],
+  "covers": "The longest and second-deepest freshwater lake in the world.",
+  "says": "The world's longest freshwater lake and the second deepest, after Lake Baikal",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Lake_Tanganyika"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "nature.largestLake.note"
+  ],
+  "covers": "About 40% of it belongs to DR Congo and 46% to Tanzania.",
+  "says": "Tanzania (46%) and the DRC (40%) possess the majority of the lake",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Lake_Tanganyika"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "nature.largestLake.note"
+  ],
+  "covers": "Lake Mweru (shared with Zambia) and Lake Albert and Lake Edward (shared with Uganda) are also big.",
+  "says": "Lake Mweru: DR Congo and Zambia; Lake Albert and Lake Edward: DR Congo and Uganda",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Lake_Mweru",
+   "https://en.wikipedia.org/wiki/Lake_Albert_(Africa)",
+   "https://en.wikipedia.org/wiki/Lake_Edward"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "nature.climate"
+  ],
+  "covers": "Hot and humid in the basin of the Congo River, home of the world's second-largest rainforest.",
+  "says": "Tropical; hot and humid in equatorial river basin; the Congo rainforest is the second-largest in the world",
+  "sources": [
+   "https://raw.githubusercontent.com/factbook/factbook.json/master/africa/cg.json",
+   "https://en.wikipedia.org/wiki/Democratic_Republic_of_the_Congo"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "nature.climate"
+  ],
+  "covers": "North and south of the equator the year is divided into a wet and a dry season.",
+  "says": "North of Equator wet season April to October, dry season December to February; south of Equator wet season November to March, dry season April to October",
+  "sources": [
+   "https://raw.githubusercontent.com/factbook/factbook.json/master/africa/cg.json"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "nature.climate"
+  ],
+  "covers": "It is cooler and drier in the southern highlands, and cooler and wetter in the eastern ones.",
+  "says": "Cooler and drier in southern highlands; cooler and wetter in eastern highlands",
+  "sources": [
+   "https://raw.githubusercontent.com/factbook/factbook.json/master/africa/cg.json"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "nature.climate"
+  ],
+  "covers": "The glaciers on the Rwenzori Mountains are shrinking fast.",
+  "says": "The Stanley Plateau glacier in the Rwenzori Mountains lost nearly 30% of its surface area between 2020 and 2024",
+  "sources": [
+   "https://news.mongabay.com/2025/03/africas-last-tropical-glaciers-are-melting-away-along-with-local-livelihoods/",
+   "https://en.wikipedia.org/wiki/Rwenzori_Mountains"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "recent.asOf"
+  ],
+  "says": "Pages of 20 and 22 December 2026 opened",
+  "sources": [
+   "https://www.who.int/news/item/20-12-2026-who-chief-concludes-dr-congo-visit-with-urgent-appeal-for-peace-to-stop-ebola",
+   "https://www.aljazeera.com/news/2026/12/22/kabila-led-rebels-reportedly-seize-key-dr-congo-town-near-uvira"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "recent.items.0"
+  ],
+  "covers": "East: the M23 seized Goma and Bukavu in early 2025.",
+  "says": "M23 captured Goma in January 2025 and Bukavu the following month",
+  "sources": [
+   "https://www.aljazeera.com/news/2026/12/22/kabila-led-rebels-reportedly-seize-key-dr-congo-town-near-uvira"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "recent.items.0"
+  ],
+  "covers": "That year thousands of civilians died in the Kivus and Ituri (HRW).",
+  "says": "In 2025 hostilities in North and South Kivu and Ituri provinces led to the killing of thousands of civilians",
+  "sources": [
+   "https://www.hrw.org/world-report/2026/country-chapters/democratic-republic-of-congo"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "recent.items.0"
+  ],
+  "covers": "UN experts counted 14,000-18,000 Rwandan troops there; Rwanda denies backing M23.",
+  "says": "UN Group of Experts report S/2026/466: 14,000-18,000 RDF troops, 8,000-10,000 in South Kivu and 6,000-8,000 in North Kivu; Rwanda has repeatedly denied supporting armed groups",
+  "sources": [
+   "https://www.xtrafrica.com/news/rwanda-m23-un-report-s-2026-466-eastern-drc",
+   "https://www.aljazeera.com/news/2026/12/22/kabila-led-rebels-reportedly-seize-key-dr-congo-town-near-uvira"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "recent.items.0"
+  ],
+  "covers": "DR Congo sued it at the International Court in June 2026.",
+  "says": "DR Congo filed a case against Rwanda at the ICJ on 26 June 2026",
+  "sources": [
+   "https://www.aljazeera.com/news/2026/6/26/dr-congo-files-case-against-rwanda-at-icj-over-decades-of-alleged-abuses"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "recent.items.1"
+  ],
+  "covers": "Peace talks: Tshisekedi and Rwanda's Kagame signed the US-brokered Washington Accords on 4 December 2025.",
+  "says": "Accords signed in Washington by Tshisekedi and Kagame on December 4, 2025",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2025_DRC–Rwanda_peace_agreement"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "recent.items.1"
+  ],
+  "covers": "Kinshasa and the AFC/M23 signed a framework in Doha in November 2025 and agreed a roadmap in August 2026, but six protocols were still unsigned then.",
+  "says": "Framework signed in Qatar on 15 November 2025; roadmap agreed after talks in Switzerland on 17-21 August 2026; six other protocols have yet to be signed",
+  "sources": [
+   "https://www.aljazeera.com/news/2025/11/15/drc-rwanda-backed-m23-sign-framework-deal-for-peace-after-talks-in-qatar",
+   "https://www.africanews.com/amp/2026/08/24/drc-m23-agree-peace-roadmap-as-doha-talks-seek-to-regain-momentum/"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "recent.items.2"
+  ],
+  "covers": "Football: DR Congo beat Jamaica 1-0 in extra time on 31 March 2026 to reach its first World Cup since 1974, drew 1-1 with Portugal, lost to Colombia and beat Uzbekistan 3-1.",
+  "says": "DR Congo beat Jamaica 1-0 after extra time on 31 March 2026; Portugal-DR Congo 1-1, Colombia-DR Congo 1-0, DR Congo-Uzbekistan 3-1; second World Cup after 1974",
+  "sources": [
+   "https://www.aljazeera.com/sports/2026/3/31/dr-congo-beat-jamaica-in-world-cup-intercontinental-qualifying-finals",
+   "https://en.wikipedia.org/wiki/2026_FIFA_World_Cup_Group_K",
+   "https://en.wikipedia.org/wiki/DR_Congo_at_the_FIFA_World_Cup"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "recent.items.2"
+  ],
+  "covers": "England beat it 2-1 in the round of 32 on 1 July.",
+  "says": "England beat DR Congo 2-1 in Atlanta on 1 July 2026 and reached the last 16",
+  "sources": [
+   "https://www.aljazeera.com/sports/2026/7/1/kane-double-fires-england-to-comeback-win-over-dr-congo-at-world-cup-2026",
+   "https://en.wikipedia.org/wiki/DR_Congo_at_the_FIFA_World_Cup"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "recent.items.3"
+  ],
+  "covers": "10 November 2026: Tshisekedi signs a law on holding referendums after months of protests.",
+  "says": "The law on referendums was promulgated on November 10, 2026, after more than five months of protests",
+  "sources": [
+   "https://breakthroughnews.org/2026/11/13/congolese-president-signs-referendum-bill-that-could-allow-for-a-third-term/"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "recent.items.3"
+  ],
+  "covers": "Critics fear a new constitution could let him stay after his second and last term ends in 2028; in May he said he would accept a third if people wanted it.",
+  "says": "Critics fear he could seek a third term beyond 2028; two-term limit; in May he said he would accept a third term if the Congolese people wanted it",
+  "sources": [
+   "https://breakthroughnews.org/2026/11/13/congolese-president-signs-referendum-bill-that-could-allow-for-a-third-term/",
+   "https://www.aljazeera.com/news/2026/8/25/drcs-constitutional-battle-the-fight-over-the-2028-vote"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "recent.items.4"
+  ],
+  "covers": "October 2026: ex-president Joseph Kabila, sentenced to death in absentia in 2025 for treason and war crimes, which he denies, launches a rebel coalition in Goma that includes M23.",
+  "says": "Sentenced to death in absentia on 30 September 2025; Front for the Refoundation of the Nation launched on 12 October 2026 in Goma, succeeding the AFC and including M23; he denies the charges",
+  "sources": [
+   "https://www.aljazeera.com/news/2025/9/30/dr-congos-ex-president-joseph-kabila-sentenced-to-death-in-absentia",
+   "https://www.aljazeera.com/news/2026/10/13/former-dr-congo-president-kabila-joins-m23-rebels-in-a-new-coalition",
+   "https://www.aljazeera.com/news/2026/12/22/kabila-led-rebels-reportedly-seize-key-dr-congo-town-near-uvira"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "recent.items.4"
+  ],
+  "covers": "On 20 December residents said it had taken Sange, 35 km from Uvira; officials denied it.",
+  "says": "On Sunday 20 December local sources reported FRN control of Sange, about 35 km north of Uvira; the provincial government said it was under army control",
+  "sources": [
+   "https://www.aljazeera.com/news/2026/12/22/kabila-led-rebels-reportedly-seize-key-dr-congo-town-near-uvira"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "recent.items.5"
+  ],
+  "covers": "Ebola (Bundibugyo strain, no licensed vaccine), declared on 15 May 2026: 13,566 confirmed cases and 6,800 deaths by 18 December (WHO), the second-largest outbreak on record.",
+  "says": "Declared 15 May 2026, Bundibugyo virus, no licensed vaccine; 13 566 confirmed cases and 6800 deaths as of 18 December; second largest on record",
+  "sources": [
+   "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON602",
+   "https://www.who.int/news/item/20-12-2026-who-chief-concludes-dr-congo-visit-with-urgent-appeal-for-peace-to-stop-ebola",
+   "https://en.wikipedia.org/wiki/2026_Ebola_epidemic"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "recent.items.5"
+  ],
+  "covers": "WHO says violence in the east disrupts the response and counts 138 attacks on health care.",
+  "says": "Violence continues to disrupt surveillance, treatment and contact tracing; since May 138 attacks on health care",
+  "sources": [
+   "https://www.who.int/news/item/20-12-2026-who-chief-concludes-dr-congo-visit-with-urgent-appeal-for-peace-to-stop-ebola"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "gov:system"
+  ],
+  "says": "Unitary semi-presidential republic",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Democratic_Republic_of_the_Congo"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "gov:summary"
+  ],
+  "covers": "The President, elected for five years, holds the main power and appoints the Prime Minister from the parliamentary majority.",
+  "says": "The President is elected for a mandate of five years; he appoints the Prime Minister from within the parliamentary majority after consultation with it",
+  "sources": [
+   "https://www.constituteproject.org/constitution/Democratic_Republic_of_the_Congo_2011"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "gov:summary"
+  ],
+  "covers": "Félix Tshisekedi was re-elected in December 2023.",
+  "says": "Re-elected on 20 December 2023 with 73.47%",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2023_Democratic_Republic_of_the_Congo_general_election",
+   "https://en.wikipedia.org/wiki/Félix_Tshisekedi"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "gov:summary"
+  ],
+  "covers": "Prime Minister Judith Suminwa, the first woman in the post, runs the government; the east of the country is affected by armed conflict.",
+  "says": "Suminwa is the first woman to hold the position and leads the cabinet; on 18 December 2026 she took part in the 105th cabinet meeting; fighting in the east",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Judith_Suminwa",
+   "https://actualite.cd/2026/12/20/distribution-des-vivres-pour-les-festivites-de-fin-dannee-environ-la-moitie-des",
+   "https://www.aljazeera.com/news/2026/12/22/kabila-led-rebels-reportedly-seize-key-dr-congo-town-near-uvira"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "gov:leaders.0.role",
+   "gov:leaders.0.name",
+   "gov:leaders.0.native.text",
+   "gov:leaders.0.headOf",
+   "gov:leaders.0.main"
+  ],
+  "says": "President Félix Tshisekedi, head of state, chaired the cabinet meeting of 18 December 2026",
+  "sources": [
+   "https://presidence.cd/conseil-de-ministres",
+   "https://actualite.cd/2026/12/20/distribution-des-vivres-pour-les-festivites-de-fin-dannee-environ-la-moitie-des",
+   "https://en.wikipedia.org/wiki/Félix_Tshisekedi"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "gov:leaders.0.ru"
+  ],
+  "says": "Феликс Чисекеди",
+  "sources": [
+   "https://ru.wikipedia.org/wiki/Чисекеди,_Феликс"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "gov:leaders.0.native.simpleEn",
+   "gov:leaders.0.native.simpleRu"
+  ],
+  "says": "Чисэкеди́; Félix fe.liks",
+  "sources": [
+   "https://ru.wiktionary.org/wiki/Чисекеди",
+   "https://fr.wiktionary.org/wiki/Félix",
+   "https://en.wikipedia.org/wiki/Félix_Tshisekedi",
+   "https://en.wikipedia.org/wiki/Stress_(linguistics)"
+  ],
+  "opened": "2026-12-24",
+  "rule": "French words said alone are stressed on the last syllable"
+ },
+ {
+  "paths": [
+   "gov:leaders.0.since"
+  ],
+  "says": "Sworn in as president on 24 January 2019",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Félix_Tshisekedi"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "gov:leaders.0.power"
+  ],
+  "covers": "Head of state and commander of the armed forces.",
+  "says": "The President of the Republic is the Head of State and the Supreme Commander of the Armed Forces",
+  "sources": [
+   "https://www.constituteproject.org/constitution/Democratic_Republic_of_the_Congo_2011"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "gov:leaders.0.power"
+  ],
+  "covers": "Appoints the Prime Minister and shares foreign and defence policy with the government.",
+  "says": "The President appoints the Prime Minister; defense, security and foreign affairs are domains of collaboration between the President and the Government",
+  "sources": [
+   "https://www.constituteproject.org/constitution/Democratic_Republic_of_the_Congo_2011"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "gov:leaders.1.role",
+   "gov:leaders.1.name",
+   "gov:leaders.1.native.text",
+   "gov:leaders.1.headOf"
+  ],
+  "says": "La Première ministre Judith Suminwa Tuluka, at the cabinet meeting of 18 December 2026; the government is headed by the Prime Minister",
+  "sources": [
+   "https://actualite.cd/2026/12/20/distribution-des-vivres-pour-les-festivites-de-fin-dannee-environ-la-moitie-des",
+   "https://en.wikipedia.org/wiki/Judith_Suminwa",
+   "https://en.wikipedia.org/wiki/Government_of_the_Democratic_Republic_of_the_Congo"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "gov:leaders.1.ru"
+  ],
+  "says": "Премьер-министр Джудит Суминва Тулука",
+  "sources": [
+   "https://ru.wikipedia.org/wiki/Демократическая_Республика_Конго"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "gov:leaders.1.native.simpleEn",
+   "gov:leaders.1.native.simpleRu"
+  ],
+  "says": "The page gives the name Suminwa Tuluka without a pronunciation",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Judith_Suminwa"
+  ],
+  "opened": "2026-12-24",
+  "rule": "No dictionary or published rule for the stress was found, so no syllable is marked"
+ },
+ {
+  "paths": [
+   "gov:leaders.1.since"
+  ],
+  "says": "In office since 12 June 2024",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Judith_Suminwa",
+   "https://fr.wikipedia.org/wiki/Gouvernement_Suminwa"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "gov:leaders.1.power"
+  ],
+  "covers": "Head of government, an economist, named in April 2024.",
+  "says": "An economist, appointed on 1 April 2024",
+  "sources": [
+   "https://www.aljazeera.com/news/2024/4/1/dr-congo-president-names-judith-suminwa-tuluka-as-first-woman-pm",
+   "https://en.wikipedia.org/wiki/Judith_Suminwa"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "gov:leaders.1.power"
+  ],
+  "covers": "Leads the cabinet and answers to the National Assembly.",
+  "says": "The government is headed by the Prime Minister and is responsible before the National Assembly",
+  "sources": [
+   "https://www.constituteproject.org/constitution/Democratic_Republic_of_the_Congo_2011",
+   "https://en.wikipedia.org/wiki/Government_of_the_Democratic_Republic_of_the_Congo"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.artists.0.name",
+   "people.artists.0.native.text",
+   "people.artists.0.years"
+  ],
+  "says": "Chéri Samba, born 30 December 1956",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Chéri_Samba"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.artists.0.native.simpleEn",
+   "people.artists.0.native.simpleRu"
+  ],
+  "says": "The page gives the name Chéri Samba without a pronunciation",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Chéri_Samba"
+  ],
+  "opened": "2026-12-24",
+  "rule": "No dictionary or published rule for the stress was found, so no syllable is marked"
+ },
+ {
+  "paths": [
+   "people.artists.0.knownFor"
+  ],
+  "covers": "Painter of life in Kinshasa, with speech bubbles and captions in the pictures",
+  "says": "He borrowed the use of word bubbles from comic-strip art; his paintings almost always include text",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Chéri_Samba"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.artists.0.about"
+  ],
+  "covers": "Born in a village in Kongo Central, Samba went to Kinshasa in 1972 to work as a sign painter.",
+  "says": "Born in Kinto M'Vuila, Madimba, Bas-Congo District; Madimba is a territory of Kongo Central; in 1972 he left the village to find work as a sign painter in Kinshasa",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Chéri_Samba",
+   "https://en.wikipedia.org/wiki/Kongo_Central"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.artists.0.about"
+  ],
+  "covers": "His paintings, at first on sacking, mix images with text in French and Lingala and comment on poverty, corruption and everyday life, often with himself at the centre.",
+  "says": "Began making his paintings on sacking cloth; text in French and Lingala; emphasizes poverty, corruption and chaos; usually paints himself at the center of his social commentaries",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Chéri_Samba"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.artists.0.about"
+  ],
+  "covers": "He became known abroad through the 1989 Paris show Magiciens de la Terre and was in the 2007 Venice Biennale.",
+  "says": "Breakthrough at Les Magiciens de la Terre in Paris in 1989, which made him known internationally; 52nd Venice Biennale, 2007",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Chéri_Samba"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.artists.0.works.0.title"
+  ],
+  "says": "The piece J'aime la couleur",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Chéri_Samba"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.artists.1.name",
+   "people.artists.1.native.text",
+   "people.artists.1.years"
+  ],
+  "says": "Bodys Isek Kingelez, 1948 - 14 March 2015",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Bodys_Isek_Kingelez"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.artists.1.native.simpleEn",
+   "people.artists.1.native.simpleRu"
+  ],
+  "says": "The page gives the name Bodys Isek Kingelez without a pronunciation",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Bodys_Isek_Kingelez"
+  ],
+  "opened": "2026-12-24",
+  "rule": "No dictionary or published rule for the stress was found, so no syllable is marked"
+ },
+ {
+  "paths": [
+   "people.artists.1.knownFor"
+  ],
+  "covers": "Sculptor of imaginary cities built from paper, card and scraps",
+  "says": "Models of fantastic cities, made of cardboard, paper, tape and other commonplace materials",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Bodys_Isek_Kingelez"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.artists.1.about"
+  ],
+  "covers": "Self-taught, Kingelez made detailed models of dream cities from cardboard, paper, plastic and tape, which he called \"extreme maquettes\".",
+  "says": "Self-taught; models made of cardboard, paper, plastic and tape; \"extreme maquettes\"",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Bodys_Isek_Kingelez",
+   "https://post.moma.org/kingelez-visionnaire/"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.artists.1.about"
+  ],
+  "covers": "\"I'm dreaming cities of peace,\" he said.",
+  "says": "\"I'm dreaming cities of peace. I'd like to help the Earth above all.\"",
+  "sources": [
+   "https://post.moma.org/kingelez-visionnaire/"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.artists.1.about"
+  ],
+  "covers": "He worked in Kinshasa and showed in Paris (1989 and 2010), at documenta XI and in a 2018 retrospective at the Museum of Modern Art in New York.",
+  "says": "Moved to Kinshasa in 1970; Centre Georges Pompidou, Paris, 1989 (Magiciens de la Terre) and 2010 (Dreamlands); documenta XI; retrospective City Dreams at MoMA in 2018",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Bodys_Isek_Kingelez"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.artists.1.works.0.title",
+   "people.artists.1.works.0.year",
+   "people.artists.1.works.1.title",
+   "people.artists.1.works.1.year",
+   "people.artists.1.works.2.title",
+   "people.artists.1.works.2.year"
+  ],
+  "says": "Kinshasa la Belle (1991), Ville Fantôme (1996), Kin 3ème millénaire (1997)",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Bodys_Isek_Kingelez",
+   "https://fr.wikipedia.org/wiki/Bodys_Isek_Kingelez"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.artists.2.name",
+   "people.artists.2.native.text",
+   "people.artists.2.years"
+  ],
+  "says": "Tshibumba Kanda-Matulu, born 1947 in Élisabethville, disappeared in 1981",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Tshibumba_Kanda-Matulu"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.artists.2.native.simpleEn",
+   "people.artists.2.native.simpleRu"
+  ],
+  "says": "The page gives the name Tshibumba Kanda-Matulu without a pronunciation",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Tshibumba_Kanda-Matulu"
+  ],
+  "opened": "2026-12-24",
+  "rule": "No dictionary or published rule for the stress was found, so no syllable is marked"
+ },
+ {
+  "paths": [
+   "people.artists.2.knownFor"
+  ],
+  "covers": "Painter of the history of Zaire as ordinary Congolese remembered it",
+  "says": "Illustrated Congolese history as it appeared in national collective memory; known for painting history as it appeared in folk memory",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Tshibumba_Kanda-Matulu"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.artists.2.about"
+  ],
+  "covers": "Born in Élisabethville (Lubumbashi), Tshibumba painted a series of 101 pictures in 1973-74 on the history of his country, from Leopold II to Lumumba's independence speech and the 1941 Elisabethville massacre of miners.",
+  "says": "Tshibumba, who thought of himself as a historian, realised in 1973-74 a complete History of Zaire in one hundred pictures; 101 works; scenes include Leopold II, the Elisabethville Massacre of 1941 and Lumumba's independence speech",
+  "sources": [
+   "https://lpca.socsci.uva.nl/aps/tshibumbaintro.html",
+   "https://en.wikipedia.org/wiki/Tshibumba_Kanda-Matulu",
+   "https://cafebabel.com/en/article/painting-congolese-history-tshibumba-kanda-matulu-5ae004d0f723b35a145dbdd9"
+  ],
+  "opened": "2026-12-24",
+  "doubtful": "Wikipedia dates the series 1974-1976; Fabian's own project page says 1973-74"
+ },
+ {
+  "paths": [
+   "people.artists.2.about"
+  ],
+  "covers": "The anthropologist Johannes Fabian, who had commissioned them, used them for his book Remembering the Present (1996); the Tropenmuseum in Amsterdam bought 102 of his paintings in 2000.",
+  "says": "Commissioned by the anthropologist Johannes Fabian; Remembering the Present published in 1996; 102 paintings purchased by the Tropenmuseum, Amsterdam, in 2000",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Tshibumba_Kanda-Matulu"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.artists.2.about"
+  ],
+  "covers": "He disappeared in 1981 and is believed to have been killed in rioting.",
+  "says": "Disappeared in 1981 and is believed to have been killed in rioting",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Tshibumba_Kanda-Matulu"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.artists.2.works.0.title",
+   "people.artists.2.works.0.year"
+  ],
+  "says": "A complete History of Zaire, realised in 1973-74; a series of 101 works",
+  "sources": [
+   "https://lpca.socsci.uva.nl/aps/tshibumbaintro.html",
+   "https://en.wikipedia.org/wiki/Tshibumba_Kanda-Matulu"
+  ],
+  "opened": "2026-12-24",
+  "doubtful": "Wikipedia dates the series 1974-1976; Fabian's own project page says 1973-74"
+ },
+ {
+  "paths": [
+   "people.writers.0.name",
+   "people.writers.0.native.text",
+   "people.writers.0.years"
+  ],
+  "says": "Valentin-Yves Mudimbe, 8 December 1941 - 22 April 2025",
+  "sources": [
+   "https://en.wikipedia.org/wiki/V._Y._Mudimbe",
+   "https://fr.wikipedia.org/wiki/Valentin-Yves_Mudimbe"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.writers.0.native.simpleEn",
+   "people.writers.0.native.simpleRu"
+  ],
+  "says": "The page gives the name Mudimbe without a pronunciation",
+  "sources": [
+   "https://en.wikipedia.org/wiki/V._Y._Mudimbe"
+  ],
+  "opened": "2026-12-24",
+  "rule": "No dictionary or published rule for the stress was found, so no syllable is marked"
+ },
+ {
+  "paths": [
+   "people.writers.0.knownFor"
+  ],
+  "covers": "Philosopher, novelist and poet; author of The Invention of Africa",
+  "says": "Philosopher, academic and author of poems, novels and books on African culture; major book The Invention of Africa (1988)",
+  "sources": [
+   "https://en.wikipedia.org/wiki/V._Y._Mudimbe"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.writers.0.about"
+  ],
+  "covers": "Born in Jadotville (now Likasi), Mudimbe taught in Lubumbashi, left Zaire in 1979 and spent most of his later career at Duke University.",
+  "says": "Born in Jadotville (Likasi); taught at the Lubumbashi campus of the National University of Zaire; left in 1979; Duke University until his death",
+  "sources": [
+   "https://fr.wikipedia.org/wiki/Valentin-Yves_Mudimbe",
+   "https://en.wikipedia.org/wiki/V._Y._Mudimbe"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.writers.0.about"
+  ],
+  "covers": "His book The Invention of Africa (1988) examined how outsiders' ways of thinking had shaped the idea of Africa.",
+  "says": "The Invention of Africa (1988): critique of the epistemologies which were the basis of the discourses about Africa",
+  "sources": [
+   "https://en.wikipedia.org/wiki/V._Y._Mudimbe"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.writers.0.about"
+  ],
+  "covers": "Its influence has been compared with that of Edward Said's Orientalism.",
+  "says": "The influence of his writings for African studies was compared to that of Edward Said's Orientalism for postcolonial studies",
+  "sources": [
+   "https://en.wikipedia.org/wiki/V._Y._Mudimbe"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.writers.0.about"
+  ],
+  "covers": "He also wrote novels such as L'Écart (1979).",
+  "says": "Novel L'Écart (1979)",
+  "sources": [
+   "https://en.wikipedia.org/wiki/V._Y._Mudimbe",
+   "https://fr.wikipedia.org/wiki/Valentin-Yves_Mudimbe"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.writers.0.about"
+  ],
+  "covers": "He died in North Carolina on 22 April 2025.",
+  "says": "Died in Chapel Hill, North Carolina, on 22 April 2025",
+  "sources": [
+   "https://en.wikipedia.org/wiki/V._Y._Mudimbe",
+   "https://fr.wikipedia.org/wiki/Valentin-Yves_Mudimbe"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.writers.0.works.0.title",
+   "people.writers.0.works.0.year",
+   "people.writers.0.works.1.title",
+   "people.writers.0.works.1.year"
+  ],
+  "says": "The Invention of Africa (1988); L'Écart (1979)",
+  "sources": [
+   "https://en.wikipedia.org/wiki/V._Y._Mudimbe",
+   "https://fr.wikipedia.org/wiki/Valentin-Yves_Mudimbe"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.writers.1.name",
+   "people.writers.1.native.text",
+   "people.writers.1.years"
+  ],
+  "says": "In Koli Jean Bofane, born 24 October 1954",
+  "sources": [
+   "https://en.wikipedia.org/wiki/In_Koli_Jean_Bofane",
+   "https://fr.wikipedia.org/wiki/In_Koli_Jean_Bofane"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.writers.1.native.simpleEn",
+   "people.writers.1.native.simpleRu"
+  ],
+  "says": "The page gives the name In Koli Jean Bofane without a pronunciation",
+  "sources": [
+   "https://en.wikipedia.org/wiki/In_Koli_Jean_Bofane"
+  ],
+  "opened": "2026-12-24",
+  "rule": "No dictionary or published rule for the stress was found, so no syllable is marked"
+ },
+ {
+  "paths": [
+   "people.writers.1.knownFor"
+  ],
+  "says": "Congo Inc.: a young man seeks his fortune in Kinshasa with street children, warlords and a Chinese victim of globalization",
+  "sources": [
+   "https://iupress.org/9780253031907/congo-inc/"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.writers.1.about"
+  ],
+  "covers": "Born in Mbandaka, Bofane lives in Brussels.",
+  "says": "Born in Mbandaka; settled in Brussels in 1993",
+  "sources": [
+   "https://fr.wikipedia.org/wiki/In_Koli_Jean_Bofane",
+   "https://en.wikipedia.org/wiki/In_Koli_Jean_Bofane"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.writers.1.about"
+  ],
+  "covers": "He became known with his first novel, Mathématiques congolaises (2008).",
+  "says": "He went on to win acclaim with his first novel, Mathématiques congolaises, in 2008",
+  "sources": [
+   "https://en.wikipedia.org/wiki/In_Koli_Jean_Bofane"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.writers.1.about"
+  ],
+  "covers": "In Congo Inc.: le testament de Bismarck (2014) a young man hooked on an online game about seizing raw materials leaves his village to get rich in Kinshasa.",
+  "says": "Isookanga plays Raging Trade, an online game where he seizes control of the world's natural resources, and leaves his village to make his fortune in Kinshasa; Actes Sud, 2014",
+  "sources": [
+   "https://iupress.org/9780253031907/congo-inc/",
+   "https://en.wikipedia.org/wiki/In_Koli_Jean_Bofane"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.writers.1.about"
+  ],
+  "covers": "He won the Prix des cinq continents de la francophonie in 2015.",
+  "says": "Prix des cinq continents de la francophonie (2015)",
+  "sources": [
+   "https://en.wikipedia.org/wiki/In_Koli_Jean_Bofane",
+   "https://fr.wikipedia.org/wiki/In_Koli_Jean_Bofane"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.writers.1.works.0.title",
+   "people.writers.1.works.0.year",
+   "people.writers.1.works.1.title",
+   "people.writers.1.works.1.year"
+  ],
+  "says": "Mathématiques congolaises, Actes Sud, 2008; Congo Inc.: Le testament de Bismarck, Actes Sud, 2014",
+  "sources": [
+   "https://en.wikipedia.org/wiki/In_Koli_Jean_Bofane",
+   "https://fr.wikipedia.org/wiki/In_Koli_Jean_Bofane"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.writers.2.name",
+   "people.writers.2.native.text",
+   "people.writers.2.years"
+  ],
+  "says": "Fiston Mwanza Mujila, born 1981 in Lubumbashi",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Fiston_Mwanza_Mujila"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.writers.2.native.simpleEn",
+   "people.writers.2.native.simpleRu"
+  ],
+  "says": "The page gives the name Fiston Mwanza Mujila without a pronunciation",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Fiston_Mwanza_Mujila"
+  ],
+  "opened": "2026-12-24",
+  "rule": "No dictionary or published rule for the stress was found, so no syllable is marked"
+ },
+ {
+  "paths": [
+   "people.writers.2.knownFor"
+  ],
+  "says": "Congolese writer born in Lubumbashi; poems, short stories and novels",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Fiston_Mwanza_Mujila",
+   "https://fr.wikipedia.org/wiki/Fiston_Mwanza_Mujila"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.writers.2.about"
+  ],
+  "covers": "Born in Lubumbashi and now living in Graz, Austria, Mujila became widely known with his novel Tram 83 (2014), set around a nightclub in a mining city that has broken away from an unnamed African country.",
+  "says": "Born in Lubumbashi, lives in Graz, Austria; Tram 83 (2014): two friends meet in the most notorious nightclub in a war-torn city-state in secession; an unnamed city-state where foreigners come to pillage the mineral resources",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Fiston_Mwanza_Mujila",
+   "https://store.deepvellum.org/products/tram-83",
+   "https://www.npr.org/transcripts/443486499"
+  ],
+  "opened": "2026-12-25"
+ },
+ {
+  "paths": [
+   "people.writers.2.about"
+  ],
+  "covers": "It won the 2015 Etisalat Prize for Literature.",
+  "says": "Awarded the 2015 Etisalat Prize for Literature on 19 March 2016",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Fiston_Mwanza_Mujila"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.writers.2.about"
+  ],
+  "covers": "His later novel La Danse du Vilain appeared in 2020.",
+  "says": "La Danse du Vilain, Métailié, 2020",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Fiston_Mwanza_Mujila",
+   "https://fr.wikipedia.org/wiki/Fiston_Mwanza_Mujila"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.writers.2.works.0.title",
+   "people.writers.2.works.0.year",
+   "people.writers.2.works.1.title",
+   "people.writers.2.works.1.year"
+  ],
+  "says": "Tram 83, 2014; La Danse du Vilain, 2020",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Fiston_Mwanza_Mujila",
+   "https://fr.wikipedia.org/wiki/Fiston_Mwanza_Mujila"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.composers.0.name",
+   "people.composers.0.native.text",
+   "people.composers.0.years"
+  ],
+  "says": "Franco Luambo Makiadi, 6 July 1938 - 12 October 1989",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Franco_Luambo",
+   "https://fr.wikipedia.org/wiki/Franco_Luambo"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.composers.0.native.simpleEn",
+   "people.composers.0.native.simpleRu"
+  ],
+  "says": "The page gives the name Franco Luambo Makiadi without a pronunciation",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Franco_Luambo"
+  ],
+  "opened": "2026-12-24",
+  "rule": "No dictionary or published rule for the stress was found, so no syllable is marked"
+ },
+ {
+  "paths": [
+   "people.composers.0.knownFor"
+  ],
+  "says": "Guitarist, singer-songwriter and bandleader, nicknamed \"Sorcerer of the Guitar\"",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Franco_Luambo"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.composers.0.about"
+  ],
+  "covers": "Born in Sona Bata, Franco co-founded the band OK Jazz (later TPOK Jazz) in 1956 and led it alone from 1970 until his death.",
+  "says": "Born in Sona-Bata; co-founded OK Jazz in 1956; assumed full leadership in 1970; renamed TPOK Jazz the following year",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Franco_Luambo"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.composers.0.about"
+  ],
+  "covers": "His many-layered guitar playing shaped Congolese rumba, and his songs commented on love, marriage, manners and politics.",
+  "says": "Distinctive style characterized by polyrhythmic sophistication; repertoire of social commentary on love, marriage, decorum and politics",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Franco_Luambo"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.composers.0.about"
+  ],
+  "covers": "His 1987 song \"Attention na SIDA\" was an early public warning about AIDS.",
+  "says": "In early 1987 he recorded \"Attention Na Sida\" (\"Beware of AIDS\"), when AIDS was still poorly understood",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Franco_Luambo"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.composers.0.about"
+  ],
+  "covers": "He died in hospital at Mont-Godinne, near Namur in Belgium.",
+  "says": "Admitted to Mont-Godinne Hospital (now CHU UCLouvain Namur), where he died on 12 October 1989",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Franco_Luambo",
+   "https://fr.wikipedia.org/wiki/Franco_Luambo"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.composers.0.works.0.title",
+   "people.composers.0.works.0.year",
+   "people.composers.0.works.1.title",
+   "people.composers.0.works.1.year"
+  ],
+  "says": "\"Mario\" (1985); \"Attention Na Sida\" (1987)",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Franco_Luambo"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.composers.1.name",
+   "people.composers.1.native.text",
+   "people.composers.1.years"
+  ],
+  "says": "Le Grand Kallé, Joseph Athanase Tshamala Kabasele, 16 December 1930 - 11 February 1983",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Le_Grand_Kallé"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.composers.1.native.simpleEn",
+   "people.composers.1.native.simpleRu"
+  ],
+  "says": "The page gives the name Joseph Kabasele without a pronunciation",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Le_Grand_Kallé"
+  ],
+  "opened": "2026-12-24",
+  "rule": "No dictionary or published rule for the stress was found, so no syllable is marked"
+ },
+ {
+  "paths": [
+   "people.composers.1.knownFor"
+  ],
+  "covers": "Singer and bandleader of African Jazz, father of modern Congolese music",
+  "says": "Singer, founder of African Jazz, regarded as the \"father of modern Congolese popular music\"",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Le_Grand_Kallé"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.composers.1.about"
+  ],
+  "covers": "Born in Pala Bala, near Matadi, Kabasele founded African Jazz in 1953, the first fully modern Congolese band.",
+  "says": "Born in Pala Bala, near Matadi; founded African Jazz in 1953, the first fully modern, studio-recording Congolese band",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Le_Grand_Kallé"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.composers.1.about"
+  ],
+  "covers": "He took it to the Brussels round-table on independence in 1960, where it wrote the song \"Indépendance Cha Cha\", soon a symbol of freedom across Africa.",
+  "says": "Accompanied the Congolese delegation to the Round Table Conference in Brussels in early 1960; the song was written on 20 January 1960; pan-African symbol of decolonization",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Le_Grand_Kallé",
+   "https://en.wikipedia.org/wiki/Indépendance_Cha_Cha"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.composers.1.about"
+  ],
+  "covers": "He died on 11 February 1983 and is buried in Kinshasa.",
+  "says": "Died in Paris on 11 February 1983 and was interred in Gombe Cemetery (Kinshasa)",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Le_Grand_Kallé"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.composers.1.works.0.title",
+   "people.composers.1.works.0.year"
+  ],
+  "says": "\"Indépendance Cha Cha\", 1960",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Le_Grand_Kallé",
+   "https://en.wikipedia.org/wiki/Indépendance_Cha_Cha"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.composers.2.name",
+   "people.composers.2.native.text",
+   "people.composers.2.years"
+  ],
+  "says": "Tabu Ley Rochereau, 13 November 1940 - 30 November 2013",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Tabu_Ley_Rochereau"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.composers.2.native.simpleEn",
+   "people.composers.2.native.simpleRu"
+  ],
+  "says": "The page gives the name Tabu Ley Rochereau without a pronunciation",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Tabu_Ley_Rochereau"
+  ],
+  "opened": "2026-12-24",
+  "rule": "No dictionary or published rule for the stress was found, so no syllable is marked"
+ },
+ {
+  "paths": [
+   "people.composers.2.knownFor"
+  ],
+  "says": "Singer and prolific songwriter who led Orchestre Afrisa International",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Tabu_Ley_Rochereau"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.composers.2.about"
+  ],
+  "covers": "Born in Bagata, Tabu Ley joined African Jazz in 1959, co-founded African Fiesta with Nico Kasanda in 1963, and in 1970 formed Orchestre Afrisa International.",
+  "says": "Born in Bagata; debut with African Jazz on 6 June 1959; co-founded African Fiesta with Nico Kasanda in 1963; Orchestre Afrisa International in 1970",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Tabu_Ley_Rochereau"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.composers.2.about"
+  ],
+  "covers": "Known for his clear baritone, in December 1970 he became the first artist from sub-Saharan Africa to perform at the Olympia in Paris.",
+  "says": "Clarion baritone voice; from 12 December 1970 at the Olympia Hall in Paris, the first sub-Saharan African to perform there",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Tabu_Ley_Rochereau"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.composers.2.about"
+  ],
+  "covers": "He went into exile in 1988 after criticising Mobutu, returned after Mobutu fell in 1997, and later became vice-governor of Kinshasa.",
+  "says": "Increasingly critical of Mobutu's government, exile in 1988; returned after Mobutu's overthrow in 1997; vice-governor of Kinshasa",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Tabu_Ley_Rochereau"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.composers.2.about"
+  ],
+  "covers": "He died in Brussels in 2013.",
+  "says": "Died on 30 November 2013 at the Cliniques universitaires Saint-Luc, Brussels",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Tabu_Ley_Rochereau"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.historical.0.name",
+   "people.historical.0.native.text",
+   "people.historical.0.years"
+  ],
+  "says": "Patrice Lumumba, 2 July 1925 - 17 January 1961",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Patrice_Lumumba"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.historical.0.native.simpleEn",
+   "people.historical.0.native.simpleRu"
+  ],
+  "says": "pə-TREESS luu-MUUM-bə; Russian Луму́мба; French Patrice pa.tʁis",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Patrice_Lumumba",
+   "https://ru.wiktionary.org/wiki/Лумумба",
+   "https://fr.wiktionary.org/wiki/Patrice"
+  ],
+  "opened": "2026-12-24",
+  "rule": "Stress as marked in the dictionaries and the IPA on the page"
+ },
+ {
+  "paths": [
+   "people.historical.0.knownFor"
+  ],
+  "covers": "First prime minister of independent Congo; assassinated at 35",
+  "says": "First prime minister of the independent Congo; born 2 July 1925, assassinated 17 January 1961 (aged 35)",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Patrice_Lumumba",
+   "https://en.wikipedia.org/wiki/Assassination_of_Patrice_Lumumba"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.historical.0.about"
+  ],
+  "covers": "Born in Kasai, Lumumba was a postal clerk who helped found the Congolese National Movement in 1958, soon led it, and became prime minister at independence on 30 June 1960.",
+  "says": "Born in Onalua in the Kasaï province; postal clerk in Stanleyville; helped found the MNC in 1958 and quickly became its leader; prime minister in June 1960",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Patrice_Lumumba"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.historical.0.about"
+  ],
+  "covers": "At the ceremony he answered King Baudouin's praise of colonial rule with a speech about \"the humiliating slavery which was imposed upon us by force\".",
+  "says": "Baudouin's speech praised developments under colonialism; Lumumba spoke of \"the humiliating slavery which was imposed upon us by force\"",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Patrice_Lumumba"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.historical.0.about"
+  ],
+  "covers": "Within weeks the army mutinied and Katanga broke away; President Kasa-Vubu dismissed him in September and Colonel Mobutu seized power.",
+  "says": "Mutiny and the secession of Katanga in July 1960; Kasa-Vubu dismissed him on 5 September; Mobutu's coup on 14 September",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Patrice_Lumumba",
+   "https://en.wikipedia.org/wiki/Congo_Crisis",
+   "https://en.wikipedia.org/wiki/Mobutu_Sese_Seko"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.historical.0.about"
+  ],
+  "covers": "Captured in December, he was shot on 17 January 1961 in Katanga by a firing squad under a Belgian officer, and his body was dissolved in acid.",
+  "says": "Captured in December 1960; executed January 17, 1961 in Katanga by firing squads commanded by the Belgian officer Julien Gat; the body was dismembered and dissolved in acid",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Assassination_of_Patrice_Lumumba"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.historical.0.about"
+  ],
+  "covers": "A US Senate committee found in 1975 that the CIA had plotted to poison him, though it did not carry out the killing.",
+  "says": "The 1975 Church Committee found that while the CIA had conspired to kill Lumumba, it was not directly involved in the murder; plan to poison him",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Assassination_of_Patrice_Lumumba",
+   "https://nsarchive.gwu.edu/briefing-book/intelligence/2025-11-20/cia-assassination-plots-church-committee-report-50-years"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.historical.0.about"
+  ],
+  "covers": "Belgium apologised in 2002 for its \"moral responsibility\" and in 2022 gave back his only remains, a gold-capped tooth.",
+  "says": "\"Moral responsibility\" recognised in 2001, formal apology in 2002; a single gold-capped tooth, the sole remaining part of his body, returned in 2022",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Assassination_of_Patrice_Lumumba"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.historical.1.name",
+   "people.historical.1.native.text",
+   "people.historical.1.years"
+  ],
+  "says": "Simon Kimbangu, September 12, 1887 - October 12, 1951",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Simon_Kimbangu"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.historical.1.native.simpleEn",
+   "people.historical.1.native.simpleRu"
+  ],
+  "says": "The page gives the name Kimbangu without a pronunciation",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Simon_Kimbangu"
+  ],
+  "opened": "2026-12-24",
+  "rule": "No dictionary or published rule for the stress was found, so no syllable is marked"
+ },
+ {
+  "paths": [
+   "people.historical.1.knownFor"
+  ],
+  "says": "Congolese religious leader who founded Kimbanguism",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Simon_Kimbangu"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.historical.1.about"
+  ],
+  "covers": "A Baptist catechist from Nkamba in Kongo Central, Kimbangu began healing the sick and preaching in April 1921.",
+  "says": "Born in Nkamba; Baptist catechist; ministry of preaching and healing from April 1921",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Simon_Kimbangu",
+   "https://en.wikipedia.org/wiki/Kimbanguism"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.historical.1.about"
+  ],
+  "covers": "Crowds followed him, alarming the colonial authorities.",
+  "says": "He attracted large crowds and caused suspicion among the Belgian authorities",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Simon_Kimbangu"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.historical.1.about"
+  ],
+  "covers": "He hid, gave himself up in September 1921 and was sentenced to death; the king of the Belgians changed the sentence to life in prison, and he died in Élisabethville on 12 October 1951 after about 30 years in jail.",
+  "says": "Turned himself in in September 1921; sentenced to death on 3 October 1921; King Albert reduced it to life in prison; died in Elisabethville on 12 October 1951",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Simon_Kimbangu"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.historical.1.about"
+  ],
+  "covers": "His church, recognised by the Belgian authorities in 1959, is a large independent African church; estimates of its members start at 6 million.",
+  "says": "Recognised in 1959; a large, independent African-initiated church with an estimated 6 million believers; other counts reach 32 million",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Kimbanguism"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.historical.2.name",
+   "people.historical.2.native.text",
+   "people.historical.2.years"
+  ],
+  "says": "Mobutu Sese Seko, 14 October 1930 - 7 September 1997",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Mobutu_Sese_Seko"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.historical.2.native.simpleEn",
+   "people.historical.2.native.simpleRu"
+  ],
+  "says": "mə-BOO-too SESS-ay SEK-oh; Russian Мобу́ту",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Mobutu_Sese_Seko",
+   "https://ru.wiktionary.org/wiki/Мобуту"
+  ],
+  "opened": "2026-12-24",
+  "rule": "Stress as marked in the IPA on the page"
+ },
+ {
+  "paths": [
+   "people.historical.2.knownFor"
+  ],
+  "covers": "Dictator of Congo, later Zaire, from 1965 to 1997",
+  "says": "President from 24 November 1965 to 16 May 1997; totalitarian regime",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Mobutu_Sese_Seko"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.historical.2.about"
+  ],
+  "covers": "Born in Lisala, Joseph-Désiré Mobutu was army chief of staff in 1960, when he deposed Lumumba's government with American and Belgian support.",
+  "says": "Born in Lisala; as Chief of Staff in 1960 he deposed the government of Patrice Lumumba with the support of the U.S. and Belgium",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Mobutu_Sese_Seko"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.historical.2.about"
+  ],
+  "covers": "He took power himself in a second coup in 1965.",
+  "says": "Took power directly in a second coup in 1965",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Mobutu_Sese_Seko"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.historical.2.about"
+  ],
+  "covers": "His rule combined strong control and a cult of personality with the \"authenticity\" campaign (the country became Zaire in 1971, and in 1972 he took the name Mobutu Sese Seko), and with mass embezzlement: Transparency International (2004) estimated he took about US$5 billion.",
+  "says": "Totalitarian regime, cult of personality, national authenticity; Zaire in 1971, Mobutu Sese Seko in 1972; Transparency International 2004: $5 billion allegedly embezzled",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Mobutu_Sese_Seko",
+   "https://www.worldhunger.org/articles/04/global/gcr_2004.htm"
+  ],
+  "opened": "2026-12-24",
+  "doubtful": "Estimates of his wealth range from $50 million to $5 billion"
+ },
+ {
+  "paths": [
+   "people.historical.2.about"
+  ],
+  "covers": "He fell in May 1997 as Kabila's rebels advanced, and died in exile in Morocco in September 1997.",
+  "says": "In May 1997 rebels led by Laurent-Désiré Kabila forced him into exile; died in Rabat, Morocco, on 7 September 1997",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Mobutu_Sese_Seko"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.directors.0.name",
+   "people.directors.0.native.text",
+   "people.directors.0.years"
+  ],
+  "says": "Mwezé Ngangura, born 7 October 1950",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Mwezé_Ngangura"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.directors.0.native.simpleEn",
+   "people.directors.0.native.simpleRu"
+  ],
+  "says": "The page gives the name Mweze Ngangura without a pronunciation",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Mwezé_Ngangura"
+  ],
+  "opened": "2026-12-24",
+  "rule": "No dictionary or published rule for the stress was found, so no syllable is marked"
+ },
+ {
+  "paths": [
+   "people.directors.0.knownFor"
+  ],
+  "says": "Considered a pioneer of Congolese filmmaking",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Mwezé_Ngangura"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.directors.0.about"
+  ],
+  "covers": "Born in Bukavu, Ngangura made documentaries before his first feature.",
+  "says": "Born in Bukavu; Chéri Samba (1980) and Kin Kiesse (1983) were short documentaries; first feature La Vie est belle (1987)",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Mwezé_Ngangura"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.directors.0.about"
+  ],
+  "covers": "His film La Vie est belle (1987, with Benoît Lamy), a comedy set in Kinshasa with the singer Papa Wemba, was a big hit in French-speaking Africa.",
+  "says": "1987 musical comedy directed by Mwezé Ngangura and Benoît Lamy, set in Kinshasa, with Papa Wemba; a big hit in Francophone Africa",
+  "sources": [
+   "https://en.wikipedia.org/wiki/La_Vie_est_Belle_(1987_film)",
+   "https://en.wikipedia.org/wiki/Mwezé_Ngangura"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.directors.0.about"
+  ],
+  "covers": "His film Pièces d'identités (1998) won the Grand Prix at FESPACO in 1999.",
+  "says": "Pièces d'identités (1998) won several awards at the 1999 FESPACO, including the grand prize",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Identity_Pieces"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.directors.0.works.0.title",
+   "people.directors.0.works.0.year",
+   "people.directors.0.works.1.title",
+   "people.directors.0.works.1.year"
+  ],
+  "says": "La Vie est belle (1987); Pièces d'identités (1998)",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Mwezé_Ngangura",
+   "https://en.wikipedia.org/wiki/La_Vie_est_Belle_(1987_film)",
+   "https://en.wikipedia.org/wiki/Identity_Pieces"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.directors.1.name",
+   "people.directors.1.native.text",
+   "people.directors.1.years"
+  ],
+  "says": "Djo Tunda Wa Munga, also known as Djo Munga, born 1972",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Djo_Tunda_Wa_Munga"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.directors.1.native.simpleEn",
+   "people.directors.1.native.simpleRu"
+  ],
+  "says": "The page gives the name Djo Munga without a pronunciation",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Djo_Tunda_Wa_Munga"
+  ],
+  "opened": "2026-12-24",
+  "rule": "No dictionary or published rule for the stress was found, so no syllable is marked"
+ },
+ {
+  "paths": [
+   "people.directors.1.knownFor"
+  ],
+  "covers": "Director of Viva Riva!, a Kinshasa thriller that won awards in 2011",
+  "says": "Viva Riva!, set in Kinshasa, won six Africa Movie Academy Awards on 27 March 2011",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Viva_Riva!",
+   "https://en.wikipedia.org/wiki/7th_Africa_Movie_Academy_Awards"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.directors.1.about"
+  ],
+  "covers": "Born in Kinshasa, Djo Tunda wa Munga grew up partly in Belgium and made documentaries before his thriller Viva Riva! (2010), shot in Kinshasa in Lingala and French, which won best director at the 2011 Africa Movie Academy Awards.",
+  "says": "Born in Kinshasa, moved to Belgium at age nine; work on television documentaries; thriller Viva Riva! (2010), in Lingala and French, set in Kinshasa; Best Director at the 7th Africa Movie Academy Awards, 2011",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Djo_Tunda_Wa_Munga",
+   "https://en.wikipedia.org/wiki/Viva_Riva!",
+   "https://en.wikipedia.org/wiki/7th_Africa_Movie_Academy_Awards"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.directors.1.works.0.title",
+   "people.directors.1.works.0.year"
+  ],
+  "says": "Viva Riva! (2010)",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Djo_Tunda_Wa_Munga",
+   "https://en.wikipedia.org/wiki/Viva_Riva!"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.directors.2.name",
+   "people.directors.2.native.text",
+   "people.directors.2.years"
+  ],
+  "says": "Monique Mbeka Phoba, born 14 July 1962",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Monique_Mbeka_Phoba"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.directors.2.native.simpleEn",
+   "people.directors.2.native.simpleRu"
+  ],
+  "says": "The page gives the name Monique Mbeka Phoba without a pronunciation",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Monique_Mbeka_Phoba"
+  ],
+  "opened": "2026-12-24",
+  "rule": "No dictionary or published rule for the stress was found, so no syllable is marked"
+ },
+ {
+  "paths": [
+   "people.directors.2.knownFor"
+  ],
+  "says": "One of Africa's leading documentary filmmakers; first fiction short in 2014",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Monique_Mbeka_Phoba"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.directors.2.about"
+  ],
+  "covers": "Born in Brussels to a Congolese father, Mbeka Phoba has made documentaries about Congo since the 1990s, including Un rêve d'indépendance (1998) and Sorcière, la vie! (2004), and the fiction short Soeur Oyo (2014).",
+  "says": "Born in Brussels to a Congolese father; documentaries from 1991; Un rêve d'indépendance (1998), Sorcière, la vie! (2004), fiction short Soeur Oyo (2014)",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Monique_Mbeka_Phoba"
+  ],
+  "opened": "2026-12-24",
+  "doubtful": "French Wikipedia dates Sorcière, la vie! 2006"
+ },
+ {
+  "paths": [
+   "people.directors.2.works.0.title",
+   "people.directors.2.works.0.year",
+   "people.directors.2.works.1.title",
+   "people.directors.2.works.1.year"
+  ],
+  "says": "Un rêve d'indépendance (1998); Soeur Oyo (2014)",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Monique_Mbeka_Phoba",
+   "https://fr.wikipedia.org/wiki/Monique_Mbeka_Phoba"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.0.name",
+   "wonders.0.native.text"
+  ],
+  "says": "Virunga National Park; French or local name: Parc national des Virunga",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Virunga_National_Park",
+   "https://fr.wikipedia.org/wiki/Parc_national_des_Virunga"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.0.native.simpleEn",
+   "wonders.0.native.simpleRu"
+  ],
+  "says": "parc paʁk, national na.sjɔ.nal; Virunga as spelled",
+  "sources": [
+   "https://fr.wiktionary.org/wiki/parc",
+   "https://fr.wiktionary.org/wiki/national",
+   "https://en.wikipedia.org/wiki/Stress_(linguistics)"
+  ],
+  "opened": "2026-12-24",
+  "rule": "French words said alone are stressed on the last syllable"
+ },
+ {
+  "paths": [
+   "wonders.0.lat",
+   "wonders.0.lon"
+  ],
+  "says": "-0.5, 29.5",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q223589"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.0.unesco.listed",
+   "wonders.0.unesco.year"
+  ],
+  "says": "Virunga National Park: North Kivu, Ituri; listed 1979; in danger since 1994",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_World_Heritage_Sites_in_the_Democratic_Republic_of_the_Congo",
+   "https://en.wikipedia.org/wiki/Virunga_National_Park"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.0.built"
+  ],
+  "says": "Created in 1925 (April)",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Virunga_National_Park",
+   "https://fr.wikipedia.org/wiki/Parc_national_des_Virunga"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.0.location"
+  ],
+  "covers": "North Kivu and Ituri, on the borders with Rwanda and Uganda",
+  "says": "Largely along the international borders with Uganda and Rwanda; provinces North Kivu and Ituri",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Virunga_National_Park",
+   "https://en.wikipedia.org/wiki/List_of_World_Heritage_Sites_in_the_Democratic_Republic_of_the_Congo"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.0.about"
+  ],
+  "covers": "Africa's oldest national park stretches from snow-capped mountains to savanna and lake shore, and holds mountain gorillas, chimpanzees, hippos and two active volcanoes.",
+  "says": "Le plus ancien parc national de l'Afrique; sommets couverts par des neiges éternelles; savanes au nord et au sud du lac Édouard; mountain gorilla, chimpanzee, large numbers of hippopotamus; two active volcanoes, Nyiragongo and Nyamuragira",
+  "sources": [
+   "https://fr.wikipedia.org/wiki/Parc_national_des_Virunga",
+   "https://en.wikipedia.org/wiki/Virunga_National_Park",
+   "https://en.wikipedia.org/wiki/List_of_World_Heritage_Sites_in_the_Democratic_Republic_of_the_Congo",
+   "https://virunga.org/"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.0.about"
+  ],
+  "covers": "Armed groups operate in the park and had killed 175 of its rangers by April 2018.",
+  "says": "Several armed rebel groups operate in the park; armed groups killed 175 park rangers until April 2018",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Virunga_National_Park"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.0.about"
+  ],
+  "covers": "It has been on the UNESCO danger list since 1994.",
+  "says": "Listed in the List of World Heritage in Danger since 1994",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Virunga_National_Park"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.0.keyFact"
+  ],
+  "says": "Created on 21 April 1925 as parc Albert, the first park of Africa by age; \"Africa's oldest national park\"",
+  "sources": [
+   "https://fr.wikipedia.org/wiki/Parc_national_des_Virunga",
+   "https://virunga.org/"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.1.name",
+   "wonders.1.native.text"
+  ],
+  "says": "Nyiragongo; French or local name: Nyiragongo",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Mount_Nyiragongo"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.1.lat",
+   "wonders.1.lon"
+  ],
+  "says": "-1.5167, 29.25",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q214696"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.1.unesco.listed",
+   "wonders.1.unesco.year"
+  ],
+  "says": "Mount Nyiragongo is inside Virunga National Park, listed in 1979",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Mount_Nyiragongo",
+   "https://en.wikipedia.org/wiki/Virunga_National_Park",
+   "https://en.wikipedia.org/wiki/List_of_World_Heritage_Sites_in_the_Democratic_Republic_of_the_Congo"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.1.native.simpleEn",
+   "wonders.1.native.simpleRu"
+  ],
+  "says": "/ˌnɪərəˈɡɒŋɡoʊ/, neer-ə-GONG-go",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Mount_Nyiragongo"
+  ],
+  "opened": "2026-12-24",
+  "rule": "Stress as marked in the IPA on the page"
+ },
+ {
+  "paths": [
+   "wonders.1.location"
+  ],
+  "says": "In Virunga National Park, North Kivu province, about 12 km north of Goma",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Mount_Nyiragongo",
+   "https://en.wikipedia.org/wiki/Virunga_National_Park"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.1.about"
+  ],
+  "covers": "A volcano of about 3,470 m with one of the world's largest lava lakes in its crater, visible from the rim after a climb of four to six hours.",
+  "says": "Reaches 3,470 m; the crater boasts the largest lava lake in the world; average climbing time between 4 and 6 hours",
+  "sources": [
+   "https://visit.virunga.org/treks/nyiragongo-volcano-trek/",
+   "https://en.wikipedia.org/wiki/Mount_Nyiragongo"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.1.about"
+  ],
+  "covers": "Its very runny lava can race downhill: in 1977 it killed at least 50 people in villages on the slopes.",
+  "says": "Lava flows may race downhill at up to 100 km/h; the 1977 eruption killed at least 50 people in the villages of Kibati and Moniki",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Mount_Nyiragongo"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.1.about"
+  ],
+  "covers": "In 2002 it ran through the city of Goma, where about 245 people died and nearly 120,000 lost their homes, and in 2021 it reached the edge of the city; at least 32 people died, most of them in car crashes while fleeing.",
+  "says": "2002: lava up to 2 m deep through Goma, about 245 people died, nearly 120,000 homeless; 2021: a lava flow reached the outskirts of the city of Goma; at least 32 deaths, mostly caused by car crashes in the ensuing evacuation",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Mount_Nyiragongo"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.1.keyFact"
+  ],
+  "covers": "In 1977 its lava ran down the slopes at about 60 km/h, among the fastest ever recorded",
+  "says": "1977: up to 60 km/h on the upper slopes, the fastest lava flow recorded to date",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Mount_Nyiragongo"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.2.name",
+   "wonders.2.native.text"
+  ],
+  "says": "Salonga National Park; French or local name: Parc national de la Salonga",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Salonga_National_Park",
+   "https://fr.wikipedia.org/wiki/Parc_national_de_la_Salonga"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.2.native.simpleEn",
+   "wonders.2.native.simpleRu"
+  ],
+  "says": "parc paʁk, national na.sjɔ.nal; Salonga as spelled",
+  "sources": [
+   "https://fr.wiktionary.org/wiki/parc",
+   "https://fr.wiktionary.org/wiki/national",
+   "https://fr.wiktionary.org/wiki/la",
+   "https://en.wikipedia.org/wiki/Stress_(linguistics)"
+  ],
+  "opened": "2026-12-24",
+  "rule": "French words said alone are stressed on the last syllable"
+ },
+ {
+  "paths": [
+   "wonders.2.lat",
+   "wonders.2.lon"
+  ],
+  "says": "-2, 21",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q328488"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.2.unesco.listed",
+   "wonders.2.unesco.year"
+  ],
+  "says": "Salonga National Park listed in 1984",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_World_Heritage_Sites_in_the_Democratic_Republic_of_the_Congo",
+   "https://en.wikipedia.org/wiki/Salonga_National_Park"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.2.built"
+  ],
+  "says": "Established 1970",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Salonga_National_Park",
+   "https://fr.wikipedia.org/wiki/Parc_national_de_la_Salonga"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.2.location"
+  ],
+  "covers": "Tshuapa, Sankuru, Kasaï and Mai-Ndombe, in the central rainforest basin",
+  "says": "Tshuapa, Sankuru, Kasaï, Mai-Ndombe; in the Congo River basin",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_World_Heritage_Sites_in_the_Democratic_Republic_of_the_Congo",
+   "https://en.wikipedia.org/wiki/Salonga_National_Park"
+  ],
+  "opened": "2026-12-24",
+  "doubtful": "English Wikipedia names Équateur instead of Tshuapa"
+ },
+ {
+  "paths": [
+   "wonders.2.about"
+  ],
+  "covers": "Africa's largest tropical rainforest reserve, larger than Belgium.",
+  "says": "Africa's largest tropical rainforest reserve, about 36,000 km²; plus grand que la Belgique (30,689 km²)",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Salonga_National_Park",
+   "https://fr.wikipedia.org/wiki/Parc_national_de_la_Salonga",
+   "https://en.wikipedia.org/wiki/Belgium"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.2.about"
+  ],
+  "covers": "It has no roads, and most of it can only be reached by river.",
+  "says": "There are no roads and most of the park is accessible only by river",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Salonga_National_Park"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.2.about"
+  ],
+  "covers": "It protects forest elephants, bonobos (found only in the Congo basin) and the Congo peafowl.",
+  "says": "Forest elephants, bonobos and the Congo peafowl live in the park; bonobos live only south of the Congo River; the peafowl is endemic to the Congo Basin",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Salonga_National_Park",
+   "https://en.wikipedia.org/wiki/Bonobo",
+   "https://en.wikipedia.org/wiki/Congo_peafowl",
+   "https://en.wikipedia.org/wiki/Congo_River"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.2.keyFact"
+  ],
+  "says": "Africa's largest tropical rainforest reserve covering about 36,000 km²",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Salonga_National_Park"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.3.name",
+   "wonders.3.native.text"
+  ],
+  "says": "Kahuzi-Biega National Park; French or local name: Parc national de Kahuzi-Biega",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Kahuzi-Biéga_National_Park",
+   "https://fr.wikipedia.org/wiki/Parc_national_de_Kahuzi-Biega"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.3.native.simpleEn",
+   "wonders.3.native.simpleRu"
+  ],
+  "says": "parc paʁk, national na.sjɔ.nal; Kahuzi-Biega as spelled",
+  "sources": [
+   "https://fr.wiktionary.org/wiki/parc",
+   "https://fr.wiktionary.org/wiki/national",
+   "https://en.wikipedia.org/wiki/Stress_(linguistics)"
+  ],
+  "opened": "2026-12-24",
+  "rule": "French words said alone are stressed on the last syllable"
+ },
+ {
+  "paths": [
+   "wonders.3.lat",
+   "wonders.3.lon"
+  ],
+  "says": "-2.3148, 28.7587",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q457324"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.3.unesco.listed",
+   "wonders.3.unesco.year"
+  ],
+  "says": "Kahuzi-Biéga listed in 1980, in danger since 1997",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_World_Heritage_Sites_in_the_Democratic_Republic_of_the_Congo",
+   "https://en.wikipedia.org/wiki/Kahuzi-Biéga_National_Park"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.3.built"
+  ],
+  "says": "Established 1970 (November)",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Kahuzi-Biéga_National_Park",
+   "https://fr.wikipedia.org/wiki/Parc_national_de_Kahuzi-Biega"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.3.location"
+  ],
+  "says": "Protected area near Bukavu town in eastern DR Congo; South Kivu",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Kahuzi-Biéga_National_Park",
+   "https://en.wikipedia.org/wiki/List_of_World_Heritage_Sites_in_the_Democratic_Republic_of_the_Congo"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.3.about"
+  ],
+  "covers": "Mountain and lowland rainforest around two extinct volcanoes, Kahuzi and Biega, and home to the eastern lowland (Grauer's) gorilla, the largest gorilla.",
+  "says": "Deux volcans éteints, le Kahuzi et le Biega; tropical forest; eastern lowland (Grauer's) gorilla, the largest of the four gorilla subspecies",
+  "sources": [
+   "https://fr.wikipedia.org/wiki/Parc_national_de_Kahuzi-Biega",
+   "https://en.wikipedia.org/wiki/List_of_World_Heritage_Sites_in_the_Democratic_Republic_of_the_Congo",
+   "https://en.wikipedia.org/wiki/Eastern_lowland_gorilla"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.3.about"
+  ],
+  "covers": "Political unrest, an influx of refugees and the killing of wildlife put it on the UNESCO danger list in 1997, and illegal coltan mining damages the forest.",
+  "says": "In danger since 1997 because of the political instability of the region, an influx of refugees, and increasing wildlife exploitation; illegal artisanal mining of coltan",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_World_Heritage_Sites_in_the_Democratic_Republic_of_the_Congo",
+   "https://en.wikipedia.org/wiki/Kahuzi-Biéga_National_Park"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.3.about"
+  ],
+  "covers": "The Batwa people were driven from their land for the park; the African Commission on Human and Peoples' Rights ruled in 2022 that this violated their rights.",
+  "says": "2022 ruling of the African Commission: rights of the Batwa violated, including by evicting them from ancestral territories without prior consent when the park was created",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Kahuzi-Biéga_National_Park"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.3.keyFact"
+  ],
+  "says": "Endemic to the mountainous forests of eastern Democratic Republic of the Congo",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Eastern_lowland_gorilla"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.4.name",
+   "wonders.4.native.text"
+  ],
+  "says": "Okapi Wildlife Reserve; French or local name: Réserve de faune à okapis",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Okapi_Wildlife_Reserve"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.4.native.simpleEn",
+   "wonders.4.native.simpleRu"
+  ],
+  "says": "réserve ʁe.zɛʁv, faune fon, à a, okapi ɔ.ka.pi",
+  "sources": [
+   "https://fr.wiktionary.org/wiki/réserve",
+   "https://fr.wiktionary.org/wiki/faune",
+   "https://fr.wiktionary.org/wiki/à",
+   "https://fr.wiktionary.org/wiki/okapi",
+   "https://en.wikipedia.org/wiki/Stress_(linguistics)"
+  ],
+  "opened": "2026-12-24",
+  "rule": "French words said alone are stressed on the last syllable"
+ },
+ {
+  "paths": [
+   "wonders.4.lat",
+   "wonders.4.lon"
+  ],
+  "says": "2, 28.5",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q457304"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.4.unesco.listed",
+   "wonders.4.unesco.year"
+  ],
+  "says": "Okapi Wildlife Reserve: inscribed in 1996, in danger since 1997",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_World_Heritage_Sites_in_the_Democratic_Republic_of_the_Congo",
+   "https://en.wikipedia.org/wiki/Okapi_Wildlife_Reserve"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.4.built"
+  ],
+  "says": "Established 1992",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Okapi_Wildlife_Reserve"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.4.location"
+  ],
+  "says": "A wildlife reserve in the Ituri Forest in the north-east; provinces Haut-Uele and Ituri",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Okapi_Wildlife_Reserve",
+   "https://en.wikipedia.org/wiki/List_of_World_Heritage_Sites_in_the_Democratic_Republic_of_the_Congo"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.4.about"
+  ],
+  "covers": "A reserve in the Ituri forest, home to Mbuti and Efe forest peoples and to the okapi, a shy relative of the giraffe found only in this country.",
+  "says": "Home to the nomadic Mbuti and Efé pygmy people and to the okapi, the closest relative of the giraffe, endemic to the north-east DR Congo",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_World_Heritage_Sites_in_the_Democratic_Republic_of_the_Congo",
+   "https://en.wikipedia.org/wiki/Okapi_Wildlife_Reserve",
+   "https://en.wikipedia.org/wiki/Okapi"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.4.about"
+  ],
+  "covers": "It has been on the UNESCO danger list since 1997 because of poaching, looting and illegal gold mining.",
+  "says": "Since 1997 listed as endangered because of poaching, looting, and illegal gold mining in the area",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_World_Heritage_Sites_in_the_Democratic_Republic_of_the_Congo"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.4.about"
+  ],
+  "covers": "In 2012 rebels attacked the station at Epulu and killed the okapis kept there.",
+  "says": "Epulu Conservation and Research Center: in 2012 a rebel attack killed the facility's captive okapis",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Okapi_Wildlife_Reserve"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.4.keyFact"
+  ],
+  "says": "The okapi is endemic to the northeast Democratic Republic of the Congo",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Okapi"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.5.name",
+   "wonders.5.native.text"
+  ],
+  "says": "Boyoma Falls; French or local name: chutes Boyoma",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Boyoma_Falls",
+   "https://fr.wikipedia.org/wiki/Chutes_Boyoma"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.5.native.simpleEn",
+   "wonders.5.native.simpleRu"
+  ],
+  "says": "chute ʃyt; Boyoma as spelled",
+  "sources": [
+   "https://fr.wiktionary.org/wiki/chute",
+   "https://en.wikipedia.org/wiki/Stress_(linguistics)"
+  ],
+  "opened": "2026-12-24",
+  "rule": "French words said alone are stressed on the last syllable"
+ },
+ {
+  "paths": [
+   "wonders.5.lat",
+   "wonders.5.lon"
+  ],
+  "says": "0.4911, 25.2064",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q38417"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.5.location"
+  ],
+  "says": "On the Lualaba between Ubundu and Kisangani, province of Tshopo",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Boyoma_Falls",
+   "https://fr.wikipedia.org/wiki/Chutes_Boyoma"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.5.about"
+  ],
+  "covers": "A string of seven cataracts above Kisangani, once called Stanley Falls.",
+  "says": "A series of seven cataracts, formerly known as Stanley Falls, between Ubundu and Kisangani",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Boyoma_Falls"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.5.about"
+  ],
+  "covers": "The Wagenia fishermen fix wooden tripods in the rock and hang big basket traps from them in the rapids, an old method that the explorer Henry Morton Stanley already described.",
+  "says": "Systems of wooden tripods across the rapids fixed in holes in the rock, anchors for baskets that entrap large fish; Stanley noted the technique; une technique de pêche ancestrale, de grandes nasses coniques",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Boyoma_Falls",
+   "https://fr.wikipedia.org/wiki/Chutes_Boyoma"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.5.about"
+  ],
+  "covers": "The falls mark the upstream end of the long navigable stretch of the river from Kinshasa.",
+  "says": "Kisangani is the furthest navigable point upstream; the Congo is navigable between Kinshasa and Kisangani",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Kisangani",
+   "https://en.wikipedia.org/wiki/Congo_River"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.5.keyFact"
+  ],
+  "covers": "Wagenia fishermen hang big basket traps from wooden tripods in the rapids",
+  "says": "Wagenya fishermen: wooden tripods across the rapids as anchors for baskets",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Boyoma_Falls"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.6.name",
+   "wonders.6.native.text"
+  ],
+  "says": "Lake Kivu; French or local name: lac Kivu",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Lake_Kivu",
+   "https://fr.wikipedia.org/wiki/Lac_Kivu"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.6.native.simpleEn",
+   "wonders.6.native.simpleRu"
+  ],
+  "says": "lac lak, Kivu ki.vu",
+  "sources": [
+   "https://fr.wiktionary.org/wiki/lac",
+   "https://fr.wiktionary.org/wiki/Kivu",
+   "https://en.wikipedia.org/wiki/Stress_(linguistics)"
+  ],
+  "opened": "2026-12-24",
+  "rule": "French words said alone are stressed on the last syllable"
+ },
+ {
+  "paths": [
+   "wonders.6.lat",
+   "wonders.6.lon"
+  ],
+  "says": "-1.8531, 29.1353",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q125912"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.6.location"
+  ],
+  "covers": "Eastern border with Rwanda, between Goma and Bukavu",
+  "says": "On the border between Rwanda and DR Congo; Goma and Bukavu lie on its shore",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Lake_Kivu"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.6.about"
+  ],
+  "covers": "A lake about 90 km long, shared with Rwanda, and rimmed by volcanic hills and the cities of Goma and Bukavu.",
+  "says": "Length 89 km (the text of the same page says 42 km); shared by Rwanda and DR Congo; the Virunga volcanoes dammed the valley; shore settlements include Goma and Bukavu",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Lake_Kivu",
+   "https://fr.wikipedia.org/wiki/Lac_Kivu"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.6.about"
+  ],
+  "covers": "Its deep water holds huge amounts of dissolved methane and carbon dioxide, which Rwanda has begun to extract for power.",
+  "says": "An estimated 65 km3 of methane and 256 km3 of carbon dioxide; Rwandan government negotiates with companies to extract methane; large-scale project financed in 2011",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Lake_Kivu"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.6.about"
+  ],
+  "covers": "A sudden outburst of the gas would put about two million people around the lake in danger.",
+  "says": "If a limnic eruption occurs, the lives of the two million people living nearby would be in danger",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Lake_Kivu"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.6.keyFact"
+  ],
+  "covers": "Its water holds about 65 billion cubic metres of methane (estimates differ)",
+  "says": "Methane at the bottom of the lake is estimated to be 65 km3 (65 billion cubic metres); another passage counts 55 billion m3 of biogas",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Lake_Kivu"
+  ],
+  "opened": "2026-12-24",
+  "doubtful": "65 billion m3 of methane or 55 billion m3 of dissolved gas"
+ },
+ {
+  "paths": [
+   "wonders.7.name",
+   "wonders.7.native.text"
+  ],
+  "says": "Garamba National Park; French or local name: Parc national de la Garamba",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Garamba_National_Park",
+   "https://fr.wikipedia.org/wiki/Parc_national_de_la_Garamba"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.7.native.simpleEn",
+   "wonders.7.native.simpleRu"
+  ],
+  "says": "parc paʁk, national na.sjɔ.nal; Garamba as spelled",
+  "sources": [
+   "https://fr.wiktionary.org/wiki/parc",
+   "https://fr.wiktionary.org/wiki/national",
+   "https://fr.wiktionary.org/wiki/la",
+   "https://en.wikipedia.org/wiki/Stress_(linguistics)"
+  ],
+  "opened": "2026-12-24",
+  "rule": "French words said alone are stressed on the last syllable"
+ },
+ {
+  "paths": [
+   "wonders.7.lat",
+   "wonders.7.lon"
+  ],
+  "says": "4.1956, 29.4809",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q308893"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.7.unesco.listed",
+   "wonders.7.unesco.year"
+  ],
+  "says": "Garamba listed in 1980; in danger 1984-1992 and again since 1996",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_World_Heritage_Sites_in_the_Democratic_Republic_of_the_Congo",
+   "https://en.wikipedia.org/wiki/Garamba_National_Park"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.7.built"
+  ],
+  "says": "Established 1938",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Garamba_National_Park",
+   "https://fr.wikipedia.org/wiki/Parc_national_de_la_Garamba"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.7.location"
+  ],
+  "covers": "Haut-Uele, in the far north-east, on the border with South Sudan",
+  "says": "Province du Haut-Uele, in the north-east, bordering South Sudan",
+  "sources": [
+   "https://fr.wikipedia.org/wiki/Parc_national_de_la_Garamba",
+   "https://en.wikipedia.org/wiki/Garamba_National_Park"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.7.about"
+  ],
+  "covers": "A savanna park, one of the oldest in Africa, with elephants, giraffes, hippos and lions.",
+  "says": "Among Africa's oldest parks; savanna; elephant, giraffe, hippopotamus, lion",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Garamba_National_Park",
+   "https://en.wikipedia.org/wiki/List_of_World_Heritage_Sites_in_the_Democratic_Republic_of_the_Congo"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.7.about"
+  ],
+  "covers": "It was the last wild home of the northern white rhino, now possibly extinct in the wild because of poaching.",
+  "says": "The last known surviving population of wild northern white rhinos was in Garamba; IUCN 2020: Possibly Extinct in the Wild; poaching",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Northern_white_rhinoceros",
+   "https://en.wikipedia.org/wiki/List_of_World_Heritage_Sites_in_the_Democratic_Republic_of_the_Congo"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.7.about"
+  ],
+  "covers": "The Lord's Resistance Army attacked the park in 2009 and killed at least eight people; it has been on the UNESCO danger list since 1996.",
+  "says": "In 2009 the Lord's Resistance Army attacked Garamba's Nagero station, killing at least eight people; removed from the danger list in 1992 and relisted in 1996 when poaching resumed",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Garamba_National_Park",
+   "https://en.wikipedia.org/wiki/List_of_World_Heritage_Sites_in_the_Democratic_Republic_of_the_Congo"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.7.keyFact"
+  ],
+  "covers": "One of the oldest national parks in Africa (1938)",
+  "says": "Established in 1938; one of Africa's oldest protected areas",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Garamba_National_Park"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "dishes.0.name",
+   "dishes.0.native.text"
+  ],
+  "says": "Poulet à la moambe, national dish of the Democratic Republic of the Congo",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Moambe_chicken"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "dishes.0.native.simpleEn",
+   "dishes.0.native.simpleRu"
+  ],
+  "says": "poulet pu.lɛ, à a, la la, moambe mo.ɑ̃b",
+  "sources": [
+   "https://fr.wiktionary.org/wiki/poulet",
+   "https://fr.wiktionary.org/wiki/à",
+   "https://fr.wiktionary.org/wiki/la",
+   "https://fr.wiktionary.org/wiki/moambe",
+   "https://en.wikipedia.org/wiki/Stress_(linguistics)"
+  ],
+  "opened": "2026-12-24",
+  "rule": "French words said alone are stressed on the last syllable"
+ },
+ {
+  "paths": [
+   "dishes.0.about"
+  ],
+  "covers": "Chicken stewed in a thick, spicy sauce made from the pulp of palm nuts (moambe), served with rice, fufu or chikwangue.",
+  "says": "Chicken, spices and palm butter with a stew-like consistency; la pulpe de noix de palme pilées est la base de la sauce; with rice or manioc paste, foufou or chikwangue",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Moambe_chicken",
+   "https://fr.wikipedia.org/wiki/Moambe"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "dishes.0.about"
+  ],
+  "covers": "It is regarded as the national dish, and Angola and the Republic of the Congo claim it too.",
+  "says": "Considered the national dish of Angola, the Republic of the Congo, and the Democratic Republic of the Congo",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Moambe_chicken"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "dishes.1.name",
+   "dishes.1.native.text"
+  ],
+  "says": "Le saka saka s'appelle pondu en RDC; fufu is eaten in the Democratic Republic of Congo",
+  "sources": [
+   "https://fr.wikipedia.org/wiki/Saka_saka",
+   "https://en.wikipedia.org/wiki/Fufu"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "dishes.1.native.simpleEn",
+   "dishes.1.native.simpleRu"
+  ],
+  "says": "The page gives the name pondu without a pronunciation",
+  "sources": [
+   "https://fr.wikipedia.org/wiki/Saka_saka"
+  ],
+  "opened": "2026-12-24",
+  "rule": "No dictionary or published rule for the stress was found, so no syllable is marked"
+ },
+ {
+  "paths": [
+   "dishes.1.about"
+  ],
+  "covers": "Pounded cassava leaves, often cooked with palm oil or peanut paste and sometimes with meat.",
+  "says": "Plat à base de feuilles de manioc pilées; huile de palme, pâte d'arachide; viande de porc ou de bœuf",
+  "sources": [
+   "https://fr.wikipedia.org/wiki/Saka_saka"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "dishes.1.about"
+  ],
+  "covers": "Pondu is the Lingala name; elsewhere the dish is called saka-saka.",
+  "says": "Le saka saka s'appelle pondu en RDC, un terme qui vient du lingala",
+  "sources": [
+   "https://fr.wikipedia.org/wiki/Saka_saka"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "dishes.1.about"
+  ],
+  "covers": "It is eaten with fufu, a firm dough of cassava or maize flour that you shape into small balls with your fingers.",
+  "says": "Fufu: dough of cassava, also of maize flour; pinched off with the fingers and formed into a round ball",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Fufu"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "dishes.2.name",
+   "dishes.2.native.text"
+  ],
+  "says": "Chikwangue, in Lingala kwanga",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Chikwangue"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "dishes.2.native.simpleEn",
+   "dishes.2.native.simpleRu"
+  ],
+  "says": "ʃik.wɑ̃ɡ",
+  "sources": [
+   "https://fr.wiktionary.org/wiki/chikwangue",
+   "https://en.wikipedia.org/wiki/Stress_(linguistics)"
+  ],
+  "opened": "2026-12-24",
+  "rule": "French words said alone are stressed on the last syllable"
+ },
+ {
+  "paths": [
+   "dishes.2.about"
+  ],
+  "covers": "A firm, springy loaf of fermented cassava, steamed in a wrapping of leaves and also called \"cassava bread\".",
+  "says": "Fermented cassava, turned into a paste, wrapped in leaves and steamed; pain de manioc; consistance élastique",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Chikwangue",
+   "https://fr.wikipedia.org/wiki/Chikwangue"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "dishes.2.about"
+  ],
+  "covers": "It is a staple food across the Congo River basin, eaten with dishes in sauce, and keeps for several days in its leaves without a fridge.",
+  "says": "A staple food across Central Africa; mets du bassin du fleuve Congo; accompaniment to sauce-based dishes; kept in its leaf wrappings for several days without refrigeration",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Chikwangue",
+   "https://fr.wikipedia.org/wiki/Chikwangue"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "extras.sport"
+  ],
+  "covers": "The national football team, the Leopards, won the Africa Cup of Nations in 1968 and 1974 and, as Zaire in 1974, was the first team from sub-Saharan Africa at a World Cup.",
+  "says": "Les Léopards won the Africa Cup of Nations in 1968 and 1974 and were the first Sub-Saharan African team to qualify for the FIFA World Cup, as Zaire in 1974",
+  "sources": [
+   "https://en.wikipedia.org/wiki/DR_Congo_national_football_team",
+   "https://en.wikipedia.org/wiki/DR_Congo_at_the_FIFA_World_Cup"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "extras.sport"
+  ],
+  "covers": "TP Mazembe of Lubumbashi has won the CAF Champions League five times, and the Rumble in the Jungle between Muhammad Ali and George Foreman took place in Kinshasa on 30 October 1974.",
+  "says": "TP Mazembe, based in Lubumbashi, secured their fifth title in 2015; the Rumble in the Jungle, George Foreman against Muhammad Ali, Kinshasa, October 30, 1974",
+  "sources": [
+   "https://en.wikipedia.org/wiki/TP_Mazembe",
+   "https://en.wikipedia.org/wiki/CAF_Champions_League",
+   "https://en.wikipedia.org/wiki/The_Rumble_in_the_Jungle"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "extras.contribution"
+  ],
+  "covers": "Congolese rumba, born in Kinshasa and Brazzaville in the 1940s and 1950s and recognised by UNESCO as intangible heritage in 2021, is popular in central, eastern, southern and western Africa.",
+  "says": "Congolese rumba, from the cities of Kinshasa and Brazzaville; during the mid-1940s and 1950s maringa was transformed into \"Congolese rumba\"; UNESCO list of intangible cultural heritage in December 2021; popularity across central, eastern, southern, and western Africa",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Congolese_rumba"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "extras.contribution"
+  ],
+  "covers": "The country also mines most of the world's cobalt, used above all in rechargeable batteries, and its rainforest stores carbon equal to 85 billion tonnes of CO2.",
+  "says": "73% of world cobalt mine output; cobalt is primarily used in lithium-ion batteries; the rainforest covers 67% of the country and stores 85 billion tons of CO2 equivalent",
+  "sources": [
+   "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-cobalt.pdf",
+   "https://en.wikipedia.org/wiki/Cobalt",
+   "https://www.worldbank.org/ext/en/country/drc"
+  ],
+  "opened": "2026-12-24"
+ }
+]
