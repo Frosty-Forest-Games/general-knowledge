@@ -27,7 +27,7 @@ Dated; check each item on or soon after its date, update the files, then delete 
 - **Ongoing:** Indonesia's capital: Jakarta until a presidential decree moves it to Nusantara (Constitutional Court, May 2026); update IDN capitals when one is issued.
 - **February 2027:** Myanmar's planned peace conference (Min Aung Hlaing, Nov 2026); MMR recent block.
 - **1 July 2027:** the World Bank's new income groups (16 country files name one: search for "-income").
-- **2027:** Pakse's proposed new name (LAO). Laos 2025 census city figures (LAO cities use 2015); Cambodia/Thailand border and sea-boundary talks (KHM, THA recent blocks); Najib's appeal (MYS).
+- **2027:** Pakse's proposed new name (LAO). Cambodia/Thailand border and sea-boundary talks (KHM, THA recent blocks); Najib's appeal (MYS).
 - **January 2027:** Pakistan: the war with Afghanistan (PAK, AFG), the Reko Diq mine, the Iran talks; the Mecca pact and new members (PAK, SAU, TUR); Vietnam's tariff talks with the US and the second tour into Sơn Đoòng (VNM).
 - **1 January 2027:** Switzerland: Ignazio Cassis becomes President and Albert Rösti Vice President (gov/CHE.json: names, Russian form, sound and portrait from sources).
 - **Ongoing:** Belgium: the government fell on 12 Dec 2026; new coalition or early election (BEL recent block, gov/BEL.json).
@@ -70,6 +70,10 @@ Dated; check each item on or soon after its date, update the files, then delete 
 - **January 2027:** Equatorial Guinea's capital move: institutions have until January 2027 to move to Ciudad de la Paz (GNQ capitals and roles); a Ciudad de la Paz population figure.
 - **2027 or later:** Chad's 2026 census results (TCD cities from 2009); Congo-Brazzaville's 2023 census city tables from the INS (COG cities from citypopulation.de); a DR Congo census.
 - **Ongoing:** Turkey, the National Security Council's decision that the PKK has disarmed, which starts the benefits of the August 2026 law (TUR recent block).
+- **27 January 2027:** Kyrgyzstan's presidential election; also the contest for a new anthem (gov/KGZ.json, KGZ recent block).
+- **About 22 April 2027:** Uzbekistan's reformed Latin alphabet comes into force: respell the Uzbek names (UZB). New city figures for Samarkand after its enlargement of August 2026 (about 880,000; it will pass Namangan).
+- **2027:** Armenia's referendum on the constitution, the peace treaty with Azerbaijan, the trial of Karekin II, the Turkish border and the TRIPP route (ARM, AZE); Ali Karimli's appeal (AZE).
+- **Ongoing:** the Cambodian–Thai border and the UN conciliation, the King's health (KHM); the purge of officials and the forced-labour case in Turkmenistan (TKM); the debts of Laos's state companies (LAO); the Maldives' first executions since 1953 under the law of 23 December 2026 (MDV).
 - **January 2027:** the EU's visa rules for Georgian officials (extension to 2029) and the protests in Tbilisi (GEO recent block); gas for Transnistria and Moldova's exit from the CIS (MDA).
 - **By September 2027:** the verdict of Georgia's Constitutional Court on banning five opposition groups (GEO recent block).
 - **April 2027:** Japan's lower tax on food starts (JPN recent block).
@@ -233,6 +237,14 @@ The owner asked (23 Dec 2026) for the remaining audits, the tracing of the 63 ea
 - **Guessed stress marks removed** in Bhutan (35; Dzongkha is a tone language), Japan and Georgia: the page says "stress not known". Georgian keeps the usual Russian forms where a source prints them.
 - **Japan:** the disputed islands (Senkaku, Takeshima, the southern Kurils) are not on the page.
 - **First Recent blocks:** Japan and Georgia.
+
+### Audit batch 21 (Uzbekistan, Kazakhstan, Kyrgyzstan, Azerbaijan, Turkmenistan, Armenia, Laos, Cambodia, Maldives)
+- **Hard facts missing from the pages,** now added with who gives the figures: Soviet terror, famine and forced settlement in Central Asia; the first republics of the Caucasus and the Red Army; Khojaly; political prisoners in Azerbaijan and Turkmenistan; in Cambodia the American bombing, the coup of 1970, the Vietnamese occupation and the coup of 1997. Cambodia's government text says that Hun Sen, now president of the Senate, is still widely seen as the real ruler.
+- **Armenia, longest river:** the Aras (192 km along the border, statistics office) instead of the Akhuryan. Abovyan stays in the list as a separate town. The genocide is dated 1915–1917; Turkey's page keeps 1915–1923 because its item covers more events.
+- **Laos, cities:** 2025 census, urban population by district. Luang Prabang is now ahead of Pakse.
+- **Cambodia, cities:** 2019 census, population of each municipality (krong). Serei Saophoan (99,019) replaces Ta Khmau, a suburb of Phnom Penh; Poipet (98,934) is just behind it. Phnom Penh is the 2024 survey's figure (2,352,851).
+- **Turkmenistan, pictures:** the river and the highest peak are photographed from the Uzbek side; no free picture from inside was found on 24 December.
+- **Maldives:** added slavery, torture and unfair trials under Gayoom, the 1988 coup attempt, Havaru Thinadhoo, and the treatment of migrant workers. Hithadhoo's text says that Hulhudhoo and Meedhoo left Addu City. Highest point 2.4 m on Villingili; the Thaana spelling of Dhadimagi Kilhi was from memory and is gone.
 
 ## Finland (Phase 2 sample)
 
@@ -1646,6 +1658,8 @@ Georgia was written in Phase 2 (see above). Caspian Sea: the largest lake for Ru
 
 ### Armenia
 
+*Written before the audit of 24 Dec 2026. Where it differs from "Audit batch 21" or the source log, those are right.*
+
 - **Population:** 3,097,000 is Armstat's resident population on 1 January 2026 (ARKA, 6 Feb 2026). Armstat also reports a "permanent population" of 3,111,200 on 1 October 2026 (JAM News); the two measures differ. The 2022 census counted 2,932,731 permanent residents. Re-check when the next Armstat release appears.
 - **City figures:** Armstat's own tables were not reachable (the census PDF has no extractable text), so the 1 January 2025 estimates come from citypopulation.de, which quotes Armstat: Yerevan 1,141,100; Gyumri 114,700 (the municipality is all urban); Vanadzor 78,100 (the urban part; the whole municipality is 87,700 with villages); Abovyan 50,600 (urban part; municipality 79,300). Census 2022 (municipalities): Yerevan 1,086,677, Gyumri 112,301, Vanadzor 84,552, Abovyan 72,949 (town only 46,434), Hrazdan 52,283 (town 44,231). The Wikidata value for Yerevan 2022 is 1,092,800, a different count. Armstat 1 Jan 2026 says Yerevan urban 1,147,600. Worth checking against armstat.am.
 - **Third city, close call:** Abovyan (50,600, 2025) edges Hrazdan (49,400 in 2024 per Wikipedia's table; its 2025 figure was not confirmed) and Vagharshapat (44,837 in 2024). By the 2022 census towns, Abovyan 46,434 against Hrazdan 44,231 gives the same order. If Armstat publishes different town figures, Hrazdan could swap.
@@ -1675,6 +1689,8 @@ Georgia was written in Phase 2 (see above). Caspian Sea: the largest lake for Ru
 
 ### Azerbaijan
 
+*Written before the audit of 24 Dec 2026. Where it differs from "Audit batch 21" or the source log, those are right.*
+
 - **Population and cities:** national population 10,262,351 on 1 January 2026 (State Statistical Committee, news release of 20 February 2026). City figures come from the Committee's table 2.6 "at the beginning of 2026" (stat.gov.az/source/demoqraphy/ap/en/2_6en.xls): Baku 2,356,200 is the whole city of 12 districts with its settlements (there is no figure for the built-up core alone); Sumgait 379,800 is the city itself (428,200 with the settlements of Jorat and Haji Zeynalabdin); Ganja 331,100; Khirdalan 196,200. Mingachevir is next (103,300). Close call: Khirdalan is a Baku commuter town in Absheron district, officially a city, so it ranks third; padding it out with Mingachevir instead would be a judgement call. Citypopulation.de gives different figures (Sumgait 440,900, Baku 1,311,900) because it uses other definitions.
 - **Area:** 86,600 km² (State Statistical Committee yearbook 2024 and "Azerbaijan in figures" 2026; the same as CIA Factbook archives). This counts the whole internationally recognised territory including Nakhchivan and the Karabakh region.
 - **Ethnic groups:** 2019 census (Minority Rights Group, Wikipedia): Azerbaijanis 94.8%, Lezgins 1.7%, Talysh 0.9%, Russians 0.7%, Avars 0.5%. I did not open the official census tables. The 2019 census covered only the land the government controlled then, so Armenians are not in the list.
@@ -1703,6 +1719,8 @@ Georgia was written in Phase 2 (see above). Caspian Sea: the largest lake for Ru
 - **Lead review:** sport text now gives the 2026 Baku Grand Prix result (George Russell, 26 September) instead of "scheduled"; sea neighbours KAZ, TKM (and RUS↔IRN added). Khirdalan's photo (sunset over rooftops) is weak; nothing better on Commons.
 
 ### Kazakhstan
+
+*Written before the audit of 24 Dec 2026. Where it differs from "Audit batch 21" or the source log, those are right.*
 
 - **Population and cities:** national total 20,499,822 and the city figures (Astana 1,639,176; Almaty 2,348,103; Shymkent 1,294,050; Aktobe 598,683; Karaganda 533,344; Taraz 487,499) are read directly from the Bureau of National Statistics file "Population by sex and urban/rural type, start of 2026" (stat.gov.kz, element 341322, sheets for cities and "г.а." city administrations). News sites quote 20,495,975 for the total (earlier release); the Bureau's own page says 20,499,822. Aktobe's "г.а." area is all urban. Ranking of the three biggest after Astana: Almaty, Shymkent, Aktobe; Karaganda is next.
 - **Area:** 2,724,900 km² (gov.kz, "О Казахстане"); the CIA archive gives the same total (land 2,699,700, water 25,200). Not checked against the statistics bureau's own page.
@@ -1735,6 +1753,8 @@ Georgia was written in Phase 2 (see above). Caspian Sea: the largest lake for Ru
 
 ## Uzbekistan (Phase 8 helper notes)
 
+*Written before the audit of 24 Dec 2026. Where it differs from "Audit batch 21" or the source log, those are right.*
+
 - **Population:** 39,047,321 from the 15 January 2026 census (National Statistics Committee, first census since 1989). The Committee's earlier estimate for 1 Jan 2026 was 38,236,704 and was revised upward to 39.02 million on 13 Nov 2026. If a newer official figure appears, update.
 - **City populations:** from the Committee's revised quarterly series (SIAT indicator 2.01.02.0056, recalculated after the census). I used the value labelled 2025-Q4, which I took to be the position at 1 Jan 2026 (Tashkent 3,222.3 thousand against 3,224,838 counted on 15 Jan 2026), so `year` is 2026. If the label means the quarter's start (1 Oct 2025), the year should be 2025. Tashkent 3,222,300; Namangan 698,300; Samarkand 561,600; Andijan 424,100 (Nukus 356,100 is fifth biggest city in the table, Fergana 350,600).
 - **Biggest cities:** on the revised figures Namangan is now larger than Samarkand (older estimates and many sources still put Samarkand second, with about 600,000). Older figures: Wikidata gives Namangan 626,120 and Samarkand 546,303 (2020). The figures are for the city (shahar) administrative units.
@@ -1764,6 +1784,8 @@ Georgia was written in Phase 2 (see above). Caspian Sea: the largest lake for Ru
 - **Lead review:** highest point back to the official Khazret Sultan (4,643 m, shared with Tajikistan): the Alpomish figure rests on one 2023 sight-level survey, so it is in the note only (owner's rule: verified sources). Avicenna removed from the historical figures (4 → 3; claimed by several countries; Timur, Ulugh Beg, Babur remain). Census 39,047,321 (15 Jan 2026, preliminary; final results due by July 2027) and the World Cup results (1–3 Colombia, 0–5 Portugal, 1–3 DR Congo) confirmed. Samarkand's city photo is now the Sher-Dor madrasa (was a bazaar), the metro photo is Kosmonavtlar station. The Amu Darya's "over 1,000 km" is an estimate (no sourced in-country length).
 
 ### Kyrgyzstan
+
+*Written before the audit of 24 Dec 2026. Where it differs from "Audit batch 21" or the source log, those are right.*
 
 - **Population and area.** 7,404,329 on 1 Jan 2026 (National Statistical Committee, Brief Statistical Handbook 2026, ethnic table gives 7,404.3 thousand; Kyrgyz 77.8%, Uzbeks 14.3%, Russians 3.7%). Area 199,951 km² is the usual official figure; the 2026 handbook rounds to 199.9 thousand km². Not re-checked against the cadastre agency.
 - **City populations (1 Jan 2026).** The handbook gives only rounded figures for the big towns: Osh 484.9 thousand, Jalal-Abad 189.2 thousand, Karakol 91.5 thousand (Tokmok 77.2, Uzgen 67.0). These are far above older figures (Wikidata and the 2022 tables: Osh 304,000-375,000, Jalal-Abad 115,000, Bishkek 1.08 million), most likely because city boundaries were widened in 2025; I did not confirm that. Bishkek: the handbook says only "1.4 million"; the exact figure used (1,362,900) is from 24.kg and dated 1 Feb 2026, not 1 Jan. Worth re-checking in stat.gov.kg monthly releases.
@@ -1825,6 +1847,8 @@ Georgia was written in Phase 2 (see above). Caspian Sea: the largest lake for Ru
 ### Turkmenistan
 
 ## Turkmenistan (TKM)
+
+*Written before the audit of 24 Dec 2026. Where it differs from "Audit batch 21" or the source log, those are right.*
 
 - **Population.** 7,057,841 is the official census of 17 December 2022 (State Committee for Statistics). Many journalists and analysts doubt it (RFE/RL sources have spoken of 2.8 to 4 million; a UN-based estimate by one analyst gives about 6.7 million at best). No independent count exists, so the file gives the official figure with year and says in the source line that independent estimates are lower.
 - **City populations.** All from the 2022 census tables (stat.gov.tm, results table 1.3): Ashgabat 1,030,063; Türkmenabat 230,861; Daşoguz 201,142; Mary 167,027 (each "city" line, not the wider etrap or velayat). Balkanabat is a close fourth (123,190 for the city; 186,246 with the towns under its administration), so it stays out. Wikidata shows 208,697 for Mary in 2024; that is an estimate, so the census figure is used for all.
@@ -2647,6 +2671,8 @@ Owner's rule: recent news (sport results, single events, anything from 2025 on) 
 - Lead review: IRIS Dena (sunk 4 Mar 2026 about 40 km off the south coast, AP/PBS; "40 nautical miles" corrected) and the Negombo prison riot (5–6 Jul 2026, 26–27 dead) checked on the web. Cities: Kaduwela kept by the owner's rule (all cities ranked by the same method, Municipal Council figures, 2024); it is a wide suburban council with no separate town figure. If the owner prefers well-known cities, Negombo, Kandy and Galle follow.
 
 ### Maldives (MDV)
+
+*Written before the audit of 24 Dec 2026. Where it differs from "Audit batch 21" or the source log, those are right.*
 
 - **Population.** The 2022 census total, 515,132 (382,639 Maldivians and 132,493 foreign residents), from the Maldives Bureau of Statistics via search summaries; the PDFs were not read directly. The Bureau's October 2025 projection gives a larger "resident population" of 547,651 for mid-2022 (381,436 Maldivians and 166,215 foreigners) because it adjusts the foreign count upward to match administrative records; its 2025 figure could not be read. Registered Maldivians were 415,294 at the end of 2025 (Department of National Registration, Statistical Yearbook 2026). UN WPP 2024 gives about 530,000 for 2025. We kept the census because it is a count; the lead may prefer the projection.
 - **Area.** 298 km² of land (CIA World Factbook, archived 2021–23; the Bureau's yearbook table was not readable). The sea territory is about 90,000 km², often quoted together with the "99% water" line. Island counts differ by source (about 1,190–1,192 islands, 26 natural atolls, about 188 inhabited at the 2022 census); none is stated in the file.
@@ -4088,6 +4114,8 @@ Owner's rule: recent news (sport results, single events, anything from 2025 on) 
 
 ### Cambodia (KHM)
 
+*Written before the audit of 24 Dec 2026. Where it differs from "Audit batch 21" or the source log, those are right.*
+
 - **City ranking and the suburb rule.** Ranked by 2019 census urban-commune figures (via citypopulation.de, from the National Institute of Statistics): Phnom Penh 2,189,460; Siem Reap 225,607; Battambang 151,827; Ta Khmau 91,344. Ta Khmau is built up right next to Phnom Penh but is the capital of its own province (Kandal), so the owner's exception keeps it. Next in line: Poipet 79,475 and Sisophon 78,839 (almost tied), then Preah Sihanouk 71,082. The Wikipedia/commune-database "krong" totals differ (Phnom Penh municipality 2,281,951; Battambang 119,251; Siem Reap 245,494; Ta Khmau 75,629) because the krong boundaries include rural communes; the order Siem Reap, Battambang, Ta Khmau is the same either way. Wikidata gives Phnom Penh 2,129,371 (2019) without a clear definition.
 - **Population.** 17,847,982 is the UN WPP 2024 mid-2025 estimate (seen via Worldometer). The NIS site shows 17,280,543 (year not stated, a projection). Census 2019: 15.55 million. Used the UN figure; please re-check against NIS if a newer official release exists.
 - **Area.** 181,035 km² total (CIA Factbook archive and others; land 176,515). Did not reach an NIS page that states it.
@@ -4117,6 +4145,8 @@ Owner's rule: recent news (sport results, single events, anything from 2025 on) 
 - Contact sheet checked: no duplicates or wrong subjects.
 
 ### Laos (LAO)
+
+*Written before the audit of 24 Dec 2026. Where it differs from "Audit batch 21" or the source log, those are right.*
 
 - **Population:** 6,744,701 is the *enumerated* population of the 2025 census (Lao Statistics Bureau, released 20 Oct 2026; the report itself uses it as its reference figure). The bureau's post-enumeration survey puts the true population at about 7.24 million (7.0% undercount); 7.55 million if Lao citizens abroad are added. UN/Worldometer-type estimates (about 7.9 million) are higher still. Chosen: the official enumerated count, with the adjusted figure in the source line.
 - **Area:** 236,800 km² is the land area in the 2025 census report (Table 2.3). Older sources (Wikipedia, CIA) also say 236,800.
@@ -4827,6 +4857,37 @@ Tracing of countries that had an error check before the rule "no source, no clai
 - **Turkey:** the dead of Smyrna 1922 (10,000 to 180,000), of the Istanbul pogrom of 1955 (13 to 37 or more) and of Dersim (13,806 to 70,000); the Greek and Assyrian tolls; Ararat (5,137 or 5,165 m); how many works by Itri survive; the order of exports (by customs groups; the exporters' assembly puts chemicals second).
 - **Georgia:** Narikala's ruin in 1827 (explosion or earthquake); the year of Pirosmani's Bear in the Moonlight (none shown); Saint Nino's dates; Martvili's depth (none shown); Rustavi's distance from Tbilisi (11 or 20 km).
 - UNESCO and several statistics offices (Bhutan, Turkey) refuse automated access, so those facts rest on Wikipedia or on news agencies that quote them.
+
+## Audit batch 21: Uzbekistan, Kazakhstan, Kyrgyzstan, Azerbaijan, Turkmenistan, Armenia, Laos, Cambodia and the Maldives (24 Dec 2026)
+
+Tracing of countries that had an error check before the rule "no source, no claim". All nine now have a complete source log and are off the backlog list.
+
+| Country | Errors | No source (removed or reworded) | Outdated | Rule breaks | Doubtful |
+|---|---|---|---|---|---|
+| Uzbekistan | 26 | 15 | 3 | 2 | 3 |
+| Kazakhstan | 8 | 17 | 1 | 3 | 1 |
+| Kyrgyzstan | 31 | 21 | 5 | 3 | 1 |
+| Azerbaijan | 19 | 27 | 2 | 10 | 0 |
+| Turkmenistan | 22 | 28 | 2 | 0 | 0 |
+| Armenia | 23 | 27 | 7 | 3 | 3 |
+| Laos | 12 | 15 | 6 | 5 | 0 |
+| Cambodia | 26 | 14 | 4 | 1 | 1 |
+| Maldives | 18 | 17 | 1 | 11 | 0 |
+
+### Found here, checked everywhere
+- **"Banknotes are copyrighted" is wrong for Kyrgyzstan and Turkmenistan:** their laws leave money signs outside copyright. A 100-som and a 100-manat note are now shown, and three Kyrgyz portraits come from notes. Benin, Ghana and Togo have the same kind of sentence: settle it when they are traced.
+- **Khojaly (1992):** the Armenian and Azerbaijani pages now give the same figures (Human Rights Watch: at least 161, later 200; Azerbaijan: 613).
+
+### Doubts, where sources disagree
+- **Uzbekistan:** birth years of Timur, Behzod and Cho'lpon; presidential or semi-presidential system; the Zarafshon as longest river. The Cyrillic spellings of the country's name have no sound (the computer voice does not answer).
+- **Kazakhstan:** Kurmangazy's dates; Bokeikhanov's birth (1866 or 1870); the size of the Singing Dune.
+- **Kyrgyzstan:** area (199,949 to 200,105 km²); the height of Tash Rabat (3,200 or 3,500 m) and of the Burana tower; the Naryn's length in the country (535 to 616 km); the years of two books by Aitmatov; Toktogul's return from exile. The killings at Aksy in 2002 are not in the timeline (limit of five).
+- **Azerbaijan:** the founding of Sumgait and Mingachevir; the year of "Leyli and Majnun"; two works by Garayev and Amirov; the builder of the Sheki palace; the day of the earthquake of 1139.
+- **Turkmenistan:** the dead of the 1948 earthquake (10,000 to 110,000) and of Geok Tepe (15,000 to 20,000); the highest peak (3,137 to 3,139 m); the official population (independent estimates say 3 to 4 million); the power of the People's Council.
+- **Armenia:** the Aras's length along the border (192 km by the statistics office, 158 km by the Foreign Ministry); Parajanov's stress; the year of Christianisation (301 or 314).
+- **Laos:** the toll of the 2018 dam collapse; Fa Ngum's death; how many seats voters fill; the height of Phou Bia (2,817 to 2,830 m). The largest lake is left out: no source ranks them.
+- **Cambodia:** the shares of small ethnic groups; the dead of the fighting with Thailand in December 2025; the Tonlé Sap in the wet season (12,000 to 26,000 km²); Sinn Sisamouth's birth year.
+- **Maldives:** the highest point (2.4 or 5.1 m); the dead of Havaru Thinadhoo in 1962 (up to 4,000, one estimate, read on Wikipedia only). No source gives the stress of Dhivehi words, so the page says "stress not known" (except for Malé). No date was found for the end of slavery.
 
 ## City lists under the suburb rule (20 Dec 2026)
 

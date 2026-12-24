@@ -1,0 +1,4542 @@
+[
+ {
+  "paths": [
+   "names.en",
+   "names.official",
+   "official:en"
+  ],
+  "says": "Kazakhstan, officially the Republic of Kazakhstan",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Kazakhstan"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "names.ru",
+   "official:ru"
+  ],
+  "says": "Казахстан; official name Республика Казахстан",
+  "sources": [
+   "https://ru.wikipedia.org/wiki/Казахстан"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "names.native.0.language",
+   "names.native.0.script",
+   "names.native.0.latin"
+  ],
+  "says": "Kazakh: Қазақстан, Qazaqstan",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Kazakhstan",
+   "https://en.wiktionary.org/wiki/Қазақстан"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "names.native.0.ipa",
+   "names.native.0.simpleEn",
+   "names.native.0.simpleRu"
+  ],
+  "says": "IPA for Қазақстан: qɑzɑqˈstɑn",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Kazakhstan",
+   "https://en.wiktionary.org/wiki/Қазақстан"
+  ],
+  "opened": "2026-12-24",
+  "rule": "IPA copied; simple forms respelled from it"
+ },
+ {
+  "paths": [
+   "official:native.0.text",
+   "official:native.0.latin"
+  ],
+  "says": "Қазақстан Республикасы, Qazaqstan Respublikasy",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Kazakhstan"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "official:native.0.simpleEn",
+   "official:native.0.simpleRu"
+  ],
+  "says": "qɑzɑqˈstɑn; most words in Kazakh are stressed in the last syllable",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Kazakhstan",
+   "https://en.wikipedia.org/wiki/Kazakh_language"
+  ],
+  "opened": "2026-12-24",
+  "rule": "Kazakh words are stressed on the last syllable (en.wikipedia Kazakh_language, \"Stress\")"
+ },
+ {
+  "paths": [
+   "hook"
+  ],
+  "covers": "The largest landlocked country on Earth: endless steppe, the cosmodrome that launched Gagarin, the world’s biggest uranium producer, and a young state that has moved its capital and is still deciding on a new alphabet",
+  "says": "Largest landlocked country; Baikonur launched Gagarin; the biggest uranium producer since 2009; capital moved from Almaty in 1997; Latin alphabet planned, but in September 2026 the ministry said no date is set",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Kazakhstan",
+   "https://en.wikipedia.org/wiki/Baikonur_Cosmodrome",
+   "https://world-nuclear.org/information-library/country-profiles/countries-g-n/kazakhstan",
+   "https://en.wikipedia.org/wiki/Capital_relocation_in_Kazakhstan",
+   "https://en.wikipedia.org/wiki/Kazakh_alphabets",
+   "https://hronika.kz/?p=18619"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "capitals.0.name"
+  ],
+  "says": "Capital: Astana",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Astana"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "capitals.0.native.text",
+   "capitals.0.native.latin"
+  ],
+  "says": "Kazakh: Астана, Astana",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Astana",
+   "https://en.wiktionary.org/wiki/Астана"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "capitals.0.native.simpleEn",
+   "capitals.0.native.simpleRu"
+  ],
+  "says": "IPA Kazakh ɑstɑˈnɑ",
+  "sources": [
+   "https://en.wiktionary.org/wiki/Астана"
+  ],
+  "opened": "2026-12-24",
+  "rule": "respelled in simple letters from the pronunciation given"
+ },
+ {
+  "paths": [
+   "capitals.0.lat",
+   "capitals.0.lon"
+  ],
+  "says": "Astana, relation 3087156: 51.1282804, 71.4304708",
+  "sources": [
+   "https://www.openstreetmap.org/relation/3087156"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "capitals.0.population",
+   "capitals.0.year"
+  ],
+  "says": "Astana, 1 January 2026: 1,639,176",
+  "sources": [
+   "https://stat.gov.kz/api/iblock/element/341322/file/ru/"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "capitals.0.location"
+  ],
+  "covers": "north-central Kazakhstan, on the Esil (Ishim) River in open steppe",
+  "says": "On the Ishim river in the north / centre of Kazakhstan, in very flat semi-arid steppe",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Astana"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "capitals.0.founded"
+  ],
+  "says": "Settlement of Akmoly established 18 June 1830",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Astana"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "capitals.0.about"
+  ],
+  "covers": "Founded in 1830 as the Russian fort of Akmolinsk, the town was renamed Tselinograd in 1961 during the Virgin Lands campaign and Akmola after independence.",
+  "says": "Akmoly founded 1830, a fort (Akmolinsk); renamed Tselinograd in 1961 in the Virgin Lands years; Akmola after independence",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Astana",
+   "https://en.wikipedia.org/wiki/Virgin_Lands_campaign"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "capitals.0.about"
+  ],
+  "covers": "On 10 December 1997 it replaced Almaty as the capital, partly for its central position, and in 1998 it was renamed Astana, which means \"capital\" in Kazakh.",
+  "says": "Capital from 10 December 1997; the new capital had to be closer to the centre of the country; renamed Astana, \"capital city\", in May 1998",
+  "sources": [
+   "https://kk.wikipedia.org/wiki/Астана",
+   "https://en.wikipedia.org/wiki/Astana",
+   "https://en.wikipedia.org/wiki/Capital_relocation_in_Kazakhstan"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "capitals.0.about"
+  ],
+  "covers": "From 2019 to September 2022 it was called Nur-Sultan.",
+  "says": "Named Nur-Sultan from March 2019 to September 2022",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Astana"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "capitals.0.about"
+  ],
+  "covers": "The modern centre on the left bank of the river, built from 1998 on, has towers, monuments and large public buildings; the plan was by the Japanese architect Kisho Kurokawa, and two landmarks are by Norman Foster.",
+  "says": "Competition of 1998 won by Kisho Kurokawa: a new city on the other side of the Ishim, the left bank; Khan Shatyr and the Palace of Peace and Reconciliation designed by Norman Foster",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Astana",
+   "https://en.wikipedia.org/wiki/Khan_Shatyr_Entertainment_Center",
+   "https://en.wikipedia.org/wiki/Palace_of_Peace_and_Reconciliation"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "capitals.0.about"
+  ],
+  "covers": "The figure is for 1 January 2026, from the Bureau of National Statistics.",
+  "says": "Population tables of the Bureau of National Statistics for 1 January 2026",
+  "sources": [
+   "https://stat.gov.kz/api/iblock/element/341322/file/ru/"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "largestCities.0.name"
+  ],
+  "says": "Almaty, largest city",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Almaty"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "largestCities.0.native.text",
+   "largestCities.0.native.latin"
+  ],
+  "says": "Kazakh: Алматы, Almaty",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Almaty"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "largestCities.0.native.simpleEn",
+   "largestCities.0.native.simpleRu"
+  ],
+  "says": "IPA ɑɫmɑˈtʰə",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Almaty",
+   "https://en.wiktionary.org/wiki/Алматы"
+  ],
+  "opened": "2026-12-24",
+  "rule": "respelled in simple letters from the pronunciation given"
+ },
+ {
+  "paths": [
+   "largestCities.0.lat",
+   "largestCities.0.lon"
+  ],
+  "says": "Almaty, relation 2465058: 43.2364, 76.9457",
+  "sources": [
+   "https://www.openstreetmap.org/relation/2465058"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "largestCities.0.population",
+   "largestCities.0.year"
+  ],
+  "says": "Almaty, 1 January 2026: 2,348,103",
+  "sources": [
+   "https://stat.gov.kz/api/iblock/element/341322/file/ru/"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "largestCities.0.location"
+  ],
+  "covers": "south-eastern Kazakhstan, at the foot of the Trans-Ili Alatau mountains",
+  "says": "In the foothills of the Trans-Ili Alatau, south-east Kazakhstan",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Almaty",
+   "https://en.wikipedia.org/wiki/Trans-Ili_Alatau"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "largestCities.0.founded"
+  ],
+  "says": "Russian fort founded in 1854",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Almaty"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "largestCities.1.name"
+  ],
+  "says": "Shymkent, third-largest city",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Shymkent"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "largestCities.1.native.text",
+   "largestCities.1.native.latin"
+  ],
+  "says": "Kazakh: Шымкент, Şymkent (Shymkent)",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Shymkent"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "largestCities.1.native.simpleEn",
+   "largestCities.1.native.simpleRu"
+  ],
+  "says": "IPA ʃəmkʰʲéntʰ; Russian ʂɨmˈkʲent",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Shymkent"
+  ],
+  "opened": "2026-12-24",
+  "rule": "respelled in simple letters from the pronunciation given"
+ },
+ {
+  "paths": [
+   "largestCities.1.lat",
+   "largestCities.1.lon"
+  ],
+  "says": "Shymkent, relation 3389772: 42.3147, 69.5883",
+  "sources": [
+   "https://www.openstreetmap.org/relation/3389772"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "largestCities.1.population",
+   "largestCities.1.year"
+  ],
+  "says": "Shymkent, 1 January 2026: 1,294,050",
+  "sources": [
+   "https://stat.gov.kz/api/iblock/element/341322/file/ru/"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "largestCities.1.location"
+  ],
+  "says": "In southern Kazakhstan, close to the border with Uzbekistan",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Shymkent"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "largestCities.1.founded"
+  ],
+  "says": "Founded in the twelfth century as a caravanserai",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Shymkent"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "largestCities.2.name"
+  ],
+  "says": "Aktobe",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Aktobe"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "largestCities.2.native.text",
+   "largestCities.2.native.latin"
+  ],
+  "says": "Kazakh: Ақтөбе, Aqtöbe",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Aktobe"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "largestCities.2.native.simpleEn",
+   "largestCities.2.native.simpleRu"
+  ],
+  "says": "IPA ɑqtɵbʲé / ɑqtɵˈbe",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Aktobe",
+   "https://en.wiktionary.org/wiki/Ақтөбе"
+  ],
+  "opened": "2026-12-24",
+  "rule": "respelled in simple letters from the pronunciation given"
+ },
+ {
+  "paths": [
+   "largestCities.2.lat",
+   "largestCities.2.lon"
+  ],
+  "says": "Aktobe: 50.2836, 57.2297",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Aktobe",
+   "https://www.wikidata.org/wiki/Q477232"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "largestCities.2.population",
+   "largestCities.2.year"
+  ],
+  "says": "Aktobe city, 1 January 2026: 598,683",
+  "sources": [
+   "https://stat.gov.kz/api/iblock/element/341322/file/ru/"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "largestCities.2.location"
+  ],
+  "covers": "western Kazakhstan, on the Ilek and Sazdy rivers, in flat steppe",
+  "says": "In western Kazakhstan; mostly flat steppe around the city; rivers Ilek, Kargaly and Sazdy",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Aktobe",
+   "https://ru.wikipedia.org/wiki/Актобе"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "largestCities.2.founded"
+  ],
+  "says": "Founded 1869",
+  "sources": [
+   "https://ru.wikipedia.org/wiki/Актобе"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "largestCities.0.about"
+  ],
+  "covers": "Founded in 1854 as the Russian fort of Verny, it was destroyed by an earthquake in 1887 and again in 1911, and was renamed Alma-Ata in 1921.",
+  "says": "Fort of 1854 renamed Verny; earthquakes of 1887 and 1911 almost destroyed the town; renamed Alma-Ata on 5 February 1921",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Almaty"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "largestCities.0.about"
+  ],
+  "covers": "It was the capital of the Kazakh republic from 1929 and of independent Kazakhstan until 1997.",
+  "says": "Capital from 1929 to 1997",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Almaty"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "largestCities.0.about"
+  ],
+  "covers": "It is still the largest city, the main centre of business, finance, culture and universities, and is known for its parks, its apple-tree history and the snowy peaks just south of the city.",
+  "says": "Largest city; special status as a scientific, cultural, historical, financial and industrial centre; universities; parks; region is seen as the home of the apple, Alma-Ata read as \"father of the apples\"; foothills of the Trans-Ili Alatau",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Almaty",
+   "https://en.wikipedia.org/wiki/Trans-Ili_Alatau"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "largestCities.0.about"
+  ],
+  "covers": "In January 2022 it saw the worst violence of the unrest.",
+  "says": "In January 2022 the demonstrations in Almaty turned into violent riots; mass looting and chaos there from 5 to 8 January",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2022_Kazakh_unrest"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "largestCities.0.about"
+  ],
+  "covers": "The figure is the Bureau of National Statistics count for 1 January 2026.",
+  "says": "Tables of the Bureau of National Statistics for 1 January 2026",
+  "sources": [
+   "https://stat.gov.kz/api/iblock/element/341322/file/ru/"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "largestCities.1.about"
+  ],
+  "covers": "A Silk Road settlement founded in the 12th century, it was taken by the Russian army in 1864 and was long called Chimkent.",
+  "says": "Founded in the twelfth century near the Silk Road town of Sayram; captured by the Russians in 1864; called Chimkent (from 1924, Shymkent since 1993)",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Shymkent"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "largestCities.1.about"
+  ],
+  "covers": "A lead plant, cotton and chemical works and an oil refinery made it a major industrial city in Soviet times.",
+  "says": "Lead plant of the 1930s made 70% of Soviet lead; after the war a cotton mill, phosphorus, tyre and oil-refining plants",
+  "sources": [
+   "https://kk.wikipedia.org/wiki/Шымкент",
+   "https://en.wikipedia.org/wiki/Shymkent"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "largestCities.1.about"
+  ],
+  "covers": "In 2018 it became a city of national importance, equal to Astana and Almaty, and no longer part of the Turkistan region.",
+  "says": "City of republican significance, like Almaty and Astana, since 19 June 2018, taken out of South Kazakhstan (now Turkistan) Region",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Shymkent",
+   "https://en.wikipedia.org/wiki/Turkistan_Region"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "largestCities.1.about"
+  ],
+  "covers": "The figure is for 1 January 2026.",
+  "says": "Tables for 1 January 2026",
+  "sources": [
+   "https://stat.gov.kz/api/iblock/element/341322/file/ru/"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "largestCities.2.about"
+  ],
+  "covers": "Founded on 28 May 1869 as the Russian fort of Aktyubinsk, on a white hill (\"ak tobe\" means white hill in Kazakh), it grew with the railway and with its ferroalloy and chromium plants.",
+  "says": "Aktyubinsk fort laid out on 28 (or 27) May 1869 on two hills; the name means \"white hill\"; Tashkent railway 1902; ferroalloy plant 1941-43 and chromium-compounds plant",
+  "sources": [
+   "https://ru.wikipedia.org/wiki/Актобе",
+   "https://kk.wikipedia.org/wiki/Ақтөбе"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "largestCities.2.about"
+  ],
+  "covers": "It is the main city of western Kazakhstan, with oil and gas fields in the region and a Soviet-era industrial base.",
+  "says": "Largest city in the west of the country; oil and gas extraction and processing; industrial city with many enterprises in Soviet times",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Aktobe",
+   "https://kk.wikipedia.org/wiki/Ақтөбе"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "largestCities.2.about"
+  ],
+  "covers": "It was called Aktyubinsk in Russian for most of its history and the Kazakh spelling Aktobe is now used.",
+  "says": "Officially Aktyubinsk in Russian until the late 1990s",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Aktobe",
+   "https://ru.wikipedia.org/wiki/Актобе"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "largestCities.2.about"
+  ],
+  "covers": "It has overtaken Karaganda in size.",
+  "says": "Aktobe 598,683, Karaganda 533,344",
+  "sources": [
+   "https://stat.gov.kz/api/iblock/element/341322/file/ru/"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "largestCities.2.about"
+  ],
+  "covers": "The figure is for 1 January 2026.",
+  "says": "Tables for 1 January 2026",
+  "sources": [
+   "https://stat.gov.kz/api/iblock/element/341322/file/ru/"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "population.value",
+   "population.year"
+  ],
+  "says": "Kazakhstan at the start of 2026: 20,499,822",
+  "sources": [
+   "https://stat.gov.kz/api/iblock/element/341322/file/ru/",
+   "https://stat.gov.kz/ru/industries/social-demography/demography/publications/281559/"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "areaKm2"
+  ],
+  "says": "Area 2,724,900 km2 (2 724.9 thousand)",
+  "sources": [
+   "https://www.gov.kz/article/19305?lang=ru"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "borders.0",
+   "borders.1",
+   "borders.2",
+   "borders.3",
+   "borders.4"
+  ],
+  "says": "Land borders with Russia, China, Kyrgyzstan, Uzbekistan and Turkmenistan",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Kazakhstan"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "timeline.0.date"
+  ],
+  "says": "Dated by Kazakh historians to 1465",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Kazakh_Khanate"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "timeline.0.event"
+  ],
+  "covers": "The sultans Kerey and Janibek lead their followers away from the Uzbek state of Abu’l-Khayr and found the Kazakh Khanate, the first state of the Kazakhs, whose nomads herded horses and sheep across the steppe",
+  "says": "Kerey and Janibek broke away from the rule of Abu'l-Khayr and founded the Kazakh Khanate c. 1465, called the first state made by the Kazakhs themselves; a nomadic state; Kazakhs herded sheep, camels and horses",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Kazakh_Khanate",
+   "https://en.wikipedia.org/wiki/Kazakh_cuisine"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "timeline.1.date"
+  ],
+  "says": "1731 oath of the Junior Juz; union republic 5 December 1936",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Kazakh_Khanate",
+   "https://en.wikipedia.org/wiki/Kazakh_Soviet_Socialist_Republic"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "timeline.1.event"
+  ],
+  "covers": "The khan of the Junior jüz (one of the three Kazakh hordes) swears loyalty to Russia in 1731, and by the mid-19th century the whole country is nominally under Russian rule.",
+  "says": "On 10 October 1731 the khan of the Junior Jüz, Abu'l Khayr, swore fealty to Anna of Russia; by the mid-19th century all of Kazakhstan was nominally under Russian rule",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Kazakh_Khanate",
+   "https://en.wikipedia.org/wiki/Kazakhstan"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "timeline.1.event"
+  ],
+  "covers": "After the revolution a Kazakh republic is formed (a Soviet republic from 1936).",
+  "says": "Kazakh ASSR, raised to a union republic on 5 December 1936",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Kazakh_Soviet_Socialist_Republic"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "timeline.1.event"
+  ],
+  "covers": "Forced collectivisation brings the famine of 1930-33: an estimated 1.3 to 2.3 million people die, among them 38 to 42 percent of all Kazakhs",
+  "says": "Man-made famine caused by collectivisation: an estimated 1.3 to 2.3 million dead; between 38 and 42 percent of all Kazakhs perished",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Kazakh_famine_of_1930–1933"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "timeline.2.date"
+  ],
+  "says": "Karlag founded 1930-31; test site closed 1991",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Karlag",
+   "https://en.wikipedia.org/wiki/Semipalatinsk_Test_Site"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "timeline.2.event"
+  ],
+  "covers": "More than a million prisoners pass through the Karlag labour camps, and whole peoples are deported to Kazakhstan: Koreans in 1937, Volga Germans in 1941, some 240,000 Chechens and 78,000 Ingush in 1944.",
+  "says": "Over 1,000,000 inmates in total in Karlag; Koreans moved by force to the Kazakh and Uzbek republics in 1937; Volga Germans by decree of 28 August 1941; 239,768 Chechens and 78,479 Ingush sent to the Kazakh SSR in 1944",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Karlag",
+   "https://en.wikipedia.org/wiki/Deportation_of_Koreans_in_the_Soviet_Union",
+   "https://ru.wikipedia.org/wiki/Немцы_в_Казахстане",
+   "https://en.wikipedia.org/wiki/Germans_of_Kazakhstan",
+   "https://en.wikipedia.org/wiki/Deportation_of_the_Chechens_and_Ingush"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "timeline.2.event"
+  ],
+  "covers": "At Semipalatinsk the Soviet Union sets off 456 nuclear explosions from 1949 to 1989, harming the health of about 200,000 people living nearby; the site is closed on 29 August 1991.",
+  "says": "456 explosions between 1949 and 1989; fallout had a direct impact on the health of about 200,000 local residents; closed 29 August 1991",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Semipalatinsk_Test_Site",
+   "https://news.un.org/en/story/2019/08/1045221"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "timeline.2.event"
+  ],
+  "covers": "From the Baikonur Cosmodrome, opened in 1955, Sputnik (1957) and Yuri Gagarin (12 April 1961) are launched.",
+  "says": "Baikonur built 1955; Sputnik 1 on 4 October 1957; Yuri Gagarin on 12 April 1961",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Baikonur_Cosmodrome"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "timeline.2.event"
+  ],
+  "covers": "In December 1986 protests in Alma-Ata against a new Russian party leader are crushed: the government spoke of 2 deaths, sources cited by the US Library of Congress of at least 200",
+  "says": "Jeltoqsan, 16-19 December 1986, after Kunaev was replaced by Kolbin, an ethnic Russian: two deaths according to the government; at least 200 according to sources cited by the US Library of Congress",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Jeltoqsan"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "timeline.3.date"
+  ],
+  "says": "Independence 16 December 1991; Nazarbayev resigned 19 March 2019",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Kazakhstan",
+   "https://en.wikipedia.org/wiki/Nursultan_Nazarbayev"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "timeline.3.event"
+  ],
+  "covers": "Kazakhstan, the last Soviet republic to do so, declares independence on 16 December 1991.",
+  "says": "Independence on 16 December 1991, the last Soviet republic to do so",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Kazakhstan"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "timeline.3.event"
+  ],
+  "covers": "It gives up the nuclear weapons it inherited, and on 10 December 1997 moves the capital from Almaty to Akmola, later called Astana.",
+  "says": "Returned all nuclear warheads to Russia; Akmola became the capital on 10 December 1997, renamed Astana in 1998",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Kazakhstan_and_weapons_of_mass_destruction",
+   "https://en.wikipedia.org/wiki/Astana",
+   "https://kk.wikipedia.org/wiki/Астана"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "timeline.3.event"
+  ],
+  "covers": "Nursultan Nazarbayev rules as an autocrat for nearly three decades.",
+  "says": "Nazarbayev, \"an autocrat who held power for nearly three decades\"",
+  "sources": [
+   "https://wtop.com/national/2026/07/kazakhstans-top-court-rules-that-president-tokayev-can-seek-another-term/",
+   "https://en.wikipedia.org/wiki/Nursultan_Nazarbayev"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "timeline.3.event"
+  ],
+  "covers": "In December 2011 police kill at least 14 protesters in the oil town of Zhanaozen (opposition sources spoke of dozens).",
+  "says": "16-17 December 2011: at least 14 protesters killed by police in the oil town of Zhanaozen; opposition sources put the toll in the dozens",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Zhanaozen_massacre"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "timeline.3.event"
+  ],
+  "covers": "He resigns in March 2019, followed by Kassym-Jomart Tokayev",
+  "says": "Nazarbayev resigned on 19 March 2019; Tokayev took office on 20 March",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Nursultan_Nazarbayev",
+   "https://en.wikipedia.org/wiki/Kassym-Jomart_Tokayev"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "timeline.4.date"
+  ],
+  "says": "Protests 2-11 January 2022",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2022_Kazakh_unrest"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "timeline.4.event"
+  ],
+  "covers": "Protests that begin in Zhanaozen over a sharp rise in the price of fuel gas spread to the whole country, and in Almaty turn violent.",
+  "says": "Protests began in Zhanaozen on 2 January 2022 after a sharp rise in liquefied gas prices, spread to other cities and turned violent in Almaty",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2022_Kazakh_unrest"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "timeline.4.event"
+  ],
+  "covers": "President Tokayev orders troops to \"shoot to kill without warning\" and calls in forces of a Russia-led alliance (CSTO) for about two weeks.",
+  "says": "On 7 January Tokayev ordered troops to \"shoot to kill without warning\"; CSTO forces in Kazakhstan from 6 to 20 January",
+  "sources": [
+   "https://www.hrw.org/world-report/2023/country-chapters/kazakhstan",
+   "https://en.wikipedia.org/wiki/2022_Kazakh_unrest"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "timeline.4.event"
+  ],
+  "covers": "In all 238 people are killed, members of the security forces among them.",
+  "says": "238 people killed; 19 members of the security forces among the dead",
+  "sources": [
+   "https://www.hrw.org/news/2023/01/12/central-asia-violent-response-protests-fuels-rights-violations",
+   "https://www.hrw.org/world-report/2023/country-chapters/kazakhstan"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "timeline.4.event"
+  ],
+  "covers": "Human Rights Watch documented excessive force, including the shooting dead of people who were no immediate threat",
+  "says": "Excessive force on at least four occasions, 10 people shot dead; lethal force against people who posed no immediate threat",
+  "sources": [
+   "https://www.hrw.org/world-report/2023/country-chapters/kazakhstan"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "nationalDay"
+  ],
+  "covers": "25 October (Republic Day), marking the 1990 declaration of state sovereignty; Independence Day, 16 December (1991), is a separate public holiday",
+  "says": "Republic Day, national day, 25 October: declaration of sovereignty of 1990; Independence Day, 16 December, public holiday",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Republic_Day_(Kazakhstan)",
+   "https://en.wikipedia.org/wiki/Public_holidays_in_Kazakhstan"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "flag.meaning"
+  ],
+  "covers": "A sky-blue field with a golden sun of 32 rays and, below it, a soaring steppe eagle (the berkut), both in gold.",
+  "says": "Blue cloth with the sun and a soaring steppe eagle underneath, in gold; the sun has 32 rays",
+  "sources": [
+   "https://www.akorda.kz/en/state_symbols/kazakhstan_flag",
+   "https://en.wikipedia.org/wiki/Flag_of_Kazakhstan"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "flag.meaning"
+  ],
+  "covers": "A vertical strip of national ornament in gold runs along the hoist.",
+  "says": "Vertical band with national ornament along the flagstaff, in gold",
+  "sources": [
+   "https://www.akorda.kz/en/state_symbols/kazakhstan_flag"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "flag.meaning"
+  ],
+  "covers": "Blue stands for the clear sky, peace and the unity of the country, the sun for life and abundance, and the eagle for power, freedom and high aims.",
+  "says": "Blue: pure sky, peace and prosperity, unity of the country; sun: wealth, abundance, life; eagle: power, freedom, flight to high aims",
+  "sources": [
+   "https://www.akorda.kz/en/state_symbols/kazakhstan_flag",
+   "https://en.wikipedia.org/wiki/Flag_of_Kazakhstan"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "flag.adopted"
+  ],
+  "says": "Adopted 4 June 1992",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Flag_of_Kazakhstan"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "coatOfArms.meaning"
+  ],
+  "covers": "A round blue-and-gold emblem: in the centre the shanyrak, the crown of a yurt, from which rays like the uyk (poles) of a yurt spread out, a symbol of home and of the family.",
+  "says": "Round emblem; shanyrak, the top of the yurt, on sky blue, with uyks spreading like sun rays; symbol of the common home, key part of the family dwelling",
+  "sources": [
+   "https://www.akorda.kz/en/state_symbols/kazakhstan_emblem"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "coatOfArms.meaning"
+  ],
+  "covers": "On both sides are winged horses, the mythical tulpar, with horn-like ornaments, and above them is a golden star; below is the country's name in Latin letters, \"QAZAQSTAN\" (in Cyrillic until 2018).",
+  "says": "Winged mythical horses, tulpars, with horns, on both sides; five-pointed star at the top; \"Qazaqstan\" in Latin letters at the bottom; Cyrillic until 1 November 2018",
+  "sources": [
+   "https://www.akorda.kz/en/state_symbols/kazakhstan_emblem",
+   "https://en.wikipedia.org/wiki/Emblem_of_Kazakhstan"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "coatOfArms.meaning"
+  ],
+  "covers": "The design was chosen in a competition and adopted in 1992.",
+  "says": "About 245 projects in the final competition; adopted 4 June 1992",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Emblem_of_Kazakhstan"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "anthem.native.text",
+   "anthem.native.latin"
+  ],
+  "says": "Менің Қазақстаным, Menıñ Qazaqstanym",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Menıñ_Qazaqstanym"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "anthem.native.simpleEn",
+   "anthem.native.simpleRu"
+  ],
+  "says": "Менің Қазақстаным; most words in Kazakh are stressed in the last syllable",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Menıñ_Qazaqstanym",
+   "https://en.wikipedia.org/wiki/Kazakh_language"
+  ],
+  "opened": "2026-12-24",
+  "rule": "Kazakh words are stressed on the last syllable (en.wikipedia Kazakh_language, \"Stress\")"
+ },
+ {
+  "paths": [
+   "anthem.en"
+  ],
+  "says": "\"My Kazakhstan\"",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Menıñ_Qazaqstanym"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "anthem.note"
+  ],
+  "covers": "The music is by Shamshi Kaldayakov, who wrote it in 1956 as a song with words by Zhumeken Nazhimedenov.",
+  "says": "Music by Shamshi Kaldayakov, words by Jumeken Najimedenov, 1956",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Menıñ_Qazaqstanym"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "anthem.note"
+  ],
+  "covers": "In January 2006 \"Meniñ Qazaqstanym\" was made the national anthem, with revised words by Nazhimedenov and Nursultan Nazarbayev.",
+  "says": "Adopted 7 January 2006; lyrics modified by Nursultan Nazarbayev",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Menıñ_Qazaqstanym"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "currency.name",
+   "currency.code",
+   "currency.subunit"
+  ],
+  "says": "Kazakhstani tenge, KZT, divided into 100 tiyn (тиын)",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Kazakhstani_tenge"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "currency.native.text",
+   "currency.native.latin"
+  ],
+  "says": "теңге, teñge",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Kazakhstani_tenge"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "currency.native.simpleEn",
+   "currency.native.simpleRu"
+  ],
+  "says": "IPA tʲeŋˈɡʲe; Russian тэнге́",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Kazakhstani_tenge",
+   "https://ru.wiktionary.org/wiki/тенге"
+  ],
+  "opened": "2026-12-24",
+  "rule": "respelled in simple letters from the pronunciation given"
+ },
+ {
+  "paths": [
+   "currency.notesFeature"
+  ],
+  "covers": "The tenge was introduced on 15 November 1993, two years after independence, to replace the Soviet ruble, and its sign ₸ was adopted in 2007.",
+  "says": "Introduced on 15 November 1993 in place of the Soviet ruble; symbol approved in March 2007",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Kazakhstani_tenge"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "currency.notesFeature"
+  ],
+  "covers": "The name is linked with old Turkic words for money and weight.",
+  "says": "The word means balance or scales in Turkic languages and is related to the Russian word for money, деньги",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Kazakhstani_tenge"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "languages.0"
+  ],
+  "covers": "Kazakh (the state language; Latin script is planned but Cyrillic is still used for everyday writing)",
+  "says": "Kazakh is the state language; switch to Latin letters planned, mostly written in Cyrillic now",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Languages_of_Kazakhstan",
+   "https://en.wikipedia.org/wiki/Kazakh_alphabets",
+   "https://www.osw.waw.pl/en/publikacje/osw-commentary/2026-10-13/charting-its-own-course-how-post-colonial-kazakhstans-identity"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "languages.1"
+  ],
+  "covers": "Russian (used officially alongside Kazakh in state bodies and local government, and spoken by most people)",
+  "says": "Constitution, article 9: in state organisations and local self-government bodies Russian is officially used along with Kazakh; 83.7% can speak Russian (2021 census)",
+  "sources": [
+   "https://constituteproject.org/constitution/Kazakhstan_2026?lang=en",
+   "https://en.wikipedia.org/wiki/Languages_of_Kazakhstan"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "timeZones.0"
+  ],
+  "covers": "UTC+5 for the whole country (a single zone since 1 March 2024; before that the east and centre used UTC+6)",
+  "says": "One time zone, UTC+5, since 1 March 2024; before that UTC+5 and UTC+6",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Time_in_Kazakhstan"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "timeZones.1"
+  ],
+  "says": "Daylight saving time abolished in 2005",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Time_in_Kazakhstan"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "callingCode",
+   "tld"
+  ],
+  "says": "Calling code +7; .kz and .қаз",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Kazakhstan"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "drivingSide"
+  ],
+  "says": "Kazakhstan: right-hand traffic (RHT)",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Left-_and_right-hand_traffic"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "exports.0.item",
+   "exports.1.item",
+   "exports.2.item",
+   "exports.3.item"
+  ],
+  "says": "Exports 2025: crude oil 50.5%, radioactive elements 5.3%, refined copper 5.2%, copper ores 3.6%, ferroalloys 2.6%",
+  "sources": [
+   "https://stat.gov.kz/api/iblock/element/476331/file/en/"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "exports.4.item"
+  ],
+  "says": "January-October 2026: wheat 2.1%, the line after ferroalloys",
+  "sources": [
+   "https://stat.gov.kz/api/iblock/element/421274/file/en/"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "economySummary"
+  ],
+  "covers": "The largest economy in Central Asia, built on oil, gas, metals and grain: crude oil and petroleum products make up about half of exports, and Kazakhstan is the world’s largest uranium producer.",
+  "says": "Largest economy in Central Asia; oil, metals and grain exports; crude oil 50.5% of exports in 2025; largest uranium producer since 2009",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Economy_of_Kazakhstan",
+   "https://stat.gov.kz/api/iblock/element/476331/file/en/",
+   "https://world-nuclear.org/information-library/country-profiles/countries-g-n/kazakhstan"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "economySummary"
+  ],
+  "covers": "Much of the oil leaves through a pipeline across Russia to the Black Sea.",
+  "says": "The CPC pipeline from Tengiz to Novorossiysk on the Black Sea carries over 80% of the exported oil",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Caspian_Pipeline_Consortium",
+   "https://qazinform.com/news/week-in-brief-tokayev-in-amman-and-abu-dhabi-cpc-turns-30-and-rybakina-makes-history-fd5396"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "religion.0.name",
+   "religion.0.percent",
+   "religion.1.name",
+   "religion.1.percent",
+   "religion.2.name",
+   "religion.2.percent",
+   "religion.3.name",
+   "religion.3.percent",
+   "religionYear"
+  ],
+  "says": "2021 census: Islam 69.3% (mostly Sunni), Christianity 17.2% (mostly Orthodox), no religion 2.25%, other 0.2%, not stated 11%",
+  "sources": [
+   "https://el.kz/en/693-of-kazakhstanis-profess-islam_95438",
+   "https://en.wikipedia.org/wiki/Religion_in_Kazakhstan"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "ethnicGroups.0",
+   "ethnicGroups.1"
+  ],
+  "says": "2021 census: Kazakhs 70.35%, Russians 15.54%",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Ethnic_groups_in_Kazakhstan"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "ethnicGroups.2"
+  ],
+  "covers": "Uzbeks (3.2%), Ukrainians, Uyghurs, Tatars, Germans and more than a hundred other groups; 2021 census",
+  "says": "2021 census: Uzbeks 3.20%; Ukrainians, Uyghurs, Germans, Tatars and others; people of more than 100 nationalities live in Kazakhstan",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Ethnic_groups_in_Kazakhstan",
+   "https://www.gov.kz/article/19305?lang=ru"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "nature.highestPeak.name",
+   "nature.highestPeak.fact"
+  ],
+  "says": "Khan Tengri, highest point in Kazakhstan: 6,995 m rock, 7,010 m with the ice cap",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Khan_Tengri"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "nature.highestPeak.native.text",
+   "nature.highestPeak.native.latin"
+  ],
+  "says": "Хан Тәңірі, Han Täñırı",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Khan_Tengri",
+   "https://kk.wikipedia.org/wiki/Хан_Тәңірі_шыңы"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "nature.highestPeak.native.simpleEn",
+   "nature.highestPeak.native.simpleRu"
+  ],
+  "says": "Хан Тәңірі; most words in Kazakh are stressed in the last syllable",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Khan_Tengri",
+   "https://en.wikipedia.org/wiki/Kazakh_language"
+  ],
+  "opened": "2026-12-24",
+  "rule": "Kazakh words are stressed on the last syllable (en.wikipedia Kazakh_language, \"Stress\")"
+ },
+ {
+  "paths": [
+   "nature.highestPeak.note"
+  ],
+  "covers": "A pyramid-shaped marble peak in the Tien Shan, where the borders of Kazakhstan, Kyrgyzstan and China meet (shared with both).",
+  "says": "On the China-Kyrgyzstan-Kazakhstan tripoint; massive marble pyramid of the Tian Shan",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Khan_Tengri"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "nature.highestPeak.note"
+  ],
+  "covers": "The rock summit is 6,995 m; the ice cap on top raises it to about 7,010 m.",
+  "says": "Geologic elevation 6,995 m; the glacial cap rises to 7,010 m",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Khan_Tengri"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "nature.highestPeak.note"
+  ],
+  "covers": "The Turkic name means \"Lord of the Sky\" (Tengri was the sky god of the Turkic peoples).",
+  "says": "The Turkic name means \"Повелитель неба\", lord of the sky; Tengri is the sky god",
+  "sources": [
+   "https://ru.wikipedia.org/wiki/Хан-Тенгри"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "nature.longestRiver.fact"
+  ],
+  "covers": "about 1,779 km in Kazakhstan (2,450 km in all)",
+  "says": "Esil (Ishim): 2,450 km in all, 1,779 km of them in Kazakhstan",
+  "sources": [
+   "https://tengrinews.kz/my-country/nazvanyi-samyie-dlinnyie-reki-kazahstana-516465/"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "nature.longestRiver.name"
+  ],
+  "says": "Esil (Ishim): 2,450 km in all, 1,779 km of them in Kazakhstan",
+  "sources": [
+   "https://tengrinews.kz/my-country/nazvanyi-samyie-dlinnyie-reki-kazahstana-516465/"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "nature.longestRiver.native.text",
+   "nature.longestRiver.native.latin"
+  ],
+  "says": "Есіл, Esıl",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Ishim_(river)"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "nature.longestRiver.native.simpleEn",
+   "nature.longestRiver.native.simpleRu"
+  ],
+  "says": "IPA jesɪ́l",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Ishim_(river)"
+  ],
+  "opened": "2026-12-24",
+  "rule": "respelled in simple letters from the pronunciation given"
+ },
+ {
+  "paths": [
+   "nature.longestRiver.note"
+  ],
+  "covers": "Rises in the Niyaz mountains in central Kazakhstan, flows through Astana and across the north, and joins the Irtysh in Russia.",
+  "says": "Rises in the Niyaz mountains, flows past Astana and Petropavl and joins the Irtysh in Russia",
+  "sources": [
+   "https://tengrinews.kz/my-country/nazvanyi-samyie-dlinnyie-reki-kazahstana-516465/"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "nature.longestRiver.note"
+  ],
+  "covers": "The 1,779 km figure is from the Ministry of Water Resources (2023).",
+  "says": "Figures of the Ministry of Water Resources, 2023",
+  "sources": [
+   "https://tengrinews.kz/my-country/nazvanyi-samyie-dlinnyie-reki-kazahstana-516465/"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "nature.longestRiver.note"
+  ],
+  "covers": "The Irtysh has 1,698 km in Kazakhstan (4,248 km in total, so it is the longest river overall), the Syr Darya about 1,627 km, and the Ural about 1,084 km (2,428 km in total).",
+  "says": "Irtysh 1,698 km of 4,248 km; Syr Darya 1,627 km; Ural (Zhayyq) 1,084 km of 2,428 km",
+  "sources": [
+   "https://tengrinews.kz/my-country/nazvanyi-samyie-dlinnyie-reki-kazahstana-516465/"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "nature.largestLake.name",
+   "nature.largestLake.fact"
+  ],
+  "says": "Caspian Sea, 371,000 km2",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Caspian_Sea"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "nature.largestLake.native.text",
+   "nature.largestLake.native.latin"
+  ],
+  "says": "Каспий теңізі, Kaspiy teñizi",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Caspian_Sea"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "nature.largestLake.native.simpleEn",
+   "nature.largestLake.native.simpleRu"
+  ],
+  "says": "Каспий теңізі, Kaspiy teñizi; no stress given",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Caspian_Sea"
+  ],
+  "opened": "2026-12-24",
+  "rule": "respelled without a stress mark"
+ },
+ {
+  "paths": [
+   "nature.largestLake.note"
+  ],
+  "covers": "The largest enclosed body of water on Earth, a salt lake that is also called a sea; shared with Russia, Azerbaijan, Turkmenistan and Iran.",
+  "says": "World's largest inland body of water, described as the largest lake and as a sea; salinity 1.2%; bounded by Kazakhstan, Russia, Azerbaijan, Iran and Turkmenistan",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Caspian_Sea"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "nature.largestLake.note"
+  ],
+  "covers": "Kazakhstan has the north-eastern shore, with the port of Aktau.",
+  "says": "Aktau is a major port on the eastern shore; Kazakhstan has the north-eastern shore",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Aktau",
+   "https://en.wikipedia.org/wiki/Caspian_Sea"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "nature.largestLake.note"
+  ],
+  "covers": "The largest lake wholly inside Kazakhstan is Lake Balkhash (about 16,400 km², fresh water in the west and salty in the east).",
+  "says": "Balkhash about 16,400 km2, the largest lake wholly in Kazakhstan; west fresh, east saline",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Lake_Balkhash"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "nature.largestLake.note"
+  ],
+  "covers": "The Aral Sea, which Kazakhstan shares with Uzbekistan, has shrunk to a few small lakes; the northern part in Kazakhstan was partly restored after the Kokaral dam of 2005 (about 3,300 km² in 2008).",
+  "says": "The Aral Sea between Kazakhstan and Uzbekistan split into several smaller lakes; dam finished in 2005; North Aral 3,300 km2 in 2008",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Aral_Sea",
+   "https://en.wikipedia.org/wiki/North_Aral_Sea"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "nature.climate"
+  ],
+  "covers": "Sharply continental and dry: cold winters (about -22 °C on average in January in the north) and hot summers, with little rain over most of the country.",
+  "says": "Sharply continental; January about -22 °C on average in the north; summers hot, above 30 °C on average in many parts; rainfall low (100-500 mm) over most of the country",
+  "sources": [
+   "https://ru.wikipedia.org/wiki/Климат_Казахстана",
+   "https://en.wikipedia.org/wiki/Geography_of_Kazakhstan"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "nature.climate"
+  ],
+  "covers": "Much of the land is steppe or semi-desert, with deserts in the south and west, and high mountains in the south-east and east.",
+  "says": "Deserts 44%, semi-deserts 14%, steppe 26%; deserts in the west and most of the south; mountains in the south-east and east",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Geography_of_Kazakhstan"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.artists.0.name",
+   "people.artists.0.years"
+  ],
+  "says": "Abilkhan (Abylkhan) Kasteev, 14 January 1904 - 2 November 1973",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Abilkhan_Kasteev",
+   "https://kk.wikipedia.org/wiki/Әбілхан_Қастеев"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.artists.0.native.text",
+   "people.artists.0.native.latin"
+  ],
+  "says": "Әбілхан Қастеев, Äbılhan Qasteev",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Abilkhan_Kasteev",
+   "https://kk.wikipedia.org/wiki/Әбілхан_Қастеев"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.artists.0.native.simpleEn",
+   "people.artists.0.native.simpleRu"
+  ],
+  "says": "Абылха́н Касте́ев",
+  "sources": [
+   "https://ru.wikipedia.org/wiki/Кастеев,_Абылхан"
+  ],
+  "opened": "2026-12-24",
+  "rule": "Russian accents show the stressed syllable of each name; ending -ov/-ev unstressed"
+ },
+ {
+  "paths": [
+   "people.artists.0.knownFor"
+  ],
+  "says": "The first Kazakh painter and watercolourist",
+  "sources": [
+   "https://ru.wikipedia.org/wiki/Кастеев,_Абылхан"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.artists.0.about"
+  ],
+  "covers": "Kasteev is called the first Kazakh painter and one of the founders of Kazakh fine art.",
+  "says": "First Kazakh painter; one of the founders of Kazakh fine art",
+  "sources": [
+   "https://ru.wikipedia.org/wiki/Кастеев,_Абылхан",
+   "https://kk.wikipedia.org/wiki/Әбілхан_Қастеев"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.artists.0.about"
+  ],
+  "covers": "In the Soviet period he painted more than a thousand works in oil and watercolour: landscapes, portraits and scenes of Kazakh life.",
+  "says": "More than a thousand paintings in oil and watercolour; landscapes, portraits (Jambyl, Kenesary, Amangeldy), scenes of old and new life",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Abilkhan_Kasteev",
+   "https://ru.wikipedia.org/wiki/Кастеев,_Абылхан",
+   "https://kk.wikipedia.org/wiki/Әбілхан_Қастеев"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.artists.0.about"
+  ],
+  "covers": "The national art museum in Almaty is named after him.",
+  "says": "The State Museum of Arts in Almaty has carried his name since 1984",
+  "sources": [
+   "https://ru.wikipedia.org/wiki/Кастеев,_Абылхан"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.artists.0.about"
+  ],
+  "covers": "His works are still protected by copyright (he died in 1973), so no paintings are shown here.",
+  "says": "Kasteev died on 2 November 1973",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Abilkhan_Kasteev"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.writers.0.name",
+   "people.writers.0.years"
+  ],
+  "says": "Abai Kunanbayev, 1845 - 1904",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Abai_Qunanbaiuly"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.writers.0.native.text",
+   "people.writers.0.native.latin"
+  ],
+  "says": "Абай Құнанбайұлы, Abai Qūnanbaiūly",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Abai_Qunanbaiuly"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.writers.0.native.simpleEn",
+   "people.writers.0.native.simpleRu"
+  ],
+  "says": "IPA ɑˈbɑj qʊnɑmˌbɑjʊˈɫɤ",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Abai_Qunanbaiuly"
+  ],
+  "opened": "2026-12-24",
+  "rule": "respelled in simple letters from the pronunciation given"
+ },
+ {
+  "paths": [
+   "people.writers.0.knownFor"
+  ],
+  "covers": "Kazakh national poet and thinker, founder of modern Kazakh literature",
+  "says": "Poet and thinker, reformer, founder of Kazakh written literature",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Abai_Qunanbaiuly",
+   "https://kk.wikipedia.org/wiki/Абай_Құнанбайұлы"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.writers.0.about"
+  ],
+  "covers": "Born in the Chingiz hills in eastern Kazakhstan to a ruling family, Abai studied at a madrasa and a Russian school, read Pushkin, Lermontov and Western thinkers, and translated them into Kazakh.",
+  "says": "Born in the Chingiz hills; his family were heads of their clan; madrasa of Akhmet Riza and a Russian school in Semipalatinsk; read Pushkin, Lermontov, Goethe, Byron and translated them",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Abai_Qunanbaiuly",
+   "https://ru.wikipedia.org/wiki/Абай_Кунанбаев"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.writers.0.about"
+  ],
+  "covers": "His poems about nature, love and the needs of his people, and his \"Words of Edification\" (45 short prose reflections), set a new course for Kazakh writing.",
+  "says": "Reformer of Kazakh writing; about 170 poems; the Words number forty-five separate pieces",
+  "sources": [
+   "https://ru.wikipedia.org/wiki/Абай_Кунанбаев",
+   "https://kk.wikipedia.org/wiki/Абайдың_қара_сөздері"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.writers.0.about"
+  ],
+  "covers": "His songs are still sung.",
+  "says": "Composer; his \"Karanghy tunde\" became a folk song",
+  "sources": [
+   "https://ru.wikipedia.org/wiki/Абай_Кунанбаев"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.writers.0.about"
+  ],
+  "covers": "He is honoured with monuments and a university in Almaty, and 1995 was celebrated worldwide as his 150th anniversary.",
+  "says": "Street, square, theatre and schools named after him, Abai university in Almaty; UNESCO celebrated the 150th anniversary in 1995 as the Year of Abai",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Abai_Qunanbaiuly",
+   "https://en.wikipedia.org/wiki/Abai_Kazakh_National_Pedagogical_University"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.writers.0.works.0.title",
+   "people.writers.0.works.1.title"
+  ],
+  "says": "Poems; Qara sözder (Book of Words, \"Слова назидания\")",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Abai_Qunanbaiuly",
+   "https://ru.wikipedia.org/wiki/Абай_Кунанбаев"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.writers.1.name",
+   "people.writers.1.years"
+  ],
+  "says": "Mukhtar Auezov, 1897 - 1961",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Mukhtar_Auezov",
+   "https://kk.wikipedia.org/wiki/Мұхтар_Омарханұлы_Әуезов"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.writers.1.native.text",
+   "people.writers.1.native.latin"
+  ],
+  "says": "Мұхтар Әуезов, Mūhtar Äuezov",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Mukhtar_Auezov",
+   "https://kk.wikipedia.org/wiki/Мұхтар_Омарханұлы_Әуезов"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.writers.1.native.simpleEn",
+   "people.writers.1.native.simpleRu"
+  ],
+  "says": "IPA æwˈjezəf; Мухта́р Ауэ́зов",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Mukhtar_Auezov",
+   "https://ru.wikipedia.org/wiki/Ауэзов,_Мухтар_Омарханович"
+  ],
+  "opened": "2026-12-24",
+  "rule": "respelled in simple letters from the pronunciation given"
+ },
+ {
+  "paths": [
+   "people.writers.1.knownFor"
+  ],
+  "says": "Author of the epic novel The Path of Abai",
+  "sources": [
+   "https://ru.wikipedia.org/wiki/Путь_Абая_(роман)"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.writers.1.about"
+  ],
+  "covers": "Born in the Semey region, Auezov wrote the play Enlik-Kebek (1917) as a young man and went on to write stories, plays and scholarly works.",
+  "says": "Born in the Semipalatinsk (Semey) region; Enlik-Kebek written in 1917 as a student; stories, over twenty plays, studies of Kazakh literature",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Mukhtar_Auezov",
+   "https://ru.wikipedia.org/wiki/Ауэзов,_Мухтар_Омарханович"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.writers.1.about"
+  ],
+  "covers": "His great achievement is the epic novel about Abai, begun in the 1940s and known in English as Abai and The Path of Abai, which follows the poet’s life and paints a picture of Kazakh society in the 19th century.",
+  "says": "Novel-epic on Abai, written 1942-1956; Abai and The Path of Abai",
+  "sources": [
+   "https://ru.wikipedia.org/wiki/Путь_Абая_(роман)",
+   "https://en.wikipedia.org/wiki/Mukhtar_Auezov"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.writers.1.about"
+  ],
+  "covers": "It was translated into many languages.",
+  "says": "Published in Russian, German, French and other languages",
+  "sources": [
+   "https://ru.wikipedia.org/wiki/Путь_Абая_(роман)"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.writers.1.about"
+  ],
+  "covers": "He also taught at the university in Almaty.",
+  "says": "Taught at the Kazakh State University and the pedagogical institute in Alma-Ata",
+  "sources": [
+   "https://ru.wikipedia.org/wiki/Ауэзов,_Мухтар_Омарханович"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.writers.1.about"
+  ],
+  "covers": "The Kazakh Drama Theatre in Almaty bears his name.",
+  "says": "The Kazakh drama theatre in Almaty bears his name",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Mukhtar_Auezov"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.writers.1.works.0.title",
+   "people.writers.1.works.0.year"
+  ],
+  "says": "Enlik-Kebek, 1917",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Mukhtar_Auezov"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.writers.1.works.1.title"
+  ],
+  "says": "Abai / The Path of Abai",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Mukhtar_Auezov",
+   "https://ru.wikipedia.org/wiki/Путь_Абая_(роман)"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.writers.2.name",
+   "people.writers.2.years"
+  ],
+  "says": "Magzhan Zhumabayev, 25 June 1893 - 19 March 1938",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Magzhan_Zhumabayev",
+   "https://kk.wikipedia.org/wiki/Мағжан_Бекенұлы_Жұмабаев"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.writers.2.native.text",
+   "people.writers.2.native.latin"
+  ],
+  "says": "Мағжан Жұмабаев, Mağjan Jūmabaev",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Magzhan_Zhumabayev",
+   "https://kk.wikipedia.org/wiki/Мағжан_Бекенұлы_Жұмабаев"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.writers.2.native.simpleEn",
+   "people.writers.2.native.simpleRu"
+  ],
+  "says": "Магжа́н Жумаба́ев",
+  "sources": [
+   "https://ru.wikipedia.org/wiki/Жумабаев,_Магжан_Бекенович"
+  ],
+  "opened": "2026-12-24",
+  "rule": "Russian accents show the stressed syllable of each name; ending -ov/-ev unstressed"
+ },
+ {
+  "paths": [
+   "people.writers.2.knownFor"
+  ],
+  "says": "Poet, shot by the NKVD on 19 March 1938",
+  "sources": [
+   "https://ru.wikipedia.org/wiki/Жумабаев,_Магжан_Бекенович",
+   "https://kazpravda.kz/n/yarkaya-zvezda-po-imeni-magzhan/"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.writers.2.about"
+  ],
+  "covers": "Born in the north of Kazakhstan, Zhumabayev wrote lyrical poems about love, nature and the Kazakh land and homeland, and a book on teaching, and was linked to the Alash intellectuals.",
+  "says": "Born in today's North Kazakhstan Region; poems on love, his people and land; the book \"Pedagogy\" (1922); member of Alash",
+  "sources": [
+   "https://kk.wikipedia.org/wiki/Мағжан_Бекенұлы_Жұмабаев",
+   "https://kazpravda.kz/n/yarkaya-zvezda-po-imeni-magzhan/",
+   "https://www.nur.kz/family/school/1680651-magzan-zumabaev-biografia-tvorcestvo-poeta/"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.writers.2.about"
+  ],
+  "covers": "He was arrested in 1929 and again in 1937, accused of being a nationalist, and shot in 1938.",
+  "says": "Arrested in July 1929 with other Alash members, accused of nationalism and pan-Turkism, ten years; freed 1936; arrested again 30 December 1937; shot 19 March 1938",
+  "sources": [
+   "https://www.nur.kz/family/school/1680651-magzan-zumabaev-biografia-tvorcestvo-poeta/",
+   "https://kazpravda.kz/n/yarkaya-zvezda-po-imeni-magzhan/"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.writers.2.about"
+  ],
+  "covers": "His name was cleared after Stalin’s death and his poems were published again, and he is now counted among the greatest Kazakh poets.",
+  "says": "Rehabilitated on 8 July 1960; called a bright star of Kazakh literature; new editions of his works",
+  "sources": [
+   "https://kazpravda.kz/n/yarkaya-zvezda-po-imeni-magzhan/",
+   "https://www.nur.kz/family/school/1680651-magzan-zumabaev-biografia-tvorcestvo-poeta/",
+   "https://kk.wikipedia.org/wiki/Мағжан_Бекенұлы_Жұмабаев"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.writers.2.works.0.title"
+  ],
+  "says": "Poem Batyr Bayan",
+  "sources": [
+   "https://kazpravda.kz/n/yarkaya-zvezda-po-imeni-magzhan/"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.composers.0.name"
+  ],
+  "says": "Kurmangazy Sagyrbayuly (Sagyrbaev)",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Kurmangazy_Sagyrbaev"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.composers.0.years"
+  ],
+  "says": "Kurmangazy Sagyrbaev (1823–1889) in one list, 1818 in Russian Wikipedia, 1823–1896 in the English article",
+  "sources": [
+   "https://ru.wikipedia.org/wiki/Курмангазы_Сагырбайулы",
+   "https://en.wikipedia.org/wiki/Kui_(music)",
+   "https://en.wikipedia.org/wiki/Kurmangazy_Sagyrbaev"
+  ],
+  "opened": "2026-12-24",
+  "doubtful": "birth 1818 or 1823, death 1889 or 1896"
+ },
+ {
+  "paths": [
+   "people.composers.0.native.text",
+   "people.composers.0.native.latin"
+  ],
+  "says": "Құрманғазы Сағырбайұлы",
+  "sources": [
+   "https://kk.wikipedia.org/wiki/Құрманғазы_Сағырбайұлы",
+   "https://en.wikipedia.org/wiki/Kurmangazy_Sagyrbaev"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.composers.0.native.simpleEn",
+   "people.composers.0.native.simpleRu"
+  ],
+  "says": "Құрманғазы Сағырбайұлы; most words in Kazakh are stressed in the last syllable",
+  "sources": [
+   "https://kk.wikipedia.org/wiki/Құрманғазы_Сағырбайұлы",
+   "https://en.wikipedia.org/wiki/Kazakh_language"
+  ],
+  "opened": "2026-12-24",
+  "rule": "Kazakh words are stressed on the last syllable (en.wikipedia Kazakh_language, \"Stress\")"
+ },
+ {
+  "paths": [
+   "people.composers.0.knownFor"
+  ],
+  "says": "Dombra player and composer of kuis; 60 kuis survive",
+  "sources": [
+   "https://ru.wikipedia.org/wiki/Курмангазы_Сагырбайулы"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.composers.0.about"
+  ],
+  "covers": "Born in western Kazakhstan, Kurmangazy played the dombra, the two-stringed lute of the Kazakhs, and composed kuis, short instrumental pieces that tell a story or paint a picture.",
+  "says": "Born in the Bukey Horde, now West Kazakhstan Region; dombra player; kuis are instrumental pieces, many telling legends or events; Kazakh dombra like the old two-stringed instruments",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Kurmangazy_Sagyrbaev",
+   "https://ru.wikipedia.org/wiki/Кюй",
+   "https://ru.wikipedia.org/wiki/Домбра"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.composers.0.about"
+  ],
+  "covers": "His kuis such as Saryarqa, Adai, Kishkentai and Balbyraun are among the most famous.",
+  "says": "Kishkentai, Saryarqa, Adai, Balbyrauyn among his kuis; Saryarqa the peak of his work",
+  "sources": [
+   "https://kk.wikipedia.org/wiki/Құрманғазы_Сағырбайұлы",
+   "https://ru.wikipedia.org/wiki/Курмангазы_Сагырбайулы"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.composers.0.about"
+  ],
+  "covers": "He openly criticised the rich and was put in prison several times.",
+  "says": "Persecuted for open criticism of the rich; imprisoned several times",
+  "sources": [
+   "https://ru.wikipedia.org/wiki/Курмангазы_Сагырбайулы"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.composers.0.about"
+  ],
+  "covers": "The Kazakh folk orchestra and the conservatory in Almaty are named after him.",
+  "says": "Kurmangazy folk orchestra and Kurmangazy conservatory in Almaty",
+  "sources": [
+   "https://ru.wikipedia.org/wiki/Жубанов,_Ахмет_Куанович",
+   "https://en.wikipedia.org/wiki/Kazakh_National_Conservatory"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.composers.0.about"
+  ],
+  "covers": "His dates are given differently by different sources (1818-1889 here; 1823-1896 elsewhere).",
+  "says": "Born 1818 or 1823; died 1889 or 1896",
+  "sources": [
+   "https://ru.wikipedia.org/wiki/Курмангазы_Сагырбайулы",
+   "https://en.wikipedia.org/wiki/Kurmangazy_Sagyrbaev",
+   "https://en.wikipedia.org/wiki/Kui_(music)"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.composers.0.works.0.title",
+   "people.composers.0.works.1.title",
+   "people.composers.0.works.2.title",
+   "people.composers.0.works.3.title"
+  ],
+  "says": "Kuis «Сарыарқа», «Адай», «Кішкентай», «Балбырауын»",
+  "sources": [
+   "https://kk.wikipedia.org/wiki/Құрманғазы_Сағырбайұлы"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.composers.1.name",
+   "people.composers.1.years"
+  ],
+  "says": "Dina Nurpeisova, 1861 - 31 January 1955",
+  "sources": [
+   "https://kk.wikipedia.org/wiki/Дина_Кенжеқызы_Нұрпейісова",
+   "https://en.wikipedia.org/wiki/Dina_Nurpeisova"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.composers.1.native.text",
+   "people.composers.1.native.latin"
+  ],
+  "says": "Дина Нұрпейісова, Dina Nūrpeiısova",
+  "sources": [
+   "https://kk.wikipedia.org/wiki/Дина_Кенжеқызы_Нұрпейісова",
+   "https://en.wikipedia.org/wiki/Dina_Nurpeisova"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.composers.1.native.simpleEn",
+   "people.composers.1.native.simpleRu"
+  ],
+  "says": "Ди́на; Нурпеи́сова",
+  "sources": [
+   "https://ru.wiktionary.org/wiki/Дина",
+   "https://ru.wikipedia.org/wiki/Нурпеисов"
+  ],
+  "opened": "2026-12-24",
+  "rule": "Russian accents show the stressed syllable of each name; ending -ov/-ev unstressed"
+ },
+ {
+  "paths": [
+   "people.composers.1.knownFor"
+  ],
+  "says": "Composer and noted dombra player",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Dina_Nurpeisova"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.composers.1.about"
+  ],
+  "covers": "Born in western Kazakhstan, Nurpeisova became one of the most admired dombra players and kui composers of her time.",
+  "says": "From the Uralsk area in western Kazakhstan; first place at the republic's contest of 1937, People's Artist 1944",
+  "sources": [
+   "https://ru.wikipedia.org/wiki/Дина_Нурпеисова",
+   "https://en.wikipedia.org/wiki/Dina_Nurpeisova"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.composers.1.about"
+  ],
+  "covers": "Playing the dombra was then seen as a man’s occupation, but Kurmangazy himself taught her from the age of nine.",
+  "says": "Dombra playing was a man's occupation then; Kurmangazy trained her from the age of nine",
+  "sources": [
+   "https://kazpravda.kz/n/poka-poet-ee-dombra/",
+   "https://ru.wikipedia.org/wiki/Дина_Нурпеисова"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.composers.1.about"
+  ],
+  "covers": "Her kuis join his school with the lyrical style of another master, Dauletkerey, and entered the repertoire of the state folk orchestra.",
+  "says": "Joined the traditions of the Kurmangazy school and the lyrical expressiveness of Dauletkerey; works in the repertoire of the Kurmangazy state orchestra",
+  "sources": [
+   "https://qazaqculture.com/en/cultural-objects/eb95c6fb-268e-4860-bd2b-e78df8510b4b"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.composers.2.name",
+   "people.composers.2.years"
+  ],
+  "says": "Akhmet Zhubanov, 1906 - 1968",
+  "sources": [
+   "https://kk.wikipedia.org/wiki/Ахмет_Қуанұлы_Жұбанов"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.composers.2.native.text",
+   "people.composers.2.native.latin"
+  ],
+  "says": "Ахмет Жұбанов, Ahmet Jūbanov",
+  "sources": [
+   "https://kk.wikipedia.org/wiki/Ахмет_Қуанұлы_Жұбанов"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.composers.2.native.simpleEn",
+   "people.composers.2.native.simpleRu"
+  ],
+  "says": "Ахме́т Жуба́нов",
+  "sources": [
+   "https://ru.wikipedia.org/wiki/Жубанов,_Ахмет_Куанович"
+  ],
+  "opened": "2026-12-24",
+  "rule": "Russian accents show the stressed syllable of each name; ending -ov/-ev unstressed"
+ },
+ {
+  "paths": [
+   "people.composers.2.knownFor"
+  ],
+  "says": "On his initiative a dombra ensemble became the Kazakh state folk orchestra named after Kurmangazy",
+  "sources": [
+   "https://ru.wikipedia.org/wiki/Жубанов,_Ахмет_Куанович"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.composers.2.about"
+  ],
+  "covers": "Born in what is now the Aktobe region, Zhubanov studied in Leningrad and worked in Alma-Ata from 1933.",
+  "says": "Born in Kosuaktam, now Mugalzhar district, Aktobe Region; studied in Leningrad from 1928; called to Alma-Ata in 1933",
+  "sources": [
+   "https://ru.wikipedia.org/wiki/Жубанов,_Ахмет_Куанович"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.composers.2.about"
+  ],
+  "covers": "He founded and led the Kurmangazy orchestra of folk instruments and wrote the opera Abai (1944, with Latif Khamidi), the first Kazakh opera by Kazakh composers.",
+  "says": "Kurmangazy orchestra of 1934; opera Abai (1944) with Latif Khamidi, the first Kazakh opera written by Kazakh composers",
+  "sources": [
+   "https://ru.wikipedia.org/wiki/Жубанов,_Ахмет_Куанович",
+   "https://kazpravda.kz/n/ahmet-zhubanov-kanony-i-novyy-vzglyad/"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.composers.2.about"
+  ],
+  "covers": "He also wrote Strings of Centuries (1958), a study of traditional Kazakh music.",
+  "says": "Monograph \"Струны столетий\" (1958) on traditional Kazakh music",
+  "sources": [
+   "https://kazpravda.kz/n/ahmet-zhubanov-kanony-i-novyy-vzglyad/"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.composers.2.works.0.title",
+   "people.composers.2.works.0.year"
+  ],
+  "says": "Opera Abai, first given on 24 December 1944, with Latif Khamidi",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Abai_(opera)",
+   "https://ru.wikipedia.org/wiki/Жубанов,_Ахмет_Куанович"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.historical.0.name",
+   "people.historical.0.years"
+  ],
+  "says": "Abylai (Ablai) Khan, 1711 - 1781",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Ablai_Khan",
+   "https://kk.wikipedia.org/wiki/Абылай_хан"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.historical.0.native.text",
+   "people.historical.0.native.latin"
+  ],
+  "says": "Абылай хан, Abylai han",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Ablai_Khan",
+   "https://kk.wikipedia.org/wiki/Абылай_хан"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.historical.0.native.simpleEn",
+   "people.historical.0.native.simpleRu"
+  ],
+  "says": "Абылай хан; most words in Kazakh are stressed in the last syllable",
+  "sources": [
+   "https://kk.wikipedia.org/wiki/Абылай_хан",
+   "https://en.wikipedia.org/wiki/Kazakh_language"
+  ],
+  "opened": "2026-12-24",
+  "rule": "Kazakh words are stressed on the last syllable (en.wikipedia Kazakh_language, \"Stress\")"
+ },
+ {
+  "paths": [
+   "people.historical.0.knownFor"
+  ],
+  "covers": "Khan who led the Kazakhs against the Dzungars and sought to unite them",
+  "says": "Led the Kazakh struggle against the Dzungars and sought to unite the Kazakh tribes in one state",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Ablai_Khan"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.historical.0.about"
+  ],
+  "covers": "Born Abilmansur, he first made his name fighting the Dzungars, a Mongol people who attacked the Kazakhs in the 1720s-1750s, and then was the leading ruler of the Middle Jüz, becoming its khan in 1771.",
+  "says": "Real name Abilmansur; fought the Dzungars from the age of fifteen; ruler of the Middle Juz; elected khan in 1771",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Ablai_Khan",
+   "https://ru.wikipedia.org/wiki/Абылай-хан"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.historical.0.about"
+  ],
+  "covers": "He balanced between Russia, whose overlordship he accepted, and the Qing empire of China, which counted him as a vassal, and worked to unite the three Kazakh jüz.",
+  "says": "Among the first to recognise the suzerainty of the Russian Empire voluntarily; the Qing court classified him among the emperor's vassals; sought to unite the Kazakh tribes",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Ablai_Khan"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.historical.0.about"
+  ],
+  "covers": "He is a national hero, with monuments, an avenue in Almaty and his image on banknotes.",
+  "says": "Monuments in Almaty, Kokshetau and Petropavl; Abylai Khan avenue in Almaty; 100-tenge note of 1993",
+  "sources": [
+   "https://ru.wikipedia.org/wiki/Абылай-хан",
+   "https://en.wikipedia.org/wiki/Ablai_Khan"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.historical.1.name",
+   "people.historical.1.years"
+  ],
+  "says": "Chokan Valikhanov (Shoqan Walikhanov), 1835 - 10 April 1865",
+  "sources": [
+   "https://kk.wikipedia.org/wiki/Шоқан_Шыңғысұлы_Уәлиханов",
+   "https://ru.wikipedia.org/wiki/Валиханов,_Чокан_Чингисович"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.historical.1.native.text",
+   "people.historical.1.native.latin"
+  ],
+  "says": "Шоқан Уәлиханов, Şoqan Uälihanov",
+  "sources": [
+   "https://kk.wikipedia.org/wiki/Шоқан_Шыңғысұлы_Уәлиханов",
+   "https://ru.wikipedia.org/wiki/Валиханов,_Чокан_Чингисович"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.historical.1.native.simpleEn",
+   "people.historical.1.native.simpleRu"
+  ],
+  "says": "Чока́н Валиха́нов",
+  "sources": [
+   "https://ru.wikipedia.org/wiki/Валиханов,_Чокан_Чингисович"
+  ],
+  "opened": "2026-12-24",
+  "rule": "Russian accents show the stressed syllable of each name; ending -ov/-ev unstressed"
+ },
+ {
+  "paths": [
+   "people.historical.1.knownFor"
+  ],
+  "says": "Kazakh scholar, historian, ethnographer and traveller",
+  "sources": [
+   "https://ru.wikipedia.org/wiki/Валиханов,_Чокан_Чингисович"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.historical.1.about"
+  ],
+  "covers": "A great-grandson of Abylai Khan, born in northern Kazakhstan, Valikhanov studied in Omsk and served as a Russian army officer.",
+  "says": "Great-grandson of Abylai Khan; born in today's Kostanay Region; Siberian Cadet Corps in Omsk; Russian officer",
+  "sources": [
+   "https://ru.wikipedia.org/wiki/Валиханов,_Чокан_Чингисович"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.historical.1.about"
+  ],
+  "covers": "He travelled in disguise to Kashgar in 1858-59 and also explored the Issyk-Kul area, writing the first scholarly descriptions of the peoples, history and customs of the region and recording parts of the Kyrgyz epic Manas.",
+  "says": "Kashgar with a caravan, October 1858 to April 1859, in disguise; Issyk-Kul 1856; first to write down parts of Manas",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Shoqan_Walikhanov",
+   "https://ru.wikipedia.org/wiki/Валиханов,_Чокан_Чингисович"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.historical.1.about"
+  ],
+  "covers": "He was a friend of Dostoevsky.",
+  "says": "Friendship with Dostoevsky",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Shoqan_Walikhanov",
+   "https://ru.wikipedia.org/wiki/Валиханов,_Чокан_Чингисович"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.historical.1.about"
+  ],
+  "covers": "He died of tuberculosis at about 29.",
+  "says": "Tuberculosis; died in 1865 aged 29",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Shoqan_Walikhanov",
+   "https://ru.wikipedia.org/wiki/Валиханов,_Чокан_Чингисович"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.historical.1.works.0.title",
+   "people.historical.1.works.0.year"
+  ],
+  "says": "Sketches of Dzungaria («Очерки Джунгарии»), 1861",
+  "sources": [
+   "https://ru.wikipedia.org/wiki/Валиханов,_Чокан_Чингисович"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.historical.2.name"
+  ],
+  "says": "Alikhan Bukeikhanov (Bokeikhanov)",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Alikhan_Bukeikhanov"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.historical.2.years"
+  ],
+  "says": "Born 5 March 1866 (1870 in other sources), died 27 September 1937",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Alikhan_Bukeikhanov",
+   "https://ru.wikipedia.org/wiki/Букейханов,_Алихан_Нурмухамедович"
+  ],
+  "opened": "2026-12-24",
+  "doubtful": "birth year 1866 or 1870"
+ },
+ {
+  "paths": [
+   "people.historical.2.native.text",
+   "people.historical.2.native.latin"
+  ],
+  "says": "Әлихан Бөкейхан, Älihan Bökeihan",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Alikhan_Bukeikhanov"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.historical.2.native.simpleEn",
+   "people.historical.2.native.simpleRu"
+  ],
+  "says": "Алиха́н Букейха́нов; IPA æləj'χɑn … bøkej'χɑn",
+  "sources": [
+   "https://ru.wikipedia.org/wiki/Букейханов,_Алихан_Нурмухамедович"
+  ],
+  "opened": "2026-12-24",
+  "rule": "respelled in simple letters from the pronunciation given"
+ },
+ {
+  "paths": [
+   "people.historical.2.knownFor"
+  ],
+  "says": "Headed the Alash autonomy, December 1917 to 1920",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Alash_Autonomy",
+   "https://en.wikipedia.org/wiki/Alikhan_Bukeikhanov"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.historical.2.about"
+  ],
+  "covers": "Born in the Karkaralinsk steppe, Bokeikhanov studied forestry in Saint Petersburg, became a member of the Russian Duma and led the Kazakh intellectuals.",
+  "says": "Born in Karkaraly uyezd; St Petersburg Forestry Institute, 1894; member of the State Duma in 1906",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Alikhan_Bukeikhanov",
+   "https://ru.wikipedia.org/wiki/Букейханов,_Алихан_Нурмухамедович"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.historical.2.about"
+  ],
+  "covers": "In December 1917 he headed the Alash party and the Alash Orda, a Kazakh autonomous government that existed until the Bolsheviks ended it in 1920.",
+  "says": "Led the Alash party and the Alash Orda government from 13 December 1917; ended by the Bolsheviks in 1920",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Alikhan_Bukeikhanov",
+   "https://en.wikipedia.org/wiki/Alash_Autonomy"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.historical.2.about"
+  ],
+  "covers": "He was arrested in 1937, convicted of belonging to a \"terrorist organisation\" and shot the same day.",
+  "says": "Convicted on 27 September 1937 of belonging to a \"terrorist organisation\" and shot the same day",
+  "sources": [
+   "https://ru.wikipedia.org/wiki/Букейханов,_Алихан_Нурмухамедович"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.historical.2.about"
+  ],
+  "covers": "The verdict was annulled in 1989.",
+  "says": "On 16 May 1989 the Supreme Court of the USSR declared the conviction unfounded",
+  "sources": [
+   "https://ru.wikipedia.org/wiki/Букейханов,_Алихан_Нурмухамедович"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.directors.0.name",
+   "people.directors.0.years"
+  ],
+  "says": "Shaken Aimanov, 15 February 1914 - 23 December 1970",
+  "sources": [
+   "https://kk.wikipedia.org/wiki/Шәкен_Кенжетайұлы_Айманов",
+   "https://en.wikipedia.org/wiki/Shaken_Aimanov"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.directors.0.native.text",
+   "people.directors.0.native.latin"
+  ],
+  "says": "Шәкен Айманов, Şäken Aimanov",
+  "sources": [
+   "https://kk.wikipedia.org/wiki/Шәкен_Кенжетайұлы_Айманов",
+   "https://en.wikipedia.org/wiki/Shaken_Aimanov"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.directors.0.native.simpleEn",
+   "people.directors.0.native.simpleRu"
+  ],
+  "says": "Шаке́н Айма́нов",
+  "sources": [
+   "https://ru.wikipedia.org/wiki/Айманов,_Шакен_Кенжетаевич"
+  ],
+  "opened": "2026-12-24",
+  "rule": "Russian accents show the stressed syllable of each name; ending -ov/-ev unstressed"
+ },
+ {
+  "paths": [
+   "people.directors.0.knownFor"
+  ],
+  "says": "Considered the father of Kazakh cinematography",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Shaken_Aimanov"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.directors.0.about"
+  ],
+  "covers": "An actor and director born in the Pavlodar region, Aimanov is considered the father of Kazakh cinema.",
+  "says": "Actor and director born in Bayanaul, Pavlodar Region; considered the father of Kazakh cinematography",
+  "sources": [
+   "https://kk.wikipedia.org/wiki/Шәкен_Кенжетайұлы_Айманов",
+   "https://en.wikipedia.org/wiki/Shaken_Aimanov"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.directors.0.about"
+  ],
+  "covers": "He left the theatre for film in 1953 and worked at the Kazakhfilm studio, which now bears his name.",
+  "says": "Left the theatre in 1953; Kazakhfilm director from 1954; the studio has carried his name since 1984",
+  "sources": [
+   "https://ru.wikipedia.org/wiki/Айманов,_Шакен_Кенжетаевич",
+   "https://en.wikipedia.org/wiki/Kazakhfilm"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.directors.0.about"
+  ],
+  "covers": "He directed eleven films between 1954 and 1970 (his comedy Our Dear Doctor, and Land of the Fathers of 1966 among them), and also played in many.",
+  "says": "Directed eleven films between 1954 and 1970, with Our Dear Doctor (1957) and Land of the Fathers (1966); acted in many",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Shaken_Aimanov",
+   "https://ru.wikipedia.org/wiki/Айманов,_Шакен_Кенжетаевич"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.directors.0.about"
+  ],
+  "covers": "He died in 1970, hit by a car in Moscow.",
+  "says": "Hit by a car in Moscow on 23 December 1970",
+  "sources": [
+   "https://ru.wikipedia.org/wiki/Айманов,_Шакен_Кенжетаевич"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.directors.0.works.0.title"
+  ],
+  "says": "Our Dear Doctor («Наш милый доктор»)",
+  "sources": [
+   "https://ru.wikipedia.org/wiki/Айманов,_Шакен_Кенжетаевич"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.directors.0.works.1.title",
+   "people.directors.0.works.1.year"
+  ],
+  "says": "Land of the Fathers («Земля отцов»), 1966",
+  "sources": [
+   "https://ru.wikipedia.org/wiki/Айманов,_Шакен_Кенжетаевич",
+   "https://ru.wikipedia.org/wiki/Земля_отцов"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.directors.1.name",
+   "people.directors.1.years"
+  ],
+  "says": "Darezhan Omirbaev, born 15 March 1958",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Darezhan_Omirbaev",
+   "https://ru.wikipedia.org/wiki/Омирбаев,_Дарежан_Каражанович"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.directors.1.native.text",
+   "people.directors.1.native.latin"
+  ],
+  "says": "Дәрежан Өмірбаев (Дарежан Омiрбаев)",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Darezhan_Omirbaev",
+   "https://ru.wikipedia.org/wiki/Омирбаев,_Дарежан_Каражанович"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.directors.1.native.simpleEn",
+   "people.directors.1.native.simpleRu"
+  ],
+  "says": "Дарежа́н Омирба́ев",
+  "sources": [
+   "https://ru.wikipedia.org/wiki/Омирбаев,_Дарежан_Каражанович"
+  ],
+  "opened": "2026-12-24",
+  "rule": "Russian accents show the stressed syllable of each name; ending -ov/-ev unstressed"
+ },
+ {
+  "paths": [
+   "people.directors.1.knownFor"
+  ],
+  "says": "Film director; Killer won the Prize Un Certain Regard at Cannes in 1998",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Darezhan_Omirbaev"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.directors.1.about"
+  ],
+  "covers": "Omirbayev studied at the film school in Moscow.",
+  "says": "VGIK in Moscow, 1987",
+  "sources": [
+   "https://ru.wikipedia.org/wiki/Омирбаев,_Дарежан_Каражанович"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.directors.1.about"
+  ],
+  "covers": "Kardiogramma (1995) won prizes at Venice and Nantes, and Killer (1998) won the main prize of the Un Certain Regard section at Cannes.",
+  "says": "Kardiogramma: UNESCO prize at Venice and jury prize at Nantes, 1995; Killer: best film of Un Certain Regard, Cannes 1998",
+  "sources": [
+   "https://ru.wikipedia.org/wiki/Омирбаев,_Дарежан_Каражанович",
+   "https://en.wikipedia.org/wiki/Darezhan_Omirbaev"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.directors.1.about"
+  ],
+  "covers": "The Road (2001) and Student (2012, after Dostoevsky’s Crime and Punishment) were shown in the same section.",
+  "says": "The Road shown in Un Certain Regard in 2001; Student, based on Crime and Punishment, in 2012",
+  "sources": [
+   "https://en.wikipedia.org/wiki/The_Road_(2001_film)",
+   "https://en.wikipedia.org/wiki/Student_(film)"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.directors.1.works.0.title",
+   "people.directors.1.works.0.year",
+   "people.directors.1.works.1.title",
+   "people.directors.1.works.1.year",
+   "people.directors.1.works.2.title",
+   "people.directors.1.works.2.year",
+   "people.directors.1.works.3.title",
+   "people.directors.1.works.3.year"
+  ],
+  "says": "Cardiogram (1995), Killer (1998), The Road / Jol (2001), Student (2012)",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Darezhan_Omirbaev",
+   "https://en.wikipedia.org/wiki/The_Road_(2001_film)"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.directors.2.name",
+   "people.directors.2.years"
+  ],
+  "says": "Sergey Dvortsevoy, born 18 August 1962",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Sergey_Dvortsevoy",
+   "https://ru.wikipedia.org/wiki/Дворцевой,_Сергей_Владимирович"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.directors.2.native.text",
+   "people.directors.2.native.latin"
+  ],
+  "says": "Сергей Дворцевой, Sergey Dvortsevoy",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Sergey_Dvortsevoy",
+   "https://ru.wikipedia.org/wiki/Дворцевой,_Сергей_Владимирович"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.directors.2.native.simpleEn",
+   "people.directors.2.native.simpleRu"
+  ],
+  "says": "Серге́й Дворцево́й",
+  "sources": [
+   "https://ru.wikipedia.org/wiki/Дворцевой,_Сергей_Владимирович"
+  ],
+  "opened": "2026-12-24",
+  "rule": "Russian accents show the stressed syllable of each name; ending -ov/-ev unstressed"
+ },
+ {
+  "paths": [
+   "people.directors.2.knownFor"
+  ],
+  "says": "Director of documentary and feature films; Tulpan is set on the Kazakh steppe",
+  "sources": [
+   "https://ru.wikipedia.org/wiki/Дворцевой,_Сергей_Владимирович",
+   "https://en.wikipedia.org/wiki/Tulpan"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.directors.2.about"
+  ],
+  "covers": "Born in Shymkent, Dvortsevoy first made documentaries such as Bread Day (1998) and Highway (1999).",
+  "says": "Born in Chimkent (Shymkent); documentaries Bread Day (1998) and Highway (1999)",
+  "sources": [
+   "https://ru.wikipedia.org/wiki/Дворцевой,_Сергей_Владимирович",
+   "https://en.wikipedia.org/wiki/Sergey_Dvortsevoy"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.directors.2.about"
+  ],
+  "covers": "His first feature, Tulpan (2008), about a young sailor who comes home to herd sheep on the steppe, won the main prize of the Un Certain Regard section at Cannes.",
+  "says": "Tulpan (2008): a discharged Russian Navy sailor on the steppe who dreams of being a herdsman; Prix Un Certain Regard at Cannes",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Tulpan"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.directors.2.about"
+  ],
+  "covers": "His second, Ayka (2018), about a migrant woman in Moscow, won the best actress prize at Cannes for Samal Yeslyamova.",
+  "says": "Ayka (2018): a young Kyrgyz woman in Moscow; best actress at Cannes for Samal Yeslyamova",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Ayka"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.directors.2.works.0.title",
+   "people.directors.2.works.0.year"
+  ],
+  "says": "Bread Day (1998)",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Sergey_Dvortsevoy"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.directors.2.works.1.title",
+   "people.directors.2.works.1.year"
+  ],
+  "says": "Tulpan (2008)",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Tulpan"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.directors.2.works.2.title",
+   "people.directors.2.works.2.year"
+  ],
+  "says": "Ayka (2018)",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Ayka"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.0.name"
+  ],
+  "says": "Mausoleum of Khoja Ahmed Yasawi",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Mausoleum_of_Khoja_Ahmed_Yasawi"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.0.native.text",
+   "wonders.0.native.latin"
+  ],
+  "says": "Қожа Ахмет Яссауи кесенесі, Qoja Ahmet İassaui kesenesı",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Mausoleum_of_Khoja_Ahmed_Yasawi"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.0.native.simpleEn",
+   "wonders.0.native.simpleRu"
+  ],
+  "says": "Қожа Ахмет Яссауи кесенесі, Qoja Ahmet İassaui kesenesı; most words in Kazakh are stressed in the last syllable",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Mausoleum_of_Khoja_Ahmed_Yasawi",
+   "https://en.wikipedia.org/wiki/Kazakh_language"
+  ],
+  "opened": "2026-12-24",
+  "rule": "Kazakh words are stressed on the last syllable (en.wikipedia Kazakh_language, \"Stress\")"
+ },
+ {
+  "paths": [
+   "wonders.0.lat",
+   "wonders.0.lon"
+  ],
+  "says": "43.29764, 68.27104",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q46069"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.0.location"
+  ],
+  "says": "In the city of Turkestan, southern Kazakhstan",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Mausoleum_of_Khoja_Ahmed_Yasawi"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.0.about"
+  ],
+  "covers": "A huge brick mausoleum over the grave of Khoja Ahmed Yasawi, a 12th-century Sufi poet and teacher who helped spread Islam among the Turkic nomads.",
+  "says": "Yasawi, 12th-century Turkic poet and Sufi, with a key part in the spread of Islam among the Turks of Central Asia; mausoleum built over his grave",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Mausoleum_of_Khoja_Ahmed_Yasawi",
+   "https://ru.wikipedia.org/wiki/Ахмед_Ясави"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.0.about"
+  ],
+  "covers": "Timur ordered it built in 1389, and work stopped when he died in 1405, so it was never finished, as the great entrance portal shows.",
+  "says": "Commissioned by Timur in 1389; stopped at his death in 1405; unfinished especially at the entrance portal",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Mausoleum_of_Khoja_Ahmed_Yasawi"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.0.about"
+  ],
+  "covers": "Glazed tiles in geometric patterns cover the outer walls.",
+  "says": "Exterior walls covered in glazed tiles with geometric patterns",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Mausoleum_of_Khoja_Ahmed_Yasawi"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.0.about"
+  ],
+  "covers": "It was the first site in Kazakhstan on the UNESCO World Heritage List, and it is still a place of pilgrimage.",
+  "says": "First World Heritage site in Kazakhstan (2003); still draws pilgrims",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_World_Heritage_Sites_in_Kazakhstan",
+   "https://en.wikipedia.org/wiki/Mausoleum_of_Khoja_Ahmed_Yasawi"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.0.built",
+   "wonders.0.builtBy",
+   "wonders.0.keyFact"
+  ],
+  "says": "Begun 1389 by order of Timur, left unfinished when he died in 1405",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Mausoleum_of_Khoja_Ahmed_Yasawi"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.0.unesco.listed",
+   "wonders.0.unesco.year"
+  ],
+  "says": "Inscribed 2003",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_World_Heritage_Sites_in_Kazakhstan"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.1.name"
+  ],
+  "says": "Charyn Canyon",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Charyn_Canyon"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.1.native.text",
+   "wonders.1.native.latin"
+  ],
+  "says": "Шарын шатқалы, Sharyn shatqaly",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Charyn_Canyon",
+   "https://kk.wikipedia.org/wiki/Шарын_шатқалы"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.1.native.simpleEn",
+   "wonders.1.native.simpleRu"
+  ],
+  "says": "Шарын шатқалы, Sharyn shatqaly; most words in Kazakh are stressed in the last syllable",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Charyn_Canyon",
+   "https://kk.wikipedia.org/wiki/Шарын_шатқалы",
+   "https://en.wikipedia.org/wiki/Kazakh_language"
+  ],
+  "opened": "2026-12-24",
+  "rule": "Kazakh words are stressed on the last syllable (en.wikipedia Kazakh_language, \"Stress\")"
+ },
+ {
+  "paths": [
+   "wonders.1.lat",
+   "wonders.1.lon"
+  ],
+  "says": "43.3619, 79.0906",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q2231598"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.1.location"
+  ],
+  "covers": "in Charyn National Park, about 200 km east of Almaty",
+  "says": "About 200 km east of Almaty, in the national park",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Charyn_Canyon"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.1.about"
+  ],
+  "covers": "A canyon cut by the Charyn River through red and orange sandstone, with walls up to about 300 m high.",
+  "says": "Canyon on the Charyn River in red sandstone; walls 150-300 m high",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Charyn_Canyon",
+   "https://ru.wikipedia.org/wiki/Чарынский_каньон"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.1.about"
+  ],
+  "covers": "Its best-known stretch, the Valley of Castles, has towers, arches and ridges shaped by wind, water and frost, which look like ruined fortresses, particularly at sunset.",
+  "says": "Valley of Castles, the most popular part, with odd rock forms shaped by water and wind",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Charyn_Canyon",
+   "https://ru.wikipedia.org/wiki/Чарынский_каньон"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.1.about"
+  ],
+  "covers": "Parts are said to be around 12 million years old.",
+  "says": "The canyon is formed of sedimentary rocks about 12 million years old",
+  "sources": [
+   "https://ru.wikipedia.org/wiki/Чарынский_каньон"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.1.about"
+  ],
+  "covers": "A grove of relict ash trees grows along the river at the bottom.",
+  "says": "Relict grove of Sogdian ash",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Charyn_Canyon",
+   "https://ru.wikipedia.org/wiki/Чарынский_каньон"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.1.keyFact"
+  ],
+  "says": "Walls 150-300 m high",
+  "sources": [
+   "https://ru.wikipedia.org/wiki/Чарынский_каньон"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.2.name"
+  ],
+  "says": "Kolsay lakes; Lake Kaindy",
+  "sources": [
+   "https://ru.wikipedia.org/wiki/Кольсайские_озёра",
+   "https://en.wikipedia.org/wiki/Lake_Kaindy"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.2.native.text",
+   "wonders.2.native.latin"
+  ],
+  "says": "Көлсай көлдері; Қайыңды",
+  "sources": [
+   "https://kk.wikipedia.org/wiki/Көлсай_көлдері",
+   "https://kk.wikipedia.org/wiki/Қайыңды_(көл)"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.2.native.simpleEn",
+   "wonders.2.native.simpleRu"
+  ],
+  "says": "Көлсай көлдері; Қайыңды; most words in Kazakh are stressed in the last syllable",
+  "sources": [
+   "https://kk.wikipedia.org/wiki/Көлсай_көлдері",
+   "https://kk.wikipedia.org/wiki/Қайыңды_(көл)",
+   "https://en.wikipedia.org/wiki/Kazakh_language"
+  ],
+  "opened": "2026-12-24",
+  "rule": "Kazakh words are stressed on the last syllable (en.wikipedia Kazakh_language, \"Stress\")"
+ },
+ {
+  "paths": [
+   "wonders.2.lat",
+   "wonders.2.lon"
+  ],
+  "says": "Kolsay: 42.9525, 78.31",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q4228941"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.2.location"
+  ],
+  "covers": "in the Kungey Alatau mountains, south-eastern Kazakhstan, near the Kyrgyz border",
+  "says": "In the Kungey Alatau, south-east Kazakhstan, 10 km from the Kyrgyz border",
+  "sources": [
+   "https://ru.wikipedia.org/wiki/Кольсайские_озёра",
+   "https://kk.wikipedia.org/wiki/Көлсай_көлдері"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.2.about"
+  ],
+  "covers": "Three mountain lakes, at about 1,800, 2,250 and 2,850 m, in a spruce-forested valley of the Tien Shan, called the \"pearls of the northern Tien Shan\".",
+  "says": "Three lakes at 1,818, 2,252 and 2,850 m among Tien Shan spruce, called the pearl of the northern Tien Shan",
+  "sources": [
+   "https://ru.wikipedia.org/wiki/Кольсайские_озёра"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.2.about"
+  ],
+  "covers": "Nearby is Lake Kaindy, formed in 1911 when an earthquake sent a landslide across a river valley: the dead trunks of the spruce trees that were drowned still stand upright in its cold, blue-green water.",
+  "says": "Formed by a landslide after the 1911 earthquake; trunks of drowned Schrenk's spruce stand in cold bluish-green water",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Lake_Kaindy"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.2.keyFact"
+  ],
+  "says": "Landslide triggered by the 1911 Kebin earthquake",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Lake_Kaindy"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.3.name"
+  ],
+  "says": "Baikonur Cosmodrome",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Baikonur_Cosmodrome"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.3.native.text",
+   "wonders.3.native.latin"
+  ],
+  "says": "Байқоңыр, Baiqoñyr",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Baikonur"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.3.native.simpleEn",
+   "wonders.3.native.simpleRu"
+  ],
+  "says": "IPA bɑjqoˈŋɤr / b̥ɑjqʰoŋʊ́r",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Baikonur_Cosmodrome",
+   "https://en.wikipedia.org/wiki/Baikonur"
+  ],
+  "opened": "2026-12-24",
+  "rule": "respelled in simple letters from the pronunciation given"
+ },
+ {
+  "paths": [
+   "wonders.3.lat",
+   "wonders.3.lon"
+  ],
+  "says": "45.9648, 63.3051",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q177477"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.3.location"
+  ],
+  "covers": "in the desert of central-southern Kazakhstan, near the town of Baikonur and the Syr Darya",
+  "says": "In the desert steppe of southern Kazakhstan, near the city of Baikonur on the Syr Darya",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Baikonur",
+   "https://ru.wikipedia.org/wiki/Байконур"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.3.about"
+  ],
+  "covers": "The first place from which a satellite and a person were launched into space, and by some accounts the largest space launch site still working.",
+  "says": "First man-made satellite and first crewed flight left from here; the largest working cosmodrome",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Baikonur_Cosmodrome",
+   "https://ru.wikipedia.org/wiki/Байконур"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.3.about"
+  ],
+  "covers": "Built from 1955, it launched the first satellite, Sputnik, in 1957 and the first person in space, Yuri Gagarin, on 12 April 1961, and all Russian crewed flights still leave from here.",
+  "says": "Founded 1955; Sputnik 1 on 4 October 1957; Gagarin on 12 April 1961; all Russian crewed spaceflights are launched from Baikonur",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Baikonur_Cosmodrome"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.3.about"
+  ],
+  "covers": "It is not in Russia: after 1991 Kazakhstan leased it to Russia, and the lease, about $115 million a year, runs until 2050.",
+  "says": "Leased to Russia since 1994, 115 million dollars a year, extended until 2050",
+  "sources": [
+   "https://ru.wikipedia.org/wiki/Байконур",
+   "https://en.wikipedia.org/wiki/Baikonur_Cosmodrome"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.3.about"
+  ],
+  "covers": "The town of Baikonur is governed by Russia under the lease.",
+  "says": "City leased and administered by the Russian Federation until 2050",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Baikonur"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.3.built",
+   "wonders.3.builtBy"
+  ],
+  "says": "Built by the Soviet Union, founded in 1955",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Baikonur_Cosmodrome"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.3.keyFact"
+  ],
+  "says": "Yuri Gagarin on 12 April 1961",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Baikonur_Cosmodrome"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.4.name"
+  ],
+  "says": "Altyn-Emel National Park; Singing Dune",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Altyn-Emel_National_Park",
+   "https://ru.wikipedia.org/wiki/Поющий_бархан"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.4.native.text",
+   "wonders.4.native.latin"
+  ],
+  "says": "Алтынемел, Altynemel",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Altyn-Emel_National_Park",
+   "https://kk.wikipedia.org/wiki/Алтынемел_ұлттық_паркі"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.4.native.simpleEn",
+   "wonders.4.native.simpleRu"
+  ],
+  "says": "Алтынемел, Altynemel; most words in Kazakh are stressed in the last syllable",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Altyn-Emel_National_Park",
+   "https://kk.wikipedia.org/wiki/Алтынемел_ұлттық_паркі",
+   "https://en.wikipedia.org/wiki/Kazakh_language"
+  ],
+  "opened": "2026-12-24",
+  "rule": "Kazakh words are stressed on the last syllable (en.wikipedia Kazakh_language, \"Stress\")"
+ },
+ {
+  "paths": [
+   "wonders.4.lat",
+   "wonders.4.lon"
+  ],
+  "says": "43.8671, 78.5669",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q38183814"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.4.location"
+  ],
+  "says": "Jetisu Region",
+  "sources": [
+   "https://ru.wikipedia.org/wiki/Алтын-Эмель_(национальный_парк)"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.4.about"
+  ],
+  "covers": "A huge national park of steppe, desert and mountains between the Ili River and the Altyn-Emel range, part of the Dzungarian Alatau.",
+  "says": "Between the Ili River and the Altyn-Emel range, spurs of the Dzungarian Alatau; desert, steppe, mountains",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Altyn-Emel_National_Park",
+   "https://ru.wikipedia.org/wiki/Алтын-Эмель_(национальный_парк)"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.4.about"
+  ],
+  "covers": "Its most famous feature is the Singing Dune, a sand ridge about 150 m high and 3 km long, that in dry weather gives off a deep humming sound when the sand slides.",
+  "says": "Singing Dune up to 3 km long and 150 m high; in dry weather the sand makes an organ-like sound",
+  "sources": [
+   "https://ru.wikipedia.org/wiki/Поющий_бархан"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.4.about"
+  ],
+  "covers": "The park also has the colourful Aktau hills, the Iron Age burial mounds of Besshatyr and herds of kulan (wild asses) and goitered gazelles.",
+  "says": "Aktau mountains with their colours; Besshatyr Saka burial mounds of the Iron Age; kulan and goitered gazelle",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Altyn-Emel_National_Park",
+   "https://ru.wikipedia.org/wiki/Алтын-Эмель_(национальный_парк)"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.4.about"
+  ],
+  "covers": "It is part of the World Heritage property \"Cold Winter Deserts of Turan\", inscribed in 2023.",
+  "says": "Altyn-Emel is part of Cold Winter Deserts of Turan (2023)",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_World_Heritage_Sites_in_Kazakhstan"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.4.keyFact"
+  ],
+  "covers": "The Singing Dune is about 150 m high and 3 km long",
+  "says": "Up to 3 km long and 150 m high",
+  "sources": [
+   "https://ru.wikipedia.org/wiki/Поющий_бархан",
+   "https://en.wikipedia.org/wiki/Altyn-Emel_National_Park"
+  ],
+  "opened": "2026-12-24",
+  "doubtful": "English Wikipedia: 1.5 km and 120 m"
+ },
+ {
+  "paths": [
+   "wonders.4.unesco.listed",
+   "wonders.4.unesco.year"
+  ],
+  "says": "Cold Winter Deserts of Turan, 2023",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_World_Heritage_Sites_in_Kazakhstan"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.5.name"
+  ],
+  "says": "Saryarka – Steppe and Lakes of Northern Kazakhstan",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Saryarka_–_Steppe_and_Lakes_of_Northern_Kazakhstan"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.5.native.text",
+   "wonders.5.native.latin"
+  ],
+  "says": "Сарыарқа, Saryarqa",
+  "sources": [
+   "https://kk.wikipedia.org/wiki/Сарыарқа_(Солтүстік_Қазақ_жазығы)"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.5.native.simpleEn",
+   "wonders.5.native.simpleRu"
+  ],
+  "says": "Сарыарқа, Saryarqa; most words in Kazakh are stressed in the last syllable",
+  "sources": [
+   "https://kk.wikipedia.org/wiki/Сарыарқа_(Солтүстік_Қазақ_жазығы)",
+   "https://en.wikipedia.org/wiki/Kazakh_language"
+  ],
+  "opened": "2026-12-24",
+  "rule": "Kazakh words are stressed on the last syllable (en.wikipedia Kazakh_language, \"Stress\")"
+ },
+ {
+  "paths": [
+   "wonders.5.lat",
+   "wonders.5.lon"
+  ],
+  "says": "50.4333, 69.1889",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Saryarka_–_Steppe_and_Lakes_of_Northern_Kazakhstan",
+   "https://www.wikidata.org/wiki/Q2559020"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.5.location"
+  ],
+  "says": "Naurzum and Korgalzhyn reserves, northern Kazakhstan",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Saryarka_–_Steppe_and_Lakes_of_Northern_Kazakhstan"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.5.about"
+  ],
+  "covers": "A wide area of steppe and lakes in the north, a stopover on bird migration routes between Africa, Europe and South Asia.",
+  "says": "Naurzum and Korgalzhyn; stop-over for birds from Africa, Europe and South Asia",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Saryarka_–_Steppe_and_Lakes_of_Northern_Kazakhstan"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.5.about"
+  ],
+  "covers": "In the Korgalzhyn reserve the flamingos of Lake Tengiz nest further north than anywhere else in Asia, and many other birds, including rare ones, pass through.",
+  "says": "Lake Tengiz is the most northerly nesting site of the greater flamingo; over 300 bird species",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Lake_Tengiz",
+   "https://en.wikipedia.org/wiki/Korgalzhyn_Nature_Reserve",
+   "https://ru.wikipedia.org/wiki/Тенгиз_(озеро)"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.5.about"
+  ],
+  "covers": "The site was added to the UNESCO World Heritage List in 2008.",
+  "says": "Inscribed on 7 July 2008",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Saryarka_–_Steppe_and_Lakes_of_Northern_Kazakhstan"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.5.keyFact"
+  ],
+  "covers": "The northernmost flamingo nesting in Asia is at Lake Tengiz",
+  "says": "Most northerly nesting site of the greater flamingo",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Lake_Tengiz"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.5.unesco.listed",
+   "wonders.5.unesco.year"
+  ],
+  "says": "Inscribed 2008",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Saryarka_–_Steppe_and_Lakes_of_Northern_Kazakhstan"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.6.name"
+  ],
+  "says": "Petroglyphs of Tamgaly (Tanbaly)",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Tanbaly"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.6.native.text",
+   "wonders.6.native.latin"
+  ],
+  "says": "Таңбалы, Tañbaly",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Tanbaly",
+   "https://www.wikidata.org/wiki/Q943327"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.6.native.simpleEn",
+   "wonders.6.native.simpleRu"
+  ],
+  "says": "Танбалы́",
+  "sources": [
+   "https://ru.wikipedia.org/wiki/Танбалы"
+  ],
+  "opened": "2026-12-24",
+  "rule": "respelled in simple letters from the pronunciation given"
+ },
+ {
+  "paths": [
+   "wonders.6.lat",
+   "wonders.6.lon"
+  ],
+  "says": "43.80333, 75.535",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q943327"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.6.location"
+  ],
+  "covers": "in the Tamgaly gorge, about 170 km north-west of Almaty",
+  "says": "170 km north-west of Almaty; main gorge with the drawings",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Tanbaly",
+   "https://ru.wikipedia.org/wiki/Танбалы"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.6.about"
+  ],
+  "covers": "A rock gorge with some 5,000 carved pictures, made from the Bronze Age (second half of the 2nd millennium BC) onwards: sun-headed figures, dancers, animals, hunters, and later camels and riders.",
+  "says": "About 5,000 petroglyphs from the Bronze Age (second half of the 2nd millennium BC) to modern times: sun-heads, worshippers, animals, archers, camels",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Tanbaly",
+   "https://en.wikipedia.org/wiki/List_of_World_Heritage_Sites_in_Kazakhstan"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.6.about"
+  ],
+  "covers": "The main group, around the \"sun gods\", is thought to be a sacred place of the herders of that time, with Bronze Age and Iron Age tombs and burial mounds nearby.",
+  "says": "Probably used for ceremonies and sacrifices; tombs, kurgans and enclosures of the Bronze and Iron Ages in the area",
+  "sources": [
+   "https://ru.wikipedia.org/wiki/Танбалы",
+   "https://en.wikipedia.org/wiki/List_of_World_Heritage_Sites_in_Kazakhstan"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.6.about"
+  ],
+  "covers": "It has been on the UNESCO World Heritage List since 2004.",
+  "says": "World Heritage since 2004",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Tanbaly"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.6.built",
+   "wonders.6.keyFact"
+  ],
+  "says": "Earliest from the Bronze Age, 2nd millennium BC; about 5,000 petroglyphs",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Tanbaly",
+   "https://en.wikipedia.org/wiki/List_of_World_Heritage_Sites_in_Kazakhstan"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.6.unesco.listed",
+   "wonders.6.unesco.year"
+  ],
+  "says": "World Heritage Site in 2004",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Tanbaly"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.7.name"
+  ],
+  "says": "Baiterek (Bayterek) tower",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Baiterek_(monument)"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.7.native.text",
+   "wonders.7.native.latin"
+  ],
+  "says": "Бәйтерек, Bäiterek",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Baiterek_(monument)"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.7.native.simpleEn",
+   "wonders.7.native.simpleRu"
+  ],
+  "says": "Байтере́к",
+  "sources": [
+   "https://ru.wikipedia.org/wiki/Байтерек_(монумент)"
+  ],
+  "opened": "2026-12-24",
+  "rule": "respelled in simple letters from the pronunciation given"
+ },
+ {
+  "paths": [
+   "wonders.7.lat",
+   "wonders.7.lon"
+  ],
+  "says": "51.1283, 71.4306",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q804210"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.7.location"
+  ],
+  "says": "On Nurjol Boulevard in Astana",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Baiterek_(monument)"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.7.about"
+  ],
+  "covers": "A 105 m white tower topped by a golden glass sphere, the symbol of the new capital.",
+  "says": "105 m tall tower with a golden sphere; symbol of Astana and of independent Kazakhstan",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Baiterek_(monument)"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.7.about"
+  ],
+  "covers": "The name means \"tall poplar\" and recalls a legend in which the bird Samruk lays a golden egg of happiness in the branches of a world tree.",
+  "says": "\"Tall poplar tree\"; Samruk lays an egg in the tree of life",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Baiterek_(monument)",
+   "https://ru.wikipedia.org/wiki/Байтерек_(монумент)"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.7.about"
+  ],
+  "covers": "An observation hall in the sphere, at about 97 m, is reached by lift (97 for 1997, the year the capital moved), and visitors can place a hand in a cast of the first president’s hand.",
+  "says": "Observation deck at 97 m, for 1997; lifts; handprint of Nursultan Nazarbayev",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Baiterek_(monument)",
+   "https://ru.wikipedia.org/wiki/Байтерек_(монумент)"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.7.about"
+  ],
+  "covers": "It was opened in 2002 and designed by Akmurza Rustembekov.",
+  "says": "Completed 30 August 2002; architect Akmurza Rustembekov",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Baiterek_(monument)"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.7.keyFact"
+  ],
+  "covers": "105 m tall; the viewing level is at 97 m",
+  "says": "Completed 2002; architect Akmurza Rustembekov; 105 m, deck at 97 m",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Baiterek_(monument)"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.7.built",
+   "wonders.7.builtBy"
+  ],
+  "says": "Completed 2002; architect Akmurza Rustembekov; 105 m, deck at 97 m",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Baiterek_(monument)"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.8.name"
+  ],
+  "says": "Big Almaty Lake",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Big_Almaty_Lake"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.8.native.text",
+   "wonders.8.native.latin"
+  ],
+  "says": "Үлкен Алматы көлі, Ülken Almaty kölı",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Big_Almaty_Lake"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.8.native.simpleEn",
+   "wonders.8.native.simpleRu"
+  ],
+  "says": "Үлкен Алматы көлі, Ülken Almaty kölı; most words in Kazakh are stressed in the last syllable",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Big_Almaty_Lake",
+   "https://en.wikipedia.org/wiki/Kazakh_language"
+  ],
+  "opened": "2026-12-24",
+  "rule": "Kazakh words are stressed on the last syllable (en.wikipedia Kazakh_language, \"Stress\")"
+ },
+ {
+  "paths": [
+   "wonders.8.lat",
+   "wonders.8.lon"
+  ],
+  "says": "43.0506, 76.985",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Big_Almaty_Lake",
+   "https://www.wikidata.org/wiki/Q4092255"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.8.location"
+  ],
+  "covers": "in the Trans-Ili Alatau mountains, about 15 km south of Almaty",
+  "says": "In the Trans-Ili Alatau, 15 km south of Almaty",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Big_Almaty_Lake"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.8.about"
+  ],
+  "covers": "A turquoise mountain lake at about 2,500 m, surrounded by high peaks, above Almaty.",
+  "says": "Turquoise alpine lake at 2,511 m (2,497 m in Kazakh Wikipedia) among high peaks",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Big_Almaty_Lake",
+   "https://kk.wikipedia.org/wiki/Үлкен_Алматы_көлі"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.8.about"
+  ],
+  "covers": "It is a source of drinking water for the city, and its colour changes with the season and the light.",
+  "says": "Source of drinking water for Almaty; colour changes with the season",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Big_Almaty_Lake"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.8.about"
+  ],
+  "covers": "It is a popular day trip from the city, though swimming is not allowed and entry is controlled.",
+  "says": "Popular with visitors; swimming prohibited; fee to enter the national park",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Big_Almaty_Lake"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.8.keyFact"
+  ],
+  "says": "2,511 m above sea level (2,497 m in Kazakh Wikipedia)",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Big_Almaty_Lake",
+   "https://kk.wikipedia.org/wiki/Үлкен_Алматы_көлі"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "dishes.0.name"
+  ],
+  "says": "Beshbarmak",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Beshbarmak"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "dishes.0.native.text",
+   "dishes.0.native.latin"
+  ],
+  "says": "бесбармақ, besbarmaq",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Kazakh_cuisine"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "dishes.0.native.simpleEn",
+   "dishes.0.native.simpleRu"
+  ],
+  "says": "IPA ˌbes.bɑrˈmɑq; бесбарма́к",
+  "sources": [
+   "https://en.wiktionary.org/wiki/бесбармақ",
+   "https://ru.wikipedia.org/wiki/Бешбармак"
+  ],
+  "opened": "2026-12-24",
+  "rule": "respelled in simple letters from the pronunciation given"
+ },
+ {
+  "paths": [
+   "dishes.0.about"
+  ],
+  "covers": "Boiled meat, traditionally horse or mutton, cut up and laid on broad flat noodles with onions, and served with a bowl of the rich meat broth (sorpa).",
+  "says": "Boiled horse meat or mutton with thinly cut dough, onion sauce and a meat broth called sorpa in bowls",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Kazakh_cuisine",
+   "https://en.wikipedia.org/wiki/Beshbarmak"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "dishes.0.about"
+  ],
+  "covers": "The name means \"five fingers\", since it was eaten by hand.",
+  "says": "\"Five fingers\", from eating it with the hands",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Kazakh_cuisine",
+   "https://en.wikipedia.org/wiki/Beshbarmak"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "dishes.0.about"
+  ],
+  "covers": "It is the dish of a guest’s welcome and of big feasts, and many Kazakhs would call it the national dish.",
+  "says": "Most popular Kazakh dish and national dish; meat served by the host in order of the guests' importance; horse is the main festive meat",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Kazakh_cuisine"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "dishes.1.name"
+  ],
+  "says": "Manti / manty",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Manti_(food)"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "dishes.1.native.text",
+   "dishes.1.native.latin"
+  ],
+  "says": "манты (Kazakh)",
+  "sources": [
+   "https://en.wiktionary.org/wiki/манты"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "dishes.1.native.simpleEn",
+   "dishes.1.native.simpleRu"
+  ],
+  "says": "Kazakh IPA mɑnˈtə; манты́",
+  "sources": [
+   "https://en.wiktionary.org/wiki/манты",
+   "https://ru.wiktionary.org/wiki/манты"
+  ],
+  "opened": "2026-12-24",
+  "rule": "respelled in simple letters from the pronunciation given"
+ },
+ {
+  "paths": [
+   "dishes.1.about"
+  ],
+  "covers": "Large steamed dumplings filled with chopped lamb or beef, onion and often pumpkin, steamed in a stacked steamer and served with butter, sour cream or an onion or garlic sauce.",
+  "says": "Dumplings of thin dough with minced lamb or beef, onion, sometimes pumpkin; steamed in a multi-level steamer; served with butter, sour cream, onion or garlic sauce",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Manti_(food)",
+   "https://ru.wikipedia.org/wiki/Манты"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "dishes.1.about"
+  ],
+  "covers": "They are eaten all over Central Asia.",
+  "says": "Dish of the peoples of Central Asia",
+  "sources": [
+   "https://ru.wikipedia.org/wiki/Манты"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "dishes.2.name"
+  ],
+  "says": "Baursak",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Boortsog"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "dishes.2.native.text",
+   "dishes.2.native.latin"
+  ],
+  "says": "бауырсақ, bauyrsaq",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Boortsog"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "dishes.2.native.simpleEn",
+   "dishes.2.native.simpleRu"
+  ],
+  "says": "IPA bɑwərˈsɑq",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Boortsog",
+   "https://en.wiktionary.org/wiki/бауырсақ"
+  ],
+  "opened": "2026-12-24",
+  "rule": "respelled in simple letters from the pronunciation given"
+ },
+ {
+  "paths": [
+   "dishes.2.about"
+  ],
+  "covers": "Small pieces of yeast dough, fried in oil until they are golden and puffy.",
+  "says": "Fried dough with yeast, small round or diamond pieces fried in deep fat",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Boortsog",
+   "https://ru.wikipedia.org/wiki/Баурсак"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "dishes.2.about"
+  ],
+  "covers": "They have to be on the table at Kazakh feasts and holidays, and are eaten with tea or soup.",
+  "says": "Must be on the table at Kazakh feasts and holidays; eaten with soup or tea",
+  "sources": [
+   "https://kk.wikipedia.org/wiki/Бауырсақ",
+   "https://ru.wikipedia.org/wiki/Баурсак"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "extras.sport"
+  ],
+  "covers": "Boxing, wrestling, weightlifting, football and cycling are the sports Kazakhstan is best known for, and the horse games of the steppe, such as kokpar, are still played.",
+  "says": "Boxing with the best results; football most popular; cycling very successful; weightlifting popular; wrestling; kokpar played in Kazakhstan",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Sport_in_Kazakhstan",
+   "https://ru.wikipedia.org/wiki/Спорт_в_Казахстане",
+   "https://en.wikipedia.org/wiki/Buzkashi"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "extras.sport"
+  ],
+  "covers": "The tennis player Elena Rybakina won Wimbledon in 2022.",
+  "says": "Wimbledon champion in 2022",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Elena_Rybakina"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "extras.contribution"
+  ],
+  "covers": "The wild apple, ancestor of the apples we eat, grows in the forests of the Tien Shan near Almaty, whose old name, Alma-Ata, is often explained as \"father of apples\".",
+  "says": "Malus sieversii, main ancestor of the domestic apple, grows wild in the Tian Shan near Almaty; Alma-Ata read as \"father of the apples\"",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Malus_sieversii",
+   "https://en.wikipedia.org/wiki/Almaty"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "extras.contribution"
+  ],
+  "covers": "The Botai people in northern Kazakhstan kept horses about 5,500 years ago, the earliest known evidence of horse keeping, though DNA studies show those horses were not the ancestors of today’s domestic horses.",
+  "says": "Botai: horse users by about 3,500 BC, earliest evidence of horse husbandry; DNA (2018): not the ancestors of modern domestic horses",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Botai_culture",
+   "https://en.wikipedia.org/wiki/Domestication_of_the_horse"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "extras.contribution"
+  ],
+  "covers": "The Baikonur Cosmodrome gave the world Sputnik and Gagarin.",
+  "says": "Sputnik 1 and Yuri Gagarin launched from Baikonur",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Baikonur_Cosmodrome"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "extras.contribution"
+  ],
+  "covers": "After 1991 Kazakhstan gave up the more than a thousand nuclear warheads left on its soil, and closed the Semipalatinsk test site.",
+  "says": "All 1,400 nuclear warheads returned to Russia; Semipalatinsk closed on 29 August 1991",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Kazakhstan_and_weapons_of_mass_destruction",
+   "https://en.wikipedia.org/wiki/Semipalatinsk_Test_Site"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "recent.asOf"
+  ],
+  "says": "Newest page used is dated 12 December 2026",
+  "sources": [
+   "https://qazinform.com/news/week-in-brief-tokayev-in-amman-and-abu-dhabi-cpc-turns-30-and-rybakina-makes-history-fd5396"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "recent.items.0"
+  ],
+  "covers": "13 February 2026: Figure skater Mikhail Shaidorov won gold in the men’s singles, Kazakhstan’s only medal at the Milan Cortina Winter Olympics.",
+  "says": "Only medal: gold in men's singles, Mikhail Shaidorov",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Kazakhstan_at_the_2026_Winter_Olympics",
+   "https://en.wikipedia.org/wiki/Mikhail_Shaidorov"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "recent.items.0"
+  ],
+  "covers": "At the Paralympics in March Yerbol Khamitov won a gold and a bronze.",
+  "says": "Yerbol Khamitov: gold 13 March, bronze 10 March",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Kazakhstan_at_the_2026_Winter_Paralympics"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "recent.items.1"
+  ],
+  "covers": "15 March 2026: Voters approved a new constitution (87% in favour by the official count), in force since 1 July.",
+  "says": "Referendum of 15 March 2026: 87.15% in favour officially; constitution in force 1 July",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2026_Kazakh_constitutional_referendum"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "recent.items.1"
+  ],
+  "covers": "It created a single-chamber parliament, the Kurultai, and brought back the post of vice president.",
+  "says": "One-chamber Kurultai; office of vice president created",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2026_Kazakh_constitutional_referendum",
+   "https://en.wikipedia.org/wiki/Vice_President_of_Kazakhstan"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "recent.items.2"
+  ],
+  "covers": "July 2026: The Constitutional Court ruled that President Tokayev may run again in 2029, because his present term does not count under the new constitution.",
+  "says": "Court ruled Tokayev can run again when his term expires in 2029 because the current term does not count",
+  "sources": [
+   "https://wtop.com/national/2026/07/kazakhstans-top-court-rules-that-president-tokayev-can-seek-another-term/",
+   "https://docs.rferl.org/ru-ru-tv/2026/07/07/pdf/33798686/0dc648d6db844b6d9135e8db915f0d86.pdf"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "recent.items.2"
+  ],
+  "covers": "On 25 July the rock mosques of Mangystau became Kazakhstan’s seventh UNESCO World Heritage Site.",
+  "says": "Rock Mosques and Associated Sacred Sites of Mangystau inscribed on 25 July 2026; seven properties",
+  "sources": [
+   "https://www.gov.kz/memleket/entities/mfa/press/news/details/1263660?lang=en"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "recent.items.3"
+  ],
+  "covers": "23 August 2026: The pro-presidential Ädilet party won 110 of the 145 seats in the first Kurultai election; OSCE observers said it lacked political pluralism.",
+  "says": "Election of 23 August 2026: Ädilet, pro-presidential, 110 of 145 seats; OSCE: environment lacking political pluralism",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2026_Kazakh_legislative_election"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "recent.items.3"
+  ],
+  "covers": "On 31 August Tokayev appointed Erlan Karin vice president.",
+  "says": "Tokayev appointed Erlan Karin vice president on 31 August",
+  "sources": [
+   "https://www.euronews.com/2026/08/31/tokayevs-former-state-adviser-erlan-karin-appointed-kazakhstans-vice-president"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "recent.items.4"
+  ],
+  "covers": "September 2026: Elena Rybakina won the US Open, her second major title of the year after the Australian Open, and became world number one, the first player from Kazakhstan to do so.",
+  "says": "Rybakina: Australian Open and US Open 2026; No. 1 on 14 September, the first player representing Kazakhstan to do so",
+  "sources": [
+   "https://www.wtatennis.com/news/4610892/the-2026-year-end-rankings-wrap-milestones-movers-records-and-more",
+   "https://en.wikipedia.org/wiki/Elena_Rybakina"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "recent.items.5"
+  ],
+  "covers": "December 2026: The economy grew 4.7% in January to November, after 6.5% in 2025, when oil output at the Tengiz field jumped.",
+  "says": "GDP up 4.7% in January-November 2026; 6.5% in 2025 with a one-off surge in oil from the Tengiz expansion",
+  "sources": [
+   "https://qazinform.com/news/week-in-brief-tokayev-in-amman-and-abu-dhabi-cpc-turns-30-and-rybakina-makes-history-fd5396",
+   "https://www.worldbank.org/en/country/kazakhstan/overview"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "recent.items.5"
+  ],
+  "covers": "Kazakhstan mined about 40% of the world’s uranium in 2025.",
+  "says": "25,839 tU in 2025, about 40% of the world total",
+  "sources": [
+   "https://world-nuclear.org/information-library/country-profiles/countries-g-n/kazakhstan"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "gov:system"
+  ],
+  "says": "Constitution of 2026, article 2: the form of government is a presidential republic",
+  "sources": [
+   "https://constituteproject.org/constitution/Kazakhstan_2026?lang=en"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "gov:summary"
+  ],
+  "covers": "The President holds the strongest powers.",
+  "says": "President is head of state and highest official, sets the main directions of policy",
+  "sources": [
+   "https://constituteproject.org/constitution/Kazakhstan_2026?lang=en"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "gov:summary"
+  ],
+  "covers": "A new constitution, approved in a March 2026 referendum and in force since July 2026, created a single-chamber parliament (the Kurultai) and brought back the post of Vice President.",
+  "says": "Referendum in March 2026, in force 1 July; one-chamber Kurultai; vice president restored",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2026_Kazakh_constitutional_referendum",
+   "https://en.wikipedia.org/wiki/Vice_President_of_Kazakhstan"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "gov:summary"
+  ],
+  "covers": "The Prime Minister leads the government.",
+  "says": "Prime minister heads the government",
+  "sources": [
+   "https://constituteproject.org/constitution/Kazakhstan_2026?lang=en",
+   "https://daryo.uz/2026/09/01/kazakhstan-approves-erlan-karin-as-vice-president-olzhas-bektenov-as-pm/"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "gov:leaders.0.role",
+   "gov:leaders.0.name",
+   "gov:leaders.0.since",
+   "gov:leaders.0.headOf",
+   "gov:leaders.0.main"
+  ],
+  "says": "President Kassym-Jomart Tokayev, in office since March 2019 and in December 2026",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Kassym-Jomart_Tokayev",
+   "https://qazinform.com/news/week-in-brief-tokayev-in-amman-and-abu-dhabi-cpc-turns-30-and-rybakina-makes-history-fd5396"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "gov:leaders.0.ru"
+  ],
+  "says": "Касым-Жомарт Токаев",
+  "sources": [
+   "https://ru.wikipedia.org/wiki/Токаев,_Касым-Жомарт_Кемелевич"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "gov:leaders.0.native.text",
+   "gov:leaders.0.native.latin"
+  ],
+  "says": "Қасым-Жомарт Тоқаев, Qasym-Jomart Toqaev",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Kassym-Jomart_Tokayev"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "gov:leaders.0.native.simpleEn",
+   "gov:leaders.0.native.simpleRu"
+  ],
+  "says": "IPA qɑˈsəm ʒoˈmɑrt … toˈqɑjɪf",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Kassym-Jomart_Tokayev"
+  ],
+  "opened": "2026-12-24",
+  "rule": "respelled in simple letters from the pronunciation given"
+ },
+ {
+  "paths": [
+   "gov:leaders.0.power"
+  ],
+  "covers": "Head of state.",
+  "says": "Head of state",
+  "sources": [
+   "https://constituteproject.org/constitution/Kazakhstan_2026?lang=en"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "gov:leaders.0.power"
+  ],
+  "covers": "Sets main policy, appoints the Prime Minister and the Vice President with the Kurultai's consent.",
+  "says": "Determines the main directions of policy; appoints the vice president and the prime minister with the consent of the Kurultai",
+  "sources": [
+   "https://constituteproject.org/constitution/Kazakhstan_2026?lang=en"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "gov:leaders.1.role",
+   "gov:leaders.1.name",
+   "gov:leaders.1.since"
+  ],
+  "says": "Erlan Karin appointed vice president on 31 August 2026",
+  "sources": [
+   "https://www.euronews.com/2026/08/31/tokayevs-former-state-adviser-erlan-karin-appointed-kazakhstans-vice-president",
+   "https://daryo.uz/2026/09/01/kazakhstan-approves-erlan-karin-as-vice-president-olzhas-bektenov-as-pm/"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "gov:leaders.1.ru"
+  ],
+  "says": "Ерлан Карин",
+  "sources": [
+   "https://ru.wikipedia.org/wiki/Карин,_Ерлан_Тынымбайулы"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "gov:leaders.1.native.text",
+   "gov:leaders.1.native.latin"
+  ],
+  "says": "Ерлан Қарин, Erlan Qarin",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Erlan_Karin"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "gov:leaders.1.native.simpleEn",
+   "gov:leaders.1.native.simpleRu"
+  ],
+  "says": "Ерлан Қарин, Erlan Qarin; no stress given",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Erlan_Karin"
+  ],
+  "opened": "2026-12-24",
+  "rule": "respelled without a stress mark"
+ },
+ {
+  "paths": [
+   "gov:leaders.1.power"
+  ],
+  "covers": "Post brought back by the 2026 constitution (it also existed from 1991 to 1996).",
+  "says": "Position existed from 1991 to 1996 and was created again in 2026",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Vice_President_of_Kazakhstan"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "gov:leaders.1.power"
+  ],
+  "covers": "Represents the President before parliament and the government and takes over the head of state's powers if the President leaves office early.",
+  "says": "Article 49: represents the President with the Kurultai and the government; takes over the powers if the President leaves early",
+  "sources": [
+   "https://constituteproject.org/constitution/Kazakhstan_2026?lang=en",
+   "https://prg.kz/m/amp/document/35502996/2/700000"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "gov:leaders.2.role",
+   "gov:leaders.2.name",
+   "gov:leaders.2.since",
+   "gov:leaders.2.headOf"
+  ],
+  "says": "Olzhas Bektenov, prime minister since 6 February 2024, reappointed 31 August 2026",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Oljas_Bektenov",
+   "https://daryo.uz/2026/09/01/kazakhstan-approves-erlan-karin-as-vice-president-olzhas-bektenov-as-pm/"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "gov:leaders.2.ru"
+  ],
+  "says": "Олжас Бектенов",
+  "sources": [
+   "https://ru.wikipedia.org/wiki/Бектенов,_Олжас_Абаевич"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "gov:leaders.2.native.text",
+   "gov:leaders.2.native.latin"
+  ],
+  "says": "Олжас Абайұлы Бектенов (Olzhas Bektenov)",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Oljas_Bektenov"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "gov:leaders.2.native.simpleEn",
+   "gov:leaders.2.native.simpleRu"
+  ],
+  "says": "IPA woɫʒɑ́s … bʲektʰʲénəf; Олжа́с Бекте́нов",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Oljas_Bektenov",
+   "https://ru.wikipedia.org/wiki/Бектенов,_Олжас_Абаевич"
+  ],
+  "opened": "2026-12-24",
+  "rule": "respelled in simple letters from the pronunciation given"
+ },
+ {
+  "paths": [
+   "gov:leaders.2.power"
+  ],
+  "covers": "Head of government.",
+  "says": "Prime minister, head of the government",
+  "sources": [
+   "https://daryo.uz/2026/09/01/kazakhstan-approves-erlan-karin-as-vice-president-olzhas-bektenov-as-pm/"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "gov:leaders.2.power"
+  ],
+  "covers": "Reappointed in August 2026 under the new constitution.",
+  "says": "Reappointed on 31 August 2026 after the Kurultai agreed",
+  "sources": [
+   "https://daryo.uz/2026/09/01/kazakhstan-approves-erlan-karin-as-vice-president-olzhas-bektenov-as-pm/",
+   "https://en.wikipedia.org/wiki/2026_Kazakh_legislative_election"
+  ],
+  "opened": "2026-12-24"
+ }
+]

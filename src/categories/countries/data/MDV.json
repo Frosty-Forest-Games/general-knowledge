@@ -13,10 +13,11 @@
         "language": "Dhivehi",
         "script": "ދިވެހިރާއްޖެ",
         "latin": "Dhivehi Raajje",
-        "ipa": "ˈdiʋehi ɾaːdʒːe",
-        "simpleEn": "DIH-veh-hee RAHJ-jeh",
-        "simpleRu": "ДИ́-вехи РА́ДЖ-дже",
-        "audioFile": null
+        "ipa": "diʋehi ɾaːd͡ʒːe",
+        "simpleEn": "dih-veh-hee rahj-jeh",
+        "simpleRu": "ди-вехи радж-дже",
+        "audioFile": null,
+        "stressUnknown": true
       }
     ]
   },
@@ -36,8 +37,8 @@
       "lon": 73.5093,
       "population": 211908,
       "year": 2022,
-      "location": "in the middle of the chain, on a small island in the Kaafu (North Malé) Atoll",
-      "about": "Malé is the seat of government and one of the most crowded cities on earth, packed onto an island only a few kilometres long, joined since 2018 by the Sinamalé Bridge to the neighbouring island of Hulhulé, where the international airport lies. The 2022 census counted 211,908 people in the city of Malé, which includes the reclaimed island of Hulhumalé and the island of Villimalé; about 137,000 of them live on Malé island itself (its four census divisions added up), and many are foreign workers. The city has the 1658 coral-stone Hukuru Miskiy (Friday Mosque), the Islamic Centre with its golden dome, the president's office and a busy fish market.",
+      "location": "on a small island at the southern edge of North Malé (Kaafu) Atoll",
+      "about": "Malé is the seat of government and one of the most crowded cities on earth, packed onto a small island of about 2 km², joined since 2018 by the Sinamalé Bridge to the neighbouring island of Hulhulé, where the international airport lies. The 2022 census counted 211,908 people in the city of Malé, which includes the reclaimed island of Hulhumalé and the island of Villimalé; about 137,000 of them live on Malé island itself (its four census divisions added up). The city has the 1658 coral-stone Hukuru Miskiy (Friday Mosque), the Islamic Centre with its golden dome and a busy fish market.",
       "media": [
         {
           "commons": "File:Male maldives skyline.jpg",
@@ -59,15 +60,16 @@
       "native": {
         "text": "ހިތަދޫ",
         "latin": "Hithadhoo",
-        "simpleEn": "HIH-tah-doo",
-        "simpleRu": "ХИ́-та-ду"
+        "simpleEn": "hih-tah-doo",
+        "simpleRu": "хи-та-ду",
+        "stressUnknown": true
       },
-      "lat": -0.6,
-      "lon": 73.0833,
+      "lat": -0.609429,
+      "lon": 73.089931,
       "population": 13759,
       "year": 2022,
       "location": "in the far south, on Addu Atoll, a ring of islands just south of the equator",
-      "about": "Hithadhoo is the main town of Addu City, the country's second city, which is spread over the southernmost atoll: the islands Hithadhoo, Maradhoo, Feydhoo, Hulhudhoo, Meedhoo and Gan, several joined by a causeway. The British ran an air base on Gan during and after the Second World War until 1976, which left an airfield and roads. People in Addu speak their own dialect of Dhivehi, and in 1959–1963 the southern atolls broke away briefly as the United Suvadive Republic. The 2022 census counted 13,759 people in Hithadhoo and 25,062 in the whole of Addu City.",
+      "about": "Hithadhoo is the main town of Addu City, the country's second city, which is spread over the southernmost atoll: the islands Hithadhoo, Maradhoo, Feydhoo and Gan, joined by causeways. Hulhudhoo and Meedhoo, which stand apart from them, voted in October 2025 to leave the city. The British ran an air base on Gan during and after the Second World War until 1976, which left an airfield and roads. People in Addu speak their own dialect of Dhivehi, and in 1959–1963 the southern atolls broke away briefly as the United Suvadive Republic. The 2022 census counted 13,759 people in Hithadhoo and 25,062 in Addu City as it then was, with Hulhudhoo and Meedhoo.",
       "media": [
         {
           "commons": "File:Addu Convention Centre.jpg",
@@ -87,15 +89,16 @@
       "native": {
         "text": "ކުޅުދުއްފުށި",
         "latin": "Kulhudhuffushi",
-        "simpleEn": "KOO-loo-doof-foo-shee",
-        "simpleRu": "КУ́-лу-дуф-фу-ши"
+        "simpleEn": "koo-loo-doof-foo-shee",
+        "simpleRu": "ку-лу-дуф-фу-ши",
+        "stressUnknown": true
       },
       "lat": 6.6222,
       "lon": 73.07,
       "population": 10131,
       "year": 2022,
-      "location": "in the far north, on the island of Haa Dhaalu Atoll",
-      "about": "The biggest town of the northern atolls and the main centre for the north, with an airport, a regional hospital and a large harbour. It lies on one of the larger inhabited islands. The 2022 census counted 10,131 people.",
+      "location": "in the far north, on an island of its own in Haa Dhaalu Atoll",
+      "about": "The biggest town of the northern atolls and the main centre for the north, with an airport, a regional hospital and a regional port. It lies on one of the larger inhabited islands. The 2022 census counted 10,131 people.",
       "media": []
     },
     {
@@ -103,8 +106,9 @@
       "native": {
         "text": "ފުވައްމުލައް",
         "latin": "Fuvahmulah",
-        "simpleEn": "FOO-vah-moo-lah",
-        "simpleRu": "ФУ́-вах-му-ла"
+        "simpleEn": "foo-vah-moo-lah",
+        "simpleRu": "фу-вах-му-ла",
+        "stressUnknown": true
       },
       "lat": -0.2992,
       "lon": 73.4231,
@@ -141,7 +145,7 @@
   "timeline": [
     {
       "date": "1153 (traditional date)",
-      "event": "The Buddhist king converts to Islam, according to tradition under the influence of a visitor, Abu al-Barakat, and the islands become a Muslim sultanate. The conversion is dated 1153 by the traditional chronicles; other dates are given. Islam has been the state religion ever since"
+      "event": "The Buddhist king converts to Islam, according to tradition under the influence of a visitor, Abu al-Barakat, and the islands become a Muslim sultanate. The conversion is dated 1153 by the traditional chronicles; other dates are given. Islam has been the state religion ever since. In the 14th century, when the traveller Ibn Battuta visits, enslaved people, mostly brought on Arab ships, are a large part of the population; the last person brought as a slave from Africa died only in the 1940s"
     },
     {
       "date": "1558–1573",
@@ -153,11 +157,11 @@
     },
     {
       "date": "1978–2008",
-      "event": "Maumoon Abdul Gayoom is president for 30 years, ruling with little tolerance of opposition. The tsunami of 26 December 2004 kills 82 people, with 26 missing (UN), and its damage is put at about 62% of the economy. Political parties are legalised in 2005, and a new constitution and the first multi-party presidential election follow in 2008, won by Mohamed Nasheed"
+      "event": "Maumoon Abdul Gayoom is president for 30 years, chosen each time as the only candidate until 2008. Amnesty International reports arbitrary arrests, unfair trials, torture and the jailing of critics. In November 1988 a group of Maldivians with Tamil mercenaries from Sri Lanka tries to overthrow him; 19 people die, and Indian troops end the attempt. In September 2003 guards beat the prisoner Evan Naseem to death and shoot dead three other inmates, and riots follow. The tsunami of 26 December 2004 kills 82 people, with 26 missing (UN), and does damage equal to about 62% of the economy. Political parties are allowed in 2005, and in 2008, under a new constitution, Mohamed Nasheed wins the first multi-party presidential election"
     },
     {
       "date": "2012",
-      "event": "On 7 February 2012 President Nasheed resigns after police and soldiers mutiny and protests over his arrest of a judge, and his deputy Mohamed Waheed takes over. Nasheed says he was forced out at gunpoint in a coup; a national inquiry commission found in August 2012 that the transfer of power was lawful and the resignation voluntary, a view backed by the Commonwealth, though Nasheed's party rejected it"
+      "event": "On 7 February 2012 President Nasheed resigns after weeks of protests over the arrest of a judge, which some of the police join, and his deputy Mohamed Waheed takes over. Nasheed says he was forced out at gunpoint in a coup; a national inquiry commission found in August 2012 that the transfer of power was lawful and the resignation voluntary, and the Commonwealth and the US welcomed its report, though Nasheed's party rejected it"
     }
   ],
   "nationalDay": "26 July (Independence Day, marking 1965); the national day, Qaumee Dhuvas, falls on a Hijri date and marks Thakurufaanu's victory over the Portuguese",
@@ -166,7 +170,7 @@
     "adopted": "25 July 1965"
   },
   "coatOfArms": {
-    "meaning": "The national emblem shows a coconut palm, a crescent moon and star over it, and two crossed national flags. A scroll in Arabic below it reads 'State of the Maldives'. The palm stands for the coconut tree, the country's most useful plant, and the crescent and star for Islam.",
+    "meaning": "The national emblem shows a coconut palm, a crescent moon and star over it, and two crossed national flags. A scroll in Arabic below it reads 'State of the Mahal Dibiyat', a medieval Arabic name for the Maldives. The palm stands for the coconut tree, the country's most useful plant, the crescent for Islam and the star for the authority of the state.",
     "image": {
       "commons": "File:Emblem of Maldives.svg",
       "title": "National emblem of the Maldives",
@@ -181,11 +185,12 @@
     "native": {
       "text": "ޤައުމީ ސަލާމް",
       "latin": "Qaumee Salaam",
-      "simpleEn": "KOW-mee sah-LAHM",
-      "simpleRu": "КА́У-ми са-ЛА́М"
+      "simpleEn": "gow-mee sah-lahm",
+      "simpleRu": "гау-ми са-лам",
+      "stressUnknown": true
     },
     "en": "National Salute",
-    "note": "The words were written by Mohamed Jameel Didi in 1948. They were first sung to the tune of the Scottish song 'Auld Lang Syne'. The present tune, by the Sri Lankan composer W. D. Amaradeva, was adopted in 1972. Sources differ on the date the anthem was first adopted.",
+    "note": "The words were written by Mohamed Jameel Didi in 1948. They were first sung to the tune of the Scottish song 'Auld Lang Syne'. The present tune, by the Sri Lankan composer W. D. Amaradeva, was adopted in 1972.",
     "audio": null
   },
   "currency": {
@@ -193,8 +198,9 @@
     "native": {
       "text": "ރުފިޔާ",
       "latin": "rufiyaa",
-      "simpleEn": "roo-FEE-yah",
-      "simpleRu": "ру-ФИ́-я"
+      "simpleEn": "roo-fee-yah",
+      "simpleRu": "ру-фи-я",
+      "stressUnknown": true
     },
     "code": "MVR",
     "symbol": "Rf",
@@ -204,7 +210,7 @@
   },
   "languages": [
     "Dhivehi, the official language, written in the Thaana script from right to left",
-    "English, used in government, business and the schools",
+    "English, widely spoken and the language of teaching in secondary schools and colleges",
     "Arabic, for religion"
   ],
   "timeZones": [
@@ -215,7 +221,7 @@
   "drivingSide": "left",
   "exports": [
     {
-      "item": "Frozen skipjack tuna",
+      "item": "Fresh, chilled and frozen tuna",
       "icon": "🐟"
     },
     {
@@ -227,10 +233,10 @@
       "icon": "🐠"
     }
   ],
-  "economySummary": "Tourism is the biggest industry: guests stay in resorts built on their own small islands, and the Maldives Bureau of Statistics puts tourism at 20.3% of GDP in 2025, by far the largest share, and it brings in most of the foreign currency. Fishing, mainly for skipjack and yellowfin tuna, is the second pillar and nearly all of the goods exported. Almost everything else, including food and fuel, is imported, and the country has little land to farm. The government has borrowed heavily, and debt and foreign-currency shortages are a main worry. About a quarter of the population are foreign workers, many in construction and resorts.",
+  "economySummary": "Tourism is the biggest industry: guests stay in resorts built on their own small islands, and the Maldives Bureau of Statistics puts tourism at 20.3% of GDP in 2025, by far the largest share, and it brings in most of the foreign currency. Fishing, mainly for skipjack and yellowfin tuna, is the second pillar and fish makes up nearly all of the country's own goods sent abroad. Almost everything else, including food and fuel, is imported, and the country has little land to farm. The government has borrowed heavily, and debt and foreign-currency shortages are a main worry. About a quarter of the population are foreigners, most of them workers from Bangladesh in construction and tourism. Human Rights Watch has reported fake job offers, unpaid wages, confiscated passports and unsafe conditions that point to forced labour.",
   "religion": [
     {
-      "name": "Sunni Muslim (the Constitution requires every citizen to be Muslim)",
+      "name": "Sunni Muslim (the Constitution requires every citizen to be Muslim; people of other faiths cannot become citizens or practise openly)",
       "percent": 100
     }
   ],
@@ -245,27 +251,28 @@
       "native": {
         "text": "ވިލިނގިލި",
         "latin": "Villingili",
-        "simpleEn": "VIL-ling-ih-lee",
-        "simpleRu": "ВИ́Л-лин-ги-ли"
+        "simpleEn": "vil-ling-ih-lee",
+        "simpleRu": "вил-лин-ги-ли",
+        "stressUnknown": true
       },
       "fact": "about 2.4 m",
-      "note": "The lowest highest point of any country. Guinness World Records and other sources give about 2.4 m on Villingili in Addu Atoll; other figures range from 2.3 m to about 5 m, and no survey could be found that settles it. The average height of the islands is about 1.5 m above the sea. Many islands have been raised by reclamation, and the planned island of Hulhumalé was built up from the lagoon floor, but no figure is published for an artificial point notably higher than the natural one.",
+      "note": "The lowest highest point of any country. Guinness World Records and National Geographic give about 2.4 m, on Villingili in Addu Atoll; some sources give 5.1 m. The average height of the islands is about 1.5 m above the sea. Where people build, the ground has often been raised by several metres.",
       "image": null
     },
     "longestRiver": null,
     "largestLake": {
       "name": "Dhadimagi Kilhi",
       "native": {
-        "text": "ދަޑިމަގި ކިޅި",
-        "latin": "Dhadimagi Kilhi",
-        "simpleEn": "DAH-dih-mah-ghee KIH-lee",
-        "simpleRu": "ДА́-ди-ма-ги КИ́-ли"
+        "text": "Dhadimagi Kilhi",
+        "simpleEn": "dah-dih-mah-ghee kih-lee",
+        "simpleRu": "да-ди-ма-ги ки-ли",
+        "stressUnknown": true
       },
       "fact": "about 6 ha (0.06 km²)",
-      "note": "The Maldives has no rivers and no real lakes; the nearest things are two freshwater lakes on Fuvahmulah, a marsh-rimmed pond. Wikipedia gives Dhadimagi Kilhi as 6.37 ha with no source, and the other lake, Bandaara Kilhi, as about 5.8 ha (14 acres) and as the one with the greater volume. A local blog gave much larger, unofficial figures, so the sizes are uncertain. The lagoons inside the atolls are bays of the sea, not lakes.",
+      "note": "The islands are too small for rivers, and the Maldives has only small lakes and marshes. Dhadimagi Kilhi, on Fuvahmulah, is the largest by area, about 1.2 m deep on average; the other lake of the island, Bandaara Kilhi, is a little smaller (about 0.058 km²) but deeper and holds more water. The lagoons inside the atolls are parts of the sea, not lakes.",
       "image": null
     },
-    "climate": "Hot and humid all year, with temperatures near 30°C by day and 25°C at night, since the islands lie on the equator. The south-west monsoon (May to October) brings the rain and wind, and the north-east monsoon (December to March) is drier. Cyclones are very rare. The islands lie so low that high tides, storm swells and the rising sea already flood some of them."
+    "climate": "Hot and humid all year, with temperatures near 30°C by day and 26°C at night, since the islands lie on the equator. The south-west monsoon (May to October) brings the rain and wind, and the north-east monsoon (December to March) is drier. Cyclones are very rare. The islands lie so low that high tides, storm swells and the rising sea already flood some of them."
   },
   "people": {
     "artists": [
@@ -273,12 +280,13 @@
         "name": "Naushad Waheed",
         "native": {
           "text": "Naushad Waheed",
-          "simpleEn": "NOW-shahd wah-HEED",
-          "simpleRu": "НА́У-шад ва-ХИ́Д"
+          "simpleEn": "now-shahd wah-heed",
+          "simpleRu": "нау-шад ва-хид",
+          "stressUnknown": true
         },
         "years": "born 1962",
         "knownFor": "Cartoonist and painter, imprisoned in 1990 over a cartoon",
-        "about": "Naushad Waheed was born in Malé on 15 December 1962 and became a leading political cartoonist. He was imprisoned in 1990 over a cartoon. Arrested again in December 2001 and sentenced to 15 years for criticising the government, he was named a prisoner of conscience by Amnesty International and freed in February 2006. He received the President's Award in 1997 for his drawings, took part in the 4th South Asian Art Biennale in Dhaka, and painted large series of canvases for private clients. He served as a diplomat, deputy high commissioner to the UK from 2008 to 2012 and again later.",
+        "about": "Naushad Waheed was born in Malé on 15 December 1962 and became a leading political cartoonist. He was imprisoned in 1990 over a cartoon. Arrested again in December 2001 and sentenced to 15 years for criticising the government, he was named a prisoner of conscience by Amnesty International and freed in February 2006. He received the President's Award in 1997 for his drawings, took part in the 4th South Asian Art Biennale in Dhaka, and in 1993 was commissioned by the businessman Qasim Ibrahim to paint 1,200 canvases. He served as a diplomat, deputy high commissioner to the UK from 2008 to 2012 and again later, until he was dismissed in September 2023.",
         "portrait": null,
         "works": [],
         "media": []
@@ -289,12 +297,13 @@
         "name": "Hussain Salahuddin",
         "native": {
           "text": "Hussain Salahuddin",
-          "simpleEn": "hoo-SAYN sah-lah-HOO-deen",
-          "simpleRu": "ху-СЭ́Й-н са-ла-ху́-дин"
+          "simpleEn": "hoo-sayn sah-lah-hoo-deen",
+          "simpleRu": "ху-сейн са-ла-ху-дин",
+          "stressUnknown": true
         },
         "years": "1881–1948",
-        "knownFor": "Scholar, translator and writer, a pioneer of modern Dhivehi prose",
-        "about": "Hussain Salahuddin was born in Malé in 1881 and worked as attorney general from 1900 to 1928 and later as chief justice. He founded the Majeediyya School in Malé, translated books from Arabic, Urdu and Persian into Dhivehi, and wrote biographies, among them lives of the Prophet Muhammad and of Mohamed Thakurufaanu, as well as poetry (Morning Star). He is also credited with an early Dhivehi social novel from 1934. He died in Colombo in 1948, and in 2024 was honoured posthumously.",
+        "knownFor": "Scholar, poet, translator and writer in Dhivehi, author of a life of the Prophet Muhammad",
+        "about": "Hussain Salahuddin was born in Malé in 1881 and worked as attorney general from 1900 to 1928 and later as chief justice. He founded the Majeediyya School in Malé, translated books from Arabic, Urdu and Persian into Dhivehi, and wrote biographies, among them lives of the Prophet Muhammad and of Mohamed Thakurufaanu, as well as poetry (Morning Star). In 1934 he wrote the novel Nu'maan and Maryam, which argues that women should be educated. He died in Colombo in 1948, and in 2024 was honoured posthumously.",
         "portrait": {
           "commons": "File:Hussain Salahuddin.jpg",
           "file": "MDV/hussain-salahuddin-e139ba.webp",
@@ -322,8 +331,9 @@
         "name": "Mohamed Thakurufaanu",
         "native": {
           "text": "Mohamed Thakurufaanu",
-          "simpleEn": "moh-HAH-med TAH-koo-roo-fah-noo",
-          "simpleRu": "мо-ХА́-мед ТА́-ку-ру-фа-ну"
+          "simpleEn": "moh-hah-med tah-koo-roo-fah-noo",
+          "simpleRu": "мо-ха-мед та-ку-ру-фа-ну",
+          "stressUnknown": true
         },
         "years": "1535–1585",
         "knownFor": "Sultan who drove out the Portuguese in 1573",
@@ -336,12 +346,13 @@
         "name": "Rehendi Khadijah",
         "native": {
           "text": "Rehendi Khadijah",
-          "simpleEn": "reh-HEN-dee kah-DEE-jah",
-          "simpleRu": "ре-ХЭ́Н-ди ха-ДИ́-джа"
+          "simpleEn": "reh-hen-dee kah-dee-jah",
+          "simpleRu": "ре-хен-ди ха-ди-джа",
+          "stressUnknown": true
         },
         "years": "died 1379 or 1380",
         "knownFor": "Sultana who ruled the islands in the 14th century",
-        "about": "Khadijah, the eldest daughter of Sultan Omar I, took the throne in 1347 and ruled in three periods until about 1380, nearly 30 years in all. The Moroccan traveller Ibn Battuta, who served as a judge in the islands during her reign, left the main account of her court. She was deposed twice by husbands and returned each time. Her birth year is unknown. She is remembered as the 'lady of the twelve thousand isles'.",
+        "about": "Khadijah, the eldest daughter of Sultan Omar I, took the throne in 1347 and ruled in three periods until about 1380, nearly 30 years in all. The Moroccan traveller Ibn Battuta, who served as a judge in the islands during her reign, left an account of her court. According to one account she had her brother, Sultan Shihabuddin, assassinated to take the throne. She was deposed twice by husbands and returned each time, the first time by having the husband killed. She is remembered as the 'lady of the twelve thousand isles'.",
         "portrait": null,
         "works": [],
         "media": []
@@ -350,12 +361,13 @@
         "name": "Ibrahim Nasir",
         "native": {
           "text": "Ibrahim Nasir",
-          "simpleEn": "ib-rah-HEEM NAH-sir",
-          "simpleRu": "иб-ра-ХИ́М НА́-сир"
+          "simpleEn": "ib-rah-heem nah-sir",
+          "simpleRu": "иб-ра-хим на-сир",
+          "stressUnknown": true
         },
         "years": "1926–2008",
         "knownFor": "Prime minister and president, who led the country to independence",
-        "about": "Born on Fuvahmulah in 1926, Nasir was prime minister from 1957 to 1968 and led the Maldives to independence from Britain on 26 July 1965. He became president when the republic was proclaimed in 1968 and held the post until 1978 (counted as the second president, after Mohamed Amin Didi in 1953). The British closed their base on Gan in 1976, during his presidency, and the tourism industry began under him; the first resort, Kurumba, opened in 1972. His rule is also criticised: he put down the 1959 secessionist Suvadive state and in 1962 the island of Havaru Thinadhoo was emptied of its people. He left for Singapore in 1978, was sentenced in his absence in 1981 and pardoned in 1990.",
+        "about": "Born on Fuvahmulah in 1926, Nasir was prime minister from 1957 to 1968 and led the Maldives to independence from Britain on 26 July 1965. He became president when the republic was proclaimed in 1968 and held the post until 1978 (the second, after Mohamed Amin Didi in 1953). Under him the first resort, Kurumba, opened in 1972 and the British left their base on Gan in 1976. He put down the secessionist Suvadive state of 1959–1963. In 1962 he led soldiers to the island of Havaru Thinadhoo, home to more than 6,000 people, and had it destroyed and its people driven out; by one estimate up to 4,000 of them were killed or starved. He left for Singapore in 1978, was sentenced in his absence in 1981 and pardoned in 1990.",
         "portrait": {
           "commons": "File:Ibrahim Nasir.png",
           "file": "MDV/ibrahim-nasir-8e89d4.webp",
@@ -376,12 +388,13 @@
         "name": "Fathimath Nahula",
         "native": {
           "text": "Fathimath Nahula",
-          "simpleEn": "FAH-tih-maht NAH-hoo-lah",
-          "simpleRu": "ФА́-ти-мат НА́-ху-ла"
+          "simpleEn": "fah-tih-maht nah-hoo-lah",
+          "simpleRu": "фа-ти-мат на-ху-ла",
+          "stressUnknown": true
         },
         "years": "born 1973",
         "knownFor": "Director and screenwriter, maker of Yoosuf (2008) and 4426 (2016)",
-        "about": "Fathimath Nahula was born on 22 June 1973 and made her debut as director with Fahuneyvaa (1998). Her films include Zuleykha (2005), Yoosuf (2008), her most successful, and the horror film 4426 (2016), named the highest-grossing Maldivian film of its year. She has won the National Award of Recognition for screenwriting (1998) and for film direction and production (2009).",
+        "about": "Fathimath Nahula was born on 22 June 1973 and made her debut as director with Fahuneyvaa (1998). Her films include Zuleykha (2005), Yoosuf (2008), her most successful, and the horror film 4426 (2016, with Ahmed Sinan), named the highest-grossing Maldivian film of its year. She has won the National Award of Recognition for screenwriting (1998) and for film direction and production (2009).",
         "portrait": {
           "commons": "File:Nahula MFA1.jpg",
           "file": "MDV/nahula-mfa1-2cfd7e.webp",
@@ -413,8 +426,9 @@
         "name": "Ali Shifau",
         "native": {
           "text": "Ali Shifau",
-          "simpleEn": "AH-lee SHEE-fow",
-          "simpleRu": "А́-ли ШИ́-фау"
+          "simpleEn": "ah-lee shee-fow",
+          "simpleRu": "а-ли ши-фау",
+          "stressUnknown": true
         },
         "years": "born 1977",
         "knownFor": "Director who co-made Heylaa, the first Maldivian film shot in HD",
@@ -450,12 +464,13 @@
         "name": "Moomin Fuad",
         "native": {
           "text": "Moomin Fuad",
-          "simpleEn": "moo-MEEN foo-AHD",
-          "simpleRu": "му-МИ́Н фу-А́Д"
+          "simpleEn": "moo-meen foo-ahd",
+          "simpleRu": "му-мин фу-ад",
+          "stressUnknown": true
         },
         "years": "birth year unknown",
         "knownFor": "Director, writer and cinematographer of Happy Birthday and Loodhifa",
-        "about": "Moomin Fuad has been working in film since 2006, as director, screenwriter and cinematographer. With Ali Shifau he made Heylaa (2006). Happy Birthday (2009) won him Best Director and Best Screenplay at the first Maldives Film Awards (2011), and Loodhifa (2011) won him Best Director at the 7th Gaumee Film Awards. He is credited with helping to turn Maldivian cinema from melodrama towards more varied genres.",
+        "about": "Moomin Fuad has been working in film since 2006, as director, screenwriter and cinematographer. With Ali Shifau he made Heylaa (2006). Happy Birthday (2009) won him Best Director and Best Screenplay at the first Maldives Film Awards (2011), and Loodhifa (2011) won him Best Director at the 7th Gaumee Film Awards.",
         "portrait": null,
         "works": [
           {
@@ -480,17 +495,18 @@
       "rank": 1,
       "name": "Baa Atoll and Hanifaru Bay",
       "native": {
-        "text": "ބާ އަތޮޅު",
-        "latin": "Baa Atoll",
-        "simpleEn": "BAH ah-TOH-loo",
-        "simpleRu": "БА а-ТО́-лу"
+        "text": "މާޅޮސްމަޑުލު ދެކުނުބުރި",
+        "latin": "Maalhosmadulu Dhekunuburi",
+        "simpleEn": "mah-los-mah-doo-loo deh-koo-noo-boo-ree",
+        "simpleRu": "ма-лос-ма-ду-лу де-ку-ну-бу-ри",
+        "stressUnknown": true
       },
       "type": "nature",
       "natural": true,
       "lat": 5.1827,
       "lon": 73.1331,
       "location": "in the north-west of the chain, about 120 km from Malé",
-      "about": "A ring of islands and reefs that UNESCO made a biosphere reserve in 2011. Its Hanifaru Bay is a small marine protected area where, in the south-west monsoon, hundreds of manta rays and whale sharks gather to feed on plankton swept into the bay, one of the largest known gatherings of manta rays. Visitor numbers there are limited to protect the animals.",
+      "about": "A ring of islands and reefs that UNESCO made a biosphere reserve in 2011. Its Hanifaru Bay is a small marine protected area where, in the south-west monsoon, hundreds of manta rays, and some whale sharks, gather to feed on plankton swept into the bay, one of the largest known gatherings of manta rays. Visitor numbers there are limited to protect the animals.",
       "built": null,
       "builtBy": null,
       "keyFact": "UNESCO biosphere reserve (2011), not a World Heritage Site",
@@ -516,17 +532,18 @@
       "rank": 2,
       "name": "South Ari Atoll",
       "native": {
-        "text": "އަރި އަތޮޅު",
-        "latin": "Ari Atoll",
-        "simpleEn": "AH-ree ah-TOH-loo",
-        "simpleRu": "А́-ри а-ТО́-лу"
+        "text": "އަރިއަތޮޅު ދެކުނުބުރި",
+        "latin": "Ari Atholhu Dhekunuburi",
+        "simpleEn": "ah-ree ah-toh-loo deh-koo-noo-boo-ree",
+        "simpleRu": "а-ри а-то-лу де-ку-ну-бу-ри",
+        "stressUnknown": true
       },
       "type": "nature",
       "natural": true,
-      "lat": 3.45,
-      "lon": 72.85,
-      "location": "west of Malé, a day trip by speedboat or seaplane",
-      "about": "A large atoll with reefs and sandbanks. The south side of Ari Atoll is a marine protected area for whale sharks, the biggest fish in the world, which can be seen all year round close to the surface and which swim here with snorkellers. Divers also meet manta rays and reef sharks, and the Ari Atoll has some of the Maldives' best dive sites.",
+      "lat": 3.65,
+      "lon": 72.83,
+      "location": "in the west of the chain, about 30 minutes from Malé by seaplane",
+      "about": "The southern part of Ari Atoll, one of the biggest atolls of the Maldives. A marine protected area of 42 km² was declared along its southern edge in 2009, because whale sharks, the biggest fish in the world, live there all year round. The atoll is also a well-known diving area.",
       "built": null,
       "builtBy": null,
       "keyFact": "Home to whale sharks all year round",
@@ -554,15 +571,16 @@
       "native": {
         "text": "ހުކުރު މިސްކިތް",
         "latin": "Hukuru Miskiy",
-        "simpleEn": "HOO-koo-roo MIS-kee",
-        "simpleRu": "ХУ́-ку-ру МИ́С-ки"
+        "simpleEn": "hoo-koo-roo mis-kee",
+        "simpleRu": "ху-ку-ру мис-ки",
+        "stressUnknown": true
       },
       "type": "religious",
       "natural": false,
-      "lat": 4.1765,
-      "lon": 73.5107,
+      "lat": 4.17805556,
+      "lon": 73.5125,
       "location": "in the centre of Malé",
-      "about": "The oldest mosque in the capital, built in 1658 from blocks of carved coral stone, with a wooden roof and walls and lintels carved with Quran verses and flowers in the old Maldivian style. The sultan's tomb and graves of other rulers lie in its yard. The mosque is a main example of Maldivian island architecture, with walls of interlocking coral blocks and fine carved and lacquered woodwork inside.",
+      "about": "The oldest mosque in the Maldives, finished in 1658. Its walls are interlocking blocks of coral stone, finely carved and with inscriptions from the Quran, and inside are carved wood and lacquer work by Maldivian craftsmen. Around it lies a 17th-century cemetery with carved tombstones, among them those of sultans and their families. In 2008 it was put on the tentative list for UNESCO World Heritage.",
       "built": "1658",
       "builtBy": "Sultan Ibrahim Iskandar I",
       "keyFact": "Walls of interlocking carved coral stone",
@@ -590,14 +608,15 @@
       "native": {
         "text": "އިސްލާމީ މަރުކަޒު",
         "latin": "Islaamee Marukazu",
-        "simpleEn": "is-LAH-mee MAH-roo-kah-zoo",
-        "simpleRu": "ис-ЛА́-ми МА́-ру-ка-зу"
+        "simpleEn": "is-lah-mee mah-roo-kah-zoo",
+        "simpleRu": "ис-ла-ми ма-ру-ка-зу",
+        "stressUnknown": true
       },
       "type": "religious",
       "natural": false,
-      "lat": 4.1768,
-      "lon": 73.5113,
-      "location": "in Malé, near the waterfront",
+      "lat": 4.17833,
+      "lon": 73.5106,
+      "location": "in Malé",
       "about": "A mosque with a golden dome and room for about 5,000 worshippers, the largest in the Maldives until the King Salman Mosque opened in Malé in 2022. It is officially the Masjid al-Sultan Muhammad Thakurufaanu al-Auzam. It was opened in 1984 and also houses an Islamic library and the offices that run religion in the country.",
       "built": "1984",
       "builtBy": null,
@@ -626,16 +645,17 @@
       "native": {
         "text": "އުތީމު ގަނޑުވަރު",
         "latin": "Utheemu Ganduvaru",
-        "simpleEn": "oo-TEE-moo gahn-DOO-vah-roo",
-        "simpleRu": "у-ТИ́-му ган-ДУ́-ва-ру"
+        "simpleEn": "oo-tee-moo gahn-doo-vah-roo",
+        "simpleRu": "у-ти-му ган-ду-ва-ру",
+        "stressUnknown": true
       },
       "type": "monument",
       "natural": false,
       "lat": 6.8367,
       "lon": 73.1125,
       "location": "on the island of Utheemu in the far north, in Haa Alif Atoll",
-      "about": "A wooden house that is traditionally the home where Mohamed Thakurufaanu and his brothers lived, on the island of Utheemu; it dates to the 16th century and has been restored. It is kept as a museum and a national shrine.",
-      "built": "16th century",
+      "about": "A wooden house on the island of Utheemu, the birthplace and home of Mohamed Thakurufaanu, who drove out the Portuguese in 1573 with his brothers. It is about 500 years old and is now a museum, with carved wood, swing beds and lamps that burn coconut oil.",
+      "built": "about 500 years ago",
       "builtBy": null,
       "keyFact": "Birthplace of the national hero",
       "unesco": {
@@ -660,15 +680,16 @@
       "rank": 6,
       "name": "Addu Atoll",
       "native": {
-        "text": "އައްޑޫ އަތޮޅު",
-        "latin": "Addu Atoll",
-        "simpleEn": "AD-doo ah-TOH-loo",
-        "simpleRu": "А́Д-ду а-ТО́-лу"
+        "text": "އައްޑުއަތޮޅު",
+        "latin": "Addu Atholhu",
+        "simpleEn": "ad-doo ah-toh-loo",
+        "simpleRu": "ад-ду а-то-лу",
+        "stressUnknown": true
       },
       "type": "nature",
       "natural": true,
-      "lat": -0.6,
-      "lon": 73.1,
+      "lat": -0.65,
+      "lon": 73.16,
       "location": "in the far south, just south of the equator",
       "about": "The southernmost atoll, a ring of islands around a large lagoon. Several islands are linked by a causeway road, and it has the old British air base at Gan, with its runway, and a wreck dive site, the tanker British Loyalty, torpedoed by the German submarine U-183 in 1944 and scuttled in 1946.",
       "built": null,
@@ -698,15 +719,16 @@
       "native": {
         "text": "ފުވައްމުލައް",
         "latin": "Fuvahmulah",
-        "simpleEn": "FOO-vah-moo-lah",
-        "simpleRu": "ФУ́-вах-му-ла"
+        "simpleEn": "foo-vah-moo-lah",
+        "simpleRu": "фу-вах-му-ла",
+        "stressUnknown": true
       },
       "type": "nature",
       "natural": true,
       "lat": -0.2992,
       "lon": 73.4231,
       "location": "on its own just south of the equator",
-      "about": "An island that is an atoll in itself, with a lake, marshes and taro pits unusual for the Maldives, and a thick fruit forest. Its seas are known for tiger sharks and other big fish that come close to shore, and it has a very large number of divers' visits.",
+      "about": "An island that is an atoll in itself, with two freshwater lakes, marshes, taro fields and a dense forest of jambul fruit trees, unusual for the Maldives. Tiger sharks gather close to the harbour, where they feed on scraps from the tuna catch; one count found more than 160 of them, and divers come to see them.",
       "built": null,
       "builtBy": null,
       "keyFact": "A one-island atoll with freshwater lakes",
@@ -735,10 +757,11 @@
       "native": {
         "text": "ގަރުދިޔަ",
         "latin": "garudhiya",
-        "simpleEn": "gah-ROO-dee-yah",
-        "simpleRu": "га-РУ́-ди-я"
+        "simpleEn": "gah-roo-dee-yah",
+        "simpleRu": "га-ру-ди-я",
+        "stressUnknown": true
       },
-      "about": "A clear broth of tuna, boiled with salt and a little lime and chilli, served with rice, lime, chilli and onion. It is the basic dish of the islands: every household cooks tuna this way, and the broth is the base of many other dishes. The dried form, Maldive fish (valhomas), is a staple of the kitchen and a former export.",
+      "about": "A clear broth of tuna boiled in water with salt, sometimes with chilli, curry leaves and onion, usually eaten with steamed rice. It is the national dish and has been a favourite for generations. The other great tuna food of the islands is Maldive fish (valhoamas): tuna that is boiled, smoked and dried in the sun until it is as hard as wood, once a main export to Sri Lanka.",
       "image": {
         "commons": "File:Garudiya.jpg",
         "file": "MDV/garudiya-464b3d.webp",
@@ -754,12 +777,13 @@
     {
       "name": "Mas huni",
       "native": {
-        "text": "މަސް ހުނި",
+        "text": "މަސްހުނި",
         "latin": "mas huni",
-        "simpleEn": "MAHS HOO-nee",
-        "simpleRu": "МА́С ХУ́-ни"
+        "simpleEn": "mahs hoo-nee",
+        "simpleRu": "мас ху-ни",
+        "stressUnknown": true
       },
-      "about": "A breakfast of finely shredded smoked tuna mixed with grated coconut, onion, chilli and lime, eaten with flat roshi bread. It is simple, cheap and filling, and found in almost every home and café.",
+      "about": "The typical Maldivian breakfast: tuna finely chopped with onion, chilli and lime juice and mixed with grated coconut, eaten with fresh roshi flatbread and sweet hot tea. Traditionally the fish is cured tuna (valhoamas); many people now use canned tuna.",
       "image": {
         "commons": "File:Mas huni-roshi087.JPG",
         "file": "MDV/mas-huni-roshi087-54e621.webp",
@@ -777,10 +801,11 @@
       "native": {
         "text": "ގުޅަ",
         "latin": "gulha",
-        "simpleEn": "GOO-lah",
-        "simpleRu": "ГУ́-ла"
+        "simpleEn": "goo-lah",
+        "simpleRu": "гу-ла",
+        "stressUnknown": true
       },
-      "about": "Small deep-fried balls of smoked tuna, grated coconut, onion and chilli in a flour shell, served as a tea-time snack (hedhikaa). Gulha is one of the best-known Maldivian short eats and is sold at every café and served at family gatherings.",
+      "about": "Small deep-fried balls of smoked tuna, grated coconut, onion and chilli in a flour shell, eaten with hot tea as a snack. Gulha is one of the most popular of the Maldivian \"short eats\" (hedhika).",
       "image": {
         "commons": "File:Maldivian gulha33.JPG",
         "file": "MDV/maldivian-gulha33-0e05ba.webp",
@@ -795,16 +820,17 @@
     }
   ],
   "extras": {
-    "sport": "Football is the most followed sport, with matches played on Malé's national stadium and in the street. The national team has won the SAFF Championship twice, in 2008 and 2018. Cricket, volleyball, badminton and sailing are also played, and boat-racing and diving are part of life on the islands. The traditional dance and drum music, boduberu, is performed at festivals.",
-    "contribution": "As a low-lying island state, the Maldives has become a leading voice on climate change. Its president Mohamed Nasheed held an underwater cabinet meeting in 2009 to draw attention to rising seas, and the country has helped found alliances of small island states. Its tourism model of one resort to each island began with Kurumba in 1972."
+    "sport": "Football is the most followed sport, with league matches at the National Football Stadium in Malé. The national team has won the SAFF Championship twice, in 2008 and 2018. Cricket, volleyball, badminton and sailing are also played, and surfing and diving are popular. The traditional dance and drum music, boduberu, is performed at festivals.",
+    "contribution": "As a low-lying island state, the Maldives has become a leading voice on climate change. Its president Mohamed Nasheed held an underwater cabinet meeting in 2009 to draw attention to rising seas, and in the same year the country founded the Climate Vulnerable Forum, a group of the states most at risk. Its tourism model of one resort to each island began with Kurumba in 1972."
   },
   "recent": {
     "asOf": "December 2026",
     "items": [
-      "Cyclone Kaani made landfall in the southern Maldives on 11 December 2026, the first direct hit by a major cyclonic storm since 1878, according to the national weather agency. President Muizzu declared a national state of disaster on 10 December, 5,903 people were moved from 34 islands, and the disaster authority's provisional count is more than 220 damaged homes on 12 islands (Maldives Independent).",
-      "On 4 April 2026 voters rejected a constitutional amendment to hold presidential and parliamentary elections on the same day, by about 68.7% to 31.3% on a turnout of about 75%; the opposition MDP also won the mayoralties of all five cities in local elections held the same day (Maldives Independent, The Wire).",
-      "On 27 February 2026 Mauritius suspended diplomatic relations with the Maldives after President Muizzu said the Maldives has a stronger claim to the Chagos Islands than Mauritius; Muizzu called the decision 'highly irrational' (Anadolu, Newswire).",
-      "On 2 April 2026 the government repaid a US$500 million sukuk (Islamic bond) six days before it fell due, paying US$524.7 million with interest from reserves and the Sovereign Development Fund (Ministry of Finance, Maldives Monetary Authority); the World Bank reported that reserves fell from US$1.3 billion in March to US$547.8 million at the end of September, about 1.1 months of imports."
+      "On 27 February 2026 Mauritius suspended diplomatic relations with the Maldives after President Muizzu said the Maldives has a stronger claim to the Chagos Islands than Mauritius; Muizzu called the decision 'highly irrational'.",
+      "On 2 April 2026 the government repaid a US$500 million sukuk (Islamic bond) six days early, US$524.7 million with interest. Official reserves then fell from US$1.3 billion in March to US$547.8 million at the end of September.",
+      "On 4 April 2026 voters rejected holding presidential and parliamentary elections on the same day, by about 68.7% to 31.3% on a 75% turnout. The opposition MDP won the mayoralties of all five cities the same day.",
+      "Cyclone Kaani crossed the Maldives on 11 December 2026, the first cyclone to strike the country since 1878. President Muizzu declared a national disaster; 5,903 people from 34 islands were moved and more than 220 homes on 12 islands damaged.",
+      "On 23 December 2026 President Muizzu signed a law on carrying out death sentences by hanging. It clears the way for the first executions since 1953. Amnesty International had called for it to be rejected."
     ]
   },
   "sources": [
