@@ -1,0 +1,4024 @@
+[
+ {
+  "paths": [
+   "names.en",
+   "names.official",
+   "official:en"
+  ],
+  "says": "Ivory Coast, officially the Republic of Côte d'Ivoire",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Ivory_Coast"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "names.ru",
+   "official:ru"
+  ],
+  "says": "Кот-д’Ивуа́р, Респу́блика Кот-д’Ивуа́р",
+  "sources": [
+   "https://ru.wikipedia.org/wiki/Кот-д’Ивуар"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "names.native.0.language",
+   "names.native.0.script",
+   "names.native.0.latin",
+   "official:native.0.text"
+  ],
+  "says": "French is the official language; République de Côte d'Ivoire",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Ivory_Coast"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "names.native.0.ipa"
+  ],
+  "says": "kot divwaʁ; the end of the phrase is stressed in French",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Ivory_Coast",
+   "https://fr.wiktionary.org/wiki/Côte_d’Ivoire",
+   "https://en.wikipedia.org/wiki/French_phonology"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "names.native.0.simpleEn",
+   "names.native.0.simpleRu"
+  ],
+  "says": "Côte d'Ivoire kot d‿i.vwaʁ; Russian Кот-д’Ивуа́р",
+  "sources": [
+   "https://fr.wiktionary.org/wiki/Côte_d’Ivoire",
+   "https://ru.wikipedia.org/wiki/Кот-д’Ивуар",
+   "https://en.wikipedia.org/wiki/French_phonology"
+  ],
+  "opened": "2026-12-24",
+  "rule": "French stress falls on the last full syllable of a word or phrase"
+ },
+ {
+  "paths": [
+   "official:native.0.simpleEn",
+   "official:native.0.simpleRu"
+  ],
+  "says": "république ʁe.py.blik, Côte d'Ivoire kot d‿i.vwaʁ",
+  "sources": [
+   "https://fr.wiktionary.org/wiki/république",
+   "https://fr.wiktionary.org/wiki/Côte_d’Ivoire",
+   "https://en.wikipedia.org/wiki/French_phonology"
+  ],
+  "opened": "2026-12-24",
+  "rule": "French stress falls on the last full syllable of a word or phrase"
+ },
+ {
+  "paths": [
+   "hook"
+  ],
+  "covers": "The world's biggest cocoa producer: a French-speaking country of lagoons, rainforest and savanna",
+  "says": "Largest cocoa producer in the world; French official; coastal lagoons, rainforest at Taï, savanna in the north",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Cocoa_production_in_Ivory_Coast",
+   "https://en.wikipedia.org/wiki/Ivory_Coast",
+   "https://en.wikipedia.org/wiki/Taï_National_Park"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "hook"
+  ],
+  "covers": "with a huge basilica on the plain at Yamoussoukro and two capitals, one official and one in practice",
+  "says": "Basilica in Yamoussoukro, legal capital since 1983; political institutions remain in Abidjan",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Basilica_of_Our_Lady_of_Peace",
+   "https://en.wikipedia.org/wiki/Yamoussoukro",
+   "https://en.wikipedia.org/wiki/Abidjan"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "capitals.0.name",
+   "capitals.0.native.text",
+   "capitals.0.role"
+  ],
+  "says": "Yamoussoukro is the legal capital since March 1983",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Yamoussoukro",
+   "https://fr.wikipedia.org/wiki/Yamoussoukro"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "capitals.1.name",
+   "capitals.1.native.text",
+   "capitals.1.role"
+  ],
+  "says": "Abidjan keeps many political institutions and all foreign embassies; presidency and National Assembly are in Le Plateau",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Abidjan",
+   "https://fr.wikipedia.org/wiki/Abidjan"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "capitals.0.native.simpleEn",
+   "capitals.0.native.simpleRu"
+  ],
+  "says": "English ˌjæmʊˈsuːkroʊ; Russian Ямусу́кро; French jamusukʁo",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Yamoussoukro",
+   "https://ru.wikipedia.org/wiki/Ямусукро"
+  ],
+  "opened": "2026-12-24",
+  "rule": "Stress as in the English transcription and the Russian article"
+ },
+ {
+  "paths": [
+   "capitals.1.native.simpleEn",
+   "capitals.1.native.simpleRu"
+  ],
+  "says": "Abidjan a.bi.d͡ʒɑ̃; Russian Абиджа́н",
+  "sources": [
+   "https://fr.wiktionary.org/wiki/Abidjan",
+   "https://ru.wikipedia.org/wiki/Абиджан",
+   "https://en.wikipedia.org/wiki/French_phonology"
+  ],
+  "opened": "2026-12-24",
+  "rule": "French stress falls on the last full syllable of a word or phrase"
+ },
+ {
+  "paths": [
+   "capitals.0.lat",
+   "capitals.0.lon"
+  ],
+  "says": "6.81611, -5.27417",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Yamoussoukro"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "capitals.1.lat",
+   "capitals.1.lon"
+  ],
+  "says": "5.3364, -4.0266",
+  "sources": [
+   "https://fr.wikipedia.org/wiki/Abidjan"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "capitals.0.population",
+   "capitals.0.year"
+  ],
+  "says": "Yamoussoukro sub-prefecture 340234 in the census of 2021",
+  "sources": [
+   "https://www.citypopulation.de/en/ivorycoast/sub/admin/"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "capitals.1.population",
+   "capitals.1.year"
+  ],
+  "says": "Abidjan 5616633 in the census of 2021",
+  "sources": [
+   "https://data.gouv.ci/datasets/evolution-de-la-population-des-principales-villes-de-cote-divoire-selon-les-rgph-1975-2021",
+   "https://www.citypopulation.de/en/ivorycoast/sub/admin/"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "capitals.0.location"
+  ],
+  "covers": "in the middle of the country, on a plain about 240 km north-west of Abidjan",
+  "says": "240 km north-west of Abidjan; in the centre of the country, flat land with savanna",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Yamoussoukro",
+   "https://fr.wikipedia.org/wiki/Yamoussoukro"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "capitals.0.about"
+  ],
+  "covers": "Yamoussoukro has been the official capital since March 1983.",
+  "says": "Capital since March 1983",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Yamoussoukro",
+   "https://fr.wikipedia.org/wiki/Yamoussoukro"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "capitals.0.about"
+  ],
+  "covers": "It was the home village of the first president, Félix Houphouët-Boigny, who rebuilt it with wide avenues, a presidential palace, a crocodile lake and the vast Basilica of Our Lady of Peace.",
+  "says": "Native village of Houphouët-Boigny; large avenues; presidential palace and its crocodile lake; basilica",
+  "sources": [
+   "https://fr.wikipedia.org/wiki/Yamoussoukro",
+   "https://en.wikipedia.org/wiki/Basilica_of_Our_Lady_of_Peace"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "capitals.0.about"
+  ],
+  "covers": "The presidency, the National Assembly and the embassies stayed in Abidjan, which is called the economic capital.",
+  "says": "Presidency and Assembly in Le Plateau; all foreign embassies in Abidjan; economic capital",
+  "sources": [
+   "https://fr.wikipedia.org/wiki/Abidjan",
+   "https://en.wikipedia.org/wiki/Abidjan"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "capitals.0.about"
+  ],
+  "covers": "The figure is the 2021 census count for the sub-prefecture",
+  "says": "Sub-prefecture 340,234 in 2021; the autonomous district 422,072",
+  "sources": [
+   "https://www.citypopulation.de/en/ivorycoast/sub/admin/"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "capitals.0.founded"
+  ],
+  "says": "Former village; capital in March 1983",
+  "sources": [
+   "https://fr.wikipedia.org/wiki/Yamoussoukro"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "capitals.1.location"
+  ],
+  "covers": "on the Gulf of Guinea coast, built around the Ébrié Lagoon and joined to the sea by the Vridi Canal",
+  "says": "Lagoon city on the Gulf of Guinea; Vridi Canal links the lagoon to the sea",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Abidjan",
+   "https://en.wikipedia.org/wiki/Ébrié_Lagoon"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "capitals.1.about"
+  ],
+  "covers": "Abidjan is the economic capital and in practice the seat of government, with the presidency, the National Assembly, the embassies and the main port.",
+  "says": "Economic capital; presidency and Assembly in Le Plateau; embassies; sea port since the Vridi Canal of 1951",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Abidjan",
+   "https://fr.wikipedia.org/wiki/Abidjan"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "capitals.1.about"
+  ],
+  "covers": "It became the capital of the French colony in 1934 and stayed the capital after independence, until 1983.",
+  "says": "Third capital by a decree of 1934 (1933 in other passages); capital until 1983",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Abidjan",
+   "https://fr.wikipedia.org/wiki/Abidjan"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "capitals.1.about"
+  ],
+  "covers": "The Plateau district is the business centre, with its office towers, and the city spreads over ten communes (Cocody, Yopougon, Abobo and others)",
+  "says": "Le Plateau: business centre with tall buildings; ten communes",
+  "sources": [
+   "https://fr.wikipedia.org/wiki/Abidjan"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "capitals.1.about"
+  ],
+  "covers": "The figure is the 2021 census count for Abidjan; the wider Abidjan autonomous district",
+  "says": "Abidjan 5,616,633; district 6,321,017",
+  "sources": [
+   "https://www.citypopulation.de/en/ivorycoast/sub/admin/"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "capitals.1.about"
+  ],
+  "covers": "which also includes Anyama, Bingerville and Songon",
+  "says": "Ten communes and four sub-prefectures around them make up the district",
+  "sources": [
+   "https://fr.wikipedia.org/wiki/Abidjan",
+   "https://www.citypopulation.de/en/ivorycoast/sub/admin/"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "capitals.1.founded"
+  ],
+  "covers": "a fishing village chosen by the French in 1898 as the site of a new town",
+  "says": "Small Atchan fishing village; the French chose the site in 1898 after yellow fever in Grand-Bassam",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Abidjan"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "largestCities.0.name",
+   "largestCities.0.native.text"
+  ],
+  "says": "Bouaké, city in Ivory Coast; ranking by the census of 2021",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Bouaké",
+   "https://www.citypopulation.de/en/ivorycoast/sub/admin/"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "largestCities.0.lat",
+   "largestCities.0.lon"
+  ],
+  "says": "7.68333, -5.03306",
+  "sources": [
+   "https://fr.wikipedia.org/wiki/Bouaké"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "largestCities.0.population",
+   "largestCities.0.year"
+  ],
+  "says": "Bouaké 728733 in the census of 2021",
+  "sources": [
+   "https://data.gouv.ci/datasets/evolution-de-la-population-des-principales-villes-de-cote-divoire-selon-les-rgph-1975-2021",
+   "https://www.citypopulation.de/en/ivorycoast/cities/"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "largestCities.1.name",
+   "largestCities.1.native.text"
+  ],
+  "says": "Korhogo, city in Ivory Coast; ranking by the census of 2021",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Korhogo",
+   "https://www.citypopulation.de/en/ivorycoast/sub/admin/"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "largestCities.1.lat",
+   "largestCities.1.lon"
+  ],
+  "says": "9.45778, -5.62944",
+  "sources": [
+   "https://fr.wikipedia.org/wiki/Korhogo"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "largestCities.1.population",
+   "largestCities.1.year"
+  ],
+  "says": "Korhogo sub-prefecture 440926 in the census of 2021",
+  "sources": [
+   "https://www.citypopulation.de/en/ivorycoast/sub/admin/"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "largestCities.2.name",
+   "largestCities.2.native.text"
+  ],
+  "says": "Daloa, city in Ivory Coast; ranking by the census of 2021",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Daloa",
+   "https://www.citypopulation.de/en/ivorycoast/sub/admin/"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "largestCities.2.lat",
+   "largestCities.2.lon"
+  ],
+  "says": "6.866667, -6.45",
+  "sources": [
+   "https://fr.wikipedia.org/wiki/Daloa"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "largestCities.2.population",
+   "largestCities.2.year"
+  ],
+  "says": "Daloa sub-prefecture 421879 in the census of 2021",
+  "sources": [
+   "https://www.citypopulation.de/en/ivorycoast/sub/admin/"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "largestCities.0.native.simpleEn",
+   "largestCities.0.native.simpleRu"
+  ],
+  "says": "Bouaké bwa.ke; Russian Буаке́",
+  "sources": [
+   "https://fr.wiktionary.org/wiki/Bouaké",
+   "https://ru.wikipedia.org/wiki/Буаке",
+   "https://en.wikipedia.org/wiki/French_phonology"
+  ],
+  "opened": "2026-12-24",
+  "rule": "French stress falls on the last full syllable of a word or phrase"
+ },
+ {
+  "paths": [
+   "largestCities.1.native.simpleEn",
+   "largestCities.1.native.simpleRu"
+  ],
+  "says": "Korhogo, a name used in French; Russian Корого́",
+  "sources": [
+   "https://fr.wikipedia.org/wiki/Korhogo",
+   "https://ru.wikipedia.org/wiki/Корого",
+   "https://en.wikipedia.org/wiki/French_phonology"
+  ],
+  "opened": "2026-12-24",
+  "rule": "French stress falls on the last full syllable of a word or phrase"
+ },
+ {
+  "paths": [
+   "largestCities.2.native.simpleEn",
+   "largestCities.2.native.simpleRu"
+  ],
+  "says": "Daloa, a name used in French (the Russian article stresses the first syllable, Да́лоа)",
+  "sources": [
+   "https://fr.wikipedia.org/wiki/Daloa",
+   "https://ru.wikipedia.org/wiki/Далоа",
+   "https://en.wikipedia.org/wiki/French_phonology"
+  ],
+  "opened": "2026-12-24",
+  "rule": "French stress falls on the last full syllable of a word or phrase"
+ },
+ {
+  "paths": [
+   "largestCities.0.location"
+  ],
+  "covers": "in the centre of the country, about 350 km north of Abidjan",
+  "says": "In the centre, about 350 km from Abidjan by the railway line",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Bouaké"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "largestCities.0.about"
+  ],
+  "covers": "Bouaké is the second-biggest city and a trading town on the railway from Abidjan to Burkina Faso, with a large market.",
+  "says": "Second largest city; on the railway Abidjan-Ouagadougou; trade crossroads with a wholesale market",
+  "sources": [
+   "https://fr.wikipedia.org/wiki/Bouaké",
+   "https://www.citypopulation.de/en/ivorycoast/cities/"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "largestCities.0.about"
+  ],
+  "covers": "It was the capital of the rebels after the uprising of 2002, which split the country into a rebel-held north and a government-held south.",
+  "says": "Bouaké became the capital of the rebellion after 2002; rebel north, government south",
+  "sources": [
+   "https://fr.wikipedia.org/wiki/Yamoussoukro",
+   "https://en.wikipedia.org/wiki/First_Ivorian_Civil_War"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "largestCities.0.about"
+  ],
+  "covers": "The figure is the 2021 census count for the town; the sub-prefecture, which includes the villages around it, has 832,371 people.",
+  "says": "Bouaké 728,733; sub-prefecture 832,371",
+  "sources": [
+   "https://data.gouv.ci/datasets/evolution-de-la-population-des-principales-villes-de-cote-divoire-selon-les-rgph-1975-2021",
+   "https://www.citypopulation.de/en/ivorycoast/sub/admin/"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "largestCities.0.founded"
+  ],
+  "covers": "grew around a French military post set up in 1898–99 beside a Baoulé village",
+  "says": "French post of August 1898 beside the Baoulé village Gbêkêkro (1899 in English Wikipedia)",
+  "sources": [
+   "https://fr.wikipedia.org/wiki/Bouaké",
+   "https://en.wikipedia.org/wiki/Bouaké"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "largestCities.1.location"
+  ],
+  "covers": "in the far north, the main town of the Senufo (Sénoufo) people, 635 km from Abidjan",
+  "says": "City in northern Ivory Coast, historic capital of Senufo country, 635 km from Abidjan",
+  "sources": [
+   "https://fr.wikipedia.org/wiki/Korhogo",
+   "https://en.wikipedia.org/wiki/Korhogo"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "largestCities.1.about"
+  ],
+  "covers": "Korhogo is the biggest city of the north and the cultural centre of the Senufo, known for its painted cotton cloths and wood carving.",
+  "says": "Capital of Senufo country; Korhogo cloth; wood carvers; biggest northern town in the census table",
+  "sources": [
+   "https://fr.wikipedia.org/wiki/Korhogo",
+   "https://en.wikipedia.org/wiki/Korhogo",
+   "https://www.citypopulation.de/en/ivorycoast/sub/admin/"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "largestCities.1.about"
+  ],
+  "covers": "It lies in savanna country and is the capital of the Poro region.",
+  "says": "Savanna landscape; seat of Poro Region",
+  "sources": [
+   "https://fr.wikipedia.org/wiki/Korhogo",
+   "https://en.wikipedia.org/wiki/Korhogo"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "largestCities.1.about"
+  ],
+  "covers": "The figure is the 2021 census count for the sub-prefecture",
+  "says": "Sub-prefecture 440,926",
+  "sources": [
+   "https://www.citypopulation.de/en/ivorycoast/sub/admin/"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "largestCities.1.founded"
+  ],
+  "covers": "early 18th century by one tradition, 14th century by another; it stood on an old trade route",
+  "says": "Founded by Nangui in the 14th century by one account, in the early 18th century by Nanguin by another; on a pre-colonial trade route",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Korhogo"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "largestCities.2.location"
+  ],
+  "says": "Town of the centre-west; lies to the west of Yamoussoukro",
+  "sources": [
+   "https://fr.wikipedia.org/wiki/Daloa",
+   "https://en.wikipedia.org/wiki/Daloa"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "largestCities.2.about"
+  ],
+  "covers": "Daloa is an important trading town, above all for cocoa beans, and Bété is spoken there.",
+  "says": "Important trading centre, particularly for cocoa; Bété language spoken in Daloa",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Daloa"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "largestCities.2.about"
+  ],
+  "covers": "It is the capital of the Haut-Sassandra region.",
+  "says": "Seat of the Haut-Sassandra Region",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Daloa"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "largestCities.2.about"
+  ],
+  "covers": "The figure is the 2021 census count for the sub-prefecture",
+  "says": "Sub-prefecture 421,879",
+  "sources": [
+   "https://www.citypopulation.de/en/ivorycoast/sub/admin/"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "largestCities.2.founded"
+  ],
+  "covers": "grew around a French military post set up in 1905",
+  "says": "First French military post in 1905",
+  "sources": [
+   "https://fr.wikipedia.org/wiki/Daloa"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "population.value",
+   "population.year"
+  ],
+  "says": "29389150 inhabitants, final result of the census of 2021",
+  "sources": [
+   "https://news.abidjan.net/articles/710138/resultats-globaux-definitifs-du-rgph-2021-la-population-vivant-habituellement-sur-le-territoire-ivoirien-se-chiffre-a-29-389-150-habitants",
+   "https://unstats.un.org/unsd/demographic-social/products/dyb/documents/DYB2022/table03.pdf"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "areaKm2"
+  ],
+  "says": "Surface area 322462 km2",
+  "sources": [
+   "https://unstats.un.org/unsd/demographic-social/products/dyb/documents/DYB2022/table03.pdf",
+   "https://en.wikipedia.org/wiki/Ivory_Coast"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "borders.0",
+   "borders.1",
+   "borders.2",
+   "borders.3",
+   "borders.4"
+  ],
+  "says": "Borders Ghana, Burkina Faso, Mali, Guinea and Liberia",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Ivory_Coast"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "timeline.0.date"
+  ],
+  "says": "Colony in 1893, independence in 1960",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Ivory_Coast"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "timeline.0.event"
+  ],
+  "covers": "France makes Côte d'Ivoire a colony in 1893 and fights until 1915 to bring the interior under its control.",
+  "says": "Colony in 1893; pacification not accomplished until 1915",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Ivory_Coast"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "timeline.0.event"
+  ],
+  "covers": "It imposes a head tax and forced labour on plantations and public works.",
+  "says": "Head tax in 1900; people drafted for mines, plantations, porterage and public projects",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Ivory_Coast"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "timeline.0.event"
+  ],
+  "covers": "Félix Houphouët-Boigny, a doctor and planter, founds a farmers' union in 1944 and the PDCI party in 1946, the year forced labour is abolished.",
+  "says": "SAA 3 September 1944, PDCI 9 April 1946; medical career; plantation owner; forced labour abolished in 1946",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Félix_Houphouët-Boigny",
+   "https://en.wikipedia.org/wiki/Ivory_Coast"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "timeline.0.event"
+  ],
+  "covers": "The French crackdown on the party around 1950 costs 52 Africans their lives by the official count, and about 3,000 are arrested.",
+  "says": "Official figures: 52 Africans killed, several hundred wounded and around 3,000 arrested by 1951",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Félix_Houphouët-Boigny"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "timeline.0.event"
+  ],
+  "covers": "Independence comes on 7 August 1960",
+  "says": "Independence 7 August 1960",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Ivory_Coast"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "timeline.1.date"
+  ],
+  "says": "President from 1960 until his death on 7 December 1993",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Félix_Houphouët-Boigny"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "timeline.1.event"
+  ],
+  "covers": "Houphouët-Boigny rules as president for 33 years, with his PDCI as the only party until 1990, and keeps close ties with France.",
+  "says": "President 1960-1993; one-party rule of the PDCI; multi-party politics from 1990; close ties to France",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Félix_Houphouët-Boigny",
+   "https://en.wikipedia.org/wiki/Ivory_Coast",
+   "https://fr.wikipedia.org/wiki/Félix_Houphouët-Boigny",
+   "https://en.wikipedia.org/wiki/Laurent_Gbagbo"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "timeline.1.event"
+  ],
+  "covers": "In 1963 opponents are tried in secret over alleged plots.",
+  "says": "1963: series of alleged plots; between 120 and 200 secret trials in Yamoussoukro",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Félix_Houphouët-Boigny"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "timeline.1.event"
+  ],
+  "covers": "In 1970 a revolt near Gagnoa, over a banned opposition party, is crushed; estimates of the dead run from 79 to about 4,000.",
+  "says": "Revolt in the Guébié near Gagnoa over the banned PANA party; about 4,000 dead, a disputed figure; Dagbo counts 79",
+  "sources": [
+   "https://www.koaci.com/article/2021/09/22/cote-divoire/politique/cote-divoire-gbagbo-refuse-lassociation-de-son-nom-a-une-manifestation-dhommage-aux-victimes-des-evenements-de-1970-a-gagnoa_154084.html",
+   "https://news.abidjan.net/articles/371757/kragbe-est-elimine-dans-des-circonstances-jamais-elucidees"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "timeline.1.event"
+  ],
+  "covers": "Cocoa and coffee bring years of growth, the \"Ivorian miracle\", until a crisis in the 1980s.",
+  "says": "Production of coffee and cocoa; \"Ivorian miracle\"; economic crisis in the 1980s",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Ivory_Coast",
+   "https://en.wikipedia.org/wiki/Félix_Houphouët-Boigny"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "timeline.1.event"
+  ],
+  "covers": "He dies in office in December 1993",
+  "says": "Died 7 December 1993",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Félix_Houphouët-Boigny"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "timeline.2.date"
+  ],
+  "says": "Electoral code before the election of 1995; peace deal of 4 March 2007",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Ivoirité",
+   "https://en.wikipedia.org/wiki/First_Ivorian_Civil_War"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "timeline.2.event"
+  ],
+  "covers": "Under the slogan \"ivoirité\" (\"Ivorianness\"), presidential candidates must have two Ivorian-born parents, which excludes Alassane Ouattara in 1995 and 2000.",
+  "says": "Code adopted under Bédié before 1995 requires father and mother Ivorian by birth; Ouattara excluded, and disqualified again in October 2000",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Ivoirité"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "timeline.2.event"
+  ],
+  "covers": "The army takes power in a coup on 24 December 1999.",
+  "says": "Coup of 24 December 1999; Guéï takes power from Bédié",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1999_Ivorian_coup_d'état"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "timeline.2.event"
+  ],
+  "covers": "In September 2002 a rebellion splits the country: the Forces Nouvelles hold the north, the government the south, with UN and French troops between them.",
+  "says": "Rebellion of 19 September 2002; rebel north and government south; UN and French forces",
+  "sources": [
+   "https://en.wikipedia.org/wiki/First_Ivorian_Civil_War"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "timeline.2.event"
+  ],
+  "covers": "The war kills 900 to 4,000 people (Uppsala count) and drives 750,000 from their homes.",
+  "says": "900-4,000 casualties overall (UCDP); 750,000 displaced (UNHCR)",
+  "sources": [
+   "https://en.wikipedia.org/wiki/First_Ivorian_Civil_War"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "timeline.2.event"
+  ],
+  "covers": "A peace deal is signed in Ouagadougou in March 2007",
+  "says": "Peace agreement on 4 March 2007 in Ouagadougou",
+  "sources": [
+   "https://en.wikipedia.org/wiki/First_Ivorian_Civil_War",
+   "https://fr.wikipedia.org/wiki/Laurent_Gbagbo"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "timeline.3.date"
+  ],
+  "says": "Crisis after the run-off of November 2010; Gbagbo arrested on 11 April 2011",
+  "sources": [
+   "https://www.hrw.org/world-report/2012/country-chapters/cote-divoire",
+   "https://en.wikipedia.org/wiki/Second_Ivorian_Civil_War"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "timeline.3.event"
+  ],
+  "covers": "President Laurent Gbagbo refuses to accept that Alassane Ouattara won the election of November 2010.",
+  "says": "Run-off of 28 November 2010; Gbagbo refuses to step down despite internationally recognised results",
+  "sources": [
+   "https://www.hrw.org/world-report/2012/country-chapters/cote-divoire"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "timeline.3.event"
+  ],
+  "covers": "At least 3,000 people are killed in six months, says Human Rights Watch, which reports war crimes by both sides.",
+  "says": "At least 3,000 people killed during six months; war crimes and likely crimes against humanity by both sides",
+  "sources": [
+   "https://www.hrw.org/world-report/2012/country-chapters/cote-divoire"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "timeline.3.event"
+  ],
+  "covers": "At Duékoué in March 2011 the UN counts 330 people killed by pro-Ouattara forces and more than 100 by pro-Gbagbo forces.",
+  "says": "UN: 330 killed by pro-Ouattara forces and more than 100 by pro-Gbagbo forces",
+  "sources": [
+   "https://fr.wikipedia.org/wiki/Massacre_de_Duékoué"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "timeline.3.event"
+  ],
+  "covers": "Gbagbo is arrested on 11 April 2011 after French and UN helicopters fire on his positions.",
+  "says": "UN and French helicopters fire on pro-Gbagbo installations; arrest on 11 April 2011",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Second_Ivorian_Civil_War",
+   "https://en.wikipedia.org/wiki/Laurent_Gbagbo"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "timeline.3.event"
+  ],
+  "covers": "The International Criminal Court acquits him in 2019, confirmed on appeal in 2021",
+  "says": "Acquitted 15 January 2019, confirmed 31 March 2021",
+  "sources": [
+   "https://www.icc-cpi.int/cdi/gbagbo-goude"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "timeline.4.date"
+  ],
+  "says": "Third-term election 2020, fourth-term election 25 October 2025",
+  "sources": [
+   "https://www.idea.int/node/161045",
+   "https://en.wikipedia.org/wiki/Alassane_Ouattara"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "timeline.4.event"
+  ],
+  "covers": "Ouattara, in power since April 2011, says the 2016 constitution reset the two-term limit; his opponents call his third and fourth terms unconstitutional.",
+  "says": "Constitution of 2016 reset the count, he argues for 2020 and 2025; opposition views the candidacies as unconstitutional",
+  "sources": [
+   "https://www.idea.int/node/161045",
+   "https://en.wikipedia.org/wiki/Alassane_Ouattara"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "timeline.4.event"
+  ],
+  "covers": "He is re-elected in 2020 and again on 25 October 2025 with 89.77% of votes, on a turnout of about 50%.",
+  "says": "89.77% provisional result; turnout about 50%",
+  "sources": [
+   "https://www.africanews.com/2025/10/27/ivory-coasts-alassane-ouattara-wins-reelection-with-8977-votes/",
+   "https://www.idea.int/node/161045"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "timeline.4.event"
+  ],
+  "covers": "The Constitutional Council had ruled out his main rivals, Tidjane Thiam and Laurent Gbagbo.",
+  "says": "Constitutional Council invalidated both candidacies in September 2025",
+  "sources": [
+   "https://www.amnesty.org/en/location/africa/west-and-central-africa/cote-divoire/report-cote-divoire/"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "timeline.4.event"
+  ],
+  "covers": "Protests are banned; the National Security Council counts 11 dead and 1,658 people arrested",
+  "says": "Protests banned; since 11 October 11 dead including a gendarme and 1,658 arrested",
+  "sources": [
+   "https://www.amnesty.org/en/location/africa/west-and-central-africa/cote-divoire/report-cote-divoire/"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "nationalDay"
+  ],
+  "covers": "7 August (independence from France, 1960)",
+  "says": "Independence from France on 7 August 1960",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Ivory_Coast",
+   "https://fr.wikipedia.org/wiki/Côte_d'Ivoire"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "flag.meaning"
+  ],
+  "covers": "Three vertical stripes of orange, white and green.",
+  "says": "Vertical tricolour of orange, white and green",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Flag_of_Ivory_Coast"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "flag.meaning"
+  ],
+  "covers": "Orange stands for the savanna of the north and the land's wealth, white for peace and unity, and green for the forests of the south and for hope.",
+  "says": "Orange: savannas of the north and fertility; white: peace; green: hope and forests of the south; speeches on the rich land and on union",
+  "sources": [
+   "https://fr.wikipedia.org/wiki/Drapeau_de_la_Côte_d'Ivoire",
+   "https://en.wikipedia.org/wiki/Flag_of_Ivory_Coast"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "flag.meaning"
+  ],
+  "covers": "The order is the reverse of Ireland's flag.",
+  "says": "Colours reversed compared with the flag of Ireland",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Flag_of_Ivory_Coast"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "flag.adopted"
+  ],
+  "says": "Adopted on 3 December 1959",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Flag_of_Ivory_Coast"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "coatOfArms.meaning"
+  ],
+  "covers": "A shield with the head of an elephant, whose ivory gave the country its name, under a rising sun, a sign of a new beginning, framed by palm trees, with the name of the Republic below.",
+  "says": "Head of a forest elephant, source of the ivory for which the nation is named; rising sun, symbol of a new beginning; two palm trees; banner with the name",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Coat_of_arms_of_Ivory_Coast"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "coatOfArms.meaning"
+  ],
+  "covers": "Adopted in 1964.",
+  "says": "Adopted in 1964; decree of 26 June 1964",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Coat_of_arms_of_Ivory_Coast",
+   "https://fr.wikipedia.org/wiki/Armoiries_de_la_Côte_d'Ivoire"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "anthem.native.text",
+   "anthem.en"
+  ],
+  "says": "L'Abidjanaise, The Song of Abidjan",
+  "sources": [
+   "https://en.wikipedia.org/wiki/L'Abidjanaise"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "anthem.native.simpleEn",
+   "anthem.native.simpleRu"
+  ],
+  "says": "Abidjanaise a.bi.dʒa.nɛz",
+  "sources": [
+   "https://fr.wiktionary.org/wiki/Abidjanaise",
+   "https://en.wikipedia.org/wiki/French_phonology"
+  ],
+  "opened": "2026-12-24",
+  "rule": "French stress falls on the last full syllable of a word or phrase"
+ },
+ {
+  "paths": [
+   "anthem.note"
+  ],
+  "covers": "Adopted by law on 27 July 1960, days before independence.",
+  "says": "Law 60-207 of 27 July 1960; independence 7 August 1960",
+  "sources": [
+   "https://fr.wikipedia.org/wiki/L'Abidjanaise",
+   "https://en.wikipedia.org/wiki/Ivory_Coast"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "anthem.note"
+  ],
+  "covers": "The words are by Pierre-Marie Coty, adapted by Mathieu Ekra, and the music is by the priest Pierre-Michel Pango.",
+  "says": "Music by Father Pierre-Michel Pango; original words by Pierre-Marie Coty, with an adaptation by Mathieu Ekra",
+  "sources": [
+   "https://fr.wikipedia.org/wiki/L'Abidjanaise"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "currency.name",
+   "currency.native.text",
+   "currency.code"
+  ],
+  "says": "West African CFA franc (franc CFA), ISO code XOF, abbreviation F.CFA",
+  "sources": [
+   "https://en.wikipedia.org/wiki/West_African_CFA_franc"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "currency.native.simpleEn",
+   "currency.native.simpleRu"
+  ],
+  "says": "franc fʁɑ̃, CFA se ɛ.f‿a",
+  "sources": [
+   "https://fr.wiktionary.org/wiki/franc",
+   "https://fr.wiktionary.org/wiki/CFA",
+   "https://en.wikipedia.org/wiki/French_phonology"
+  ],
+  "opened": "2026-12-24",
+  "rule": "French stress falls on the last full syllable of a word or phrase"
+ },
+ {
+  "paths": [
+   "currency.subunit"
+  ],
+  "covers": "1 franc = 100 centimes (no longer used in practice)",
+  "says": "Subunit centime (1/100), not in use",
+  "sources": [
+   "https://en.wikipedia.org/wiki/West_African_CFA_franc"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "currency.notesFeature"
+  ],
+  "covers": "Notes of 500 to 10,000 francs are issued by the regional central bank, the BCEAO in Dakar, for all eight countries that share the currency; a letter code on each note shows the country where it was issued (A for Côte d'Ivoire).",
+  "says": "Issued by the BCEAO in Dakar for eight states; notes of 500 to 10,000; letter A for Ivory Coast",
+  "sources": [
+   "https://en.wikipedia.org/wiki/West_African_CFA_franc"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "currency.notesFeature"
+  ],
+  "covers": "The franc is tied to the euro at 655.957 francs, and France guarantees its value.",
+  "says": "Pegged to the euro at 655.957; France guarantees the value",
+  "sources": [
+   "https://en.wikipedia.org/wiki/West_African_CFA_franc"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "languages.0",
+   "languages.1",
+   "languages.2",
+   "languages.3",
+   "languages.4",
+   "languages.5"
+  ],
+  "says": "French official; Dioula a lingua franca; Baoulé, Sénoufo, Bété, Dyula among the languages; an estimated 69 languages, 70 or so indigenous",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Languages_of_Ivory_Coast"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "timeZones.0",
+   "callingCode",
+   "tld"
+  ],
+  "says": "UTC+0 GMT; +225; .ci",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Ivory_Coast"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "drivingSide"
+  ],
+  "says": "Ivory Coast (Côte d'Ivoire) drives on the right",
+  "sources": [
+   "https://www.worldstandards.eu/cars/list-of-left-driving-countries/"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "exports.0.item",
+   "exports.1.item",
+   "exports.2.item",
+   "exports.3.item",
+   "exports.4.item"
+  ],
+  "says": "Exports in 2024: cocoa beans 19.6% and processed cocoa 15.6%; gold 15.4%; petroleum products 11.1% and crude oil 3.9%; natural rubber 12.1%; cashew nuts 3.9%",
+  "sources": [
+   "https://economie-ivoirienne.ci/index.php/activites-sectorielles/commerce-exterieur.html"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "economySummary"
+  ],
+  "covers": "Côte d'Ivoire is the world's biggest cocoa producer, with about 40% of the world's crop, and a leading producer of cashew nuts and rubber.",
+  "says": "About 40% of world cocoa production; top producer of cocoa and cashew; 461,000 tonnes of rubber",
+  "sources": [
+   "https://www.banque-france.fr/system/files/2025-11/CMAF_UEMOA_Cote-d_Ivoire2024.pdf",
+   "https://www.worldbank.org/en/country/cotedivoire/overview",
+   "https://en.wikipedia.org/wiki/Economy_of_Ivory_Coast"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "economySummary"
+  ],
+  "covers": "Gold and offshore oil add to farm exports.",
+  "says": "Gold 15.4% and crude oil 3.9% of exports; offshore oil",
+  "sources": [
+   "https://economie-ivoirienne.ci/index.php/activites-sectorielles/commerce-exterieur.html",
+   "https://en.wikipedia.org/wiki/Economy_of_Ivory_Coast"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "economySummary"
+  ],
+  "covers": "Growth has been among the fastest in sub-Saharan Africa for more than a decade, but over 90% of jobs are informal.",
+  "says": "One of the fastest growth rates in Sub-Saharan Africa for more than a decade; informal sector more than 90% of total employment",
+  "sources": [
+   "https://www.worldbank.org/en/country/cotedivoire/overview",
+   "https://www.banque-france.fr/system/files/2025-11/CMAF_UEMOA_Cote-d_Ivoire2024.pdf"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "economySummary"
+  ],
+  "covers": "The forest has shrunk from about 16 million hectares in 1960 to some 2 million, cleared above all for cocoa.",
+  "says": "Sixteen million hectares at independence in 1960, two million today; cocoa the number one driver",
+  "sources": [
+   "https://www.africanews.com/2021/06/10/cote-d-ivoire-combats-land-exploitation-via-reforestation-mission/",
+   "https://www.equaltimes.org/has-cote-d-ivoire-found-the-answer?lang=en",
+   "https://en.wikipedia.org/wiki/Cocoa_production_in_Ivory_Coast"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "economySummary"
+  ],
+  "covers": "A survey paid for by the US Department of Labor counted about 790,000 children in child labour on cocoa farms in 2018/19.",
+  "says": "Approximately 790,000 children in Côte d'Ivoire in the 2018/19 survey, funded by the US Department of Labor",
+  "sources": [
+   "https://norc.org/content/dam/norc-org/pdfs/NORC%202020%20Cocoa%20Report_English.pdf"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "religion.0.name",
+   "religion.0.percent",
+   "religion.1.name",
+   "religion.1.percent",
+   "religion.2.name",
+   "religion.2.percent",
+   "religion.3.name",
+   "religion.3.percent",
+   "religionYear"
+  ],
+  "says": "Census of 2021: Muslim 42.5%, Christian 39.8%, no religion 12.6%, animist 2.2%, other 0.7%; the rest not stated (together 5.1%)",
+  "sources": [
+   "https://news.abidjan.net/articles/710138/resultats-globaux-definitifs-du-rgph-2021-la-population-vivant-habituellement-sur-le-territoire-ivoirien-se-chiffre-a-29-389-150-habitants"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "ethnicGroups.0"
+  ],
+  "covers": "Akan, including the Baoulé (38% of Ivorian citizens, 2021)",
+  "says": "Akan 38.0% of Ivorians in 2021",
+  "sources": [
+   "https://news.abidjan.net/articles/710138/resultats-globaux-definitifs-du-rgph-2021-la-population-vivant-habituellement-sur-le-territoire-ivoirien-se-chiffre-a-29-389-150-habitants"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "ethnicGroups.0",
+   "ethnicGroups.1"
+  ],
+  "says": "Among Ivorians in 2021: Akan 38.0%, Gur 22.0%, Northern Mandé 22.0%, Kru 9.1%, Southern Mandé 8.6%",
+  "sources": [
+   "https://news.abidjan.net/articles/710138/resultats-globaux-definitifs-du-rgph-2021-la-population-vivant-habituellement-sur-le-territoire-ivoirien-se-chiffre-a-29-389-150-habitants"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "ethnicGroups.2"
+  ],
+  "covers": "Gur, including the Senufo (22%); Kru, including the Bété (9%); Southern Mandé (9%)",
+  "says": "Among Ivorians in 2021: Akan 38.0%, Gur 22.0%, Northern Mandé 22.0%, Kru 9.1%, Southern Mandé 8.6%",
+  "sources": [
+   "https://news.abidjan.net/articles/710138/resultats-globaux-definitifs-du-rgph-2021-la-population-vivant-habituellement-sur-le-territoire-ivoirien-se-chiffre-a-29-389-150-habitants"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "nature.highestPeak.name",
+   "nature.highestPeak.native.text"
+  ],
+  "says": "Mount Richard-Molard, also Mt. Nimba, highest peak of the Nimba Range",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Mount_Richard-Molard",
+   "https://en.wikipedia.org/wiki/Mount_Nimba_Strict_Nature_Reserve"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "nature.highestPeak.fact"
+  ],
+  "says": "1,752 m",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Mount_Nimba_Strict_Nature_Reserve",
+   "https://en.wikipedia.org/wiki/Mount_Richard-Molard"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "nature.highestPeak.native.simpleEn",
+   "nature.highestPeak.native.simpleRu"
+  ],
+  "says": "mont mɔ̃; Nimba, a name used in French (the Russian article has Ни́мба)",
+  "sources": [
+   "https://fr.wiktionary.org/wiki/mont",
+   "https://fr.wikipedia.org/wiki/Mont_Nimba",
+   "https://en.wikipedia.org/wiki/French_phonology"
+  ],
+  "opened": "2026-12-24",
+  "rule": "French stress falls on the last full syllable of a word or phrase"
+ },
+ {
+  "paths": [
+   "nature.highestPeak.note"
+  ],
+  "covers": "On the border with Guinea in the Nimba range, in the Mount Nimba Strict Nature Reserve (shared with Guinea; Liberia's border is nearby).",
+  "says": "Reserve in Guinea and Côte d'Ivoire; highest peak 1,752 m; range near the Liberian border",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Mount_Nimba_Strict_Nature_Reserve",
+   "https://en.wikipedia.org/wiki/Mount_Richard-Molard"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "nature.highestPeak.note"
+  ],
+  "covers": "Mont Tonkoui near Man, 1,189 m, is one of the highest inside the country.",
+  "says": "Tonkoui, 1,189 m, one of the highest peaks",
+  "sources": [
+   "https://www.routard.com/fr/guide/afrique/cote-d-ivoire/region-des-18-montagnes"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "nature.longestRiver.name",
+   "nature.longestRiver.native.text"
+  ],
+  "says": "The Bandama is the longest river in Ivory Coast",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Bandama_River",
+   "https://countrystudies.us/ivory-coast/16.htm"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "nature.longestRiver.native.simpleEn",
+   "nature.longestRiver.native.simpleRu"
+  ],
+  "says": "Bandama, a name used in French (the Russian article has Банда́ма)",
+  "sources": [
+   "https://fr.wikipedia.org/wiki/Bandama",
+   "https://ru.wikipedia.org/wiki/Бандама",
+   "https://en.wikipedia.org/wiki/French_phonology"
+  ],
+  "opened": "2026-12-24",
+  "rule": "French stress falls on the last full syllable of a word or phrase"
+ },
+ {
+  "paths": [
+   "nature.longestRiver.fact"
+  ],
+  "says": "Total length 1,050 km (French page, Wikidata); some 800 km (English page)",
+  "sources": [
+   "https://fr.wikipedia.org/wiki/Bandama",
+   "https://www.wikidata.org/wiki/Q789969",
+   "https://en.wikipedia.org/wiki/Bandama_River"
+  ],
+  "opened": "2026-12-24",
+  "doubtful": "1,050 km or about 800 km"
+ },
+ {
+  "paths": [
+   "nature.longestRiver.note"
+  ],
+  "covers": "Flows entirely inside the country, from the north (as the Bandama Blanc) south to the Atlantic near Grand-Lahou.",
+  "says": "Rises in the north, west of Korhogo, as the Bandama Blanc; flows south to the Gulf of Guinea at Grand-Lahou",
+  "sources": [
+   "https://fr.wikipedia.org/wiki/Bandama"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "nature.longestRiver.note"
+  ],
+  "covers": "The Kossou dam on it formed Lake Kossou in 1972–73.",
+  "says": "Dam opened in 1972; lake created in 1973",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Kossou_Dam",
+   "https://en.wikipedia.org/wiki/Bandama_River"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "nature.largestLake.name",
+   "nature.largestLake.native.text",
+   "nature.largestLake.fact"
+  ],
+  "says": "Lagune Ébrié, about 560 km2",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Ébrié_Lagoon",
+   "https://fr.wikipedia.org/wiki/Lagune_Ébrié"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "nature.largestLake.native.simpleEn",
+   "nature.largestLake.native.simpleRu"
+  ],
+  "says": "lagune la.ɡyn; Ébrié, a name used in French",
+  "sources": [
+   "https://fr.wiktionary.org/wiki/lagune",
+   "https://fr.wikipedia.org/wiki/Lagune_Ébrié",
+   "https://en.wikipedia.org/wiki/French_phonology"
+  ],
+  "opened": "2026-12-24",
+  "rule": "French stress falls on the last full syllable of a word or phrase"
+ },
+ {
+  "paths": [
+   "nature.largestLake.note"
+  ],
+  "covers": "A coastal lagoon, not a true lake, on which Abidjan is built.",
+  "says": "Brackish lagoon around which Abidjan is built",
+  "sources": [
+   "https://fr.wikipedia.org/wiki/Lagune_Ébrié",
+   "https://en.wikipedia.org/wiki/Ébrié_Lagoon"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "nature.largestLake.note"
+  ],
+  "covers": "The biggest lake is the Lake Kossou reservoir on the Bandama: 1,855 km² when full, though it has often held about half of that.",
+  "says": "Largest lake of the country, artificial; 1,855 km2 when full; stayed at about 50% of the planned area",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Lake_Kossou",
+   "https://fr.wikipedia.org/wiki/Lac_de_Kossou"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "nature.largestLake.note"
+  ],
+  "covers": "Some 75,000 Baoulé people were moved to make room for it.",
+  "says": "Some 75,000 Baoulé people were displaced",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Lake_Kossou"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "nature.climate"
+  ],
+  "covers": "Tropical.",
+  "says": "Mainly tropical climate",
+  "sources": [
+   "https://fr.wikipedia.org/wiki/Climat_de_la_Côte_d'Ivoire"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "nature.climate"
+  ],
+  "covers": "The south is hot and humid with two rainy seasons (roughly May to July and October to November)",
+  "says": "South: equatorial humid climate, rains May to July and October to November",
+  "sources": [
+   "https://fr.wikipedia.org/wiki/Climat_de_la_Côte_d'Ivoire"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "nature.climate"
+  ],
+  "covers": "the north is drier with one rainy season (June to October) and a dry, cool wind, the harmattan, between December and February.",
+  "says": "North: one rainy season from June to October; harmattan, a cool dry wind, from December to February",
+  "sources": [
+   "https://fr.wikipedia.org/wiki/Climat_de_la_Côte_d'Ivoire"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.artists.0.name",
+   "people.artists.0.native.text",
+   "people.artists.0.years"
+  ],
+  "says": "Frédéric Bruly Bouabré, 11 March 1923 to 28 January 2014",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Frédéric_Bruly_Bouabré",
+   "https://fr.wikipedia.org/wiki/Frédéric_Bruly_Bouabré"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.artists.0.native.simpleEn",
+   "people.artists.0.native.simpleRu"
+  ],
+  "says": "Frédéric fʁe.de.ʁik; Bruly Bouabré, names used in French",
+  "sources": [
+   "https://fr.wiktionary.org/wiki/Frédéric",
+   "https://fr.wikipedia.org/wiki/Frédéric_Bruly_Bouabré",
+   "https://en.wikipedia.org/wiki/French_phonology"
+  ],
+  "opened": "2026-12-24",
+  "rule": "French stress falls on the last full syllable of a word or phrase"
+ },
+ {
+  "paths": [
+   "people.artists.0.knownFor"
+  ],
+  "covers": "Artist who invented a script for the Bété language",
+  "says": "Created a syllabary of 448 signs for Bété",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Frédéric_Bruly_Bouabré",
+   "https://fr.wikipedia.org/wiki/Frédéric_Bruly_Bouabré"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.artists.0.about"
+  ],
+  "covers": "Born in Zépréguhé, Bruly Bouabré worked as a clerk and in 1948 had a vision that shaped the rest of his work.",
+  "says": "Born in Zépréguhé; vision of 11 March 1948; clerk in government offices",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Frédéric_Bruly_Bouabré",
+   "https://fr.wikipedia.org/wiki/Frédéric_Bruly_Bouabré"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.artists.0.about"
+  ],
+  "covers": "He went on to create a Bété syllabary of 448 signs and to make hundreds of small drawings on card, part of a cycle called Connaissance du monde (\"World Knowledge\").",
+  "says": "448 signs; small cards; hundreds of small drawings, part of the cycle World Knowledge",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Frédéric_Bruly_Bouabré",
+   "https://fr.wikipedia.org/wiki/Frédéric_Bruly_Bouabré"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.artists.0.about"
+  ],
+  "covers": "He was shown at the Paris exhibition Magiciens de la Terre (1989), Documenta 11 (2002) and the Venice Biennale (2013).",
+  "says": "1989 Magiciens de la Terre; 2002 Documenta 11; 2013 Venice Biennale",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Frédéric_Bruly_Bouabré"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.artists.0.works.0.title",
+   "people.artists.0.works.1.title"
+  ],
+  "says": "World Knowledge (Connaissance du monde); Bété syllabary",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Frédéric_Bruly_Bouabré",
+   "https://fr.wikipedia.org/wiki/Frédéric_Bruly_Bouabré"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.artists.1.name",
+   "people.artists.1.native.text",
+   "people.artists.1.years"
+  ],
+  "says": "Christian Lattier, 25 December 1925 to 1978",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Christian_Lattier",
+   "https://fr.wikipedia.org/wiki/Christian_Lattier"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.artists.1.native.simpleEn",
+   "people.artists.1.native.simpleRu"
+  ],
+  "says": "Christian kʁis.tjɑ̃; Lattier, a French surname",
+  "sources": [
+   "https://fr.wiktionary.org/wiki/Christian",
+   "https://fr.wikipedia.org/wiki/Christian_Lattier",
+   "https://en.wikipedia.org/wiki/French_phonology"
+  ],
+  "opened": "2026-12-24",
+  "rule": "French stress falls on the last full syllable of a word or phrase"
+ },
+ {
+  "paths": [
+   "people.artists.1.knownFor"
+  ],
+  "says": "Sculptor, counted among the first modern sculptors of Côte d'Ivoire",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Christian_Lattier",
+   "https://fr.wikipedia.org/wiki/Christian_Lattier"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.artists.1.about"
+  ],
+  "covers": "Born in Grand-Lahou, Lattier worked in France and Côte d'Ivoire and mixed West African mask traditions with European art, often using string and wire.",
+  "says": "Born in Grand-Lahou; worked with string and wire; masks",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Christian_Lattier",
+   "https://fr.wikipedia.org/wiki/Christian_Lattier"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.artists.1.about"
+  ],
+  "covers": "His Panthère (Panther) won the Chenavard Prize in 1953 or 1954",
+  "says": "Panther, Chenavard Prize 1954 (English page) or 1953 (French page)",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Christian_Lattier",
+   "https://fr.wikipedia.org/wiki/Christian_Lattier"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.artists.1.about"
+  ],
+  "covers": "and he made a string wall panel, The Three Ages of Ivory Coast (1969), for Abidjan airport.",
+  "says": "The Three Ages of Ivory Coast, 1969, shown at Abidjan airport",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Christian_Lattier",
+   "https://fr.wikipedia.org/wiki/Christian_Lattier"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.artists.1.works.0.title",
+   "people.artists.1.works.0.year",
+   "people.artists.1.works.1.title",
+   "people.artists.1.works.1.year"
+  ],
+  "says": "Panther, 1954; The Three Ages of Ivory Coast, 1969",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Christian_Lattier",
+   "https://fr.wikipedia.org/wiki/Christian_Lattier"
+  ],
+  "opened": "2026-12-24",
+  "doubtful": "The French page dates the prize for the panther 1953"
+ },
+ {
+  "paths": [
+   "people.artists.2.name",
+   "people.artists.2.native.text",
+   "people.artists.2.years"
+  ],
+  "says": "Aboudia (Abdoulaye Diarrassouba), born on 21 October 1983",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Aboudia",
+   "https://fr.wikipedia.org/wiki/Aboudia"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.artists.2.native.simpleEn",
+   "people.artists.2.native.simpleRu"
+  ],
+  "says": "Aboudia, a name used in French",
+  "sources": [
+   "https://fr.wikipedia.org/wiki/Aboudia",
+   "https://en.wikipedia.org/wiki/French_phonology"
+  ],
+  "opened": "2026-12-24",
+  "rule": "French stress falls on the last full syllable of a word or phrase"
+ },
+ {
+  "paths": [
+   "people.artists.2.knownFor"
+  ],
+  "says": "Street scenes with childlike figures in a graffiti-like style",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Aboudia",
+   "https://fr.wikipedia.org/wiki/Aboudia"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.artists.2.about"
+  ],
+  "covers": "Aboudia (Abdoulaye Diarrassouba) paints in a rough, crowded, graffiti-like style known as Nouchi, after the slang of Abidjan's streets.",
+  "says": "Graffiti-like, \"nouchi\" style; nouchi is the street language",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Aboudia",
+   "https://fr.wikipedia.org/wiki/Aboudia"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.artists.2.about"
+  ],
+  "covers": "He painted scenes of the fighting of 2010–11 while the shooting went on around his studio, which brought him international attention and a show in London in 2011.",
+  "says": "Stayed in a studio next to the Golf Hotel during the shooting; international audience in 2011; Jack Bell Gallery, London, 2011",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Aboudia",
+   "https://fr.wikipedia.org/wiki/Aboudia"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.artists.2.works.0.title",
+   "people.artists.2.works.0.year"
+  ],
+  "says": "Paintings of the battle of Abidjan, 2011",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Aboudia",
+   "https://fr.wikipedia.org/wiki/Aboudia"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.writers.0.name",
+   "people.writers.0.native.text",
+   "people.writers.0.years"
+  ],
+  "says": "Ahmadou Kourouma, 24 November 1927 to 11 December 2003",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Ahmadou_Kourouma",
+   "https://fr.wikipedia.org/wiki/Ahmadou_Kourouma"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.writers.0.native.simpleEn",
+   "people.writers.0.native.simpleRu"
+  ],
+  "says": "Ahmadou Kourouma, a name used in French",
+  "sources": [
+   "https://fr.wikipedia.org/wiki/Ahmadou_Kourouma",
+   "https://en.wikipedia.org/wiki/French_phonology"
+  ],
+  "opened": "2026-12-24",
+  "rule": "French stress falls on the last full syllable of a word or phrase"
+ },
+ {
+  "paths": [
+   "people.writers.0.knownFor"
+  ],
+  "says": "Malinké novelist; \"Malinkelisation\" of French in his first novel",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Ahmadou_Kourouma"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.writers.0.about"
+  ],
+  "covers": "Born in the north of the country, Kourouma was a Malinké who trained as a mathematician and wrote in a French shaped by his mother tongue.",
+  "says": "Born in Boundiali, Malinké family; mathematics in Lyon; Malinkelisation of French",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Ahmadou_Kourouma",
+   "https://fr.wikipedia.org/wiki/Ahmadou_Kourouma"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.writers.0.about"
+  ],
+  "covers": "His first novel, Les Soleils des indépendances (1968), about the disappointments of independence, won a prize in Quebec as a manuscript and first appeared in Montreal in 1968, two years before the Paris edition; it is seen as a turning point in the African novel.",
+  "says": "Presses de l'Université de Montréal 1968, Seuil 1970; prize of Études françaises on manuscript; turning point in novel writing in Africa",
+  "sources": [
+   "https://fr.wikipedia.org/wiki/Les_Soleils_des_indépendances"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.writers.0.about"
+  ],
+  "covers": "Allah n'est pas obligé (2000), narrated by a boy soldier, won the Prix Renaudot and the Goncourt des lycéens.",
+  "says": "Narrated by a child soldier; Renaudot 2000, Goncourt des lycéens",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Ahmadou_Kourouma",
+   "https://en.wikipedia.org/wiki/Allah_Is_Not_Obliged"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.writers.0.works.0.title",
+   "people.writers.0.works.0.year",
+   "people.writers.0.works.1.title",
+   "people.writers.0.works.1.year"
+  ],
+  "says": "Les Soleils des indépendances 1968; Allah n'est pas obligé 2000",
+  "sources": [
+   "https://fr.wikipedia.org/wiki/Les_Soleils_des_indépendances",
+   "https://en.wikipedia.org/wiki/Ahmadou_Kourouma"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.writers.1.name",
+   "people.writers.1.native.text",
+   "people.writers.1.years"
+  ],
+  "says": "Bernard Dadié, 10 January 1916 to 9 March 2019",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Bernard_Binlin_Dadié",
+   "https://fr.wikipedia.org/wiki/Bernard_Dadié"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.writers.1.native.simpleEn",
+   "people.writers.1.native.simpleRu"
+  ],
+  "says": "Bernard bɛʁ.naʁ; Dadié, a name used in French",
+  "sources": [
+   "https://fr.wiktionary.org/wiki/Bernard",
+   "https://fr.wikipedia.org/wiki/Bernard_Dadié",
+   "https://en.wikipedia.org/wiki/French_phonology"
+  ],
+  "opened": "2026-12-24",
+  "rule": "French stress falls on the last full syllable of a word or phrase"
+ },
+ {
+  "paths": [
+   "people.writers.1.knownFor"
+  ],
+  "covers": "Poet, storyteller and playwright, dean of Ivorian letters",
+  "says": "Novelist, playwright, poet; considered the father of Ivorian literature",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Bernard_Binlin_Dadié",
+   "https://fr.wikipedia.org/wiki/Bernard_Dadié"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.writers.1.about"
+  ],
+  "covers": "Born in Assinie, Dadié was a writer, a nationalist jailed by the French in 1949–50 and later minister of culture (1977–86).",
+  "says": "Born in Assinie; prison 1949-50; Minister of Culture 1977-1986",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Bernard_Binlin_Dadié",
+   "https://fr.wikipedia.org/wiki/Bernard_Dadié"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.writers.1.about"
+  ],
+  "covers": "His novel Climbié (1956) tells of a colonial childhood, and Un nègre à Paris (1959) records a visit to Paris through African eyes.",
+  "says": "Climbié 1956, Un nègre à Paris 1959",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Bernard_Binlin_Dadié",
+   "https://fr.wikipedia.org/wiki/Bernard_Dadié"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.writers.1.about"
+  ],
+  "covers": "He died in Abidjan in 2019, aged 103.",
+  "says": "Died in Abidjan in March 2019 at the age of 103",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Bernard_Binlin_Dadié"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.writers.1.works.0.title",
+   "people.writers.1.works.0.year",
+   "people.writers.1.works.1.title",
+   "people.writers.1.works.1.year"
+  ],
+  "says": "Climbié 1956; Un Nègre à Paris 1959",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Bernard_Binlin_Dadié"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.writers.2.name",
+   "people.writers.2.native.text",
+   "people.writers.2.years"
+  ],
+  "says": "Véronique Tadjo, born on 21 July 1955",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Véronique_Tadjo",
+   "https://fr.wikipedia.org/wiki/Véronique_Tadjo"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.writers.2.native.simpleEn",
+   "people.writers.2.native.simpleRu"
+  ],
+  "says": "Véronique ve.ʁɔ.nik; Tadjo, a name used in French",
+  "sources": [
+   "https://fr.wiktionary.org/wiki/Véronique",
+   "https://fr.wikipedia.org/wiki/Véronique_Tadjo",
+   "https://en.wikipedia.org/wiki/French_phonology"
+  ],
+  "opened": "2026-12-24",
+  "rule": "French stress falls on the last full syllable of a word or phrase"
+ },
+ {
+  "paths": [
+   "people.writers.2.knownFor"
+  ],
+  "says": "Poems, novels, books for the young; also a painter",
+  "sources": [
+   "https://fr.wikipedia.org/wiki/Véronique_Tadjo"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.writers.2.about"
+  ],
+  "covers": "Born in Paris to an Ivorian father and a French mother and raised in Abidjan, Tadjo writes novels, poems and children's books that she illustrates herself, and taught for years in Johannesburg.",
+  "says": "Born in Paris, Ivorian father, French mother, brought up in Abidjan; illustrates her books; head of French Studies in Johannesburg from 2007",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Véronique_Tadjo",
+   "https://fr.wikipedia.org/wiki/Véronique_Tadjo"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.writers.2.about"
+  ],
+  "covers": "Her novel Reine Pokou (2005) retells the legend of the Baoulé queen, and En compagnie des hommes (In the Company of Men, 2017) is about the Ebola epidemic.",
+  "says": "Reine Pokou 2005; En compagnie des hommes 2017; a book on the Ebola epidemic",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Véronique_Tadjo",
+   "https://fr.wikipedia.org/wiki/Véronique_Tadjo"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.writers.2.works.0.title",
+   "people.writers.2.works.0.year",
+   "people.writers.2.works.1.title",
+   "people.writers.2.works.1.year"
+  ],
+  "says": "Reine Pokou 2005; En compagnie des hommes 2017",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Véronique_Tadjo",
+   "https://fr.wikipedia.org/wiki/Véronique_Tadjo"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.writers.2.works.1.title"
+  ],
+  "covers": "En compagnie des hommes (In the Company of Men)",
+  "says": "En compagnie des hommes, 2017",
+  "sources": [
+   "https://fr.wikipedia.org/wiki/Véronique_Tadjo"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.composers.0.name",
+   "people.composers.0.native.text",
+   "people.composers.0.years"
+  ],
+  "says": "Ernesto Djédjé, 1947 to 9 June 1983",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Ernesto_Djédjé",
+   "https://fr.wikipedia.org/wiki/Ernesto_Djédjé"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.composers.0.native.simpleEn",
+   "people.composers.0.native.simpleRu"
+  ],
+  "says": "Ernesto Djédjé, a name used in French",
+  "sources": [
+   "https://fr.wikipedia.org/wiki/Ernesto_Djédjé",
+   "https://en.wikipedia.org/wiki/French_phonology"
+  ],
+  "opened": "2026-12-24",
+  "rule": "French stress falls on the last full syllable of a word or phrase"
+ },
+ {
+  "paths": [
+   "people.composers.0.knownFor"
+  ],
+  "says": "Pioneered the musical style called ziglibithy",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Ernesto_Djédjé",
+   "https://fr.wikipedia.org/wiki/Ernesto_Djédjé"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.composers.0.about"
+  ],
+  "covers": "Born in Daloa, Djédjé mixed Bété music with Congolese rumba into the dance music ziglibithy; Le Roi du Ziglibithy came out in 1977.",
+  "says": "Born in Daloa; Bété roots music combined with Congolese rumba; Le Roi du Ziglibithy 1977",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Ernesto_Djédjé",
+   "https://fr.wikipedia.org/wiki/Ernesto_Djédjé"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.composers.0.about"
+  ],
+  "covers": "He died suddenly in 1983, in his mid-thirties.",
+  "says": "Died suddenly in 1983 at 35",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Ernesto_Djédjé"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.composers.1.name",
+   "people.composers.1.native.text",
+   "people.composers.1.years"
+  ],
+  "says": "Alpha Blondy (Seydou Koné), born on 1 January 1953",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Alpha_Blondy",
+   "https://fr.wikipedia.org/wiki/Alpha_Blondy"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.composers.1.native.simpleEn",
+   "people.composers.1.native.simpleRu"
+  ],
+  "says": "Alpha Blondy, a stage name used in French",
+  "sources": [
+   "https://fr.wikipedia.org/wiki/Alpha_Blondy",
+   "https://en.wikipedia.org/wiki/French_phonology"
+  ],
+  "opened": "2026-12-24",
+  "rule": "French stress falls on the last full syllable of a word or phrase"
+ },
+ {
+  "paths": [
+   "people.composers.1.knownFor"
+  ],
+  "says": "Ivorian reggae singer and international recording artist; his fame spread to Europe",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Alpha_Blondy",
+   "https://fr.wikipedia.org/wiki/Alpha_Blondy"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.composers.1.about"
+  ],
+  "covers": "Born in Dimbokro, Alpha Blondy (Seydou Koné) studied in the United States and recorded his first album, Jah Glory, in 1982.",
+  "says": "Born in Dimbokro; Hunter College, New York; Jah Glory 1982",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Alpha_Blondy",
+   "https://fr.wikipedia.org/wiki/Alpha_Blondy"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.composers.1.about"
+  ],
+  "covers": "He sings in Dioula, French and English about peace, unity and politics, and his songs include Jerusalem and Cocody Rock.",
+  "says": "Sings mainly in Dyula, French and English; politically and socially motivated songs; Jerusalem 1986, Cocody Rock 1984",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Alpha_Blondy"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.composers.1.works.0.title",
+   "people.composers.1.works.0.year",
+   "people.composers.1.works.1.title",
+   "people.composers.1.works.1.year",
+   "people.composers.1.works.2.title",
+   "people.composers.1.works.2.year"
+  ],
+  "says": "Jah Glory 1982; Jerusalem 1986; Cocody Rock 1984",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Alpha_Blondy"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.composers.2.name",
+   "people.composers.2.native.text",
+   "people.composers.2.years"
+  ],
+  "says": "Tiken Jah Fakoly, born on 23 June 1968",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Tiken_Jah_Fakoly",
+   "https://fr.wikipedia.org/wiki/Tiken_Jah_Fakoly"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.composers.2.native.simpleEn",
+   "people.composers.2.native.simpleRu"
+  ],
+  "says": "Tiken Jah Fakoly, a name used in French",
+  "sources": [
+   "https://fr.wikipedia.org/wiki/Tiken_Jah_Fakoly",
+   "https://en.wikipedia.org/wiki/French_phonology"
+  ],
+  "opened": "2026-12-24",
+  "rule": "French stress falls on the last full syllable of a word or phrase"
+ },
+ {
+  "paths": [
+   "people.composers.2.knownFor"
+  ],
+  "says": "Reggae singer with incisive works on the political environment",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Tiken_Jah_Fakoly"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.composers.2.about"
+  ],
+  "covers": "Born in Odienné, Fakoly sings in Dioula and French about corruption, democracy and migration.",
+  "says": "Born in Odienné; sings in French, English and Dioula; songs against corruption, on politics and on closed borders (Ouvrez les frontières)",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Tiken_Jah_Fakoly",
+   "https://fr.wikipedia.org/wiki/Tiken_Jah_Fakoly",
+   "https://musique.rfi.fr/artiste/reggae/tiken-jah-fakoly"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.composers.2.about"
+  ],
+  "covers": "After death threats he went into exile in Mali in 2003.",
+  "says": "Has lived in exile in Bamako, Mali since 2003 after death threats",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Tiken_Jah_Fakoly",
+   "https://fr.wikipedia.org/wiki/Tiken_Jah_Fakoly"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.composers.2.about"
+  ],
+  "covers": "His albums include Mangercratie and Françafrique.",
+  "says": "Albums Mangercratie and Françafrique",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Tiken_Jah_Fakoly",
+   "https://fr.wikipedia.org/wiki/Tiken_Jah_Fakoly"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.composers.2.works.0.title",
+   "people.composers.2.works.1.title"
+  ],
+  "says": "Mangercratie; Françafrique",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Tiken_Jah_Fakoly",
+   "https://fr.wikipedia.org/wiki/Tiken_Jah_Fakoly"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.historical.0.name",
+   "people.historical.0.native.text",
+   "people.historical.0.years"
+  ],
+  "says": "Félix Houphouët-Boigny, 18 October 1905 to 7 December 1993",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Félix_Houphouët-Boigny"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.historical.0.native.simpleEn",
+   "people.historical.0.native.simpleRu"
+  ],
+  "says": "Félix fe.liks, ufwɛ bwaɲi; Russian Фели́кс Уфуэ́-Буаньи́",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Félix_Houphouët-Boigny",
+   "https://ru.wikipedia.org/wiki/Уфуэ-Буаньи,_Феликс",
+   "https://en.wikipedia.org/wiki/French_phonology"
+  ],
+  "opened": "2026-12-24",
+  "rule": "French stress falls on the last full syllable of a word or phrase"
+ },
+ {
+  "paths": [
+   "people.historical.0.knownFor"
+  ],
+  "says": "First president of Ivory Coast, 1960-1993",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Félix_Houphouët-Boigny"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.historical.0.about"
+  ],
+  "covers": "Born in Yamoussoukro, Houphouët-Boigny trained as a doctor, led a farmers' union and founded the PDCI.",
+  "says": "Born in Yamoussoukro; African doctor; SAA; PDCI",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Félix_Houphouët-Boigny"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.historical.0.about"
+  ],
+  "covers": "He served in French governments in the 1950s and was the country's only president from independence in 1960 until his death in 1993.",
+  "says": "French minister 1956-59; president 1960-1993",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Félix_Houphouët-Boigny"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.historical.0.about"
+  ],
+  "covers": "He kept close ties to France, ruled through a single party until 1990 and had opponents tried in secret in 1963.",
+  "says": "Close ties with France; one-party rule of the PDCI; multi-party politics 1990; secret trials 1963",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Félix_Houphouët-Boigny",
+   "https://fr.wikipedia.org/wiki/Félix_Houphouët-Boigny",
+   "https://en.wikipedia.org/wiki/Ivory_Coast",
+   "https://en.wikipedia.org/wiki/Laurent_Gbagbo"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.historical.0.about"
+  ],
+  "covers": "In his own village he built the Basilica of Our Lady of Peace during an economic crisis.",
+  "says": "Basilica in his home town; economic and fiscal crisis at the time",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Félix_Houphouët-Boigny",
+   "https://en.wikipedia.org/wiki/Basilica_of_Our_Lady_of_Peace"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.historical.1.name",
+   "people.historical.1.native.text",
+   "people.historical.1.years"
+  ],
+  "says": "Abla Pokou, queen of the 18th century",
+  "sources": [
+   "https://fr.wikipedia.org/wiki/Abla_Pokou",
+   "https://en.wikipedia.org/wiki/Queen_Pokou"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.historical.1.native.simpleEn",
+   "people.historical.1.native.simpleRu"
+  ],
+  "says": "Abla Pokou, a name used in French",
+  "sources": [
+   "https://fr.wikipedia.org/wiki/Abla_Pokou",
+   "https://en.wikipedia.org/wiki/French_phonology"
+  ],
+  "opened": "2026-12-24",
+  "rule": "French stress falls on the last full syllable of a word or phrase"
+ },
+ {
+  "paths": [
+   "people.historical.1.knownFor"
+  ],
+  "says": "Queen and founder of the Baoulé people; founding legend",
+  "sources": [
+   "https://fr.wikipedia.org/wiki/Abla_Pokou",
+   "https://en.wikipedia.org/wiki/Queen_Pokou"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.historical.1.about"
+  ],
+  "covers": "Pokou led a breakaway group west from the Ashanti kingdom (in present-day Ghana) in the 1700s after a quarrel among its factions.",
+  "says": "Led a breakaway group from the Ashanti Empire westward after disagreements among factions; 18th century",
+  "sources": [
+   "https://fr.wikipedia.org/wiki/Abla_Pokou",
+   "https://en.wikipedia.org/wiki/Queen_Pokou"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.historical.1.about"
+  ],
+  "covers": "The rest is legend: at the Comoé river the water would not let them cross until she gave her baby son; the Baoulé name is said to mean \"the child is dead\".",
+  "says": "Legend of the Comoé crossing and the sacrifice of her only son; Bâ-ouli, \"the child is dead\"",
+  "sources": [
+   "https://fr.wikipedia.org/wiki/Abla_Pokou"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.historical.2.name",
+   "people.historical.2.native.text",
+   "people.historical.2.years"
+  ],
+  "says": "Laurent Gbagbo, born on 31 May 1945",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Laurent_Gbagbo"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.historical.2.native.simpleEn",
+   "people.historical.2.native.simpleRu"
+  ],
+  "says": "loʁɑ̃ baɡbo; Russian Лора́н Гбагбо́",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Laurent_Gbagbo",
+   "https://ru.wikipedia.org/wiki/Гбагбо,_Лоран",
+   "https://en.wikipedia.org/wiki/French_phonology"
+  ],
+  "opened": "2026-12-24",
+  "rule": "French stress falls on the last full syllable of a word or phrase"
+ },
+ {
+  "paths": [
+   "people.historical.2.knownFor"
+  ],
+  "says": "Opposition leader; president from 26 October 2000 to 11 April 2011",
+  "sources": [
+   "https://fr.wikipedia.org/wiki/Laurent_Gbagbo"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.historical.2.about"
+  ],
+  "covers": "Born in Gagnoa, Gbagbo was a history teacher who was jailed in the 1970s and 1990s and founded the FPI party.",
+  "says": "Born in Gagnoa; history professor; imprisoned 1971-73; sentenced 1992; founded the FPI",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Laurent_Gbagbo",
+   "https://fr.wikipedia.org/wiki/Laurent_Gbagbo"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.historical.2.about"
+  ],
+  "covers": "He won the 2000 election and refused to leave office after losing the November 2010 run-off, which led to months of fighting with at least 3,000 dead; he was arrested in April 2011 and sent to the International Criminal Court, which acquitted him in 2019.",
+  "says": "President from 2000; refused to step down; at least 3,000 killed; ICC acquittal on 15 January 2019",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Laurent_Gbagbo",
+   "https://www.hrw.org/world-report/2012/country-chapters/cote-divoire",
+   "https://www.icc-cpi.int/cdi/gbagbo-goude"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.historical.2.about"
+  ],
+  "covers": "He returned to Abidjan in 2021 and was pardoned in 2022.",
+  "says": "Returned on 17 June 2021; presidential pardon in August 2022",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Laurent_Gbagbo",
+   "https://fr.wikipedia.org/wiki/Laurent_Gbagbo"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.historical.2.about"
+  ],
+  "covers": "The Constitutional Council kept him off the ballot in 2025 because of an Ivorian conviction of 2018.",
+  "says": "Barred on 8 September 2025 over the conviction of 2018",
+  "sources": [
+   "https://monitor.civicus.org/explore/presidential-elections-in-côte-divoire-hundreds-of-protesters-arrested-one-protester-killed-in-banned-opposition-protests",
+   "https://www.amnesty.org/en/location/africa/west-and-central-africa/cote-divoire/report-cote-divoire/"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.directors.0.name",
+   "people.directors.0.native.text",
+   "people.directors.0.years"
+  ],
+  "says": "Henri Duparc, 23 December 1941 to 18 April 2006",
+  "sources": [
+   "https://fr.wikipedia.org/wiki/Henri_Duparc_(réalisateur)",
+   "https://en.wikipedia.org/wiki/Henri_Duparc_(director)"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.directors.0.native.simpleEn",
+   "people.directors.0.native.simpleRu"
+  ],
+  "says": "Henri ɑ̃.ʁi; Duparc, a French surname",
+  "sources": [
+   "https://fr.wiktionary.org/wiki/Henri",
+   "https://fr.wikipedia.org/wiki/Henri_Duparc_(réalisateur)",
+   "https://en.wikipedia.org/wiki/French_phonology"
+  ],
+  "opened": "2026-12-24",
+  "rule": "French stress falls on the last full syllable of a word or phrase"
+ },
+ {
+  "paths": [
+   "people.directors.0.knownFor"
+  ],
+  "says": "Known as the master of African comedy",
+  "sources": [
+   "https://fr.wikipedia.org/wiki/Henri_Duparc_(réalisateur)"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.directors.0.about"
+  ],
+  "covers": "Born in Forécariah, in what is now Guinea, Duparc made comic and social films about life in Côte d'Ivoire, including Abusuan (1972), Bal poussière (1988) and Une couleur café (1997).",
+  "says": "Born in Forécariah; Abusuan 1972, Bal poussière 1988, Une couleur café 1997",
+  "sources": [
+   "https://fr.wikipedia.org/wiki/Henri_Duparc_(réalisateur)",
+   "https://en.wikipedia.org/wiki/Henri_Duparc_(director)"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.directors.0.about"
+  ],
+  "covers": "He also founded the production company Focale 13 in 1983 and is known as the master of African comedy.",
+  "says": "Created Focale 13 in 1983; master of African comedy",
+  "sources": [
+   "https://fr.wikipedia.org/wiki/Henri_Duparc_(réalisateur)"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.directors.0.about"
+  ],
+  "covers": "He died in Paris in 2006.",
+  "says": "Died in Paris on 18 April 2006",
+  "sources": [
+   "https://fr.wikipedia.org/wiki/Henri_Duparc_(réalisateur)"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.directors.0.works.0.title",
+   "people.directors.0.works.0.year",
+   "people.directors.0.works.1.title",
+   "people.directors.0.works.1.year",
+   "people.directors.0.works.2.title",
+   "people.directors.0.works.2.year"
+  ],
+  "says": "Abusuan 1972; Bal poussière 1988; Une couleur café 1997",
+  "sources": [
+   "https://fr.wikipedia.org/wiki/Henri_Duparc_(réalisateur)",
+   "https://en.wikipedia.org/wiki/Henri_Duparc_(director)"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.directors.1.name",
+   "people.directors.1.native.text",
+   "people.directors.1.years"
+  ],
+  "says": "Timité Bassori, born on 30 December 1933",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Timité_Bassori",
+   "https://fr.wikipedia.org/wiki/Timité_Bassori"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.directors.1.native.simpleEn",
+   "people.directors.1.native.simpleRu"
+  ],
+  "says": "Timité Bassori, a name used in French",
+  "sources": [
+   "https://fr.wikipedia.org/wiki/Timité_Bassori",
+   "https://en.wikipedia.org/wiki/French_phonology"
+  ],
+  "opened": "2026-12-24",
+  "rule": "French stress falls on the last full syllable of a word or phrase"
+ },
+ {
+  "paths": [
+   "people.directors.1.knownFor"
+  ],
+  "covers": "Maker of one of Côte d'Ivoire's first feature films",
+  "says": "One of the first feature-length films from Ivory Coast",
+  "sources": [
+   "https://en.wikipedia.org/wiki/The_Woman_with_the_Knife"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.directors.1.about"
+  ],
+  "covers": "Born in Aboisso, Bassori wrote, directed and acted in La Femme au couteau (1969), a psychological drama about a man haunted by a woman, one of the first feature films from the country.",
+  "says": "Born in Aboisso; screenplay, direction and lead role; a man haunted by a woman with a knife; one of the first features",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Timité_Bassori",
+   "https://festival.ilcinemaritrovato.it/en/film/la-femme-au-couteau/",
+   "https://en.wikipedia.org/wiki/The_Woman_with_the_Knife",
+   "https://kviff.com/en/programme/film/57/34783-zena-snozem"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.directors.1.about"
+  ],
+  "covers": "It was restored in 4K in 2019 and shown again at festivals.",
+  "says": "Restored in 4K in 2019 by the Cineteca di Bologna and The Film Foundation; FESPACO and Bologna 2019",
+  "sources": [
+   "https://festival.ilcinemaritrovato.it/en/film/la-femme-au-couteau/",
+   "https://en.wikipedia.org/wiki/The_Woman_with_the_Knife"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.directors.1.works.0.title",
+   "people.directors.1.works.0.year"
+  ],
+  "says": "The Woman with the Knife (La femme au couteau), 1969",
+  "sources": [
+   "https://en.wikipedia.org/wiki/The_Woman_with_the_Knife"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.directors.1.works.0.title"
+  ],
+  "covers": "La Femme au couteau (The Woman with the Knife)",
+  "says": "The Woman with the Knife (La femme au couteau)",
+  "sources": [
+   "https://en.wikipedia.org/wiki/The_Woman_with_the_Knife"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.directors.2.name",
+   "people.directors.2.native.text"
+  ],
+  "says": "Philippe Lacôte",
+  "sources": [
+   "https://fr.wikipedia.org/wiki/Philippe_Lacôte",
+   "https://en.wikipedia.org/wiki/Philippe_Lacôte"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.directors.2.years"
+  ],
+  "says": "Date of birth 1969 (Wikipedia gives no year)",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q3380122"
+  ],
+  "opened": "2026-12-24",
+  "doubtful": "Only Wikidata gives the year; the Wikipedia pages have none"
+ },
+ {
+  "paths": [
+   "people.directors.2.native.simpleEn",
+   "people.directors.2.native.simpleRu"
+  ],
+  "says": "Philippe fi.lip; Lacôte, a French surname",
+  "sources": [
+   "https://fr.wiktionary.org/wiki/Philippe",
+   "https://fr.wikipedia.org/wiki/Philippe_Lacôte",
+   "https://en.wikipedia.org/wiki/French_phonology"
+  ],
+  "opened": "2026-12-24",
+  "rule": "French stress falls on the last full syllable of a word or phrase"
+ },
+ {
+  "paths": [
+   "people.directors.2.knownFor"
+  ],
+  "says": "Directed La Nuit des rois (Night of the Kings)",
+  "sources": [
+   "https://fr.wikipedia.org/wiki/La_Nuit_des_rois_(film,_2020)"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.directors.2.about"
+  ],
+  "covers": "Born in Abidjan, Lacôte directed Run (2014), shown at Cannes, and La Nuit des rois (Night of the Kings, 2020), about a young prisoner forced to tell a story through the night in the MACA prison of Abidjan.",
+  "says": "Born in Abidjan; Run, Cannes 2014; a young prisoner in the MACA must tell a story all night",
+  "sources": [
+   "https://fr.wikipedia.org/wiki/Philippe_Lacôte",
+   "https://en.wikipedia.org/wiki/Run_(2014_film)",
+   "https://fr.wikipedia.org/wiki/La_Nuit_des_rois_(film,_2020)"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.directors.2.about"
+  ],
+  "covers": "It was Côte d'Ivoire's entry for the Academy Awards in 2021.",
+  "says": "Submission to the 93rd Academy Awards in 2021",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Philippe_Lacôte"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.directors.2.works.0.title",
+   "people.directors.2.works.0.year",
+   "people.directors.2.works.1.title",
+   "people.directors.2.works.1.year"
+  ],
+  "says": "Run 2014; La Nuit des rois 2020",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Run_(2014_film)",
+   "https://fr.wikipedia.org/wiki/La_Nuit_des_rois_(film,_2020)"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.0.name",
+   "wonders.0.native.text"
+  ],
+  "says": "Basilique Notre-Dame de la Paix, Yamoussoukro",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Basilica_of_Our_Lady_of_Peace"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.0.lat",
+   "wonders.0.lon"
+  ],
+  "says": "6.81111, -5.29694",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Basilica_of_Our_Lady_of_Peace"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.0.native.simpleEn",
+   "wonders.0.native.simpleRu"
+  ],
+  "says": "bazilik nɔtʁə dam də la pɛ; Notre-Dame nɔ.tʁə.dam",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Basilica_of_Our_Lady_of_Peace",
+   "https://fr.wiktionary.org/wiki/Notre-Dame",
+   "https://en.wikipedia.org/wiki/French_phonology"
+  ],
+  "opened": "2026-12-24",
+  "rule": "French stress falls on the last full syllable of a word or phrase"
+ },
+ {
+  "paths": [
+   "wonders.0.location"
+  ],
+  "covers": "in Yamoussoukro, in the centre of the country",
+  "says": "In Yamoussoukro; the town lies in the centre of the country",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Basilica_of_Our_Lady_of_Peace",
+   "https://fr.wikipedia.org/wiki/Yamoussoukro"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.0.about"
+  ],
+  "covers": "A domed basilica modelled on St Peter's in Rome and built to the order of President Houphouët-Boigny in his home town.",
+  "says": "Inspired by St Peter's Basilica; built on the initiative of Houphouët-Boigny",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Basilica_of_Our_Lady_of_Peace",
+   "https://fr.wikipedia.org/wiki/Basilique_Notre-Dame-de-la-Paix_de_Yamoussoukro"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.0.about"
+  ],
+  "covers": "With its cross, the dome reaches 158 m, which makes it one of the tallest churches in the world.",
+  "says": "158 m; among the tallest Christian buildings",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Basilica_of_Our_Lady_of_Peace",
+   "https://fr.wikipedia.org/wiki/Basilique_Notre-Dame-de-la-Paix_de_Yamoussoukro"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.0.about"
+  ],
+  "covers": "It has room for 18,000 people, about 7,000 of them seated, and stained glass covering about 8,400 m².",
+  "says": "18,000 people, 7,000 seats; 8,400 m2 of stained glass",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Basilica_of_Our_Lady_of_Peace",
+   "https://fr.wikipedia.org/wiki/Basilique_Notre-Dame-de-la-Paix_de_Yamoussoukro"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.0.about"
+  ],
+  "covers": "Pope John Paul II consecrated it in 1990 on condition that a hospital be built nearby; it opened in 2014.",
+  "says": "Consecrated on 10 September 1990; hospital a condition; inaugurated in January 2014",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Basilica_of_Our_Lady_of_Peace",
+   "https://fr.wikipedia.org/wiki/Basilique_Notre-Dame-de-la-Paix_de_Yamoussoukro"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.0.about"
+  ],
+  "covers": "Estimates of the cost run from US$175 million to US$600 million, and it was criticised because the country was in an economic crisis.",
+  "says": "US$175 million, US$300 million or US$600 million; controversy; economic and fiscal crisis",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Basilica_of_Our_Lady_of_Peace"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.0.keyFact"
+  ],
+  "covers": "Consecrated by Pope John Paul II on 10 September 1990",
+  "says": "Consecrated on 10 September 1990 by Pope John Paul II",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Basilica_of_Our_Lady_of_Peace"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.0.built",
+   "wonders.0.builtBy"
+  ],
+  "says": "Built 1985 to 1989; architect Pierre Fakhoury; consecrated by Pope John Paul II on 10 September 1990",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Basilica_of_Our_Lady_of_Peace"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.1.name",
+   "wonders.1.native.text"
+  ],
+  "says": "Taï National Park, Parc national de Taï",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Taï_National_Park",
+   "https://fr.wikipedia.org/wiki/Parc_national_de_Taï"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.1.lat",
+   "wonders.1.lon"
+  ],
+  "says": "5.75, -7.12",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q328577"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.1.unesco.listed",
+   "wonders.1.unesco.year"
+  ],
+  "says": "Listed in 1982",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_World_Heritage_Sites_in_Côte_d'Ivoire"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.1.native.simpleEn",
+   "wonders.1.native.simpleRu"
+  ],
+  "says": "parc paʁk, national na.sjɔ.nal; Taï, a name used in French",
+  "sources": [
+   "https://fr.wiktionary.org/wiki/parc",
+   "https://fr.wiktionary.org/wiki/national",
+   "https://fr.wikipedia.org/wiki/Parc_national_de_Taï",
+   "https://en.wikipedia.org/wiki/French_phonology"
+  ],
+  "opened": "2026-12-24",
+  "rule": "French stress falls on the last full syllable of a word or phrase"
+ },
+ {
+  "paths": [
+   "wonders.1.location"
+  ],
+  "covers": "in the south-west, on the border with Liberia",
+  "says": "South-western corner, bordering Liberia",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Taï_National_Park"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.1.about"
+  ],
+  "covers": "One of the last big blocks of primary rainforest in West Africa, covering about 5,080 km² since it was enlarged in 2018.",
+  "says": "One of the last areas of primary rainforest; decree of 2018: 508,186 hectares",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Taï_National_Park",
+   "https://faolex.fao.org/docs/pdf/Ivc183461.pdf"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.1.about"
+  ],
+  "covers": "It shelters chimpanzees known for using tools, forest elephants, leopards and the pygmy hippopotamus, and more than 150 kinds of plants found nowhere else.",
+  "says": "Chimpanzees noted for using tools, leopard, African elephant, pygmy hippopotamus; over 150 endemic plant species",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Taï_National_Park",
+   "https://en.wikipedia.org/wiki/List_of_World_Heritage_Sites_in_Côte_d'Ivoire",
+   "https://fr.wikipedia.org/wiki/Parc_national_de_Taï"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.1.about"
+  ],
+  "covers": "Researchers have followed its chimpanzees since 1979.",
+  "says": "Taï Chimpanzee Project, since 1979",
+  "sources": [
+   "https://www.taichimpproject.org/"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.1.built",
+   "wonders.1.keyFact"
+  ],
+  "says": "Forest reserve 1926, national park 1972, World Heritage Site 1982",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Taï_National_Park"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.2.name",
+   "wonders.2.native.text"
+  ],
+  "says": "Grand-Bassam",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Grand-Bassam"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.2.lat",
+   "wonders.2.lon"
+  ],
+  "says": "5.2, -3.733333",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_World_Heritage_Sites_in_Côte_d'Ivoire"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.2.unesco.listed",
+   "wonders.2.unesco.year"
+  ],
+  "says": "Listed in 2012",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_World_Heritage_Sites_in_Côte_d'Ivoire"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.2.native.simpleEn",
+   "wonders.2.native.simpleRu"
+  ],
+  "says": "ɡʁɑ̃ basam",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Grand-Bassam",
+   "https://fr.wikipedia.org/wiki/Grand-Bassam",
+   "https://en.wikipedia.org/wiki/French_phonology"
+  ],
+  "opened": "2026-12-24",
+  "rule": "French stress falls on the last full syllable of a word or phrase"
+ },
+ {
+  "paths": [
+   "wonders.2.location"
+  ],
+  "covers": "on the coast about 40 km east of Abidjan, between the sea and a lagoon",
+  "says": "43 km from Abidjan, on the coast, with the ocean on one side and the lagoon on the other",
+  "sources": [
+   "https://fr.wikipedia.org/wiki/Grand-Bassam"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.2.about"
+  ],
+  "covers": "The first French colonial capital of Côte d'Ivoire (1893–1900), until a yellow-fever epidemic moved the administration to Bingerville.",
+  "says": "First capital 1893 to 1900; transfer to Bingerville after yellow fever in 1899",
+  "sources": [
+   "https://fr.wikipedia.org/wiki/Grand-Bassam",
+   "https://en.wikipedia.org/wiki/Grand-Bassam"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.2.about"
+  ],
+  "covers": "Its old quarter, Quartier France, keeps colonial houses and the former governor's palace (now a museum), beside the N'zima fishing village.",
+  "says": "Ancien Bassam, the former French settlement; National Museum of Costume in the former governor's palace; N'zima village",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Grand-Bassam",
+   "https://fr.wikipedia.org/wiki/Grand-Bassam",
+   "https://en.wikipedia.org/wiki/List_of_World_Heritage_Sites_in_Côte_d'Ivoire"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.2.about"
+  ],
+  "covers": "Today it is also a beach resort, where Al-Qaeda gunmen killed 19 people on 13 March 2016.",
+  "says": "Seaside resort; three gunmen killed at least 19 people on 13 March 2016; claimed by AQIM and al-Mourabitoun",
+  "sources": [
+   "https://fr.wikipedia.org/wiki/Grand-Bassam",
+   "https://en.wikipedia.org/wiki/Grand-Bassam_shootings"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.2.keyFact"
+  ],
+  "covers": "First capital of the colony; UNESCO World Heritage Site since 2012",
+  "says": "First capital from 1893; World Heritage Site 2012",
+  "sources": [
+   "https://fr.wikipedia.org/wiki/Grand-Bassam",
+   "https://en.wikipedia.org/wiki/List_of_World_Heritage_Sites_in_Côte_d'Ivoire"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.2.built",
+   "wonders.2.builtBy"
+  ],
+  "says": "Capital of the French colony from 1893; World Heritage Site 2012",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Grand-Bassam",
+   "https://fr.wikipedia.org/wiki/Grand-Bassam",
+   "https://en.wikipedia.org/wiki/List_of_World_Heritage_Sites_in_Côte_d'Ivoire"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.3.name",
+   "wonders.3.native.text"
+  ],
+  "says": "Sudanese style mosques in northern Côte d'Ivoire",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_World_Heritage_Sites_in_Côte_d'Ivoire",
+   "https://en.wikipedia.org/wiki/Sudano-Sahelian_architecture"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.3.lat",
+   "wonders.3.lon"
+  ],
+  "says": "9.150632, -4.610263",
+  "sources": [
+   "https://fr.wikipedia.org/wiki/Kong_(Côte_d'Ivoire)"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.3.unesco.listed",
+   "wonders.3.unesco.year"
+  ],
+  "says": "Listed in 2021",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_World_Heritage_Sites_in_Côte_d'Ivoire"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.3.native.simpleEn",
+   "wonders.3.native.simpleRu"
+  ],
+  "says": "mosquée mɔs.ke, style stil, soudanais su.da.nɛ",
+  "sources": [
+   "https://fr.wiktionary.org/wiki/mosquée",
+   "https://fr.wiktionary.org/wiki/style",
+   "https://fr.wiktionary.org/wiki/soudanais",
+   "https://en.wikipedia.org/wiki/French_phonology"
+  ],
+  "opened": "2026-12-24",
+  "rule": "French stress falls on the last full syllable of a word or phrase"
+ },
+ {
+  "paths": [
+   "wonders.3.location"
+  ],
+  "covers": "in the savanna of the north, among them the mosques of Kong",
+  "says": "Mosques in the north of the country, the savanna; those of Kong are among them",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_World_Heritage_Sites_in_Côte_d'Ivoire",
+   "https://fr.wikipedia.org/wiki/Kong_(Côte_d'Ivoire)"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.3.about"
+  ],
+  "covers": "A group of eight mosques built of mudbrick, with wooden beams sticking out of the walls.",
+  "says": "Eight mosques; mudbrick with projecting wooden frameworks",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_World_Heritage_Sites_in_Côte_d'Ivoire"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.3.about"
+  ],
+  "covers": "The style began in Djenné, in today's Mali, and Muslim merchants and scholars brought it south.",
+  "says": "Developed in Djenné between the 12th and 14th centuries, spread with Islamic merchants and scholars",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_World_Heritage_Sites_in_Côte_d'Ivoire"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.3.about"
+  ],
+  "covers": "The beams also serve as scaffolding when the walls are replastered, which is done at regular intervals.",
+  "says": "Beams act as scaffolding for reworking, done at regular intervals",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Sudano-Sahelian_architecture"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.3.built",
+   "wonders.3.keyFact"
+  ],
+  "says": "Built mainly between the 17th and 19th centuries; listed in 2021",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_World_Heritage_Sites_in_Côte_d'Ivoire"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.4.name",
+   "wonders.4.native.text"
+  ],
+  "says": "Comoé National Park, Parc national de la Comoé",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Comoé_National_Park",
+   "https://fr.wikipedia.org/wiki/Parc_national_de_la_Comoé"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.4.lat",
+   "wonders.4.lon"
+  ],
+  "says": "9.16361, -3.7725",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q501344"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.4.unesco.listed",
+   "wonders.4.unesco.year"
+  ],
+  "says": "Listed in 1983",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_World_Heritage_Sites_in_Côte_d'Ivoire"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.4.native.simpleEn",
+   "wonders.4.native.simpleRu"
+  ],
+  "says": "parc paʁk, national na.sjɔ.nal, Comoé kɔ.mo.e",
+  "sources": [
+   "https://fr.wiktionary.org/wiki/parc",
+   "https://fr.wiktionary.org/wiki/national",
+   "https://fr.wiktionary.org/wiki/Comoé",
+   "https://en.wikipedia.org/wiki/French_phonology"
+  ],
+  "opened": "2026-12-24",
+  "rule": "French stress falls on the last full syllable of a word or phrase"
+ },
+ {
+  "paths": [
+   "wonders.4.location"
+  ],
+  "covers": "in the north-east, along the Comoé river and west of the town of Bouna",
+  "says": "North-eastern Ivory Coast, on the Comoé; the area between the river and Bouna was the first refuge",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Comoé_National_Park"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.4.about"
+  ],
+  "covers": "About 11,500 km² of savanna, with gallery forest along the Comoé river, it is one of the largest protected areas of West Africa.",
+  "says": "11,500 km2, the largest protected area in West Africa; gallery forests",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Comoé_National_Park",
+   "https://en.wikipedia.org/wiki/List_of_World_Heritage_Sites_in_Côte_d'Ivoire"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.4.about"
+  ],
+  "covers": "It holds elephants, hippos, leopards, buffaloes and chimpanzees.",
+  "says": "Elephants, hippopotamus, leopard, buffalo, chimpanzees",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Comoé_National_Park",
+   "https://en.wikipedia.org/wiki/List_of_World_Heritage_Sites_in_Côte_d'Ivoire"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.4.about"
+  ],
+  "covers": "It was left without management during the wars, and poachers killed much of its wildlife; no sign of lions has been found since 2008.",
+  "says": "Absence of management, intensive poaching between the two civil wars; no signs of lions since 2008",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Comoé_National_Park"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.4.about"
+  ],
+  "covers": "It was on the list of World Heritage in Danger from 2003 to 2017.",
+  "says": "Endangered from 2003 to 2017",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_World_Heritage_Sites_in_Côte_d'Ivoire"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.4.built",
+   "wonders.4.keyFact"
+  ],
+  "says": "Park on 9 February 1968; World Heritage Site 1983",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Comoé_National_Park",
+   "https://en.wikipedia.org/wiki/List_of_World_Heritage_Sites_in_Côte_d'Ivoire"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.5.name",
+   "wonders.5.native.text"
+  ],
+  "says": "Mount Nimba Strict Nature Reserve, Mont Nimba",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Mount_Nimba_Strict_Nature_Reserve",
+   "https://fr.wikipedia.org/wiki/Mont_Nimba"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.5.lat",
+   "wonders.5.lon"
+  ],
+  "says": "7.603, -8.391",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q924276"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.5.unesco.listed",
+   "wonders.5.unesco.year"
+  ],
+  "says": "The Ivorian part was added in 1982 (Guinea 1981)",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_World_Heritage_Sites_in_Côte_d'Ivoire"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.5.native.simpleEn",
+   "wonders.5.native.simpleRu"
+  ],
+  "says": "mont mɔ̃; Nimba, a name used in French",
+  "sources": [
+   "https://fr.wiktionary.org/wiki/mont",
+   "https://fr.wikipedia.org/wiki/Mont_Nimba",
+   "https://en.wikipedia.org/wiki/French_phonology"
+  ],
+  "opened": "2026-12-24",
+  "rule": "French stress falls on the last full syllable of a word or phrase"
+ },
+ {
+  "paths": [
+   "wonders.5.location"
+  ],
+  "covers": "in the far west, on the border with Guinea and near Liberia",
+  "says": "On the border of Guinea and Côte d'Ivoire, near Liberia",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Mount_Nimba_Strict_Nature_Reserve"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.5.about"
+  ],
+  "covers": "A forested mountain range rising above the savanna and the home of many species found nowhere else, including the viviparous toad, which gives birth to live young.",
+  "says": "Rises high above the surrounding savanna; endemic flora and fauna; viviparous toads",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_World_Heritage_Sites_in_Côte_d'Ivoire",
+   "https://en.wikipedia.org/wiki/Mount_Nimba_Strict_Nature_Reserve"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.5.about"
+  ],
+  "covers": "The Ivorian part is a small reserve of about 50 km² (the larger part is in Guinea).",
+  "says": "50 km2 in Côte d'Ivoire and 125.4 km2 in Guinea",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Mount_Nimba_Strict_Nature_Reserve"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.5.about"
+  ],
+  "covers": "The site has been on UNESCO's list of World Heritage in Danger since 1992 because of iron-ore mining plans and the arrival of many refugees on the Guinean side.",
+  "says": "Endangered since 1992: planned ore mining and large numbers of refugees on the Guinean side",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_World_Heritage_Sites_in_Côte_d'Ivoire"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.5.built"
+  ],
+  "says": "Reserve set up in 1943 in Côte d'Ivoire, 1944 in Guinea",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Mount_Nimba_Strict_Nature_Reserve"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.5.keyFact"
+  ],
+  "covers": "Shared with Guinea; the Ivorian part a UNESCO site since 1982",
+  "says": "Shared with Guinea; Ivorian part added in 1982",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_World_Heritage_Sites_in_Côte_d'Ivoire"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "dishes.0.name",
+   "dishes.0.native.text"
+  ],
+  "says": "Attiéké, eaten with fish",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Acheke",
+   "https://fr.wikipedia.org/wiki/Attiéké"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "dishes.0.native.simpleEn",
+   "dishes.0.native.simpleRu"
+  ],
+  "says": "attiéké a.tje.ke",
+  "sources": [
+   "https://fr.wiktionary.org/wiki/attiéké",
+   "https://en.wikipedia.org/wiki/French_phonology"
+  ],
+  "opened": "2026-12-24",
+  "rule": "French stress falls on the last full syllable of a word or phrase"
+ },
+ {
+  "paths": [
+   "dishes.0.about"
+  ],
+  "covers": "A couscous-like dish of fermented, grated cassava, often served with fish.",
+  "says": "Grated, fermented cassava; steamed; eaten with fish",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Acheke",
+   "https://fr.wikipedia.org/wiki/Attiéké"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "dishes.0.about"
+  ],
+  "covers": "It comes from the peoples of the southern lagoons, such as the Ébrié and the Adjoukrou, and is eaten across the country; UNESCO added the skills of making attiéké to its list of intangible cultural heritage in 2024.",
+  "says": "Speciality of the lagoon peoples (Ébrié, Adjoukrou and others); UNESCO intangible heritage in December 2024",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Acheke",
+   "https://fr.wikipedia.org/wiki/Attiéké"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "dishes.1.name",
+   "dishes.1.native.text"
+  ],
+  "says": "Kedjenou",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Kedjenou",
+   "https://fr.wikipedia.org/wiki/Kédjénou"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "dishes.1.native.simpleEn",
+   "dishes.1.native.simpleRu"
+  ],
+  "says": "kédjénou ked.ʒe.nu",
+  "sources": [
+   "https://fr.wiktionary.org/wiki/kédjénou",
+   "https://en.wikipedia.org/wiki/French_phonology"
+  ],
+  "opened": "2026-12-24",
+  "rule": "French stress falls on the last full syllable of a word or phrase"
+ },
+ {
+  "paths": [
+   "dishes.1.about"
+  ],
+  "covers": "Chicken (or guinea fowl) and vegetables steamed slowly in a sealed clay pot with onion, tomato, ginger and chilli.",
+  "says": "Chicken or guinea hen with vegetables, slow-cooked in a sealed canari; onions, tomatoes, ginger, chilli; the meat steams",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Kedjenou",
+   "https://fr.wikipedia.org/wiki/Kédjénou"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "dishes.1.about"
+  ],
+  "covers": "It comes from the Akan peoples, who include the Baoulé.",
+  "says": "Akan people of Côte d'Ivoire; the Baoulé are Akan",
+  "sources": [
+   "https://fr.wikipedia.org/wiki/Kédjénou",
+   "https://en.wikipedia.org/wiki/Baoulé_people"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "dishes.2.name",
+   "dishes.2.native.text"
+  ],
+  "says": "Foutou, name of the pounded dish in Ivory Coast, eaten with a sauce",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Fufu",
+   "https://fr.wikipedia.org/wiki/Foufou"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "dishes.2.native.simpleEn",
+   "dishes.2.native.simpleRu"
+  ],
+  "says": "foutou fu.tu",
+  "sources": [
+   "https://fr.wiktionary.org/wiki/foutou",
+   "https://en.wikipedia.org/wiki/French_phonology"
+  ],
+  "opened": "2026-12-24",
+  "rule": "French stress falls on the last full syllable of a word or phrase"
+ },
+ {
+  "paths": [
+   "dishes.2.about"
+  ],
+  "covers": "A smooth dough of cassava pounded with plantain (or yam) in a mortar and eaten with a sauce such as palm-nut (sauce graine) or peanut sauce with meat or fish.",
+  "says": "Boiled cassava pounded with plantain or cocoyam; yam versions; sauces of peanut, leaves, okra or palm nut",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Fufu",
+   "https://fr.wikipedia.org/wiki/Foufou"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "dishes.2.about"
+  ],
+  "covers": "Foufou, made without a mortar from boiled plantain and palm oil, is a close relative, much liked in Akan country.",
+  "says": "In Côte d'Ivoire foufou is not made in a mortar but from mashed boiled bananas and red oil; much liked in Akan country",
+  "sources": [
+   "https://fr.wikipedia.org/wiki/Foufou"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "extras.sport"
+  ],
+  "covers": "Football is the national game.",
+  "says": "Most popular sport is football",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Ivory_Coast"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "extras.sport"
+  ],
+  "covers": "The Elephants (Les Éléphants) won the Africa Cup of Nations in 1992, 2015 and 2023, the last time as host.",
+  "says": "Champions 1992, 2015, 2023; hosts of the 2023 edition",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Ivory_Coast_national_football_team",
+   "https://en.wikipedia.org/wiki/Ivory_Coast"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "extras.sport"
+  ],
+  "covers": "Didier Drogba is the all-time top scorer of the national team, with 65 goals; Yaya Touré is counted among the best midfielders of his generation.",
+  "says": "65 goals in 105 appearances; Touré later regarded as one of the best midfielders of his generation",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Didier_Drogba",
+   "https://en.wikipedia.org/wiki/Yaya_Touré"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "extras.sport"
+  ],
+  "covers": "Cheick Sallah Cissé won the country's first Olympic gold medal, in taekwondo, in 2016.",
+  "says": "First gold in 2016, in taekwondo; Cissé, 80 kg, Rio",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Ivory_Coast_at_the_Olympics",
+   "https://en.wikipedia.org/wiki/Cheick_Sallah_Cissé"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "extras.contribution"
+  ],
+  "covers": "About two-fifths of the world's cocoa, so a large share of the world's chocolate; the Baoulé and Senufo masks and sculpture in many museums; coupé-décalé, the dance music started by Ivorians in Paris in the early 2000s and soon the sound of Abidjan; and attiéké, now on UNESCO's list.",
+  "says": "About 40% of world cocoa; Senufo and Baoulé carvers of masks and figures; coupé-décalé born among Ivorians in Paris in the early 2000s; attiéké UNESCO 2024",
+  "sources": [
+   "https://www.banque-france.fr/system/files/2025-11/CMAF_UEMOA_Cote-d_Ivoire2024.pdf",
+   "https://en.wikipedia.org/wiki/Senufo_people",
+   "https://en.wikipedia.org/wiki/Baoulé_people",
+   "https://fr.wikipedia.org/wiki/Coupé-décalé",
+   "https://en.wikipedia.org/wiki/Acheke"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "recent.asOf"
+  ],
+  "says": "Pages of December 2026",
+  "sources": [
+   "https://fr.allafrica.com/stories/202612170723.html",
+   "https://www.koaci.com/article/2026/12/16/cote-divoire/politique/cote-divoire-le-gouvernement-engage-une-reforme-de-larchitecture-electorale-et-confie-un-role-accru-aux-magistrats_203742.html"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "recent.items.0"
+  ],
+  "covers": "27 December 2025: the governing RHDP won 197 of the 255 seats in the National Assembly and the PDCI 32, on a turnout of 35%, by the electoral commission's provisional count.",
+  "says": "RHDP 197 seats, PDCI 32, turnout 35.04% (provisional, 29 December 2025); 255 seats",
+  "sources": [
+   "https://fr.allafrica.com/stories/202512300091.html",
+   "https://en.wikipedia.org/wiki/2025_Ivorian_parliamentary_election"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "recent.items.0"
+  ],
+  "covers": "The PPA-CI of Laurent Gbagbo boycotted the vote",
+  "says": "PPA-CI boycotted the election",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2025_Ivorian_parliamentary_election"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "recent.items.1"
+  ],
+  "covers": "January 2026: President Ouattara reappointed Prime Minister Robert Beugré Mambé on the 21st.",
+  "says": "Reappointed on Wednesday 21 January 2026",
+  "sources": [
+   "https://www.africanews.com/2026/01/21/ivory-coast-robert-beugre-mambe-reappointed-as-prime-minister/"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "recent.items.1"
+  ],
+  "covers": "Two days later he made his own brother, Defence Minister Téné Birahima Ouattara, deputy prime minister, a new post",
+  "says": "Reshuffle of Friday 23 January: brother keeps defence and becomes deputy PM, a newly created position",
+  "sources": [
+   "https://www.africanews.com/2026/01/24/ivory-coasts-ouattara-makes-brother-deputy-pm-in-reshuffle",
+   "https://riotimesonline.com/ivory-coast-succession-who-follows-ouattara-2026"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "recent.items.2"
+  ],
+  "covers": "World Cup 2026: Ivory Coast finished second in its group behind Germany and reached the knockout rounds for the first time, losing 2–1 to Norway on 30 June",
+  "says": "Runner-up of Group E behind Germany; lost 2-1 to Norway in the round of 32 on 30 June 2026; first time past the group stage",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2026_FIFA_World_Cup_Group_E",
+   "https://www.nbcdfw.com/world-cup/erling-haaland-norway-ivory-coast-score/",
+   "https://en.wikipedia.org/wiki/Ivory_Coast_at_the_FIFA_World_Cup"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "recent.items.3"
+  ],
+  "covers": "the price paid to cocoa farmers was kept at 1,200 CFA francs a kilo for the new season, 57% below the record 2,800 of October 2025, after world prices fell",
+  "says": "1,200 francs a kilo kept for the main season 2026-27, 57% below the record 2,800 of October 2025; world prices fell",
+  "sources": [
+   "https://afrique.le360.ma/economie/cacao-ivoirien-le-prix-bord-champ-divise-par-23-en-un-an_754XBMN2BNE3ZHRSBGC4TVPFBI/",
+   "https://www.financialafrik.com/2026/09/01/cote-divoire-le-prix-bord-champ-du-cacao-fixe-a-1-200-fcfa-kg-face-a-la-tempete-des-marches/"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "recent.items.4"
+  ],
+  "covers": "Elections: the government dissolved the electoral commission on 6 May 2026.",
+  "says": "Order dissolving the CEI, 6 May 2026",
+  "sources": [
+   "https://news.abidjan.net/articles/747848/organisation-et-supervision-des-elections-le-gouvernement-ivoirien-dissout-la-commission-electorale-independante-cei"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "recent.items.4"
+  ],
+  "covers": "On 16 December it adopted a bill under which the Interior Ministry would organise elections and commissions headed by magistrates would count the votes",
+  "says": "Bill adopted in cabinet on 16 December 2026: Interior Ministry organises; vote-count commissions chaired by magistrates",
+  "sources": [
+   "https://www.koaci.com/article/2026/12/16/cote-divoire/politique/cote-divoire-le-gouvernement-engage-une-reforme-de-larchitecture-electorale-et-confie-un-role-accru-aux-magistrats_203742.html",
+   "https://cameroon-tribune.cm/article.html/83728/fr.html/details_2"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "recent.items.5"
+  ],
+  "covers": "17 December 2026: a court in Abidjan annulled the May 2025 congress that re-elected Tidjane Thiam as leader of the PDCI, the main opposition party, and ordered an interim leader.",
+  "says": "Abidjan court annulled the congress of May 2025 and ordered an interim president of the PDCI-RDA, the main opposition party",
+  "sources": [
+   "https://fr.allafrica.com/stories/202612170723.html",
+   "https://fr.allafrica.com/stories/202612180180.html"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "recent.items.5"
+  ],
+  "covers": "His lawyers said they would appeal",
+  "says": "The defence announced its intention to appeal",
+  "sources": [
+   "https://fr.allafrica.com/stories/202612170723.html"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "gov:system"
+  ],
+  "says": "Presidential representative democratic republic; strong executive power of the president",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Politics_of_Ivory_Coast",
+   "https://en.wikipedia.org/wiki/Ivory_Coast"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "gov:summary"
+  ],
+  "covers": "The President holds most power as head of state and of the armed forces, and appoints the Prime Minister and cabinet.",
+  "says": "Supreme Head of the Armed Forces; appoints the Prime Minister and, on his proposal, the ministers",
+  "sources": [
+   "https://www.constituteproject.org/constitution/Cote_DIvoire_2016?lang=en"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "gov:summary"
+  ],
+  "covers": "Alassane Ouattara won a fourth term in October 2025.",
+  "says": "Fourth term in October 2025",
+  "sources": [
+   "https://www.africanews.com/2025/10/27/ivory-coasts-alassane-ouattara-wins-reelection-with-8977-votes/",
+   "https://www.idea.int/node/161045"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "gov:summary"
+  ],
+  "covers": "The Vice President, Tiémoko Meyliet Koné, steps in if the President cannot serve.",
+  "says": "Vice president first in the line of succession; Koné, in office in December 2026",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Vice_President_of_Ivory_Coast",
+   "https://riotimesonline.com/ivory-coast-succession-who-follows-ouattara-2026"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "gov:leaders.0.role",
+   "gov:leaders.0.name",
+   "gov:leaders.0.native.text",
+   "gov:leaders.0.headOf",
+   "gov:leaders.0.main"
+  ],
+  "says": "President Alassane Ouattara, head of state, in office in December 2026",
+  "sources": [
+   "https://www.constituteproject.org/constitution/Cote_DIvoire_2016?lang=en",
+   "https://riotimesonline.com/ivory-coast-succession-who-follows-ouattara-2026",
+   "https://www.koaci.com/article/2026/12/16/cote-divoire/politique/cote-divoire-le-gouvernement-engage-une-reforme-de-larchitecture-electorale-et-confie-un-role-accru-aux-magistrats_203742.html"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "gov:leaders.0.ru"
+  ],
+  "says": "Аласса́н Драма́н Уаттара́",
+  "sources": [
+   "https://ru.wikipedia.org/wiki/Уаттара,_Алассан"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "gov:leaders.0.native.simpleEn",
+   "gov:leaders.0.native.simpleRu"
+  ],
+  "says": "alasan wataʁa; Russian Аласса́н Уаттара́",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Alassane_Ouattara",
+   "https://ru.wikipedia.org/wiki/Уаттара,_Алассан",
+   "https://en.wikipedia.org/wiki/French_phonology"
+  ],
+  "opened": "2026-12-24",
+  "rule": "French stress falls on the last full syllable of a word or phrase"
+ },
+ {
+  "paths": [
+   "gov:leaders.0.since"
+  ],
+  "says": "President since 4 December 2010, when he was sworn in separately from Gbagbo; in power since 11 April 2011",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_heads_of_state_of_Ivory_Coast",
+   "https://en.wikipedia.org/wiki/2010–2011_Ivorian_crisis",
+   "https://en.wikipedia.org/wiki/Alassane_Ouattara"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "gov:leaders.0.power"
+  ],
+  "covers": "Head of state and supreme head of the armed forces.",
+  "says": "Head of State; Supreme Head of the Armed Forces",
+  "sources": [
+   "https://www.constituteproject.org/constitution/Cote_DIvoire_2016?lang=en"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "gov:leaders.0.power"
+  ],
+  "covers": "Chooses the Prime Minister and sets national policy; re-elected in October 2025.",
+  "says": "Appoints the Prime Minister; sets and implements national policy; election of 25 October 2025",
+  "sources": [
+   "https://www.constituteproject.org/constitution/Cote_DIvoire_2016?lang=en",
+   "https://www.africanews.com/2025/10/27/ivory-coasts-alassane-ouattara-wins-reelection-with-8977-votes/"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "gov:leaders.1.role",
+   "gov:leaders.1.name",
+   "gov:leaders.1.native.text",
+   "gov:leaders.1.headOf",
+   "gov:leaders.1.since"
+  ],
+  "says": "Robert Beugré Mambé, Prime Minister (Head of Government) since 17 October 2023; still in post in December 2026",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Robert_Beugré_Mambé",
+   "https://www.constituteproject.org/constitution/Cote_DIvoire_2016?lang=en",
+   "https://riotimesonline.com/ivory-coast-succession-who-follows-ouattara-2026"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "gov:leaders.1.ru"
+  ],
+  "says": "Робер Мамбе",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q3434569"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "gov:leaders.1.native.simpleEn",
+   "gov:leaders.1.native.simpleRu"
+  ],
+  "says": "Robert ʁɔ.bɛʁ; Beugré Mambé, names used in French",
+  "sources": [
+   "https://fr.wiktionary.org/wiki/Robert",
+   "https://en.wikipedia.org/wiki/Robert_Beugré_Mambé",
+   "https://en.wikipedia.org/wiki/French_phonology"
+  ],
+  "opened": "2026-12-24",
+  "rule": "French stress falls on the last full syllable of a word or phrase"
+ },
+ {
+  "paths": [
+   "gov:leaders.1.power"
+  ],
+  "covers": "Head of government.",
+  "says": "The Prime Minister is Head of Government",
+  "sources": [
+   "https://www.constituteproject.org/constitution/Cote_DIvoire_2016?lang=en"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "gov:leaders.1.power"
+  ],
+  "covers": "Reappointed in January 2026; leads the ministers and carries out the President's programme.",
+  "says": "Reappointed on 21 January 2026; the Government implements the policy defined by the President",
+  "sources": [
+   "https://www.africanews.com/2026/01/21/ivory-coast-robert-beugre-mambe-reappointed-as-prime-minister/",
+   "https://www.constituteproject.org/constitution/Cote_DIvoire_2016?lang=en"
+  ],
+  "opened": "2026-12-24"
+ }
+]

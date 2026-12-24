@@ -1,23 +1,24 @@
 {
   "iso3": "NER",
   "system": "Transitional military government",
-  "summary": "General Abdourahamane Tchiani leads Niger's military government, which seized power in a coup in July 2023. He holds most power as head of state; the civilian Prime Minister runs the cabinet on his behalf. Sources spell the leader's name Tiani or Tchiani.",
+  "summary": "General Abdourahamane Tchiani (also written Tiani) leads Niger's military government, which seized power in a coup in July 2023. Under a charter of March 2025 he is president for a five-year transition, which can be prolonged. He holds most power; the civilian Prime Minister runs the cabinet.",
   "leaders": [
     {
-      "role": "Head of State",
+      "role": "President",
       "name": "Abdourahamane Tchiani",
       "ru": "Абдурахман Тчиани",
       "native": {
         "text": "Abdourahamane Tchiani",
-        "simpleEn": "ab-doo-ra-MAHN chee-AH-nee",
-        "simpleRu": "абдурахма́н тчиа́ни",
+        "simpleEn": "ab-doo-ra-man chee-ah-nee",
+        "simpleRu": "абдурахман тчиани",
         "audio": "NER/audio/abdourahamane-tchiani-fee2af.m4a",
-        "audioBy": "Computer voice (Microsoft)"
+        "audioBy": "Computer voice (Microsoft)",
+        "stressUnknown": true
       },
-      "since": "July 2023",
+      "since": "July 2023 (sworn in as president in March 2025)",
       "headOf": "state",
       "main": true,
-      "power": "Head of state and the real centre of power; commander of the armed forces. Appoints the Prime Minister and ministers.",
+      "power": "Head of state and the real centre of power. A general who commanded the presidential guard until the coup; his junta named the Prime Minister.",
       "portrait": {
         "commons": "File:Abdourahamane Tchiani in 2025 (cropped).jpg",
         "thumb": "NER/abdourahamane-tchiani-in-2025-cropped-038635-leader.webp",
@@ -35,14 +36,15 @@
       "ru": "Али Ламин Зейн",
       "native": {
         "text": "Ali Lamine Zeine",
-        "simpleEn": "a-LEE la-MEEN zayn",
-        "simpleRu": "али́ лами́н зе́йн",
+        "simpleEn": "a-lee la-meen zayn",
+        "simpleRu": "али ламин зейн",
         "audio": "NER/audio/ali-lamine-zeine-dd7a93.m4a",
-        "audioBy": "Computer voice (Microsoft)"
+        "audioBy": "Computer voice (Microsoft)",
+        "stressUnknown": true
       },
       "since": "August 2023",
       "headOf": "government",
-      "power": "Head of government, an economist and former finance minister. Named by the military; kept his post in the 2026 reshuffles.",
+      "power": "Head of government, an economist and former finance minister. Named by the military in August 2023.",
       "portrait": {
         "commons": "File:Ali Lamine Zeine in 2024 (cropped).jpg",
         "thumb": "NER/ali-lamine-zeine-in-2024-cropped-f15159-leader.webp",
@@ -57,7 +59,10 @@
   ],
   "checked": "December 2026",
   "sources": [
-    "https://lanouvelletribune.info/2026/09/niger-apres-le-haut-commandement-militaire-tiani-remanie-quatre-postes-ministeriels/",
-    "https://fr.allafrica.com/stories/202601280150.html"
+    "https://www.aa.com.tr/en/africa/nigers-military-leader-officially-made-president-for-5-years/3520710",
+    "https://burkina24.com/2026/12/23/aes-le-general-darmee-abdourahamane-tiani-prend-les-commandes-de-la-confederation-pour-un-an/",
+    "https://www.lesahel.org/au-cabinet-du-premier-ministre-m-ali-mahaman-lamine-zeine-sentretient-avec-le-secretaire-executif-de-la-clcpro/",
+    "https://en.wikipedia.org/wiki/Abdourahamane_Tiani",
+    "https://en.wikipedia.org/wiki/Ali_Lamine_Zeine"
   ]
 }

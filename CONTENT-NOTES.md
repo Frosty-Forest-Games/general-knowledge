@@ -32,6 +32,8 @@ Dated; check each item on or soon after its date, update the files, then delete 
 - **Ongoing:** Sudan's truce talks and front line, and whether Meroë is on the danger list (SDN). The Marshall Islands' Constitutional Convention, open since 28 October 2026 (MHL). Palau: the plan to shrink its no-fishing zone, and the Senate's lawsuit about deportees from the USA (PLW). Benin: are Reckya Madougou and Joël Aïvo still in prison? Last confirmed 22 July 2026 (BEN). Cape Verde: the case against Prime Minister Carvalho; the Tarrafal camp's World Heritage dossier is due by 29 January 2027 (CPV).
 - **4 January 2027:** Guinea's 50,000-franc note comes out (GIN currency). **January 2027:** ECOWAS experts visit Guinea-Bissau (GNB recent block).
 - **Ongoing:** any election date in Burkina Faso (BFA). Final result of Guinea's Senate vote (GIN). Guinea-Bissau's elections, set for 26 November 2028 (GNB). Mauritania's national dialogue and the question of a third term (MRT).
+- **31 December 2026:** Niger's deadline for the Mahamid Arabs to leave (NER). **January 2027:** Commons' decision on Ouattara's portrait (gov/CIV.json); Barrow's swearing-in (GMB).
+- **Ongoing:** Thiam's appeal (CIV). Jewel Howard-Taylor's trial, and Liberia's war crimes court, planned for November 2027 (LBR). Sierra Leone's Supreme Court on the change of the constitution (SLE). The Gambia's Supreme Court on the ban on genital cutting, and town figures from the 2024 census (GMB).
 - **5–9 February 2027:** Myanmar's peace conference; also Aung San Suu Kyi's house arrest and what follows the World Court's ruling of 19 November 2026 (MMR recent block).
 - **Ongoing:** the Iran war in the Gulf: strikes, the truce, shipping through Hormuz, gas and oil exports (BHR, KWT, OMN, QAT recent blocks); the appeals of the 64 people sentenced to life in Bahrain; revoked citizenships in Kuwait.
 - **2027:** Timor-Leste's presidential election (gov/TLS.json); Yemen: confirm the prime minister in a dated news page (gov/YEM.json).
@@ -66,7 +68,7 @@ Dated; check each item on or soon after its date, update the files, then delete 
 - **2027:** Papua New Guinea's national election (voting planned 26 June to 9 July); Bougainville's own dates, 1 September 2027 (self-government) and 1 September 2030 (independence). The no-confidence motion of 1 December 2026 noted here earlier was found on no page in three searches (24 Dec 2026).
 - **26 Jan 2027:** South Korea, Yoon Suk Yeol's insurrection appeal ruling (KOR recent block, gov file).
 - **By June 2027:** South Korea, the Constitutional Court's ruling on the impeached Chief Justice Jo Hee-de (180 days from 10 Dec 2026; KOR recent block).
-- **23 Dec 2026:** Alliance of Sahel States summit in Ouagadougou (Tiani expected to take the rotating chair from Traoré): held; BFA is up to date, NER is being traced.
+- **23 Dec 2026:** Alliance of Sahel States summit in Ouagadougou (Tiani expected to take the rotating chair from Traoré): held; BFA, MLI and NER are up to date.
 - **16 Jan 2027:** Nigeria presidential and National Assembly elections; **6 Feb 2027:** governorship elections (NGA recent block, gov/NGA.json).
 - **January 2027:** Barrow's inauguration for a third term (GMB); Ghana's anti-LGBTQ bill, signed or not (GHA recent block); Togo's response to the ECOWAS Court judgment (TGO).
 - **Ongoing:** Mali (Kidal, the Bamako blockade), Burkina Faso and Niger conflict items (recent blocks as of Dec 2026); Guinea-Bissau's transition (elections now 26 Nov 2028).
@@ -297,6 +299,16 @@ The owner asked (23 Dec 2026) for the remaining audits, the tracing of the 63 ea
 - **Mauritania** is called a semi-presidential republic.
 - **Working remarks** such as "still under copyright, so no picture is shown" are removed from the texts about artists. The remark on Ghana's banknotes stays: the copyright act and the central bank's rules support it.
 - **Hard facts added:** the Volta-Bani war, the burning of Ouagadougou, who killed the 1,800 civilians of 2023 to 2025 (Burkina Faso); the numbers of the slave trade, the burning of Kumasi, the detention law and one-party state, the coups, expulsions and executions, illegal gold mining (Ghana); slavery in Fouta Djallon, France's reprisals of 1958, the dead under Touré, genital cutting, the dead of the protests (Guinea); the executed African soldiers, the executions of 1986, the civil war's dead, genital cutting (Guinea-Bissau); the killings of 1989 to 1991 and today's slavery (Mauritania).
+
+### Audit batch 27 (Ivory Coast, Liberia, Mali, Niger, Sierra Leone, The Gambia)
+- **Yamoussoukro's basilica has no picture any more.** Wikimedia Commons deleted the photo on 23 Dec 2026, because Ivorian law has no freedom of panorama for modern buildings. The text stays.
+- **Ouattara's portrait** has an open deletion request on Commons (since June 2026). The EU Council, its source, allows use with credit, so it stays for now.
+- **The Gambia, highest point:** Sare Firasu Hill, 50.9 m, from a ground survey of December 2021, published in 2025 (Progress in Physical Geography). It replaces "near Sabi, 53 to 63 m". The same study names new highest points for Saudi Arabia, Uzbekistan and Guinea-Bissau, which our pages already mention, and Togo (being traced).
+- **The Gambia, cities:** Gunjur is 14,734 (the town alone); 18,946 was a website's sum with five villages.
+- **Niger, river:** 500 km inside the country (the page read); 550 km came from memory. Lake Chad's figures are corrected.
+- **Favourite sport:** wrestling, not football, in Niger and The Gambia.
+- **Stress left unmarked** for 11 names in Liberia, 14 in Sierra Leone, 17 in The Gambia and 18 in Niger: tone languages, or no dictionary gives it.
+- **Hard facts added:** the conquest and forced labour, secret trials, the killings at Guébié and Duékoué, child labour in cocoa (Ivory Coast); the settlers' deaths, no vote for the indigenous majority until 1951, forced labour of 1930, executions of 1980, the evictions for Firestone (Liberia); the empires' slave trade, forced labour, slavery by descent, genital cutting, rapes at Moura (Mali); the massacres of 1899, the executions of 1917, Tchintabaraden, slavery, uranium waste (Niger); the Hut Tax War's burnt villages and hangings, the dead of August 2022, genital cutting (Sierra Leone); the slave trade, the dead of 1981 and 2000, the murdered migrants of 2005, the false HIV cure, the children killed by cough syrup (The Gambia).
 
 ## Finland (Phase 2 sample)
 
@@ -3257,6 +3269,8 @@ Owner's rule: recent news (sport results, single events, anything from 2025 on) 
 
 ### Côte d'Ivoire (CIV)
 
+*Written before the audit of 24 Dec 2026. Where it differs from "Audit batch 27" or the source log, those are right.*
+
 - **English name.** `names.en` is "Ivory Coast" to match `index.json` and the English-language press; the official name and the French form "Côte d'Ivoire" are given in `names.official` and `names.native`.
 - **Two capitals.** Yamoussoukro ("official capital") and Abidjan ("seat of government in practice") are both listed, with the roles from `scripts/capitals.json`. Abidjan's 5,616,633 (2021) is the figure the Ivorian open-data site and French Wikipedia give for the city; the autonomous district (which adds Anyama, Bingerville, Songon…) is reported at about 6.3 million. Anyama (389,592 in the same list) is part of the Abidjan district and was not counted as a separate city.
 - **City counts (2021 census, RGPH).** Bouaké is the town figure (728,733, data.gouv.ci); its sub-prefecture has 832,371. Korhogo, Daloa and Yamoussoukro are sub-prefecture figures, because no 2021 town figures were found for them; the texts say so. The ranking is the same either way.
@@ -3276,6 +3290,8 @@ Owner's rule: recent news (sport results, single events, anything from 2025 on) 
 
 ### Liberia (LBR)
 
+*Written before the audit of 24 Dec 2026. Where it differs from "Audit batch 27" or the source log, those are right.*
+
 - **City figures: a mix of years, on purpose.** The 2022 census final report (LISGIS) publishes populations only by administrative district, not by town. Monrovia's 1,761,032 (2022) is the figure citypopulation.de gives for the built-up city (it includes suburbs such as Paynesville); the LISGIS district table (B6) gives only 161,891 for the "Greater Monrovia" district, i.e. the city centre, and 617,492 for Paynesville Township. Gbarnga 56,986, Buchanan 50,245 and Ganta 42,077 are the 2008 census town counts (the last town-level figures), so the three are ranked by one method. Paynesville (a suburb within Monrovia's urban area) and Kakata (34,608, 2008) were not taken. Ganta is not a county capital but is not a suburb either.
 - **Area.** 111,369 km² (UN/standard). LISGIS's own density table uses surface areas that add up to only 37,482 km², which cannot be the whole country, so we ignored it.
 - **Religion.** 2022 census: Christian 85%, Muslim 12%; the remaining 3% covers no religion (about 2.6%), traditional religion and others (read off a chart, so rounded).
@@ -3292,6 +3308,8 @@ Owner's rule: recent news (sport results, single events, anything from 2025 on) 
 - **Pronunciation.** English words, so the phonetics are standard; Kpatawee, Gbarnga and Gbowee are the least certain.
 
 ### Sierra Leone (SLE)
+
+*Written before the audit of 24 Dec 2026. Where it differs from "Audit batch 27" or the source log, those are right.*
 
 - **Census year for cities: 2015, not 2021.** The 2021 mid-term census (Stats SL, final total 7,548,702) is disputed by the opposition, and its city figures are unexplained: Freetown falls from 1,055,964 (2015) to 609,174 and Makeni from 124,634 to 85,116, while Koidu rises from 124,662 to 196,418. For one method we ranked all cities by the 2015 census (Freetown, Kenema 200,443, Bo 174,369, Koidu 124,662; Makeni 124,634 is only 28 behind Koidu). The 2021 figures give the same top three (Kenema 255,110, Bo 223,075, Koidu 196,418). The national population is the 2021 figure (7,548,702), with the dispute stated.
 - **Area.** 71,740 km² (UN). Wikipedia gives 73,252 and some sources 72,300.
@@ -3375,6 +3393,8 @@ Owner's rule: recent news (sport results, single events, anything from 2025 on) 
 
 ### The Gambia (GMB)
 
+*Written before the audit of 24 Dec 2026. Where it differs from "Audit batch 27" or the source log, those are right.*
+
 - **Population.** 2,422,712 from the preliminary report of the 2024 census (GBoS, August 2024). No final report was on the GBoS site in December 2026.
 - **Cities: no 2024 town figures exist yet.** The preliminary report gives only local government area (LGA) totals: Banjul 26,461, Kanifing 379,348, Brikama 1,151,128 (the "Brikama LGA" is the whole West Coast Region). So Banjul uses the 2024 LGA figure (= the city council), and the other cities use the **2013 census town figures** (GBoS, via citypopulation.de), all by the same method.
 - **Suburb rule applied.** Serekunda (Kanifing) is part of Greater Banjul's continuous urban area, and Kanifing is a local council, not a region, so it is skipped, together with Bakau, Bundung, Talinding, Sukuta (47,048), Lamin, Brufut, Sanchaba, Nema Kunku (28,651) and the other towns of the Kombo coast, which are joined to Serekunda or Brikama. Brikama (81,007) is kept because it is the capital of the West Coast Region. Nema Kunku/Sareh Mawndeh is the main close call: it is only a few km from Brikama and counted as part of its continuous built-up area, but it could be argued either way.
@@ -3446,6 +3466,8 @@ Owner's rule: recent news (sport results, single events, anything from 2025 on) 
 
 ### Mali (MLI)
 
+*Written before the audit of 24 Dec 2026. Where it differs from "Audit batch 27" or the source log, those are right.*
+
 - **City figures.** INSTAT's 2022 census gives only the Bamako district (4,227,569) in the summary report; town figures were not readable in the INSTAT PDFs (the localities directory could not be downloaded). All four cities therefore use the INSTAT estimates for 2023 "based on the corrected 2022 census", as published by citypopulation.de (Bamako 4,170,005; Sikasso 434,717; Kayes 217,943; Koutiala 214,271). One method for all four; re-check against the INSTAT localities directory (Répertoire des localités 2023). Kayes and Koutiala are close (3,672 apart). Next in line: Ségou 194,273, Kati 185,954 (Kati is a suburb of Bamako's area and is skipped in any case).
 - **Capital figure.** The 2023 estimate (4,170,005) is lower than the uncorrected 2022 district count (4,227,569): the text gives both.
 - **Population.** National figure is the UN 2024 medium projection for 2026 (25.9 million); the 2022 census counted 22,395,489. Area: 1,240,192 km² (Wikipedia/official figure; UN land area 1,220,190).
@@ -3483,6 +3505,8 @@ Owner's rule: recent news (sport results, single events, anything from 2025 on) 
 - **Pronunciations.** Mooré/Dagara words (Babenda, Yennenga, Laongo) are approximate.
 
 ### Niger (NER)
+
+*Written before the audit of 24 Dec 2026. Where it differs from "Audit batch 27" or the source log, those are right.*
 
 - **City figures.** 2012 census (INS), the last census: Niamey 978,029 (the city's five communes as listed by citypopulation.de; the whole capital district held 1,026,848), Maradi 267,249, Zinder 235,605, Tahoua 117,826. Agadez (110,497) and Arlit (78,651) are below Tahoua. The figures are 14 years old, as the file says. Re-check when the next census is held.
 - **Population.** UN 2024 medium projection for 2026 (28.8 million). Area 1,267,000 km² (Wikipedia; Worldometer land area 1,266,700).
@@ -5104,6 +5128,28 @@ Tracing of countries that had an error check before the rule "no source, no clai
 - **Guinea:** the coat of arms (1993 or 1997); Mount Loura 1,515 or 1,573 m; Sory Kandia Kouyaté's birth (1933 or 1937); Diallo Telli as first or second OAU Secretary-General; the dead under Sékou Touré (5,000 to 50,000, both attributed). citypopulation.de gives Siguiri about 303,000; the census document 436,555. No page of December 2026 naming Prime Minister Bah was found; he was kept in the reshuffle of 28 July. Two of the dish pictures were taken in Côte d'Ivoire.
 - **Guinea-Bissau:** groundnuts or timber as third export; whether Bijagó society is matriarchal; the highest hill (266, 277 or 262 m); the 7,447 executed soldiers rest on Wikipedia (other pages confirm the executions, not the number). The photo of President Inta-A is named by Wikipedia, not by its Commons page.
 - **Mauritania:** Lake R'Kiz as the largest lake (no page ranks them); Med Hondo's birth (1935 or 1936); Ma al-Aynin's (1830 or 1831); where Dimi Mint Abba died (Rabat or Casablanca). Wikidata's birth year 1950 for Noura Mint Seymali is only a placeholder: she was born in 1978.
+
+## Audit batch 27: Ivory Coast, Liberia, Mali, Niger, Sierra Leone and The Gambia (24 Dec 2026)
+
+Tracing of countries that had an error check before the rule "no source, no claim". All six now have a complete source log and are off the backlog list.
+
+| Country | Errors | No source (removed or reworded) | Outdated | Rule breaks | Doubtful |
+|---|---|---|---|---|---|
+| Ivory Coast | 31 | 28 | 1 | 1 | 8 |
+| Liberia | 33 | 31 | 1 | 0 | 4 |
+| Mali | 34 | 21 | 1 | 1 | 1 |
+| Niger | 25 | 51 | 3 | 6 | 0 |
+| Sierra Leone | 25 | 45 | 6 | 0 | 3 |
+| The Gambia | 20 | 43 | 2 | 3 | 0 |
+
+### Doubts, where sources disagree
+- **Ivory Coast:** the Bandama's length (1,050 or 800 km); the year of Christian Lattier's prize (1953 or 1954); Ernesto Djédjé's birth (1947 or 1948); Philippe Lacôte's birth year 1969 is only in Wikidata; Aboudia's birthplace. Names are stressed on the last syllable, as in French; Russian Wikipedia has Да́лоа and Банда́ма.
+- **Liberia:** Olmstead Luca died in 1872 (a book of 1878) or 1869; Gbowee is stressed at the end (VOA, Columbia) or at the start; no page of 2026 confirms that Leslie Lumeh is alive; Gbarnga's picture shows the highway. The town figures are the 2008 census as given by citypopulation.de (Wikipedia: 34,046, 34,270 and 41,106); the 2022 census was published by district only.
+- **Mali:** the dead of March 1991 (27 to about 300, both attributed); vulture or dove on the emblem; Hampâté Bâ's birth (1900 or 1901); the Gouina falls (80 or 100 km from Kayes); Hombori Tondo 1,155 or 1,153 m; the stress of Sikasso, Toumani and Sundiata. The pictures of dishes are general ones.
+- **Niger:** Mdou Moctar's birth (1984, 1985 or 1986); Zinder as capital of Damagaram from 1736 or 1812; the highest peak 2,022 m (its own article says 2,002 m); the new anthem adopted on 22 or 23 June 2023. One page still calls the Benin border closed in December 2026; the newest news report read is of June.
+- **Sierra Leone:** Sorious Samura's birth (1963 or 1964) and Aminatta Forna's (1964 or 1965); the area 71,740 km² (others: 71,620 to 73,252); the Rokel about 400 km (FAO: under 300); Bintumani 1,948 or 1,945 m; Lake Mape is a coastal lagoon, Lake Sonfon the largest inland lake. Koidu's stress comes only from Russian Wikipedia. No picture of Gola.
+- **The Gambia:** "5,000 to 6,000 people a year" shipped as slaves rests on one local history page; Banjul is stressed on the first syllable (American dictionaries) or the second (British, Russian); the hill Sare Firasu lies on the border, and maps differ on the side. The picture of benachin shows Senegalese thieboudienne.
+- **UNESCO's own pages** refused access, so World Heritage status comes from Wikipedia's lists.
 
 ## City lists under the suburb rule (20 Dec 2026)
 
