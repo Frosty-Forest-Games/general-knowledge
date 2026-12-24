@@ -28,6 +28,8 @@ Dated; check each item on or soon after its date, update the files, then delete 
 - **3 February 2027:** Fiji's election and constitutional referendum (FJI recent block, gov/FJI.json). **9 February 2027:** Samoa's former prime minister Tuilaʻepa in court (WSM recent block); results of Samoa's 2026 census.
 - **14 January 2027:** does Tonga's drought emergency end? (TON recent block). **April 2027:** the Solomon Islands' security pact with China is due to lapse (SLB). **30 June 2027:** Nauru's reduced passport price ends (NRU economy).
 - **Ongoing:** Vanuatu's World Court case against France needs France's consent; newest page naming President Vurobaravu is of 10 August 2026 (VUT). Kiribati's new vice president, the amendment on Taiwan and the state of the Phoenix Islands site (KIR). Nauru's country code may change from NRU to NRO.
+- **28 December 2026:** Saddam Haftar takes his oath as commander in eastern Libya (LBY gov and recent block). **17 February 2027:** the date by which Libya's elections are meant to be held (LBY).
+- **Ongoing:** Sudan's truce talks and front line, and whether Meroë is on the danger list (SDN). The Marshall Islands' Constitutional Convention, open since 28 October 2026 (MHL). Palau: the plan to shrink its no-fishing zone, and the Senate's lawsuit about deportees from the USA (PLW). Benin: are Reckya Madougou and Joël Aïvo still in prison? Last confirmed 22 July 2026 (BEN). Cape Verde: the case against Prime Minister Carvalho; the Tarrafal camp's World Heritage dossier is due by 29 January 2027 (CPV).
 - **5–9 February 2027:** Myanmar's peace conference; also Aung San Suu Kyi's house arrest and what follows the World Court's ruling of 19 November 2026 (MMR recent block).
 - **Ongoing:** the Iran war in the Gulf: strikes, the truce, shipping through Hormuz, gas and oil exports (BHR, KWT, OMN, QAT recent blocks); the appeals of the 64 people sentenced to life in Bahrain; revoked citizenships in Kuwait.
 - **2027:** Timor-Leste's presidential election (gov/TLS.json); Yemen: confirm the prime minister in a dated news page (gov/YEM.json).
@@ -278,6 +280,13 @@ The owner asked (23 Dec 2026) for the remaining audits, the tracing of the 63 ea
 - **Nauru:** the app keeps "Nauru" as the short name; the official name is "Republic of Naoero", said "NOW-eh-roh". Two of the three exports are services and are labelled so.
 - **Vanuatu:** two Bislama dish names and "Blu Hol" were found nowhere, so the dishes and the blue holes carry their English names.
 - **Hard facts added:** the labour trade ("blackbirding") in Solomon Islands, Vanuatu and Kiribati; the reprisals on Malaita in 1927 and the tensions of 1998 to 2003 (Solomon Islands); the bribery convictions of 2015 (Vanuatu); the slave raid on ʻAta in 1863, the influenza of 1918, the dead of 2006 and the ferry Princess Ashika (Tonga); the killings under Japanese occupation and the islanders at the nuclear tests (Kiribati); the clan war, the killing of leprosy patients, the lost trust fund, money laundering and the UN committee's findings on detention (Nauru).
+
+### Audit batch 25 (Marshall Islands, Micronesia, Palau, Libya, Sudan, Benin, Cape Verde)
+- **Cities:** the Marshall Islands' capital now has the town's own figure (14,149), not the atoll's (23,156). Colonia on Yap (3,242) is the sum of two municipalities, and the text says so. Palau's Airai is kept because it is the main place of its own state; 2,020 is the sum of two hamlets.
+- **Palau:** ethnic groups and religion are now for the whole population; the old shares counted adults only.
+- **Benin:** religion now follows the 2013 census. The line that said banknotes are copyrighted is gone: Commons itself is unsure.
+- **Cape Verde:** called semi-presidential, not parliamentary. The coat of arms dates from 1992, not 1999. The exports are those of 2025 (fish, postage stamps, clothing).
+- **Hard facts added:** kidnappings of islanders in the 1870s, the wartime dead, Rongelap and the cancer estimate (Marshall Islands); epidemics, forced labour and the dead at Truk (Micronesia); the population collapse, forced labour, the dead of Angaur and President Salii's death (Palau); the slave trade, the Italian camps, the killings of Jews in 1945 and 1948, Abu Salim, Tarhuna, the civilians killed by NATO and the treatment of migrants (Libya); the slave trade, Karari, the dead of the southern wars, the famine of 1998, 3 June 2019, El Geneina, El Fasher and who supplies the arms (Sudan); the people shipped as slaves, human sacrifice, the war of 1892 to 1894 and jailed opponents (Benin); the famines with their dead, the contract labour on São Tomé, the Tarrafal camp and one-party rule until 1990 (Cape Verde).
 
 ## Finland (Phase 2 sample)
 
@@ -3211,6 +3220,8 @@ Owner's rule: recent news (sport results, single events, anything from 2025 on) 
 
 ### Benin (BEN)
 
+*Written before the audit of 24 Dec 2026. Where it differs from "Audit batch 25" or the source log, those are right.*
+
 #### Benin (BEN)
 
 - **Two capitals:** Porto-Novo (official capital; the National Assembly meets there) and Cotonou (seat of government), each with its `role`, as in `capitals.json`.
@@ -3372,6 +3383,8 @@ Owner's rule: recent news (sport results, single events, anything from 2025 on) 
 
 ### Cape Verde (CPV)
 
+*Written before the audit of 24 Dec 2026. Where it differs from "Audit batch 25" or the source log, those are right.*
+
 - **Cities, one method (INE, census of 16 June 2021, localities as listed by citypopulation.de).** Praia 141,219, Mindelo 70,732, Espargos 22,549, Assomada 10,222. Santa Maria (7,328) is the main resort but smaller than all three. **Close call:** Assomada (10,222) vs Pedra Badejo (10,201). Assomada fell from 12,332 in 2010 to 10,222 in 2021 on this list, which suggests INE redrew the locality boundary; Wikipedia lists a much bigger 21,297 for Assomada (probably the municipality's urban population). I could not open the INE tables, so these locality figures are second-hand. No suburbs were skipped.
 - **Population.** 524,877 is the UN World Population Prospects 2024 mid-2024 estimate (via statisticstimes.com), because the brief asks for 2023 or later. The INE census count for 2021 was 491,233; the UN estimate is about 7% higher. INE's own projections (it publishes them, up to about 560,000 by 2040) I could not retrieve. Swap in INE's figure if the lead prefers a national source.
 - **Area.** 4,033 km² (the INE/Wikipedia figure).
@@ -3504,6 +3517,8 @@ Owner's rule: recent news (sport results, single events, anything from 2025 on) 
 
 ### Sudan (SDN)
 
+*Written before the audit of 24 Dec 2026. Where it differs from "Audit batch 25" or the source log, those are right.*
+
 - **Who controls what (December 2026).** The army (SAF, al-Burhan) holds Khartoum, the north, the east and the centre, and El Obeid; the RSF holds most of Darfur (El Fasher fell 26 Oct 2025) and almost all of West Kordofan (Heglig, 8 Dec 2025). Source for West Kordofan: the EU asylum agency quoting the Africa Center for Strategic Studies, as of early July 2026. I found no December 2026 map: "most of Darfur" is the wording of recent reports, and some pockets (for example around Tawila and Jebel Marra) are held by other armed groups. The front in Kordofan changes week by week. Re-check before publishing.
 - **Casualty figures.** No agreed total. ACLED's count (52,904 reported deaths by June 2026, via the UK Home Office) is a minimum for deaths tied to a specific incident; IRC and CSIS say 150,000 or more. A PRIO/Uppsala model puts 2025 alone near 80,000 (upper range 100,000). Only ACLED and the 150,000 floor are in the file.
 - **Genocide wording.** The UN Fact-Finding Mission said "hallmarks of genocide" in February 2026 and "committed genocide" (El Fasher) in July 2026; the US government made a determination on the RSF in January 2025. The file says "a court must decide". The RSF denies it. I did not find a reported UN finding on army abuses in El Fasher; the CIR report (10 Dec 2026) accuses both sides of obstructing aid.
@@ -3539,6 +3554,8 @@ Owner's rule: recent news (sport results, single events, anything from 2025 on) 
 - Added the Hala'ib Triangle (run by Egypt since the 1990s; Sudan claims it) to the 1955–2011 timeline entry. Map checked by screenshot: the map shows the triangle with Egypt, as Natural Earth draws it.
 
 ### Libya (LBY)
+
+*Written before the audit of 24 Dec 2026. Where it differs from "Audit batch 25" or the source log, those are right.*
 
 - **Who controls what.** Tripoli: the UN-recognised Government of National Unity (PM Dbeibah, since March 2021) with the Presidential Council and the High Council of State; the west. East and much of the south: Khalifa Haftar's armed forces (his "General Command" / Libyan National Army) and the government backed by the House of Representatives (PM Osama Hammad, named in 2023 to replace Fathi Bashagha; its status in late 2026 is described inconsistently, "acting" or "prime minister"). The file keeps this at "separate territory and institutions" and does not give a map of control, because I found no clear source for the line. Al Jazeera (1 Sept 2026) calls the Tripoli government the "GNA", which is the older name (2016–2021); I used GNU.
 - **gov/LBY.json.** Lists only the Presidential Council chair (al-Menfi) and Dbeibah. Nothing looks out of date, but the eastern PM (Hammad) and Haftar are not shown; the lead may want that noted in the government summary.
@@ -3930,6 +3947,8 @@ Owner's rule: recent news (sport results, single events, anything from 2025 on) 
 
 ### Marshall Islands (MHL)
 
+*Written before the audit of 24 Dec 2026. Where it differs from "Audit batch 25" or the source log, those are right.*
+
 - **Population 42,418 (2021 census).** Down from about 53,000 in 2011 (emigration, mostly to the US under the Compact). Wikipedia also gives a 2024 estimate of 37,548, which we did not use.
 - **Area 181 km².** Land area (181.43 km², CIA/Wikipedia). The sea zone is nearly 2 million km².
 - **Cities (method).** Per-place figures are from the 2021 census as listed by citypopulation.de. Majuro is given as the whole atoll (23,156) because the atoll is one local-government unit and a single built-up strip; its urban centre Delap-Uliga-Djarrit alone is 14,149, with Darrit-Rairok-Laura also continuous. Ebeye (8,416) is the island itself. Kwajalein Atoll's total (9,789) includes Ebeye, so it was not used as a separate city. Jabwor (798, Jaluit) is only town-sized, but it is the biggest outside Majuro and Ebeye on the same basis (Wotje 723; Laura 1,547, Ajeltake 1,140 and Woja are on Majuro). A third entry is therefore a very small town; the lead may prefer to drop it. Laura, Ajeltake, Rairok and Darrit are suburbs of Majuro and were skipped. Jabwor's coordinates are approximate.
@@ -3957,6 +3976,8 @@ Owner's rule: recent news (sport results, single events, anything from 2025 on) 
 - Office holder checked on the web (20 Dec 2026): President Heine current.
 
 ### Micronesia (FSM)
+
+*Written before the audit of 24 Dec 2026. Where it differs from "Audit batch 25" or the source log, those are right.*
 
 #### Federated States of Micronesia (Phase 8)
 
@@ -3988,6 +4009,8 @@ Owner's rule: recent news (sport results, single events, anything from 2025 on) 
 - Map: `mapBounds` keeps all four states; checked.
 
 ### Palau (PLW)
+
+*Written before the audit of 24 Dec 2026. Where it differs from "Audit batch 25" or the source log, those are right.*
 
 #### Palau (Phase 8)
 
@@ -5016,6 +5039,32 @@ Tracing of countries that had an error check before the rule "no source, no clai
 - **Tonga:** the palace's year (1864, 1865 or 1867); Schmitt's birth (1833 or 1837); when Muʻa became the capital (12th or 13th century); 169 or 171 islands; Kao's height (1,030 to 1,046 m).
 - **Kiribati:** the long own-language name (Ribaberiki Kiribati or ni Kiribati); South Tarawa 63,072 or 63,439; whether the victims on Banaba in 1945 were Banabans or labourers; Tito's birth (1952 or 1953). The Phoenix Islands site: 1News reports it was taken off the World Heritage List, but the Committee still dealt with it as a listed site in July 2026 (decision 48 COM 7B.73), so it stays.
 - **Nauru:** Command Ridge 65 to 71 m; 737 or 745 survivors came home from Chuuk; Japanese landing on 25 or 26 August 1942; the cave photo of 1917 is only "probably" Moqua Well (Commons).
+
+## Audit batch 25: Marshall Islands, Micronesia, Palau, Libya, Sudan, Benin and Cape Verde (24 Dec 2026)
+
+Tracing of countries that had an error check before the rule "no source, no claim". All seven now have a complete source log and are off the backlog list. With them, Oceania and North Africa are finished.
+
+| Country | Errors | No source (removed or reworded) | Outdated | Rule breaks | Doubtful |
+|---|---|---|---|---|---|
+| Marshall Islands | 11 | 34 | 1 | 6 | 2 |
+| Micronesia | 15 | 29 | 2 | 0 | 1 |
+| Palau | 17 | 33 | 1 | 1 | 0 |
+| Libya | 11 | 13 | 2 | 2 | 1 |
+| Sudan | 19 | 22 | 4 | 2 | 4 |
+| Benin | 25 | 51 | 2 | 0 | 2 |
+| Cape Verde | 13 | 17 | 3 | 3 | 0 |
+
+### Doubts, where sources disagree
+- **Marshall Islands:** Kathy Jetnil-Kijiner's birth year (1989, one source with a question mark); tests at Enewetak (43 or 44). No published stress was found for Marshallese words, so they are all marked "stress unknown".
+- **Micronesia:** aircraft lost at Truk (250 or 275); dates of Nan Madol; the danger list rests on Wikipedia (UNESCO's page refuses); China's embassy is in Palikir by its own address, in Kolonia by Wikipedia.
+- **Palau:** whether Airai Bai is the oldest; longest river Ngerdorch or Ngermeskang; the waterfall's 30 m and Badrulchau rest on one travel page each.
+- **Libya:** religion 96.6% / 2.7% (Factbook) or 99.0% / 0.5% (Pew); Berbers 5 or 10%; Mohamed Hassan's birth (about 1944 or 1946).
+- **Sudan:** the Mahdi's birth (1843, 1844 or 1848); the number of pyramids at Meroë (140 to more than 200); Tajouj (1977 or 1979); the war's dead (58,000 counted one by one, 150,000 to 400,000 estimated); the vowels of Shibrain. No source gave the Nile's length inside Sudan, so only the total is shown. Whether Meroë went on the danger list in July 2026 was not confirmed.
+- **Benin:** highest point (Mont Sokbaro, or a spot of 672 m); length of the Ouémé; area of Lake Nokoué; the century Ganvié was founded; Olympe Bhêly-Quenum's birth (1926 or 1928).
+- **Cape Verde:** Assomada 10,222 (the statistics office's town figure, used) or 21,297; food imported over 90% or about 75%; the Tarrafal camp's first period (to 1954 or 1956), its reopening (1961 or 1962) and its dead (34 or 36); Mindelo settled in 1793 or 1795; Ilhéu de Contenda (1995 or 1996); Baltasar Lopes died on 8 or 28 May 1989. UNESCO's own pages refused access, so its facts rest on Wikipedia.
+
+### Pictures replaced on Wikimedia Commons by somebody else's photo
+On Commons a file can be overwritten with a different picture under the same name; ours then carries the wrong name or credit. All 4,655 pictures were checked (`dev/lead-tools/overwritten.py`). Replaced: Kwajalein (MHL), Douala (CMR), Khujand (TJK), Leila Aboulela (SDN). Credit corrected: the portrait of O'Carolan (IRL), now "Unknown artist".
 
 ## City lists under the suburb rule (20 Dec 2026)
 

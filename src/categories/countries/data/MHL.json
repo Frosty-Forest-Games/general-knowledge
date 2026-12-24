@@ -13,10 +13,11 @@
         "language": "Marshallese (Kajin M̧ajeļ)",
         "script": "Aorōkin M̧ajeļ",
         "latin": "Aorōkin M̧ajeļ",
-        "ipa": "ɑɔrˠɤˈɡinʲ ˈmˠɑːzʲɛlˠ",
-        "simpleEn": "ow-roh-KIN MAH-jel",
-        "simpleRu": "аороки́н ма́джел",
-        "audioFile": null
+        "ipa": "ɑorˠɤɡinʲ mˠɑːzʲɛlˠ",
+        "simpleEn": "ow-roh-kin mah-jel",
+        "simpleRu": "аорокин маджел",
+        "audioFile": null,
+        "stressUnknown": true
       }
     ]
   },
@@ -28,26 +29,27 @@
       "name": "Majuro",
       "native": {
         "text": "Mājro",
-        "simpleEn": "MAJ-roh",
-        "simpleRu": "мэ́джро"
+        "simpleEn": "maj-roh",
+        "simpleRu": "мэджро",
+        "stressUnknown": true
       },
       "lat": 7.0918,
       "lon": 171.3802,
-      "population": 23156,
+      "population": 14149,
       "year": 2021,
-      "location": "in the south-east of the Ratak (eastern) chain",
-      "about": "Majuro is a long, thin ring of coral around a lagoon, with about 55% of the country's people (23,156 in the 2021 census, down from 27,797 in 2011). Its government centre is the strip of Delap, Uliga and Djarrit (DUD), where the Nitijela (parliament) and the ministries are; the airport is further west, at Rairok, and the road runs for about 50 km along the atoll. It is the cargo hub for the outer atolls. Because the atoll is only about 1–3 m above the sea, the island is at risk from storm waves and sea-level rise.",
+      "location": "in the Ratak (eastern) chain",
+      "about": "Majuro is a ring of coral around a lagoon. It holds about 55% of the country's people: 23,156 in the 2021 census, down from 27,797 in 2011. Of these, 14,149 live in the town itself, the joined islets of Delap, Uliga and Djarrit (DUD) at the eastern end, where the Nitijela (parliament) and the government offices are. The airport is further west, at Rairok, and the road runs on to Laura, about 50 km away at the western end. The lagoon is a busy port where tuna is moved from fishing boats to cargo ships. The highest land is less than 3 m above the sea, so high tides and sea-level rise threaten the town.",
       "media": [
         {
-          "commons": "File:Majuro aerial (10703502814).jpg",
-          "file": "MHL/majuro-aerial-10703502814-6776e2.webp",
-          "thumb": "MHL/majuro-aerial-10703502814-6776e2-thumb.webp",
+          "commons": "File:Majuro (302902479).jpg",
+          "file": "MHL/majuro-302902479-daec9e.webp",
+          "thumb": "MHL/majuro-302902479-daec9e-thumb.webp",
           "width": 960,
-          "height": 686,
+          "height": 634,
           "license": "CC BY 2.0",
           "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
-          "author": "Erin Magee/AusAID",
-          "source": "https://commons.wikimedia.org/wiki/File:Majuro_aerial_(10703502814).jpg"
+          "author": "mrlins",
+          "source": "https://commons.wikimedia.org/wiki/File:Majuro_(302902479).jpg"
         }
       ]
     }
@@ -65,7 +67,7 @@
       "population": 8416,
       "year": 2021,
       "location": "on Kwajalein Atoll, which has one of the largest lagoons in the world, about 450 km north-west of Majuro",
-      "about": "A tiny island of about 0.3 km² in the south of Kwajalein Atoll, where 8,416 people lived in 2021, one of the most crowded places in the Pacific. The first Marshallese were moved here in the 1950s to make room for the US missile test range on Kwajalein island, 4 km away, and many of its people work for the US Army base. Houses, water and electricity have long been in short supply.",
+      "about": "A tiny island of about 0.3 km² in the south of Kwajalein Atoll, where 8,416 people lived in 2021, one of the most crowded places in the Pacific. The first Marshallese were moved here around the early 1950s from Kwajalein island, about 7 km to the south, which had become a US base supporting the nuclear tests. In the 1960s about 100 more people were cleared from the middle of the atoll, which became a target zone for missiles. Many people here work on the base. Houses and fresh water have long been in short supply.",
       "media": [
         {
           "commons": "File:Ebeye Island.jpg",
@@ -95,12 +97,16 @@
   ],
   "timeline": [
     {
-      "date": "1885–1944",
-      "event": "Germany declares a protectorate over the Marshall Islands in 1885. Japan takes them in 1914 and holds them under a League of Nations mandate, and US forces invade on 31 January 1944, capturing Kwajalein and Enewetak in the following weeks"
+      "date": "1871–1885",
+      "event": "Labour recruiters raid the islands: in 1871 the ships Eugene and Carl kidnap men at Ailinglaplap and Mili, and other ships carry off women to sell into sexual slavery in Fiji. Few return. Germany declares a protectorate over the Marshall Islands in 1885"
+    },
+    {
+      "date": "1914–1945",
+      "event": "Japan takes the islands from Germany in 1914 and then holds them under a League of Nations mandate. US forces land on 31 January 1944; about 11,200 defenders and about 660 Americans die in the battles of Kwajalein and Enewetak. On cut-off Mili about 1,600 of the garrison of 4,700 die of hunger and disease, and 55 Korean labourers die in 1945 after a revolt, 32 shot and 23 by suicide, according to the researcher Yasuto Takeuchi"
     },
     {
       "date": "1946–1958",
-      "event": "The United States, administering the islands as a UN trust territory, carries out 67 nuclear tests, mainly at Bikini and Enewetak. The 15-megaton Castle Bravo bomb on Bikini (1 March 1954) was the largest US test; its fallout covered Rongelap and Utirik and the Japanese fishing boat Daigo Fukuryu Maru. The people of Bikini and Enewetak were moved off their atolls, and Bikini is still not safe to live on; whether Rongelap is safe is disputed, and nobody was living there at the 2021 census. A Nuclear Claims Tribunal in the Marshall Islands awarded about US$2 billion in damages, most of which has not been paid"
+      "event": "The United States, administering the islands as a UN trust territory from 1947, carries out 67 nuclear tests at Bikini and Enewetak, whose people are moved away. The 15-megaton Castle Bravo bomb of 1 March 1954, the largest US test, drops fallout on Rongelap and Utirik. Their people are taken off only two to three days later, many with radiation sickness, and a crewman of the Japanese fishing boat Daigo Fukuryu Maru dies. Rongelap's people are sent home in 1957, leave again in 1985, and nobody lived there in 2021. The US National Cancer Institute estimated in 2004 that the fallout would cause about 500 extra cancers. A Nuclear Claims Tribunal awarded more than US$2 billion, most of it never paid"
     },
     {
       "date": "1979–1991",
@@ -117,7 +123,7 @@
     "adopted": "1 May 1979"
   },
   "coatOfArms": {
-    "meaning": "A blue shield with the stripes and 24-pointed star of the flag above an angel with outstretched wings, a symbol of peace. It also shows an atoll with palm trees, an outrigger canoe on the sea, a fishing net and a pestle made of giant-clam shell, with a stick chart (a map of ocean swells made of palm ribs) behind. The motto reads Jepilpilin ke Ejukaan: 'Accomplishment through joint effort'.",
+    "meaning": "On a blue ground that stands for the sea is an angel with outstretched wings, a symbol of peace. Above it are the white star and the stripes of the flag. A pestle made of giant-clam shell stands on the left and a fishing net hangs on the right. Below are an atoll with palm trees, an outrigger canoe on the sea and a stylised sea chart. The motto reads Jepilpilin ke Ejukaan: 'Accomplishment through joint effort'.",
     "image": {
       "commons": "File:Seal of the Marshall Islands.svg",
       "title": "Seal of the Marshall Islands",
@@ -133,8 +139,9 @@
   "anthem": {
     "native": {
       "text": "Aelōn̄ Eo Ao",
-      "simpleEn": "eye-LUNG eh-oh AH-oh",
-      "simpleRu": "аеля́нг эо а́о"
+      "simpleEn": "eye-ling eh-oh ah-oh",
+      "simpleRu": "аелинг эо ао",
+      "stressUnknown": true
     },
     "en": "Forever Marshall Islands (the Marshallese title is Indeeo M̧ajeļ; the first words, Aelōn̄ Eo Ao, mean 'My island')",
     "note": "Words by President Amata Kabua, music by the Korean composer Gil Ok-yun (Jun Yoshiya), adopted in 1991.",
@@ -165,7 +172,7 @@
   },
   "languages": [
     "Marshallese (Kajin M̧ajeļ), the national language, spoken by nearly everyone",
-    "English, official, used in government and schools"
+    "English, also official and widely spoken"
   ],
   "timeZones": [
     "UTC+12 (Marshall Islands Time, no summer time)"
@@ -175,19 +182,19 @@
   "drivingSide": "right",
   "exports": [
     {
-      "item": "Fish, mainly tuna, and fishing licences",
+      "item": "Frozen fish, mainly tuna",
       "icon": "🐟"
+    },
+    {
+      "item": "Fresh fish and fish fillets",
+      "icon": "🎣"
     },
     {
       "item": "Coconut oil and copra",
       "icon": "🥥"
-    },
-    {
-      "item": "Ship registry (a service, not goods: about 6,500 vessels flying its flag)",
-      "icon": "🚢"
     }
   ],
-  "economySummary": "The economy was about US$290 million in 2024 (about US$7,700 a person, World Bank). Most of it rests on the United States: money under the Compact of Free Association, rent for the army missile range on Kwajalein, and jobs on the base. Foreign fleets pay licence fees to fish for tuna in the huge sea zone, and the ship registry, with about 6,500 vessels and 217 million gross tons, is one of the biggest in the world. Fish, mainly frozen tuna, is by far the main local product sold abroad, followed at a distance by coconut oil. Nearly all food and fuel are imported, and many Marshallese have moved to the US, especially to Arkansas and Hawaii.",
+  "economySummary": "The economy was about US$290 million in 2024 (about US$7,700 a person, World Bank). Most of it rests on the United States: money under the Compact of Free Association, rent for the army missile range on Kwajalein, and jobs on the base. Foreign fleets pay licence fees to fish for tuna in the huge sea zone, and the ship registry, with about 6,500 vessels and 217 million gross tons, is one of the biggest in the world. Fish, mainly frozen tuna, is by far the main local product sold abroad, followed at a distance by coconut oil. The islands import far more than they sell, including much of their food and fuel. Many Marshallese have moved to the US, especially to Arkansas and Hawaii: the 2020 US census counted 47,300 people of Marshallese origin, more than the 42,418 people in the islands in 2021.",
   "religion": [
     {
       "name": "Protestant",
@@ -216,16 +223,17 @@
       "name": "Highest point (Likiep Atoll)",
       "native": {
         "text": "Likiep",
-        "simpleEn": "LEE-kee-ep",
-        "simpleRu": "ли́киеп"
+        "simpleEn": "lee-kee-ep",
+        "simpleRu": "ликиеп",
+        "stressUnknown": true
       },
       "fact": "about 10 m",
-      "note": "An unnamed spot on Likiep Atoll, about 10 m above the sea according to the CIA World Factbook (archived). The average height of the land is only about 2 m.",
+      "note": "An unnamed spot on Likiep Atoll, about 10 m above the sea. The average height of the land is only about 2 m.",
       "image": null
     },
     "longestRiver": null,
     "largestLake": null,
-    "climate": "Hot and humid all year, averaging 27–28°C all year, with days of about 30°C and nights of about 26°C, and little change between seasons. The south is much wetter than the north, which has a drier season from December to April. Typhoons are uncommon; El Niño years bring severe drought to the northern atolls. High tides and storm waves now flood Majuro and Ebeye, and salt gets into the fresh water under the islands."
+    "climate": "Hot and humid all year. Majuro averages 27–28°C, with days of about 30°C, nights of about 26°C and little change between seasons. The south is much wetter than the north, which has a drier season from December to April. Typhoons are uncommon; El Niño years bring severe drought to the northern atolls. High tides and storm waves now flood Majuro and Ebeye, and salt gets into the fresh water under the islands."
   },
   "people": {
     "artists": [],
@@ -234,8 +242,9 @@
         "name": "Kathy Jetn̄il-Kijiner",
         "native": {
           "text": "Kathy Jetn̄il-Kijiner",
-          "simpleEn": "KATH-ee jet-NGIL kih-JEE-ner",
-          "simpleRu": "кэ́ти джетнги́л киджи́нер"
+          "simpleEn": "kath-ee jet-ngil kih-jee-ner",
+          "simpleRu": "кэти джетнгил киджинер",
+          "stressUnknown": true
         },
         "years": "born 1989",
         "knownFor": "Poet and climate activist who spoke at the UN Climate Summit in 2014",
@@ -270,8 +279,9 @@
         "name": "Amata Kabua",
         "native": {
           "text": "Amata Kabua",
-          "simpleEn": "ah-MAH-tah KAH-boo-ah",
-          "simpleRu": "ама́та ка́буа"
+          "simpleEn": "ah-mah-tah kah-boo-ah",
+          "simpleRu": "амата кабуа",
+          "stressUnknown": true
         },
         "years": "1928–1996",
         "knownFor": "First president of the Marshall Islands, from 1979 until his death",
@@ -293,12 +303,13 @@
         "name": "Tony deBrum",
         "native": {
           "text": "Tony deBrum",
-          "simpleEn": "TOH-nee deh-BRUM",
-          "simpleRu": "то́ни дебра́м"
+          "simpleEn": "toh-nee deh-brum",
+          "simpleRu": "тони дебрам",
+          "stressUnknown": true
         },
         "years": "1945–2017",
         "knownFor": "Foreign minister who took nuclear powers to court and helped win the Paris climate agreement",
-        "about": "Born on 26 February 1945, deBrum, as a boy on Likiep Atoll, saw the Castle Bravo explosion from several hundred kilometres away. He was foreign minister from 1979 to 1987, 2008 to 2009 and 2014 to 2016. In 2014 he filed cases in the International Court of Justice against the nine nuclear-armed states, which did not succeed; he received the Right Livelihood Award in 2015, and at the 2015 Paris climate conference he helped form the High Ambition Coalition behind the 1.5°C goal. He died in Majuro on 22 August 2017.",
+        "about": "Born on 26 February 1945, deBrum saw the Castle Bravo explosion as a nine-year-old boy on Likiep Atoll. He was foreign minister from 1979 to 1987, 2008 to 2009 and 2014 to 2016. In 2014 he filed cases in the International Court of Justice against the nine nuclear-armed states, which did not succeed; he received the Right Livelihood Award in 2015, and at the 2015 Paris climate conference he helped form the High Ambition Coalition behind the 1.5°C goal. He died in Majuro on 22 August 2017.",
         "portrait": {
           "commons": "File:Tony deBrum.jpg",
           "file": "MHL/tony-debrum-037905.webp",
@@ -321,15 +332,16 @@
       "name": "Bikini Atoll",
       "native": {
         "text": "Pikinni",
-        "simpleEn": "PEE-kee-nee",
-        "simpleRu": "пи́кини"
+        "simpleEn": "pee-kin-nee",
+        "simpleRu": "пикинни",
+        "stressUnknown": true
       },
       "type": "nature",
       "natural": false,
-      "lat": 11.58,
-      "lon": 165.38,
-      "location": "in the north-west of the Ralik chain, about 850 km from Majuro",
-      "about": "The atoll where the United States tested 23 nuclear weapons from 1946 to 1958, including the Castle Bravo hydrogen bomb of 1 March 1954. The 167 Bikinians were moved off in 1946 and have never been able to return for good; the soil is still contaminated. Craters, a sunken fleet and the wrecks of target ships lie in the lagoon, which today draws a few divers. UNESCO listed the site as a cultural World Heritage Site in 2010, a witness to the beginning of the nuclear age.",
+      "lat": 11.6,
+      "lon": 165.4,
+      "location": "at the northern end of the Ralik chain, about 850 km north-west of Majuro",
+      "about": "The atoll where the United States tested 23 nuclear weapons from 1946 to 1958, including the Castle Bravo hydrogen bomb of 1 March 1954. The 167 Bikinians were moved off in 1946 and went hungry on Rongerik before being settled on Kili. Some returned in 1972, but in 1978 they were moved off again because of radioactive caesium and strontium in their food and bodies, and the atoll is still not safe to live on. Bomb craters and the ships sunk in the tests lie in the lagoon, where divers visit the wrecks. UNESCO listed the site in 2010 as a witness to the beginning of the nuclear age.",
       "built": "1946–1958 (test site)",
       "builtBy": "United States",
       "keyFact": "23 nuclear tests, including Castle Bravo (1954); UNESCO World Heritage Site since 2010",
@@ -356,17 +368,18 @@
       "name": "Enewetak Atoll and the Runit Dome",
       "native": {
         "text": "Ānewetak",
-        "simpleEn": "eh-neh-WEE-tahk",
-        "simpleRu": "эневи́так"
+        "simpleEn": "an-eh-weh-tahk",
+        "simpleRu": "эневетак",
+        "stressUnknown": true
       },
       "type": "monument",
       "natural": false,
-      "lat": 11.5525,
-      "lon": 162.3475,
-      "location": "in the far north-west of the Ralik chain",
-      "about": "The second test site of the United States, which carried out 43 nuclear tests here from 1948 to 1958. In 1977–1980 US soldiers swept radioactive waste from the atoll into a crater on Runit Island and covered it with a concrete dome 115 m wide, which the islanders call 'the Tomb'. The dome, which has cracks on its surface and is at risk from rising seas and storm waves, is still the island's main reminder of the nuclear period and a disputed issue between Washington and Majuro.",
+      "lat": 11.5525128,
+      "lon": 162.3472018,
+      "location": "in the Ralik chain, in the far west of the country",
+      "about": "The second test site of the United States, which carried out 43 nuclear tests here from 1948 to 1958 after moving the islanders away. In 1977–1980 about 4,000 US servicemen gathered radioactive waste into a bomb crater on Runit Island and covered it with a concrete dome 115 m wide, which the islanders call 'the Tomb'. The people came back in 1980. The dome holds less than 1% of the plutonium and similar waste left in the atoll; the rest is still in the soil and the lagoon. A US report of 2013 found small cracks, and in 2020 the US Department of Energy said there was no immediate danger of collapse.",
       "built": "1977–1980",
-      "builtBy": "US Army, with Department of Defense contractors",
+      "builtBy": "US military",
       "keyFact": "A concrete dome over nuclear waste, 115 m wide",
       "unesco": {
         "listed": false,
@@ -390,15 +403,16 @@
       "name": "Kwajalein Atoll",
       "native": {
         "text": "Kuwajleen",
-        "simpleEn": "KWAH-jeh-leen",
-        "simpleRu": "ква́джелин"
+        "simpleEn": "koo-wahj-lehn",
+        "simpleRu": "куваджлен",
+        "stressUnknown": true
       },
       "type": "nature",
       "natural": true,
-      "lat": 9.1936,
-      "lon": 167.4725,
-      "location": "in the middle of the Ralik chain",
-      "about": "One of the largest coral atolls in the world measured by its lagoon, which covers more than 2,000 km² and is surrounded by about 97 islets. Japan held it in the Second World War and US forces took it in the Battle of Kwajalein (31 January to 3 February 1944). Since the 1960s the US Army has used it as a missile test range, now called the Reagan Test Site, on a lease paid to the Marshallese landowners. Its Marshallese citizens live mainly on Ebeye.",
+      "lat": 8.71666667,
+      "lon": 167.73333333,
+      "location": "in the Ralik chain",
+      "about": "One of the largest coral atolls in the world measured by its lagoon, which covers more than 2,000 km² and is surrounded by about 97 islets. Japan held it in the Second World War and US forces took it in the Battle of Kwajalein (31 January to 3 February 1944), in which about 7,800 defenders and about 350 Americans were killed. Since the late 1950s the US Army has run missile tests here, at what is now called the Reagan Test Site. The US leases 11 of the islands, and rent goes to the Marshallese landowners. Its Marshallese citizens live mainly on Ebeye.",
       "built": null,
       "builtBy": null,
       "keyFact": "A huge lagoon and a US Army missile test range",
@@ -408,15 +422,14 @@
       },
       "media": [
         {
-          "commons": "File:Kwajalein Atoll, Marshall Islands.jpg",
-          "file": "MHL/kwajalein-atoll-marshall-islands-c323bb.webp",
-          "thumb": "MHL/kwajalein-atoll-marshall-islands-c323bb-thumb.webp",
+          "commons": "File:Kwajalein Atoll 2003-02-07 - Landsat 7 - 30m.png",
+          "file": "MHL/kwajalein-atoll-2003-02-07-landsat-7-30m-163837.webp",
+          "thumb": "MHL/kwajalein-atoll-2003-02-07-landsat-7-30m-163837-thumb.webp",
           "width": 960,
-          "height": 695,
-          "license": "CC BY-SA 2.0",
-          "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
-          "author": "Matt Kieffer",
-          "source": "https://commons.wikimedia.org/wiki/File:Kwajalein_Atoll,_Marshall_Islands.jpg"
+          "height": 729,
+          "license": "Public domain",
+          "author": "NASA",
+          "source": "https://commons.wikimedia.org/wiki/File:Kwajalein_Atoll_2003-02-07_-_Landsat_7_-_30m.png"
         }
       ]
     },
@@ -424,19 +437,20 @@
       "rank": 4,
       "name": "Laura Beach, Majuro",
       "native": {
-        "text": "Lora",
-        "simpleEn": "LOH-rah",
-        "simpleRu": "ло́ра"
+        "text": "Ļora",
+        "simpleEn": "loh-rah",
+        "simpleRu": "лора",
+        "stressUnknown": true
       },
       "type": "nature",
       "natural": true,
       "lat": 7.1639,
       "lon": 171.0395,
       "location": "at the western end of Majuro Atoll",
-      "about": "A white sand beach with palm trees at the western end of Majuro, a residential area and the island's popular swimming and picnic spot.",
+      "about": "Laura is a village at the western end of Majuro Atoll, about 50 km by road from the capital's centre, with a popular beach. It has the highest ground on the atoll, though still less than 3 m above the sea, and its underground fresh water supplies much of Majuro. Excavations show that people lived here about 2,000 years ago.",
       "built": null,
       "builtBy": null,
-      "keyFact": "The island's best-known beach",
+      "keyFact": "A popular beach on the highest ground of the atoll",
       "unesco": {
         "listed": false,
         "year": null
@@ -460,18 +474,19 @@
       "name": "Jaluit Atoll",
       "native": {
         "text": "Jālwōj",
-        "simpleEn": "JAL-wohj",
-        "simpleRu": "джэ́лводж"
+        "simpleEn": "jal-wohj",
+        "simpleRu": "джэлводж",
+        "stressUnknown": true
       },
       "type": "nature",
       "natural": true,
-      "lat": 5.9,
-      "lon": 169.65,
-      "location": "in the south of the Ralik chain",
-      "about": "A large atoll of coral islets around a lagoon, the administrative centre of the German Marshall Islands, with remains of the German and Japanese periods. Its main town is Jabwor, and the atoll holds about 1,400 people (2021). It is quiet and rarely visited.",
+      "lat": 5.92166667,
+      "lon": 169.6425,
+      "location": "in the Ralik chain",
+      "about": "An atoll of 91 islands around a lagoon of 690 km². It was the seat of the German administration and then of the Japanese one. On the island of Imiej stand ruins of the Japanese base: a power station, barracks, guns and a Shinto shrine. The main village is Jabor, and 1,409 people lived on the atoll in 2021. Jaluit is protected as a wetland of international importance under the Ramsar Convention.",
       "built": null,
       "builtBy": null,
-      "keyFact": "The colonial capital of the German Marshall Islands",
+      "keyFact": "The seat of the German and then the Japanese administration",
       "unesco": {
         "listed": false,
         "year": null
@@ -495,62 +510,66 @@
       "name": "Fermented breadfruit",
       "native": {
         "text": "bwiro",
-        "simpleEn": "BWEE-roh",
-        "simpleRu": "бви́ро"
+        "simpleEn": "bwee-roh",
+        "simpleRu": "бвиро",
+        "stressUnknown": true
       },
-      "about": "Breadfruit was peeled, pounded or mashed, left to ferment in a pit, then wrapped in banana leaves and cooked in an underground oven. It keeps for many months, and was the food kept for storms, droughts and long canoe journeys.",
+      "about": "Breadfruit is peeled and soaked in sea water for two or three days, then squeezed or kneaded and baked in an underground oven. It keeps for a year or more and was the food put aside for storms and times of shortage.",
       "image": null
     },
     {
       "name": "Dried pandanus paste",
       "native": {
-        "text": "mokwan",
-        "simpleEn": "MOH-kwahn",
-        "simpleRu": "мо́кван"
+        "text": "mokwaņ",
+        "simpleEn": "moh-kwahn",
+        "simpleRu": "мокван",
+        "stressUnknown": true
       },
-      "about": "A sweet, chewy paste made by cooking pandanus fruit and drying it in sheets. Mokwan is the name used on the northern islands of the Ratak chain (Ailuk, Likiep, Mejit); in the Ralik chain it is called jāānkun. Made properly, it keeps for years.",
+      "about": "A paste made by cooking the juice of the pandanus fruit and drying it in the sun. In the western (Ralik) chain it is called jāānkun. It keeps for a very long time, so it was food for hard times and for long sea voyages.",
       "image": null
     },
     {
       "name": "Roasted breadfruit",
       "native": {
         "text": "kwanjin",
-        "simpleEn": "KWAHN-jin",
-        "simpleRu": "ква́нджин"
+        "simpleEn": "kwahn-jin",
+        "simpleRu": "кванджин",
+        "stressUnknown": true
       },
-      "about": "Breadfruit roasted whole over the fire until the skin is black and the inside soft, eaten with fish, coconut or fried. It is the starchy staple of the islands; like fish and coconut, it grows on the thin coral soil.",
+      "about": "Breadfruit is cooked on coals and then scraped. It is one of the main traditional foods of the islands, and can also be baked, boiled, steamed or fried.",
       "image": null
     }
   ],
   "extras": {
-    "sport": "Basketball and volleyball are the most played team sports, and outrigger-canoe sailing remains a Marshallese tradition. The country first sent athletes to the Olympics in 2008 and has not yet won a medal.",
-    "contribution": "Marshallese navigators made stick charts of palm ribs and shells to read ocean swells, a kind of sea-chart found nowhere else in the Pacific. Today the country speaks for the victims of nuclear testing and for countries threatened by sea-level rise: in 2014 it sued the nine nuclear-armed states in the International Court of Justice, and in 2015 helped form the High Ambition Coalition that pushed for the 1.5°C goal in the Paris Agreement. Its ship registry is among the biggest in the world."
+    "sport": "Volleyball, basketball and baseball are among the main sports, and canoe building and racing are kept alive as a Marshallese tradition. The country first sent athletes to the Olympics in 2008 and has not yet won a medal.",
+    "contribution": "Marshallese navigators made stick charts of coconut-leaf ribs and shells that show how islands bend the ocean swells. They learned the charts by heart and left them ashore when they sailed. Today the country speaks for the victims of nuclear testing and for countries threatened by sea-level rise: in 2014 it sued the nine nuclear-armed states in the International Court of Justice, and in 2015 helped form the High Ambition Coalition that pushed for the 1.5°C goal in the Paris Agreement. Its ship registry is among the biggest in the world."
   },
   "recent": {
     "asOf": "December 2026",
     "items": [
-      "From 28 January to 5 February 2026 President Hilda Heine and Foreign Minister Kalani Kaneko visited Australia, the first visit by a Marshallese leader in more than three decades (PINA).",
-      "On 1 September 2026, at the Pacific Islands Forum leaders' meeting in Koror, Heine met US Deputy Secretary of State Christopher Landau and stressed that the Marshall Islands is a sovereign state in free association with the US, after a Truth Social post by President Trump listed it among US territories (Pacific Island Times, 3 September).",
-      "In an address to the Nitijela reported on 7 August 2026, Heine warned of rising costs and El Niño, reported an emergency World Bank grant and a first payment under a national economic support programme to more than 40,000 residents, and called for public participation ahead of the coming Constitutional Convention (PINA).",
-      "The Marshall Islands Journal reported that a Constitutional Convention began in Majuro on 28 October 2026.",
-      "On 26 November 2026 Heine made an official visit to Japan and met Prime Minister Takaichi (Japan's foreign ministry)."
+      "On a state visit reported on 6 February 2026, President Hilda Heine met Prime Minister Anthony Albanese in Canberra. It was the first visit to Australia by a Marshallese president since 1993.",
+      "In an address to the Nitijela reported on 7 August 2026, Heine warned of rising costs and El Niño. She said more than 40,000 residents, over 95% of the population, had received a first payment under a national economic support programme.",
+      "On 1 September 2026 Heine told US Deputy Secretary of State Christopher Landau in Koror that the Marshall Islands is a sovereign state, after a post by President Trump listed it among US territories.",
+      "On 8 October 2026 the government declared a state of emergency over El Niño and an outbreak of dengue fever, with 156 cases and no deaths by 15 October. The World Bank gave US$11 million.",
+      "On 28 October 2026 a Constitutional Convention, the country's fifth, began in Majuro.",
+      "On 26 November 2026 Heine met Prime Minister Sanae Takaichi in Tokyo, where they agreed to work more closely on maritime security and development."
     ]
   },
   "sources": [
     "https://en.wikipedia.org/wiki/Marshall_Islands",
-    "https://www.citypopulation.de/en/marshall/cities/?admid=6282 (2021 census by atoll and place, from the Economic Policy, Planning and Statistics Office)",
+    "https://www.citypopulation.de/en/marshall/cities/ (2021 census by atoll and place, from the Economic Policy, Planning and Statistics Office)",
     "https://rmieppso.org/download/8/census-surveys/1236/rmi-2021-census-table-report.pdf",
     "https://en.wikipedia.org/wiki/Majuro",
     "https://en.wikipedia.org/wiki/Marshallese_cuisine",
     "https://en.wikipedia.org/wiki/Flag_of_the_Marshall_Islands",
-    "https://en.wikipedia.org/wiki/Coat_of_arms_of_the_Marshall_Islands",
+    "https://en.wikipedia.org/wiki/Seal_of_the_Marshall_Islands",
     "https://en.wikipedia.org/wiki/Forever_Marshall_Islands",
     "https://en.wikipedia.org/wiki/Amata_Kabua",
-    "https://en.wikipedia.org/wiki/Tony_de_Brum",
-    "https://en.wikipedia.org/wiki/Kathy_Jetnil-Kijiner",
+    "https://en.wikipedia.org/wiki/Tony_deBrum",
+    "https://en.wikipedia.org/wiki/Kathy_Jetn%CC%84il-Kijiner",
     "https://pina.com.fj/2026/08/07/nuclear-justice-climate-resilience-top-marshall-islands-presidents-parliamentary-agenda/",
     "https://www.pacificislandtimes.com/post/marshall-islands-is-a-sovereign-nation-heine-reminds-us",
     "https://pina.com.fj/2026/02/06/looking-south-marshall-islands-president-visits-australia/",
-    "https://www.mofa.go.jp/a_o/ocn/mh/pageite_000001_01953.html"
+    "https://pina.com.fj/2026/11/27/japan-and-marshall-islands-strengthen-maritime-security-and-development-partnership/"
   ]
 }
