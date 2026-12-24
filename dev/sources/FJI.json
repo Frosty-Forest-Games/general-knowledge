@@ -1,0 +1,2283 @@
+[
+ {
+  "paths": [
+   "names.en",
+   "names.official",
+   "official:en",
+   "gov:system"
+  ],
+  "says": "Fiji, officially the Republic of Fiji; unitary parliamentary republic",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Fiji"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "names.ru",
+   "official:ru"
+  ],
+  "says": "Фиджи, официально Республика Фиджи",
+  "sources": [
+   "https://ru.wikipedia.org/wiki/Фиджи"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "names.native.0.language",
+   "names.native.0.script",
+   "names.native.0.latin",
+   "official:native.0.text"
+  ],
+  "says": "Fijian name Viti; official Matanitu Tugalala o Viti",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Fiji"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "names.native.0.simpleEn",
+   "names.native.0.simpleRu",
+   "names.native.0.ipa"
+  ],
+  "says": "Viti: [ˈβitʃi]",
+  "sources": [
+   "https://en.wiktionary.org/wiki/Viti"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "official:native.0.simpleEn",
+   "official:native.0.simpleRu"
+  ],
+  "says": "Viti [ˈβitʃi]; matanitu is given without vowel length",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Fijian_language",
+   "https://en.wiktionary.org/wiki/Viti",
+   "https://press-files.anu.edu.au/downloads/press/n1869/pdf/glossary.pdf"
+  ],
+  "opened": "2026-12-24",
+  "rule": "No published vowel length found for matanitu, so no stress is marked"
+ },
+ {
+  "paths": [
+   "capitals.0.native.simpleEn",
+   "capitals.0.native.simpleRu"
+  ],
+  "says": "Suva [ˈsuβa]",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Suva"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "largestCities.0.native.simpleEn",
+   "largestCities.0.native.simpleRu"
+  ],
+  "says": "Lautoka [lɔu̯toka]; stress by rule on the second-last mora",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Lautoka",
+   "https://en.wikipedia.org/wiki/Fijian_language"
+  ],
+  "opened": "2026-12-24",
+  "rule": "Fijian stress falls on the syllable with the second-last mora; b = mb, d = nd, g = ng, q = ngg, c = th, ti = chi"
+ },
+ {
+  "paths": [
+   "largestCities.1.native.simpleEn",
+   "largestCities.1.native.simpleRu"
+  ],
+  "says": "Nadi [ˈnandi]",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Nadi"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "largestCities.2.native.simpleEn",
+   "largestCities.2.native.simpleRu"
+  ],
+  "says": "Labasa [lamˈbasa]",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Labasa"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "anthem.native.simpleEn",
+   "anthem.native.simpleRu"
+  ],
+  "says": "Meda Dau Doka [me.ⁿda ⁿdɔu̯ ⁿdo.ka]; stress by rule",
+  "sources": [
+   "https://en.wikipedia.org/wiki/God_Bless_Fiji",
+   "https://en.wikipedia.org/wiki/Fijian_language"
+  ],
+  "opened": "2026-12-24",
+  "rule": "Fijian stress falls on the syllable with the second-last mora; b = mb, d = nd, g = ng, q = ngg, c = th, ti = chi"
+ },
+ {
+  "paths": [
+   "currency.native.simpleEn",
+   "currency.native.simpleRu",
+   "nature.highestPeak.native.simpleEn",
+   "nature.highestPeak.native.simpleRu",
+   "nature.longestRiver.native.simpleEn",
+   "nature.longestRiver.native.simpleRu",
+   "people.historical.1.native.simpleEn",
+   "people.historical.1.native.simpleRu",
+   "people.historical.2.native.simpleEn",
+   "people.historical.2.native.simpleRu",
+   "wonders.0.native.simpleEn",
+   "wonders.0.native.simpleRu",
+   "wonders.5.native.simpleEn",
+   "wonders.5.native.simpleRu",
+   "wonders.7.native.simpleEn",
+   "wonders.7.native.simpleRu",
+   "dishes.0.native.simpleEn",
+   "dishes.0.native.simpleRu",
+   "dishes.1.native.simpleEn",
+   "dishes.1.native.simpleRu"
+  ],
+  "says": "Stress on the second-last mora; letters b, c, d, g, q as given",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Fijian_language",
+   "https://press-files.anu.edu.au/downloads/press/n1869/pdf/pronunciation.pdf"
+  ],
+  "opened": "2026-12-24",
+  "rule": "Fijian stress falls on the syllable with the second-last mora; b = mb, d = nd, g = ng, q = ngg, c = th, ti = chi"
+ },
+ {
+  "paths": [
+   "people.historical.0.native.simpleEn",
+   "people.historical.0.native.simpleRu"
+  ],
+  "says": "Seru Epenisa Cakobau [ˈseru epeˈniːsa ðakomˈbau]",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Seru_Epenisa_Cakobau"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.1.native.simpleEn",
+   "wonders.1.native.simpleRu"
+  ],
+  "says": "Mamanuca [mamaˈnuða]",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Mamanuca_Islands"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.2.native.simpleEn",
+   "wonders.2.native.simpleRu"
+  ],
+  "says": "Levuka [leβuka]; stress by rule",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Levuka",
+   "https://en.wikipedia.org/wiki/Fijian_language"
+  ],
+  "opened": "2026-12-24",
+  "rule": "Fijian stress falls on the syllable with the second-last mora; b = mb, d = nd, g = ng, q = ngg, c = th, ti = chi"
+ },
+ {
+  "paths": [
+   "wonders.4.native.simpleEn",
+   "wonders.4.native.simpleRu"
+  ],
+  "says": "Taveuni [taˈβeuni]",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Taveuni"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.6.native.simpleEn",
+   "wonders.6.native.simpleRu"
+  ],
+  "says": "Navala [naβala]; stress by rule",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Navala",
+   "https://en.wikipedia.org/wiki/Fijian_language"
+  ],
+  "opened": "2026-12-24",
+  "rule": "Fijian stress falls on the syllable with the second-last mora; b = mb, d = nd, g = ng, q = ngg, c = th, ti = chi"
+ },
+ {
+  "paths": [
+   "gov:leaders.0.native.simpleEn",
+   "gov:leaders.0.native.simpleRu"
+  ],
+  "says": "Naiqama Lalabalavu [naiŋɡama ... lalambalaβu]; stress by rule",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Naiqama_Lalabalavu",
+   "https://en.wikipedia.org/wiki/Fijian_language"
+  ],
+  "opened": "2026-12-24",
+  "rule": "Fijian stress falls on the syllable with the second-last mora; b = mb, d = nd, g = ng, q = ngg, c = th, ti = chi"
+ },
+ {
+  "paths": [
+   "gov:leaders.1.native.simpleEn",
+   "gov:leaders.1.native.simpleRu"
+  ],
+  "says": "Sitiveni Rabuka [sitʃiˈβeni ramˈbuka]",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Sitiveni_Rabuka"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.writers.0.native.simpleEn",
+   "people.writers.0.native.simpleRu"
+  ],
+  "says": "Epeli Hauʻofa is a Tongan name; Tongan stress falls on the next-to-last syllable",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Tongan_language",
+   "https://en.wikipedia.org/wiki/Epeli_Hauʻofa"
+  ],
+  "opened": "2026-12-24",
+  "rule": "Tongan stress normally falls on the next-to-last syllable"
+ },
+ {
+  "paths": [
+   "people.directors.0.native.simpleEn",
+   "people.directors.0.native.simpleRu"
+  ],
+  "says": "Vilsoni Hereniko is a Rotuman name; Rotuman stress falls on the second-last mora",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Rotuman_language",
+   "https://en.wikipedia.org/wiki/Vilsoni_Hereniko"
+  ],
+  "opened": "2026-12-24",
+  "rule": "Rotuman stress falls on the second-last mora"
+ },
+ {
+  "paths": [
+   "dishes.2.native.simpleEn",
+   "dishes.2.native.simpleRu"
+  ],
+  "says": "roti /ˈrəʊti/",
+  "sources": [
+   "https://en.wiktionary.org/wiki/roti"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.writers.1.native.simpleEn",
+   "people.writers.1.native.simpleRu"
+  ],
+  "says": "Subramani; no pronunciation given",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Subramani"
+  ],
+  "opened": "2026-12-24",
+  "rule": "No published stress found, so none is marked"
+ },
+ {
+  "paths": [
+   "people.writers.2.native.simpleEn",
+   "people.writers.2.native.simpleRu"
+  ],
+  "says": "Satendra Nandan; no pronunciation given",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Satendra_Nandan"
+  ],
+  "opened": "2026-12-24",
+  "rule": "No published stress found, so none is marked"
+ },
+ {
+  "paths": [
+   "wonders.3.native.simpleEn",
+   "wonders.3.native.simpleRu"
+  ],
+  "says": "Sri Siva Subramaniya Temple; no pronunciation given",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Sri_Siva_Subramaniya_Temple"
+  ],
+  "opened": "2026-12-24",
+  "rule": "No published stress found, so none is marked"
+ },
+ {
+  "paths": [
+   "hook"
+  ],
+  "covers": "About 330 islands where the date line bends around the country, and the first men's Olympic champions in rugby sevens (2016)",
+  "says": "More than 330 islands (332); the Date Line deviates from the 180th meridian to pass entirely east of Fiji; Fiji won gold in the first Olympic men's rugby sevens, 2016",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Fiji",
+   "https://en.wikipedia.org/wiki/Taveuni",
+   "https://en.wikipedia.org/wiki/Rugby_sevens_at_the_2016_Summer_Olympics"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "capitals.0.name",
+   "capitals.0.native.text"
+  ],
+  "says": "Suva, capital of Fiji",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Suva"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "capitals.0.lat",
+   "capitals.0.lon"
+  ],
+  "says": "18.1416 S, 178.4419 E",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Suva",
+   "https://www.openstreetmap.org/node/2289652909"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "capitals.0.population",
+   "capitals.0.year"
+  ],
+  "says": "2017 census: Suva 93,874",
+  "sources": [
+   "https://www.statsfiji.gov.fj/download/121/phc-2017/729/2017-population-and-housing-census-release-3.pdf"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "capitals.0.location"
+  ],
+  "covers": "south-east coast of Viti Levu, on a peninsula between Suva Harbour and Laucala Bay",
+  "says": "On the southeast coast of Viti Levu, on a peninsula between Laucala Bay and Suva Harbour",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Suva"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "capitals.0.founded"
+  ],
+  "says": "New capital designed from 1875; government moved in 1877",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Suva"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "capitals.0.about"
+  ],
+  "covers": "Suva became the capital in 1882, when the British moved the colonial government here from Levuka, which had no room to grow.",
+  "says": "Capital moved from Levuka in 1877, official in 1882; Levuka had no room to expand",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Suva",
+   "https://en.wikipedia.org/wiki/Levuka"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "capitals.0.about"
+  ],
+  "covers": "With the neighbouring town of Nasinu the urban area had about 186,000 people at the 2017 census (Bureau of Statistics).",
+  "says": "2017 census: Suva 93,874 and Nasinu 92,046, together 185,920",
+  "sources": [
+   "https://www.statsfiji.gov.fj/download/121/phc-2017/729/2017-population-and-housing-census-release-3.pdf"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "capitals.0.about"
+  ],
+  "covers": "It is also a regional centre: the University of the South Pacific and the Pacific Islands Forum Secretariat are based here.",
+  "says": "Suva is the site of the University of the South Pacific's main campus; seat of the Pacific Islands Forum Secretariat",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Suva",
+   "https://en.wikipedia.org/wiki/Pacific_Islands_Forum"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "capitals.0.about"
+  ],
+  "covers": "It gets about 3,000 mm of rain a year.",
+  "says": "Average 1991-2020: 2,991.7 mm a year; averages 3000 mm",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Suva"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "largestCities.0.name",
+   "largestCities.0.native.text",
+   "largestCities.0.founded"
+  ],
+  "says": "Lautoka, on the west coast of Viti Levu in the heart of the sugar cane region; mill founded in 1903; western lowlands have a well-marked dry season good for sugarcane",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Lautoka",
+   "https://en.wikipedia.org/wiki/Geography_of_Fiji"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "largestCities.0.location"
+  ],
+  "covers": "north-west coast of Viti Levu, in the dry western sugar belt",
+  "says": "Lautoka, on the west coast of Viti Levu in the heart of the sugar cane region; mill founded in 1903; western lowlands have a well-marked dry season good for sugarcane",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Lautoka",
+   "https://en.wikipedia.org/wiki/Geography_of_Fiji"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "largestCities.0.lat",
+   "largestCities.0.lon"
+  ],
+  "says": "-17.62417, 177.45278",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q856662"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "largestCities.0.population",
+   "largestCities.0.year"
+  ],
+  "says": "2017 census: Lautoka 71,573",
+  "sources": [
+   "https://www.statsfiji.gov.fj/download/121/phc-2017/729/2017-population-and-housing-census-release-3.pdf"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "largestCities.0.about"
+  ],
+  "covers": "Fiji's second city is a port and the centre of the sugar industry; it is nicknamed the Sugar City. The Colonial Sugar Refining Company of Australia opened a mill here in 1903, which is why the town grew. Its port is the second-largest in Fiji.",
+  "says": "Second largest metropolitan area, known as the Sugar City; mill founded 1903 for the Colonial Sugar Refining Company; second-largest port",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Lautoka"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "largestCities.1.name",
+   "largestCities.1.native.text",
+   "largestCities.1.location"
+  ],
+  "says": "Nadi, on the western side of Viti Levu",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Nadi"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "largestCities.1.lat",
+   "largestCities.1.lon"
+  ],
+  "says": "-17.8, 177.41667",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q619443"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "largestCities.1.population",
+   "largestCities.1.year"
+  ],
+  "says": "2017 census: Nadi 70,533",
+  "sources": [
+   "https://www.statsfiji.gov.fj/download/121/phc-2017/729/2017-population-and-housing-census-release-3.pdf"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "largestCities.1.about"
+  ],
+  "covers": "Nadi is a town, not a city, and has Fiji's international airport, so nearly every visitor arrives here.",
+  "says": "Only Suva and Lautoka are cities; Nadi is a town. Nadi International Airport is the principal port of entry for air travelers",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_cities_and_towns_in_Fiji",
+   "https://en.wikipedia.org/wiki/Nadi"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "largestCities.1.about"
+  ],
+  "covers": "It has a large Indo-Fijian population and the biggest Hindu temple in the country, Sri Siva Subramaniya Swami.",
+  "says": "Large Indo-Fijian population; largest Hindu temple in the Southern hemisphere",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Nadi"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "largestCities.1.about"
+  ],
+  "covers": "The name is pronounced with a hard \"nd\": Fijian spelling writes the sound as d.",
+  "says": "Nadi [ˈnandi]; the letter d stands for nd",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Nadi",
+   "https://en.wikipedia.org/wiki/Fijian_language"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "largestCities.2.name",
+   "largestCities.2.native.text",
+   "largestCities.2.founded"
+  ],
+  "says": "Labasa, north-eastern Vanua Levu, on a delta of three rivers; town established in 1922",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Labasa"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "largestCities.2.location"
+  ],
+  "covers": "north-east Vanua Levu, on a delta of three rivers",
+  "says": "Labasa, north-eastern Vanua Levu, on a delta of three rivers; town established in 1922",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Labasa"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "largestCities.2.lat",
+   "largestCities.2.lon"
+  ],
+  "says": "-16.43333, 179.36667",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q579556"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "largestCities.2.population",
+   "largestCities.2.year"
+  ],
+  "says": "2017 census: Labasa 26,601",
+  "sources": [
+   "https://www.statsfiji.gov.fj/download/121/phc-2017/729/2017-population-and-housing-census-release-3.pdf"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "largestCities.2.about"
+  ],
+  "covers": "The main town of Vanua Levu, the second-largest island, in the Northern Division and the main town of Macuata Province. It grew around the sugar industry: the Labasa sugar mill was built in 1893 and the town itself was established in 1922 to serve the cane farms. Many people are Indo-Fijians, descendants of indentured workers.",
+  "says": "Macuata Province, Northern Division, largest town of Vanua Levu, the second largest island; sugar mill 1893; town 1922 serving the cane farms; heavily Indo-Fijian",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Labasa",
+   "https://en.wikipedia.org/wiki/Vanua_Levu",
+   "https://en.wikipedia.org/wiki/Indo-Fijians"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "population.value",
+   "population.year"
+  ],
+  "says": "Population grid 2026: 935,285 people, 50,398 more than in 2017",
+  "sources": [
+   "https://www.fijitimes.com.fj/fiji-population-nears-one-million/",
+   "https://www.statsfiji.gov.fj/"
+  ],
+  "opened": "2026-12-24",
+  "doubtful": "The Bureau's own home page gives 902,623 as its 2026 projection"
+ },
+ {
+  "paths": [
+   "areaKm2"
+  ],
+  "says": "Total area 18,274 km²",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Geography_of_Fiji"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "timeline.0.date"
+  ],
+  "says": "Lapita pottery from around 1,000 BCE found in Fiji; Fiji settled first by the Lapita culture; ancestors of the Polynesians",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Lapita_culture",
+   "https://en.wikipedia.org/wiki/History_of_Fiji"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "timeline.0.event"
+  ],
+  "covers": "Lapita seafarers, ancestors of Fijians and Polynesians, reach Fiji and make the first pottery, the first people to settle these islands",
+  "says": "Lapita pottery from around 1,000 BCE found in Fiji; Fiji settled first by the Lapita culture; ancestors of the Polynesians",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Lapita_culture",
+   "https://en.wikipedia.org/wiki/History_of_Fiji"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "timeline.1.date"
+  ],
+  "says": "Cession 1874; indenture from India until 1916",
+  "sources": [
+   "https://en.wikipedia.org/wiki/History_of_Fiji"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "timeline.1.event"
+  ],
+  "covers": "Chief Cakobau and other chiefs cede Fiji to Britain on 10 October 1874.",
+  "says": "Deed of Cession signed on 10 October 1874 by Cakobau, Ma'afu and senior chiefs",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Fiji"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "timeline.1.event"
+  ],
+  "covers": "Measles in 1875 kills between a fifth and a third of the people, by differing estimates.",
+  "says": "Measles from February to June 1875 killed an estimated one-fifth to one-fourth; other page: over 40,000, about one-third",
+  "sources": [
+   "https://jmvh.org/wp-content/uploads/2016/11/Pacific-Island-Societies.pdf",
+   "https://en.wikipedia.org/wiki/History_of_Fiji"
+  ],
+  "opened": "2026-12-24",
+  "doubtful": "One-fifth to one-fourth (Shanks) or about one-third (Wikipedia)"
+ },
+ {
+  "paths": [
+   "timeline.1.event"
+  ],
+  "covers": "Planters bring in about 45,000 Pacific Islanders (1865–1911), of whom about a quarter die, and about 60,000 indentured workers come from India (1879–1916)",
+  "says": "About 45,000 Islanders taken to Fiji between 1865 and 1911, about a quarter died; 60,553 Indians arrived 1879-1916",
+  "sources": [
+   "https://en.wikipedia.org/wiki/History_of_Fiji",
+   "https://en.wikipedia.org/wiki/Blackbirding"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "timeline.2.date",
+   "flag.adopted"
+  ],
+  "says": "Independence on 10 October 1970 with Elizabeth II as queen; Mara first prime minister; Fiji Day 10 October; flag of 10 October 1970",
+  "sources": [
+   "https://en.wikipedia.org/wiki/History_of_Fiji",
+   "https://en.wikipedia.org/wiki/Kamisese_Mara",
+   "https://en.wikipedia.org/wiki/Fiji_Week",
+   "https://en.wikipedia.org/wiki/Flag_of_Fiji"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "timeline.2.event"
+  ],
+  "covers": "Fiji becomes independent as a dominion with Queen Elizabeth II as head of state, and Ratu Kamisese Mara as first prime minister",
+  "says": "Independence on 10 October 1970 with Elizabeth II as queen; Mara first prime minister; Fiji Day 10 October; flag of 10 October 1970",
+  "sources": [
+   "https://en.wikipedia.org/wiki/History_of_Fiji",
+   "https://en.wikipedia.org/wiki/Kamisese_Mara",
+   "https://en.wikipedia.org/wiki/Fiji_Week",
+   "https://en.wikipedia.org/wiki/Flag_of_Fiji"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "nationalDay"
+  ],
+  "covers": "10 October (Fiji Day, marking independence from Britain in 1970)",
+  "says": "Independence on 10 October 1970 with Elizabeth II as queen; Mara first prime minister; Fiji Day 10 October; flag of 10 October 1970",
+  "sources": [
+   "https://en.wikipedia.org/wiki/History_of_Fiji",
+   "https://en.wikipedia.org/wiki/Kamisese_Mara",
+   "https://en.wikipedia.org/wiki/Fiji_Week",
+   "https://en.wikipedia.org/wiki/Flag_of_Fiji"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "timeline.3.date"
+  ],
+  "says": "Coups of 1987",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1987_Fijian_coups_d'état"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "timeline.3.event"
+  ],
+  "covers": "Lieutenant Colonel Sitiveni Rabuka overthrows the elected government in two coups, in May and September, and Fiji becomes a republic.",
+  "says": "Rabuka deposed the elected Bavadra government on 14 May 1987; second coup in September; republic declared",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1987_Fijian_coups_d'état"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "timeline.3.event"
+  ],
+  "covers": "More than 100,000 Indo-Fijians leave the country in the decades that follow",
+  "says": "More than 100,000 Indo-Fijians left in the decades after the coups",
+  "sources": [
+   "https://devpolicy.org/fijis-latest-constitution-a-missed-opportunity-to-heal-a-fractured-nation/"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "timeline.4.date"
+  ],
+  "says": "Coups of 2000 and 2006; Bainimarama prime minister until 24 December 2022",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Frank_Bainimarama"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "timeline.4.event"
+  ],
+  "covers": "George Speight's coup in 2000 takes the government hostage.",
+  "says": "Speight coup 19 May 2000, members of the government held hostage",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2000_Fijian_coup_d'état"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "timeline.4.event"
+  ],
+  "covers": "Military chief Frank Bainimarama seizes power in 2006, brings in a media decree with jail terms in 2010 (repealed in 2023), wins elections in 2014 and governs until 2022.",
+  "says": "Coup 5 December 2006; media decree of 2010 with jail terms, repealed 6 April 2023; election of September 2014; prime minister until 24 December 2022",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2006_Fijian_coup_d'état",
+   "https://en.wikipedia.org/wiki/Media_Industry_Development_Act_2010",
+   "https://idea.int/democracytracker/report/fiji/april-2023",
+   "https://en.wikipedia.org/wiki/Frank_Bainimarama"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "timeline.4.event"
+  ],
+  "covers": "In 2024 a court jails him for interfering with a police investigation",
+  "says": "Convicted of attempting to pervert the course of justice over a police investigation; sentenced on 9 May 2024 to a year in prison",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Frank_Bainimarama",
+   "https://www.rnz.co.nz/international/pacific-news/576663/former-fijian-pm-bainimarama-given-suspended-prison-sentence-in-second-criminal-case-local-reports-say"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "flag.meaning"
+  ],
+  "covers": "A light blue field for the Pacific Ocean, with the British Union Jack in the corner for Fiji's links with the United Kingdom, and the shield from the coat of arms on the right. The flag was adopted at independence in 1970. In 2015–16 the government planned a new flag without the Union Jack, but dropped the idea in 2016.",
+  "says": "Bright blue for the Pacific Ocean, Union Jack for links with the United Kingdom, shield from the arms; adopted 10 October 1970; change planned, competition 2015, dropped August 2016",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Flag_of_Fiji"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "coatOfArms.meaning"
+  ],
+  "covers": "A shield with the red cross of St George and a lion holding a cocoa pod, and four panels: sugar cane, a coconut palm, bananas and a white dove with an olive branch for peace. Two Fijian warriors hold the shield and a canoe sits on top. The motto is \"Rerevaka na Kalou ka Doka na Tui\", \"Fear God and honour the King\". The arms were granted in 1908 and kept unchanged at independence in 1970.",
+  "says": "Cross of St George; gold lion with cocoa pod; sugar cane, coconut palm, bananas, dove holding an olive branch; two Fijian warriors; canoe; motto \"Fear God and honour the King\"; royal warrant 4 July 1908; retained in 1970",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Coat_of_arms_of_Fiji"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "anthem.native.text",
+   "anthem.en"
+  ],
+  "says": "God Bless Fiji; Meda Dau Doka",
+  "sources": [
+   "https://en.wikipedia.org/wiki/God_Bless_Fiji"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "anthem.note"
+  ],
+  "covers": "English words by Michael Francis Alexander Prescott; the Fijian version is not a translation but has different words with a different meaning. The English one is usually sung.",
+  "says": "Words by Michael Francis Alexander Prescott; English and Fijian lyrics are not translations of each other; the English version is usually sung",
+  "sources": [
+   "https://en.wikipedia.org/wiki/God_Bless_Fiji"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "anthem.note"
+  ],
+  "covers": "The tune is that of the American hymn \"Dwelling in Beulah Land\" (1911) by Charles Austin Miles. Adopted at independence in 1970.",
+  "says": "Tune of the hymn \"Dwelling in Beulah Land\" by Charles Austin Miles (1911); adopted upon independence in 1970; Miles was an American writer of gospel songs",
+  "sources": [
+   "https://en.wikipedia.org/wiki/God_Bless_Fiji",
+   "https://en.wikipedia.org/wiki/C._Austin_Miles"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "currency.name",
+   "currency.native.text",
+   "currency.code",
+   "currency.subunit"
+  ],
+  "says": "Fijian dollar, Dola ni Viti, FJD, 100 cents",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Fijian_dollar"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "currency.notesFeature"
+  ],
+  "covers": "Since 2013 the notes and coins carry the \"Flora and Fauna\" series by the Reserve Bank of Fiji instead of the Queen's portrait: the $5 note shows the red-throated lorikeet (kulawai) and the $20 the Fiji petrel (kacau ni gau). The $2 note was replaced by a coin.",
+  "says": "Queen's portrait replaced by plants and animals in 2013; $5 kulawai (red-throated lorikeet), $20 kacau ni gau (Fiji petrel); $2 note replaced by a coin",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Fijian_dollar",
+   "https://www.rbf.gov.fj/?p=2418",
+   "https://currency.rbf.gov.fj/products/2012-flora-fauna-series-20"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "languages.0",
+   "languages.1",
+   "languages.2"
+  ],
+  "says": "Official languages English, Fijian and Fiji Hindi",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Demographics_of_Fiji"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "timeZones.0"
+  ],
+  "says": "UTC+12:00; no daylight saving observed since 2020-2021",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Time_in_Fiji"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "callingCode"
+  ],
+  "says": "+679",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Telephone_numbers_in_Fiji"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "tld"
+  ],
+  "says": ".fj, domain for Fiji",
+  "sources": [
+   "https://en.wikipedia.org/wiki/.fj"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "drivingSide"
+  ],
+  "says": "Fiji: left-hand traffic",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Left-_and_right-hand_traffic"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "exports.0.item",
+   "exports.1.item",
+   "exports.2.item",
+   "exports.3.item",
+   "exports.4.item"
+  ],
+  "says": "2025, million dollars: mineral water 316.9, gold 165.9, yaqona 79, garments 76.1, timber 75.3",
+  "sources": [
+   "https://www.rbf.gov.fj/wp-content/uploads/2026/06/March-2026-QR-final-Merge-280526-FINAL.pdf",
+   "https://www.fijitimes.com.fj/exports-forecast-to-reach-record-2-83-billion-by-2028/"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "economySummary"
+  ],
+  "covers": "Tourism is the largest earner: just over one million visitors came in 2024, counting both flights and cruise ships.",
+  "says": "2024: 982,938 visitors by air and 81,854 by cruise ship; tourism the main source of foreign exchange",
+  "sources": [
+   "https://travelweekly.com.au/fiji-hits-the-magic-million-mark-for-visitors-in-record-year/",
+   "https://en.wikipedia.org/wiki/Fiji"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "economySummary"
+  ],
+  "covers": "Bottled water is now the leading export (just over a fifth of the value of Fiji's own goods sold abroad in 2025, Bureau of Statistics figures show), ahead of gold, kava, garments and timber, and money sent home by Fijians working abroad is also a major source of income.",
+  "says": "2025: water 316.9 of 1,449.8 million dollars of domestic exports, gold 165.9; remittances a main source of foreign exchange",
+  "sources": [
+   "https://www.rbf.gov.fj/wp-content/uploads/2026/06/March-2026-QR-final-Merge-280526-FINAL.pdf",
+   "https://www.fijitimes.com.fj/exports-forecast-to-reach-record-2-83-billion-by-2028/",
+   "https://en.wikipedia.org/wiki/Fiji"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "economySummary"
+  ],
+  "covers": "Sugar, once the main export, now earns far less than tourism.",
+  "says": "Sugar and molasses fell from two-fifths of merchandise exports in 1995 to 5% by 2021; sugar exports 48.4 million dollars in 2025; tourism earnings 2,813.8 million",
+  "sources": [
+   "https://www.rbf.gov.fj/wp-content/uploads/2026/06/March-2026-QR-final-Merge-280526-FINAL.pdf",
+   "https://www.statsfiji.gov.fj/",
+   "https://crawford.anu.edu.au/sites/default/files/2025-02/acde_td_anderson_2022_11.pdf"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "religion.0.name",
+   "religion.0.percent",
+   "religion.1.name",
+   "religion.1.percent",
+   "religion.2.name",
+   "religion.2.percent",
+   "religion.3.name",
+   "religion.3.percent",
+   "religionYear"
+  ],
+  "says": "2017 census: Christian 69.2%, Hindu 24.0%, Muslim 5.8%, other 1.04%",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Religion_in_Fiji"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "ethnicGroups.0",
+   "ethnicGroups.1"
+  ],
+  "says": "2017: iTaukei 62.8%, Indo-Fijian 32.7%",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Demographics_of_Fiji"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "ethnicGroups.2"
+  ],
+  "covers": "Others (Rotuman, Chinese, European, other Pacific islanders), about 5%",
+  "says": "2017: others 4.5%, among them Rotumans, Chinese, Europeans and other Pacific Islanders",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Demographics_of_Fiji"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "nature.highestPeak.name",
+   "nature.highestPeak.native.text",
+   "nature.highestPeak.fact",
+   "nature.highestPeak.note"
+  ],
+  "says": "Mount Tomanivi, formerly Mount Victoria, on Viti Levu, highest mountain of Fiji, 1,324 m",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Mount_Tomanivi"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "nature.longestRiver.name",
+   "nature.longestRiver.native.text",
+   "nature.longestRiver.fact"
+  ],
+  "says": "Rewa, longest river in Fiji, on Viti Levu; 167 km from the source of the Wainimala, 172 km from the Wainibuka; enters Laucala Bay near Suva",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Rewa_River"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "nature.longestRiver.note"
+  ],
+  "covers": "Viti Levu; entirely in Fiji. About 167 km from the source of the Wainimala and 172 km from that of the Wainibuka; it reaches the sea at Laucala Bay near Suva.",
+  "says": "Rewa, longest river in Fiji, on Viti Levu; 167 km from the source of the Wainimala, 172 km from the Wainibuka; enters Laucala Bay near Suva",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Rewa_River"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "nature.climate"
+  ],
+  "covers": "Tropical marine: warm all year, about 25–27 °C on the coast, with a wetter, hotter season from November to April when cyclones can hit.",
+  "says": "Warm all year: mean 26.2 °C in Suva, 25.9 °C in Nadi; wetter, hotter season November to April; cyclone season from November",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Suva",
+   "https://en.wikipedia.org/wiki/Nadi",
+   "https://www.virginaustralia.com/au/en/destinations/fiji/climate-and-weather/"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "nature.climate"
+  ],
+  "covers": "The south-east of the big islands, facing the trade winds, gets about 3,000 mm of rain a year (Suva), while the western side is much drier, with about 2,000 mm at Nadi.",
+  "says": "Suva 2,991.7 mm a year, Nadi 1,999.4 mm; heavy rain on the windward south-eastern side",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Suva",
+   "https://en.wikipedia.org/wiki/Nadi",
+   "https://en.wikipedia.org/wiki/Geography_of_Fiji"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "largestCities.1.about"
+  ],
+  "covers": "It lies close to the resorts of the Mamanuca islands.",
+  "says": "The Mamanuca Islands lie west of Nadi, with many resorts",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Mamanuca_Islands"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.writers.0.name",
+   "people.writers.0.native.text",
+   "people.writers.0.years"
+  ],
+  "says": "Epeli Hauʻofa (7 December 1939 - 11 January 2009), writer and anthropologist; \"A Sea of Islands\"",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Epeli_Hauʻofa"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.writers.0.knownFor"
+  ],
+  "covers": "Writer and thinker who called the Pacific \"a sea of islands\"",
+  "says": "Epeli Hauʻofa (7 December 1939 - 11 January 2009), writer and anthropologist; \"A Sea of Islands\"",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Epeli_Hauʻofa"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.writers.0.about"
+  ],
+  "covers": "Born in Papua New Guinea to Tongan parents, Hau'ofa lived most of his working life in Fiji and became a citizen of Fiji. He taught at the University of the South Pacific in Suva and founded its Oceania Centre for Arts and Culture (1997).",
+  "says": "Born to Tongan missionary parents in Papua New Guinea; citizen of Fiji at his death; taught at USP; founded the Oceania Centre for Arts and Culture in 1997",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Epeli_Hauʻofa"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.writers.0.about"
+  ],
+  "covers": "His stories Tales of the Tikongs (1983), set on an invented island, make fun of foreign aid and its advisers, and he also wrote the comic novel Kisses in the Nederends (1987). His essay Our Sea of Islands (1993) argued that the ocean connects the island peoples rather than divides them.",
+  "says": "Tales of the Tikongs is set on the invented island of Tiko and ribs aid and its advisers; interview on his satire: Tales of the Tikongs (1983) and the novel Kisses in the Nederends (1987); essay Our Sea of Islands (1993): the sea connects islanders",
+  "sources": [
+   "https://devpolicy.org/the-power-of-good-satire-20220211/",
+   "https://journalhosting.ucalgary.ca/index.php/ariel/article/view/34396/28432",
+   "https://en.wikipedia.org/wiki/Epeli_Hauʻofa"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.writers.0.works.0.title",
+   "people.writers.0.works.0.year"
+  ],
+  "says": "Tales of the Tikongs (1983), Kisses in the Nederends (1987), Our Sea of Islands (1993)",
+  "sources": [
+   "https://journalhosting.ucalgary.ca/index.php/ariel/article/view/34396/28432",
+   "https://en.wikipedia.org/wiki/Epeli_Hauʻofa"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.writers.0.works.1.title",
+   "people.writers.0.works.1.year"
+  ],
+  "says": "Tales of the Tikongs (1983), Kisses in the Nederends (1987), Our Sea of Islands (1993)",
+  "sources": [
+   "https://journalhosting.ucalgary.ca/index.php/ariel/article/view/34396/28432",
+   "https://en.wikipedia.org/wiki/Epeli_Hauʻofa"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.writers.0.works.2.title",
+   "people.writers.0.works.2.year"
+  ],
+  "says": "Tales of the Tikongs (1983), Kisses in the Nederends (1987), Our Sea of Islands (1993)",
+  "sources": [
+   "https://journalhosting.ucalgary.ca/index.php/ariel/article/view/34396/28432",
+   "https://en.wikipedia.org/wiki/Epeli_Hauʻofa"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.writers.1.name",
+   "people.writers.1.native.text",
+   "people.writers.1.years"
+  ],
+  "says": "Subramani, born 20 June 1943, Fijian author, essayist and critic",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Subramani"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.writers.1.knownFor"
+  ],
+  "covers": "Indo-Fijian writer and professor, author of the novel Dauka Puran",
+  "says": "Professor Subramani, Indo-Fijian writer; novel Dauka Puran in Fiji Hindi",
+  "sources": [
+   "https://www.fijitimes.com.fj/?p=777583",
+   "https://en.wikipedia.org/wiki/Subramani"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.writers.1.about"
+  ],
+  "covers": "Born in Labasa in a family of Indian descent, Subramani is a professor of literature who taught at the University of the South Pacific.",
+  "says": "Born in Labasa; father came as an indentured labourer; lecturer at the University of the South Pacific from 1974; professor",
+  "sources": [
+   "https://raj-suthar.blogspot.com/p/blog-page_16.html",
+   "https://en.wikipedia.org/wiki/Subramani",
+   "https://www.fijitimes.com.fj/?p=777583"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.writers.1.about"
+  ],
+  "covers": "Dauka Puran (2001) is a novel in Fiji Hindi, the everyday language of Fiji's Indian community, about Indo-Fijian life and the legacy of the indenture system.",
+  "says": "Dauka Puran, novel in Fiji Hindi (2001); gives a voice to the indentured Indians and their descendants",
+  "sources": [
+   "https://www.fijitimes.com.fj/?p=777583",
+   "https://en.wikipedia.org/wiki/Subramani"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.writers.1.about"
+  ],
+  "covers": "He also wrote the story collection The Fantasy Eaters (1988) and has published essays and literary criticism.",
+  "says": "The Fantasy Eaters (1988), short stories; essays and literary criticism",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Subramani"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.writers.1.works.0.title",
+   "people.writers.1.works.0.year"
+  ],
+  "says": "The Fantasy Eaters (1988); Dauka Puraan (2001)",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Subramani"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.writers.1.works.1.title",
+   "people.writers.1.works.1.year"
+  ],
+  "says": "The Fantasy Eaters (1988); Dauka Puraan (2001)",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Subramani"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.writers.2.name",
+   "people.writers.2.native.text"
+  ],
+  "says": "Satendra Nandan, writer and academic, minister of health in the Bavadra government in 1987",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Satendra_Nandan"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.writers.2.knownFor"
+  ],
+  "covers": "Poet and memoirist, former minister in the 1987 government",
+  "says": "Satendra Nandan, writer and academic, minister of health in the Bavadra government in 1987",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Satendra_Nandan"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.writers.2.years"
+  ],
+  "says": "Wikipedia lists him under 1939 births",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Satendra_Nandan",
+   "https://www.themodernnovel.org/oceania/fiji/nandan"
+  ],
+  "opened": "2026-12-24",
+  "doubtful": "The Modern Novel gives 1940"
+ },
+ {
+  "paths": [
+   "people.writers.2.about"
+  ],
+  "covers": "Born in Fiji of Indian descent, Nandan was a professor at the University of the South Pacific and a minister in Timoci Bavadra's government, which was overthrown by Rabuka's coup in 1987.",
+  "says": "Born in Nadi; made a professor at the University of the South Pacific; minister of health in the Bavadra government of 1987, overthrown by the coup",
+  "sources": [
+   "https://www.themodernnovel.org/oceania/fiji/nandan",
+   "https://en.wikipedia.org/wiki/Satendra_Nandan"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.writers.2.about"
+  ],
+  "covers": "His novel The Wounded Sea (1991) tells the story of the first coup, and Requiem for a Rainbow (2001) is his autobiography.",
+  "says": "The Wounded Sea (1991) told the story of the first Fijian coup; autobiography Requiem for a Rainbow (2001)",
+  "sources": [
+   "https://revistes.ub.edu/index.php/coolabah/article/download/31182/31260/72156"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.writers.2.about"
+  ],
+  "covers": "After it he moved to Australia, and he returned to Fiji in 2005.",
+  "says": "Minister in the government of Timoci Bavadra, removed by the 1987 coup; migrated to Australia; returned to Fiji in 2005",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Satendra_Nandan"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.writers.2.works.0.title",
+   "people.writers.2.works.0.year"
+  ],
+  "says": "The Wounded Sea (1991); Requiem for a Rainbow (2001)",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Satendra_Nandan"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.writers.2.works.1.title",
+   "people.writers.2.works.1.year"
+  ],
+  "says": "The Wounded Sea (1991); Requiem for a Rainbow (2001)",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Satendra_Nandan"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.historical.0.name",
+   "people.historical.0.native.text",
+   "people.historical.0.years"
+  ],
+  "says": "Seru Epenisa Cakobau (c. 1815 - 1 February 1883), Vunivalu of Bau, King of Fiji 1871-1874, ceded the islands",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Seru_Epenisa_Cakobau"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.historical.0.knownFor"
+  ],
+  "covers": "Chief of Bau who styled himself King of Fiji and ceded the islands to Britain",
+  "says": "Seru Epenisa Cakobau (c. 1815 - 1 February 1883), Vunivalu of Bau, King of Fiji 1871-1874, ceded the islands",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Seru_Epenisa_Cakobau"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.historical.0.about"
+  ],
+  "covers": "By the 1850s the island of Bau, which Cakobau ruled, dominated western Fiji. In 1854 he converted to Christianity. He styled himself Tui Viti, King of Fiji, in 1871 and ruled a short-lived Kingdom of Fiji (1871–1874). On 10 October 1874 he signed the Deed of Cession that made Fiji a British colony, after years of mounting debts and American claims for compensation.",
+  "says": "By the 1850s Bau dominated western Fiji; converted to Christianity in 1854; King of Fiji 5 June 1871 to 10 October 1874; signed the cession; mounting debts and American claims",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Seru_Epenisa_Cakobau",
+   "https://en.wikipedia.org/wiki/Colony_of_Fiji",
+   "https://en.wikipedia.org/wiki/Bau_(island)"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.historical.1.name",
+   "people.historical.1.native.text",
+   "people.historical.1.years"
+  ],
+  "says": "Ratu Sir Lala Sukuna (22 April 1888 - 30 May 1958), chief, soldier and statesman, role in the Native Land Trust Board",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Lala_Sukuna"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.historical.1.knownFor"
+  ],
+  "covers": "Chief and statesman who shaped modern Fiji; protected iTaukei land",
+  "says": "Ratu Sir Lala Sukuna (22 April 1888 - 30 May 1958), chief, soldier and statesman, role in the Native Land Trust Board",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Lala_Sukuna"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.historical.1.about"
+  ],
+  "covers": "Born on the island of Bau into a chiefly family of Bau (his mother came from the chiefs of Lau), Sukuna was educated at Oxford and served in the French Foreign Legion in the First World War. As a colonial official he helped to found the Native Land Trust Board (1940), which manages clan land and leases it out. Over 80% of the land still belongs to iTaukei clans. In the Second World War he led the recruiting of Fijian soldiers.",
+  "says": "Born on Bau; mother sister of the Tui Nayau of Lau; Oxford; French Foreign Legion 1915-1916; Native Land Trust Board 1940; recruited Fijian men from 1942; some 83 percent of land natively owned",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Lala_Sukuna",
+   "https://en.wikipedia.org/wiki/Colony_of_Fiji"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.historical.2.name",
+   "people.historical.2.native.text",
+   "people.historical.2.years",
+   "people.historical.2.knownFor"
+  ],
+  "says": "Ratu Sir Kamisese Mara (6 May 1920 - 18 April 2004), first prime minister, later president",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Kamisese_Mara"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.historical.2.about"
+  ],
+  "covers": "A chief from Lau who studied at Oxford and in London, Mara led Fiji to independence in 1970 and served as prime minister until 1992 (apart from April to December 1987, when Timoci Bavadra's government held office for a month and was then overthrown by Rabuka's coups), then as president from 1993 to 2000. He was forced out as president in 2000 during the coup of George Speight.",
+  "says": "Lau chief; Oxford and London School of Economics; prime minister 1970 to April 1987 and December 1987 to June 1992; president 1993 to 29 May 2000, resigned under pressure during the coup",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Kamisese_Mara"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.directors.0.name",
+   "people.directors.0.native.text",
+   "people.directors.0.years"
+  ],
+  "says": "Vilsoni Hereniko, born 13 October 1954 on Rotuma, playwright and film director, professor at the University of Hawaii; The Land Has Eyes (2004), about a young Rotuman woman whose father is wrongly accused of being a thief, first feature shot on Rotuma, Rotuman-language, Sundance 2004, Best Dramatic Feature at imagineNATIVE 2004",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Vilsoni_Hereniko",
+   "https://en.wikipedia.org/wiki/The_Land_Has_Eyes"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.directors.0.knownFor"
+  ],
+  "covers": "Rotuman playwright and director of The Land Has Eyes",
+  "says": "Vilsoni Hereniko, born 13 October 1954 on Rotuma, playwright and film director, professor at the University of Hawaii; The Land Has Eyes (2004), about a young Rotuman woman whose father is wrongly accused of being a thief, first feature shot on Rotuma, Rotuman-language, Sundance 2004, Best Dramatic Feature at imagineNATIVE 2004",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Vilsoni_Hereniko",
+   "https://en.wikipedia.org/wiki/The_Land_Has_Eyes"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.directors.0.about"
+  ],
+  "covers": "Hereniko was born on Rotuma, an island belonging to Fiji, and taught film at the University of Hawaii. His film The Land Has Eyes (Pear ta ma 'on maf, 2004) was his first feature, shot on Rotuma with a local cast and largely in the Rotuman language; it premiered at the Sundance Film Festival in 2004 and won Best Dramatic Feature at imagineNATIVE. It tells of a young Rotuman woman whose father is wrongly accused of being a thief. He also writes plays.",
+  "says": "Vilsoni Hereniko, born 13 October 1954 on Rotuma, playwright and film director, professor at the University of Hawaii; The Land Has Eyes (2004), about a young Rotuman woman whose father is wrongly accused of being a thief, first feature shot on Rotuma, Rotuman-language, Sundance 2004, Best Dramatic Feature at imagineNATIVE 2004",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Vilsoni_Hereniko",
+   "https://en.wikipedia.org/wiki/The_Land_Has_Eyes"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "people.directors.0.works.0.title",
+   "people.directors.0.works.0.year"
+  ],
+  "says": "The Land Has Eyes (2004)",
+  "sources": [
+   "https://en.wikipedia.org/wiki/The_Land_Has_Eyes"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.0.lat",
+   "wonders.0.lon"
+  ],
+  "says": "-16.91667, 177.33333",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q136769"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.0.name",
+   "wonders.0.native.text"
+  ],
+  "says": "Archipelago of about 20 volcanic islands, more than 80 km long, starting 40 km north-west of Lautoka",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Yasawa_Islands"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.0.location"
+  ],
+  "covers": "north-west of Viti Levu, a chain of about 20 volcanic islands",
+  "says": "Archipelago of about 20 volcanic islands, more than 80 km long, starting 40 km north-west of Lautoka",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Yasawa_Islands"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.0.keyFact"
+  ],
+  "covers": "About 20 islands over more than 80 km of sea",
+  "says": "Archipelago of about 20 volcanic islands, more than 80 km long, starting 40 km north-west of Lautoka",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Yasawa_Islands"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.1.lat",
+   "wonders.1.lon"
+  ],
+  "says": "-17.66667, 177.08333",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q1754342"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.1.name",
+   "wonders.1.native.text",
+   "wonders.1.location"
+  ],
+  "says": "About 20 islands west of Nadi, resorts; Port Denarau is the gateway",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Mamanuca_Islands"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.2.lat",
+   "wonders.2.lon"
+  ],
+  "says": "-17.68401, 178.84013",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q26692"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.2.name",
+   "wonders.2.native.text",
+   "wonders.2.location",
+   "wonders.2.keyFact",
+   "wonders.2.built"
+  ],
+  "says": "Levuka Historical Port Town, east coast of Ovalau; founded around 1820; the only World Heritage Site in Fiji",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Levuka",
+   "https://nationaltrust.org.fj/levuka/",
+   "https://en.wikipedia.org/wiki/List_of_World_Heritage_Sites_in_Fiji"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.3.lat",
+   "wonders.3.lon"
+  ],
+  "says": "-17.80731, 177.41498",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q853256"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.3.name",
+   "wonders.3.native.text",
+   "wonders.3.location",
+   "wonders.3.built"
+  ],
+  "says": "Hindu temple in Nadi; largest in the Southern Hemisphere; completed 15 July 1994",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Sri_Siva_Subramaniya_Temple"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.3.keyFact"
+  ],
+  "covers": "Claimed as the largest Hindu temple in the southern hemisphere",
+  "says": "Hindu temple in Nadi; largest in the Southern Hemisphere; completed 15 July 1994",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Sri_Siva_Subramaniya_Temple"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.4.lat",
+   "wonders.4.lon"
+  ],
+  "says": "-16.8261493, -179.9354607",
+  "sources": [
+   "https://www.openstreetmap.org/relation/3237101"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.4.name",
+   "wonders.4.native.text",
+   "wonders.4.keyFact"
+  ],
+  "says": "Island separated from Vanua Levu by the Somosomo Strait, crossed by the 180th meridian",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Taveuni"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.4.location"
+  ],
+  "covers": "south-east of Vanua Levu, across the Somosomo Strait; the 180° meridian crosses the island",
+  "says": "Island separated from Vanua Levu by the Somosomo Strait, crossed by the 180th meridian",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Taveuni"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.5.lat",
+   "wonders.5.lon"
+  ],
+  "says": "-18.17, 177.48889",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q7511961"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.5.name",
+   "wonders.5.native.text",
+   "wonders.5.keyFact"
+  ],
+  "says": "Sigatoka Sand Dunes National Park, coast of Viti Levu near Sigatoka; pottery more than 2,600 years old",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Sigatoka_Sand_Dunes"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.6.lat",
+   "wonders.6.lon"
+  ],
+  "says": "-17.6594461, 177.8127988",
+  "sources": [
+   "https://www.openstreetmap.org/node/4432444476"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.6.name",
+   "wonders.6.native.text",
+   "wonders.6.location",
+   "wonders.6.built"
+  ],
+  "says": "Village in the Ba Highlands, thatched buildings, fully traditional architecture",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Navala"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.7.lat",
+   "wonders.7.lon"
+  ],
+  "says": "-16.2447, 179.3805",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q5018044"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.7.name",
+   "wonders.7.native.text",
+   "wonders.7.location",
+   "wonders.7.keyFact"
+  ],
+  "says": "Great Sea Reef or Cakaulevu, off the northern shore of Vanua Levu, about 200 km long with Pascoe Reef",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Cakaulevu_Reef"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.2.unesco.listed",
+   "wonders.2.unesco.year"
+  ],
+  "says": "World Heritage Site since June 2013",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Levuka",
+   "https://nationaltrust.org.fj/levuka/"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.0.about"
+  ],
+  "covers": "The islands are mountainous, and the group is home to about 5,000 people.",
+  "says": "About 5,136 people; volcanic and very mountainous",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Yasawa_Islands"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.0.about"
+  ],
+  "covers": "A chain of 20 or so volcanic islands that stretches more than 80 km, with white beaches, lagoons and limestone caves; the Sawa-i-Lau cave on one island has a pool you can swim in.",
+  "says": "About 20 volcanic islands, more than 80 km; white beaches and the Blue Lagoon; Sawa-i-Lau, a limestone island with caves where visitors swim",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Yasawa_Islands",
+   "https://www.roughguides.com/destinations/australasia/fiji/mamanucas-yasawa-islands/yasawa-islands/blue-lagoon-bay",
+   "https://nzherald.co.nz/northern-advocate/lifestyle/swim-towards-the-light/IPP2BJOZIXZM2QHQY2GHZWNJHE",
+   "https://www.fijitimes.com.fj/local-getaways-stunning-beauty-at-the-heart-of-yasawa/"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.1.keyFact"
+  ],
+  "covers": "About 20 islands, a short boat or flight from Nadi",
+  "says": "About 20 islands; ferries from Denarau take from 30 minutes, seaplanes from Nadi 20 to 40 minutes",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Mamanuca_Islands",
+   "https://www.virginaustralia.com/au/en/destinations/fiji/getting-around-fiji/"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.1.about"
+  ],
+  "covers": "A group of about 20 small volcanic islands with white sand and turquoise lagoons just off the west coast of Viti Levu, reached by boat or seaplane from Nadi and Denarau.",
+  "says": "Volcanic archipelago of about 20 islands west of Viti Levu, white sandy beaches, clear water; ferries from Port Denarau, seaplanes from Nadi",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Mamanuca_Islands",
+   "https://en.wikivoyage.org/wiki/Mamanuca_Islands",
+   "https://www.virginaustralia.com/au/en/destinations/fiji/getting-around-fiji/"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.1.about"
+  ],
+  "covers": "Fiji's resort islands, including Mana and Malolo, are here, and Cloudbreak, one of the world's best surf waves, breaks over the reef off Tavarua.",
+  "says": "Mana and Malolo among the main islands, with resorts; Cloudbreak off Tavarua ranked by many surfers as the best wave in the world",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Mamanuca_Islands",
+   "https://en.wikipedia.org/wiki/Tavarua"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.2.about"
+  ],
+  "covers": "Fiji's first colonial capital (1874–1882) and once an important trading port, known for its wooden buildings. European settlers and traders founded the town around 1820. The steep hills behind it left no room to grow, so the government moved to Suva. UNESCO listed it in 2013 as an example of a Pacific port town of the colonial period.",
+  "says": "Founded around 1820 by European settlers and traders; port and trading post; wooden architecture; capital until 1877, officially 1882, no room for expansion; UNESCO 2013, late colonial port towns in the Pacific",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Levuka",
+   "https://nationaltrust.org.fj/levuka/"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.3.about"
+  ],
+  "covers": "A colourful Dravidian-style Hindu temple in Nadi, built in 1994 in the style of the temples of southern India. It is claimed as the largest Hindu temple in the southern hemisphere. Artisans from the Indian state of Tamil Nadu have come to restore its carvings and paintings.",
+  "says": "Dravidian style; consecrated 15 July 1994; largest Hindu temple in the Southern Hemisphere; artisans from Tamil Nadu travelled to repaint and restore it",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Sri_Siva_Subramaniya_Temple"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.4.about"
+  ],
+  "covers": "Called the Garden Island, Taveuni is green with rainforest and coconut palms.",
+  "says": "Known as the Garden Island; green with coconut palms, rainforest trees and vines",
+  "sources": [
+   "https://nzherald.co.nz/travel/a-world-away-on-fijis-taveuni-island/2ABS34ZW46D7ZQUOAEATFF3V3A",
+   "https://en.wikivoyage.org/wiki/Taveuni"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.4.about"
+  ],
+  "covers": "Bouma National Heritage Park protects waterfalls and the Lavena Coastal Walk, and the tagimaucia, Fiji's national flower, is best known from the shore of a crater lake high on the island.",
+  "says": "Bouma National Heritage Park with its waterfalls and, at Lavena village, the Lavena Coastal Walk; the tagimaucia, floral emblem of Fiji, grows at the crater lake Tagimaucia, 800 m up",
+  "sources": [
+   "https://www.roughguides.com/destinations/australasia/fiji/vanua-levu-taveuni/taveuni/bouma-national-heritage-park",
+   "https://en.wikivoyage.org/wiki/Taveuni",
+   "https://en.wikipedia.org/wiki/Taveuni",
+   "https://en.wikipedia.org/wiki/Medinilla_waterhousei"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.4.about"
+  ],
+  "covers": "The 180th meridian runs across the island, but the date line bends to the east of Fiji, so the whole country has the same date.",
+  "says": "The Date Line deviates from the meridian to pass entirely east of Fiji",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Taveuni"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.5.location"
+  ],
+  "says": "Dunes near the town of Sigatoka, on the south coast of Viti Levu",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Sigatoka",
+   "https://pacificarchaeology.org/index.php/journal/article/download/221/pdf_1/1150"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.5.about"
+  ],
+  "covers": "Fiji's first national park (1989) protects a belt of wind-blown sand dunes, some tens of metres high, along the coast, with trails across them.",
+  "says": "First national park, July 1989; wind-blown dunes up to nearly 60 m; two walking trails",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Sigatoka_Sand_Dunes",
+   "https://press-files.anu.edu.au/downloads/press/n9334/html/ch27.xhtml",
+   "https://www.roughguides.com/destinations/australasia/fiji/rural-viti-levu/sigatoka-sand-dunes"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.5.about"
+  ],
+  "covers": "The dunes have yielded pottery more than 2,600 years old, made by early settlers of Fiji, and a later burial ground, about 1,300 to 1,700 years old, one of the largest found in the Pacific.",
+  "says": "Pottery more than 2,600 years old; burials of 1700-1300 years ago, one of the largest burial sites in the Pacific",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Sigatoka_Sand_Dunes",
+   "https://pacificarchaeology.org/index.php/journal/article/download/221/pdf_1/1150"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.6.about"
+  ],
+  "covers": "One of the last villages where every house is still built in the traditional style: a bure with a thatched roof. More than 200 of them stand beside a river in the highlands. Visitors pay a small fee to enter and take photographs.",
+  "says": "All houses are traditional thatched bures; over 200 buildings; by a river; charge for photography and entering",
+  "sources": [
+   "https://nzherald.co.nz/travel/fiji-highlands-a-step-into-the-past/BN7JNSSRU74HEQMFR7UAFL6N7U",
+   "https://en.wikipedia.org/wiki/Navala"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "wonders.7.about"
+  ],
+  "covers": "A barrier reef off the northern coast of Vanua Levu, called Cakaulevu in Fijian. Together with the neighbouring Pascoe Reef it is about 200 km long, and it is the third longest continuous barrier reef in the world. Local leaders set up protected areas in 2005 where fishing is banned.",
+  "says": "Third longest continuous barrier reef; with Pascoe Reef about 200 km; marine protected areas created in 2005 by local leaders, fishing prohibited",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Cakaulevu_Reef"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "dishes.0.name",
+   "dishes.0.native.text"
+  ],
+  "says": "Kokoda: raw fish in lemon or lime juice with coconut milk or cream, onion, tomatoes, chillies; Fijian ceviche; shown served in a coconut",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Fijian_cuisine",
+   "https://en.wiktionary.org/wiki/kokoda"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "dishes.0.about"
+  ],
+  "covers": "Fiji's version of ceviche: raw fish marinated in lime or lemon juice, then mixed with coconut cream, onion, tomato and chilli. It can be served in a coconut shell.",
+  "says": "Kokoda: raw fish in lemon or lime juice with coconut milk or cream, onion, tomatoes, chillies; Fijian ceviche; shown served in a coconut",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Fijian_cuisine",
+   "https://en.wiktionary.org/wiki/kokoda"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "dishes.1.name",
+   "dishes.1.native.text"
+  ],
+  "says": "Lovo: meat, fish and vegetables wrapped in leaves on hot rocks, buried and cooked for several hours; cassava and taro; ceremonial or celebratory occasions",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Fijian_cuisine",
+   "https://en.wikipedia.org/wiki/Earth_oven"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "dishes.1.about"
+  ],
+  "covers": "Meat, fish and vegetables such as cassava and taro, wrapped in leaves and cooked for hours in a pit oven of hot stones covered with earth. It is the traditional food for ceremonies and celebrations.",
+  "says": "Lovo: meat, fish and vegetables wrapped in leaves on hot rocks, buried and cooked for several hours; cassava and taro; ceremonial or celebratory occasions",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Fijian_cuisine",
+   "https://en.wikipedia.org/wiki/Earth_oven"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "dishes.2.name",
+   "dishes.2.native.text"
+  ],
+  "says": "Roti and curry eaten for breakfast in many homes; indentured Indians shaped the cuisine; curry a national dish",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Fijian_cuisine",
+   "https://en.wiktionary.org/wiki/roti"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "dishes.2.about"
+  ],
+  "covers": "Flat bread eaten with curry. Workers brought from India under the indenture system changed the way Fiji cooks. Curry is now one of the national dishes, and in many homes roti and curry are eaten even for breakfast.",
+  "says": "Roti and curry eaten for breakfast in many homes; indentured Indians shaped the cuisine; curry a national dish",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Fijian_cuisine",
+   "https://en.wiktionary.org/wiki/roti"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "extras.sport"
+  ],
+  "covers": "Rugby sevens: the men won Olympic gold in 2016 (Rio) and 2020 (Tokyo, held in 2021) and silver in 2024 (Paris, losing 28–7 to France); the women took bronze in 2020.",
+  "says": "Men: gold 2016 and 2020, silver 2024, final France 28-7 Fiji; women: bronze at the 2020 Games",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Fiji_national_rugby_sevens_team",
+   "https://en.wikipedia.org/wiki/Rugby_sevens_at_the_2024_Summer_Olympics_–_Men's_tournament",
+   "https://en.wikipedia.org/wiki/Fiji_women's_national_rugby_sevens_team"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "extras.sport"
+  ],
+  "covers": "The Flying Fijians (15-a-side) reached the Rugby World Cup quarter-finals in 1987, 2007 and 2023.",
+  "says": "Quarter-finals 1987, 2007, 2023",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Fiji_at_the_Rugby_World_Cup"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "extras.sport"
+  ],
+  "covers": "Golfer Vijay Singh, born in Lautoka, has won three major titles.",
+  "says": "Born in Lautoka; three major championships",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Vijay_Singh"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "extras.contribution"
+  ],
+  "covers": "Kava (yaqona), the root drink of the Pacific, drunk in a formal ceremony in Fiji; firewalking, a ritual by the Sawau people of Beqa Island, in which men walk over heated stones; and the drua, the Fijian double sailing canoe, which could carry more than 200 people and was famous among Western sailors for its speed.",
+  "says": "Yaqona (kava), central to Fijian ceremony; the Sawau of Beqa walk over heated stones; drua, double canoe for more than 200 people, legendary speed",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Fijian_traditions_and_ceremonies",
+   "https://en.wikipedia.org/wiki/Kava_culture",
+   "https://www.fijitimes.com.fj/walking-on-hot-stones/",
+   "https://en.wikipedia.org/wiki/Sawau",
+   "https://en.wikipedia.org/wiki/Drua"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "recent.items.0"
+  ],
+  "covers": "Population: a new population grid of the Bureau of Statistics, reported on 5 July 2026, puts the country at 935,285 people. The Bureau's own home page gives a projection of 902,623",
+  "says": "Population grid 2026: 935,285; home page: 902,623, 2026 projection",
+  "sources": [
+   "https://www.fijitimes.com.fj/fiji-population-nears-one-million/",
+   "https://www.statsfiji.gov.fj/"
+  ],
+  "opened": "2026-12-24",
+  "doubtful": "The Bureau gives two figures for 2026"
+ },
+ {
+  "paths": [
+   "recent.items.1"
+  ],
+  "covers": "HIV: on 15 September 2026 the health minister declared a national emergency. About 1 in 60 adults lives with the virus, 2,016 people were newly diagnosed in 2025, and shared needles for injecting drugs are a major cause",
+  "says": "Emergency declared 15 September 2026; about 1 in 60 adults; 2,016 new diagnoses in 2025; injecting drugs and shared needles",
+  "sources": [
+   "https://www.goodmorningamerica.com/news/story/fiji-declares-national-hiv-emergency-case-numbers-surge-136527942",
+   "https://unaids.org/en/resources/presscentre/pressreleaseandstatementarchive/2026/september/20260916_Fiji_national_crisis",
+   "https://www.ktvu.com/news/fiji-hiv-cases"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "recent.items.2"
+  ],
+  "covers": "Rugby: Japan beat Fiji 20–15 in the Pacific Nations Cup final in Tokyo on 19 September 2026, ending Fiji's run of two titles",
+  "says": "Final 19 September 2026: Japan 20-15 Fiji, winners of 2024 and 2025",
+  "sources": [
+   "https://www.world.rugby/news/1046877/japan-crowned-asahi-super-dry-pacific-nations-cup-2026-champions-after-tight-win-over-fiji",
+   "https://en.wikipedia.org/wiki/2026_World_Rugby_Pacific_Nations_Cup"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "recent.items.3"
+  ],
+  "covers": "Drought: on 18 November 2026 the government declared a state of disaster after months of El Niño drought. By then about 24,600 people depended on emergency or interrupted water supplies",
+  "says": "State of disaster declared 18 November 2026; El Niño drought; about 24,600 people on emergency or intermittent water",
+  "sources": [
+   "https://www.dailymaverick.co.za/article/2026-11-19-fiji-declares-state-of-disaster-amid-el-nino-driven-drought/",
+   "https://www.worldweatherattribution.org/el-nino-not-climate-change-driving-melanesia-drought/"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "recent.items.4"
+  ],
+  "covers": "Constitution: on 17 December 2026 Parliament passed a bill to amend the constitution by 35 votes to 17. Two days earlier Prime Minister Rabuka had dropped a plan for a second chamber. Critics called the process rushed",
+  "says": "Third reading passed 17 December 2026, 35 to 17; two-chamber plan dropped 15 December; opposition and civil society called the process rushed",
+  "sources": [
+   "https://pina.com.fj/2026/12/21/writ-issued-fijians-face-dual-vote-on-government-and-new-constitution-on-03-february/",
+   "https://pina.com.fj/2026/12/18/fiji-parliament-passes-constitution-amendment-bill-2026/",
+   "https://en.wikipedia.org/wiki/2027_Fijian_general_election"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "recent.items.5"
+  ],
+  "covers": "Election: Parliament was dissolved on 20 December 2026. On 3 February 2027 Fijians vote both for a new parliament and in a referendum on the changed constitution. Rabuka and his cabinet stay in office until a new government is formed",
+  "says": "Parliament dissolved effective 20 December; writs of 21 December; election and referendum on 3 February 2027; Rabuka and cabinet stay until a new government is formed",
+  "sources": [
+   "https://pina.com.fj/2026/12/21/writ-issued-fijians-face-dual-vote-on-government-and-new-constitution-on-03-february/",
+   "https://pina.com.fj/2026/12/22/rabuka-and-cabinet-to-remain-in-office-until-new-government-formed/",
+   "https://www.thestar.com.my/news/world/2026/12/22/fiji-set-to-vote-on-new-government-on-february-3"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "recent.asOf"
+  ],
+  "says": "Pages of December 2026",
+  "sources": [
+   "https://pina.com.fj/2026/12/22/rabuka-and-cabinet-to-remain-in-office-until-new-government-formed/"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "gov:summary"
+  ],
+  "covers": "The President is head of state, elected by Parliament for a ceremonial role.",
+  "says": "President head of state, appointed by Parliament, largely ceremonial",
+  "sources": [
+   "https://en.wikipedia.org/wiki/President_of_Fiji"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "gov:summary"
+  ],
+  "covers": "The Prime Minister, who leads the party or coalition with a majority in Parliament, runs the government and holds real power.",
+  "says": "The leader of the party with more than half of the seats becomes prime minister, otherwise Parliament elects one; the 2022 government is a coalition with a majority; the prime minister dominates the government",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Prime_Minister_of_Fiji",
+   "https://en.wikipedia.org/wiki/Parliament_of_Fiji",
+   "https://www.constituteproject.org/constitution/Fiji_2013"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "gov:leaders.0.role",
+   "gov:leaders.0.name",
+   "gov:leaders.0.native.text",
+   "gov:leaders.0.since"
+  ],
+  "says": "President Ratu Naiqama Lalabalavu, in office since 12 November 2024; named as President in December 2026",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Naiqama_Lalabalavu",
+   "https://pina.com.fj/2026/12/21/writ-issued-fijians-face-dual-vote-on-government-and-new-constitution-on-03-february/"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "gov:leaders.0.headOf"
+  ],
+  "says": "President: head of state",
+  "sources": [
+   "https://en.wikipedia.org/wiki/President_of_Fiji"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "gov:leaders.0.ru"
+  ],
+  "says": "Найкама Лалабалаву",
+  "sources": [
+   "https://ru.wikipedia.org/wiki/Лалабалаву,_Найкама"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "gov:leaders.0.power"
+  ],
+  "covers": "Ceremonial head of state, elected by Parliament.",
+  "says": "Head of state appointed by Parliament; largely ceremonial",
+  "sources": [
+   "https://en.wikipedia.org/wiki/President_of_Fiji"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "gov:leaders.0.power"
+  ],
+  "covers": "Swears in the Prime Minister and opens Parliament.",
+  "says": "The prime minister takes the oath before the President, who must administer it; the President opens each annual session of Parliament",
+  "sources": [
+   "https://www.constituteproject.org/constitution/Fiji_2013"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "gov:leaders.1.role",
+   "gov:leaders.1.name",
+   "gov:leaders.1.native.text",
+   "gov:leaders.1.since",
+   "gov:leaders.1.main"
+  ],
+  "says": "Prime Minister Sitiveni Rabuka, since 24 December 2022; still in office on 22 December 2026",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Sitiveni_Rabuka",
+   "https://pina.com.fj/2026/12/22/rabuka-and-cabinet-to-remain-in-office-until-new-government-formed/"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "gov:leaders.1.headOf"
+  ],
+  "says": "Prime minister: head of government",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Prime_Minister_of_Fiji"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "gov:leaders.1.ru"
+  ],
+  "says": "Ситивени Рабука",
+  "sources": [
+   "https://ru.wikipedia.org/wiki/Рабука,_Ситивени"
+  ],
+  "opened": "2026-12-24"
+ },
+ {
+  "paths": [
+   "gov:leaders.1.power"
+  ],
+  "covers": "Head of government. Leads the Cabinet and sets policy. A former army officer and earlier prime minister (1992–1999).",
+  "says": "Head of government and of the Cabinet, dominates the government; Rabuka served in the army and was prime minister 1992-1999",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Prime_Minister_of_Fiji",
+   "https://en.wikipedia.org/wiki/Sitiveni_Rabuka"
+  ],
+  "opened": "2026-12-24"
+ }
+]

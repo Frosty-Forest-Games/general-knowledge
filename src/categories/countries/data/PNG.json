@@ -12,10 +12,11 @@
         "language": "Tok Pisin",
         "script": "Papua Niugini",
         "latin": "Papua Niugini",
-        "ipa": "ˈpapua njuˈɡini",
-        "simpleEn": "PAH-poo-ah nyoo-GHEE-nee",
-        "simpleRu": "ПА́-пуа ню-ГИ́-ни",
-        "audioFile": null
+        "ipa": null,
+        "simpleEn": "pah-poo-ah nyoo-ghee-nee",
+        "simpleRu": "па-пуа ню-ги-ни",
+        "audioFile": null,
+        "stressUnknown": true
       }
     ]
   },
@@ -29,16 +30,17 @@
       "native": {
         "text": "Pot Mosbi",
         "lang": "tpi",
-        "simpleEn": "pot MOS-bee",
-        "simpleRu": "пот МО́С-би"
+        "simpleEn": "pot mos-bee",
+        "simpleRu": "пот мос-би",
+        "stressUnknown": true
       },
       "lat": -9.4789,
       "lon": 147.1494,
       "population": 756754,
       "year": 2024,
-      "location": "south coast of the island of New Guinea, on the Gulf of Papua",
+      "location": "south-western coast of the Papuan Peninsula, on the Coral Sea",
       "founded": "1873",
-      "about": "Captain John Moresby of the Royal Navy named the harbour in 1873 after his father, an admiral. The Motu people had lived on the shore for centuries, and their stilt village Hanuabada still stands in the city. It has been the national capital since independence in 1975 (and was the capital of Papua before) and is not connected by road to any other major town in the country. The population given is that of the National Capital District, which is the city. Governments' travel advice warns of high levels of violent crime. The National Parliament House and the National Museum are in the Waigani area.",
+      "about": "Captain John Moresby of the Royal Navy named the harbour in 1873 after his father, an admiral. The Motu and Koita people are the original owners of the land, and the Motu village of Hanuabada is part of the city. It has been the national capital since independence in 1975 (and was the capital of Papua before) and is not connected by road to any other major town in the country. The population given is that of the National Capital District, which is the city. The British government warns of a high risk of serious crime in the city. The National Parliament House and the National Museum are in the Waigani area.",
       "media": [
         {
           "commons": "File:Port Moresby Town2 Mschlauch.jpg",
@@ -62,13 +64,13 @@
         "simpleEn": "LAH-eh",
         "simpleRu": "ЛА́-э"
       },
-      "lat": -6.7229,
-      "lon": 146.9998,
-      "population": 148934,
+      "lat": -6.73028,
+      "lon": 147.00083,
+      "population": 88608,
       "year": 2011,
-      "location": "north coast, at the head of the Huon Gulf, mouth of the Markham River",
+      "location": "northern coast of the Huon Gulf, near the mouth of the Markham River",
       "founded": "1927",
-      "about": "The country's second city and its biggest cargo port, Lae is the capital of Morobe Province and the start of the Highlands Highway, which carries coffee and goods inland. It began in 1927 as a base for gold-field flights. Amelia Earhart took off from Lae on 2 July 1937 on her last flight. Allied troops retook it from Japan in September 1943. The Papua New Guinea University of Technology is here. The figure is the 2011 census urban locality.",
+      "about": "The country's second city and its biggest cargo port, Lae is the capital of Morobe Province and the start of the Highlands Highway, the main land route between the coast and the Highlands. It began in 1927 as a base for gold-field flights. Amelia Earhart took off from Lae on 2 July 1937 on her last flight. Allied troops retook it from Japan in September 1943. The Papua New Guinea University of Technology is here. The figure is the 2011 census count of the urban council area. The whole Lae District, including the rural Ahi area, had 148,934 people in 2011 and 203,056 in 2024.",
       "media": [
         {
           "commons": "File:Lae Botanical Gardens DC3.jpg",
@@ -84,34 +86,6 @@
       ]
     },
     {
-      "name": "Wewak",
-      "native": {
-        "text": "Wewak",
-        "lang": "tpi",
-        "simpleEn": "WEH-wak",
-        "simpleRu": "ВЭ́вак"
-      },
-      "lat": -3.5534,
-      "lon": 143.6333,
-      "population": 37825,
-      "year": 2011,
-      "location": "north coast of New Guinea, East Sepik Province",
-      "about": "The capital of East Sepik Province is a small port town on the Bismarck Sea coast and the gateway to the Sepik River, whose carvings and spirit houses are sold in its market. On 13 September 1945 Japanese forces in New Guinea surrendered at Cape Wom, west of the town, where a memorial stands. Boram, east of the centre, has the airport and the hospital. Beaches and nearby islands draw a few visitors. The figure is the 2011 census urban locality.",
-      "media": [
-        {
-          "commons": "File:WewakBeach.jpg",
-          "file": "PNG/wewakbeach-614079.webp",
-          "thumb": "PNG/wewakbeach-614079-thumb.webp",
-          "width": 590,
-          "height": 477,
-          "license": "CC BY-SA 3.0",
-          "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
-          "author": "Toksave",
-          "source": "https://commons.wikimedia.org/wiki/File:WewakBeach.jpg"
-        }
-      ]
-    },
-    {
       "name": "Madang",
       "native": {
         "text": "Madang",
@@ -119,12 +93,12 @@
         "simpleEn": "MAH-dang",
         "simpleRu": "МА́-данг"
       },
-      "lat": -5.2246,
-      "lon": 145.7966,
+      "lat": -5.21667,
+      "lon": 145.8,
       "population": 35971,
       "year": 2011,
-      "location": "north coast, on a peninsula in Astrolabe Bay",
-      "about": "The capital of Madang Province is a small port town of lagoons, parks and tree-lined streets, and is often described as one of the prettiest towns in the Pacific. Germans, who annexed the north in 1884, built a settlement here called Friedrich-Wilhelmshafen. Australian troops took it in 1914, and in World War II Japan held it from December 1942 to April 1944. Coral reefs and wrecks make it the centre of the country's diving tourism. The figure is the 2011 census urban locality.",
+      "location": "north coast of New Guinea, near Astrolabe Bay",
+      "about": "The capital of Madang Province is a town on the north coast. A travel guide says it is known as one of the prettiest towns in the South Pacific, and many visitors come to dive. A German expedition named the landing place Friedrich-Wilhelmshafen in 1884, and the town was the capital of German New Guinea from 1891 to 1899. Japan captured it without a fight in 1942, and Australian forces retook it on 24 April 1944. The figure is the 2011 census count of the urban council area.",
       "media": [
         {
           "commons": "File:Madang (5501569807).jpg",
@@ -136,6 +110,36 @@
           "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
           "author": "eGuide Travel",
           "source": "https://commons.wikimedia.org/wiki/File:Madang_(5501569807).jpg"
+        }
+      ]
+    },
+    {
+      "name": "Mount Hagen",
+      "native": {
+        "text": "Maun Hagen",
+        "lang": "tpi",
+        "simpleEn": "mah-oon hah-gen",
+        "simpleRu": "маун хаген",
+        "stressUnknown": true
+      },
+      "lat": -5.86,
+      "lon": 144.24,
+      "population": 32830,
+      "year": 2011,
+      "location": "Wahgi Valley, Western Highlands Province",
+      "founded": "1934",
+      "about": "The capital of Western Highlands Province lies in the Wahgi Valley at about 1,677 m, on the Highlands Highway to Lae and Madang. It is named after the old volcano Mount Hagen, which was itself named after the German colonial officer Curt von Hagen. The first Westerners reached the area in 1933, and the town grew from 1934 around an airstrip. The Mount Hagen Cultural Show is held here every year. Women accused of sorcery were reported burned alive in the area in 2009 and 2013. The figure is the 2011 census count of the urban council area.",
+      "media": [
+        {
+          "commons": "File:Mt Hagen Cultural Show PNG 2008.jpg",
+          "author": "Jialiang Gao",
+          "file": "PNG/mt-hagen-cultural-show-png-2008-dda1ef.webp",
+          "thumb": "PNG/mt-hagen-cultural-show-png-2008-dda1ef-thumb.webp",
+          "width": 960,
+          "height": 640,
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Mt_Hagen_Cultural_Show_PNG_2008.jpg"
         }
       ]
     }
@@ -156,16 +160,16 @@
   ],
   "timeline": [
     {
-      "date": "c. 50,000 years ago",
-      "event": "People first reach New Guinea; at Kuk in the Highlands, people drained wetlands and farmed taro and other crops some 7,000 to 10,000 years ago, one of the few places where farming arose independently"
+      "date": "c. 42,000–45,000 years ago",
+      "event": "People first reach New Guinea. Much later, from about 9,000 years ago, farmers drain wetland at Kuk in the Highlands, one of the places in the world where farming arose independently"
     },
     {
       "date": "1884–1914",
-      "event": "Germany takes the north and Britain the south-east (Papua); Australia takes over Papua in 1906 and occupies German New Guinea in 1914, governing both until independence"
+      "event": "After two decades in which traders carried off New Guineans, effectively as slaves, to plantations in Queensland and Fiji, Germany takes the north and Britain the south-east (Papua); Australia takes over Papua in 1906 and occupies German New Guinea in 1914, governing both until independence"
     },
     {
-      "date": "1942–1943",
-      "event": "Japan invades; Australian and Papua New Guinean forces halt it on the Kokoda Track in 1942, helped by thousands of local carriers, and later fight at Buna and Gona"
+      "date": "1942–1945",
+      "event": "Japan invades; Australian and Papuan forces halt it on the Kokoda Track in 1942. Some 16,000 Papuans are recruited as carriers that year, some by force and many by false promises. About 216,000 Japanese, Australian and US servicemen die in the New Guinea campaign as a whole"
     },
     {
       "date": "16 Sep 1975",
@@ -173,16 +177,16 @@
     },
     {
       "date": "1988–1998",
-      "event": "A war on Bougainville over the Panguna copper mine; estimates of the dead range from about 15,000 to 20,000. In a non-binding 2019 referendum 97.7 per cent of voters chose independence"
+      "event": "A war on Bougainville over the Panguna copper mine; the regional president John Momis and the researcher John Braithwaite put the dead at 15,000 to 20,000, while some estimates are 1,000 to 2,000. In a non-binding 2019 referendum 97.7 per cent of voters chose independence"
     }
   ],
   "nationalDay": "16 September (Independence Day)",
   "flag": {
-    "meaning": "Red and black are the two colours most used in traditional art. The red half carries a yellow bird of paradise, the national bird, and the black half the five white stars of the Southern Cross. The design was picked in 1971 from a competition won by Susan Karike, then a 15-year-old schoolgirl.",
+    "meaning": "Red and black have long been traditional colours of many peoples of the country. The red half carries a yellow bird of paradise, the national bird, and the black half the five white stars of the Southern Cross. The design chosen in 1971 was a redesign by Susan Karike, then a 15-year-old schoolgirl.",
     "adopted": "1971"
   },
   "coatOfArms": {
-    "meaning": "A raggiana bird of paradise perches on a ceremonial spear and a kundu, the hourglass-shaped hand drum used in dance. The bird is the national symbol and the spear and drum stand for traditional culture. Adopted in 1971, with the flag.",
+    "meaning": "A raggiana bird of paradise sits on the grip of a horizontal kundu, an hourglass-shaped drum used in ceremonies, with a ceremonial spear behind it. It is the national bird. Adopted in 1971, with the flag.",
     "image": {
       "commons": "File:National emblem of Papua New Guinea.svg",
       "author": "Sodacan",
@@ -205,7 +209,7 @@
       "audioBy": "Computer voice (Microsoft)"
     },
     "en": "O Arise, All You Sons",
-    "note": "Words and music by Thomas Shacklady, adopted at independence in 1975. It is sung in English.",
+    "note": "Words and music by Thomas Shacklady, adopted at independence in 1975.",
     "audio": {
       "type": "audio",
       "commons": "File:O Arise, All You Sons (instrumental).ogg",
@@ -227,7 +231,7 @@
     "code": "PGK",
     "symbol": "K",
     "subunit": "1 kina = 100 toea",
-    "notesFeature": "The kina and the toea are named after traditional valuables: the kina is a crescent-shaped pearl shell worn on the chest and traded as wealth in the Highlands, and the toea is a shell armband of the Motu people. Banknotes are made of polymer.",
+    "notesFeature": "The kina and the toea are named after traditional valuables: the kina is a crescent-shaped pearl shell worn on the chest and traded as wealth in the Highlands, and the toea is an armband of shell, named with a Motu word. Banknotes are made of polymer.",
     "media": []
   },
   "languages": [
@@ -264,7 +268,7 @@
       "icon": "🛢️"
     }
   ],
-  "economySummary": "Rich in gold, copper, oil and gas, but most people live in villages and grow their own food. Gas became the biggest export when PNG LNG, led by ExxonMobil, began shipping in 2014. Gold and copper mines, palm oil, coffee, cocoa and timber follow. The economy is held back by poor roads (the capital has no road to the Highlands), weak public services and high crime.",
+  "economySummary": "Rich in gold, copper, oil and gas, but most people live in villages and grow their own food. Gas became the biggest export when PNG LNG, led by ExxonMobil, began shipping in 2014. Gold and copper mines, palm oil, coffee, cocoa and timber follow. The economy is held back by rugged terrain, the high cost of building roads (the capital has no road to the Highlands) and crime. Violence is a grave problem: tribal fighting killed up to 150 people in Enga Province in 2023, nearly 60 per cent of women and girls aged 15 to 49 have suffered physical or sexual violence, and an estimated 50 to 150 people accused of witchcraft are killed each year. The 2024 census counted 10.2 million people; the UN put the population at 11.8 million in 2023.",
   "religion": [
     {
       "name": "Roman Catholic",
@@ -303,7 +307,7 @@
       "percent": 5.7
     },
     {
-      "name": "Traditional beliefs, Bahá’í and others",
+      "name": "Non-Christian",
       "percent": 1.4
     },
     {
@@ -321,13 +325,14 @@
     "highestPeak": {
       "name": "Mount Wilhelm",
       "native": {
-        "text": "Maunt Wilhelm",
+        "text": "Maun Wilhelm",
         "lang": "tpi",
-        "simpleEn": "MOWNT WIL-helm",
-        "simpleRu": "МА́УНТ ВИ́ЛЬХЕЛЬМ"
+        "simpleEn": "mah-oon wil-helm",
+        "simpleRu": "маун вильхельм",
+        "stressUnknown": true
       },
       "fact": "4,509 m",
-      "note": "Bismarck Range, Chimbu Province, wholly in Papua New Guinea; named by German explorers. The highest point of the island of New Guinea, Puncak Jaya (4,884 m), is in Indonesia.",
+      "note": "Bismarck Range, where the provinces of Chimbu, Jiwaka and Madang meet; named in 1888 by the German newspaper correspondent Hugo Zöller. The highest point of the island of New Guinea, Puncak Jaya (4,884 m), is in Indonesia.",
       "image": {
         "commons": "File:Mount Wilhelm.jpg",
         "file": "PNG/mount-wilhelm-91ef0e.webp",
@@ -349,7 +354,7 @@
         "simpleRu": "СЭ́-пик"
       },
       "fact": "1,126 km",
-      "note": "Rises in the Victor Emanuel and Star ranges and winds across swamp plains to the Bismarck Sea; almost wholly in Papua New Guinea, with its headwaters near the Indonesian border. The Fly River is about 1,050 km, partly shared with Indonesia.",
+      "note": "Rises in the Victor Emanuel Range, flows for a stretch through Indonesia and returns to reach the Bismarck Sea. The Fly River is about 1,060 km long.",
       "image": {
         "commons": "File:Sepik River IMG 2225.jpg",
         "file": "PNG/sepik-river-img-2225-4aa44e.webp",
@@ -373,7 +378,7 @@
         "audioBy": "Computer voice (Microsoft)"
       },
       "fact": "647 km²",
-      "note": "Southern lowlands, Western Province. The figure is the area at high water in the wet season; the lake is shallow and shrinks a great deal in the dry season.",
+      "note": "Western Province. The lake is at most about 10 m deep, and in the wet season it grows to about five times this area.",
       "image": {
         "commons": "File:Lake Murray PNG NASA.jpg",
         "file": "PNG/lake-murray-png-nasa-9e602d.webp",
@@ -385,7 +390,7 @@
         "source": "https://commons.wikimedia.org/wiki/File:Lake_Murray_PNG_NASA.jpg"
       }
     },
-    "climate": "Hot and humid at sea level all year, with a wet monsoon season from about December to March in most places. Rainfall differs a lot: Port Moresby is relatively dry (around 1,000 mm a year), while some coasts and mountains receive more than 6,000 mm. The Highlands are cool, with frost on the highest peaks."
+    "climate": "Hot and humid in the lowlands all year, at about 27 °C on average, with northwest monsoon winds from December to March. Rainfall differs a lot: Port Moresby gets less than 1,000 mm a year, while some highland areas get more than 8,000 mm. Night frosts are common above about 2,100 m, and snow can fall on the highest ground. Landslides are a danger in the mountains: on 24 May 2024 one in Enga Province killed 670 people according to the government, while other estimates run from 160 to more than 2,000."
   },
   "people": {
     "artists": [
@@ -394,14 +399,15 @@
         "native": {
           "text": "Mathias Kauage",
           "lang": "en",
-          "simpleEn": "muh-THY-us kow-AH-geh",
-          "simpleRu": "мата́йас кауа́ге",
+          "simpleEn": "muh-thy-us kow-ah-geh",
+          "simpleRu": "матайас кауаге",
           "audio": "PNG/audio/mathias-kauage-5ae691.m4a",
-          "audioBy": "Computer voice (Microsoft)"
+          "audioBy": "Computer voice (Microsoft)",
+          "stressUnknown": true
         },
         "years": "c. 1944–2003",
-        "knownFor": "Self-taught painter of bright, crowded scenes of village and city life",
-        "about": "Born in Chimbu Province, Kauage began to paint after seeing an exhibition by Timothy Akis in 1969. His paintings are bold, crowded and lively, and set traditional life beside the modern world. He is usually seen as the leading figure of contemporary painting in the country, was awarded an OBE and died in Port Moresby. Sources give his birth year as 1944 or 1950. His works are still in copyright, so none are shown here.",
+        "knownFor": "Painter and printmaker of independence, politics and town life",
+        "about": "Born in the Chimbu highlands, Kauage went to Port Moresby as a labourer in the late 1960s and began to make art after seeing an exhibition by Timothy Akis in 1969. His prints and paintings, with firm outlines and bright colours, show birds, aircraft and cars, and the independence, politics and town life of his country. The Australian Museum called him the best-known contemporary artist in Papua New Guinea by the time of his death. He was made an OBE in 1998 and died in Port Moresby. Sources give his birth year as 1944 or 1950. His works are still in copyright, so none are shown here.",
         "portrait": null,
         "works": [],
         "media": []
@@ -411,14 +417,15 @@
         "native": {
           "text": "Timothy Akis",
           "lang": "en",
-          "simpleEn": "TIM-uh-thee AH-kis",
-          "simpleRu": "ти́моти а́кис",
+          "simpleEn": "tim-uh-thee ah-kis",
+          "simpleRu": "тимоти акис",
           "audio": "PNG/audio/timothy-akis-2c60d5.m4a",
-          "audioBy": "Computer voice (Microsoft)"
+          "audioBy": "Computer voice (Microsoft)",
+          "stressUnknown": true
         },
         "years": "c. 1944–1984",
-        "knownFor": "Pioneer of modern Papua New Guinean art, famous for pen-and-ink drawings and batik",
-        "about": "Born in the Simbai Valley, Madang Province, Akis made drawings based on the legends and designs of his home region, and later batik. In 1969 he held the first exhibition by a Papua New Guinean artist, at the University of Papua New Guinea, which inspired younger painters such as Mathias Kauage. Sources disagree on his birth year (about 1940 or 1944); most give 1984 as the year of his death. His works are still in copyright, so none are shown here.",
+        "knownFor": "Artist known for pen-and-ink drawings and batik",
+        "about": "Born in the Simbai Valley, Madang Province, Akis made imaginative pen-and-ink drawings and batiks inspired by the wildlife of his country. His first exhibition, at the University of Papua New Guinea in 1969, inspired Mathias Kauage to make art. Sources give his birth year as 1940 or about 1944; he died in 1984. His works are still in copyright, so none are shown here.",
         "portrait": null,
         "works": [],
         "media": []
@@ -430,14 +437,15 @@
         "native": {
           "text": "Vincent Eri",
           "lang": "en",
-          "simpleEn": "VIN-sent EH-ree",
-          "simpleRu": "ви́нсент э́ри",
+          "simpleEn": "vin-sent eh-ree",
+          "simpleRu": "винсент эри",
           "audio": "PNG/audio/vincent-eri-a44215.m4a",
-          "audioBy": "Computer voice (Microsoft)"
+          "audioBy": "Computer voice (Microsoft)",
+          "stressUnknown": true
         },
         "years": "1936–1993",
-        "knownFor": "Author of The Crocodile, the first novel in English by a Papua New Guinean",
-        "about": "Born in Moveave, Gulf Province, Eri studied at the University of Papua New Guinea. His novel The Crocodile (1970) follows a young villager, Hoiri, between village life and colonial rule, and is usually called the first novel by a Papua New Guinean. He later entered politics, co-founded the People's Action Party in 1986, and was Governor-General from 1990 to 1991. Sources give his death year as 1992 or 1993.",
+        "knownFor": "Author of The Crocodile (1970), often called the first novel by a Papua New Guinean",
+        "about": "Born in Moveave, Gulf Province, Eri studied at the University of Papua New Guinea. His novel The Crocodile (1970) follows a young villager, Hoiri, between village life and colonial rule, and is often called the first novel by a Papua New Guinean. He later entered politics, co-founded the People's Action Party in 1986, and was Governor-General from 1990 to 1991. Sources give his death year as 1992 or 1993.",
         "portrait": null,
         "works": [
           {
@@ -452,13 +460,14 @@
         "native": {
           "text": "Nora Vagi Brash",
           "lang": "en",
-          "simpleEn": "NOR-uh VAH-ghee BRASH",
-          "simpleRu": "но́ра ва́ги бра́ш",
+          "simpleEn": "nor-uh vah-ghee brash",
+          "simpleRu": "нора ваги браш",
           "audio": "PNG/audio/nora-vagi-brash-6630e3.m4a",
-          "audioBy": "Computer voice (Microsoft)"
+          "audioBy": "Computer voice (Microsoft)",
+          "stressUnknown": true
         },
         "years": "1944–2024",
-        "knownFor": "Playwright and poet, a founder of Papua New Guinean theatre",
+        "knownFor": "Playwright and poet who wrote in English, Tok Pisin and Hiri Motu",
         "about": "Born in Dagoda, Central Province, Brash wrote plays in a mix of English, Tok Pisin and Hiri Motu about the clash of village custom and modern life, such as Which Way, Big Man? (staged 1976) and the historical drama Taurama (1985). She directed the National Theatre Company in the 1970s. She received the Independence Medal in 1985, an OBE in 2007 and a CMG in 2018, and died in Port Moresby aged 79.",
         "portrait": null,
         "works": [
@@ -478,10 +487,11 @@
         "native": {
           "text": "John Kasaipwalova",
           "lang": "en",
-          "simpleEn": "JON kah-sy-pwah-LOH-vah",
-          "simpleRu": "джо́н касайпвало́ва",
+          "simpleEn": "jon kah-sy-pwah-loh-vah",
+          "simpleRu": "джон касайпвалова",
           "audio": "PNG/audio/john-kasaipwalova-03580e.m4a",
-          "audioBy": "Computer voice (Microsoft)"
+          "audioBy": "Computer voice (Microsoft)",
+          "stressUnknown": true
         },
         "years": "1949–2023",
         "knownFor": "Trobriand poet, playwright and founder of the Kabisawali movement",
@@ -506,14 +516,15 @@
         "native": {
           "text": "George Telek",
           "lang": "en",
-          "simpleEn": "JORJ TEH-lek",
-          "simpleRu": "джо́рдж тэ́лек",
+          "simpleEn": "jorj teh-lek",
+          "simpleRu": "джордж тэлек",
           "audio": "PNG/audio/george-telek-805fb1.m4a",
-          "audioBy": "Computer voice (Microsoft)"
+          "audioBy": "Computer voice (Microsoft)",
+          "stressUnknown": true
         },
         "years": "born 1959",
-        "knownFor": "Tolai singer-songwriter who took the music of New Britain to the world",
-        "about": "Born near Kokopo in East New Britain, Telek is Tolai and sings in Tok Pisin and Kuanua. He began in the band Painim Wok and became known abroad through the 1990 album Tabaran, made with David Bridie of Not Drowning, Waving in Australia. His album Telek won an ARIA Award for Best World Music Album in 1997, and he was made an MBE in 2000 for services to PNG music. Some sources give 1969 as his birth year.",
+        "knownFor": "Tolai singer, one of the few from the country with an international following",
+        "about": "Born near Kokopo in East New Britain, Telek is Tolai and sings in Tok Pisin and Kuanua. He sang with the band Painim Wok, and with David Bridie of the Australian band Not Drowning, Waving he made the album Tabaran (1990). His album Telek won an ARIA Award for Best World Music Album in 1997, and he was made an MBE in 2000 for services to PNG music.",
         "portrait": {
           "commons": "File:Not Drowning Waving - Melbourne Recital Centre 2.jpg",
           "author": "Bracteantha",
@@ -544,10 +555,11 @@
         "native": {
           "text": "Michael Somare",
           "lang": "en",
-          "simpleEn": "MY-kul soh-MAH-reh",
-          "simpleRu": "ма́йкл сома́ре",
+          "simpleEn": "my-kul soh-mah-reh",
+          "simpleRu": "майкл сомаре",
           "audio": "PNG/audio/michael-somare-627054.m4a",
-          "audioBy": "Computer voice (Microsoft)"
+          "audioBy": "Computer voice (Microsoft)",
+          "stressUnknown": true
         },
         "years": "1936–2021",
         "knownFor": "Father of the nation and first Prime Minister",
@@ -571,14 +583,15 @@
         "native": {
           "text": "Josephine Abaijah",
           "lang": "en",
-          "simpleEn": "JOH-seh-feen ah-BY-jah",
-          "simpleRu": "джо́зефин аба́йджа",
+          "simpleEn": "joh-seh-feen ah-by-jah",
+          "simpleRu": "джозефин абайджа",
           "audio": "PNG/audio/josephine-abaijah-b8188b.m4a",
-          "audioBy": "Computer voice (Microsoft)"
+          "audioBy": "Computer voice (Microsoft)",
+          "stressUnknown": true
         },
-        "years": "born 1940",
+        "years": "born c. 1940",
         "knownFor": "First woman elected to the national legislature",
-        "about": "Born on Misima Island, Abaijah worked as a health educator and in 1972 became the first woman elected to the House of Assembly, for the Central seat. She founded the Papua Besena movement, which wanted a separate or more autonomous Papua, and was an MP again in 1977 and 1997. Her 1991 autobiography is A Thousand Coloured Dreams. She was a vice-captain of the Papua New Guinea netball side.",
+        "about": "Sources give her birth year as 1940, 1942 or 1944, and her birthplace as Misima Island or Wamira village. Abaijah worked as a health educator and in 1972 became the first woman elected to the House of Assembly, for the Central seat. She founded the Papua Besena movement, which wanted Papua to be a separate, independent country, and was an MP again in 1977 and 1997. Her 1991 autobiography is A Thousand Coloured Dreams. She was a vice-captain of the Papua New Guinea netball side.",
         "portrait": null,
         "works": [],
         "media": []
@@ -595,7 +608,7 @@
         },
         "years": "1914–1991",
         "knownFor": "First Governor-General of independent Papua New Guinea",
-        "about": "Born at Gedulalara in Milne Bay, Guise was elected to the House of Assembly in 1964 and became one of the leaders pressing for self-government. When the country became independent on 16 September 1975 he became the first Governor-General, a post he held until 1977, and was knighted. He died in Port Moresby. The sports stadium in Port Moresby carries his name.",
+        "about": "Born at Gedulalara in Milne Bay, Guise was elected to the House of Assembly in 1964, was its Speaker from 1968 to 1972 and spoke for a peaceful break from Australia. When the country became independent on 16 September 1975 he became the first Governor-General, a post he held until 1977, and was knighted. He died in Port Moresby. The sports stadium in Port Moresby carries his name.",
         "portrait": null,
         "works": [],
         "media": []
@@ -607,14 +620,15 @@
         "native": {
           "text": "Albert Toro",
           "lang": "en",
-          "simpleEn": "AL-bert TOR-oh",
-          "simpleRu": "а́лберт то́ро",
+          "simpleEn": "al-bert tor-oh",
+          "simpleRu": "алберт торо",
           "audio": "PNG/audio/albert-toro-fc6321.m4a",
-          "audioBy": "Computer voice (Microsoft)"
+          "audioBy": "Computer voice (Microsoft)",
+          "stressUnknown": true
         },
         "years": "1952–2019",
         "knownFor": "Actor, writer and director of Tukana, an early Papua New Guinean feature film",
-        "about": "Toro wrote, starred in and co-directed Tukana: Husat i Asua? ('Who is to blame?') with the Australian filmmaker Chris Owen. It is usually called the country's first fiction feature, dated between 1982 and 1984 by different sources. He later entered politics and was elected to the Bougainville House of Representatives in a 2018 by-election; he died on 11 December 2019, shortly after taking his seat.",
+        "about": "Toro wrote, starred in and helped to direct Tukana: Husat i Asua?, made with the Australian filmmaker Chris Owen. The Berkeley film archive in the United States calls it the first feature from Papua New Guinea; sources date it to 1982, 1983 or 1984. He later entered politics and was elected to the Bougainville House of Representatives in a 2018 by-election. He died on 11 December 2019.",
         "portrait": null,
         "works": [
           {
@@ -632,18 +646,21 @@
       "name": "Kokoda Track",
       "native": {
         "text": "Kokoda Trail",
-        "lang": "tpi",
-        "simpleEn": "koh-KOH-dah TRAYL",
-        "simpleRu": "коко́да трэ́йл"
+        "lang": "en",
+        "simpleEn": "koh-koh-dah trayl",
+        "simpleRu": "кокода трэйл",
+        "stressUnknown": true,
+        "audio": "PNG/audio/kokoda-trail-bf95cd.m4a",
+        "audioBy": "Computer voice (Microsoft)"
       },
       "type": "monument",
       "natural": false,
-      "lat": -9.1557,
-      "lon": 147.66,
+      "lat": -8.90723,
+      "lon": 147.73319,
       "location": "Owen Stanley Range, Central and Oro provinces",
-      "about": "A narrow jungle path of about 96 km across steep ridges and rivers of the Owen Stanley Range. In July to November 1942 small Australian and Papua New Guinean forces held back the Japanese advance on Port Moresby here, supported by local carriers whom soldiers called the Fuzzy Wuzzy Angels. Today trekkers walk it in about a week to ten days, between Owers' Corner and Kokoda, and many see it as a national pilgrimage.",
-      "built": "A footpath between the coast and the Owen Stanley Range, used long before 1942",
-      "builtBy": "Local Koiari and Orokaiva peoples",
+      "about": "A single-file footpath of 96 km through the rugged Owen Stanley Range, from Owers' Corner to the village of Kokoda, passing around Mount Bellamy at 2,490 m. From July to November 1942 Australian and Papuan troops fought the Japanese here and stopped their advance on Port Moresby. Papua New Guinean carriers, whom Australian soldiers called the Fuzzy Wuzzy Angels, brought supplies up and carried the wounded back. Walking it normally takes 4 to 12 days.",
+      "built": "First used by European miners in the 1890s",
+      "builtBy": null,
       "keyFact": "About 96 km long; the 1942 campaign lasted from July to November",
       "unesco": {
         "listed": false,
@@ -674,10 +691,10 @@
       },
       "type": "water",
       "natural": true,
-      "lat": -3.85,
-      "lon": 144.5,
+      "lat": -3.84167,
+      "lon": 144.54167,
       "location": "East Sepik and Sandaun provinces, northern New Guinea",
-      "about": "One of the largest unspoiled river systems in the Pacific, 1,126 km of brown water, lagoons and swamp flowing to the Bismarck Sea. Villages on its banks are famous for their carved crocodile spirits and for the tall haus tambaran, the 'spirit houses' where men's initiations and ceremonies are held. Travel is by dugout canoe or small boat, and the river is the heart of one of the richest art traditions in Oceania.",
+      "about": "The longest river on the island of New Guinea winds for 1,126 km to the Bismarck Sea, through swamps and some 1,500 lakes. It is often said to be possibly the largest unpolluted freshwater wetland in the Asia-Pacific region. The peoples of the Sepik are known for their painting and carving, much of it shown in the haus tambaran, tall ancestral houses where rituals and initiations are held.",
       "built": null,
       "builtBy": null,
       "keyFact": "1,126 km, flowing to the Bismarck Sea",
@@ -703,17 +720,18 @@
       "rank": 3,
       "name": "Mount Wilhelm",
       "native": {
-        "text": "Maunt Wilhelm",
+        "text": "Maun Wilhelm",
         "lang": "tpi",
-        "simpleEn": "MOWNT WIL-helm",
-        "simpleRu": "МА́УНТ ВИ́ЛЬХЕЛЬМ"
+        "simpleEn": "mah-oon wil-helm",
+        "simpleRu": "маун вильхельм",
+        "stressUnknown": true
       },
       "type": "mountain",
       "natural": true,
-      "lat": -5.78,
-      "lon": 145.03,
+      "lat": -5.8,
+      "lon": 145.0333,
       "location": "Bismarck Range, Chimbu Province",
-      "about": "The highest mountain in the country, 4,509 m, reached from the village of Keglsugl by a steep two-day climb past alpine lakes. At the top, on a clear morning, walkers can see both the north and south coasts of New Guinea. The mountain is covered in cloud forest below the tree line and has frost and sometimes a little snow on the highest ground.",
+      "about": "The highest mountain in the country, 4,509 m. The usual route starts from the village of Keglsugl and climbs through mountain rain forest and a grassy glacial valley to the twin lakes of Piunde and Aunde. Climbers mostly set out for the top at night, because clear weather is more likely at dawn. Although the mountain is close to the equator, there was snow on top during the first recorded climb in 1938.",
       "built": null,
       "builtBy": null,
       "keyFact": "4,509 m, the highest point of the country",
@@ -741,7 +759,7 @@
       "native": {
         "text": "Kuk",
         "lang": "tpi",
-        "simpleEn": "KUK",
+        "simpleEn": "KOOK",
         "simpleRu": "КУ́К"
       },
       "type": "ancient",
@@ -749,10 +767,10 @@
       "lat": -5.7825,
       "lon": 144.33,
       "location": "Wahgi Valley, near Mount Hagen",
-      "about": "A swamp in the Highlands where archaeologists have found drainage ditches and planting mounds. UNESCO says the site shows farming in a wetland beginning about 7,000 years ago, and possibly some 10,000, and that it is one of the few places where agriculture developed independently, with taro, bananas and sugarcane among the likely crops. It was listed in 2008. The land was a government tea and crop research station until the early 1990s and is now farmed by its traditional owners, the Kawelka, so there is little to see on the ground.",
-      "built": "about 7,000–10,000 years ago",
-      "builtBy": "Highland farmers",
-      "keyFact": "Listed by UNESCO in 2008 as one of the earliest places of independent agriculture",
+      "about": "A swamp in the Highlands where archaeologists have found drainage ditches and other traces of planting from about 9,000 years ago. Taro was grown here, and bananas and sugar cane from about 6,900 to 6,400 years ago. UNESCO listed it in 2008 as one of the places in the world where people developed agriculture independently. The land was bought in 1968 for a government tea research station, which worked until 1990. Its traditional owners, the Kawelka, live there again.",
+      "built": "from about 9,000 years ago",
+      "builtBy": "Early farmers of the Wahgi Valley",
+      "keyFact": "World Heritage Site since 2008, one of the places where farming arose independently",
       "unesco": {
         "listed": true,
         "year": 2008
@@ -783,11 +801,11 @@
       "natural": true,
       "lat": -4.239,
       "lon": 152.21,
-      "location": "Gazelle Peninsula, East New Britain",
-      "about": "Rabaul sits inside a flooded caldera ringed by active volcanoes. On 19 September 1994 Tavurvur and nearby Vulcan erupted together; ash buried much of the town, and the provincial capital moved to Kokopo. Tavurvur still steams and sometimes erupts, and visitors climb it and bathe in hot springs. Japan used the harbour as its main base in the south-west Pacific in World War II, and tunnels and wrecks remain.",
+      "location": "East New Britain, on the island of New Britain",
+      "about": "Rabaul lies on the edge of a flooded volcanic caldera. In 1937 the volcanoes Tavurvur and Vulcan erupted together and killed 507 people. On 19 September 1994 both erupted again: five people died, falling ash brought down 80 per cent of the buildings, and the provincial capital moved to Kokopo. Tavurvur last erupted in 2014. In World War II Rabaul was the main Japanese base in the South Pacific, and the army dug many kilometres of tunnels.",
       "built": null,
       "builtBy": null,
-      "keyFact": "The twin eruption on 19 September 1994 buried most of Rabaul",
+      "keyFact": "The eruption of 19 September 1994 destroyed most of Rabaul",
       "unesco": {
         "listed": false,
         "year": null
@@ -812,20 +830,21 @@
       "native": {
         "text": "Kimbe Bay",
         "lang": "en",
-        "simpleEn": "KIM-bee BAY",
-        "simpleRu": "ки́мби бэ́й",
+        "simpleEn": "kim-beh bay",
+        "simpleRu": "кимбе бэй",
         "audio": "PNG/audio/kimbe-bay-431424.m4a",
-        "audioBy": "Computer voice (Microsoft)"
+        "audioBy": "Computer voice (Microsoft)",
+        "stressUnknown": true
       },
       "type": "water",
       "natural": true,
-      "lat": -5.17,
+      "lat": -5.16667,
       "lon": 150.5,
       "location": "West New Britain Province",
-      "about": "A deep bay on the north coast of New Britain, in the Coral Triangle, with reefs, volcanic islands and sea mounts just offshore. Conservation groups say it holds more than 400 species of coral and hundreds of reef fish, and it draws divers and researchers. Palm oil plantations are the main land use around the bay.",
+      "about": "A large bay on the north coast of New Britain, in the Coral Triangle. National Geographic counts 536 types of coral and about 900 species of reef fish here. Volcanoes stand around it, and underwater mountains rise from water about 2 km deep. It is a popular place to dive, and there are large oil palm plantations around the town of Kimbe.",
       "built": null,
       "builtBy": null,
-      "keyFact": "Home to hundreds of coral and reef-fish species",
+      "keyFact": "536 types of coral and about 900 species of reef fish",
       "unesco": {
         "listed": false,
         "year": null
@@ -850,15 +869,16 @@
       "native": {
         "text": "Kutubu",
         "lang": "tpi",
-        "simpleEn": "koo-TOO-boo",
-        "simpleRu": "куту́бу"
+        "simpleEn": "koo-too-boo",
+        "simpleRu": "кутубу",
+        "stressUnknown": true
       },
       "type": "water",
       "natural": true,
       "lat": -6.4,
-      "lon": 143.33,
+      "lon": 143.33333,
       "location": "Southern Highlands Province, at 800 m",
-      "about": "A clear mountain lake of about 49 km², ringed by limestone hills and rain forest, home to several fish found nowhere else, such as the Kutubu rainbowfish. It is a protected wetland of international importance (Ramsar site, 1998). The people of the shores, the Foi, travel by dugout canoe, and the area is also the centre of the country's oil fields.",
+      "about": "A mountain lake of about 52 km², the second-largest in the country. Thirteen kinds of fish live nowhere else, among them the Lake Kutubu rainbowfish. It is a protected wetland of international importance (Ramsar site, 1998). The Foi language is spoken along its shores. The country's first commercial oil field, the Kutubu project, began production nearby in 1992 and brought new settlers, pollution and overfishing.",
       "built": null,
       "builtBy": null,
       "keyFact": "Ramsar wetland since 1998, with fish found nowhere else",
@@ -886,18 +906,19 @@
       "native": {
         "text": "Tufi",
         "lang": "tpi",
-        "simpleEn": "TOO-fee",
-        "simpleRu": "ту́фи"
+        "simpleEn": "too-fee",
+        "simpleRu": "туфи",
+        "stressUnknown": true
       },
       "type": "water",
       "natural": true,
-      "lat": -9.08,
-      "lon": 149.32,
+      "lat": -9.08333,
+      "lon": 149.31667,
       "location": "Cape Nelson, Oro Province",
-      "about": "Steep, forested inlets that cut deep into the Cape Nelson coast, often called fjords although they are river valleys drowned by the rising sea. The water is calm and clear, with coral gardens, and the villages of the Tufi area are known for tapa bark cloth. It is one of the best-known diving and sailing spots on the south-east coast.",
+      "about": "Inlets in the coast of Cape Nelson, called fjords by local people although they are drowned river valleys. They are over 90 m deep, with sides that rise more than 150 m out of the water, covered in moss and orchids. The area is known for tapa, a decorated cloth made of bark. Divers visit its reefs and the ships and aircraft sunk in World War II.",
       "built": null,
       "builtBy": null,
-      "keyFact": "Drowned valleys, called fjords, with calm coral waters",
+      "keyFact": "Drowned river valleys, called fjords, more than 90 m deep",
       "unesco": {
         "listed": false,
         "year": null
@@ -923,10 +944,11 @@
       "native": {
         "text": "mumu",
         "lang": "tpi",
-        "simpleEn": "MOO-moo",
-        "simpleRu": "МУ́-му"
+        "simpleEn": "moo-moo",
+        "simpleRu": "му-му",
+        "stressUnknown": true
       },
-      "about": "Pork, chicken or fish with sweet potato, taro, banana and greens, wrapped in leaves and steamed for hours in a pit of hot stones covered with earth. The country's best-known festive meal, served at weddings, funerals and big gatherings.",
+      "about": "Pork or chicken with sweet potato, taro, plantains and leafy greens, wrapped in banana leaves and cooked for a long time in an earth oven filled with hot stones. It is regarded as the national dish, and pork is the meat for celebrations.",
       "image": {
         "commons": "File:A traditional Papua New Guinean mumu.jpg",
         "file": "PNG/a-traditional-papua-new-guinean-mumu-e56a0e.webp",
@@ -944,10 +966,11 @@
       "native": {
         "text": "saksak",
         "lang": "tpi",
-        "simpleEn": "SAK-sak",
-        "simpleRu": "СА́К-сак"
+        "simpleEn": "sak-sak",
+        "simpleRu": "сак-сак",
+        "stressUnknown": true
       },
-      "about": "Starch pounded from the trunk of the sago palm and washed, then cooked as a pancake, baked in leaves or boiled into a jelly, and eaten with fish or greens. It is the staple food of the swampy lowlands, such as the Sepik and the Gulf.",
+      "about": "Starch taken from the soft core of the sago palm. In the Sepik region it is mixed with boiling water into a jelly-like dumpling called nangu; pressed on a hot pan, sometimes with grated coconut, it becomes a pancake. Sago is a staple food of many lowland communities.",
       "image": {
         "commons": "File:Sago pancake Papua New Guinea.jpg",
         "file": "PNG/sago-pancake-papua-new-guinea-6af2c5.webp",
@@ -965,34 +988,37 @@
       "native": {
         "text": "kaukau",
         "lang": "tpi",
-        "simpleEn": "KOW-kow",
-        "simpleRu": "КА́У-кау"
+        "simpleEn": "kow-kow",
+        "simpleRu": "кау-кау",
+        "stressUnknown": true
       },
-      "about": "The sweet potato, grown in the Highlands since about 300 years ago, is the main food of millions of people. It is baked in the embers, steamed in a mumu or boiled, and also feeds the village pigs.",
+      "about": "The sweet potato came to the country about 300 years ago and spread to the Highlands, where it became the main food. It goes into the mumu, and it can be fed to pigs without cooking, which helped families who grew it to become rich in pigs.",
       "image": null
     }
   ],
   "extras": {
-    "sport": "Rugby league is the national obsession; the national team, the Kumuls, reached the quarter-finals of the Rugby League World Cup in 2000, 2017 and 2021 (played in 2022). Cricket and football are also played, and Port Moresby hosted the Pacific Games (earlier the South Pacific Games) in 1969, 1991 and 2015.",
-    "contribution": "One of the world's centres of independent plant domestication (Kuk, UNESCO 2008), and the home of about 840 languages, roughly one in every eight of the world's languages. The Kokoda campaign of 1942 is a defining story in Australian and Papua New Guinean history. The birds of paradise, found in New Guinea, are among the best-known birds in the world."
+    "sport": "Rugby league is the national sport and the most popular one. The national team, the Kumuls, reached the quarter-finals of the Rugby League World Cup in 2000, 2017 and 2021 (played in 2022). Australian rules football, soccer, rugby union and cricket are also popular. Port Moresby hosted the Pacific Games (earlier the South Pacific Games) in 1969, 1991 and 2015.",
+    "contribution": "One of the places in the world where farming arose independently (Kuk, a World Heritage Site since 2008). It has about 840 languages, more than any other country and nearly 12 per cent of those in the world. Most birds of paradise live on New Guinea; the family is best known for the plumage of the males."
   },
   "recent": {
     "asOf": "December 2026",
     "items": [
-      "2 December: Parliament voted 81 to 25 not to ratify Bougainville's 2019 independence referendum, which needed three-quarters of its 118 members. Prime Minister James Marape offered a 15-year period of self-government before another vote; Bougainville's president Ishmael Toroama said the region would keep pursuing independence (Radio New Zealand, Lowy Institute, Kuwait Times).",
-      "17 December: ExxonMobil, TotalEnergies and partners took the final investment decision on the US$13.85 billion Papua LNG project, with first gas targeted for the end of 2031 (Upstream, World Oil).",
-      "October: the PNG Chiefs, the country's team in the National Rugby League from 2028, unveiled their logo and jersey in Port Moresby (NRL).",
-      "General elections are due in 2027; Marape has been Prime Minister since May 2019."
+      "October: the PNG Chiefs, the country's team in the National Rugby League from 2028, unveiled their logo and jersey in Port Moresby.",
+      "2 December: Parliament voted 81 to 25 against ratifying Bougainville's independence vote of 2019; ratifying it would have needed 89 of the 118 votes. Prime Minister James Marape offered 15 years of self-government before another vote.",
+      "16 December: Bougainville's leaders, in a forum chaired by its president Ishmael Toroama, rejected the 15-year offer and reaffirmed their own dates: self-government on 1 September 2027 and independence on 1 September 2030.",
+      "17 December: ExxonMobil, TotalEnergies and partners took the final investment decision on the Papua LNG project, estimated at about US$14 billion, with the start planned for the end of 2031.",
+      "22 December: The Bougainville government and Lloyds Panguna Metals Energy signed a term sheet on redeveloping the Panguna mine.",
+      "General elections are due in 2027, with voting planned from 26 June to 9 July; Marape has been Prime Minister since May 2019."
     ]
   },
   "sources": [
     "https://png.unfpa.org/sites/default/files/pub-pdf/2025-11/2024-National-Population-Census-Final-Figures%20%281%29.pdf (National Statistical Office, 2024 census final figures)",
-    "https://whc.unesco.org/en/list/887 (Kuk Early Agricultural Site)",
-    "https://www.cia.gov/the-world-factbook/about/archives/2023/countries/papua-new-guinea (archived: area, religion 2011, Sepik length)",
+    "https://press-files.anu.edu.au/downloads/press/n2540/html/ch01.xhtml (Golson and others, Ten Thousand Years of Cultivation at Kuk Swamp)",
+    "https://png-data.sprep.org/resource/10429/download/file (National Statistical Office, 2011 census, national report: religion)",
     "https://en.wikipedia.org/wiki/Lake_Murray_(Papua_New_Guinea)",
     "https://www.worldoil.com/news/2026/12/17/totalenergies-partners-take-fid-on-14-billion-papua-lng-project/",
     "https://www.lowyinstitute.org/the-interpreter/bougainville-independence-parliament-says-no-marape-says-not-yet",
     "https://www.nrl.com/news/2026/10/21/png-chiefs-launch-inaugural-logo-and-supporter-jersey--ahead-of-nrl-entry-in-2028/",
-    "https://www.citypopulation.de/en/papuanewguinea/cities/ (2011 census urban localities, National Statistical Office; 2024 town figures not yet published)"
+    "https://png-data.sprep.org/resource/10430/download/file (National Statistical Office, 2011 census final figures: urban council areas; 2024 town figures not yet published)"
   ]
 }

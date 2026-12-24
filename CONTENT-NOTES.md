@@ -25,6 +25,7 @@ Dated; check each item on or soon after its date, update the files, then delete 
 - **2027:** the law fixing the words of San Marino's anthem (SMR anthem note); whether the EU agreement of Andorra and San Marino enters into force (AND, SMR recent blocks); the war between Afghanistan and Pakistan (AFG recent block).
 - **February 2027:** India, Census 2027 population count (first results later); update IND population (now UN WPP 2024) and cities (now 2011 census).
 - **Ongoing:** Indonesia's capital: Jakarta until a presidential decree moves it to Nusantara (Constitutional Court, May 2026); update IDN capitals when one is issued.
+- **3 February 2027:** Fiji's election and constitutional referendum (FJI recent block, gov/FJI.json). **9 February 2027:** Samoa's former prime minister Tuilaʻepa in court (WSM recent block); results of Samoa's 2026 census.
 - **5–9 February 2027:** Myanmar's peace conference; also Aung San Suu Kyi's house arrest and what follows the World Court's ruling of 19 November 2026 (MMR recent block).
 - **Ongoing:** the Iran war in the Gulf: strikes, the truce, shipping through Hormuz, gas and oil exports (BHR, KWT, OMN, QAT recent blocks); the appeals of the 64 people sentenced to life in Bahrain; revoked citizenships in Kuwait.
 - **2027:** Timor-Leste's presidential election (gov/TLS.json); Yemen: confirm the prime minister in a dated news page (gov/YEM.json).
@@ -49,7 +50,6 @@ Dated; check each item on or soon after its date, update the files, then delete 
 - **Early 2027:** India's trade deal with the US: signed or not (IND recent block).
 - **Ongoing:** Egyptian troops in Saudi Arabia (EGY recent block); Finland's law on nuclear weapons and the object shot down on 23 December (FIN recent block).
 - **June 2027:** Australia's 2026 Census results (AUS population and cities).
-- **3 Feb 2027:** Fiji general election and constitutional referendum (gov/FJI.json: PM Rabuka); date announced 18 Dec 2026; the referendum date is disputed and depends on Parliament passing the amendment bill.
 - **2027:** first results of Kiribati's 2025 census and Samoa's 2026 census (KIR, WSM populations); Papua New Guinea's 2024 census town tables (PNG cities now use 2011 urban figures) and religion tables; FSM municipal figures from the 2023 census (FSM cities mix 2010 and 2023).
 - **2027:** Nauru: news reports say its country code will change from NRU to NRO (not confirmed by ISO), and the passport price offer ends 31 Dec 2026; Palau: Pacific leaders' summit in Yokohama, July 2027.
 - **2027:** results of Guinea-Bissau's June 2026 census (GNB cities use 2009) and Samoa's late-2026 census.
@@ -57,7 +57,7 @@ Dated; check each item on or soon after its date, update the files, then delete 
 - **March 2027:** Micronesia (FSM) congressional elections; **1 Feb 2027:** UNESCO state-of-conservation report for Nan Madol (FSM).
 - **Ongoing:** Sudan's war (SDN recent block: front lines, ceasefire talks after the UAE left the Quad on 2 Dec 2026; casualty and displacement figures as of mid-2026); Libya's rival governments and the "4+4" election process (LBY); Western Sahara after the UN mission ended on 31 Oct 2026 and the Polisario Front's mobilisation of 10 Nov (MAR, DZA recent blocks).
 - **2027 or later:** Morocco's possible appeal to the Swiss Federal Supreme Court over the Africa Cup of Nations title (MAR recent block).
-- **Ongoing:** Papua New Guinea, the opposition's no-confidence motion filed 1 Dec 2026 against PM Marape (no vote found by 20 Dec); national election due 2027.
+- **2027:** Papua New Guinea's national election (voting planned 26 June to 9 July); Bougainville's own dates, 1 September 2027 (self-government) and 1 September 2030 (independence). The no-confidence motion of 1 December 2026 noted here earlier was found on no page in three searches (24 Dec 2026).
 - **26 Jan 2027:** South Korea, Yoon Suk Yeol's insurrection appeal ruling (KOR recent block, gov file).
 - **By June 2027:** South Korea, the Constitutional Court's ruling on the impeached Chief Justice Jo Hee-de (180 days from 10 Dec 2026; KOR recent block).
 - **23 Dec 2026:** Alliance of Sahel States summit in Ouagadougou (Tiani expected to take the rotating chair from Traoré): BFA and NER recent blocks say "not yet held".
@@ -263,6 +263,13 @@ The owner asked (23 Dec 2026) for the remaining audits, the tracing of the 63 ea
 - **Timor-Leste:** the Manufahi revolt and forced labour, the dead of the Japanese occupation, the full range of deaths counted by the truth commission, the crisis of 2006 and the attack on the president in 2008 are now on the page. The toll of Santa Cruz is given with each source's own number.
 - **Yemen:** slavery (until 1962 and 1967), the forced conversion of Jewish orphans, the departure of the Jews, the southern civil war of 1986, the dead of 1962–70 and 1994, cholera, child soldiers, the protesters shot on 18 March 2011, and the collapse of the truce in July 2026 are now on the page. The summary names those who rule in Sanaa.
 - **Marib picture:** Commons files the first photo under another temple; its place (15.4032, 45.3428) matches the Barran Temple, so it stays.
+
+### Audit batch 23 (Papua New Guinea, Fiji, Samoa)
+- **Papua New Guinea, cities:** the statistics office's 2011 table of urban council areas: Lae 88,608 (148,934 was the whole district), Madang 35,971, Mount Hagen 32,830. Wewak (24,471) leaves the list. Tari's 39,279 in the same table is judged an error by Devpolicy. The 2024 census has no town figures yet.
+- **Fiji:** "Viti" is said "VEE-chee" (Wiktionary). The amendment bill passed on 17 December and parliament was dissolved on 20 December 2026.
+- **Samoa:** the umu is built above the ground (three sources; a US park page for American Samoa describes a pit).
+- **Hard facts added:** blackbirding (Papua New Guinea, Fiji), forced carriers and the war dead, tribal fighting, violence against women and the Enga landslide (Papua New Guinea), the measles of 1875, the emigration after 1987 and the media decree (Fiji), New Zealand's part in the influenza of 1918 (Samoa).
+- **Stress not known:** most Tok Pisin words have no published stress, so the marks are gone.
 
 ## Finland (Phase 2 sample)
 
@@ -3645,6 +3652,8 @@ Owner's rule: recent news (sport results, single events, anything from 2025 on) 
 
 ### Papua New Guinea (PNG)
 
+*Written before the audit of 24 Dec 2026. Where it differs from "Audit batch 23" or the source log, those are right.*
+
 - **Population:** 10,185,363 is the National Statistical Office's 2024 census final count (census night 16 June 2024, counting ran to October; includes Bougainville). Some researchers question the census's quality (reported by RNZ). No later official estimate was found.
 - **Area:** 462,840 km² is the total (land 452,860, water 9,980) from the CIA World Factbook archive and the UN; no national-statistics figure found.
 - **Cities, method (lead's instruction):** the NSO's 2024 final-figures booklet gives only region, province and district totals, no town table. Port Moresby is 756,754 (2024; National Capital District = the whole city). The other three are ranked by one method, the 2011 census urban-locality figures (NSO, via citypopulation.de): Lae 148,934, Wewak 37,825 (capital of East Sepik), Madang 35,971. Mount Hagen (29,765) is fifth and drops out. Re-check when the NSO publishes 2024 town figures. The earlier Wikipedia list (Madang 56,623, Mount Hagen 46,283, Lae District 203,056) mixed districts and older counts, so it was not used.
@@ -3694,6 +3703,8 @@ Owner's rule: recent news (sport results, single events, anything from 2025 on) 
 ### Fiji (FJI)
 
 #### Fiji (Phase 8)
+
+*Written before the audit of 24 Dec 2026. Where it differs from "Audit batch 23" or the source log, those are right.*
 
 - **Population:** 935,285 for 2026 is the Fiji Bureau of Statistics "Fiji Population Grid 2026" figure as reported by The Fiji Times (projected up 5.7% on 2017); I could not open the Bureau's own release. The 2017 census counted 884,887; Worldometers/UN gives other numbers.
 - **Area:** 18,274 km² (Wikipedia infobox and Wikidata). I could not open the Bureau's own table; Wikipedia's lead says about 18,300 km².
@@ -3757,6 +3768,8 @@ Owner's rule: recent news (sport results, single events, anything from 2025 on) 
 ### Samoa (WSM)
 
 #### Samoa (Phase 8)
+
+*Written before the audit of 24 Dec 2026. Where it differs from "Audit batch 23" or the source log, those are right.*
 
 - **Population:** 205,557 from the 2021 census (Samoa Bureau of Statistics, final results October 2022; Apia Urban Area 35,974, North West Upolu 75,307, Rest of Upolu 49,101, Savai'i 45,175). No newer census exists; the next is due about 2026.
 - **Area:** 2,830 km² is the Bureau's own rounded figure (1,100 sq miles; Statistical Abstract 2025). Other sources: 2,842 (Wikipedia, WorldAtlas), 2,831 and 2,821 (CIA archive), 2,780 (World Bank data). Savai'i about 1,700 km², Upolu about 1,100 km².
@@ -4951,6 +4964,21 @@ Tracing of countries that had an error check before the rule "no source, no clai
 - **Qatar:** area (11,586 km² kept); Al Khor (zone figure 91,585; a university paper has 61,877 for the town); the year of the film Smicha.
 - **Timor-Leste:** exports: coffee is shown first, because oil exports are now nil, although oil still earned more in the full year 2025. Longest river: Lacló, 80 km (statistics office); Wikipedia contradicts itself (Loes 123 or 80 km, Lacló 80 or 110). The "Palomita Law" bill was dropped, since the only page about it refused access.
 - **Yemen:** the prime minister is named by Wikipedia (24 December) and by a news page of 12 September; no page of December was found. Area (527,968 km², World Bank; Wikipedia 455,503); Sara Ishaq's birth (1984 or 1982); Saleh's birth (1942 or 1947); Socotra's 44,120 people come from a Wikipedia table for 2004. UNESCO's site refused access, so those facts rest on Wikipedia. The film "Karama Has No Walls": one page names two cameramen, another speaks of three.
+
+## Audit batch 23: Papua New Guinea, Fiji and Samoa (24 Dec 2026)
+
+Tracing of countries that had an error check before the rule "no source, no claim". All three now have a complete source log and are off the backlog list.
+
+| Country | Errors | No source (removed or reworded) | Outdated | Rule breaks | Doubtful |
+|---|---|---|---|---|---|
+| Papua New Guinea | 14 | 25 | 0 | 5 | 8 |
+| Fiji | 18 | 20 | 3 | 4 | 3 |
+| Samoa | 10 | 17 | 1 | 6 | 4 |
+
+### Doubts, where sources disagree
+- **Papua New Guinea:** Josephine Abaijah's birth (1940, 1942 or 1944) and birthplace; the birth years of Akis and Kauage, Eri's death, the date of the film Tukana (1982 to 1984); the dead of the Bougainville war (15,000–20,000 or 1,000–2,000); killings over witchcraft (50–150 or 200 a year); the population (10.2 million counted in 2024, 11.8 million by the UN).
+- **Fiji:** population 2026: 935,285 (the Bureau's population grid, via The Fiji Times) or 902,623 (the Bureau's own home page); both are in the recent block. The dead of the measles of 1875 (a fifth to a third); Nandan's birth (1939 or 1940); the second coup of 1987 (23 or 25 September, so only "September").
+- **Samoa:** the lava field (100, 90 or 50 km²); the longest river (Maliolio, 26 km; no page ranks them); ethnic groups (96% Samoan in 2011, or 92.6% and 7% Euronesian); Sima Urale's birth (1967 or 1969); Sia Figiel's case: no page reports a verdict, so the text gives only the charge, her plea and her death.
 
 ## City lists under the suburb rule (20 Dec 2026)
 
