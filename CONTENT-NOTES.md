@@ -16,6 +16,7 @@ Dated; check each item on or soon after its date, update the files, then delete 
 - **25 February 2027:** the verdict on Venâncio Mondlane (MOZ recent block). **2027:** Mozambique's census (all city figures); whether the Mozal smelter reopens (exports); Cabo Delgado.
 - **By July 2027:** UNESCO's decision on the Brandberg (NAM). **No date:** the genocide declaration with Germany, the Venus oil field, the Supreme Court on same-sex relations, the European ban on Namibian meat (NAM).
 - **2027:** Malawi: president Mutharika's health and absences, the inquiry into the plane crash of 2024, talks with the IMF, the Women's World Cup from 26 June (MWI). **2028:** Malawi's next census.
+- **13 January 2027:** the hearing of the radio host Lebohang Maketa; the verdict in the Mahao murder trial has no date (LSO recent block). **March 2027:** final results of Lesotho's 2026 census (population, towns). **Late 2027 or early 2028:** Lesotho's general election (gov/LSO.json). **31 December 2028:** the end of duty-free access to the USA (LSO).
 - **Early January 2027:** Tundu Lissu's bail hearing (TZA). **January 2027:** end of the Ebola outbreak confirmed? (KEN); Ingabire's trial, and the asylum agreement with five EU countries (RWA); Kizza Besigye's trial and health, Mugisha Muntu before the court martial (UGA).
 - **9 April 2027:** Abiy Ahmed becomes executive president and the office of prime minister ends (ETH gov file, text on languages, recent block). **3 May 2027:** Burundi's presidential election (gov/BDI.json). **10 August 2027:** Kenya's general election (gov/KEN.json).
 - **19 June – 17 July 2027:** Africa Cup of Nations in Kenya, Tanzania and Uganda. **By mid-2027:** Uganda's first oil and the pipeline to Tanga; UNESCO on Djibouti's Abourma rock art; the Indian Ocean Island Games in the Comoros.
@@ -5274,6 +5275,27 @@ The last two countries that had an error check before the rule "no source, no cl
 - **DR Congo:** Kinshasa has 10.9 million people (UN) or up to 18.5 million; the UN rates its own figures for Mbuji-Mayi and Beni as of low plausibility; area 2,344,858 or 2,345,409 km²; highest point 5,109 or 5,110 m; war dead 5.4 million (range 3 to 7.6), critics say about half; Mobutu's wealth $50 million to $5 billion; the Congo's rank by volume of water; Tshibumba's series 1973–74 or 1974–76; "Sorcière, la vie!" 2004 or 2006; the provinces of Salonga; the Okapi Reserve listed in 1996 or 1997; Lake Kivu 89 or 42 km long on the same page. The statistics office's site did not open.
 - **São Tomé and Príncipe:** Fort São Sebastião 1566 or 1575; the town founded in 1485 or 1493; Pico do Príncipe 948 or 947 m; 60 or more than 70 sugar mills destroyed in 1595; "Coração em África" 1982 or 1962; "Ilha de" or "Ilha do Nome Santo"; first cocoa plantation at Sundy 1822 or first grown tree 1824; the prime minister appointed on 12 or 14 January 2025. No river length and no largest lake was found, so both stay empty. The picture of Trindade dates from 1941–42.
 - **UNESCO's own pages** refused access, so World Heritage status comes from Wikipedia's lists and news reports.
+
+## Batch 35: Lesotho (25 Dec 2026)
+
+One new full page, written source first and then checked by a separate auditor. Every fact has a source with the page's own words. With it all nine countries of Southern Africa are done.
+
+| Country | Findings | Errors | No source | Outdated | Rule breaks | Doubtful |
+|---|---|---|---|---|---|---|
+| Lesotho | 18 | 5 | 0 | 1 | 8 | 4 |
+
+### Decisions made without the owner
+- **Largest lake:** Lake Letsie. The University of the Witwatersrand calls it Lesotho's only known natural lake; a dam enlarged it in 1968, so Wikipedia files it as a reservoir, and the FAO says that the country has no natural lakes. The note mentions the dam and the bigger Katse reservoir.
+- **Longest river:** the Senqu (Orange). No source gives its length inside Lesotho, so the page has the whole river (2,432 km; the FAO says 2,160).
+- **Cities:** 2016 census, urban centres; the report on the 2026 census has no figures for towns. Hlotse (41,986) is just behind Mafeteng (43,247).
+- **Next election:** "late 2027 or early 2028" (Sunday Express, and the constitution's time limits), not Wikipedia's "by October 2027".
+
+### Doubts, where sources disagree
+- **Official name in Sesotho:** "'Muso oa Lesotho" (Sesotho and German Wikipedia) or "Naha ea Lesotho" (English Wikipedia); no government page could be opened.
+- **Thabana Ntlenyana:** the published sound spelling stresses TLAY, the Sesotho rule would stress NYAH. The published one is used.
+- **The intervention of 1998:** the counts of the dead differ; the text says whose count it is. **Moorosi's death:** 20 or 28 November 1879; only the month is used.
+- **Same-sex acts:** left out, because Wikipedia (legal since 2012) and Amnesty contradict each other.
+- **Pictures:** Mafeteng shows mostly the plain, Thabana Ntlenyana is dark, Sani Pass has a person in front; nothing better was found for the first two.
 
 ## Batch 34: Malawi, Mozambique, Namibia and South Africa (25 Dec 2026)
 

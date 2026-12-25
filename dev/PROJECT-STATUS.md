@@ -13,16 +13,18 @@ A calm, mobile-first app for learning general knowledge, starting with one categ
 
 ## START HERE: where the work stopped (25 December 2026)
 
-**Resumed on 24 December 2026 (the owner said "go on").** The standing order below applies: work continuously, without asking for approval between batches, and update this file after each batch. If you are a new chat and the owner asks you to go on, continue from here.
+**All three steps of the standing order are finished; Southern Africa is complete (batch 35, Lesotho).** The old chat stopped here on purpose, as the owner asked, so that a new session can begin.
 
-**The owner's newest order (25 December 2026) comes first: the fact rules, in four parts.** The full rules are in `CLAUDE.md` ("The fact rules").
+**NEXT: job A, in a new session** (approved by the owner; see "Part 4" below and "Job A, prepared but not begun"). Work batch after batch without waiting for approval, publish each batch, update this file and the token table after each one. When it is done, tell the owner how many tokens it really used and **ask again about job B**, which is not approved. The Americas (35 countries) have not been ordered.
+
+**The owner's order of 25 December 2026: the fact rules, in four parts.** The full rules are in `CLAUDE.md` ("The fact rules").
 
 | Part | What | State |
 |---|---|---|
 | 1 | Eight fact rules in `CLAUDE.md` and all helper instructions | Done |
 | 2 | A script that opens every link and looks for the supporting words (`npm run data:verify -- ISO3`); the validator reports every fact without a complete source | Done |
 | 3 | The link button in the app that shows the sources (`src/sources/`, data made by `scripts/build-sources.ts` at every build) | Done |
-| 4 | Count the facts of the existing countries whose source is missing, incomplete or not acceptable (`node dev/lead-tools/part4.mjs`) and tell the owner the numbers and the likely cost | Done; **job A approved, to start after Southern Africa; job B not approved** (see "Part 4" below) |
+| 4 | Count the facts of the existing countries whose source is missing, incomplete or not acceptable (`node dev/lead-tools/part4.mjs`) and tell the owner the numbers and the likely cost | Done; **job A approved and next; job B not approved** (see "Part 4" below) |
 
 **Turning the old source logs into the new format:** each old log only had links and our own summary. `python3 -I scripts/source_pages.py 3000` downloads the pages into `dev/page-cache/` (git-ignored, politely slow, run it again to continue); `python3 dev/lead-tools/ready.py 1` lists the countries whose pages are all there and whose log is still old; `npm run data:verify -- --fill ISO3` then finds the page's own words and writes the new log. The old logs are kept in `dev/lead-tools/old-logs/`. What is left goes to `dev/source-check/ISO3.md`. After that `node dev/lead-tools/gaps.mjs --write` stores how many facts each file still lacks (`dev/sources/_gaps.json`): the validator prints those as known gaps and everything new as an error. The numbers may only go down.
 
@@ -46,7 +48,7 @@ A random test: in about 5 of 6 open facts whose page is accepted, the page does 
 
 **The owner's answer (25 December 2026), word for word:** "Yes to job A once Southern Africa is finished: find a new accepted source for each fact, or remove the fact. Work in batches and don't wait for my approval in between. When it's done, tell me how many tokens it really used, then ask me again about job B."
 
-- **Job A** (the last three groups, about 1,180 facts): a new accepted source for each fact, or the fact is removed. Starts after Southern Africa. Estimate given: 1 to 1.5 million tokens. **Add up the tokens every helper reports** (`subagent_tokens` in its closing notice) in the table below.
+- **Job A** (the last three groups, about 1,180 facts): a new accepted source for each fact, or the fact is removed. Starts now, in a new session. Estimate given: 1 to 1.5 million tokens. **Add up the tokens every helper reports** (`subagent_tokens` in its closing notice) in the table below.
 - **Job B** (the first two groups, about 6,700 facts: pick the supporting words on accepted pages; estimate 1.5 to 2 million): **not approved.** Ask again when job A is done and its real cost is known.
 
 | Job A batch | Countries | Facts | Tokens |
@@ -55,23 +57,9 @@ A random test: in about 5 of 6 open facts whose page is accepted, the page does 
 
 **East Africa (step 3) is complete:** batch 31 (Kenya, Tanzania, Uganda, Rwanda, Ethiopia, Burundi, Comoros, Djibouti) and batch 32 (Somalia, Eritrea, Seychelles, Mauritius, South Sudan, Madagascar).
 
-**RESUMED on 25 December 2026 in the evening (the owner said "go on")**, after a pause and a computer restart. The helpers below were resumed. If the chat stops again, continue from this table.
+**Southern Africa (9) is complete:** batch 33 (Botswana, Eswatini, Zambia, Zimbabwe), batch 34 (Malawi, Mozambique, Namibia, South Africa) and batch 35 (Lesotho).
 
-**STOP POINT (owner, 25 December 2026):** after the owner says to go on, finish and publish Southern Africa (all nine), then **stop. Do not begin job A in that chat.** Tell the owner it is time to clear and start a new session, and give the sentence to paste into it. Job A begins in the new session.
-
-**Southern Africa, where each country stands** (what is not published is not committed; the files are in the working folder):
-
-| Country | State | Helper to resume (same chat only, with SendMessage) |
-|---|---|---|
-| Zambia | **published** (batch 33) | – |
-| Botswana | **published** (batch 33) | – |
-| Zimbabwe | **published** (batch 33) | – |
-| Eswatini | **published** (batch 33) | – |
-| Malawi | **published** (batch 34) | – |
-| Mozambique | **published** (batch 34) | – |
-| South Africa | **published** (batch 34) | – |
-| Namibia | **published** (batch 34) | – |
-| Lesotho | written, audit running | auditor `a0024e0ce5f380c03` |
+**Working notes:**
 
 - In a new chat the helpers cannot be resumed: start new ones, and have them use what is there (country file, `dev/sources/ISO3.json`, `dev/batch-notes/ISO3.md`, and the working files copied to `dev/lead-tools/scratch33/`, git-ignored). An audit without `dev/audit/ISO3.json` starts again.
 - **After a computer restart** the scratchpad folder in `/tmp` is empty (it is kept in memory). Copy the working files back first: `rsync -a dev/lead-tools/scratch33/ <scratchpad>/`; helpers being resumed must be told if the scratchpad path has changed.
@@ -80,7 +68,7 @@ A random test: in about 5 of 6 open facts whose page is accepted, the page does 
 
 **Job A, prepared but not begun** (no country changed): `node dev/lead-tools/joba.mjs` writes the list of facts per country to `dev/lead-tools/joba/` (1,230 facts in 110 countries). 442 of them are Arabic stresses citing elon.io; Wikipedia's "Arabic phonology" gives the rule (after Halpern 2009) and can replace it. `python3 dev/lead-tools/arabic-stress.py` recomputes the stresses: 113 of 219 names agree, the other 106 have notes the script can't read and must be looked through by hand first (`dev/lead-tools/arabic-stress.txt`).
 
-**Last published:** batch 34 (Malawi, Mozambique, Namibia, South Africa: 60 audit findings, 21 of them errors). 161 of 197 countries have a full page.
+**Last published:** batch 35 (Lesotho: 18 audit findings, 5 of them errors). 162 of 197 countries have a full page.
 
 ### The three steps of the standing order
 
@@ -88,11 +76,11 @@ A random test: in about 5 of 6 open facts whose page is accepted, the page does 
 |---|---|---|
 | 1 | Finish the remaining audit batches | **Finished** (batch 19 was the last) |
 | 2 | Trace the 63 earlier-audited countries | **Finished** (Finland, batches 20 to 30) |
-| 3 | Write East Africa (14), then Southern Africa (9) | East Africa published (14 of 14); Southern Africa: 8 of 9 published, Lesotho being audited |
+| 3 | Write East Africa (14), then Southern Africa (9) | **Finished** (batches 31 to 35) |
 
-When all three are done: one summary of everything to the owner.
+The closing summary was given to the owner on 25 December 2026.
 
-All 197 countries: **161** have a full page with every fact traced, **36** have only the short page.
+All 197 countries: **162** have a full page with every fact traced, **35** have only the short page.
 
 ### If the work was cut off in the middle of a batch
 
@@ -102,7 +90,7 @@ A new chat can't wake the old helpers up: **start a fresh helper for each countr
 
 - `living-check.py`: Doff (TCD) is a false match; Momodou Ceesay (GMB), Mdou Moctar (NER) and Sorious Samura (SLE) are settled in `CONTENT-NOTES.md`.
 
-### Traced and finished (161)
+### Traced and finished (162)
 
 - **Northern Europe (10):** Denmark (DNK), Estonia (EST), Finland (FIN), Iceland (ISL), Ireland (IRL), Latvia (LVA), Lithuania (LTU), Norway (NOR), Sweden (SWE), United Kingdom (GBR)
 - **Western Europe (9):** Austria (AUT), Belgium (BEL), France (FRA), Germany (DEU), Liechtenstein (LIE), Luxembourg (LUX), Monaco (MCO), Netherlands (NLD), Switzerland (CHE)
@@ -119,16 +107,15 @@ A new chat can't wake the old helpers up: **start a fresh helper for each countr
 - **West Africa (16):** Benin (BEN), Burkina Faso (BFA), Cape Verde (CPV), Ghana (GHA), Guinea (GIN), Guinea-Bissau (GNB), Ivory Coast (CIV), Liberia (LBR), Mali (MLI), Mauritania (MRT), Niger (NER), Nigeria (NGA), Senegal (SEN), Sierra Leone (SLE), The Gambia (GMB), Togo (TGO)
 - **Central Africa (9):** Angola (AGO), Cameroon (CMR), Central African Republic (CAF), Chad (TCD), Democratic Republic of the Congo (COD), Equatorial Guinea (GNQ), Gabon (GAB), Republic of the Congo (COG), São Tomé and Príncipe (STP)
 - **East Africa (14):** Burundi (BDI), Comoros (COM), Djibouti (DJI), Eritrea (ERI), Ethiopia (ETH), Kenya (KEN), Madagascar (MDG), Mauritius (MUS), Rwanda (RWA), Seychelles (SYC), Somalia (SOM), South Sudan (SSD), Tanzania (TZA), Uganda (UGA)
-- **Southern Africa (8 of 9):** Botswana (BWA), Eswatini (SWZ), Malawi (MWI), Mozambique (MOZ), Namibia (NAM), South Africa (ZAF), Zambia (ZMB), Zimbabwe (ZWE)
-
-### Not written yet (44)
-
 - **Southern Africa (9):** Botswana (BWA), Eswatini (SWZ), Lesotho (LSO), Malawi (MWI), Mozambique (MOZ), Namibia (NAM), South Africa (ZAF), Zambia (ZMB), Zimbabwe (ZWE)
+
+### Not written yet (35)
+
 - **North America (3):** Canada (CAN), Mexico (MEX), United States (USA)
 - **Central America & Caribbean (20):** Antigua and Barbuda (ATG), Bahamas (BHS), Barbados (BRB), Belize (BLZ), Costa Rica (CRI), Cuba (CUB), Dominica (DMA), Dominican Republic (DOM), El Salvador (SLV), Grenada (GRD), Guatemala (GTM), Haiti (HTI), Honduras (HND), Jamaica (JAM), Nicaragua (NIC), Panama (PAN), Saint Kitts and Nevis (KNA), Saint Lucia (LCA), Saint Vincent and the Grenadines (VCT), Trinidad and Tobago (TTO)
 - **South America (12):** Argentina (ARG), Bolivia (BOL), Brazil (BRA), Chile (CHL), Colombia (COL), Ecuador (ECU), Guyana (GUY), Paraguay (PRY), Peru (PER), Suriname (SUR), Uruguay (URY), Venezuela (VEN)
 
-Southern Africa is being written. The Americas are not part of the standing order.
+The Americas are not part of the standing order: wait until the owner asks for them.
 
 ## How the lead works through a batch
 
@@ -200,7 +187,7 @@ Stop and ask only if something could cause real damage (deleting data, breaking 
 | 5 | Read screens: list by region / A–Z, random, search, favourites, swipe | Done |
 | 6 | World Map tab: zoomable map, names and capitals toggles | Done |
 | 7 | Quiz Yourself: flip cards, 15 question types, Mixed mode, Flag Gallery, scope picker | Done |
-| 8 | Content, country by country, in batches by region | **In progress: 161 of 197 full pages, all of them traced to sources** |
+| 8 | Content, country by country, in batches by region | **In progress: 162 of 197 full pages, all of them traced to sources** |
 | 9 | Polish: performance, offline test, design pass, "Coming soon" tile | Not started |
 
 Countries without a full page yet still have a **short page**: flag, names, official name, map, capital(s), region, government and territories.

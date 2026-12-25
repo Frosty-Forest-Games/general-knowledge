@@ -5784,12 +5784,20 @@
    {
     "en": "Maseru",
     "ru": "Масеру",
-    "lat": -29.31,
-    "lon": 27.48
+    "lat": -29.315,
+    "lon": 27.48694
    }
   ],
   "status": "un",
-  "hasData": false
+  "hasData": true,
+  "quiz": {
+   "coat": 1,
+   "cities": 4,
+   "portraits": 4,
+   "paintings": 0,
+   "wonders": 7,
+   "pins": 7
+  }
  },
  {
   "iso3": "MWI",

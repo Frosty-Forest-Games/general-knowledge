@@ -1,7 +1,7 @@
 {
   "iso3": "LSO",
   "system": "Constitutional monarchy with a parliamentary democracy",
-  "summary": "The King is a ceremonial head of state. The Prime Minister, who leads the party or coalition with a majority in the National Assembly, holds real power. Governments are usually coalitions.",
+  "summary": "The King is head of state, but his duties are mostly ceremonial. The Prime Minister, who leads the party or coalition with a majority in the National Assembly, governs. The next general election is expected in late 2027 or early 2028.",
   "leaders": [
     {
       "role": "King",
@@ -9,12 +9,12 @@
       "ru": "Летсие III",
       "native": {
         "text": "Letsie III",
-        "simpleEn": "LEH-tsee-eh",
-        "simpleRu": "ле́-тсие"
+        "simpleEn": "leh-TSEE-eh",
+        "simpleRu": "леци́е"
       },
       "since": "February 1996",
       "headOf": "state",
-      "power": "Ceremonial head of state with no say in government. Appoints the Prime Minister the Assembly supports.",
+      "power": "Appoints as Prime Minister the leader who has a majority in the National Assembly, and dissolves Parliament only on the Prime Minister's advice. First reigned from 1990 to 1995, while his father Moshoeshoe II was off the throne.",
       "portrait": {
         "commons": "File:Letsie III.jpg",
         "thumb": "LSO/letsie-iii-80f27c-leader.webp",
@@ -34,12 +34,12 @@
       "native": {
         "text": "Sam Matekane",
         "simpleEn": "sam mah-teh-KAH-neh",
-        "simpleRu": "сэм ма-те-ка́-не"
+        "simpleRu": "сэм матека́не"
       },
       "since": "October 2022",
       "headOf": "government",
       "main": true,
-      "power": "Head of government. A businessman who founded the Revolution for Prosperity party and leads a coalition.",
+      "power": "Head of government with executive power. A businessman who made his fortune in diamond mining, he founded the party Revolution for Prosperity in March 2022 and governs in a coalition.",
       "portrait": {
         "commons": "File:Sam Matekane candidate (cropped).jpg",
         "thumb": "LSO/sam-matekane-candidate-cropped-451fcf-leader.webp",
@@ -54,7 +54,12 @@
   ],
   "checked": "December 2026",
   "sources": [
-    "https://www.gov.ls/category/speeches/",
-    "https://www.cia.gov/resources/world-leaders/foreign-governments/lesotho/"
+    "https://constituteproject.org/constitution/Lesotho_2025",
+    "https://en.wikipedia.org/wiki/Letsie_III",
+    "https://en.wikipedia.org/wiki/Politics_of_Lesotho",
+    "https://en.wikipedia.org/wiki/Sam_Matekane",
+    "https://en.wikipedia.org/wiki/Cabinet_of_Sam_Matekane",
+    "https://press.un.org/en/2026/sgt3485.doc.htm",
+    "https://en.wikipedia.org/wiki/Next_Lesotho_general_election"
   ]
 }
