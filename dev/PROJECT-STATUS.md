@@ -55,7 +55,27 @@ A random test: in about 5 of 6 open facts whose page is accepted, the page does 
 
 **East Africa (step 3) is complete:** batch 31 (Kenya, Tanzania, Uganda, Rwanda, Ethiopia, Burundi, Comoros, Djibouti) and batch 32 (Somalia, Eritrea, Seychelles, Mauritius, South Sudan, Madagascar).
 
-**Southern Africa is being written:** Botswana, Malawi, Mozambique, Namibia, South Africa, Zambia, Zimbabwe (started 25 December); Eswatini and Lesotho follow. Writer: `dev/lead-tools/writer.txt`; auditor: `dev/lead-tools/newaudit.txt`. Unfinished country files, logs, pictures and `dev/batch-notes/` are not committed. While countries are being written, name them to `gaps.mjs --write ISO …` so that their old gap numbers stay.
+**PAUSED on 25 December 2026 at the owner's word ("pause").** All helpers were stopped. When the owner says "go on", continue here; the standing order and job A stay in force.
+
+**Southern Africa, where each country stands** (nothing of it is committed; the files are in the working folder):
+
+| Country | State | Helper to resume (same chat only, with SendMessage) |
+|---|---|---|
+| Zambia | written, audit stopped half-way | auditor `a42ff6cd3ce7e1029` |
+| Botswana | written, audit stopped half-way | auditor `aa8941c60cda4c03f` |
+| Zimbabwe | written, audit stopped half-way | auditor `aa0fb17116296eeff` |
+| Eswatini | written, audit stopped half-way (never run the writer's build script in the scratch folder `swz`) | auditor `a1e33bbdd6a89e002` |
+| Malawi | written, audit just begun | auditor `abceb1cb591db3c4c` |
+| Mozambique | written, audit just begun | auditor `a29a31b801c9352f0` |
+| South Africa | half-written | writer `aacb80c3ab22c6af0` |
+| Namibia | half-written | writer `ad39e8ee76a517fc7` |
+| Lesotho | half-written | writer `abb7c15c4749de4f3` |
+
+- In a new chat the helpers cannot be resumed: start new ones, and have them use what is there (country file, `dev/sources/ISO3.json`, `dev/batch-notes/ISO3.md`, and the working files copied to `dev/lead-tools/scratch33/`, git-ignored). An audit without `dev/audit/ISO3.json` starts again.
+- Writer: `dev/lead-tools/writer.txt`; auditor: `dev/lead-tools/newaudit.txt`. While countries are being written, name them to `gaps.mjs --write ISO …` so that their old gap numbers stay.
+- Publish in batches of 4 to 6 as soon as ready; unfinished country files, logs, pictures and `dev/batch-notes/` are not committed.
+
+**Job A, prepared but not begun** (no country changed): `node dev/lead-tools/joba.mjs` writes the list of facts per country to `dev/lead-tools/joba/` (1,230 facts in 110 countries). 442 of them are Arabic stresses citing elon.io; Wikipedia's "Arabic phonology" gives the rule (after Halpern 2009) and can replace it. `python3 dev/lead-tools/arabic-stress.py` recomputes the stresses: 113 of 219 names agree, the other 106 have notes the script can't read and must be looked through by hand first (`dev/lead-tools/arabic-stress.txt`).
 
 **Last published:** batch 32 (six new countries: 106 audit findings, 58 of them errors), new drawings of the flags of South Sudan and Honduras, the check for AI-written pages, and the sources of the older countries converted so far.
 
@@ -65,7 +85,7 @@ A random test: in about 5 of 6 open facts whose page is accepted, the page does 
 |---|---|---|
 | 1 | Finish the remaining audit batches | **Finished** (batch 19 was the last) |
 | 2 | Trace the 63 earlier-audited countries | **Finished** (Finland, batches 20 to 30) |
-| 3 | Write East Africa (14), then Southern Africa (9) | East Africa published (14 of 14); Southern Africa being written |
+| 3 | Write East Africa (14), then Southern Africa (9) | East Africa published (14 of 14); Southern Africa: 6 written and being audited, 3 half-written, paused |
 
 When all three are done: one summary of everything to the owner.
 
