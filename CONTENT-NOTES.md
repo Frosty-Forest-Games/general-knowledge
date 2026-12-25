@@ -6,6 +6,9 @@ Things worth a second look, collected after each batch (spec section 10).
 
 Dated; check each item on or soon after its date, update the files, then delete the line.
 
+- **Any day:** Daniel Ortega's health (gov/NIC.json, NIC recent block). **18 January 2027:** second vote on Nicaragua's reform (ban on opposition parties, seven-year terms).
+- **Mid-January 2027:** Guatemala's state of emergency ends or is prolonged (GTM recent block); yearly murder counts of Costa Rica, Honduras and Belize. **22–26 February 2027:** World Court hearings Guatemala/Belize; **from 1 March:** Belize v. Honduras (BLZ, GTM, HND).
+- **28 February 2027:** El Salvador's election (gov/SLV.json, SLV recent block and timeline); verdicts in the mass trials of MS-13 and Barrio 18. **2027:** Guatemala's general election (gov/GTM.json); results of the Honduran census begun in 2026 and of Nicaragua's census of 2024 (cities).
 - **Early January 2027:** US tariffs on Canadian cars and the trade deal "almost there" (CAN recent block); the new US Congress (gov/USA.json). **No date:** the war with Iran and the naval blockade (USA). **Early 2027:** Canada's 2026 census results (population, cities).
 - **6 June 2027:** Mexico's elections to Congress, and perhaps judges (gov/MEX.json). **July 2027:** the yearly review of the North American trade agreement (MEX, CAN, USA). **No date:** new town figures from INEGI's 2025 survey could change the order of Mexico's cities.
 - **June 2027:** the trial of Nicolás Maduro in New York (USA). **September 2027:** the US poverty report. **July 2028:** Olympic Games in Los Angeles.
@@ -5330,6 +5333,36 @@ Every fact that rested only on a site that isn't accepted (blogs, sales sites, a
 - **Congo, religion:** the shares are from 2007; a survey of 2025 (ages 15 to 49) has 87.2% Christian and 2.7% Muslim.
 - **Angola, Serra da Leba road:** dated to the 1960s by Portuguese Wikipedia; the 1970s have no accepted source.
 - **Portugal, exports:** the five items come from different official tables, so the list is not a full ranking.
+
+## Batch 37: Belize, Costa Rica, El Salvador, Guatemala, Honduras and Nicaragua (26 Dec 2026)
+
+Six new full pages, written source first and then checked by a separate auditor. Every fact has a source with the page's own words.
+
+| Country | Findings | Errors | No source | Outdated | Rule breaks | Doubtful |
+|---|---|---|---|---|---|---|
+| Belize | 11 | 7 | 0 | 1 | 0 | 3 |
+| Costa Rica | 15 | 6 | 0 | 3 | 4 | 2 |
+| El Salvador | 18 | 4 | 0 | 6 | 4 | 4 |
+| Guatemala | 17 | 7 | 0 | 2 | 5 | 3 |
+| Honduras | 17 | 4 | 0 | 2 | 6 | 5 |
+| Nicaragua | 12 | 4 | 0 | 2 | 3 | 3 |
+
+### Decisions made without the owner
+- **Belize and Guatemala:** both pages tell the claim to about 53% of Belize, each side attributed.
+- **Costa Rica, largest lake:** Lake Cote (1.98 km²), the largest natural one; Lake Arenal is a reservoir and is in the note. **Cities:** the statistics office's 2022 estimate for the city itself; Alajuela, Heredia and Cartago are provincial capitals but smaller by that method. San José's figure is the canton.
+- **Costa Rica, portraits** of Carlos Luis Fallas and Yolanda Oreamuno left out: their "public domain" marks are not proven.
+- **El Salvador, census figures** come from Spanish Wikipedia's page for each city, because the census site refuses programs. **Colón** counts as a town of its own: the census method lists "Lourdes - Colón" apart from the San Salvador area. Santa Tecla, a department capital, is smaller.
+- **Guatemala, cities:** the 2002 census (urban population), because the one of 2018 gives no totals for towns. **Lake Izabal** 589.6 km² and **Tajumulco** 4,220 m by the state institute INSIVUMEH; Wikipedia's 672 km² and 4,203 m are in the notes. Escuintla's picture shows the volcano above the town.
+- **Honduras, cities:** Choloma (163,818) is part of San Pedro Sula's built-up area (UN city list, Demographia) and is skipped; the text says so. **Flag:** navy blue; turquoise was flown officially from 2022 to January 2026.
+- **Nicaragua, cities:** the statistics office's estimate for 2024, one table for all; Tipitapa and Ciudad Sandino are joined to Managua. **Not on the page:** the accusation of sexual abuse made against Daniel Ortega by his stepdaughter in 1998 (he denies it; time-barred in 2001), because the format has no text about him as a person.
+
+### Doubts, where sources disagree
+- **Belize:** dead of the 1931 hurricane (2,500 or over 1,000); population 417,634 (statistics office) or 422,924 (World Bank); the shares of religions add up to 100.9%.
+- **Costa Rica:** the dead of 1948 (about 2,000, or almost 2,000 dead and wounded); murders in 2023 (904 to 907); Chirripó 3,819 to 3,823 m; the attacks by Figueres's group (dates differ).
+- **El Salvador:** religion rests on a survey of about 1,000 people; the dead of 1932 (10,000 to 40,000; killed by the rebels 50 to 2,000), of Romero's funeral (27 to 40 by the UN commission; 44 elsewhere), of El Mozote (over 500 identified, others over 811); deaths in custody since 2022 (458 to 595). The number of Nawat speakers (1,135) is from Wikipedia.
+- **Guatemala:** the dead of the Volcán de Fuego in 2018 (at least 190, a local group says up to 2,900).
+- **Honduras:** the dead of 1969 (99, 400 or 1,500) and of Hurricane Mitch (5,677 or about 7,000); the disappeared (179; Amnesty's 184 is the same list before five repeats were taken out); Cerro Las Minas 2,870 or 2,849 m; the length of the Coco's border stretch is unknown.
+- **Nicaragua:** Mogotón 2,107 or 2,085 m; the Coco 680 to 841 km; Lake Nicaragua 8,138 or 8,264 km²; the dead of 1972 (4,000 to 20,000), of the Contra war (30,000 to 43,000) and of 2018 (198, 328 or 355). Ortega's stay in hospital comes from AFP and exile media; the government is silent.
 
 ## Batch 36: Canada, Mexico and the United States (26 Dec 2026)
 

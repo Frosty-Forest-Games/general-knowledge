@@ -17,7 +17,7 @@ A calm, mobile-first app for learning general knowledge, starting with one categ
 
 1. **Job A:** find a new accepted source for each listed fact, or remove the fact. **Done** (25 December 2026).
 2. (**Done, 26 December, and the owner has been told the numbers.**) **Job B** (now approved): for each listed fact, find the supporting words on its page; if the page doesn't fully support the fact, correct it, find another accepted source, or remove it.
-3. (**Under way:** North America is published (batch 36). Central America is written and being checked; Cuba, Haiti, the Dominican Republic, Jamaica and Trinidad and Tobago are being written. Briefs: `dev/lead-tools/writer.txt` and `newaudit.txt`.) **New full pages for the 35 countries of the Americas,** same process as Southern Africa including the separate check before publishing: North America, then Central America and the Caribbean, then South America.
+3. (**Under way:** North America (batch 36) and Central America without Panama (batch 37) are published; Panama is being checked; Cuba, Haiti, the Dominican Republic, Jamaica, Trinidad and Tobago, the Bahamas and Barbados are being written. Not started: ATG DMA GRD KNA LCA VCT, then South America. Briefs: `dev/lead-tools/writer.txt` and `newaudit.txt`.) **New full pages for the 35 countries of the Americas,** same process as Southern Africa including the separate check before publishing: North America, then Central America and the Caribbean, then South America.
 
 (Told on 26 December.) After jobs A and B: tell the owner how many tokens each really used and how many facts were confirmed, corrected and removed.
 
@@ -88,7 +88,7 @@ A random test: in about 5 of 6 open facts whose page is accepted, the page does 
 - Writer: `dev/lead-tools/writer.txt`; auditor: `dev/lead-tools/newaudit.txt`. While countries are being written, name them to `gaps.mjs --write ISO …` so that their old gap numbers stay.
 - Publish in batches of 4 to 6 as soon as ready; unfinished country files, logs, pictures and `dev/batch-notes/` are not committed.
 
-**Last published:** batch 36 (audit findings, errors in brackets: United States 14 (6), Canada 16 (5), Mexico 11 (5)). 165 of 197 countries have a full page.
+**Last published:** batch 37 (audit findings, errors in brackets: Belize 11 (7), Costa Rica 15 (6), El Salvador 18 (4), Guatemala 17 (7), Honduras 17 (4), Nicaragua 12 (4)); before it batch 36 (United States 14 (6), Canada 16 (5), Mexico 11 (5)). 171 of 197 countries have a full page.
 
 ### The three steps of the standing order
 
@@ -100,7 +100,7 @@ A random test: in about 5 of 6 open facts whose page is accepted, the page does 
 
 The closing summary was given to the owner on 25 December 2026.
 
-All 197 countries: **165** have a full page with every fact traced, **32** have only the short page.
+All 197 countries: **171** have a full page with every fact traced, **26** have only the short page.
 
 ### If the work was cut off in the middle of a batch
 
@@ -110,7 +110,7 @@ A new chat can't wake the old helpers up: **start a fresh helper for each countr
 
 - `living-check.py`: Doff (TCD) is a false match; Momodou Ceesay (GMB), Mdou Moctar (NER) and Sorious Samura (SLE) are settled in `CONTENT-NOTES.md`.
 
-### Traced and finished (165)
+### Traced and finished (171)
 
 - **Northern Europe (10):** Denmark (DNK), Estonia (EST), Finland (FIN), Iceland (ISL), Ireland (IRL), Latvia (LVA), Lithuania (LTU), Norway (NOR), Sweden (SWE), United Kingdom (GBR)
 - **Western Europe (9):** Austria (AUT), Belgium (BEL), France (FRA), Germany (DEU), Liechtenstein (LIE), Luxembourg (LUX), Monaco (MCO), Netherlands (NLD), Switzerland (CHE)
@@ -130,10 +130,11 @@ A new chat can't wake the old helpers up: **start a fresh helper for each countr
 - **Southern Africa (9):** Botswana (BWA), Eswatini (SWZ), Lesotho (LSO), Malawi (MWI), Mozambique (MOZ), Namibia (NAM), South Africa (ZAF), Zambia (ZMB), Zimbabwe (ZWE)
 
 - **North America (3):** Canada (CAN), Mexico (MEX), United States (USA)
+- **Central America (6):** Belize (BLZ), Costa Rica (CRI), El Salvador (SLV), Guatemala (GTM), Honduras (HND), Nicaragua (NIC)
 
-### Not written yet (32)
+### Not written yet (26)
 
-- **Central America & Caribbean (20):** Antigua and Barbuda (ATG), Bahamas (BHS), Barbados (BRB), Belize (BLZ), Costa Rica (CRI), Cuba (CUB), Dominica (DMA), Dominican Republic (DOM), El Salvador (SLV), Grenada (GRD), Guatemala (GTM), Haiti (HTI), Honduras (HND), Jamaica (JAM), Nicaragua (NIC), Panama (PAN), Saint Kitts and Nevis (KNA), Saint Lucia (LCA), Saint Vincent and the Grenadines (VCT), Trinidad and Tobago (TTO)
+- **Central America & Caribbean (14):** Antigua and Barbuda (ATG), Bahamas (BHS), Barbados (BRB), Cuba (CUB), Dominica (DMA), Dominican Republic (DOM), Grenada (GRD), Haiti (HTI), Jamaica (JAM), Panama (PAN), Saint Kitts and Nevis (KNA), Saint Lucia (LCA), Saint Vincent and the Grenadines (VCT), Trinidad and Tobago (TTO)
 - **South America (12):** Argentina (ARG), Bolivia (BOL), Brazil (BRA), Chile (CHL), Colombia (COL), Ecuador (ECU), Guyana (GUY), Paraguay (PRY), Peru (PER), Suriname (SUR), Uruguay (URY), Venezuela (VEN)
 
 Ordered by the owner on 25 December 2026, after jobs A and B: North America, then Central America and the Caribbean, then South America.
