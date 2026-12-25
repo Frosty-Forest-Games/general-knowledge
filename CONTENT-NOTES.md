@@ -333,7 +333,7 @@ The owner asked (23 Dec 2026) for the remaining audits, the tracing of the 63 ea
 
 ### Audit batch 28 (Angola, Cameroon, Senegal, Togo; highest points in Benin, Liberia and Sierra Leone)
 - **Togo, highest point:** Mount Atilakoutsè, 991.7 m (GPS survey of December 2021, published in 2025). It replaces Mont Agou, which three older military surveys had put higher.
-- **Benin, highest point:** Kotopounga, 669 m (GPS survey of 24 January 2026, agrees with satellite data). It replaces Mount Sokbaro, 658 m.
+- **Benin, highest point:** an unnamed height near Kotopounga, 675 m (archived World Factbook). The GPS survey of January 2026 (669 m) is only on sites that aren't accepted. It replaces Mount Sokbaro, 658 m.
 - **Sierra Leone and Liberia:** the same surveyors measured Bintumani at 1,942.4 m and Mount Wuteve at 1,448.5 m in January 2026; both are in the notes. Uzbekistan stays Khazret Sultan (Alpomish rests on hand-level sights) and Saudi Arabia stays Jabal Sawda (owner's decision).
 - **Togo, the President's portrait** is removed: the photo of 1970 probably shows a brother of Jean-Lucien Savi de Tové (deletion request on Commons, September 2026).
 - **Angola's highest peak** is now spelt Morro do Moco, as on the English and Portuguese pages.
@@ -5275,6 +5275,27 @@ The last two countries that had an error check before the rule "no source, no cl
 - **DR Congo:** Kinshasa has 10.9 million people (UN) or up to 18.5 million; the UN rates its own figures for Mbuji-Mayi and Beni as of low plausibility; area 2,344,858 or 2,345,409 km²; highest point 5,109 or 5,110 m; war dead 5.4 million (range 3 to 7.6), critics say about half; Mobutu's wealth $50 million to $5 billion; the Congo's rank by volume of water; Tshibumba's series 1973–74 or 1974–76; "Sorcière, la vie!" 2004 or 2006; the provinces of Salonga; the Okapi Reserve listed in 1996 or 1997; Lake Kivu 89 or 42 km long on the same page. The statistics office's site did not open.
 - **São Tomé and Príncipe:** Fort São Sebastião 1566 or 1575; the town founded in 1485 or 1493; Pico do Príncipe 948 or 947 m; 60 or more than 70 sugar mills destroyed in 1595; "Coração em África" 1982 or 1962; "Ilha de" or "Ilha do Nome Santo"; first cocoa plantation at Sundy 1822 or first grown tree 1824; the prime minister appointed on 12 or 14 January 2025. No river length and no largest lake was found, so both stay empty. The picture of Trindade dates from 1941–42.
 - **UNESCO's own pages** refused access, so World Heritage status comes from Wikipedia's lists and news reports.
+
+## Job A: new accepted sources (25 Dec 2026)
+
+Every fact that rested only on a site that isn't accepted (blogs, sales sites, aggregators, AI-written pages) was given a new accepted source, corrected or removed.
+
+### Decisions made without the owner
+- **Exports:** the lists now follow official trade figures (UN Comtrade, World Bank WITS, statistics offices) instead of Trading Economics and similar sites, so the order or an item changed in many countries (among others Bosnia, Lebanon, Lithuania, Albania, DR Congo, Portugal, Guinea, Emirates).
+- **Guinea, two painters removed** (Lama Niankoye, Aboubacar "Papus" Bangoura): only galleries that sell their works write about them.
+- **Congo, recent news:** the Paris judgment against the president's niece is out; the only accepted report could not be opened.
+- **San Marino, religion:** the shares of a 2021 report on religious freedom replace the 94% of a private site.
+- **Solomon Islands:** no published stress was found for eight names, so they are shown without a stress mark.
+- **The Arabic name Ali** is stressed on the first syllable everywhere (AH-lee), after Wikipedia's sound spelling.
+- **Micronesia, Kepirohi waterfall:** height, width and the advice against swimming are out: only a private guide site had them.
+
+### Doubts, where sources disagree
+- **Qatar:** area 11,637 km² (UN) or 11,586. **Niger:** the anthem was adopted on 22 or 23 June 2023; Wikipedia's 23 June is used.
+- **Benin:** 669, 672 or 675 m for the highest point.
+- **Guinea:** gold (50.1%) is ahead of bauxite (39.4%) in June 2026; in December 2025 it was the other way round.
+- **Congo, religion:** the shares are from 2007; a survey of 2025 (ages 15 to 49) has 87.2% Christian and 2.7% Muslim.
+- **Angola, Serra da Leba road:** dated to the 1960s by Portuguese Wikipedia; the 1970s have no accepted source.
+- **Portugal, exports:** the five items come from different official tables, so the list is not a full ranking.
 
 ## Batch 35: Lesotho (25 Dec 2026)
 

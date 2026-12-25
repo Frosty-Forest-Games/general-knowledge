@@ -15,7 +15,7 @@ A calm, mobile-first app for learning general knowledge, starting with one categ
 
 **The owner's newest order (25 December 2026):** work through these in order, without waiting for approval, publish each batch and update this file after it:
 
-1. **Job A:** find a new accepted source for each listed fact, or remove the fact. **In progress.**
+1. **Job A:** find a new accepted source for each listed fact, or remove the fact. **Done** (25 December 2026).
 2. **Job B** (now approved): for each listed fact, find the supporting words on its page; if the page doesn't fully support the fact, correct it, find another accepted source, or remove it.
 3. **New full pages for the 35 countries of the Americas,** same process as Southern Africa including the separate check before publishing: North America, then Central America and the Caribbean, then South America.
 
@@ -66,6 +66,7 @@ A random test: in about 5 of 6 open facts whose page is accepted, the page does 
 | A1 | Arabic stress marks in SAU, SDN, IRQ, YEM, MAR, QAT, LBY, ARE (by script and by the lead) | 438: 430 confirmed by the published rule (Wikipedia, Halpern 2009), 8 corrected (the name Ali, now stressed the same way everywhere) | 0 |
 | A2 | Wikipedia pages with the AI-text warning, 30 countries (by script) | 205 citations moved to the page's version of November 2022 | 0 |
 | A3 | AUS BEL BFA BGD BTN CYP DNK DZA EGY FJI GBR GMB GNB GRC IND IRQ ISL ITA KGZ KIR LBR LKA LVA MAR MDA MKD MLI MLT MNE NLD NPL PLW PNG POL PRK PSE QAT ROU SAU SDN SEN SGP SWE TCD TGO THA TJK TKM TLS TON TUR TWN VNM (53) | 358: 208 confirmed, 142 corrected, 8 removed | 1,360,116 (four helpers) |
+| A4 | the other 54 countries of job A: AFG AGO ALB ARE BEN BGR BHR BIH BLR BRN CAF CIV CMR COD COG CPV CZE FRA FSM GHA GIN HRV IRN ISR JOR KAZ KHM KWT LAO LBN LBY LIE LTU MCO MMR MRT NER NGA OMN PRT SLB SLE SMR SRB STP TUN TUV UKR UZB VAT VUT WSM XKX YEM | 416: 289 confirmed, 107 corrected, 20 removed | 345,038 at the end (four helpers) |
 
 
 **East Africa (step 3) is complete:** batch 31 (Kenya, Tanzania, Uganda, Rwanda, Ethiopia, Burundi, Comoros, Djibouti) and batch 32 (Somalia, Eritrea, Seychelles, Mauritius, South Sudan, Madagascar).

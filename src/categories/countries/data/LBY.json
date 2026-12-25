@@ -150,9 +150,9 @@
     }
   ],
   "population": {
-    "value": 7458554,
+    "value": 7458555,
     "year": 2025,
-    "source": "UN World Population Prospects 2024 (mid-2025 estimate); the last census, in 2006, counted about 5.7 million"
+    "source": "World Bank estimate for 2025; the last census, in 2006, counted about 5.7 million"
   },
   "areaKm2": 1759540,
   "borders": [
@@ -261,7 +261,11 @@
       "icon": "🔥"
     },
     {
-      "item": "Iron, steel and scrap metal",
+      "item": "Gold",
+      "icon": "🥇"
+    },
+    {
+      "item": "Scrap metal",
       "icon": "🔩"
     }
   ],
@@ -276,7 +280,7 @@
       "percent": 2.7
     },
     {
-      "name": "Other",
+      "name": "Other (calculated)",
       "percent": 0.7
     }
   ],
@@ -934,7 +938,7 @@
     ]
   },
   "sources": [
-    "UN World Population Prospects 2024 (population, via Worldometer/UNFPA); Libya Bureau of Statistics and Census 2006 census (via citypopulation.de)",
+    "World Bank (population 2025); Libya Bureau of Statistics and Census 2006 census (via citypopulation.de)",
     "UN Statistics Division (area 1,759,540 km²); Wikipedia: Libya",
     "Al Jazeera, The National, UN News and The Libya Observer (politics, 2026); UN News, Human Rights Watch, Amnesty International and Anadolu (human rights, Derna flood)",
     "UNESCO World Heritage List; Wikipedia: Leptis Magna, Cyrene, Sabratha, Ghadames, Tadrart Acacus, Waw an Namus, Bikku Bitti, Libya Libya Libya, Emblem of Libya"
