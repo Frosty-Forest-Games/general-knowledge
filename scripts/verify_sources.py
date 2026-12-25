@@ -46,6 +46,10 @@ def name(url):
     return _names[h]
 
 
+# Notices of AI-written text (fact rule 5), in squeezed form: Wikipedia's warning box, and sites that say it themselves.
+AI = re.compile(r'toincorporatetextfromalargelanguagemodel|producedby\w{0,30}automatedainewsroom|thisarticlewas(?:written|generated)byai')
+
+
 def verify(iso, fill=False, seconds=50):
     p = os.path.join(sp.ROOT, 'dev/sources', iso + '.json')
     log = json.load(open(p, encoding='utf8'))
@@ -70,7 +74,11 @@ def verify(iso, fill=False, seconds=50):
                 why = 'no quote'
             else:
                 pg = fq.page(s['url'])
-                if not pg:
+                s.pop('ai', None)
+                if pg and AI.search(pg[1]):
+                    s['ai'] = True
+                    why = 'the page says or warns that (part of) its text is written by AI: use another source, or for Wikipedia its version of November 2022 (…/w/index.php?title=…&oldid=…)'
+                elif not pg:
                     m = sp.meta(s['url'])
                     why = None if s.get('read') else 'the script could not open the page' + (f" ({m['status']})" if m and m['status'] != 200 else '')
                 elif qm.on_page(s['quote'], pg[1]):

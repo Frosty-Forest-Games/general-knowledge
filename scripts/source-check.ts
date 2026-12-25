@@ -32,7 +32,7 @@ const PIN = /^https:\/\/([a-z-]+\.)?(wikipedia|openstreetmap|wikidata)\.org\//
 const WEB = /^https?:\/\/[^\s/]+\.[^\s]+/
 const DAY = /^20\d\d-\d\d-\d\d$/
 
-export type Source = { name?: string; url: string; quote?: string; checked?: string; seen?: string; read?: string }
+export type Source = { name?: string; url: string; quote?: string; checked?: string; seen?: string; read?: string; ai?: boolean }
 export type Entry = {
   paths?: string[]
   covers?: string
@@ -53,6 +53,7 @@ export function lacks(s: string | Source, paths: string[] = []): string | null {
   if (!site) return `${s.url} is not in scripts/source-sites.json`
   if (site.type === 'no') return `not an accepted source: ${s.url}`
   if (site.onlyLasting && paths.some((p) => CHANGES.test(p))) return `the CIA World Factbook is only for facts that don't change: ${s.url}`
+  if (s.ai) return `the page carries a notice that its text is (partly) written by AI: ${s.url}`
   if (!s.quote?.trim()) return `no quote from ${s.url}`
   if (!s.name) return `no source name yet: run npm run data:verify (${s.url})`
   if (!DAY.test(s.checked ?? '')) return `"checked" must be the day the page was read (2026-12-25): ${s.url}`

@@ -1,7 +1,7 @@
 {
   "iso3": "SSD",
   "system": "Presidential republic (transitional)",
-  "summary": "South Sudan has been run by a transitional unity government since 2018. In September 2026 the President dissolved it and named an interim executive ahead of the first national elections, set for 22 December 2026. He stays in office during the election period.",
+  "summary": "South Sudan has not held a national election since independence in 2011. A unity government formed in February 2020 under the peace deal of 2018 was dissolved by President Kiir in September 2026, together with parliament, and all vice-presidents were removed. The first elections, planned for 22 December 2026, were put off to 11 February 2027; Kiir stays in office until the elected president takes over.",
   "leaders": [
     {
       "role": "President",
@@ -9,15 +9,16 @@
       "ru": "Салва Киир",
       "native": {
         "text": "Salva Kiir Mayardit",
-        "simpleEn": "SAL-vah KEER mah-YAR-dit",
-        "simpleRu": "са́лва ки́ир майя́рдит",
+        "simpleEn": "sal-vah keer mah-yar-dit",
+        "simpleRu": "сал-ва кир ма-яр-дит",
         "audio": "SSD/audio/salva-kiir-mayardit-dd5c22.m4a",
-        "audioBy": "Computer voice (Microsoft)"
+        "audioBy": "Computer voice (Microsoft)",
+        "stressUnknown": true
       },
       "since": "July 2011",
       "headOf": "both",
       "main": true,
-      "power": "Head of state and head of government. Holds the main power; the first vice-president, Riek Machar, was removed and is on trial.",
+      "power": "Head of state, head of government and commander-in-chief. He appoints and dismisses ministers and vice-presidents by decree; there has been no vice-president since September 2026. His rival Riek Machar, the former first vice-president, has been on trial since September 2025.",
       "portrait": {
         "commons": "File:Salva Kiir at the Kremlin (2026-10-30) (cropped).jpg",
         "thumb": "SSD/salva-kiir-at-the-kremlin-2026-10-30-cropped-ba4455-leader.webp",
@@ -33,7 +34,8 @@
   ],
   "checked": "December 2026",
   "sources": [
-    "https://aljazeera.com/news/2026/9/23/south-sudan-dissolves-government-ahead-of-first-ever-national-elections",
-    "https://allafrica.com/stories/202609240380.html"
+    "https://www.aljazeera.com/news/2026/9/23/south-sudan-dissolves-government-ahead-of-first-ever-national-elections",
+    "https://www.aljazeera.com/news/2026/11/14/south-sudan-postpones-first-ever-national-elections-until-february",
+    "https://www.radiotamazuj.org/en/news/article/12-presidential-hopefuls-submit-nomination-papers"
   ]
 }

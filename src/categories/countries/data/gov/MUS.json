@@ -1,7 +1,7 @@
 {
   "iso3": "MUS",
   "system": "Parliamentary republic",
-  "summary": "The President is a largely ceremonial head of state, elected by parliament. Real power lies with the Prime Minister, who leads the party or coalition with a majority in the National Assembly. Navin Ramgoolam has led the government since November 2024.",
+  "summary": "The President is a mostly ceremonial head of state, elected by the National Assembly for five years. The Prime Minister, who needs the support of a majority of the Assembly, leads the government. Navin Ramgoolam has governed since the election of November 2024, in which his coalition won 60 of the 64 seats. Shortly before the vote, tapped phone calls of journalists, politicians and diplomats were leaked, and the government of Pravind Jugnauth blocked social media for a day; it said that the recordings had been altered. In February 2025 Jugnauth was arrested on money-laundering charges, which he denied through his lawyer.",
   "leaders": [
     {
       "role": "President",
@@ -9,14 +9,15 @@
       "ru": "Дхарам Гокхул",
       "native": {
         "text": "Dharam Gokhool",
-        "simpleEn": "DAR-um go-KOOL",
-        "simpleRu": "да́рам гоку́л",
+        "simpleEn": "dah-ram go-kool",
+        "simpleRu": "да-рам го-кул",
+        "stressUnknown": true,
         "audio": "MUS/audio/dharam-gokhool-0f7f6f.m4a",
         "audioBy": "Computer voice (Microsoft)"
       },
       "since": "December 2024",
       "headOf": "state",
-      "power": "Ceremonial head of state. Appoints the Prime Minister who commands a majority and signs laws.",
+      "power": "Ceremonial head of state. Appoints as Prime Minister the member of parliament who commands a majority, and signs laws.",
       "portrait": {
         "commons": "File:Dharam Gokhool on March 11, 2025 (cropped).jpg",
         "thumb": "MUS/dharam-gokhool-on-march-11-2025-cropped-3feb33-leader.webp",
@@ -35,21 +36,35 @@
       "ru": "Навин Рамгулам",
       "native": {
         "text": "Navin Ramgoolam",
-        "simpleEn": "NAH-vin RAM-goo-lum",
-        "simpleRu": "на́вин ра́мгулам",
+        "simpleEn": "nah-vin rahm-goo-lahm",
+        "simpleRu": "на-вин рам-гу-лам",
+        "stressUnknown": true,
         "audio": "MUS/audio/navin-ramgoolam-22705e.m4a",
         "audioBy": "Computer voice (Microsoft)"
       },
       "since": "November 2024",
       "headOf": "government",
       "main": true,
-      "power": "Head of government. Leads the cabinet and sets policy, answering to the National Assembly.",
-      "portrait": null
+      "power": "Head of government. Leads the cabinet, which answers to the National Assembly, and chooses the ministers whom the President appoints. Navin Ramgoolam is also minister of finance; he was prime minister before, in 1995–2000 and 2005–2014.",
+      "portrait": {
+        "commons": "File:Navin Ramgoolam, 2025.jpg",
+        "thumb": "MUS/navin-ramgoolam-2025-1edf9b-leader.webp",
+        "file": "MUS/navin-ramgoolam-2025-1edf9b-leader.webp",
+        "width": 240,
+        "height": 300,
+        "license": "GODL-India",
+        "licenseUrl": "https://data.gov.in/sites/default/files/Gazette_Notification_OGDL.pdf",
+        "author": "Ministry of External Affairs",
+        "source": "https://commons.wikimedia.org/wiki/File:Navin_Ramgoolam,_2025.jpg"
+      }
     }
   ],
   "checked": "December 2026",
   "sources": [
-    "https://www.news24.com/world/mauritius-gets-new-pm-after-clean-sweep-election-win-20241112",
-    "https://www.riotimesonline.com/mauritius-politics-key-players-2026/"
+    "https://newsonair.gov.in/mauritius-president-to-inaugurate-main-events-of-international-gita-mahotsav-in-haryana/",
+    "https://fr.allafrica.com/stories/202612180465.html",
+    "https://www.constituteproject.org/constitution/Mauritius_2016",
+    "https://en.wikipedia.org/wiki/Navin_Ramgoolam",
+    "https://en.wikipedia.org/wiki/Dharam_Gokhool"
   ]
 }

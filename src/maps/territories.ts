@@ -231,7 +231,7 @@ export const TERRITORIES: Territory[] = [
   {
     en: 'Chagos Islands',
     ru: 'Острова Чагос',
-    status: 'British Indian Ocean Territory; the UK agreed in 2025 to hand sovereignty to Mauritius',
+    status: 'British Indian Ocean Territory; claimed by Mauritius. A 2025 treaty to hand it over is not in force',
     owner: 'GBR',
     feature: 'Br. Indian Ocean Ter.',
   },
@@ -279,7 +279,7 @@ export const TERRITORIES: Territory[] = [
   {
     en: 'Somaliland',
     ru: 'Сомалиленд',
-    status: 'Declared independence in 1991; the UN regards it as part of Somalia',
+    status: 'Declared independence in 1991; recognised by Israel since December 2025; the UN regards it as part of Somalia',
     owner: 'SOM',
     feature: 'Somaliland',
   },
@@ -343,7 +343,7 @@ const ABOUT: Record<string, string> = {
   'Saint Helena, Ascension and Tristan da Cunha': `Remote South Atlantic islands. Napoleon was exiled to Saint Helena and died there; Tristan da Cunha is one of the most remote inhabited islands on Earth. ${BOT}`,
   'Pitcairn Islands': 'Pacific islands settled in 1790 by the mutineers of HMS Bounty; only a few dozen people live there, with a small island council.',
   'Chagos Islands':
-    'Indian Ocean islands with the US–UK military base on Diego Garcia. The islanders were removed in 1967–73. In 2025 the UK agreed to hand sovereignty to Mauritius while keeping the base on a long lease.',
+    'Indian Ocean islands with the US–UK military base on Diego Garcia. Britain cut them off from Mauritius in 1965 and had removed all the islanders by 1973. In 2019 the International Court of Justice said that Britain must end its rule. A treaty signed on 22 May 2025 would give sovereignty to Mauritius, with a 99-year lease on the base, but it is not in force: Britain dropped its bill in April 2026 after the US withdrew support.',
   Svalbard:
     'Arctic islands, fully part of Norway. Under the 1920 Svalbard Treaty, citizens of the signing countries may live and work there on equal terms, and the islands are demilitarised.',
   'Jan Mayen': 'A volcanic Arctic island, part of Norway; only the staff of a weather and radio station live there.',

@@ -1,23 +1,24 @@
 {
   "iso3": "SOM",
-  "system": "Federal parliamentary republic (disputed mandate)",
-  "summary": "Somalia is a federation whose government is chosen indirectly. The President's mandate ended in May 2026 without an electoral deal; the government declared a transition period, and in November the Supreme Court ruled the extension unlawful. Elections are planned for 2027.",
+  "system": "Federal parliamentary republic (president's mandate disputed)",
+  "summary": "Parliament elects the President, who appoints the Prime Minister to lead the cabinet. The President's four-year term ended in May 2026 without an agreed election; he claims a fifth year under constitutional changes that the opposition and the states of Puntland and Jubaland reject. In November the Supreme Court ruled the extension unlawful, which the government rejects. The government plans elections for April and May 2027.",
   "leaders": [
     {
       "role": "President",
       "name": "Hassan Sheikh Mohamud",
       "ru": "Хасан Шейх Махмуд",
       "native": {
-        "text": "Hassan Sheikh Mohamud",
-        "simpleEn": "HAS-san SHAYK mo-hah-MOOD",
-        "simpleRu": "ха́-сан шейх ма-ха-му́д",
-        "audio": "SOM/audio/hassan-sheikh-mohamud-dc1e5d.m4a",
-        "audioBy": "Computer voice (Microsoft)"
+        "text": "Xasan Sheekh Maxamuud",
+        "simpleEn": "hah-san shaykh mah-hah-mood",
+        "simpleRu": "ха-сан шех ма-ха-муд",
+        "audio": "SOM/audio/xasan-sheekh-maxamuud-813289.m4a",
+        "audioBy": "Computer voice (Microsoft)",
+        "stressUnknown": true
       },
       "since": "May 2022",
       "headOf": "state",
       "main": true,
-      "power": "Head of state. In office under a disputed term extension; the opposition and the Supreme Court reject it.",
+      "power": "Head of state and commander-in-chief; appoints the Prime Minister. Also president from 2012 to 2017. Since May 2026 the opposition has regarded his term as over.",
       "portrait": {
         "commons": "File:Hassan Sheikh Mohamud--StateDept Portrait-- (cropped).jpg",
         "thumb": "SOM/hassan-sheikh-mohamud-statedept-portrait-cropped-f4ad1e-leader.webp",
@@ -34,15 +35,16 @@
       "name": "Hamza Abdi Barre",
       "ru": "Хамза Абди Барре",
       "native": {
-        "text": "Hamza Abdi Barre",
-        "simpleEn": "HAM-zah AB-dee BAH-reh",
-        "simpleRu": "ха́мза а́бди ба́рре",
-        "audio": "SOM/audio/hamza-abdi-barre-28a57a.m4a",
-        "audioBy": "Computer voice (Microsoft)"
+        "text": "Xamse Cabdi Barre",
+        "simpleEn": "ham-seh ab-dee bar-reh",
+        "simpleRu": "хам-се аб-ди бар-ре",
+        "audio": "SOM/audio/xamse-cabdi-barre-797afa.m4a",
+        "audioBy": "Computer voice (Microsoft)",
+        "stressUnknown": true
       },
       "since": "June 2022",
       "headOf": "government",
-      "power": "Head of government, appointed by the President. Leads the cabinet.",
+      "power": "Head of government; leads the Council of Ministers and appoints its members with the President's approval. Named by the President and approved by parliament in June 2022.",
       "portrait": {
         "commons": "File:Hamza Abdi Barre.jpg",
         "thumb": "SOM/hamza-abdi-barre-b1bbd8-leader.webp",
@@ -58,8 +60,15 @@
   ],
   "checked": "December 2026",
   "sources": [
+    "https://allafrica.com/stories/202612220040.html",
+    "https://www.aa.com.tr/en/africa/somali-prime-minister-dismisses-state-minister-over-alleged-gun-controversy/4148867",
+    "https://senate.gov.so/wp-content/uploads/2026/09/DASTUURKA-RASMIGA-AH-EE-2026-1.pdf",
     "https://www.africanews.com/amp/2026/11/07/somalia-faces-political-turmoil-after-court-rejects-presidents-term-extension/",
     "https://allafrica.com/stories/202611060647.html",
-    "https://citizen.digital/article/mixed-bag-for-somalia-pm-barre-in-four-year-stretch-n384810"
+    "https://www.ewn.co.za/2026/10/16/somalia-sets-may-presidential-election-despite-insecurity",
+    "https://www.aljazeera.com/news/2026/11/19/somalias-constitutional-overhaul-tests-its-fragile-federal-bargain",
+    "https://en.wikipedia.org/wiki/Hassan_Sheikh_Mohamud",
+    "https://en.wikipedia.org/wiki/Hamza_Abdi_Barre",
+    "https://en.wikipedia.org/wiki/2026_in_Somalia"
   ]
 }

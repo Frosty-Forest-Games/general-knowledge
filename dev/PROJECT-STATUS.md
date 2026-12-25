@@ -28,9 +28,11 @@ A calm, mobile-first app for learning general knowledge, starting with one categ
 
 **The conversion is still running (25 December):** the logs of most older countries are still in the old format, so in the app their sources are not shown yet (the button says "No sources recorded here yet"). Convert the rest, run `gaps.mjs --write`, then `data:check`, build and publish again. Then do Part 4.
 
-**East Africa (step 3).** Eight are published (batch 31): Kenya, Tanzania, Uganda, Rwanda, Ethiopia, Burundi, Comoros, Djibouti. **Next:** Eritrea, Madagascar, Mauritius, Seychelles, Somalia, South Sudan (writer: `dev/lead-tools/writer.txt`; auditor: `dev/lead-tools/newaudit.txt`), then Southern Africa. Unfinished country files, logs, pictures and `dev/batch-notes/` are not committed.
+**East Africa (step 3) is complete:** batch 31 (Kenya, Tanzania, Uganda, Rwanda, Ethiopia, Burundi, Comoros, Djibouti) and batch 32 (Somalia, Eritrea, Seychelles, Mauritius, South Sudan, Madagascar).
 
-**Last published:** the fact rules, the automatic check and the source button (Parts 1 to 3), together with batch 31 (eight new countries: 144 audit findings, 66 of them errors).
+**Southern Africa is being written:** Botswana, Malawi, Mozambique, Namibia, South Africa, Zambia, Zimbabwe (started 25 December); Eswatini and Lesotho follow. Writer: `dev/lead-tools/writer.txt`; auditor: `dev/lead-tools/newaudit.txt`. Unfinished country files, logs, pictures and `dev/batch-notes/` are not committed. While countries are being written, name them to `gaps.mjs --write ISO …` so that their old gap numbers stay.
+
+**Last published:** batch 32 (six new countries: 106 audit findings, 58 of them errors), new drawings of the flags of South Sudan and Honduras, the check for AI-written pages, and the sources of the older countries converted so far.
 
 ### The three steps of the standing order
 
@@ -38,11 +40,11 @@ A calm, mobile-first app for learning general knowledge, starting with one categ
 |---|---|---|
 | 1 | Finish the remaining audit batches | **Finished** (batch 19 was the last) |
 | 2 | Trace the 63 earlier-audited countries | **Finished** (Finland, batches 20 to 30) |
-| 3 | Write East Africa (14), then Southern Africa (9) | East Africa: 8 of 14 published |
+| 3 | Write East Africa (14), then Southern Africa (9) | East Africa published (14 of 14); Southern Africa being written |
 
 When all three are done: one summary of everything to the owner.
 
-All 197 countries: **147** have a full page with every fact traced, **50** have only the short page.
+All 197 countries: **153** have a full page with every fact traced, **44** have only the short page.
 
 ### If the work was cut off in the middle of a batch
 
@@ -52,7 +54,7 @@ A new chat can't wake the old helpers up: **start a fresh helper for each countr
 
 - `living-check.py`: Doff (TCD) is a false match; Momodou Ceesay (GMB), Mdou Moctar (NER) and Sorious Samura (SLE) are settled in `CONTENT-NOTES.md`.
 
-### Traced and finished (147)
+### Traced and finished (153)
 
 - **Northern Europe (10):** Denmark (DNK), Estonia (EST), Finland (FIN), Iceland (ISL), Ireland (IRL), Latvia (LVA), Lithuania (LTU), Norway (NOR), Sweden (SWE), United Kingdom (GBR)
 - **Western Europe (9):** Austria (AUT), Belgium (BEL), France (FRA), Germany (DEU), Liechtenstein (LIE), Luxembourg (LUX), Monaco (MCO), Netherlands (NLD), Switzerland (CHE)
@@ -68,17 +70,16 @@ A new chat can't wake the old helpers up: **start a fresh helper for each countr
 - **North Africa (6):** Algeria (DZA), Egypt (EGY), Libya (LBY), Morocco (MAR), Sudan (SDN), Tunisia (TUN)
 - **West Africa (16):** Benin (BEN), Burkina Faso (BFA), Cape Verde (CPV), Ghana (GHA), Guinea (GIN), Guinea-Bissau (GNB), Ivory Coast (CIV), Liberia (LBR), Mali (MLI), Mauritania (MRT), Niger (NER), Nigeria (NGA), Senegal (SEN), Sierra Leone (SLE), The Gambia (GMB), Togo (TGO)
 - **Central Africa (9):** Angola (AGO), Cameroon (CMR), Central African Republic (CAF), Chad (TCD), Democratic Republic of the Congo (COD), Equatorial Guinea (GNQ), Gabon (GAB), Republic of the Congo (COG), São Tomé and Príncipe (STP)
-- **East Africa (8):** Burundi (BDI), Comoros (COM), Djibouti (DJI), Ethiopia (ETH), Kenya (KEN), Rwanda (RWA), Tanzania (TZA), Uganda (UGA)
+- **East Africa (14):** Burundi (BDI), Comoros (COM), Djibouti (DJI), Eritrea (ERI), Ethiopia (ETH), Kenya (KEN), Madagascar (MDG), Mauritius (MUS), Rwanda (RWA), Seychelles (SYC), Somalia (SOM), South Sudan (SSD), Tanzania (TZA), Uganda (UGA)
 
-### Not written yet (50)
+### Not written yet (44)
 
-- **East Africa (6):** Eritrea (ERI), Madagascar (MDG), Mauritius (MUS), Seychelles (SYC), Somalia (SOM), South Sudan (SSD)
 - **Southern Africa (9):** Botswana (BWA), Eswatini (SWZ), Lesotho (LSO), Malawi (MWI), Mozambique (MOZ), Namibia (NAM), South Africa (ZAF), Zambia (ZMB), Zimbabwe (ZWE)
 - **North America (3):** Canada (CAN), Mexico (MEX), United States (USA)
 - **Central America & Caribbean (20):** Antigua and Barbuda (ATG), Bahamas (BHS), Barbados (BRB), Belize (BLZ), Costa Rica (CRI), Cuba (CUB), Dominica (DMA), Dominican Republic (DOM), El Salvador (SLV), Grenada (GRD), Guatemala (GTM), Haiti (HTI), Honduras (HND), Jamaica (JAM), Nicaragua (NIC), Panama (PAN), Saint Kitts and Nevis (KNA), Saint Lucia (LCA), Saint Vincent and the Grenadines (VCT), Trinidad and Tobago (TTO)
 - **South America (12):** Argentina (ARG), Bolivia (BOL), Brazil (BRA), Chile (CHL), Colombia (COL), Ecuador (ECU), Guyana (GUY), Paraguay (PRY), Peru (PER), Suriname (SUR), Uruguay (URY), Venezuela (VEN)
 
-East Africa comes next, then Southern Africa. The Americas are not part of the standing order.
+Southern Africa is being written. The Americas are not part of the standing order.
 
 ## How the lead works through a batch
 
@@ -150,7 +151,7 @@ Stop and ask only if something could cause real damage (deleting data, breaking 
 | 5 | Read screens: list by region / A–Z, random, search, favourites, swipe | Done |
 | 6 | World Map tab: zoomable map, names and capitals toggles | Done |
 | 7 | Quiz Yourself: flip cards, 15 question types, Mixed mode, Flag Gallery, scope picker | Done |
-| 8 | Content, country by country, in batches by region | **In progress: 147 of 197 full pages, all of them traced to sources** |
+| 8 | Content, country by country, in batches by region | **In progress: 153 of 197 full pages, all of them traced to sources** |
 | 9 | Polish: performance, offline test, design pass, "Coming soon" tile | Not started |
 
 Countries without a full page yet still have a **short page**: flag, names, official name, map, capital(s), region, government and territories.

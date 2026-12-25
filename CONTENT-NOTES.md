@@ -6,6 +6,10 @@ Things worth a second look, collected after each batch (spec section 10).
 
 Dated; check each item on or soon after its date, update the files, then delete the line.
 
+- **9 January 2027:** the US order against the crypto exchange MEXC takes effect (SYC). **Late January and February 2027:** talks on the Chagos Islands (MUS recent block, `src/maps/territories.ts`). **11 February 2027:** South Sudan's first national elections: president, government, vice-presidents, parliament (gov/SSD.json); no date for the verdict on Riek Machar.
+- **February 2027:** the European Union's tax lists (SYC); end of Madagascar's lean season and new hunger figures (MDG); new hunger figures for Somalia (SOM). **By the end of March 2027:** the famine forecast for Jonglei (SSD).
+- **15 April and 15 May 2027:** Somalia's planned elections, and Puntland's and Jubaland's demand that the president resign (gov/SOM.json, SOM recent block). **May to July 2027:** Madagascar's referendum, then the date of the presidential election; the African Union's suspension (gov/MDG.json). **22 August 2027:** village elections in Mauritius; also the Rodrigues regional election (MUS).
+- **Ongoing:** the danger of war between Ethiopia and Eritrea, the call-up, the UK visa ban (ERI, ETH); Baidoa and the recognition of Somaliland (SOM, `territories.ts`); the coast guard base on Assumption and payments to victims (SYC); attacks on Abyei (SSD).
 - **Early January 2027:** Tundu Lissu's bail hearing (TZA). **January 2027:** end of the Ebola outbreak confirmed? (KEN); Ingabire's trial, and the asylum agreement with five EU countries (RWA); Kizza Besigye's trial and health, Mugisha Muntu before the court martial (UGA).
 - **9 April 2027:** Abiy Ahmed becomes executive president and the office of prime minister ends (ETH gov file, text on languages, recent block). **3 May 2027:** Burundi's presidential election (gov/BDI.json). **10 August 2027:** Kenya's general election (gov/KEN.json).
 - **19 June – 17 July 2027:** Africa Cup of Nations in Kenya, Tanzania and Uganda. **By mid-2027:** Uganda's first oil and the pipeline to Tanga; UNESCO on Djibouti's Abourma rock art; the Indian Ocean Island Games in the Comoros.
@@ -5264,6 +5268,38 @@ The last two countries that had an error check before the rule "no source, no cl
 - **DR Congo:** Kinshasa has 10.9 million people (UN) or up to 18.5 million; the UN rates its own figures for Mbuji-Mayi and Beni as of low plausibility; area 2,344,858 or 2,345,409 km²; highest point 5,109 or 5,110 m; war dead 5.4 million (range 3 to 7.6), critics say about half; Mobutu's wealth $50 million to $5 billion; the Congo's rank by volume of water; Tshibumba's series 1973–74 or 1974–76; "Sorcière, la vie!" 2004 or 2006; the provinces of Salonga; the Okapi Reserve listed in 1996 or 1997; Lake Kivu 89 or 42 km long on the same page. The statistics office's site did not open.
 - **São Tomé and Príncipe:** Fort São Sebastião 1566 or 1575; the town founded in 1485 or 1493; Pico do Príncipe 948 or 947 m; 60 or more than 70 sugar mills destroyed in 1595; "Coração em África" 1982 or 1962; "Ilha de" or "Ilha do Nome Santo"; first cocoa plantation at Sundy 1822 or first grown tree 1824; the prime minister appointed on 12 or 14 January 2025. No river length and no largest lake was found, so both stay empty. The picture of Trindade dates from 1941–42.
 - **UNESCO's own pages** refused access, so World Heritage status comes from Wikipedia's lists and news reports.
+
+## Batch 32: Somalia, Eritrea, Seychelles, Mauritius, South Sudan and Madagascar (25 Dec 2026)
+
+Six new full pages, written source first and then checked by a separate auditor. Every fact has a source with the page's own words. East Africa is complete.
+
+| Country | Findings | Errors | No source | Outdated | Rule breaks | Doubtful |
+|---|---|---|---|---|---|---|
+| Eritrea | 17 | 11 | 0 | 3 | 2 | 1 |
+| Madagascar | 16 | 13 | 0 | 0 | 0 | 3 |
+| Mauritius | 15 | 10 | 1 | 3 | 1 | 0 |
+| Seychelles | 19 | 11 | 0 | 4 | 3 | 1 |
+| Somalia | 23 | 5 | 0 | 6 | 9 | 3 |
+| South Sudan | 16 | 8 | 2 | 2 | 1 | 3 |
+
+### Decisions made without the owner
+- **Eritrea:** there has never been a census. City figures are the 2020 estimates of Africapolis (OECD), one method for all towns, instead of figures of 1997 that came from a diaspora website. So Assab is no longer in the list; its port is in the economy text.
+- **Mauritius and Seychelles:** only the capital is shown. The Mauritian census counts Vacoas-Phoenix, Beau Bassin-Rose Hill, Quatre Bornes and Curepipe as one urban area with Port Louis; Seychelles has no other town.
+- **Mauritius:** no largest lake, because no accepted source compares Grand Bassin with Bassin Blanc.
+- **South Sudan:** Yei is the third city, not Yambio, by the statistics office's own table.
+- **Seychelles:** the painter Michael Adams is left out: the only usable page is that of a gallery that sells his work.
+- **Flags:** the app draws the flags of South Sudan (light blue, upright star, rule of August 2023) and Honduras (navy blue again since January 2026) itself, because the flag package is out of date. All other flags were compared with Wikidata's current ones; Kosovo's has no entry there.
+- **Map texts:** Somaliland (recognised by Israel since December 2025) and the Chagos Islands (the treaty of 2025 is not in force) were brought up to date.
+- **AI-written pages:** The Rio Times and Newswire (NZ) are no longer accepted, and Wikipedia pages marked as possibly written by a language model don't count as a source. Kenya and Uganda had such entries: two texts were cut back to what the version of November 2022 says.
+
+### Doubts, where sources disagree
+- **Eritrea:** Asmara 482,160 (Africapolis 2020), 896,000 (2018) or over a million; Teseney 153,900 or 64,889 (2010); the Barka's length in Eritrea is our own measurement on OpenStreetMap (about 380 km; a published estimate says 300); religion; nobody has proof that Dawit Isaak is alive; Beyene Haile's first novel 1965 or 1964.
+- **Madagascar:** religion (58% Christian by ARDA, 85% by Pew); the dead of 1947, December 1976 and August 1991; Lake Alaotra (200 km² of open water, 430 with its marshes, older figures 450 to 900); Betsiboka 525 or 605 km; the motto (three versions). Rajoelina lost his citizenship in October 2025: not on the page for lack of room.
+- **Mauritius:** the dead of January 1968 (25 or 29); area 2,007 km² (statistics office) or 2,040; how Kaya died.
+- **Seychelles:** Morne Seychellois 905 or 914 m; population 123,565 (estimate) against 102,612 counted in 2022; the number of complaints before the truth commission (371 to 374). Most news since October comes from the state-owned paper Nation.
+- **Somalia:** all city figures are UN estimates of low certainty; the anthem's year (1957 or 1959); fish exports; who holds Baidoa; no news of the prime minister after 5 December.
+- **South Sudan:** 383,000 dead by 2018 is an estimate of excess deaths; 72% or 70% in the UN survey on rape; Machar's apology for Bor (2011 or 2012, so no year); Taban Lo Liyong's birth year; the picture of the kob was taken in Ethiopia, 193 km away.
+- **No stress mark** where no source gives the stress (most Tigrinya, Somali and South Sudanese names, and Mauritian names of Indian origin).
 
 ## Batch 31: Kenya, Tanzania, Uganda, Rwanda, Ethiopia, Burundi, Comoros and Djibouti (25 Dec 2026)
 

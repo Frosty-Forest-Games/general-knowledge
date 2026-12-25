@@ -78,7 +78,7 @@ Finding pictures: Wikidata's main image (P18) for an item is usually a good, fre
 - Speaker buttons use the browser's speech in the country's main language (`speechLang` if set, else `names.native[0].lang`; New Zealand sets `speechLang: "en"` because its first own-language name, Aotearoa, is Māori); hidden when the device has no such voice (Georgian). A `Pronunciation.audioFile` recording takes priority.
 - Read: start screen `#/countries/read` (list, random, search), list `#/countries/read/list` (by region / A–Z). A country page's `?from=region|az|random` decides what swipe and Previous/Next do (`lists.ts`). Countries without a data file get a short page (flag, names, map). Favourites and other lists live in localStorage (`useStoredList`).
 - Anything `position: fixed` inside a page must be portalled to `document.body` (the page fade-in would otherwise trap it).
-- Flags: `flag-icons` 4x3 SVGs, kept as separate files (`?no-inline`) and precached.
+- Flags: `flag-icons` 4x3 SVGs, kept as separate files (`?no-inline`) and precached. Where the package is out of date, our own drawing in `src/assets/flags/{iso2}.svg` is used instead (South Sudan, Honduras).
 - Code style: `.prettierrc.json` (no semicolons, single quotes, 160 wide). Only format files you change.
 
 - Territories as full pages (later, after all countries): same file format with `"type": "territory"`, `parent` (owner ISO3), `status`, `relationshipType` (the map's kinds). Every country file has `"type": "country"`. The page already opens such a file (no index entry, no Previous/Next) and hides empty sections; no territory UI yet.

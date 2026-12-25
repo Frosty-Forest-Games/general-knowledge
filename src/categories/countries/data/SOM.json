@@ -1,0 +1,1186 @@
+{
+  "type": "country",
+  "iso2": "SO",
+  "iso3": "SOM",
+  "numericCode": "706",
+  "names": {
+    "en": "Somalia",
+    "official": "Federal Republic of Somalia",
+    "ru": "Сомали",
+    "native": [
+      {
+        "lang": "so",
+        "language": "Somali",
+        "script": "Soomaaliya",
+        "latin": "Soomaaliya",
+        "ipa": "soːmaːlija",
+        "simpleEn": "soh-mah-lee-yah",
+        "simpleRu": "со-ма-ли-я",
+        "audioFile": "SOM/audio/soomaaliya-200fea.m4a",
+        "stressUnknown": true,
+        "audioBy": "Computer voice (Microsoft)"
+      },
+      {
+        "lang": "ar",
+        "language": "Arabic",
+        "script": "الصومال",
+        "latin": "aṣ-Ṣūmāl",
+        "ipa": null,
+        "simpleEn": "as-soo-MAHL",
+        "simpleRu": "ас-сума́ль",
+        "audioFile": "SOM/audio/word-9fc9e2.m4a",
+        "audioBy": "Kareem (Lingua Libre), CC BY-SA 4.0"
+      }
+    ]
+  },
+  "region": "East Africa",
+  "continent": "Africa",
+  "hook": "The easternmost country of mainland Africa, with the mainland's longest coastline: a land of herders and poets where a civil war has gone on in changing forms since 1991",
+  "capitals": [
+    {
+      "name": "Mogadishu",
+      "native": {
+        "text": "Muqdisho",
+        "simpleEn": "mook-dee-shoh",
+        "simpleRu": "мук-ди-шо",
+        "stressUnknown": true,
+        "audio": "SOM/audio/muqdisho-7368c9.m4a",
+        "audioBy": "Computer voice (Microsoft)"
+      },
+      "lat": 2.03917,
+      "lon": 45.34194,
+      "population": 4399430,
+      "year": 2025,
+      "location": "on the Indian Ocean coast, in the Banaadir region",
+      "about": "The people of Mogadishu call their city Xamar. It was the seat of a sultanate that controlled the gold trade of the Indian Ocean for centuries, and in 1331 the traveller Ibn Battuta found \"an exceedingly large city\" with many rich merchants. In 1905 Italy made it the capital of Italian Somaliland. The civil war devastated the city; large-scale rebuilding began in the late 2010s. The population is a United Nations estimate for the built-up area in 2025; Somalia has no reliable population data.",
+      "media": [
+        {
+          "commons": "File:Lido beach from the sea in Mogadishu.jpg",
+          "file": "SOM/lido-beach-from-the-sea-in-mogadishu-085317.webp",
+          "thumb": "SOM/lido-beach-from-the-sea-in-mogadishu-085317-thumb.webp",
+          "width": 960,
+          "height": 640,
+          "license": "CC0",
+          "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+          "author": "AMISOM",
+          "source": "https://commons.wikimedia.org/wiki/File:Lido_beach_from_the_sea_in_Mogadishu.jpg"
+        },
+        {
+          "commons": "File:Mogadishu in 2017.jpg",
+          "file": "SOM/mogadishu-in-2017-efd208.webp",
+          "thumb": "SOM/mogadishu-in-2017-efd208-thumb.webp",
+          "width": 960,
+          "height": 540,
+          "license": "Public domain",
+          "author": "MrMidnimo",
+          "source": "https://commons.wikimedia.org/wiki/File:Mogadishu_in_2017.jpg"
+        }
+      ]
+    }
+  ],
+  "largestCities": [
+    {
+      "name": "Hargeisa",
+      "native": {
+        "text": "Hargeysa",
+        "simpleEn": "har-GAY-sah",
+        "simpleRu": "харге́йса",
+        "audio": "SOM/audio/hargeysa-919309.m4a",
+        "audioBy": "Computer voice (Microsoft)"
+      },
+      "lat": 9.56111,
+      "lon": 44.06667,
+      "population": 1593542,
+      "year": 2025,
+      "location": "in the north-west, in a highland valley 1,334 m above sea level",
+      "about": "Hargeisa is the capital of Somaliland, which declared independence in 1991 and runs the city; most countries regard it as part of Somalia. Around 1860 Sheikh Madar and his companions founded a religious community here, beside a watering place for herds. It became the capital of British Somaliland in 1941. Up to 90% of the city was destroyed in the late 1980s, when Siad Barre's forces attacked the Isaaq clan; a UN investigator calls it genocide. The population is a United Nations estimate for the built-up area in 2025.",
+      "media": [
+        {
+          "commons": "File:Aerial view of Hargeisa DJI 0226.jpg",
+          "file": "SOM/aerial-view-of-hargeisa-dji-0226-eb30f2.webp",
+          "thumb": "SOM/aerial-view-of-hargeisa-dji-0226-eb30f2-thumb.webp",
+          "width": 960,
+          "height": 540,
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "author": "Ridwan Bukhari",
+          "source": "https://commons.wikimedia.org/wiki/File:Aerial_view_of_Hargeisa_DJI_0226.jpg"
+        }
+      ]
+    },
+    {
+      "name": "Kismayo",
+      "native": {
+        "text": "Kismaayo",
+        "simpleEn": "kiss-MAH-yoh",
+        "simpleRu": "кисма́йо",
+        "audio": "SOM/audio/kismaayo-6bc16a.m4a",
+        "audioBy": "Computer voice (Microsoft)"
+      },
+      "lat": -0.35806,
+      "lon": 42.54528,
+      "population": 461302,
+      "year": 2025,
+      "location": "a port on the Indian Ocean, 528 km south-west of Mogadishu, near the mouth of the Jubba",
+      "about": "Kismayo is the main city of the Jubaland region, which has its own government. A local kingdom ruled here until it became part of Italian Somaliland around 1925. In the civil war many battles were fought over the port. Al-Shabaab took full control of the city in October 2009; in September 2012 the Somali army and African Union troops took it back. The population is a United Nations estimate for the built-up area in 2025.",
+      "media": [
+        {
+          "commons": "File:Aerial views of Kismayo 08 (8071374374).jpg",
+          "file": "SOM/aerial-views-of-kismayo-08-8071374374-7e813f.webp",
+          "thumb": "SOM/aerial-views-of-kismayo-08-8071374374-7e813f-thumb.webp",
+          "width": 960,
+          "height": 640,
+          "license": "CC0",
+          "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+          "author": "AMISOM Public Information",
+          "source": "https://commons.wikimedia.org/wiki/File:Aerial_views_of_Kismayo_08_(8071374374).jpg"
+        }
+      ]
+    },
+    {
+      "name": "Burao",
+      "native": {
+        "text": "Burco",
+        "simpleEn": "boor-OH",
+        "simpleRu": "бур-о́",
+        "audio": "SOM/audio/burco-4f05c2.m4a",
+        "audioBy": "Computer voice (Microsoft)"
+      },
+      "lat": 9.527889,
+      "lon": 45.5345,
+      "population": 427013,
+      "year": 2025,
+      "location": "inland in the north, capital of the Togdheer region",
+      "about": "Burao is the second largest city in Somaliland, which runs it. It grew around a well used by nomads. In 1899 the Dervish movement, which fought the colonial powers for two decades, was founded here. In 1922, after a revolt against a new tax, British aircraft burned the town down with incendiary bombs. In 1988 the Somali air force bombed it to rubble, and on 18 May 1991 Somaliland's independence was declared here. The population is a United Nations estimate for the built-up area in 2025.",
+      "media": [
+        {
+          "commons": "File:Burao, Togdheer, Somaliland.jpg",
+          "file": "SOM/burao-togdheer-somaliland-c6721f.webp",
+          "thumb": "SOM/burao-togdheer-somaliland-c6721f-thumb.webp",
+          "width": 960,
+          "height": 640,
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "author": "Siirski",
+          "source": "https://commons.wikimedia.org/wiki/File:Burao,_Togdheer,_Somaliland.jpg"
+        }
+      ]
+    }
+  ],
+  "population": {
+    "value": 19654739,
+    "year": 2025,
+    "source": "World Bank estimate for 2025; the censuses of 1975 and 1987 counted 3.3 and 7.1 million people, and a UN survey of 2013–2014 estimated 12.3 million"
+  },
+  "areaKm2": 637657,
+  "borders": [
+    "DJI",
+    "ETH",
+    "KEN"
+  ],
+  "seaNeighbours": [
+    "YEM"
+  ],
+  "timeline": [
+    {
+      "date": "1800–1940s",
+      "event": "Somali landowners along the Jubba and Shabelle rivers buy Bantu people from Tanzania, Mozambique and Malawi and make them work as slaves on their plantations. One estimate is 25,000–50,000 people sold from Zanzibar between 1800 and 1890; another is 300,000 brought to the coast in the whole century. Italy abolishes slavery by decrees between 1897 and 1907, but by 1935 it forces freed slaves to work on more than 100 Italian plantations. Britain ends this system after defeating Italy in the Second World War; one of its officials calls it indistinguishable from slavery."
+    },
+    {
+      "date": "1884–1920",
+      "event": "Britain declares a protectorate in the north in 1884, and Italy one in the south in 1889. In 1899 the religious leader and poet Mohammed Abdullah Hassan founds the Dervish movement and goes to war with the British, the Italians and the Ethiopians. Britain defeats it only in 1920, by bombing its forts from the air. The war ruins the economy: one estimate is that a third of the people of British Somaliland died, another that 100,000 to 150,000 people died in Somalia and Ethiopia."
+    },
+    {
+      "date": "1960–1991",
+      "event": "The British and the Italian territory become independent and unite on 1 July 1960. In October 1969, six days after the president's murder, General Siad Barre seizes power; from 1970 his security service can jail critics without trial. In 1977 he invades Ethiopia's Ogaden region and loses the war, in which about 25,000 civilians die. Between 1987 and 1989 his forces kill an estimated 50,000 to 200,000 civilians of the Isaaq clan and destroy Hargeisa and Burao; a UN investigator calls it genocide."
+    },
+    {
+      "date": "1991–2012",
+      "event": "Rebels drive Barre out in January 1991 and then fight each other for power; Somaliland declares independence in May. Drought and the plundering of the farmland by armed groups cause the famine of 1992, with an estimated 200,000 to 300,000 dead. Troops led by the USA land in December to protect the aid; in October 1993 a battle in Mogadishu kills 18 US soldiers and, the Red Cross estimates, 200 Somalis. A second famine kills nearly 260,000 people between October 2010 and April 2012, half of them small children, according to a study for the UN."
+    },
+    {
+      "date": "since 2006",
+      "event": "At the end of 2006 Ethiopia, backed by the USA, overthrows the Islamic Courts Union, which had brought much of the south under its control. Out of it grows al-Shabaab, a group linked to al-Qaeda that has fought every government since. On 14 October 2017 a truck bomb in Mogadishu kills at least 587 people, the deadliest attack in the country's history; officials blame al-Shabaab, which never claims it. A federal government has been in office since 2012, but al-Shabaab still controls about 30% of the country, sources told the EU's asylum agency. Between October 2021 and the end of 2024 the UN verified that 2,821 children were recruited or used by the warring sides, 82% of them by al-Shabaab. Estimates of the dead since 1991 run from 350,000 to more than a million."
+    }
+  ],
+  "nationalDay": "1 July (Republic Day: the former British and Italian territories united as the Somali Republic in 1960)",
+  "flag": {
+    "meaning": "A white five-pointed star on a blue field. The five points stand for the five areas where Somalis live: the former British and Italian Somalilands, Djibouti, the Somali region of Ethiopia and north-eastern Kenya. The blue was chosen in tribute to the United Nations, under whose trusteeship the south prepared for independence. Mohammed Awale Liban designed it.",
+    "adopted": "12 October 1954"
+  },
+  "coatOfArms": {
+    "meaning": "Two leopards hold a blue shield with a gold frame and a silver five-pointed star, the star of the flag. They stand on crossed spears and two palm leaves tied with a white ribbon. Leopards live in Somalia and are a common motif in its culture. The arms were designed by the Italian Giuseppe Ricci and adopted on 10 October 1956.",
+    "image": {
+      "commons": "File:Coat of arms of Somalia.svg",
+      "file": "SOM/coat-of-arms-of-somalia-cb8b41.webp",
+      "thumb": "SOM/coat-of-arms-of-somalia-cb8b41-thumb.webp",
+      "width": 640,
+      "height": 516,
+      "license": "Public domain",
+      "author": "Thommy",
+      "source": "https://commons.wikimedia.org/wiki/File:Coat_of_arms_of_Somalia.svg"
+    }
+  },
+  "anthem": {
+    "native": {
+      "text": "Qolobaa Calankeed",
+      "simpleEn": "koh-loh-bah ah-lahn-kayd",
+      "simpleRu": "ко-ло-ба а-лан-кед",
+      "stressUnknown": true,
+      "audio": "SOM/audio/qolobaa-calankeed-f88f78.m4a",
+      "audioBy": "Computer voice (Microsoft)"
+    },
+    "en": "Every nation has its own flag",
+    "note": "The musician Abdullahi Qarshe composed it. It became the national anthem with the constitution of 1 August 2012, in place of \"Soomaaliyeey toosoo\", which had been in use since 2000 and is still often sung as an anthem.",
+    "audio": {
+      "commons": "File:Somalian national anthem, performed by the United States Navy Band.oga",
+      "type": "audio",
+      "file": "SOM/somalian-national-anthem-performed-by-the-united-s-6f8ab7.m4a",
+      "license": "Public domain",
+      "author": "Unknown (see source)",
+      "source": "https://commons.wikimedia.org/wiki/File:Somali_national_anthem,_performed_by_the_United_States_Navy_Band.oga"
+    }
+  },
+  "currency": {
+    "name": "Somali shilling",
+    "native": {
+      "text": "Shilin",
+      "simpleEn": "shee-leen",
+      "simpleRu": "ши-лин",
+      "stressUnknown": true,
+      "audio": "SOM/audio/shilin-f77a57.m4a",
+      "audioBy": "Computer voice (Microsoft)"
+    },
+    "code": "SOS",
+    "symbol": "Sh.So.",
+    "subunit": "1 shilling = 100 senti",
+    "notesFeature": "The 1,000-shilling note shows basket weavers and, on the back, the port of Mogadishu. After the central bank closed in the civil war, regional rulers and forgers brought out their own notes. US dollars are widely accepted as well, and Somaliland has its own shilling.",
+    "media": [
+      {
+        "commons": "File:1000ShS.png",
+        "file": "SOM/1000shs-ae5776.webp",
+        "thumb": "SOM/1000shs-ae5776-thumb.webp",
+        "width": 591,
+        "height": 571,
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "author": "Own",
+        "source": "https://commons.wikimedia.org/wiki/File:1000ShS.png"
+      }
+    ]
+  },
+  "languages": [
+    "Somali (official; its forms Maay and Maxaa-tiri)",
+    "Arabic (second language under the constitution)"
+  ],
+  "timeZones": [
+    "UTC+3 (East Africa Time)"
+  ],
+  "callingCode": "+252",
+  "tld": ".so",
+  "drivingSide": "right",
+  "exports": [
+    {
+      "item": "Livestock: mostly sheep and goats, also cattle and camels",
+      "icon": "🐑"
+    },
+    {
+      "item": "Crops and vegetable oil",
+      "icon": "🌱"
+    },
+    {
+      "item": "Fish",
+      "icon": "🐟"
+    },
+    {
+      "item": "Forest products",
+      "icon": "🌳"
+    }
+  ],
+  "economySummary": "Somalia is among the least developed countries in the world and lives mainly from livestock, money sent home by Somalis abroad and telecommunications. The money from abroad equalled 24% of the economy in 2025. In a population survey of 2014 about 26% of the people were nomads (calculated). Live animals, meat and skins brought in 923 million US dollars in 2025, about 73% of goods exports, according to the central bank. Most of the 5.9 million animals sold abroad were sheep and goats. Somalia is also a major supplier of frankincense and myrrh. In the years without a working state pirates seized ships off the coast: in 2011 they tried it 237 times and succeeded 28 times, according to the International Maritime Bureau.",
+  "religion": [
+    {
+      "name": "Islam",
+      "percent": 99.8
+    },
+    {
+      "name": "Other or none",
+      "percent": 0.2
+    }
+  ],
+  "religionYear": 2010,
+  "ethnicGroups": [
+    "Somali (about 85%)",
+    "Somali Bantu, the largest minority: partly descendants of slaves, still treated as second-class citizens"
+  ],
+  "nature": {
+    "highestPeak": {
+      "name": "Shimbiris",
+      "native": {
+        "text": "Shimbiris",
+        "simpleEn": "shim-bee-ris",
+        "simpleRu": "шим-би-рис",
+        "stressUnknown": true,
+        "audio": "SOM/audio/shimbiris-9ef46e.m4a",
+        "audioBy": "Computer voice (Microsoft)"
+      },
+      "fact": "about 2,460 m",
+      "note": "The peak stands in the Cal Madow mountains in the Sanaag region of Somaliland, above the Gulf of Aden. An older height, 2,416 m, is still often given; satellite radar data suggest that it is a little too low.",
+      "image": null
+    },
+    "longestRiver": {
+      "name": "Shabelle",
+      "native": {
+        "text": "Webi Shabeelle",
+        "simpleEn": "weh-bee shah-bayl-leh",
+        "simpleRu": "ве-би ша-бел-ле",
+        "stressUnknown": true,
+        "audio": "SOM/audio/webi-shabeelle-27a303.m4a",
+        "audioBy": "Computer voice (Microsoft)"
+      },
+      "fact": "about 1,236 km in Somalia",
+      "note": "The Shabelle rises in the highlands of Ethiopia and flows about 1,290 km to the border, so it is about 2,526 km long in all (calculated). Near Mogadishu it turns south-west and follows the coast; in most years it dries up before it reaches the Jubba. The Jubba, the country's only other permanent river, runs 1,004 km in Somalia.",
+      "image": {
+        "commons": "File:ATMIS Support in Beletweyne.jpg",
+        "file": "SOM/atmis-support-in-beletweyne-1e61e0.webp",
+        "thumb": "SOM/atmis-support-in-beletweyne-1e61e0-thumb.webp",
+        "width": 960,
+        "height": 640,
+        "license": "CC0",
+        "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "author": "Atmis Somalia",
+        "source": "https://commons.wikimedia.org/wiki/File:ATMIS_Support_in_Beletweyne.jpg"
+      }
+    },
+    "largestLake": null,
+    "climate": "Hot all year, with irregular rain; average daily highs are mostly 30–40 °C. The harshest dry season, the Jilal, lasts from December to March; the main rains, the Gu, fall from April to June. A second dry season, the Xagaa, follows from July to September, and shorter rains, the Dayr, from October to December. The drought of 2022 may have cost 71,100 lives by June 2024, says a study by the health ministry, the WHO and UNICEF; about 40% of the dead were children under five."
+  },
+  "people": {
+    "artists": [
+      {
+        "name": "Amin Amir",
+        "years": "born 1959 or 1960",
+        "knownFor": "Cartoonist and painter who mocks Somali politics",
+        "about": "Amir left Somalia after the civil war began and moved to Canada in 2000. His drawings use satire and caricature to call for change in Somalia, with texts in Somali, and appear in major Somali news media. He signs his work Amin Arts. In 2010 he had his first Canadian exhibition, in the city hall of Edmonton: five paintings of key moments in his own life.",
+        "portrait": null,
+        "works": [],
+        "media": [],
+        "native": {
+          "text": "Amiin Caamir",
+          "simpleEn": "ah-meen ah-meer",
+          "simpleRu": "а-мин а-мир",
+          "stressUnknown": true,
+          "audio": "SOM/audio/amiin-caamir-263182.m4a",
+          "audioBy": "Computer voice (Microsoft)"
+        }
+      }
+    ],
+    "writers": [
+      {
+        "name": "Nuruddin Farah",
+        "years": "born 1945",
+        "knownFor": "Novelist who wrote about Somalia from exile",
+        "about": "Farah was born in Baidoa; his mother was an oral poet. His first novel, \"From a Crooked Rib\" (1970), tells of a nomad girl who runs away from an arranged marriage to a much older man. After \"A Naked Needle\" (1976) he was warned that the government planned to arrest him, and he stayed abroad for 22 years. He writes in English, and his books have been translated into 17 languages. In 1998 he won the Neustadt International Prize for Literature.",
+        "portrait": {
+          "commons": "File:3Nuruddin Farah.jpg",
+          "file": "SOM/3nuruddin-farah-65f47b.webp",
+          "thumb": "SOM/3nuruddin-farah-65f47b-thumb.webp",
+          "width": 267,
+          "height": 400,
+          "license": "CC BY 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+          "author": "Simon Fraser University Public Affairs and Media Relations",
+          "source": "https://commons.wikimedia.org/wiki/File:3Nuruddin_Farah.jpg"
+        },
+        "works": [
+          {
+            "title": "From a Crooked Rib",
+            "year": 1970
+          },
+          {
+            "title": "A Naked Needle",
+            "year": 1976
+          },
+          {
+            "title": "Gifts",
+            "year": 1993
+          }
+        ],
+        "media": [],
+        "native": {
+          "text": "Nuuradiin Faarax",
+          "simpleEn": "noo-rah-deen fah-rah",
+          "simpleRu": "ну-ра-дин фа-рах",
+          "stressUnknown": true,
+          "audio": "SOM/audio/nuuradiin-faarax-97c080.m4a",
+          "audioBy": "Computer voice (Microsoft)"
+        }
+      },
+      {
+        "name": "Hadrawi (Mohamed Ibrahim Warsame)",
+        "years": "1943–2022",
+        "knownFor": "Poet and songwriter jailed for his protest poems",
+        "about": "Hadrawi came from the Togdheer region and grew up with an uncle in Aden. He wrote love songs, but also poems against the military regime; for the poem \"Siinley\" and the play \"Tawaawac\" he was arrested in 1973 and held until April 1978, and his work was banned. In 1982 he joined the rebels of the Somali National Movement. His song \"Jacayl Dhiig ma Lagu Qoraa?\" (\"Is Love Written in Blood?\") was sung by the singer Magool. In 2012 he received the Prince Claus Award for contributing to peace through poetry.",
+        "portrait": {
+          "commons": "File:Hadrawi geedoqarsay (cropped).jpg",
+          "file": "SOM/hadrawi-geedoqarsay-cropped-5be541.webp",
+          "thumb": "SOM/hadrawi-geedoqarsay-cropped-5be541-thumb.webp",
+          "width": 346,
+          "height": 398,
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+          "author": "Dhawaaq",
+          "source": "https://commons.wikimedia.org/wiki/File:Hadrawi_geedoqarsay_(cropped).jpg"
+        },
+        "works": [
+          {
+            "title": "Siinley",
+            "year": 1973
+          },
+          {
+            "title": "Tawaawac",
+            "year": 1973
+          }
+        ],
+        "media": [],
+        "native": {
+          "text": "Hadraawi",
+          "simpleEn": "had-rah-wee",
+          "simpleRu": "хад-ра-ви",
+          "stressUnknown": true,
+          "audio": "SOM/audio/hadraawi-2e0e37.m4a",
+          "audioBy": "Computer voice (Microsoft)"
+        }
+      },
+      {
+        "name": "Nadifa Mohamed",
+        "years": "born 1981",
+        "knownFor": "Novelist, shortlisted for the Booker Prize",
+        "about": "Mohamed was born in Hargeisa; her family moved to London in 1986 for a short stay and remained there because of the war. Her first novel, \"Black Mamba Boy\" (2010), follows her father's life in Yemen in the 1930s and 1940s. \"The Orchard of Lost Souls\" (2013) is set in Somalia on the eve of the civil war. With \"The Fortune Men\" she was in 2021 the first British Somali novelist on the Booker shortlist.",
+        "portrait": {
+          "commons": "File:Nadifa Mohamed.jpg",
+          "file": "SOM/nadifa-mohamed-f2d10c.webp",
+          "thumb": "SOM/nadifa-mohamed-f2d10c-thumb.webp",
+          "width": 400,
+          "height": 266,
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+          "author": "Sabreen Hussain.",
+          "source": "https://commons.wikimedia.org/wiki/File:Nadifa_Mohamed.jpg"
+        },
+        "works": [
+          {
+            "title": "Black Mamba Boy",
+            "year": 2010
+          },
+          {
+            "title": "The Orchard of Lost Souls",
+            "year": 2013
+          },
+          {
+            "title": "The Fortune Men",
+            "year": 2021
+          }
+        ],
+        "media": [],
+        "native": {
+          "text": "Nadiifa Maxamed",
+          "simpleEn": "nah-dee-fah mah-hah-med",
+          "simpleRu": "на-ди-фа ма-ха-мед",
+          "stressUnknown": true,
+          "audio": "SOM/audio/nadiifa-maxamed-cdcb63.m4a",
+          "audioBy": "Computer voice (Microsoft)"
+        }
+      }
+    ],
+    "composers": [
+      {
+        "name": "Abdullahi Qarshe",
+        "years": "1924–1994",
+        "knownFor": "Composer of the national anthem",
+        "about": "Qarshe was born in Moshi, in what is now Tanzania, and went to school in Aden. Indian and Arabic music on the radio there made him buy a lute, so that he could write songs in Somali. He is called the \"father of Somali music\". Many of his songs called for independence, and in 1955 he founded the theatre group Walaalo Hargeisa. He also wrote a song in tribute to the Congolese leader Patrice Lumumba, \"Lumumba is neither alive nor dead\".",
+        "portrait": null,
+        "works": [
+          {
+            "title": "Ka ka'ay (Arise)",
+            "year": "1940s"
+          },
+          {
+            "title": "Qolobaa Calankeed",
+            "year": 1957
+          }
+        ],
+        "media": [],
+        "native": {
+          "text": "Cabdilaahi Qarshe",
+          "simpleEn": "ab-dee-lah-hee kar-sheh",
+          "simpleRu": "аб-ди-ла-хи кар-ше",
+          "stressUnknown": true,
+          "audio": "SOM/audio/cabdilaahi-qarshe-940080.m4a",
+          "audioBy": "Computer voice (Microsoft)"
+        }
+      },
+      {
+        "name": "Abdi Sinimo",
+        "years": "1920–1967",
+        "knownFor": "Singer and songwriter who created the balwo love song",
+        "about": "Sinimo was born near Borama, one of 18 children, and drove lorries from the port of Djibouti to Addis Ababa. In 1943, while he was repairing his broken truck, he hummed the verse that started the balwo, a short song about love. A year later he gave up driving and formed a band in Borama. Modern Somali music grew out of the balwo.",
+        "portrait": null,
+        "works": [],
+        "media": [],
+        "native": {
+          "text": "Cabdi Siniimoo",
+          "simpleEn": "ab-dee see-nee-moh",
+          "simpleRu": "аб-ди си-ни-мо",
+          "stressUnknown": true,
+          "audio": "SOM/audio/cabdi-siniimoo-da6194.m4a",
+          "audioBy": "Computer voice (Microsoft)"
+        }
+      }
+    ],
+    "historical": [
+      {
+        "name": "Mohammed Abdullah Hassan",
+        "years": "1856–1920",
+        "knownFor": "Leader of the Dervish war against the colonial powers",
+        "about": "Hassan was a religious scholar and a poet. After a pilgrimage to Mecca he preached against British rule and Christian missions in Berbera and was driven out of the town. In 1899 he founded the Dervish movement, which fought the British, the Italians and the Ethiopians until 1920. He ruled harshly: when a clan sent 32 men to make peace, he had them all killed. The British called him the \"Mad Mullah\"; Somalis count him among the fathers of their nationalism. He died of influenza in December 1920.",
+        "portrait": null,
+        "works": [],
+        "media": [
+          {
+            "commons": "File:Newly renovated Sayid Mohamed Abdulle monument in Mogadishu.jpg",
+            "file": "SOM/newly-renovated-sayid-mohamed-abdulle-monument-in--ba5c1f.webp",
+            "thumb": "SOM/newly-renovated-sayid-mohamed-abdulle-monument-in--ba5c1f-thumb.webp",
+            "width": 960,
+            "height": 640,
+            "license": "CC0",
+            "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+            "author": "AMISOM",
+            "source": "https://commons.wikimedia.org/wiki/File:Newly_renovated_Sayid_Mohamed_Abdulle_monument_in_Mogadishu.jpg"
+          }
+        ],
+        "native": {
+          "text": "Maxamed Cabdulle Xasan",
+          "simpleEn": "mah-hah-med ab-dool-leh hah-san",
+          "simpleRu": "ма-ха-мед аб-дул-ле ха-сан",
+          "stressUnknown": true,
+          "audio": "SOM/audio/maxamed-cabdulle-xasan-1ddd38.m4a",
+          "audioBy": "Computer voice (Microsoft)"
+        }
+      },
+      {
+        "name": "Siad Barre",
+        "years": "c. 1919–1995",
+        "knownFor": "Military ruler from 1969 to 1991",
+        "about": "General Barre took power in a coup in 1969 and set up a one-party communist state. He gave the Somali language an official alphabet in 1972 and ran a literacy campaign. In 1977 he attacked Ethiopia and lost. His special forces smashed the water reservoirs of clans that opposed him: more than 2,000 Majeerteen died of thirst. An estimated 50,000 to 200,000 Isaaq were killed by his government. Rebels overthrew him in 1991; he died in exile in Nigeria.",
+        "portrait": {
+          "commons": "File:Official portrait of Major General Siad Barre.jpg",
+          "file": "SOM/official-portrait-of-major-general-siad-barre-ef496e.webp",
+          "thumb": "SOM/official-portrait-of-major-general-siad-barre-ef496e-thumb.webp",
+          "width": 320,
+          "height": 400,
+          "license": "Public domain",
+          "author": "Government of Somalia",
+          "source": "https://commons.wikimedia.org/wiki/File:Official_portrait_of_Major_General_Siad_Barre.jpg"
+        },
+        "works": [],
+        "media": [],
+        "native": {
+          "text": "Maxamed Siyaad Barre",
+          "simpleEn": "mah-hah-med see-yahd bar-reh",
+          "simpleRu": "ма-ха-мед си-яд бар-ре",
+          "stressUnknown": true,
+          "audio": "SOM/audio/maxamed-siyaad-barre-0fffbe.m4a",
+          "audioBy": "Computer voice (Microsoft)"
+        }
+      },
+      {
+        "name": "Hawa Abdi",
+        "years": "1947–2020",
+        "knownFor": "Doctor who sheltered tens of thousands of war refugees",
+        "about": "Born in Mogadishu, Abdi was forced into marriage at twelve; later she studied medicine in Kyiv and also took a law degree. In 1983 she opened a one-room clinic for country women on her family's land; it grew into a hospital with 400 beds. In the civil war people fled to her land, and during the drought of 2011 90,000 were living there. When Islamist militants besieged the hospital and told her to close it, she refused. She was also nominated for the Nobel Peace Prize.",
+        "portrait": {
+          "commons": "File:Dr Hawa Abdi by Eunice Lau in her fim Through the Fire.png",
+          "file": "SOM/dr-hawa-abdi-by-eunice-lau-in-her-fim-through-the--45bdd5.webp",
+          "thumb": "SOM/dr-hawa-abdi-by-eunice-lau-in-her-fim-through-the--45bdd5-thumb.webp",
+          "width": 400,
+          "height": 397,
+          "license": "CC BY 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+          "author": "Eunice Lau",
+          "source": "https://commons.wikimedia.org/wiki/File:Dr_Hawa_Abdi_by_Eunice_Lau_in_her_fim_Through_the_Fire.png"
+        },
+        "works": [],
+        "media": [],
+        "native": {
+          "text": "Xaawo Cabdi",
+          "simpleEn": "hah-woh ab-dee",
+          "simpleRu": "ха-во аб-ди",
+          "stressUnknown": true,
+          "audio": "SOM/audio/xaawo-cabdi-c34dda.m4a",
+          "audioBy": "Computer voice (Microsoft)"
+        }
+      }
+    ],
+    "directors": [
+      {
+        "name": "Mo Harawe",
+        "years": "born 1992",
+        "knownFor": "Director of the first Somali film in the official selection at Cannes",
+        "about": "Harawe was born in Mogadishu, moved to Austria in 2009 and studied film in Kassel, Germany. His short film \"Will My Parents Come to See Me\" competed at the Berlin festival in 2022. \"The Village Next to Paradise\" (2024) was the first Somali film in the official selection at Cannes. Shot in Puntland, it tells of a father, his son and his sister in a village that lives with conflict, natural disasters and US drones.",
+        "portrait": {
+          "commons": "File:Österreichischer Filmpreis 2025 - Mo Harawe BHO-3502.jpg",
+          "file": "SOM/osterreichischer-filmpreis-2025-mo-harawe-bho-3502-b8e287.webp",
+          "thumb": "SOM/osterreichischer-filmpreis-2025-mo-harawe-bho-3502-b8e287-thumb.webp",
+          "width": 267,
+          "height": 400,
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "author": "Bernhard Holub",
+          "source": "https://commons.wikimedia.org/wiki/File:%C3%96sterreichischer_Filmpreis_2025_-_Mo_Harawe_BHO-3502.jpg"
+        },
+        "works": [
+          {
+            "title": "Will My Parents Come to See Me",
+            "year": 2022
+          },
+          {
+            "title": "The Village Next to Paradise",
+            "year": 2024
+          }
+        ],
+        "media": [],
+        "native": {
+          "text": "Mo Harawe",
+          "simpleEn": "moh hah-rah-weh",
+          "simpleRu": "мо ха-ра-ве",
+          "stressUnknown": true,
+          "audio": "SOM/audio/mo-harawe-f13880.m4a",
+          "audioBy": "Computer voice (Microsoft)"
+        }
+      },
+      {
+        "name": "Abdulkadir Ahmed Said",
+        "years": "born 1953",
+        "knownFor": "Director of the short film \"The Tree of Life\"",
+        "about": "Said, from Mogadishu, began at the Somali Film Agency in 1970 and was head of programmes at Somali television from 1984 to 1986. He was assistant director of several films, among them \"The Somali Dervish\". His short film \"Geedka nolosha\" (\"The Tree of Life\") won a prize at the festival of young cinema in Turin in 1988.",
+        "portrait": null,
+        "works": [
+          {
+            "title": "Geedka nolosha (The Tree of Life)"
+          },
+          {
+            "title": "La Conchiglia",
+            "year": 1992
+          }
+        ],
+        "media": [],
+        "native": {
+          "text": "Cabdulkaadir Axmed Saciid",
+          "simpleEn": "ab-dool-kah-deer ah-med sah-eed",
+          "simpleRu": "аб-дул-ка-дир ах-мед са-ид",
+          "stressUnknown": true,
+          "audio": "SOM/audio/cabdulkaadir-axmed-saciid-d5686d.m4a",
+          "audioBy": "Computer voice (Microsoft)"
+        }
+      }
+    ]
+  },
+  "wonders": [
+    {
+      "rank": 1,
+      "name": "Laas Geel",
+      "native": {
+        "text": "Laas Geel",
+        "simpleEn": "lahs gayl",
+        "simpleRu": "лас гел",
+        "stressUnknown": true,
+        "audio": "SOM/audio/laas-geel-166fce.m4a",
+        "audioBy": "Computer voice (Microsoft)"
+      },
+      "type": "ancient",
+      "natural": false,
+      "lat": 9.7809111,
+      "lon": 44.4436417,
+      "location": "in Somaliland, in the countryside outside Hargeisa",
+      "about": "Ten rock shelters hold paintings about 4,500 to 5,500 years old, among the most vivid rock art in Africa. They show cattle in ceremonial robes with people beside them, a dog and a giraffe. Overhanging granite has protected them from the weather. Local people had known the paintings for centuries, but the world heard of them only after a French team came in 2002. The name means \"well\" and \"camel\".",
+      "built": "about 4,500–5,500 years ago",
+      "builtBy": null,
+      "keyFact": "Some of the earliest known paintings of domesticated cattle in the Horn of Africa",
+      "unesco": {
+        "listed": false,
+        "year": null
+      },
+      "media": [
+        {
+          "commons": "File:Laas Geel cow and human.jpg",
+          "file": "SOM/laas-geel-cow-and-human-b72877.webp",
+          "thumb": "SOM/laas-geel-cow-and-human-b72877-thumb.webp",
+          "width": 800,
+          "height": 600,
+          "license": "CC BY-SA 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+          "author": "najeeb",
+          "source": "https://commons.wikimedia.org/wiki/File:Laas_Geel_cow_and_human.jpg"
+        },
+        {
+          "commons": "File:Laas Geel rock.jpg",
+          "file": "SOM/laas-geel-rock-bd5517.webp",
+          "thumb": "SOM/laas-geel-rock-bd5517-thumb.webp",
+          "width": 800,
+          "height": 600,
+          "license": "CC BY-SA 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+          "author": "najeeb",
+          "source": "https://commons.wikimedia.org/wiki/File:Laas_Geel_rock.jpg"
+        }
+      ]
+    },
+    {
+      "rank": 2,
+      "name": "Fakhr al-Din Mosque",
+      "native": {
+        "text": "مسجد فخر الدين",
+        "latin": "Masjid Fakhr ad-Dīn",
+        "lang": "ar",
+        "simpleEn": "MAS-jid FAHKHR ad-DEEN",
+        "simpleRu": "ма́сджид фахр ад-ди́н",
+        "audio": "SOM/audio/word-948edb.m4a",
+        "audioBy": "Computer voice (Microsoft)"
+      },
+      "type": "religious",
+      "natural": false,
+      "lat": 2.03361,
+      "lon": 45.33583,
+      "location": "Mogadishu, in the old district of Hamar Weyne",
+      "about": "An inscription dates this mosque to 1269 and names Sultan Fakhr al-Din as its builder. It is a small, rectangular building with a prayer niche made of marble from northern India. Its two cone-shaped domes, one round and one six-sided, make it easy to find in old pictures of the city.",
+      "built": "1269",
+      "builtBy": "Sultan Fakhr al-Din",
+      "keyFact": null,
+      "unesco": {
+        "listed": false,
+        "year": null
+      },
+      "media": [
+        {
+          "commons": "File:Fakr Ud Din Mosque.jpg",
+          "file": "SOM/fakr-ud-din-mosque-6f9079.webp",
+          "thumb": "SOM/fakr-ud-din-mosque-6f9079-thumb.webp",
+          "width": 631,
+          "height": 427,
+          "license": "Public domain",
+          "author": "Unknown (see source)",
+          "source": "https://commons.wikimedia.org/wiki/File:Fakr_Ud_Din_Mosque.jpg"
+        }
+      ]
+    },
+    {
+      "rank": 3,
+      "name": "Arba'a Rukun Mosque",
+      "native": {
+        "text": "أربع ركون",
+        "latin": "Arbaʿ Rukūn",
+        "lang": "ar",
+        "simpleEn": "AR-bah roo-KOON",
+        "simpleRu": "а́рба руку́н",
+        "audio": "SOM/audio/word-e2ceb8.m4a",
+        "audioBy": "Computer voice (Microsoft)"
+      },
+      "type": "religious",
+      "natural": false,
+      "lat": 2.035,
+      "lon": 45.3425,
+      "location": "Mogadishu, in the medieval district of Shangani",
+      "about": "This is one of the oldest places of Muslim worship in Mogadishu, built around 1268, at the same time as the Fakhr al-Din Mosque. An inscription of that year in the prayer niche honours its founder, Khusrau ibn Mubarak al-Shirazi.",
+      "built": "c. 1268",
+      "builtBy": "Khusrau ibn Mubarak al-Shirazi",
+      "keyFact": null,
+      "unesco": {
+        "listed": false,
+        "year": null
+      },
+      "media": [
+        {
+          "commons": "File:Mogadishu1936.jpg",
+          "file": "SOM/mogadishu1936-b4e73c.webp",
+          "thumb": "SOM/mogadishu1936-b4e73c-thumb.webp",
+          "width": 565,
+          "height": 367,
+          "license": "Public domain",
+          "author": "Unknown author",
+          "source": "https://commons.wikimedia.org/wiki/File:Mogadishu1936.jpg"
+        }
+      ]
+    },
+    {
+      "rank": 4,
+      "name": "Mogadishu Cathedral",
+      "native": {
+        "text": "Cattedrale di Mogadiscio",
+        "lang": "it",
+        "simpleEn": "kaht-teh-DRAH-leh dee moh-gah-DEESH-shoh",
+        "simpleRu": "каттедра́ле ди могади́шшо",
+        "audio": "SOM/audio/cattedrale-di-mogadiscio-b170c2.m4a",
+        "audioBy": "Computer voice (Microsoft)"
+      },
+      "type": "religious",
+      "natural": false,
+      "lat": 2.035736,
+      "lon": 45.341614,
+      "location": "in the centre of Mogadishu",
+      "about": "Now a ruin, this was the largest cathedral in eastern Africa. The Italian colonial rulers built it between 1923 and 1928 after the model of the cathedral of Cefalù in Sicily, on the orders of a governor who wanted to make the Somalis Christians. In 1989 the last bishop, Salvatore Colombo, was murdered here while saying Mass; the crime was never solved. Al-Shabaab destroyed much of the building in 2008.",
+      "built": "1923–1928",
+      "builtBy": "The Italian colonial government; architect Antonio Vandone",
+      "keyFact": null,
+      "unesco": {
+        "listed": false,
+        "year": null
+      },
+      "media": [
+        {
+          "commons": "File:Cattedrale di Mogadiscio 2023.jpg",
+          "file": "SOM/cattedrale-di-mogadiscio-2023-d1a74f.webp",
+          "thumb": "SOM/cattedrale-di-mogadiscio-2023-d1a74f-thumb.webp",
+          "width": 960,
+          "height": 640,
+          "license": "CC BY-SA 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+          "author": "Dan Sloan",
+          "source": "https://commons.wikimedia.org/wiki/File:Cattedrale_di_Mogadiscio_2023.jpg"
+        }
+      ]
+    },
+    {
+      "rank": 5,
+      "name": "Dervish forts of Taleh",
+      "native": {
+        "text": "Taleex",
+        "simpleEn": "tah-leh",
+        "simpleRu": "та-лех",
+        "stressUnknown": true,
+        "audio": "SOM/audio/taleex-6cc6ec.m4a",
+        "audioBy": "Computer voice (Microsoft)"
+      },
+      "type": "castle",
+      "natural": false,
+      "lat": 9.1475,
+      "lon": 48.42083,
+      "location": "in the Sool region, in the north",
+      "about": "Taleh was the capital of the Dervishes, who fought the colonial powers under Mohammed Abdullah Hassan. Its forts, with the great fortress Silsilad, are among the best preserved buildings of that time in the region. In February 1920 British aircraft bombed the stronghold for two days, and it fell; Hassan escaped with about sixty men.",
+      "built": "1909–1910",
+      "builtBy": "The Dervish movement",
+      "keyFact": null,
+      "unesco": {
+        "listed": false,
+        "year": null
+      },
+      "media": [
+        {
+          "commons": "File:Taleh Castle.jpg",
+          "file": "SOM/taleh-castle-cac254.webp",
+          "thumb": "SOM/taleh-castle-cac254-thumb.webp",
+          "width": 640,
+          "height": 421,
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+          "author": "Scoobycentric",
+          "source": "https://commons.wikimedia.org/wiki/File:Taleh_Castle.jpg"
+        }
+      ]
+    },
+    {
+      "rank": 6,
+      "name": "Old port of Zeila",
+      "native": {
+        "text": "Saylac",
+        "simpleEn": "sigh-lah",
+        "simpleRu": "сай-ла",
+        "stressUnknown": true,
+        "audio": "SOM/audio/saylac-cba043.m4a",
+        "audioBy": "Computer voice (Microsoft)"
+      },
+      "type": "oldtown",
+      "natural": false,
+      "lat": 11.35389,
+      "lon": 43.47306,
+      "location": "in Somaliland, on the Gulf of Aden near the border with Djibouti",
+      "about": "Zeila stands on a sandy spit surrounded by the sea. By the 9th century it was the capital of an early kingdom of Adal, and it was at its richest in the 16th century. The town had a great wall with five gates. Among its ruins is the Masjid al-Qiblatayn, the \"mosque of the two prayer directions\", with one niche towards Mecca and, tradition says, one towards Jerusalem; its age is not known.",
+      "built": null,
+      "builtBy": null,
+      "keyFact": null,
+      "unesco": {
+        "listed": false,
+        "year": null
+      },
+      "media": [
+        {
+          "commons": "File:Zeila ruins.jpeg",
+          "file": "SOM/zeila-ruins-9e34ce.webp",
+          "thumb": "SOM/zeila-ruins-9e34ce-thumb.webp",
+          "width": 584,
+          "height": 438,
+          "license": "CC BY-SA 1.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/1.0",
+          "author": "Abdourazak Badar",
+          "source": "https://commons.wikimedia.org/wiki/File:Zeila_ruins.jpeg"
+        }
+      ]
+    },
+    {
+      "rank": 7,
+      "name": "Cal Madow",
+      "native": {
+        "text": "Calmadow",
+        "simpleEn": "al-mah-dow",
+        "simpleRu": "ал-ма-доу",
+        "stressUnknown": true,
+        "audio": "SOM/audio/calmadow-8300e0.m4a",
+        "audioBy": "Computer voice (Microsoft)"
+      },
+      "type": "mountain",
+      "natural": true,
+      "lat": 10.73583,
+      "lon": 47.245,
+      "location": "in the north, in Somaliland and Puntland, from Sanaag to western Bari",
+      "about": "Mountain forest grows here in the middle of dry land: fog and winter rain keep junipers and other trees alive. About 1,000 kinds of plants live in these mountains, and 200 of them grow nowhere else. The range includes Shimbiris, the country's highest peak. Tourists came in the late 1980s; today the forest is at risk from the cutting of trees.",
+      "built": null,
+      "builtBy": null,
+      "keyFact": null,
+      "unesco": {
+        "listed": false,
+        "year": null
+      },
+      "media": [
+        {
+          "commons": "File:Almadow Overview.JPG",
+          "file": "SOM/almadow-overview-458038.webp",
+          "thumb": "SOM/almadow-overview-458038-thumb.webp",
+          "width": 960,
+          "height": 720,
+          "license": "Public domain",
+          "author": "Abdirisak",
+          "source": "https://commons.wikimedia.org/wiki/File:Almadow_Overview.JPG"
+        }
+      ]
+    },
+    {
+      "rank": 8,
+      "name": "Cape Guardafui",
+      "native": {
+        "text": "Raas Caseyr",
+        "simpleEn": "rahs ah-sayr",
+        "simpleRu": "рас а-сейр",
+        "stressUnknown": true,
+        "audio": "SOM/audio/raas-caseyr-20da9e.m4a",
+        "audioBy": "Computer voice (Microsoft)"
+      },
+      "type": "nature",
+      "natural": true,
+      "lat": 11.833,
+      "lon": 51.283,
+      "location": "at the tip of the Horn of Africa, in Puntland",
+      "about": "This headland is the point of the Horn of Africa and the second easternmost place on the African mainland, after Ras Hafun. A Greek guide for traders described it in the 1st century. Many ships were wrecked in the dangerous sea here, and its name may come from sailors' words for \"look and escape\". The disused lighthouse was built under Italian fascist rule in the shape of a bundle of rods with an axe, the sign of the fascists.",
+      "built": null,
+      "builtBy": null,
+      "keyFact": null,
+      "unesco": {
+        "listed": false,
+        "year": null
+      },
+      "media": [
+        {
+          "commons": "File:Guardafui Lighthouse 2.jpg",
+          "file": "SOM/guardafui-lighthouse-2-c4b27b.webp",
+          "thumb": "SOM/guardafui-lighthouse-2-c4b27b-thumb.webp",
+          "width": 557,
+          "height": 960,
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+          "author": "Guardafui_Lighthouse.jpg: Timlash derivative work: Bff",
+          "source": "https://commons.wikimedia.org/wiki/File:Guardafui_Lighthouse_2.jpg"
+        }
+      ]
+    },
+    {
+      "rank": 9,
+      "name": "Hargeisa War Memorial",
+      "native": {
+        "text": "النصب التذكاري لحرب هرجيسا",
+        "latin": "an-Nuṣb at-Tadhkārī li-Ḥarb Harjīsā",
+        "lang": "ar",
+        "simpleEn": "an-NOOSB at-tath-KAH-ree lee-HARB har-JEE-sah",
+        "simpleRu": "ан-ну́сб ат-тазка́ри ли-ха́рб харджи́са",
+        "audio": "SOM/audio/word-50764a.m4a",
+        "audioBy": "Computer voice (Microsoft)"
+      },
+      "type": "monument",
+      "natural": false,
+      "lat": 9.5615,
+      "lon": 44.0653,
+      "location": "Hargeisa, Freedom Square, in Somaliland",
+      "about": "A MiG-17 fighter plane of the Somali air force, which crashed nearby, stands on the memorial. It recalls the victims of 1988, when Siad Barre's aircraft took off from Hargeisa's own airport and turned round to bomb the city. Before the memorial was rebuilt, a painting below the plane showed a woman holding the flag of Somaliland.",
+      "built": null,
+      "builtBy": null,
+      "keyFact": null,
+      "unesco": {
+        "listed": false,
+        "year": null
+      },
+      "media": [
+        {
+          "commons": "File:Hargeisa War Memorial.jpg",
+          "file": "SOM/hargeisa-war-memorial-b69249.webp",
+          "thumb": "SOM/hargeisa-war-memorial-b69249-thumb.webp",
+          "width": 960,
+          "height": 615,
+          "license": "CC0",
+          "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+          "author": "Buufin",
+          "source": "https://commons.wikimedia.org/wiki/File:Hargeisa_War_Memorial.jpg"
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "name": "Mosque of Islamic Solidarity",
+      "native": {
+        "text": "Masjidka Isbahaysiga",
+        "simpleEn": "mas-jeed-kah ees-bah-hay-see-gah",
+        "simpleRu": "мас-джид-ка ис-ба-хай-си-га",
+        "stressUnknown": true,
+        "audio": "SOM/audio/masjidka-isbahaysiga-abd5c9.m4a",
+        "audioBy": "Computer voice (Microsoft)"
+      },
+      "type": "religious",
+      "natural": false,
+      "lat": 2.03583,
+      "lon": 45.33083,
+      "location": "Mogadishu, overlooking the sea",
+      "about": "One of the main mosques of the capital, it was built in 1987 with money from a Saudi royal foundation. It closed when the civil war began, and the Islamic Courts Union opened it again in 2006. It was repaired from 2012 with money from a Turkish religious foundation, and the work was finished in 2015. It is shown on the 500-shilling banknote.",
+      "built": "1987",
+      "builtBy": "Hamar Construction company, with Saudi money",
+      "keyFact": null,
+      "unesco": {
+        "listed": false,
+        "year": null
+      },
+      "media": [
+        {
+          "commons": "File:Isbahaysiga Mosque 08.jpg",
+          "file": "SOM/isbahaysiga-mosque-08-fc6cf0.webp",
+          "thumb": "SOM/isbahaysiga-mosque-08-fc6cf0-thumb.webp",
+          "width": 960,
+          "height": 443,
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "author": "Omar Gadood",
+          "source": "https://commons.wikimedia.org/wiki/File:Isbahaysiga_Mosque_08.jpg"
+        }
+      ]
+    }
+  ],
+  "dishes": [
+    {
+      "name": "Bariis iskukaris (rice with meat)",
+      "native": {
+        "text": "Bariis iskukaris",
+        "simpleEn": "bah-rees ees-koo-kah-rees",
+        "simpleRu": "ба-рис ис-ку-ка-рис",
+        "stressUnknown": true,
+        "audio": "SOM/audio/bariis-iskukaris-955fcb.m4a",
+        "audioBy": "Computer voice (Microsoft)"
+      },
+      "about": "A national dish of Somalia: basmati rice cooked in one pan with the stew, spiced with xawaash, a mixture of cumin, turmeric, coriander, cardamom and other spices. It is topped with raisins, peas and fried vegetables and served with roast meat, often lamb or goat, and fresh bananas.",
+      "image": {
+        "commons": "File:Somalicamelmeat.jpg",
+        "file": "SOM/somalicamelmeat-d505b7.webp",
+        "thumb": "SOM/somalicamelmeat-d505b7-thumb.webp",
+        "width": 960,
+        "height": 717,
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+        "author": "Richard Faulder",
+        "source": "https://commons.wikimedia.org/wiki/File:Somalicamelmeat.jpg"
+      }
+    },
+    {
+      "name": "Canjeero (sour pancake bread)",
+      "native": {
+        "text": "Canjeero",
+        "simpleEn": "an-jay-roh",
+        "simpleRu": "ан-дже-ро",
+        "stressUnknown": true,
+        "audio": "SOM/audio/canjeero-6829b2.m4a",
+        "audioBy": "Computer voice (Microsoft)"
+      },
+      "about": "The usual breakfast: a soft, spongy flatbread, called laxoox in the north, made from a batter of sorghum flour that is left to ferment overnight. It is eaten with honey and ghee (clarified butter) or with sesame oil, and washed down with tea.",
+      "image": {
+        "commons": "File:Canjeero (Laxoox) with honey breakfast.jpg",
+        "file": "SOM/canjeero-laxoox-with-honey-breakfast-ecf4e9.webp",
+        "thumb": "SOM/canjeero-laxoox-with-honey-breakfast-ecf4e9-thumb.webp",
+        "width": 960,
+        "height": 804,
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+        "author": "SimplyHafsa",
+        "source": "https://commons.wikimedia.org/wiki/File:Canjeero_(Laxoox)_with_honey_breakfast.jpg"
+      }
+    },
+    {
+      "name": "Baasto (spaghetti with a spiced meat sauce)",
+      "native": {
+        "text": "Baasto",
+        "simpleEn": "bah-stoh",
+        "simpleRu": "ба-сто",
+        "stressUnknown": true,
+        "audio": "SOM/audio/baasto-21e9e9.m4a",
+        "audioBy": "Computer voice (Microsoft)"
+      },
+      "about": "Pasta came with the Italian colonial rulers and is now a main dish at lunch. It is eaten with a thicker stew than in Italy, often of beef and tomato with xawaash spices, and like rice it is often served with a banana.",
+      "image": {
+        "commons": "File:BaastoSuugo.jpg",
+        "file": "SOM/baastosuugo-a6940d.webp",
+        "thumb": "SOM/baastosuugo-a6940d-thumb.webp",
+        "width": 960,
+        "height": 884,
+        "license": "Public domain",
+        "author": "U.S. Department of Agriculture",
+        "source": "https://commons.wikimedia.org/wiki/File:BaastoSuugo.jpg"
+      }
+    }
+  ],
+  "extras": {
+    "sport": "Abdi Bile is the country's most successful athlete: in 1987 he became world champion in the 1500 metres, the first Somali to win a world title in the race. The basketball team won bronze at the African championship of 1981, played in Somalia. Somali football clubs began in the 1940s, tied to the movement against colonial rule, when the Somali Youth League put up a team against those of the Italians. The national team has never qualified for the World Cup, and because of the war it had to play its qualifying matches abroad for many years.",
+    "contribution": "The writer Margaret Laurence called Somalia a \"Nation of Poets\". About 90% of the world's frankincense comes from the Horn of Africa, most of it from the borderlands of Somalia and Ethiopia. Life is hard for many: in the health survey of 2020, 99% of women aged 15 to 49 had undergone female genital cutting. The constitution forbids it, but no national law enforces the ban. Sex between people of the same sex brings three months to three years in prison, and al-Shabaab has executed people for it: in January 2017 a man of 20 and a boy of 15. Amnesty International records executions every year; of ten al-Shabaab fighters shot by Puntland in August 2024, four were reportedly minors at the time of the crime. Reporters Without Borders counts more than 50 media workers killed since 2010."
+  },
+  "recent": {
+    "asOf": "December 2026",
+    "items": [
+      "Somaliland: on 26 December 2025 Israel became the first UN member state to recognise it, and in October 2026 its first ambassador presented his credentials in Hargeisa. Somalia still claims the territory; the African Union and several Arab countries condemned the recognition.",
+      "Constitution: on 4 March 2026 parliament passed a new constitution, with direct elections to parliament and terms of five years instead of four. Most of the opposition stayed away from the vote, and the states of Puntland and Jubaland reject the changes.",
+      "Disputed president: Hassan Sheikh Mohamud's term ended in May 2026, but he claims an extra year. On 5 November the Supreme Court called this unlawful; he had dismissed its chief justice the day before. The government plans elections for 15 April and 15 May 2027.",
+      "Hunger: in November 2026 food experts estimated that 5.3 million people would face severe food shortages between October and December. The displaced people of Baidoa were no longer thought at risk of famine, but still in an emergency.",
+      "Baidoa: on 6 December 2026 fighters of Abdiaziz Laftagareen, ousted leader of South West state, attacked government troops. A week later they held the city and the troops only its airport, the African Union judged. Reports of the dead range from 20 to 100.",
+      "Somali Airlines, the state airline, returned on 13 December 2026 after 35 years, at first with two aircraft. Two days later Somaliland closed its airspace and airports to it."
+    ]
+  },
+  "sources": [
+    "https://en.wikipedia.org/wiki/Somalia",
+    "https://api.worldbank.org/v2/country/SOM/indicator/SP.POP.TOTL?format=json&date=2022:2025",
+    "https://population.un.org/wup/assets/Download/Cities/WUP2025-DB-DEGURBA-Cities-Population-Surface-Data.csv.gz",
+    "https://www.citypopulation.de/en/somalia/cities/",
+    "https://senate.gov.so/wp-content/uploads/2026/09/DASTUURKA-RASMIGA-AH-EE-2026-1.pdf",
+    "https://centralbank.gov.so/wp-content/uploads/2026/08/Annual-Report_2025.pdf",
+    "https://nbs.gov.so/wp-content/uploads/2026/04/Facts-and-figures-2024.pdf",
+    "https://openknowledge.fao.org/server/api/core/bitstreams/4a17d20c-2af6-4872-8f05-52cc3b984922/content",
+    "https://news.un.org/en/story/2013/05/438682",
+    "https://en.wikipedia.org/wiki/Isaaq_genocide",
+    "https://en.wikipedia.org/wiki/Somali_Bantus",
+    "https://en.wikipedia.org/wiki/Somali_Civil_War",
+    "https://www.hrw.org/world-report/2026/country-chapters/somalia",
+    "https://rsf.org/en/country/somalia",
+    "https://www.aljazeera.com/news/2026/11/1/israels-first-ambassador-to-somaliland-presents-credentials-in-hargeisa",
+    "https://documents.un.org/doc/undoc/gen/n25/312/34/pdf/n2531234.pdf",
+    "https://www.euaa.europa.eu/somalia-security-situation/122-al-shabaab-control-areas-presence-and-influence"
+  ]
+}
