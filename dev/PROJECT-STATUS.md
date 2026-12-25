@@ -65,6 +65,7 @@ A random test: in about 5 of 6 open facts whose page is accepted, the page does 
 |---|---|---|---|
 | A1 | Arabic stress marks in SAU, SDN, IRQ, YEM, MAR, QAT, LBY, ARE (by script and by the lead) | 438: 430 confirmed by the published rule (Wikipedia, Halpern 2009), 8 corrected (the name Ali, now stressed the same way everywhere) | 0 |
 | A2 | Wikipedia pages with the AI-text warning, 30 countries (by script) | 205 citations moved to the page's version of November 2022 | 0 |
+| A3 | AUS BEL BFA BGD BTN CYP DNK DZA EGY FJI GBR GMB GNB GRC IND IRQ ISL ITA KGZ KIR LBR LKA LVA MAR MDA MKD MLI MLT MNE NLD NPL PLW PNG POL PRK PSE QAT ROU SAU SDN SEN SGP SWE TCD TGO THA TJK TKM TLS TON TUR TWN VNM (53) | 358: 208 confirmed, 142 corrected, 8 removed | 1,360,116 (four helpers) |
 
 
 **East Africa (step 3) is complete:** batch 31 (Kenya, Tanzania, Uganda, Rwanda, Ethiopia, Burundi, Comoros, Djibouti) and batch 32 (Somalia, Eritrea, Seychelles, Mauritius, South Sudan, Madagascar).

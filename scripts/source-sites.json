@@ -708,7 +708,7 @@
   "spottinghistory.com": {"type": "no"},
   "springer.com": {"type": "reference"},
   "link.springer.com": {"type": "reference"},
-  "srilankabusiness.com": {"type": "no"},
+  "srilankabusiness.com": {"type": "official", "name": "Sri Lanka Export Development Board"},
   "stat-guinebissau.com": {"type": "official"},
   "statisticstimes.com": {"type": "no"},
   "continent.substack.com": {"type": "no"},
@@ -2117,5 +2117,13 @@
   "journals.ub.bw": {"type": "reference", "name": "University of Botswana, academic journals"},
   "sundayexpress.co.ls": {"type": "press", "name": "Sunday Express (Lesotho)"},
   "wits.ac.za": {"type": "reference", "name": "University of the Witwatersrand"},
-  "cjki.org": {"type": "reference", "name": "The CJK Dictionary Institute"}
+  "cjki.org": {"type": "reference", "name": "The CJK Dictionary Institute"},
+  "gnu.org": {"type": "reference", "name": "GNU Tetum Project (Cliff Morris, Tetun dictionary)"},
+  "mfat.govt.nz": {"type": "official", "name": "New Zealand Ministry of Foreign Affairs and Trade"},
+  "aljazeera.net": {"type": "press", "name": "Al Jazeera (Arabic)"},
+  "dan.org": {"type": "reference", "name": "Divers Alert Network"},
+  "visitakureyri.is": {"type": "official", "name": "Town of Akureyri"},
+  "ugal.ro": {"type": "reference", "name": "\"Dunărea de Jos\" University of Galați"},
+  "theleader.com.au": {"type": "press", "name": "St George & Sutherland Shire Leader"},
+  "tci-thaijo.org": {"type": "reference", "name": "ThaiJO (Thai academic journals)"}
 }
