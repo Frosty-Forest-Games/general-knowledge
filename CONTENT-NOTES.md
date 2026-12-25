@@ -5301,6 +5301,10 @@ For each fact whose page is accepted but whose supporting words had not been fou
 - **São Tomé:** the dry season June–September (Priberam) or June–August; the fort 1566 or 1575. **Vanuatu:** first settlement 1200–1000 or 1100–700 BC.
 - **Kosovo, Gadime cave:** 1,260 or 1,200 m. **Belarus, Chrucki:** born in Ulla or Usaya.
 - **Myanmar, Ohn Maung:** born 1892 or 1889. **Tuvalu, Funafuti rain:** two averages exist. **Laos, anthem:** Wikipedia contradicts itself on who wrote the first words.
+- **Sierra Leone:** exports in the order of 2024 (Observatory of Economic Complexity, from UN trade data). **Micronesia:** Pohnpeian names no longer carry a stress mark: the rule stands only in a lecture handout.
+- **Yemen:** area 527,968 km² (World Bank) or 455,503 (Wikipedia now); the Great Mosque of Jibla, begun 1087 or 1056. **Ghana:** the film "They Call It Love" 1972 or 1970.
+- **Samoa, religion:** the census table (Catholic 18.0%, Latter-day Saints 17.6%) and its text (19 and 18) differ; we use the table.
+- **San Marino:** stress of surnames follows the general Italian tendency, not a dictionary.
 - **Bhutan, Phurba Namgay:** born in 1964 or 1963. **Moldova, Druță:** novel of 1968 or 1970.
 
 ## Job A: new accepted sources (25 Dec 2026)

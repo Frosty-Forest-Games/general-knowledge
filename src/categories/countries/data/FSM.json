@@ -255,7 +255,7 @@
       "icon": "🐠"
     }
   ],
-  "economySummary": "The economy is small, about US$0.5 billion a year. The two main pillars of the government's money are US aid under the Compact of Free Association (sector grants plus trust-fund payments) and the licence fees paid by foreign fleets to fish in the country's huge sea zone, which the IMF puts at 23% of government revenue in the 2024 financial year. Most families live partly from subsistence farming (taro, yam, breadfruit, coconut, banana) and fishing, and the government is the biggest employer. Imports exceed exports (2023: US$261 million against US$174 million, nearly all of it fish). The economy shrank between 2019 and 2022 (US GAO), and the population fell 26% between the 2010 and 2023 censuses, mainly through emigration to the United States, where Compact citizens may live and work without a visa.",
+  "economySummary": "The economy is small, about US$0.5 billion a year. The two main pillars of the government's money are US aid under the Compact of Free Association (sector grants plus trust-fund payments) and the licence fees paid by foreign fleets to fish in the country's huge sea zone, which the IMF puts at 23% of government revenue in the 2024 financial year. Subsistence farming and fishing are the main economic activity: 63% of households did some farming in the 2013/14 survey, mostly for their own needs (banana, taro, coconut, breadfruit, yam). The public sector is the biggest employer. Imports exceed exports (2023: US$261 million against US$174 million, nearly all of it fish). The economy shrank between 2019 and 2022 (US GAO), and the population fell 26% between the 2010 and 2023 censuses, mainly through emigration to the United States, where Compact citizens may live and work without a visa.",
   "religion": [
     {
       "name": "Roman Catholic",
@@ -266,7 +266,7 @@
       "percent": 37
     },
     {
-      "name": "Other Christian churches (Mormon, Baptist, Adventist, Pentecostal, Assembly of God, Apostolic, Jehovah's Witnesses)",
+      "name": "Other Christian churches (Mormon, Baptist, Adventist, Pentecostal, Assembly of God, Apostolic, Jehovah's Witnesses; calculated)",
       "percent": 5.4
     },
     {
@@ -282,7 +282,7 @@
   "ethnicGroups": [
     "Chuukese (42.3%) and Mortlockese (4.3%), 2023 census",
     "Pohnpeian (26.6%)",
-    "Yapese (6.7%), Kosraean (6.7%), Yap outer islanders (7.2%), Pingelapese, Mokilese and Ngatikese (2.8%), Kapingamarangi and Nukuoro (1.6%)"
+    "Yapese (6.7%), Kosraean (6.7%), Yap outer islanders (7.2%), Pingelapese, Mokilese and Ngatikese (2.8%), Kapingamarangi and Nukuoro (1.6%); shares calculated from the 2023 census"
   ],
   "nature": {
     "highestPeak": {
@@ -290,8 +290,9 @@
       "native": {
         "text": "Nahnalaud",
         "lang": "pon",
-        "simpleEn": "nah-nah-LOWT",
-        "simpleRu": "на-на-ЛА́УТ"
+        "simpleEn": "nah-nah-lowt",
+        "simpleRu": "на-на-лаут",
+        "stressUnknown": true
       },
       "fact": "782 m",
       "note": "The US Geological Survey's 1:25,000 map shows 782 m (2,566 ft). Some sources give 772 m, a misreading of a nearby point on that map. The second-highest peak, Ngihneni, stands 1.4 km away, and Dolohmwar (Totolom), at 760 m, is the third. Highest point in Chuuk State: Mount Winipot on Tol, 446 m.",
@@ -412,8 +413,9 @@
         "native": {
           "text": "Sou Madau en Sokehs",
           "lang": "pon",
-          "simpleEn": "soh mah-TOW en soh-KEHS",
-          "simpleRu": "со ма-ТА́У эн со-КЭ́С"
+          "simpleEn": "soh mah-tow en soh-kehs",
+          "simpleRu": "со ма-тау эн со-кэс",
+          "stressUnknown": true
         },
         "years": "died 24 February 1911",
         "knownFor": "Leader of the Sokehs rebellion against German rule, 1910–1911",
@@ -432,8 +434,9 @@
       "native": {
         "text": "Nan Madol",
         "lang": "pon",
-        "simpleEn": "nahn mah-TOHL",
-        "simpleRu": "нан ма-ТО́Л"
+        "simpleEn": "nahn mah-tohl",
+        "simpleRu": "нан ма-тол",
+        "stressUnknown": true
       },
       "type": "ancient",
       "natural": false,
@@ -615,8 +618,9 @@
       "native": {
         "text": "elimoang",
         "lang": "pon",
-        "simpleEn": "eh-lee-MAWNG",
-        "simpleRu": "э-ли-МО́НГ"
+        "simpleEn": "eh-lee-mawng",
+        "simpleRu": "э-ли-монг",
+        "stressUnknown": true
       },
       "about": "The big crab of the mangroves, called elimoang on Pohnpei, where it is plentiful and prized as a delicacy.",
       "image": {
@@ -661,7 +665,7 @@
         "audio": "FSM/audio/sashimi-799c03.m4a",
         "audioBy": "Computer voice (Microsoft)"
       },
-      "about": "Raw tuna from local waters, cut in slices and eaten with soy sauce, lime and chilli, a taste that comes from the time when Japan ruled the islands (1914–1945).",
+      "about": "A Japanese dish of fresh raw fish sliced into thin pieces, often eaten with soy sauce; the photo shows it Micronesian style. Japan ruled the islands from 1914 to 1945.",
       "image": {
         "commons": "File:Micronesian style sashimi.jpg",
         "file": "FSM/micronesian-style-sashimi-039d00.webp",
