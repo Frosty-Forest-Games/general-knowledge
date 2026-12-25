@@ -11,11 +11,21 @@ A calm, mobile-first app for learning general knowledge, starting with one categ
 - Personal, non-commercial use. Interface in English. Every foreign word also gets Russian sound-spelling, and Russian names are shown, because the owner reads Russian.
 - Built with Vite, React and TypeScript. Country data is in JSON files checked against a schema.
 
-## START HERE: where the work stopped (25 December 2026)
+## START HERE: where the work stands (25 December 2026, evening)
 
-**All three steps of the standing order are finished; Southern Africa is complete (batch 35, Lesotho).** The old chat stopped here on purpose, as the owner asked, so that a new session can begin.
+**The owner's newest order (25 December 2026):** work through these in order, without waiting for approval, publish each batch and update this file after it:
 
-**NEXT: job A, in a new session** (approved by the owner; see "Part 4" below and "Job A, prepared but not begun"). Work batch after batch without waiting for approval, publish each batch, update this file and the token table after each one. When it is done, tell the owner how many tokens it really used and **ask again about job B**, which is not approved. The Americas (35 countries) have not been ordered.
+1. **Job A:** find a new accepted source for each listed fact, or remove the fact. **In progress.**
+2. **Job B** (now approved): for each listed fact, find the supporting words on its page; if the page doesn't fully support the fact, correct it, find another accepted source, or remove it.
+3. **New full pages for the 35 countries of the Americas,** same process as Southern Africa including the separate check before publishing: North America, then Central America and the Caribbean, then South America.
+
+After jobs A and B: tell the owner how many tokens each really used and how many facts were confirmed, corrected and removed.
+
+**How jobs A and B are done** (tools in `dev/lead-tools/`, git-ignored):
+
+- `node dev/lead-tools/joba.mjs` lists job A's facts; `python3 dev/lead-tools/packet.py A|B ISO …` writes the work lists (`jobin/`); the helpers' brief is `jobhelper.txt`; their decisions go to `jobout/{A|B}/ISO.json` and change nothing by themselves.
+- `python3 dev/lead-tools/jobshow.py A ISO` shows the corrections and removals for the lead to read; `bash dev/lead-tools/jobdone.sh A ISO …` applies and verifies them (a `.stat` file beside each decision file keeps the counts).
+- Then `gaps.mjs --write`, `data:index` (`reindex.sh`), `data:check`, build, commit, push.
 
 **The owner's order of 25 December 2026: the fact rules, in four parts.** The full rules are in `CLAUDE.md` ("The fact rules").
 
@@ -24,7 +34,7 @@ A calm, mobile-first app for learning general knowledge, starting with one categ
 | 1 | Eight fact rules in `CLAUDE.md` and all helper instructions | Done |
 | 2 | A script that opens every link and looks for the supporting words (`npm run data:verify -- ISO3`); the validator reports every fact without a complete source | Done |
 | 3 | The link button in the app that shows the sources (`src/sources/`, data made by `scripts/build-sources.ts` at every build) | Done |
-| 4 | Count the facts of the existing countries whose source is missing, incomplete or not acceptable (`node dev/lead-tools/part4.mjs`) and tell the owner the numbers and the likely cost | Done; **job A approved and next; job B not approved** (see "Part 4" below) |
+| 4 | Count the facts of the existing countries whose source is missing, incomplete or not acceptable (`node dev/lead-tools/part4.mjs`) and tell the owner the numbers and the likely cost | Done; **jobs A and B both approved** (see above) |
 
 **Turning the old source logs into the new format:** each old log only had links and our own summary. `python3 -I scripts/source_pages.py 3000` downloads the pages into `dev/page-cache/` (git-ignored, politely slow, run it again to continue); `python3 dev/lead-tools/ready.py 1` lists the countries whose pages are all there and whose log is still old; `npm run data:verify -- --fill ISO3` then finds the page's own words and writes the new log. The old logs are kept in `dev/lead-tools/old-logs/`. What is left goes to `dev/source-check/ISO3.md`. After that `node dev/lead-tools/gaps.mjs --write` stores how many facts each file still lacks (`dev/sources/_gaps.json`): the validator prints those as known gaps and everything new as an error. The numbers may only go down.
 
@@ -49,10 +59,12 @@ A random test: in about 5 of 6 open facts whose page is accepted, the page does 
 **The owner's answer (25 December 2026), word for word:** "Yes to job A once Southern Africa is finished: find a new accepted source for each fact, or remove the fact. Work in batches and don't wait for my approval in between. When it's done, tell me how many tokens it really used, then ask me again about job B."
 
 - **Job A** (the last three groups, about 1,180 facts): a new accepted source for each fact, or the fact is removed. Starts now, in a new session. Estimate given: 1 to 1.5 million tokens. **Add up the tokens every helper reports** (`subagent_tokens` in its closing notice) in the table below.
-- **Job B** (the first two groups, about 6,700 facts: pick the supporting words on accepted pages; estimate 1.5 to 2 million): **not approved.** Ask again when job A is done and its real cost is known.
+- **Job B** (the first two groups, about 6,700 facts: pick the supporting words on accepted pages; estimate 1.5 to 2 million): approved by the owner in the evening of 25 December 2026.
 
-| Job A batch | Countries | Facts | Tokens |
+| Batch | Countries | Facts | Helper tokens |
 |---|---|---|---|
+| A1 | Arabic stress marks in SAU, SDN, IRQ, YEM, MAR, QAT, LBY, ARE (by script and by the lead) | 438: 430 confirmed by the published rule (Wikipedia, Halpern 2009), 8 corrected (the name Ali, now stressed the same way everywhere) | 0 |
+| A2 | Wikipedia pages with the AI-text warning, 30 countries (by script) | 205 citations moved to the page's version of November 2022 | 0 |
 
 
 **East Africa (step 3) is complete:** batch 31 (Kenya, Tanzania, Uganda, Rwanda, Ethiopia, Burundi, Comoros, Djibouti) and batch 32 (Somalia, Eritrea, Seychelles, Mauritius, South Sudan, Madagascar).
@@ -65,8 +77,6 @@ A random test: in about 5 of 6 open facts whose page is accepted, the page does 
 - **After a computer restart** the scratchpad folder in `/tmp` is empty (it is kept in memory). Copy the working files back first: `rsync -a dev/lead-tools/scratch33/ <scratchpad>/`; helpers being resumed must be told if the scratchpad path has changed.
 - Writer: `dev/lead-tools/writer.txt`; auditor: `dev/lead-tools/newaudit.txt`. While countries are being written, name them to `gaps.mjs --write ISO …` so that their old gap numbers stay.
 - Publish in batches of 4 to 6 as soon as ready; unfinished country files, logs, pictures and `dev/batch-notes/` are not committed.
-
-**Job A, prepared but not begun** (no country changed): `node dev/lead-tools/joba.mjs` writes the list of facts per country to `dev/lead-tools/joba/` (1,230 facts in 110 countries). 442 of them are Arabic stresses citing elon.io; Wikipedia's "Arabic phonology" gives the rule (after Halpern 2009) and can replace it. `python3 dev/lead-tools/arabic-stress.py` recomputes the stresses: 113 of 219 names agree, the other 106 have notes the script can't read and must be looked through by hand first (`dev/lead-tools/arabic-stress.txt`).
 
 **Last published:** batch 35 (Lesotho: 18 audit findings, 5 of them errors). 162 of 197 countries have a full page.
 
@@ -115,7 +125,7 @@ A new chat can't wake the old helpers up: **start a fresh helper for each countr
 - **Central America & Caribbean (20):** Antigua and Barbuda (ATG), Bahamas (BHS), Barbados (BRB), Belize (BLZ), Costa Rica (CRI), Cuba (CUB), Dominica (DMA), Dominican Republic (DOM), El Salvador (SLV), Grenada (GRD), Guatemala (GTM), Haiti (HTI), Honduras (HND), Jamaica (JAM), Nicaragua (NIC), Panama (PAN), Saint Kitts and Nevis (KNA), Saint Lucia (LCA), Saint Vincent and the Grenadines (VCT), Trinidad and Tobago (TTO)
 - **South America (12):** Argentina (ARG), Bolivia (BOL), Brazil (BRA), Chile (CHL), Colombia (COL), Ecuador (ECU), Guyana (GUY), Paraguay (PRY), Peru (PER), Suriname (SUR), Uruguay (URY), Venezuela (VEN)
 
-The Americas are not part of the standing order: wait until the owner asks for them.
+Ordered by the owner on 25 December 2026, after jobs A and B: North America, then Central America and the Caribbean, then South America.
 
 ## How the lead works through a batch
 

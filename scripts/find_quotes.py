@@ -45,7 +45,7 @@ def page(url):
         if len(_pages) > 400:
             _pages.clear()
         l = sp.lines(url)
-        _pages[url] = (qm.Page(l), qm.page_squeeze(l), english(l)) if l else None
+        _pages[url] = (qm.Page(l), qm.page_squeeze(l) + qm.squeeze(sp.pdf_running_text(url)), english(l)) if l else None
     return _pages[url]
 
 

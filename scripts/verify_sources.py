@@ -35,7 +35,10 @@ def name(url):
     if sp.is_wikimedia(url):
         sub = sp.host(url).split('.')[0]
         lang = f' ({LANG[sub]})' if sub in LANG else ''
-        title = unquote(urlsplit(url).path.rsplit('/wiki/', 1)[-1]).replace('_', ' ').removeprefix('File:')
+        old = re.search(r'[?&]title=([^&]+)&oldid=', url)
+        title = unquote(old[1] if old else urlsplit(url).path.rsplit('/wiki/', 1)[-1]).replace('_', ' ').removeprefix('File:')
+        if old:
+            title += ' (earlier version)'
         return f"{s.get('name', 'Wikimedia')}{lang}: {title}"[:120]
     if s.get('name'):
         return s['name']

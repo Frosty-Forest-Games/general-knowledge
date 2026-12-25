@@ -3,7 +3,7 @@
 One request at a time per website, with a pause; Wikimedia at most 100 a minute. A page that refuses is not
 asked again in the same way: it goes on the list of pages to be read by a person.
 """
-import gzip, hashlib, html, json, os, re, subprocess, sys, tempfile, time
+import fcntl, gzip, hashlib, html, json, os, re, subprocess, sys, tempfile, time
 from concurrent.futures import ThreadPoolExecutor
 from urllib.parse import urlsplit, quote
 
@@ -58,7 +58,22 @@ def _curl(urls, wikimedia, tmp):
 
 
 def _site(job):
-    name, urls, deadline = job
+    name, urls, deadline, begun = job
+    # One program at a time per website, also when several checks run side by side.
+    with open(os.path.join(CACHE, 'lock-' + hashlib.md5(name.encode()).hexdigest()[:8]), 'w') as lock:
+        while True:
+            try:
+                fcntl.flock(lock, fcntl.LOCK_EX | fcntl.LOCK_NB)
+                break
+            except BlockingIOError:
+                if time.time() > deadline:
+                    return
+                time.sleep(0.5)
+        fresh = lambda u: os.path.exists(_base(u) + '.json') and os.path.getmtime(_base(u) + '.json') > begun  # another check just got it
+        _site_locked(name, [u for u in urls if not fresh(u)], deadline)
+
+
+def _site_locked(name, urls, deadline):
     wm = name == 'wikimedia'
     tmp = os.path.join(CACHE, f'part-{os.getpid()}-{hashlib.md5(name.encode()).hexdigest()[:8]}')
     refused = 0
@@ -106,7 +121,7 @@ def fetch(urls, seconds=50, again=False):
             jobs.setdefault('wikimedia' if is_wikimedia(u) else host(u), []).append(u)
     deadline = time.time() + seconds
     with ThreadPoolExecutor(12) as pool:
-        list(pool.map(_site, [(k, v, deadline) for k, v in sorted(jobs.items(), key=lambda kv: -len(kv[1]))]))
+        list(pool.map(_site, [(k, v, deadline, deadline - seconds) for k, v in sorted(jobs.items(), key=lambda kv: -len(kv[1]))]))
     return sum(meta(u) is None for u in {bare(u) for u in urls})
 
 
@@ -200,6 +215,22 @@ def lines(url):
     if raw[:2] == b'PK' or raw[:2] == b'\x1f\x8b':
         return None  # an archive: to be read by a person
     return to_lines(raw, m.get('type') or '', url)
+
+
+def pdf_running_text(url):
+    """A PDF's text in reading order: with columns, a sentence is not cut up by its neighbour. '' for other pages."""
+    m = meta(url)
+    if not m or m['status'] != 200:
+        return ''
+    try:
+        with gzip.open(_base(url) + '.gz', 'rb') as f:
+            raw = f.read()
+    except (OSError, EOFError):
+        return ''
+    if raw[:5] != b'%PDF-':
+        return ''
+    t = subprocess.run(['pdftotext', '-', '-'], input=raw, capture_output=True).stdout.decode('utf8', 'replace')
+    return re.sub(r'\s+', ' ', re.sub(r'(?<=\w)-\n(?=[a-zà-ž])', '', t))
 
 
 def title_of(url):
