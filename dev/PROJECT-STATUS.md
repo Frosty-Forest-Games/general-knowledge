@@ -16,16 +16,17 @@ A calm, mobile-first app for learning general knowledge, starting with one categ
 **The owner's newest order (25 December 2026):** work through these in order, without waiting for approval, publish each batch and update this file after it:
 
 1. **Job A:** find a new accepted source for each listed fact, or remove the fact. **Done** (25 December 2026).
-2. **Job B** (now approved): for each listed fact, find the supporting words on its page; if the page doesn't fully support the fact, correct it, find another accepted source, or remove it.
+2. (**Done, 26 December, and the owner has been told the numbers.**) **Job B** (now approved): for each listed fact, find the supporting words on its page; if the page doesn't fully support the fact, correct it, find another accepted source, or remove it.
 3. (**Started 26 December:** Canada, Mexico and the USA are being written; briefs `dev/lead-tools/writer.txt` and `newaudit.txt`.) **New full pages for the 35 countries of the Americas,** same process as Southern Africa including the separate check before publishing: North America, then Central America and the Caribbean, then South America.
 
-After jobs A and B: tell the owner how many tokens each really used and how many facts were confirmed, corrected and removed.
+(Told on 26 December.) After jobs A and B: tell the owner how many tokens each really used and how many facts were confirmed, corrected and removed.
 
 **How jobs A and B are done** (tools in `dev/lead-tools/`, git-ignored):
 
-- **Job B now (26 December):** bundles 1 to 17 are published (104 countries: 4,279 confirmed, 765 corrected, 19 removed, plus the leftovers in `jobout/C`); 18 to 22 are being checked. In all 139 countries in 22 bundles. 1 BGD ITA KGZ SDN SVN; 2 AUS FJI IRQ PLW SAU TKM; 3 LBR MDV MNG PHL RUS TWN; 4 ARM BTN DZA MHL MKD PAK; 5 BFA DEU LVA MNE NPL SGP; 6 CHN EGY EST IND SEN TLS; 7 DNK JPN MLT PSE SYR TON; 8 AUT CYP HUN KIR TGO THA; 9 GEO IDN MLI NLD PNG TUR; 10 FIN LKA LUX MAR MYS ROU; 11 CHE GNB ISL POL SVK VNM; 12 AND AZE GMB KOR QAT TCD; 13 ESP GAB GNQ GRC MDA NRU TJK; 14 BEL GBR IRL NOR NZL PRK SWE; 15 COG CPV JOR KAZ NGA STP; 16 BEN BLR CAF LBN VUT XKX; 17 ARE HRV IRN LAO LTU MMR TUV; 18 AFG BIH CMR COD LBY OMN SRB; 19 FRA GIN ISR MRT NER SLB VAT; 20 BGR CZE KHM LIE TUN UKR YEM; 21 AGO ALB CIV GHA MCO SMR WSM; 22 BHR BRN FSM KWT PRT SLE UZB. A country with a file in `jobout/B/` but no `.stat` is decided and not yet applied. Work lists refer to entry numbers: don't change a country's source log before its decisions are applied.
+- **Job B is finished (26 December):** 139 countries, 6,629 facts: 5,608 confirmed, 995 corrected, 26 removed; a second look at 169 leftover entries: 107 confirmed, 61 corrected, 1 removed. Every fact on the 162 full pages now has a complete accepted source. Left without a log: 191 facts on territories (`src/maps/territories.ts`) and the government/official-name files of the short-page countries (they get theirs with their full pages).
 - `node dev/lead-tools/joba.mjs` lists job A's facts; `python3 dev/lead-tools/packet.py A|B ISO …` writes the work lists (`jobin/`); the helpers' brief is `jobhelper.txt`; their decisions go to `jobout/{A|B}/ISO.json` and change nothing by themselves.
 - `python3 dev/lead-tools/jobshow.py A ISO` shows the corrections and removals for the lead to read; `bash dev/lead-tools/jobdone.sh A ISO …` applies and verifies them (a `.stat` file beside each decision file keeps the counts).
+- **Publishing:** `HOLD="CAN MEX" zsh dev/lead-tools/publish.sh "message"` checks and builds a copy of the project in which the countries on HOLD (being written) stay as last published, and pushes only when everything is clean. `fillpaths.py ISO` repairs entries a helper wrote without path; `aialso.py` finds links to AI-marked Wikipedia pages.
 - Then `gaps.mjs --write`, `data:index` (`reindex.sh`), `data:check`, build, commit, push.
 
 **The owner's order of 25 December 2026: the fact rules, in four parts.** The full rules are in `CLAUDE.md` ("The fact rules").
@@ -70,7 +71,8 @@ A random test: in about 5 of 6 open facts whose page is accepted, the page does 
 | A4 | the other 54 countries of job A: AFG AGO ALB ARE BEN BGR BHR BIH BLR BRN CAF CIV CMR COD COG CPV CZE FRA FSM GHA GIN HRV IRN ISR JOR KAZ KHM KWT LAO LBN LBY LIE LTU MCO MMR MRT NER NGA OMN PRT SLB SLE SMR SRB STP TUN TUV UKR UZB VAT VUT WSM XKX YEM | 416: 289 confirmed, 107 corrected, 20 removed | four helpers |
 | **Job A in all** | 107 countries | **1,417: 1,167 confirmed, 222 corrected, 28 removed** (recounted fact by fact) | **3.55 million** newly read or written by the eight helpers (3,089,586 read, 456,654 written), plus 46 million re-read from memory (cheap); the lead's own share comes on top |
 | B1 | bundle 5: BFA DEU LVA MNE NPL SGP | 302 confirmed, 63 corrected, 2 removed | 390,210 |
-| B2 | bundles 1–4 and 6–17 (98 countries) and the leftovers | see the counts above | added up when job B ends |
+| B2 | the other 133 countries and the leftovers | 5,306 confirmed, 932 corrected, 24 removed; leftovers 107, 61, 1 | see below |
+| **Job B in all** | 139 countries | **6,629: 5,608 confirmed, 995 corrected, 26 removed** | **12.54 million** newly read or written by 23 helpers (10.66 read, 1.88 written), plus 151 million re-read from memory (cheap); the lead about 0.55 million (0.57 million in job A) |
 
 
 **East Africa (step 3) is complete:** batch 31 (Kenya, Tanzania, Uganda, Rwanda, Ethiopia, Burundi, Comoros, Djibouti) and batch 32 (Somalia, Eritrea, Seychelles, Mauritius, South Sudan, Madagascar).
