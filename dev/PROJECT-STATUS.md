@@ -26,7 +26,25 @@ A calm, mobile-first app for learning general knowledge, starting with one categ
 
 **Turning the old source logs into the new format:** each old log only had links and our own summary. `python3 -I scripts/source_pages.py 3000` downloads the pages into `dev/page-cache/` (git-ignored, politely slow, run it again to continue); `python3 dev/lead-tools/ready.py 1` lists the countries whose pages are all there and whose log is still old; `npm run data:verify -- --fill ISO3` then finds the page's own words and writes the new log. The old logs are kept in `dev/lead-tools/old-logs/`. What is left goes to `dev/source-check/ISO3.md`. After that `node dev/lead-tools/gaps.mjs --write` stores how many facts each file still lacks (`dev/sources/_gaps.json`): the validator prints those as known gaps and everything new as an error. The numbers may only go down.
 
-**The conversion is still running (25 December):** the logs of most older countries are still in the old format, so in the app their sources are not shown yet (the button says "No sources recorded here yet"). Convert the rest, run `gaps.mjs --write`, then `data:check`, build and publish again. Then do Part 4.
+**The conversion is finished (25 December):** all 153 full pages have logs in the new format, and the app shows the sources of all of them.
+
+### Part 4: the numbers (25 December 2026)
+
+62,948 facts on full pages (153 finished, plus one being written). **7,891 (12.5%) have no complete source yet;** the other 87.5% do. `node dev/lead-tools/part4.mjs` counts again.
+
+| Why | Facts |
+|---|---|
+| Accepted page, but the script hasn't found the supporting words on it | 6,048 |
+| Part of a text, a number or a fault in the log | 661 |
+| Only a site that is not accepted (elon.io for stress rules, tradingeconomics.com, worldstopexports.com, travel sites and so on), or a Wikipedia page marked as AI-written | 931 |
+| CIA World Factbook used for a fact that changes | 229 |
+| No source at all | 22 |
+
+Not in these numbers: 191 facts on territories and 776 in the government and official-name files of short-page countries, all without a source log. The latter come with those countries' full pages.
+
+A random test: in about 5 of 6 open facts whose page is accepted, the page does support the fact, only the words must be picked by reading. Among the quotes the script picked itself, about 1 in 10 covers only part of the claim.
+
+**Asked the owner on 25 December: replace nothing until there is an answer.** Estimate: about 1.5 to 2 million tokens to pick the words for the first two groups; about 1 to 1.5 million to find new sources for the other three.
 
 **East Africa (step 3) is complete:** batch 31 (Kenya, Tanzania, Uganda, Rwanda, Ethiopia, Burundi, Comoros, Djibouti) and batch 32 (Somalia, Eritrea, Seychelles, Mauritius, South Sudan, Madagascar).
 
