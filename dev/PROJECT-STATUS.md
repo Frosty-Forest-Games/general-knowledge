@@ -11,19 +11,19 @@ A calm, mobile-first app for learning general knowledge, starting with one categ
 - Personal, non-commercial use. Interface in English. Every foreign word also gets Russian sound-spelling, and Russian names are shown, because the owner reads Russian.
 - Built with Vite, React and TypeScript. Country data is in JSON files checked against a schema.
 
-## START HERE: where the work stands (25 December 2026, evening)
+## START HERE: where the work stands (26 December 2026)
 
 **The owner's newest order (25 December 2026):** work through these in order, without waiting for approval, publish each batch and update this file after it:
 
 1. **Job A:** find a new accepted source for each listed fact, or remove the fact. **Done** (25 December 2026).
 2. **Job B** (now approved): for each listed fact, find the supporting words on its page; if the page doesn't fully support the fact, correct it, find another accepted source, or remove it.
-3. **New full pages for the 35 countries of the Americas,** same process as Southern Africa including the separate check before publishing: North America, then Central America and the Caribbean, then South America.
+3. (**Started 26 December:** Canada, Mexico and the USA are being written; briefs `dev/lead-tools/writer.txt` and `newaudit.txt`.) **New full pages for the 35 countries of the Americas,** same process as Southern Africa including the separate check before publishing: North America, then Central America and the Caribbean, then South America.
 
 After jobs A and B: tell the owner how many tokens each really used and how many facts were confirmed, corrected and removed.
 
 **How jobs A and B are done** (tools in `dev/lead-tools/`, git-ignored):
 
-- **Job B now:** 139 countries in 22 bundles. 1 BGD ITA KGZ SDN SVN; 2 AUS FJI IRQ PLW SAU TKM; 3 LBR MDV MNG PHL RUS TWN; 4 ARM BTN DZA MHL MKD PAK; 5 BFA DEU LVA MNE NPL SGP; 6 CHN EGY EST IND SEN TLS; 7 DNK JPN MLT PSE SYR TON; 8 AUT CYP HUN KIR TGO THA; 9 GEO IDN MLI NLD PNG TUR; 10 FIN LKA LUX MAR MYS ROU; 11 CHE GNB ISL POL SVK VNM; 12 AND AZE GMB KOR QAT TCD; 13 ESP GAB GNQ GRC MDA NRU TJK; 14 BEL GBR IRL NOR NZL PRK SWE; 15 COG CPV JOR KAZ NGA STP; 16 BEN BLR CAF LBN VUT XKX; 17 ARE HRV IRN LAO LTU MMR TUV; 18 AFG BIH CMR COD LBY OMN SRB; 19 FRA GIN ISR MRT NER SLB VAT; 20 BGR CZE KHM LIE TUN UKR YEM; 21 AGO ALB CIV GHA MCO SMR WSM; 22 BHR BRN FSM KWT PRT SLE UZB. A country with a file in `jobout/B/` but no `.stat` is decided and not yet applied. Work lists refer to entry numbers: don't change a country's source log before its decisions are applied.
+- **Job B now (26 December):** bundles 1 to 17 are published (104 countries: 4,279 confirmed, 765 corrected, 19 removed, plus the leftovers in `jobout/C`); 18 to 22 are being checked. In all 139 countries in 22 bundles. 1 BGD ITA KGZ SDN SVN; 2 AUS FJI IRQ PLW SAU TKM; 3 LBR MDV MNG PHL RUS TWN; 4 ARM BTN DZA MHL MKD PAK; 5 BFA DEU LVA MNE NPL SGP; 6 CHN EGY EST IND SEN TLS; 7 DNK JPN MLT PSE SYR TON; 8 AUT CYP HUN KIR TGO THA; 9 GEO IDN MLI NLD PNG TUR; 10 FIN LKA LUX MAR MYS ROU; 11 CHE GNB ISL POL SVK VNM; 12 AND AZE GMB KOR QAT TCD; 13 ESP GAB GNQ GRC MDA NRU TJK; 14 BEL GBR IRL NOR NZL PRK SWE; 15 COG CPV JOR KAZ NGA STP; 16 BEN BLR CAF LBN VUT XKX; 17 ARE HRV IRN LAO LTU MMR TUV; 18 AFG BIH CMR COD LBY OMN SRB; 19 FRA GIN ISR MRT NER SLB VAT; 20 BGR CZE KHM LIE TUN UKR YEM; 21 AGO ALB CIV GHA MCO SMR WSM; 22 BHR BRN FSM KWT PRT SLE UZB. A country with a file in `jobout/B/` but no `.stat` is decided and not yet applied. Work lists refer to entry numbers: don't change a country's source log before its decisions are applied.
 - `node dev/lead-tools/joba.mjs` lists job A's facts; `python3 dev/lead-tools/packet.py A|B ISO …` writes the work lists (`jobin/`); the helpers' brief is `jobhelper.txt`; their decisions go to `jobout/{A|B}/ISO.json` and change nothing by themselves.
 - `python3 dev/lead-tools/jobshow.py A ISO` shows the corrections and removals for the lead to read; `bash dev/lead-tools/jobdone.sh A ISO …` applies and verifies them (a `.stat` file beside each decision file keeps the counts).
 - Then `gaps.mjs --write`, `data:index` (`reindex.sh`), `data:check`, build, commit, push.
@@ -69,6 +69,8 @@ A random test: in about 5 of 6 open facts whose page is accepted, the page does 
 | A3 | AUS BEL BFA BGD BTN CYP DNK DZA EGY FJI GBR GMB GNB GRC IND IRQ ISL ITA KGZ KIR LBR LKA LVA MAR MDA MKD MLI MLT MNE NLD NPL PLW PNG POL PRK PSE QAT ROU SAU SDN SEN SGP SWE TCD TGO THA TJK TKM TLS TON TUR TWN VNM (53) | 358: 243 confirmed, 107 corrected, 8 removed | 1,360,116 (four helpers) |
 | A4 | the other 54 countries of job A: AFG AGO ALB ARE BEN BGR BHR BIH BLR BRN CAF CIV CMR COD COG CPV CZE FRA FSM GHA GIN HRV IRN ISR JOR KAZ KHM KWT LAO LBN LBY LIE LTU MCO MMR MRT NER NGA OMN PRT SLB SLE SMR SRB STP TUN TUV UKR UZB VAT VUT WSM XKX YEM | 416: 289 confirmed, 107 corrected, 20 removed | four helpers |
 | **Job A in all** | 107 countries | **1,417: 1,167 confirmed, 222 corrected, 28 removed** (recounted fact by fact) | **3.55 million** newly read or written by the eight helpers (3,089,586 read, 456,654 written), plus 46 million re-read from memory (cheap); the lead's own share comes on top |
+| B1 | bundle 5: BFA DEU LVA MNE NPL SGP | 302 confirmed, 63 corrected, 2 removed | 390,210 |
+| B2 | bundles 1–4 and 6–17 (98 countries) and the leftovers | see the counts above | added up when job B ends |
 
 
 **East Africa (step 3) is complete:** batch 31 (Kenya, Tanzania, Uganda, Rwanda, Ethiopia, Burundi, Comoros, Djibouti) and batch 32 (Somalia, Eritrea, Seychelles, Mauritius, South Sudan, Madagascar).
