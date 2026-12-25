@@ -69,7 +69,7 @@ A random test: in about 5 of 6 open facts whose page is accepted, the page does 
 | Mozambique | written, audit just begun | auditor `a29a31b801c9352f0` |
 | South Africa | half-written | writer `aacb80c3ab22c6af0` |
 | Namibia | half-written | writer `ad39e8ee76a517fc7` |
-| Lesotho | half-written | writer `abb7c15c4749de4f3` |
+| Lesotho | only begun: reading sources, no country file yet | writer `abb7c15c4749de4f3` |
 
 - In a new chat the helpers cannot be resumed: start new ones, and have them use what is there (country file, `dev/sources/ISO3.json`, `dev/batch-notes/ISO3.md`, and the working files copied to `dev/lead-tools/scratch33/`, git-ignored). An audit without `dev/audit/ISO3.json` starts again.
 - Writer: `dev/lead-tools/writer.txt`; auditor: `dev/lead-tools/newaudit.txt`. While countries are being written, name them to `gaps.mjs --write ISO …` so that their old gap numbers stay.
@@ -85,7 +85,7 @@ A random test: in about 5 of 6 open facts whose page is accepted, the page does 
 |---|---|---|
 | 1 | Finish the remaining audit batches | **Finished** (batch 19 was the last) |
 | 2 | Trace the 63 earlier-audited countries | **Finished** (Finland, batches 20 to 30) |
-| 3 | Write East Africa (14), then Southern Africa (9) | East Africa published (14 of 14); Southern Africa: 6 written and being audited, 3 half-written, paused |
+| 3 | Write East Africa (14), then Southern Africa (9) | East Africa published (14 of 14); Southern Africa: 6 written (audits unfinished), 2 half-written, Lesotho only begun; paused |
 
 When all three are done: one summary of everything to the owner.
 
