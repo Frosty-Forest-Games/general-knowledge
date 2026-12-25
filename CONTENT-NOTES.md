@@ -6,6 +6,7 @@ Things worth a second look, collected after each batch (spec section 10).
 
 Dated; check each item on or soon after its date, update the files, then delete the line.
 
+- **Early 2027:** Kiribati's census of 2026: Wikipedia already gives 73,073 for South Tarawa (KIR uses 2020); Sudan's street exchange rate, 10,000 pounds to the dollar on 21 October 2026 and falling (SDN).
 - **9 January 2027:** the US order against the crypto exchange MEXC takes effect (SYC). **Late January and February 2027:** talks on the Chagos Islands (MUS recent block, `src/maps/territories.ts`). **11 February 2027:** South Sudan's first national elections: president, government, vice-presidents, parliament (gov/SSD.json); no date for the verdict on Riek Machar.
 - **February 2027:** the European Union's tax lists (SYC); end of Madagascar's lean season and new hunger figures (MDG); new hunger figures for Somalia (SOM). **By the end of March 2027:** the famine forecast for Jonglei (SSD).
 - **15 April and 15 May 2027:** Somalia's planned elections, and Puntland's and Jubaland's demand that the president resign (gov/SOM.json, SOM recent block). **May to July 2027:** Madagascar's referendum, then the date of the presidential election; the African Union's suspension (gov/MDG.json). **22 August 2027:** village elections in Mauritius; also the Rodrigues regional election (MUS).
@@ -5275,6 +5276,32 @@ The last two countries that had an error check before the rule "no source, no cl
 - **DR Congo:** Kinshasa has 10.9 million people (UN) or up to 18.5 million; the UN rates its own figures for Mbuji-Mayi and Beni as of low plausibility; area 2,344,858 or 2,345,409 km²; highest point 5,109 or 5,110 m; war dead 5.4 million (range 3 to 7.6), critics say about half; Mobutu's wealth $50 million to $5 billion; the Congo's rank by volume of water; Tshibumba's series 1973–74 or 1974–76; "Sorcière, la vie!" 2004 or 2006; the provinces of Salonga; the Okapi Reserve listed in 1996 or 1997; Lake Kivu 89 or 42 km long on the same page. The statistics office's site did not open.
 - **São Tomé and Príncipe:** Fort São Sebastião 1566 or 1575; the town founded in 1485 or 1493; Pico do Príncipe 948 or 947 m; 60 or more than 70 sugar mills destroyed in 1595; "Coração em África" 1982 or 1962; "Ilha de" or "Ilha do Nome Santo"; first cocoa plantation at Sundy 1822 or first grown tree 1824; the prime minister appointed on 12 or 14 January 2025. No river length and no largest lake was found, so both stay empty. The picture of Trindade dates from 1941–42.
 - **UNESCO's own pages** refused access, so World Heritage status comes from Wikipedia's lists and news reports.
+
+## Job B: the page's own words for every fact (25 Dec 2026)
+
+For each fact whose page is accepted but whose supporting words had not been found, somebody opened the page and picked them. Where the page says less, or something else, the text was corrected, given another source, or cut.
+
+### Doubts, where sources disagree
+- **Stress:** names without a published stress are shown without a stress mark.
+- **Saudi Arabia, highest point:** Sawda or Ferwa; the published heights are 3,015, 3,133 and 3,207 m, and the survey of 2018 gives about 3,000 m for both.
+- **Egypt, Lake Manzala:** 1,360 km² (International Association for Great Lakes Research); BirdLife gives 770, an older article 1,260.
+- **Taiwan, exports:** places 3 to 5 rest on our own comparison of UN Comtrade figures.
+- **Latvia, exports:** food comes first only when all food chapters are added up; the statistics office names wood first.
+- **Malta:** Briffa's Poeżiji 1971 (Wikipedia) or 1960 (a site that isn't accepted); St John's Co-Cathedral 1572–1577 or 1573–1578; Valette's birth 1494, 1495 or 1498.
+- **Thailand, Doi Suthep:** 306 steps (Thai Wikipedia) or 309 (English Wikipedia).
+- **Marshall Islands, fallout cancers:** about 500 (US National Cancer Institute, 2004) or about 170 (its later study); both are described.
+- **Pakistan:** Rohtas Fort has 12 or 14 gates; Faiz was in prison for four or five years.
+- **Andorra:** Santa Coloma church, 10th or 8th–9th century; the altarpiece of Sant Joan de Caselles, 1527, 1537 or 1575 (we say 16th century).
+- **South Korea:** Yu Gwan-sun died aged 17 or 18; the dead of Jeju, 14,373 registered or up to 30,000.
+- **Indonesia:** Poetry Day on 28 April, or on 26 July since 2025. **Mali:** Bamako 4,170,005 or 4,227,569. **New Zealand:** land area 268,000, 268,021 or 268,680 km².
+- **North Korea, Kwangpo lagoon:** 11.36 or 13.77 km². **Slovakia, Gerlachovský štít:** 2,654.4 or 2,655 m. **Morocco, Essyad:** born 1938 or 1939. **Armenia, Peleshyan's "We":** 1967 or 1969.
+- **Luxembourg:** the order of exports differs between STATEC and Eurostat. **Algeria:** the age of the Tassili pictures. **Saudi Arabia:** Al-Mansour's birthplace.
+- **Nauru:** the government's own site has begun to write "Republic of Naoero"; checked again with the re-check list.
+- **Moldova:** the second film's year 1976 (Russian Wikipedia) or 1975 (English); Clopotnița 1972 or 1984. **Tajikistan:** Spitamenes died in 328 or 327 BC.
+- **São Tomé:** the dry season June–September (Priberam) or June–August; the fort 1566 or 1575. **Vanuatu:** first settlement 1200–1000 or 1100–700 BC.
+- **Kosovo, Gadime cave:** 1,260 or 1,200 m. **Belarus, Chrucki:** born in Ulla or Usaya.
+- **Myanmar, Ohn Maung:** born 1892 or 1889. **Tuvalu, Funafuti rain:** two averages exist. **Laos, anthem:** Wikipedia contradicts itself on who wrote the first words.
+- **Bhutan, Phurba Namgay:** born in 1964 or 1963. **Moldova, Druță:** novel of 1968 or 1970.
 
 ## Job A: new accepted sources (25 Dec 2026)
 

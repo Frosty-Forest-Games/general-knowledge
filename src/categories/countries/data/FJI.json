@@ -39,7 +39,7 @@
       "year": 2017,
       "location": "south-east coast of Viti Levu, on a peninsula between Suva Harbour and Laucala Bay",
       "founded": "1870s",
-      "about": "Suva became the capital in 1882, when the British moved the colonial government here from Levuka, which had no room to grow. With the neighbouring town of Nasinu the urban area had about 186,000 people at the 2017 census (Bureau of Statistics). It is also a regional centre: the University of the South Pacific and the Pacific Islands Forum Secretariat are based here. It gets about 3,000 mm of rain a year.",
+      "about": "Suva became the capital in 1882, when the British moved the colonial government here from Levuka, which had no room to grow. With the neighbouring town of Nasinu the urban area had about 186,000 people at the 2017 census (calculated from Bureau of Statistics figures). It is also a regional centre: the University of the South Pacific and the Pacific Islands Forum Secretariat are based here. It gets about 3,000 mm of rain a year.",
       "media": [
         {
           "commons": "File:Suva, Fiji 52.jpg",
@@ -261,7 +261,7 @@
       "icon": "🪵"
     }
   ],
-  "economySummary": "Tourism is the largest earner: just over one million visitors came in 2024, counting both flights and cruise ships. Bottled water is now the leading export (just over a fifth of the value of Fiji's own goods sold abroad in 2025, Bureau of Statistics figures show), ahead of gold, kava, garments and timber, and money sent home by Fijians working abroad is also a major source of income. Sugar, once the main export, now earns far less than tourism.",
+  "economySummary": "Tourism is the leading industry: just over one million visitors came in 2024, counting both flights and cruise ships. Bottled water is now the leading export (just over a fifth of the value of Fiji's own goods sold abroad in 2025, Bureau of Statistics figures show), ahead of gold, kava, garments and timber, and money sent home by Fijians working abroad is also a major source of income. Sugar, once the main export, now earns far less than tourism.",
   "religion": [
     {
       "name": "Christian",
@@ -322,7 +322,7 @@
       }
     },
     "largestLake": null,
-    "climate": "Tropical marine: warm all year, about 25–27 °C on the coast, with a wetter, hotter season from November to April when cyclones can hit. The south-east of the big islands, facing the trade winds, gets about 3,000 mm of rain a year (Suva), while the western side is much drier, with about 2,000 mm at Nadi."
+    "climate": "Tropical marine: warm all year, about 26 °C on average in Suva and Nadi, with a wetter, hotter season from November to April when cyclones can hit. The south-east of the big islands, facing the trade winds, gets about 3,000 mm of rain a year (Suva), while the western side is much drier, with about 2,000 mm at Nadi."
   },
   "people": {
     "artists": [],
@@ -472,7 +472,7 @@
         },
         "years": "1920–2004",
         "knownFor": "First prime minister and later president of Fiji",
-        "about": "A chief from Lau who studied at Oxford and in London, Mara led Fiji to independence in 1970 and served as prime minister until 1992 (apart from April to December 1987, when Timoci Bavadra's government held office for a month and was then overthrown by Rabuka's coups), then as president from 1993 to 2000. He was forced out as president in 2000 during the coup of George Speight.",
+        "about": "A chief from Lau who studied at Oxford and in London, Mara led Fiji to independence in 1970 and served as prime minister until 1992 (apart from April to December 1987, when Timoci Bavadra's government held office for a month and was then overthrown by Rabuka's coups), then as president from 1993 to 2000. He resigned as president in 2000 during the coup of George Speight.",
         "portrait": {
           "commons": "File:Kamisese Mara.jpg",
           "file": "FJI/kamisese-mara-19f38b.webp",
@@ -670,8 +670,8 @@
       },
       "type": "nature",
       "natural": true,
-      "lat": -16.8261,
-      "lon": -179.9355,
+      "lat": -16.8,
+      "lon": 180,
       "location": "south-east of Vanua Levu, across the Somosomo Strait; the 180° meridian crosses the island",
       "about": "Called the Garden Island, Taveuni is green with rainforest and coconut palms. Bouma National Heritage Park protects waterfalls and the Lavena Coastal Walk, and the tagimaucia, Fiji's national flower, is best known from the shore of a crater lake high on the island. The 180th meridian runs across the island, but the date line bends to the east of Fiji, so the whole country has the same date.",
       "built": null,

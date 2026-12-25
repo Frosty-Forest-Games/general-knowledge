@@ -61,8 +61,8 @@
       "name": "Encamp",
       "native": {
         "text": "Encamp",
-        "simpleEn": "en-KAHM",
-        "simpleRu": "энка́м",
+        "simpleEn": "ahn-KAHM",
+        "simpleRu": "анка́м",
         "audio": "AND/audio/encamp-22d216.m4a",
         "audioBy": "Computer voice (Microsoft)"
       },
@@ -256,11 +256,11 @@
   "religion": [
     {
       "name": "Roman Catholic",
-      "percent": 85
+      "percent": 85.5
     },
     {
-      "name": "Other or none",
-      "percent": 15
+      "name": "Other or none (calculated)",
+      "percent": 14.5
     }
   ],
   "religionYear": 2020,
@@ -595,7 +595,7 @@
       "lat": 42.5708,
       "lon": 1.6078,
       "location": "beside the main road just outside Canillo",
-      "about": "A Romanesque church of the 11th to 12th centuries with a tall Lombard-style bell tower, one of the most notable Romanesque churches in Andorra. Inside are a 12th-century stucco figure of Christ with wall paintings around it, and a painted altarpiece of 1537.",
+      "about": "A Romanesque church of the 11th to 12th centuries with a tall Lombard-style bell tower, one of the most notable Romanesque churches in Andorra. Inside are a 12th-century stucco figure of Christ with wall paintings around it, and a painted altarpiece of the 16th century.",
       "built": "11th–12th century",
       "builtBy": null,
       "keyFact": null,
@@ -633,7 +633,7 @@
       "lon": 1.4976,
       "location": "in Santa Coloma, just south-west of the centre of Andorra la Vella",
       "about": "One of the oldest churches in Andorra, with parts from the pre-Romanesque period, and known for its round bell tower, a rare shape in Andorra, added in the 12th century. The church is still used for worship.",
-      "built": "pre-Romanesque, rebuilt in the Romanesque period",
+      "built": "pre-Romanesque, with a bell tower added in the 12th century",
       "builtBy": null,
       "keyFact": "Its 12th-century round bell tower is one of very few in Andorra",
       "unesco": {
@@ -706,7 +706,7 @@
       "lat": 42.5548,
       "lon": 1.5909,
       "location": "in Meritxell, Canillo parish, in the north-east",
-      "about": "The sanctuary of Our Lady of Meritxell, Andorra's patron saint, whose feast on 8 September is the national day. The old Romanesque chapel burned in 1972, and the new sanctuary by the architect Ricardo Bofill opened in 1976. Pilgrims and visitors come to see the statue of the Virgin it houses, a copy of the medieval one lost in the fire.",
+      "about": "The sanctuary of Our Lady of Meritxell, Andorra's patron saint, whose feast on 8 September is the national day. The old Romanesque chapel burned in 1972, and the new sanctuary by the architect Ricardo Bofill opened in 1976. It houses a copy of the medieval statue of the Virgin lost in the fire, and pilgrims climb to Meritxell on the feast day.",
       "built": "1976 (new sanctuary)",
       "builtBy": "Ricardo Bofill (architect)",
       "keyFact": "Its feast, 8 September, is Andorra's national day",
@@ -788,7 +788,7 @@
     }
   ],
   "extras": {
-    "sport": "Skiing and snowboarding: Grandvalira, Pal Arinsal and Ordino Arcalís are the country's ski areas, and Tour de France stages have crossed the country",
+    "sport": "Skiing and snowboarding: Grandvalira, Pal Arinsal and Ordino are the country's ski areas, and Tour de France stages have crossed the country",
     "contribution": "Shared rule: the co-principality has lasted since 1278, and each of the seven parishes still elects two members of the General Council"
   },
   "sources": [

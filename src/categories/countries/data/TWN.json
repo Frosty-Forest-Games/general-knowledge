@@ -253,19 +253,19 @@
       "icon": "💾"
     },
     {
-      "item": "Machinery",
-      "icon": "⚙️"
-    },
-    {
       "item": "Plastics & chemicals",
       "icon": "🧪"
     },
     {
       "item": "Steel & metals",
       "icon": "🔩"
+    },
+    {
+      "item": "Machinery",
+      "icon": "⚙️"
     }
   ],
-  "economySummary": "A highly export-driven economy built on electronics. Taiwan's chipmaker TSMC, founded in 1987, makes most of the world's most advanced chips, and the island is also a major maker of computers, servers and machine tools. It has few natural resources, imports almost all its energy, has one of the world's lowest birth rates, and trades widely although most countries do not recognise it diplomatically.",
+  "economySummary": "A highly export-driven economy built on electronics. Taiwan's chipmaker TSMC, founded in 1987, makes most of the world's most advanced chips, and the island is also a major maker of computers, servers and machine tools. It has few natural resources, imports almost all its energy, has one of the world's lowest fertility rates, and has official diplomatic ties with only 11 UN member states and the Holy See.",
   "religion": [
     {
       "name": "Buddhist",
@@ -641,8 +641,8 @@
           "audioBy": "Computer voice (Microsoft)"
         },
         "years": "1906-1944",
-        "knownFor": "Wrote Longing for the Spring Breeze, a hit of 1933-34 still loved today",
-        "about": "A Hakka from Longtan, Teng worked as a teacher and a composer of Taiwanese-language popular songs under Japanese rule. His tunes Longing for the Spring Breeze, Rainy Night Flower and Moonlit Night Sorrow are still sung today.",
+        "knownFor": "Wrote Longing for the Spring Breeze, a hit of 1934, voted Taiwan's favourite old song in 2000",
+        "about": "A Hakka from Longtan, Teng worked as a teacher and a composer of Taiwanese-language popular songs under Japanese rule. His tunes Longing for the Spring Breeze, Rainy Night Flower and Moonlit Night Sorrow are among his best-known works.",
         "portrait": {
           "commons": "File:Teng Yuhsien.jpg",
           "file": "TWN/teng-yuhsien-b111b4.webp",
@@ -938,7 +938,7 @@
       "name": "Taipei 101",
       "native": {
         "text": "台北101",
-        "latin": "Táiběi Yī-líng-yī",
+        "latin": "Táiběi 101",
         "simpleEn": "tie-bay ee-ling-EE",
         "simpleRu": "тай-бэй и-лин-и́",
         "audio": "TWN/audio/101-abb275.m4a",
@@ -949,7 +949,7 @@
       "lat": 25.0336,
       "lon": 121.5647,
       "location": "in the Xinyi district of Taipei",
-      "about": "A 101-storey tower shaped like a stack of pagoda-style boxes, with a huge steel ball inside near the top that swings to steady it in typhoons and earthquakes. It was the tallest building in the world from 2004 until 2010. Fireworks are fired from it on New Year's Eve.",
+      "about": "A 101-storey tower shaped like a stack of pagoda-style boxes, with a huge steel ball inside near the top that swings to steady it in strong winds. It was the tallest building in the world from 2004 until 2010. Fireworks are fired from it on New Year's Eve.",
       "built": "2004",
       "builtBy": "architect C. Y. Lee",
       "keyFact": "508 m tall; world's tallest building 2004-2010",
@@ -987,7 +987,7 @@
       "lat": 25.1022,
       "lon": 121.5486,
       "location": "in the Shilin district of northern Taipei",
-      "about": "A museum of nearly 700,000 works of Chinese art, with jade, bronzes, paintings and porcelain from the imperial collections. The core of it was taken from the Forbidden City in Beijing to escape the Japanese invasion and then shipped to Taiwan in 1948-49 as the Nationalists lost the civil war. Only about 22% of the crates that had been moved south from Beijing came to Taiwan.",
+      "about": "A museum of nearly 700,000 works of Chinese art, with jade, bronzes, paintings and porcelain from the imperial collections. A large part of it was taken out of the Forbidden City in Beijing in 1933 to keep it from the Japanese army, then shipped to Taiwan in 1948-49 as the civil war worsened. Only about 22% of the crates that had been moved south from Beijing came to Taiwan.",
       "built": "1965 (in Taipei)",
       "builtBy": null,
       "keyFact": "About 700,000 objects, from the imperial collections of China",
@@ -1139,7 +1139,7 @@
       "lat": 25.0372,
       "lon": 121.4999,
       "location": "in the Wanhua district, the oldest part of Taipei",
-      "about": "One of Taipei's oldest and best-known temples, founded in 1738 by settlers from Fujian and dedicated mainly to the goddess Guanyin, with Buddhist and Daoist gods side by side. It was damaged in the Second World War and rebuilt. Its roofs are covered in dragons and figures in cut-and-paste ceramic.",
+      "about": "One of Taipei's oldest and best-known temples, founded in 1738 by settlers from Fujian and dedicated mainly to the goddess Guanyin, with Buddhist and Daoist gods side by side. It was damaged in the Second World War and rebuilt. The eaves of its main hall carry cut-and-paste (jiannian) figures of the Eight Immortals, sacred beasts and birds.",
       "built": "1738",
       "builtBy": "settlers from Fujian",
       "keyFact": "Founded 1738",
@@ -1287,7 +1287,7 @@
         "audio": "TWN/audio/word-1e67ee.m4a",
         "audioBy": "Computer voice (Microsoft)"
       },
-      "about": "Wheat noodles and chunks of braised beef in a rich broth flavoured with soy sauce, star anise or chilli. It was created in the 1950s by Chinese soldiers who had fled to Taiwan, and Taipei holds a beef noodle festival every year.",
+      "about": "Chinese noodles and braised beef in a broth based on soy sauce, with variations such as tomato, garlic or medicinal herbs. It was created in the 1950s by Chinese soldiers who had fled to Taiwan, and Taipei holds a beef noodle festival every year.",
       "image": {
         "commons": "File:Taiwanese beef noodle soup, Taipei, May 2019.jpg",
         "file": "TWN/taiwanese-beef-noodle-soup-taipei-may-2019-1eccb7.webp",
@@ -1310,7 +1310,7 @@
         "audio": "TWN/audio/word-a339fa.m4a",
         "audioBy": "Computer voice (Microsoft)"
       },
-      "about": "Small pieces of pork belly slow-cooked in soy sauce and spices, spooned over white rice, often with pickles and a braised egg. It is everyday comfort food in Taiwan.",
+      "about": "Small pieces of pork belly slow-cooked in soy sauce and spices, spooned over rice, commonly with a marinated boiled egg and sometimes with pickles. It is everyday comfort food in Taiwan.",
       "image": {
         "commons": "File:Lurou fan(Taiwanese cuisine).jpg",
         "file": "TWN/lurou-fan-taiwanese-cuisine-6d490c.webp",
@@ -1356,10 +1356,10 @@
     "items": [
       "28 Nov 2026: local elections. Of the 22 mayors and county magistrates the KMT won 11, the DPP 10 and one independent; the six big cities split three each, with the DPP winning back Taichung and the KMT's Chiang Wan-an re-elected in Taipei (Wikipedia, Reuters).",
       "May 2026: the opposition-led legislature passed a NT$780 billion (about US$25 billion) special defence budget for 2026-2033, about 62% of the NT$1.25 trillion the government asked for (Reuters).",
-      "29-30 Dec 2025: China's 'Justice Mission-2025' drills around the island. Beijing called them a warning to 'separatist forces'; Taipei condemned them, and its defence ministry reported 207 Chinese aircraft in two days (NPR, Washington Times).",
+      "29-30 Dec 2025: China's 'Justice Mission-2025' drills around the island. Beijing called them a warning to 'separatist forces'; Taipei condemned them, and its defence ministry reported 130 Chinese aircraft around the island in one day and 77 the next (NPR, NBC News).",
       "May 2026: President Lai Ching-te made a surprise trip to Eswatini after Taipei said Chinese pressure had cancelled a visit planned for April. Taiwan has 12 diplomatic allies (Reuters, 2 May 2026).",
       "28 Nov 2026: a referendum on using nuclear power again and dropping the 'nuclear-free homeland' policy passed: 7.43 million votes for, 4.56 million against, above the required quarter of all voters. It was proposed by the opposition KMT (Central News Agency).",
-      "Economy: GDP grew 8.68% in 2025; in Nov 2026 the statistics office (DGBAS) forecast 13.28% growth for 2026 on AI-related exports (Focus Taiwan)."
+      "Economy: GDP grew 8.94% in 2025 (revised figure); in Nov 2026 the statistics office (DGBAS) forecast 13.28% growth for 2026 on AI-related exports (DGBAS, Focus Taiwan)."
     ]
   },
   "sources": [
