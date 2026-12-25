@@ -57,6 +57,8 @@ A random test: in about 5 of 6 open facts whose page is accepted, the page does 
 
 **PAUSED on 25 December 2026 at the owner's word ("pause").** All helpers were stopped. When the owner says "go on", continue here; the standing order and job A stay in force.
 
+**STOP POINT (owner, 25 December 2026):** after the owner says to go on, finish and publish Southern Africa (all nine), then **stop. Do not begin job A in that chat.** Tell the owner it is time to clear and start a new session, and give the sentence to paste into it. Job A begins in the new session.
+
 **Southern Africa, where each country stands** (nothing of it is committed; the files are in the working folder):
 
 | Country | State | Helper to resume (same chat only, with SendMessage) |
