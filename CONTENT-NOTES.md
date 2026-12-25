@@ -12,6 +12,10 @@ Dated; check each item on or soon after its date, update the files, then delete 
 - **Ongoing:** the danger of war between Ethiopia and Eritrea, the call-up, the UK visa ban (ERI, ETH); Baidoa and the recognition of Somaliland (SOM, `territories.ts`); the coast guard base on Assumption and payments to victims (SYC); attacks on Abyei (SSD).
 - **Early January 2027:** the ruling of Zimbabwe's Constitutional Court on the longer presidential term (gov/ZWE.json, ZWE recent block); sedition hearing on 7 January and then the treason trial of Brian Mundubile (ZMB recent block); the bill on presidential term limits in Zambia (gov/ZMB.json).
 - **2027, no date:** the sale of De Beers and Botswana's share; land for the San; trial of Tshekedi Khama; beef exports after foot-and-mouth disease (BWA). Eswatini: the census of 2027, the commission on corruption, former MPs Mabuza and Dube, the deportees from the USA (SWZ). Zimbabwe: hunger figures January to March, lithium exports, which may enter the top four (ZWE). Zambia: the Kabwe lead case, Lungu's burial (ZMB).
+- **1 January 2027:** the end of South Africa's duty-free access to the USA (ZAF recent block). **Early 2027:** the Phala Phala appeals and the city coalitions; **February 2027:** unemployment for the end of 2026 (ZAF economy). **No date:** the Biko inquest, postponed on 9 September 2026.
+- **25 February 2027:** the verdict on Venâncio Mondlane (MOZ recent block). **2027:** Mozambique's census (all city figures); whether the Mozal smelter reopens (exports); Cabo Delgado.
+- **By July 2027:** UNESCO's decision on the Brandberg (NAM). **No date:** the genocide declaration with Germany, the Venus oil field, the Supreme Court on same-sex relations, the European ban on Namibian meat (NAM).
+- **2027:** Malawi: president Mutharika's health and absences, the inquiry into the plane crash of 2024, talks with the IMF, the Women's World Cup from 26 June (MWI). **2028:** Malawi's next census.
 - **Early January 2027:** Tundu Lissu's bail hearing (TZA). **January 2027:** end of the Ebola outbreak confirmed? (KEN); Ingabire's trial, and the asylum agreement with five EU countries (RWA); Kizza Besigye's trial and health, Mugisha Muntu before the court martial (UGA).
 - **9 April 2027:** Abiy Ahmed becomes executive president and the office of prime minister ends (ETH gov file, text on languages, recent block). **3 May 2027:** Burundi's presidential election (gov/BDI.json). **10 August 2027:** Kenya's general election (gov/KEN.json).
 - **19 June – 17 July 2027:** Africa Cup of Nations in Kenya, Tanzania and Uganda. **By mid-2027:** Uganda's first oil and the pipeline to Tanga; UNESCO on Djibouti's Abourma rock art; the Indian Ocean Island Games in the Comoros.
@@ -5270,6 +5274,33 @@ The last two countries that had an error check before the rule "no source, no cl
 - **DR Congo:** Kinshasa has 10.9 million people (UN) or up to 18.5 million; the UN rates its own figures for Mbuji-Mayi and Beni as of low plausibility; area 2,344,858 or 2,345,409 km²; highest point 5,109 or 5,110 m; war dead 5.4 million (range 3 to 7.6), critics say about half; Mobutu's wealth $50 million to $5 billion; the Congo's rank by volume of water; Tshibumba's series 1973–74 or 1974–76; "Sorcière, la vie!" 2004 or 2006; the provinces of Salonga; the Okapi Reserve listed in 1996 or 1997; Lake Kivu 89 or 42 km long on the same page. The statistics office's site did not open.
 - **São Tomé and Príncipe:** Fort São Sebastião 1566 or 1575; the town founded in 1485 or 1493; Pico do Príncipe 948 or 947 m; 60 or more than 70 sugar mills destroyed in 1595; "Coração em África" 1982 or 1962; "Ilha de" or "Ilha do Nome Santo"; first cocoa plantation at Sundy 1822 or first grown tree 1824; the prime minister appointed on 12 or 14 January 2025. No river length and no largest lake was found, so both stay empty. The picture of Trindade dates from 1941–42.
 - **UNESCO's own pages** refused access, so World Heritage status comes from Wikipedia's lists and news reports.
+
+## Batch 34: Malawi, Mozambique, Namibia and South Africa (25 Dec 2026)
+
+Four new full pages, written source first and then checked by a separate auditor. Every fact has a source with the page's own words.
+
+| Country | Findings | Errors | No source | Outdated | Rule breaks | Doubtful |
+|---|---|---|---|---|---|---|
+| Malawi | 17 | 9 | 0 | 3 | 1 | 4 |
+| Mozambique | 17 | 2 | 0 | 2 | 8 | 5 |
+| Namibia | 12 | 3 | 1 | 1 | 3 | 4 |
+| South Africa | 14 | 7 | 0 | 1 | 2 | 4 |
+
+### Decisions made without the owner
+- **South Africa, cities:** 2022 census figures for whole municipalities, because no town figures exist for 2022; each text says so. Ekurhuleni (4,066,691) is the eastern suburbs of Johannesburg and not a province, so it is skipped, but named in Johannesburg's text.
+- **South Africa, hook:** the Taung skull (1924) was not Africa's first early human fossil; the one from Kabwe in Zambia (1921) was. The two pages now agree.
+- **South Africa, largest lake:** Lake St Lucia, an estuary lake; today's Wikipedia article is marked as AI-written, so the version of August 2022 is cited.
+- **Namibia, largest lake:** Lake Guinas, the larger of the two that never dry up. Lake Liambezi, far bigger in wet years, is in the note.
+- **Namibia, portrait of Adolph Jentsch:** left out: its "public domain" claim is not proven.
+- **Mozambique, longest river:** the Zambezi, about 940 km in the country, calculated from the length of the Cahora Bassa reservoir (292 km) and the stretch below it (650 km).
+- **Mozambique, xima:** the picture shows the same maize porridge under its name in the neighbouring countries; Commons doesn't say where it was taken.
+
+### Doubts, where sources disagree
+- **Malawi:** the dead of Banda's rule (6,000 killed, tortured or jailed; one estimate of 18,000 killed), of the famines of 1949 (about 200 is only the official figure) and 2002 (300 to 3,000); Zomba stopped being the capital in 1974 or 1975; Wikipedia's "census of 2026" for Lilongwe never took place. The Shire's 402 km are its whole length.
+- **Mozambique:** the dead of Mueda, Wiriyamu, the civil war (600,000 to over a million), the camps and the protests of 2024 (411 or 96); population 34.1 million (statistics office) or 35.6 million (World Bank); the prime minister's name Levy or Levi; Monte Binga 2,440 or 2,436 m.
+- **Namibia:** area 825,229 or 825,615 km²; "semi-presidential" is Wikipedia's label, though the President heads the government; what the camp at Cassinga was; rhinos killed in 2025 (37 to 43). The anthem's composer died in 2023: the recording is free, the tune may not be.
+- **South Africa:** Mafadi 3,446 to 3,450 m; the Orange River 2,160 or 2,432 km, and no source for its length inside the country; the dead of the Mfecane, of the camps for Black people (14,154 or 20,000), of Sharpeville (69 or at least 91) and of Stilfontein (87 or 93). The national unemployment and vehicle figures change every quarter.
+- **No stress mark** for most Malawian and Namibian names and several South African ones (Xhosa, Gordimer, Sekoto, Biko and others): no published stress was found.
 
 ## Batch 33: Botswana, Eswatini, Zambia and Zimbabwe (25 Dec 2026)
 

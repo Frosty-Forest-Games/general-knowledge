@@ -1,7 +1,7 @@
 {
   "iso3": "NAM",
   "system": "Semi-presidential republic",
-  "summary": "The President is head of state and holds the most power, elected directly by voters. The President appoints a Prime Minister, who leads the government's business in Parliament, and a Vice President.",
+  "summary": "The President is both head of state and head of government, is elected directly by the voters for five years, and may serve two terms. Parliament has two houses, the National Assembly and the National Council. The National Assembly can force the President to dismiss a minister, and the President can dissolve it if the government can no longer govern.",
   "leaders": [
     {
       "role": "President",
@@ -9,15 +9,16 @@
       "ru": "Нетумбо Нанди-Ндайтва",
       "native": {
         "text": "Netumbo Nandi-Ndaitwah",
-        "simpleEn": "neh-TOOM-boh NAHN-dee n-DYE-twah",
-        "simpleRu": "не-ту́м-бо на́нди нда́й-тва",
+        "simpleEn": "neh-toom-boh nahn-dee n-dye-twah",
+        "simpleRu": "не-тум-бо нан-ди ндай-тва",
         "audio": "NAM/audio/netumbo-nandi-ndaitwah-35ea83.m4a",
-        "audioBy": "Computer voice (Microsoft)"
+        "audioBy": "Computer voice (Microsoft)",
+        "stressUnknown": true
       },
       "since": "March 2025",
-      "headOf": "state",
+      "headOf": "both",
       "main": true,
-      "power": "Head of state, elected directly. Namibia's first woman president. Appoints the Cabinet.",
+      "power": "Head of state and government and commander of the armed forces. Appoints the Vice-President, the Prime Minister and the ministers. She is the country's first woman president. The Vice-President is Lucia Witbooi.",
       "portrait": {
         "commons": "File:Netumbo Nandi-Ndaitwah 2025.jpg",
         "thumb": "NAM/netumbo-nandi-ndaitwah-2025-6b8d0a-leader.webp",
@@ -33,17 +34,17 @@
     {
       "role": "Prime Minister",
       "name": "Elijah Ngurare",
-      "ru": "Элайджа Нгураре",
+      "ru": "Элиджа Нгураре",
       "native": {
         "text": "Elijah Ngurare",
-        "simpleEn": "eh-LY-jah ngoo-RAH-reh",
-        "simpleRu": "эла́й-джа нгура́-ре",
+        "simpleEn": "ee-LY-jah ngoo-rah-reh",
+        "simpleRu": "и-ла́й-джа нгу-ра-ре",
         "audio": "NAM/audio/elijah-ngurare-71eada.m4a",
-        "audioBy": "Computer voice (Microsoft)"
+        "audioBy": "Computer voice (Microsoft)",
+        "stressUnknown": true
       },
       "since": "March 2025",
-      "headOf": "government",
-      "power": "Head of government business. Appointed by the President and coordinates the Cabinet.",
+      "power": "Leads the government's business in Parliament and coordinates the work of the Cabinet. Appointed by the President.",
       "portrait": {
         "commons": "File:Elijah T. Ngurare (cropped).jpg",
         "thumb": "NAM/elijah-t-ngurare-cropped-4863d4-leader.webp",
@@ -59,7 +60,11 @@
   ],
   "checked": "December 2026",
   "sources": [
-    "https://www.namibian.com.na/nandi-ndaitwah-announces-new-cabinet-lucia-witbooi-vice-president-ngurare-prime-minister/",
-    "https://www.nampa.org/text/22594478"
+    "https://www.namibian.com.na/govt-defends-nandi-ndaitwahs-globetrotting/",
+    "https://www.namibian.com.na/ngurare-calls-for-investment-and-leadership-to-protect-african-workers/",
+    "https://www.namibian.com.na/genocide-deal-enters-final-stretch/",
+    "https://www.constituteproject.org/constitution/Namibia_2014",
+    "https://en.wikipedia.org/wiki/Netumbo_Nandi-Ndaitwah",
+    "https://en.wikipedia.org/wiki/Elijah_Ngurare"
   ]
 }

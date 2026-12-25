@@ -1,7 +1,7 @@
 {
   "iso3": "MOZ",
   "system": "Presidential republic",
-  "summary": "The President is head of state and holds the most power, elected directly by voters. The President appoints the Prime Minister, who coordinates the ministries.",
+  "summary": "The President is head of state, head of government and commander-in-chief. Voters elect the President directly for five years; only one re-election in a row is allowed. The President appoints the Prime Minister, who assists the President and coordinates the ministries. Frelimo has governed since independence in 1975.",
   "leaders": [
     {
       "role": "President",
@@ -10,14 +10,12 @@
       "native": {
         "text": "Daniel Chapo",
         "simpleEn": "dah-nee-EL SHAH-poo",
-        "simpleRu": "да-ни-э́л ша́-пу",
-        "audio": "MOZ/audio/daniel-chapo-9cdcfd.m4a",
-        "audioBy": "Computer voice (Microsoft)"
+        "simpleRu": "даниэ́л ша́пу"
       },
       "since": "January 2025",
-      "headOf": "state",
+      "headOf": "both",
       "main": true,
-      "power": "Head of state, elected directly. Appoints the Prime Minister and Cabinet and commands the armed forces.",
+      "power": "Head of state and government, elected directly. Appoints the Prime Minister and commands the armed forces.",
       "portrait": {
         "commons": "File:Daniel Chapo on November 24, 2025 (cropped).jpg",
         "thumb": "MOZ/daniel-chapo-on-november-24-2025-cropped-68c4c1-leader.webp",
@@ -36,20 +34,21 @@
       "ru": "Мария Бенвинда Леви",
       "native": {
         "text": "Maria Benvinda Levy",
-        "simpleEn": "mah-REE-ah ben-VEEN-dah LEH-vee",
-        "simpleRu": "ма-ри́-а бен-ви́н-да ле́-ви",
-        "audio": "MOZ/audio/maria-benvinda-levy-da4ad8.m4a",
-        "audioBy": "Computer voice (Microsoft)"
+        "simpleEn": "mah-REE-uh ben-VEEN-duh leh-VEE",
+        "simpleRu": "мари́а бенви́нда леви́"
       },
       "since": "January 2025",
-      "headOf": "government",
-      "power": "Head of government. Appointed by the President. Coordinates the ministries. A former judge and justice minister.",
+      "power": "Appointed by the President. Assists the President and coordinates the ministries. A former judge and justice minister.",
       "portrait": null
     }
   ],
   "checked": "December 2026",
   "sources": [
-    "https://en.wikipedia.org/wiki/Maria_Benvinda_Levy",
-    "https://www.cia.gov/resources/world-leaders/historical-data/2026-august/mozambique/"
+    "https://www.noticiasaominuto.com/mundo/3100423/mocambique-levi-anuncia-1053-processos-de-corrupcao-e-113-detencoes",
+    "https://observador.pt/2026/12/21/presidente-mocambicano-fala-em-resposta-magistral-as-cheias-num-pais-sempre-a-reconstruir/",
+    "https://www.rtp.pt/noticias/mundo/antiga-juiza-e-ministra-maria-benvinda-levi-nomeada-primeira-ministra-de-mocambique_n1628224",
+    "https://www.constituteproject.org/constitution/Mozambique_2007",
+    "https://en.wikipedia.org/wiki/Daniel_Chapo",
+    "https://en.wikipedia.org/wiki/Maria_Benvinda_Levy"
   ]
 }

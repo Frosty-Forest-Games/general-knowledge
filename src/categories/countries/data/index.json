@@ -5811,12 +5811,20 @@
    {
     "en": "Lilongwe",
     "ru": "Лилонгве",
-    "lat": -13.9864,
-    "lon": 33.7681
+    "lat": -13.98639,
+    "lon": 33.76806
    }
   ],
   "status": "un",
-  "hasData": false
+  "hasData": true,
+  "quiz": {
+   "coat": 1,
+   "cities": 4,
+   "portraits": 6,
+   "paintings": 0,
+   "wonders": 10,
+   "pins": 10
+  }
  },
  {
   "iso3": "MOZ",
@@ -5838,12 +5846,20 @@
    {
     "en": "Maputo",
     "ru": "Мапуту",
-    "lat": -25.9689,
-    "lon": 32.5733
+    "lat": -25.96889,
+    "lon": 32.57333
    }
   ],
   "status": "un",
-  "hasData": false
+  "hasData": true,
+  "quiz": {
+   "coat": 1,
+   "cities": 4,
+   "portraits": 10,
+   "paintings": 0,
+   "wonders": 8,
+   "pins": 9
+  }
  },
  {
   "iso3": "NAM",
@@ -5851,17 +5867,14 @@
   "numericCode": "516",
   "en": "Namibia",
   "ru": "Намибия",
-  "native": "Namibia",
+  "native": "Namibië",
   "natives": [
-   {
-    "text": "Namibia",
-    "lang": "en"
-   },
    {
     "text": "Namibië",
     "lang": "af"
    }
   ],
+  "speechLang": "en",
   "region": "Southern Africa",
   "lat": -22,
   "lon": 17,
@@ -5874,7 +5887,15 @@
    }
   ],
   "status": "un",
-  "hasData": false
+  "hasData": true,
+  "quiz": {
+   "coat": 1,
+   "cities": 4,
+   "portraits": 3,
+   "paintings": 0,
+   "wonders": 10,
+   "pins": 10
+  }
  },
  {
   "iso3": "ZAF",
@@ -5897,6 +5918,7 @@
     "lang": "xh"
    }
   ],
+  "speechLang": "en",
   "region": "Southern Africa",
   "lat": -29,
   "lon": 24,
@@ -5904,27 +5926,35 @@
    {
     "en": "Pretoria",
     "ru": "Претория",
-    "lat": -25.7464,
-    "lon": 28.1881,
+    "lat": -25.74611,
+    "lon": 28.18806,
     "role": "executive capital"
    },
    {
     "en": "Cape Town",
     "ru": "Кейптаун",
-    "lat": -33.9253,
-    "lon": 18.4239,
+    "lat": -33.92528,
+    "lon": 18.42389,
     "role": "legislative capital"
    },
    {
     "en": "Bloemfontein",
     "ru": "Блумфонтейн",
-    "lat": -29.1,
-    "lon": 26.2167,
+    "lat": -29.117,
+    "lon": 26.217,
     "role": "judicial capital"
    }
   ],
   "status": "un",
-  "hasData": false
+  "hasData": true,
+  "quiz": {
+   "coat": 1,
+   "cities": 6,
+   "portraits": 14,
+   "paintings": 0,
+   "wonders": 10,
+   "pins": 10
+  }
  },
  {
   "iso3": "ZMB",

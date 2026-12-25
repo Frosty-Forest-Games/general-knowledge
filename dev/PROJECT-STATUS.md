@@ -67,11 +67,11 @@ A random test: in about 5 of 6 open facts whose page is accepted, the page does 
 | Botswana | **published** (batch 33) | – |
 | Zimbabwe | **published** (batch 33) | – |
 | Eswatini | **published** (batch 33) | – |
-| Malawi | written, audit running | auditor `abceb1cb591db3c4c` |
-| Mozambique | written, audit running | auditor `a29a31b801c9352f0` |
-| South Africa | written, audit running | auditor `a9f3f6d87c8ab024c` |
-| Namibia | written, audit running | auditor `af001366a376100c1` |
-| Lesotho | being written | writer `abb7c15c4749de4f3` |
+| Malawi | **published** (batch 34) | – |
+| Mozambique | **published** (batch 34) | – |
+| South Africa | **published** (batch 34) | – |
+| Namibia | **published** (batch 34) | – |
+| Lesotho | written, audit running | auditor `a0024e0ce5f380c03` |
 
 - In a new chat the helpers cannot be resumed: start new ones, and have them use what is there (country file, `dev/sources/ISO3.json`, `dev/batch-notes/ISO3.md`, and the working files copied to `dev/lead-tools/scratch33/`, git-ignored). An audit without `dev/audit/ISO3.json` starts again.
 - **After a computer restart** the scratchpad folder in `/tmp` is empty (it is kept in memory). Copy the working files back first: `rsync -a dev/lead-tools/scratch33/ <scratchpad>/`; helpers being resumed must be told if the scratchpad path has changed.
@@ -80,7 +80,7 @@ A random test: in about 5 of 6 open facts whose page is accepted, the page does 
 
 **Job A, prepared but not begun** (no country changed): `node dev/lead-tools/joba.mjs` writes the list of facts per country to `dev/lead-tools/joba/` (1,230 facts in 110 countries). 442 of them are Arabic stresses citing elon.io; Wikipedia's "Arabic phonology" gives the rule (after Halpern 2009) and can replace it. `python3 dev/lead-tools/arabic-stress.py` recomputes the stresses: 113 of 219 names agree, the other 106 have notes the script can't read and must be looked through by hand first (`dev/lead-tools/arabic-stress.txt`).
 
-**Last published:** batch 33 (Botswana, Eswatini, Zambia, Zimbabwe: 67 audit findings, 15 of them errors). 157 of 197 countries have a full page.
+**Last published:** batch 34 (Malawi, Mozambique, Namibia, South Africa: 60 audit findings, 21 of them errors). 161 of 197 countries have a full page.
 
 ### The three steps of the standing order
 
@@ -88,11 +88,11 @@ A random test: in about 5 of 6 open facts whose page is accepted, the page does 
 |---|---|---|
 | 1 | Finish the remaining audit batches | **Finished** (batch 19 was the last) |
 | 2 | Trace the 63 earlier-audited countries | **Finished** (Finland, batches 20 to 30) |
-| 3 | Write East Africa (14), then Southern Africa (9) | East Africa published (14 of 14); Southern Africa: 4 of 9 published, 4 being audited, Lesotho being written |
+| 3 | Write East Africa (14), then Southern Africa (9) | East Africa published (14 of 14); Southern Africa: 8 of 9 published, Lesotho being audited |
 
 When all three are done: one summary of everything to the owner.
 
-All 197 countries: **157** have a full page with every fact traced, **40** have only the short page.
+All 197 countries: **161** have a full page with every fact traced, **36** have only the short page.
 
 ### If the work was cut off in the middle of a batch
 
@@ -102,7 +102,7 @@ A new chat can't wake the old helpers up: **start a fresh helper for each countr
 
 - `living-check.py`: Doff (TCD) is a false match; Momodou Ceesay (GMB), Mdou Moctar (NER) and Sorious Samura (SLE) are settled in `CONTENT-NOTES.md`.
 
-### Traced and finished (157)
+### Traced and finished (161)
 
 - **Northern Europe (10):** Denmark (DNK), Estonia (EST), Finland (FIN), Iceland (ISL), Ireland (IRL), Latvia (LVA), Lithuania (LTU), Norway (NOR), Sweden (SWE), United Kingdom (GBR)
 - **Western Europe (9):** Austria (AUT), Belgium (BEL), France (FRA), Germany (DEU), Liechtenstein (LIE), Luxembourg (LUX), Monaco (MCO), Netherlands (NLD), Switzerland (CHE)
@@ -119,7 +119,7 @@ A new chat can't wake the old helpers up: **start a fresh helper for each countr
 - **West Africa (16):** Benin (BEN), Burkina Faso (BFA), Cape Verde (CPV), Ghana (GHA), Guinea (GIN), Guinea-Bissau (GNB), Ivory Coast (CIV), Liberia (LBR), Mali (MLI), Mauritania (MRT), Niger (NER), Nigeria (NGA), Senegal (SEN), Sierra Leone (SLE), The Gambia (GMB), Togo (TGO)
 - **Central Africa (9):** Angola (AGO), Cameroon (CMR), Central African Republic (CAF), Chad (TCD), Democratic Republic of the Congo (COD), Equatorial Guinea (GNQ), Gabon (GAB), Republic of the Congo (COG), São Tomé and Príncipe (STP)
 - **East Africa (14):** Burundi (BDI), Comoros (COM), Djibouti (DJI), Eritrea (ERI), Ethiopia (ETH), Kenya (KEN), Madagascar (MDG), Mauritius (MUS), Rwanda (RWA), Seychelles (SYC), Somalia (SOM), South Sudan (SSD), Tanzania (TZA), Uganda (UGA)
-- **Southern Africa (4 of 9):** Botswana (BWA), Eswatini (SWZ), Zambia (ZMB), Zimbabwe (ZWE)
+- **Southern Africa (8 of 9):** Botswana (BWA), Eswatini (SWZ), Malawi (MWI), Mozambique (MOZ), Namibia (NAM), South Africa (ZAF), Zambia (ZMB), Zimbabwe (ZWE)
 
 ### Not written yet (44)
 
@@ -200,7 +200,7 @@ Stop and ask only if something could cause real damage (deleting data, breaking 
 | 5 | Read screens: list by region / A–Z, random, search, favourites, swipe | Done |
 | 6 | World Map tab: zoomable map, names and capitals toggles | Done |
 | 7 | Quiz Yourself: flip cards, 15 question types, Mixed mode, Flag Gallery, scope picker | Done |
-| 8 | Content, country by country, in batches by region | **In progress: 157 of 197 full pages, all of them traced to sources** |
+| 8 | Content, country by country, in batches by region | **In progress: 161 of 197 full pages, all of them traced to sources** |
 | 9 | Polish: performance, offline test, design pass, "Coming soon" tile | Not started |
 
 Countries without a full page yet still have a **short page**: flag, names, official name, map, capital(s), region, government and territories.
