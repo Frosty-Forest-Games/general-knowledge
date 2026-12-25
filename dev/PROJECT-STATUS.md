@@ -72,6 +72,7 @@ A random test: in about 5 of 6 open facts whose page is accepted, the page does 
 | Lesotho | only begun: reading sources, no country file yet | writer `abb7c15c4749de4f3` |
 
 - In a new chat the helpers cannot be resumed: start new ones, and have them use what is there (country file, `dev/sources/ISO3.json`, `dev/batch-notes/ISO3.md`, and the working files copied to `dev/lead-tools/scratch33/`, git-ignored). An audit without `dev/audit/ISO3.json` starts again.
+- **After a computer restart** the scratchpad folder in `/tmp` is empty (it is kept in memory). Copy the working files back first: `rsync -a dev/lead-tools/scratch33/ <scratchpad>/`; helpers being resumed must be told if the scratchpad path has changed.
 - Writer: `dev/lead-tools/writer.txt`; auditor: `dev/lead-tools/newaudit.txt`. While countries are being written, name them to `gaps.mjs --write ISO …` so that their old gap numbers stay.
 - Publish in batches of 4 to 6 as soon as ready; unfinished country files, logs, pictures and `dev/batch-notes/` are not committed.
 
