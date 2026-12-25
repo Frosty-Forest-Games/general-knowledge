@@ -1,7 +1,7 @@
 {
   "iso3": "SWZ",
   "system": "Absolute monarchy",
-  "summary": "Eswatini is ruled by King Mswati III, who holds executive power and appoints the Prime Minister and Cabinet. Parliament is elected without political parties and advises. The King shares ceremonial duties with the Queen Mother.",
+  "summary": "King Mswati III holds the executive power and appoints the Prime Minister. Political parties may not stand in elections. Voters choose 59 of the 73 members of the House of Assembly; the King appoints 10 of them and 20 of the 30 senators. No law can pass without his signature. The African Commission on Human and Peoples' Rights found that the state regularly uses its laws on terrorism, sedition and public order to silence critics.",
   "leaders": [
     {
       "role": "King",
@@ -10,12 +10,12 @@
       "native": {
         "text": "Mswati III",
         "simpleEn": "mm-SWAH-tee",
-        "simpleRu": "мсва́-ти"
+        "simpleRu": "мсва́ти"
       },
       "since": "April 1986",
       "headOf": "state",
       "main": true,
-      "power": "Head of state and holder of real power. Appoints the Prime Minister, ministers and judges and can reject laws.",
+      "power": "Head of state with the executive power. Appoints the Prime Minister, has the last word on the appointment of senior judges and can stop any law by not signing it. Under the constitution he cannot be taken to court.",
       "portrait": {
         "commons": "File:Mswati III in Yokohama (cropped).jpg",
         "thumb": "SWZ/mswati-iii-in-yokohama-cropped-a0a12a-leader.webp",
@@ -34,7 +34,7 @@
       "ru": "Рассел Дламини",
       "since": "November 2023",
       "headOf": "government",
-      "power": "Head of government. Appointed by the King. Runs the ministries and answers to the King.",
+      "power": "Head of government and chairman of the Cabinet, appointed by the King for at most two terms in a row. Has little power in practice, according to Freedom House.",
       "portrait": {
         "commons": "File:Russell Dlamini official portrait.jpg",
         "thumb": "SWZ/russell-dlamini-official-portrait-d29272-leader.webp",
@@ -49,7 +49,11 @@
   ],
   "checked": "December 2026",
   "sources": [
-    "https://www.gov.sz/images/CabinetMinisters/Gvt%20Statement%20-%20Government%20Performance%202025-2026.pdf",
-    "https://www.news24.com/news24/africa/news/eswatini-has-a-new-prime-minister-20231103"
+    "https://www.constituteproject.org/constitution/Swaziland_2005",
+    "https://freedomhouse.org/country/eswatini/freedom-world/2024",
+    "https://en.wikipedia.org/wiki/Russell_Dlamini",
+    "https://en.wikipedia.org/wiki/2026_in_Eswatini",
+    "https://focustaiwan.tw/politics/202610090006",
+    "https://www.timeslive.co.za/news/africa/2026-02-05-eswatini-court-throws-out-challenge-to-us-deportees-deal/"
   ]
 }

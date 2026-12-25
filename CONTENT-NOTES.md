@@ -10,6 +10,8 @@ Dated; check each item on or soon after its date, update the files, then delete 
 - **February 2027:** the European Union's tax lists (SYC); end of Madagascar's lean season and new hunger figures (MDG); new hunger figures for Somalia (SOM). **By the end of March 2027:** the famine forecast for Jonglei (SSD).
 - **15 April and 15 May 2027:** Somalia's planned elections, and Puntland's and Jubaland's demand that the president resign (gov/SOM.json, SOM recent block). **May to July 2027:** Madagascar's referendum, then the date of the presidential election; the African Union's suspension (gov/MDG.json). **22 August 2027:** village elections in Mauritius; also the Rodrigues regional election (MUS).
 - **Ongoing:** the danger of war between Ethiopia and Eritrea, the call-up, the UK visa ban (ERI, ETH); Baidoa and the recognition of Somaliland (SOM, `territories.ts`); the coast guard base on Assumption and payments to victims (SYC); attacks on Abyei (SSD).
+- **Early January 2027:** the ruling of Zimbabwe's Constitutional Court on the longer presidential term (gov/ZWE.json, ZWE recent block); sedition hearing on 7 January and then the treason trial of Brian Mundubile (ZMB recent block); the bill on presidential term limits in Zambia (gov/ZMB.json).
+- **2027, no date:** the sale of De Beers and Botswana's share; land for the San; trial of Tshekedi Khama; beef exports after foot-and-mouth disease (BWA). Eswatini: the census of 2027, the commission on corruption, former MPs Mabuza and Dube, the deportees from the USA (SWZ). Zimbabwe: hunger figures January to March, lithium exports, which may enter the top four (ZWE). Zambia: the Kabwe lead case, Lungu's burial (ZMB).
 - **Early January 2027:** Tundu Lissu's bail hearing (TZA). **January 2027:** end of the Ebola outbreak confirmed? (KEN); Ingabire's trial, and the asylum agreement with five EU countries (RWA); Kizza Besigye's trial and health, Mugisha Muntu before the court martial (UGA).
 - **9 April 2027:** Abiy Ahmed becomes executive president and the office of prime minister ends (ETH gov file, text on languages, recent block). **3 May 2027:** Burundi's presidential election (gov/BDI.json). **10 August 2027:** Kenya's general election (gov/KEN.json).
 - **19 June – 17 July 2027:** Africa Cup of Nations in Kenya, Tanzania and Uganda. **By mid-2027:** Uganda's first oil and the pipeline to Tanga; UNESCO on Djibouti's Abourma rock art; the Indian Ocean Island Games in the Comoros.
@@ -5268,6 +5270,31 @@ The last two countries that had an error check before the rule "no source, no cl
 - **DR Congo:** Kinshasa has 10.9 million people (UN) or up to 18.5 million; the UN rates its own figures for Mbuji-Mayi and Beni as of low plausibility; area 2,344,858 or 2,345,409 km²; highest point 5,109 or 5,110 m; war dead 5.4 million (range 3 to 7.6), critics say about half; Mobutu's wealth $50 million to $5 billion; the Congo's rank by volume of water; Tshibumba's series 1973–74 or 1974–76; "Sorcière, la vie!" 2004 or 2006; the provinces of Salonga; the Okapi Reserve listed in 1996 or 1997; Lake Kivu 89 or 42 km long on the same page. The statistics office's site did not open.
 - **São Tomé and Príncipe:** Fort São Sebastião 1566 or 1575; the town founded in 1485 or 1493; Pico do Príncipe 948 or 947 m; 60 or more than 70 sugar mills destroyed in 1595; "Coração em África" 1982 or 1962; "Ilha de" or "Ilha do Nome Santo"; first cocoa plantation at Sundy 1822 or first grown tree 1824; the prime minister appointed on 12 or 14 January 2025. No river length and no largest lake was found, so both stay empty. The picture of Trindade dates from 1941–42.
 - **UNESCO's own pages** refused access, so World Heritage status comes from Wikipedia's lists and news reports.
+
+## Batch 33: Botswana, Eswatini, Zambia and Zimbabwe (25 Dec 2026)
+
+Four new full pages, written source first and then checked by a separate auditor. Every fact has a source with the page's own words.
+
+| Country | Findings | Errors | No source | Outdated | Rule breaks | Doubtful |
+|---|---|---|---|---|---|---|
+| Botswana | 18 | 2 | 2 | 4 | 2 | 8 |
+| Eswatini | 13 | 3 | 1 | 5 | 4 | 0 |
+| Zambia | 21 | 4 | 0 | 7 | 9 | 1 |
+| Zimbabwe | 15 | 6 | 0 | 1 | 8 | 0 |
+
+### Decisions made without the owner
+- **Botswana:** no longest river and no largest lake. No accepted source gives river lengths inside the country or ranks its lakes; the 250 km² of Lake Ngami was the size of a bird area.
+- **Zimbabwe and Eswatini:** no largest natural lake: only reservoirs, or none named by any source.
+- **Zimbabwe:** the Zambezi is the longest river by its stretch along the border (797 km); the Munyati is in the note.
+- **Zimbabwe:** Chitungwiza and Epworth are dormitory towns of Harare and not capitals of a province, so they are skipped.
+- **Zambia:** Solwezi's figure is the urban population of its district in the statistics office's own table (305,027).
+- **Stress:** Shona, Ndebele and Swazi names are stressed on the last syllable but one, from published studies (Fortune, Downing, Malambe 2017). Bemba, Lozi and Tonga names stay without a stress mark: no published rule was found.
+
+### Doubts, where sources disagree
+- **Botswana:** highest point Monalanong Hill (1,492 m) or Otse Hill (1,491 m); the last executions (one Amnesty article says 2022, its yearly reports say 2021); whether the Boers were beaten at Dimawe in 1852 or driven back later; the official Setswana name (Lefatshe or Rephaboliki la/ya Botswana); what the present 5 pula coin shows.
+- **Eswatini:** Lobamba's population (11,000 or 9,900 in 2006); the dead of 2021 (27, 46 or over 70); poverty 53.5% (World Bank) or 59% (IMF); the sentences of the two MPs (25 and 18 years, or 85 and 58 with the terms added up).
+- **Zambia:** the dead of the Lumpa conflict (700 to 1,500); the size of the mine spill of February 2025 (50 million litres or 1.5 million tons); the dead of the 1990 riots (27 or at least 30); whether ex-president Lungu has been buried.
+- **Zimbabwe:** the dead of 1893 (2,000 to 4,000; the 15,000 in a Wikipedia box has no source) and of the Gukurahundi (2,000 to over 20,000); what the camp at Nyadzonya was; Bulawayo's population (665,952 counted, about 1.2 million according to the city council).
 
 ## Batch 32: Somalia, Eritrea, Seychelles, Mauritius, South Sudan and Madagascar (25 Dec 2026)
 

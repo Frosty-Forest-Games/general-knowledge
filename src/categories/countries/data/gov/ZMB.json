@@ -1,7 +1,7 @@
 {
   "iso3": "ZMB",
   "system": "Presidential republic",
-  "summary": "The President is both head of state and head of government, elected directly by voters for up to two five-year terms. Hichilema was sworn in for a second term in September 2026 after a disputed election.",
+  "summary": "The President is both head of state and head of government, elected directly by the voters with more than half of the valid votes for five years, and may hold the office twice. Hichilema was sworn in for a second term on 1 September 2026, after an election whose result his main rival rejects. Mutale Nalumango, elected with him, is Vice-President.",
   "leaders": [
     {
       "role": "President",
@@ -9,15 +9,16 @@
       "ru": "Хакаинде Хичилема",
       "native": {
         "text": "Hakainde Hichilema",
-        "simpleEn": "hah-kah-EEN-deh hee-chee-LEH-mah",
-        "simpleRu": "ха-каи́н-де хи-чиле́-ма",
+        "simpleEn": "hah-kah-een-deh hee-chee-leh-mah",
+        "simpleRu": "ха-ка-ин-де хи-чи-ле-ма",
+        "stressUnknown": true,
         "audio": "ZMB/audio/hakainde-hichilema-4bae66.m4a",
         "audioBy": "Computer voice (Microsoft)"
       },
       "since": "August 2021",
       "headOf": "both",
       "main": true,
-      "power": "Head of state and government. Leads the Cabinet. Won a second and final term in August 2026; his main rival disputed the result.",
+      "power": "Head of state and government; appoints the Cabinet and commands the armed forces. Won his second term in August 2026 with 60.64% of the vote. The constitution allows no third term, but in December 2026 parliament called for the limit to be removed.",
       "portrait": {
         "commons": "File:Hakainde Hichilema in Japan on February 6, 2025 (cropped).jpg",
         "thumb": "ZMB/hakainde-hichilema-in-japan-on-february-6-2025-cro-6ccd03-leader.webp",
@@ -33,6 +34,10 @@
   ],
   "checked": "December 2026",
   "sources": [
-    "https://www.aljazeera.com/news/2026/9/1/hakainde-hichilema-returns-as-zambias-president-following-disputed-vote"
+    "https://www.aljazeera.com/news/2026/9/1/hakainde-hichilema-returns-as-zambias-president-following-disputed-vote",
+    "https://www.africanews.com/2026/12/23/zambian-parliament-calls-for-end-to-presidential-term-limits/",
+    "https://www.constituteproject.org/constitution/Zambia_2016",
+    "https://en.wikipedia.org/wiki/2026_Zambian_general_election",
+    "https://en.wikipedia.org/wiki/Politics_of_Zambia"
   ]
 }
