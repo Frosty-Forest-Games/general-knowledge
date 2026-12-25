@@ -6058,12 +6058,20 @@
    {
     "en": "Ottawa",
     "ru": "Оттава",
-    "lat": 45.4247,
+    "lat": 45.42472,
     "lon": -75.695
    }
   ],
   "status": "un",
-  "hasData": false
+  "hasData": true,
+  "quiz": {
+   "coat": 1,
+   "cities": 4,
+   "portraits": 14,
+   "paintings": 9,
+   "wonders": 10,
+   "pins": 10
+  }
  },
  {
   "iso3": "MEX",
@@ -6085,12 +6093,20 @@
    {
     "en": "Mexico City",
     "ru": "Мехико",
-    "lat": 19.4333,
-    "lon": -99.1333
+    "lat": 19.433,
+    "lon": -99.133
    }
   ],
   "status": "un",
-  "hasData": false
+  "hasData": true,
+  "quiz": {
+   "coat": 1,
+   "cities": 4,
+   "portraits": 14,
+   "paintings": 4,
+   "wonders": 10,
+   "pins": 10
+  }
  },
  {
   "iso3": "USA",
@@ -6112,12 +6128,20 @@
    {
     "en": "Washington, D.C.",
     "ru": "Вашингтон",
-    "lat": 38.895,
-    "lon": -77.0367
+    "lat": 38.90472222,
+    "lon": -77.01638889
    }
   ],
   "status": "un",
-  "hasData": false
+  "hasData": true,
+  "quiz": {
+   "coat": 1,
+   "cities": 4,
+   "portraits": 15,
+   "paintings": 15,
+   "wonders": 10,
+   "pins": 10
+  }
  },
  {
   "iso3": "ATG",
@@ -6220,8 +6244,8 @@
    {
     "en": "Belmopan",
     "ru": "Бельмопан",
-    "lat": 17.25,
-    "lon": -88.7675
+    "lat": 17.25222,
+    "lon": -88.76389
    }
   ],
   "status": "un",
@@ -6247,8 +6271,8 @@
    {
     "en": "San José",
     "ru": "Сан-Хосе",
-    "lat": 9.9327,
-    "lon": -84.0796
+    "lat": 9.9325,
+    "lon": -84.08
    }
   ],
   "status": "un",
@@ -6355,8 +6379,8 @@
    {
     "en": "San Salvador",
     "ru": "Сан-Сальвадор",
-    "lat": 13.6976,
-    "lon": -89.1912
+    "lat": 13.69889,
+    "lon": -89.19139
    }
   ],
   "status": "un",
@@ -6467,8 +6491,8 @@
    {
     "en": "Tegucigalpa",
     "ru": "Тегусигальпа",
-    "lat": 14.1058,
-    "lon": -87.2047
+    "lat": 14.10583,
+    "lon": -87.20472
    }
   ],
   "status": "un",

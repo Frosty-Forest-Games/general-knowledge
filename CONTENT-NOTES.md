@@ -6,6 +6,9 @@ Things worth a second look, collected after each batch (spec section 10).
 
 Dated; check each item on or soon after its date, update the files, then delete the line.
 
+- **Early January 2027:** US tariffs on Canadian cars and the trade deal "almost there" (CAN recent block); the new US Congress (gov/USA.json). **No date:** the war with Iran and the naval blockade (USA). **Early 2027:** Canada's 2026 census results (population, cities).
+- **6 June 2027:** Mexico's elections to Congress, and perhaps judges (gov/MEX.json). **July 2027:** the yearly review of the North American trade agreement (MEX, CAN, USA). **No date:** new town figures from INEGI's 2025 survey could change the order of Mexico's cities.
+- **June 2027:** the trial of Nicolás Maduro in New York (USA). **September 2027:** the US poverty report. **July 2028:** Olympic Games in Los Angeles.
 - **Early 2027:** Kiribati's census of 2026: Wikipedia already gives 73,073 for South Tarawa (KIR uses 2020); Sudan's street exchange rate, 10,000 pounds to the dollar on 21 October 2026 and falling (SDN).
 - **9 January 2027:** the US order against the crypto exchange MEXC takes effect (SYC). **Late January and February 2027:** talks on the Chagos Islands (MUS recent block, `src/maps/territories.ts`). **11 February 2027:** South Sudan's first national elections: president, government, vice-presidents, parliament (gov/SSD.json); no date for the verdict on Riek Machar.
 - **February 2027:** the European Union's tax lists (SYC); end of Madagascar's lean season and new hunger figures (MDG); new hunger figures for Somalia (SOM). **By the end of March 2027:** the famine forecast for Jonglei (SSD).
@@ -5327,6 +5330,31 @@ Every fact that rested only on a site that isn't accepted (blogs, sales sites, a
 - **Congo, religion:** the shares are from 2007; a survey of 2025 (ages 15 to 49) has 87.2% Christian and 2.7% Muslim.
 - **Angola, Serra da Leba road:** dated to the 1960s by Portuguese Wikipedia; the 1970s have no accepted source.
 - **Portugal, exports:** the five items come from different official tables, so the list is not a full ranking.
+
+## Batch 36: Canada, Mexico and the United States (26 Dec 2026)
+
+Three new full pages, written source first and then checked by a separate auditor. Every fact has a source with the page's own words.
+
+| Country | Findings | Errors | No source | Outdated | Rule breaks | Doubtful |
+|---|---|---|---|---|---|---|
+| United States | 14 | 6 | 0 | 1 | 5 | 2 |
+| Canada | 16 | 5 | 1 | 1 | 7 | 2 |
+| Mexico | 11 | 5 | 1 | 1 | 3 | 1 |
+
+### Decisions made without the owner
+- **United States, cities:** the Census Bureau's estimates for July 2025, the same table for all four. **Denali:** that name is used, and the text says that the US government's name is Mount McKinley.
+- **United States, Hawaiʻi Volcanoes** is not among the wonders: the outline map leaves Hawaii out, so its pin would fall off the map. It can come back if the map gets an inset.
+- **Canada, residential schools:** 4,118 is the number of names in the National Centre for Truth and Reconciliation's register in 2021, not the commission's own count (3,201). The commission's own report was not opened; 3,201 is from the CBC.
+- **Canada, war dead:** close to 61,000 (Canadian War Museum) and more than 45,000 (Veterans Affairs), not Wikipedia's 67,000 and 42,000.
+- **Canada, Hans Island:** the land border with Greenland (2022) is in the timeline; `borders` stays with the USA alone, as on Denmark's page.
+- **Mexico, cities:** the 2020 census for the town itself (localidad). Ecatepec, Nezahualcóyotl and Zapopan are suburbs and skipped.
+- **Mexico, archive copies:** the statistics office's site (INEGI) did not answer, so its own papers are cited from the Internet Archive. A site that refuses programs is never read that way.
+- **Mexico, recent block:** the US charges against the governor of Sinaloa took the place of the arrest of one more cartel leader.
+
+### Doubts, where sources disagree
+- **United States:** area 9,833,517 km² (CIA), 9,629,091 (UN), 9,525,067 (Britannica); Civil War dead 620,000 to 850,000; the wars after 2001 (905,000 to 940,000 is the Costs of War Project's estimate); the Missouri's length (3,730 or about 4,090 km).
+- **Canada:** Indigenous population before the Europeans (200,000 to 2 million); oil reserves third or fourth in the world; the wildfire deaths of 2026 are on Wikipedia only; no published stress for Morrisseau, Obomsawin and Joni.
+- **Mexico:** area 1,964,375 km² (INEGI, UN) or 1,972,550; the dead of Tenochtitlan, the Caste War, the Revolution, the Cristero War (90,000 to 250,000), Tlatelolco (44 documented, others 300 to 400), the earthquake of 1985 (5,000 to 45,000) and the "dirty war" are given as ranges; the register of the disappeared goes back to 1952 (Human Rights Watch), though the Council on Foreign Relations writes "since 2006"; the Lerma with the Santiago (1,270 km) is our own sum; Commons gives no author for Juan Rulfo's portrait; "Grever" is stressed by the Spanish rule.
 
 ## Batch 35: Lesotho (25 Dec 2026)
 

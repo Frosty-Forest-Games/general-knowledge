@@ -1,7 +1,7 @@
 {
   "iso3": "CAN",
   "system": "Federal parliamentary constitutional monarchy",
-  "summary": "King Charles III is head of state, shared with the UK and represented in Canada by the Governor General, whose role is ceremonial. Real power lies with the Prime Minister, the leader of the party that can command a majority in the House of Commons.",
+  "summary": "King Charles III is head of state, shared with the UK and other countries. The Governor General represents him in Canada and nearly always follows the government's advice. Real power lies with the Prime Minister, usually the leader of the largest party, who needs the support of a majority in the elected House of Commons.",
   "leaders": [
     {
       "role": "King",
@@ -9,7 +9,7 @@
       "ru": "Карл III",
       "since": "September 2022",
       "headOf": "state",
-      "power": "Head of state, shared with other Commonwealth realms. Acts on the advice of Canadian ministers.",
+      "power": "Head of state, shared with 14 other countries. Acts on the advice of the Canadian government.",
       "portrait": {
         "commons": "File:King Charles III (July 2023).jpg",
         "thumb": "CAN/king-charles-iii-july-2023-7c95fd-leader.webp",
@@ -28,7 +28,7 @@
       "since": "March 2025",
       "headOf": "government",
       "main": true,
-      "power": "Head of government. Leads the Cabinet and sets policy, and must keep the confidence of the House of Commons.",
+      "power": "Head of government. Chooses and leads the Cabinet and needs the confidence of the House of Commons.",
       "portrait": {
         "commons": "File:Mark Carney Argentina v Spain 19 July 2026-303 (3x4 close up cropped).jpg",
         "thumb": "CAN/mark-carney-argentina-v-spain-19-july-2026-303-3x4-264615-leader.webp",
@@ -45,8 +45,16 @@
       "role": "Governor General",
       "name": "Louise Arbour",
       "ru": "Луиза Арбур",
+      "native": {
+        "text": "Louise Arbour",
+        "lang": "fr",
+        "simpleEn": "lweez ar-BOOR",
+        "simpleRu": "луи́з арбу́р",
+        "audio": "CAN/audio/louise-arbour-d4ba80.m4a",
+        "audioBy": "Computer voice (Microsoft)"
+      },
       "since": "June 2026",
-      "power": "The King's representative in Canada. Grants royal assent to laws and opens and ends Parliament, on the Prime Minister's advice.",
+      "power": "The King's representative in Canada. Gives laws the royal assent and summons and dissolves parliament, almost always on the Prime Minister's advice.",
       "portrait": {
         "commons": "File:Louise Arbour during her first official visit to the Citadelle de Québec (3-4 cropped).jpg",
         "thumb": "CAN/louise-arbour-during-her-first-official-visit-to-t-453f95-leader.webp",
@@ -62,7 +70,12 @@
   ],
   "checked": "December 2026",
   "sources": [
-    "https://www.ctvnews.ca/politics/article/carney-and-sheinbaum-meet-at-summit-in-china-as-both-navigate-trumps-tumult/",
-    "https://wtop.com/world/2026/06/retired-supreme-court-justice-becomes-canadas-governor-general-the-representative-of-king-charles/"
+    "https://en.wikipedia.org/wiki/Canada",
+    "https://en.wikipedia.org/wiki/Monarchy_of_Canada",
+    "https://en.wikipedia.org/wiki/Prime_Minister_of_Canada",
+    "https://en.wikipedia.org/wiki/Governor_General_of_Canada",
+    "https://ctvnews.ca/politics/article/pm-carney-says-canada-us-trade-talks-have-made-no-progress-since-november",
+    "https://en.wikipedia.org/wiki/Mark_Carney",
+    "https://en.wikipedia.org/wiki/Louise_Arbour"
   ]
 }

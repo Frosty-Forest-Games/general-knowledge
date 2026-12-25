@@ -8,7 +8,7 @@ UA='GeneralKnowledgeApp/1.0 (https://frosty-forest-games.github.io/general-knowl
 P=[]
 for f in sorted(glob.glob(D+'???.json')):
     c=json.load(open(f))
-    for g,l in c['people'].items():
+    for g,l in c.get('people',{}).items():
         for i,p in enumerate(l):
             y=str(p.get('years',''))
             if not re.search(r'[–-]\s*\d{4}|died|\d{4}\s*[–-]\s*c',y): P.append((c['iso3'],f'{g}.{i}',p['name'],y))
