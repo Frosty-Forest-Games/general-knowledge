@@ -6,6 +6,10 @@ Things worth a second look, collected after each batch (spec section 10).
 
 Dated; check each item on or soon after its date, update the files, then delete the line.
 
+- **Early January 2027:** Tundu Lissu's bail hearing (TZA). **January 2027:** end of the Ebola outbreak confirmed? (KEN); Ingabire's trial, and the asylum agreement with five EU countries (RWA); Kizza Besigye's trial and health, Mugisha Muntu before the court martial (UGA).
+- **9 April 2027:** Abiy Ahmed becomes executive president and the office of prime minister ends (ETH gov file, text on languages, recent block). **3 May 2027:** Burundi's presidential election (gov/BDI.json). **10 August 2027:** Kenya's general election (gov/KEN.json).
+- **19 June – 17 July 2027:** Africa Cup of Nations in Kenya, Tanzania and Uganda. **By mid-2027:** Uganda's first oil and the pipeline to Tanga; UNESCO on Djibouti's Abourma rock art; the Indian Ocean Island Games in the Comoros.
+- **Ongoing:** the war in Tigray and Amhara and the break with Eritrea (ETH); the war in eastern DR Congo, Sange and Uvira (RWA, BDI, COD); the Shakahola and Amboseli court cases (KEN); Uganda's Anti-Homosexuality Act (UGA); the detained journalist Toufé Maecha and ex-president Sambi (COM).
 - **January 2027:** Commons' decision on Mariama Bâ's portrait (put it back if kept; SEN). Côte d'Ivoire's electoral bill of 16 Dec 2026: passed or not (CIV recent block). Niger: the Benin border, and the CNPC and WAPCO dispute (NER).
 - **Early 2027:** Cameroon's 2026 census results (CMR population, cities, religion); Gabon's 2026 census figures for towns (GAB cities use 2013); results of the Central African local elections of 20 Dec 2026 (CAF recent block); Congo-Brazzaville's talks with the IMF (COG).
 - **7 Jan – 5 Feb 2027:** AFC Asian Cup in Saudi Arabia (Yemen's second; results for all Asian countries' sport texts and recent blocks).
@@ -5261,6 +5265,41 @@ The last two countries that had an error check before the rule "no source, no cl
 - **São Tomé and Príncipe:** Fort São Sebastião 1566 or 1575; the town founded in 1485 or 1493; Pico do Príncipe 948 or 947 m; 60 or more than 70 sugar mills destroyed in 1595; "Coração em África" 1982 or 1962; "Ilha de" or "Ilha do Nome Santo"; first cocoa plantation at Sundy 1822 or first grown tree 1824; the prime minister appointed on 12 or 14 January 2025. No river length and no largest lake was found, so both stay empty. The picture of Trindade dates from 1941–42.
 - **UNESCO's own pages** refused access, so World Heritage status comes from Wikipedia's lists and news reports.
 
+## Batch 31: Kenya, Tanzania, Uganda, Rwanda, Ethiopia, Burundi, Comoros and Djibouti (25 Dec 2026)
+
+Eight new full pages, written source first and then checked by a separate auditor. Every fact has a source with the page's own words.
+
+| Country | Findings | Errors | No source | Outdated | Rule breaks | Doubtful |
+|---|---|---|---|---|---|---|
+| Burundi | 22 | 8 | 3 | 1 | 2 | 8 |
+| Comoros | 18 | 8 | 2 | 4 | 2 | 2 |
+| Djibouti | 26 | 15 | 2 | 4 | 0 | 5 |
+| Ethiopia | 21 | 5 | 0 | 5 | 5 | 6 |
+| Kenya | 16 | 7 | 2 | 2 | 2 | 3 |
+| Rwanda | 19 | 11 | 0 | 4 | 3 | 1 |
+| Tanzania | 12 | 7 | 0 | 3 | 0 | 2 |
+| Uganda | 10 | 5 | 0 | 1 | 1 | 3 |
+
+### Decisions made without the owner
+- **Tanzania:** one capital, Dodoma; Dar es Salaam is the largest city. Its cities are urban figures of the 2022 census.
+- **Burundi:** the town figures are from the 2008 census, because the one of 2024 counts only wide communes (their urban part is in the texts). The site Yaga (a bloggers' collective without a responsible editor) is not accepted, so the artist Manirampa went and Aimé Ntakiyica came in.
+- **Uganda:** city figures are for the cities in their limits of 2020, which take in some rural land; towns that belong to Kampala's built-up area are skipped.
+- **Kenya:** Ruiru is skipped as a suburb of Nairobi. **Djibouti:** Balbala is part of the capital.
+- **Ethiopia:** the population is the UN's estimate; the statistics service projects 111.7 million. City figures are its projections for 2025, as there has been no census since 2007.
+- **Fewer than three people** in some lists, because no good source or no fitting person was found: artists (Uganda two, Burundi and Rwanda one, Comoros and Djibouti none), directors (Tanzania, Ethiopia and Burundi two, Comoros and Djibouti one), composers (Burundi, Comoros and Djibouti two).
+- **No longest river** for the Comoros and Djibouti (no permanent river, or no published length).
+
+### Doubts, where sources disagree
+- **Burundi:** 12.3 million (census 2024, preliminary) or 14.4 million people (World Bank); Mount Heha 2,670 or 2,684 m; the Ruvubu 300 to 416 km long; the first attacks of 1972; Khadja Nin's birthplace (left out).
+- **Comoros:** the massacre of Majunga in 1976, 500 to 2,000 dead; Mayotte's vote of 1974 for France, 63.8% or 63.22%; Karthala 2,361 m (also 2,316 and 2,561); Azali Assoumani's third or fourth term, so no number is given.
+- **Djibouti:** Wikipedia prints other city figures for the same census; the dead at Arhiba in 1991 (5, 30 or 59); Mousa Ali 2,021, 2,028 or 2,063 m; whether the law punishes same-sex acts.
+- **Ethiopia:** whether the constitutional changes of December 2026 are already in force; the Awash or the Wabi Shebelle as the longest river inside the country; Lake Tana's area; whether Erta Ale has a lava lake again after July 2025; the meaning of the flag's colours.
+- **Kenya:** the area (580,367 to 591,970 km²); Mau Mau detainees and dead; Wagalla 1984 (57 to 5,000 dead); who wrote "Malaika".
+- **Rwanda:** the dead of 1994; Murambi (20,000 or 50,000) and Kibeho 1995 (4,000 or 338); no newer sign of life than 2018 for the artist Binamungu.
+- **Tanzania:** the dead of the election of October 2025 (518 to thousands); religion (no census question since 1967); the dead of the Zanzibar Revolution; Martin Mhando's birth year is calculated from his age.
+- **Uganda:** the death tolls under Amin, in the Luwero war and in November 2020; Margherita Peak's rank in Africa (left out); Jak Katarikawe's year of death (2018 by search previews only, so not stated).
+- **No stress mark** where no source gives the stress (most Kinyarwanda, Kirundi, Amharic and Ugandan names).
+
 ## City lists under the suburb rule (20 Dec 2026)
 
 Owner's decision: skip towns that are part of the capital's or another listed city's continuous urban area (suburbs) and take the next real city; exception: a town is kept if it is the capital of its own province, state, prefecture or emirate (first-level division) or is itself such a unit. All finished countries were re-checked.
@@ -5614,4 +5653,4 @@ Each country's official long name in English (UN / CIA World Factbook form), in 
 - Czechia: "Czech Republic" is the official long form; Czechia is the short name.
 - Eswatini: the index's short Russian name was the old "Свазиленд"; now Эсватини (`scripts/build-index.ts`).
 - Checked by the lead and corrected: Fiji (Matanitu Tugalala o Viti), Lesotho (Muso oa Lesotho), South Africa Xhosa (iRiphabliki yoMzantsi Afrika).
-- Least certain (from memory, to check): Hausa name of Nigeria (Jamhuriyar Tarayyar Najeriya), Wolof name of Senegal (Réewum Senegaal), Comorian name of the Comoros (Udzima wa Komori), Marshallese, Palauan, Kiribati, Nauruan and Tok Pisin forms, Dzongkha, Dhivehi, Sinhala and Tamil (Sri Lanka) forms; Bolivia's and Peru's Aymara/Quechua forms were left out. Sound-spellings in rare languages are approximate.
+- Least certain (from memory, to check): Hausa name of Nigeria (Jamhuriyar Tarayyar Najeriya), Wolof name of Senegal (Réewum Senegaal), Marshallese, Palauan, Kiribati, Nauruan and Tok Pisin forms, Dzongkha, Dhivehi, Sinhala and Tamil (Sri Lanka) forms; Bolivia's and Peru's Aymara/Quechua forms were left out. Sound-spellings in rare languages are approximate.

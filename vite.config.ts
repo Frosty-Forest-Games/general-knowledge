@@ -33,9 +33,15 @@ export default defineConfig({
       workbox: {
         // Offline: the app itself, its data, maps and flags are stored on install.
         globPatterns: ['**/*.{js,css,html,svg,png,ico,woff2,json}'],
-        globIgnores: ['media/**'],
+        globIgnores: ['media/**', 'sources/**'],
         // Photos and other pictures are saved the first time they are viewed.
         runtimeCaching: [
+          {
+            // The sources of a page's facts, loaded only while the sources are switched on (src/sources/).
+            urlPattern: ({ url }) => url.pathname.includes('/sources/') && url.pathname.endsWith('.json'),
+            handler: 'StaleWhileRevalidate',
+            options: { cacheName: 'sources', expiration: { maxEntries: 400, purgeOnQuotaError: true }, cacheableResponse: { statuses: [200] } },
+          },
           {
             urlPattern: ({ request }) => request.destination === 'image',
             handler: 'CacheFirst',

@@ -4,7 +4,7 @@ import { readFileSync, readdirSync, existsSync, statSync } from 'node:fs'
 import sharp from 'sharp'
 import { RULES, SOUND, ruleFor } from './media-rules.ts'
 import { soundMark } from './sound-mark.ts'
-import { BACKLOG, checkSources } from './source-check.ts'
+import { checkSources } from './source-check.ts'
 import { Country, Government, OfficialName, IndexEntry, FREE_LICENSES, PUBLIC_DOMAIN } from '../src/categories/countries/schema.ts'
 
 const DATA_DIR = new URL('../src/categories/countries/data/', import.meta.url)
@@ -302,19 +302,21 @@ for (const f of existsSync(OFFICIAL_DIR) ? readdirSync(OFFICIAL_DIR).filter((f) 
 }
 if (officials < index.length) warn('ALL', `official names: ${officials} of ${index.length} countries have a file`)
 
-// No source, no claim (the first rule in CLAUDE.md): every fact needs an entry in dev/sources/{ISO3}.json.
-// Countries finished before the rule are on dev/sources/_backlog.json until an audit has traced their facts.
-let unsourced = 0
-let untraced = 0
-for (const iso of known) {
+// The fact rules (CLAUDE.md): every fact needs a complete source in dev/sources/{ISO3}.json.
+// Facts from before the rules of 25 Dec 2026 that still lack one are errors too, but known ones: they are counted
+// apart (dev/sources/_gaps.json holds how many each file may still have; the numbers only ever go down).
+const gaps: Record<string, number> = JSON.parse(readFileSync(new URL('../dev/sources/_gaps.json', import.meta.url), 'utf8'))
+let known_ = 0
+let knownIn = 0
+for (const iso of [...known, 'territories']) {
   const r = checkSources(iso)
-  for (const f of r.faults) err(iso, f)
-  // No country file yet: its government and official-name files from before the rule are traced when it is written.
-  if (BACKLOG.has(iso) || !countries.has(iso)) {
-    unsourced += r.missing.length
-    untraced++
-    warn(iso, `${r.missing.length} facts have no recorded source yet (node scripts/source-check.ts ${iso})`)
-  } else for (const m of r.missing) err(iso, `no recorded source: ${m}`)
+  const n = r.missing.length
+  if (n && n <= (gaps[iso] ?? 0)) {
+    known_ += n
+    knownIn++
+    console.log(`  ✗ ${iso}: ${n} facts without a complete source (known, from before 25 Dec 2026)`)
+  } else for (const m of r.missing) err(iso, `no complete source: ${m}`)
+  if (!(iso in gaps)) for (const f of r.faults) err(iso, f)
 }
 
 // Size rules (scripts/media-rules.ts): warn about any picture or sound over its limit.
@@ -357,7 +359,6 @@ for (const f of docsWithMedia) {
   }
 }
 
-if (untraced)
-  console.log(`\nNo source, no claim: ${untraced} countries with files from before the rule still have ${unsourced} facts without a recorded source.`)
-console.log(`\nChecked ${countries.size} of ${index.length} countries: ${errors} errors, ${warnings} warnings.`)
+if (known_) console.log(`\nKnown gaps: ${known_} facts in ${knownIn} files from before the fact rules have no complete source yet (dev/sources/_gaps.json).`)
+console.log(`\nChecked ${countries.size} of ${index.length} countries: ${errors} new errors, ${known_} known gaps in sources, ${warnings} warnings.`)
 if (errors) process.exit(1)

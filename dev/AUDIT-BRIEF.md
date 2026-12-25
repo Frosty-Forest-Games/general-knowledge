@@ -2,16 +2,29 @@
 
 You are re-checking **one finished country** of a personal, non-commercial general-knowledge app with fresh eyes. Assume nothing in the files is right because it is already there. You **report**; you do not fix. The lead checks every finding before changing anything, so a wrong "correction" is as harmful as a missed error.
 
-## The first rule: no source, no claim
+## The fact rules (owner's rules, 25 Dec 2026)
 
-For **every claim**, two questions: does it have a source, and does that source really say it? Open the page and read it in this session. A search summary, an earlier note or your own knowledge is not a source. **A claim without a supporting source is removed, even if it might be true.**
+1. **No source, no claim.** Nothing is invented, guessed or filled in from memory. If no good source supports a fact, it doesn't go in the app. A shorter page is always better.
+2. **Every fact is stored with:** the source's name, the link, the date it was checked, and the short sentence or table entry from that page that supports it.
+3. **The page must have been opened and read, and must really say what we claim.** Never cite a page from memory or from a search preview.
+4. **Accepted sources:**
+   - **Official:** statistics offices, governments, UN, World Bank, UNESCO, central banks, space agencies and similar bodies.
+   - **Reference:** Wikipedia and other Wikimedia projects, Britannica, the archived CIA World Factbook (only for facts that don't change), universities, museums, national encyclopedias, scientific journals.
+   - **Press:** major news agencies and established international, national and local newspapers.
+5. **For any other source, ask:** is it clear who publishes it, and are they accountable for getting it right? If not, don't use it. Never use personal blogs, forums, content farms, anonymous sites or AI-written pages.
+6. **Wikipedia is enough for most facts.** For figures, current office holders and disputed claims, follow its footnote to the original source where possible.
+7. **On disputed matters, attribute each claim.** State-controlled media only counts as evidence of that government's position.
+8. **Our own calculations and comparisons** must use sourced figures and be labelled as calculated, never shown as published figures.
 
-- **Write the source log**, `dev/sources/{ISO3}.json`: one entry per fact, in the format under "The source log" in `dev/COUNTRY-BRIEF.md` (paths, `covers` for the words of a text, `says`, `sources`, `opened`). If a log exists already, open its pages and correct it. Files in `gov/` and `official/` use the prefixes `gov:` and `official:`.
+For **every claim**, three questions: does it have a source, is it an accepted one, and does the page really say it? Open the page and read it in this session. **A claim without a supporting source is removed, even if it might be true.**
+
+- **The source log**, `dev/sources/{ISO3}.json`: one entry per fact, in the format under "The source log" in `dev/COUNTRY-BRIEF.md` (paths, `covers`, `says`, and for each source `url`, `quote`, `checked`). Open its pages and correct it. `quote` is copied exactly from the page. Files in `gov/` and `official/` use the prefixes `gov:` and `official:`.
+- **Run `npm run data:verify -- {ISO3}`** and read every page on its list (`dev/source-check/{ISO3}.md`) yourself. The script only sees that the words are on the page; whether they prove the claim is your judgement.
 - **What you can't trace** becomes a finding with verdict `unsourced`: `current` is the exact words, `proposed` the text without them (or "remove"), `why` says where you looked. Try two or three good places before giving up on a fact.
 - **Flags, coats of arms, paintings and other images:** the source must describe that exact item. General knowledge about such emblems, or what the picture seems to show, doesn't count.
 - **Pronunciations:** a dictionary or other published source for that word; otherwise a published description of the language's rule, opened and named in `rule`.
 - Log the text **as it should read after your findings**: for something you propose to change, `covers` quotes the proposed words.
-- `says` is **what the page states** (its words, or a close summary), never the reason for your finding. Every source in a finding is written as "https://… (what the page says)".
+- `quote` is **the page's own words**; `says` is the same in plain English, never the reason for your finding. Every source in a finding is written as "https://… (what the page says)".
 - The checker passes a sentence once any part of it is covered. **You** check every word: a supported sentence with one unsupported detail still gets a finding.
 - Casualty figures: open the page on that event and give its range with who says it, not a round word like "thousands".
 - At the end run `node scripts/source-check.ts {ISO3}`. What it still lists must be exactly what your findings change or remove.
@@ -30,7 +43,7 @@ Files: `src/categories/countries/data/{ISO3}.json`, `data/gov/{ISO3}.json`, `dat
 
 ## How to judge
 
-- Use at least one good source per claim: official bodies, national statistics offices, encyclopedias, museums, major news agencies. Before you call something an error, find **two independent sources**, or the one official source, and open the page instead of trusting a search snippet. Wikipedia alone is enough only for undisputed, simple facts.
+- Use at least one accepted source per claim (rules 4 and 5). Before you call something an error, find **two independent sources**, or the one official source, and open the page instead of trusting a search snippet. Wikipedia is enough for most facts (rule 6).
 - Sources that differ are not an error. If the file's figure has a respectable source, it is at most "doubtful".
 - Style preferences, extra facts that could be added, and missing portraits or sound files are not findings.
 - Do your own check first. Only then read the country's section(s) in `CONTENT-NOTES.md`: doubts already noted there are not new findings, unless you can now settle them.
@@ -94,5 +107,5 @@ Look at these with extra care:
 - **World Heritage:** the committee adds sites every July; check `unesco` against the current list.
 - **People who have died** in the last year or two, still described as alive.
 - **Government:** who is tagged head of state or government, and since when in this very post.
-- **Not a finding:** a sentence saying that an artist's work is in copyright and so not shown. The owner's files keep these on purpose.
+- **Working remarks about copyright** ("his work is in copyright and so not shown") are removed.
 - The leaders' portraits are not on `sheet.png`: open the files named in `data/gov/{ISO3}.json` under `public/media/countries/`.

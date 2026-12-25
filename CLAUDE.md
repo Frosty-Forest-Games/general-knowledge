@@ -8,17 +8,31 @@ The full build spec is [dev/General-Knowledge-App-Spec.md](dev/General-Knowledge
 - Live app: https://frosty-forest-games.github.io/general-knowledge/ (each push to `main` deploys via `.github/workflows/deploy.yml`).
 - Commands: `npm run dev` (local), `npm run build`, `npm run icons` (regenerate icons from `public/icon.svg`).
 
-## The first rule: no source, no claim
+## The fact rules (owner's rules, 25 Dec 2026)
 
-**This is the most important rule in this file. It binds helpers, auditors and the lead alike (owner's rule, 23 Dec 2026).**
+**The most important rules in this file. They apply to everything in the app: countries, territories and every future category (planets and so on), and to helpers, auditors and the lead alike, small corrections included. They replace any older, weaker wording.**
 
-Every fact written into a country file (names, dates, numbers, descriptions, biographies, symbols, meanings, pronunciations, map pins) must come from a source that was **actually opened and read in this session**, and that source is **recorded with the fact** in `dev/sources/{ISO3}.json`. Never fill a gap from memory or by guessing what sounds plausible. If no source can be found, leave the fact out, or show it as unknown. **A shorter page is always better than an invented detail.**
+1. **No source, no claim.** Nothing is invented, guessed or filled in from memory. If no good source supports a fact, it doesn't go in the app. A shorter page is always better.
+2. **Every fact is stored with:** the source's name, the link, the date it was checked, and the short sentence or table entry from that page that supports it.
+3. **The page must have been opened and read, and must really say what we claim.** Never cite a page from memory or from a search preview.
+4. **Accepted sources:**
+   - **Official:** statistics offices, governments, UN, World Bank, UNESCO, central banks, space agencies and similar bodies.
+   - **Reference:** Wikipedia and other Wikimedia projects, Britannica, the archived CIA World Factbook (only for facts that don't change), universities, museums, national encyclopedias, scientific journals.
+   - **Press:** major news agencies and established international, national and local newspapers.
+5. **For any other source, ask:** is it clear who publishes it, and are they accountable for getting it right? If not, don't use it. Never use personal blogs, forums, content farms, anonymous sites or AI-written pages.
+6. **Wikipedia is enough for most facts.** For figures, current office holders and disputed claims, follow its footnote to the original source where possible.
+7. **On disputed matters, attribute each claim.** State-controlled media only counts as evidence of that government's position.
+8. **Our own calculations and comparisons** must use sourced figures and be labelled as calculated, never shown as published figures.
 
-- **Helpers:** look up first, then write. No writing from memory and "checking later". A search summary is not a source: open the page.
-- **Pictures and symbols:** what the text says about a flag, coat of arms, painting or any other image must come from a source describing that exact item, not from general knowledge or from looking at it.
-- **Auditors:** for every claim, check that it has a source and that the source really says it. A claim without a supporting source is **removed**, even if it might be true.
-- **The lead:** the same goes for every correction, small ones included. A helper's or auditor's word is not a source; the page they opened is.
-- **The validator enforces it** (`scripts/source-check.ts`, part of `npm run data:check`): a fact, or a sentence in a text, without a recorded source is an error. The countries finished before this rule are listed in `dev/sources/_backlog.json` and give a warning with the number of untraced facts; a country leaves the list when its audit has traced every fact. Never add a country to that list.
+How this works in practice:
+
+- **The source log** `dev/sources/{ISO3}.json` holds, for every fact, the link, the page's own words (`quote`), the date checked and, filled in by the script, the source's name. Format: "The source log" in `dev/COUNTRY-BRIEF.md`.
+- **The list of sites** `scripts/source-sites.json` says for each website who publishes it and whether it is Official, Reference, Press or not accepted. A new site is judged by rules 4 and 5 before it is used.
+- **`npm run data:verify -- ISO3`** opens every link and looks for the quote on the page. What it can't confirm goes on the list `dev/source-check/{ISO3}.md`, to be checked by opening and reading the page.
+- **The validator** (`scripts/source-check.ts`, part of `npm run data:check`) reports an error for every fact without a complete source: no link, no quote, no date, a site that isn't accepted, or a quote nobody has found on the page.
+- **Helpers** look up first, then write. **Auditors** check that the source really says it; a claim without a supporting source is removed, even if it might be true. **The lead:** a helper's or auditor's word is not a source; the page they opened is.
+- **Pictures and symbols:** what the text says about a flag, coat of arms, painting or any other image must come from a source describing that exact item.
+- **In the app:** the link button at the top of a page shows the sources of its facts (`src/sources/`, shared by all categories).
 
 ## Helper model (owner's setting)
 
@@ -32,14 +46,14 @@ Always follow the line above when starting helper agents. The owner switches it 
 
 ## Country data workflow
 
-0. **Source first (owner's rule, 23 Dec 2026): every new country.** See "The first rule" above. Helpers open and read the source for each fact before writing it and record it per fact in `dev/sources/{ISO3}.json`. What has no source is left out. Pronunciations come from a dictionary or other published source where one exists (otherwise from a published description of the language's stress and sound rules, opened and cited in the log). Map pins are copied from Wikipedia, Wikidata or OpenStreetMap, never estimated. Details and format: "Source first" in `dev/COUNTRY-BRIEF.md`. `node scripts/source-check.ts ISO3` must end with "OK" before the audit.
+0. **Source first: every new country.** See "The fact rules" above. Helpers open and read the source for each fact before writing it and record it with the page's own words in `dev/sources/{ISO3}.json`. Pronunciations come from a dictionary or other published source where one exists (otherwise from a published description of the language's stress and sound rules, opened and cited in the log). Map pins are copied from Wikipedia, Wikidata or OpenStreetMap, never estimated. Format: "The source log" in `dev/COUNTRY-BRIEF.md`. `node scripts/source-check.ts ISO3` must end with "OK", and `npm run data:verify -- ISO3` must leave nothing open, before the audit.
 1. Write `src/categories/countries/data/{ISO3}.json` following `src/categories/countries/schema.ts` (the single source of truth for the format). For each picture write only `{ "commons": "File:…" }` (+ `title`/`year` for artworks).
 2. `npm run data:media -- ISO3`: downloads pictures from Wikimedia Commons into `public/media/countries/{ISO3}/` (sizes and qualities for every kind of picture and sound live in one place, `scripts/media-rules.ts`: 960px WebP q58 + 320px thumb, portraits 400px, leaders 240×300; sound 48k mono .m4a; SVGs over 150 KB become WebP). At the end it runs `npm run data:shrink`, which makes any oversized existing picture smaller (never enlarges or re-compresses); the validator warns about files over their limit and fills in licence, author and source. Hand-written `author` is kept.
 3. `npm run data:audio -- ISO3`: a sound file for every foreign word (country and gov files) in `public/media/countries/{ISO3}/audio/`. A real recording from Wikimedia Commons (Lingua Libre) when one exists for exactly that word and language, otherwise a computer voice (`edge-tts`, Microsoft neural voices; install with `pipx install edge-tts`). Credits show under Sources. Words use the country's main language unless they have `lang`.
 4. `npm run data:index`: rebuilds `data/index.json` (all 197 countries; regions are assigned in `scripts/build-index.ts`).
 5. `npm run data:check`: the validator. Must report 0 errors.
 6. Look at every downloaded picture before publishing (`npm run data:sheet -- ISO3 out.png` draws them all in one numbered grid), and add uncertain facts to `CONTENT-NOTES.md`.
-7. **Audit before publishing (owner's rule, 23 Dec 2026): every new batch, no exceptions.** Once a batch's files are written and the validator is at 0 errors, a separate auditor per country, never the helper who wrote it, re-checks every fact, number, name, date and pronunciation against sources, following `dev/AUDIT-BRIEF.md` (helper model setting above). Every claim must end up with an entry in `dev/sources/{ISO3}.json` whose page was opened and says it; the rest is removed. Then take the country off `dev/sources/_backlog.json`.
+7. **Audit before publishing (owner's rule, 23 Dec 2026): every new batch, no exceptions.** Once a batch's files are written and the validator is at 0 errors, a separate auditor per country, never the helper who wrote it, re-checks every fact, number, name, date and pronunciation against sources, following `dev/AUDIT-BRIEF.md` (helper model setting above). Every claim must end up with a complete entry in `dev/sources/{ISO3}.json` whose page was opened and says it; the rest is removed.
    - Prepare each auditor's folder: `python3 dev/audit-prep.py <scratchpad> ISO3 …` (claims and picture list) and `data:sheet` into `<scratchpad>/{iso3 in lower case}/sheet.png`.
    - Auditors only report, in `dev/audit/{ISO3}.json` (not committed). The lead checks the findings against sources, fixes the real errors, puts doubtful points in `CONTENT-NOTES.md`, and looks for the same mistake in all other countries.
    - `python3 dev/living-check.py` compares everyone shown as living with Wikidata (all countries, half a minute): run it with every batch and confirm each hit in another source.

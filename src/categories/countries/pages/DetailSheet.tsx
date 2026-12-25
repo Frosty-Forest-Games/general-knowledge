@@ -8,6 +8,7 @@ import type { Country } from '../schema'
 import { mediaUrl } from '../data'
 import { CountryOutline } from '../../../maps/CountryOutline'
 import { useViewer } from '../../../components/Viewer'
+import { SourcesButton, Src } from '../../../sources/Sources'
 import { capitalTag, citiesOf, Credit, Facts, fmt, initials, NativeLine, Pictures, toViewer, WONDER_ICONS } from './parts'
 import styles from './DetailSheet.module.css'
 import page from './CountryPage.module.css'
@@ -90,6 +91,7 @@ export function DetailSheet() {
         <span className={styles.where}>
           {label} {list.length > 1 && `· ${at + 1} of ${list.length}`}
         </span>
+        <SourcesButton />
       </div>
       <div ref={scroller} className={styles.scroll}>
         <div key={entry.id} className={`${styles.content} page-enter`}>
@@ -121,7 +123,7 @@ function entries(c: Country, kind: string): { label: string; list: Entry[] } {
   if (kind === 'city') {
     return {
       label: 'Cities',
-      list: citiesOf(c).map(({ city, capital }, i) => ({
+      list: citiesOf(c).map(({ city, capital, path }, i) => ({
         id: String(i),
         name: city.name,
         body: (
@@ -129,16 +131,22 @@ function entries(c: Country, kind: string): { label: string; list: Entry[] } {
             <Pictures media={city.media} look="gallery" name={city.name} />
             <h1 className={styles.title}>
               {capital && <span className={page.star}>★ </span>}
-              {city.name}
-              {capital && <span className={page.tag}>{capitalTag(city.role)}</span>}
+              <Src p={`${path}.name`}>{city.name}</Src>
+              {capital && (
+                <span className={page.tag}>
+                  <Src p={`${path}.role`}>{capitalTag(city.role)}</Src>
+                </span>
+              )}
             </h1>
-            <NativeLine n={city.native} en={city.name} />
-            <p className={styles.lead}>{city.about}</p>
+            <NativeLine n={city.native} en={city.name} p={`${path}.native`} />
+            <p className={styles.lead}>
+              <Src p={`${path}.about`}>{city.about}</Src>
+            </p>
             <Facts
               rows={[
-                ['Population', `${fmt(city.population)} (${city.year})`],
-                ...(city.founded ? [['Founded', city.founded] as [string, string]] : []),
-                ['Where', city.location],
+                ['Population', <Src p={[`${path}.population`, `${path}.year`]}>{`${fmt(city.population)} (${city.year})`}</Src>],
+                ...(city.founded ? [['Founded', <Src p={`${path}.founded`}>{city.founded}</Src>] as [string, ReactNode]] : []),
+                ['Where', <Src p={[`${path}.location`, `${path}.lat`]}>{city.location}</Src>],
               ]}
             />
             <CountryOutline
@@ -169,20 +177,30 @@ function entries(c: Country, kind: string): { label: string; list: Entry[] } {
             <div className={styles.personHead}>
               <PortraitButton p={p} />
               <div>
-                <h1 className={styles.title}>{p.name}</h1>
-                <p className={page.muted}>{p.years}</p>
+                <h1 className={styles.title}>
+                  <Src p={`people.${k}.${i}.name`}>{p.name}</Src>
+                </h1>
+                <p className={page.muted}>
+                  <Src p={`people.${k}.${i}.years`}>{p.years}</Src>
+                </p>
               </div>
             </div>
-            <NativeLine n={p.native} en={p.name} />
-            <p className={styles.knownFor}>{p.knownFor}</p>
-            <p className={styles.lead}>{p.about}</p>
+            <NativeLine n={p.native} en={p.name} p={`people.${k}.${i}.native`} />
+            <p className={styles.knownFor}>
+              <Src p={`people.${k}.${i}.knownFor`}>{p.knownFor}</Src>
+            </p>
+            <p className={styles.lead}>
+              <Src p={`people.${k}.${i}.about`}>{p.about}</Src>
+            </p>
             {p.works.length > 0 && !(k === 'artists' && p.media.length > 0) && (
               <>
                 <h2 className={styles.h2}>{PEOPLE[k].works}</h2>
                 <ul className={styles.works}>
-                  {p.works.map((w) => (
+                  {p.works.map((w, j) => (
                     <li key={w.title}>
-                      {w.title} {w.year && <span className={page.muted}>{w.year}</span>}
+                      <Src p={[`people.${k}.${i}.works.${j}.title`, `people.${k}.${i}.works.${j}.year`]}>
+                        {w.title} {w.year && <span className={page.muted}>{w.year}</span>}
+                      </Src>
                     </li>
                   ))}
                 </ul>
@@ -204,7 +222,7 @@ function entries(c: Country, kind: string): { label: string; list: Entry[] } {
   if (kind === 'wonder') {
     return {
       label: 'Wonders',
-      list: c.wonders.map((w) => ({
+      list: c.wonders.map((w, i) => ({
         id: String(w.rank),
         name: w.name,
         body: (
@@ -212,34 +230,40 @@ function entries(c: Country, kind: string): { label: string; list: Entry[] } {
             <Pictures media={w.media} look="gallery" name={w.name} />
             <h1 className={styles.title}>
               <span className={page.rank}>{w.rank}</span>
-              {w.name}
+              <Src p={`wonders.${i}.name`}>{w.name}</Src>
             </h1>
-            <NativeLine n={w.native} en={w.name} />
+            <NativeLine n={w.native} en={w.name} p={`wonders.${i}.native`} />
             <p className={styles.tags}>
               <span>
                 {WONDER_ICONS[w.type]} {WONDER_LABELS[w.type]}
               </span>
               {w.unesco.listed && (
                 <span className={styles.unesco}>
-                  UNESCO World Heritage
-                  {w.unesco.year ? ` · ${w.unesco.year}` : ''}
+                  <Src p={[`wonders.${i}.unesco.listed`, `wonders.${i}.unesco.year`]}>
+                    UNESCO World Heritage
+                    {w.unesco.year ? ` · ${w.unesco.year}` : ''}
+                  </Src>
                 </span>
               )}
             </p>
-            <p className={styles.lead}>{w.about}</p>
+            <p className={styles.lead}>
+              <Src p={`wonders.${i}.about`}>{w.about}</Src>
+            </p>
             <Facts
               rows={
                 w.natural
                   ? w.keyFact
-                    ? [['Key fact', w.keyFact]]
+                    ? [['Key fact', <Src p={`wonders.${i}.keyFact`}>{w.keyFact}</Src>]]
                     : []
-                  : ([
-                      ['Built', w.built],
-                      ['By', w.builtBy],
-                    ].filter(([, v]) => v) as [string, string][])
+                  : [
+                      ...(w.built ? [['Built', <Src p={`wonders.${i}.built`}>{w.built}</Src>] as [string, ReactNode]] : []),
+                      ...(w.builtBy ? [['By', <Src p={`wonders.${i}.builtBy`}>{w.builtBy}</Src>] as [string, ReactNode]] : []),
+                    ]
               }
             />
-            <p className={page.muted}>{w.location}</p>
+            <p className={page.muted}>
+              <Src p={[`wonders.${i}.location`, `wonders.${i}.lat`]}>{w.location}</Src>
+            </p>
             <CountryOutline
               iso3={c.iso3}
               mapBounds={c.mapBounds}

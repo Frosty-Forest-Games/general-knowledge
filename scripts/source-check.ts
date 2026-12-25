@@ -1,13 +1,26 @@
-// "No source, no claim" (the first rule in CLAUDE.md): every fact in a country's files needs an entry in its
-// source log, dev/sources/{ISO3}.json. Format: "The source log" in dev/COUNTRY-BRIEF.md.
+// The fact rules (CLAUDE.md): every fact in a country's files needs a complete source in its source log,
+// dev/sources/{ISO3}.json: the link, the page's own words (quote), the day it was checked, an accepted site
+// (scripts/source-sites.json), and somebody who found the quote on the page: the script ("seen") or a reader ("read").
+// Format: "The source log" in dev/COUNTRY-BRIEF.md.
 // Used by the validator; on its own: node scripts/source-check.ts KEN ETH   (lists every fact without a source)
 import { readFileSync, existsSync } from 'node:fs'
 import { pathToFileURL } from 'node:url'
+import { TERRITORIES } from '../src/maps/territories.ts'
 
 const DATA = new URL('../src/categories/countries/data/', import.meta.url)
 const LOGS = new URL('../dev/sources/', import.meta.url)
-/** Finished countries from before the rule whose facts still have to be traced to a source. Only ever remove names from it. */
-export const BACKLOG = new Set<string>(JSON.parse(readFileSync(new URL('_backlog.json', LOGS), 'utf8')))
+const SITES: Record<string, { type: string; name?: string; state?: string; onlyLasting?: boolean }> = JSON.parse(
+  readFileSync(new URL('source-sites.json', import.meta.url), 'utf8'),
+)
+/** What is known about a website, or undefined. An archived page counts as the page it is a copy of. */
+export function siteOf(url: string) {
+  const inner = url.match(/^https?:\/\/web\.archive\.org\/web\/[^/]+\/(https?:\/\/.+)/)?.[1] ?? url
+  const parts = URL.canParse(inner) ? new URL(inner).hostname.replace(/^www\./, '').split('.') : []
+  for (let i = 0; i < parts.length - 1; i++) {
+    const s = SITES[parts.slice(i).join('.')]
+    if (s) return s
+  }
+}
 
 // Filled in by scripts, copied from a checked list, or not a claim.
 const SKIP = new Set(
@@ -19,7 +32,33 @@ const PIN = /^https:\/\/([a-z-]+\.)?(wikipedia|openstreetmap|wikidata)\.org\//
 const WEB = /^https?:\/\/[^\s/]+\.[^\s]+/
 const DAY = /^20\d\d-\d\d-\d\d$/
 
-type Entry = { paths?: string[]; covers?: string; says?: string; sources?: string[]; opened?: string; rule?: string; doubtful?: string }
+export type Source = { name?: string; url: string; quote?: string; checked?: string; seen?: string; read?: string }
+export type Entry = {
+  paths?: string[]
+  covers?: string
+  says?: string
+  sources?: (string | Source)[]
+  rule?: string
+  calc?: string
+  doubtful?: string
+}
+// The archived CIA World Factbook is only for facts that don't change.
+const CHANGES = /^(population|exports|economySummary|recent|gov:|internet)|\.(population|year)$/
+
+/** What a source still lacks under the fact rules, or null when it is complete. */
+export function lacks(s: string | Source, paths: string[] = []): string | null {
+  if (typeof s === 'string') return `only a link, no quote (${s})`
+  if (!WEB.test(s.url ?? '')) return 'no web address'
+  const site = siteOf(s.url)
+  if (!site) return `${s.url} is not in scripts/source-sites.json`
+  if (site.type === 'no') return `not an accepted source: ${s.url}`
+  if (site.onlyLasting && paths.some((p) => CHANGES.test(p))) return `the CIA World Factbook is only for facts that don't change: ${s.url}`
+  if (!s.quote?.trim()) return `no quote from ${s.url}`
+  if (!s.name) return `no source name yet: run npm run data:verify (${s.url})`
+  if (!DAY.test(s.checked ?? '')) return `"checked" must be the day the page was read (2026-12-25): ${s.url}`
+  if (!DAY.test(s.seen ?? s.read ?? '')) return `the quote has not been found on the page: ${s.url}`
+  return null
+}
 type Leaf = { path: string; value: unknown }
 
 function* leaves(node: any, path: string, top: boolean): Generator<Leaf> {
@@ -40,9 +79,10 @@ const sentences = (s: string) =>
 const isText = (v: unknown): v is string => typeof v === 'string' && v.split(/\s+/).length > 8
 const last = (p: string) => p.split(/[.:]/).at(-1)!
 
-/** Everything wrong with a country's source log: facts without a source first, then faulty entries. */
+/** Everything wrong with the source log of a country, or of the territories on the maps ("territories"): facts without a source first, then faulty entries. */
 export function checkSources(iso: string) {
   const all: Leaf[] = []
+  if (iso === 'territories') all.push(...TERRITORIES.flatMap((t) => [...leaves({ ru: t.ru, status: t.status, about: t.about }, t.en, false)]))
   for (const [prefix, file] of [
     ['', `${iso}.json`],
     ['gov:', `gov/${iso}.json`],
@@ -61,15 +101,19 @@ export function checkSources(iso: string) {
     const where = `source log, entry ${n} (${(e.paths ?? []).join(', ').slice(0, 60)})`
     const before = faults.length
     if (!e.paths?.length || !e.says) faults.push(`${where}: needs "paths" and "says"`)
-    if (!e.sources?.length || !e.sources.every((s) => WEB.test(s))) faults.push(`${where}: "sources" must be the web addresses of the pages that were read`)
-    if (!DAY.test(e.opened ?? '')) faults.push(`${where}: "opened" must be the day the page was opened and read (2026-12-23)`)
+    if (!e.sources?.length) faults.push(`${where}: needs "sources"`)
+    for (const s of e.sources ?? []) {
+      const why = lacks(s, e.paths)
+      if (why) faults.push(`${where}: ${why}`)
+    }
+    if (e.calc && e.covers && !/calculated/i.test(e.covers)) faults.push(`${where}: our own calculation must say "calculated" in the text`)
     if (e.rule && e.paths?.some((p) => !PHONETIC.has(last(p)))) faults.push(`${where}: "rule" is only for pronunciations`)
     const good = faults.length === before
     for (const p of e.paths ?? []) {
       const leaf = facts.find((l) => l.path === p)
       if (!leaf) faults.push(`${where}: ${p} is not a single fact in the files`)
       else if (e.covers && !String(leaf.value).includes(e.covers)) faults.push(`${where}: the text at ${p} no longer says "${e.covers.slice(0, 60)}"`)
-      else if (/^(lat|lon)$/.test(last(p)) && !e.sources?.some((s) => PIN.test(s)))
+      else if (/^(lat|lon)$/.test(last(p)) && !e.sources?.some((s) => PIN.test(typeof s === 'string' ? s : s.url)))
         faults.push(`${where}: a map pin must come from Wikipedia, Wikidata or OpenStreetMap`)
       else if (good) byPath.set(p, [...(byPath.get(p) ?? []), e])
     }
@@ -77,6 +121,7 @@ export function checkSources(iso: string) {
 
   const missing: string[] = []
   for (const { path, value } of facts) {
+    if (last(path) === 'asOf') continue // the day of our own reading
     const entries = byPath.get(path) ?? []
     if (!entries.length) missing.push(path)
     else if (isText(value)) {
@@ -95,7 +140,7 @@ export function checkSources(iso: string) {
     } else if (
       typeof value === 'number' &&
       value >= 1000 &&
-      !entries.some((e) => e.says!.replace(/[\s,.\u00a0\u202f']/g, '').includes(String(value).replace('.', '')))
+      !entries.some((e) => (e.says! + JSON.stringify(e.sources)).replace(/[\s,.\u00a0\u202f']/g, '').includes(String(value).replace('.', '')))
     ) {
       missing.push(`${path}: ${value} is not in what the source is said to state`)
     }

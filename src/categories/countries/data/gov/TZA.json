@@ -1,7 +1,7 @@
 {
   "iso3": "TZA",
   "system": "Presidential republic",
-  "summary": "The President holds the main power and is elected by popular vote. The Prime Minister leads government business in parliament. The ruling CCM has governed since independence; the October 2025 election was disputed.",
+  "summary": "The President is both head of state and head of government and is elected for five years, at most twice. The same party has governed since independence, first as TANU and since 1977 as CCM; in the October 2025 election its main rivals were barred. Zanzibar has its own president, Hussein Mwinyi, and parliament for its own affairs.",
   "leaders": [
     {
       "role": "President",
@@ -9,15 +9,15 @@
       "ru": "Самия Сулуху Хасан",
       "native": {
         "text": "Samia Suluhu Hassan",
-        "simpleEn": "SAH-mee-ah soo-LOO-hoo HAS-san",
+        "simpleEn": "SAH-mee-ah soo-LOO-hoo HAH-san",
         "simpleRu": "са́мия сулу́ху ха́сан",
         "audio": "TZA/audio/samia-suluhu-hassan-78d494.m4a",
         "audioBy": "Amne Byera (Lingua Libre), CC BY-SA 4.0"
       },
       "since": "March 2021",
-      "headOf": "state",
+      "headOf": "both",
       "main": true,
-      "power": "Head of state and the main holder of power. Appoints the Prime Minister and ministers.",
+      "power": "Commander-in-chief and the main holder of power. Appoints the Prime Minister, whom parliament must confirm, and the ministers.",
       "portrait": {
         "commons": "File:Samia Suluhu at the XXIX St Petersburg International Economic Forum - 2026 (cropped).jpg",
         "thumb": "TZA/samia-suluhu-at-the-xxix-st-petersburg-internation-27429e-leader.webp",
@@ -37,19 +37,29 @@
       "native": {
         "text": "Mwigulu Nchemba",
         "simpleEn": "mwee-GOO-loo n-CHEM-bah",
-        "simpleRu": "мви-гу́-лу нче́м-ба",
+        "simpleRu": "мвигу́лу нче́мба",
         "audio": "TZA/audio/mwigulu-nchemba-5d66dc.m4a",
         "audioBy": "Computer voice (Microsoft)"
       },
       "since": "November 2025",
-      "headOf": "government",
-      "power": "Leads government business in parliament and oversees the ministries. A former finance minister.",
-      "portrait": null
+      "power": "Leads the government's work in parliament. A former finance minister.",
+      "portrait": {
+        "commons": "File:DKT. MWIGULU LAMECK NCHEMBA.jpg",
+        "thumb": "TZA/dkt-mwigulu-lameck-nchemba-21deed-leader.webp",
+        "file": "TZA/dkt-mwigulu-lameck-nchemba-21deed-leader.webp",
+        "width": 240,
+        "height": 300,
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "author": "Hassan Silayo",
+        "source": "https://commons.wikimedia.org/wiki/File:DKT._MWIGULU_LAMECK_NCHEMBA.jpg"
+      }
     }
   ],
   "checked": "December 2026",
   "sources": [
-    "https://allafrica.com/stories/202511130316.html",
-    "https://www.cia.gov/resources/world-leaders/historical-data/2026-july/tanzania/"
+    "https://thechanzo.com/2026/12/24/samia-swears-in-electoral-commissioners-stresses-constitutional-duty",
+    "https://dailynews.co.tz/pm-stresses-joint-efforts-to-reduce-disaster-risks/",
+    "https://en.wikipedia.org/wiki/President_of_Tanzania"
   ]
 }

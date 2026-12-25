@@ -5165,20 +5165,28 @@
    {
     "en": "Gitega",
     "ru": "Гитега",
-    "lat": -3.4283,
+    "lat": -3.42833333,
     "lon": 29.925,
     "role": "political capital"
    },
    {
     "en": "Bujumbura",
     "ru": "Бужумбура",
-    "lat": -3.3825,
-    "lon": 29.3611,
+    "lat": -3.36277778,
+    "lon": 29.36555556,
     "role": "economic capital"
    }
   ],
   "status": "un",
-  "hasData": false
+  "hasData": true,
+  "quiz": {
+   "coat": 1,
+   "cities": 5,
+   "portraits": 1,
+   "paintings": 0,
+   "wonders": 9,
+   "pins": 9
+  }
  },
  {
   "iso3": "COM",
@@ -5199,7 +5207,7 @@
    {
     "text": "جزر القمر",
     "lang": "ar",
-    "latin": "Juzur al-Qamar"
+    "latin": "Juzur al-Qumur"
    }
   ],
   "region": "East Africa",
@@ -5209,12 +5217,20 @@
    {
     "en": "Moroni",
     "ru": "Морони",
-    "lat": -11.7036,
-    "lon": 43.2536
+    "lat": -11.70361,
+    "lon": 43.25361
    }
   ],
   "status": "un",
-  "hasData": false
+  "hasData": true,
+  "quiz": {
+   "coat": 1,
+   "cities": 4,
+   "portraits": 4,
+   "paintings": 0,
+   "wonders": 8,
+   "pins": 8
+  }
  },
  {
   "iso3": "DJI",
@@ -5243,14 +5259,22 @@
   "lon": 43,
   "capitals": [
    {
-    "en": "Djibouti",
+    "en": "Djibouti City",
     "ru": "Джибути",
-    "lat": 11.595,
-    "lon": 43.1481
+    "lat": 11.59444444,
+    "lon": 43.14805556
    }
   ],
   "status": "un",
-  "hasData": false
+  "hasData": true,
+  "quiz": {
+   "coat": 1,
+   "cities": 4,
+   "portraits": 3,
+   "paintings": 0,
+   "wonders": 7,
+   "pins": 8
+  }
  },
  {
   "iso3": "ERI",
@@ -5306,12 +5330,20 @@
    {
     "en": "Addis Ababa",
     "ru": "Аддис-Абеба",
-    "lat": 9.0358,
+    "lat": 9.03583333,
     "lon": 38.7525
    }
   ],
   "status": "un",
-  "hasData": false
+  "hasData": true,
+  "quiz": {
+   "coat": 1,
+   "cities": 4,
+   "portraits": 11,
+   "paintings": 2,
+   "wonders": 10,
+   "pins": 10
+  }
  },
  {
   "iso3": "KEN",
@@ -5333,12 +5365,20 @@
    {
     "en": "Nairobi",
     "ru": "Найроби",
-    "lat": -1.2864,
-    "lon": 36.8172
+    "lat": -1.28639,
+    "lon": 36.81722
    }
   ],
   "status": "un",
-  "hasData": false
+  "hasData": true,
+  "quiz": {
+   "coat": 1,
+   "cities": 4,
+   "portraits": 7,
+   "paintings": 0,
+   "wonders": 10,
+   "pins": 10
+  }
  },
  {
   "iso3": "MDG",
@@ -5422,12 +5462,20 @@
    {
     "en": "Kigali",
     "ru": "Кигали",
-    "lat": -1.9525,
-    "lon": 30.115
+    "lat": -1.94389,
+    "lon": 30.05944
    }
   ],
   "status": "un",
-  "hasData": false
+  "hasData": true,
+  "quiz": {
+   "coat": 1,
+   "cities": 4,
+   "portraits": 7,
+   "paintings": 0,
+   "wonders": 10,
+   "pins": 10
+  }
  },
  {
   "iso3": "SYC",
@@ -5539,20 +5587,20 @@
    {
     "en": "Dodoma",
     "ru": "Додома",
-    "lat": -6.1835,
-    "lon": 35.746,
-    "role": "official capital"
-   },
-   {
-    "en": "Dar es Salaam",
-    "ru": "Дар-эс-Салам",
-    "lat": -6.8161,
-    "lon": 39.2803,
-    "role": "former capital, many government offices"
+    "lat": -6.1731,
+    "lon": 35.7419
    }
   ],
   "status": "un",
-  "hasData": false
+  "hasData": true,
+  "quiz": {
+   "coat": 1,
+   "cities": 4,
+   "portraits": 6,
+   "paintings": 0,
+   "wonders": 10,
+   "pins": 10
+  }
  },
  {
   "iso3": "UGA",
@@ -5567,6 +5615,7 @@
     "lang": "sw"
    }
   ],
+  "speechLang": "en",
   "region": "East Africa",
   "lat": 1,
   "lon": 32,
@@ -5579,7 +5628,15 @@
    }
   ],
   "status": "un",
-  "hasData": false
+  "hasData": true,
+  "quiz": {
+   "coat": 1,
+   "cities": 4,
+   "portraits": 4,
+   "paintings": 0,
+   "wonders": 10,
+   "pins": 10
+  }
  },
  {
   "iso3": "BWA",

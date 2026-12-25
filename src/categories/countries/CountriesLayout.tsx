@@ -1,6 +1,7 @@
 import { useEffect } from 'react'
 import { Link, NavLink, Outlet, useLocation, useNavigate } from 'react-router'
 import { ViewerProvider } from '../../components/Viewer'
+import { SourcesButton } from '../../sources/Sources'
 import styles from './CountriesLayout.module.css'
 
 const tabs = [
@@ -39,7 +40,10 @@ export function CountriesLayout() {
               <span aria-hidden>‹</span> Back
             </button>
           )}
-          <span className={styles.category}>Countries</span>
+          <div className={styles.right}>
+            <SourcesButton />
+            <span className={styles.category}>Countries</span>
+          </div>
         </header>
 
         {/* key: replay the fade-in each time the tab changes */}

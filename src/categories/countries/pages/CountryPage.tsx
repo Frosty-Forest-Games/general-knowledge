@@ -15,6 +15,7 @@ import { CountryOutline } from '../../../maps/CountryOutline'
 import { Flag } from '../../../components/Flag'
 import { Speak } from '../../../components/Speak'
 import { useViewer } from '../../../components/Viewer'
+import { Src, usePageSources } from '../../../sources/Sources'
 import { PEOPLE } from './DetailSheet'
 import { CountryMap, useOpenMap } from './WorldMapPage'
 import { GovernmentSection, TerritoriesSection, territoriesOf } from './Government'
@@ -76,6 +77,7 @@ export function CountryPage() {
 
   // Territories (later) have a data file but aren't in the index of 197 countries.
   const entry = entryOf(iso3)
+  usePageSources('countries', iso3)
   if (c === undefined) return <p className={styles.muted}>Loading…</p>
   if (!entry && !c) return <p>There is no country with the code {iso3}.</p>
 
@@ -105,16 +107,18 @@ function FullPage({ c, mode, setMode }: { c: Country; mode: ViewMode; setMode: (
           <Flag iso2={c.iso2} size="medium" alt={`Flag of ${c.names.en}`} />
           <FavouriteButton iso3={c.iso3} name={c.names.en} />
         </div>
-        <h1 className={styles.name}>{c.names.en}</h1>
+        <h1 className={styles.name}>
+          <Src p="names.en">{c.names.en}</Src>
+        </h1>
         <p className={styles.alt}>
           {others.map((n) => (
             <span key={n.lang}>
-              {n.script}
+              <Src p={`names.native.${c.names.native.indexOf(n)}.script`}>{n.script}</Src>
               <Speak text={n.say ?? n.script} lang={n.lang} audio={n.audioFile ? mediaUrl({ commons: null, file: n.audioFile }) : null} />
               {' · '}
             </span>
           ))}
-          {c.names.ru}
+          <Src p="names.ru">{c.names.ru}</Src>
         </p>
         <Official iso3={c.iso3} />
         <div className={styles.miniMap}>
@@ -128,11 +132,13 @@ function FullPage({ c, mode, setMode }: { c: Country; mode: ViewMode; setMode: (
             label={`${c.names.en} on the world map`}
           />
         </div>
-        <p className={styles.hook}>{c.hook}</p>
+        <p className={styles.hook}>
+          <Src p="hook">{c.hook}</Src>
+        </p>
         <dl className={styles.quick}>
-          <Quick label={c.capitals.length > 1 ? 'Capitals' : 'Capital'} value={<Capitals list={c.capitals.map((x) => ({ name: x.name }))} />} />
-          <Quick label="Population" value={humanNumber(c.population.value)} note={String(c.population.year)} />
-          <Quick label="Area" value={`${fmt(c.areaKm2)} km²`} />
+          <Quick label={c.capitals.length > 1 ? 'Capitals' : 'Capital'} value={<Capitals list={c.capitals.map((x, i) => ({ name: x.name, path: `capitals.${i}` }))} />} />
+          <Quick label="Population" value={<Src p="population.value">{humanNumber(c.population.value)}</Src>} note={String(c.population.year)} />
+          <Quick label="Area" value={<Src p="areaKm2">{`${fmt(c.areaKm2)} km²`}</Src>} />
           <Quick label="Region" value={c.region} />
         </dl>
       </header>
@@ -205,19 +211,29 @@ function Official({ iso3 }: { iso3: string }) {
   return (
     <div className={styles.official}>
       <p className={styles.officialLabel}>Official name</p>
-      {o.en && <p className={styles.officialEn}>{o.en}</p>}
-      {o.native.map((n) => (
+      {o.en && (
+        <p className={styles.officialEn}>
+          <Src p="official:en">{o.en}</Src>
+        </p>
+      )}
+      {o.native.map((n, i) => (
         <p key={n.text} className={styles.officialNative}>
-          {n.text}
+          <Src p={`official:native.${i}.text`}>{n.text}</Src>
           {n.latin && <span className={styles.latin}> ({n.latin})</span>}
           <Speak text={n.say ?? n.text} lang={n.lang} audio={n.audio ? mediaUrl({ commons: null, file: n.audio }) : null} />
           <span className={styles.officialSounds}>
-            {n.simpleEn}
-            {n.lang !== 'ru' && ` · ${n.simpleRu}`}
+            <Src p={[`official:native.${i}.simpleEn`, `official:native.${i}.simpleRu`]}>
+              {n.simpleEn}
+              {n.lang !== 'ru' && ` · ${n.simpleRu}`}
+            </Src>
           </span>
         </p>
       ))}
-      {o.ru && !o.native.some((n) => n.text === o.ru) && <p className={styles.officialRu}>{o.ru}</p>}
+      {o.ru && !o.native.some((n) => n.text === o.ru) && (
+        <p className={styles.officialRu}>
+          <Src p="official:ru">{o.ru}</Src>
+        </p>
+      )}
     </div>
   )
 }
@@ -393,19 +409,19 @@ const TOPICS: Topic[] = [
     label: 'Name',
     title: 'Name & pronunciation',
     render: (c) =>
-      c.names.native.map((n) => (
+      c.names.native.map((n, i) => (
         <div key={n.lang} className={styles.card}>
           <p className={styles.cardLabel}>{n.language}</p>
           <p className={styles.bigNative}>
-            {n.script}
+            <Src p={`names.native.${i}.script`}>{n.script}</Src>
             {n.latin !== n.script && <span className={styles.muted}> ({n.latin})</span>}{' '}
             <Speak text={n.say ?? n.script} lang={n.lang} size="large" audio={n.audioFile ? mediaUrl({ commons: null, file: n.audioFile }) : null} />
           </p>
           <Facts
             rows={[
-              ['English sounds', n.stressUnknown ? `${n.simpleEn} (stress not known)` : n.simpleEn],
-              ['Russian sounds', n.simpleRu],
-              ...(n.ipa ? [['IPA', `/${n.ipa}/`] as [string, string]] : []),
+              ['English sounds', <Src p={`names.native.${i}.simpleEn`}>{n.stressUnknown ? `${n.simpleEn} (stress not known)` : n.simpleEn}</Src>],
+              ['Russian sounds', <Src p={`names.native.${i}.simpleRu`}>{n.simpleRu}</Src>],
+              ...(n.ipa ? [['IPA', <Src p={`names.native.${i}.ipa`}>{`/${n.ipa}/`}</Src>] as [string, ReactNode]] : []),
             ]}
           />
         </div>
@@ -430,16 +446,23 @@ const TOPICS: Topic[] = [
           onSelect={(i) => open(`city/${i}`)}
           label={`Map of ${c.names.en} with its ${c.capitals.length > 1 ? 'capitals' : 'capital'} and biggest cities`}
         />
-        {citiesOf(c).map(({ city, capital }, i) => (
+        {citiesOf(c).map(({ city, capital, path }, i) => (
           <Row key={city.name} to={`city/${i}`} label={`Read about ${city.name}`} thumb={mediaUrl(city.media[0], 'thumb')}>
             <h3>
               {capital && <span className={styles.star}>★ </span>}
-              {city.name}
-              {capital && <span className={styles.tag}>{capitalTag(city.role)}</span>}
+              <Src p={`${path}.name`}>{city.name}</Src>
+              {capital && (
+                <span className={styles.tag}>
+                  <Src p={`${path}.role`}>{capitalTag(city.role)}</Src>
+                </span>
+              )}
             </h3>
-            <NativeLine n={city.native} en={city.name} />
+            <NativeLine n={city.native} en={city.name} p={`${path}.native`} />
             <p className={styles.muted}>
-              Population {fmt(city.population)} <span className={styles.year}>({city.year})</span>
+              Population{' '}
+              <Src p={[`${path}.population`, `${path}.year`]}>
+                {fmt(city.population)} <span className={styles.year}>({city.year})</span>
+              </Src>
             </p>
           </Row>
         ))}
@@ -459,7 +482,9 @@ const TOPICS: Topic[] = [
         <p>
           {c.borders.length ? (
             <>
-              <span className={styles.muted}>Land: </span>
+              <span className={styles.muted}>
+                <Src p={c.borders.map((_, i) => `borders.${i}`)}>Land</Src>:{' '}
+              </span>
               <CountryLinks codes={c.borders} />
             </>
           ) : (
@@ -496,14 +521,20 @@ const TOPICS: Topic[] = [
     render: (c) => (
       <>
         <ol className={styles.timeline}>
-          {c.timeline.map((t) => (
+          {c.timeline.map((t, i) => (
             <li key={t.date}>
-              <span className={styles.when}>{t.date}</span>
-              <span>{t.event}</span>
+              <span className={styles.when}>
+                <Src p={`timeline.${i}.date`}>{t.date}</Src>
+              </span>
+              <span>
+                <Src p={`timeline.${i}.event`}>{t.event}</Src>
+              </span>
             </li>
           ))}
         </ol>
-        <p className={styles.muted}>National day: {c.nationalDay}</p>
+        <p className={styles.muted}>
+          National day: <Src p="nationalDay">{c.nationalDay}</Src>
+        </p>
       </>
     ),
   },
@@ -529,16 +560,29 @@ const TOPICS: Topic[] = [
             <Flag iso2={c.iso2} size="large" alt={`Flag of ${c.names.en}`} />
           )}
         </div>
-        <p>{c.flag.meaning}</p>
-        {c.flag.adopted && <p className={styles.muted}>Adopted {c.flag.adopted}</p>}
+        <p>
+          <Src p="flag.meaning">{c.flag.meaning}</Src>
+        </p>
+        {c.flag.adopted && (
+          <p className={styles.muted}>
+            Adopted <Src p="flag.adopted">{c.flag.adopted}</Src>
+          </p>
+        )}
         {c.flag.also && <Credit m={c.flag.also.image} label="Second flag" />}
         <CoatOfArms c={c} />
         <h3>Anthem</h3>
         <p>
-          <b>{c.anthem.native.text}</b> · “{c.anthem.en}”
+          <b>
+            <Src p="anthem.native.text">{c.anthem.native.text}</Src>
+          </b>{' '}
+          · “<Src p="anthem.en">{c.anthem.en}</Src>”
         </p>
-        <Phonetics n={c.anthem.native} />
-        {c.anthem.note && <p className={styles.muted}>{c.anthem.note}</p>}
+        <Phonetics n={c.anthem.native} p="anthem.native" />
+        {c.anthem.note && (
+          <p className={styles.muted}>
+            <Src p="anthem.note">{c.anthem.note}</Src>
+          </p>
+        )}
         {c.anthem.audio && <audio controls preload="none" src={mediaUrl(c.anthem.audio)} className={styles.audio} />}
         <Credit m={c.anthem.audio} />
       </>
@@ -558,10 +602,18 @@ const TOPICS: Topic[] = [
             <small>{c.currency.code}</small>
           </div>
         )}
-        <h3>{c.currency.name}</h3>
-        <NativeLine n={c.currency.native} en={c.currency.name} />
-        <p className={styles.muted}>{c.currency.subunit}</p>
-        {c.currency.notesFeature && <p>{c.currency.notesFeature}</p>}
+        <h3>
+          <Src p={['currency.name', 'currency.code']}>{c.currency.name}</Src>
+        </h3>
+        <NativeLine n={c.currency.native} en={c.currency.name} p="currency.native" />
+        <p className={styles.muted}>
+          <Src p="currency.subunit">{c.currency.subunit}</Src>
+        </p>
+        {c.currency.notesFeature && (
+          <p>
+            <Src p="currency.notesFeature">{c.currency.notesFeature}</Src>
+          </p>
+        )}
       </>
     ),
   },
@@ -572,14 +624,19 @@ const TOPICS: Topic[] = [
     render: (c) => (
       <Facts
         rows={[
-          ['Population', `${fmt(c.population.value)} (${c.population.year}, ${c.population.source})`],
-          ['Area', `${fmt(c.areaKm2)} km²`],
-          ['Density', `${fmt(Math.round(c.population.value / c.areaKm2))} people per km²`],
-          ['Languages', c.languages.join(', ')],
-          ['Time zone', c.timeZones.join(', ')],
-          ['Calling code', c.callingCode],
-          ['Internet', c.tld],
-          ['Drives on the', c.drivingSide],
+          ['Population', <Src p={['population.value', 'population.year']}>{`${fmt(c.population.value)} (${c.population.year}, ${c.population.source})`}</Src>],
+          ['Area', <Src p="areaKm2">{`${fmt(c.areaKm2)} km²`}</Src>],
+          [
+            'Density',
+            <Src p={['population.value', 'areaKm2']} calc={`${fmt(c.population.value)} people divided by ${fmt(c.areaKm2)} km².`}>
+              {`${fmt(Math.round(c.population.value / c.areaKm2))} people per km² (calculated)`}
+            </Src>,
+          ],
+          ['Languages', <SrcList p="languages" items={c.languages} />],
+          ['Time zone', <SrcList p="timeZones" items={c.timeZones} />],
+          ['Calling code', <Src p="callingCode">{c.callingCode}</Src>],
+          ['Internet', <Src p="tld">{c.tld}</Src>],
+          ['Drives on the', <Src p="drivingSide">{c.drivingSide}</Src>],
         ]}
       />
     ),
@@ -591,14 +648,16 @@ const TOPICS: Topic[] = [
     render: (c) => (
       <>
         <ul className={styles.exports}>
-          {c.exports.map((e) => (
+          {c.exports.map((e, i) => (
             <li key={e.item}>
               <span>{e.icon}</span>
-              {e.item}
+              <Src p={`exports.${i}.item`}>{e.item}</Src>
             </li>
           ))}
         </ul>
-        <p>{c.economySummary}</p>
+        <p>
+          <Src p="economySummary">{c.economySummary}</Src>
+        </p>
       </>
     ),
   },
@@ -614,16 +673,20 @@ const TOPICS: Topic[] = [
           ))}
         </div>
         <ul className={styles.legend}>
-          {c.religion.map((r) => (
+          {c.religion.map((r, i) => (
             <li key={r.name}>
-              {r.name} <b>{r.percent}%</b>
+              <Src p={[`religion.${i}.name`, `religion.${i}.percent`]}>
+                {r.name} <b>{r.percent}%</b>
+              </Src>
             </li>
           ))}
         </ul>
-        <p className={styles.muted}>Religion figures from {c.religionYear}</p>
+        <p className={styles.muted}>
+          Religion figures from <Src p="religionYear">{c.religionYear}</Src>
+        </p>
         <p style={{ marginTop: 12 }}>
           <span className={styles.muted}>Main groups: </span>
-          {c.ethnicGroups.join(', ')}
+          <SrcList p="ethnicGroups" items={c.ethnicGroups} />
         </p>
       </>
     ),
@@ -636,27 +699,34 @@ const TOPICS: Topic[] = [
       <>
         {(
           [
-            ['Highest point', c.nature.highestPeak],
-            ['Longest river', c.nature.longestRiver],
-            ['Largest lake', c.nature.largestLake],
+            ['Highest point', c.nature.highestPeak, 'nature.highestPeak'],
+            ['Longest river', c.nature.longestRiver, 'nature.longestRiver'],
+            ['Largest lake', c.nature.largestLake, 'nature.largestLake'],
           ] as const
         ).map(
-          ([label, n]) =>
+          ([label, n, path]) =>
             n && (
               <div key={label} className={styles.item}>
                 <Pictures media={n.image ? [n.image] : []} name={n.name} />
                 <p className={styles.cardLabel}>{label}</p>
                 <h3>
-                  {n.name} <span className={styles.fact}>{n.fact}</span>
+                  <Src p={`${path}.name`}>{n.name}</Src>{' '}
+                  <span className={styles.fact}>
+                    <Src p={`${path}.fact`}>{n.fact}</Src>
+                  </span>
                 </h3>
-                <NativeLine n={n.native} en={n.name} />
-                {n.note && <p className={styles.muted}>{n.note}</p>}
+                <NativeLine n={n.native} en={n.name} p={`${path}.native`} />
+                {n.note && (
+                  <p className={styles.muted}>
+                    <Src p={`${path}.note`}>{n.note}</Src>
+                  </p>
+                )}
               </div>
             ),
         )}
         <p>
           <span className={styles.muted}>Climate: </span>
-          {c.nature.climate}
+          <Src p="nature.climate">{c.nature.climate}</Src>
         </p>
       </>
     ),
@@ -682,10 +752,15 @@ const TOPICS: Topic[] = [
                   badge={p.portrait ? null : <span>{initials(p.name)}</span>}
                 >
                   <h3>
-                    {p.name} <span className={styles.years}>{p.years}</span>
+                    <Src p={`people.${kind}.${i}.name`}>{p.name}</Src>{' '}
+                    <span className={styles.years}>
+                      <Src p={`people.${kind}.${i}.years`}>{p.years}</Src>
+                    </span>
                   </h3>
-                  <NativeLine n={p.native} en={p.name} />
-                  <p className={styles.knownFor}>{p.knownFor}</p>
+                  <NativeLine n={p.native} en={p.name} p={`people.${kind}.${i}.native`} />
+                  <p className={styles.knownFor}>
+                    <Src p={`people.${kind}.${i}.knownFor`}>{p.knownFor}</Src>
+                  </p>
                 </Row>
                 {kind === 'artists' && <Pictures media={p.media} look="strip" name={p.name} />}
               </div>
@@ -712,7 +787,7 @@ const TOPICS: Topic[] = [
           onSelect={(i) => open(`wonder/${c.wonders[i].rank}`)}
           label={`Map of the wonders of ${c.names.en}`}
         />
-        {c.wonders.map((w) => (
+        {c.wonders.map((w, i) => (
           <Row
             key={w.rank}
             to={`wonder/${w.rank}`}
@@ -721,12 +796,16 @@ const TOPICS: Topic[] = [
             badge={<span className={styles.thumbRank}>{w.rank}</span>}
           >
             <h3>
-              {w.name}
-              {w.unesco.listed && <span className={styles.tag}>UNESCO</span>}
+              <Src p={`wonders.${i}.name`}>{w.name}</Src>
+              {w.unesco.listed && (
+                <span className={styles.tag}>
+                  <Src p={[`wonders.${i}.unesco.listed`, `wonders.${i}.unesco.year`]}>UNESCO</Src>
+                </span>
+              )}
             </h3>
-            <NativeLine n={w.native} en={w.name} />
+            <NativeLine n={w.native} en={w.name} p={`wonders.${i}.native`} />
             <p className={styles.muted}>
-              {WONDER_ICONS[w.type]} {w.location}
+              {WONDER_ICONS[w.type]} <Src p={`wonders.${i}.location`}>{w.location}</Src>
             </p>
           </Row>
         ))}
@@ -738,12 +817,16 @@ const TOPICS: Topic[] = [
     label: 'Food',
     title: 'National dishes',
     render: (c) =>
-      c.dishes.map((d) => (
+      c.dishes.map((d, i) => (
         <div key={d.name} className={styles.item}>
           <Pictures media={d.image ? [d.image] : []} name={d.name} />
-          <h3>{d.name}</h3>
-          <NativeLine n={d.native} en={d.name} />
-          <p>{d.about}</p>
+          <h3>
+            <Src p={`dishes.${i}.name`}>{d.name}</Src>
+          </h3>
+          <NativeLine n={d.native} en={d.name} p={`dishes.${i}.native`} />
+          <p>
+            <Src p={`dishes.${i}.about`}>{d.about}</Src>
+          </p>
         </div>
       )),
   },
@@ -759,19 +842,21 @@ const TOPICS: Topic[] = [
               Recent <span className={styles.muted}>(as of {c.recent.asOf})</span>
             </h3>
             <ul>
-              {c.recent.items.map((r) => (
-                <li key={r}>{r}</li>
+              {c.recent.items.map((r, i) => (
+                <li key={r}>
+                  <Src p={`recent.items.${i}`}>{r}</Src>
+                </li>
               ))}
             </ul>
           </div>
         )}
         <p>
           <span className={styles.muted}>Sport: </span>
-          {c.extras.sport}
+          <Src p="extras.sport">{c.extras.sport}</Src>
         </p>
         <p>
           <span className={styles.muted}>Gift to the world: </span>
-          {c.extras.contribution}
+          <Src p="extras.contribution">{c.extras.contribution}</Src>
         </p>
         <h3 style={{ marginTop: 24 }}>Sources</h3>
         <ul className={styles.sources}>
@@ -787,6 +872,16 @@ const TOPICS: Topic[] = [
 
 // ---------------------------------------------------------------------------
 // Small building blocks.
+
+/** A list in one line ("Swahili, English"); each item is a fact of its own. */
+function SrcList({ p, items }: { p: string; items: string[] }) {
+  return items.map((x, i) => (
+    <span key={x}>
+      {i > 0 && ', '}
+      <Src p={`${p}.${i}`}>{x}</Src>
+    </span>
+  ))
+}
 
 /** One capital per line; on the short page also its role (the full page has them under Cities). */
 function MapTopic({ c }: { c: Country }) {
@@ -804,11 +899,11 @@ function MapTopic({ c }: { c: Country }) {
   )
 }
 
-function Capitals({ list }: { list: { name: string; role?: string }[] }) {
-  if (list.length === 1) return list[0].name
+function Capitals({ list }: { list: { name: string; role?: string; path?: string }[] }) {
+  if (list.length === 1) return <Src p={`${list[0].path}.name`}>{list[0].name}</Src>
   return list.map((x) => (
     <span key={x.name} className={styles.capLine}>
-      {x.name}
+      <Src p={`${x.path}.name`}>{x.name}</Src>
       {x.role && <small>{x.role}</small>}
     </span>
   ))
@@ -841,7 +936,9 @@ function CoatOfArms({ c }: { c: Country }) {
             <img src={mediaUrl(img)} alt="Coat of arms" />
           </button>
         )}
-        <p>{c.coatOfArms.meaning}</p>
+        <p>
+          <Src p="coatOfArms.meaning">{c.coatOfArms.meaning}</Src>
+        </p>
       </div>
       <Credit m={img} label="Coat of arms" />
     </>

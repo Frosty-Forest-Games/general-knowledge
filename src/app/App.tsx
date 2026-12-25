@@ -1,5 +1,6 @@
 import { createHashRouter, Navigate, RouterProvider } from 'react-router'
 import { Home } from './Home'
+import { SourcesProvider } from '../sources/Sources'
 import { CountriesLayout } from '../categories/countries/CountriesLayout'
 import { ReadPage } from '../categories/countries/pages/ReadPage'
 import { ListPage } from '../categories/countries/pages/ListPage'
@@ -37,5 +38,9 @@ const router = createHashRouter([
 ])
 
 export function App() {
-  return <RouterProvider router={router} />
+  return (
+    <SourcesProvider>
+      <RouterProvider router={router} />
+    </SourcesProvider>
+  )
 }

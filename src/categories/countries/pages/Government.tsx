@@ -4,6 +4,7 @@ import { useEffect, useState } from 'react'
 import { loadGovernment, mediaUrl } from '../data'
 import type { Government } from '../schema'
 import { useViewer } from '../../../components/Viewer'
+import { Src } from '../../../sources/Sources'
 import { TERRITORIES, type TerritoryKind } from '../../../maps/territories'
 import { entryOf } from '../lists'
 import { Credit, initials, LangContext, NativeLine, SoundCredits, toViewer } from './parts'
@@ -26,9 +27,13 @@ export function GovernmentSection({ iso3, heading }: { iso3: string; heading?: b
   return (
     <LangContext.Provider value={entryOf(iso3)?.speechLang ?? entryOf(iso3)?.natives[0]?.lang ?? 'en'}>
       {heading && <h2 className={styles.heading}>Government</h2>}
-      <p className={styles.system}>{g.system}</p>
-      <p>{g.summary}</p>
-      {g.leaders.map((l) => (
+      <p className={styles.system}>
+        <Src p="gov:system">{g.system}</Src>
+      </p>
+      <p>
+        <Src p="gov:summary">{g.summary}</Src>
+      </p>
+      {g.leaders.map((l, i) => (
         <div key={l.name} className={styles.leader}>
           <button
             type="button"
@@ -41,15 +46,25 @@ export function GovernmentSection({ iso3, heading }: { iso3: string; heading?: b
           </button>
           <div className={styles.text}>
             <p className={styles.role}>
-              {l.role}
-              {l.headOf && <span className={styles.tag}>{HEAD_OF[l.headOf]}</span>}
+              <Src p={`gov:leaders.${i}.role`}>{l.role}</Src>
+              {l.headOf && <span className={styles.tag}>
+                  <Src p={`gov:leaders.${i}.headOf`}>{HEAD_OF[l.headOf]}</Src>
+                </span>}
               {l.main && <span className={`${styles.tag} ${styles.main}`}>Holds most power</span>}
             </p>
-            <h3>{l.name}</h3>
-            <p className={styles.ru}>{l.ru}</p>
-            {l.native && <NativeLine n={l.native} en={l.name} />}
-            <p className={styles.since}>Since {l.since}</p>
-            <p className={styles.power}>{l.power}</p>
+            <h3>
+              <Src p={`gov:leaders.${i}.name`}>{l.name}</Src>
+            </h3>
+            <p className={styles.ru}>
+              <Src p={`gov:leaders.${i}.ru`}>{l.ru}</Src>
+            </p>
+            {l.native && <NativeLine n={l.native} en={l.name} p={`gov:leaders.${i}.native`} />}
+            <p className={styles.since}>
+              Since <Src p={`gov:leaders.${i}.since`}>{l.since}</Src>
+            </p>
+            <p className={styles.power}>
+              <Src p={`gov:leaders.${i}.power`}>{l.power}</Src>
+            </p>
             <Credit m={l.portrait} label="Photo" />
           </div>
         </div>

@@ -11,35 +11,57 @@ You are writing the full data file for **one country** of a personal, non-commer
 5. The Finland, Georgia and Japan sections of `CONTENT-NOTES.md`: the kind of uncertainty worth noting.
 6. Your country's entries in `scripts/native-names.json` (own-language names, checked by hand) and `scripts/capitals.json` (capital(s) with Russian names). Stay consistent with them; if you believe one is wrong, say so in your report rather than editing those files.
 
-## Source first (owner's rule, 23 Dec 2026)
+## The fact rules (owner's rules, 25 Dec 2026)
 
-**No source, no claim: the first rule in `CLAUDE.md`, above everything else in this brief.** Every fact comes from a page you opened and read in this session, and that page is recorded with the fact. A shorter page is always better than an invented detail.
+They stand above everything else in this brief.
 
-**Look each fact up before you write it.** Open the source, read what it says, then write the sentence from it. Never write from memory and look for a source afterwards: what you remember tells you what to search for, not what to write.
+1. **No source, no claim.** Nothing is invented, guessed or filled in from memory. If no good source supports a fact, it doesn't go in the app. A shorter page is always better.
+2. **Every fact is stored with:** the source's name, the link, the date it was checked, and the short sentence or table entry from that page that supports it.
+3. **The page must have been opened and read, and must really say what we claim.** Never cite a page from memory or from a search preview.
+4. **Accepted sources:**
+   - **Official:** statistics offices, governments, UN, World Bank, UNESCO, central banks, space agencies and similar bodies.
+   - **Reference:** Wikipedia and other Wikimedia projects, Britannica, the archived CIA World Factbook (only for facts that don't change), universities, museums, national encyclopedias, scientific journals.
+   - **Press:** major news agencies and established international, national and local newspapers.
+5. **For any other source, ask:** is it clear who publishes it, and are they accountable for getting it right? If not, don't use it. Never use personal blogs, forums, content farms, anonymous sites or AI-written pages.
+6. **Wikipedia is enough for most facts.** For figures, current office holders and disputed claims, follow its footnote to the original source where possible.
+7. **On disputed matters, attribute each claim.** State-controlled media only counts as evidence of that government's position.
+8. **Our own calculations and comparisons** must use sourced figures and be labelled as calculated, never shown as published figures.
 
-- **No source, no fact.** Leave it out. If it matters and the sources are weak or disagree, write only what they support, attribute it in the text ("X says…"), mark the entry `doubtful` in the source log (sources disagree; it never means "no source") and add it to your batch notes. A shorter text or list is fine; a filled gap is not.
+**Look each fact up before you write it.** Open the source, read what it says, then write the sentence from it. What you remember tells you what to search for, not what to write.
+
 - **This covers everything:** numbers, years, names and spellings, "first / largest / only", who did what, birth and death years, titles and dates of works, what a dish contains, climate, time zone, calling code, driving side.
-- **Open the page.** A search summary only helps you find it and is never a source. If the page won't open, use another source; if there is none, leave the fact out.
-- **Flags, coats of arms, paintings, photos:** what you say about an image (its parts, colours, meaning, subject, date) comes from a source describing that exact item. Don't describe it from general knowledge or from looking at it.
-- **Which sources:** statistics offices, governments, UN bodies, encyclopedias, museums, major news agencies. Wikipedia alone is enough only for simple, undisputed facts.
+- **Weak or disagreeing sources:** write only what they support, attribute it in the text ("X says…"), mark the entry `doubtful` in the source log (sources disagree; it never means "no source") and add it to your batch notes.
+- **If the page won't open,** use another source; if there is none, leave the fact out.
+- **Flags, coats of arms, paintings, photos:** what you say about an image (its parts, colours, meaning, subject, date) comes from a source describing that exact item.
 - **Pronunciations:** take the IPA or stress from a dictionary or another published source (Wiktionary, Wikipedia's IPA, a national dictionary, a pronunciation guide) and cite it. Only when none exists for that word, use the language's regular rule: write the rule in `rule` and cite the page, opened by you, that describes it. Never go by how it looks.
 - **Map pins:** copy `lat` and `lon` from the place's own Wikipedia, Wikidata or OpenStreetMap entry. Never estimate, round, or read them off a map. For a park, desert or island group, use the entry's own point.
 
 ### The source log: `dev/sources/{ISO3}.json`
 
-Write each entry when you write the fact, not at the end. One entry per fact; a text with five facts gets five entries with the same path, and `covers` quotes the words of the text that each one supports. Every sentence of a text needs at least one. Facts read from the same table can share an entry. `opened` is the day you opened and read the page. Paths in the government and official-name files start with `gov:` and `official:` (`gov:leaders.0.since`).
+Write each entry when you write the fact, not at the end. One entry per fact; a text with five facts gets five entries with the same path, and `covers` quotes the words of the text that each one supports. Every sentence of a text needs at least one. Facts read from the same table can share an entry. Paths in the government and official-name files start with `gov:` and `official:` (`gov:leaders.0.since`).
 
 ```json
 [
-  { "paths": ["capitals.0.population", "capitals.0.year"], "says": "Nairobi City: 4,397,073 (2019 census, table 2.2)", "sources": ["https://www.knbs.or.ke/…"], "opened": "2026-12-23" },
-  { "paths": ["wonders.0.lat", "wonders.0.lon"], "says": "-1.4900, 35.1439", "sources": ["https://en.wikipedia.org/wiki/Maasai_Mara"], "opened": "2026-12-23" },
-  { "paths": ["wonders.0.about"], "covers": "became a reserve in 1961", "says": "established in 1961 as a wildlife sanctuary", "sources": ["https://…"], "opened": "2026-12-23" },
-  { "paths": ["dishes.1.native.simpleEn", "dishes.1.native.simpleRu"], "says": "no dictionary entry found", "rule": "Swahili stresses the last syllable but one", "sources": ["https://en.wikipedia.org/wiki/Swahili_language"], "opened": "2026-12-23" },
-  { "paths": ["people.writers.2.years"], "says": "born 1938; another source gives 1936", "sources": ["https://…", "https://…"], "opened": "2026-12-23", "doubtful": "two birth years" }
+  { "paths": ["capitals.0.population", "capitals.0.year"], "says": "Nairobi City: 4,397,073 in the 2019 census",
+    "sources": [{ "url": "https://www.knbs.or.ke/…", "quote": "Nairobi City | 4,397,073", "checked": "2026-12-25" }] },
+  { "paths": ["wonders.0.about"], "covers": "became a reserve in 1961", "says": "a wildlife sanctuary since 1961",
+    "sources": [{ "url": "https://en.wikipedia.org/wiki/Maasai_Mara", "quote": "originally established in 1961 as a wildlife sanctuary", "checked": "2026-12-25" }] },
+  { "paths": ["dishes.1.native.simpleEn", "dishes.1.native.simpleRu"], "says": "no dictionary entry found", "rule": "Swahili stresses the last syllable but one",
+    "sources": [{ "url": "https://en.wikipedia.org/wiki/Swahili_language", "quote": "…", "checked": "2026-12-25" }] },
+  { "paths": ["people.writers.2.years"], "says": "born 1938; another source gives 1936", "doubtful": "two birth years",
+    "sources": [{ "url": "https://…", "quote": "…", "checked": "2026-12-25" }, { "url": "https://…", "quote": "…", "checked": "2026-12-25" }] },
+  { "paths": ["extras.contribution"], "covers": "about a third of the harvest (calculated)", "says": "2.1 of 6.4 million tonnes", "calc": "2.1 / 6.4 = 33%",
+    "sources": [{ "url": "https://…", "quote": "…", "checked": "2026-12-25" }] }
 ]
 ```
 
-`says` holds what the source itself states (figure, date or a few words), so that someone else can compare it. `node scripts/source-check.ts {ISO3}` lists every value and every sentence without an entry; it must end with "OK", and the validator treats each missing one as an error. It can only see that an entry exists, not that the page really says it, nor that every fact inside a sentence is covered: that part is up to you. The log is not shown in the app.
+- **`quote`: the page's own words, copied exactly**, in the page's own language: the shortest sentence, part of a sentence or table entry that proves the fact (about 5 to 40 words). Cells of a table row are joined with ` | `. Two separate places on the page are joined with ` … `. Never reworded, never translated, never put together from memory. The reader sees it in the app, and a script looks for it on the page.
+- **`says`:** the same thing in a few plain English words. The app shows it under a quote in another language.
+- **`checked`:** the day you opened and read the page.
+- **`calc`:** only for our own calculations and comparisons: how we got the result, from which quoted figures. The text itself must say "calculated".
+- **The source's name and type** (Official, Reference, Press) are filled in by the script from the list of sites in `scripts/source-sites.json`. A site that isn't in the list is an error: propose its name, publisher and type in your report; the lead decides by the rules above. Sites listed as not accepted can't be used.
+- `node scripts/source-check.ts {ISO3}` lists every value and every sentence without a complete source; it must end with "OK", and the validator treats each missing one as an error.
+- `npm run data:verify -- {ISO3}` opens every link and looks for the quote on the page. What it can't confirm goes on a list (`dev/source-check/{ISO3}.md`): open and read each of those pages yourself, then correct the quote, or, if the page really says it and only the script can't read it (a scanned PDF, a page built by a script, a site that refuses programs), add `"read": "2026-12-25"` to that source.
 
 ## What to write: `src/categories/countries/data/{ISO3}.json`
 
@@ -51,7 +73,7 @@ Everything the schema asks for, as in FIN.json. The owner's rules, in short:
 - **Stress marks:** the validator needs the combining acute accent (U+0301) in every Russian syllable string, even where ё already shows the stress ("МЁ́НС"), and CAPS for the stressed syllable in every English one.
 - **Every foreign word** (cities, wonders, dishes, people, nature, anthem, currency) gets a `Native` object with the same simple English + Russian phonetics. Write `text` in its own script; add `latin` only for non-Latin scripts. Add `lang` when a word is not in the country's main language (a French name in Belgium: `"fr"`; "Bruxelles / Brussel": `"fr/nl"`, one per part). Japanese: add `say` in kana for every kanji word (徳仁 → なるひと), since kanji have several readings. Don't write `audio`: the lead runs `npm run data:audio`.
 - **Cities:** `capitals` (usually one; several only where `capitals.json` lists several, each with its `role`) plus `largestCities`: the **3 biggest cities not counting the capital(s)**, by the population of the city or town itself from the national statistics office, with the year (see "Owner's standing rules" in CLAUDE.md: town/settlement figures where a municipality is a wider district; municipality only if nothing else exists, and say so; rank all by the same method). **Skip suburbs:** a town that is part of the capital's or another listed city's continuous urban area (Nonthaburi next to Bangkok, Amadora next to Lisbon) does not count as a separate city; take the next real city instead, and name the skipped suburbs in your notes. **Exception:** a town is kept if it is the capital of its own province, state, prefecture or emirate or is itself such a unit (a province-level city: Sharjah, Incheon, Yokohama). Districts, local councils, municipalities and parishes do not count. **Villages are not towns:** where the statistics office counts only the capital as urban (Samoa, Tuvalu, Kiribati), list no cities rather than villages or whole islands, and name the biggest places in the capital's text. The same section has the rules for highest peaks (border peaks count: "shared with X"), areas (most official figure) and people lists (never pad).
-- **Numbers:** every changing number has a `year`. Population: UN or the national statistics office, recent (2023 or later). Area: national statistics first; otherwise the UN Statistics Division (Demographic Yearbook). The CIA World Factbook stopped publishing in February 2026: its archived figures may be quoted as a cross-check, with their year. Prefer the most recent official figure; note disagreements.
+- **Numbers:** every changing number has a `year`. Population: UN or the national statistics office, recent (2023 or later). Area: national statistics first; otherwise the UN Statistics Division (Demographic Yearbook). The CIA World Factbook stopped publishing in February 2026: its archive is only for facts that don't change. Prefer the most recent official figure; note disagreements.
 - **People:** 3 each of `artists` (painters or sculptors), `writers`, `composers`, `historical` figures and film `directors`: the names most commonly considered nationally important, with a mix of eras and women where the list honestly allows. Each artist gets up to 5 of their best-known **public-domain** paintings as `media` (with `title` and `year`).
 - **Wonders:** up to 10 sites a well-travelled, educated person would most expect, mixing natural and man-made where the country has both, ranked. Never pad with minor sites; a small country may have fewer.
 - **Dishes:** exactly 3 national dishes, each with a photo.

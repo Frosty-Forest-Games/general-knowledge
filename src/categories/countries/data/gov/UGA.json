@@ -1,7 +1,7 @@
 {
   "iso3": "UGA",
   "system": "Presidential republic",
-  "summary": "The President holds the main power and has led the country since 1986. He was sworn in for a seventh term in May 2026. The Prime Minister leads government business in parliament.",
+  "summary": "The president is head of state and head of government; Yoweri Museveni has held the post since 1986. He was sworn in for a seventh term in May 2026. His son, General Muhoozi Kainerugaba, commands the army. The prime minister leads government business in parliament and coordinates the work of the ministries.",
   "leaders": [
     {
       "role": "President",
@@ -9,15 +9,15 @@
       "ru": "Йовери Мусевени",
       "native": {
         "text": "Yoweri Museveni",
-        "simpleEn": "yo-WEH-ree moo-seh-VEH-nee",
-        "simpleRu": "ёве́ри мусеве́ни",
-        "audio": "UGA/audio/yoweri-museveni-f1c5fd.m4a",
+        "simpleEn": "yoh-WEH-ree moo-SEV-eh-nee",
+        "simpleRu": "йове́ри мусе́вени",
+        "audio": "UGA/audio/yoweri-museveni-aa6180.m4a",
         "audioBy": "Computer voice (Microsoft)"
       },
       "since": "January 1986",
-      "headOf": "state",
+      "headOf": "both",
       "main": true,
-      "power": "Head of state and the main holder of power. Appoints the cabinet and leads the armed forces.",
+      "power": "Head of state and government and commander-in-chief of the army. Appoints the vice president and the prime minister.",
       "portrait": {
         "commons": "File:Yoweri Museveni September 2015.jpg",
         "thumb": "UGA/yoweri-museveni-september-2015-a8639a-leader.webp",
@@ -35,14 +35,14 @@
       "ru": "Робина Наббанджа",
       "native": {
         "text": "Robinah Nabbanja",
-        "simpleEn": "ROB-ee-nah nah-BAHN-jah",
-        "simpleRu": "ро́бина набба́нджа",
-        "audio": "UGA/audio/robinah-nabbanja-b7ef40.m4a",
+        "simpleEn": "roh-bee-nah nab-bahn-jah",
+        "simpleRu": "ро-би-на наб-бан-джа",
+        "stressUnknown": true,
+        "audio": "UGA/audio/robinah-nabbanja-4b709f.m4a",
         "audioBy": "Computer voice (Microsoft)"
       },
       "since": "June 2021",
-      "headOf": "government",
-      "power": "Leads government business in parliament and coordinates ministries. Kept her post in the 2026-2031 cabinet.",
+      "power": "Leads government business in parliament and coordinates the ministries.",
       "portrait": {
         "commons": "File:Robinah Nabbanja.jpg",
         "thumb": "UGA/robinah-nabbanja-39b83b-leader.webp",
@@ -58,7 +58,15 @@
   ],
   "checked": "December 2026",
   "sources": [
-    "https://allafrica.com/stories/202605290422.html",
-    "https://www.africanews.com/amp/2026/05/12/ugandas-president-yoweri-museveni-sworn-in-to-seventh-consecutive-term/"
+    "https://statehouse.go.ug/the-cabinet/",
+    "https://opm.go.ug/",
+    "https://allafrica.com/stories/202612240473.html",
+    "https://www.africanews.com/amp/2026/05/12/ugandas-president-yoweri-museveni-sworn-in-to-seventh-consecutive-term/",
+    "https://africanews.com/2026/12/17/uganda-arrests-another-opponent-of-the-president-on-subversion-charges",
+    "https://rsf.org/en/uganda-army-chief-orders-unprecedented-shutdown-leading-media-group-rsf-calls-its-immediate",
+    "https://en.wikipedia.org/wiki/President_of_Uganda",
+    "https://en.wikipedia.org/wiki/Prime_Minister_of_Uganda",
+    "https://en.wikipedia.org/wiki/Uganda",
+    "https://en.wikipedia.org/wiki/Yoweri_Museveni"
   ]
 }

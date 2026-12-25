@@ -1,7 +1,7 @@
 {
   "iso3": "BDI",
   "system": "Presidential republic",
-  "summary": "The President is both head of state and head of government and holds the main power. He appoints the Prime Minister, who runs the government day to day. One party, the CNDD-FDD, dominates parliament.",
+  "summary": "The President, elected for seven years and for at most two terms in a row, is head of state and commander-in-chief and appoints the ministers. The Prime Minister, a post brought back in 2020, is head of government. The President appoints him with parliament's approval, and he serves at the President's pleasure. One party, the CNDD-FDD, has dominated politics since 2005 and holds 100 of the 103 seats in the National Assembly.",
   "leaders": [
     {
       "role": "President",
@@ -15,7 +15,7 @@
       "since": "June 2020",
       "headOf": "state",
       "main": true,
-      "power": "Head of state and the main holder of power. Appoints the Prime Minister and ministers and leads the armed forces.",
+      "power": "Head of state and commander-in-chief. Appoints the Prime Minister, with parliament's approval, and the ministers.",
       "portrait": {
         "commons": "File:Эварист Ндайишимие (18-02-2022) (cropped).jpg",
         "thumb": "BDI/18-02-2022-cropped-c625be-leader.webp",
@@ -34,18 +34,33 @@
       "ru": "Нестор Нтахонтуйе",
       "native": {
         "text": "Nestor Ntahontuye",
-        "simpleEn": "NES-tor n-tah-hon-TOO-yeh",
-        "simpleRu": "не́стор н-та-хон-ту́-е"
+        "simpleEn": "nes-tor n-tah-hohn-too-yeh",
+        "simpleRu": "нес-тор н-та-хон-ту-йе",
+        "stressUnknown": true
       },
       "since": "August 2025",
       "headOf": "government",
-      "power": "Head of government. Runs the ministries on behalf of the President. A former finance minister.",
-      "portrait": null
+      "power": "Head of government, appointed by the President with parliament's approval. An economist and statistician, he was finance minister until his appointment.",
+      "portrait": {
+        "commons": "File:COP31 - Nestor Ntahontuye 02 (cropped).jpg",
+        "thumb": "BDI/cop31-nestor-ntahontuye-02-cropped-ad7be3-leader.webp",
+        "file": "BDI/cop31-nestor-ntahontuye-02-cropped-ad7be3-leader.webp",
+        "width": 240,
+        "height": 300,
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "author": "Xuthoria",
+        "source": "https://commons.wikimedia.org/wiki/File:COP31_-_Nestor_Ntahontuye_02_(cropped).jpg"
+      }
     }
   ],
   "checked": "December 2026",
   "sources": [
-    "https://www.newtimes.co.rw/article/28661/news/politics/burundi-ndayishimiye-shakes-up-cabinet-appoints-new-prime-minister",
-    "https://www.cia.gov/resources/world-leaders/historical-data/2026-may/burundi/"
+    "https://primature.gov.bi/patrimoine-immobilier-de-letat-burundais-le-premier-ministre-inspecte-les-anciens-immeubles-de-lossom-a-bujumbura-en-vue-de-leur-valorisation-au-service-public/",
+    "https://www.africanews.com/2026/11/27/burundi-bars-main-opposition-leader-from-next-years-presidential-election/",
+    "https://en.wikipedia.org/wiki/President_of_Burundi",
+    "https://en.wikipedia.org/wiki/Prime_Minister_of_Burundi",
+    "https://en.wikipedia.org/wiki/Nestor_Ntahontuye",
+    "https://www.worldbank.org/en/country/burundi/overview"
   ]
 }

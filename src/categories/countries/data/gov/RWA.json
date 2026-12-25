@@ -1,7 +1,7 @@
 {
   "iso3": "RWA",
-  "system": "Presidential republic",
-  "summary": "The President holds the main power and has led the country since 2000. The Prime Minister, appointed by the President, runs the government day to day. The ruling RPF dominates politics.",
+  "system": "Semi-presidential republic",
+  "summary": "In practice a one-party state: the RPF, the former rebel army that ended the genocide, has governed since 1994, and its leader Paul Kagame has been president since 2000. He won over 99% of the vote in 2024 after serious opponents had been barred, and may stay until 2034. Critics have been jailed, have disappeared or died in suspicious circumstances.",
   "leaders": [
     {
       "role": "President",
@@ -10,12 +10,12 @@
       "native": {
         "text": "Paul Kagame",
         "simpleEn": "pawl kah-GAH-meh",
-        "simpleRu": "по́ль ка-га́-ме"
+        "simpleRu": "по́ль кага́ме"
       },
-      "since": "March 2000",
+      "since": "April 2000 (acting from March)",
       "headOf": "state",
       "main": true,
-      "power": "Head of state and the main holder of power. Appoints the Prime Minister and ministers.",
+      "power": "Head of state and the main holder of power. Appoints the Prime Minister and the ministers.",
       "portrait": {
         "commons": "File:Paul Kagame 2024 (cropped).jpg",
         "thumb": "RWA/paul-kagame-2024-cropped-37853e-leader.webp",
@@ -34,12 +34,13 @@
       "ru": "Жюстен Нсенгиюмва",
       "native": {
         "text": "Justin Nsengiyumva",
-        "simpleEn": "zhoo-STEN n-seng-ee-YOOM-vah",
-        "simpleRu": "жюсте́н н-сен-гию́м-ва"
+        "simpleEn": "zhoo-sten n-sen-ghee-yoom-vah",
+        "simpleRu": "жю-стен н-сен-ги-юм-ва",
+        "stressUnknown": true
       },
       "since": "July 2025",
       "headOf": "government",
-      "power": "Head of government. Runs the cabinet for the President. A former deputy governor of the National Bank.",
+      "power": "Leads the cabinet for the President. A banker, he was deputy governor of the National Bank before.",
       "portrait": {
         "commons": "File:Justin Nsengiyumva in June 2026 (cropped).jpg",
         "thumb": "RWA/justin-nsengiyumva-in-june-2026-cropped-647d2e-leader.webp",
@@ -55,7 +56,13 @@
   ],
   "checked": "December 2026",
   "sources": [
-    "https://www.primature.gov.rw/news-detail/prime-minister-nsengiyumva-addressed-the-20th-umushyikirano-on-nst2-progress",
-    "https://www.cia.gov/resources/world-leaders/historical-data/2026-june/rwanda/"
+    "https://primature.gov.rw/news",
+    "https://wtop.com/world/2026/12/kagame-promotes-rwandas-mining-chief-to-cabinet-despite-eu-sanctions",
+    "https://en.wikipedia.org/wiki/Prime_Minister_of_Rwanda",
+    "https://en.wikipedia.org/wiki/Paul_Kagame",
+    "https://en.wikipedia.org/wiki/Justin_Nsengiyumva",
+    "https://en.wikipedia.org/wiki/2024_Rwandan_general_election",
+    "https://en.wikipedia.org/wiki/2015_Rwandan_constitutional_referendum",
+    "https://www.hrw.org/world-report/2026/country-chapters/rwanda"
   ]
 }

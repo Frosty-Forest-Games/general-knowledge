@@ -47,4 +47,4 @@ Rules:
 - Don't touch any other file.
 
 
-**No source, no claim: the first rule in `CLAUDE.md` (owner's rule, 23 Dec 2026).** Open and read the source for each fact before writing it, and record it in `dev/sources/{ISO3}.json` (format: "The source log" in `dev/COUNTRY-BRIEF.md`; paths start with `official:`). What has no source is left out, never filled in from memory or guessed. Pronunciations come from a dictionary or other published source; where none exists, from a published description of the language's rule.
+**The fact rules in `CLAUDE.md` (owner's rules, 25 Dec 2026) apply.** Open and read an accepted source for each fact before writing it, and record it with the page's own words in `dev/sources/{ISO3}.json` (format: "The source log" in `dev/COUNTRY-BRIEF.md`; paths start with `gov:` or `official:`). No good source: leave the fact out.

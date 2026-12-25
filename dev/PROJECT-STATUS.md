@@ -15,9 +15,22 @@ A calm, mobile-first app for learning general knowledge, starting with one categ
 
 **Resumed on 24 December 2026 (the owner said "go on").** The standing order below applies: work continuously, without asking for approval between batches, and update this file after each batch. If you are a new chat and the owner asks you to go on, continue from here.
 
-**In progress: East Africa (step 3).** Being written, one helper each, following `dev/lead-tools/writer.txt`: Kenya, Tanzania, Uganda, Rwanda, Ethiopia, Burundi, Comoros, Djibouti. Still to start: Eritrea, Madagascar, Mauritius, Seychelles, Somalia, South Sudan. After the writer, each new country gets a separate auditor, then the lead applies the findings and publishes in batches of about 4 to 6. Unfinished country files, logs, pictures and `dev/batch-notes/` are not committed.
+**The owner's newest order (25 December 2026) comes first: the fact rules, in four parts.** The full rules are in `CLAUDE.md` ("The fact rules").
 
-**Last published:** audit batch 30 (DR Congo, São Tomé and Príncipe), live. With it, every full page is traced.
+| Part | What | State |
+|---|---|---|
+| 1 | Eight fact rules in `CLAUDE.md` and all helper instructions | Done |
+| 2 | A script that opens every link and looks for the supporting words (`npm run data:verify -- ISO3`); the validator reports every fact without a complete source | Done |
+| 3 | The link button in the app that shows the sources (`src/sources/`, data made by `scripts/build-sources.ts` at every build) | Done |
+| 4 | Count the facts of the existing countries whose source is missing, incomplete or not acceptable (`node dev/lead-tools/part4.mjs`) and tell the owner the numbers and the likely cost. **Replace nothing until the owner answers** | See "Part 4" below |
+
+**Turning the old source logs into the new format:** each old log only had links and our own summary. `python3 -I scripts/source_pages.py 3000` downloads the pages into `dev/page-cache/` (git-ignored, politely slow, run it again to continue); `python3 dev/lead-tools/ready.py 1` lists the countries whose pages are all there and whose log is still old; `npm run data:verify -- --fill ISO3` then finds the page's own words and writes the new log. The old logs are kept in `dev/lead-tools/old-logs/`. What is left goes to `dev/source-check/ISO3.md`. After that `node dev/lead-tools/gaps.mjs --write` stores how many facts each file still lacks (`dev/sources/_gaps.json`): the validator prints those as known gaps and everything new as an error. The numbers may only go down.
+
+**The conversion is still running (25 December):** the logs of most older countries are still in the old format, so in the app their sources are not shown yet (the button says "No sources recorded here yet"). Convert the rest, run `gaps.mjs --write`, then `data:check`, build and publish again. Then do Part 4.
+
+**East Africa (step 3).** Eight are published (batch 31): Kenya, Tanzania, Uganda, Rwanda, Ethiopia, Burundi, Comoros, Djibouti. **Next:** Eritrea, Madagascar, Mauritius, Seychelles, Somalia, South Sudan (writer: `dev/lead-tools/writer.txt`; auditor: `dev/lead-tools/newaudit.txt`), then Southern Africa. Unfinished country files, logs, pictures and `dev/batch-notes/` are not committed.
+
+**Last published:** the fact rules, the automatic check and the source button (Parts 1 to 3), together with batch 31 (eight new countries: 144 audit findings, 66 of them errors).
 
 ### The three steps of the standing order
 
@@ -25,22 +38,21 @@ A calm, mobile-first app for learning general knowledge, starting with one categ
 |---|---|---|
 | 1 | Finish the remaining audit batches | **Finished** (batch 19 was the last) |
 | 2 | Trace the 63 earlier-audited countries | **Finished** (Finland, batches 20 to 30) |
-| 3 | Write East Africa (14), then Southern Africa (9) | East Africa: first eight being written |
+| 3 | Write East Africa (14), then Southern Africa (9) | East Africa: 8 of 14 published |
 
 When all three are done: one summary of everything to the owner.
 
-All 197 countries: **139** have a full page with every fact traced, **58** have only the short page. `dev/sources/_backlog.json` (full pages not traced yet) is empty and must stay empty.
+All 197 countries: **147** have a full page with every fact traced, **50** have only the short page.
 
 ### If the work was cut off in the middle of a batch
 
-A new chat can't wake the old helpers up: **start a fresh helper for each country of the batch in progress** and point it at `dev/audit/ISO.json` and `dev/sources/ISO.json`, which the old one saved after every 25 facts. The first rule still holds: the new helper opens each page itself before citing it. Uncommitted logs are left there on purpose; don't delete them. `dev/audit/` and `dev/lead-tools/` are git-ignored: they exist **only on the owner's computer**, not on GitHub.
+A new chat can't wake the old helpers up: **start a fresh helper for each country of the batch in progress** and point it at `dev/audit/ISO.json` and `dev/sources/ISO.json`, which the old one saved after every 25 facts. The fact rules still hold: the new helper opens each page itself before citing it. Uncommitted logs are left there on purpose; don't delete them. `dev/audit/` and `dev/lead-tools/` are git-ignored: they exist **only on the owner's computer**, not on GitHub.
 
 ### Known points to settle
 
-- When East Africa is written: the official name of the Comoros in Comorian was written from memory; it needs a source or must go.
 - `living-check.py`: Doff (TCD) is a false match; Momodou Ceesay (GMB), Mdou Moctar (NER) and Sorious Samura (SLE) are settled in `CONTENT-NOTES.md`.
 
-### Traced and finished (139)
+### Traced and finished (147)
 
 - **Northern Europe (10):** Denmark (DNK), Estonia (EST), Finland (FIN), Iceland (ISL), Ireland (IRL), Latvia (LVA), Lithuania (LTU), Norway (NOR), Sweden (SWE), United Kingdom (GBR)
 - **Western Europe (9):** Austria (AUT), Belgium (BEL), France (FRA), Germany (DEU), Liechtenstein (LIE), Luxembourg (LUX), Monaco (MCO), Netherlands (NLD), Switzerland (CHE)
@@ -56,10 +68,11 @@ A new chat can't wake the old helpers up: **start a fresh helper for each countr
 - **North Africa (6):** Algeria (DZA), Egypt (EGY), Libya (LBY), Morocco (MAR), Sudan (SDN), Tunisia (TUN)
 - **West Africa (16):** Benin (BEN), Burkina Faso (BFA), Cape Verde (CPV), Ghana (GHA), Guinea (GIN), Guinea-Bissau (GNB), Ivory Coast (CIV), Liberia (LBR), Mali (MLI), Mauritania (MRT), Niger (NER), Nigeria (NGA), Senegal (SEN), Sierra Leone (SLE), The Gambia (GMB), Togo (TGO)
 - **Central Africa (9):** Angola (AGO), Cameroon (CMR), Central African Republic (CAF), Chad (TCD), Democratic Republic of the Congo (COD), Equatorial Guinea (GNQ), Gabon (GAB), Republic of the Congo (COG), São Tomé and Príncipe (STP)
+- **East Africa (8):** Burundi (BDI), Comoros (COM), Djibouti (DJI), Ethiopia (ETH), Kenya (KEN), Rwanda (RWA), Tanzania (TZA), Uganda (UGA)
 
-### Not written yet (58)
+### Not written yet (50)
 
-- **East Africa (14):** Burundi (BDI), Comoros (COM), Djibouti (DJI), Eritrea (ERI), Ethiopia (ETH), Kenya (KEN), Madagascar (MDG), Mauritius (MUS), Rwanda (RWA), Seychelles (SYC), Somalia (SOM), South Sudan (SSD), Tanzania (TZA), Uganda (UGA)
+- **East Africa (6):** Eritrea (ERI), Madagascar (MDG), Mauritius (MUS), Seychelles (SYC), Somalia (SOM), South Sudan (SSD)
 - **Southern Africa (9):** Botswana (BWA), Eswatini (SWZ), Lesotho (LSO), Malawi (MWI), Mozambique (MOZ), Namibia (NAM), South Africa (ZAF), Zambia (ZMB), Zimbabwe (ZWE)
 - **North America (3):** Canada (CAN), Mexico (MEX), United States (USA)
 - **Central America & Caribbean (20):** Antigua and Barbuda (ATG), Bahamas (BHS), Barbados (BRB), Belize (BLZ), Costa Rica (CRI), Cuba (CUB), Dominica (DMA), Dominican Republic (DOM), El Salvador (SLV), Grenada (GRD), Guatemala (GTM), Haiti (HTI), Honduras (HND), Jamaica (JAM), Nicaragua (NIC), Panama (PAN), Saint Kitts and Nevis (KNA), Saint Lucia (LCA), Saint Vincent and the Grenadines (VCT), Trinidad and Tobago (TTO)
@@ -77,11 +90,11 @@ East Africa comes next, then Southern Africa. The Americas are not part of the s
 4. **Apply:** `bash $S/doit.sh ISO…`, then `data:media`, `data:audio`, and look at new pictures. `texts.py` prints the texts for reading; `fix.py` changes a text together with its log entry; `reorder.py` reorders the recent news.
 5. **Compare with the cited pages:** `bash $S/cmp.sh ISO…` in the background, result in `$S/v_ISO.txt`.
 6. **Read the page as a reader would.** Add hard facts that are missing (wars, famines, massacres, dictatorships), each from an opened source.
-7. **Finish:** `python3 $S/unlist.py ISO…` (takes the countries off the untraced list), `living-check.py`, `picture-place-check.mjs`, notes in `CONTENT-NOTES.md` (`notes30.py` is the pattern: one section per batch, decisions, re-check dates), `bash $S/reindex.sh`, `data:check`, `npm run build`.
+7. **Finish:** `npm run data:verify -- ISO…` (nothing may stay open), `living-check.py`, `picture-place-check.mjs`, notes in `CONTENT-NOTES.md` (`notes30.py` is the pattern: one section per batch, decisions, re-check dates), `bash $S/reindex.sh`, `data:check`, `npm run build`.
 8. **Publish:** commit only that batch's files, with the right totals in the message, push, and confirm that the deploy succeeded (`gh run watch`).
 9. **Report to the owner** in plain words: errors per country, the biggest corrections, usage, the live link. Update this file.
 
-**What a tracing helper is told:** country and today's date; read `dev/AUDIT-BRIEF.md`, then "The first rule" and the content rules in `CLAUDE.md`, "The source log" in `dev/COUNTRY-BRIEF.md`, and `$S/auditor.txt`; its scratch folder. The country had an error check in December 2026 before "no source, no claim", so the main job is the source log: every fact needs a page the helper opens and that says it; what can't be traced becomes a finding. Errors, outdated facts and rule breaks are reported too. It writes only `dev/audit/ISO.json` and `dev/sources/ISO.json`, saves both after every 25 facts, deletes large downloads once read, and starts no other helpers. Add the country's own care points: hard facts, today's office holders, where the city figures come from, the stress rule.
+**What a tracing helper is told:** country and today's date; read `dev/AUDIT-BRIEF.md`, then "The fact rules" and the content rules in `CLAUDE.md`, "The source log" in `dev/COUNTRY-BRIEF.md`, and `$S/auditor.txt`; its scratch folder. The country had an error check in December 2026 before "no source, no claim", so the main job is the source log: every fact needs a page the helper opens and that says it; what can't be traced becomes a finding. Errors, outdated facts and rule breaks are reported too. It writes only `dev/audit/ISO.json` and `dev/sources/ISO.json`, saves both after every 25 facts, deletes large downloads once read, and starts no other helpers. Add the country's own care points: hard facts, today's office holders, where the city figures come from, the stress rule.
 
 ## Rules and decisions that are not in CLAUDE.md
 
@@ -137,7 +150,7 @@ Stop and ask only if something could cause real damage (deleting data, breaking 
 | 5 | Read screens: list by region / A–Z, random, search, favourites, swipe | Done |
 | 6 | World Map tab: zoomable map, names and capitals toggles | Done |
 | 7 | Quiz Yourself: flip cards, 15 question types, Mixed mode, Flag Gallery, scope picker | Done |
-| 8 | Content, country by country, in batches by region | **In progress: 139 of 197 full pages, all of them traced to sources** |
+| 8 | Content, country by country, in batches by region | **In progress: 147 of 197 full pages, all of them traced to sources** |
 | 9 | Polish: performance, offline test, design pass, "Coming soon" tile | Not started |
 
 Countries without a full page yet still have a **short page**: flag, names, official name, map, capital(s), region, government and territories.
@@ -210,7 +223,7 @@ Countries without a full page yet still have a **short page**: flag, names, offi
   - Hash URLs, e.g. `#/countries/country/NOR`.
   - Favourites and settings are remembered on the device.
 - **Content writers:** Phase 8 country pages are drafted by helper agents, one country each (Claude Sonnet up to Central Africa; since then the model set by "Helper model" in CLAUDE.md). The lead (Claude Opus) reviews them, checks every picture, and runs a validator that must show 0 errors.
-- **No source, no claim (owner's first rule, 23 Dec 2026):** every fact comes from a page that was opened and read, recorded in `dev/sources/`. The validator reports any fact without one; countries from before the rule are traced in their audits (`dev/sources/_backlog.json` lists those still open).
+- **No source, no claim (owner's first rule, 23 Dec 2026):** every fact comes from a page that was opened and read, recorded in `dev/sources/`. The validator reports any fact without one; countries from before the rule are traced in their audits.
 - **Doubtful facts:** written down in `CONTENT-NOTES.md` in the repository.
 
 ## Open questions and things to check later
@@ -218,7 +231,7 @@ Countries without a full page yet still have a **short page**: flag, names, offi
 - **Afghanistan's official name:** currently "Islamic Emirate of Afghanistan", the name the current government uses. The UN still uses "Islamic Republic of Afghanistan". The owner may prefer the UN form.
 - **Dated re-checks** (elections, new governments, new censuses): the list at the top of `CONTENT-NOTES.md`. Many fall in January 2027.
 - **About 50 words have no sound,** because neither a recording nor a computer voice exists for their language (for example Dzongkha, Armenian, Shona). Their speaker button appears only if the phone has a voice for that language.
-- **Storage:** pictures and sounds take 367 MB for 139 full countries plus the leaders' portraits, of the 1 GB that GitHub Pages allows. Keep watching the total.
+- **Storage:** pictures and sounds take 389 MB for 147 full countries plus the leaders' portraits, of the 1 GB that GitHub Pages allows. Keep watching the total.
 
 ## Ideas for after the countries
 

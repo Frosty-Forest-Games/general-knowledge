@@ -1,22 +1,24 @@
 {
   "iso3": "ETH",
   "system": "Federal parliamentary republic",
-  "summary": "Ethiopia is a federation of regions. The President is a ceremonial head of state, elected by parliament. Real power lies with the Prime Minister, who leads the party with the majority in parliament; the Prosperity Party won the June 2026 election.",
+  "summary": "Ethiopia is a federation of regions. The President is a largely ceremonial head of state, and real power lies with the Prime Minister. The Prosperity Party of Abiy Ahmed won 438 of the 547 seats in the election of June 2026; there was no vote in Tigray. In December 2026 parliament changed the constitution: from 9 April 2027 one president, with Abiy as the first, will hold the powers of both offices.",
   "leaders": [
     {
       "role": "President",
       "name": "Taye Atske Selassie",
       "ru": "Тайе Ацке-Селассие",
       "native": {
-        "text": "Taye Atske Selassie",
-        "simpleEn": "TAH-yeh AHTS-keh seh-LAH-see",
-        "simpleRu": "та́-е а́цке се-ла́-си",
-        "audio": "ETH/audio/taye-atske-selassie-e0165a.m4a",
+        "text": "ታዬ አጽቀሥላሴ",
+        "latin": "Tayye Aṣqä Śəllase",
+        "simpleEn": "tah-yay ahts-keh sil-lah-say",
+        "simpleRu": "та-йе ац-кэ сыл-ла-сэ",
+        "stressUnknown": true,
+        "audio": "ETH/audio/word-8bb996.m4a",
         "audioBy": "Computer voice (Microsoft)"
       },
       "since": "October 2024",
       "headOf": "state",
-      "power": "Ceremonial head of state. Signs laws and receives ambassadors, but does not run the government.",
+      "power": "Largely ceremonial head of state. Opens the yearly session of parliament and receives ambassadors, but does not run the government.",
       "portrait": {
         "commons": "File:Taye Atske Selassie MFA Portrait.jpg",
         "thumb": "ETH/taye-atske-selassie-mfa-portrait-e57183-leader.webp",
@@ -33,16 +35,18 @@
       "name": "Abiy Ahmed",
       "ru": "Абий Ахмед",
       "native": {
-        "text": "Abiy Ahmed",
-        "simpleEn": "ah-BEE ah-MED",
-        "simpleRu": "аби́й ахме́д",
-        "audio": "ETH/audio/abiy-ahmed-c07839.m4a",
+        "text": "ዐቢይ አሕመድ",
+        "latin": "ʿAbiy Aḥmäd",
+        "simpleEn": "ah-bee ah-med",
+        "simpleRu": "а-бий ах-мэд",
+        "stressUnknown": true,
+        "audio": "ETH/audio/word-c86c3b.m4a",
         "audioBy": "Computer voice (Microsoft)"
       },
       "since": "April 2018",
       "headOf": "government",
       "main": true,
-      "power": "Head of government. Leads the cabinet and sets policy. Re-elected by parliament for a second term in October 2026.",
+      "power": "Head of government, who leads the Council of Ministers. Parliament swore him in for a second five-year term in October 2026. He is to become president with full executive power on 9 April 2027.",
       "portrait": {
         "commons": "File:Prime Minister of Ethiopia Abiy Ahmed Ali (cropped).jpg",
         "thumb": "ETH/prime-minister-of-ethiopia-abiy-ahmed-ali-cropped-595464-leader.webp",
@@ -58,6 +62,7 @@
   "checked": "December 2026",
   "sources": [
     "https://allafrica.com/stories/202610060021.html",
-    "https://www.aljazeera.com/news/2026/6/21/ethiopian-prime-ministers-party-easily-wins-parliamentary-election"
+    "https://allafrica.com/stories/202611180047.html",
+    "https://www.aljazeera.com/news/2026/12/3/ethiopias-pm-abiy-ahmed-to-become-president-amid-constitutional-overhaul"
   ]
 }

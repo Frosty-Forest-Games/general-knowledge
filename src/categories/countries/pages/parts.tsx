@@ -5,6 +5,7 @@ import { countryIndex, mediaUrl } from '../data'
 import type { Country, Media, Native, WONDER_TYPES } from '../schema'
 import { Speak } from '../../../components/Speak'
 import { useViewer, type ViewerItem } from '../../../components/Viewer'
+import { Src } from '../../../sources/Sources'
 import styles from './CountryPage.module.css'
 
 export const fmt = (n: number) => n.toLocaleString('en-GB')
@@ -40,7 +41,10 @@ export function initials(name: string) {
 
 /** The capital(s) first, then the biggest cities. Panel links use the index in this list. */
 export function citiesOf(c: Country) {
-  return [...c.capitals.map((city) => ({ city, capital: true })), ...c.largestCities.map((city) => ({ city, capital: false }))]
+  return [
+    ...c.capitals.map((city, i) => ({ city, capital: true, path: `capitals.${i}` })),
+    ...c.largestCities.map((city, i) => ({ city, capital: false, path: `largestCities.${i}` })),
+  ]
 }
 
 /** The tag next to a capital: "Capital", or its role when a country has several ("Seat of government"). */
@@ -67,8 +71,8 @@ export function alike(a: string, b: string, typos: number) {
   return prev[y.length] <= typos
 }
 
-/** The original-language name (only if spelled differently from the English), then its sounds. */
-export function NativeLine({ n, en }: { n: Native; en: string }) {
+/** The original-language name (only if spelled differently from the English), then its sounds. `p`: its place in the data file, for the sources. */
+export function NativeLine({ n, en, p = '' }: { n: Native; en: string; p?: string }) {
   const lang = useContext(LangContext)
   const same = alike(n.text, en, 0)
   // Owner's rule: never repeat the English name, so a transliteration that is only a
@@ -76,29 +80,35 @@ export function NativeLine({ n, en }: { n: Native; en: string }) {
   const showLatin = n.latin && !alike(n.latin, en, 2)
   return (
     <p className={styles.native}>
-      {!same && <span className={styles.nativeText}>{n.text}</span>}
+      {!same && (
+        <span className={styles.nativeText}>
+          <Src p={`${p}.text`}>{n.text}</Src>
+        </span>
+      )}
       {!same && showLatin && <span className={styles.muted}> ({n.latin})</span>}
       {!same && ' · '}
-      <Sounds n={n} />
+      <Sounds n={n} p={p} />
       <Speak text={n.say ?? n.text} lang={n.lang?.split('/')[0] ?? lang} audio={n.audio ? mediaUrl({ commons: null, file: n.audio }) : null} />
     </p>
   )
 }
 
-export function Phonetics({ n }: { n: Native }) {
+export function Phonetics({ n, p }: { n: Native; p?: string }) {
   const lang = useContext(LangContext)
   return (
     <p className={styles.native}>
-      <Sounds n={n} />
+      <Sounds n={n} p={p} />
       <Speak text={n.say ?? n.text} lang={n.lang?.split('/')[0] ?? lang} audio={n.audio ? mediaUrl({ commons: null, file: n.audio }) : null} />
     </p>
   )
 }
 
-export function Sounds({ n }: { n: Native }) {
+export function Sounds({ n, p = '' }: { n: Native; p?: string }) {
   return (
     <span className={styles.sounds}>
-      {n.simpleEn} <span className={styles.dot}>·</span> {n.simpleRu}
+      <Src p={[`${p}.simpleEn`, `${p}.simpleRu`]}>
+        {n.simpleEn} <span className={styles.dot}>·</span> {n.simpleRu}
+      </Src>
       {n.stressUnknown && ' (stress not known)'}
     </span>
   )
@@ -127,7 +137,7 @@ export function CountryLinks({ codes }: { codes: string[] }) {
   )
 }
 
-export function Facts({ rows }: { rows: [string, string][] }) {
+export function Facts({ rows }: { rows: [string, React.ReactNode][] }) {
   if (!rows.length) return null
   return (
     <dl className={styles.facts}>
