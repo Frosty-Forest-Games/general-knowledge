@@ -23,6 +23,7 @@ After jobs A and B: tell the owner how many tokens each really used and how many
 
 **How jobs A and B are done** (tools in `dev/lead-tools/`, git-ignored):
 
+- **Job B now:** 139 countries in 22 bundles. 1 BGD ITA KGZ SDN SVN; 2 AUS FJI IRQ PLW SAU TKM; 3 LBR MDV MNG PHL RUS TWN; 4 ARM BTN DZA MHL MKD PAK; 5 BFA DEU LVA MNE NPL SGP; 6 CHN EGY EST IND SEN TLS; 7 DNK JPN MLT PSE SYR TON; 8 AUT CYP HUN KIR TGO THA; 9 GEO IDN MLI NLD PNG TUR; 10 FIN LKA LUX MAR MYS ROU; 11 CHE GNB ISL POL SVK VNM; 12 AND AZE GMB KOR QAT TCD; 13 ESP GAB GNQ GRC MDA NRU TJK; 14 BEL GBR IRL NOR NZL PRK SWE; 15 COG CPV JOR KAZ NGA STP; 16 BEN BLR CAF LBN VUT XKX; 17 ARE HRV IRN LAO LTU MMR TUV; 18 AFG BIH CMR COD LBY OMN SRB; 19 FRA GIN ISR MRT NER SLB VAT; 20 BGR CZE KHM LIE TUN UKR YEM; 21 AGO ALB CIV GHA MCO SMR WSM; 22 BHR BRN FSM KWT PRT SLE UZB. A country with a file in `jobout/B/` but no `.stat` is decided and not yet applied. Work lists refer to entry numbers: don't change a country's source log before its decisions are applied.
 - `node dev/lead-tools/joba.mjs` lists job A's facts; `python3 dev/lead-tools/packet.py A|B ISO …` writes the work lists (`jobin/`); the helpers' brief is `jobhelper.txt`; their decisions go to `jobout/{A|B}/ISO.json` and change nothing by themselves.
 - `python3 dev/lead-tools/jobshow.py A ISO` shows the corrections and removals for the lead to read; `bash dev/lead-tools/jobdone.sh A ISO …` applies and verifies them (a `.stat` file beside each decision file keeps the counts).
 - Then `gaps.mjs --write`, `data:index` (`reindex.sh`), `data:check`, build, commit, push.
@@ -65,8 +66,9 @@ A random test: in about 5 of 6 open facts whose page is accepted, the page does 
 |---|---|---|---|
 | A1 | Arabic stress marks in SAU, SDN, IRQ, YEM, MAR, QAT, LBY, ARE (by script and by the lead) | 438: 430 confirmed by the published rule (Wikipedia, Halpern 2009), 8 corrected (the name Ali, now stressed the same way everywhere) | 0 |
 | A2 | Wikipedia pages with the AI-text warning, 30 countries (by script) | 205 citations moved to the page's version of November 2022 | 0 |
-| A3 | AUS BEL BFA BGD BTN CYP DNK DZA EGY FJI GBR GMB GNB GRC IND IRQ ISL ITA KGZ KIR LBR LKA LVA MAR MDA MKD MLI MLT MNE NLD NPL PLW PNG POL PRK PSE QAT ROU SAU SDN SEN SGP SWE TCD TGO THA TJK TKM TLS TON TUR TWN VNM (53) | 358: 208 confirmed, 142 corrected, 8 removed | 1,360,116 (four helpers) |
-| A4 | the other 54 countries of job A: AFG AGO ALB ARE BEN BGR BHR BIH BLR BRN CAF CIV CMR COD COG CPV CZE FRA FSM GHA GIN HRV IRN ISR JOR KAZ KHM KWT LAO LBN LBY LIE LTU MCO MMR MRT NER NGA OMN PRT SLB SLE SMR SRB STP TUN TUV UKR UZB VAT VUT WSM XKX YEM | 416: 289 confirmed, 107 corrected, 20 removed | 345,038 at the end (four helpers) |
+| A3 | AUS BEL BFA BGD BTN CYP DNK DZA EGY FJI GBR GMB GNB GRC IND IRQ ISL ITA KGZ KIR LBR LKA LVA MAR MDA MKD MLI MLT MNE NLD NPL PLW PNG POL PRK PSE QAT ROU SAU SDN SEN SGP SWE TCD TGO THA TJK TKM TLS TON TUR TWN VNM (53) | 358: 243 confirmed, 107 corrected, 8 removed | 1,360,116 (four helpers) |
+| A4 | the other 54 countries of job A: AFG AGO ALB ARE BEN BGR BHR BIH BLR BRN CAF CIV CMR COD COG CPV CZE FRA FSM GHA GIN HRV IRN ISR JOR KAZ KHM KWT LAO LBN LBY LIE LTU MCO MMR MRT NER NGA OMN PRT SLB SLE SMR SRB STP TUN TUV UKR UZB VAT VUT WSM XKX YEM | 416: 289 confirmed, 107 corrected, 20 removed | four helpers |
+| **Job A in all** | 107 countries | **1,417: 1,167 confirmed, 222 corrected, 28 removed** (recounted fact by fact) | **3.55 million** newly read or written by the eight helpers (3,089,586 read, 456,654 written), plus 46 million re-read from memory (cheap); the lead's own share comes on top |
 
 
 **East Africa (step 3) is complete:** batch 31 (Kenya, Tanzania, Uganda, Rwanda, Ethiopia, Burundi, Comoros, Djibouti) and batch 32 (Somalia, Eritrea, Seychelles, Mauritius, South Sudan, Madagascar).
