@@ -22,7 +22,7 @@ A calm, mobile-first app for learning general knowledge, starting with one categ
 | 1 | Eight fact rules in `CLAUDE.md` and all helper instructions | Done |
 | 2 | A script that opens every link and looks for the supporting words (`npm run data:verify -- ISO3`); the validator reports every fact without a complete source | Done |
 | 3 | The link button in the app that shows the sources (`src/sources/`, data made by `scripts/build-sources.ts` at every build) | Done |
-| 4 | Count the facts of the existing countries whose source is missing, incomplete or not acceptable (`node dev/lead-tools/part4.mjs`) and tell the owner the numbers and the likely cost. **Replace nothing until the owner answers** | See "Part 4" below |
+| 4 | Count the facts of the existing countries whose source is missing, incomplete or not acceptable (`node dev/lead-tools/part4.mjs`) and tell the owner the numbers and the likely cost | Done; **job A approved, to start after Southern Africa; job B not approved** (see "Part 4" below) |
 
 **Turning the old source logs into the new format:** each old log only had links and our own summary. `python3 -I scripts/source_pages.py 3000` downloads the pages into `dev/page-cache/` (git-ignored, politely slow, run it again to continue); `python3 dev/lead-tools/ready.py 1` lists the countries whose pages are all there and whose log is still old; `npm run data:verify -- --fill ISO3` then finds the page's own words and writes the new log. The old logs are kept in `dev/lead-tools/old-logs/`. What is left goes to `dev/source-check/ISO3.md`. After that `node dev/lead-tools/gaps.mjs --write` stores how many facts each file still lacks (`dev/sources/_gaps.json`): the validator prints those as known gaps and everything new as an error. The numbers may only go down.
 
@@ -44,7 +44,14 @@ Not in these numbers: 191 facts on territories and 776 in the government and off
 
 A random test: in about 5 of 6 open facts whose page is accepted, the page does support the fact, only the words must be picked by reading. Among the quotes the script picked itself, about 1 in 10 covers only part of the claim.
 
-**Asked the owner on 25 December: replace nothing until there is an answer.** Estimate: about 1.5 to 2 million tokens to pick the words for the first two groups; about 1 to 1.5 million to find new sources for the other three.
+**The owner's answer (25 December 2026), word for word:** "Yes to job A once Southern Africa is finished: find a new accepted source for each fact, or remove the fact. Work in batches and don't wait for my approval in between. When it's done, tell me how many tokens it really used, then ask me again about job B."
+
+- **Job A** (the last three groups, about 1,180 facts): a new accepted source for each fact, or the fact is removed. Starts after Southern Africa. Estimate given: 1 to 1.5 million tokens. **Add up the tokens every helper reports** (`subagent_tokens` in its closing notice) in the table below.
+- **Job B** (the first two groups, about 6,700 facts: pick the supporting words on accepted pages; estimate 1.5 to 2 million): **not approved.** Ask again when job A is done and its real cost is known.
+
+| Job A batch | Countries | Facts | Tokens |
+|---|---|---|---|
+
 
 **East Africa (step 3) is complete:** batch 31 (Kenya, Tanzania, Uganda, Rwanda, Ethiopia, Burundi, Comoros, Djibouti) and batch 32 (Somalia, Eritrea, Seychelles, Mauritius, South Sudan, Madagascar).
 
