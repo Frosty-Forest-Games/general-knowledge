@@ -1,7 +1,7 @@
 {
   "iso3": "JAM",
   "system": "Constitutional monarchy with a parliamentary democracy",
-  "summary": "The King is head of state but his role is ceremonial: a Governor-General acts for him and follows the advice of ministers. Real power lies with the Prime Minister, who leads the party or group holding a majority in parliament.",
+  "summary": "The King is head of state in name; a Governor-General represents him and has a largely ceremonial role. Real power lies with the Prime Minister, who leads the Cabinet. Parliament has an elected House of Representatives and an appointed Senate. Both big parties want a republic with a president, but a bill for it lapsed in 2025.",
   "leaders": [
     {
       "role": "King",
@@ -19,7 +19,7 @@
         "author": "White House",
         "source": "https://commons.wikimedia.org/wiki/File:King_Charles_III_(July_2023).jpg"
       },
-      "power": "Head of state. He is also King of the United Kingdom and other realms, and is represented in Jamaica by a Governor-General (Patrick Allen) who carries out his duties."
+      "power": "Head of state in name only. He is king of 14 other countries too, among them the United Kingdom, and is represented in Jamaica by Governor-General Patrick Allen."
     },
     {
       "role": "Prime Minister",
@@ -28,7 +28,7 @@
       "since": "March 2016",
       "headOf": "government",
       "main": true,
-      "power": "Head of government. Leads the Cabinet and sets policy, answering to the House of Representatives. Re-elected for a third term in September 2025.",
+      "power": "Head of government. Leads the Cabinet, which holds the executive power. His Jamaica Labour Party won a third term in September 2025.",
       "portrait": {
         "commons": "File:Andrew Holness Press (cropped).jpg",
         "thumb": "JAM/andrew-holness-press-cropped-cfeefb-leader.webp",
@@ -43,7 +43,11 @@
   ],
   "checked": "December 2026",
   "sources": [
-    "https://www.jamaicaobserver.com/2025/09/16/dr-holness-sworn-jamaicas-ninth-prime-minister/",
-    "https://www.riotimesonline.com/jamaica-politics-key-players-2026/"
+    "https://en.wikipedia.org/wiki/Politics_of_Jamaica",
+    "https://en.wikipedia.org/wiki/Monarchy_of_Jamaica",
+    "https://en.wikipedia.org/wiki/Governor-General_of_Jamaica",
+    "https://en.wikipedia.org/wiki/Andrew_Holness",
+    "https://en.wikipedia.org/wiki/2025_Jamaican_general_election",
+    "https://www.jamaica-gleaner.com/article/news/20260610/chuck-pushes-revival-republic-talks"
   ]
 }

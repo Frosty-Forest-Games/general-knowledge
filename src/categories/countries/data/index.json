@@ -6373,7 +6373,15 @@
    }
   ],
   "status": "un",
-  "hasData": false
+  "hasData": true,
+  "quiz": {
+   "coat": 1,
+   "cities": 4,
+   "portraits": 10,
+   "paintings": 2,
+   "wonders": 10,
+   "pins": 10
+  }
  },
  {
   "iso3": "SLV",
@@ -6496,12 +6504,20 @@
    {
     "en": "Port-au-Prince",
     "ru": "Порт-о-Пренс",
-    "lat": 18.5469,
-    "lon": -72.3403
+    "lat": 18.53639,
+    "lon": -72.34639
    }
   ],
   "status": "un",
-  "hasData": false
+  "hasData": true,
+  "quiz": {
+   "coat": 1,
+   "cities": 4,
+   "portraits": 11,
+   "paintings": 2,
+   "wonders": 7,
+   "pins": 8
+  }
  },
  {
   "iso3": "HND",
@@ -6549,6 +6565,10 @@
    {
     "text": "Jamaica",
     "lang": "en"
+   },
+   {
+    "text": "Jumieka",
+    "lang": "jam"
    }
   ],
   "region": "Central America & Caribbean",
@@ -6558,12 +6578,20 @@
    {
     "en": "Kingston",
     "ru": "Кингстон",
-    "lat": 17.9714,
-    "lon": -76.7931
+    "lat": 17.97139,
+    "lon": -76.79306
    }
   ],
   "status": "un",
-  "hasData": false
+  "hasData": true,
+  "quiz": {
+   "coat": 1,
+   "cities": 4,
+   "portraits": 9,
+   "paintings": 0,
+   "wonders": 10,
+   "pins": 10
+  }
  },
  {
   "iso3": "NIC",
@@ -6625,7 +6653,15 @@
    }
   ],
   "status": "un",
-  "hasData": false
+  "hasData": true,
+  "quiz": {
+   "coat": 1,
+   "cities": 4,
+   "portraits": 9,
+   "paintings": 3,
+   "wonders": 9,
+   "pins": 9
+  }
  },
  {
   "iso3": "KNA",

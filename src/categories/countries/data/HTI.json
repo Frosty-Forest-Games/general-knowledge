@@ -1,0 +1,1350 @@
+{
+  "type": "country",
+  "iso2": "HT",
+  "iso3": "HTI",
+  "numericCode": "332",
+  "names": {
+    "en": "Haiti",
+    "official": "Republic of Haiti",
+    "ru": "Гаити",
+    "native": [
+      {
+        "lang": "fr",
+        "language": "French",
+        "script": "Haïti",
+        "latin": "Haïti",
+        "ipa": "a.i.ti",
+        "simpleEn": "ah-ee-TEE",
+        "simpleRu": "а-и-ти́",
+        "audioFile": "HTI/audio/haiti-1fc453.m4a",
+        "audioBy": "GrandCelinien (Lingua Libre), CC BY-SA 4.0"
+      },
+      {
+        "lang": "ht",
+        "language": "Haitian Creole",
+        "script": "Ayiti",
+        "latin": "Ayiti",
+        "ipa": "a.ji.ti",
+        "simpleEn": "ah-yee-TEE",
+        "simpleRu": "а-йи-ти́",
+        "audioFile": "HTI/audio/ayiti-cbb799.m4a",
+        "audioBy": "AFRO-Haïti (Lingua Libre), CC BY-SA 4.0"
+      }
+    ]
+  },
+  "region": "Central America & Caribbean",
+  "continent": "North America",
+  "hook": "Haiti is the only country in history founded by a slave revolt: people held as slaves by France rose up in 1791 and declared independence in 1804. It fills the western side of Hispaniola, an island it shares with the Dominican Republic.",
+  "capitals": [
+    {
+      "name": "Port-au-Prince",
+      "native": {
+        "text": "Port-au-Prince / Pòtoprens",
+        "lang": "fr/ht",
+        "simpleEn": "por-oh-PRANSS / paw-toh-PRENSS",
+        "simpleRu": "пор-о-пре́нс / по-то-пре́нс"
+      },
+      "lat": 18.53639,
+      "lon": -72.34639,
+      "population": 988438,
+      "year": 2024,
+      "location": "on the Gulf of Gonâve",
+      "about": "The French founded the city in 1749 and made it the capital of their colony in 1770. It is laid out like an amphitheatre: shops and offices near the water, homes on the hills above. The earthquake of 2010 destroyed large parts of it. Armed gangs hold most of the city. Carrefour, Delmas and Pétion-Ville next to it are communes of their own and are not counted in the figure, which is the statistics office's estimate for 2024.",
+      "founded": "1749",
+      "media": [
+        {
+          "commons": "File:View of Port-au Prince from Hotel Montana2.jpg",
+          "file": "HTI/view-of-port-au-prince-from-hotel-montana2-963524.webp",
+          "thumb": "HTI/view-of-port-au-prince-from-hotel-montana2-963524-thumb.webp",
+          "width": 960,
+          "height": 720,
+          "license": "CC BY 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+          "author": "Elena Heredero",
+          "source": "https://commons.wikimedia.org/wiki/File:View_of_Port-au_Prince_from_Hotel_Montana2.jpg"
+        },
+        {
+          "commons": "File:Equestrian statue of Jean-Jacques Dessalines in Port-au-Prince (close).jpg",
+          "file": "HTI/equestrian-statue-of-jean-jacques-dessalines-in-po-4f12de.webp",
+          "thumb": "HTI/equestrian-statue-of-jean-jacques-dessalines-in-po-4f12de-thumb.webp",
+          "width": 720,
+          "height": 960,
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "author": "Bdx",
+          "source": "https://commons.wikimedia.org/wiki/File:Equestrian_statue_of_Jean-Jacques_Dessalines_in_Port-au-Prince_(close).jpg"
+        },
+        {
+          "commons": "File:Haitian national palace earthquake.jpg",
+          "file": "HTI/haitian-national-palace-earthquake-dad541.webp",
+          "thumb": "HTI/haitian-national-palace-earthquake-dad541-thumb.webp",
+          "width": 960,
+          "height": 640,
+          "license": "CC BY 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+          "author": "Logan Abassi / UNDP Global",
+          "source": "https://commons.wikimedia.org/wiki/File:Haitian_national_palace_earthquake.jpg"
+        }
+      ]
+    }
+  ],
+  "largestCities": [
+    {
+      "name": "Gonaïves",
+      "native": {
+        "text": "Gonaïves / Gonayiv",
+        "lang": "fr/ht",
+        "simpleEn": "goh-nah-EEV / goh-nah-YEEV",
+        "simpleRu": "го-на-и́в / го-на-йи́в"
+      },
+      "lat": 19.44556,
+      "lon": -72.68833,
+      "population": 358704,
+      "year": 2024,
+      "location": "capital of the Artibonite department, in the north",
+      "about": "Gonaïves is called the city of independence: here Jean-Jacques Dessalines declared Haiti free from France on 1 January 1804. In February 2004 an armed group seized the city and started the revolt that drove out President Aristide. It lies in a flood plain below hills without forest, so storms hit it hard. Hurricane Hanna killed 529 people in 2008, most of them in Gonaïves. The figure is the statistics office IHSI's estimate for 2024, for the built-up part of the commune.",
+      "media": [
+        {
+          "commons": "File:Cathedral of the Souvenir Gonaives.jpg",
+          "file": "HTI/cathedral-of-the-souvenir-gonaives-31b145.webp",
+          "thumb": "HTI/cathedral-of-the-souvenir-gonaives-31b145-thumb.webp",
+          "width": 960,
+          "height": 539,
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "author": "Fernandolouverture",
+          "source": "https://commons.wikimedia.org/wiki/File:Cathedral_of_the_Souvenir_Gonaives.jpg"
+        }
+      ]
+    },
+    {
+      "name": "Cap-Haïtien",
+      "native": {
+        "text": "Cap-Haïtien / Kap Ayisyen",
+        "lang": "fr/ht",
+        "simpleEn": "kap ah-ee-SYAN / kap ah-yee-SYEN",
+        "simpleRu": "кап а-и-сье́н / кап а-йи-сье́н"
+      },
+      "lat": 19.76,
+      "lon": -72.2,
+      "population": 299645,
+      "year": 2024,
+      "location": "on the north coast, capital of the Nord department",
+      "about": "As Cap-Français, this port was the capital of the French colony from 1711 to 1770, and its wealth earned it the nickname Paris of the Antilles. In 1790 two thirds of its 15,000 people were enslaved. King Henri Christophe renamed it Cap-Henri and built his palace and the Citadelle, his mountain fortress, near by. The figure is the statistics office IHSI's estimate for 2024, for the built-up part of the commune.",
+      "founded": "1670",
+      "media": [
+        {
+          "commons": "File:Cap-Haitien seen from Morne Jean.jpg",
+          "file": "HTI/cap-haitien-seen-from-morne-jean-ce974a.webp",
+          "thumb": "HTI/cap-haitien-seen-from-morne-jean-ce974a-thumb.webp",
+          "width": 960,
+          "height": 521,
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+          "author": "Rémi Kaupp",
+          "source": "https://commons.wikimedia.org/wiki/File:Cap-Haitien_seen_from_Morne_Jean.jpg"
+        },
+        {
+          "commons": "File:Cathedral of Cap-Haitien.jpg",
+          "file": "HTI/cathedral-of-cap-haitien-670ca9.webp",
+          "thumb": "HTI/cathedral-of-cap-haitien-670ca9-thumb.webp",
+          "width": 960,
+          "height": 720,
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+          "author": "Rémi Kaupp",
+          "source": "https://commons.wikimedia.org/wiki/File:Cathedral_of_Cap-Haitien.jpg"
+        }
+      ]
+    },
+    {
+      "name": "Saint-Marc",
+      "native": {
+        "text": "Saint-Marc / Sen Mak",
+        "lang": "fr/ht",
+        "simpleEn": "san-MARK / sen-MAK",
+        "simpleRu": "сен-ма́рк / сен-ма́к"
+      },
+      "lat": 19.11667,
+      "lon": -72.7,
+      "population": 237686,
+      "year": 2024,
+      "location": "on the coast between Port-au-Prince and Gonaïves",
+      "about": "Saint-Marc is a large port surrounded by mountains, first settled in 1716. Goods for many Haitian cities are landed here, away from the troubled capital. In 1905 a railway was built from Port-au-Prince to the town. The figure is the statistics office IHSI's estimate for 2024, for the built-up part of the commune.",
+      "founded": "1716",
+      "media": [
+        {
+          "commons": "File:The school of the Brothers of Christian Instruction in Saint-Marc, Haiti.png",
+          "file": "HTI/the-school-of-the-brothers-of-christian-instructio-b8c03b.webp",
+          "thumb": "HTI/the-school-of-the-brothers-of-christian-instructio-b8c03b-thumb.webp",
+          "width": 946,
+          "height": 621,
+          "license": "Public domain",
+          "author": "U.S. Marine Corps",
+          "source": "https://commons.wikimedia.org/wiki/File:The_school_of_the_Brothers_of_Christian_Instruction_in_Saint-Marc,_Haiti.png"
+        },
+        {
+          "commons": "File:Grosse Roche Beach in Saint-Marc, Haiti.jpg",
+          "file": "HTI/grosse-roche-beach-in-saint-marc-haiti-9586e7.webp",
+          "thumb": "HTI/grosse-roche-beach-in-saint-marc-haiti-9586e7-thumb.webp",
+          "width": 960,
+          "height": 720,
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "author": "Didier Moïse",
+          "source": "https://commons.wikimedia.org/wiki/File:Grosse_Roche_Beach_in_Saint-Marc,_Haiti.jpg"
+        }
+      ]
+    }
+  ],
+  "population": {
+    "value": 11906095,
+    "year": 2025,
+    "source": "World Bank estimate; the last census was in 2003"
+  },
+  "areaKm2": 27750,
+  "borders": [
+    "DOM"
+  ],
+  "seaNeighbours": [
+    "BHS",
+    "COL",
+    "CUB",
+    "JAM",
+    "USA"
+  ],
+  "timeline": [
+    {
+      "date": "1492–1791",
+      "event": "Columbus lands in 1492; disease and forced labour under the Spanish wipe out most of the Taíno people. From 1697 the west is a French colony, Saint-Domingue. In the 1780s it grows about 40% of the sugar and 60% of the coffee consumed in Europe. The work is done by some 452,000 enslaved Black people; each year 5 to 10% of them die of disease and overwork."
+    },
+    {
+      "date": "1791–1804",
+      "event": "The enslaved rise up in August 1791: in two months they kill 4,000 whites, and the whites kill about 15,000 Black people in revenge. France ends slavery in 1794, but Napoleon's army comes to retake the colony and drowns, hangs and gasses prisoners. By the time it is beaten at Vertières in November 1803, about 200,000 Haitians and 57,000 to 75,000 French have died. On 1 January 1804 Dessalines declares independence, then has 3,000 to 7,000 of the remaining French killed."
+    },
+    {
+      "date": "1825–1937",
+      "event": "In 1825 French warships force Haiti to promise 150 million francs for the lost plantations and slaves; it pays about 112 million, the New York Times worked out in 2022, and is not free of the loans until 1947. From 1915 to 1934 the United States occupies the country and makes Haitians build roads by forced labour. The US Marines count 3,250 rebels killed; the Haitian historian Roger Gaillard puts all the dead at 15,000 or more. In October 1937 the army of the Dominican dictator Trujillo murders Haitians along the border: estimates run from 14,000 to 40,000 dead, and most scholars say about 20,000."
+    },
+    {
+      "date": "1957–1994",
+      "event": "François Duvalier, 'Papa Doc', wins the election of 1957 and makes himself president for life in 1964. His militia, the Tontons Macoutes, tortures and murders opponents; estimates of the dead run from 30,000 to 60,000. His son Jean-Claude rules from 1971 until a revolt drives him out in 1986. In 1991 the army overthrows the elected president, Jean-Bertrand Aristide, and kills 4,000 to 5,000 of his supporters in three years; US troops bring him back in 1994."
+    },
+    {
+      "date": "2010–2024",
+      "event": "On 12 January 2010 an earthquake strikes near the capital: a report for the US aid agency puts the dead at 46,000 to 85,000, a university study at about 160,000, the government at 220,000 to 316,000. That October UN soldiers from Nepal bring in cholera, which kills nearly 10,000 people by the UN's count; the UN apologises in 2016. In July 2021 gunmen, most of them Colombian, murder President Jovenel Moïse at home, and in August an earthquake in the south kills over 2,200 people. Gangs then take over the capital: the UN counts at least 5,626 people killed in 2024, among them 207 in one massacre ordered by a gang leader."
+    }
+  ],
+  "nationalDay": "1 January: Independence Day (1804)",
+  "flag": {
+    "meaning": "Tradition says that Jean-Jacques Dessalines made the first flag on 18 May 1803 by tearing the white out of the French flag. His god-daughter Catherine Flon sewed the rest together. Blue stands for the Black citizens and red for those of mixed descent. In the middle are the arms with a palm tree, a symbol of independence, and the motto 'Unity is strength'. The Duvaliers used a black and red flag from 1964 to 1986.",
+    "adopted": "first used in 1806; in use again since 1986"
+  },
+  "coatOfArms": {
+    "meaning": "The arms go back to 1807 and stand for the fight for independence. A palm tree carries a liberty cap, the symbol of freedom. Around it are six flags of the country, cannons, cannonballs, a drum, bugles and ship's anchors on a green lawn. The motto L'Union fait la force means 'Unity makes strength'.",
+    "image": {
+      "commons": "File:Coat of arms of Haiti.svg",
+      "file": "HTI/coat-of-arms-of-haiti-977b2b.svg",
+      "thumb": "HTI/coat-of-arms-of-haiti-977b2b.svg",
+      "license": "Public domain",
+      "author": "Lokal_Profil and Myriam Thyes",
+      "source": "https://commons.wikimedia.org/wiki/File:Coat_of_arms_of_Haiti.svg"
+    }
+  },
+  "anthem": {
+    "native": {
+      "text": "La Dessalinienne / Desalinyèn",
+      "lang": "fr/ht",
+      "simpleEn": "lah deh-sah-lee-NYEN / deh-sah-lee-NYEN",
+      "simpleRu": "ла де-са-ли-нье́н / де-са-ли-нье́н"
+    },
+    "en": "The Dessalines Song",
+    "note": "Justin Lhérisson wrote the words and Nicolas Geffrard the music for a competition in 1903, held for the hundredth anniversary of the revolution. It has been the national anthem since 1904.",
+    "audio": {
+      "commons": "File:Haiti National Anthem.ogg",
+      "type": "audio",
+      "file": "HTI/haiti-national-anthem-44aeff.m4a",
+      "license": "Public domain",
+      "author": "Unknown (see source)",
+      "source": "https://commons.wikimedia.org/wiki/File:Haiti_National_Anthem.ogg"
+    }
+  },
+  "currency": {
+    "name": "Haitian gourde",
+    "native": {
+      "text": "gourde / goud",
+      "lang": "fr/ht",
+      "simpleEn": "GOORD / GOOD",
+      "simpleRu": "гу́рд / гу́д"
+    },
+    "code": "HTG",
+    "symbol": "G",
+    "subunit": "1 gourde = 100 centimes (santim)",
+    "notesFeature": "Heroes of the revolution appear on the notes: the 10-gourde note shows Sanité Bélair, a woman lieutenant in the army of Toussaint Louverture. Prices are often given in 'Haitian dollars', a name for 5 gourdes from the time when 5 gourdes were worth one US dollar.",
+    "media": [
+      {
+        "commons": "File:HAI-137-Banque Nationale De la Republique D’Haiti-1 Gourde (1916).jpg",
+        "title": "An old 1-gourde note, from 1916, with Jean-Jacques Dessalines",
+        "author": "American Bank Note Company",
+        "file": "HTI/hai-137-banque-nationale-de-la-republique-d-haiti--dcde84.webp",
+        "thumb": "HTI/hai-137-banque-nationale-de-la-republique-d-haiti--dcde84-thumb.webp",
+        "width": 960,
+        "height": 912,
+        "license": "Public domain",
+        "source": "https://commons.wikimedia.org/wiki/File:HAI-137-Banque_Nationale_De_la_Republique_D%E2%80%99Haiti-1_Gourde_(1916).jpg"
+      }
+    ]
+  },
+  "languages": [
+    "Haitian Creole (official), the language that unites all Haitians",
+    "French (official), spoken by a small part of the people"
+  ],
+  "timeZones": [
+    "UTC−5 (Eastern Standard Time; summer UTC−4)"
+  ],
+  "callingCode": "+509",
+  "tld": ".ht",
+  "drivingSide": "right",
+  "exports": [
+    {
+      "item": "Clothing",
+      "icon": "👕"
+    },
+    {
+      "item": "Essential oils, above all vetiver",
+      "icon": "🌿"
+    },
+    {
+      "item": "Cocoa",
+      "icon": "🍫"
+    },
+    {
+      "item": "Hats and caps",
+      "icon": "🧢"
+    },
+    {
+      "item": "Drinks and spirits",
+      "icon": "🥃"
+    }
+  ],
+  "economySummary": "Haiti is the poorest country in the Americas. In 2021 about 30% of the people lived in extreme poverty. Two in five Haitians depend on farming, mostly on small plots for their own food. Money sent home by relatives abroad is the main source of foreign currency, almost 20% of the whole economy. Clothing sewn for the United States makes up most of the exports: about 73% of what other countries bought from Haiti in 2025 was clothing (calculated). Over half of the world's vetiver oil, used in perfumes, comes from Haiti.",
+  "religion": [
+    {
+      "name": "Christian",
+      "percent": 87
+    },
+    {
+      "name": "No religion",
+      "percent": 10.7
+    },
+    {
+      "name": "Vodou",
+      "percent": 2.1
+    },
+    {
+      "name": "Other",
+      "percent": 0.2
+    }
+  ],
+  "religionYear": 2020,
+  "ethnicGroups": [
+    "African descent 95%",
+    "Mixed and European descent 5%"
+  ],
+  "nature": {
+    "highestPeak": {
+      "name": "Pic la Selle",
+      "native": {
+        "text": "Pic la Selle / Pik Lasel",
+        "lang": "fr/ht",
+        "simpleEn": "peek lah SEL / peek lah-SEL",
+        "simpleRu": "пик ла се́ль / пик ла-се́ль"
+      },
+      "fact": "2,574 m",
+      "note": "The mountain stands in the Chaîne de la Selle in the south-east. Some measurements give it up to 2,679 m. Pine forest covers it above 1,800 m, and a rare seabird, the black-capped petrel, nests there.",
+      "image": {
+        "commons": "File:Pic La Selle, point culminant d'Haïti.jpg",
+        "file": "HTI/pic-la-selle-point-culminant-d-haiti-f6ad32.webp",
+        "thumb": "HTI/pic-la-selle-point-culminant-d-haiti-f6ad32-thumb.webp",
+        "width": 960,
+        "height": 620,
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "author": "Yohann-benmalek",
+        "source": "https://commons.wikimedia.org/wiki/File:Pic_La_Selle,_point_culminant_d%27Ha%C3%AFti.jpg"
+      }
+    },
+    "longestRiver": {
+      "name": "Artibonite",
+      "native": {
+        "text": "Artibonite / Latibonit",
+        "lang": "fr/ht",
+        "simpleEn": "ar-tee-boh-NEET / lah-tee-boh-NEET",
+        "simpleRu": "ар-ти-бо-ни́т / ла-ти-бо-ни́т"
+      },
+      "fact": "253 km in Haiti",
+      "note": "It is the longest river of the whole island. It rises in the Dominican Republic, forms the border for a few kilometres, then crosses Haiti to the Gulf of Gonâve. Its water feeds the fields, and the Péligre dam makes electricity. The cholera outbreak of 2010 began along it.",
+      "image": {
+        "commons": "File:Artibonite River in Haiti (2010).jpg",
+        "file": "HTI/artibonite-river-in-haiti-2010-160d5a.webp",
+        "thumb": "HTI/artibonite-river-in-haiti-2010-160d5a-thumb.webp",
+        "width": 960,
+        "height": 639,
+        "license": "Public domain",
+        "author": "Kendra Helmer, USAID",
+        "source": "https://commons.wikimedia.org/wiki/File:Artibonite_River_in_Haiti_(2010).jpg"
+      }
+    },
+    "largestLake": {
+      "name": "Étang Saumâtre (Lake Azuéi)",
+      "native": {
+        "text": "Étang Saumâtre",
+        "simpleEn": "ay-TAHN soh-MAHTR",
+        "simpleRu": "э-та́н со-ма́тр",
+        "audio": "HTI/audio/etang-saumatre-d8c7a8.m4a",
+        "audioBy": "Computer voice (Microsoft)"
+      },
+      "fact": "170 km²",
+      "note": "The name means 'brackish pond': the water is slightly salty. The lake lies east of Port-au-Prince, and its eastern side is part of the border with the Dominican Republic. Flamingos, over 100 other kinds of waterbirds and American crocodiles live there.",
+      "image": {
+        "commons": "File:Etang Saumâtre.jpg",
+        "file": "HTI/etang-saumatre-3ff344.webp",
+        "thumb": "HTI/etang-saumatre-3ff344-thumb.webp",
+        "width": 960,
+        "height": 720,
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "author": "Caballero1967",
+        "source": "https://commons.wikimedia.org/wiki/File:Etang_Saum%C3%A2tre.jpg"
+      }
+    },
+    "climate": "Haiti is tropical, and cooler in the mountains. In Port-au-Prince January days reach about 31 °C and July days about 35 °C. The capital gets about 1,370 mm of rain a year, most of it in two rainy seasons, April to June and October to November. Hurricanes strike too, and floods and droughts are worse because so much forest has been cut down."
+  },
+  "people": {
+    "artists": [
+      {
+        "name": "Hector Hyppolite",
+        "native": {
+          "text": "Hector Hyppolite",
+          "simpleEn": "ek-TOR ee-poh-LEET",
+          "simpleRu": "эк-то́р и-по-ли́т",
+          "audio": "HTI/audio/hector-hyppolite-ccd3c8.m4a",
+          "audioBy": "Computer voice (Microsoft)"
+        },
+        "years": "1894–1948",
+        "knownFor": "Painted the spirits of Vodou",
+        "about": "Hyppolite, from Saint-Marc, was a Vodou priest like his father and grandfather before him, and never had a painting lesson. Without money for brushes, he painted on cardboard with chicken feathers. From 1946 he worked at the Centre d'Art in Port-au-Prince. The surrealist André Breton bought five of his pictures and wrote about him, which made Haitian painting known abroad. In his last three years he made between 250 and 600 paintings.",
+        "portrait": {
+          "commons": "File:Hector Hyppolite.jpg",
+          "file": "HTI/hector-hyppolite-107a2a.webp",
+          "thumb": "HTI/hector-hyppolite-107a2a-thumb.webp",
+          "width": 225,
+          "height": 288,
+          "license": "Public domain",
+          "author": "Unknown author",
+          "source": "https://commons.wikimedia.org/wiki/File:Hector_Hyppolite.jpg"
+        },
+        "works": [
+          {
+            "title": "Flight of the Zombies (Vol de Zombis)",
+            "year": 1946
+          },
+          {
+            "title": "Damballah La Flambeau"
+          }
+        ],
+        "media": [
+          {
+            "commons": "File:Vol de Zombis (Hector Hyppolite painting).jpg",
+            "title": "Flight of the Zombies",
+            "year": 1946,
+            "file": "HTI/vol-de-zombis-hector-hyppolite-painting-286273.webp",
+            "thumb": "HTI/vol-de-zombis-hector-hyppolite-painting-286273-thumb.webp",
+            "width": 960,
+            "height": 749,
+            "license": "Public domain",
+            "author": "Hector Hyppolite",
+            "source": "https://commons.wikimedia.org/wiki/File:Vol_de_Zombis_(Hector_Hyppolite_painting).jpg"
+          },
+          {
+            "commons": "File:Damballah La Flambeau.jpg",
+            "title": "Damballah La Flambeau",
+            "file": "HTI/damballah-la-flambeau-482ef4.webp",
+            "thumb": "HTI/damballah-la-flambeau-482ef4-thumb.webp",
+            "width": 769,
+            "height": 960,
+            "license": "Public domain",
+            "author": "Hector Hyppolite",
+            "source": "https://commons.wikimedia.org/wiki/File:Damballah_La_Flambeau.jpg"
+          }
+        ]
+      },
+      {
+        "name": "Philomé Obin",
+        "native": {
+          "text": "Philomé Obin",
+          "simpleEn": "fee-loh-MAY oh-BAN",
+          "simpleRu": "фи-ло-мэ́ о-бе́н",
+          "audio": "HTI/audio/philome-obin-dd7f1c.m4a",
+          "audioBy": "Computer voice (Microsoft)"
+        },
+        "years": "1892–1986",
+        "knownFor": "Scenes from Haiti's streets and history",
+        "about": "Obin made his first painting in 1908, at 16, and went on working for 75 years. For decades few people wanted his pictures; most of the early ones, often on cardboard, are lost. In 1919 US Marines killed the rebel leader Charlemagne Péralte and showed his body tied to a door in Cap-Haïtien; Obin painted that scene several times, as a crucifixion. In 1948 he painted two murals in the Episcopal cathedral of Port-au-Prince.",
+        "portrait": {
+          "commons": "File:Philomé Obin.jpg",
+          "file": "HTI/philome-obin-d295c5.webp",
+          "thumb": "HTI/philome-obin-d295c5-thumb.webp",
+          "width": 395,
+          "height": 400,
+          "license": "Public domain",
+          "author": "en:User:Manno05",
+          "source": "https://commons.wikimedia.org/wiki/File:Philom%C3%A9_Obin.jpg"
+        },
+        "works": [
+          {
+            "title": "The Crucifixion of Charlemagne Péralte for Freedom"
+          },
+          {
+            "title": "The Last Supper (mural, Port-au-Prince)",
+            "year": 1948
+          }
+        ],
+        "media": []
+      },
+      {
+        "name": "Luce Turnier",
+        "native": {
+          "text": "Luce Turnier",
+          "simpleEn": "LOOSS toor-NYAY",
+          "simpleRu": "лю́с тюр-нье́",
+          "audio": "HTI/audio/luce-turnier-0481a5.m4a",
+          "audioBy": "Computer voice (Microsoft)"
+        },
+        "years": "1924–1994",
+        "knownFor": "Modern paintings and collages",
+        "about": "Turnier was born in Jacmel; after a hurricane in 1937 her family moved to Port-au-Prince. In 1944 she joined the new Centre d'Art as one of its first members, at a time when middle-class women were not meant to become artists. Her pictures were shown in Paris in 1946. She studied in New York and Paris and looked for a style of her own, refusing to paint what buyers thought was 'Haitian'.",
+        "portrait": null,
+        "works": [
+          {
+            "title": "Self-Portrait"
+          }
+        ],
+        "media": []
+      }
+    ],
+    "writers": [
+      {
+        "name": "Jacques Roumain",
+        "native": {
+          "text": "Jacques Roumain",
+          "simpleEn": "ZHAHK roo-MAN",
+          "simpleRu": "жа́к ру-ме́н",
+          "audio": "HTI/audio/jacques-roumain-6b869b.m4a",
+          "audioBy": "Computer voice (Microsoft)"
+        },
+        "years": "1907–1944",
+        "knownFor": "The novel 'Masters of the Dew'",
+        "about": "Roumain, whose grandfather had been president, returned from schools in Europe at twenty and founded a magazine for Haitian arts. In 1934 he helped found the Haitian Communist Party; he was jailed for it and left the country in 1936. Allowed back, he set up the Office of Ethnology. He finished his best-known novel, 'Masters of the Dew', as a diplomat in Mexico and died soon after, at 37. Langston Hughes translated it into English.",
+        "portrait": {
+          "commons": "File:Jacques Roumain.jpg",
+          "file": "HTI/jacques-roumain-1bb72d.webp",
+          "thumb": "HTI/jacques-roumain-1bb72d-thumb.webp",
+          "width": 283,
+          "height": 400,
+          "license": "Public domain",
+          "author": "Unknown author",
+          "source": "https://commons.wikimedia.org/wiki/File:Jacques_Roumain.jpg"
+        },
+        "works": [
+          {
+            "title": "Masters of the Dew (Gouverneurs de la rosée)"
+          },
+          {
+            "title": "Ebony Wood (Bois d'ébène), poems"
+          }
+        ],
+        "media": []
+      },
+      {
+        "name": "Marie Vieux-Chauvet",
+        "native": {
+          "text": "Marie Vieux-Chauvet",
+          "simpleEn": "mah-REE vyuh-shoh-VAY",
+          "simpleRu": "ма-ри́ вьё-шо-вэ́",
+          "audio": "HTI/audio/marie-vieux-chauvet-225ac3.m4a",
+          "audioBy": "Computer voice (Microsoft)"
+        },
+        "years": "1916–1973",
+        "knownFor": "'Love, Anger, Madness', a book against dictatorship",
+        "about": "Vieux-Chauvet, born in Port-au-Prince, began writing at the age of 10. Her three stories 'Love', 'Anger' and 'Madness' came out in 1968 and attacked the rule of François Duvalier and his militia. The book was soon withdrawn: by one account her family bought up the copies, afraid of the government's revenge. She had to go into exile that year and died in New York in 1973.",
+        "portrait": null,
+        "works": [
+          {
+            "title": "Love, Anger, Madness (Amour, Colère et Folie)",
+            "year": 1968
+          },
+          {
+            "title": "Dance on the Volcano (La Danse sur le volcan)"
+          }
+        ],
+        "media": []
+      },
+      {
+        "name": "Frankétienne",
+        "native": {
+          "text": "Frankétienne",
+          "simpleEn": "frahn-kay-TYEN",
+          "simpleRu": "фран-ке-тье́н",
+          "audio": "HTI/audio/franketienne-88c65c.m4a",
+          "audioBy": "Computer voice (Microsoft)"
+        },
+        "years": "1936–2025",
+        "knownFor": "Plays and novels in Haitian Creole",
+        "about": "Frankétienne grew up in the Bel Air quarter of Port-au-Prince, raised by his mother, who ran her own small business. His 'Dézafi' of 1975 is widely seen as the first modern novel written entirely in Haitian Creole. It tells of a village terrorised by a Vodou priest who turns people into zombies, until they wake up and overthrow him. He also wrote plays and made about a thousand paintings.",
+        "portrait": {
+          "commons": "File:Jean-Pierre Basilic Dantor Franck Étienne d'Argent.jpg",
+          "file": "HTI/jean-pierre-basilic-dantor-franck-etienne-d-argent-df9ec4.webp",
+          "thumb": "HTI/jean-pierre-basilic-dantor-franck-etienne-d-argent-df9ec4-thumb.webp",
+          "width": 269,
+          "height": 400,
+          "license": "Public domain",
+          "author": "Jean Laposte",
+          "source": "https://commons.wikimedia.org/wiki/File:Jean-Pierre_Basilic_Dantor_Franck_%C3%89tienne_d%27Argent.jpg"
+        },
+        "works": [
+          {
+            "title": "Dézafi",
+            "year": 1975
+          },
+          {
+            "title": "Pèlin-tèt (play)",
+            "year": 1978
+          }
+        ],
+        "media": []
+      }
+    ],
+    "composers": [
+      {
+        "name": "Occide Jeanty",
+        "native": {
+          "text": "Occide Jeanty",
+          "simpleEn": "ok-SEED zhahn-TEE",
+          "simpleRu": "ок-си́д жан-ти́",
+          "audio": "HTI/audio/occide-jeanty-aa8a9a.m4a",
+          "audioBy": "Computer voice (Microsoft)"
+        },
+        "years": "1860–1936",
+        "knownFor": "Marches for the National Palace band",
+        "about": "Jeanty, the son of a music teacher and bandmaster, won a scholarship to study in Paris. From 1885 he worked with the military band of the National Palace, for which he wrote eight marches. When US troops occupied Haiti in 1915, he left the army and taught music; in 1922 he came back to lead the band until his death.",
+        "portrait": null,
+        "works": [
+          {
+            "title": "Imprécations pour Dessalines"
+          }
+        ],
+        "media": []
+      },
+      {
+        "name": "Ludovic Lamothe",
+        "native": {
+          "text": "Ludovic Lamothe",
+          "simpleEn": "loo-doh-VEEK lah-MOTT",
+          "simpleRu": "лю-до-ви́к ла-мо́т",
+          "audio": "HTI/audio/ludovic-lamothe-08bc13.m4a",
+          "audioBy": "Computer voice (Microsoft)"
+        },
+        "years": "1882–1953",
+        "knownFor": "Piano pieces with Haitian dance rhythms",
+        "about": "Lamothe won a name for playing Chopin, his favourite composer, and was called 'the Black Chopin'. German merchants paid for him to study in Paris in 1910. In his own piano pieces he mixed European music with carnival songs and the music of Vodou. His carnival piece 'Nibo' of 1934 became an anthem of liberation when the American troops left Haiti that year.",
+        "portrait": {
+          "commons": "File:Ludovic Lamothe.jpg",
+          "file": "HTI/ludovic-lamothe-1af95e.webp",
+          "thumb": "HTI/ludovic-lamothe-1af95e-thumb.webp",
+          "width": 400,
+          "height": 272,
+          "license": "Public domain",
+          "author": "Unknown author",
+          "source": "https://commons.wikimedia.org/wiki/File:Ludovic_Lamothe.jpg"
+        },
+        "works": [
+          {
+            "title": "Nibo",
+            "year": 1934
+          },
+          {
+            "title": "La Dangereuse"
+          }
+        ],
+        "media": []
+      },
+      {
+        "name": "Nemours Jean-Baptiste",
+        "native": {
+          "text": "Nemours Jean-Baptiste",
+          "simpleEn": "nuh-MOOR zhahn-bah-TEEST",
+          "simpleRu": "нё-му́р жан-ба-ти́ст",
+          "audio": "HTI/audio/nemours-jean-baptiste-69f01e.m4a",
+          "audioBy": "Computer voice (Microsoft)"
+        },
+        "years": "1918–1985",
+        "knownFor": "Invented the dance music konpa",
+        "about": "Jean-Baptiste, a saxophonist and band leader, is credited with inventing konpa, a Haitian dance music. The band he founded in 1955, the Ensemble Aux Callebasses, made it popular. His rival Webert Sicot answered with a very similar rhythm, and the two teased each other in their songs. A football match between the two bands ended 1–1.",
+        "portrait": null,
+        "works": [
+          {
+            "title": "Ti Carole",
+            "year": 1967
+          }
+        ],
+        "media": []
+      }
+    ],
+    "historical": [
+      {
+        "name": "Toussaint Louverture",
+        "native": {
+          "text": "Toussaint Louverture",
+          "simpleEn": "too-SAN loo-ver-TOOR",
+          "simpleRu": "ту-се́н лу-вер-тю́р",
+          "audio": "HTI/audio/toussaint-louverture-7d22ac.m4a",
+          "audioBy": "Computer voice (Microsoft)"
+        },
+        "years": "1743–1803",
+        "knownFor": "Led the revolt of the enslaved",
+        "about": "Louverture was born a slave in Saint-Domingue, was freed, and came to own coffee plantations and slaves himself. He joined the revolt of 1791 and became the most prominent leader of the revolution. He joined the French when they ended slavery, and by 1801 he ruled the whole island and named himself governor for life. In 1802 Napoleon's army lured him to a meeting and arrested him; he died in a French prison the next year.",
+        "portrait": {
+          "commons": "File:ToussaintLouvertureLouisRigaud1877.jpg",
+          "file": "HTI/toussaintlouverturelouisrigaud1877-344d1f.webp",
+          "thumb": "HTI/toussaintlouverturelouisrigaud1877-344d1f-thumb.webp",
+          "width": 315,
+          "height": 400,
+          "license": "Public domain",
+          "author": "Louis Rigaud (1850-1915)",
+          "source": "https://commons.wikimedia.org/wiki/File:ToussaintLouvertureLouisRigaud1877.jpg"
+        },
+        "works": [],
+        "media": []
+      },
+      {
+        "name": "Jean-Jacques Dessalines",
+        "native": {
+          "text": "Jean-Jacques Dessalines / Jan-Jak Desalin",
+          "lang": "fr/ht",
+          "simpleEn": "zhahn-ZHAHK deh-sah-LEEN / zhahn-ZHAHK deh-sah-LEEN",
+          "simpleRu": "жан-жа́к де-са-ли́н / жан-жа́к де-са-ли́н"
+        },
+        "years": "1758–1806",
+        "knownFor": "First ruler of independent Haiti",
+        "about": "Dessalines, born into slavery, was Louverture's chief lieutenant and took over the revolution after his arrest. He beat the French at Vertières in November 1803 and declared Haiti independent on 1 January 1804. Then he ordered the killing of most of the French who had stayed, 3,000 to 5,000 people by one estimate and up to 7,000 by another. He made himself emperor and forced people back to work on the plantations. In 1806 members of his own government murdered him.",
+        "portrait": {
+          "commons": "File:Jean Jacques Dessalines.jpg",
+          "file": "HTI/jean-jacques-dessalines-13a140.webp",
+          "thumb": "HTI/jean-jacques-dessalines-13a140-thumb.webp",
+          "width": 331,
+          "height": 400,
+          "license": "Public domain",
+          "author": "Louis Rigaud",
+          "source": "https://commons.wikimedia.org/wiki/File:Jean_Jacques_Dessalines.jpg"
+        },
+        "works": [],
+        "media": []
+      },
+      {
+        "name": "Charlemagne Péralte",
+        "native": {
+          "text": "Charlemagne Péralte",
+          "simpleEn": "sharl-MAHN pay-RAHLT",
+          "simpleRu": "шарль-ма́нь пе-ра́льт",
+          "audio": "HTI/audio/charlemagne-peralte-fdb486.m4a",
+          "audioBy": "Computer voice (Microsoft)"
+        },
+        "years": "1885–1919",
+        "knownFor": "Fought the US occupation",
+        "about": "Péralte, a former mayor of Hinche, was sentenced to five years in prison after a raid on the US-run police in 1917. He escaped and led some 5,000 rebels, the Cacos, against the American occupation. In 1919 US Marines paid an informer to lead them to him and shot him. They handed out a photograph of his body as a warning; instead it made him a national hero.",
+        "portrait": {
+          "commons": "File:Charlemagne Péralte.jpg",
+          "file": "HTI/charlemagne-peralte-ad4604.webp",
+          "thumb": "HTI/charlemagne-peralte-ad4604-thumb.webp",
+          "width": 282,
+          "height": 400,
+          "license": "Public domain",
+          "author": "Unknown author",
+          "source": "https://commons.wikimedia.org/wiki/File:Charlemagne_P%C3%A9ralte.jpg"
+        },
+        "works": [],
+        "media": []
+      }
+    ],
+    "directors": [
+      {
+        "name": "Raoul Peck",
+        "native": {
+          "text": "Raoul Peck",
+          "simpleEn": "rah-OOL PEK",
+          "simpleRu": "ра-у́ль пе́к",
+          "audio": "HTI/audio/raoul-peck-a945c0.m4a",
+          "audioBy": "Computer voice (Microsoft)"
+        },
+        "years": "born 1953",
+        "knownFor": "The documentary 'I Am Not Your Negro'",
+        "about": "When Peck was eight, his family fled the Duvalier dictatorship to the Congo. He studied in Berlin and drove a taxi in New York before he made films. His documentary about the writer James Baldwin and racism in the United States, 'I Am Not Your Negro' (2016), was nominated for an Oscar. In 1996 and 1997 he was Haiti's minister of culture.",
+        "portrait": {
+          "commons": "File:Raoul Peck Photo Call Der junge Karl Marx Berlinale 2017 04.jpg",
+          "file": "HTI/raoul-peck-photo-call-der-junge-karl-marx-berlinal-19a2c8.webp",
+          "thumb": "HTI/raoul-peck-photo-call-der-junge-karl-marx-berlinal-19a2c8-thumb.webp",
+          "width": 267,
+          "height": 400,
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "author": "Maximilian Bühn",
+          "source": "https://commons.wikimedia.org/wiki/File:Raoul_Peck_Photo_Call_Der_junge_Karl_Marx_Berlinale_2017_04.jpg"
+        },
+        "works": [
+          {
+            "title": "I Am Not Your Negro",
+            "year": 2016
+          },
+          {
+            "title": "Lumumba",
+            "year": 2000
+          },
+          {
+            "title": "Exterminate All the Brutes (series)",
+            "year": 2021
+          }
+        ],
+        "media": []
+      },
+      {
+        "name": "Arnold Antonin",
+        "native": {
+          "text": "Arnold Antonin",
+          "simpleEn": "ar-NOLD ahn-toh-NAN",
+          "simpleRu": "ар-но́льд ан-то-не́н",
+          "audio": "HTI/audio/arnold-antonin-c128aa.m4a",
+          "audioBy": "Computer voice (Microsoft)"
+        },
+        "years": "born 1942",
+        "knownFor": "Made the first long Haitian film",
+        "about": "Antonin's 'Haiti, the Way to Freedom' of 1975 was the first full-length Haitian film. It attacked the dictator Jean-Claude Duvalier, so he lived in exile until the dictatorship fell in 1986. Since then he has made many documentaries, three of which won the prize for the best film of the African diaspora at the FESPACO festival in Burkina Faso.",
+        "portrait": {
+          "commons": "File:Arnold Antonin looking through a camera lens.jpg",
+          "file": "HTI/arnold-antonin-looking-through-a-camera-lens-a6293a.webp",
+          "thumb": "HTI/arnold-antonin-looking-through-a-camera-lens-a6293a-thumb.webp",
+          "width": 300,
+          "height": 400,
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "author": "Saitamaka",
+          "source": "https://commons.wikimedia.org/wiki/File:Arnold_Antonin_looking_through_a_camera_lens.jpg"
+        },
+        "works": [
+          {
+            "title": "Haiti, the Way to Freedom",
+            "year": 1975
+          }
+        ],
+        "media": []
+      },
+      {
+        "name": "Gessica Généus",
+        "native": {
+          "text": "Gessica Généus",
+          "simpleEn": "zheh-see-KAH zhay-nay-OOSS",
+          "simpleRu": "же-си-ка́ же-не-ю́с",
+          "audio": "HTI/audio/gessica-geneus-4605b8.m4a",
+          "audioBy": "Computer voice (Microsoft)"
+        },
+        "years": "born 1985",
+        "knownFor": "The film 'Freda', shown in Cannes",
+        "about": "Généus became known at 17 as an actress in the Haitian film 'Barikad'. Her first feature film as a director, 'Freda' (2021), follows a mother and her three children in Port-au-Prince through a time of unrest. It was the first Haitian film at the Cannes festival since 1993.",
+        "portrait": {
+          "commons": "File:Gessica Geneus.jpg",
+          "file": "HTI/gessica-geneus-072672.webp",
+          "thumb": "HTI/gessica-geneus-072672-thumb.webp",
+          "width": 300,
+          "height": 400,
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "author": "Olivier Barlet",
+          "source": "https://commons.wikimedia.org/wiki/File:Gessica_Geneus.jpg"
+        },
+        "works": [
+          {
+            "title": "Freda",
+            "year": 2021
+          },
+          {
+            "title": "Douvan jou ka leve",
+            "year": 2019
+          }
+        ],
+        "media": []
+      }
+    ]
+  },
+  "wonders": [
+    {
+      "rank": 1,
+      "name": "Citadelle Laferrière",
+      "native": {
+        "text": "Citadelle Laferrière / Sitadèl Laferyè",
+        "lang": "fr/ht",
+        "simpleEn": "see-tah-DEL lah-feh-RYEHR / see-tah-DEL lah-feh-RYEH",
+        "simpleRu": "си-та-де́ль ла-фе-рье́р / си-та-де́ль ла-фе-рье́"
+      },
+      "type": "castle",
+      "natural": false,
+      "lat": 19.573611,
+      "lon": -72.243889,
+      "location": "on a mountain above Milot, south of Cap-Haïtien",
+      "about": "Henri Christophe, a general of the revolution and later king, had this fortress built so that the French could never return. Up to 20,000 people worked on it, and about one in ten is believed to have died. Walls 40 m high stand on a 900 m mountain, with 365 cannons and stores for 5,000 defenders for a year. The French never came. Christophe shot himself in 1820 and is buried inside.",
+      "built": "1805–1820",
+      "builtBy": "Henri Christophe",
+      "keyFact": "The largest fortress in Haiti and one of the largest in the Americas",
+      "unesco": {
+        "listed": true,
+        "year": 1982
+      },
+      "media": [
+        {
+          "commons": "File:Citadelle Laferrière Aerial View.jpg",
+          "file": "HTI/citadelle-laferriere-aerial-view-0ac744.webp",
+          "thumb": "HTI/citadelle-laferriere-aerial-view-0ac744-thumb.webp",
+          "width": 960,
+          "height": 640,
+          "license": "Public domain",
+          "author": "SPC Gibran Torres, United States Army",
+          "source": "https://commons.wikimedia.org/wiki/File:Citadelle_Laferri%C3%A8re_Aerial_View.jpg"
+        },
+        {
+          "commons": "File:Citadelle Laferrière.jpg",
+          "file": "HTI/citadelle-laferriere-3cf1e8.webp",
+          "thumb": "HTI/citadelle-laferriere-3cf1e8-thumb.webp",
+          "width": 960,
+          "height": 720,
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+          "author": "Rémi Kaupp",
+          "source": "https://commons.wikimedia.org/wiki/File:Citadelle_Laferri%C3%A8re.jpg"
+        },
+        {
+          "commons": "File:Citadelle in Haiti, cannons.JPG",
+          "file": "HTI/citadelle-in-haiti-cannons-57dcc2.webp",
+          "thumb": "HTI/citadelle-in-haiti-cannons-57dcc2-thumb.webp",
+          "width": 960,
+          "height": 539,
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+          "author": "Brian Wolford",
+          "source": "https://commons.wikimedia.org/wiki/File:Citadelle_in_Haiti,_cannons.JPG"
+        }
+      ]
+    },
+    {
+      "rank": 2,
+      "name": "Sans-Souci Palace",
+      "native": {
+        "text": "Palais Sans Souci",
+        "simpleEn": "pah-LEH sahn soo-SEE",
+        "simpleRu": "па-ле́ сан су-си́",
+        "audio": "HTI/audio/palais-sans-souci-1182d8.m4a",
+        "audioBy": "Computer voice (Microsoft)"
+      },
+      "type": "monument",
+      "natural": false,
+      "lat": 19.604692,
+      "lon": -72.218596,
+      "location": "in Milot, at the foot of the road to the Citadelle",
+      "about": "This was the main palace of King Henri Christophe, the grandest of nine. It had huge gardens, artificial springs and waterworks, and visitors from abroad admired its splendour. Workers died building it; how many is not known. After the king's death in 1820 it was looted and abandoned, and the earthquake of 1842 wrecked it. Only the empty ruin is left.",
+      "built": "1810–1813",
+      "builtBy": "King Henri Christophe",
+      "keyFact": null,
+      "unesco": {
+        "listed": true,
+        "year": 1982
+      },
+      "media": [
+        {
+          "commons": "File:Sans-Souci Palace, National History Park, Haiti.jpg",
+          "file": "HTI/sans-souci-palace-national-history-park-haiti-3425a7.webp",
+          "thumb": "HTI/sans-souci-palace-national-history-park-haiti-3425a7-thumb.webp",
+          "width": 960,
+          "height": 640,
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "author": "Didier Moïse",
+          "source": "https://commons.wikimedia.org/wiki/File:Sans-Souci_Palace,_National_History_Park,_Haiti.jpg"
+        },
+        {
+          "commons": "File:Palais du sans-soucis.JPG",
+          "file": "HTI/palais-du-sans-soucis-5e4ae7.webp",
+          "thumb": "HTI/palais-du-sans-soucis-5e4ae7-thumb.webp",
+          "width": 960,
+          "height": 720,
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "author": "Iconem",
+          "source": "https://commons.wikimedia.org/wiki/File:Palais_du_sans-soucis.JPG"
+        },
+        {
+          "commons": "File:Le Palais Sans-Souci à Milot en Haïti, 1830.png",
+          "file": "HTI/le-palais-sans-souci-a-milot-en-haiti-1830-1560d4.webp",
+          "thumb": "HTI/le-palais-sans-souci-a-milot-en-haiti-1830-1560d4-thumb.webp",
+          "width": 960,
+          "height": 639,
+          "license": "Public domain",
+          "author": "J. Clarke, graveur, Colburn & Bentley (Londres)",
+          "source": "https://commons.wikimedia.org/wiki/File:Le_Palais_Sans-Souci_%C3%A0_Milot_en_Ha%C3%AFti,_1830.png"
+        }
+      ]
+    },
+    {
+      "rank": 3,
+      "name": "Jacmel",
+      "native": {
+        "text": "Jacmel / Jakmèl",
+        "lang": "fr/ht",
+        "simpleEn": "zhahk-MEL / zhahk-MEL",
+        "simpleRu": "жак-ме́ль / жак-ме́ль"
+      },
+      "type": "oldtown",
+      "natural": false,
+      "lat": 18.23528,
+      "lon": -72.53667,
+      "location": "on the south coast, 39 km from Port-au-Prince",
+      "about": "The Spanish had a town here from 1504; the French founded the port anew in 1698, and it grew rich on coffee. After a fire in 1896 the coffee merchants rebuilt their mansions with cast-iron pillars and balconies shipped from France, and many still stand. Nearly 200 craftspeople make papier-mâché there, such as masks. The earthquake of 2010 damaged the town.",
+      "built": "1698",
+      "builtBy": null,
+      "keyFact": "On Haiti's list of candidates for World Heritage",
+      "unesco": {
+        "listed": false,
+        "year": null
+      },
+      "media": [
+        {
+          "commons": "File:JacmelView.jpg",
+          "file": "HTI/jacmelview-633f4d.webp",
+          "thumb": "HTI/jacmelview-633f4d-thumb.webp",
+          "width": 960,
+          "height": 668,
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+          "author": "User:Doron",
+          "source": "https://commons.wikimedia.org/wiki/File:JacmelView.jpg"
+        },
+        {
+          "commons": "File:Ancienne maison de Jacmel.jpg",
+          "file": "HTI/ancienne-maison-de-jacmel-2e1810.webp",
+          "thumb": "HTI/ancienne-maison-de-jacmel-2e1810-thumb.webp",
+          "width": 720,
+          "height": 960,
+          "license": "CC BY 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+          "author": "Caribeanvybz",
+          "source": "https://commons.wikimedia.org/wiki/File:Ancienne_maison_de_Jacmel.jpg"
+        }
+      ]
+    },
+    {
+      "rank": 4,
+      "name": "Saut-d'Eau Waterfall",
+      "native": {
+        "text": "Saut-d'Eau / Sodo",
+        "lang": "fr/ht",
+        "simpleEn": "soh-DOH / soh-DOH",
+        "simpleRu": "со-до́ / со-до́"
+      },
+      "type": "water",
+      "natural": true,
+      "lat": 18.823269,
+      "lon": -72.222337,
+      "location": "in the Centre department",
+      "about": "The tallest waterfall in Haiti, about 30 m high (calculated from 100 feet), is a holy place for both Catholics and followers of Vodou. People believe that the Virgin Mary, or the Vodou spirit Erzulie, appeared on a palm tree here in the 19th century. Every year from 14 to 16 July pilgrims bathe under the falls and ask her for favours. The falls are said to have been made by the earthquake of 1842.",
+      "built": null,
+      "builtBy": null,
+      "keyFact": "The tallest waterfall in Haiti",
+      "unesco": {
+        "listed": false,
+        "year": null
+      },
+      "media": [
+        {
+          "commons": "File:Haiti Saut-d'Eau.JPG",
+          "file": "HTI/haiti-saut-d-eau-f8af43.webp",
+          "thumb": "HTI/haiti-saut-d-eau-f8af43-thumb.webp",
+          "width": 720,
+          "height": 960,
+          "license": "Public domain",
+          "author": "Jstplace",
+          "source": "https://commons.wikimedia.org/wiki/File:Haiti_Saut-d%27Eau.JPG"
+        }
+      ]
+    },
+    {
+      "rank": 5,
+      "name": "Pic Macaya National Park",
+      "native": {
+        "text": "Parc national Pic Macaya",
+        "simpleEn": "PARK nah-syoh-NAHL peek mah-kah-YAH",
+        "simpleRu": "па́рк на-сьо-на́ль пик ма-ка-йа́",
+        "audio": "HTI/audio/parc-national-pic-macaya-c9807f.m4a",
+        "audioBy": "Computer voice (Microsoft)"
+      },
+      "type": "nature",
+      "natural": true,
+      "lat": 18.37139,
+      "lon": -74.02028,
+      "location": "in the mountains of the southern peninsula",
+      "about": "This park guards Haiti's last untouched cloud forest, a wet mountain forest that hangs in the clouds. Its highest point, Pic Macaya, is 2,347 m, the second-highest mountain in the country. There are 141 kinds of orchids and 220 kinds of birds, and six kinds of frogs believed to be extinct have been seen again. Trees are still cut and burned to make charcoal for sale.",
+      "built": null,
+      "builtBy": null,
+      "keyFact": "More than 8,000 hectares since 2013",
+      "unesco": {
+        "listed": false,
+        "year": null
+      },
+      "media": []
+    },
+    {
+      "rank": 6,
+      "name": "Iron Market",
+      "native": {
+        "text": "Marché en Fer",
+        "simpleEn": "mar-SHAY ahn FEHR",
+        "simpleRu": "мар-шэ́ ан фе́р",
+        "audio": "HTI/audio/marche-en-fer-8d3f24.m4a",
+        "audioBy": "Computer voice (Microsoft)"
+      },
+      "type": "monument",
+      "natural": false,
+      "lat": 18.5515,
+      "lon": -72.3431,
+      "location": "in Port-au-Prince",
+      "about": "The red iron market halls with their four domed towers were made in Paris as a railway station for Cairo. When that plan fell through, President Florvil Hyppolite bought them and brought them to Haiti in 1891. The earthquake of 2010 destroyed the market, and it was rebuilt within a year. In February 2018 a fire destroyed one of the two halls again.",
+      "built": "1891",
+      "builtBy": null,
+      "keyFact": null,
+      "unesco": {
+        "listed": false,
+        "year": null
+      },
+      "media": [
+        {
+          "commons": "File:Iron Market, Haiti.jpg",
+          "file": "HTI/iron-market-haiti-d640a0.webp",
+          "thumb": "HTI/iron-market-haiti-d640a0-thumb.webp",
+          "width": 960,
+          "height": 750,
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "author": "Hufton and Crow",
+          "source": "https://commons.wikimedia.org/wiki/File:Iron_Market,_Haiti.jpg"
+        },
+        {
+          "commons": "File:Central Market, Port-au-Prince.jpg",
+          "file": "HTI/central-market-port-au-prince-28e828.webp",
+          "thumb": "HTI/central-market-port-au-prince-28e828-thumb.webp",
+          "width": 960,
+          "height": 596,
+          "license": "Public domain",
+          "author": "book by Jacques Nicolas Léger, photo uncredited",
+          "source": "https://commons.wikimedia.org/wiki/File:Central_Market,_Port-au-Prince.jpg"
+        }
+      ]
+    },
+    {
+      "rank": 7,
+      "name": "National Pantheon Museum (MUPANAH)",
+      "native": {
+        "text": "Musée du Panthéon National Haïtien",
+        "simpleEn": "mew-ZAY dew pahn-tay-OHN nah-syoh-NAHL ah-ee-SYAN",
+        "simpleRu": "мю-зэ́ дю пан-те-о́н на-сьо-на́ль а-и-сье́н",
+        "audio": "HTI/audio/musee-du-pantheon-national-haitien-1727e1.m4a",
+        "audioBy": "Computer voice (Microsoft)"
+      },
+      "type": "monument",
+      "natural": false,
+      "lat": 18.54327,
+      "lon": -72.33722,
+      "location": "in Port-au-Prince",
+      "about": "This museum of Haitian history lies mostly underground, with pools and gardens on its roof. Under its main hall lie the remains of the country's founders. It keeps slave chains and torture instruments, the silver pistol with which King Henri Christophe killed himself, and a 4 m anchor said to be from Columbus's ship, the Santa María.",
+      "built": "1983",
+      "builtBy": null,
+      "keyFact": null,
+      "unesco": {
+        "listed": false,
+        "year": null
+      },
+      "media": [
+        {
+          "commons": "File:MUPANAH entrance.jpg",
+          "author": "Charles Jong",
+          "file": "HTI/mupanah-entrance-b5b257.webp",
+          "thumb": "HTI/mupanah-entrance-b5b257-thumb.webp",
+          "width": 960,
+          "height": 641,
+          "license": "CC0",
+          "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+          "source": "https://commons.wikimedia.org/wiki/File:MUPANAH_entrance.jpg"
+        },
+        {
+          "commons": "File:Haiti Weekend 066 (8070544450).jpg",
+          "file": "HTI/haiti-weekend-066-8070544450-3090bd.webp",
+          "thumb": "HTI/haiti-weekend-066-8070544450-3090bd-thumb.webp",
+          "width": 720,
+          "height": 960,
+          "license": "CC BY 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+          "author": "Stefan Krasowski from New York, NY, USA",
+          "source": "https://commons.wikimedia.org/wiki/File:Haiti_Weekend_066_(8070544450).jpg"
+        },
+        {
+          "commons": "File:Slave chains MUPANAH.jpg",
+          "author": "Charles Jong",
+          "file": "HTI/slave-chains-mupanah-d27477.webp",
+          "thumb": "HTI/slave-chains-mupanah-d27477-thumb.webp",
+          "width": 641,
+          "height": 960,
+          "license": "CC0",
+          "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+          "source": "https://commons.wikimedia.org/wiki/File:Slave_chains_MUPANAH.jpg"
+        }
+      ]
+    },
+    {
+      "rank": 8,
+      "name": "Tortuga",
+      "native": {
+        "text": "Île de la Tortue / Latòti",
+        "lang": "fr/ht",
+        "simpleEn": "eel duh lah tor-TOO / lah-toh-TEE",
+        "simpleRu": "иль дё ла тор-тю́ / ла-то-ти́"
+      },
+      "type": "nature",
+      "natural": true,
+      "lat": 20.03972,
+      "lon": -72.79,
+      "location": "island off the north-west coast",
+      "about": "Columbus thought this island looked like a turtle's shell when he saw it in the morning mist in 1492, and named it after the animal. In the 17th century it was a great nest of Caribbean pirates. The buccaneers, most of them French and English, called themselves the Brethren of the Coast. Spain attacked the island several times but never got rid of them for long.",
+      "built": null,
+      "builtBy": null,
+      "keyFact": "180 km²; 25,936 people in the 2003 census",
+      "unesco": {
+        "listed": false,
+        "year": null
+      },
+      "media": [
+        {
+          "commons": "File:Tortuga Island Haiti 2026.jpg",
+          "file": "HTI/tortuga-island-haiti-2026-ac57f0.webp",
+          "thumb": "HTI/tortuga-island-haiti-2026-ac57f0-thumb.webp",
+          "width": 960,
+          "height": 914,
+          "license": "CC BY 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+          "author": "Pmsyyz",
+          "source": "https://commons.wikimedia.org/wiki/File:Tortuga_Island_Haiti_2026.jpg"
+        },
+        {
+          "commons": "File:Tortuga17thcentury.jpg",
+          "file": "HTI/tortuga17thcentury-0c1139.webp",
+          "thumb": "HTI/tortuga17thcentury-0c1139-thumb.webp",
+          "width": 800,
+          "height": 517,
+          "license": "Public domain",
+          "author": "Unknown author",
+          "source": "https://commons.wikimedia.org/wiki/File:Tortuga17thcentury.jpg"
+        }
+      ]
+    }
+  ],
+  "dishes": [
+    {
+      "name": "Griot",
+      "native": {
+        "text": "griot / griyo",
+        "lang": "fr/ht",
+        "simpleEn": "gree-OH / gree-YOH",
+        "simpleRu": "гри-о́ / гри-йо́"
+      },
+      "about": "Pork shoulder is soaked in citrus juice and a mix of herbs, vegetables and spices, cooked until soft and then fried until crisp. It comes with pikliz, a hot pickled cabbage, and rice or fried plantains. With rice and red beans, some call it Haiti's national dish.",
+      "image": {
+        "commons": "File:Griot haïtien (42675563925).jpg",
+        "file": "HTI/griot-haitien-42675563925-8e8a27.webp",
+        "thumb": "HTI/griot-haitien-42675563925-8e8a27-thumb.webp",
+        "width": 960,
+        "height": 640,
+        "license": "CC BY-SA 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+        "author": "Lëa-Kim Châteauneuf",
+        "source": "https://commons.wikimedia.org/wiki/File:Griot_ha%C3%AFtien_(42675563925).jpg"
+      }
+    },
+    {
+      "name": "Soup joumou",
+      "native": {
+        "text": "soupe au giraumon / soup joumou",
+        "lang": "fr/ht",
+        "simpleEn": "soop oh zhee-roh-MOHN / soop zhoo-MOO",
+        "simpleRu": "суп о жи-ро-мо́н / суп жу-му́"
+      },
+      "about": "A soup of squash, beef, potatoes and vegetables, the taste of freedom for Haitians. Enslaved people had to grow the squash but were forbidden to eat it. On 1 January 1804, the day of independence, they ate the soup all day, and Haitians still eat it to celebrate. In 2021 UNESCO put it on its list of living heritage, the first entry from Haiti.",
+      "image": {
+        "commons": "File:Soup Joumou.jpg",
+        "file": "HTI/soup-joumou-92eddd.webp",
+        "thumb": "HTI/soup-joumou-92eddd-thumb.webp",
+        "width": 960,
+        "height": 960,
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "author": "Aliceba",
+        "source": "https://commons.wikimedia.org/wiki/File:Soup_Joumou.jpg"
+      }
+    },
+    {
+      "name": "Black mushroom rice",
+      "native": {
+        "text": "diri djondjon",
+        "lang": "ht",
+        "simpleEn": "dee-REE john-JOHN",
+        "simpleRu": "ди-ри́ джон-джо́н"
+      },
+      "about": "Small black mushrooms called djondjon are boiled, and the rice is cooked in their dark water, which turns it black and gives it its taste. It is mostly eaten in the north of the country, often with fish, chicken or shrimp.",
+      "image": null
+    }
+  ],
+  "extras": {
+    "sport": "Football: Haiti is the only Caribbean team that has won the championship of North and Central America and the Caribbean, in 1973. At its first World Cup, in 1974, Emmanuel Sanon scored against Italy and ended goalkeeper Dino Zoff's record of 1,143 minutes without a goal; Italy still won 3–1. Haiti's two Olympic medals are old: bronze in team shooting in 1924 and silver in the long jump for Silvio Cator in 1928. That year Cator also jumped 7.93 m, then the world record.",
+    "contribution": "Haiti was the first country in the Americas to end slavery for good, and the second republic there after the United States. In 1816 President Alexandre Pétion gave Simón Bolívar money and weapons for his war against Spain, after Bolívar promised to free the slaves wherever he took control. Vodou, a religion that grew in Haiti out of West and Central African beliefs and Catholicism, runs through its painting, music and stories. A dark side of life at home are the restaveks: an estimated 300,000 children sent to live as servants with other families."
+  },
+  "recent": {
+    "asOf": "December 2026",
+    "items": [
+      "On 7 February 2026 the transitional council that had governed since 2024 handed all power to Prime Minister Alix Didier Fils-Aimé.",
+      "On 11 April 2026 at least 25 people died in a crush at the Citadelle Laferrière, during a party with more than 3,000 visitors.",
+      "In June 2026 Haiti played at the football World Cup for the first time since 1974 and lost all three matches, to Scotland, Brazil and Morocco.",
+      "On 28 October 2026 the election council moved the vote for president and parliament from 13 December to 18 July 2027, with a second round on 4 October 2027. The last national election was in 2016.",
+      "From January to October 2026 armed violence killed 4,595 people, the UN says; from July to September security operations caused over half the casualties. Nearly 1.5 million people have fled their homes, and 5.94 million face acute hunger.",
+      "In late October 2026 El Salvador sent some 2,500 soldiers after gangs kidnapped four of its airmen. From 2 to 10 December they and Haitian police attacked the gangs in Carrefour, beside the capital: the UN recorded 297 people killed, and over 39,000 have fled."
+    ]
+  },
+  "sources": [
+    "https://en.wikipedia.org/wiki/Haiti",
+    "https://ihsi.gouv.ht/public/storage/document-views/March2025/Oan4m17p5LEKtsGEnHgt.pdf",
+    "https://api.worldbank.org/v2/country/HTI/indicator/SP.POP.TOTL?format=json&per_page=5",
+    "https://en.wikipedia.org/wiki/Haitian_Revolution",
+    "https://en.wikipedia.org/wiki/Haitian_independence_debt",
+    "https://en.wikipedia.org/wiki/United_States_occupation_of_Haiti",
+    "https://en.wikipedia.org/wiki/Parsley_massacre",
+    "https://en.wikipedia.org/wiki/François_Duvalier",
+    "https://en.wikipedia.org/wiki/2010_Haiti_earthquake",
+    "https://en.wikipedia.org/wiki/2010s_Haiti_cholera_outbreak",
+    "https://news.un.org/en/story/2026/11/1168789",
+    "https://news.un.org/en/story/2025/01/1158781",
+    "https://www.constituteproject.org/constitution/Haiti_2012",
+    "https://comtradeapi.un.org/public/v1/preview/C/A/HS?period=2025&partnerCode=332&flowCode=M&cmdCode=61,62&partner2Code=0&motCode=0&customsCode=C00&includeDesc=true"
+  ]
+}

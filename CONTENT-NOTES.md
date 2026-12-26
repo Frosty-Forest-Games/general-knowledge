@@ -6,6 +6,8 @@ Things worth a second look, collected after each batch (spec section 10).
 
 Dated; check each item on or soon after its date, update the files, then delete the line.
 
+- **29 December 2026:** Panama's president visits Trump at Mar-a-Lago: anything agreed on the canal (PAN recent block, gov/PAN.json). **Early January 2027:** final counts for 2026 of murders and police killings in Jamaica, and of deportations and murdered women in the Dominican Republic (JAM, DOM recent blocks).
+- **10 February 2027:** sentence in Miami over the murder of President Moïse; **31 March:** mandate of the UN-backed force in Haiti; **18 July and 4 October 2027:** Haiti's elections (gov/HTI.json, HTI recent block). **From 8 March 2027:** the Privy Council hears Jamaica's petition on reparations (JAM). **By mid-2027:** new operators for Panama's two canal ports; the copper mine (PAN). **No date:** verdict in the Jet Set trial (DOM).
 - **Any day:** Daniel Ortega's health (gov/NIC.json, NIC recent block). **18 January 2027:** second vote on Nicaragua's reform (ban on opposition parties, seven-year terms).
 - **Mid-January 2027:** Guatemala's state of emergency ends or is prolonged (GTM recent block); yearly murder counts of Costa Rica, Honduras and Belize. **22–26 February 2027:** World Court hearings Guatemala/Belize; **from 1 March:** Belize v. Honduras (BLZ, GTM, HND).
 - **28 February 2027:** El Salvador's election (gov/SLV.json, SLV recent block and timeline); verdicts in the mass trials of MS-13 and Barrio 18. **2027:** Guatemala's general election (gov/GTM.json); results of the Honduran census begun in 2026 and of Nicaragua's census of 2024 (cities).
@@ -5333,6 +5335,32 @@ Every fact that rested only on a site that isn't accepted (blogs, sales sites, a
 - **Congo, religion:** the shares are from 2007; a survey of 2025 (ages 15 to 49) has 87.2% Christian and 2.7% Muslim.
 - **Angola, Serra da Leba road:** dated to the 1960s by Portuguese Wikipedia; the 1970s have no accepted source.
 - **Portugal, exports:** the five items come from different official tables, so the list is not a full ranking.
+
+## Batch 38: Panama, Haiti, the Dominican Republic and Jamaica (26 Dec 2026)
+
+Four new full pages, written source first and then checked by a separate auditor. Every fact has a source with the page's own words.
+
+| Country | Findings | Errors | No source | Outdated | Rule breaks | Doubtful |
+|---|---|---|---|---|---|---|
+| Panama | 12 | 4 | 0 | 3 | 1 | 4 |
+| Haiti | 11 | 3 | 0 | 3 | 3 | 2 |
+| Dominican Republic | 21 | 6 | 1 | 2 | 8 | 4 |
+| Jamaica | 18 | 9 | 0 | 4 | 2 | 3 |
+
+The same mistake elsewhere: 18 official names had Spanish or Portuguese "República" in Russian letters as "респу́блика"; now "репу́блика" everywhere (Lithuanian "Respublika" keeps its s).
+
+### Decisions made without the owner
+- **Panama, cities:** census of 2023, urban area. Vista Alegre (128,973) is skipped as grown together with the capital's western suburbs; La Chorrera stays because it is the capital of its own province. **No largest lake:** the big ones are artificial, and no source names the largest natural one. **Exports** are those of 2025 without the stored copper that was still shipped.
+- **Haiti, cities:** the statistics office's estimate for 2024 (no census since 2003); six suburbs of Port-au-Prince skipped. The UN's total of killings for 2025 (5,915) is left out. The banknote shown is from 1916 (public domain).
+- **Dominican Republic:** Santo Domingo Este stays, because it is the capital of Santo Domingo Province; its figure includes the town of San Luis, and the text says so. **Lake Enriquillo** is given as about 265 km², at its largest 375 km²; no newer measurement was found.
+- **Jamaica, cities:** Spanish Town (168,900) and Portmore (161,442) are shown. A UN study (ECLAC) maps them as urban centres separate from Kingston, though City Population adds the three up to one area and Portmore is a commuter town 1 km away. If they are ever counted as suburbs, the list is Montego Bay, May Pen (75,491), Mandeville (54,082).
+- **Jamaica, Blue Mountain Peak:** the picture shows only forest on the mountain and says so; the one photo of the peak has terms we don't accept.
+
+### Doubts, where sources disagree
+- **Panama:** area 75,320 or 75,417 km²; Volcán Barú 3,474 or 3,475 m; the dead of 9 January 1964 (21 to 28 Panamanians) and of the invasion of 1989 (each count is given with its author); prisoners killed on Coiba.
+- **Haiti:** the highest peak 2,574 or 2,679 m; the dead of the revolution (200,000 to 350,000), of 1804, of 1937 (14,000 to 40,000), under the Duvaliers (30,000 to 60,000), of the earthquake of 2010 (46,000 to 316,000) and of the crush at the Citadelle (25 or 30); exports are our own sums from what the buyers reported.
+- **Dominican Republic:** the Taíno in 1492; Trujillo's victims (25,000 to over 50,000); the dead of 1937 and 1965; deportations in 2025 (379,553 by the government, 265,215 by the UN migration agency); Latin Grammys of Juan Luis Guerra (28 to 32); the pin of the Bahía de las Águilas is Wikipedia's, 3.9 km from the middle of the beach on OpenStreetMap.
+- **Jamaica:** the dead of Tacky's revolt (400 to 1,100 rebels); murders in 1980 (844 or 889), 2022 (1,508 or 1,516) and 2025 (673 or 675); population 2,764,200 (Planning Institute) or 2,837,077 (World Bank); religion is from the census of 2011.
 
 ## Batch 37: Belize, Costa Rica, El Salvador, Guatemala, Honduras and Nicaragua (26 Dec 2026)
 
