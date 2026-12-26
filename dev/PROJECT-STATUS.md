@@ -130,9 +130,10 @@ A new chat can't wake the old helpers up: **start a fresh helper for each countr
 - **Southern Africa (9):** Botswana (BWA), Eswatini (SWZ), Lesotho (LSO), Malawi (MWI), Mozambique (MOZ), Namibia (NAM), South Africa (ZAF), Zambia (ZMB), Zimbabwe (ZWE)
 
 - **North America (3):** Canada (CAN), Mexico (MEX), United States (USA)
-- **Central America (6):** Belize (BLZ), Costa Rica (CRI), El Salvador (SLV), Guatemala (GTM), Honduras (HND), Nicaragua (NIC)
+- **Central America (7):** Belize (BLZ), Costa Rica (CRI), El Salvador (SLV), Guatemala (GTM), Honduras (HND), Nicaragua (NIC), Panama (PAN)
+- **Caribbean (3):** Dominican Republic (DOM), Haiti (HTI), Jamaica (JAM)
 
-### Not written yet (26)
+### Not written yet (22)
 
 - **Central America & Caribbean (10):** Antigua and Barbuda (ATG), Bahamas (BHS), Barbados (BRB), Cuba (CUB), Dominica (DMA), Grenada (GRD), Saint Kitts and Nevis (KNA), Saint Lucia (LCA), Saint Vincent and the Grenadines (VCT), Trinidad and Tobago (TTO)
 - **South America (12):** Argentina (ARG), Bolivia (BOL), Brazil (BRA), Chile (CHL), Colombia (COL), Ecuador (ECU), Guyana (GUY), Paraguay (PRY), Peru (PER), Suriname (SUR), Uruguay (URY), Venezuela (VEN)
