@@ -1,7 +1,7 @@
 {
   "iso3": "DMA",
   "system": "Parliamentary republic",
-  "summary": "The President is head of state with mostly ceremonial duties and is elected by Parliament. Real power lies with the Prime Minister, who leads the party with a majority in the House of Assembly.",
+  "summary": "The President is head of state and is elected by the House of Assembly for five years, for at most two terms. The Prime Minister, who must have the support of most of the elected members of the House, leads the government.",
   "leaders": [
     {
       "role": "President",
@@ -9,7 +9,7 @@
       "ru": "Сильвани Бёртон",
       "since": "October 2023",
       "headOf": "state",
-      "power": "Head of state. Elected by Parliament. Performs ceremonial duties and appoints the Prime Minister.",
+      "power": "Head of state; appoints the Prime Minister and dissolves Parliament on the Prime Minister's advice. Burton is the first woman and the first Indigenous person in the office.",
       "portrait": {
         "commons": "File:Sylvanie Burton (cropped).jpg",
         "thumb": "DMA/sylvanie-burton-cropped-5fcd7f-leader.webp",
@@ -28,7 +28,7 @@
       "since": "January 2004",
       "headOf": "government",
       "main": true,
-      "power": "Head of government. Leads the Cabinet and sets policy. One of the longest-serving heads of government in the region. Re-elected in the snap election of 16 December 2026: Dominica Labour Party 16 of 21 seats, United Workers' Party 4, independent 1 (official results via Reuters).",
+      "power": "Head of government; an elected member of the House of Assembly who has the support of most of its elected members. Skerrit leads the Dominica Labour Party, in power since 2000.",
       "portrait": {
         "commons": "File:RooseveltSkerrit.jpg",
         "thumb": "DMA/rooseveltskerrit-4b6c6a-leader.webp",
@@ -45,7 +45,8 @@
   "checked": "December 2026",
   "sources": [
     "https://dominica.gov.dm/about-dominica/head-of-state",
-    "https://jamaica-gleaner.com/article/world-news/20261118/pm-names-december-16-date-general-election-dominica",
-    "https://theprint.in/world/dominicas-skerrit-wins-re-election-extending-22-year-rule/3128908/"
+    "https://dominica.gov.dm/about-dominica/country-profile",
+    "https://www.constituteproject.org/constitution/Dominica_2014",
+    "https://en.wikipedia.org/wiki/2026_Dominican_general_election"
   ]
 }

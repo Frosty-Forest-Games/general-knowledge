@@ -1,0 +1,987 @@
+{
+  "type": "country",
+  "iso2": "DM",
+  "iso3": "DMA",
+  "numericCode": "212",
+  "names": {
+    "en": "Dominica",
+    "official": "Commonwealth of Dominica",
+    "ru": "Доминика",
+    "native": [
+      {
+        "lang": "en",
+        "language": "English",
+        "script": "Dominica",
+        "latin": "Dominica",
+        "ipa": "ˌdɒmɪˈniːkə",
+        "simpleEn": "dom-ih-NEE-kuh",
+        "simpleRu": "домини́ка",
+        "audioFile": "DMA/audio/dominica-707afc.m4a",
+        "audioBy": "Liyah26 (Lingua Libre), CC BY 4.0"
+      },
+      {
+        "lang": "acf",
+        "language": "Dominican Creole (Kwéyòl)",
+        "script": "Donmnik",
+        "latin": "Donmnik",
+        "ipa": null,
+        "simpleEn": "dom-neek",
+        "simpleRu": "домник",
+        "audioFile": null,
+        "stressUnknown": true
+      }
+    ]
+  },
+  "region": "Central America & Caribbean",
+  "continent": "North America",
+  "hook": "A mountainous volcanic island with a boiling lake, sperm whales off its coast all year and a territory where the Kalinago people own all the land in common.",
+  "capitals": [
+    {
+      "name": "Roseau",
+      "native": {
+        "text": "Roseau",
+        "simpleEn": "roh-ZOH",
+        "simpleRu": "роузо́у",
+        "audio": "DMA/audio/roseau-0d1486.m4a",
+        "audioBy": "Vealhurl (Lingua Libre), CC BY-SA 4.0"
+      },
+      "lat": 15.30139,
+      "lon": -61.38833,
+      "population": 14725,
+      "year": 2011,
+      "location": "on the west coast, beside the Roseau River",
+      "about": "Roseau stands on the site of the Kalinago village of Sairi. French woodcutters gave the place its present name, which means \"reed\". The French built a fort here in 1699 and the British replaced it with Fort Young in 1770. French troops took the town in 1778; it went back to Britain in 1784. The population is the preliminary 2011 census figure for the city, which takes in districts such as Goodwill and Fond Cole.",
+      "founded": "French fort built in 1699",
+      "media": [
+        {
+          "commons": "File:Roseau (Dominica).jpg",
+          "file": "DMA/roseau-dominica-091489.webp",
+          "thumb": "DMA/roseau-dominica-091489-thumb.webp",
+          "width": 960,
+          "height": 640,
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+          "author": "Hans Hillewaert",
+          "source": "https://commons.wikimedia.org/wiki/File:Roseau_(Dominica).jpg"
+        },
+        {
+          "commons": "File:Neg Mawon monument in Roseau (1).jpg",
+          "file": "DMA/neg-mawon-monument-in-roseau-1-c5fb98.webp",
+          "thumb": "DMA/neg-mawon-monument-in-roseau-1-c5fb98-thumb.webp",
+          "width": 606,
+          "height": 960,
+          "license": "CC BY 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+          "author": "Tournasol7",
+          "source": "https://commons.wikimedia.org/wiki/File:Neg_Mawon_monument_in_Roseau_(1).jpg"
+        }
+      ]
+    }
+  ],
+  "largestCities": [
+    {
+      "name": "Portsmouth",
+      "lat": 15.575915,
+      "lon": -61.455588,
+      "population": 4167,
+      "year": 2011,
+      "native": {
+        "text": "Portsmouth",
+        "simpleEn": "PORTS-muth",
+        "simpleRu": "по́ртсмут",
+        "audio": "DMA/audio/portsmouth-8bb0f3.m4a",
+        "audioBy": "Vealhurl (Lingua Libre), CC BY-SA 4.0"
+      },
+      "location": "on Prince Rupert Bay, on the north-west coast",
+      "about": "The Kalinago called this place Ouyouhao. A military engineer, John Simpson, laid out the town in 1765 with a grid of streets around a central square, and it was chosen as the first capital. Malaria and yellow fever from the swamps around it drove the government to Roseau. The Ross University medical school in nearby Picard moved to Barbados after Hurricane Maria in 2017. The population is the preliminary 2011 census figure for Portsmouth with its districts Glanvillia and Picard; the old town alone had 1,331 people.",
+      "founded": "laid out in 1765",
+      "media": [
+        {
+          "commons": "File:Portsmouth, Dominica.jpg",
+          "file": "DMA/portsmouth-dominica-9daffc.webp",
+          "thumb": "DMA/portsmouth-dominica-9daffc-thumb.webp",
+          "width": 960,
+          "height": 721,
+          "license": "CC BY-SA 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+          "author": "Cowbell Solo",
+          "source": "https://commons.wikimedia.org/wiki/File:Portsmouth,_Dominica.jpg"
+        }
+      ]
+    }
+  ],
+  "population": {
+    "value": 65871,
+    "year": 2025,
+    "source": "World Bank estimate for 2025 (census of 2011: 71,293)"
+  },
+  "areaKm2": 751,
+  "borders": [],
+  "seaNeighbours": [
+    "FRA",
+    "VEN"
+  ],
+  "timeline": [
+    {
+      "date": "1493–1763",
+      "event": "Columbus saw the island on a Sunday in November 1493 and named it after that day (dies Dominica, the day of the Lord). In 1660 France and England agreed to leave it to the Kalinago, but French settlers came from 1690 and brought enslaved Africans to work on plantations. A British force conquered the island in 1761, and France gave it up in 1763."
+    },
+    {
+      "date": "1763–1838",
+      "event": "Under British rule at least 100,000 enslaved Africans were shipped to Dominica, many to be sold on to other islands. Maroons, people who had escaped into the mountains, fought the British from 1785 to 1814: some 150 were killed in the first war and their chief Balla was hanged, and by the end of the second 577 men, women and children had been captured, had surrendered or been killed. Slavery was abolished in 1834. In 1838 Dominica became the first British West Indian colony whose elected assembly had a Black majority."
+    },
+    {
+      "date": "1865–1930",
+      "event": "White planters pressed for direct British rule: half of the assembly was appointed from 1865, and in 1896 Dominica was again a crown colony. On 13 April 1893 police and sailors came to La Plaine to evict a man who had not paid his land tax, and villagers threw stones. Four people were shot dead: by police firing without orders, the colonial secretary told the House of Lords, while another account says marines fired. Britain set aside 3,700 acres for the Kalinago in 1903. In the \"Carib War\" of September 1930 armed police looking for smuggled goods there fired into a crowd that threw stones; two people died, and a warship fired star shells to frighten the rest."
+    },
+    {
+      "date": "1974–1986",
+      "event": "The Dread Act of 1974 let the police arrest Rastafarians with dreadlocks without a warrant, and anyone who killed one inside a home could not be prosecuted. Dominica became independent on 3 November 1978 under Patrick John. In May 1979 two people were killed in a clash outside parliament, and protests forced him out; that August Hurricane David killed 56 people and left 75% of the islanders homeless. In 1981 John plotted with Ku Klux Klan members to seize power back and was later sentenced to 12 years; a second coup attempt that year killed a policeman, and its leader, Frederick Newton, was executed in 1986."
+    },
+    {
+      "date": "2015–2024",
+      "event": "Tropical Storm Erika killed 30 people in August 2015 and did damage worth 90% of a year's national income (GDP), the World Bank estimated. Hurricane Maria struck on 18 September 2017 with winds of 266 km/h: 65 people died, counting 34 missing, and losses came to 226% of GDP. The United Workers' Party, the main opposition, boycotted the election of December 2022 over the lack of electoral reform, and so did the Dominica Freedom Party. In April 2024 the High Court struck down the law that punished gay sex with up to 10 or 12 years in prison."
+    }
+  ],
+  "nationalDay": "3 November (Independence Day, 1978)",
+  "flag": {
+    "meaning": "Green stands for the island's lush vegetation. The cross stands for Christianity and the Trinity; its three colours stand for the native people, the fertile soil and the pure water. The ten stars are the ten parishes and the red disc is justice. The parrot in the middle is the sisserou, and it makes this one of the few national flags with purple on it. The playwright Alwin Bully designed the flag; it was changed slightly in 1981, 1988 and 1990.",
+    "adopted": "3 November 1978"
+  },
+  "coatOfArms": {
+    "meaning": "Two sisserou parrots hold a shield divided by a cross, a reference to the island's name, since it was sighted on a Sunday. Its quarters show a coconut tree on black volcanic soil, the frog called mountain chicken, a canoe on the Caribbean Sea and a banana plant. A golden lion stands on top. The motto, in Kwéyòl, means \"After God, it is the earth\".",
+    "image": {
+      "commons": "File:Coat of arms of Dominica.svg",
+      "file": "DMA/coat-of-arms-of-dominica-bb9862.webp",
+      "thumb": "DMA/coat-of-arms-of-dominica-bb9862-thumb.webp",
+      "width": 640,
+      "height": 441,
+      "license": "Attribution",
+      "author": "See File History, below, for details.",
+      "source": "https://commons.wikimedia.org/wiki/File:Coat_of_arms_of_Dominica.svg"
+    }
+  },
+  "anthem": {
+    "native": {
+      "text": "Isle of Beauty, Isle of Splendour",
+      "simpleEn": "ILE uv BYOO-tee, ILE uv SPLEN-der",
+      "simpleRu": "а́йл ов бью́ти, а́йл ов спле́ндэр",
+      "audio": "DMA/audio/isle-of-beauty-isle-of-splendour-a90282.m4a",
+      "audioBy": "Computer voice (Microsoft)"
+    },
+    "en": "Isle of Beauty, Isle of Splendour",
+    "note": "Adopted in 1967, when Dominica became a state associated with Britain, and again at independence in 1978. The words are by Wilfred Oscar Morgan Pond and the music by Lemuel McPherson Christian.",
+    "audio": {
+      "commons": "File:National Anthem of Dominica by US Navy Band.ogg",
+      "type": "audio",
+      "file": "DMA/national-anthem-of-dominica-by-us-navy-band-472f40.m4a",
+      "license": "Public domain",
+      "author": "United States Navy Band",
+      "source": "https://commons.wikimedia.org/wiki/File:National_Anthem_of_Dominica_by_US_Navy_Band.ogg"
+    }
+  },
+  "currency": {
+    "name": "Eastern Caribbean dollar",
+    "native": {
+      "text": "dollar",
+      "simpleEn": "DOL-er",
+      "simpleRu": "до́лэр",
+      "audio": "DMA/audio/dollar-6c01dd.m4a",
+      "audioBy": "Vealhurl (Lingua Libre), CC BY-SA 4.0"
+    },
+    "code": "XCD",
+    "symbol": "EC$",
+    "subunit": "1 dollar = 100 cents",
+    "notesFeature": "Dominica shares this money with five other independent states and two British territories. It has been fixed at EC$2.70 to the US dollar since 1976. The $5 note shows Dominica's Trafalgar Falls. Queen Elizabeth II is on the notes and coins, although Dominica has been a republic since independence.",
+    "media": []
+  },
+  "languages": [
+    "English (official)",
+    "Dominican Creole French (Kwéyòl), widely spoken",
+    "Kokoy, an English-based creole, in the north-east"
+  ],
+  "timeZones": [
+    "UTC−4 (Atlantic Standard Time)"
+  ],
+  "callingCode": "+1 767",
+  "tld": ".dm",
+  "drivingSide": "left",
+  "exports": [
+    {
+      "item": "Machinery",
+      "icon": "⚙️"
+    },
+    {
+      "item": "Bananas and other fruit",
+      "icon": "🍌"
+    },
+    {
+      "item": "Vegetables and root crops",
+      "icon": "🥔"
+    },
+    {
+      "item": "Soap and cleaning products",
+      "icon": "🧼"
+    },
+    {
+      "item": "Paints and varnishes",
+      "icon": "🎨"
+    }
+  ],
+  "economySummary": "The IMF calls the country highly reliant on money from \"citizenship by investment\", the sale of passports to foreigners. In 2023 the reporting network OCCRP published an investigation into 7,700 buyers; the base price was then $100,000, and nearly a dozen people had bought a passport and then fled criminal charges or convictions at home. Tourism also supports the economy; exports of goods came to only US$22 million in 2023. Hurricanes destroyed the whole banana crop in 1979 and again in 2017. The IMF puts public debt at 103% of GDP.",
+  "religion": [
+    {
+      "name": "Roman Catholic",
+      "percent": 52.7
+    },
+    {
+      "name": "Evangelical",
+      "percent": 19
+    },
+    {
+      "name": "Seventh-day Adventist",
+      "percent": 6.7
+    },
+    {
+      "name": "Other: Methodist, Jehovah's Witness, Rastafarian and more (calculated)",
+      "percent": 10.7
+    },
+    {
+      "name": "No religion",
+      "percent": 9.4
+    },
+    {
+      "name": "Not stated",
+      "percent": 1.4
+    }
+  ],
+  "religionYear": 2011,
+  "ethnicGroups": [
+    "African descent (84.8%, 2011 census)",
+    "Mixed (8.7%)",
+    "Kalinago (3.7%)"
+  ],
+  "nature": {
+    "highestPeak": {
+      "name": "Morne Diablotins",
+      "native": {
+        "text": "Morne Diablotins",
+        "lang": "fr",
+        "simpleEn": "morn dyah-bloh-TAN",
+        "simpleRu": "морн дьяблоте́н",
+        "audio": "DMA/audio/morne-diablotins-d27772.m4a",
+        "audioBy": "Computer voice (Microsoft)"
+      },
+      "fact": "1,447 m",
+      "note": "The island's largest volcano; it last erupted about 30,000 years ago. It is named after the black-capped petrel, a seabird called diablotin (\"little devil\") in Creole.",
+      "image": {
+        "commons": "File:Morne Diablotins.jpg",
+        "file": "DMA/morne-diablotins-c35d6c.webp",
+        "thumb": "DMA/morne-diablotins-c35d6c-thumb.webp",
+        "width": 640,
+        "height": 426,
+        "license": "Public domain",
+        "author": "Lee Siebert, Smithsonian Institution",
+        "source": "https://commons.wikimedia.org/wiki/File:Morne_Diablotins.jpg"
+      }
+    },
+    "longestRiver": {
+      "name": "Layou River",
+      "native": {
+        "text": "Layou River",
+        "simpleEn": "lah-yoo riv-er",
+        "simpleRu": "лаю ривер",
+        "stressUnknown": true,
+        "audio": "DMA/audio/layou-river-75ebbe.m4a",
+        "audioBy": "Computer voice (Microsoft)"
+      },
+      "fact": "27.6 km, all of it in Dominica",
+      "note": "The country's longest and deepest river flows west to the Caribbean Sea near St Joseph. Landslides blocked it in 1997; the Matthieu Dam they formed has collapsed several times, and the river flooded twice in 2011.",
+      "image": {
+        "commons": "File:Layou River.jpg",
+        "file": "DMA/layou-river-880f1c.webp",
+        "thumb": "DMA/layou-river-880f1c-thumb.webp",
+        "width": 960,
+        "height": 720,
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+        "author": "Jean & Nathalie",
+        "source": "https://commons.wikimedia.org/wiki/File:Layou_River.jpg"
+      }
+    },
+    "largestLake": {
+      "name": "Freshwater Lake",
+      "native": {
+        "text": "Freshwater Lake",
+        "simpleEn": "FRESH-waw-ter LAKE",
+        "simpleRu": "фре́шуотер ле́йк",
+        "audio": "DMA/audio/freshwater-lake-8b9f66.m4a",
+        "audioBy": "Computer voice (Microsoft)"
+      },
+      "fact": "the largest of the four freshwater lakes",
+      "note": "It lies in Morne Trois Pitons National Park and is thought to be 25,000 to 30,000 years old, like Boeri Lake, the second largest. Its water has long fed the island's hydroelectric stations.",
+      "image": {
+        "commons": "File:Freshwater Lake, Dominica.jpg",
+        "file": "DMA/freshwater-lake-dominica-cf16df.webp",
+        "thumb": "DMA/freshwater-lake-dominica-cf16df-thumb.webp",
+        "width": 960,
+        "height": 720,
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "author": "Teknad",
+        "source": "https://commons.wikimedia.org/wiki/File:Freshwater_Lake,_Dominica.jpg"
+      }
+    },
+    "climate": "Tropical, warm and very wet, with rain possible all year and most of it from June to October. The east coast often gets over 5,000 mm a year and exposed mountainsides up to 9,000 mm, among the highest totals in the world, but the west coast only about 1,800 mm. Hurricanes can develop in the summer."
+  },
+  "people": {
+    "artists": [
+      {
+        "name": "Agostino Brunias",
+        "native": {
+          "text": "Agostino Brunias",
+          "lang": "it",
+          "simpleEn": "ah-goh-stee-noh broo-nyahs",
+          "simpleRu": "а-гос-ти-но бру-ниас",
+          "stressUnknown": true,
+          "audio": "DMA/audio/agostino-brunias-e6789b.m4a",
+          "audioBy": "Computer voice (Microsoft)"
+        },
+        "years": "c. 1730–1796",
+        "knownFor": "Painter of everyday life in the 18th-century West Indies",
+        "about": "Brunias, an Italian from Rome, came to the West Indies at the end of 1764 with Sir William Young, later governor of Dominica. He spent most of his Caribbean career on Dominica and died there. Besides planter families he painted free people of colour, markets and dances. Some historians praise his pictures as subversive; others say they made the harsh life on the plantations look romantic.",
+        "portrait": null,
+        "works": [
+          {
+            "title": "Market Day, Roseau, Dominica",
+            "year": "c. 1780"
+          }
+        ],
+        "media": [
+          {
+            "commons": "File:Agostino Brunias - Market Day, Roseau, Dominica - Google Art Project.jpg",
+            "title": "Market Day, Roseau, Dominica",
+            "year": "c. 1780",
+            "author": "Agostino Brunias",
+            "file": "DMA/agostino-brunias-market-day-roseau-dominica-google-84750f.webp",
+            "thumb": "DMA/agostino-brunias-market-day-roseau-dominica-google-84750f-thumb.webp",
+            "width": 960,
+            "height": 740,
+            "license": "Public domain",
+            "source": "https://commons.wikimedia.org/wiki/File:Agostino_Brunias_-_Market_Day,_Roseau,_Dominica_-_Google_Art_Project.jpg"
+          }
+        ]
+      },
+      {
+        "name": "Earl Etienne",
+        "native": {
+          "text": "Earl Etienne",
+          "simpleEn": "url ay-tyen",
+          "simpleRu": "эрл этьен",
+          "stressUnknown": true,
+          "audio": "DMA/audio/earl-etienne-d4bc64.m4a",
+          "audioBy": "Computer voice (Microsoft)"
+        },
+        "years": "1957–2022",
+        "knownFor": "Painter who drew with the soot of a flame",
+        "about": "Etienne studied fine art at the Edna Manley College in Jamaica in the early 1980s. A fire there gave him the idea for his own technique: making images with soot, straight from a flame. He painted traditional dances and carnival, and commented on the banana industry and politics in his art. From 1986 he worked as a cultural officer and taught younger artists.",
+        "portrait": null,
+        "works": [],
+        "media": []
+      }
+    ],
+    "writers": [
+      {
+        "name": "Jean Rhys",
+        "native": {
+          "text": "Jean Rhys",
+          "simpleEn": "JEEN REESS",
+          "simpleRu": "джи́н ри́с",
+          "audio": "DMA/audio/jean-rhys-2abe8c.m4a",
+          "audioBy": "Computer voice (Microsoft)"
+        },
+        "years": "1890–1979",
+        "knownFor": "Author of the novel Wide Sargasso Sea",
+        "about": "Rhys, daughter of a Welsh doctor and a white Creole mother, grew up in Dominica and was sent to school in England at 16. Her great-grandfather had bought an estate there with 258 enslaved people. Four early novels brought little success. Wide Sargasso Sea (1966), a prequel to Charlotte Brontë's Jane Eyre, is her best-known book and brought much of her earlier work back into print.",
+        "works": [
+          {
+            "title": "Voyage in the Dark",
+            "year": 1934
+          },
+          {
+            "title": "Wide Sargasso Sea",
+            "year": 1966
+          }
+        ],
+        "media": [],
+        "portrait": null
+      },
+      {
+        "name": "Phyllis Shand Allfrey",
+        "native": {
+          "text": "Phyllis Shand Allfrey",
+          "simpleEn": "fil-iss shand awl-free",
+          "simpleRu": "филлис шэнд олфри",
+          "stressUnknown": true,
+          "audio": "DMA/audio/phyllis-shand-allfrey-fd8b77.m4a",
+          "audioBy": "Computer voice (Microsoft)"
+        },
+        "years": "1908–1986",
+        "knownFor": "Novelist and co-founder of the Dominica Labour Party",
+        "about": "Born in Roseau into an old white settler family, Allfrey wrote The Orchid House (1953), a novel based on her early life. In 1955 she co-founded the Dominica Labour Party. From 1958 she was the only woman minister in the government of the West Indies Federation. She also published and wrote for a newspaper, The Dominica Star.",
+        "portrait": null,
+        "works": [
+          {
+            "title": "The Orchid House",
+            "year": 1953
+          }
+        ],
+        "media": []
+      },
+      {
+        "name": "Alwin Bully",
+        "native": {
+          "text": "Alwin Bully",
+          "simpleEn": "al-win bul-ee",
+          "simpleRu": "элвин булли",
+          "stressUnknown": true,
+          "audio": "DMA/audio/alwin-bully-aeab6d.m4a",
+          "audioBy": "Computer voice (Microsoft)"
+        },
+        "years": "1948–2023",
+        "knownFor": "Playwright and designer of the national flag",
+        "about": "Bully said his love of stories came from carnival and from village storytellers. His plays helped theatre to grow in Dominica from the 1970s; The Ruler toured Barbados and St Vincent in 1976. He designed the flag in 1978, set up the government's culture department and worked for UNESCO in Jamaica for 20 years.",
+        "portrait": null,
+        "works": [
+          {
+            "title": "The Ruler",
+            "year": 1976
+          }
+        ],
+        "media": []
+      }
+    ],
+    "composers": [
+      {
+        "name": "Lemuel McPherson Christian",
+        "native": {
+          "text": "Lemuel McPherson Christian",
+          "simpleEn": "LEM-yul muk-FUR-sun KRIS-chun",
+          "simpleRu": "ле́мьюэл мэкфё́рсон кри́счен",
+          "audio": "DMA/audio/lemuel-mcpherson-christian-51efcd.m4a",
+          "audioBy": "Computer voice (Microsoft)"
+        },
+        "years": "1913–2000",
+        "knownFor": "Composer of the national anthem",
+        "about": "Christian, the son of a police sergeant, was born on Saint Kitts and came to Dominica as a child in 1918. He ran the first music school in the Eastern Caribbean and wrote the music of \"Isle of Beauty, Isle of Splendour\".",
+        "portrait": null,
+        "works": [
+          {
+            "title": "Isle of Beauty, Isle of Splendour",
+            "year": 1967
+          }
+        ],
+        "media": []
+      }
+    ],
+    "historical": [
+      {
+        "name": "Jacko",
+        "native": {
+          "text": "Jacko",
+          "simpleEn": "JAK-oh",
+          "simpleRu": "джэ́ко",
+          "audio": "DMA/audio/jacko-005608.m4a",
+          "audioBy": "Computer voice (Microsoft)"
+        },
+        "years": "died 1814",
+        "knownFor": "Maroon chief who lived free in the forest for more than 40 years",
+        "about": "Born in West Africa, it is reported, Jacko was brought to Dominica as a slave in the late 1760s and soon escaped. From a camp on a high plateau near Belles he led raids on estates and gave refuge to other runaways. According to Governor Ainslie he called himself \"governor of the woods\". He was killed in a surprise raid on 12 July 1814.",
+        "portrait": null,
+        "works": [],
+        "media": []
+      },
+      {
+        "name": "Edward Oliver LeBlanc",
+        "native": {
+          "text": "Edward Oliver LeBlanc",
+          "simpleEn": "ed-werd ol-ih-ver luh-blahn",
+          "simpleRu": "эдвард оливер леблан",
+          "stressUnknown": true,
+          "audio": "DMA/audio/edward-oliver-leblanc-c5b93d.m4a",
+          "audioBy": "Computer voice (Microsoft)"
+        },
+        "years": "1923–2004",
+        "knownFor": "First premier of Dominica",
+        "about": "LeBlanc grew up in Vieille Case, a village that no road reached. He campaigned in Kwéyòl (patois), was elected chief minister in 1961 and became the first premier in 1967. He built roads and championed the Kwéyòl language, the bélé dance and a national day. He resigned in 1974 and has been described as the \"father of the nation\".",
+        "portrait": null,
+        "works": [],
+        "media": []
+      },
+      {
+        "name": "Eugenia Charles",
+        "native": {
+          "text": "Eugenia Charles",
+          "simpleEn": "yoo-JEE-nee-uh CHARLZ",
+          "simpleRu": "юджи́ния ча́рлз",
+          "audio": "DMA/audio/eugenia-charles-3270cc.m4a",
+          "audioBy": "Computer voice (Microsoft)"
+        },
+        "years": "1919–2005",
+        "knownFor": "First woman prime minister in the Caribbean",
+        "about": "Charles was Dominica's first woman lawyer and led the country from 1980 to 1995. When a dress code act was brought in, she came to the House of Assembly in a bathing suit in protest. Two coup attempts against her failed in 1981. In 1983, as head of the Organisation of Eastern Caribbean States, she asked the United States to intervene in Grenada and stood beside President Reagan when the invasion was announced. She was called the \"Iron Lady of the Caribbean\" and began the sale of citizenship.",
+        "portrait": {
+          "commons": "File:Eugenia Charles.jpg",
+          "file": "DMA/eugenia-charles-b74d4f.webp",
+          "thumb": "DMA/eugenia-charles-b74d4f-thumb.webp",
+          "width": 267,
+          "height": 400,
+          "license": "Public domain",
+          "author": "U.S. Government",
+          "source": "https://commons.wikimedia.org/wiki/File:Eugenia_Charles.jpg"
+        },
+        "works": [],
+        "media": []
+      }
+    ],
+    "directors": []
+  },
+  "wonders": [
+    {
+      "rank": 1,
+      "name": "Morne Trois Pitons National Park",
+      "native": {
+        "text": "Morne Trois Pitons",
+        "lang": "fr",
+        "simpleEn": "morn trwah pee-TOHN",
+        "simpleRu": "морн труа пито́н",
+        "audio": "DMA/audio/morne-trois-pitons-30c95f.m4a",
+        "audioBy": "Computer voice (Microsoft)"
+      },
+      "type": "nature",
+      "natural": true,
+      "lat": 15.325,
+      "lon": -61.31667,
+      "location": "in the southern mountains, east of Roseau",
+      "about": "Named after a \"mountain of three peaks\", the park was the first in the country, set up in July 1975. It has five volcanoes, 50 fumaroles and the Valley of Desolation, with boiling mud ponds and small geysers. Hot springs, waterfalls, lakes and the Emerald Pool lie in some of the largest undisturbed tropical forests of the Lesser Antilles.",
+      "built": null,
+      "builtBy": null,
+      "keyFact": "68.57 km²; World Heritage Site since 1997",
+      "unesco": {
+        "listed": true,
+        "year": 1997
+      },
+      "media": [
+        {
+          "commons": "File:Emerald Pool, Dominica.jpg",
+          "file": "DMA/emerald-pool-dominica-a81f5a.webp",
+          "thumb": "DMA/emerald-pool-dominica-a81f5a-thumb.webp",
+          "width": 960,
+          "height": 720,
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "author": "Cheguemanu",
+          "source": "https://commons.wikimedia.org/wiki/File:Emerald_Pool,_Dominica.jpg"
+        },
+        {
+          "commons": "File:Valley of desolation.jpg",
+          "file": "DMA/valley-of-desolation-d8deb0.webp",
+          "thumb": "DMA/valley-of-desolation-d8deb0-thumb.webp",
+          "width": 960,
+          "height": 720,
+          "license": "Public domain",
+          "author": "Nelro (talk)",
+          "source": "https://commons.wikimedia.org/wiki/File:Valley_of_desolation.jpg"
+        }
+      ]
+    },
+    {
+      "rank": 2,
+      "name": "Boiling Lake",
+      "native": {
+        "text": "Boiling Lake",
+        "simpleEn": "BOY-ling LAKE",
+        "simpleRu": "бо́йлинг ле́йк",
+        "audio": "DMA/audio/boiling-lake-4539c8.m4a",
+        "audioBy": "Computer voice (Microsoft)"
+      },
+      "type": "nature",
+      "natural": true,
+      "lat": 15.31833,
+      "lon": -61.29417,
+      "location": "in Morne Trois Pitons National Park, 10.5 km east of Roseau",
+      "about": "This is not a volcano's crater lake but a flooded fumarole, a crack that lets out steam and gas from molten rock below. The grey-blue water bubbles under a cloud of vapour; it measured 82–92 °C at the edges in 1875, and the middle was boiling too hard to measure. No road goes there: the walk of 13 km takes six hours. In 1900 a hiker and his guide were killed by a sudden release of volcanic gas.",
+      "built": null,
+      "builtBy": null,
+      "keyFact": "60–75 m across, the second-largest hot lake in the world",
+      "unesco": {
+        "listed": true,
+        "year": 1997
+      },
+      "media": [
+        {
+          "commons": "File:Dominica Boiling Lake.jpg",
+          "file": "DMA/dominica-boiling-lake-065c5b.webp",
+          "thumb": "DMA/dominica-boiling-lake-065c5b-thumb.webp",
+          "width": 960,
+          "height": 720,
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "author": "Bayukjdr",
+          "source": "https://commons.wikimedia.org/wiki/File:Dominica_Boiling_Lake.jpg"
+        }
+      ]
+    },
+    {
+      "rank": 3,
+      "name": "Fort Shirley and Cabrits National Park",
+      "native": {
+        "text": "Fort Shirley",
+        "simpleEn": "FORT SHUR-lee",
+        "simpleRu": "фо́рт шё́рли",
+        "audio": "DMA/audio/fort-shirley-c3a346.m4a",
+        "audioBy": "Computer voice (Microsoft)"
+      },
+      "type": "castle",
+      "natural": false,
+      "lat": 15.5834,
+      "lon": -61.4735,
+      "location": "on a peninsula just north of Portsmouth",
+      "about": "The British began this garrison in 1765, and the French enlarged it while they held the island. It had more than 50 buildings and room for over 600 men. In April 1802 African soldiers of the 8th West India Regiment, bought as slaves, held it for three days in protest at their conditions, missing pay and the fear of being sold again. The revolt influenced a law of 1807 that freed all such soldiers. The historian Lennox Honychurch began to restore the ruins in 1982.",
+      "built": "begun in 1765",
+      "builtBy": "the British",
+      "keyFact": "the forested peninsula and its sea, 5.3 km², have been a national park since 1986",
+      "unesco": {
+        "listed": false,
+        "year": null
+      },
+      "media": [
+        {
+          "commons": "File:Fort Shirley, Dominica, 2026.jpg",
+          "file": "DMA/fort-shirley-dominica-2026-061606.webp",
+          "thumb": "DMA/fort-shirley-dominica-2026-061606-thumb.webp",
+          "width": 960,
+          "height": 720,
+          "license": "CC0",
+          "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+          "author": "CareAhLine",
+          "source": "https://commons.wikimedia.org/wiki/File:Fort_Shirley,_Dominica,_2026.jpg"
+        },
+        {
+          "commons": "File:Fort Shirley, Portsmouth, Domininca.JPG",
+          "file": "DMA/fort-shirley-portsmouth-domininca-ff9856.webp",
+          "thumb": "DMA/fort-shirley-portsmouth-domininca-ff9856-thumb.webp",
+          "width": 960,
+          "height": 720,
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+          "author": "Leahtaylor 9",
+          "source": "https://commons.wikimedia.org/wiki/File:Fort_Shirley,_Portsmouth,_Domininca.JPG"
+        }
+      ]
+    },
+    {
+      "rank": 4,
+      "name": "Kalinago Territory",
+      "native": {
+        "text": "Kalinago",
+        "simpleEn": "kah-lee-nah-goh",
+        "simpleRu": "калинаго",
+        "stressUnknown": true,
+        "audio": "DMA/audio/kalinago-577200.m4a",
+        "audioBy": "Computer voice (Microsoft)"
+      },
+      "type": "nature",
+      "natural": false,
+      "lat": 15.49,
+      "lon": -61.25333,
+      "location": "on the Atlantic coast in the north-east",
+      "about": "The Kalinago, whose people lived in the region before the Europeans came, own all the land here in common. The 2011 census counted 2,112 residents; another estimate is about 3,000. When Britain set it aside in 1903 only about 400 were left. They elect a council and a chief. The name Carib Reserve was dropped in 2015. At the Kalinago Barana Auté, a rebuilt village opened in 2006, visitors see dances, pottery and the making of cassava bread.",
+      "built": "1903",
+      "builtBy": null,
+      "keyFact": "3,700 acres (15 km²) in eight hamlets",
+      "unesco": {
+        "listed": false,
+        "year": null
+      },
+      "media": [
+        {
+          "commons": "File:Carib Territory (Dominica).jpg",
+          "file": "DMA/carib-territory-dominica-8fc3fc.webp",
+          "thumb": "DMA/carib-territory-dominica-8fc3fc-thumb.webp",
+          "width": 960,
+          "height": 720,
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+          "author": "Hans Hillewaert",
+          "source": "https://commons.wikimedia.org/wiki/File:Carib_Territory_(Dominica).jpg"
+        }
+      ]
+    },
+    {
+      "rank": 5,
+      "name": "Trafalgar Falls",
+      "native": {
+        "text": "Trafalgar Falls",
+        "simpleEn": "truh-FAL-gur FAWLZ",
+        "simpleRu": "трэфэ́лгэр фо́лз",
+        "audio": "DMA/audio/trafalgar-falls-873080.m4a",
+        "audioBy": "Computer voice (Microsoft)"
+      },
+      "type": "water",
+      "natural": true,
+      "lat": 15.327419,
+      "lon": -61.333599,
+      "location": "near the village of Trafalgar, north-east of Roseau",
+      "about": "Two waterfalls side by side, known as the Mother and the Father, drop where two rivers meet at the edge of the high ground around Morne Trois Pitons. Their water also drives a power station.",
+      "built": null,
+      "builtBy": null,
+      "keyFact": "twin falls, shown on the EC$5 note",
+      "unesco": {
+        "listed": false,
+        "year": null
+      },
+      "media": [
+        {
+          "commons": "File:Trafalgar Falls.jpg",
+          "file": "DMA/trafalgar-falls-5b03ed.webp",
+          "thumb": "DMA/trafalgar-falls-5b03ed-thumb.webp",
+          "width": 960,
+          "height": 720,
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "author": "XeresNelro",
+          "source": "https://commons.wikimedia.org/wiki/File:Trafalgar_Falls.jpg"
+        }
+      ]
+    },
+    {
+      "rank": 6,
+      "name": "Indian River",
+      "native": {
+        "text": "Indian River",
+        "simpleEn": "IN-dee-un RIV-er",
+        "simpleRu": "и́ндиэн ри́вэр",
+        "audio": "DMA/audio/indian-river-a890b4.m4a",
+        "audioBy": "Computer voice (Microsoft)"
+      },
+      "type": "water",
+      "natural": true,
+      "lat": 15.5708905,
+      "lon": -61.4561884,
+      "location": "on the southern edge of Portsmouth",
+      "about": "The widest river in Dominica flows into the sea between Portsmouth and the village of Glanvillia. Visitors are taken up it by boat. Scenes of the film Pirates of the Caribbean: Dead Man's Chest were shot here.",
+      "built": null,
+      "builtBy": null,
+      "keyFact": "the widest river in Dominica",
+      "unesco": {
+        "listed": false,
+        "year": null
+      },
+      "media": [
+        {
+          "commons": "File:Indian River (Dominica).jpg",
+          "file": "DMA/indian-river-dominica-b201c8.webp",
+          "thumb": "DMA/indian-river-dominica-b201c8-thumb.webp",
+          "width": 960,
+          "height": 720,
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+          "author": "(Hans Hillewaert)",
+          "source": "https://commons.wikimedia.org/wiki/File:Indian_River_(Dominica).jpg"
+        }
+      ]
+    },
+    {
+      "rank": 7,
+      "name": "Scotts Head",
+      "native": {
+        "text": "Scotts Head",
+        "simpleEn": "skots hed",
+        "simpleRu": "скотс хед",
+        "stressUnknown": true,
+        "audio": "DMA/audio/scotts-head-aa7785.m4a",
+        "audioBy": "Computer voice (Microsoft)"
+      },
+      "type": "nature",
+      "natural": true,
+      "lat": 15.2125,
+      "lon": -61.36667,
+      "location": "at the south-west tip of the island",
+      "about": "A small hilly peninsula beside a fishing village, where the Caribbean Sea meets the Atlantic Ocean. The Kalinago called it Cachacrou, \"that which is being eaten\" by the sea; the ruins of Fort Cachacrou stand on it. The bay is a marine reserve, popular with divers. The Waitukubuli National Trail starts here and runs the length of the island to Cabrits.",
+      "built": null,
+      "builtBy": null,
+      "keyFact": "start of the 185 km Waitukubuli trail, the longest hiking trail in the Caribbean",
+      "unesco": {
+        "listed": false,
+        "year": null
+      },
+      "media": [
+        {
+          "commons": "File:Scotts Head, Dominica 001.jpg",
+          "file": "DMA/scotts-head-dominica-001-0f0fb0.webp",
+          "thumb": "DMA/scotts-head-dominica-001-0f0fb0-thumb.webp",
+          "width": 960,
+          "height": 609,
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+          "author": "Postdlf",
+          "source": "https://commons.wikimedia.org/wiki/File:Scotts_Head,_Dominica_001.jpg"
+        }
+      ]
+    },
+    {
+      "rank": 8,
+      "name": "Dominica Botanic Gardens",
+      "native": {
+        "text": "Botanic Gardens",
+        "simpleEn": "buh-TAN-ik GAR-dnz",
+        "simpleRu": "бота́ник га́рденз",
+        "audio": "DMA/audio/botanic-gardens-6a794e.m4a",
+        "audioBy": "Computer voice (Microsoft)"
+      },
+      "type": "nature",
+      "natural": false,
+      "lat": 15.301245,
+      "lon": -61.381908,
+      "location": "on the edge of central Roseau, below Morne Bruce",
+      "about": "The colonial government planted the gardens from 1890, on a former sugar estate, to supply farmers with seedlings. Hurricane David destroyed many of the old trees in 1979: a giant baobab that fell on an empty school bus is still lying there. A centre here works to save the island's two parrots found nowhere else, the sisserou and the jacko.",
+      "built": "from 1890",
+      "builtBy": "Colonial government",
+      "keyFact": "a bus crushed by a baobab in 1979",
+      "unesco": {
+        "listed": false,
+        "year": null
+      },
+      "media": [
+        {
+          "commons": "File:Baobab and bus.JPG",
+          "file": "DMA/baobab-and-bus-b1ae75.webp",
+          "thumb": "DMA/baobab-and-bus-b1ae75-thumb.webp",
+          "width": 960,
+          "height": 720,
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+          "author": "Riba",
+          "source": "https://commons.wikimedia.org/wiki/File:Baobab_and_bus.JPG"
+        }
+      ]
+    },
+    {
+      "rank": 9,
+      "name": "Roseau Cathedral",
+      "native": {
+        "text": "Roseau Cathedral",
+        "simpleEn": "roh-ZOH kuh-THEE-drul",
+        "simpleRu": "роузо́у кэти́дрэл",
+        "audio": "DMA/audio/roseau-cathedral-09cd8e.m4a",
+        "audioBy": "Computer voice (Microsoft)"
+      },
+      "type": "religious",
+      "natural": false,
+      "lat": 15.2975,
+      "lon": -61.3853,
+      "location": "in the south of Roseau",
+      "about": "Our Lady of Fair Haven began as a wooden hut with a roof of reeds, which Kalinago people built. A hurricane destroyed a later church in 1816. The present one, of volcanic stone, was built 24 years later and soon proved too small, because freed slaves could now attend. Extending it took almost 100 years; the spire was finished in 1916.",
+      "built": "after 1816; spire finished in 1916",
+      "builtBy": null,
+      "keyFact": "the painter Agostino Brunias was buried here in 1796",
+      "unesco": {
+        "listed": false,
+        "year": null
+      },
+      "media": [
+        {
+          "commons": "File:Roseau Cathedral 02 2025 01.jpg",
+          "file": "DMA/roseau-cathedral-02-2025-01-feb166.webp",
+          "thumb": "DMA/roseau-cathedral-02-2025-01-feb166-thumb.webp",
+          "width": 960,
+          "height": 723,
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "author": "Concord",
+          "source": "https://commons.wikimedia.org/wiki/File:Roseau_Cathedral_02_2025_01.jpg"
+        }
+      ]
+    }
+  ],
+  "dishes": [
+    {
+      "name": "Callaloo",
+      "native": {
+        "text": "callaloo",
+        "simpleEn": "kal-uh-LOO",
+        "simpleRu": "кэлэлу́",
+        "audio": "DMA/audio/callaloo-d14696.m4a",
+        "audioBy": "Computer voice (Microsoft)"
+      },
+      "about": "A soup of leafy greens and coconut milk, sometimes with salted meat or seafood; it has been the national dish since 2013. The greens are mainly the leaves of taro, called dasheen here, and it is often eaten with rice, dumplings or breadfruit.",
+      "image": null
+    },
+    {
+      "name": "Bakes and saltfish",
+      "native": {
+        "text": "bakes and saltfish",
+        "simpleEn": "BAYKS und SAWLT-fish",
+        "simpleRu": "бе́йкс энд со́лтфиш",
+        "audio": "DMA/audio/bakes-and-saltfish-e5a8e6.m4a",
+        "audioBy": "Computer voice (Microsoft)"
+      },
+      "about": "A breakfast of fried dough and salted cod. The dough is made of flour, water and sugar or sometimes salt, and bakes are also sold with cold drinks at roadside stands.",
+      "image": null
+    },
+    {
+      "name": "Mountain chicken (formerly)",
+      "native": {
+        "text": "mountain chicken",
+        "simpleEn": "MOWN-tin CHIK-in",
+        "simpleRu": "ма́унтин чи́кин",
+        "audio": "DMA/audio/mountain-chicken-06d9b7.m4a",
+        "audioBy": "Computer voice (Microsoft)"
+      },
+      "about": "The legs of a large frog, said to taste like chicken, were the national dish until callaloo replaced them. Between 8,000 and 36,000 frogs a year are thought to have been taken before hunting was banned. A disease that reached the island in 2002 then nearly wiped the species out: it is critically endangered.",
+      "image": {
+        "commons": "File:Mountain Chicken.jpg",
+        "file": "DMA/mountain-chicken-2b6e2a.webp",
+        "thumb": "DMA/mountain-chicken-2b6e2a-thumb.webp",
+        "width": 960,
+        "height": 720,
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "author": "Podolski24",
+        "source": "https://commons.wikimedia.org/wiki/File:Mountain_Chicken.jpg"
+      }
+    }
+  ],
+  "extras": {
+    "sport": "Thea LaFond won Dominica's first Olympic medal, a gold in the triple jump, in Paris in 2024. In March that year she had also won the world indoor title, the first world championship gold for anyone from the island. In cricket Dominicans play in the West Indies and Windward Islands teams, which both use Windsor Park in Roseau.",
+    "contribution": "Cadence-lypso, a mix of Haitian cadence and Trinidadian calypso, was created in the 1970s by the Dominican band Exile One and its leader Gordon Henderson; it inspired the makers of zouk. The World Creole Music Festival fills three days at the end of every October. The sisserou parrot lives nowhere else; about 50 adults were left in the wild in 2019. In 2023 Dominica announced the world's first reserve for sperm whales, 788 km² of sea off the west coast."
+  },
+  "recent": {
+    "asOf": "December 2026",
+    "items": [
+      "1 January 2026: the United States suspended the entry of Dominicans as immigrants, visitors and students unless they already had a visa. Its order notes that Dominica has sold citizenship without requiring residence.",
+      "January 2026: Dominica agreed to take in people of other countries deported by the US, five to seven every three months. By September 2026 the first five, all Colombians, had arrived and gone home.",
+      "30 July 2026: Thea LaFond won the triple jump at the Commonwealth Games in Glasgow, Dominica's first gold medal at these games.",
+      "November 2026: a geothermal power plant at Laudat, which had begun to supply the grid earlier in 2026, was in full operation. The prime minister said geothermal and water power had made more than two-thirds of the electricity in June.",
+      "29 November 2026: after talks with the European Union, which had raised concerns, the prime minister announced the end of passport sales. New applications stop by 1 February 2029 and the programme closes on 1 January 2030.",
+      "16 December 2026: Roosevelt Skerrit's Labour Party won an early election with 16 of 21 seats; the United Workers' Party won four, an independent one. The government rejected a suggestion, implied in the OAS observers' report, that 899 people awaiting registration were disenfranchised."
+    ]
+  },
+  "sources": [
+    "https://en.wikipedia.org/wiki/Dominica",
+    "https://en.wikipedia.org/wiki/History_of_Dominica",
+    "https://stats.gov.dm/wp-content/uploads/2019/06/Population_and_Housing_Census_2011.pdf",
+    "https://stats.gov.dm/wp-content/uploads/2020/04/2011-Population-and-Housing-Census.pdf",
+    "https://stats.gov.dm/subjects/demographic-statistics/population-by-religion-1991-2001-and-2011/",
+    "https://en.wikipedia.org/wiki/Kalinago_Territory",
+    "https://spectator.com/article/redcoats-and-runaways/",
+    "https://api.parliament.uk/historic-hansard/lords/1893/jun/30/motion-for-an-address",
+    "https://en.wikipedia.org/wiki/Eugenia_Charles",
+    "https://en.wikipedia.org/wiki/Hurricane_Maria",
+    "https://en.wikipedia.org/wiki/Morne_Trois_Pitons_National_Park",
+    "https://www.imf.org/-/media/files/publications/cr/2026/english/1dmaea2026001.pdf",
+    "https://www.occrp.org/en/project/dominica-passports-of-the-caribbean/investigation-reveals-thousands-who-bought-golden-passports-from-dominica",
+    "https://en.wikipedia.org/wiki/2026_Dominican_general_election"
+  ]
+}

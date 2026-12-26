@@ -6161,14 +6161,22 @@
   "lon": -61.8,
   "capitals": [
    {
-    "en": "St. John’s",
+    "en": "St. John's",
     "ru": "Сент-Джонс",
-    "lat": 17.1211,
-    "lon": -61.8447
+    "lat": 17.12722,
+    "lon": -61.84667
    }
   ],
   "status": "un",
-  "hasData": false
+  "hasData": true,
+  "quiz": {
+   "coat": 1,
+   "cities": 4,
+   "portraits": 3,
+   "paintings": 0,
+   "wonders": 6,
+   "pins": 6
+  }
  },
  {
   "iso3": "BHS",
@@ -6217,12 +6225,20 @@
    {
     "en": "Bridgetown",
     "ru": "Бриджтаун",
-    "lat": 13.0975,
-    "lon": -59.6167
+    "lat": 13.09694,
+    "lon": -59.61306
    }
   ],
   "status": "un",
-  "hasData": false
+  "hasData": true,
+  "quiz": {
+   "coat": 1,
+   "cities": 4,
+   "portraits": 7,
+   "paintings": 0,
+   "wonders": 7,
+   "pins": 9
+  }
  },
  {
   "iso3": "BLZ",
@@ -6314,12 +6330,20 @@
    {
     "en": "Havana",
     "ru": "Гавана",
-    "lat": 23.1367,
-    "lon": -82.3589
+    "lat": 23.13667,
+    "lon": -82.35889
    }
   ],
   "status": "un",
-  "hasData": false
+  "hasData": true,
+  "quiz": {
+   "coat": 1,
+   "cities": 4,
+   "portraits": 13,
+   "paintings": 2,
+   "wonders": 10,
+   "pins": 10
+  }
  },
  {
   "iso3": "DMA",
@@ -6332,6 +6356,10 @@
    {
     "text": "Dominica",
     "lang": "en"
+   },
+   {
+    "text": "Donmnik",
+    "lang": "acf"
    }
   ],
   "region": "Central America & Caribbean",
@@ -6341,12 +6369,20 @@
    {
     "en": "Roseau",
     "ru": "Розо",
-    "lat": 15.3,
-    "lon": -61.3833
+    "lat": 15.30139,
+    "lon": -61.38833
    }
   ],
   "status": "un",
-  "hasData": false
+  "hasData": true,
+  "quiz": {
+   "coat": 1,
+   "cities": 2,
+   "portraits": 1,
+   "paintings": 1,
+   "wonders": 9,
+   "pins": 9
+  }
  },
  {
   "iso3": "DOM",
@@ -6764,12 +6800,20 @@
    {
     "en": "Port of Spain",
     "ru": "Порт-оф-Спейн",
-    "lat": 10.6667,
-    "lon": -61.5167
+    "lat": 10.667,
+    "lon": -61.517
    }
   ],
   "status": "un",
-  "hasData": false
+  "hasData": true,
+  "quiz": {
+   "coat": 1,
+   "cities": 4,
+   "portraits": 7,
+   "paintings": 2,
+   "wonders": 8,
+   "pins": 8
+  }
  },
  {
   "iso3": "ARG",

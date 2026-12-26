@@ -6,6 +6,8 @@ Things worth a second look, collected after each batch (spec section 10).
 
 Dated; check each item on or soon after its date, update the files, then delete the line.
 
+- **Any day, and early January 2027:** Donald Trump's decision on military action against Cuba (CUB recent block, gov/CUB.json); any charge against Keith Rowley (TTO); Trinidad's relations with Cuba and Venezuela (TTO, CUB). **Early January 2027:** killings in 2026 in Trinidad and Tobago and in Barbados.
+- **2027:** new Eastern Caribbean banknotes without the Queen (ATG, DMA and the other members); Dominica's remaining ministers and the observers' final report (gov/DMA.json); the outcome of Mighty Gabby's trial (BRB); census results of Antigua and Barbuda. **July 2027:** Cuba's population figures. **1 February 2029:** end of new passport sales in five Caribbean states (ATG, DMA, GRD, KNA, LCA).
 - **29 December 2026:** Panama's president visits Trump at Mar-a-Lago: anything agreed on the canal (PAN recent block, gov/PAN.json). **Early January 2027:** final counts for 2026 of murders and police killings in Jamaica, and of deportations and murdered women in the Dominican Republic (JAM, DOM recent blocks).
 - **10 February 2027:** sentence in Miami over the murder of President Moïse; **31 March:** mandate of the UN-backed force in Haiti; **18 July and 4 October 2027:** Haiti's elections (gov/HTI.json, HTI recent block). **From 8 March 2027:** the Privy Council hears Jamaica's petition on reparations (JAM). **By mid-2027:** new operators for Panama's two canal ports; the copper mine (PAN). **No date:** verdict in the Jet Set trial (DOM).
 - **Any day:** Daniel Ortega's health (gov/NIC.json, NIC recent block). **18 January 2027:** second vote on Nicaragua's reform (ban on opposition parties, seven-year terms).
@@ -5335,6 +5337,34 @@ Every fact that rested only on a site that isn't accepted (blogs, sales sites, a
 - **Congo, religion:** the shares are from 2007; a survey of 2025 (ages 15 to 49) has 87.2% Christian and 2.7% Muslim.
 - **Angola, Serra da Leba road:** dated to the 1960s by Portuguese Wikipedia; the 1970s have no accepted source.
 - **Portugal, exports:** the five items come from different official tables, so the list is not a full ranking.
+
+## Batch 39: Cuba, Trinidad and Tobago, Barbados, Antigua and Barbuda, and Dominica (26 Dec 2026)
+
+Five new full pages, written source first and then checked by a separate auditor. Every fact has a source with the page's own words.
+
+| Country | Findings | Errors | No source | Outdated | Rule breaks | Doubtful |
+|---|---|---|---|---|---|---|
+| Cuba | 24 | 12 | 0 | 2 | 7 | 3 |
+| Trinidad and Tobago | 14 | 5 | 0 | 2 | 6 | 1 |
+| Barbados | 14 | 5 | 0 | 1 | 5 | 3 |
+| Antigua and Barbuda | 13 | 2 | 0 | 1 | 5 | 5 |
+| Dominica | 14 | 7 | 0 | 0 | 2 | 5 |
+
+### Decisions made without the owner
+- **Timeline texts:** on most pages the last sentence had no full stop. The app now adds it when it shows the text.
+- **Cuba, cities:** the statistics office's figures for the end of 2025, urban population of the municipality, one table for all. **Portraits:** Fidel Castro by the Library of Congress (1959); none of Sara Gómez, because nothing shows that the film institute allowed it.
+- **Trinidad and Tobago, cities:** census of 2011, the newest with town figures. Sangre Grande (20,710) is third, not Point Fortin (20,235). Arima (33,606) is skipped as part of the capital's built-up corridor.
+- **Barbados, Bridgetown:** 121,400, the UN's estimate for the built-up area; the city's own narrow limits held 5,996 people in 2000, and the text says so. Speightstown, Oistins and Holetown are counted as towns of their own, as the island's development plan does. **Religion and ethnic groups** are from the census of 2010, because the one of 2021 missed almost half of the people.
+- **Barbados, Mighty Gabby** (living singer): he was due to stand trial on a rape charge on 9 November 2026 and denies it. No report of the outcome was found, so the page does not mention it. To be looked at again.
+- **Antigua and Barbuda:** All Saints, Bolans and Liberta are villages, and the texts say so. The plot of 1736 is given as what the authorities said, because historians still argue over whether it was real. English is official in practice, not by law.
+- **Dominica:** only Portsmouth is shown beside Roseau; both figures are the preliminary ones of 2011 and take in the districts. Callaloo and Jean Rhys have no picture: the photo showed the dish of Trinidad, and the portrait was a coloured copy without proof of its rights.
+
+### Doubts, where sources disagree
+- **Cuba:** enslaved Africans brought in (778,000 by a historical journal; Wikipedia says over a million, without a source); the dead of Weyler's camps (155,000 to over 400,000), of 1912, under Batista (hundreds to 20,000) and by execution after 1959 (each count has its author); the population (9.4 million by the office, about 8 million by the demographer Albizu-Campos for the end of 2024). The rights to the portraits of Lam, Peláez and Lecuona rest on weak statements on Commons.
+- **Trinidad and Tobago:** the Hosay dead of 1884 (9 or 22); how often Tobago changed hands (22 or 31 times, left out); Sangre Grande's own population (18,127 to 20,710); the 328 killings of 2026 come from one newspaper.
+- **Barbados:** the dead of 1816 (264 by our reading; one page says almost 1,000) and of 1937 (14 to 22); Mount Hillaby 336 or 340 m; population 282,623 (World Bank) or 269,090 (statistics office).
+- **Antigua and Barbuda:** population 106,365 (statistics office) or 94,209 (World Bank); the number burned in 1736 (77 or 58); Hurricane Irma (three deaths or one).
+- **Dominica:** Roseau 14,725 or 14,741; the dead of Hurricane David (56 or 42); who fired at La Plaine in 1893 (police or marines, both named); enslaved people brought in (100,000 or 57,000); Morne Trois Pitons (1,342 or 1,437 m, left out).
 
 ## Batch 38: Panama, Haiti, the Dominican Republic and Jamaica (26 Dec 2026)
 

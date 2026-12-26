@@ -52,6 +52,9 @@ interface Topic {
   show?: (c: Country) => boolean
 }
 
+/** Most timeline texts are stored without a final full stop. */
+const withStop = (text: string) => (/[.!?…]["”»)]?$/.test(text) ? text : `${text}.`)
+
 export function CountryPage() {
   const { iso3: raw = '' } = useParams()
   const iso3 = raw.toUpperCase()
@@ -527,7 +530,7 @@ const TOPICS: Topic[] = [
                 <Src p={`timeline.${i}.date`}>{t.date}</Src>
               </span>
               <span>
-                <Src p={`timeline.${i}.event`}>{t.event}</Src>
+                <Src p={`timeline.${i}.event`}>{withStop(t.event)}</Src>
               </span>
             </li>
           ))}

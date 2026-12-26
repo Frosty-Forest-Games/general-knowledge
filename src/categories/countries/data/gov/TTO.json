@@ -1,7 +1,7 @@
 {
   "iso3": "TTO",
   "system": "Parliamentary republic",
-  "summary": "The President is head of state with mostly ceremonial duties and is elected by Parliament. Real power lies with the Prime Minister, who leads the party with a majority in the House of Representatives.",
+  "summary": "The President is head of state, elected for five years by the members of both houses of Parliament. The Prime Minister leads the Cabinet, which controls the government and answers to the elected House of Representatives. The President appoints as Prime Minister the leader of the party with a majority there.",
   "leaders": [
     {
       "role": "President",
@@ -9,7 +9,7 @@
       "ru": "Кристин Кангалу",
       "since": "March 2023",
       "headOf": "state",
-      "power": "Head of state. Chosen by both houses of Parliament. Performs ceremonial duties and appoints the Prime Minister.",
+      "power": "Head of state. Elected by an electoral college of all senators and members of the House of Representatives. She is the second woman in the office.",
       "portrait": {
         "commons": "File:The Hon Christine Kangaloo.jpg",
         "thumb": "TTO/the-hon-christine-kangaloo-2a3d52-leader.webp",
@@ -29,7 +29,7 @@
       "since": "May 2025",
       "headOf": "government",
       "main": true,
-      "power": "Head of government. Leads the Cabinet and sets policy, answering to Parliament. She also served as Prime Minister from 2010 to 2015.",
+      "power": "Head of government. Leads the Cabinet and must have the support of a majority in the House of Representatives. She was also Prime Minister from 2010 to 2015.",
       "portrait": {
         "commons": "File:2025 Kamla Persad-Bissessar (cropped).jpg",
         "thumb": "TTO/2025-kamla-persad-bissessar-cropped-23b1d1-leader.webp",
@@ -44,7 +44,9 @@
   ],
   "checked": "December 2026",
   "sources": [
-    "https://www.riotimesonline.com/trinidad-and-tobago-power-structure-explained-2026/",
-    "https://www.jamaicaobserver.com/2025/05/01/persad-bissessar-makes-history-swearing/"
+    "https://en.wikipedia.org/wiki/Politics_of_Trinidad_and_Tobago",
+    "https://www.constituteproject.org/constitution/Trinidad_and_Tobago_2007",
+    "https://en.wikipedia.org/wiki/2026_in_Trinidad_and_Tobago",
+    "https://www.jamaicaobserver.com/2026/12/14/trinidad-opposition-warns-police-seeking-arrest-rowley-year-end/"
   ]
 }
