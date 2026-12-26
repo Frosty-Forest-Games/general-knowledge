@@ -1,7 +1,7 @@
 {
   "iso3": "GRD",
   "system": "Constitutional monarchy with a parliamentary democracy",
-  "summary": "The King is head of state but his role is ceremonial: a Governor-General acts for him and follows the advice of ministers. Real power lies with the Prime Minister, who leads the party or group holding a majority in parliament.",
+  "summary": "The King is head of state, but a Governor-General represents him and acts on the advice of the Prime Minister and the Cabinet. Real power lies with the Prime Minister, who needs the support of most of the 15 elected members of the House of Representatives. The 13 senators are appointed.",
   "leaders": [
     {
       "role": "King",
@@ -19,7 +19,7 @@
         "author": "White House",
         "source": "https://commons.wikimedia.org/wiki/File:King_Charles_III_(July_2023).jpg"
       },
-      "power": "Head of state. He is also King of the United Kingdom and other realms, and is represented in Grenada by a Governor-General (Cecile La Grenade) who carries out his duties."
+      "power": "Head of state. He is also King of the United Kingdom and other realms, and is represented in Grenada by a Governor-General, Dame Cécile La Grenade, who carries out his duties."
     },
     {
       "role": "Prime Minister",
@@ -28,7 +28,7 @@
       "since": "June 2022",
       "headOf": "government",
       "main": true,
-      "power": "Head of government. Leads the Cabinet and sets policy, answering to the House of Representatives. His party won a second term in the November 2026 election.",
+      "power": "Head of government. Leads the Cabinet, which answers to Parliament; a parliament lasts up to five years. His party won a second term in the election of November 2026.",
       "portrait": {
         "commons": "File:Prime Minister of Grenada Mr. Dickon Mitchell.jpg",
         "thumb": "GRD/prime-minister-of-grenada-mr-dickon-mitchell-e0fc50-leader.webp",
@@ -44,7 +44,13 @@
   ],
   "checked": "December 2026",
   "sources": [
-    "https://jamaica-gleaner.com/article/world-news/20261106/pm-mitchell-leads-ndc-historic-victory-grenada",
-    "https://www.caribbeannationalweekly.com/posts/grenada-sets-nov-5-date-for-general-elections"
+    "https://en.wikipedia.org/wiki/Monarchy_of_Grenada",
+    "https://en.wikipedia.org/wiki/Politics_of_Grenada",
+    "https://en.wikipedia.org/wiki/Dickon_Mitchell",
+    "https://www.constituteproject.org/constitution/Grenada_1992",
+    "https://nowgrenada.com/2026/11/members-of-cabinet-sworn-in/",
+    "https://nowgrenada.com/2026/11/government-outlines-priorities-for-second-term-in-throne-speech/",
+    "https://en.wikipedia.org/wiki/2026_Grenadian_general_election",
+    "https://jamaica-gleaner.com/article/world-news/20261106/pm-mitchell-leads-ndc-historic-victory-grenada"
   ]
 }

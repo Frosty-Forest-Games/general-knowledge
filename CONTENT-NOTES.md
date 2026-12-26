@@ -6,6 +6,9 @@ Things worth a second look, collected after each batch (spec section 10).
 
 Dated; check each item on or soon after its date, update the files, then delete the line.
 
+- **8 January 2027:** the US Supreme Court looks at Sam Bankman-Fried's petition (BHS). **Early January 2027:** murders in 2026 in the Bahamas, Saint Lucia, Saint Kitts and Nevis, and Saint Vincent; calls for resignations in the Bahamas (gov/BHS.json). **Any day:** the "Destiny" bill on Nevis, the cause of the water-taxi accident of 26 December (KNA).
+- **By August 2027:** Saint Kitts and Nevis's general election (gov/KNA.json). **No date:** a new Governor-General of Saint Lucia (Felix Finisterre is acting; gov/LCA.json); Grenada's own decision on ending passport sales; final tables of the 2022 census (LCA). **Summer 2027:** the Bahamas' plans for Freeport.
+- **Early 2027:** the ruling on whether Canadian citizenship bars Prime Minister Friday and Foreign Minister Bramble from parliament; the planned sale of citizenship (VCT recent block, gov/VCT.json).
 - **Any day, and early January 2027:** Donald Trump's decision on military action against Cuba (CUB recent block, gov/CUB.json); any charge against Keith Rowley (TTO); Trinidad's relations with Cuba and Venezuela (TTO, CUB). **Early January 2027:** killings in 2026 in Trinidad and Tobago and in Barbados.
 - **2027:** new Eastern Caribbean banknotes without the Queen (ATG, DMA and the other members); Dominica's remaining ministers and the observers' final report (gov/DMA.json); the outcome of Mighty Gabby's trial (BRB); census results of Antigua and Barbuda. **July 2027:** Cuba's population figures. **1 February 2029:** end of new passport sales in five Caribbean states (ATG, DMA, GRD, KNA, LCA).
 - **29 December 2026:** Panama's president visits Trump at Mar-a-Lago: anything agreed on the canal (PAN recent block, gov/PAN.json). **Early January 2027:** final counts for 2026 of murders and police killings in Jamaica, and of deportations and murdered women in the Dominican Republic (JAM, DOM recent blocks).
@@ -5338,6 +5341,31 @@ Every fact that rested only on a site that isn't accepted (blogs, sales sites, a
 - **Angola, Serra da Leba road:** dated to the 1960s by Portuguese Wikipedia; the 1970s have no accepted source.
 - **Portugal, exports:** the five items come from different official tables, so the list is not a full ranking.
 
+## Batch 40: the Bahamas, Saint Lucia, Grenada, Saint Kitts and Nevis, and Saint Vincent and the Grenadines (26 Dec 2026)
+
+Five new full pages, written source first and then checked by a separate auditor. Every fact has a source with the page's own words. With them the whole Caribbean is done.
+
+| Country | Findings | Errors | No source | Outdated | Rule breaks | Doubtful |
+|---|---|---|---|---|---|---|
+| The Bahamas | 12 | 3 | 1 | 2 | 4 | 2 |
+| Saint Lucia | 13 | 4 | 0 | 3 | 1 | 5 |
+| Grenada | 12 | 4 | 0 | 5 | 0 | 3 |
+| Saint Kitts and Nevis | 17 | 5 | 0 | 5 | 2 | 5 |
+| Saint Vincent and the Grenadines | 12 | 3 | 0 | 2 | 6 | 1 |
+
+### Decisions made without the owner
+- **The Bahamas, towns:** Nassau is the whole island of New Providence (2022). Freeport, Eight Mile Rock (its census district) and Marsh Harbour are from the census of 2010, because no newer town figures were found; the text on Marsh Harbour says that the count is older than Hurricane Dorian. **Exports:** printed stamps, banknotes and securities come first (US$134.4 million, all sent on from elsewhere), and the economy text explains it.
+- **Saint Lucia, towns:** the 2022 census splits each town into two rows (for example "Vieux-Fort Town" 854 and plain "Vieux-Fort" 2,665). The page adds them up and says so: Vieux Fort 3,519, Gros Islet 2,234, Soufrière 1,894. The villages of Micoud and Laborie are larger than Gros Islet and are named in the text. **Exports** are from 2020, the last year with a breakdown by product.
+- **Grenada:** only St. George's has a census figure (2,681 within its narrow limits; the UN puts the built-up area at about 9,500). Callaloo has no picture: the only free ones show leaves on a stall, or the dish of Trinidad.
+- **Saint Kitts and Nevis:** Basseterre 11,400 (2011, City Population) instead of an estimate of 14,000 that nobody signs. No other town has a figure. The picture of the Great Salt Pond was taken out, because nothing proves that it shows this lake.
+- **Saint Vincent and the Grenadines:** Kingstown is the census division (10,690); the UN's figure for the whole built-up town (about 18,100) is in the text. No other town has a published figure. The newspaper Searchlight goes offline on 31 December 2026, so its links will stop working; nearly every fact taken from it now has a second source.
+
+### Doubts, where sources disagree
+- **The Bahamas:** area 13,878 to 13,939 km²; those missing after Dorian (245 or 282); tourism's share of the economy (45 to 70%); the dead of the Burma Road riot (five; early reports two). "Meicholas" has no published pronunciation.
+- **Saint Lucia:** population 180,149 (World Bank) or 172,948 (2022 census); the day of the battle of Rabot and its British dead; the prime minister's speech is the only source for the report on the police killings, which was never published.
+- **Grenada:** Leapers' Hill (1650 or 1651, how many jumped); the hostages of 1795 (40 to 48) and the slaves who died (7,000 or 8,000); the patients killed in 1983 (18 or 21); Hurricane Beryl (three deaths by the US hurricane centre, six by an early count); damage by Ivan.
+- **Saint Kitts and Nevis:** the massacre of 1626 (2,000 is one historian's estimate); the strike of 1935 (28 or 29 January, eight or nine wounded); damage by Hurricane Georges (400 to 500 million dollars); shares of religions are our own sums from the 2011 census.
+- **Saint Vincent and the Grenadines:** population 99,924 (World Bank) or 109,296 (2023 census); people taken to Baliceaux (4,195 to about 5,000); the dead of 1812 (56 or about 80) and 1902 (1,500 to 2,000); money paid to slave owners (£592,509, or £1.6 million in another article); the count of 48 homicides in 2026 comes from one news site.
 ## Batch 39: Cuba, Trinidad and Tobago, Barbados, Antigua and Barbuda, and Dominica (26 Dec 2026)
 
 Five new full pages, written source first and then checked by a separate auditor. Every fact has a source with the page's own words.

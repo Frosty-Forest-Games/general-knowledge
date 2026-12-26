@@ -6179,33 +6179,6 @@
   }
  },
  {
-  "iso3": "BHS",
-  "iso2": "BS",
-  "numericCode": "044",
-  "en": "Bahamas",
-  "ru": "Багамские Острова",
-  "native": "Bahamas",
-  "natives": [
-   {
-    "text": "Bahamas",
-    "lang": "en"
-   }
-  ],
-  "region": "Central America & Caribbean",
-  "lat": 24.25,
-  "lon": -76,
-  "capitals": [
-   {
-    "en": "Nassau",
-    "ru": "Нассау",
-    "lat": 25.0781,
-    "lon": -77.3386
-   }
-  ],
-  "status": "un",
-  "hasData": false
- },
- {
   "iso3": "BRB",
   "iso2": "BB",
   "numericCode": "052",
@@ -6475,11 +6448,19 @@
     "en": "St. George's",
     "ru": "Сент-Джорджес",
     "lat": 12.0525,
-    "lon": -61.7531
+    "lon": -61.75306
    }
   ],
   "status": "un",
-  "hasData": false
+  "hasData": true,
+  "quiz": {
+   "coat": 1,
+   "cities": 1,
+   "portraits": 3,
+   "paintings": 0,
+   "wonders": 8,
+   "pins": 8
+  }
  },
  {
   "iso3": "GTM",
@@ -6719,12 +6700,20 @@
    {
     "en": "Basseterre",
     "ru": "Бастер",
-    "lat": 17.2983,
-    "lon": -62.7342
+    "lat": 17.3,
+    "lon": -62.733
    }
   ],
   "status": "un",
-  "hasData": false
+  "hasData": true,
+  "quiz": {
+   "coat": 1,
+   "cities": 1,
+   "portraits": 5,
+   "paintings": 0,
+   "wonders": 7,
+   "pins": 7
+  }
  },
  {
   "iso3": "LCA",
@@ -6737,6 +6726,10 @@
    {
     "text": "Saint Lucia",
     "lang": "en"
+   },
+   {
+    "text": "Sent Lisi",
+    "lang": "acf"
    }
   ],
   "region": "Central America & Caribbean",
@@ -6746,12 +6739,20 @@
    {
     "en": "Castries",
     "ru": "Кастри",
-    "lat": 14.0108,
-    "lon": -60.9894
+    "lat": 14.01083,
+    "lon": -60.98944
    }
   ],
   "status": "un",
-  "hasData": false
+  "hasData": true,
+  "quiz": {
+   "coat": 1,
+   "cities": 4,
+   "portraits": 4,
+   "paintings": 0,
+   "wonders": 6,
+   "pins": 6
+  }
  },
  {
   "iso3": "VCT",
@@ -6773,12 +6774,55 @@
    {
     "en": "Kingstown",
     "ru": "Кингстаун",
-    "lat": 13.1553,
-    "lon": -61.2274
+    "lat": 13.15778,
+    "lon": -61.225
    }
   ],
   "status": "un",
-  "hasData": false
+  "hasData": true,
+  "quiz": {
+   "coat": 1,
+   "cities": 1,
+   "portraits": 2,
+   "paintings": 1,
+   "wonders": 7,
+   "pins": 7
+  }
+ },
+ {
+  "iso3": "BHS",
+  "iso2": "BS",
+  "numericCode": "044",
+  "en": "The Bahamas",
+  "ru": "Багамские Острова",
+  "native": "Bahamas",
+  "natives": [
+   {
+    "text": "Bahamas",
+    "lang": "en"
+   }
+  ],
+  "region": "Central America & Caribbean",
+  "lat": 24.25,
+  "lon": -76,
+  "capitals": [
+   {
+    "en": "Nassau",
+    "ru": "Нассау",
+    "lat": 25.07806,
+    "lon": -77.33861
+   }
+  ],
+  "status": "un",
+  "hasData": true,
+  "quiz": {
+   "coat": 1,
+   "cities": 4,
+   "portraits": 5,
+   "paintings": 0,
+   "wonders": 10,
+   "pins": 10
+  }
  },
  {
   "iso3": "TTO",

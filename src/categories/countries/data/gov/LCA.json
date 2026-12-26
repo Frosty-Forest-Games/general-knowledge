@@ -1,7 +1,7 @@
 {
   "iso3": "LCA",
   "system": "Constitutional monarchy with a parliamentary democracy",
-  "summary": "The King is head of state but his role is ceremonial: a Governor-General acts for him and follows the advice of ministers. Real power lies with the Prime Minister, who leads the party or group holding a majority in parliament.",
+  "summary": "The King is head of state, but a Governor-General represents him and acts on the advice of the Cabinet. Real power lies with the Prime Minister, who needs the support of most of the 17 elected members of the House of Assembly. The 11 senators are appointed.",
   "leaders": [
     {
       "role": "King",
@@ -19,7 +19,7 @@
         "author": "White House",
         "source": "https://commons.wikimedia.org/wiki/File:King_Charles_III_(July_2023).jpg"
       },
-      "power": "Head of state. He is also King of the United Kingdom and other realms, and is represented in Saint Lucia by a Governor-General (Errol Charles) who carries out his duties."
+      "power": "Head of state. He is also King of the United Kingdom and other realms, and is represented in Saint Lucia by a Governor-General. Felix Finisterre has done this work as Acting Governor-General since 1 August 2026."
     },
     {
       "role": "Prime Minister",
@@ -28,7 +28,7 @@
       "since": "July 2021",
       "headOf": "government",
       "main": true,
-      "power": "Head of government. Leads the Cabinet and sets policy, answering to the House of Assembly. Re-elected in December 2025.",
+      "power": "Head of government and of the Cabinet. The Governor-General appoints the member of the House of Assembly most likely to have the support of its majority. Parliament lasts up to five years. Re-elected in December 2025.",
       "portrait": {
         "commons": "File:Philip Pierre 2025 (cropped).jpg",
         "thumb": "LCA/philip-pierre-2025-cropped-d32f26-leader.webp",
@@ -43,7 +43,12 @@
   ],
   "checked": "December 2026",
   "sources": [
-    "https://govt.lc/news/prime-minister-pierre-sworn-in",
-    "https://wtop.com/news/2025/12/st-lucia-prime-minister-secures-a-second-term-after-a-decisive-win-at-the-polls"
+    "https://en.wikipedia.org/wiki/Saint_Lucia",
+    "https://en.wikipedia.org/wiki/Politics_of_Saint_Lucia",
+    "https://www.constituteproject.org/constitution/St_Lucia_1978",
+    "https://stluciatimes.com/182551/2026/08/sir-errol-steps-down-finisterre-named-acting-governor-general/",
+    "https://thevoiceslu.com/2026/12/rotary-club-of-saint-lucia-celebrates-60th-charter-night-at-stolen-times/",
+    "https://stluciatimes.com/186422/2026/12/pierre-wins-overwhelming-backing-at-slp-conference/",
+    "https://en.wikipedia.org/wiki/2025_Saint_Lucian_general_election"
   ]
 }
