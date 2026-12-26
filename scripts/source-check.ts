@@ -15,7 +15,11 @@ const SITES: Record<string, { type: string; name?: string; state?: string; onlyL
 /** What is known about a website, or undefined. An archived page counts as the page it is a copy of. */
 export function siteOf(url: string) {
   const inner = url.match(/^https?:\/\/web\.archive\.org\/web\/[^/]+\/(https?:\/\/.+)/)?.[1] ?? url
-  const parts = URL.canParse(inner) ? new URL(inner).hostname.replace(/^www\./, '').split('.') : []
+  const u = URL.canParse(inner) ? new URL(inner) : undefined
+  const parts = u?.hostname.replace(/^www\./, '').split('.') ?? []
+  // A host that anyone can put files on: only one publisher's folder is accepted ("host/folder").
+  const folder = SITES[`${parts.join('.')}/${u?.pathname.split('/')[1]}`]
+  if (folder) return folder
   for (let i = 0; i < parts.length - 1; i++) {
     const s = SITES[parts.slice(i).join('.')]
     if (s) return s

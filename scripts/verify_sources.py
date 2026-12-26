@@ -21,7 +21,11 @@ LANG = {'fr': 'French', 'de': 'German', 'es': 'Spanish', 'pt': 'Portuguese', 'ru
 def site(url):
     """The entry of a website in scripts/source-sites.json, or None. An archived page counts as the page it is a copy of."""
     m = re.match(r'https?://web\.archive\.org/web/[^/]+/(https?://.+)', url)
-    parts = sp.host(m[1] if m else url).split('.')
+    url = m[1] if m else url
+    parts = sp.host(url).split('.')
+    # A host that anyone can put files on: only one publisher's folder is accepted ("host/folder").
+    if (k := '.'.join(parts) + '/' + (re.sub(r'^https?://[^/]*/?', '', url).split('/')[0])) in SITES:
+        return SITES[k] | {'site': k}
     for i in range(len(parts) - 1):
         if (k := '.'.join(parts[i:])) in SITES:
             return SITES[k] | {'site': k}

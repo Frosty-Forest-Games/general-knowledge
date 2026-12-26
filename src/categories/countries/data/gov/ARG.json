@@ -1,7 +1,7 @@
 {
   "iso3": "ARG",
   "system": "Federal presidential republic",
-  "summary": "The President is both head of state and head of government and holds the main power, elected for four years with one possible re-election. Javier Milei has governed since December 2023; Victoria Villarruel is Vice President.",
+  "summary": "The President is both head of state and head of government and holds the main power, elected for four years; only one re-election in a row is allowed. Laws are made by the Congress: the Chamber of Deputies and the Senate. Javier Milei has governed since December 2023; Victoria Villarruel is Vice President.",
   "leaders": [
     {
       "role": "President",
@@ -9,7 +9,7 @@
       "ru": "Хавьер Милей",
       "native": {
         "text": "Javier Milei",
-        "simpleEn": "ha-vee-AIR mee-LAY",
+        "simpleEn": "hah-VYEHR mee-LAY",
         "simpleRu": "хавье́р миле́й",
         "audio": "ARG/audio/javier-milei-a92767.m4a",
         "audioBy": "Computer voice (Microsoft)"
@@ -17,7 +17,7 @@
       "since": "December 2023",
       "headOf": "both",
       "main": true,
-      "power": "Head of state and head of government. Leads the cabinet and the armed forces and can veto laws.",
+      "power": "Head of state and head of government. Leads the cabinet and the armed forces. Can veto laws, but Congress can overrule him with two thirds of the votes in both chambers.",
       "portrait": {
         "commons": "File:Mattarella Milei 2024 (cropped).jpg",
         "thumb": "ARG/mattarella-milei-2024-cropped-f15690-leader.webp",
@@ -32,7 +32,9 @@
   ],
   "checked": "December 2026",
   "sources": [
-    "https://www.argentina.gob.ar/opra/difusion-presidencial",
-    "https://cnnespanol.cnn.com/argentina/javier-milei"
+    "https://aljazeera.com/news/2026/12/18/argentinian-court-eases-house-arrest-conditions-for-ex-president-kirchner",
+    "https://www.lanacion.com.ar/politica/villarruel-se-desmarco-del-gobierno-y-habilito-dos-bonos-de-fin-de-ano-a-los-empleados-del-senado-nid10122026/",
+    "https://en.wikipedia.org/wiki/President_of_Argentina",
+    "https://www.constituteproject.org/constitution/Argentina_1994?lang=en"
   ]
 }

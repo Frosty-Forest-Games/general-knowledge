@@ -6,6 +6,10 @@ Things worth a second look, collected after each batch (spec section 10).
 
 Dated; check each item on or soon after its date, update the files, then delete the line.
 
+- **5 January 2027:** Lula's fourth term begins (gov/BRA.json, BRA recent block). **January 2027:** the stoppage at the mine Los Bronces (CHL); Venezuela's new Supreme Court judges and electoral council, and by 31 January the EU's decision on its sanctions (gov/VEN.json).
+- **Every few weeks:** who governs Venezuela, an election date, Foro Penal's count of prisoners, the World Court's ruling on Essequibo (VEN, GUY).
+- **March 2027:** Argentina's poverty and growth figures; the Falklands oil case after 21 March; Chile's fuel price cap (until 31 March). **June 2027:** trial of Nicolás Maduro in New York. **July 2027:** Venezuela leaves the International Criminal Court; Brazil's yearbook of police killings. **August 2027:** IBGE's city estimates (BRA).
+- **October 2027:** elections in Argentina; the new president takes office on 10 December 2027.
 - **8 January 2027:** the US Supreme Court looks at Sam Bankman-Fried's petition (BHS). **Early January 2027:** murders in 2026 in the Bahamas, Saint Lucia, Saint Kitts and Nevis, and Saint Vincent; calls for resignations in the Bahamas (gov/BHS.json). **Any day:** the "Destiny" bill on Nevis, the cause of the water-taxi accident of 26 December (KNA).
 - **By August 2027:** Saint Kitts and Nevis's general election (gov/KNA.json). **No date:** a new Governor-General of Saint Lucia (Felix Finisterre is acting; gov/LCA.json); Grenada's own decision on ending passport sales; final tables of the 2022 census (LCA). **Summer 2027:** the Bahamas' plans for Freeport.
 - **Early 2027:** the ruling on whether Canadian citizenship bars Prime Minister Friday and Foreign Minister Bramble from parliament; the planned sale of citizenship (VCT recent block, gov/VCT.json).
@@ -5340,6 +5344,29 @@ Every fact that rested only on a site that isn't accepted (blogs, sales sites, a
 - **Congo, religion:** the shares are from 2007; a survey of 2025 (ages 15 to 49) has 87.2% Christian and 2.7% Muslim.
 - **Angola, Serra da Leba road:** dated to the 1960s by Portuguese Wikipedia; the 1970s have no accepted source.
 - **Portugal, exports:** the five items come from different official tables, so the list is not a full ranking.
+
+## Batch 41: Argentina, Brazil, Chile and Venezuela (26 Dec 2026)
+
+Four new full pages, written source first and then checked by a separate auditor. Every fact has a source with the page's own words.
+
+| Country | Findings | Errors | No source | Outdated | Rule breaks | Doubtful |
+|---|---|---|---|---|---|---|
+| Argentina | 11 | 3 | 0 | 1 | 5 | 2 |
+| Brazil | 21 | 10 | 1 | 1 | 4 | 5 |
+| Chile | 23 | 8 | 0 | 6 | 6 | 3 |
+| Venezuela | 22 | 7 | 1 | 8 | 4 | 2 |
+
+### Decisions made without the owner
+- **Argentina, cities:** the statistics office's 2022 table by local government: Córdoba, Rosario, La Plata (its whole municipality). As built-up areas Mendoza and Tucumán are bigger than La Plata; the page says so. La Matanza and the other districts of Greater Buenos Aires are suburbs. **Longest river:** the Paraná (about 1,630 km in Argentina); the official sheet gives the Salado 1,500 km, other pages up to 2,355 km. **$LIBRA** (the cryptocurrency the president promoted) was added to the recent block; the football final and the Pope's visit share one item.
+- **Brazil, cities:** IBGE's estimate for July 2026 by municipality; Guarulhos is a suburb of São Paulo. **Largest lake:** Lagoa dos Patos, called a lagoon in the note, as on other pages. **Painting:** Pedro Américo's "Tiradentes Quartered" shows a cut-up body and was replaced by "Speech from the Throne".
+- **Chile, cities:** joined urban areas as the statistics office draws them, added up from its 2024 census list (labelled calculated): Santiago 6,255,650, Valparaíso 888,632, Concepción 738,096, La Serena with Coquimbo 438,926. **Ojos del Salado:** 6,891 m, the survey of 2007 accepted by Chile's military map institute. **Picture:** the close-up of a Chinchorro mummy's head was replaced by the statue at Camarones, which stands 80 km from the pin.
+- **Venezuela, cities:** the census of 2011, each city by itself: Maracaibo 1,459,448, Barquisimeto 936,065, Valencia 829,856; the text says that Valencia's whole built-up area (about 1.4 million) is bigger than Barquisimeto. **Lake Maracaibo** is kept as the largest lake, with "lake or bay?" in the note. **Essequibo** is not shown as Venezuelan; both positions are given. **Portrait of Armando Reverón:** public domain on Commons, photographer unknown, credited so.
+
+### Doubts, where sources disagree
+- **Argentina:** Aconcagua 6,960.8 m (6,967 m on another page); the embassy bomb of 1992 (22 dead by the Supreme Court, 29 by others); Napalpí (400 to 500 dead by the court of 2022, about 400 elsewhere); the Tragic Week (77 to 700, the US embassy said 1,356); the disappeared (CONADEP 8,960, human rights groups 30,000); executions under Che Guevara (55 or 105); that Messi has left the national team rests on his Wikipedia page.
+- **Brazil:** the Amazon's length in the country (3,165 km from Portuguese Wikipedia; the office's own page refuses programs); area 8,510,417 to 8,515,767 km²; the dead of Canudos (5,000 to 30,000); the Rio raid of 2025 (122, the public defender says 132); Aleijadinho's birth year.
+- **Chile:** Monte Verde (14,500 years, or 8,000 or less by a study of 2026; both given); eye injuries of 2019 (427 by the human rights institute, 428 or 464 by prosecutors); Santa María 1907 (126 to 3,600 dead); the earthquake of 1960 (1,000 to 6,000).
+- **Venezuela:** population 28.5 million (World Bank) or 34.4 million (a projection that ignores emigration); the dead of 3 January 2026 (each side's count is given); the earthquakes of June 2026 (6,509 counted until August; Anova's study 34,800 in La Guaira alone); inflation of 2018 (130,060% by the central bank, 929,790% by the IMF); the Caracazo (277, or 2,000 to 5,000); how the surname Chalbaud is said.
 
 ## Batch 40: the Bahamas, Saint Lucia, Grenada, Saint Kitts and Nevis, and Saint Vincent and the Grenadines (26 Dec 2026)
 

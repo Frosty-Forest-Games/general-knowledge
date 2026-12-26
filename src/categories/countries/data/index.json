@@ -6879,12 +6879,20 @@
    {
     "en": "Buenos Aires",
     "ru": "Буэнос-Айрес",
-    "lat": -34.5997,
-    "lon": -58.3819
+    "lat": -34.60389,
+    "lon": -58.38139
    }
   ],
   "status": "un",
-  "hasData": false
+  "hasData": true,
+  "quiz": {
+   "coat": 1,
+   "cities": 4,
+   "portraits": 15,
+   "paintings": 3,
+   "wonders": 10,
+   "pins": 10
+  }
  },
  {
   "iso3": "BOL",
@@ -6949,12 +6957,20 @@
    {
     "en": "Brasília",
     "ru": "Бразилиа",
-    "lat": -15.7939,
-    "lon": -47.8828
+    "lat": -15.79389,
+    "lon": -47.88278
    }
   ],
   "status": "un",
-  "hasData": false
+  "hasData": true,
+  "quiz": {
+   "coat": 1,
+   "cities": 4,
+   "portraits": 14,
+   "paintings": 4,
+   "wonders": 10,
+   "pins": 10
+  }
  },
  {
   "iso3": "CHL",
@@ -6981,7 +6997,15 @@
    }
   ],
   "status": "un",
-  "hasData": false
+  "hasData": true,
+  "quiz": {
+   "coat": 1,
+   "cities": 4,
+   "portraits": 14,
+   "paintings": 4,
+   "wonders": 10,
+   "pins": 10
+  }
  },
  {
   "iso3": "COL",
@@ -7003,8 +7027,8 @@
    {
     "en": "Bogotá",
     "ru": "Богота",
-    "lat": 4.6097,
-    "lon": -74.0817
+    "lat": 4.60971,
+    "lon": -74.08175
    }
   ],
   "status": "un",
@@ -7200,11 +7224,19 @@
    {
     "en": "Caracas",
     "ru": "Каракас",
-    "lat": 10.5061,
-    "lon": -66.9144
+    "lat": 10.50611,
+    "lon": -66.91444
    }
   ],
   "status": "un",
-  "hasData": false
+  "hasData": true,
+  "quiz": {
+   "coat": 1,
+   "cities": 4,
+   "portraits": 14,
+   "paintings": 4,
+   "wonders": 10,
+   "pins": 10
+  }
  }
 ]
