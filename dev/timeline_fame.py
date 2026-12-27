@@ -14,7 +14,12 @@ for i in ids:
         m = 'born' in e['paths'] and next((m for s in e['sources'] if (m := re.match(r'https://(en|ka|ru)\.wikipedia\.org/wiki/([^?#]+)', s['url']))), None)
         if m:
             titles[i] = (m[1], unquote(m[2]).replace('_', ' '))
-    if i not in titles:
+    if i not in titles:  # else the page that the log uses most
+        used = re.findall(r'https://(en)\.wikipedia\.org/wiki/([^?#"]+)"', open(f'{LOGS}/{i}.json', encoding='utf8').read())
+        if used:
+            lang, t = max(set(used), key=used.count)
+            titles[i] = (lang, unquote(t).replace('_', ' '))
+            continue
         print(f'{i}: no Wikipedia page in the log of "born"')
 for i, (lang, title) in titles.items():
     q = json.loads(curl('https://www.wikidata.org/w/api.php?' + urlencode({'action': 'wbgetentities', 'format': 'json', 'sites': f'{lang}wiki', 'titles': title, 'normalize': 1, 'props': 'sitelinks|claims'})))
