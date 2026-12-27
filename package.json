@@ -17,6 +17,8 @@
     "data:prefill": "node scripts/prefill.ts",
     "data:gov-prefill": "node scripts/gov-prefill.ts",
     "data:audio": "node scripts/fetch-audio.ts",
+    "timeline:media": "node scripts/timeline-media.ts",
+    "timeline:index": "node scripts/build-timeline-index.ts",
     "data:shrink": "node scripts/shrink-media.ts"
   },
   "dependencies": {

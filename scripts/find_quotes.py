@@ -21,6 +21,9 @@ def leaf(files, path):
 
 
 def load(iso):
+    if iso.startswith('timeline/'):  # a page of the Timeline: timeline/1884, timeline/ongoing, timeline/leo-tolstoy
+        d, i = os.path.join(sp.ROOT, 'src/categories/timeline/data'), iso[9:]
+        return {'': json.load(open(next(p for p in (f'{d}/years/{i}.json', f'{d}/people/{i}.json', f'{d}/{i}.json') if os.path.exists(p)), encoding='utf8'))}
     if is_solar(iso):
         return {'': json.load(open(os.path.join(SOLAR, iso + '.json'), encoding='utf8'))}
     r = lambda p: json.load(open(os.path.join(DATA, p), encoding='utf8')) if os.path.exists(os.path.join(DATA, p)) else {}

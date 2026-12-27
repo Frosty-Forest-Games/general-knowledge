@@ -6,6 +6,7 @@ import { RULES, SOUND, ruleFor } from './media-rules.ts'
 import { soundMark } from './sound-mark.ts'
 import { checkSources } from './source-check.ts'
 import { checkSolar } from './validate-solar.ts'
+import { checkTimeline } from './validate-timeline.ts'
 import { Country, Government, OfficialName, IndexEntry, FREE_LICENSES, PUBLIC_DOMAIN } from '../src/categories/countries/schema.ts'
 
 const DATA_DIR = new URL('../src/categories/countries/data/', import.meta.url)
@@ -361,6 +362,8 @@ for (const f of docsWithMedia) {
 }
 
 const solar = await checkSolar(err, warn)
+const timeline = checkTimeline(err, warn)
+console.log(`\nTimeline: ${timeline.items} items and ${timeline.people} people checked.`)
 
 if (known_) console.log(`\nKnown gaps: ${known_} facts in ${knownIn} files from before the fact rules have no complete source yet (dev/sources/_gaps.json).`)
 console.log(`\nChecked ${countries.size} of ${index.length} countries and ${solar} Solar System files: ${errors} new errors, ${known_} known gaps in sources, ${warnings} warnings.`)

@@ -104,6 +104,7 @@ def verify(iso, fill=False, seconds=50):
     with open(p, 'w', encoding='utf8') as f:
         f.write(dumps(log))
     os.makedirs(os.path.join(sp.ROOT, 'dev/source-check'), exist_ok=True)
+    os.makedirs(os.path.dirname(os.path.join(sp.ROOT, 'dev/source-check', iso)), exist_ok=True)
     with open(os.path.join(sp.ROOT, 'dev/source-check', iso + '.md'), 'w', encoding='utf8') as f:
         f.write(f'# {iso}: to be checked by opening and reading the page ({len(open_)})\n')
         for n, e, s, why, close in open_:
