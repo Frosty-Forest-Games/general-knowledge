@@ -16,17 +16,27 @@ Doubts, choices and things to look at again. The countries' and planets' notes a
 - **Van de Velde, Battle of the Texel:** the picture is the original in Greenwich. The large file on Commons (3803 px) is a workshop copy in Amsterdam: don't swap it in.
 - **Metsu** died at 37, not 38 (born late November or December 1629, buried 24 October 1667; Leiden Collection against Wikipedia).
 - **De Hooch:** year of death unknown; `died` 1684 is only for sorting.
+- **Vermeer, Woman Holding a Balance:** c. 1664 (Washington's file on Commons, Apollo); Wikipedia 1662–63. The museum's site refuses programs.
+- **Hals, Regentesses:** the museum gives it to Hals; the RKD to Hals and his workshop, probably his son Frans. The text says so, the attribution line stays empty.
+- **Hals, Married Couple:** c. 1622 (Rijksmuseum); the RKD says c. 1627.
+- **Hals's way of painting:** Wikipedia's page on The Gypsy Girl says "in one go"; its fuller page on Hals calls that impression wrong. We follow the second.
+- **Ter Brugghen's journey to Italy:** began in 1604 or after April 1607; only the return in 1614 is certain.
+- **Claesz, Turkey Pie:** signed 1627, but the tree rings make 1635 or later more likely; the text says so.
+- **Heda:** died 1680 (some: 1682). **Kalf:** his teacher is uncertain ("perhaps Ryckhals"). **Baburen:** burial 12 or 28 February 1624.
+- **Ruysch, Forest Floor (Kassel):** 1686 is from Wikipedia's list; Commons c. 1690, Wikidata c. 1695. The museum's page doesn't open. **Her studio portrait** is a joint work with Michiel van Musscher.
 - **"Малые голландцы":** from the glossary of the Russian Academy of Arts and Russian Wikipedia. "Little Dutch Masters" is our translation. The sorting years 1628–1685 are the working years of the six painters.
 
 ## Pictures that could be better
 
 - Hobbema, Watermills at Singraven; Ruisdael, Waterfall in a Rocky Landscape: old scans with false colours, the only large ones on Commons.
 - Smaller than 1920 px: Van de Velde, Battle of the Texel (1246); Ter Borch, Glass of Lemonade (1179; the larger file on Commons is another version); Van Mieris, Doctor's Visit (1155).
+- A thin strip of frame shows: Ter Brugghen, Fife Player; Ruysch, Forest Floor (the frameless files are only 840 and 823 px wide).
+- Also small: Claesz, Glass Ball (1302) and Herring (1600); Ter Brugghen, Calling of Matthew (1417); Heda, Breakfast with a Crab (1476).
 - Lievens, Samson and Delilah: the photo shows the raw edge of the canvas.
 
 ## Left out
 
-- No usable picture: Cuyp, Maas at Dordrecht (Washington); Dou, Dropsical Woman; Van Mieris, self-portrait; Metsu, Man and Woman at a Virginal; Fabritius, Raising of Lazarus; Bol, Pyrrhus and Astronomer; Flinck, Curius Dentatus and Captain Bas; Maes, Van Alphen.
+- No usable picture: Cuyp, Maas at Dordrecht (Washington); Dou, Dropsical Woman; Van Mieris, self-portrait; Metsu, Man and Woman at a Virginal; Fabritius, Raising of Lazarus; Bol, Pyrrhus and Astronomer; Flinck, Curius Dentatus and Captain Bas; Maes, Van Alphen; Ruysch, Fruit and Insects (Uffizi) and Flowers in a Vase (London); Heda, Vanitas (Bredius) and his crab and lobster pictures in London.
 - Limit of about ten per painter: Vermeer's Astronomer, Concert, Music Lesson, Love Letter; Rembrandt's Belshazzar, Danaë, Old Woman Reading.
-- No published pronunciation found: Van Mieris, Van Ostade, Leyster, Avercamp, Hobbema, Van de Velde.
+- No published pronunciation found: Van Mieris, Van Ostade, Leyster, Avercamp, Hobbema, Van de Velde, Ter Brugghen, Honthorst, Baburen, Claesz, Heda, Kalf, Ruysch.
 - Only one sourced detail: Bol, Elisabeth Bas; Flinck, Landscape with Obelisk.

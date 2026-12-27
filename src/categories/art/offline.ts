@@ -33,12 +33,17 @@ export async function saveSmall() {
     const cache = await caches.open(SMALL)
     const wanted = new Set(art.paintings.map((p) => new URL(smallUrl(p), location.href).href))
     const have = new Set<string>()
-    for (const r of await cache.keys()) if (wanted.has(r.url)) have.add(r.url)
+    for (const r of await cache.keys())
+      if (wanted.has(r.url)) have.add(r.url)
       else await cache.delete(r)
-    await each([...wanted].filter((u) => !have.has(u)), 3, async (u) => {
-      const res = await fetch(u)
-      if (res.ok && res.headers.get('content-type')?.startsWith('image/')) await cache.put(u, res)
-    })
+    await each(
+      [...wanted].filter((u) => !have.has(u)),
+      3,
+      async (u) => {
+        const res = await fetch(u)
+        if (res.ok && res.headers.get('content-type')?.startsWith('image/')) await cache.put(u, res)
+      },
+    )
   } catch {
     smallDone = false // no connection or no room: tried again the next time the section is opened
   }
@@ -123,19 +128,23 @@ async function keep(movement: string) {
   try {
     const cache = await caches.open(LARGE)
     const saved = new Set((await cache.keys()).map((r) => r.url))
-    await each(paintingsIn(movement).filter((p) => !saved.has(p.large.url)), 3, async (p) => {
-      if (run.stop.signal.aborted || run.problem) return
-      try {
-        const res = await download(p.large.url, run.stop.signal)
-        await cache.put(p.large.url, res)
-        run.count++
-        changed()
-      } catch (e) {
-        if (run.stop.signal.aborted) return
-        const name = (e as Error).name
-        run.problem = name === 'QuotaExceededError' ? 'full' : navigator.onLine ? 'failed' : 'offline'
-      }
-    })
+    await each(
+      paintingsIn(movement).filter((p) => !saved.has(p.large.url)),
+      3,
+      async (p) => {
+        if (run.stop.signal.aborted || run.problem === 'offline' || run.problem === 'full') return
+        try {
+          const res = await download(p.large.url, run.stop.signal)
+          await cache.put(p.large.url, res)
+          run.count++
+          changed()
+        } catch (e) {
+          if (run.stop.signal.aborted) return
+          // One picture that fails doesn't stop the others; "Continue" fetches it later.
+          run.problem = (e as Error).name === 'QuotaExceededError' ? 'full' : navigator.onLine ? 'failed' : 'offline'
+        }
+      },
+    )
   } catch {
     run.problem = 'failed'
   }
@@ -143,13 +152,17 @@ async function keep(movement: string) {
   changed()
 }
 
-/** One picture; if the server asks us to slow down, waits and tries again. */
+/** One picture; if the server asks us to slow down, waits and tries again (browsers often show that answer as a failed connection). */
 async function download(url: string, signal: AbortSignal) {
   for (let n = 0; ; n++) {
-    const res = await fetch(url, { mode: 'cors', credentials: 'omit', signal })
-    if (res.ok) return res
-    if (n >= 3 || (res.status !== 429 && res.status < 500)) throw new Error(`HTTP ${res.status}`)
-    await new Promise((r) => setTimeout(r, Math.max(Number(res.headers.get('retry-after')) * 1000, 3000 * 2 ** n)))
+    const res = await fetch(url, { mode: 'cors', credentials: 'omit', signal }).catch((e: Error) => {
+      if (signal.aborted || !navigator.onLine || n >= 4) throw e
+      return null
+    })
+    if (res?.ok) return res
+    if (res && (n >= 4 || (res.status !== 429 && res.status < 500))) throw new Error(`HTTP ${res.status}`)
+    await new Promise((r) => setTimeout(r, Math.max(Number(res?.headers.get('retry-after')) * 1000, 2000 * 2 ** n)))
+    signal.throwIfAborted()
   }
 }
 
