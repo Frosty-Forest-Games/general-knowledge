@@ -61,7 +61,7 @@ for (const id of asked.length ? asked : ids('artists')) {
     const name = `${p.id}-${createHash('sha1').update(title).digest('hex').slice(0, 6)}.webp`
     if (p.img.small === `art/${id}/${name}` && existsSync(new URL(name, dir)) && p.img.large) continue
     try {
-      const api = `https://commons.wikimedia.org/w/api.php?action=query&format=json&redirects=1&prop=imageinfo|categories&cllimit=500&iiprop=url|size|mime|extmetadata&iiurlwidth=${WIDTHS[0]}&titles=${encodeURIComponent(title)}`
+      const api = `https://commons.wikimedia.org/w/api.php?action=query&format=json&redirects=1&prop=imageinfo|categories|revisions&rvprop=content&rvslots=main&cllimit=500&iiprop=url|size|mime|extmetadata&iiurlwidth=${WIDTHS[0]}&titles=${encodeURIComponent(title)}`
       const page: any = Object.values(((await (await get(api)).json()) as any).query.pages)[0]
       const info = page.imageinfo?.[0]
       if (!info) throw new Error('not found on Commons')
@@ -84,7 +84,14 @@ for (const id of asked.length ? asked : ids('artists')) {
       writeFileSync(new URL(name, dir), out)
       const meta = info.extmetadata ?? {}
       // An old painting is free, but a photograph of it can have a licence of its own; Commons then still says "Public domain" first.
-      const own = (page.categories ?? []).map((c: any) => /^Category:CC-(BY(?:-SA)?)-(\d\.\d)/.exec(c.title)).find(Boolean)
+      // Its licence is found in the page's categories or in its text: {{Licensed-PD-Art|…|cc-by-4.0}}.
+      const wiki: string = page.revisions?.[0].slots.main['*'] ?? ''
+      const own =
+        (page.categories ?? []).map((c: any) => /^Category:CC-(BY(?:-SA)?)-(\d\.\d)/.exec(c.title)).find(Boolean) ??
+        /\{\{\s*Licensed[- ]PD[- ]Art[^}]*?\|\s*cc-(by(?:-sa)?)-(\d\.\d)/i.exec(wiki)
+      const painter = plain(meta.Artist?.value).length > 60 ? artist.name : plain(meta.Artist?.value) || undefined
+      const uploader = /\{\{own\}\}\s*\[\[User:([^|\]]+)/i.exec(wiki)?.[1]
+      const photo = own && painter === artist.name ? `; photo: ${uploader ?? p.where.replace(/ \(.*/, '')}` : ''
       p.img = {
         commons: page.title,
         small: `art/${id}/${name}`,
@@ -92,9 +99,9 @@ for (const id of asked.length ? asked : ids('artists')) {
         height: info.height,
         large,
         ...(zoom && zoom.bytes < 12_000_000 && { zoom }),
-        license: own ? `CC ${own[1]} ${own[2]}` : plain(meta.LicenseShortName?.value).replace(/^PDM.*/, 'Public domain') || 'Unknown',
+        license: own ? `CC ${own[1].toUpperCase()} ${own[2]}` : plain(meta.LicenseShortName?.value).replace(/^PDM.*/, 'Public domain') || 'Unknown',
         // Long author lines (life dates, album names) add nothing: then simply the painter.
-        author: plain(meta.Artist?.value).length > 60 ? artist.name : plain(meta.Artist?.value) || undefined,
+        author: painter && painter + photo,
         source: info.descriptionurl,
       }
       writeFileSync(file, JSON.stringify(artist, null, 2) + '\n')

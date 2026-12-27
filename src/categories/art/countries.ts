@@ -3,7 +3,7 @@
 import { Link } from 'react-router'
 import { createElement } from 'react'
 
-const ART_COUNTRIES = ['NLD', 'FRA', 'GBR', 'USA', 'JPN']
+const ART_COUNTRIES = ['NLD', 'FRA', 'GBR', 'DEU', 'CHE', 'TUN', 'USA', 'NOR', 'AUT', 'JPN', 'RUS']
 
 /** "Paintings and painters from here", on the page of a country that has them. */
 export function ArtLink({ iso3, className }: { iso3: string; className?: string }) {

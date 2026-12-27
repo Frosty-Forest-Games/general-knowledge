@@ -25,7 +25,7 @@ Each painting is stored once and tagged with artist, movement, school, country, 
 
 1. **Movements and schools** (main view): a timeline of movements. Large movements open into smaller schools.
 2. **Country and century**: for example, Netherlands, 1600s.
-3. **Genre**: portrait, self-portrait, still life, landscape, seascape, everyday life, myth, religious, history.
+3. **Genre**: portrait, self-portrait, still life, landscape, seascape, everyday life, animals, myth, religious, history, abstract (animals and abstract added with Phase 2).
 4. **Artists**: A-Z, or by who was alive at the same time.
 
 Where the app already has a page for a country, link the art pages to it and back.

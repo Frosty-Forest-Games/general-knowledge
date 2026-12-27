@@ -1,0 +1,77 @@
+{
+  "id": "vienna-expressionism",
+  "kind": "school",
+  "parent": "expressionism",
+  "name": "Vienna: Austrian Expressionism",
+  "years": "c. 1908–1918",
+  "from": 1908,
+  "to": 1918,
+  "place": "Vienna",
+  "hook": "No gold, no pattern, no ideal beauty: young painters in Vienna laid people bare, and themselves first of all.",
+  "about": [
+    "Austrian Expressionism was not a club with a programme. Its best-known painters are Richard Gerstl, Oskar Kokoschka and Egon Schiele. Each found his own language, but they shared a subject: the human being and how easily he is hurt. They distorted bodies and faces to show what goes on inside.",
+    "In 1908 Kokoschka’s first works caused a sensation at a big art show in Vienna, the Kunstschau. Schiele, still a student, was struck by their violence. In 1910 he too gave up the elegant style of Gustav Klimt."
+  ],
+  "before": [
+    "In 1897 Gustav Klimt and other artists left Vienna’s traditional artists’ association and founded the Secession. They wanted to join painting, architecture and design in one “total art”, and they showed modern art from abroad. Klimt covered his pictures with ornament and gold.",
+    "The younger painters learned from Klimt and then turned against this decoration. Works by Van Gogh and Edvard Munch, shown in Vienna, gave them other models."
+  ],
+  "after": [
+    "The year 1918 was a turning point. The Habsburg Empire collapsed, Klimt and Schiele died, and Vienna lost its shine as a city of art. Kokoschka, badly wounded in the war, stayed in Dresden. Later the Nazis called the works of both Schiele and Kokoschka “degenerate”.",
+    "After 1945 Schiele’s pictures were exhibited again, and Gerstl’s importance was recognised. In the 1960s artists in Vienna who used their own bodies in shocking performances, the Viennese Actionists, were influenced by Schiele’s tormented nudes."
+  ],
+  "extra": [
+    {
+      "label": "The first one: Richard Gerstl",
+      "text": [
+        "Gerstl, born in Vienna in 1883, is regarded as the first Austrian painter to venture into Expressionism. He rejected Klimt’s art and kept away from other painters. His friends were musicians, above all the composer Arnold Schönberg, until he had an affair with Schönberg’s wife Mathilde. She went back to her husband. On 4 November 1908 Gerstl took his own life, aged 25. His pictures lay in storage for more than twenty years, until his brother showed them to a dealer."
+      ]
+    },
+    {
+      "label": "In the city of Sigmund Freud",
+      "text": [
+        "Sigmund Freud, the founder of psychoanalysis, lived in Vienna until 1938 and wrote about dreams, sexuality and the unconscious. Schiele is said not to have known his work. But critics find surprising similarities between Schiele’s tormented nudes and Freud’s discoveries."
+      ]
+    }
+  ],
+  "signs": [
+    {
+      "label": "The ornament is gone",
+      "text": "Klimt filled his backgrounds with pattern. Schiele cleared nearly everything out of them, so that only the human being counts.",
+      "painting": "portrait-of-edith-schiele",
+      "x": 0.85,
+      "y": 0.3
+    },
+    {
+      "label": "Bodies without mercy",
+      "text": "Bony limbs, knotted joints, hardly any flesh. Until about 1914 Schiele and Kokoschka both painted people as raw as if they were being dissected alive.",
+      "painting": "seated-male-nude-schiele",
+      "x": 0.7,
+      "y": 0.75
+    },
+    {
+      "label": "Hands that speak",
+      "text": "Gestures show the feelings, in Kokoschka’s portraits as in Schiele’s pictures. Here the praying hands turn into pliers.",
+      "painting": "cardinal-and-nun",
+      "x": 0.42,
+      "y": 0.28
+    },
+    {
+      "label": "Who am I?",
+      "text": "These painters questioned what a person is and searched for their own identity. Schiele used himself as a model again and again, each time as a different figure.",
+      "painting": "self-portrait-with-chinese-lantern-plant",
+      "x": 0.6,
+      "y": 0.3
+    }
+  ],
+  "artists": [
+    {
+      "id": "egon-schiele",
+      "note": "Began in Klimt’s style, then drew thin, twisted bodies with a sharp line. He died of influenza in 1918, at 28."
+    },
+    {
+      "id": "oskar-kokoschka",
+      "note": "Portraits that look for the nerves under the skin, with lines scratched into thin paint. He outlived the others by decades."
+    }
+  ]
+}

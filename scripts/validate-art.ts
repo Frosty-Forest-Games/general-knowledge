@@ -9,7 +9,8 @@ import { checkSources } from './source-check.ts'
 
 type Report = (id: string, msg: string) => void
 const words = (s: string) => s.split(/\s+/).filter(Boolean).length
-const years = (s: string) => [...s.matchAll(/\b1\d{3}\b/g)].map(Number)
+/** All years in a date; the end of "1909–26" counts as 1926. */
+const years = (s: string) => [...s.matchAll(/\b(1\d{3})(?:–(\d{2}))?\b/g)].flatMap((m) => [+m[1], ...(m[2] ? [+(m[1].slice(0, 2) + m[2])] : [])])
 const WORKING_NOTE = /not checked|could not be|\bfree[- ]licen[cs]|\b(we|I) (found|could|did not|have not|couldn)\b|\b(TODO|FIXME|TEST)\b/
 
 function* texts(node: any, path = ''): Generator<{ text: string; path: string }> {

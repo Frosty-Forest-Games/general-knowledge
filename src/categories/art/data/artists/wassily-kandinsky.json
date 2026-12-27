@@ -1,0 +1,724 @@
+{
+  "id": "wassily-kandinsky",
+  "name": "Wassily Kandinsky",
+  "ru": "Василий Кандинский",
+  "sort": "Kandinsky, Wassily",
+  "say": {
+    "simpleEn": "vah-SEE-lee kan-DIN-skee",
+    "simpleRu": "ва-СИ́-лий кан-ДИ́Н-ский"
+  },
+  "years": "1866–1944",
+  "born": 1866,
+  "died": 1944,
+  "country": "RUS",
+  "also": [
+    "DEU"
+  ],
+  "schools": [
+    "der-blaue-reiter"
+  ],
+  "face": "blue-mountain",
+  "hook": "He gave up a career in law at 30 to become a painter, and became one of the pioneers of abstract art.",
+  "about": [
+    "Kandinsky was born in Moscow and studied law and economics. Later he told what had moved him to change course: Wagner’s opera “Lohengrin” and a haystack by Monet. He could not tell what the picture showed, yet it stayed in his mind. In 1896 he left for Munich to study painting.",
+    "In 1911 he founded Der Blaue Reiter with Franz Marc. He compared painting with music and called his pictures “Impressions”, “Improvisations” and “Compositions”. Riders, hills and towers became less and less recognisable; colour and line took over.",
+    "As a Russian he had to leave Germany when war broke out in 1914. From 1922 he taught at the Bauhaus, the school of art and design, and became a German citizen. In 1933 the school closed under pressure from the Nazis, and he settled near Paris. His shapes now resembled embryos and larvae. In 1937 the Nazis seized 57 of his works in German museums. In 1939 he became French."
+  ],
+  "places": [
+    {
+      "name": "Munich",
+      "when": "1896–1914, with long journeys"
+    },
+    {
+      "name": "Murnau, Bavaria",
+      "when": "from 1908"
+    },
+    {
+      "name": "Moscow",
+      "when": "1914–1921"
+    },
+    {
+      "name": "Bauhaus in Weimar, Dessau and Berlin",
+      "when": "1922–1933"
+    },
+    {
+      "name": "Neuilly-sur-Seine, near Paris",
+      "when": "1933–1944"
+    }
+  ],
+  "people": [
+    {
+      "tie": "teacher",
+      "name": "Franz von Stuck",
+      "note": "Taught him at the Munich Academy in 1900 and 1901."
+    },
+    {
+      "tie": "pupil",
+      "name": "Gabriele Münter",
+      "id": "gabriele-muenter",
+      "note": "She joined his painting class in 1902 and became his partner. They were engaged, but in 1917 he married another woman, as she learned only years later. In 1957 she gave the Lenbachhaus in Munich ninety of his oil paintings."
+    },
+    {
+      "tie": "colleague",
+      "name": "Franz Marc",
+      "id": "franz-marc",
+      "note": "Together they founded Der Blaue Reiter and published its almanac."
+    },
+    {
+      "tie": "friend",
+      "name": "Arnold Schoenberg",
+      "note": "A composer. Kandinsky heard his music in Munich in January 1911, painted the concert and began to write to him."
+    },
+    {
+      "tie": "influence",
+      "name": "Claude Monet",
+      "id": "claude-monet",
+      "note": "One of Monet’s haystacks played a part in his decision to become a painter."
+    },
+    {
+      "tie": "colleague",
+      "name": "Paul Klee",
+      "note": "Both taught at the Bauhaus. In 1924 they formed the group “The Blue Four” with Lyonel Feininger and Alexej von Jawlensky."
+    },
+    {
+      "tie": "family",
+      "name": "Nina Kandinsky",
+      "note": "His second wife, from 1917. She looked after his estate and gave thirty paintings and watercolours to the Centre Pompidou in Paris."
+    }
+  ],
+  "signs": [
+    {
+      "label": "Riders again and again",
+      "text": "Horses and riders, hills and towers return in his pictures up to about 1913. At first they are easy to see, as here. Later only a few lines are left of them.",
+      "painting": "blue-mountain",
+      "x": 0.62,
+      "y": 0.7
+    },
+    {
+      "label": "Colour before form",
+      "text": "Colour lives its own life and does not describe a thing. Faces, clothes and saddles are each a single flat colour, without real detail.",
+      "painting": "blue-mountain",
+      "x": 0.42,
+      "y": 0.86
+    },
+    {
+      "label": "Lines cut loose from colour",
+      "text": "In his pictures of 1911 to 1914 lines no longer enclose the patches of colour. The two run over each other, each with a force of its own.",
+      "painting": "improvisation-26-rowing",
+      "x": 0.4,
+      "y": 0.5
+    },
+    {
+      "label": "Compass and ruler",
+      "text": "In his Bauhaus years geometric shapes take over: circles, triangles and straight lines in flat colours that overlap. For him the circle stood for the spiritual and the cosmic.",
+      "painting": "composition-viii",
+      "x": 0.12,
+      "y": 0.2
+    }
+  ],
+  "paintings": [
+    {
+      "id": "the-blue-rider",
+      "title": "The Blue Rider",
+      "original": "Der Blaue Reiter",
+      "date": "1903",
+      "from": 1903,
+      "to": 1903,
+      "technique": "Oil on canvas",
+      "size": "52.1 × 54.6 cm",
+      "where": "Private collection, Zurich",
+      "genres": [
+        "landscape"
+      ],
+      "subjects": [
+        "horses",
+        "fields",
+        "trees"
+      ],
+      "about": [
+        "A small rider in a blue cloak gallops across a meadow on a white horse. Behind the slope stand trees with golden leaves and white trunks, which suggest birches in autumn. Rider and horse have little detail; they are almost a row of coloured patches. Kandinsky was still close to Impressionism here, but he was moving away from describing things."
+      ],
+      "details": [
+        {
+          "label": "Blue cloak",
+          "text": "For Kandinsky blue was a heavenly colour, which draws people towards the infinite. The cloak throws a darker blue shadow on the grass.",
+          "x": 0.82,
+          "y": 0.5
+        },
+        {
+          "label": "Shadows in front",
+          "text": "Blue shadows without clear outlines lie in the foreground. They answer the trees in the background.",
+          "x": 0.85,
+          "y": 0.86
+        }
+      ],
+      "story": [
+        "In 1911 Kandinsky and Marc gave the same name to their almanac and to their exhibitions. It may have come from this painting. Kandinsky himself told it differently in 1930: they made it up over coffee, because both loved blue, Marc loved horses and he loved riders."
+      ],
+      "img": {
+        "commons": "File:Wassily Kandinsky, 1903, The Blue Rider (Der Blaue Reiter), oil on canvas, 52.1 x 54.6 cm, Stiftung Sammlung E.G. Bührle, Zurich.jpg",
+        "small": "art/wassily-kandinsky/the-blue-rider-78f7d4.webp",
+        "width": 1232,
+        "height": 1183,
+        "large": {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/7/7b/Wassily_Kandinsky%2C_1903%2C_The_Blue_Rider_%28Der_Blaue_Reiter%29%2C_oil_on_canvas%2C_52.1_x_54.6_cm%2C_Stiftung_Sammlung_E.G._B%C3%BChrle%2C_Zurich.jpg",
+          "width": 1232,
+          "bytes": 1844576
+        },
+        "license": "Public domain",
+        "author": "Wassily Kandinsky",
+        "source": "https://commons.wikimedia.org/wiki/File:Wassily_Kandinsky,_1903,_The_Blue_Rider_(Der_Blaue_Reiter),_oil_on_canvas,_52.1_x_54.6_cm,_Stiftung_Sammlung_E.G._B%C3%BChrle,_Zurich.jpg"
+      }
+    },
+    {
+      "id": "couple-on-horseback",
+      "title": "Couple on Horseback",
+      "original": "Reitendes Paar",
+      "date": "1906–07",
+      "technique": "Oil on canvas",
+      "size": "55.4 × 50.7 cm",
+      "where": "Lenbachhaus, Munich",
+      "from": 1906,
+      "to": 1907,
+      "countries": [
+        "RUS",
+        "FRA"
+      ],
+      "genres": [
+        "landscape"
+      ],
+      "subjects": [
+        "horses",
+        "couple",
+        "river",
+        "town-view"
+      ],
+      "about": [
+        "A young couple in Russian dress ride along a river, close in each other’s arms, under the golden leaves of birch trees. On the far bank an old Russian town with coloured domes and towers rises over the water like a vision. The scene is invented. Everything is broken up into small dots of colour that glow against the dark. Kandinsky painted it near Paris."
+      ],
+      "details": [
+        {
+          "label": "Colour that hides",
+          "text": "The harness and the clothes dissolve into dots. Kandinsky wrote that rich colour should attract the viewer strongly and at the same time hide the deeper content.",
+          "x": 0.72,
+          "y": 0.72
+        },
+        {
+          "label": "Viking ships",
+          "text": "The pale shape on the water is the sail of a Viking ship; a second one is behind the couple’s heads. Kandinsky set such scenes in a distant past that cannot be dated.",
+          "x": 0.42,
+          "y": 0.46
+        }
+      ],
+      "img": {
+        "commons": "File:Wassily Kandinsky - Reitendes Paar - GMS 26 - Lenbachhaus.jpg",
+        "small": "art/wassily-kandinsky/couple-on-horseback-e01366.webp",
+        "width": 1825,
+        "height": 2000,
+        "large": {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/d/d8/Wassily_Kandinsky_-_Reitendes_Paar_-_GMS_26_-_Lenbachhaus.jpg",
+          "width": 1825,
+          "bytes": 5280821
+        },
+        "license": "CC BY-SA 4.0",
+        "author": "Wassily Kandinsky; photo: Lenbachhaus, Munich",
+        "source": "https://commons.wikimedia.org/wiki/File:Wassily_Kandinsky_-_Reitendes_Paar_-_GMS_26_-_Lenbachhaus.jpg"
+      }
+    },
+    {
+      "id": "blue-mountain",
+      "title": "Blue Mountain",
+      "original": "Der blaue Berg",
+      "date": "1908–09",
+      "from": 1908,
+      "to": 1909,
+      "technique": "Oil on canvas",
+      "size": "107.3 × 97.6 cm",
+      "where": "Guggenheim Museum, New York",
+      "genres": [
+        "landscape"
+      ],
+      "subjects": [
+        "horses",
+        "mountains",
+        "trees"
+      ],
+      "about": [
+        "Three riders and several people on foot pass in front of a blue mountain. A yellow tree stands on one side, a red one on the other. The picture is flat, like a pattern made of four parts: the sky, the two trees, and the mountain with its riders. Kandinsky was in Bavaria at this time, moving step by step towards abstraction."
+      ],
+      "details": [
+        {
+          "label": "Dark outlines",
+          "text": "Clear outlines and little depth, as in a print. The museum finds both throughout his Bavarian landscapes of 1908–09.",
+          "x": 0.6,
+          "y": 0.53
+        },
+        {
+          "label": "Dabs that became leaves",
+          "text": "Small dabs of colour are scattered over the trees. In earlier pictures he had built up everything from such dabs.",
+          "x": 0.13,
+          "y": 0.35
+        }
+      ],
+      "img": {
+        "commons": "File:Der Blaue Berg - Wassily Kandinsky.jpg",
+        "small": "art/wassily-kandinsky/blue-mountain-a281ed.webp",
+        "width": 3704,
+        "height": 4096,
+        "large": {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/Der_Blaue_Berg_-_Wassily_Kandinsky.jpg/1920px-Der_Blaue_Berg_-_Wassily_Kandinsky.jpg",
+          "width": 1920,
+          "bytes": 2017689
+        },
+        "license": "Public domain",
+        "author": "Wassily Kandinsky",
+        "source": "https://commons.wikimedia.org/wiki/File:Der_Blaue_Berg_-_Wassily_Kandinsky.jpg"
+      }
+    },
+    {
+      "id": "murnau-with-church-i",
+      "title": "Murnau with Church I",
+      "original": "Murnau mit Kirche I",
+      "date": "1910",
+      "technique": "Oil on cardboard",
+      "size": "64.7 × 50.2 cm",
+      "where": "Lenbachhaus, Munich",
+      "from": 1910,
+      "to": 1910,
+      "genres": [
+        "landscape"
+      ],
+      "subjects": [
+        "church",
+        "village",
+        "mountains"
+      ],
+      "about": [
+        "Murnau is a small market town at the foot of the Bavarian Alps, where Kandinsky and Gabriele Münter painted together. Here it almost disappears. In the surge of colours only a few signs of things are left: a tall white church tower, a shadowy heap of houses. A second version shows the view much more exactly. It hung in a Dutch museum from 1951 until it was returned to the heirs of its Jewish owner, who was murdered in the Holocaust."
+      ],
+      "details": [
+        {
+          "label": "Church tower",
+          "text": "The tall white shape is the church tower, one of the few things that can still be recognised.",
+          "x": 0.62,
+          "y": 0.25
+        },
+        {
+          "label": "Houses",
+          "text": "A shadowy cluster of houses stands on the left.",
+          "x": 0.13,
+          "y": 0.42
+        },
+        {
+          "label": "Bare cardboard",
+          "text": "The paint is put on so loosely that the light brown cardboard shows through in places, as here in the blue.",
+          "x": 0.2,
+          "y": 0.87
+        }
+      ],
+      "story": [
+        "Kandinsky told in his memoirs how he discovered pictures without a subject. One evening, at dusk, he saw a picture in his studio that he did not recognise. It seemed strange and mysterious to him. It was one of his own, standing on its side. The impression came close to his idea of a truly abstract picture, but he knew that he still had far to go. The Lenbachhaus thinks that it was perhaps this picture or a similar one."
+      ],
+      "img": {
+        "commons": "File:Wassily Kandinsky - Murnau mit Kirche I - GMS 59 - Lenbachhaus.jpg",
+        "small": "art/wassily-kandinsky/murnau-with-church-i-646543.webp",
+        "width": 1536,
+        "height": 2000,
+        "large": {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/3/3b/Wassily_Kandinsky_-_Murnau_mit_Kirche_I_-_GMS_59_-_Lenbachhaus.jpg",
+          "width": 1536,
+          "bytes": 2807685
+        },
+        "license": "CC BY-SA 4.0",
+        "author": "Wassily Kandinsky; photo: Lenbachhaus, Munich",
+        "source": "https://commons.wikimedia.org/wiki/File:Wassily_Kandinsky_-_Murnau_mit_Kirche_I_-_GMS_59_-_Lenbachhaus.jpg"
+      }
+    },
+    {
+      "id": "impression-iii-concert",
+      "title": "Impression III (Concert)",
+      "original": "Impression III (Konzert)",
+      "date": "1911",
+      "technique": "Oil on canvas",
+      "size": "78.4 × 100.6 cm",
+      "where": "Lenbachhaus, Munich",
+      "from": 1911,
+      "to": 1911,
+      "genres": [
+        "everyday"
+      ],
+      "subjects": [
+        "music"
+      ],
+      "about": [
+        "On 2 January 1911 Kandinsky and Franz Marc went to a concert in Munich with music by Arnold Schoenberg. Shortly after it Kandinsky painted this. It turns sound into colour: a stream of yellow flows across the picture below the black of the grand piano. He called pictures “Impressions” when they came straight from the outside world, and that could also be something he had heard."
+      ],
+      "details": [
+        {
+          "label": "Grand piano",
+          "text": "The large black shape is the piano on the stage.",
+          "x": 0.55,
+          "y": 0.25
+        },
+        {
+          "label": "Listeners",
+          "text": "These curves are the backs of people in the audience, bent forward and drawn towards the piano.",
+          "x": 0.4,
+          "y": 0.54
+        },
+        {
+          "label": "The sound is yellow",
+          "text": "Yellow floods the picture in one broad sweep. Kandinsky seems to have linked this colour above all with musical impressions.",
+          "x": 0.8,
+          "y": 0.6
+        }
+      ],
+      "img": {
+        "commons": "File:Wassily Kandinsky - Impression III (Konzert) - GMS 78 - Lenbachhaus.jpg",
+        "small": "art/wassily-kandinsky/impression-iii-concert-2f2d05.webp",
+        "width": 2000,
+        "height": 1542,
+        "large": {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/Wassily_Kandinsky_-_Impression_III_%28Konzert%29_-_GMS_78_-_Lenbachhaus.jpg/1920px-Wassily_Kandinsky_-_Impression_III_%28Konzert%29_-_GMS_78_-_Lenbachhaus.jpg",
+          "width": 1920,
+          "bytes": 658012
+        },
+        "license": "CC BY-SA 4.0",
+        "author": "Wassily Kandinsky; photo: Lenbachhaus, Munich",
+        "source": "https://commons.wikimedia.org/wiki/File:Wassily_Kandinsky_-_Impression_III_(Konzert)_-_GMS_78_-_Lenbachhaus.jpg"
+      }
+    },
+    {
+      "id": "improvisation-26-rowing",
+      "title": "Improvisation 26 (Rowing)",
+      "original": "Improvisation 26 (Rudern)",
+      "date": "1912",
+      "technique": "Oil on canvas",
+      "size": "97 × 107.5 cm",
+      "where": "Lenbachhaus, Munich",
+      "from": 1912,
+      "to": 1912,
+      "genres": [
+        "everyday"
+      ],
+      "subjects": [
+        "boating"
+      ],
+      "about": [
+        "The subtitle helps: a boat with its oars out glides over a shimmering surface, and people sit bent over in it. Of the boat only a red curve is left, of the oars only black diagonal lines. The colours lie side by side without fixed borders, yet the picture seems wide and deep."
+      ],
+      "details": [
+        {
+          "label": "Oars",
+          "text": "Strong black diagonals. Together with the bent backs of the rowers they have a force of their own, without any bodies.",
+          "x": 0.25,
+          "y": 0.65
+        },
+        {
+          "label": "The boat",
+          "text": "A red curve, open at the top, stands for the round hull.",
+          "x": 0.45,
+          "y": 0.875
+        },
+        {
+          "label": "Hills",
+          "text": "The wavy line above has the same red. One of the watercolours made for the picture shows that it is a line of hills.",
+          "x": 0.87,
+          "y": 0.26
+        }
+      ],
+      "img": {
+        "commons": "File:Wassily Kandinsky - Improvisation 26 (Rudern) - GMS 66 - Lenbachhaus.jpg",
+        "small": "art/wassily-kandinsky/improvisation-26-rowing-8aa47c.webp",
+        "width": 2000,
+        "height": 1808,
+        "large": {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/Wassily_Kandinsky_-_Improvisation_26_%28Rudern%29_-_GMS_66_-_Lenbachhaus.jpg/1920px-Wassily_Kandinsky_-_Improvisation_26_%28Rudern%29_-_GMS_66_-_Lenbachhaus.jpg",
+          "width": 1920,
+          "bytes": 827926
+        },
+        "license": "CC BY-SA 4.0",
+        "author": "Wassily Kandinsky; photo: Lenbachhaus, Munich",
+        "source": "https://commons.wikimedia.org/wiki/File:Wassily_Kandinsky_-_Improvisation_26_(Rudern)_-_GMS_66_-_Lenbachhaus.jpg"
+      }
+    },
+    {
+      "id": "composition-vii",
+      "title": "Composition VII",
+      "date": "1913",
+      "from": 1913,
+      "to": 1913,
+      "technique": "Oil on canvas",
+      "size": "200.6 × 302.2 cm",
+      "where": "Tretyakov Gallery, Moscow",
+      "genres": [
+        "abstract",
+        "religious"
+      ],
+      "subjects": [
+        "bible"
+      ],
+      "about": [
+        "Most people can name no person and no thing in this picture, three metres wide. Some scholars, though, still find traces of his old motifs. It has a theme: art historians see in it the Last Judgement, together with the Resurrection, the Flood and the Garden of Eden. The whole surface seems to turn, from the lower left corner to the upper right.",
+        "Kandinsky prepared it with more than thirty drawings and with studies in oil. Then, according to Gabriele Münter, he painted it in three and a half days in November 1913."
+      ],
+      "details": [
+        {
+          "label": "The oval",
+          "text": "A large oval outlined in green and black, and an uneven black rectangle, stand near the centre. They are among the main shapes of the picture.",
+          "x": 0.42,
+          "y": 0.52
+        },
+        {
+          "label": "Bundles of lines",
+          "text": "Short lines gather into stripes in some places and cross to form small grids in others.",
+          "x": 0.335,
+          "y": 0.635
+        }
+      ],
+      "story": [
+        "A watercolour in the Centre Pompidou in Paris is often called the first abstract picture. Kandinsky wrote the year 1910 on it. Several art historians think that this is too early and that it is a study for this painting, made in 1913: none of his other works of 1910 is as abstract. His widow Nina stood by 1910; the museum now gives 1913. Recent research also points to the Swedish painter Hilma af Klint, who made abstract pictures in 1906."
+      ],
+      "img": {
+        "commons": "File:Composition VII - Wassily Kandinsky, GAC.jpg",
+        "small": "art/wassily-kandinsky/composition-vii-a75053.webp",
+        "width": 7015,
+        "height": 4661,
+        "large": {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/Composition_VII_-_Wassily_Kandinsky%2C_GAC.jpg/1920px-Composition_VII_-_Wassily_Kandinsky%2C_GAC.jpg",
+          "width": 1920,
+          "bytes": 997907
+        },
+        "zoom": {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/Composition_VII_-_Wassily_Kandinsky%2C_GAC.jpg/3840px-Composition_VII_-_Wassily_Kandinsky%2C_GAC.jpg",
+          "width": 3840,
+          "bytes": 4395949
+        },
+        "license": "Public domain",
+        "author": "Wassily Kandinsky",
+        "source": "https://commons.wikimedia.org/wiki/File:Composition_VII_-_Wassily_Kandinsky,_GAC.jpg"
+      }
+    },
+    {
+      "id": "moscow-red-square",
+      "title": "Moscow. Red Square",
+      "original": "Москва. Красная площадь",
+      "date": "1916",
+      "from": 1916,
+      "to": 1916,
+      "countries": [
+        "RUS"
+      ],
+      "technique": "Oil on canvas",
+      "size": "51.5 × 49.5 cm",
+      "where": "Tretyakov Gallery, Moscow",
+      "genres": [
+        "landscape"
+      ],
+      "subjects": [
+        "town-view",
+        "church",
+        "couple"
+      ],
+      "about": [
+        "Back in Russia during the war, Kandinsky wanted to paint a large landscape of Moscow. It was to take elements from everywhere, join them in one picture and be like an orchestra. The whole city turns around a pair of lovers in the middle. Churches, the paving stones of Red Square and a building a little like the Bolshoi Theatre can be made out."
+      ],
+      "details": [
+        {
+          "label": "The two lovers",
+          "text": "Most likely the painter himself and Nina Andreevskaya. They had met that autumn and married in February 1917.",
+          "x": 0.6,
+          "y": 0.56
+        },
+        {
+          "label": "Churches from all sides",
+          "text": "One evening at eight Kandinsky went to the Kremlin to look at the churches from the angle he needed. Several of them can be made out in the picture.",
+          "x": 0.84,
+          "y": 0.62
+        }
+      ],
+      "img": {
+        "commons": "File:Wassily Kandinsky Moscow. Red Square.jpg",
+        "small": "art/wassily-kandinsky/moscow-red-square-140716.webp",
+        "width": 1145,
+        "height": 1200,
+        "large": {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/4/4e/Wassily_Kandinsky_Moscow._Red_Square.jpg",
+          "width": 1145,
+          "bytes": 562415
+        },
+        "license": "Public domain",
+        "author": "Wassily Kandinsky",
+        "source": "https://commons.wikimedia.org/wiki/File:Wassily_Kandinsky_Moscow._Red_Square.jpg"
+      }
+    },
+    {
+      "id": "composition-viii",
+      "title": "Composition VIII",
+      "original": "Komposition 8",
+      "date": "1923",
+      "from": 1923,
+      "to": 1923,
+      "technique": "Oil on canvas",
+      "size": "140.3 × 200.7 cm",
+      "where": "Guggenheim Museum, New York",
+      "genres": [
+        "abstract"
+      ],
+      "subjects": [
+        "abstract"
+      ],
+      "about": [
+        "Circles, triangles, grids and straight lines meet on a light ground. Ten years lie between this picture and “Composition VII”, and little is left of its wild brushwork: Kandinsky, now a teacher at the Bauhaus, drew with compass and ruler. He meant the shapes to have feeling all the same. The museum still finds a landscape in such pictures, with mountains, sun and air. He thought it the high point of his work after the war."
+      ],
+      "details": [
+        {
+          "label": "The black circle",
+          "text": "A black circle with a red rim and a violet centre stands out at the upper left. Circles became the main shape of many later works.",
+          "x": 0.12,
+          "y": 0.2
+        },
+        {
+          "label": "Opposite pairs",
+          "text": "A yellow circle glows with a blue halo. A little further on is its opposite: a blue circle with a yellow halo.",
+          "x": 0.1,
+          "y": 0.7
+        },
+        {
+          "label": "Depth without perspective",
+          "text": "The ground changes from light blue below to white and to yellow above. These layers give the picture its depth.",
+          "x": 0.45,
+          "y": 0.93
+        }
+      ],
+      "story": [
+        "The American collector Solomon Guggenheim began to buy Kandinsky’s work in 1929. The next year he visited him in his studio at the Bauhaus in Dessau and bought this painting and others. More than 150 works by the artist entered the collection of Guggenheim, who founded the museum."
+      ],
+      "img": {
+        "commons": "File:Wassily Kandinsky Composition VIII.jpg",
+        "small": "art/wassily-kandinsky/composition-viii-e22a1d.webp",
+        "width": 3400,
+        "height": 2380,
+        "large": {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Wassily_Kandinsky_Composition_VIII.jpg/1920px-Wassily_Kandinsky_Composition_VIII.jpg",
+          "width": 1920,
+          "bytes": 701858
+        },
+        "zoom": {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/a/ad/Wassily_Kandinsky_Composition_VIII.jpg",
+          "width": 3400,
+          "bytes": 1901328
+        },
+        "license": "Public domain",
+        "author": "Wassily Kandinsky",
+        "source": "https://commons.wikimedia.org/wiki/File:Wassily_Kandinsky_Composition_VIII.jpg"
+      }
+    },
+    {
+      "id": "yellow-red-blue",
+      "title": "Yellow-Red-Blue",
+      "original": "Gelb-Rot-Blau",
+      "date": "1925",
+      "from": 1925,
+      "to": 1925,
+      "technique": "Oil on canvas",
+      "size": "128 × 201.5 cm",
+      "where": "Centre Pompidou, Paris",
+      "genres": [
+        "abstract"
+      ],
+      "subjects": [
+        "abstract"
+      ],
+      "about": [
+        "The picture falls into two contrasting parts. The yellow left is light, with thin straight black lines. The right is dark, with free shapes and a blue circle. Red stands between them. Warm yellow goes with movement here, cold blue with rest. The edges are violet and blue, like a sky with passing clouds that goes on beyond the canvas. The Centre Pompidou also sees the sun in the left part and the moon in the right."
+      ],
+      "details": [
+        {
+          "label": "Yellow rectangle",
+          "text": "The light side of the picture: thin, straight and bright.",
+          "x": 0.33,
+          "y": 0.45
+        },
+        {
+          "label": "Blue circle",
+          "text": "The dark side. A snaking black line, now thick, now thin, runs beside and across it.",
+          "x": 0.8,
+          "y": 0.4
+        },
+        {
+          "label": "Chessboard",
+          "text": "Coloured, black and white squares lie among the shapes between yellow and blue.",
+          "x": 0.65,
+          "y": 0.66
+        }
+      ],
+      "img": {
+        "commons": "File:Gelb-Rot-Blau, by Wassily Kandinsky, Centre Pompidou.jpg",
+        "cut": true,
+        "small": "art/wassily-kandinsky/yellow-red-blue-39235e.webp",
+        "width": 3918,
+        "height": 2484,
+        "large": {
+          "url": "art-large/yellow-red-blue-39235e.webp",
+          "width": 1920,
+          "bytes": 262368
+        },
+        "license": "Public domain",
+        "author": "Wassily Kandinsky",
+        "source": "https://commons.wikimedia.org/wiki/File:Gelb-Rot-Blau%2C_by_Wassily_Kandinsky%2C_Centre_Pompidou.jpg"
+      }
+    },
+    {
+      "id": "several-circles",
+      "title": "Several Circles",
+      "original": "Einige Kreise",
+      "date": "1926",
+      "from": 1926,
+      "to": 1926,
+      "technique": "Oil on canvas",
+      "size": "140.7 × 140.3 cm",
+      "where": "Guggenheim Museum, New York",
+      "genres": [
+        "abstract"
+      ],
+      "subjects": [
+        "abstract"
+      ],
+      "about": [
+        "Kandinsky limited himself to a single shape. All attention goes to the colours, the sizes and the places of the circles. On the dark ground they seem to float in space, like planets: some keep apart, others form clusters. Where they overlap, the colours look transparent, and one circle never hides another completely. For Kandinsky the circle joined the greatest opposites."
+      ],
+      "details": [
+        {
+          "label": "Like an eclipse",
+          "text": "The big blue circle lies over a white one with a blurred edge. It recalls an eclipse of the moon.",
+          "x": 0.27,
+          "y": 0.18
+        },
+        {
+          "label": "Black in blue",
+          "text": "A black circle sits inside the blue one. Small black circles elsewhere in the picture repeat it.",
+          "x": 0.38,
+          "y": 0.33
+        }
+      ],
+      "img": {
+        "commons": "File:Vassily Kandinsky, 1926 - Several Circles, Gugg 0910 25.jpg",
+        "small": "art/wassily-kandinsky/several-circles-a362be.webp",
+        "width": 1800,
+        "height": 1833,
+        "large": {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/0/0e/Vassily_Kandinsky%2C_1926_-_Several_Circles%2C_Gugg_0910_25.jpg",
+          "width": 1800,
+          "bytes": 1679216
+        },
+        "license": "Public domain",
+        "author": "Wassily Kandinsky",
+        "source": "https://commons.wikimedia.org/wiki/File:Vassily_Kandinsky,_1926_-_Several_Circles,_Gugg_0910_25.jpg"
+      },
+      "story": [
+        "In his Munich years Kandinsky had painted horses and riders again and again. At the Bauhaus the circle took their place. He loved circles, he wrote, as he had once loved horses, and perhaps even more. Between 1926 and 1929 he made ten pictures with no other shape. The Nazis later confiscated this one as “degenerate”."
+      ]
+    }
+  ]
+}

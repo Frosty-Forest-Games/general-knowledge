@@ -14,9 +14,11 @@ export const GENRES = {
   landscape: 'Landscape',
   seascape: 'Seascape',
   everyday: 'Everyday life',
+  animals: 'Animals',
   myth: 'Myth',
   religious: 'Religious',
   history: 'History',
+  abstract: 'Abstract',
 } as const
 export const GenreId = z.enum(Object.keys(GENRES) as [keyof typeof GENRES, ...(keyof typeof GENRES)[]])
 export type GenreId = z.infer<typeof GenreId>
