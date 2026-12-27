@@ -69,7 +69,9 @@ export interface Download {
   /** Whether Keep offline was pressed (a stopped download can be continued). */
   kept: boolean
   running: boolean
-  problem: 'offline' | 'full' | 'failed' | null
+  /** The server asked for a pause; the download goes on by itself. */
+  waiting: boolean
+  problem: 'offline' | 'full' | 'busy' | 'failed' | null
 }
 
 /** The state of a movement's download, with the two buttons' actions. */
@@ -90,10 +92,11 @@ export function useDownload(movement: string): [Download | null, { keep: () => v
       saved: list.length - missing.length,
       kept: readList(KEPT).includes(movement),
       running: runs.get(movement)?.running ?? false,
+      waiting: runs.get(movement)?.waiting ?? false,
       problem: runs.get(movement)?.problem ?? null,
     })
   }, [movement])
-  useEffect(() => void look(), [look, run?.count, run?.running, version])
+  useEffect(() => void look(), [look, run?.count, run?.running, run?.waiting, version])
 
   return [state, { keep: () => void keep(movement), stop: () => runs.get(movement)?.stop.abort(), remove: () => void remove(movement) }]
 }
@@ -102,6 +105,7 @@ export function useDownload(movement: string): [Download | null, { keep: () => v
 interface Run {
   count: number
   running: boolean
+  waiting: boolean
   problem: Download['problem']
   stop: AbortController
 }
@@ -119,7 +123,7 @@ const subscribe = (f: () => void) => {
 
 async function keep(movement: string) {
   if (runs.get(movement)?.running) return
-  const run: Run = { count: 0, running: true, problem: null, stop: new AbortController() }
+  const run: Run = { count: 0, running: true, waiting: false, problem: null, stop: new AbortController() }
   runs.set(movement, run)
   if (!readList(KEPT).includes(movement)) writeList(KEPT, [...readList(KEPT), movement])
   changed()
@@ -128,20 +132,21 @@ async function keep(movement: string) {
   try {
     const cache = await caches.open(LARGE)
     const saved = new Set((await cache.keys()).map((r) => r.url))
+    const stopped = () => run.stop.signal.aborted || (run.problem !== null && run.problem !== 'failed')
     await each(
       paintingsIn(movement).filter((p) => !saved.has(p.large.url)),
-      3,
+      2,
       async (p) => {
-        if (run.stop.signal.aborted || run.problem === 'offline' || run.problem === 'full') return
+        if (stopped()) return
         try {
-          const res = await download(p.large.url, run.stop.signal)
+          const res = await download(p.large.url, run)
           await cache.put(p.large.url, res)
           run.count++
           changed()
         } catch (e) {
-          if (run.stop.signal.aborted) return
+          if (stopped()) return
           // One picture that fails doesn't stop the others; "Continue" fetches it later.
-          run.problem = (e as Error).name === 'QuotaExceededError' ? 'full' : navigator.onLine ? 'failed' : 'offline'
+          run.problem = (e as Error).name === 'QuotaExceededError' ? 'full' : (e as Error).message === 'busy' ? 'busy' : navigator.onLine ? 'failed' : 'offline'
         }
       },
     )
@@ -152,17 +157,39 @@ async function keep(movement: string) {
   changed()
 }
 
-/** One picture; if the server asks us to slow down, waits and tries again (browsers often show that answer as a failed connection). */
-async function download(url: string, signal: AbortSignal) {
-  for (let n = 0; ; n++) {
+const wait = (ms: number) => new Promise((r) => setTimeout(r, ms))
+/** Wikimedia limits how fast its pictures may be fetched: a moment between two requests, and when it says "too many", everybody waits. */
+const GAP = 350
+const PAUSES = [15, 30, 60, 60, 60].map((s) => s * 1000)
+let next = 0
+let pause: Promise<unknown> | null = null
+
+async function download(url: string, run: Run) {
+  const { signal } = run.stop
+  for (let busy = 0, lost = 0; ;) {
+    while (pause) await pause
+    const now = Date.now()
+    next = Math.max(next + GAP, now)
+    await wait(next - now)
+    signal.throwIfAborted()
     const res = await fetch(url, { mode: 'cors', credentials: 'omit', signal }).catch((e: Error) => {
-      if (signal.aborted || !navigator.onLine || n >= 4) throw e
+      if (signal.aborted || !navigator.onLine || lost++ >= 2) throw e
       return null
     })
     if (res?.ok) return res
-    if (res && (n >= 4 || (res.status !== 429 && res.status < 500))) throw new Error(`HTTP ${res.status}`)
-    await new Promise((r) => setTimeout(r, Math.max(Number(res?.headers.get('retry-after')) * 1000, 2000 * 2 ** n)))
-    signal.throwIfAborted()
+    if (res && res.status !== 429 && res.status < 500) throw new Error(`HTTP ${res.status}`)
+    if (res && busy >= PAUSES.length) throw new Error('busy')
+    if (!pause) {
+      run.waiting = !!res
+      changed()
+      pause = Promise.race([wait(res ? PAUSES[busy] : 3000), new Promise((r) => signal.addEventListener('abort', r, { once: true }))]).then(() => {
+        pause = null
+        run.waiting = false
+        changed()
+      })
+    }
+    if (res) busy++
+    await pause
   }
 }
 

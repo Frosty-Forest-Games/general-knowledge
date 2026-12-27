@@ -38,10 +38,14 @@ const picturesOf = (g: GroupEntry) => {
   return list.length ? list : paintingsIn(g.id)
 }
 
+/** Paintings chosen as signs of a movement or school: clear, typical ones, better for a small preview. */
+const typical = new Set(art.groups.flatMap((g) => g.pictures))
+
 function Preview({ list }: { list: PaintingEntry[] }) {
+  const best = list.filter((p) => typical.has(p.id))
   return (
     <span className={styles.preview}>
-      {spread(list, 4).map((p) => (
+      {spread(best.length >= 4 ? best : list, 4).map((p) => (
         <Small key={p.id} p={p} />
       ))}
     </span>
@@ -186,7 +190,7 @@ function Lives() {
               <Link to={`/art/artist/${a.id}`}>
                 <span>
                   {a.name}
-                  <small>{on ? `${year - a.born} years old` : a.years}</small>
+                  <small>{on ? `${/^c\.|^\d+\//.test(a.years) ? 'about ' : ''}${year - a.born} years old` : a.years}</small>
                 </span>
                 <span className={styles.bar} style={{ marginLeft: at(a.born), width: `calc(${at(a.died)} - ${at(a.born)})` }} />
               </Link>
@@ -194,6 +198,7 @@ function Lives() {
           )
         })}
       </ul>
+      <p className={styles.fine}>Ages are calculated from the years of birth, so they can be one year too high.</p>
     </div>
   )
 }

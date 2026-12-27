@@ -412,8 +412,15 @@
   margin-top: 0;
 }
 
-.card h2 {
-  margin-bottom: 0;
+.card h2,
+.card h3 {
+  margin: 14px 16px 0;
+}
+
+.fine {
+  margin: 14px 0 0;
+  font-size: 0.82rem;
+  color: var(--text-muted);
 }
 
 .chips {

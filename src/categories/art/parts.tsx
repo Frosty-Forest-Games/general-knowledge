@@ -205,13 +205,13 @@ export function KeepOffline({ movement }: { movement: string }) {
         <b>{d.running ? 'Saving the large pictures…' : all && d.kept ? 'Saved on this device' : d.kept ? 'Partly saved on this device' : 'Large pictures without internet'}</b>
         <small role="status">
           {d.running
-            ? `${d.saved} of ${d.total}, ${mb(d.missing)} to go`
+            ? `${d.saved} of ${d.total}, ${mb(d.missing)} to go${d.waiting ? ' · Wikimedia asks for a short pause' : ''}`
             : all && d.kept
               ? `${d.total} large pictures, ${mb(d.bytes)}`
               : d.kept
                 ? `${d.saved} of ${d.total}; ${mb(d.missing)} missing`
                 : `${d.total} pictures, ${mb(d.bytes)}, only on this device`}
-          {!d.running && d.problem && ` · ${{ offline: 'No internet connection.', full: 'Not enough room on this device.', failed: 'Some pictures could not be saved. Try again later.' }[d.problem]}`}
+          {!d.running && d.problem && ` · ${{ offline: 'No internet connection.', full: 'Not enough room on this device.', busy: 'Wikimedia is busy. Continue in about ten minutes.', failed: 'Some pictures could not be saved. Try again later.' }[d.problem]}`}
         </small>
         {d.running && <progress value={d.saved} max={d.total} />}
       </div>

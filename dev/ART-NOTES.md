@@ -38,5 +38,5 @@ Doubts, choices and things to look at again. The countries' and planets' notes a
 
 - No usable picture: Cuyp, Maas at Dordrecht (Washington); Dou, Dropsical Woman; Van Mieris, self-portrait; Metsu, Man and Woman at a Virginal; Fabritius, Raising of Lazarus; Bol, Pyrrhus and Astronomer; Flinck, Curius Dentatus and Captain Bas; Maes, Van Alphen; Ruysch, Fruit and Insects (Uffizi) and Flowers in a Vase (London); Heda, Vanitas (Bredius) and his crab and lobster pictures in London.
 - Limit of about ten per painter: Vermeer's Astronomer, Concert, Music Lesson, Love Letter; Rembrandt's Belshazzar, Danaë, Old Woman Reading.
-- No published pronunciation found: Van Mieris, Van Ostade, Leyster, Avercamp, Hobbema, Van de Velde, Ter Brugghen, Honthorst, Baburen, Claesz, Heda, Kalf, Ruysch.
+- No published pronunciation found: Lievens, Bol, Flinck, Van Mieris, Van Ostade, Leyster, Avercamp, Hobbema, Van de Velde, Ter Brugghen, Honthorst, Baburen, Claesz, Heda, Kalf, Ruysch.
 - Only one sourced detail: Bol, Elisabeth Bas; Flinck, Landscape with Obelisk.

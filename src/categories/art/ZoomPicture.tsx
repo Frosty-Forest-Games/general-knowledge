@@ -240,9 +240,25 @@ export function ZoomPicture({ p, marks, active, onMark, onTap, onDismiss, bottom
     <div ref={box} className={styles.box} data-status={status} data-deep={deep} onPointerDown={down} onPointerMove={move} onPointerUp={up} onPointerCancel={up}>
       <div ref={sheet} className={styles.sheet}>
         <img src={smallUrl(p)} alt={p.title} draggable={false} />
-        {src && <img src={src} alt="" draggable={false} className={status === 'large' ? styles.in : styles.out} onLoad={() => setStatus('large')} onError={() => setStatus('small')} />}
+        {src && (
+          <img
+            src={src}
+            alt=""
+            draggable={false}
+            className={status === 'large' ? styles.in : styles.out}
+            onLoad={() => setStatus('large')}
+            onError={() => setStatus('small')}
+          />
+        )}
         {deep !== 'no' && p.zoom && (
-          <img src={p.zoom.url} alt="" draggable={false} className={deep === 'shown' ? styles.in : styles.out} onLoad={() => setDeep('shown')} onError={() => setDeep('no')} />
+          <img
+            src={p.zoom.url}
+            alt=""
+            draggable={false}
+            className={deep === 'shown' ? styles.in : styles.out}
+            onLoad={() => setDeep('shown')}
+            onError={() => setDeep('no')}
+          />
         )}
         {marks?.map((m, i) => (
           <button
@@ -261,7 +277,7 @@ export function ZoomPicture({ p, marks, active, onMark, onTap, onDismiss, bottom
       {status === 'loading' && <span className={styles.wait} role="status" aria-label="Loading the large picture" />}
       {status === 'small' && (
         <p className={styles.note} role="status">
-          Small version. The large one needs internet.
+          {navigator.onLine ? 'Small version. The large one could not be loaded just now.' : 'Small version. The large one needs internet.'}
         </p>
       )}
     </div>

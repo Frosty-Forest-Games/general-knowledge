@@ -32,7 +32,7 @@ export function PlacePage() {
       {country?.hasData && (
         <p className={styles.toCountry}>
           <Link to={`/countries/country/${iso3}`} className={page.link}>
-            The country page of {country.en} ›
+            Country page: {country.en} ›
           </Link>
         </p>
       )}
