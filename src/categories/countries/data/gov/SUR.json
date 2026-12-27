@@ -1,7 +1,7 @@
 {
   "iso3": "SUR",
-  "system": "Parliamentary republic with a strong president",
-  "summary": "The National Assembly elects the President, who is both head of state and head of government and holds the main power. Jennifer Geerlings-Simons, the first woman in the office, took over in July 2025.",
+  "system": "Republic whose president is elected by the parliament",
+  "summary": "The National Assembly elects the President for five years, by a two-thirds majority. The President is both head of state and head of government and holds the executive power. In the election of May 2025 the National Democratic Party (NDP) won 18 of 51 seats and the Progressive Reform Party (VHP) 17. The NDP formed a coalition with five other parties, and Jennifer Geerlings-Simons, the first woman in the office, was sworn in on 16 July 2025.",
   "leaders": [
     {
       "role": "President",
@@ -9,15 +9,16 @@
       "ru": "Дженнифер Гирлингс-Саймонс",
       "native": {
         "text": "Jennifer Geerlings-Simons",
-        "simpleEn": "JEN-ih-fer KHAYR-lings SEE-mons",
-        "simpleRu": "дже́ннифер хе́рлингс-си́монс",
+        "simpleEn": "jen-ih-fer khayr-lings see-mons",
+        "simpleRu": "дженнифер хейрлингс-симонс",
         "audio": "SUR/audio/jennifer-geerlings-simons-bb6cfc.m4a",
-        "audioBy": "Computer voice (Microsoft)"
+        "audioBy": "Computer voice (Microsoft)",
+        "stressUnknown": true
       },
       "since": "July 2025",
       "headOf": "both",
       "main": true,
-      "power": "Head of state and head of government. Leads the cabinet; the Vice President is Gregory Rusland.",
+      "power": "Head of state and head of government; appoints and dismisses the ministers. The Vice President, Gregory Rusland, chairs the Council of Ministers.",
       "portrait": {
         "commons": "File:Jennifer Geerlings-Simons, November 2025.jpg",
         "thumb": "SUR/jennifer-geerlings-simons-november-2025-6344df-leader.webp",
@@ -33,7 +34,8 @@
   ],
   "checked": "December 2026",
   "sources": [
-    "https://www.aljazeera.com/economy/2025/7/7/suriname-elects-first-female-president-amid-economic-uncertainty",
-    "https://www.riotimesonline.com/suriname-politics-key-players-2026/"
+    "https://gov.sr/president-simons-ieder-mens-kan-vanuit-zijn-eigen-plek-een-licht-zijn/",
+    "https://gov.sr/waarnemend-directeur-srs-die-bigi-powa-komt-terug/",
+    "https://www.constituteproject.org/constitution/Surinam_1992"
   ]
 }

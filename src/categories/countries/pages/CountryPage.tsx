@@ -774,7 +774,7 @@ const TOPICS: Topic[] = [
   {
     id: 'wonders',
     label: 'Wonders',
-    title: `10 wonders`,
+    title: (c) => `${c.wonders.length} wonders`,
     show: (c) => c.wonders.length > 0,
     render: (c, open) => (
       <>

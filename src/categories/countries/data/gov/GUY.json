@@ -1,7 +1,7 @@
 {
   "iso3": "GUY",
-  "system": "Parliamentary republic",
-  "summary": "The President is head of state and the main holder of power; the Prime Minister is an appointed senior minister. President Ali won a second term in the September 2025 election.",
+  "system": "Parliamentary republic with an executive president",
+  "summary": "The President is both head of state and head of government. Voters choose the National Assembly, and the presidential candidate of the list with the most votes becomes President, for at most two terms of about five years. In September 2025 Irfaan Ali won a second term with 55% of the vote and 36 of 65 seats; European Union observers criticised his party's use of state advantages.",
   "leaders": [
     {
       "role": "President",
@@ -9,15 +9,16 @@
       "ru": "Ирфаан Али",
       "native": {
         "text": "Irfaan Ali",
-        "simpleEn": "ir-FAHN AH-lee",
-        "simpleRu": "ирфа́ан а́ли",
+        "simpleEn": "ir-fahn ah-lee",
+        "simpleRu": "ирфаан али",
         "audio": "GUY/audio/irfaan-ali-087ebc.m4a",
-        "audioBy": "Computer voice (Microsoft)"
+        "audioBy": "Computer voice (Microsoft)",
+        "stressUnknown": true
       },
       "since": "August 2020",
-      "headOf": "state",
+      "headOf": "both",
       "main": true,
-      "power": "Head of state and the main holder of power. Leads the cabinet and appoints the Prime Minister.",
+      "power": "Holds the supreme executive power, commands the armed forces and appoints the Prime Minister. His second and last term began on 7 September 2025.",
       "portrait": {
         "commons": "File:Irfaan Ali (2026-10-29) (cropped).jpg",
         "thumb": "GUY/irfaan-ali-2026-10-29-cropped-7f17cb-leader.webp",
@@ -42,8 +43,7 @@
         "audioBy": "Computer voice (Microsoft)"
       },
       "since": "August 2020",
-      "headOf": "government",
-      "power": "Senior minister appointed by the President. Leads government business in the National Assembly.",
+      "power": "The President's main assistant; leads government business in the National Assembly. A former chief of the armed forces.",
       "portrait": {
         "commons": "File:PM Mark Phillips (cropped).jpg",
         "thumb": "GUY/pm-mark-phillips-cropped-f10fc6-leader.webp",
@@ -54,11 +54,40 @@
         "author": "PMO Barbados",
         "source": "https://commons.wikimedia.org/wiki/File:PM_Mark_Phillips_(cropped).jpg"
       }
+    },
+    {
+      "role": "Vice President",
+      "name": "Bharrat Jagdeo",
+      "since": "August 2020",
+      "ru": "Бхаррат Джагдео",
+      "native": {
+        "text": "Bharrat Jagdeo",
+        "simpleEn": "bur-ut jug-day-oh",
+        "simpleRu": "бхаррат джагдео",
+        "stressUnknown": true,
+        "audio": "GUY/audio/bharrat-jagdeo-5ce634.m4a",
+        "audioBy": "Computer voice (Microsoft)"
+      },
+      "power": "Appointed by the President to assist him. General secretary of the governing party, and President himself from 1999 to 2011.",
+      "portrait": {
+        "commons": "File:Jabdeo 2022 (cropped).jpg",
+        "thumb": "GUY/jabdeo-2022-cropped-82c999-leader.webp",
+        "file": "GUY/jabdeo-2022-cropped-82c999-leader.webp",
+        "width": 240,
+        "height": 300,
+        "license": "Attribution",
+        "author": "European Union",
+        "source": "https://commons.wikimedia.org/wiki/File:Jabdeo_2022_(cropped).jpg"
+      }
     }
   ],
   "checked": "December 2026",
   "sources": [
-    "https://guyanachronicle.com/?p=676743",
-    "https://www.riotimesonline.com/guyana-politics-key-players-2026/"
+    "https://en.wikipedia.org/wiki/President_of_Guyana",
+    "https://en.wikipedia.org/wiki/2025_Guyanese_general_election",
+    "https://www.constituteproject.org/constitution/Guyana_2016",
+    "https://dpi.gov.gy/",
+    "https://kaieteurnewsonline.com/2026/12/23/pres-ali-reviews-gpls-holiday-readiness/",
+    "https://jamaica-gleaner.com/article/world-news/20261127/guyana-says-it-not-being-pushed-us-bilateral-talks-venezuela-border"
   ]
 }

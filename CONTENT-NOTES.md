@@ -6,6 +6,9 @@ Things worth a second look, collected after each batch (spec section 10).
 
 Dated; check each item on or soon after its date, update the files, then delete the line.
 
+- **January 2027:** trial of Azruddin Mohamed on 12 January and his extradition (GUY); trial of Sebastián Marset in the United States (URY). **Early 2027:** the World Court's ruling on Essequibo (GUY, VEN); exports, murders and poverty of 2026 (URY, PRY). **28 February 2027:** Catherine Pollard's term at the UN ends (GUY).
+- **2027:** Suriname's law on land rights and the Tigri dispute with Guyana (SUR, GUY); the ferry inquiry and the promised repeal of the ban on gay sex (GUY). **2028:** first oil from GranMorgu (SUR).
+- **Any day:** the flood in Paraguay (9.11 m in Asunción on 26 December 2026, 28 dead); the Supreme Court on Santiago Peña's removal and his trial (PRY, gov/PRY.json). **15 August 2028:** end of the term of President Alliana.
 - **January 2027:** final toll of San Gabán (PER); Indepaz's count of killed activists for 2026 (COL). **Any day:** the Supreme Court's ruling on Álvaro Uribe and the trade deal with the United States (COL); Evo Morales's arrest orders and Vice-President Lara's position (BOL); the Villavicencio trial, Luisa González's detention and US operations (ECU).
 - **February 2027:** end of the state of exception (13 to 15 February) and official results of the local elections (ECU). **March 2027:** diesel price in Bolivia; El Niño emergencies in Ecuador (until 13 March) and Peru.
 - **2027:** Peru's city figures from the census of 2025 (order of Callao, Arequipa and Trujillo); appeals of Toledo, Vizcarra and Castillo (PER); whether Colombia's mapping office changes its highest peak; new mayors in Ecuador on 14 May.
@@ -5347,6 +5350,30 @@ Every fact that rested only on a site that isn't accepted (blogs, sales sites, a
 - **Congo, religion:** the shares are from 2007; a survey of 2025 (ages 15 to 49) has 87.2% Christian and 2.7% Muslim.
 - **Angola, Serra da Leba road:** dated to the 1960s by Portuguese Wikipedia; the 1970s have no accepted source.
 - **Portugal, exports:** the five items come from different official tables, so the list is not a full ranking.
+
+## Batch 43: Guyana, Paraguay, Suriname and Uruguay (27 Dec 2026)
+
+The last four full pages: all 197 countries are done. Written source first and then checked by a separate auditor. Every fact has a source with the page's own words.
+
+| Country | Findings | Errors | No source | Outdated | Rule breaks | Doubtful |
+|---|---|---|---|---|---|---|
+| Guyana | 15 | 6 | 0 | 2 | 5 | 2 |
+| Paraguay | 18 | 3 | 0 | 2 | 7 | 6 |
+| Suriname | 19 | 8 | 1 | 0 | 1 | 9 |
+| Uruguay | 16 | 8 | 0 | 4 | 3 | 1 |
+
+### Decisions made without the owner
+- **Guyana, largest lake:** left empty. The 9.31 km² given for Lake Capoey on Wikipedia is the area of the village of that name; no source settles which natural lake is the largest. **Towns:** census of 2022, the town itself. **Mount Roraima:** 2,772 m in Guyana, a rise near the meeting point of three countries. The border dispute with Suriname (Tigri) is on both pages.
+- **Paraguay, cities:** census of 2022, the town itself (urban area): Ciudad del Este 325,819, Pedro Juan Caballero 114,944, Encarnación 84,317; the figures of the whole districts are in the texts. The towns grown together with Asunción (Luque, Capiatá, San Lorenzo and others) are suburbs. **Largest lake:** left empty: Ypoá is known only together with its marshes (1,190 km²), Ypacaraí is given as 56 or 90 km², and no source names the largest. **Portraits** of Pablo Alborno, Josefina Plá and Gabriel Casaccia were removed: on Commons the uploaders call these old photos their own work, which can hardly be true. **Titles:** the pictures of sopa and chipa were taken in Argentina and say so.
+- **App:** the heading above the wonders said "10 wonders" on every page; it now gives the real number.
+- **Suriname, towns:** census of 2024 by ressort, the smallest unit published; Paramaribo is the whole district. Lelydorp (27,971) is called a suburb of Paramaribo by a university study and is left out; if the owner sees it as a town of its own, the list becomes Lelydorp, Nieuw Nickerie, Moengo. Tamanredjo and Nieuw Amsterdam are areas of villages. **Largest lake:** left empty (Brokopondo is a reservoir). The capital's pin was 5 km off and was corrected everywhere; a comparison of 738 city pins of all countries with GeoNames found no other wrong one.
+- **Uruguay, cities:** census of 2023, the city itself; with its neighbour Nuevo Paysandú, Paysandú (90,073) would pass Rivera (82,602), but the office lists the two apart. Ciudad de la Costa, Las Piedras and Barros Blancos are suburbs of Montevideo. **Longest river:** the Río Negro; the Uruguay River only forms the border. **Salsipuedes:** the word genocide is given to the historians who use it.
+
+### Doubts, where sources disagree
+- **Guyana:** the height of Roraima's highest point in the country (2,762 to 2,775 m); the ferry disaster of July 2026 (72 to 77 bodies, 26 to 30 missing); the dead of the 1960s (160 or nearly 200); the stress of Anna Regina; the poverty figure (48%) is old.
+- **Paraguay:** the dead of the war of 1864 to 1870 (7% to 69% of the people, each end with its historian); the disappeared under Stroessner (336 by the Truth Commission, 400 to 500 elsewhere); the length of the Paraguay River (2,695 or 2,621 km); the country's official name in Guaraní (Tavakuairetã Paraguái by Wikipedia; the UN names page has "Paraguay Retãn"; no government page opened); 187 districts in the local elections is an unofficial count. Abortion law, prisons and gangs are not on the page: no page on them was opened.
+- **Suriname:** enslaved Africans (220,000 to 300,000); Moiwana (at least 39, higher counts exist; the Inter-American Court's site refuses programs); Julianatop (1,230, 1,280 or 1,286 m); Indian contract workers (34,000 to 35,000); the day of Bouterse's death.
+- **Uruguay:** the Río Negro's length (750 to 916 km); people without a religion (52% or 47%); how long Onetti was locked up (six or three months); no published stress for Ibarbourou.
 
 ## Batch 42: Bolivia, Colombia, Ecuador and Peru (27 Dec 2026)
 
