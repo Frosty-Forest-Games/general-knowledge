@@ -13,6 +13,8 @@ A calm, mobile-first app for learning general knowledge, with two categories: **
 
 ## START HERE: where the work stands (27 December 2026)
 
+**Timeline (branch `timeline`, folder `~/apps/general-knowledge-timeline`; 28 December 2026): the first step, the 1880s, is finished and waits for the owner's feedback.** Not merged and not published: merge only when the owner says so, and start the next decade (1890s) only after approval. State, gaps and doubtful points: `docs/TIMELINE_PROGRESS.md`; how it works: "Timeline" in `CLAUDE.md`; brief for helpers: `dev/TIMELINE-BRIEF.md`. After changing sources run `node scripts/build-sources.ts` and restart the test server.
+
 **Second category, Solar System (spec: `docs/Solar-System-Spec.md`, build order at its end): step 1 is done and published. Wait for the owner's approval before step 2.** Nothing is half-done.
 
 - **Step 1 contains:** the category on the home screen, its main screen (zoomable picture with the views Order and True size, and a list), the page layout, and two complete pages: Mars (with Phobos and Deimos) and the Moon. Everything else shows "Coming soon". The rest of the spec (the other planets, the Sun, dwarf planets, Compare) belongs to later steps.
