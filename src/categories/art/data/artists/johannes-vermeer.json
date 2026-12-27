@@ -5,7 +5,7 @@
   "sort": "Vermeer, Johannes",
   "say": {
     "simpleEn": "yoh-HAH-nuhs fuhr-MAYR",
-    "simpleRu": "йо-ХА́-нэс фэр-МЕ́Р"
+    "simpleRu": "йо-ХА́-нэс фэр-МЭ́Р"
   },
   "years": "1632–1675",
   "born": 1632,
@@ -52,10 +52,10 @@
       "note": "A Delft painter who witnessed the agreement made before Vermeer’s marriage."
     },
     {
-      "tie": "influenced",
+      "tie": "colleague",
       "name": "Gabriel Metsu",
       "id": "gabriel-metsu",
-      "note": "Took over Vermeer’s light from the left and marble floors."
+      "note": "They seem to have looked at each other’s work: Metsu took over Vermeer’s light from the left and marble floors, and his own pictures inspired Vermeer."
     }
   ],
   "signs": [
@@ -68,7 +68,7 @@
     },
     {
       "label": "Dots of light",
-      "text": "He set small bright dots of thick paint where the light sparkles. They are easiest to see here, on the bread and the basket.",
+      "text": "He set small bright dots where the light sparkles. They are easy to see here, on the bread and the basket.",
       "painting": "the-milkmaid",
       "x": 0.2,
       "y": 0.68
@@ -82,14 +82,14 @@
     },
     {
       "label": "A moment of stillness",
-      "text": "A single person, usually a woman, pauses in what she is doing and is lost in thought. Nothing else happens in the room.",
+      "text": "In a whole series of his pictures a single person, usually a woman, pauses in what she is doing and is lost in thought.",
       "painting": "woman-in-blue-reading-a-letter",
       "x": 0.34,
       "y": 0.33
     },
     {
       "label": "A picture on the wall",
-      "text": "A painting on the back wall often hints at what the scene means. Here it is a Last Judgement, behind a woman with a pair of scales.",
+      "text": "A painting on the back wall sometimes hints at what the scene means. Here it is a Last Judgement, behind a woman with a pair of scales.",
       "painting": "woman-holding-a-balance",
       "x": 0.62,
       "y": 0.2
@@ -135,7 +135,7 @@
         }
       ],
       "story": [
-        "For over 250 years the wall behind the girl was bare. An X-ray in 1979 showed a hidden Cupid, and scholars assumed that Vermeer had painted it over himself. Tests made after 2017 proved that someone else had done it, decades after the picture was painted and well after Vermeer’s death. The museum had the later paint removed, and since 2021 the Cupid has been back on the wall."
+        "For over 250 years the wall behind the girl was bare. An X-ray in 1979 showed a hidden Cupid, and scholars assumed that Vermeer had painted it over himself. A research project that began in 2017 proved that someone else had done it, decades after the picture was painted and well after Vermeer’s death. The museum had the later paint removed, and since 2021 the Cupid has been back on the wall."
       ],
       "img": {
         "commons": "File:Jan Vermeer van Delft - Brieflezend meisje bij het venster (ca. 1657-59).jpg",
@@ -239,7 +239,7 @@
         "housework"
       ],
       "about": [
-        "A maid pours milk into a pot on the kitchen table, entirely absorbed in her work. Apart from the stream of milk, nothing in the room moves. Despite the title she is not a milkmaid, who milked cows, but a kitchen maid. Pictures of such maids usually hinted at love affairs; Vermeer shows her with dignity."
+        "A maid pours milk into a pot on the kitchen table, entirely absorbed in her work. Apart from the stream of milk, nothing in the room moves. Despite the title she is not a milkmaid, who milked cows, but a kitchen maid. Painters often showed maids as objects of desire; Vermeer gives her dignity, although small hints of love remain."
       ],
       "details": [
         {
@@ -312,7 +312,7 @@
       "details": [
         {
           "label": "Sunlit tower",
-          "text": "The New Church, where Vermeer was baptised, is the brightest spot. In reality it stood further to the right; he moved it towards the middle.",
+          "text": "The tower of the New Church, where Vermeer was baptised, stands in full light. In reality it stood further to the right; he moved it towards the middle.",
           "x": 0.64,
           "y": 0.56
         },
@@ -329,7 +329,7 @@
           "y": 0.74
         },
         {
-          "label": "A man removed",
+          "label": "A figure painted out",
           "text": "Beside these two women Vermeer first painted a third person, then painted him out.",
           "x": 0.33,
           "y": 0.88
@@ -425,9 +425,9 @@
     {
       "id": "woman-holding-a-balance",
       "title": "Woman Holding a Balance",
-      "date": "c. 1662–1663",
-      "from": 1662,
-      "to": 1663,
+      "date": "c. 1664",
+      "from": 1664,
+      "to": 1664,
       "technique": "Oil on canvas",
       "size": "42.5 × 38 cm",
       "where": "National Gallery of Art, Washington",
@@ -691,7 +691,7 @@
         "housework"
       ],
       "about": [
-        "A young woman bends over her work: she holds two bobbins in one hand and sets a pin in the lace pillow with the other. According to the Louvre she is a lady of good family making lace at home, not a professional, and the scene was a traditional sign of virtue. It is Vermeer’s smallest painting."
+        "A young woman bends over her work: she holds two bobbins in one hand and sets a pin in the lace pillow with the other. According to the Louvre she is a lady of good family making lace at home, not a professional, and the scene was a traditional sign of virtue. It is one of Vermeer’s smallest paintings."
       ],
       "details": [
         {
