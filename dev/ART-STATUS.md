@@ -30,7 +30,7 @@ Branch `art-section`, worktree `~/apps/general-knowledge-art` (beside `general-k
 | Movement | State |
 |---|---|
 | impressionism | done, audited (9 painters, 104 paintings; 110 findings, applied) |
-| japanese-prints | done, audited (3 artists, 33 works; 52 findings, applied) |
+| japanese-prints | done, audited (3 artists, 35 works; 56 findings, applied) |
 | neo-impressionism | done, audited (2 painters, 17 paintings; Pissarro belongs to both movements; 41 findings, applied) |
 | post-impressionism | Van Gogh (20) written, auditor stopped (no findings file yet), Père Tanguy cut out of a museum photo. Cézanne (18): file exists, writer stopped, not finished. Gauguin, Toulouse-Lautrec, movement page: only reading done |
 | fauvism | just started (Matisse, Derain, Vlaminck without pictures); nothing written yet |
