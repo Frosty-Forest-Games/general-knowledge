@@ -25,13 +25,13 @@ Branch `art-section`, worktree `~/apps/general-knowledge-art` (beside `general-k
 
 ## Phase 2 (movements)
 
-**Paused by the owner on 27 December 2026.** The pages after Impressionism are on disk in the worktree but **not committed** (not all audited): don't throw them away. The helpers' build files are in `dev/audit/wip/` (not committed). Their task descriptions: `dev/lead-tools/ART-WRITER.md` and `ART-AUDITOR.md` (also not committed). To go on: finish and audit Japanese prints → commit and push → Neo-Impressionism → Post-Impressionism → Fauvism → Expressionism → comparisons → tests in Chromium and WebKit → remove the Docker image → report to the owner (question: free-in-the-USA-only pictures of Vlaminck, Heckel, Schmidt-Rottluff, Münter, Kokoschka?).
+**Going on since 28 December 2026.** Pages of the movements in work are on disk but not committed before their audit. Order: Japanese prints → Neo-Impressionism → Post-Impressionism → Fauvism → Expressionism → comparisons → tests in Chromium and WebKit → remove the Docker image → report to the owner (question: free-in-the-USA-only pictures of Vlaminck, Heckel, Schmidt-Rottluff, Münter, Kokoschka?).
 
 | Movement | State |
 |---|---|
 | impressionism | done, audited (9 painters, 104 paintings; 110 findings, applied) |
 | japanese-prints | Hokusai (13) done and audited (14 findings, applied). Hiroshige (12), Utamaro (8) and the movement page: files exist, the writer was stopped while checking; then the audit of all three |
-| neo-impressionism | written (Seurat 8, Signac 7, page; Pissarro belongs to both movements). The auditor was stopped: findings so far in `dev/audit/georges-seurat.json`, `paul-signac.json`, `neo-impressionism.json` (perhaps incomplete, not applied) |
+| neo-impressionism | done, audited (2 painters, 17 paintings; Pissarro belongs to both movements; 41 findings, applied) |
 | post-impressionism | Van Gogh (20) written, auditor stopped (no findings file yet), Père Tanguy cut out of a museum photo. Cézanne (18): file exists, writer stopped, not finished. Gauguin, Toulouse-Lautrec, movement page: only reading done |
 | fauvism | just started (Matisse, Derain, Vlaminck without pictures); nothing written yet |
 | expressionism (die-bruecke, der-blaue-reiter, vienna-expressionism) | |

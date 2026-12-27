@@ -37,6 +37,16 @@ Doubts, choices and things to look at again. The countries' and planets' notes a
 
 - **Hokusai, Fujimigahara:** the National Gallery of Victoria says Fuji is 240 km away; it is about 167 (Japanese Wikipedia). Both say that it can't be seen from there. **Ghost of Oiwa:** 1831–32 (Japanese Wikipedia), c. 1831 (NGV), 1826/1837 (Commons). **Sumo page:** the Paris copy is undated; 1815 is the first printing. **His name:** stressed on the first syllable as in the Japan page (Dictionary.com); Russians usually stress the end.
 
+### Post-Impressionism
+
+- **Van Gogh's ear:** the whole left ear (Van Gogh Museum, after Dr Rey's drawing); the Courtauld says "most of". **The Red Vineyard:** the only certain sale, probably a few more (The Art Newspaper). **His death:** suicide; the accident theory of 2011 is mentioned with the Wheatfield with Crows. **Church at Auvers:** 94 × 74 cm (Letters edition); the Orsay's page is said to give 93 × 74.5. **Red Vineyard, picture:** the Pushkin Museum's own file is far too bright beside visitors' photos; ours is an older reproduction, 2001 px.
+
+### Neo-Impressionism
+
+- **Signac:** Dining Room 89 × 116 cm (museum’s entry on Google Arts & Culture; its own page, not readable, is said to give 89.5 × 116.5); Cassis 66 × 81 cm (museum; English Wikipedia's 83.5 × 99.8 is perhaps with the frame); Port of Marseille 46 × 55 (English Wikipedia after the Hermitage; Russian 46 × 52.2); In the Time of Harmony about 300 × 400 (French state inventory; others 310 × 410). **Port of Marseille, picture:** the Hermitage's own file is much paler; which colours are truer is not known.
+- **Years:** the end "c. 1900" from French Wikipedia; the Met's essay is said to give 1906 (not read).
+- **Hiroshige/Utamaro dates:** where the museum that owns the sheet gives another year than Wikipedia, see the source logs.
+
 ### Impressionism
 
 - **Manet, Asparagus (Orsay):** 16.9 × 21.9 cm (Wikipedia, both languages); the Joconde database gives 16.5 × 21.5. **Execution of Maximilian (Mannheim):** 252 × 302 (National Gallery), not Wikipedia's 305. **The Fifer:** the uniform is that of the Imperial Guard (French Wikipedia; the English page contradicts itself).
@@ -59,7 +69,7 @@ Doubts, choices and things to look at again. The countries' and planets' notes a
 
 ## Left out
 
-- Hokusai: Dragon of Smoke, Tiger in the Snow, Kohada Koheiji (no good pictures); The Dream of the Fisherman's Wife (erotic). Seurat's Eiffel Tower; Signac's Dining Room, Red Buoy, Pine at Saint-Tropez, Golfe Juan (no readable source); Women at the Well (black margins); Papal Palace (date disputed). Van Gogh (limit of 20): Shoes, Skull, The Sower, Van Gogh's Chair, L'Arlésienne, Roulin.
+- Hokusai: Dragon of Smoke, Tiger in the Snow, Kohada Koheiji (no good pictures); The Dream of the Fisherman's Wife (erotic). Seurat's Eiffel Tower; Signac's Red Buoy, Golfe Juan (no readable source); Women at the Well (black margins); Papal Palace (date disputed). Van Gogh (limit of 20): Shoes, Skull, The Sower, Van Gogh's Chair, L'Arlésienne, Roulin.
 - Impressionism, no good picture: Degas, Women Ironing; Caillebotte, Pont de l'Europe; Manet, A Bundle of Asparagus (Cologne); Cassatt, Lydia Crocheting and Young Mother Sewing; Renoir, Bathers (1918–19) and the two dance pictures of the Orsay; Sisley, Regatta at Molesey; Pissarro, Shepherdess and Two Young Peasant Women. No readable museum text: Sisley, Snow at Louveciennes; Pissarro, Jalais Hill and Two Women Chatting by the Sea; Renoir, Bathers (Barnes).
 - No usable picture: De Hooch, Woman Peeling Apples (Wallace; green cast) and Boy Bringing Bread; Ruisdael, Ray of Light (Louvre; false colours; the Louvre's own photos are not free for an app); Steen, Twelfth Night (Boston); Ter Borch, Grinder's Family; Dou, Dropsical Woman; Van Mieris, self-portrait; Metsu, Man and Woman at a Virginal; Fabritius, Raising of Lazarus; Bol, Pyrrhus and Astronomer; Flinck, Curius Dentatus and Captain Bas; Maes, Van Alphen; Ruysch, Fruit and Insects (Uffizi) and Flowers in a Vase (London); Heda, Vanitas (Bredius) and his crab and lobster pictures in London.
 - Limit of 20: Vermeer's Allegory of Faith, Martha and Mary, the pictures with virginals; Rembrandt's Woman Bathing in a Stream, Moses, Artist in his Studio, Europa, Flora, Lucretia. Doubtful authorship: Hals's Descartes and Family Group (Madrid); Cuyp's VOC Senior Merchant (now "circle of").
