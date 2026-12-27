@@ -61,7 +61,7 @@ for (const id of asked.length ? asked : ids('artists')) {
     const name = `${p.id}-${createHash('sha1').update(title).digest('hex').slice(0, 6)}.webp`
     if (p.img.small === `art/${id}/${name}` && existsSync(new URL(name, dir)) && p.img.large) continue
     try {
-      const api = `https://commons.wikimedia.org/w/api.php?action=query&format=json&redirects=1&prop=imageinfo&iiprop=url|size|mime|extmetadata&iiurlwidth=${WIDTHS[0]}&titles=${encodeURIComponent(title)}`
+      const api = `https://commons.wikimedia.org/w/api.php?action=query&format=json&redirects=1&prop=imageinfo|categories&cllimit=500&iiprop=url|size|mime|extmetadata&iiurlwidth=${WIDTHS[0]}&titles=${encodeURIComponent(title)}`
       const page: any = Object.values(((await (await get(api)).json()) as any).query.pages)[0]
       const info = page.imageinfo?.[0]
       if (!info) throw new Error('not found on Commons')
@@ -83,6 +83,8 @@ for (const id of asked.length ? asked : ids('artists')) {
       const out = await small(src)
       writeFileSync(new URL(name, dir), out)
       const meta = info.extmetadata ?? {}
+      // An old painting is free, but a photograph of it can have a licence of its own; Commons then still says "Public domain" first.
+      const own = (page.categories ?? []).map((c: any) => /^Category:CC-(BY(?:-SA)?)-(\d\.\d)/.exec(c.title)).find(Boolean)
       p.img = {
         commons: page.title,
         small: `art/${id}/${name}`,
@@ -90,7 +92,7 @@ for (const id of asked.length ? asked : ids('artists')) {
         height: info.height,
         large,
         ...(zoom && zoom.bytes < 12_000_000 && { zoom }),
-        license: plain(meta.LicenseShortName?.value).replace(/^PDM.*/, 'Public domain') || 'Unknown',
+        license: own ? `CC ${own[1]} ${own[2]}` : plain(meta.LicenseShortName?.value).replace(/^PDM.*/, 'Public domain') || 'Unknown',
         // Long author lines (life dates, album names) add nothing: then simply the painter.
         author: plain(meta.Artist?.value).length > 60 ? artist.name : plain(meta.Artist?.value) || undefined,
         source: info.descriptionurl,

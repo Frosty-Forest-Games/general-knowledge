@@ -33,6 +33,6 @@ Branch `art-section`, worktree `~/apps/general-knowledge-art` (beside `general-k
 | japanese-prints | done, audited (3 artists, 35 works; 56 findings, applied) |
 | neo-impressionism | done, audited (2 painters, 17 paintings; Pissarro belongs to both movements; 41 findings, applied) |
 | post-impressionism | done, audited (4 painters, 61 paintings; 85 findings, applied) |
-| fauvism | written (Matisse 19, Derain 8, Vlaminck without pictures, movement page), being audited |
-| expressionism (die-bruecke, der-blaue-reiter, vienna-expressionism) | Vienna (Schiele 11, Kokoschka without pictures) written, being audited; movement page written, not audited; Brücke and Blauer Reiter being written |
+| fauvism | done, audited (Matisse 17, Derain 8, Vlaminck without pictures; 68 findings, applied) |
+| expressionism (die-bruecke, der-blaue-reiter, vienna-expressionism) | Vienna done, audited (Schiele 12, Kokoschka without pictures; 26 findings, applied), not committed. All others written and being audited: Munch, Kirchner, Nolde, Heckel, Schmidt-Rottluff, die-bruecke, Kandinsky, Marc, Macke, Münter, der-blaue-reiter, movement page. After applying: take off the works made after 1930 (see ART-NOTES) and add genres for animals and abstract pictures. **Nolde: don't commit or push the page or its pictures before 1 January 2027** (he is protected in the EU until then); it stays on disk |
 | comparisons for Phase 2 (`compare.json`) | 3 pairs and 8 sets done, audited (15 findings, applied). Still to add: one or two sets with Fauvism and Expressionism, once those pages are finished. Derain and Vlaminck: impossible while Vlaminck is under copyright |
