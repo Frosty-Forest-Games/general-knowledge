@@ -77,7 +77,16 @@ export const Painting = z.object({
 })
 export type Painting = z.infer<typeof Painting>
 
-export const TIES = { teacher: 'Teacher', pupil: 'Pupil', friend: 'Friend', rival: 'Rival', family: 'Family', influence: 'Influenced by', influenced: 'Influenced', colleague: 'Colleague' } as const
+export const TIES = {
+  teacher: 'Teacher',
+  pupil: 'Pupil',
+  friend: 'Friend',
+  rival: 'Rival',
+  family: 'Family',
+  influence: 'Influenced by',
+  influenced: 'Influenced',
+  colleague: 'Colleague',
+} as const
 
 export const Artist = z.object({
   id: Id,
@@ -95,7 +104,14 @@ export const Artist = z.object({
   hook: z.string(),
   about: z.array(z.string()).min(1),
   places: z.array(z.object({ name: z.string(), when: z.string().optional() })),
-  people: z.array(z.object({ tie: z.enum(Object.keys(TIES) as [keyof typeof TIES, ...(keyof typeof TIES)[]]), name: z.string(), id: Id.optional(), note: z.string().optional() })),
+  people: z.array(
+    z.object({
+      tie: z.enum(Object.keys(TIES) as [keyof typeof TIES, ...(keyof typeof TIES)[]]),
+      name: z.string(),
+      id: Id.optional(),
+      note: z.string().optional(),
+    }),
+  ),
   signs: z.array(Sign).min(1),
   paintings: z.array(Painting).min(1).max(10),
 })
@@ -170,7 +186,8 @@ export interface ArtistEntry {
   schools: string[]
   face: string
 }
-export type GroupEntry = Pick<Group, 'id' | 'kind' | 'parent' | 'name' | 'ru' | 'years' | 'from' | 'to' | 'hook'>
+/** `pictures`: the paintings of its signs; they stand for the group on the main screen. */
+export type GroupEntry = Pick<Group, 'id' | 'kind' | 'parent' | 'name' | 'ru' | 'years' | 'from' | 'to' | 'hook'> & { pictures: string[] }
 export interface ArtIndex {
   groups: GroupEntry[]
   artists: ArtistEntry[]

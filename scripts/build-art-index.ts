@@ -8,7 +8,18 @@ const groups = ids('groups').map((id) => read<Group>(`groups/${id}.json`))
 const index: ArtIndex = {
   groups: groups
     .sort((a, b) => a.from - b.from || a.to - b.to || a.name.localeCompare(b.name))
-    .map(({ id, kind, parent, name, ru, years, from, to, hook }) => ({ id, kind, parent, name, ru, years, from, to, hook })),
+    .map(({ id, kind, parent, name, ru, years, from, to, hook, signs }) => ({
+      id,
+      kind,
+      parent,
+      name,
+      ru,
+      years,
+      from,
+      to,
+      hook,
+      pictures: [...new Set(signs.map((s) => s.painting))],
+    })),
   artists: artists
     .sort((a, b) => a.sort.localeCompare(b.sort))
     .map(({ id, name, ru, sort, years, born, died, country, schools, face }) => ({ id, name, ru, sort, years, born, died, country, schools, face })),
@@ -41,4 +52,6 @@ const index: ArtIndex = {
 const lines = (l: unknown[]) => `[\n${l.map((x) => JSON.stringify(x)).join(',\n')}\n]`
 writeFileSync(new URL('index.json', ART), `{"groups":${lines(index.groups)},\n"artists":${lines(index.artists)},\n"paintings":${lines(index.paintings)}}\n`)
 const mb = index.paintings.reduce((s, p) => s + p.large.bytes, 0) / 1e6
-console.log(`Art index: ${index.groups.length} movements and schools, ${index.artists.length} artists, ${index.paintings.length} paintings (large versions: ${mb.toFixed(0)} MB)`)
+console.log(
+  `Art index: ${index.groups.length} movements and schools, ${index.artists.length} artists, ${index.paintings.length} paintings (large versions: ${mb.toFixed(0)} MB)`,
+)

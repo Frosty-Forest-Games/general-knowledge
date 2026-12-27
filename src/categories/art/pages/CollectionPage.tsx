@@ -3,7 +3,7 @@ import { useState } from 'react'
 import { Link } from 'react-router'
 import { useSetting } from '../../../app/settings'
 import { countryIndex } from '../../countries/data'
-import { art, movements, paintingsIn, schoolsOf } from '../data'
+import { art, movements, paintingOf, paintingsIn, schoolsOf } from '../data'
 import { ArtistRow, Choice, Small } from '../parts'
 import { GENRES, type GenreId, type GroupEntry, type PaintingEntry } from '../schema'
 import styles from '../Art.module.css'
@@ -30,6 +30,12 @@ const spread = (list: PaintingEntry[], n: number) => {
   const first = list.filter((p) => !seen.has(p.artist) && seen.add(p.artist))
   const pool = first.length >= n ? first : list
   return Array.from({ length: Math.min(n, pool.length) }, (_, i) => pool[Math.floor((i * pool.length) / Math.min(n, pool.length))])
+}
+
+/** The paintings that stand for a movement or school. */
+const picturesOf = (g: GroupEntry) => {
+  const list = g.pictures.map(paintingOf).filter((p) => p !== undefined)
+  return list.length ? list : paintingsIn(g.id)
 }
 
 function Preview({ list }: { list: PaintingEntry[] }) {
@@ -59,7 +65,7 @@ function Movement({ m }: { m: GroupEntry }) {
     <li>
       <span className={styles.when}>{m.years}</span>
       <Link to={`/art/group/${m.id}`} className={styles.card}>
-        <Preview list={paintingsIn(m.id)} />
+        <Preview list={picturesOf(m)} />
         <h2>{m.name}</h2>
         <p>{m.hook}</p>
       </Link>
@@ -71,7 +77,7 @@ function Movement({ m }: { m: GroupEntry }) {
       {open && (
         <ul className={styles.list}>
           {schools.map((s) => {
-            const [face] = spread(paintingsIn(s.id), 1)
+            const face = picturesOf(s)[0]
             return (
               <li key={s.id}>
                 <Link to={`/art/group/${s.id}`} className={styles.row}>
