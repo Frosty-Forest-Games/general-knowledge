@@ -32,6 +32,8 @@ const SKIP = new Set(
 const SKIP_TOP = new Set('type iso2 iso3 numericCode region continent speechLang sources seaNeighbours mapBounds'.split(' '))
 /** Solar System: our own headings and the kind of a page. */
 const SKIP_SOLAR = new Set(['label', 'kind', 'of'])
+/** Art: links between pages, places on a picture, and the sorting copy of a date (compared with the date by scripts/validate-art.ts). */
+const SKIP_ART = new Set('label id kind parent from to born died sort country schools genres subjects face painting artist tie x y img'.split(' '))
 const PHONETIC = new Set(['simpleEn', 'simpleRu', 'ipa', 'say'])
 const PIN = /^https:\/\/([a-z-]+\.)?(wikipedia|openstreetmap|wikidata)\.org\//
 const WEB = /^https?:\/\/[^\s/]+\.[^\s]+/
@@ -90,7 +92,7 @@ export function checkSources(iso: string) {
   const all: Leaf[] = []
   if (iso === 'territories') all.push(...TERRITORIES.flatMap((t) => [...leaves({ ru: t.ru, status: t.status, about: t.about }, t.en, false)]))
   const page = pageOf(iso)
-  for (const { prefix, url } of page.data) all.push(...leaves(JSON.parse(readFileSync(url, 'utf8')), prefix, true, page.category === 'countries' ? SKIP_TOP : SKIP_SOLAR))
+  for (const { prefix, url } of page.data) all.push(...leaves(JSON.parse(readFileSync(url, 'utf8')), prefix, true, page.category === 'countries' ? SKIP_TOP : page.category === 'art' ? SKIP_ART : SKIP_SOLAR))
   // `note: "calculated"` beside a number is our own label, not a claim.
   const facts = all.filter((l) => l.path !== 'gov:checked' && l.value !== 'calculated')
   const url = page.log

@@ -1,0 +1,97 @@
+.layer {
+  position: fixed;
+  inset: 0;
+  z-index: 100;
+  display: flex;
+  flex-direction: column;
+  background: #0c0c0b;
+  color: #f2efe9;
+  animation: appear 220ms var(--ease);
+}
+
+@keyframes appear {
+  from {
+    opacity: 0;
+  }
+}
+
+.stage {
+  flex: 1;
+  min-height: 0;
+}
+
+.close {
+  position: absolute;
+  top: calc(var(--safe-top) + 8px);
+  right: calc(var(--safe-right) + 8px);
+  width: 44px;
+  height: 44px;
+  display: grid;
+  place-items: center;
+  border: 0;
+  border-radius: 50%;
+  background: rgb(20 20 18 / 0.55);
+  color: inherit;
+  cursor: pointer;
+}
+
+.close svg {
+  width: 22px;
+  height: 22px;
+  stroke: currentColor;
+  stroke-width: 2;
+  stroke-linecap: round;
+}
+
+.foot {
+  flex: none;
+  width: 100%;
+  max-width: 760px;
+  margin: 0 auto;
+  padding: 12px calc(var(--safe-right) + 20px) calc(var(--safe-bottom) + 12px) calc(var(--safe-left) + 20px);
+  font-size: 0.94rem;
+  line-height: 1.45;
+}
+
+.text {
+  max-height: 30dvh;
+  overflow-y: auto;
+}
+
+.caption {
+  font-family: var(--font-serif);
+  font-size: 1.02rem;
+}
+
+.caption small {
+  display: block;
+  font-family: var(--font-sans);
+  font-size: 0.82rem;
+  opacity: 0.75;
+}
+
+.steps {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 8px;
+}
+
+.steps button {
+  min-width: 56px;
+  min-height: 44px;
+  border: 0;
+  background: none;
+  font-size: 0.88rem;
+  opacity: 0.85;
+  cursor: pointer;
+}
+
+.steps button:disabled {
+  opacity: 0.35;
+}
+
+.steps button:first-child,
+.steps button:last-child {
+  font-size: 1.7rem;
+  line-height: 1;
+}

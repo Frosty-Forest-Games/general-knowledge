@@ -18,6 +18,7 @@ import { useViewer } from '../../../components/Viewer'
 import { Src, usePageSources } from '../../../sources/Sources'
 import { PEOPLE } from './DetailSheet'
 import { CountryMap, useOpenMap } from './WorldMapPage'
+import { ArtLink } from '../../art/countries'
 import { GovernmentSection, TerritoriesSection, territoriesOf } from './Government'
 import {
   alike,
@@ -768,6 +769,7 @@ const TOPICS: Topic[] = [
                 {kind === 'artists' && <Pictures media={p.media} look="strip" name={p.name} />}
               </div>
             ))}
+            {kind === 'artists' && <ArtLink iso3={c.iso3} className={styles.link} />}
           </div>
         )),
   },

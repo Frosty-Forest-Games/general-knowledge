@@ -5,6 +5,7 @@ import sharp from 'sharp'
 import { RULES, SOUND, ruleFor } from './media-rules.ts'
 import { soundMark } from './sound-mark.ts'
 import { checkSources } from './source-check.ts'
+import { checkArt } from './validate-art.ts'
 import { checkSolar } from './validate-solar.ts'
 import { Country, Government, OfficialName, IndexEntry, FREE_LICENSES, PUBLIC_DOMAIN } from '../src/categories/countries/schema.ts'
 
@@ -361,7 +362,8 @@ for (const f of docsWithMedia) {
 }
 
 const solar = await checkSolar(err, warn)
+const art = checkArt(err, warn)
 
 if (known_) console.log(`\nKnown gaps: ${known_} facts in ${knownIn} files from before the fact rules have no complete source yet (dev/sources/_gaps.json).`)
-console.log(`\nChecked ${countries.size} of ${index.length} countries and ${solar} Solar System files: ${errors} new errors, ${known_} known gaps in sources, ${warnings} warnings.`)
+console.log(`\nChecked ${countries.size} of ${index.length} countries, ${solar} Solar System files and ${art.paintings} paintings: ${errors} new errors, ${known_} known gaps in sources, ${warnings} warnings.`)
 if (errors) process.exit(1)

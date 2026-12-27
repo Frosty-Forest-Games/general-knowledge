@@ -4,6 +4,7 @@
 // Picture paths in the data files: countries write "NOR/x.webp" (under public/media/countries/), every other
 // category the whole path, "solar-system/mars/x.webp" (under public/media/). The app does the same in mediaUrl().
 import { existsSync, readdirSync } from 'node:fs'
+import { artFile } from './art-files.ts'
 
 const COUNTRIES = new URL('../src/categories/countries/data/', import.meta.url)
 export const SOLAR = new URL('../src/categories/solar-system/data/', import.meta.url)
@@ -12,7 +13,7 @@ const LOGS = new URL('../dev/sources/', import.meta.url)
 
 export interface Page {
   id: string
-  category: 'countries' | 'solar-system'
+  category: 'countries' | 'solar-system' | 'art'
   /** The page's data files, with the prefix their facts have in the source log. */
   data: { prefix: string; url: URL }[]
   log: URL
@@ -35,6 +36,9 @@ export function pageOf(name: string): Page {
       mediaBase: MEDIA,
       folder: `solar-system/${id}`,
     }
+  // Art: an artist, a movement or school, or "compare".
+  const art = artFile(id)
+  if (art) return { id, category: 'art', data: [{ prefix: '', url: art }], log: new URL(`art/${id}.json`, LOGS), mediaBase: MEDIA, folder: `art/${id}` }
   const iso = name === 'territories' ? name : name.toUpperCase()
   return {
     id: iso,

@@ -8,6 +8,7 @@ import type { FactSource } from '../src/sources/types.ts'
 const LOGS = [
   { category: 'countries', dir: new URL('../dev/sources/', import.meta.url), files: /^([A-Z]{3})\.json$/ },
   { category: 'solar-system', dir: new URL('../dev/sources/solar-system/', import.meta.url), files: /^([a-z-]+)\.json$/ },
+  { category: 'art', dir: new URL('../dev/sources/art/', import.meta.url), files: /^([a-z0-9-]+)\.json$/ },
 ]
 const OUT = new URL('../public/sources/', import.meta.url)
 const ENGLISH = /\b(the|and|of|was|in|is|by|to|from|with)\b/gi

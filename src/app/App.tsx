@@ -45,6 +45,8 @@ const router = createHashRouter([
       { path: ':id', element: <BodyPage /> },
     ],
   },
+  // The Art section brings its own list of pages (src/categories/art/ArtSection.tsx).
+  { path: '/art/*', lazy: async () => ({ Component: (await import('../categories/art/ArtSection')).ArtSection }) },
   ...(import.meta.env.DEV ? [{ path: '/dev/maps', lazy: async () => ({ Component: (await import('../dev/MapTest')).MapTest }) }] : []),
   { path: '*', element: <Navigate to="/" replace /> },
 ])

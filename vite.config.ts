@@ -43,7 +43,14 @@ export default defineConfig({
             options: { cacheName: 'sources', expiration: { maxEntries: 400, purgeOnQuotaError: true }, cacheableResponse: { statuses: [200] } },
           },
           {
-            urlPattern: ({ request }) => request.destination === 'image',
+            // The Art section's small paintings: their own store, never cleared out, filled by src/categories/art/offline.ts.
+            urlPattern: ({ url }) => url.pathname.includes('/media/art/'),
+            handler: 'CacheFirst',
+            options: { cacheName: 'art-small', cacheableResponse: { statuses: [200] } },
+          },
+          {
+            // The app's own pictures only: large paintings from Wikimedia are saved only on request (Keep offline).
+            urlPattern: ({ request, sameOrigin }) => sameOrigin && request.destination === 'image',
             handler: 'CacheFirst',
             options: {
               cacheName: 'pictures',
