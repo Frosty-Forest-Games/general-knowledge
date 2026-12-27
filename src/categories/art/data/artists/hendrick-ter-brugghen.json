@@ -13,14 +13,14 @@
   "face": "ter-brugghen-fife-player",
   "hook": "The first of the Utrecht painters to go to Rome, he came home and turned Caravaggio’s drama into cool, silvery light.",
   "about": [
-    "Ter Brugghen was probably born in The Hague and trained in Utrecht with Abraham Bloemaert. He left for Italy after April 1607 and stayed for about seven years. No painting from that time has been identified.",
+    "Ter Brugghen was probably born in The Hague and trained in Utrecht with Abraham Bloemaert. He spent several years in Italy and came home in 1614. When he left is not agreed: old sources say 1604, but newer research says after April 1607. No painting from that time has been identified.",
     "Back in Utrecht, he painted Bible stories and, from 1621, musicians and drinkers seen up close. About eighty paintings are known, with life-size figures. The return of Honthorst and Baburen from Rome around 1620 drew him closer to Caravaggio.",
     "He died at about forty, probably of the plague. Collectors of the 18th and 19th centuries overlooked him; the 20th century rediscovered him. His dark figures against light walls look ahead to Fabritius and Vermeer in Delft, a generation later."
   ],
   "places": [
     {
       "name": "Italy",
-      "when": "about 1607 to 1614"
+      "when": "until 1614"
     },
     {
       "name": "Utrecht",
@@ -36,7 +36,7 @@
     {
       "tie": "influence",
       "name": "Caravaggio",
-      "note": "He borrowed subjects and compositions from him, but not the dramatic darkness."
+      "note": "He borrowed subjects and compositions from him, but his light is often softer."
     },
     {
       "tie": "colleague",
@@ -64,7 +64,7 @@
       "painting": "ter-brugghen-fife-player",
       "x": 0.7,
       "y": 0.33,
-      "text": "Instead of a bright figure in the dark, he often does the opposite: the figure stands in shadow and the wall behind it is light."
+      "text": "Instead of a bright figure in the dark, he sometimes does the opposite: the figure stands in shadow and the wall behind it is light."
     },
     {
       "label": "Soft daylight",
@@ -105,7 +105,7 @@
         "bible"
       ],
       "about": [
-        "Matthew, a toll collector, sits at a table with money on it. Christ, a dark figure on the left, calls him to become an apostle, and the whole table reacts.",
+        "Matthew, a toll collector, sits at a table with money on it. Christ, a dark figure on the left, calls him to become an apostle. The light falls on the group round the table.",
         "Ter Brugghen had seen Caravaggio’s huge painting of this scene in a church in Rome. He kept the moment and the table, but turned the scene round and moved the people so close that we see them only to the waist."
       ],
       "details": [
@@ -117,15 +117,15 @@
         },
         {
           "label": "Soldier with spectacles",
-          "text": "The old soldier is interested only in the coins. His sharp profile comes from early 16th-century Flemish painting; the same model sat for the old apostle in “The Incredulity of Thomas”.",
+          "text": "The old soldier points at the coins. His sharp profile comes from early 16th-century Flemish painting; the same model sat for the old apostle in “The Incredulity of Thomas”.",
           "x": 0.68,
           "y": 0.39
         },
         {
           "label": "The signature",
           "text": "He signed the picture on the edge of the table: “HTBrugghen fecit 1621”, the first three letters joined together.",
-          "x": 0.42,
-          "y": 0.9
+          "x": 0.67,
+          "y": 0.935
         }
       ],
       "img": {
@@ -342,7 +342,7 @@
       "details": [
         {
           "label": "Three heads in a slope",
-          "text": "The maid, Irene and Sebastian lean one above the other. The slope runs on from his bound hand at the top left to his foot at the bottom right.",
+          "text": "The maid, Irene and Sebastian lean one above the other. Their slope runs parallel to a longer one: from his bound hand at the top left to his foot at the bottom right.",
           "x": 0.545,
           "y": 0.27
         },
@@ -360,7 +360,7 @@
         },
         {
           "label": "Sick sky",
-          "text": "Bad air and strange skies were thought to bring the plague. The yellowish sky, the black birds and the dying trees make the land itself look ill.",
+          "text": "Bad air and strange skies were thought to bring the plague. The yellowish sky, the black birds and the frail trees make the land itself look ill.",
           "x": 0.93,
           "y": 0.5
         }
