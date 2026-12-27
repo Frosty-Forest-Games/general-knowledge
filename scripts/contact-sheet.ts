@@ -1,14 +1,16 @@
 // One numbered picture of all a country's downloaded images, to look at every one before
-// publishing. Run: npm run data:sheet -- ISO3 /path/to/sheet.png
+// publishing. Run: npm run data:sheet -- ISO3 /path/to/sheet.png (or a Solar System page: mars)
 // Prints a legend (number → where the picture is used → Commons file).
 import { readFileSync } from 'node:fs'
 import sharp from 'sharp'
+import { pageOf } from './pages.ts'
 
 const [iso3, out] = process.argv.slice(2)
 if (!iso3 || !out) throw new Error('Usage: npm run data:sheet -- ISO3 /path/to/sheet.png')
 
-const data = JSON.parse(readFileSync(new URL(`../src/categories/countries/data/${iso3.toUpperCase()}.json`, import.meta.url), 'utf8'))
-const media = new URL('../public/media/countries/', import.meta.url)
+const page = pageOf(iso3)
+const data = JSON.parse(readFileSync(page.data[0].url, 'utf8'))
+const media = page.mediaBase
 
 // Walk the whole file and collect every downloaded picture with the path that leads to it.
 const found: { where: string; file: string; commons: string }[] = []

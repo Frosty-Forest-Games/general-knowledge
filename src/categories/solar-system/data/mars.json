@@ -1,0 +1,789 @@
+{
+  "id": "mars",
+  "kind": "planet",
+  "names": {
+    "en": "Mars",
+    "ru": "Марс"
+  },
+  "symbol": "♂",
+  "hook": "Mars is the only planet we know of that is inhabited entirely by robots.",
+  "photo": {
+    "commons": "File:OSIRIS Mars true color.jpg",
+    "title": "Mars in true colour, photographed by the European spacecraft Rosetta as it flew past in February 2007",
+    "author": "ESA & MPS for OSIRIS Team",
+    "file": "solar-system/mars/osiris-mars-true-color-d499f9.webp",
+    "thumb": "solar-system/mars/osiris-mars-true-color-d499f9-thumb.webp",
+    "width": 960,
+    "height": 960,
+    "license": "CC BY-SA 3.0 igo",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/igo/deed.en",
+    "source": "https://commons.wikimedia.org/wiki/File:OSIRIS_Mars_true_color.jpg"
+  },
+  "keys": [
+    {
+      "label": "Type",
+      "value": "Rocky planet, fourth from the Sun"
+    },
+    {
+      "label": "Diameter",
+      "value": "6,792 km",
+      "note": "at the equator"
+    },
+    {
+      "label": "Distance from the Sun",
+      "value": "228 million km",
+      "note": "average"
+    },
+    {
+      "label": "Day",
+      "value": "24 hours 40 minutes",
+      "note": "from noon to noon"
+    },
+    {
+      "label": "Year",
+      "value": "687 Earth days"
+    },
+    {
+      "label": "Temperature",
+      "value": "−153 to 20 °C"
+    },
+    {
+      "label": "Moons",
+      "value": "2"
+    }
+  ],
+  "numbers": {
+    "diameterKm": 6792,
+    "massEarths": 0.107,
+    "sunAu": 1.524,
+    "dayHours": 24.6597,
+    "yearDays": 686.98,
+    "moons": 2
+  },
+  "size": {
+    "rows": [
+      {
+        "label": "Width compared with Earth",
+        "value": "53%"
+      },
+      {
+        "label": "Circumference",
+        "value": "about 21,340 km",
+        "note": "calculated"
+      },
+      {
+        "label": "Would fit inside Earth",
+        "value": "6.6 planets the size of Mars",
+        "note": "calculated"
+      },
+      {
+        "label": "Mass",
+        "value": "11% of Earth’s"
+      },
+      {
+        "label": "Gravity",
+        "value": "38% of Earth’s"
+      }
+    ],
+    "text": [
+      "NASA’s comparison: if Earth were the size of a nickel, the American five-cent coin, Mars would be about as big as a raspberry. Even so, its surface has nearly the same area as all the dry land on Earth."
+    ]
+  },
+  "distance": {
+    "rows": [
+      {
+        "label": "From the Sun",
+        "value": "1.5 times as far as Earth"
+      },
+      {
+        "label": "Closest to the Sun",
+        "value": "206.7 million km"
+      },
+      {
+        "label": "Farthest from the Sun",
+        "value": "249.3 million km"
+      },
+      {
+        "label": "Nearest to Earth",
+        "value": "54.6 million km",
+        "note": "the least possible"
+      },
+      {
+        "label": "Farthest from Earth",
+        "value": "401.4 million km"
+      },
+      {
+        "label": "Sunlight arrives after",
+        "value": "13 minutes"
+      }
+    ],
+    "text": [
+      "The rover Perseverance needed 203 days to get there in 2020 and 2021, on a path 472 million km long."
+    ]
+  },
+  "dayYear": {
+    "rows": [
+      {
+        "label": "One turn on its axis",
+        "value": "24.6 hours"
+      },
+      {
+        "label": "Days in a Martian year",
+        "value": "669.6 Martian days"
+      },
+      {
+        "label": "Tilt of the axis",
+        "value": "25.2°",
+        "note": "Earth: 23.4°"
+      }
+    ],
+    "text": [
+      "A Martian day is called a sol. Mars is tilted much like Earth, so it has seasons too, but they last longer because the year is longer. Spring in the northern half is the longest season, with 194 sols; autumn there is the shortest, with 142."
+    ]
+  },
+  "inside": {
+    "layers": [
+      {
+        "name": "Solid inner core",
+        "outerKm": 613,
+        "about": "Reported in 2025; an earlier study found no sign of one"
+      },
+      {
+        "name": "Liquid outer core",
+        "outerKm": 1650,
+        "about": "Molten iron, nickel and sulphur"
+      },
+      {
+        "name": "Molten rock",
+        "outerKm": 1800,
+        "about": "A layer about 150 to 180 km thick around the core"
+      },
+      {
+        "name": "Mantle",
+        "outerKm": 3340,
+        "about": "Rock; the whole mantle is 1,240 to 1,880 km thick according to NASA"
+      },
+      {
+        "name": "Crust",
+        "outerKm": 3390,
+        "about": "On average about 42 to 56 km thick"
+      }
+    ],
+    "text": [
+      "Most of this is known from “marsquakes”. NASA’s lander InSight recorded 1,319 of them between 2018 and 2022, and the way the waves travelled showed what lies below.",
+      "The size of the core has been revised. NASA’s fact sheet still lists a radius of 1,830 km, but adds that recent results put it at only 1,650 to 1,675 km."
+    ]
+  },
+  "surface": {
+    "rows": [
+      {
+        "label": "Air",
+        "value": "96% carbon dioxide, 1.9% argon, 1.9% nitrogen"
+      },
+      {
+        "label": "Air pressure",
+        "value": "0.6% of Earth’s"
+      },
+      {
+        "label": "Highest mountain",
+        "value": "Olympus Mons, 21.3 km",
+        "note": "about 2.5 times the height of Everest"
+      },
+      {
+        "label": "Largest canyon",
+        "value": "Valles Marineris, 3,870 km long, up to 9.3 km deep"
+      },
+      {
+        "label": "Largest visible crater",
+        "value": "Hellas, 2,300 km wide, 7 km deep"
+      }
+    ],
+    "text": [
+      "Mars is red because of rust: iron minerals in its soil have reacted with oxygen. A study published in 2025 suggests that the main one is ferrihydrite, which forms in cool water.",
+      "Old river valleys, deltas and lakebeds show that water once flowed here. Today the air is too thin for liquid water to last long on the surface. Most of the water left is ice at the poles, covered with dust.",
+      "The thin air also holds little warmth. At noon on the equator it would feel like spring at your feet and like winter at your head."
+    ],
+    "media": [
+      {
+        "commons": "File:Mars - Olympus Mons - Orbit 12 - Hope Mission (51575361799).png",
+        "title": "Olympus Mons seen by the Emirates’ Hope probe on 26 February 2021, in approximately true colour",
+        "file": "solar-system/mars/mars-olympus-mons-orbit-12-hope-mission-5157536179-fe356a.webp",
+        "thumb": "solar-system/mars/mars-olympus-mons-orbit-12-hope-mission-5157536179-fe356a-thumb.webp",
+        "width": 960,
+        "height": 540,
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+        "author": "Andrea Luck from Glasgow, Scotland, United Kingdom",
+        "source": "https://commons.wikimedia.org/wiki/File:Mars_-_Olympus_Mons_-_Orbit_12_-_Hope_Mission_(51575361799).png"
+      },
+      {
+        "commons": "File:Mars Valles Marineris.jpeg",
+        "title": "The canyon Valles Marineris across the middle of Mars, a mosaic of 102 images taken by Viking 1 on 22 February 1980",
+        "file": "solar-system/mars/mars-valles-marineris-30cb7b.webp",
+        "thumb": "solar-system/mars/mars-valles-marineris-30cb7b-thumb.webp",
+        "width": 960,
+        "height": 960,
+        "license": "Public domain",
+        "author": "NASA / USGS (see PIA04304 catalog page)",
+        "source": "https://commons.wikimedia.org/wiki/File:Mars_Valles_Marineris.jpeg"
+      }
+    ]
+  },
+  "moons": {
+    "text": [
+      "Mars has two small moons, Phobos and Deimos, named after the Greek gods of fear and dread. Both are shaped like potatoes: they are too light for gravity to pull them into a ball.",
+      "Where they came from is disputed. They may be captured asteroids, or they may have formed from Mars itself, perhaps after a giant impact. Samples brought back to Earth may show which is right."
+    ],
+    "cards": [
+      {
+        "id": "phobos",
+        "name": {
+          "en": "Phobos",
+          "ru": "Фобос"
+        },
+        "discovered": "18 August 1877, by Asaph Hall",
+        "diameter": "22.2 km (average, calculated)",
+        "distance": "9,378 km from the centre of Mars",
+        "orbit": "7 hours 39 minutes",
+        "fact": "No known moon circles closer to its planet. It comes 1.8 metres closer every hundred years, so in about 50 million years it will crash into Mars or break up into a ring.",
+        "photo": {
+          "commons": "File:Phobos colour 2008.jpg",
+          "title": "Phobos on 23 March 2008, seen by Mars Reconnaissance Orbiter. The colours include infrared light, so they are not natural. The large crater at the lower right is Stickney, 9 km wide",
+          "file": "solar-system/mars/phobos-colour-2008-0e50ce.webp",
+          "thumb": "solar-system/mars/phobos-colour-2008-0e50ce-thumb.webp",
+          "width": 960,
+          "height": 905,
+          "license": "Public domain",
+          "author": "NASA / JPL-Caltech / University of Arizona",
+          "source": "https://commons.wikimedia.org/wiki/File:Phobos_colour_2008.jpg"
+        }
+      },
+      {
+        "id": "deimos",
+        "name": {
+          "en": "Deimos",
+          "ru": "Деймос"
+        },
+        "discovered": "12 August 1877, by Asaph Hall",
+        "diameter": "12.4 km (average, calculated)",
+        "distance": "23,459 km from the centre of Mars",
+        "orbit": "30.3 hours",
+        "fact": "From the surface of Mars, Deimos looks almost like a star. Its craters Swift and Voltaire honour writers who imagined two moons of Mars before anyone had seen them.",
+        "photo": {
+          "commons": "File:Deimos-MRO.jpg",
+          "title": "Deimos on 21 February 2009, seen by Mars Reconnaissance Orbiter, in enhanced colour",
+          "file": "solar-system/mars/deimos-mro-6ad888.webp",
+          "thumb": "solar-system/mars/deimos-mro-6ad888-thumb.webp",
+          "width": 592,
+          "height": 592,
+          "license": "Public domain",
+          "author": "NASA/JPL-caltech/University of Arizona",
+          "source": "https://commons.wikimedia.org/wiki/File:Deimos-MRO.jpg"
+        }
+      }
+    ]
+  },
+  "missions": {
+    "text": [
+      "Mars is hard to reach: by 2016, more than half of all missions sent there since 1960 had failed. Dates are in UTC."
+    ],
+    "list": [
+      {
+        "date": "1962–1963",
+        "name": "Mars 1",
+        "who": "Soviet Union",
+        "result": "First spacecraft sent past Mars, but contact was lost on the way"
+      },
+      {
+        "date": "15 July 1965",
+        "name": "Mariner 4",
+        "who": "NASA (United States)",
+        "result": "First successful flyby of Mars and first close-up pictures of another planet",
+        "more": {
+          "text": [
+            "Mariner 4 sent back 21 pictures and part of a 22nd. They showed a barren land full of craters, and ended hopes of intelligent life there.",
+            "The team could not wait hours for the computers to draw the first picture. They printed out the numbers, cut the paper into strips and coloured them in by hand."
+          ],
+          "media": [
+            {
+              "commons": "File:Mars (Mariner 4).jpg",
+              "title": "The first close-up picture of Mars, taken by Mariner 4. It shows a strip about 330 km across",
+              "file": "solar-system/mars/mars-mariner-4-524775.webp",
+              "thumb": "solar-system/mars/mars-mariner-4-524775-thumb.webp",
+              "width": 522,
+              "height": 478,
+              "license": "Public domain",
+              "author": "NASA",
+              "source": "https://commons.wikimedia.org/wiki/File:Mars_(Mariner_4).jpg"
+            }
+          ]
+        }
+      },
+      {
+        "date": "July–August 1969",
+        "name": "Mariner 6 and 7",
+        "who": "NASA (United States)",
+        "result": "Double flyby over the equator and the south pole; 201 photos"
+      },
+      {
+        "date": "14 November 1971",
+        "name": "Mariner 9",
+        "who": "NASA (United States)",
+        "result": "First spacecraft to orbit another planet",
+        "more": {
+          "text": [
+            "When Mariner 9 arrived, a dust storm covered the whole planet, the largest anyone had seen. After it cleared, the spacecraft mapped 85% of the surface in more than 7,000 pictures.",
+            "The great canyon Valles Marineris is named after it."
+          ],
+          "media": []
+        }
+      },
+      {
+        "date": "27 November 1971",
+        "name": "Mars 2",
+        "who": "Soviet Union",
+        "result": "First object to reach the surface; the lander crashed"
+      },
+      {
+        "date": "2 December 1971",
+        "name": "Mars 3",
+        "who": "Soviet Union",
+        "result": "First soft landing; the lander fell silent after 110 seconds"
+      },
+      {
+        "date": "12 February 1974",
+        "name": "Mars 5",
+        "who": "Soviet Union",
+        "result": "Orbiter; returned 180 photos before it failed"
+      },
+      {
+        "date": "12 March 1974",
+        "name": "Mars 6",
+        "who": "Soviet Union",
+        "result": "Lander; sent data for 224 seconds on the way down, then fell silent"
+      },
+      {
+        "date": "20 July 1976",
+        "name": "Viking 1",
+        "who": "NASA (United States)",
+        "result": "First truly successful landing",
+        "more": {
+          "text": [
+            "Viking 1 and its twin Viking 2 were each an orbiter and a lander. The orbiters photographed about 97% of the planet, and the Viking 1 lander worked until 1982, when it was sent a faulty command.",
+            "The landers also tested the soil for life. One result could have been read as a weak sign of it, but the main test for organic substances found none."
+          ],
+          "media": [
+            {
+              "commons": "File:First Image of Mars.png",
+              "title": "The first photograph ever taken on the surface of Mars, by the Viking 1 lander on 20 July 1976, shortly after it touched down",
+              "file": "solar-system/mars/first-image-of-mars-6a8af2.webp",
+              "thumb": "solar-system/mars/first-image-of-mars-6a8af2-thumb.webp",
+              "width": 960,
+              "height": 341,
+              "license": "Public domain",
+              "author": "NASA",
+              "source": "https://commons.wikimedia.org/wiki/File:First_Image_of_Mars.png"
+            }
+          ]
+        }
+      },
+      {
+        "date": "3 September 1976",
+        "name": "Viking 2",
+        "who": "NASA (United States)",
+        "result": "Viking 1’s twin; its search for life was inconclusive too"
+      },
+      {
+        "date": "January–March 1989",
+        "name": "Phobos 2",
+        "who": "Soviet Union",
+        "result": "Took 37 pictures of the moon Phobos, then failed before its landers were released"
+      },
+      {
+        "date": "August 1993",
+        "name": "Mars Observer",
+        "who": "NASA (United States)",
+        "result": "Contact lost three days before it was due to enter orbit"
+      },
+      {
+        "date": "16 November 1996",
+        "name": "Mars 96",
+        "who": "Russia",
+        "result": "Orbiter with two small landers and two probes meant to dig into the ground; it fell back to Earth"
+      },
+      {
+        "date": "4 July 1997",
+        "name": "Mars Pathfinder",
+        "who": "NASA (United States)",
+        "result": "Landed with Sojourner, the first rover to work on another planet",
+        "more": {
+          "text": [
+            "Pathfinder came down wrapped in airbags and bounced about 15 times, as high as 15 metres. The lander then sent back more than 16,500 pictures; the 10.6 kg rover took 550."
+          ],
+          "media": [
+            {
+              "commons": "File:Sojourner on Mars PIA01122.jpg",
+              "title": "The small rover Sojourner on Mars. The three small rocks behind it are called “The Dice”",
+              "file": "solar-system/mars/sojourner-on-mars-pia01122-90c932.webp",
+              "thumb": "solar-system/mars/sojourner-on-mars-pia01122-90c932-thumb.webp",
+              "width": 960,
+              "height": 880,
+              "license": "Public domain",
+              "author": "NASA",
+              "source": "https://commons.wikimedia.org/wiki/File:Sojourner_on_Mars_PIA01122.jpg"
+            }
+          ]
+        }
+      },
+      {
+        "date": "1997–2006",
+        "name": "Mars Global Surveyor",
+        "who": "NASA (United States)",
+        "result": "Mapped the whole planet from orbit"
+      },
+      {
+        "date": "23 September 1999",
+        "name": "Mars Climate Orbiter",
+        "who": "NASA (United States)",
+        "result": "Burned up because of a mix-up between metric and English units",
+        "more": {
+          "text": [
+            "Software on the ground worked in English units, the software on board in metric ones. The error added up during the flight and brought the spacecraft too close to the planet."
+          ],
+          "media": []
+        }
+      },
+      {
+        "date": "3 December 1999",
+        "name": "Mars Polar Lander",
+        "who": "NASA (United States)",
+        "result": "Lost on landing, probably because its engines shut down too early"
+      },
+      {
+        "date": "24 October 2001",
+        "name": "2001 Mars Odyssey",
+        "who": "NASA (United States)",
+        "result": "Made the first global map of water ice; worked until 7 December 2026, a record for an orbiter of another planet"
+      },
+      {
+        "date": "December 2003",
+        "name": "Nozomi (“Hope”)",
+        "who": "Japan",
+        "result": "Japan’s first interplanetary spacecraft; an electrical failure stopped it from reaching orbit"
+      },
+      {
+        "date": "25 December 2003",
+        "name": "Mars Express",
+        "who": "ESA (Europe)",
+        "result": "Europe’s first Mars orbiter; its lander Beagle 2 fell silent",
+        "more": {
+          "text": [
+            "For years nobody knew what had happened to Beagle 2. In 2015 it was found in pictures taken from orbit: it had landed safely, but not all of its four solar panels had opened, and that blocked the antenna. A later study suggests that at least three did open."
+          ],
+          "media": []
+        }
+      },
+      {
+        "date": "4 January 2004",
+        "name": "Spirit",
+        "who": "NASA (United States)",
+        "result": "Rover; found strong evidence that ancient Mars was much wetter"
+      },
+      {
+        "date": "25 January 2004",
+        "name": "Opportunity",
+        "who": "NASA (United States)",
+        "result": "Spirit’s twin; planned for 90 Martian days, it worked for 5,111",
+        "more": {
+          "text": [
+            "Opportunity drove 45.16 km. In June 2018 a dust storm darkened the sky over the whole planet, and the solar-powered rover never answered again."
+          ],
+          "media": []
+        }
+      },
+      {
+        "date": "10 March 2006",
+        "name": "Mars Reconnaissance Orbiter",
+        "who": "NASA (United States)",
+        "result": "Orbiter with a sharp camera; found pure water ice in new craters"
+      },
+      {
+        "date": "25 May 2008",
+        "name": "Phoenix",
+        "who": "NASA (United States)",
+        "result": "Landed in the far north, dug down and confirmed ice below the surface"
+      },
+      {
+        "date": "8 November 2011",
+        "name": "Fobos-Grunt",
+        "who": "Russia",
+        "result": "Meant to bring back soil from Phobos; it never left Earth orbit",
+        "say": {
+          "word": "Fobos-Grunt",
+          "simpleEn": "FOH-bus GROONT",
+          "simpleRu": "ФО́-бос ГРУ́НТ"
+        }
+      },
+      {
+        "date": "6 August 2012",
+        "name": "Curiosity",
+        "who": "NASA (United States)",
+        "result": "Car-sized rover; found that Mars once had places fit for life",
+        "more": {
+          "text": [
+            "Curiosity weighs 899 kg. A hovering “sky crane” lowered it to the ground on cables about 7.5 metres long. It explores Gale crater, where rivers once ran into a lake.",
+            "It has also found the largest organic molecules discovered on Mars so far. In December 2026 it became the longest-working mission on the surface, passing 5,111 Martian days."
+          ],
+          "media": [
+            {
+              "commons": "File:Curiosity Self-Portrait at 'Big Sky' Drilling Site.jpg",
+              "title": "Curiosity’s self-portrait of 6 October 2015, put together from dozens of pictures taken by the camera on its arm",
+              "file": "solar-system/mars/curiosity-self-portrait-at-big-sky-drilling-site-7579a2.webp",
+              "thumb": "solar-system/mars/curiosity-self-portrait-at-big-sky-drilling-site-7579a2-thumb.webp",
+              "width": 696,
+              "height": 960,
+              "license": "Public domain",
+              "author": "NASA",
+              "source": "https://commons.wikimedia.org/wiki/File:Curiosity_Self-Portrait_at_%27Big_Sky%27_Drilling_Site.jpg"
+            }
+          ]
+        }
+      },
+      {
+        "date": "22 September 2014",
+        "name": "MAVEN",
+        "who": "NASA (United States)",
+        "result": "Studied how Mars loses its air to space; contact was lost on 6 December 2025"
+      },
+      {
+        "date": "24 September 2014",
+        "name": "Mars Orbiter Mission",
+        "who": "ISRO (India)",
+        "result": "Made India the first Asian country to reach Mars orbit",
+        "more": {
+          "text": [
+            "It cost about 73 million US dollars and was India’s first mission to another planet. Contact was lost in April 2022."
+          ],
+          "media": []
+        }
+      },
+      {
+        "date": "19 October 2016",
+        "name": "Trace Gas Orbiter and Schiaparelli",
+        "who": "ESA (Europe) and Russia",
+        "result": "The orbiter studies rare gases; the test lander crashed",
+        "more": {
+          "text": [
+            "Schiaparelli’s motion sensor was overloaded for about one second. The computer then worked out that the lander was already below the ground, and released the parachute far too early."
+          ],
+          "media": []
+        }
+      },
+      {
+        "date": "26 November 2018",
+        "name": "InSight",
+        "who": "NASA (United States)",
+        "result": "Lander that listened to marsquakes until dust covered its solar panels in 2022"
+      },
+      {
+        "date": "9 February 2021",
+        "name": "Hope",
+        "who": "United Arab Emirates",
+        "result": "First Arab mission to Mars; an orbiter that studies the weather"
+      },
+      {
+        "date": "10 February 2021",
+        "name": "Tianwen-1",
+        "who": "China",
+        "result": "China’s first independent probe to Mars, an orbiter with a rover on board; the name means “Questions to Heaven”",
+        "say": {
+          "word": "Tianwen",
+          "simpleEn": "tyen-WUN",
+          "simpleRu": "тянь-ВЭ́НЬ"
+        }
+      },
+      {
+        "date": "18 February 2021",
+        "name": "Perseverance and Ingenuity",
+        "who": "NASA (United States)",
+        "result": "Rover that collects rock samples, and the first helicopter on another planet",
+        "more": {
+          "text": [
+            "Ingenuity was meant to make up to five test flights. It made 72, the first on 19 April 2021 and the last on 18 January 2024.",
+            "Perseverance fills metal tubes with rock and was meant to leave the return to Earth to a later mission. An experiment on board also made 122 grams of oxygen from the Martian air. In October 2026 the rover broke Opportunity’s distance record, reaching 45.22 km."
+          ],
+          "media": [
+            {
+              "commons": "File:Perseverance selfie, looking at WATSON (PIA24542).jpg",
+              "title": "Perseverance and, small on the left, the helicopter Ingenuity on 6 April 2021. The self-portrait is made of 62 pictures",
+              "file": "solar-system/mars/perseverance-selfie-looking-at-watson-pia24542-c1b952.webp",
+              "thumb": "solar-system/mars/perseverance-selfie-looking-at-watson-pia24542-c1b952-thumb.webp",
+              "width": 960,
+              "height": 706,
+              "license": "Public domain",
+              "author": "NASA/JPL-Caltech/MSSS",
+              "source": "https://commons.wikimedia.org/wiki/File:Perseverance_selfie,_looking_at_WATSON_(PIA24542).jpg"
+            }
+          ]
+        }
+      },
+      {
+        "date": "14 May 2021",
+        "name": "Zhurong",
+        "who": "China",
+        "result": "Rover; China became the third country to land and work on Mars",
+        "more": {
+          "text": [
+            "Zhurong is named after a figure of Chinese legend linked with fire. It worked for 358 days, went to sleep for the winter in May 2022 and never woke up."
+          ],
+          "media": [
+            {
+              "commons": "File:Zhurong-with-lander-selfie.png",
+              "title": "Zhurong (left) beside its landing platform, photographed by a small separate camera",
+              "author": "China News Service",
+              "file": "solar-system/mars/zhurong-with-lander-selfie-88eaeb.webp",
+              "thumb": "solar-system/mars/zhurong-with-lander-selfie-88eaeb-thumb.webp",
+              "width": 960,
+              "height": 531,
+              "license": "CC BY 4.0",
+              "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+              "source": "https://commons.wikimedia.org/wiki/File:Zhurong-with-lander-selfie.png"
+            }
+          ]
+        },
+        "say": {
+          "word": "Zhurong",
+          "simpleEn": "joo-RONG",
+          "simpleRu": "чжу-ЖУ́Н"
+        }
+      }
+    ]
+  },
+  "seeing": {
+    "rows": [
+      {
+        "label": "Best time",
+        "value": "Around opposition, every 26 months"
+      },
+      {
+        "label": "Next opposition",
+        "value": "19 February 2027"
+      }
+    ],
+    "text": [
+      "You can see Mars without a telescope: it looks like a bright, reddish star. At opposition Earth stands directly between Mars and the Sun, and Mars is at its best. When it is brightest, only Venus among the planets outshines it, and Jupiter can match it."
+    ]
+  },
+  "records": [
+    "Olympus Mons is the largest volcano in the Solar System.",
+    "Valles Marineris is the largest canyon in the Solar System.",
+    "Mars has the largest dust storms in the Solar System. Some cover the whole planet."
+  ],
+  "name": {
+    "text": [
+      "The Romans named the planet after Mars, their god of war, because its colour reminded them of blood. The ancient Egyptians called it “Her Desher”, the red one.",
+      "The symbol ♂ stands for the god’s shield and spear. It is also the sign for male."
+    ]
+  },
+  "actually": [
+    {
+      "belief": "Mars is covered with canals built by intelligent beings.",
+      "truth": "In 1877 the Italian astronomer Giovanni Schiaparelli drew straight lines that he called “canali”, meaning channels, and English readers took them for canals. The American Percival Lowell was convinced they watered a civilisation. Historians of science agree that the lines came from the limits of the telescopes and from optical illusions."
+    },
+    {
+      "belief": "Every August, Mars looks as big as the full Moon.",
+      "truth": "This comes from an email about 27 August 2003, when Mars came closer than it had for nearly 60,000 years: 56 million km. The original spoke of the view through a telescope, and that part got lost. To the naked eye Mars was still only a bright orange star."
+    },
+    {
+      "belief": "There is a giant face on Mars, made by aliens.",
+      "truth": "On 25 July 1976 Viking 1 photographed a hill that, lit from one side, looked very like a human face. It became famous through books, radio shows and a film. Sharper pictures taken later show an ordinary worn hill."
+    }
+  ],
+  "open": [
+    "Was there ever life on Mars? In 2024 Perseverance drilled a spotted rock called Cheyava Falls. NASA says the sample contains a “potential biosignature”: something that might come from living things but needs more study. Such minerals can also form without life; NASA’s scientists think that is less likely here but cannot rule it out.",
+    "Did Mars have an ocean? Some researchers think water hundreds of metres deep once covered much of the northern plains, but the idea is controversial.",
+    "Is there methane in the air? Curiosity has measured small amounts that come and go, yet Europe’s Trace Gas Orbiter found none. On Earth most methane comes from living things, but rocks can make it too."
+  ],
+  "photos": [
+    {
+      "commons": "File:MarsSunset.jpg",
+      "title": "Sunset over Gusev crater, seen by the rover Spirit on 19 May 2005. The colours are slightly exaggerated, but the blue glow around the Sun is real",
+      "file": "solar-system/mars/marssunset-3952d3.webp",
+      "thumb": "solar-system/mars/marssunset-3952d3-thumb.webp",
+      "width": 960,
+      "height": 739,
+      "license": "Public domain",
+      "author": "NASA/JPL/Texas A&M/Cornell",
+      "source": "https://commons.wikimedia.org/wiki/File:MarsSunset.jpg"
+    },
+    {
+      "commons": "File:A dust devil with shadow on Mars.tif",
+      "title": "A dust devil more than 800 metres high and its shadow, seen from orbit by Mars Reconnaissance Orbiter on 16 February 2012",
+      "author": "NASA/JPL-Caltech/University of Arizona",
+      "file": "solar-system/mars/a-dust-devil-with-shadow-on-mars-ba195e.webp",
+      "thumb": "solar-system/mars/a-dust-devil-with-shadow-on-mars-ba195e-thumb.webp",
+      "width": 960,
+      "height": 637,
+      "license": "Public domain",
+      "source": "https://commons.wikimedia.org/wiki/File:A_dust_devil_with_shadow_on_Mars.tif"
+    },
+    {
+      "commons": "File:Plan view of Korolev crater.jpg",
+      "title": "Korolev crater in the far north, 82 km across and filled with ice, seen from above by Mars Express",
+      "file": "solar-system/mars/plan-view-of-korolev-crater-984f8a.webp",
+      "thumb": "solar-system/mars/plan-view-of-korolev-crater-984f8a-thumb.webp",
+      "width": 834,
+      "height": 960,
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "author": "ESA/DLR/FU Berlin",
+      "source": "https://commons.wikimedia.org/wiki/File:Plan_view_of_Korolev_crater.jpg"
+    },
+    {
+      "commons": "File:Face on Mars with Inset.jpg",
+      "title": "The “Face on Mars” in a sharp picture by Mars Reconnaissance Orbiter. The small picture is the original of 1976",
+      "file": "solar-system/mars/face-on-mars-with-inset-5f9ffb.webp",
+      "thumb": "solar-system/mars/face-on-mars-with-inset-5f9ffb-thumb.webp",
+      "width": 960,
+      "height": 678,
+      "license": "Public domain",
+      "author": "NASA / JPL / University of Arizona",
+      "source": "https://commons.wikimedia.org/wiki/File:Face_on_Mars_with_Inset.jpg"
+    },
+    {
+      "commons": "File:1-PIA26368-Perseverance Finds a Rock with Leopard Spots-annotated.png",
+      "title": "The spotted rock Cheyava Falls, photographed by Perseverance on 18 July 2024. The labels were added by NASA",
+      "file": "solar-system/mars/1-pia26368-perseverance-finds-a-rock-with-leopard--716c5a.webp",
+      "thumb": "solar-system/mars/1-pia26368-perseverance-finds-a-rock-with-leopard--716c5a-thumb.webp",
+      "width": 960,
+      "height": 699,
+      "license": "Public domain",
+      "author": "NASA",
+      "source": "https://commons.wikimedia.org/wiki/File:1-PIA26368-Perseverance_Finds_a_Rock_with_Leopard_Spots-annotated.png"
+    },
+    {
+      "commons": "File:Earth and Moon from Mars PIA04531.jpg",
+      "title": "Earth and the Moon seen from Mars orbit by Mars Global Surveyor on 8 May 2003. The camera saw only black and white; the colours were added from a picture of 1973",
+      "author": "NASA/JPL/Malin Space Science Systems",
+      "file": "solar-system/mars/earth-and-moon-from-mars-pia04531-9f0edc.webp",
+      "thumb": "solar-system/mars/earth-and-moon-from-mars-pia04531-9f0edc-thumb.webp",
+      "width": 960,
+      "height": 960,
+      "license": "Public domain",
+      "source": "https://commons.wikimedia.org/wiki/File:Earth_and_Moon_from_Mars_PIA04531.jpg"
+    }
+  ],
+  "now": {
+    "asOf": "2026-12-27",
+    "items": [
+      "Two NASA rovers are at work: Curiosity in Gale crater and Perseverance to the west of Jezero crater.",
+      "In orbit, NASA’s Mars Reconnaissance Orbiter and Europe’s Mars Express and Trace Gas Orbiter pass on the rovers’ data and do research. The Emirates have extended the work of their Hope probe until 2028.",
+      "In November 2025 Chinese state media reported that the Tianwen-1 orbiter had observed the interstellar object 3I/ATLAS.",
+      "NASA’s twin orbiters ESCAPADE are on their way and should arrive in September 2027.",
+      "Japan’s MMX was launched on 19 October 2026. It is to collect samples from the moon Phobos and bring them to Earth in 2031.",
+      "Europe’s rover Rosalind Franklin is planned for launch in 2028 and landing in 2030. It will be the first to drill up to two metres down in search of traces of life.",
+      "NASA plans to send three small helicopters, a mission called SkyFall, in late 2028.",
+      "The joint American and European plan to bring Perseverance’s samples to Earth was cancelled in January 2026. A new NASA team is to start work in January 2027 on another way to fetch them. China’s Tianwen-3, planned for launch around the end of 2028, is to bring back samples of its own."
+    ]
+  }
+}

@@ -5,7 +5,10 @@ import { mkdirSync, readFileSync, readdirSync, rmSync, writeFileSync } from 'nod
 import { lacks, siteOf, type Entry, type Source } from './source-check.ts'
 import type { FactSource } from '../src/sources/types.ts'
 
-const LOGS = [{ category: 'countries', dir: new URL('../dev/sources/', import.meta.url), files: /^([A-Z]{3})\.json$/ }]
+const LOGS = [
+  { category: 'countries', dir: new URL('../dev/sources/', import.meta.url), files: /^([A-Z]{3})\.json$/ },
+  { category: 'solar-system', dir: new URL('../dev/sources/solar-system/', import.meta.url), files: /^([a-z-]+)\.json$/ },
+]
 const OUT = new URL('../public/sources/', import.meta.url)
 const ENGLISH = /\b(the|and|of|was|in|is|by|to|from|with)\b/gi
 const inEnglish = (s: string) => !/[^\p{Script=Latin}\p{P}\p{S}\p{N}\p{Z}\p{M}\p{Lm}]/u.test(s) && ((s.match(ENGLISH)?.length ?? 0) > 0 || s.split(/\s+/).length < 6)

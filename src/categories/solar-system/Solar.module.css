@@ -1,0 +1,722 @@
+/* Solar System. Colours, type and most building blocks come from global.css and the country page. */
+
+/* No tab bar here. */
+.content {
+  padding-bottom: calc(var(--safe-bottom) + 40px);
+}
+
+/* ---------- Main screen ---------- */
+
+.mainTitle {
+  font-size: 2.1rem;
+  margin: 10px 0 16px;
+}
+
+.views {
+  display: flex;
+  padding: 3px;
+  background: var(--surface-2);
+  border-radius: 12px;
+  margin-bottom: 12px;
+}
+
+.views button {
+  flex: 1;
+  min-height: 40px;
+  border: 0;
+  border-radius: 10px;
+  background: transparent;
+  font-size: 0.9rem;
+  color: var(--text-muted);
+  cursor: pointer;
+  transition: background 200ms var(--ease), color 200ms var(--ease);
+}
+
+.views button.viewOn {
+  background: var(--surface);
+  color: var(--text);
+  font-weight: 500;
+  box-shadow: 0 1px 3px rgb(0 0 0 / 0.08);
+}
+
+.picture {
+  position: relative;
+  border-radius: var(--radius);
+  background: var(--surface);
+  box-shadow: var(--shadow);
+  overflow: hidden;
+}
+
+.picture svg {
+  display: block;
+  width: 100%;
+  user-select: none;
+  -webkit-user-select: none;
+}
+
+.path {
+  fill: none;
+  stroke: var(--line);
+}
+
+.leader {
+  stroke: var(--text-muted);
+  opacity: 0.45;
+}
+
+.ring {
+  fill: none;
+  stroke: #b79f6d;
+  stroke-width: 2;
+}
+
+.planetName {
+  fill: var(--text-muted);
+  font-family: var(--font-sans);
+}
+
+.tappable {
+  cursor: pointer;
+}
+
+.tappable:focus {
+  outline: none;
+}
+
+.tappable:focus-visible text {
+  fill: var(--accent);
+  font-weight: 700;
+}
+
+.zoom {
+  position: absolute;
+  right: 10px;
+  bottom: 10px;
+  display: grid;
+  gap: 6px;
+}
+
+.zoom button {
+  width: 40px;
+  height: 40px;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  background: color-mix(in srgb, var(--surface) 88%, transparent);
+  font-size: 1.25rem;
+  line-height: 1;
+  color: var(--accent);
+  cursor: pointer;
+}
+
+.zoom button:disabled {
+  color: var(--text-muted);
+  opacity: 0.5;
+}
+
+.note {
+  min-height: 3.9em; /* three lines, so the list doesn't jump */
+  margin: 10px 2px 0;
+  font-size: 0.86rem;
+  line-height: 1.45;
+  color: var(--text-muted);
+}
+
+.list {
+  list-style: none;
+  margin: 22px 0 0;
+  padding: 0;
+}
+
+.listTitle {
+  font-size: 1.2rem;
+  margin: 30px 0 -10px;
+}
+
+.item {
+  position: relative;
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  min-height: 64px;
+  padding: 8px 0;
+  border-bottom: 1px solid var(--line);
+}
+
+.disc {
+  flex: none;
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+}
+
+.itemText {
+  flex: 1;
+  min-width: 0;
+  display: grid;
+}
+
+.itemName {
+  font-family: var(--font-serif);
+  font-size: 1.12rem;
+}
+
+.itemSub {
+  font-size: 0.84rem;
+  color: var(--text-muted);
+}
+
+.itemEnd {
+  flex: none;
+  font-size: 1.5rem;
+  line-height: 1;
+  color: var(--text-muted);
+}
+
+.later .itemEnd {
+  font-size: 0.76rem;
+}
+
+.later .itemName {
+  color: var(--text-muted);
+}
+
+.later .disc {
+  opacity: 0.55;
+}
+
+.itemLink {
+  position: absolute;
+  inset: 0;
+  border-radius: var(--radius-sm);
+}
+
+.itemLink:active {
+  background: color-mix(in srgb, var(--accent) 8%, transparent);
+}
+
+.moons {
+  list-style: none;
+  margin: 0;
+  padding: 0 0 0 48px;
+}
+
+.moons .item {
+  min-height: 54px;
+}
+
+.moons .disc {
+  width: 20px;
+  height: 20px;
+}
+
+.moons .itemName {
+  font-size: 1.02rem;
+}
+
+/* ---------- Top of a page ---------- */
+
+.hero {
+  display: block;
+  width: calc(100% + 2 * var(--page-pad));
+  margin: 0 calc(-1 * var(--page-pad));
+  padding: 0;
+  border: 0;
+  background: #000;
+  cursor: zoom-in;
+}
+
+@media (min-width: 640px) {
+  .hero {
+    width: 100%;
+    margin: 0;
+    border-radius: var(--radius);
+    overflow: hidden;
+  }
+}
+
+.hero img {
+  display: block;
+  width: 100%;
+  height: min(100vw, 400px);
+  object-fit: contain;
+}
+
+.heroCaption {
+  margin-top: 8px;
+  font-size: 0.8rem;
+  line-height: 1.35;
+  color: var(--text-muted);
+}
+
+.name {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 12px;
+  margin-top: 18px;
+}
+
+.symbol {
+  font-family: 'Segoe UI Symbol', 'Apple Symbols', 'Noto Sans Symbols 2', 'Noto Sans Symbols', var(--font-sans);
+  font-weight: 400;
+  color: var(--accent);
+}
+
+.valueNote {
+  display: block;
+  font-size: 0.8rem;
+  font-weight: 400;
+  color: var(--text-muted);
+}
+
+/* An odd number of key numbers: the first one takes the whole row. */
+.odd div:first-child {
+  grid-column: 1 / -1;
+}
+
+/* ---------- Sections that open when tapped ---------- */
+
+.sections {
+  margin-top: 26px;
+  display: flex;
+  flex-direction: column;
+}
+
+.all {
+  align-self: flex-end;
+  min-height: 40px;
+  padding: 0 4px;
+  border: 0;
+  background: none;
+  color: var(--accent);
+  font-size: 0.88rem;
+  font-weight: 500;
+  cursor: pointer;
+}
+
+.section {
+  border-top: 1px solid var(--line);
+  scroll-margin-top: calc(var(--safe-top) + 52px);
+}
+
+.section:last-child {
+  border-bottom: 1px solid var(--line);
+}
+
+.section h2 button {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+  min-height: 58px;
+  padding: 0 4px 0 0;
+  border: 0;
+  background: none;
+  font-family: var(--font-serif);
+  font-size: 1.25rem;
+  text-align: left;
+  cursor: pointer;
+}
+
+.section h3 {
+  font-family: var(--font-sans);
+  font-size: 1.05rem;
+  font-weight: 600;
+  line-height: 1.35;
+  margin: 0 0 2px;
+}
+
+.arrow {
+  display: inline-block;
+  color: var(--text-muted);
+  font-family: var(--font-sans);
+  font-size: 1.4rem;
+  line-height: 1;
+  transition: transform 200ms var(--ease);
+}
+
+.arrowOn {
+  transform: rotate(90deg);
+}
+
+.body {
+  padding: 4px 0 26px;
+}
+
+/* Long labels wrap instead of squeezing the number. */
+.body dl dt {
+  flex: 0 1 auto;
+}
+
+.body dl dd {
+  flex: 0 0 auto;
+  max-width: 62%;
+}
+
+.body > h3 {
+  margin: 26px 0 10px;
+}
+
+.body > h3:first-child {
+  margin-top: 0;
+}
+
+.text {
+  line-height: 1.6;
+}
+
+.text + .text {
+  margin-top: 12px;
+}
+
+.text + .views {
+  margin-top: 16px;
+}
+
+.bullets {
+  margin: 6px 0 0;
+  padding-left: 20px;
+  display: grid;
+  gap: 12px;
+}
+
+.space {
+  margin-top: 16px;
+}
+
+.space figure img {
+  object-fit: contain;
+  background: #000;
+}
+
+/* ---------- Drawings ---------- */
+
+.drawing {
+  margin: 0 0 16px;
+  padding: 12px;
+  border-radius: var(--radius);
+  background: var(--surface);
+  box-shadow: var(--shadow);
+}
+
+.drawing svg {
+  display: block;
+  width: 100%;
+  max-width: 420px;
+  margin: 0 auto;
+}
+
+.drawing figcaption {
+  text-align: center;
+}
+
+.layer {
+  stroke: var(--surface);
+  stroke-width: 0.7;
+}
+
+.pointer {
+  fill: none;
+  stroke: var(--text-muted);
+  stroke-width: 0.8;
+}
+
+.pointerDot {
+  fill: var(--text);
+}
+
+.number {
+  fill: var(--accent);
+}
+
+.numberText {
+  fill: var(--on-accent);
+  font-weight: 600;
+  font-family: var(--font-sans);
+}
+
+.layers {
+  margin: 0 0 14px;
+  padding-left: 24px;
+  display: grid;
+  gap: 10px;
+}
+
+.layers b {
+  display: block;
+}
+
+.layers b,
+.siteCard b {
+  font-weight: 600;
+}
+
+.dark {
+  fill: #47443f;
+}
+
+.lit {
+  fill: #e9e4d8;
+}
+
+.shadow {
+  fill: var(--text);
+  opacity: 0.22;
+}
+
+.moonDisc {
+  fill: #cfcac0;
+}
+
+.sea {
+  fill: #6f6b66;
+  opacity: 0.38;
+}
+
+.crewed,
+.robot {
+  stroke-width: 2;
+  cursor: pointer;
+  outline: none;
+}
+
+.crewed {
+  fill: #b3432b;
+  stroke: #fff;
+}
+
+.robot {
+  fill: #fff;
+  stroke: #1f4f4e;
+}
+
+.pinOn {
+  stroke-width: 3.5;
+}
+
+.key i {
+  display: inline-block;
+  width: 11px;
+  height: 11px;
+  margin: 0 2px 0 6px;
+  border-radius: 50%;
+  vertical-align: -1px;
+}
+
+.key .keyCrewed {
+  background: #b3432b;
+}
+
+.key .keyRobot {
+  background: #fff;
+  border: 2px solid #1f4f4e;
+}
+
+.siteCard {
+  min-height: 60px;
+  margin-bottom: 14px;
+  padding: 8px 16px;
+  display: grid;
+  align-content: center;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--line);
+  font-size: 0.94rem;
+}
+
+/* ---------- Seas, moons, missions, people ---------- */
+
+.seaList,
+.people {
+  list-style: none;
+  margin: 14px 0 0;
+  padding: 0;
+}
+
+.seaList li {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 14px;
+  padding: 9px 0;
+  border-bottom: 1px solid var(--line);
+  line-height: 1.35;
+}
+
+.seaList b {
+  display: block;
+  font-weight: 500;
+}
+
+.seaList small {
+  font-size: 0.82rem;
+  color: var(--text-muted);
+}
+
+.km {
+  flex: none;
+  font-size: 0.9rem;
+  color: var(--text-muted);
+}
+
+.moonCard {
+  margin-top: 16px;
+  border-radius: var(--radius);
+  overflow: hidden;
+  background: var(--surface);
+  box-shadow: var(--shadow);
+}
+
+.moonCard > button {
+  display: block;
+  width: 100%;
+  padding: 0;
+  border: 0;
+  background: #000;
+  cursor: zoom-in;
+}
+
+.moonCard img {
+  display: block;
+  width: 100%;
+  height: 220px;
+  object-fit: contain;
+}
+
+.moonCard > div {
+  padding: 14px 16px;
+}
+
+.moonCard dl {
+  margin-top: 8px;
+  padding: 0;
+  box-shadow: none;
+}
+
+.others {
+  margin-top: 18px;
+}
+
+.others summary {
+  min-height: 44px;
+  color: var(--accent);
+  font-weight: 500;
+  cursor: pointer;
+}
+
+.others ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.others li {
+  display: flex;
+  justify-content: space-between;
+  padding: 6px 0;
+  border-bottom: 1px solid var(--line);
+}
+
+.missions {
+  margin-top: 18px;
+}
+
+.missions h3 button {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  min-height: 36px;
+  padding: 0;
+  border: 0;
+  background: none;
+  font-weight: 600;
+  text-align: left;
+  color: var(--accent);
+  cursor: pointer;
+}
+
+.minor {
+  font-size: 0.94rem;
+}
+
+.missions .minor::before {
+  background: var(--accent-soft);
+}
+
+.more {
+  margin: 8px 0 6px;
+  min-width: 0;
+}
+
+.missions li {
+  min-width: 0;
+  grid-template-columns: minmax(0, 1fr);
+}
+
+/* Inside the timeline the photos stay within its column. */
+.more .space > div {
+  margin: 0;
+  padding: 0;
+}
+
+.people li {
+  display: flex;
+  gap: 16px;
+  padding: 14px 0;
+  border-bottom: 1px solid var(--line);
+}
+
+.people li:last-child {
+  border-bottom: 0;
+}
+
+.people button {
+  flex: none;
+  align-self: flex-start;
+  padding: 0;
+  border: 0;
+  background: none;
+  cursor: zoom-in;
+}
+
+.people img,
+.noPortrait {
+  display: grid;
+  place-items: center;
+  width: 84px;
+  height: 104px;
+  border-radius: var(--radius-sm);
+  object-fit: cover;
+  object-position: top;
+  background: var(--surface-2);
+}
+
+/* ---------- Actually… ---------- */
+
+.actually {
+  padding: 14px 16px;
+  border-radius: var(--radius);
+  background: var(--surface);
+  box-shadow: var(--shadow);
+}
+
+.actually + .actually {
+  margin-top: 12px;
+}
+
+.belief {
+  margin-bottom: 8px;
+  font-family: var(--font-serif);
+  font-size: 1.08rem;
+  line-height: 1.4;
+}
+
+.belief::before {
+  content: 'Many people believe';
+  display: block;
+  margin-bottom: 2px;
+  font-family: var(--font-sans);
+  font-size: 0.72rem;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--text-muted);
+}

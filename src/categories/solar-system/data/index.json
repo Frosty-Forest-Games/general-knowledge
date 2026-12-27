@@ -1,0 +1,117 @@
+[
+  {
+    "id": "sun",
+    "kind": "star",
+    "en": "Sun",
+    "ru": "Солнце",
+    "diameterKm": 1391400
+  },
+  {
+    "id": "mercury",
+    "kind": "planet",
+    "en": "Mercury",
+    "ru": "Меркурий",
+    "diameterKm": 4879
+  },
+  {
+    "id": "venus",
+    "kind": "planet",
+    "en": "Venus",
+    "ru": "Венера",
+    "diameterKm": 12104
+  },
+  {
+    "id": "earth",
+    "kind": "planet",
+    "en": "Earth",
+    "ru": "Земля",
+    "diameterKm": 12756
+  },
+  {
+    "id": "moon",
+    "kind": "moon",
+    "en": "The Moon",
+    "ru": "Луна",
+    "diameterKm": 3475,
+    "of": "earth"
+  },
+  {
+    "id": "mars",
+    "kind": "planet",
+    "en": "Mars",
+    "ru": "Марс",
+    "diameterKm": 6792
+  },
+  {
+    "id": "phobos",
+    "kind": "moon",
+    "en": "Phobos",
+    "ru": "Фобос",
+    "of": "mars"
+  },
+  {
+    "id": "deimos",
+    "kind": "moon",
+    "en": "Deimos",
+    "ru": "Деймос",
+    "of": "mars"
+  },
+  {
+    "id": "jupiter",
+    "kind": "planet",
+    "en": "Jupiter",
+    "ru": "Юпитер",
+    "diameterKm": 142984
+  },
+  {
+    "id": "saturn",
+    "kind": "planet",
+    "en": "Saturn",
+    "ru": "Сатурн",
+    "diameterKm": 120536
+  },
+  {
+    "id": "uranus",
+    "kind": "planet",
+    "en": "Uranus",
+    "ru": "Уран",
+    "diameterKm": 51118
+  },
+  {
+    "id": "neptune",
+    "kind": "planet",
+    "en": "Neptune",
+    "ru": "Нептун",
+    "diameterKm": 49528
+  },
+  {
+    "id": "pluto",
+    "kind": "dwarf",
+    "en": "Pluto",
+    "ru": "Плутон"
+  },
+  {
+    "id": "ceres",
+    "kind": "dwarf",
+    "en": "Ceres",
+    "ru": "Церера"
+  },
+  {
+    "id": "eris",
+    "kind": "dwarf",
+    "en": "Eris",
+    "ru": "Эрида"
+  },
+  {
+    "id": "haumea",
+    "kind": "dwarf",
+    "en": "Haumea",
+    "ru": "Хаумеа"
+  },
+  {
+    "id": "makemake",
+    "kind": "dwarf",
+    "en": "Makemake",
+    "ru": "Макемаке"
+  }
+]

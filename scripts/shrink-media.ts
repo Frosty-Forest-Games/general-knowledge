@@ -6,9 +6,9 @@ import { readFileSync, writeFileSync, readdirSync, existsSync, statSync } from '
 import { pathToFileURL } from 'node:url'
 import sharp from 'sharp'
 import { RULES, ruleFor } from './media-rules.ts'
+import { pageOf, solarIds } from './pages.ts'
 
 const DATA_DIR = new URL('../src/categories/countries/data/', import.meta.url)
-const MEDIA_DIR = new URL('../public/media/countries/', import.meta.url)
 
 function* pictures(node: any, path: string[] = []): Generator<{ m: any; path: string[] }> {
   if (Array.isArray(node)) for (let i = 0; i < node.length; i++) yield* pictures(node[i], [...path, String(i)])
@@ -22,8 +22,8 @@ function* pictures(node: any, path: string[] = []): Generator<{ m: any; path: st
 export async function shrink(isoList: string[]): Promise<number> {
   let saved = 0
   for (const iso3 of isoList) {
-    for (const url of [new URL(`${iso3}.json`, DATA_DIR), new URL(`gov/${iso3}.json`, DATA_DIR)]) {
-      if (!existsSync(url)) continue
+    const { data: docs, mediaBase: MEDIA_DIR } = pageOf(iso3)
+    for (const { url } of docs.filter((d) => d.prefix !== 'official:')) {
       const data = JSON.parse(readFileSync(url, 'utf8'))
       let changed = false
       for (const { m, path } of pictures(data)) {
@@ -57,9 +57,10 @@ export async function shrink(isoList: string[]): Promise<number> {
 }
 
 if (import.meta.url === pathToFileURL(process.argv[1]).href) {
-  const only = process.argv.slice(2).map((s) => s.toUpperCase())
+  const only = process.argv.slice(2).map((s) => pageOf(s).id)
   const all = [
     ...new Set([...readdirSync(DATA_DIR), ...readdirSync(new URL('gov/', DATA_DIR))].filter((f) => /^[A-Z]{3}\.json$/.test(f)).map((f) => f.slice(0, 3))),
+    ...solarIds(),
   ]
   const saved = await shrink(only.length ? only : all)
   console.log(`\nSaved ${(saved / 1e6).toFixed(1)} MB.`)

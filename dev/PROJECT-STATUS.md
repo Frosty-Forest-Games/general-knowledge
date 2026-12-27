@@ -4,7 +4,7 @@ The handover file: a new chat reads this first, then `CLAUDE.md`. The owner is n
 
 ## What the app is
 
-A calm, mobile-first app for learning general knowledge, starting with one category: **Countries** (all 197: 193 UN members, 2 observers, Kosovo and Taiwan). It is a PWA: it installs on an iPhone home screen and works offline.
+A calm, mobile-first app for learning general knowledge, with two categories: **Countries** (all 197: 193 UN members, 2 observers, Kosovo and Taiwan) and **Solar System** (started on 27 December 2026). It is a PWA: it installs on an iPhone home screen and works offline.
 
 - Live app: https://frosty-forest-games.github.io/general-knowledge/
 - Hosting: GitHub Pages (public repository). Each push to `main` publishes automatically.
@@ -13,11 +13,18 @@ A calm, mobile-first app for learning general knowledge, starting with one categ
 
 ## START HERE: where the work stands (27 December 2026)
 
-**Nothing is half-done, and no work is ordered.** All 197 countries have a full page with every fact traced and are live; jobs A, B and the 35 pages of the Americas are finished and reported. The owner's orders to work without waiting for approval (23 and 25 December) are carried out: **wait for a new order.**
+**Second category, Solar System (spec: `docs/Solar-System-Spec.md`, build order at its end): step 1 is done and published. Wait for the owner's approval before step 2.** Nothing is half-done.
 
-**Open question, asked twice and not answered yet:** shall the lead start on the 191 facts on territories (`src/maps/territories.ts`) that have no recorded source: find an accepted source for each, or remove it? Suggested as the next step, because they break the fact rules.
+- **Step 1 contains:** the category on the home screen, its main screen (zoomable picture with the views Order and True size, and a list), the page layout, and two complete pages: Mars (with Phobos and Deimos) and the Moon. Everything else shows "Coming soon". The rest of the spec (the other planets, the Sun, dwarf planets, Compare) belongs to later steps.
+- **How it works:** "Solar System" in `CLAUDE.md`. Brief for writers and auditors: `dev/SOLAR-BRIEF.md`. A writer builds a page with `dev/solar_build.py`; the lead applies the audit with `python3 dev/solar_apply.py {id}` (never rebuild a page after its audit: that undoes the corrections).
+- **Numbers:** Mars 286 facts, 17 pictures, 25 audit findings (6 errors). The Moon 730 facts, 40 pictures, 29 findings (6 errors). Pictures of both: 3.9 MB. The whole site is 604 MB of GitHub Pages' 1 GB.
+- **Tokens for step 1:** about 3.0 million newly read or written (five helpers 2.47 million, the lead 0.54 million), plus about 46 million re-read from memory (cheap).
+- **Known trap:** `npm run build` makes a running preview server stale (the sources panel stops opening). Restart the preview before testing.
+- **A question for the owner some day:** map pins may only come from Wikipedia, Wikidata or OpenStreetMap; for the Moon, NASA's own measured positions are better (see Luna 21 in `CONTENT-NOTES.md`).
 
-**After that could come:** territories as full pages, phase 9 (polish), and the dated re-check list at the top of `CONTENT-NOTES.md` (the first dates are in January 2027).
+**Postponed by the owner (27 December 2026): the 191 facts on territories** (`src/maps/territories.ts`) without a recorded source. "Leave them for later. Don't start on them now."
+
+**All 197 countries** have a full page with every fact traced and are live. After the Solar System could come: territories as full pages, phase 9 (polish), and the dated re-check list at the top of `CONTENT-NOTES.md` (the first dates are in January 2027).
 
 **The finished order of 25 December 2026, for reference:** work through these in order, without waiting for approval, publish each batch and update this file after it:
 

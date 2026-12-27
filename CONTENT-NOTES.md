@@ -6,6 +6,9 @@ Things worth a second look, collected after each batch (spec section 10).
 
 Dated; check each item on or soon after its date, update the files, then delete the line.
 
+- **Solar System (Mars and the Moon), 2026 and 2027:** 31 December 2026: Mars Express, funding confirmed only until then. January 2027: Astrobotic's Griffin. 19 February 2027: Mars at opposition; afterwards give the next date. Early 2027: Blue Origin's Blue Moon lander and IM-3. During 2027: Artemis III, Chang'e 7, Blue Ghost 2 and China's test landing of Lanyue. Summer 2027: MMX reaches Mars. 2 August 2027: total solar eclipse ("How it works" on the Moon page speaks of it as still to come). 7 and 9 September 2027: ESCAPADE enters orbit around Mars.
+- **Solar System, 2028 and later:** Rosalind Franklin, SkyFall, Tianwen-3, Artemis IV, Luna 26, LUPEX; end of the Hope extension; Chang'e 8 (2028–29).
+- **Solar System, any day:** every new soft landing (the map says 28, by five countries, the latest in March 2025); whether the rovers and orbiters in "Now and next" still work, and the rovers' records; the four living moonwalkers (Aldrin, Scott, Duke, Schmitt).
 - **18 January 2027: Mighty Gabby's trial (BRB)** is due to start (alternative date 18 May 2027; [Barbados Today, 9 November 2026](https://barbadostoday.bb/2026/11/09/gabbys-rape-trial-set-for-january/)). Update the page if there is a verdict; until then the charge stays out (owner's decision, 27 December 2026).
 - **January 2027:** trial of Azruddin Mohamed on 12 January and his extradition (GUY); trial of Sebastián Marset in the United States (URY). **Early 2027:** the World Court's ruling on Essequibo (GUY, VEN); exports, murders and poverty of 2026 (URY, PRY). **28 February 2027:** Catherine Pollard's term at the UN ends (GUY).
 - **2027:** Suriname's law on land rights and the Tigri dispute with Guyana (SUR, GUY); the ferry inquiry and the promised repeal of the ban on gay sex (GUY). **2028:** first oil from GranMorgu (SUR).
@@ -6050,3 +6053,28 @@ Each country's official long name in English (UN / CIA World Factbook form), in 
 - Eswatini: the index's short Russian name was the old "Свазиленд"; now Эсватини (`scripts/build-index.ts`).
 - Checked by the lead and corrected: Fiji (Matanitu Tugalala o Viti), Lesotho (Muso oa Lesotho), South Africa Xhosa (iRiphabliki yoMzantsi Afrika).
 - Least certain (from memory, to check): Hausa name of Nigeria (Jamhuriyar Tarayyar Najeriya), Wolof name of Senegal (Réewum Senegaal), Marshallese, Palauan, Kiribati, Nauruan and Tok Pisin forms, Dzongkha, Dhivehi, Sinhala and Tamil (Sri Lanka) forms; Bolivia's and Peru's Aymara/Quechua forms were left out. Sound-spellings in rare languages are approximate.
+
+## Solar System, step 1: Mars and the Moon (27 December 2026)
+
+Separate check before publishing: Mars 25 findings (6 errors), the Moon 29 (6 errors). All settled.
+
+**Where sources disagree or are unsure**
+
+- **Mars's core:** NASA's fact sheet lists 1,830 km and adds that recent results give 1,650 to 1,675 km; the layers use 1,650. A solid inner core was reported in 2025, but a 2023 study of the same data found none; the page says so.
+- **Mars's crust:** NASA says 10 to 50 km, Wikipedia 42 to 56 km on average; the average is used. Two layer edges are our own sums (`calc` in the log) and only drive the drawing.
+- **Phobos and Deimos** were discovered on 18 and 12 August 1877 Greenwich time; NASA gives 17 and 11 August (Washington time).
+- **Valles Marineris:** NASA's figures (3,870 km long, 9.3 km deep); Wikipedia says over 4,000 km and up to 7 km.
+- **Tianwen-1:** the last official word found is of November 2025, so the page doesn't say that the orbiter works today.
+- **The Moon's age:** about 4.5 billion years (NASA) and 4.35 ("most reliable measurements", Wikipedia); both are on the page.
+- **The Moon's crust:** about 40 km (near side) and 60 km (far side); other sources give 70 and 150 km.
+- **Gateway:** reported as paused and as cancelled; the page says "on hold".
+- **Artemis III:** mid-2027 or late 2027; the page says 2027.
+
+**Choices**
+
+- Dates are in UTC, so some differ by a day from the local date (the launches of IM-1, Lunar Trailblazer and MMX).
+- **Luna 21** keeps the position from Wikipedia (25.85; 30.45), because map pins only come from Wikipedia, Wikidata or OpenStreetMap. Photos by the Lunar Reconnaissance Orbiter show it at 25.9994; 30.4076, about 4.5 km farther north: too little to see on the map. Surveyor 5 (Wikidata) and Luna 17 (Wikipedia: Lunokhod 1) have the newer positions. **Luna 9:** a 2026 study proposes 7.03; −64.33 instead of 7.13; −64.37.
+- **Pronunciation:** Tianwen, Zhurong, Chang'e and Yutu follow the Mandarin convention (stress on the last full syllable, marked as doubtful in the log). There is none for Japanese names (Nozomi, Hiten, Kaguya), because Japanese has no stress, nor for Danuri and Queqiao.
+- **Pictures:** where the source page says nothing about the colours (Viking mosaic, Sojourner, Zhurong, the dust devil, Blue Ghost's pink tint), neither does the caption. The eclipse picture of Artemis II says "April 2026": it was 7 April in UTC, 6 April in America.
+- The mission lists are a selection, and the pages say so.
+- NASA's study on fetching Perseverance's samples was found only on earthsky.org, which is not an accepted site, so it is not on the page.

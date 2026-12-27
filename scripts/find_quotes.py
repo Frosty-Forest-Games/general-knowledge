@@ -8,6 +8,8 @@ import source_pages as sp
 import quote_match as qm
 
 DATA = os.path.join(sp.ROOT, 'src/categories/countries/data')
+SOLAR = os.path.join(sp.ROOT, 'src/categories/solar-system/data')
+is_solar = lambda page: os.path.exists(os.path.join(SOLAR, page + '.json'))  # a page of the Solar System: mars
 
 
 def leaf(files, path):
@@ -19,6 +21,8 @@ def leaf(files, path):
 
 
 def load(iso):
+    if is_solar(iso):
+        return {'': json.load(open(os.path.join(SOLAR, iso + '.json'), encoding='utf8'))}
     r = lambda p: json.load(open(os.path.join(DATA, p), encoding='utf8')) if os.path.exists(os.path.join(DATA, p)) else {}
     return {'': r(f'{iso}.json'), 'gov': r(f'gov/{iso}.json'), 'official': r(f'official/{iso}.json')}
 

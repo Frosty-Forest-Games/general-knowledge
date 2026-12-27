@@ -16,7 +16,7 @@ export function Home() {
       <section className={styles.ready}>
         {ready.map((c) => (
           <Link key={c.id} to={`/${c.id}`} className={styles.featured}>
-            <GlobeArt className={styles.art} />
+            {c.id === 'solar-system' ? <PlanetArt className={styles.art} /> : <GlobeArt className={styles.art} />}
             <div className={styles.featuredText}>
               <h2 className={styles.featuredTitle}>{c.title}</h2>
               <p className={styles.featuredBlurb}>{c.blurb}</p>
@@ -56,6 +56,20 @@ function GlobeArt({ className }: { className?: string }) {
         <ellipse cx="60" cy="60" rx="19" ry="44" />
         <path d="M16 60h88M22 38h76M22 82h76" />
       </g>
+    </svg>
+  )
+}
+
+function PlanetArt({ className }: { className?: string }) {
+  return (
+    <svg className={className} viewBox="0 0 120 120" aria-hidden>
+      <circle cx="60" cy="60" r="30" fill="var(--accent-soft)" />
+      <g fill="none" stroke="var(--accent)" strokeWidth="2.5" strokeLinecap="round">
+        <circle cx="60" cy="60" r="30" />
+        <path d="M35 74C17 85 7 94 10 98c5 6 32-4 60-23s46-38 42-44c-3-4-15-1-31 6" />
+      </g>
+      <circle cx="98" cy="86" r="4" fill="var(--accent)" />
+      <circle cx="22" cy="26" r="2.5" fill="var(--accent)" />
     </svg>
   )
 }

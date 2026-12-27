@@ -33,5 +33,6 @@ export async function loadCountry(iso3: string): Promise<Country | null> {
 /** URL of a stored picture or sound. */
 export function mediaUrl(m: Media | null | undefined, size: 'large' | 'thumb' = 'large'): string | undefined {
   const file = size === 'thumb' ? (m?.thumb ?? m?.file) : m?.file
-  return file ? `${import.meta.env.BASE_URL}media/countries/${file}` : undefined
+  // Countries write "NOR/x.webp"; other categories the whole path, "solar-system/mars/x.webp" (scripts/pages.ts).
+  return file ? `${import.meta.env.BASE_URL}media/${/^[A-Z]{3}\//.test(file) ? 'countries/' : ''}${file}` : undefined
 }

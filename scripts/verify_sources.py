@@ -1,6 +1,6 @@
 """Opens every link of a source log and confirms that the supporting text is on the page.
 
-npm run data:verify -- KEN ETH          confirm the quotes, fill in the sources' names
+npm run data:verify -- KEN ETH mars     confirm the quotes, fill in the sources' names
 npm run data:verify -- --fill KEN       also look for the page's own words where a source has no quote yet
 
 What the script confirms gets "seen": the day. What it can't confirm goes on the list dev/source-check/{ISO3}.md,
@@ -58,7 +58,7 @@ AI = re.compile(r'toincorporatetextfromalargelanguagemodel|producedby\w{0,30}aut
 
 
 def verify(iso, fill=False, seconds=50):
-    p = os.path.join(sp.ROOT, 'dev/sources', iso + '.json')
+    p = os.path.join(sp.ROOT, 'dev/sources', 'solar-system' if fq.is_solar(iso) else '', iso + '.json')
     log = json.load(open(p, encoding='utf8'))
     files = fq.load(iso)
     urls = [s if isinstance(s, str) else s['url'] for e in log for s in e['sources']]

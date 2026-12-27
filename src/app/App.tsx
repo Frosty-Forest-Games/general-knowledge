@@ -9,6 +9,9 @@ import { QuizPage } from '../categories/countries/pages/QuizPage'
 import { QuizDeckPage } from '../categories/countries/pages/QuizDeckPage'
 import { CountryPage } from '../categories/countries/pages/CountryPage'
 import { DetailSheet } from '../categories/countries/pages/DetailSheet'
+import { SolarLayout } from '../categories/solar-system/SolarLayout'
+import { SolarPage } from '../categories/solar-system/pages/SolarPage'
+import { BodyPage } from '../categories/solar-system/pages/BodyPage'
 
 // Hash-based addresses (…/#/countries/read) so reloading any screen works on GitHub Pages.
 const router = createHashRouter([
@@ -31,6 +34,15 @@ const router = createHashRouter([
         children: [{ path: ':kind/:id', element: <DetailSheet /> }],
       },
       { path: 'preview/:iso3', element: <Navigate to="../country/FIN" replace /> },
+    ],
+  },
+  {
+    path: '/solar-system',
+    element: <SolarLayout />,
+    children: [
+      { index: true, element: <SolarPage /> },
+      // …/solar-system/mars, …/solar-system/mars?open=moons
+      { path: ':id', element: <BodyPage /> },
     ],
   },
   ...(import.meta.env.DEV ? [{ path: '/dev/maps', lazy: async () => ({ Component: (await import('../dev/MapTest')).MapTest }) }] : []),

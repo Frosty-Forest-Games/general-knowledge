@@ -1,0 +1,1703 @@
+{
+  "id": "moon",
+  "kind": "moon",
+  "names": {
+    "en": "The Moon",
+    "ru": "Луна"
+  },
+  "symbol": "☾",
+  "hook": "Twelve people have walked on the Moon, and every year it drifts about 3.8 cm further away from us.",
+  "photo": {
+    "commons": "File:FullMoon2010.jpg",
+    "title": "The near side at full Moon, photographed through a telescope in Alabama, USA, on 22 October 2010",
+    "file": "solar-system/moon/fullmoon2010-b93961.webp",
+    "thumb": "solar-system/moon/fullmoon2010-b93961-thumb.webp",
+    "width": 960,
+    "height": 912,
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "author": "Gregory H. Revera",
+    "source": "https://commons.wikimedia.org/wiki/File:FullMoon2010.jpg"
+  },
+  "keys": [
+    {
+      "label": "Type",
+      "value": "Moon of the Earth",
+      "note": "its only one"
+    },
+    {
+      "label": "Diameter",
+      "value": "3,475 km",
+      "note": "a little over a quarter of Earth’s"
+    },
+    {
+      "label": "Distance from the Earth",
+      "value": "384,400 km",
+      "note": "average"
+    },
+    {
+      "label": "Once round the Earth",
+      "value": "27.3 Earth days"
+    },
+    {
+      "label": "One day and night",
+      "value": "29.5 Earth days"
+    },
+    {
+      "label": "Temperature",
+      "value": "−173 to 127 °C"
+    },
+    {
+      "label": "Gravity",
+      "value": "one-sixth of Earth’s"
+    },
+    {
+      "label": "People who have walked there",
+      "value": "12",
+      "note": "all between 1969 and 1972"
+    }
+  ],
+  "numbers": {
+    "diameterKm": 3475,
+    "massEarths": 0.0123,
+    "dayHours": 708.7
+  },
+  "size": {
+    "rows": [
+      {
+        "label": "Diameter",
+        "value": "3,475 km",
+        "note": "Earth: 12,756 km"
+      },
+      {
+        "label": "Distance round the middle",
+        "value": "10,917 km",
+        "note": "Earth: 40,075 km"
+      },
+      {
+        "label": "Would fit inside the Earth, by volume",
+        "value": "about 49 Moons",
+        "note": "calculated"
+      },
+      {
+        "label": "Mass",
+        "value": "1.2% of Earth’s"
+      },
+      {
+        "label": "Gravity",
+        "value": "1.62 m/s²",
+        "note": "Earth: 9.80 m/s²"
+      }
+    ],
+    "text": [
+      "Seen face on, the Moon is about as wide as Australia. Its whole surface covers about 38 million square km, roughly as much as North and South America together."
+    ]
+  },
+  "distance": {
+    "rows": [
+      {
+        "label": "Average",
+        "value": "384,400 km"
+      },
+      {
+        "label": "Nearest",
+        "value": "about 356,400 km"
+      },
+      {
+        "label": "Farthest",
+        "value": "about 406,700 km"
+      },
+      {
+        "label": "Light takes",
+        "value": "about 1.3 seconds"
+      },
+      {
+        "label": "Apollo 11 took",
+        "value": "almost 3 days 4 hours",
+        "note": "from launch to lunar orbit, July 1969; calculated"
+      }
+    ],
+    "text": [
+      "About 30 Earths would fit side by side in the gap between the Earth and the Moon.",
+      "The orbit is not a perfect circle, so the Moon is sometimes nearer and sometimes farther away. A full Moon at its nearest is called a supermoon. It can look up to 14 per cent bigger and 30 per cent brighter than the faintest full Moon of the year."
+    ]
+  },
+  "dayYear": {
+    "rows": [
+      {
+        "label": "Once round the Earth",
+        "value": "27.3 Earth days"
+      },
+      {
+        "label": "Once round itself",
+        "value": "27.3 Earth days"
+      },
+      {
+        "label": "From one sunrise to the next",
+        "value": "29.5 Earth days"
+      },
+      {
+        "label": "Daylight",
+        "value": "about two weeks",
+        "note": "then about two weeks of night"
+      }
+    ],
+    "text": [
+      "Why two different figures? While the Moon goes round once, the Earth and the Moon together have moved on along their path round the Sun. The Moon needs a little more than two extra days before the sunlight falls on it as it did at the start."
+    ]
+  },
+  "inside": {
+    "layers": [
+      {
+        "name": "Solid iron core",
+        "outerKm": 240,
+        "about": "A small ball of solid iron."
+      },
+      {
+        "name": "Liquid iron core",
+        "outerKm": 330,
+        "about": "A shell of liquid iron, about 90 km thick."
+      },
+      {
+        "name": "Partly molten layer",
+        "outerKm": 480,
+        "about": "Hot rock; 10 to 30 per cent of it is melted."
+      },
+      {
+        "name": "Mantle",
+        "outerKm": 1687,
+        "about": "The thickest layer: solid rock."
+      },
+      {
+        "name": "Crust",
+        "outerKm": 1737.4,
+        "about": "Lighter rock, on average about 50 km thick."
+      }
+    ],
+    "text": [
+      "NASA compares the inside to a chocolate-dipped cherry: a core, a thick mantle that is partly liquid at the bottom, and a thin crust.",
+      "The crust is lopsided: about 40 km thick on the side that faces us, and about 60 km on the far side."
+    ]
+  },
+  "surface": {
+    "rows": [
+      {
+        "label": "In full sunlight",
+        "value": "about 127 °C"
+      },
+      {
+        "label": "In the dark",
+        "value": "about −173 °C"
+      },
+      {
+        "label": "In the coldest craters",
+        "value": "below −246 °C"
+      },
+      {
+        "label": "Craters wider than 1 km",
+        "value": "roughly 300,000",
+        "note": "on the near side alone, estimated"
+      }
+    ],
+    "text": [
+      "There is almost no air, so there is no wind, no rain and no thunder, and the sky is black even in daytime. Without air to spread the warmth, sunlit ground is baking hot while the shade beside it is bitterly cold.",
+      "Billions of years of impacts have ground the surface into charcoal-grey dust and rubble, which covers nearly everything. The bright areas are the old highlands. The dark ones are the “seas”: plains of hardened lava.",
+      "The floors of some craters near the poles have not seen sunlight for a very long time, and there is ice in them that may be billions of years old. In 2020 NASA also confirmed water in sunlit ground, but very little: the Sahara has about 100 times more.",
+      "The Moon still trembles. Deep moonquakes come from the Earth’s pull. Others come from the Moon itself, which shrinks as it cools: these can reach 5.5 on the Richter scale and last more than 10 minutes. The Moon’s diameter has lost about 50 metres in the last few hundred million years."
+    ],
+    "media": [
+      {
+        "commons": "File:Tycho LRO.png",
+        "title": "The crater Tycho from above, put together from photos by the Lunar Reconnaissance Orbiter. The picture is 120 km wide",
+        "file": "solar-system/moon/tycho-lro-f38842.webp",
+        "thumb": "solar-system/moon/tycho-lro-f38842-thumb.webp",
+        "width": 960,
+        "height": 960,
+        "license": "Public domain",
+        "author": "NASA",
+        "source": "https://commons.wikimedia.org/wiki/File:Tycho_LRO.png"
+      }
+    ]
+  },
+  "missions": {
+    "text": [
+      "The first flights were part of the Space Race: the Soviet Union and the United States, rivals in the Cold War, competed to be better in space. It had grown out of the race to build nuclear missiles. The Soviet Union was ahead at first. The United States put 400,000 people to work on Apollo and won the race to land astronauts.",
+      "The list shows only the most important flights: many early attempts failed at launch or missed the Moon and are left out. Dates are launch dates in UTC; for flights with a crew, launch and return. For Apollo 1, which never flew, it is the date of the fire."
+    ],
+    "list": [
+      {
+        "date": "2 January 1959",
+        "name": "Luna 1",
+        "who": "Soviet Union",
+        "result": "Meant to hit the Moon but missed it by 5,995 km. The first spacecraft to fly past the Moon."
+      },
+      {
+        "date": "12 September 1959",
+        "name": "Luna 2",
+        "who": "Soviet Union",
+        "result": "Crashed into the Moon as planned: the first human-made object to touch another world."
+      },
+      {
+        "date": "4 October 1959",
+        "name": "Luna 3",
+        "who": "Soviet Union",
+        "result": "Flew round the Moon and took the first photos of the far side.",
+        "more": {
+          "text": [
+            "Until then nobody had ever seen the side of the Moon that is turned away from us. Luna 3 took 29 photos in about 40 minutes and covered 70 per cent of it.",
+            "The camera used film, which was developed on board; the pictures were then sent to the Earth by radio. They showed rough, mountainous land and only two dark plains, very different from the side we know."
+          ],
+          "media": [
+            {
+              "commons": "File:Luna 3 moon.jpg",
+              "title": "One of the first photos of the far side, taken by Luna 3 in October 1959",
+              "file": "solar-system/moon/luna-3-moon-12cdd6.webp",
+              "thumb": "solar-system/moon/luna-3-moon-12cdd6-thumb.webp",
+              "width": 960,
+              "height": 739,
+              "license": "Public domain",
+              "author": "OKB-1",
+              "source": "https://commons.wikimedia.org/wiki/File:Luna_3_moon.jpg"
+            }
+          ]
+        }
+      },
+      {
+        "date": "23 April 1962",
+        "name": "Ranger 4",
+        "who": "NASA (United States)",
+        "result": "Hit the far side of the Moon, but its electronics had failed and it sent back nothing. The first American craft to reach another world."
+      },
+      {
+        "date": "28 July 1964",
+        "name": "Ranger 7",
+        "who": "NASA (United States)",
+        "result": "Sent over 4,300 close-up photos in the last 17 minutes before it crashed as planned."
+      },
+      {
+        "date": "31 January 1966",
+        "name": "Luna 9",
+        "who": "Soviet Union",
+        "result": "The first soft landing on the Moon, on 3 February, and the first photos from its surface.",
+        "more": {
+          "text": [
+            "A capsule of 99 kg was thrown clear just before touchdown and survived a bump at over 54 km/h inside a landing bag. Then its top half opened and the camera began to look around.",
+            "It also settled a serious question for anyone planning to land there: a spacecraft would not sink into the dust."
+          ],
+          "media": [
+            {
+              "commons": "File:First Photo from the Surface of the Moon.jpg",
+              "author": "Luna 9 (USSR); NASA/NSSDC",
+              "title": "The first photo from the surface of the Moon, sent by Luna 9 in February 1966",
+              "file": "solar-system/moon/first-photo-from-the-surface-of-the-moon-9a4116.webp",
+              "thumb": "solar-system/moon/first-photo-from-the-surface-of-the-moon-9a4116-thumb.webp",
+              "width": 789,
+              "height": 550,
+              "license": "Public domain",
+              "source": "https://commons.wikimedia.org/wiki/File:First_Photo_from_the_Surface_of_the_Moon.jpg"
+            }
+          ]
+        }
+      },
+      {
+        "date": "31 March 1966",
+        "name": "Luna 10",
+        "who": "Soviet Union",
+        "result": "The first spacecraft to go into orbit round the Moon."
+      },
+      {
+        "date": "30 May 1966",
+        "name": "Surveyor 1",
+        "who": "NASA (United States)",
+        "result": "The first American soft landing, on 2 June. It sent 11,237 photos."
+      },
+      {
+        "date": "10 August 1966",
+        "name": "Lunar Orbiter 1",
+        "who": "NASA (United States)",
+        "result": "The first American craft in lunar orbit. It photographed possible landing places for Apollo."
+      },
+      {
+        "date": "27 January 1967",
+        "name": "Apollo 1",
+        "who": "NASA (United States)",
+        "crew": "Gus Grissom, Ed White, Roger Chaffee",
+        "result": "Never flew: a fire in the cabin during a rehearsal on the launch pad killed all three men.",
+        "more": {
+          "text": [
+            "The cabin was filled with pure oxygen at high pressure, so the fire, started by an electrical fault, spread very fast. The hatch could not be opened against the pressure inside. Because the rocket had no fuel in it, the test had not been thought dangerous, and the rescue teams were badly prepared.",
+            "Flights with people stopped for 20 months while the spacecraft was made safer."
+          ],
+          "media": [
+            {
+              "commons": "File:Apollo 1 Prime Crew - GPN-2000-001159.jpg",
+              "title": "The crew of Apollo 1: Ed White, Gus Grissom and Roger Chaffee, 1966",
+              "file": "solar-system/moon/apollo-1-prime-crew-gpn-2000-001159-281966.webp",
+              "thumb": "solar-system/moon/apollo-1-prime-crew-gpn-2000-001159-281966-thumb.webp",
+              "width": 960,
+              "height": 768,
+              "license": "Public domain",
+              "author": "NASA",
+              "source": "https://commons.wikimedia.org/wiki/File:Apollo_1_Prime_Crew_-_GPN-2000-001159.jpg"
+            }
+          ]
+        }
+      },
+      {
+        "date": "17 April 1967",
+        "name": "Surveyor 3",
+        "who": "NASA (United States)",
+        "result": "Landed on 20 April and worked until 3 May. Two and a half years later astronauts visited it."
+      },
+      {
+        "date": "7 January 1968",
+        "name": "Surveyor 7",
+        "who": "NASA (United States)",
+        "result": "The last of the seven Surveyors, five of which landed safely. It came down near the crater Tycho."
+      },
+      {
+        "date": "14 September 1968",
+        "name": "Zond 5",
+        "who": "Soviet Union",
+        "result": "Carried two tortoises round the Moon and brought them safely home, the first animals to make the trip."
+      },
+      {
+        "date": "21–27 December 1968",
+        "name": "Apollo 8",
+        "who": "NASA (United States)",
+        "crew": "Frank Borman, Jim Lovell, William Anders",
+        "result": "The first people to travel to the Moon. They circled it ten times and came home.",
+        "more": {
+          "text": [
+            "The flight was meant to test the lunar lander near the Earth, but the lander was not ready. In August 1968, only four months before the launch, NASA decided to fly to the Moon without it.",
+            "The three men were the first people to see the far side with their own eyes, and the first to photograph the Earth rising over the Moon. Their television broadcast on Christmas Eve was the most watched programme there had ever been."
+          ],
+          "media": [
+            {
+              "commons": "File:NASA-Apollo8-Dec24-Earthrise.jpg",
+              "title": "Earthrise, photographed by William Anders from Apollo 8 on 24 December 1968",
+              "file": "solar-system/moon/nasa-apollo8-dec24-earthrise-75bf35.webp",
+              "thumb": "solar-system/moon/nasa-apollo8-dec24-earthrise-75bf35-thumb.webp",
+              "width": 960,
+              "height": 960,
+              "license": "Public domain",
+              "author": "NASA/Bill Anders",
+              "source": "https://commons.wikimedia.org/wiki/File:NASA-Apollo8-Dec24-Earthrise.jpg"
+            }
+          ]
+        }
+      },
+      {
+        "date": "18–26 May 1969",
+        "name": "Apollo 10",
+        "who": "NASA (United States)",
+        "crew": "Tom Stafford, John Young, Gene Cernan",
+        "result": "The dress rehearsal: two men flew the lander to within 14.4 km of the surface, then turned back.",
+        "more": {
+          "text": [
+            "Stafford and Cernan looked over and photographed the plain where Apollo 11 was to land two months later. During the flight on their own, their craft tumbled out of control for a moment before they steadied it.",
+            "On the way home they reached 39,897 km/h, the highest speed people had ever travelled at."
+          ],
+          "media": []
+        }
+      },
+      {
+        "date": "13 July 1969",
+        "name": "Luna 15",
+        "who": "Soviet Union",
+        "result": "An attempt to bring back Moon soil before the Americans. It crashed on 21 July, while Armstrong and Aldrin were still on the surface."
+      },
+      {
+        "date": "16–24 July 1969",
+        "name": "Apollo 11",
+        "who": "NASA (United States)",
+        "crew": "Neil Armstrong, Michael Collins, Buzz Aldrin",
+        "result": "The first landing with people on board, on 20 July at 20:17 UTC. Armstrong and Aldrin walked on the Moon while Collins stayed in orbit.",
+        "more": {
+          "text": [
+            "The two men spent about two and a half hours outside. They set up instruments and a flag and collected 21.5 kg of rock and soil. An estimated 600 million people watched, about a fifth of the world.",
+            "The flight met the goal President Kennedy had set in 1961: to land a man on the Moon and bring him home before the end of the decade."
+          ],
+          "media": [
+            {
+              "commons": "File:Aldrin Apollo 11 original.jpg",
+              "title": "Buzz Aldrin on the Sea of Tranquillity, photographed by Neil Armstrong in July 1969",
+              "file": "solar-system/moon/aldrin-apollo-11-original-ab32c6.webp",
+              "thumb": "solar-system/moon/aldrin-apollo-11-original-ab32c6-thumb.webp",
+              "width": 954,
+              "height": 960,
+              "license": "Public domain",
+              "author": "Neil Armstrong",
+              "source": "https://commons.wikimedia.org/wiki/File:Aldrin_Apollo_11_original.jpg"
+            }
+          ]
+        }
+      },
+      {
+        "date": "14–24 November 1969",
+        "name": "Apollo 12",
+        "who": "NASA (United States)",
+        "crew": "Pete Conrad, Dick Gordon, Alan Bean",
+        "result": "Landed within walking distance of Surveyor 3, exactly as planned.",
+        "more": {
+          "text": [
+            "Lightning struck the rocket twice just after launch and upset the instruments. Switching to a reserve power supply saved the mission.",
+            "Conrad and Bean walked over to the old probe and took pieces of it home, its television camera among them."
+          ],
+          "media": [
+            {
+              "commons": "File:Surveyor 3-Apollo 12.jpg",
+              "title": "Pete Conrad of Apollo 12 beside Surveyor 3, with his own lander behind, November 1969",
+              "file": "solar-system/moon/surveyor-3-apollo-12-c3bfbd.webp",
+              "thumb": "solar-system/moon/surveyor-3-apollo-12-c3bfbd-thumb.webp",
+              "width": 960,
+              "height": 841,
+              "license": "Public domain",
+              "author": "NASA, Alan L. Bean",
+              "source": "https://commons.wikimedia.org/wiki/File:Surveyor_3-Apollo_12.jpg"
+            }
+          ]
+        }
+      },
+      {
+        "date": "11–17 April 1970",
+        "name": "Apollo 13",
+        "who": "NASA (United States)",
+        "crew": "Jim Lovell, Jack Swigert, Fred Haise",
+        "result": "An oxygen tank exploded on the way. The landing was called off, and the crew swung round the Moon and got home alive.",
+        "more": {
+          "text": [
+            "The explosion emptied both oxygen tanks, which the ship needed for breathing and for making electricity. The three men moved into the lunar lander and used it as a lifeboat. It was built to keep two men alive for two days; now it had to do so for three men and four days.",
+            "The cabin was cold and wet, and drinking water was short. The filters that cleaned the air did not fit the lander, so the crew and the engineers on the ground worked out a way to adapt them."
+          ],
+          "media": [
+            {
+              "commons": "File:Apollo13 - SM after separation.jpg",
+              "author": "NASA, scan by Kipp Teague",
+              "title": "The damaged service module, photographed by the crew of Apollo 13 after they had cast it off, April 1970",
+              "file": "solar-system/moon/apollo13-sm-after-separation-d68a55.webp",
+              "thumb": "solar-system/moon/apollo13-sm-after-separation-d68a55-thumb.webp",
+              "width": 960,
+              "height": 782,
+              "license": "Public domain",
+              "source": "https://commons.wikimedia.org/wiki/File:Apollo_13_Service_Module_-_AS13-59-8500.jpg"
+            }
+          ]
+        }
+      },
+      {
+        "date": "12 September 1970",
+        "name": "Luna 16",
+        "who": "Soviet Union",
+        "result": "Landed on 20 September and returned with 101 g of soil: the first samples fetched by a robot."
+      },
+      {
+        "date": "10 November 1970",
+        "name": "Luna 17 and Lunokhod 1",
+        "who": "Soviet Union",
+        "result": "Delivered the first rover on another world. It drove 10.5 km and lasted 321 days.",
+        "say": {
+          "word": "Lunokhod",
+          "simpleEn": "loo-nuh-KHOT",
+          "simpleRu": "лу-но-ХО́Д"
+        }
+      },
+      {
+        "date": "31 January – 9 February 1971",
+        "name": "Apollo 14",
+        "who": "NASA (United States)",
+        "crew": "Alan Shepard, Stuart Roosa, Edgar Mitchell",
+        "result": "The first landing in the highlands. The crew brought back 42.8 kg of rock.",
+        "more": {
+          "text": [
+            "This is the flight with the golf balls: Shepard hit two of them with a home-made club. He and Mitchell also tried to reach the rim of a large crater on foot, but had to turn back just short of it.",
+            "Meanwhile Roosa carried several hundred tree seeds round the Moon. Many of them sprouted back home and were planted out as “Moon trees”."
+          ],
+          "media": []
+        }
+      },
+      {
+        "date": "26 July – 7 August 1971",
+        "name": "Apollo 15",
+        "who": "NASA (United States)",
+        "crew": "David Scott, Alfred Worden, James Irwin",
+        "result": "The first mission with a car, the lunar rover. The crew stayed almost three days and gathered 77 kg of samples.",
+        "more": {
+          "text": [
+            "With the rover the astronauts could go much farther from the lander than anyone before them. They found the “Genesis Rock”, a piece thought to come from the Moon’s early crust.",
+            "At the end Scott dropped a hammer and a feather in front of the camera. With no air to slow the feather, both hit the ground together, just as Galileo had said they would.",
+            "Later it came out that the crew had taken stamped envelopes along without permission, some of which ended up with a stamp dealer. All three were reprimanded, and none of them flew in space again."
+          ],
+          "media": [
+            {
+              "commons": "File:Apollo 15 Lunar Rover and Irwin.jpg",
+              "title": "James Irwin with the first lunar rover, Apollo 15, 1971",
+              "file": "solar-system/moon/apollo-15-lunar-rover-and-irwin-47ab3f.webp",
+              "thumb": "solar-system/moon/apollo-15-lunar-rover-and-irwin-47ab3f-thumb.webp",
+              "width": 960,
+              "height": 720,
+              "license": "Public domain",
+              "author": "NASA/David Scott",
+              "source": "https://commons.wikimedia.org/wiki/File:Apollo_15_Lunar_Rover_and_Irwin.jpg"
+            }
+          ]
+        }
+      },
+      {
+        "date": "14 February 1972",
+        "name": "Luna 20",
+        "who": "Soviet Union",
+        "result": "The second robot to bring soil home. It landed on 21 February in the highlands."
+      },
+      {
+        "date": "16–27 April 1972",
+        "name": "Apollo 16",
+        "who": "NASA (United States)",
+        "crew": "John Young, Ken Mattingly, Charles Duke",
+        "result": "Explored the highlands for almost three days. It brought back the largest single rock of all, “Big Muley”.",
+        "more": {
+          "text": [
+            "A fault in the main engine delayed the landing by six hours, while NASA considered bringing the crew straight home.",
+            "The site was chosen because some scientists expected to find volcanic rock there. The samples proved them wrong. Young and Duke drove 26.7 km in their rover."
+          ],
+          "media": [
+            {
+              "commons": "File:John W. Young on the Moon.jpg",
+              "title": "John Young jumps about 42 cm high, photographed by Charles Duke, Apollo 16, April 1972",
+              "file": "solar-system/moon/john-w-young-on-the-moon-ac126c.webp",
+              "thumb": "solar-system/moon/john-w-young-on-the-moon-ac126c-thumb.webp",
+              "width": 960,
+              "height": 960,
+              "license": "Public domain",
+              "author": "Charlie Duke",
+              "source": "https://commons.wikimedia.org/wiki/File:John_W._Young_on_the_Moon.jpg"
+            }
+          ]
+        }
+      },
+      {
+        "date": "7–19 December 1972",
+        "name": "Apollo 17",
+        "who": "NASA (United States)",
+        "crew": "Gene Cernan, Ronald Evans, Harrison Schmitt",
+        "result": "The last time people stood on the Moon. The crew stayed for 75 hours and brought back about 115 kg, both records.",
+        "more": {
+          "text": [
+            "NASA had been pressed to send a scientist, so the geologist Schmitt was given the seat. At one crater the two men found orange soil. It turned out to come from volcanoes early in the Moon’s history.",
+            "Five mice travelled in the orbiting ship for a biology experiment. After this flight nobody went farther than low Earth orbit for more than 53 years, until Artemis II (calculated)."
+          ],
+          "media": [
+            {
+              "commons": "File:AS17-140-21496.jpg",
+              "title": "Harrison Schmitt beside a huge split boulder, Apollo 17, December 1972",
+              "file": "solar-system/moon/as17-140-21496-f58041.webp",
+              "thumb": "solar-system/moon/as17-140-21496-f58041-thumb.webp",
+              "width": 960,
+              "height": 960,
+              "license": "Public domain",
+              "author": "NASA",
+              "source": "https://commons.wikimedia.org/wiki/File:AS17-140-21496.jpg"
+            }
+          ]
+        }
+      },
+      {
+        "date": "8 January 1973",
+        "name": "Luna 21 and Lunokhod 2",
+        "who": "Soviet Union",
+        "result": "The second Soviet rover drove 39 km, until it rolled into a crater and dust covered its solar panel."
+      },
+      {
+        "date": "9 August 1976",
+        "name": "Luna 24",
+        "who": "Soviet Union",
+        "result": "Brought 170.1 g of soil from the Sea of Crises. It was the last Soviet flight to the Moon."
+      },
+      {
+        "date": "24 January 1990",
+        "name": "Hiten",
+        "who": "ISAS (Japan)",
+        "result": "Japan’s first Moon probe, and the first by any country other than the Soviet Union and the USA."
+      },
+      {
+        "date": "25 January 1994",
+        "name": "Clementine",
+        "who": "US military and NASA",
+        "result": "Photographed the whole Moon and found the first hints of ice near the poles."
+      },
+      {
+        "date": "7 January 1998",
+        "name": "Lunar Prospector",
+        "who": "NASA (United States)",
+        "result": "Mapped what the surface is made of and found hydrogen, a sign of ice, at the poles."
+      },
+      {
+        "date": "27 September 2003",
+        "name": "SMART-1",
+        "who": "ESA (Europe)",
+        "result": "A small European orbiter with an electric engine. It took a year to get there and was crashed on purpose in 2006."
+      },
+      {
+        "date": "14 September 2007",
+        "name": "Kaguya (SELENE)",
+        "who": "JAXA (Japan)",
+        "result": "Circled the Moon for a year and eight months, with two small satellites of its own."
+      },
+      {
+        "date": "24 October 2007",
+        "name": "Chang’e 1",
+        "who": "CNSA (China)",
+        "result": "China’s first Moon probe, named after the Chinese goddess of the Moon.",
+        "say": {
+          "word": "Chang’e",
+          "simpleEn": "chahng-UH",
+          "simpleRu": "чан-Э́"
+        }
+      },
+      {
+        "date": "22 October 2008",
+        "name": "Chandrayaan-1",
+        "who": "ISRO (India)",
+        "result": "India’s first Moon probe. It found water spread thinly through the soil.",
+        "say": {
+          "word": "Chandrayaan",
+          "simpleEn": "chun-druh-YAHN",
+          "simpleRu": "чан-дра-Я́Н"
+        }
+      },
+      {
+        "date": "18 June 2009",
+        "name": "Lunar Reconnaissance Orbiter (LRO)",
+        "who": "NASA (United States)",
+        "result": "Still circles the Moon today. Its sharpest pictures show details half a metre across, even at the Apollo landing sites."
+      },
+      {
+        "date": "18 June 2009",
+        "name": "LCROSS",
+        "who": "NASA (United States)",
+        "result": "Dropped an empty rocket stage into a dark crater near the south pole and found water in the cloud it threw up."
+      },
+      {
+        "date": "10 September 2011",
+        "name": "GRAIL (Ebb and Flow)",
+        "who": "NASA (United States)",
+        "result": "Two craft that measured the Moon’s gravity in great detail by watching the distance between them. Schoolchildren chose their names."
+      },
+      {
+        "date": "7 September 2013",
+        "name": "LADEE",
+        "who": "NASA (United States)",
+        "result": "Studied the Moon’s extremely thin gas and dust from orbit for seven months."
+      },
+      {
+        "date": "1 December 2013",
+        "name": "Chang’e 3",
+        "who": "CNSA (China)",
+        "result": "The first soft landing since 1976. China became the third country to manage one, and its rover Yutu (“Jade Rabbit”) drove on the surface.",
+        "say": {
+          "word": "Yutu",
+          "simpleEn": "yoo-TOO",
+          "simpleRu": "юй-ТУ́"
+        }
+      },
+      {
+        "date": "23 October 2014",
+        "name": "Manfred Memorial Moon Mission",
+        "who": "LuxSpace (Luxembourg)",
+        "result": "The first private Moon probe, 14 kg and the size of a briefcase. It flew past, fixed to a Chinese rocket stage."
+      },
+      {
+        "date": "7 December 2018",
+        "name": "Chang’e 4",
+        "who": "CNSA (China)",
+        "result": "The first landing on the far side of the Moon, on 3 January 2019.",
+        "more": {
+          "text": [
+            "China first sent a relay satellite, Queqiao, to a point beyond the Moon, to pass messages between the lander and the Earth.",
+            "The rover Yutu-2 then drove off to explore. Inside the lander cotton seeds sprouted, the first plants ever to do so on the Moon."
+          ],
+          "media": [
+            {
+              "commons": "File:Yutu-2 leaving Chang e-4-iau1901a.jpg",
+              "title": "The rover Yutu-2 leaves the lander Chang’e 4 on the far side, 2019",
+              "file": "solar-system/moon/yutu-2-leaving-chang-e-4-iau1901a-6beecb.webp",
+              "thumb": "solar-system/moon/yutu-2-leaving-chang-e-4-iau1901a-6beecb-thumb.webp",
+              "width": 960,
+              "height": 540,
+              "license": "CC BY 4.0",
+              "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+              "author": "CNSA",
+              "source": "https://commons.wikimedia.org/wiki/File:Yutu-2_leaving_Chang_e-4-iau1901a.jpg"
+            }
+          ]
+        }
+      },
+      {
+        "date": "22 February 2019",
+        "name": "Beresheet",
+        "who": "SpaceIL (Israel)",
+        "result": "Israel’s first Moon lander, and the first anywhere paid for by private money. Its engine failed and it crashed.",
+        "say": {
+          "word": "Beresheet",
+          "simpleEn": "beh-reh-SHEET",
+          "simpleRu": "бе-ре-ШИ́Т"
+        }
+      },
+      {
+        "date": "22 July 2019",
+        "name": "Chandrayaan-2",
+        "who": "ISRO (India)",
+        "result": "The lander crashed on 6 September because of a software fault, but the orbiter went on working."
+      },
+      {
+        "date": "23 November 2020",
+        "name": "Chang’e 5",
+        "who": "CNSA (China)",
+        "result": "Brought back 1,731 g of rock and soil, the first samples from the Moon since 1976."
+      },
+      {
+        "date": "28 June 2022",
+        "name": "CAPSTONE",
+        "who": "NASA (United States)",
+        "result": "A small satellite that tested an unusual orbit, meant for the space station Gateway, which has since been put on hold."
+      },
+      {
+        "date": "4 August 2022",
+        "name": "Danuri",
+        "who": "KARI (South Korea)",
+        "result": "South Korea’s first flight to the Moon, an orbiter that maps the surface. The name joins the words for “moon” and “enjoy”."
+      },
+      {
+        "date": "16 November 2022",
+        "name": "Artemis I",
+        "who": "NASA (United States)",
+        "result": "A test flight round the Moon without a crew, for the new rocket SLS and the spacecraft Orion."
+      },
+      {
+        "date": "11 December 2022",
+        "name": "Hakuto-R 1",
+        "who": "ispace (Japan)",
+        "result": "A private Japanese lander with Rashid, a rover from the United Arab Emirates, on board. It crashed in April 2023."
+      },
+      {
+        "date": "14 July 2023",
+        "name": "Chandrayaan-3",
+        "who": "ISRO (India)",
+        "result": "Landed on 23 August at 69° south, nearer to the south pole than anyone before. India became the fourth country to land safely.",
+        "more": {
+          "text": [
+            "The mission made up for Chandrayaan-2, whose lander had crashed four years earlier. Again the lander was called Vikram and the rover Pragyan.",
+            "Near the end the lander made a short hop on the surface. After the freezing lunar night both craft were called again, but neither answered."
+          ],
+          "media": [
+            {
+              "commons": "File:Chandrayaan-3 – Image of Vikram lander on lunar surface taken by Pragyan rover navcam at 1104 IST, 30 August 2023 from 15 meters away (without text).webp",
+              "title": "The lander Vikram, photographed by the rover Pragyan from 15 metres away, 30 August 2023",
+              "file": "solar-system/moon/chandrayaan-3-image-of-vikram-lander-on-lunar-surf-a8825c.webp",
+              "thumb": "solar-system/moon/chandrayaan-3-image-of-vikram-lander-on-lunar-surf-a8825c-thumb.webp",
+              "width": 960,
+              "height": 960,
+              "license": "GODL-India",
+              "licenseUrl": "https://data.gov.in/sites/default/files/Gazette_Notification_OGDL.pdf",
+              "author": "Indian Space Research Organisation",
+              "source": "https://commons.wikimedia.org/wiki/File:Chandrayaan-3_%E2%80%93_Image_of_Vikram_lander_on_lunar_surface_taken_by_Pragyan_rover_navcam_at_1104_IST,_30_August_2023_from_15_meters_away_(without_text).webp"
+            }
+          ]
+        }
+      },
+      {
+        "date": "10 August 2023",
+        "name": "Luna 25",
+        "who": "Roscosmos (Russia)",
+        "result": "Russia’s first Moon flight since 1976. An engine burn went wrong and it crashed on 19 August."
+      },
+      {
+        "date": "6 September 2023",
+        "name": "SLIM",
+        "who": "JAXA (Japan)",
+        "result": "Landed within 100 metres of its target on 19 January 2024 and made Japan the fifth country on the surface. It came to rest on its side but still worked."
+      },
+      {
+        "date": "8 January 2024",
+        "name": "Peregrine",
+        "who": "Astrobotic (United States)",
+        "result": "A private lander that sprang a fuel leak soon after launch, never reached the Moon and burned up over the Pacific."
+      },
+      {
+        "date": "15 February 2024",
+        "name": "IM-1 (Odysseus)",
+        "who": "Intuitive Machines (United States)",
+        "result": "On 22 February the first private craft to land softly on the Moon. It broke a leg and stayed leaning, but its instruments worked."
+      },
+      {
+        "date": "3 May 2024",
+        "name": "Chang’e 6",
+        "who": "CNSA (China)",
+        "result": "Brought back the first samples ever taken on the far side.",
+        "more": {
+          "text": [
+            "It landed on 1 June and gathered almost 2 kg of soil with a scoop and a drill. Two days later a small rocket on top of the lander lifted the samples into orbit, and on 25 June they came down by parachute in Inner Mongolia."
+          ],
+          "media": [
+            {
+              "commons": "File:First Look- Chang'e 6 (LROC1374).png",
+              "title": "Chang’e 6 seen from orbit by NASA’s Lunar Reconnaissance Orbiter, 7 June 2024: the few bright dots in the centre are the lander",
+              "file": "solar-system/moon/first-look-chang-e-6-lroc1374-2a3b16.webp",
+              "thumb": "solar-system/moon/first-look-chang-e-6-lroc1374-2a3b16-thumb.webp",
+              "width": 960,
+              "height": 960,
+              "license": "Public domain",
+              "author": "NASA/GSFC/Arizona State University",
+              "source": "https://commons.wikimedia.org/wiki/File:First_Look-_Chang%27e_6_(LROC1374).png"
+            }
+          ]
+        }
+      },
+      {
+        "date": "15 January 2025",
+        "name": "Blue Ghost 1",
+        "who": "Firefly Aerospace (United States)",
+        "result": "Landed on 2 March and got all ten of its experiments working: the first fully successful landing by a company."
+      },
+      {
+        "date": "15 January 2025",
+        "name": "Hakuto-R 2 (Resilience)",
+        "who": "ispace (Japan)",
+        "result": "The company’s second try. It crashed on 5 June: contact was lost about 90 seconds before the planned landing."
+      },
+      {
+        "date": "27 February 2025",
+        "name": "IM-2 (Athena)",
+        "who": "Intuitive Machines (United States)",
+        "result": "Reached the surface on 6 March but lay on its side and ran out of power a day later."
+      },
+      {
+        "date": "27 February 2025",
+        "name": "Lunar Trailblazer",
+        "who": "NASA (United States)",
+        "result": "Was meant to map the Moon’s water. Contact was lost the day after launch and never restored."
+      },
+      {
+        "date": "1–11 April 2026",
+        "name": "Artemis II",
+        "who": "NASA (United States)",
+        "crew": "Reid Wiseman, Victor Glover, Christina Koch, Jeremy Hansen",
+        "result": "The first people to fly to the Moon since 1972. They went round it without landing.",
+        "more": {
+          "text": [
+            "The crew got as far as 406,771 km from the Earth, farther than anyone before. The old record, 400,171 km, had belonged to Apollo 13.",
+            "Koch is the first woman to travel to the Moon, Glover the first person of colour, and Hansen, a Canadian, the first who is not American. On the way back they saw the Moon cover the Sun for 57 minutes."
+          ],
+          "media": [
+            {
+              "commons": "File:Earthset (art002e009288).jpg",
+              "title": "The Earth sets behind the Moon, photographed by the crew of Artemis II on 6 April 2026",
+              "file": "solar-system/moon/earthset-art002e009288-e6f66c.webp",
+              "thumb": "solar-system/moon/earthset-art002e009288-e6f66c-thumb.webp",
+              "width": 960,
+              "height": 640,
+              "license": "Public domain",
+              "author": "NASA",
+              "source": "https://commons.wikimedia.org/wiki/File:Earthset_(art002e009288).jpg"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "seeing": {
+    "text": [
+      "You need nothing but your eyes. They already show the dark seas and the bright highlands. With binoculars craters and mountain ridges appear, and through a telescope valleys and cracks as well.",
+      "Full Moon is not the best time to look at craters. At a crescent or half Moon, look along the line between light and dark: there the shadows are long, and craters stand out.",
+      "Low over the horizon the Moon looks huge. That is a trick of the mind, known since ancient times and still not fully explained. The dim glow on the dark part of a thin crescent is real, though: it is sunlight reflected by the Earth, called earthshine.",
+      "The Moon looks almost white, but up close most of it is dark grey. It reflects only about a tenth of the sunlight that falls on it."
+    ]
+  },
+  "records": [
+    "Biggest moon for the size of its planet, more than a quarter as wide as the Earth. Only Charon, the moon of the dwarf planet Pluto, beats it.",
+    "The only world beyond the Earth that people have visited.",
+    "One of the largest known impact craters in the Solar System: the South Pole–Aitken basin on the far side is about 2,500 km wide and more than 6 km deep."
+  ],
+  "name": {
+    "text": [
+      "“Moon” comes from the Old English word mōna. It goes back to an ancient word for “month”, which may be related to a word for “to measure time”.",
+      "It has no name of its own because nobody knew of any other moons until 1610, when Galileo discovered four at Jupiter. The Romans called it Luna, and Russians still do.",
+      "The sign ☾ is simply a crescent Moon. The crescent has stood for the Moon since ancient times, when moon goddesses were shown wearing it."
+    ]
+  },
+  "actually": [
+    {
+      "belief": "The Moon has a dark side that never sees the Sun.",
+      "truth": "There is a far side, most of which we can never see from the Earth, but it gets as much sunlight as the near side. At new Moon it is even fully lit. “Dark” in this old phrase means “unseen”."
+    },
+    {
+      "belief": "The Great Wall of China can be seen from the Moon.",
+      "truth": "It would be like spotting a human hair from 3 km away. The idea is older than space travel: an English scholar, William Stukeley, wrote it down in 1754, when nobody could check."
+    },
+    {
+      "belief": "The Earth has a second moon, called Cruithne.",
+      "truth": "Cruithne is an asteroid about 5 km wide that goes round the Sun, not round us. Because it needs almost exactly one year, as we do, it seems to keep the Earth company."
+    },
+    {
+      "belief": "A full Moon makes people behave strangely.",
+      "truth": "Even the police in Brighton, England, once planned extra patrols for it, in 2007. But when researchers compared 37 studies of the Moon’s phases and human behaviour, they found no significant link."
+    }
+  ],
+  "open": [
+    "Why are the two sides so different? The near side has a thinner crust and most of the seas. Scientists are still looking for the reason.",
+    "Where does the Moon’s water come from, and does it move about? Comets, tiny icy meteorites and the solar wind are all suspected.",
+    "What made the pale swirls such as Reiner Gamma? They lie where the rocks are magnetic, but their true cause is uncertain. How strong the young Moon’s magnetic field was is also disputed."
+  ],
+  "photos": [
+    {
+      "commons": "File:Moon Farside LRO.jpg",
+      "title": "The far side, with hardly any seas. Put together from photos by the Lunar Reconnaissance Orbiter, 2009–2011",
+      "file": "solar-system/moon/moon-farside-lro-112565.webp",
+      "thumb": "solar-system/moon/moon-farside-lro-112565-thumb.webp",
+      "width": 960,
+      "height": 960,
+      "license": "Public domain",
+      "author": "NASA/GSFC/Arizona State University",
+      "source": "https://commons.wikimedia.org/wiki/File:Moon_Farside_LRO.jpg"
+    },
+    {
+      "commons": "File:LRO Tycho Central Peak 0.25.jpg",
+      "title": "Sunrise on the 2 km high peak in the middle of the crater Tycho, Lunar Reconnaissance Orbiter, 10 June 2011",
+      "file": "solar-system/moon/lro-tycho-central-peak-0-25-e95737.webp",
+      "thumb": "solar-system/moon/lro-tycho-central-peak-0-25-e95737-thumb.webp",
+      "width": 960,
+      "height": 441,
+      "license": "Public domain",
+      "author": "NASA / GSFC / Arizona State University",
+      "source": "https://commons.wikimedia.org/wiki/File:LRO_Tycho_Central_Peak_0.25.jpg"
+    },
+    {
+      "commons": "File:Mare Orientale (Artemis 2).jpg",
+      "title": "Mare Orientale at the edge of the near side, taken by the crew of Artemis II, 6 April 2026; cropped and sharpened",
+      "file": "solar-system/moon/mare-orientale-artemis-2-d4cd2d.webp",
+      "thumb": "solar-system/moon/mare-orientale-artemis-2-d4cd2d-thumb.webp",
+      "width": 960,
+      "height": 960,
+      "license": "Public domain",
+      "author": "NASA",
+      "source": "https://commons.wikimedia.org/wiki/File:Mare_Orientale_(Artemis_2).jpg"
+    },
+    {
+      "commons": "File:Solar eclipse taken from Artemis II - April 2026.jpg",
+      "title": "The Moon covers the Sun, seen by the crew of Artemis II in April 2026",
+      "file": "solar-system/moon/solar-eclipse-taken-from-artemis-ii-april-2026-774967.webp",
+      "thumb": "solar-system/moon/solar-eclipse-taken-from-artemis-ii-april-2026-774967-thumb.webp",
+      "width": 960,
+      "height": 640,
+      "license": "Public domain",
+      "author": "NASA",
+      "source": "https://commons.wikimedia.org/wiki/File:Solar_eclipse_taken_from_Artemis_II_-_April_2026.jpg"
+    },
+    {
+      "commons": "File:Apollo 11 bootprint.jpg",
+      "title": "The print of Buzz Aldrin’s boot, July 1969. He took the photo to study the soil",
+      "file": "solar-system/moon/apollo-11-bootprint-51cf10.webp",
+      "thumb": "solar-system/moon/apollo-11-bootprint-51cf10-thumb.webp",
+      "width": 952,
+      "height": 960,
+      "license": "Public domain",
+      "author": "NASA / Buzz Aldrin",
+      "source": "https://commons.wikimedia.org/wiki/File:Apollo_11_bootprint.jpg"
+    },
+    {
+      "commons": "File:Lava flows in Mare Imbrium (AS15-M-1558).png",
+      "title": "Old lava flows in the Sea of Rains, from orbit, Apollo 15, 1 August 1971",
+      "file": "solar-system/moon/lava-flows-in-mare-imbrium-as15-m-1558-2070d5.webp",
+      "thumb": "solar-system/moon/lava-flows-in-mare-imbrium-as15-m-1558-2070d5-thumb.webp",
+      "width": 960,
+      "height": 960,
+      "license": "Public domain",
+      "author": "NASA",
+      "source": "https://commons.wikimedia.org/wiki/File:Lava_flows_in_Mare_Imbrium_(AS15-M-1558).png"
+    },
+    {
+      "commons": "File:Copernicus (LRO) 2.png",
+      "title": "The crater Copernicus, put together from photos by the Lunar Reconnaissance Orbiter. The picture is 150 km wide",
+      "file": "solar-system/moon/copernicus-lro-2-7be91d.webp",
+      "thumb": "solar-system/moon/copernicus-lro-2-7be91d-thumb.webp",
+      "width": 960,
+      "height": 960,
+      "license": "Public domain",
+      "author": "NASA (image by Lunar Reconnaissance Orbiter)",
+      "source": "https://commons.wikimedia.org/wiki/File:Copernicus_(LRO)_2.png"
+    },
+    {
+      "commons": "File:Reiner-gamma-clem1.jpg",
+      "title": "The swirl Reiner Gamma, about 70 km long, seen by the spacecraft Clementine",
+      "file": "solar-system/moon/reiner-gamma-clem1-86938d.webp",
+      "thumb": "solar-system/moon/reiner-gamma-clem1-86938d-thumb.webp",
+      "width": 960,
+      "height": 713,
+      "license": "Public domain",
+      "author": "U.S. Government",
+      "source": "https://commons.wikimedia.org/wiki/File:Reiner-gamma-clem1.jpg"
+    },
+    {
+      "commons": "File:Apollo 15 Genesis Rock.jpg",
+      "title": "The Genesis Rock, brought home by Apollo 15 in 1971",
+      "file": "solar-system/moon/apollo-15-genesis-rock-23fab8.webp",
+      "thumb": "solar-system/moon/apollo-15-genesis-rock-23fab8-thumb.webp",
+      "width": 960,
+      "height": 960,
+      "license": "Public domain",
+      "author": "NASA",
+      "source": "https://commons.wikimedia.org/wiki/File:Apollo_15_Genesis_Rock.jpg"
+    },
+    {
+      "commons": "File:Blue Ghost M1 on the Moon.png",
+      "title": "The shadow of the lander Blue Ghost 1, with the Earth as a small bright dot in the black sky, March 2025",
+      "file": "solar-system/moon/blue-ghost-m1-on-the-moon-07c41f.webp",
+      "thumb": "solar-system/moon/blue-ghost-m1-on-the-moon-07c41f-thumb.webp",
+      "width": 960,
+      "height": 720,
+      "license": "Public domain",
+      "author": "NASA/Firefly Aerospace",
+      "source": "https://commons.wikimedia.org/wiki/File:Blue_Ghost_M1_on_the_Moon.png"
+    }
+  ],
+  "now": {
+    "asOf": "2026-12-27",
+    "items": [
+      "NASA’s Artemis programme has flown twice: Artemis I without a crew, Artemis II with one. Artemis III, planned for 2027, will stay near the Earth and test the new landers. The first landing is planned for 2028, with Artemis IV.",
+      "NASA wants to build a base near the south pole. For that it put its planned space station in lunar orbit, Gateway, on hold in March 2026.",
+      "China’s next lander, Chang’e 7, will look for ice near the south pole. Its launch was put off from August 2026 to 2027. Chang’e 8 is to follow in 2028–29.",
+      "China wants to land two astronauts before 2030. In 2027 it plans to try out their lander on the Moon without a crew. With Russia it also plans a research station on the surface, to be built in the 2030s.",
+      "Companies carry cargo for NASA. Several launches are planned for 2027: Astrobotic’s Griffin, in January at the earliest; Blue Origin’s first Blue Moon lander and Intuitive Machines’ third lander, bound for the swirl Reiner Gamma, early in the year; and Firefly’s Blue Ghost 2, which is to land on the far side.",
+      "Russia plans the orbiter Luna 26 for 2028. Japan and India are preparing the joint mission LUPEX: an Indian lander will carry a Japanese rover to look for water near the south pole, in 2028 at the earliest.",
+      "In orbit now: NASA’s Lunar Reconnaissance Orbiter, with enough fuel to last until about 2040, and the orbiter of India’s Chandrayaan-2, among others."
+    ]
+  },
+  "people": [
+    {
+      "name": "Neil Armstrong",
+      "mission": "Apollo 11",
+      "dates": "20–21 July 1969",
+      "life": "1930–2012",
+      "fact": "The first person on the Moon. He stepped down about six hours after landing, saying: “That’s one small step for [a] man, one giant leap for mankind.”",
+      "portrait": {
+        "commons": "File:Neil Armstrong pose.jpg",
+        "author": "NASA",
+        "file": "solar-system/moon/neil-armstrong-pose-c91652.webp",
+        "thumb": "solar-system/moon/neil-armstrong-pose-c91652-thumb.webp",
+        "width": 320,
+        "height": 400,
+        "license": "Public domain",
+        "source": "https://commons.wikimedia.org/wiki/File:Neil_Armstrong_pose.jpg"
+      }
+    },
+    {
+      "name": "Buzz Aldrin",
+      "mission": "Apollo 11",
+      "dates": "20–21 July 1969",
+      "life": "born 1930",
+      "fact": "He followed Armstrong 19 minutes later. He is the oldest living astronaut.",
+      "portrait": {
+        "commons": "File:Buzz Aldrin.jpg",
+        "file": "solar-system/moon/buzz-aldrin-f1808e.webp",
+        "thumb": "solar-system/moon/buzz-aldrin-f1808e-thumb.webp",
+        "width": 320,
+        "height": 400,
+        "license": "Public domain",
+        "author": "NASA",
+        "source": "https://commons.wikimedia.org/wiki/File:Buzz_Aldrin.jpg"
+      }
+    },
+    {
+      "name": "Pete Conrad",
+      "mission": "Apollo 12",
+      "dates": "19–20 November 1969",
+      "life": "1930–1999",
+      "fact": "He later led the first crew of Skylab, the American space station, and repaired its launch damage. He died after a motorcycle accident.",
+      "portrait": {
+        "commons": "File:Conrad-c.jpg",
+        "file": "solar-system/moon/conrad-c-530379.webp",
+        "thumb": "solar-system/moon/conrad-c-530379-thumb.webp",
+        "width": 320,
+        "height": 400,
+        "license": "Public domain",
+        "author": "NASA",
+        "source": "https://commons.wikimedia.org/wiki/File:Conrad-c.jpg"
+      }
+    },
+    {
+      "name": "Alan Bean",
+      "mission": "Apollo 12",
+      "dates": "19–20 November 1969",
+      "life": "1932–2018",
+      "fact": "After NASA he became a painter. He painted scenes from space, his own memories among them.",
+      "portrait": {
+        "commons": "File:Alan Bean NASA portrait (S69-38859).jpg",
+        "file": "solar-system/moon/alan-bean-nasa-portrait-s69-38859-e5650e.webp",
+        "thumb": "solar-system/moon/alan-bean-nasa-portrait-s69-38859-e5650e-thumb.webp",
+        "width": 320,
+        "height": 400,
+        "license": "Public domain",
+        "author": "NASA / Johnson Space Center (NASA-JSC)",
+        "source": "https://commons.wikimedia.org/wiki/File:Alan_Bean_NASA_portrait_(S69-38859).jpg"
+      }
+    },
+    {
+      "name": "Alan Shepard",
+      "mission": "Apollo 14",
+      "dates": "5–6 February 1971",
+      "life": "1923–1998",
+      "fact": "The first American in space, in 1961, and at 47 the oldest person to walk on the Moon.",
+      "portrait": {
+        "commons": "File:Alan Shepard Apollo 14 (3x4 cropped).jpg",
+        "file": "solar-system/moon/alan-shepard-apollo-14-3x4-cropped-d9594e.webp",
+        "thumb": "solar-system/moon/alan-shepard-apollo-14-3x4-cropped-d9594e-thumb.webp",
+        "width": 300,
+        "height": 400,
+        "license": "Public domain",
+        "author": "NASA",
+        "source": "https://commons.wikimedia.org/wiki/File:Alan_Shepard_Apollo_14_(3x4_cropped).jpg"
+      }
+    },
+    {
+      "name": "Edgar Mitchell",
+      "mission": "Apollo 14",
+      "dates": "5–6 February 1971",
+      "life": "1930–2016",
+      "fact": "A US Navy pilot with a doctorate in aeronautics and astronautics. He worked on the surface for nine hours.",
+      "portrait": {
+        "commons": "File:Edgar Mitchell (1971 portrait).jpg",
+        "file": "solar-system/moon/edgar-mitchell-1971-portrait-1ad826.webp",
+        "thumb": "solar-system/moon/edgar-mitchell-1971-portrait-1ad826-thumb.webp",
+        "width": 317,
+        "height": 400,
+        "license": "Public domain",
+        "author": "NASA",
+        "source": "https://commons.wikimedia.org/wiki/File:Edgar_Mitchell_(1971_portrait).jpg"
+      }
+    },
+    {
+      "name": "David Scott",
+      "mission": "Apollo 15",
+      "dates": "30 July – 2 August 1971",
+      "life": "born 1932",
+      "fact": "The only commander of a Moon landing who is still alive.",
+      "portrait": {
+        "commons": "File:Dave Scott Apollo 15 CDR.jpg",
+        "file": "solar-system/moon/dave-scott-apollo-15-cdr-a002ed.webp",
+        "thumb": "solar-system/moon/dave-scott-apollo-15-cdr-a002ed-thumb.webp",
+        "width": 320,
+        "height": 400,
+        "license": "Public domain",
+        "author": "NASA",
+        "source": "https://commons.wikimedia.org/wiki/File:Dave_Scott_Apollo_15_CDR.jpg"
+      }
+    },
+    {
+      "name": "James Irwin",
+      "mission": "Apollo 15",
+      "dates": "30 July – 2 August 1971",
+      "life": "1930–1991",
+      "fact": "At about 12 he told his mother that he might be the first person to go to the Moon. He became the eighth to walk on it.",
+      "portrait": {
+        "commons": "File:Jim Irwin Apollo 15 LMP.jpg",
+        "file": "solar-system/moon/jim-irwin-apollo-15-lmp-007f39.webp",
+        "thumb": "solar-system/moon/jim-irwin-apollo-15-lmp-007f39-thumb.webp",
+        "width": 320,
+        "height": 400,
+        "license": "Public domain",
+        "author": "NASA, scanned by Kipp Teague",
+        "source": "https://commons.wikimedia.org/wiki/File:Jim_Irwin_Apollo_15_LMP.jpg"
+      }
+    },
+    {
+      "name": "John Young",
+      "mission": "Apollo 16",
+      "dates": "21–24 April 1972",
+      "life": "1930–2018",
+      "fact": "The only moonwalker who also flew the Space Shuttle. He commanded its first flight, in 1981.",
+      "portrait": {
+        "commons": "File:Astronaut John W. Young (1971).jpg",
+        "file": "solar-system/moon/astronaut-john-w-young-1971-edb286.webp",
+        "thumb": "solar-system/moon/astronaut-john-w-young-1971-edb286-thumb.webp",
+        "width": 317,
+        "height": 400,
+        "license": "Public domain",
+        "author": "NASA",
+        "source": "https://commons.wikimedia.org/wiki/File:Astronaut_John_W._Young_(1971).jpg"
+      }
+    },
+    {
+      "name": "Charles Duke",
+      "mission": "Apollo 16",
+      "dates": "21–24 April 1972",
+      "life": "born 1935",
+      "fact": "At 36 the youngest person to walk on the Moon. During Apollo 11 it was his voice in Mission Control that answered Armstrong after the landing.",
+      "portrait": {
+        "commons": "File:Official NASA portrait Charles Moss Duke Jr.jpg",
+        "file": "solar-system/moon/official-nasa-portrait-charles-moss-duke-jr-98fe9c.webp",
+        "thumb": "solar-system/moon/official-nasa-portrait-charles-moss-duke-jr-98fe9c-thumb.webp",
+        "width": 320,
+        "height": 400,
+        "license": "Public domain",
+        "author": "NASA",
+        "source": "https://commons.wikimedia.org/wiki/File:Official_NASA_portrait_Charles_Moss_Duke_Jr.jpg"
+      }
+    },
+    {
+      "name": "Gene Cernan",
+      "mission": "Apollo 17",
+      "dates": "11–14 December 1972",
+      "life": "1934–2017",
+      "fact": "The last person to step off the Moon so far. Nobody has spent longer walking on it.",
+      "portrait": {
+        "commons": "File:Cernan s71-51308.jpg",
+        "file": "solar-system/moon/cernan-s71-51308-8f7550.webp",
+        "thumb": "solar-system/moon/cernan-s71-51308-8f7550-thumb.webp",
+        "width": 320,
+        "height": 400,
+        "license": "Public domain",
+        "author": "NASA",
+        "source": "https://commons.wikimedia.org/wiki/File:Cernan_s71-51308.jpg"
+      }
+    },
+    {
+      "name": "Harrison Schmitt",
+      "mission": "Apollo 17",
+      "dates": "11–14 December 1972",
+      "life": "born 1935",
+      "fact": "A geologist, and the only professional scientist to have landed on the Moon. He was later a US senator.",
+      "portrait": {
+        "commons": "File:Harrison Schmitt.jpg",
+        "file": "solar-system/moon/harrison-schmitt-b44f1c.webp",
+        "thumb": "solar-system/moon/harrison-schmitt-b44f1c-thumb.webp",
+        "width": 320,
+        "height": 400,
+        "license": "Public domain",
+        "author": "NASA",
+        "source": "https://commons.wikimedia.org/wiki/File:Harrison_Schmitt.jpg"
+      }
+    }
+  ],
+  "landings": {
+    "text": [
+      "Every soft landing that has worked so far is on this map: 28 of them, by five countries. The latest was in March 2025. Six had people on board. Dates are in UTC.",
+      "Some landings were untidy. Luna 23 tipped over and could not send its soil back. SLIM, IM-1 and IM-2 also ended up leaning or lying on their sides, yet all of them still sent signals to the Earth.",
+      "Two landings have been on the far side: Chang’e 4 and Chang’e 6."
+    ],
+    "sites": [
+      {
+        "name": "Luna 9",
+        "date": "3 February 1966",
+        "who": "Soviet Union",
+        "kind": "robot",
+        "lat": 7.13,
+        "lon": -64.37
+      },
+      {
+        "name": "Surveyor 1",
+        "date": "2 June 1966",
+        "who": "United States",
+        "kind": "robot",
+        "lat": -2.474,
+        "lon": -43.339
+      },
+      {
+        "name": "Luna 13",
+        "date": "24 December 1966",
+        "who": "Soviet Union",
+        "kind": "robot",
+        "lat": 18.87,
+        "lon": -62.05
+      },
+      {
+        "name": "Surveyor 3",
+        "date": "20 April 1967",
+        "who": "United States",
+        "kind": "robot",
+        "lat": -3.01612,
+        "lon": -23.41791
+      },
+      {
+        "name": "Surveyor 5",
+        "date": "11 September 1967",
+        "who": "United States",
+        "kind": "robot",
+        "lat": 1.4551,
+        "lon": 23.1943
+      },
+      {
+        "name": "Surveyor 6",
+        "date": "10 November 1967",
+        "who": "United States",
+        "kind": "robot",
+        "lat": 0.4743,
+        "lon": -1.4275
+      },
+      {
+        "name": "Surveyor 7",
+        "date": "10 January 1968",
+        "who": "United States",
+        "kind": "robot",
+        "lat": -40.981,
+        "lon": -11.51277
+      },
+      {
+        "name": "Apollo 11",
+        "date": "20 July 1969",
+        "who": "United States",
+        "kind": "crewed",
+        "lat": 0.67416,
+        "lon": 23.47314
+      },
+      {
+        "name": "Apollo 12",
+        "date": "19 November 1969",
+        "who": "United States",
+        "kind": "crewed",
+        "lat": -3.01239,
+        "lon": -23.42157
+      },
+      {
+        "name": "Luna 16",
+        "date": "20 September 1970",
+        "who": "Soviet Union",
+        "kind": "robot",
+        "lat": -0.5137,
+        "lon": 56.3638
+      },
+      {
+        "name": "Luna 17",
+        "date": "17 November 1970",
+        "who": "Soviet Union",
+        "kind": "robot",
+        "lat": 38.2378,
+        "lon": -35.0017
+      },
+      {
+        "name": "Apollo 14",
+        "date": "5 February 1971",
+        "who": "United States",
+        "kind": "crewed",
+        "lat": -3.6453,
+        "lon": -17.47136
+      },
+      {
+        "name": "Apollo 15",
+        "date": "30 July 1971",
+        "who": "United States",
+        "kind": "crewed",
+        "lat": 26.1322,
+        "lon": 3.6339
+      },
+      {
+        "name": "Luna 20",
+        "date": "21 February 1972",
+        "who": "Soviet Union",
+        "kind": "robot",
+        "lat": 3.7863,
+        "lon": 56.6242
+      },
+      {
+        "name": "Apollo 16",
+        "date": "21 April 1972",
+        "who": "United States",
+        "kind": "crewed",
+        "lat": -8.97301,
+        "lon": 15.50019
+      },
+      {
+        "name": "Apollo 17",
+        "date": "11 December 1972",
+        "who": "United States",
+        "kind": "crewed",
+        "lat": 20.1908,
+        "lon": 30.7717
+      },
+      {
+        "name": "Luna 21",
+        "date": "15 January 1973",
+        "who": "Soviet Union",
+        "kind": "robot",
+        "lat": 25.85,
+        "lon": 30.45
+      },
+      {
+        "name": "Luna 23",
+        "date": "6 November 1974",
+        "who": "Soviet Union",
+        "kind": "robot",
+        "lat": 12.6669,
+        "lon": 62.1511
+      },
+      {
+        "name": "Luna 24",
+        "date": "18 August 1976",
+        "who": "Soviet Union",
+        "kind": "robot",
+        "lat": 12.7145,
+        "lon": 62.2097
+      },
+      {
+        "name": "Chang’e 3",
+        "date": "14 December 2013",
+        "who": "China",
+        "kind": "robot",
+        "lat": 44.1214,
+        "lon": -19.5116
+      },
+      {
+        "name": "Chang’e 4",
+        "date": "3 January 2019",
+        "who": "China",
+        "kind": "robot",
+        "lat": -45.444,
+        "lon": 177.599
+      },
+      {
+        "name": "Chang’e 5",
+        "date": "1 December 2020",
+        "who": "China",
+        "kind": "robot",
+        "lat": 43.0576,
+        "lon": -51.9161
+      },
+      {
+        "name": "Chandrayaan-3",
+        "date": "23 August 2023",
+        "who": "India",
+        "kind": "robot",
+        "lat": -69.373,
+        "lon": 32.319
+      },
+      {
+        "name": "SLIM",
+        "date": "19 January 2024",
+        "who": "Japan",
+        "kind": "robot",
+        "lat": -13.316,
+        "lon": 25.251
+      },
+      {
+        "name": "IM-1",
+        "date": "22 February 2024",
+        "who": "United States",
+        "kind": "robot",
+        "lat": -80.13,
+        "lon": 1.44
+      },
+      {
+        "name": "Chang’e 6",
+        "date": "1 June 2024",
+        "who": "China",
+        "kind": "robot",
+        "lat": -41.6385,
+        "lon": -153.9852
+      },
+      {
+        "name": "Blue Ghost 1",
+        "date": "2 March 2025",
+        "who": "United States",
+        "kind": "robot",
+        "lat": 18.56,
+        "lon": 61.81
+      },
+      {
+        "name": "IM-2",
+        "date": "6 March 2025",
+        "who": "United States",
+        "kind": "robot",
+        "lat": -84.7906,
+        "lon": 29.1957
+      }
+    ]
+  },
+  "how": {
+    "phases": {
+      "text": [
+        "The Sun always lights one half of the Moon. As the Moon travels round us, we see more or less of that bright half: that is all the phases are. The Earth’s shadow has nothing to do with them.",
+        "At new Moon the lit side is turned away from us. The Moon then grows through a crescent and a half to full, and shrinks again in the same way. The whole cycle takes 29.5 days."
+      ],
+      "media": [
+        {
+          "commons": "File:Two Lunar Phases.jpg",
+          "title": "A crescent Moon and a half Moon: two photos put side by side",
+          "file": "solar-system/moon/two-lunar-phases-67917c.webp",
+          "thumb": "solar-system/moon/two-lunar-phases-67917c-thumb.webp",
+          "width": 937,
+          "height": 623,
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "author": "Jessie Eastland",
+          "source": "https://commons.wikimedia.org/wiki/File:Two_Lunar_Phases.jpg"
+        }
+      ]
+    },
+    "eclipses": {
+      "text": [
+        "A lunar eclipse happens when the full Moon passes through the Earth’s shadow. The Moon does not vanish but turns reddish, because a little light still reaches it through the Earth’s air. As NASA puts it, all the world’s sunrises and sunsets are then projected onto the Moon.",
+        "A solar eclipse happens at new Moon, when the Moon comes between us and the Sun. The Sun is about 400 times wider than the Moon but also about 400 times farther away, so the Moon can just cover it. When the Moon is in a far part of its path, it looks too small and some of the Sun still shows: an annular eclipse. The lucky fit will not last: in 600 million years or more the Moon will always be too far away.",
+        "The Moon’s path is tilted by about 5 degrees, so in most months it passes above or below the line and there is no eclipse. On 2 August 2027 the Sun will be totally eclipsed over parts of Spain, North Africa and Arabia."
+      ],
+      "media": [
+        {
+          "commons": "File:Lunar eclipse 04-15-2014 by R Jay GaBany.jpg",
+          "title": "The total lunar eclipse of 15 April 2014, photographed through a telescope and put together from four pictures",
+          "file": "solar-system/moon/lunar-eclipse-04-15-2014-by-r-jay-gabany-b7131f.webp",
+          "thumb": "solar-system/moon/lunar-eclipse-04-15-2014-by-r-jay-gabany-b7131f-thumb.webp",
+          "width": 960,
+          "height": 960,
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+          "author": "Robert Jay GaBany",
+          "source": "https://commons.wikimedia.org/wiki/File:Lunar_eclipse_04-15-2014_by_R_Jay_GaBany.jpg"
+        }
+      ]
+    },
+    "tides": {
+      "text": [
+        "The Moon’s gravity makes the oceans bulge on two sides of the Earth: the side nearest the Moon and the side farthest from it. The far bulge may seem strange. But the Moon pulls hardest on the near side and least on the far side, and between them the water is squeezed round the globe until it piles up at both ends. As the Earth turns, coasts pass through both bulges, and most have two high tides a day, a little over 12 hours apart.",
+        "The Sun pulls too, with a little less than half the Moon’s effect. At full and new Moon the two work together and the tides are strongest, the “spring tides”. At half Moon they work against each other, and the tides are moderate: “neap tides”."
+      ]
+    },
+    "sameSide": {
+      "text": [
+        "The Moon does spin, but only once for every trip round the Earth. So the same side always faces us. This is no accident: long ago the Moon turned faster, and the Earth’s gravity slowed it until the two matched.",
+        "The Moon also seems to rock slightly, which lets us peep round its edges. Over time 59 per cent of its surface can be seen from the Earth."
+      ]
+    }
+  },
+  "formed": {
+    "text": [
+      "The leading explanation, a theory and not a proven fact, is a giant collision. About 4.5 billion years ago a young planet the size of Mars, called Theia, is thought to have hit the young Earth. Molten rock was thrown into space, and the Moon came together from it. The geologist Reginald Daly was the first to suggest this, in 1946.",
+      "The best evidence came home with Apollo. The rocks show that the young Moon was covered by a deep ocean of molten rock, as you would expect after such a crash, and their oxygen matches the Earth’s very closely. Older ideas, for example that the Earth had caught a passing Moon, were then given up.",
+      "Doubts remain. No model yet follows the whole story from the crash to a single Moon. If much of the Moon came from Theia, scientists have to explain why its rocks are so like the Earth’s. The date is debated too: depending on whether whole rocks or single crystals are dated, the answer lies between 4.35 and 4.51 billion years ago."
+    ]
+  },
+  "seas": {
+    "text": [
+      "The dark patches that you can see with your own eyes are called seas, in Latin “maria” (one of them is a “mare”). There is no water in them. Huge impacts dug wide basins, and later lava rose, filled them and hardened into dark rock.",
+      "In 1645 the Dutch astronomer Michael van Langren published a map that treated them as real oceans, and such names have stayed. The names used today go back to a map by the Italian priest Giovanni Riccioli, 1651.",
+      "Seas cover 31 per cent of the near side but only 1 per cent of the far side.",
+      "The Eastern Sea lies on the Moon’s western edge. It got its name when east and west were counted as seen from the Earth; in 1961 astronomers changed over to the directions an astronaut on the Moon would use."
+    ],
+    "say": {
+      "word": "mare",
+      "simpleEn": "MAH-ray",
+      "simpleRu": "МА́-рэй"
+    },
+    "list": [
+      {
+        "en": "Ocean of Storms",
+        "latin": "Oceanus Procellarum",
+        "ru": "Океан Бурь",
+        "lat": 20.67,
+        "lon": -56.68,
+        "diameterKm": 2592
+      },
+      {
+        "en": "Sea of Cold",
+        "latin": "Mare Frigoris",
+        "ru": "Море Холода",
+        "lat": 57.59,
+        "lon": -0.01,
+        "diameterKm": 1446
+      },
+      {
+        "en": "Sea of Rains",
+        "latin": "Mare Imbrium",
+        "ru": "Море Дождей",
+        "lat": 34.72,
+        "lon": -14.91,
+        "diameterKm": 1146
+      },
+      {
+        "en": "Sea of Tranquillity",
+        "latin": "Mare Tranquillitatis",
+        "ru": "Море Спокойствия",
+        "lat": 8.35,
+        "lon": 30.83,
+        "diameterKm": 876
+      },
+      {
+        "en": "Sea of Fertility",
+        "latin": "Mare Fecunditatis",
+        "ru": "Море Изобилия",
+        "lat": -7.83,
+        "lon": 53.67,
+        "diameterKm": 840
+      },
+      {
+        "en": "Sea of Clouds",
+        "latin": "Mare Nubium",
+        "ru": "Море Облаков",
+        "lat": -20.59,
+        "lon": -17.29,
+        "diameterKm": 715
+      },
+      {
+        "en": "Sea of Serenity",
+        "latin": "Mare Serenitatis",
+        "ru": "Море Ясности",
+        "lat": 27.29,
+        "lon": 18.36,
+        "diameterKm": 674
+      },
+      {
+        "en": "Sea of Crises",
+        "latin": "Mare Crisium",
+        "ru": "Море Кризисов",
+        "lat": 16.18,
+        "lon": 59.1,
+        "diameterKm": 556
+      },
+      {
+        "en": "Sea of Moisture",
+        "latin": "Mare Humorum",
+        "ru": "Море Влажности",
+        "lat": -24.48,
+        "lon": -38.57,
+        "diameterKm": 420
+      },
+      {
+        "en": "Sea of Nectar",
+        "latin": "Mare Nectaris",
+        "ru": "Море Нектара",
+        "lat": -15.19,
+        "lon": 34.6,
+        "diameterKm": 339
+      },
+      {
+        "en": "Eastern Sea",
+        "latin": "Mare Orientale",
+        "ru": "Море Восточное",
+        "lat": -19.87,
+        "lon": -94.67,
+        "diameterKm": 294
+      },
+      {
+        "en": "Sea of Moscow",
+        "latin": "Mare Moscoviense",
+        "ru": "Море Москвы",
+        "lat": 27.28,
+        "lon": 148.12,
+        "diameterKm": 276
+      },
+      {
+        "en": "Sea of Vapours",
+        "latin": "Mare Vaporum",
+        "ru": "Море Паров",
+        "lat": 13.2,
+        "lon": 4.09,
+        "diameterKm": 242
+      }
+    ]
+  },
+  "discovered": [
+    "Samples: Apollo brought home 382 kg of rock and soil, and scientists are still studying them. The oldest of the rocks are about 4.44 billion years old, older than any rock known on the Earth.",
+    "No life: the many missions to the Moon have found no sign that it has living things of its own.",
+    "Water after all: the Apollo samples seemed bone dry. Only in 2008 did scientists find traces of water sealed in tiny beads of volcanic glass that the astronauts had collected.",
+    "The exact distance: astronauts left mirrors on the surface, and laser beams from the Earth are still bounced off them today. That is how we know the Moon is drifting away.",
+    "The inside: instruments left by Apollo recorded moonquakes. In 2010 scientists went through the old records with modern methods and confirmed that the Moon has an iron core.",
+    "Younger volcanoes than expected: rock fetched by Chang’e 5 cooled only about 2 billion years ago. Chang’e 6 showed that volcanoes erupted on the far side as well, about 2.8 billion years ago."
+  ]
+}

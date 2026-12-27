@@ -5,10 +5,9 @@
 // Used by the validator; on its own: node scripts/source-check.ts KEN ETH   (lists every fact without a source)
 import { readFileSync, existsSync } from 'node:fs'
 import { pathToFileURL } from 'node:url'
+import { pageOf } from './pages.ts'
 import { TERRITORIES } from '../src/maps/territories.ts'
 
-const DATA = new URL('../src/categories/countries/data/', import.meta.url)
-const LOGS = new URL('../dev/sources/', import.meta.url)
 const SITES: Record<string, { type: string; name?: string; state?: string; onlyLasting?: boolean }> = JSON.parse(
   readFileSync(new URL('source-sites.json', import.meta.url), 'utf8'),
 )
@@ -31,6 +30,8 @@ const SKIP = new Set(
   'file thumb width height license licenseUrl source author commons audio audioBy audioFile icon rank type natural lang symbol id stressUnknown'.split(' '),
 )
 const SKIP_TOP = new Set('type iso2 iso3 numericCode region continent speechLang sources seaNeighbours mapBounds'.split(' '))
+/** Solar System: our own headings and the kind of a page. */
+const SKIP_SOLAR = new Set(['label', 'kind', 'of'])
 const PHONETIC = new Set(['simpleEn', 'simpleRu', 'ipa', 'say'])
 const PIN = /^https:\/\/([a-z-]+\.)?(wikipedia|openstreetmap|wikidata)\.org\//
 const WEB = /^https?:\/\/[^\s/]+\.[^\s]+/
@@ -66,11 +67,11 @@ export function lacks(s: string | Source, paths: string[] = []): string | null {
 }
 type Leaf = { path: string; value: unknown }
 
-function* leaves(node: any, path: string, top: boolean): Generator<Leaf> {
-  if (Array.isArray(node)) for (let i = 0; i < node.length; i++) yield* leaves(node[i], `${path}.${i}`, false)
+function* leaves(node: any, path: string, top: boolean, skip = SKIP_TOP): Generator<Leaf> {
+  if (Array.isArray(node)) for (let i = 0; i < node.length; i++) yield* leaves(node[i], path ? `${path}.${i}` : String(i), false, skip)
   else if (node && typeof node === 'object') {
     for (const [k, v] of Object.entries(node))
-      if (!SKIP.has(k) && !(top && SKIP_TOP.has(k))) yield* leaves(v, path && !path.endsWith(':') ? `${path}.${k}` : path + k, false)
+      if (!SKIP.has(k) && !((top || skip !== SKIP_TOP) && skip.has(k))) yield* leaves(v, path && !path.endsWith(':') ? `${path}.${k}` : path + k, false, skip)
   } else if (node !== null && node !== undefined && node !== '' && node !== false) yield { path, value: node }
 }
 
@@ -84,20 +85,15 @@ const sentences = (s: string) =>
 const isText = (v: unknown): v is string => typeof v === 'string' && v.split(/\s+/).length > 8
 const last = (p: string) => p.split(/[.:]/).at(-1)!
 
-/** Everything wrong with the source log of a country, or of the territories on the maps ("territories"): facts without a source first, then faulty entries. */
+/** Everything wrong with the source log of a country, of a Solar System page ("mars"), or of the territories on the maps ("territories"): facts without a source first, then faulty entries. */
 export function checkSources(iso: string) {
   const all: Leaf[] = []
   if (iso === 'territories') all.push(...TERRITORIES.flatMap((t) => [...leaves({ ru: t.ru, status: t.status, about: t.about }, t.en, false)]))
-  for (const [prefix, file] of [
-    ['', `${iso}.json`],
-    ['gov:', `gov/${iso}.json`],
-    ['official:', `official/${iso}.json`],
-  ]) {
-    const url = new URL(file, DATA)
-    if (existsSync(url)) all.push(...leaves(JSON.parse(readFileSync(url, 'utf8')), prefix, true))
-  }
-  const facts = all.filter((l) => l.path !== 'gov:checked')
-  const url = new URL(`${iso}.json`, LOGS)
+  const page = pageOf(iso)
+  for (const { prefix, url } of page.data) all.push(...leaves(JSON.parse(readFileSync(url, 'utf8')), prefix, true, page.category === 'countries' ? SKIP_TOP : SKIP_SOLAR))
+  // `note: "calculated"` beside a number is our own label, not a claim.
+  const facts = all.filter((l) => l.path !== 'gov:checked' && l.value !== 'calculated')
+  const url = page.log
   const log: Entry[] = existsSync(url) ? JSON.parse(readFileSync(url, 'utf8')) : []
   const faults: string[] = []
   const byPath = new Map<string, Entry[]>()

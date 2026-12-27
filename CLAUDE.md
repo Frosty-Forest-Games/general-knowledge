@@ -105,6 +105,14 @@ Finding pictures: Wikidata's main image (P18) for an item is usually a good, fre
 - No repeats until a deck has been fully shown: seen card ids per deck in localStorage (`gk.quizSeen.{type}.{scope}`).
 - `mainPart()` keeps any piece of a country that holds a shown city or pin (Malaysia: Kuala Lumpur is off Borneo).
 
+## Solar System (second category, spec `docs/Solar-System-Spec.md`)
+
+- Folder `src/categories/solar-system/`: `schema.ts` (format of a page), `data/index.json` (the main screen: names and sizes of everything), `data/{id}.json` (mars, moon, …), `pages/` (`SolarPicture` = the zoomable picture with the views Order and True size, `BodyPage` = every page, `diagrams` = the drawings). Routes: `#/solar-system`, `#/solar-system/{id}`, `?open=moons` opens a section.
+- A body in `index.json` without a data file shows "Coming soon"; writing its file switches it on everywhere. Moons with cards open on their planet's page. Sections without content are hidden.
+- The fact rules, source button, picture viewer and media rules are the countries' own. Logs: `dev/sources/solar-system/{id}.json`; pictures: `public/media/solar-system/{id}/`. The commands take the page's id: `npm run data:media -- mars`, `data:verify`, `data:sheet`; `data:check` covers both categories (`node scripts/validate-solar.ts` for this one alone). `scripts/pages.ts` knows where each page's files are.
+- Writers and auditors follow `dev/SOLAR-BRIEF.md`. Writers build a page and its log together with `dev/solar_build.py`; the lead applies an audit with `python3 dev/solar_apply.py {id}`.
+- Diameters are those of NASA's Planetary Fact Sheet (at the equator), the same on the main screen and the page. No known gaps are allowed in this category.
+
 ## Owner's content rules (override the spec)
 
 - Under the country name: original-language name(s) first, then Russian. Never repeat the English name (skip a native name spelled like the English one).

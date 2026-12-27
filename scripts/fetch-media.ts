@@ -1,5 +1,5 @@
 // Downloads every picture referenced in the country files and records its licence.
-// Run: node scripts/fetch-media.ts [ISO3 ...]
+// Run: node scripts/fetch-media.ts [ISO3 or Solar System page ...]   (NOR, mars)
 //
 // In a data file, a picture is written by hand as just { "commons": "File:Name.jpg" }.
 // This script looks the file up on Wikimedia Commons, saves a large WebP and a small
@@ -19,18 +19,18 @@ import sharp from 'sharp'
 import { RULES, SOUND, SVG_MAX_BYTES, ruleFor } from './media-rules.ts'
 import { shrink } from './shrink-media.ts'
 import { userAgent } from './user-agent.ts'
+import { pageOf, solarIds, type Page } from './pages.ts'
 
 const DATA_DIR = new URL('../src/categories/countries/data/', import.meta.url)
-const MEDIA_DIR = new URL('../public/media/countries/', import.meta.url)
 const UA = userAgent('media fetcher')
 
 // All sizes and qualities come from media-rules.ts.
 const { thumb: THUMB, arms: ARMS, leader: LEADER } = RULES
 
-const only = process.argv.slice(2).map((s) => s.toUpperCase())
+const only = process.argv.slice(2).map((s) => pageOf(s).id)
 const GOV_DIR = new URL('gov/', DATA_DIR)
 const govFiles = existsSync(GOV_DIR) ? readdirSync(GOV_DIR) : []
-const isoList = [...new Set([...readdirSync(DATA_DIR), ...govFiles].filter((f) => /^[A-Z]{3}\.json$/.test(f)).map((f) => f.slice(0, 3)))].filter(
+const isoList = [...new Set([...readdirSync(DATA_DIR), ...govFiles].filter((f) => /^[A-Z]{3}\.json$/.test(f)).map((f) => f.slice(0, 3))), ...solarIds()].filter(
   (iso) => !only.length || only.includes(iso),
 )
 
@@ -97,7 +97,7 @@ function* mediaObjects(node: any, path: string[] = []): Generator<{ m: any; path
 const THUMB_W = 1280
 const rasterUrl = (info: any) => (info.thumburl && info.width > THUMB_W ? info.thumburl : info.url)
 
-async function fetchOne(iso3: string, m: any, path: string[]) {
+async function fetchOne({ mediaBase: MEDIA_DIR, folder: iso3 }: Page, m: any, path: string[]) {
   const title = m.commons.startsWith('File:') ? m.commons : `File:${m.commons}`
   const rule = ruleFor(path)
   const api =
@@ -191,16 +191,16 @@ async function fetchOne(iso3: string, m: any, path: string[]) {
 let fetched = 0
 let failed = 0
 for (const iso3 of isoList) {
+  const at = pageOf(iso3)
+  const { mediaBase: MEDIA_DIR, folder } = at
   // The country file and the government file share the country's picture folder.
-  const docs = [new URL(`${iso3}.json`, DATA_DIR), new URL(`${iso3}.json`, GOV_DIR)]
-    .filter((url) => existsSync(url))
-    .map((url) => ({ url, data: JSON.parse(readFileSync(url, 'utf8')) }))
+  const docs = at.data.filter((d) => d.prefix !== 'official:').map(({ url }) => ({ url, data: JSON.parse(readFileSync(url, 'utf8')) }))
   for (const { url, data } of docs)
     for (const { m, path } of mediaObjects(data)) {
       if (!m.commons) continue // supplied by the owner
       if (m.file && existsSync(new URL(m.file, MEDIA_DIR))) continue
       try {
-        await fetchOne(iso3, m, path)
+        await fetchOne(at, m, path)
         fetched++
         console.log(`✓ ${iso3} ${path.join('.')} — ${m.license}`)
         writeFileSync(url, JSON.stringify(data, null, 2) + '\n') // save progress as we go
@@ -213,13 +213,13 @@ for (const iso3 of isoList) {
   // Pictures no longer used by the file (replaced by another) are deleted, so they aren't published.
   const used = new Set<string>()
   for (const { data } of docs) for (const { m } of mediaObjects(data)) for (const k of ['file', 'thumb']) if (typeof m[k] === 'string') used.add(m[k])
-  const dir = new URL(`${iso3}/`, MEDIA_DIR)
+  const dir = new URL(`${folder}/`, MEDIA_DIR)
   if (existsSync(dir))
     for (const name of readdirSync(dir, { withFileTypes: true }).flatMap((d) => (d.isFile() ? [d.name] : [])))
       // audio/ is fetch-audio's
-      if (!used.has(`${iso3}/${name}`)) {
+      if (!used.has(`${folder}/${name}`)) {
         rmSync(new URL(name, dir))
-        console.log(`– ${iso3}/${name} (no longer used, deleted)`)
+        console.log(`– ${folder}/${name} (no longer used, deleted)`)
       }
 }
 // Size rules (media-rules.ts) for everything these countries use, old downloads included.
