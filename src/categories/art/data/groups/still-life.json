@@ -1,0 +1,88 @@
+{
+  "id": "still-life",
+  "kind": "school",
+  "parent": "dutch-17th-century",
+  "name": "Still life",
+  "ru": "Голландский натюрморт",
+  "years": "17th century",
+  "from": 1600,
+  "to": 1700,
+  "place": "Haarlem and Amsterdam",
+  "hook": "A herring, a glass, a skull, a bunch of flowers: things without people became a subject of their own.",
+  "about": [
+    "The English words “still life” come from the Dutch “stilleven”. In the 17th century the Dutch painted such pictures in great numbers, and most painters kept to one kind: breakfasts, flowers, or skulls and hourglasses.",
+    "Painters could show what they were able to do with light, glass, metal and cloth. Often there was a message too: food spoils, flowers fade, and silver is of no use to the soul."
+  ],
+  "before": [
+    "In the 16th century the Flemish painters Pieter Aertsen and Joachim Beuckelaer filled big kitchen and market scenes with food, and put the people, or a Bible story, in the background.",
+    "Around 1600 the things were left on their own. In Haarlem, painters such as Floris van Dijck set out whole tables of food between about 1610 and 1625."
+  ],
+  "after": [
+    "Dutch still lifes were sold far beyond the country, especially in northern Europe, and German painters followed their example. In the 18th century the Frenchman Jean-Baptiste Chardin built on them with his simple kitchen things, and he in turn influenced the 19th century."
+  ],
+  "extra": [
+    {
+      "label": "From breakfast to show piece",
+      "text": [
+        "The early tables were full, and in many colours. Around 1620 Pieter Claesz and Willem Claesz Heda in Haarlem put fewer things on a smaller table, and toned everything down to nearly one colour. The Dutch call such a picture an “ontbijtje”, a little breakfast.",
+        "After about 1650 rich people wanted richer pictures. Willem Kalf painted silver, Chinese porcelain and southern fruit in warm light against the dark. This kind is called “pronkstilleven”, a still life for show; it came from Antwerp.",
+        "Flowers were a world of their own, from the first small, simple bouquets to the bending, crowded ones of Willem van Aelst and his pupil Rachel Ruysch."
+      ]
+    }
+  ],
+  "signs": [
+    {
+      "label": "A skull",
+      "painting": "claesz-skull-and-quill",
+      "x": 0.62,
+      "y": 0.07,
+      "text": "The skull says: you too will die, and pleasure and ambition do not last. Such a picture is called a vanitas, from the Latin word for emptiness or vanity."
+    },
+    {
+      "label": "Nearly one colour",
+      "painting": "claesz-herring",
+      "x": 0.72,
+      "y": 0.2,
+      "text": "Bread, fish, pewter and wall all share the same quiet browns and greys. The painter shows instead how light falls on each thing."
+    },
+    {
+      "label": "Somebody was just here",
+      "painting": "heda-blackberry-pie",
+      "x": 0.12,
+      "y": 0.52,
+      "text": "A glass has fallen over, the pie is cut, the cloth is crumpled. The things always look as if somebody close by had just touched them."
+    },
+    {
+      "label": "A lemon half peeled",
+      "painting": "heda-gilt-cup",
+      "x": 0.93,
+      "y": 0.71,
+      "text": "A lemon with its peel hanging down turns up again and again. It may be a warning: like life, it looks sweet but tastes bitter."
+    },
+    {
+      "label": "Flowers of every season",
+      "painting": "ruysch-marble-tabletop",
+      "x": 0.56,
+      "y": 0.06,
+      "text": "Flowers that bloom in different months stand in one vase. Painters put such bouquets together from separate drawings."
+    }
+  ],
+  "artists": [
+    {
+      "id": "pieter-claesz",
+      "note": "Simple meals and skulls, in soft browns and greys."
+    },
+    {
+      "id": "willem-claesz-heda",
+      "note": "Breakfasts with silver and glass; famous for shining surfaces."
+    },
+    {
+      "id": "willem-kalf",
+      "note": "A few precious things, lit up in the dark."
+    },
+    {
+      "id": "rachel-ruysch",
+      "note": "Flowers full of movement, and full of insects, for nearly seventy years."
+    }
+  ]
+}

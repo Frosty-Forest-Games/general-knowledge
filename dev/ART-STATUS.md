@@ -14,8 +14,8 @@ Branch `art-section`, worktree `~/apps/general-knowledge-art` (beside `general-k
 | haarlem | written; audit running |
 | rembrandt-circle | written; audit running |
 | little-dutch-masters | written; audit running |
-| utrecht-caravaggisti | being written |
-| still-life | being written |
+| utrecht-caravaggisti | written; audit running |
+| still-life | written; audit running |
 | landscape-and-sea | written; audit running |
 | movement page | written, not audited |
 | comparisons (`compare.json`) | not started; notes in `dev/lead-tools/art-compare-notes.md` |
