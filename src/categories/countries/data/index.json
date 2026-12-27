@@ -6929,13 +6929,21 @@
    {
     "en": "La Paz",
     "ru": "Ла-Пас",
-    "lat": -16.4958,
-    "lon": -68.1333,
+    "lat": -16.49583,
+    "lon": -68.13333,
     "role": "seat of government"
    }
   ],
   "status": "un",
-  "hasData": false
+  "hasData": true,
+  "quiz": {
+   "coat": 1,
+   "cities": 5,
+   "portraits": 9,
+   "paintings": 5,
+   "wonders": 10,
+   "pins": 10
+  }
  },
  {
   "iso3": "BRA",
@@ -7032,7 +7040,15 @@
    }
   ],
   "status": "un",
-  "hasData": false
+  "hasData": true,
+  "quiz": {
+   "coat": 1,
+   "cities": 4,
+   "portraits": 14,
+   "paintings": 3,
+   "wonders": 10,
+   "pins": 10
+  }
  },
  {
   "iso3": "ECU",
@@ -7059,7 +7075,15 @@
    }
   ],
   "status": "un",
-  "hasData": false
+  "hasData": true,
+  "quiz": {
+   "coat": 1,
+   "cities": 4,
+   "portraits": 12,
+   "paintings": 2,
+   "wonders": 10,
+   "pins": 10
+  }
  },
  {
   "iso3": "GUY",
@@ -7148,7 +7172,15 @@
    }
   ],
   "status": "un",
-  "hasData": false
+  "hasData": true,
+  "quiz": {
+   "coat": 1,
+   "cities": 4,
+   "portraits": 15,
+   "paintings": 12,
+   "wonders": 10,
+   "pins": 10
+  }
  },
  {
   "iso3": "SUR",

@@ -1,7 +1,7 @@
 {
   "iso3": "PER",
   "system": "Presidential republic",
-  "summary": "The President is head of state and head of government and holds the main power. Keiko Fujimori took office on 28 July 2026 after a narrow win. The Prime Minister, formally President of the Council of Ministers, leads the cabinet.",
+  "summary": "The President is both head of state and head of government. Voters elect the President for five years, with no second term straight after. Keiko Fujimori took office on 28 July 2026 after a narrow win. The Prime Minister, formally President of the Council of Ministers, coordinates the ministers and can be dismissed by the President. Since 2026 Congress has two chambers: 130 deputies and 60 senators. The deputies can force ministers out by a vote of censure. It can remove a President for \"permanent physical or moral incapacity\".",
   "leaders": [
     {
       "role": "President",
@@ -17,7 +17,7 @@
       "since": "July 2026",
       "headOf": "both",
       "main": true,
-      "power": "Head of state and head of government. Appoints the Prime Minister and cabinet. Peru's first elected woman president.",
+      "power": "Head of state and head of government. Appoints and removes the Prime Minister. The first woman elected President of Peru; Dina Boluarte, the first in the office, had moved up from Vice President.",
       "portrait": {
         "commons": "File:Keiko Fujimori, septiembre de 2026.jpg",
         "thumb": "PER/keiko-fujimori-septiembre-de-2026-616578-leader.webp",
@@ -32,22 +32,34 @@
     {
       "role": "Prime Minister",
       "name": "Luis Galarreta",
-      "ru": "Луис Галарета",
+      "ru": "Луис Галаррета",
       "native": {
         "text": "Luis Galarreta",
-        "simpleEn": "LWEES gah-lah-REH-tah",
-        "simpleRu": "луи́с галаре́та",
+        "simpleEn": "LWEES gah-lah-RREH-tah",
+        "simpleRu": "луи́с галарре́та",
         "audio": "PER/audio/luis-galarreta-cc0f31.m4a",
         "audioBy": "Computer voice (Microsoft)"
       },
       "since": "July 2026",
-      "power": "Leads the Council of Ministers and presents its programme to Congress for a vote of confidence.",
-      "portrait": null
+      "power": "Coordinates the ministers and speaks for the government after the President. Presents its programme to the Chamber of Deputies within thirty days of taking office. Also First Vice President.",
+      "portrait": {
+        "commons": "File:Luis Galarreta 2019.jpg",
+        "thumb": "PER/luis-galarreta-2019-ce939e-leader.webp",
+        "file": "PER/luis-galarreta-2019-ce939e-leader.webp",
+        "width": 240,
+        "height": 300,
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+        "author": "Office of the President, Taiwan",
+        "source": "https://commons.wikimedia.org/wiki/File:Luis_Galarreta_2019.jpg"
+      }
     }
   ],
   "checked": "December 2026",
   "sources": [
     "https://www.aljazeera.com/news/2026/7/28/keiko-fujimori-sworn-in-as-peru-president-after-narrow-election-win",
-    "https://www.gob.pe/institucion/presidencia/noticias/1423625-presidenta-keiko-fujimori-tomo-juramento-a-su-primer-gabinete-liderado-por-luis-galarreta"
+    "https://www.gob.pe/institucion/presidencia/noticias/1423625-presidenta-keiko-fujimori-tomo-juramento-a-su-primer-gabinete-liderado-por-luis-galarreta",
+    "https://www.infobae.com/peru/2026/12/23/keiko-fujimori-se-queda-en-peru-para-liderar-acciones-contra-el-nino-y-no-asistira-a-cena-de-donald-trump/",
+    "https://www.constituteproject.org/constitution/Peru_2021"
   ]
 }

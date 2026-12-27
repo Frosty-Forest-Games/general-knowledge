@@ -17,7 +17,7 @@ A calm, mobile-first app for learning general knowledge, starting with one categ
 
 1. **Job A:** find a new accepted source for each listed fact, or remove the fact. **Done** (25 December 2026).
 2. (**Done, 26 December, and the owner has been told the numbers.**) **Job B** (now approved): for each listed fact, find the supporting words on its page; if the page doesn't fully support the fact, correct it, find another accepted source, or remove it.
-3. (**Under way:** North America (batch 36), Central America (batches 37 and 38), and the whole Caribbean (batches 38 to 40) are published. South America: ARG BRA CHL VEN published (batch 41); being written or checked: BOL COL ECU GUY PER PRY SUR URY. Briefs: `dev/lead-tools/writer.txt` and `newaudit.txt`.) **New full pages for the 35 countries of the Americas,** same process as Southern Africa including the separate check before publishing: North America, then Central America and the Caribbean, then South America.
+3. (**Under way:** North America (batch 36), Central America (batches 37 and 38), and the whole Caribbean (batches 38 to 40) are published. South America: ARG BRA CHL VEN (batch 41) and BOL COL ECU PER (batch 42) published; being written or checked: GUY PRY SUR URY (instructions of their helpers: `dev/lead-tools/prompts-south-america.md`). Briefs: `dev/lead-tools/writer.txt` and `newaudit.txt`.) **New full pages for the 35 countries of the Americas,** same process as Southern Africa including the separate check before publishing: North America, then Central America and the Caribbean, then South America.
 
 (Told on 26 December.) After jobs A and B: tell the owner how many tokens each really used and how many facts were confirmed, corrected and removed.
 
@@ -88,7 +88,7 @@ A random test: in about 5 of 6 open facts whose page is accepted, the page does 
 - Writer: `dev/lead-tools/writer.txt`; auditor: `dev/lead-tools/newaudit.txt`. While countries are being written, name them to `gaps.mjs --write ISO …` so that their old gap numbers stay.
 - Publish in batches of 4 to 6 as soon as ready; unfinished country files, logs, pictures and `dev/batch-notes/` are not committed.
 
-**Last published:** batch 41 (audit findings, errors in brackets: Argentina 11 (3), Brazil 21 (10), Chile 23 (8), Venezuela 22 (7)); before it batch 40 (audit findings, errors in brackets: The Bahamas 12 (3), Saint Lucia 13 (4), Grenada 12 (4), Saint Kitts and Nevis 17 (5), Saint Vincent and the Grenadines 12 (3)); before it batch 39 (audit findings, errors in brackets: Cuba 24 (12), Trinidad and Tobago 14 (5), Barbados 14 (5), Antigua and Barbuda 13 (2), Dominica 14 (7)); before it batch 38 (audit findings, errors in brackets: Panama 12 (4), Haiti 11 (3), Dominican Republic 21 (6), Jamaica 18 (9)); before it batch 37 (audit findings, errors in brackets: Belize 11 (7), Costa Rica 15 (6), El Salvador 18 (4), Guatemala 17 (7), Honduras 17 (4), Nicaragua 12 (4)); before it batch 36 (United States 14 (6), Canada 16 (5), Mexico 11 (5)). 189 of 197 countries have a full page.
+**Last published:** batch 42 (audit findings, errors in brackets: Bolivia 19 (6), Colombia 21 (5), Ecuador 13 (3), Peru 18 (4)); before it batch 41 (audit findings, errors in brackets: Argentina 11 (3), Brazil 21 (10), Chile 23 (8), Venezuela 22 (7)); before it batch 40 (audit findings, errors in brackets: The Bahamas 12 (3), Saint Lucia 13 (4), Grenada 12 (4), Saint Kitts and Nevis 17 (5), Saint Vincent and the Grenadines 12 (3)); before it batch 39 (audit findings, errors in brackets: Cuba 24 (12), Trinidad and Tobago 14 (5), Barbados 14 (5), Antigua and Barbuda 13 (2), Dominica 14 (7)); before it batch 38 (audit findings, errors in brackets: Panama 12 (4), Haiti 11 (3), Dominican Republic 21 (6), Jamaica 18 (9)); before it batch 37 (audit findings, errors in brackets: Belize 11 (7), Costa Rica 15 (6), El Salvador 18 (4), Guatemala 17 (7), Honduras 17 (4), Nicaragua 12 (4)); before it batch 36 (United States 14 (6), Canada 16 (5), Mexico 11 (5)). 193 of 197 countries have a full page.
 
 ### The three steps of the standing order
 
@@ -100,7 +100,7 @@ A random test: in about 5 of 6 open facts whose page is accepted, the page does 
 
 The closing summary was given to the owner on 25 December 2026.
 
-All 197 countries: **189** have a full page with every fact traced, **8** have only the short page.
+All 197 countries: **193** have a full page with every fact traced, **4** have only the short page.
 
 ### If the work was cut off in the middle of a batch
 
@@ -110,7 +110,7 @@ A new chat can't wake the old helpers up: **start a fresh helper for each countr
 
 - `living-check.py`: Doff (TCD) is a false match; Momodou Ceesay (GMB), Mdou Moctar (NER) and Sorious Samura (SLE) are settled in `CONTENT-NOTES.md`.
 
-### Traced and finished (189)
+### Traced and finished (193)
 
 - **Northern Europe (10):** Denmark (DNK), Estonia (EST), Finland (FIN), Iceland (ISL), Ireland (IRL), Latvia (LVA), Lithuania (LTU), Norway (NOR), Sweden (SWE), United Kingdom (GBR)
 - **Western Europe (9):** Austria (AUT), Belgium (BEL), France (FRA), Germany (DEU), Liechtenstein (LIE), Luxembourg (LUX), Monaco (MCO), Netherlands (NLD), Switzerland (CHE)
@@ -132,11 +132,11 @@ A new chat can't wake the old helpers up: **start a fresh helper for each countr
 - **North America (3):** Canada (CAN), Mexico (MEX), United States (USA)
 - **Central America (7):** Belize (BLZ), Costa Rica (CRI), El Salvador (SLV), Guatemala (GTM), Honduras (HND), Nicaragua (NIC), Panama (PAN)
 - **Caribbean (13):** Antigua and Barbuda (ATG), Bahamas (BHS), Barbados (BRB), Cuba (CUB), Dominica (DMA), Dominican Republic (DOM), Grenada (GRD), Haiti (HTI), Jamaica (JAM), Saint Kitts and Nevis (KNA), Saint Lucia (LCA), Saint Vincent and the Grenadines (VCT), Trinidad and Tobago (TTO)
-- **South America (4):** Argentina (ARG), Brazil (BRA), Chile (CHL), Venezuela (VEN)
+- **South America (8):** Argentina (ARG), Bolivia (BOL), Brazil (BRA), Chile (CHL), Colombia (COL), Ecuador (ECU), Peru (PER), Venezuela (VEN)
 
-### Not written yet (8)
+### Not written yet (4)
 
-- **South America (8):** Bolivia (BOL), Colombia (COL), Ecuador (ECU), Guyana (GUY), Paraguay (PRY), Peru (PER), Suriname (SUR), Uruguay (URY)
+- **South America (4):** Guyana (GUY), Paraguay (PRY), Suriname (SUR), Uruguay (URY)
 
 Ordered by the owner on 25 December 2026, after jobs A and B: North America, then Central America and the Caribbean, then South America.
 

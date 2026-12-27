@@ -6,6 +6,9 @@ Things worth a second look, collected after each batch (spec section 10).
 
 Dated; check each item on or soon after its date, update the files, then delete the line.
 
+- **January 2027:** final toll of San Gabán (PER); Indepaz's count of killed activists for 2026 (COL). **Any day:** the Supreme Court's ruling on Álvaro Uribe and the trade deal with the United States (COL); Evo Morales's arrest orders and Vice-President Lara's position (BOL); the Villavicencio trial, Luisa González's detention and US operations (ECU).
+- **February 2027:** end of the state of exception (13 to 15 February) and official results of the local elections (ECU). **March 2027:** diesel price in Bolivia; El Niño emergencies in Ecuador (until 13 March) and Peru.
+- **2027:** Peru's city figures from the census of 2025 (order of Callao, Arequipa and Trujillo); appeals of Toledo, Vizcarra and Castillo (PER); whether Colombia's mapping office changes its highest peak; new mayors in Ecuador on 14 May.
 - **5 January 2027:** Lula's fourth term begins (gov/BRA.json, BRA recent block). **January 2027:** the stoppage at the mine Los Bronces (CHL); Venezuela's new Supreme Court judges and electoral council, and by 31 January the EU's decision on its sanctions (gov/VEN.json).
 - **Every few weeks:** who governs Venezuela, an election date, Foro Penal's count of prisoners, the World Court's ruling on Essequibo (VEN, GUY).
 - **March 2027:** Argentina's poverty and growth figures; the Falklands oil case after 21 March; Chile's fuel price cap (until 31 March). **June 2027:** trial of Nicolás Maduro in New York. **July 2027:** Venezuela leaves the International Criminal Court; Brazil's yearbook of police killings. **August 2027:** IBGE's city estimates (BRA).
@@ -5344,6 +5347,29 @@ Every fact that rested only on a site that isn't accepted (blogs, sales sites, a
 - **Congo, religion:** the shares are from 2007; a survey of 2025 (ages 15 to 49) has 87.2% Christian and 2.7% Muslim.
 - **Angola, Serra da Leba road:** dated to the 1960s by Portuguese Wikipedia; the 1970s have no accepted source.
 - **Portugal, exports:** the five items come from different official tables, so the list is not a full ranking.
+
+## Batch 42: Bolivia, Colombia, Ecuador and Peru (27 Dec 2026)
+
+Four new full pages, written source first and then checked by a separate auditor. Every fact has a source with the page's own words.
+
+| Country | Findings | Errors | No source | Outdated | Rule breaks | Doubtful |
+|---|---|---|---|---|---|---|
+| Bolivia | 19 | 6 | 0 | 3 | 5 | 5 |
+| Colombia | 21 | 5 | 0 | 2 | 4 | 10 |
+| Ecuador | 13 | 3 | 0 | 5 | 3 | 2 |
+| Peru | 18 | 4 | 0 | 4 | 2 | 8 |
+
+### Decisions made without the owner
+- **Bolivia:** both capitals are shown (Sucre by the constitution, La Paz as seat of government). El Alto (885,210, bigger than La Paz) is grown together with La Paz and is not the capital of a province or department, so it is not in the list; the text on La Paz says so. The city figures are the census of 2024 as printed by City Population. The Chiquitos pin stands at Concepción, the church in the picture. **End of slavery:** 1851, not 1831 as Wikipedia's page on Bolivia says.
+- **Colombia, highest peak:** Pico Cristóbal Colón, 5,775 m (measured in 1939). A survey of December 2024 found the neighbouring Pico Simón Bolívar higher (5,720 m against 5,713 m), but it has not been taken over by the mapping office; the note tells it. **Cities:** the statistics office's projection for 2026, the city itself; Soacha, Soledad and Bello are suburbs. **Largest lake:** Tota; the Zapatosa lagoon (about 400 km²) is in the note.
+- **Ecuador, map:** frames the mainland and the Galápagos Islands. **Cities:** census of 2022; Durán is a suburb of Guayaquil. **Chimborazo:** 6,263 m (Ecuador's Geophysical Institute); a survey of 2019 gave 6,267 m. **Portrait of Dolores Cacuango:** a statue, because no free photo of her exists.
+- **Peru, cities:** the statistics office's projection for 2024; Callao is kept, because it is a province-level unit of its own. The counts of 2025 for whole provinces put Arequipa and Trujillo before Callao; city figures from that census are not out yet. **Amnesty law of 2025** and the murders are on the page.
+
+### Doubts, where sources disagree
+- **Bolivia:** the Mamoré's length (1,930 km by the UN food agency, 1,319 km without the bends); the dead of October 2003 (about 60 or 80), of the blockades of 2026 (16 to 24) and under García Meza (1,000; Amnesty's figures are lower); the painting of Viceroy Morcillo's entry (1716 or 1718).
+- **Colombia:** longest river (Magdalena 1,528 km; English Wikipedia gives the Guaviare 1,760 km together with the Guayabero, Spanish Wikipedia 1,497 km); García Márquez's year of birth (1927 by the Nobel site, 1928 elsewhere) and Gaitán's (1903 or 1898); "false positives" (7,961 for 1990 to 2016, the older 6,402 for 2002 to 2008). The dispute with Nicaragua over the sea around San Andrés is on neither page. Left out for lack of room: Bojayá 2002 and Catatumbo 2025.
+- **Ecuador:** longest river (Napo 463 km in the country, calculated; the Guayas with its headwaters 437 km); Lake San Pablo (5.8 to 7 km²); area 256,370 km² (283,561 km² is often quoted); the dead of 1922 (9 to 2,000) and of the war of 1995.
+- **Peru:** longest river (Ucayali 1,771 km; by English Wikipedia the Marañón would be longer); the Truth Commission's 69,280 dead (a study of 2019 says 48,000); the end of slavery (December 1854, 1855 on one page); Miguel Grau's part in the Polynesian labour trade; the landslide at San Gabán (72 or 74 dead); presidential or semi-presidential system.
 
 ## Batch 41: Argentina, Brazil, Chile and Venezuela (26 Dec 2026)
 
