@@ -49,8 +49,8 @@ export default defineConfig({
             options: { cacheName: 'art-small', cacheableResponse: { statuses: [200] } },
           },
           {
-            // The app's own pictures only: large paintings from Wikimedia are saved only on request (Keep offline).
-            urlPattern: ({ request, sameOrigin }) => sameOrigin && request.destination === 'image',
+            // The app's own pictures only: large paintings are saved only on request (Keep offline).
+            urlPattern: ({ request, sameOrigin, url }) => sameOrigin && request.destination === 'image' && !url.pathname.includes('/media/art-large/'),
             handler: 'CacheFirst',
             options: {
               cacheName: 'pictures',

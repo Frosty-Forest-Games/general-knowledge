@@ -94,7 +94,7 @@ export function GroupPage() {
         </Section>
       )}
       {list.length > 0 && (
-        <Section title={`Paintings (${list.length})`}>
+        <Section title={list.every((p) => p.print) ? `Prints (${list.length})` : `Paintings (${list.length})`}>
           <Wall list={list} />
         </Section>
       )}

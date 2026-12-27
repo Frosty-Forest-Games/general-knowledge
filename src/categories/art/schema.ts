@@ -25,13 +25,16 @@ const Id = z.string().regex(/^[a-z0-9]+(-[a-z0-9]+)*$/)
 /** A place on a picture: 0 = left or top edge, 1 = right or bottom edge. */
 const Spot = { x: z.number().min(0).max(1), y: z.number().min(0).max(1) }
 
-/** A larger version on Wikimedia's servers. */
-const Remote = z.object({ url: z.url(), width: z.number().int(), bytes: z.number().int() })
+/** A larger version: on Wikimedia's servers, or (museum photographs) in the app: "art-large/…". */
+const Remote = z.object({ url: z.union([z.url(), z.string().startsWith('art-large/')]), width: z.number().int(), bytes: z.number().int() })
 export type Remote = z.infer<typeof Remote>
 
 /** Only `commons` is written by hand; npm run art:media fills in the rest. */
 export const Img = z.object({
-  commons: z.string().startsWith('File:'),
+  commons: z.string().startsWith('File:').optional(),
+  /** Instead of `commons`: the museum's own photograph, offered by it for non-commercial use. Its large version is kept
+      in the app (public/media/art-large/), because the museum's server doesn't let other pages save it. */
+  museum: z.string().optional(),
   /** The small version in the app (about 50 KB), under public/media/. */
   small: z.string(),
   width: z.number().int(),
@@ -49,7 +52,11 @@ export type Img = z.infer<typeof Img>
 /** A telltale sign (`label`: our own short heading), marked on a real painting. */
 const Sign = z.object({ label: z.string(), text: z.string(), painting: Id, ...Spot })
 export type Sign = z.infer<typeof Sign>
+/** Without a picture: for painters whose works are still under copyright. */
+const PlainSign = z.object({ label: z.string(), text: z.string() })
+export type PlainSign = z.infer<typeof PlainSign>
 
+const Iso3 = z.string().regex(/^[A-Z]{3}$/)
 const Say = z.object({ simpleEn: z.string(), simpleRu: z.string() })
 
 export const Painting = z.object({
@@ -68,6 +75,8 @@ export const Painting = z.object({
   where: z.string(), // "Mauritshuis, The Hague"
   /** Only when they differ from the artist's schools. */
   schools: z.array(Id).optional(),
+  /** Only when they differ from the artist's countries: a Dutchman's pictures painted in France count for both. */
+  countries: z.array(Iso3).optional(),
   genres: z.array(GenreId).min(1),
   subjects: z.array(Id),
   about: z.array(z.string()).min(1), // what is happening in it
@@ -97,10 +106,12 @@ export const Artist = z.object({
   years: z.string(), // "1632–1675"
   born: z.number().int(),
   died: z.number().int(),
-  country: z.string().regex(/^[A-Z]{3}$/),
+  country: Iso3,
+  /** Other countries where the painter mainly worked. */
+  also: z.array(Iso3).optional(),
   schools: z.array(Id).min(1),
   /** The painting shown beside the artist's name in lists. */
-  face: Id,
+  face: Id.optional(),
   hook: z.string(),
   about: z.array(z.string()).min(1),
   places: z.array(z.object({ name: z.string(), when: z.string().optional() })),
@@ -112,8 +123,10 @@ export const Artist = z.object({
       note: z.string().optional(),
     }),
   ),
-  signs: z.array(Sign).min(1),
-  paintings: z.array(Painting).min(1).max(10),
+  signs: z.array(z.union([Sign, PlainSign])).min(1),
+  paintings: z.array(Painting).max(20),
+  /** Works still under copyright can't be shown: why, and links to the museums' own pages. */
+  elsewhere: z.object({ why: z.string(), works: z.array(z.object({ title: z.string(), date: z.string(), where: z.string(), url: z.url() })).min(1) }).optional(),
 })
 export type Artist = z.infer<typeof Artist>
 
@@ -165,7 +178,9 @@ export interface PaintingEntry {
   from: number
   to: number
   schools: string[]
-  country: string
+  countries: string[]
+  /** A print, not a painting. */
+  print?: true
   genres: GenreId[]
   subjects: string[]
   small: string
@@ -184,7 +199,7 @@ export interface ArtistEntry {
   died: number
   country: string
   schools: string[]
-  face: string
+  face?: string
 }
 /** `pictures`: the paintings of its signs; they stand for the group on the main screen. */
 export type GroupEntry = Pick<Group, 'id' | 'kind' | 'parent' | 'name' | 'ru' | 'years' | 'from' | 'to' | 'hook'> & { pictures: string[] }

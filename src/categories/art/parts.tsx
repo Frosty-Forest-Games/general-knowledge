@@ -5,7 +5,7 @@ import { Src } from '../../sources/Sources'
 import { artistOf, groupOf, makerOf, mb, paintingOf, smallUrl } from './data'
 import { useFullScreen } from './FullScreen'
 import { useDownload } from './offline'
-import type { PaintingEntry, Sign } from './schema'
+import type { PaintingEntry, PlainSign, Sign } from './schema'
 import styles from './Art.module.css'
 import zoom from './Zoom.module.css'
 
@@ -77,10 +77,20 @@ export function Columns({ list, children }: { list: PaintingEntry[]; children: (
 }
 
 /** Telltale signs, marked on real paintings: tap a number to read about it. */
-export function Signs({ signs, p }: { signs: Sign[]; p: string }) {
-  const groups = new Map<string, number[]>()
-  signs.forEach((s, i) => groups.set(s.painting, [...(groups.get(s.painting) ?? []), i]))
-  return [...groups].map(([id, at]) => <SignPicture key={id} id={id} signs={at.map((i) => ({ ...signs[i], path: `${p}.${i}` }))} />)
+export function Signs({ signs, p }: { signs: (Sign | PlainSign)[]; p: string }) {
+  const groups = new Map<string, (Sign & { path: string })[]>()
+  const plain: ReactNode[] = []
+  signs.forEach((s, i) => {
+    const path = `${p}.${i}`
+    if ('painting' in s) groups.set(s.painting, [...(groups.get(s.painting) ?? []), { ...s, path }])
+    else
+      plain.push(
+        <p key={i} className={styles.text}>
+          <b>{s.label}.</b> <Src p={`${path}.text`}>{s.text}</Src>
+        </p>,
+      )
+  })
+  return [...[...groups].map(([id, list]) => <SignPicture key={id} id={id} signs={list} />), ...plain]
 }
 
 function SignPicture({ id, signs }: { id: string; signs: (Sign & { path: string })[] }) {
@@ -160,7 +170,7 @@ export function Notes({ notes, on, set, path }: { notes: MarkNote[]; on: number 
 export function ArtistRow({ id, note }: { id: string; note?: ReactNode }) {
   const a = artistOf(id)
   if (!a) return null
-  const face = paintingOf(a.face)
+  const face = paintingOf(a.face ?? '')
   return (
     <li>
       <Link to={`/art/artist/${id}`} className={styles.row}>

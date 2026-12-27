@@ -47,6 +47,13 @@ for path in sorted(set(gone), key=lambda p: [(isinstance(key(k), int), key(k) if
                 if int(m) > k:
                     e['paths'][j] = '.'.join([up, str(int(m) - 1), *rest])
 
+# A long text's only entry without `covers` stands for the whole text.
+for e in log:
+    if 'covers' not in e and len(e['paths']) == 1 and sum(e['paths'][0] in x['paths'] for x in log) == 1:
+        node, k = parent(e['paths'][0])
+        if isinstance(node[k], str) and len(node[k].split()) > 8:
+            e['covers'] = node[k]
+
 for f, x, ind in ((D, data, 2), (L, log, 1)):
     with open(f, 'w', encoding='utf8') as out:
         json.dump(x, out, ensure_ascii=False, indent=ind)

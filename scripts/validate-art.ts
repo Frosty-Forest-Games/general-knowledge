@@ -33,9 +33,10 @@ export function checkArt(err: Report, warn: Report, only: string[] = []) {
   for (const a of artists)
     for (const p of a.paintings) {
       if (paintings.has(p.id)) err(a.id, `painting id ${p.id} is used twice`)
-      if (commons.has(p.img.commons)) err(a.id, `${p.img.commons} is used twice`)
+      if (!p.img.commons === !p.img.museum) err(a.id, `${p.id}: needs either commons or museum`)
+      if (p.img.commons && commons.has(p.img.commons)) err(a.id, `${p.img.commons} is used twice`)
       paintings.set(p.id, p)
-      commons.add(p.img.commons)
+      if (p.img.commons) commons.add(p.img.commons)
     }
   const painting = (id: string, from: string) => paintings.has(id) || err(from, `there is no painting "${id}"`)
   const school = (id: string, from: string) => known.group.has(id) || warn(from, `school "${id}" has no page yet`)
@@ -45,8 +46,11 @@ export function checkArt(err: Report, warn: Report, only: string[] = []) {
     const y = years(a.years)
     if (!y.includes(a.born) || !y.includes(a.died)) err(a.id, `born/died (${a.born}, ${a.died}) are not the years in "${a.years}"`)
     a.schools.forEach((s) => school(s, a.id))
-    if (!a.paintings.some((p) => p.id === a.face)) err(a.id, 'face must be one of the artist’s own paintings')
-    for (const s of a.signs) painting(s.painting, a.id)
+    if (a.paintings.length && !a.paintings.some((p) => p.id === a.face)) err(a.id, 'face must be one of the artist’s own paintings')
+    if (!a.paintings.length && !a.elsewhere) err(a.id, 'needs paintings, or `elsewhere` with the reason and links')
+    for (const s of a.signs)
+      if ('painting' in s) painting(s.painting, a.id)
+      else if (a.paintings.length) err(a.id, `sign "${s.label}" needs a painting and a mark`)
     for (const p of a.people) if (p.id && !known.artist.has(p.id)) warn(a.id, `${p.name}: "${p.id}" has no page yet`)
     if (a.say && !(/[A-Z]{2}/.test(a.say.simpleEn) && /\u0301/.test(a.say.simpleRu))) err(a.id, 'say: the stressed syllable needs CAPS in English and an accent in Russian')
     for (const p of a.paintings) {
@@ -62,7 +66,7 @@ export function checkArt(err: Report, warn: Report, only: string[] = []) {
         continue
       }
       if (statSync(file).size > 56_000) warn(a.id, `${p.id}: small version is over 56 KB`)
-      if (!FREE_LICENSES.test(p.img.license)) err(a.id, `${p.id}: "${p.img.license}" is not a free licence`)
+      if (p.img.museum ? !/^CC BY-NC/.test(p.img.license) || !existsSync(new URL(p.img.large.url, MEDIA)) : !FREE_LICENSES.test(p.img.license)) err(a.id, `${p.id}: "${p.img.license}" is not a free licence (or the museum's large picture is missing)`)
       // The picture must have the painting's proportions: otherwise it shows a frame, a detail, or another version.
       if (cm) {
         const off = p.img.width / p.img.height / (Number(cm[2]) / Number(cm[1]))
@@ -75,7 +79,7 @@ export function checkArt(err: Report, warn: Report, only: string[] = []) {
     if (g.kind === 'school' && !known.group.has(g.parent ?? '')) err(g.id, `parent "${g.parent}" has no page`)
     for (const s of g.signs) painting(s.painting, g.id)
     for (const a of g.artists) if (!known.artist.has(a.id)) err(g.id, `there is no artist "${a.id}"`)
-    if (g.kind === 'school')
+    if (g.kind === 'school' || !groups.some((x) => x.parent === g.id))
       for (const a of artists) if (a.schools.includes(g.id) !== g.artists.some((x) => x.id === a.id)) err(g.id, `${a.id}: the school's page and the artist's page don't agree`)
   }
   for (const s of compare?.sets ?? []) s.paintings.forEach((p) => painting(p.id, 'compare'))
@@ -83,7 +87,7 @@ export function checkArt(err: Report, warn: Report, only: string[] = []) {
 
   // The country pages' link to this section (src/categories/art/countries.ts).
   const linked = readFileSync(new URL('../countries.ts', ART), 'utf8').match(/ART_COUNTRIES = \[(.*?)\]/)![1]
-  const mine = [...new Set(artists.map((a) => a.country))]
+  const mine = [...new Set(artists.flatMap((a) => (a.paintings.length ? a.paintings.flatMap((p) => p.countries ?? [a.country, ...(a.also ?? [])]) : [])))]
   if (mine.length !== linked.split(',').length || !mine.every((c) => linked.includes(c))) err('countries.ts', `ART_COUNTRIES must be ${mine.join(', ')}`)
   const index = read<ArtIndex>('index.json')
   if (index.paintings.length !== paintings.size || index.artists.length !== artists.length || index.groups.length !== groups.length || index.paintings.some((p) => paintings.get(p.id)?.img.small !== p.small || paintings.get(p.id)?.title !== p.title)) err('index.json', 'out of date: npm run art:index')

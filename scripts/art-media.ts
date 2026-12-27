@@ -15,6 +15,8 @@ const SMALL = { px: 900, maxBytes: 52_000 }
 const WIDTHS = [960, 1280, 1920, 3840]
 /** Enough for a phone or laptop screen and some zooming (about 1–1.5 MB). */
 const LARGE_PIXELS = 2_400_000
+/** At 1920 a little less will do: the next step, 3840, is four times as heavy. */
+const enough = (w: number) => (w === 1920 ? 1_900_000 : LARGE_PIXELS)
 const headers = { 'User-Agent': userAgent('art pictures') }
 const sleep = (ms: number) => new Promise((r) => setTimeout(r, ms))
 
@@ -54,7 +56,8 @@ for (const id of asked.length ? asked : ids('artists')) {
   const dir = new URL(`art/${id}/`, MEDIA)
   mkdirSync(dir, { recursive: true })
   for (const p of artist.paintings) {
-    const title = p.img.commons
+    if (p.img.museum) continue // a museum's own photograph, fetched by hand (dev/ART-NOTES.md)
+    const title = p.img.commons!
     const name = `${p.id}-${createHash('sha1').update(title).digest('hex').slice(0, 6)}.webp`
     if (p.img.small === `art/${id}/${name}` && existsSync(new URL(name, dir)) && p.img.large) continue
     try {
@@ -73,7 +76,7 @@ for (const id of asked.length ? asked : ids('artists')) {
       // The original itself is only used when it is a kind of file every browser shows.
       const widths = WIDTHS.filter((w) => w < info.width || (web && w < info.width * 2))
       const area = (w: number) => (Math.min(w, info.width) ** 2 * info.height) / info.width
-      const big = widths.find((w) => area(w) >= LARGE_PIXELS) ?? widths.at(-1)!
+      const big = widths.find((w) => area(w) >= enough(w)) ?? widths.at(-1)!
       const large = await remote(big)
       const zoom = widths.at(-1)! > big && Math.min(widths.at(-1)!, info.width) > large.width * 1.2 ? await remote(widths.at(-1)!) : undefined
       const src = Buffer.from(await (await get(at(widths.includes(1280) ? 1280 : widths[0]))).arrayBuffer())
@@ -87,8 +90,9 @@ for (const id of asked.length ? asked : ids('artists')) {
         height: info.height,
         large,
         ...(zoom && zoom.bytes < 12_000_000 && { zoom }),
-        license: plain(meta.LicenseShortName?.value) || 'Unknown',
-        author: plain(meta.Artist?.value).slice(0, 80) || undefined,
+        license: plain(meta.LicenseShortName?.value).replace(/^PDM.*/, 'Public domain') || 'Unknown',
+        // Long author lines (life dates, album names) add nothing: then simply the painter.
+        author: plain(meta.Artist?.value).length > 60 ? artist.name : plain(meta.Artist?.value) || undefined,
         source: info.descriptionurl,
       }
       writeFileSync(file, JSON.stringify(artist, null, 2) + '\n')

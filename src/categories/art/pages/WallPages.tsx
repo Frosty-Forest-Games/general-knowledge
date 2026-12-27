@@ -21,7 +21,7 @@ export function GenrePage() {
 export function PlacePage() {
   const { iso3 = '', century } = useParams()
   const country = countryIndex.find((c) => c.iso3 === iso3)
-  const all = art.paintings.filter((p) => p.country === iso3)
+  const all = art.paintings.filter((p) => p.countries.includes(iso3))
   const centuries = [...new Set(all.map((p) => Math.floor(p.from / 100) * 100))].sort().filter((c) => !century || c === Number(century))
   return (
     <>

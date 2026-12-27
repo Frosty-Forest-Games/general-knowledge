@@ -4,6 +4,8 @@ import type { Artist, ArtIndex, Compare, Group, PaintingEntry } from './schema'
 import indexJson from './data/index.json'
 
 export const art = indexJson as unknown as ArtIndex
+// The few large versions that are kept in the app itself (photographs from museums).
+for (const p of art.paintings) if (p.large.url.startsWith('art-large/')) p.large.url = new URL(`${import.meta.env.BASE_URL}media/${p.large.url}`, location.href).href
 
 const paintings = new Map(art.paintings.map((p) => [p.id, p]))
 const artists = new Map(art.artists.map((a) => [a.id, a]))
@@ -18,6 +20,12 @@ export const schoolsOf = (movement: string) => art.groups.filter((g) => g.parent
 export function paintingsIn(group: string): PaintingEntry[] {
   const all = new Set([group, ...schoolsOf(group).map((g) => g.id)])
   return art.paintings.filter((p) => p.schools.some((s) => all.has(s)))
+}
+/** "12 paintings", "8 prints", or "20 works" when there are both. */
+export const countOf = (list: PaintingEntry[]) => {
+  const prints = list.filter((p) => p.print).length
+  const word = !prints ? 'painting' : prints === list.length ? 'print' : 'work'
+  return `${list.length} ${word}${list.length === 1 ? '' : 's'}`
 }
 export const paintingsBy = (artist: string) => art.paintings.filter((p) => p.artist === artist)
 /** Who painted it, as the museum words it: "Johannes Vermeer", "Attributed to Rembrandt". */

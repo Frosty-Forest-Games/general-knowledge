@@ -22,7 +22,7 @@ const items: Item[] = what.flatMap((w): Item[] => {
   const file = [`artists/${id}.json`, `groups/${id}.json`].find((f) => existsSync(new URL(f, ART)))
   if (!file) throw new Error(`Nothing called "${w}"`)
   const by = new Map<string, Sign[]>()
-  for (const s of read<Artist | Group>(file).signs) by.set(s.painting, [...(by.get(s.painting) ?? []), s])
+  for (const s of read<Artist | Group>(file).signs) if ('painting' in s) by.set(s.painting, [...(by.get(s.painting) ?? []), s])
   return [...by].map(([pid, marks]) => ({ p: all.get(pid)!, marks }))
 })
 const cols = Math.min(items.length, items.length > 6 ? 4 : items.length > 2 ? 3 : items.length)

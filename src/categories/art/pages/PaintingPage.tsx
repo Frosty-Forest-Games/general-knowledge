@@ -89,7 +89,7 @@ export function PaintingPage() {
             <p className={page.credit}>
               Picture: {p.img.author ? `${p.img.author} · ` : ''}
               <a href={p.img.source} target="_blank" rel="noreferrer">
-                Wikimedia Commons, {p.img.license}
+                {p.img.museum ? `© ${p.img.museum}` : 'Wikimedia Commons'}, {p.img.license}
               </a>
             </p>
           </Section>

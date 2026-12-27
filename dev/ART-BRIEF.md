@@ -20,6 +20,26 @@ Read first: `docs/art-section.md` (sections 2 to 5), "The fact rules" in `CLAUDE
 | `landscape-and-sea` | Landscape and sea | hendrick-avercamp, jan-van-goyen, jacob-van-ruisdael, meindert-hobbema, aelbert-cuyp, willem-van-de-velde |
 | `still-life` | Still life | pieter-claesz, willem-claesz-heda, willem-kalf, rachel-ruysch |
 
+**Phase 2** (movements; those without schools have their artists directly: `schools: ["impressionism"]`):
+
+| Movement id | Name | Artists (number of works to aim at; never pad) |
+|---|---|---|
+| `impressionism` | Impressionism | edouard-manet (forerunner, 12–15), claude-monet (16–20), pierre-auguste-renoir (11–14), edgar-degas (11–14), camille-pissarro (7–9), alfred-sisley (6–8), berthe-morisot (6–8), mary-cassatt (7–9; `USA`, also `FRA`), gustave-caillebotte (6–8) |
+| `japanese-prints` | Japanese prints | kitagawa-utamaro (6–8), katsushika-hokusai (9–12), utagawa-hiroshige (9–12); all `JPN` |
+| `neo-impressionism` | Neo-Impressionism | georges-seurat (7–9), paul-signac (6–8) |
+| `post-impressionism` | Post-Impressionism | paul-cezanne (14–18), vincent-van-gogh (18–20; `NLD`, also `FRA`), paul-gauguin (11–14), henri-de-toulouse-lautrec (7–9: paintings only, posters just mentioned) |
+| `fauvism` | Fauvism | henri-matisse (11–15), andre-derain (6–8), maurice-de-vlaminck (no pictures, see below) |
+| `expressionism` | Expressionism | edvard-munch (forerunner, 11–14; `NOR`), and three schools: |
+| `die-bruecke` (school) | Die Brücke | ernst-ludwig-kirchner (9–12), erich-heckel (no pictures), karl-schmidt-rottluff (no pictures), emil-nolde (4–7); all `DEU` |
+| `der-blaue-reiter` (school) | Der Blaue Reiter | wassily-kandinsky (9–12; `RUS`, also `DEU`), franz-marc (7–9), august-macke (6–8), gabriele-muenter (no pictures); `DEU` |
+| `vienna-expressionism` (school) | Vienna | egon-schiele (9–11), oskar-kokoschka (no pictures); `AUT` |
+
+- **`countries` of a painting** only when it differs from the artist's `country` + `also`: Van Gogh's Dutch years are `["NLD"]`.
+- **Prints:** `technique` "Colour woodblock print", `size` of the sheet, `where` with "impression": the museum whose impression our picture shows, e.g. "Metropolitan Museum of Art, New York (this impression)". `original`: the Japanese title in Latin letters where it is well known.
+- **Painters whose works are still under copyright** (died after 1955 in Europe: Vlaminck, Heckel, Schmidt-Rottluff, Münter, Kokoschka; Nolde, who died in 1956, is free from 1 January 2027, a few days from now): no pictures, not even when a file on Commons claims to be free. Their page has `paintings: []`, no `face`, `signs` without `painting`, `x`, `y`, and `elsewhere`: `{why, works: [{title, date, where, url}]}`, `why` in one or two plain sentences (died when; protected for 70 years after the death, with a source), `works` 4 to 8 key works with the museum's own page (opened and read).
+- Modern painters' `say`: a published pronunciation (IPA on Wikipedia or in a dictionary) exists for most: give it.
+- `date` of works finished later than begun: "1884–86". Titles: the English title of the museum or the usual English one; `original` for well-known French, German, Norwegian titles.
+
 - An artist in two schools has both in `schools`; a painting that belongs to only one of them has its own `schools`.
 
 ## Rules that matter most
@@ -30,7 +50,7 @@ Read first: `docs/art-section.md` (sections 2 to 5), "The fact rules" in `CLAUDE
 4. **Marks** (`x`, `y`: 0 to 1 from the left and top edge): find them by looking. `node scripts/art-sheet.ts out.png <painting-id> --grid` draws the picture with a grid of tenths; then run it without `--grid` and look whether every number sits on the thing its text names. Left and right in texts are the viewer's.
 5. **Attribution as the holding museum gives it.** "Attributed to…", "Workshop of…", "Circle of…", "Disputed" go into `attribution`; if simply by the artist, leave it out. If scholars disagree, say who says what.
 6. **Never a similar picture instead.** The Commons file must show exactly this painting (this version, this museum, the whole picture without a frame). Check title, museum and inventory number on its Commons page and look at it. At least 1920 pixels wide where possible (960 is the minimum). No good picture: choose another key work.
-7. **Key works:** the ones most often named and reproduced, well spread over the career and showing what makes the hand recognisable; prefer public museums and, between equals, works whose museum page can be read. 5 or 6 per artist unless your task says otherwise.
+7. **Key works:** the ones most often named and reproduced, well spread over the career and showing what makes the hand recognisable; prefer public museums and, between equals, works whose museum page can be read. Your task names the number: usually 5 to 10; up to 20 for a painter with many defining works (owner's decision, 27 December 2026), but only truly important ones, never to reach a number.
 8. **Facts of a painting:** `date`, `technique`, `size` (height × width in cm: "44.5 × 39 cm", without frame) and `where` ("Rijksmuseum, Amsterdam") as the holding museum gives them; if its page can't be read: Wikipedia, or Wikidata's entry. If sources differ, the museum's figure wins. `from`/`to`: the date as years ("c. 1660" → 1660, 1660; "1656–57" → 1656, 1657; "early 1660s" → 1660, 1663).
 9. **`about`** of a painting: what is happening in it, 1 or 2 paragraphs, 40 to 90 words in all. `story` only when there is a real one (a theft, a rediscovery, a famous error, a quarrel): up to 100 words. `original`: the Dutch title only where it is well known.
 10. **`genres`**: from the list in the schema, 1 or 2 (a cityscape is a landscape; a single head without a named sitter is `portrait`; a genre scene is `everyday`). **`subjects`**: 1 to 4 plain words for comparing paintings: use these where they fit, others if needed: `music`, `letter`, `drinking`, `tavern`, `housework`, `maid`, `mother-and-child`, `doctor`, `courtship`, `artist-at-work`, `scholar`, `old-age`, `child`, `candlelight`, `courtyard`, `winter`, `skating`, `river`, `ships`, `storm`, `trees`, `windmill`, `cows`, `dunes`, `ruins`, `town-view`, `church`, `vanitas`, `breakfast`, `banquet`, `flowers`, `group-portrait`, `couple`, `soldier`, `card-game`, `bible`, `mythology`, `feast`.
@@ -44,6 +64,10 @@ Read first: `docs/art-section.md` (sections 2 to 5), "The fact rules" in `CLAUDE
 Best: the holding museum's page or catalogue, a national museum's essays, Wikipedia (with its footnotes), the Journal of Historians of Netherlandish Art, Britannica, the RKD, national encyclopedias, the Web Gallery of Art. Only sites in `scripts/source-sites.json`; propose others in your report. **No** blogs, shops, personal sites (essentialvermeer.com included), Artsy, WikiArt, Google Arts & Culture's crowd texts, AI pages.
 
 Readable by our tool (tested 27 December 2026): rijksmuseum.nl (`/en/collection/SK-A-2344`, and `/nl/collectie/…`), nationalgallery.org.uk (`/paintings/…`), collections.louvre.fr, **theleidencollection.com (long essays on Rembrandt, Dou, Lievens, Bol, Flinck, Fabritius, Maes, De Gelder, Steen, Ter Borch, Metsu, Van Mieris, Vermeer, Hals…)**, sammlung.staedelmuseum.de, khm.at, philamuseum.org, getty.edu, centraalmuseum.nl, rmg.co.uk (sea painting), wga.hu, nmwa.org, jhna.org, Wikipedia, Wikidata. The Met: use its open data address `https://collectionapi.metmuseum.org/public/collection/v1/objects/{number}`. **These refuse programs: don't try to get round it, use another source:** mauritshuis.nl, nga.gov, britannica.com, museodelprado.es, rct.uk, dulwichpicturegallery.org.uk, nationalgalleries.org, collections.mfa.org, artic.edu.
+
+**Adding paintings to a finished page:** `from art_build import f, t, src, add` and `add('johannes-vermeer', [ {…}, … ])` in a build file: it leaves the rest of the page alone, sorts by date and moves the log along; run it again after every correction (never `artist(…)` on a finished page). Don't change the old paintings or texts; report what you think is wrong in them.
+
+**Phase 2, tested 27 December 2026.** For French museums (Orsay and others): the French Ministry of Culture's Joconde database, pop.culture.gouv.fr/notice/joconde/…, is readable (find the notice's number with WebSearch). Readable: nationalgallery.org.uk, courtauld.ac.uk, tate.org.uk, vangoghmuseum.nl, vangoghletters.org, clevelandart.org, harvardartmuseums.org, phillipscollection.org, collection.barnesfoundation.org, sfmoma.org, museothyssen.org, buehrle.ch, kunstmuseumbasel.ch, museum-folkwang.de, museum-barberini.de, marmottan.fr, lenbachhaus.de, leopoldmuseum.org, kirchnermuseum.ch, munchmuseet.no, nasjonalmuseet.no, ndl.go.jp (National Diet Library), philamuseum.org, getty.edu, collections.dma.org, and metmuseum.org essays (gently: it asks programs to slow down). Refused: musee-orsay.fr, artic.edu, moma.org, britishmuseum.org, smk.dk, belvedere.at, guggenheim.org, pushkinmuseum.art, hermitagemuseum.org, si.edu. For those museums use Wikipedia, Wikidata, or the museum's text on the Commons page. theartstory.org is on the list, but avoid it: a museum or Wikipedia is better.
 
 **Tools** (run from the worktree):
 

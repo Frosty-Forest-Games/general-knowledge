@@ -24,7 +24,8 @@ export function ArtistPage() {
   usePageSources('art', id)
   if (a === undefined) return <p className={page.muted}>Loading…</p>
   if (!a) return <p className={page.muted}>There is no such page.</p>
-  const face = paintingOf(a.face)
+  const face = paintingOf(a.face ?? '')
+  const works = paintingsBy(a.id)
   return (
     <article>
       <header className={styles.who}>
@@ -106,9 +107,33 @@ export function ArtistPage() {
       <Section title="How to recognise the hand">
         <Signs signs={a.signs} p="signs" />
       </Section>
-      <Section title="Key works">
-        <Wall list={paintingsBy(a.id)} by={false} />
-      </Section>
+      {works.length > 0 && (
+        <Section title="Key works">
+          <Wall list={works} by={false} />
+        </Section>
+      )}
+      {a.elsewhere && (
+        <Section title={works.length ? 'More key works, on the museums’ pages' : 'Key works, on the museums’ pages'}>
+          <p className={styles.text}>
+            <Src p="elsewhere.why">{a.elsewhere.why}</Src>
+          </p>
+          <ul className={styles.list}>
+            {a.elsewhere.works.map((w) => (
+              <li key={w.url}>
+                <a href={w.url} target="_blank" rel="noreferrer" className={styles.row}>
+                  <span className={styles.rowText}>
+                    <b>{w.title}</b> <span className={styles.years}>{w.date}</span>
+                    <small>{w.where}</small>
+                  </span>
+                  <span className={styles.chevron} aria-hidden>
+                    ↗
+                  </span>
+                </a>
+              </li>
+            ))}
+          </ul>
+        </Section>
+      )}
     </article>
   )
 }

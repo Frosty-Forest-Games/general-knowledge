@@ -8,6 +8,11 @@ Doubts, choices and things to look at again. The countries' and planets' notes a
 
 ## Doubts
 
+- **Rembrandt, Danaë:** when he reworked it is disputed (by 1643; 1646–47; 1640s or 1650s): "reworked later".
+- **Rembrandt, Polish Rider:** the Frick's site refuses programs; date from CODART, size and dispute from Wikipedia.
+- **De Hooch, Cardplayers:** 77.3 × 67.3 cm (Royal Collection, on Commons); Wikipedia 77.2 × 67.4.
+- **Ter Borch, Concert (Berlin):** 1670–80 is the museum's date; Wikipedia c. 1673–75.
+
 - **Lievens, Self-Portrait (Leiden Collection):** the collection gives 42 × 37 cm, but its own pictures and X-ray have the proportions of about 42 × 33–34 cm. The published size is kept.
 - **Rembrandt, Return of the Prodigal Son:** "c. 1668" is the Hermitage's date, read on the Commons page (the museum's site doesn't answer). Wikipedia: 1661–1669.
 - **Ruisdael, Jewish Cemetery (Detroit):** 141 × 182.9 cm (CODART); Wikipedia and Commons give 142.2 × 189.2. The picture's proportions fit the first.
@@ -28,7 +33,8 @@ Doubts, choices and things to look at again. The countries' and planets' notes a
 
 ## Pictures that could be better
 
-- Hobbema, Watermills at Singraven; Ruisdael, Waterfall in a Rocky Landscape: old scans with false colours, the only large ones on Commons.
+- **The museum's own photograph** (dev/museum_picture.mjs; free for non-commercial use, CC BY-NC-ND 4.0; the large version, 1600 px, is in the app because the museum's server doesn't let other pages save it): Hobbema, Watermills at Singraven; Ruisdael, Waterfall in a Rocky Landscape and Ruined Castle (National Gallery, London). If the app ever becomes commercial, these three must go.
+- Hals, Van den Broecke: about 4 cm of the width is missing at the sides; all whole pictures on Commons show the frame. Hals, Isaac Massa, and Ruisdael, Rough Sea: a thin strip of canvas edge shows. Rembrandt, Danaë: a slightly cool cast; Vermeer, Astronomer: dark, like the Louvre's own photo.
 - Smaller than 1920 px: Van de Velde, Battle of the Texel (1246); Ter Borch, Glass of Lemonade (1179; the larger file on Commons is another version); Van Mieris, Doctor's Visit (1155).
 - A thin strip of frame shows: Ter Brugghen, Fife Player; Ruysch, Forest Floor (the frameless files are only 840 and 823 px wide).
 - Also small: Claesz, Glass Ball (1302) and Herring (1600); Ter Brugghen, Calling of Matthew (1417); Heda, Breakfast with a Crab (1476).
@@ -36,7 +42,7 @@ Doubts, choices and things to look at again. The countries' and planets' notes a
 
 ## Left out
 
-- No usable picture: Cuyp, Maas at Dordrecht (Washington); Dou, Dropsical Woman; Van Mieris, self-portrait; Metsu, Man and Woman at a Virginal; Fabritius, Raising of Lazarus; Bol, Pyrrhus and Astronomer; Flinck, Curius Dentatus and Captain Bas; Maes, Van Alphen; Ruysch, Fruit and Insects (Uffizi) and Flowers in a Vase (London); Heda, Vanitas (Bredius) and his crab and lobster pictures in London.
-- Limit of about ten per painter: Vermeer's Astronomer, Concert, Music Lesson, Love Letter; Rembrandt's Belshazzar, Danaë, Old Woman Reading.
+- No usable picture: De Hooch, Woman Peeling Apples (Wallace; green cast) and Boy Bringing Bread; Ruisdael, Ray of Light (Louvre; false colours; the Louvre's own photos are not free for an app); Steen, Twelfth Night (Boston); Ter Borch, Grinder's Family; Dou, Dropsical Woman; Van Mieris, self-portrait; Metsu, Man and Woman at a Virginal; Fabritius, Raising of Lazarus; Bol, Pyrrhus and Astronomer; Flinck, Curius Dentatus and Captain Bas; Maes, Van Alphen; Ruysch, Fruit and Insects (Uffizi) and Flowers in a Vase (London); Heda, Vanitas (Bredius) and his crab and lobster pictures in London.
+- Limit of 20: Vermeer's Allegory of Faith, Martha and Mary, the pictures with virginals; Rembrandt's Woman Bathing in a Stream, Moses, Artist in his Studio, Europa, Flora, Lucretia. Doubtful authorship: Hals's Descartes and Family Group (Madrid); Cuyp's VOC Senior Merchant (now "circle of").
 - No published pronunciation found: Lievens, Bol, Flinck, Van Mieris, Van Ostade, Leyster, Avercamp, Hobbema, Van de Velde, Ter Brugghen, Honthorst, Baburen, Claesz, Heda, Kalf, Ruysch.
 - Only one sourced detail: Bol, Elisabeth Bas; Flinck, Landscape with Obelisk.

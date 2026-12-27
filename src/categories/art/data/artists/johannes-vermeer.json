@@ -97,6 +97,140 @@
   ],
   "paintings": [
     {
+      "id": "the-procuress",
+      "title": "The Procuress",
+      "original": "De koppelaarster",
+      "date": "1656",
+      "from": 1656,
+      "to": 1656,
+      "technique": "Oil on canvas",
+      "size": "143 × 130 cm",
+      "where": "Gemäldegalerie Alte Meister, Dresden",
+      "genres": [
+        "everyday"
+      ],
+      "subjects": [
+        "courtship",
+        "drinking",
+        "soldier",
+        "music"
+      ],
+      "about": [
+        "A soldier in red pays a young woman, perhaps in a brothel. One of his hands is on her breast, the other drops a coin into her palm. The old woman in black who watches them is probably the procuress, who arranges the meeting. Vermeer was 24. It is his first scene from the life of his own time, after pictures from the Bible and from myth."
+      ],
+      "details": [
+        {
+          "label": "Vermeer himself?",
+          "text": "The man who raises his glass to us has been taken for a self-portrait. He wears clothes like those of the painter in “The Art of Painting”. There is no proof.",
+          "x": 0.165,
+          "y": 0.17
+        },
+        {
+          "label": "The coin",
+          "text": "X-rays show that the faces of the two men were once well lit. Vermeer put them in shadow, so that the eye goes to the coin.",
+          "x": 0.48,
+          "y": 0.418
+        },
+        {
+          "label": "A coat added later",
+          "text": "The dark coat with five buttons came late in the work. Before that the carpet covered the whole lower part of the picture.",
+          "x": 0.2,
+          "y": 0.64
+        },
+        {
+          "label": "Blue jug",
+          "text": "Stoneware from the Westerwald in Germany. Its blue is ultramarine, one of his usual paints.",
+          "x": 0.865,
+          "y": 0.44
+        }
+      ],
+      "img": {
+        "commons": "File:Johannes Vermeer - The Procuress - Google Art Project.jpg",
+        "small": "art/johannes-vermeer/the-procuress-5dbd07.webp",
+        "width": 3829,
+        "height": 4278,
+        "large": {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Johannes_Vermeer_-_The_Procuress_-_Google_Art_Project.jpg/1920px-Johannes_Vermeer_-_The_Procuress_-_Google_Art_Project.jpg",
+          "width": 1920,
+          "bytes": 699794
+        },
+        "zoom": {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/b/b0/Johannes_Vermeer_-_The_Procuress_-_Google_Art_Project.jpg",
+          "width": 3829,
+          "bytes": 2479569
+        },
+        "license": "Public domain",
+        "author": "Johannes Vermeer",
+        "source": "https://commons.wikimedia.org/wiki/File:Johannes_Vermeer_-_The_Procuress_-_Google_Art_Project.jpg"
+      }
+    },
+    {
+      "id": "officer-and-laughing-girl",
+      "title": "Officer and Laughing Girl",
+      "date": "c. 1657",
+      "from": 1657,
+      "to": 1657,
+      "technique": "Oil on canvas",
+      "size": "50.5 × 46 cm",
+      "where": "Frick Collection, New York",
+      "genres": [
+        "everyday"
+      ],
+      "subjects": [
+        "soldier",
+        "courtship",
+        "drinking"
+      ],
+      "about": [
+        "A young woman smiles across the table at an officer, who sits with his back to us. She holds a glass of wine, and light from the open window falls on her face. Many scholars see an honourable courtship; some think that her smile and her open hand promise more."
+      ],
+      "details": [
+        {
+          "label": "A dark figure in front",
+          "text": "The officer is close to us and hardly more than a silhouette. A large dark shape in the foreground makes the room behind it look deeper, a trick that Caravaggio often used.",
+          "x": 0.4,
+          "y": 0.72
+        },
+        {
+          "label": "Beaver hat",
+          "text": "Broad hats like this were made of beaver fur and were expensive. The skins came from the New World, here probably from New Netherland, the Dutch colony on the east coast of today’s United States.",
+          "x": 0.36,
+          "y": 0.46
+        },
+        {
+          "label": "A real map",
+          "text": "Holland and West Friesland, on a map of 1621. Vermeer must have owned it, because it hangs in three of his paintings.",
+          "x": 0.68,
+          "y": 0.23
+        },
+        {
+          "label": "A collar left out",
+          "text": "X-rays show that Vermeer first planned a wide white collar. Without it we see more of the yellow bodice.",
+          "x": 0.79,
+          "y": 0.66
+        }
+      ],
+      "img": {
+        "commons": "File:Johannes Vermeer - De Soldaat en het Lachende Meisje - Google Art Project.jpg",
+        "small": "art/johannes-vermeer/officer-and-laughing-girl-24684b.webp",
+        "width": 4785,
+        "height": 5213,
+        "large": {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/Johannes_Vermeer_-_De_Soldaat_en_het_Lachende_Meisje_-_Google_Art_Project.jpg/1920px-Johannes_Vermeer_-_De_Soldaat_en_het_Lachende_Meisje_-_Google_Art_Project.jpg",
+          "width": 1920,
+          "bytes": 1252643
+        },
+        "zoom": {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/Johannes_Vermeer_-_De_Soldaat_en_het_Lachende_Meisje_-_Google_Art_Project.jpg/3840px-Johannes_Vermeer_-_De_Soldaat_en_het_Lachende_Meisje_-_Google_Art_Project.jpg",
+          "width": 3840,
+          "bytes": 3971921
+        },
+        "license": "Public domain",
+        "author": "Johannes Vermeer",
+        "source": "https://commons.wikimedia.org/wiki/File:Johannes_Vermeer_-_De_Soldaat_en_het_Lachende_Meisje_-_Google_Art_Project.jpg"
+      }
+    },
+    {
       "id": "girl-reading-a-letter-at-an-open-window",
       "title": "Girl Reading a Letter at an Open Window",
       "date": "c. 1657–1659",
@@ -359,6 +493,136 @@
       }
     },
     {
+      "id": "young-woman-with-a-water-pitcher",
+      "title": "Young Woman with a Water Pitcher",
+      "date": "c. 1662",
+      "from": 1662,
+      "to": 1662,
+      "technique": "Oil on canvas",
+      "size": "45.7 × 40.6 cm",
+      "where": "Metropolitan Museum of Art, New York",
+      "genres": [
+        "everyday"
+      ],
+      "subjects": [
+        "housework"
+      ],
+      "about": [
+        "A young woman opens a window with one hand and holds a water jug with the other. The jug stands in a metal basin on a table with a red carpet. The composition is simple, and the emphasis is on the light. Yellow and blue set off the white of her headdress and collar."
+      ],
+      "details": [
+        {
+          "label": "Blue in the metal",
+          "text": "The side of the jug reflects the blue cloth on the chair. Vermeer saw how one coloured thing changes the colour of the next.",
+          "x": 0.682,
+          "y": 0.65
+        },
+        {
+          "label": "Red under the basin",
+          "text": "The carpet colours the underside of the basin, so that its gold turns red.",
+          "x": 0.62,
+          "y": 0.755
+        },
+        {
+          "label": "A map again",
+          "text": "Vermeer often hung a map on the wall. Here it fills the upper right corner.",
+          "x": 0.85,
+          "y": 0.17
+        }
+      ],
+      "story": [
+        "In 1887 the American collector Henry Marquand bought this picture in Paris for 800 dollars, as a work by Pieter de Hooch. He gave it to the museum in New York. It was the first Vermeer in America."
+      ],
+      "img": {
+        "commons": "File:Johannes Vermeer (Dutch, Delft 1632–1675 Delft) - Young Woman with a Water Pitcher - Google Art Project.jpg",
+        "small": "art/johannes-vermeer/young-woman-with-a-water-pitcher-473a56.webp",
+        "width": 3068,
+        "height": 3496,
+        "large": {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/Johannes_Vermeer_%28Dutch%2C_Delft_1632%E2%80%931675_Delft%29_-_Young_Woman_with_a_Water_Pitcher_-_Google_Art_Project.jpg/1920px-Johannes_Vermeer_%28Dutch%2C_Delft_1632%E2%80%931675_Delft%29_-_Young_Woman_with_a_Water_Pitcher_-_Google_Art_Project.jpg",
+          "width": 1920,
+          "bytes": 1233365
+        },
+        "zoom": {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/0/01/Johannes_Vermeer_%28Dutch%2C_Delft_1632%E2%80%931675_Delft%29_-_Young_Woman_with_a_Water_Pitcher_-_Google_Art_Project.jpg",
+          "width": 3068,
+          "bytes": 4511257
+        },
+        "license": "Public domain",
+        "author": "Johannes Vermeer",
+        "source": "https://commons.wikimedia.org/wiki/File:Johannes_Vermeer_(Dutch,_Delft_1632%E2%80%931675_Delft)_-_Young_Woman_with_a_Water_Pitcher_-_Google_Art_Project.jpg"
+      }
+    },
+    {
+      "id": "the-music-lesson",
+      "title": "The Music Lesson",
+      "original": "De muziekles",
+      "date": "c. 1662–1665",
+      "from": 1662,
+      "to": 1665,
+      "technique": "Oil on canvas",
+      "size": "74.1 × 64.6 cm",
+      "where": "Royal Collection, Buckingham Palace, London",
+      "genres": [
+        "everyday"
+      ],
+      "subjects": [
+        "music",
+        "courtship"
+      ],
+      "about": [
+        "At the far end of a long room a young woman stands with her back to us and plays the virginal, a small keyboard instrument. A man listens; his mouth is slightly open, as if he were singing along. Dutch painters often linked music with love. Whether these two are teacher and pupil or something more is left open."
+      ],
+      "details": [
+        {
+          "label": "Mirror",
+          "text": "It shows the woman’s face and, above her head, part of Vermeer’s easel. We don’t see him, but the easel tells us that the painter is in the room too.",
+          "x": 0.635,
+          "y": 0.24
+        },
+        {
+          "label": "Words on the lid",
+          "text": "The Latin says: “Music is a companion in pleasure, a remedy in sorrow.”",
+          "x": 0.5,
+          "y": 0.37
+        },
+        {
+          "label": "A second instrument",
+          "text": "A bass viol lies on the floor. Two instruments could play a duet, which may stand for the feelings of the two people.",
+          "x": 0.53,
+          "y": 0.71
+        },
+        {
+          "label": "Half a picture",
+          "text": "Cut off by the edge is “Roman Charity”: a daughter keeps her imprisoned father alive with milk from her breast. Vermeer’s mother-in-law owned a painting of this story.",
+          "x": 0.945,
+          "y": 0.3
+        }
+      ],
+      "story": [
+        "King George III bought the picture in 1762 with a whole collection, as a work by Frans van Mieris: the signature had been misread. Only in 1866 did the critic Théophile Thoré recognise it as a Vermeer."
+      ],
+      "img": {
+        "commons": "File:Johannes Vermeer - Lady at the Virginal with a Gentleman, 'The Music Lesson' - Google Art Project.jpg",
+        "small": "art/johannes-vermeer/the-music-lesson-e12aca.webp",
+        "width": 4356,
+        "height": 5014,
+        "large": {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Johannes_Vermeer_-_Lady_at_the_Virginal_with_a_Gentleman%2C_%27The_Music_Lesson%27_-_Google_Art_Project.jpg/1920px-Johannes_Vermeer_-_Lady_at_the_Virginal_with_a_Gentleman%2C_%27The_Music_Lesson%27_-_Google_Art_Project.jpg",
+          "width": 1920,
+          "bytes": 1371772
+        },
+        "zoom": {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Johannes_Vermeer_-_Lady_at_the_Virginal_with_a_Gentleman%2C_%27The_Music_Lesson%27_-_Google_Art_Project.jpg/3840px-Johannes_Vermeer_-_Lady_at_the_Virginal_with_a_Gentleman%2C_%27The_Music_Lesson%27_-_Google_Art_Project.jpg",
+          "width": 3840,
+          "bytes": 3352442
+        },
+        "license": "Public domain",
+        "author": "Johannes Vermeer",
+        "source": "https://commons.wikimedia.org/wiki/File:Johannes_Vermeer_-_Lady_at_the_Virginal_with_a_Gentleman,_%27The_Music_Lesson%27_-_Google_Art_Project.jpg"
+      }
+    },
+    {
       "id": "woman-in-blue-reading-a-letter",
       "title": "Woman in Blue Reading a Letter",
       "date": "c. 1663",
@@ -397,7 +661,7 @@
         },
         {
           "label": "A real map",
-          "text": "It shows Holland and West Friesland and was printed in the 1620s. A copy survives in the museum of Hoorn, and the same map hangs in another Vermeer.",
+          "text": "It shows Holland and West Friesland and was printed in the 1620s. A copy survives in the museum of Hoorn. Vermeer used the same map in “Officer and Laughing Girl” and “The Love Letter”.",
           "x": 0.75,
           "y": 0.25
         }
@@ -420,6 +684,127 @@
         "license": "CC0",
         "author": "Rijksmuseum",
         "source": "https://commons.wikimedia.org/wiki/File:Brieflezende_vrouw,_SK-C-251.jpg"
+      }
+    },
+    {
+      "id": "woman-with-a-pearl-necklace",
+      "title": "Woman with a Pearl Necklace",
+      "date": "1663–1665",
+      "from": 1663,
+      "to": 1665,
+      "technique": "Oil on canvas",
+      "size": "56.1 × 47.4 cm",
+      "where": "Gemäldegalerie, Berlin",
+      "genres": [
+        "everyday"
+      ],
+      "subjects": [
+        "fashion"
+      ],
+      "about": [
+        "A young woman holds up her pearl necklace by its yellow ribbons and looks at herself in a small mirror on the opposite wall. It could be read as a warning against luxury and vanity. The museum does not think that this is the main point: the picture is about looking itself."
+      ],
+      "details": [
+        {
+          "label": "Mirror",
+          "text": "We see it only from the side, so her reflection stays hidden from us. Between her eyes and the mirror lies nothing but a bare wall full of light.",
+          "x": 0.05,
+          "y": 0.18
+        },
+        {
+          "label": "A map painted out",
+          "text": "Technical pictures show that Vermeer had begun a map on this wall. He covered it up, and nothing distracts from the woman any more.",
+          "x": 0.45,
+          "y": 0.22
+        },
+        {
+          "label": "A lute painted out",
+          "text": "An instrument like a lute once lay on this chair. Vermeer removed it as well.",
+          "x": 0.84,
+          "y": 0.93
+        },
+        {
+          "label": "Comb and powder brush",
+          "text": "The things of her morning routine lie on the table: a basin, a comb and a brush for powder.",
+          "x": 0.57,
+          "y": 0.6
+        }
+      ],
+      "img": {
+        "commons": "File:Jan Vermeer van Delft - Young Woman with a Pearl Necklace - Google Art Project.jpg",
+        "small": "art/johannes-vermeer/woman-with-a-pearl-necklace-268766.webp",
+        "width": 4500,
+        "height": 5236,
+        "large": {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Jan_Vermeer_van_Delft_-_Young_Woman_with_a_Pearl_Necklace_-_Google_Art_Project.jpg/1920px-Jan_Vermeer_van_Delft_-_Young_Woman_with_a_Pearl_Necklace_-_Google_Art_Project.jpg",
+          "width": 1920,
+          "bytes": 998869
+        },
+        "zoom": {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Jan_Vermeer_van_Delft_-_Young_Woman_with_a_Pearl_Necklace_-_Google_Art_Project.jpg/3840px-Jan_Vermeer_van_Delft_-_Young_Woman_with_a_Pearl_Necklace_-_Google_Art_Project.jpg",
+          "width": 3840,
+          "bytes": 2996483
+        },
+        "license": "Public domain",
+        "author": "Johannes Vermeer",
+        "source": "https://commons.wikimedia.org/wiki/File:Jan_Vermeer_van_Delft_-_Young_Woman_with_a_Pearl_Necklace_-_Google_Art_Project.jpg"
+      }
+    },
+    {
+      "id": "the-concert",
+      "title": "The Concert",
+      "original": "Het concert",
+      "date": "1663–1666",
+      "from": 1663,
+      "to": 1666,
+      "technique": "Oil on canvas",
+      "size": "72.5 × 64.7 cm",
+      "where": "Isabella Stewart Gardner Museum, Boston (stolen in 1990)",
+      "genres": [
+        "everyday"
+      ],
+      "subjects": [
+        "music"
+      ],
+      "about": [
+        "Three people make music: a young woman at the harpsichord, a man with a lute, seen from behind, and a woman who sings. A table with a carpet keeps us at a distance. In Dutch art music often hints at love and seduction. Here the feeling is less clear, although a brothel scene hangs on the wall."
+      ],
+      "details": [
+        {
+          "label": "Baburen’s “Procuress”",
+          "text": "By Dirck van Baburen. Vermeer’s mother-in-law owned this picture or a copy of it. It also hangs on the wall in his “Lady Seated at a Virginal”.",
+          "x": 0.84,
+          "y": 0.2
+        },
+        {
+          "label": "Wild and calm nature",
+          "text": "The dark landscape on the wall is wild. The one painted inside the lid of the harpsichord is bright and peaceful.",
+          "x": 0.31,
+          "y": 0.24
+        },
+        {
+          "label": "Shoulder belt",
+          "text": "The broad band across the lute player’s back is a belt for his sword. He belongs to the well-off middle class, like the women.",
+          "x": 0.665,
+          "y": 0.45
+        }
+      ],
+      "story": [
+        "Isabella Stewart Gardner bought the picture in Paris in 1892. In the early hours of 18 March 1990 two men dressed as police officers rang at her museum in Boston. They tied up the guards and left after 81 minutes with 13 works of art, “The Concert” among them. It is still missing, and has been called the most valuable stolen object in the world. The empty frame was put back on the wall, in the hope that the picture will return."
+      ],
+      "img": {
+        "commons": "File:Johannes Vermeer - The Concert - P21w27 - private collection.jpg",
+        "small": "art/johannes-vermeer/the-concert-13ab16.webp",
+        "width": 2000,
+        "height": 2259,
+        "large": {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/Johannes_Vermeer_-_The_Concert_-_P21w27_-_private_collection.jpg/1920px-Johannes_Vermeer_-_The_Concert_-_P21w27_-_private_collection.jpg",
+          "width": 1920,
+          "bytes": 642918
+        },
+        "license": "Public domain",
+        "author": "Johannes Vermeer",
+        "source": "https://commons.wikimedia.org/wiki/File:Johannes_Vermeer_-_The_Concert_-_P21w27_-_private_collection.jpg"
       }
     },
     {
@@ -611,6 +996,74 @@
       }
     },
     {
+      "id": "the-astronomer",
+      "title": "The Astronomer",
+      "original": "De astronoom",
+      "date": "1668",
+      "from": 1668,
+      "to": 1668,
+      "technique": "Oil on canvas",
+      "size": "51 × 45 cm",
+      "where": "Louvre, Paris",
+      "genres": [
+        "everyday"
+      ],
+      "subjects": [
+        "scholar"
+      ],
+      "about": [
+        "An astronomer studies a globe that shows the stars. An astronomy book lies open in front of him, but there is no telescope in the room. The picture is a close relative of “The Geographer”: the same man posed for both, and the two canvases were cut from the same roll. They stayed together until 1797."
+      ],
+      "details": [
+        {
+          "label": "Globe of the stars",
+          "text": "A real one, made by the map maker Jodocus Hondius in 1600.",
+          "x": 0.3,
+          "y": 0.49
+        },
+        {
+          "label": "The open book",
+          "text": "A handbook of astronomy by Adriaan Metius, printed in 1621 and open at the chapter on the stars. It tells the astronomer to seek “inspiration from God”.",
+          "x": 0.48,
+          "y": 0.64
+        },
+        {
+          "label": "Moses on the wall",
+          "text": "The painting shows the baby Moses being found in the river. The Louvre sees it as a hint at the care of God, set against the work of the scholar.",
+          "x": 0.9,
+          "y": 0.36
+        },
+        {
+          "label": "Name and date",
+          "text": "Beside the globe stand Vermeer’s name and the year 1668 in Roman numerals. Both have been retouched a little; some take them for later additions.",
+          "x": 0.465,
+          "y": 0.435
+        }
+      ],
+      "story": [
+        "In 1940 the Germans took the picture from the Paris home of the banker Édouard de Rothschild. It was meant for the museum that Hitler planned in Linz, and a small swastika was stamped on the back. The Allies recovered it in 1945, and the family got it back. In the early 1980s the French state accepted it in place of inheritance tax."
+      ],
+      "img": {
+        "commons": "File:Johannes Vermeer - The Astronomer - 1668.jpg",
+        "small": "art/johannes-vermeer/the-astronomer-d4edc9.webp",
+        "width": 4401,
+        "height": 5000,
+        "large": {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/Johannes_Vermeer_-_The_Astronomer_-_1668.jpg/1920px-Johannes_Vermeer_-_The_Astronomer_-_1668.jpg",
+          "width": 1920,
+          "bytes": 1201406
+        },
+        "zoom": {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/Johannes_Vermeer_-_The_Astronomer_-_1668.jpg/3840px-Johannes_Vermeer_-_The_Astronomer_-_1668.jpg",
+          "width": 3840,
+          "bytes": 3568444
+        },
+        "license": "Public domain",
+        "author": "Johannes Vermeer",
+        "source": "https://commons.wikimedia.org/wiki/File:Johannes_Vermeer_-_The_Astronomer_-_1668.jpg"
+      }
+    },
+    {
       "id": "the-geographer",
       "title": "The Geographer",
       "original": "De geograaf",
@@ -676,6 +1129,74 @@
       }
     },
     {
+      "id": "girl-with-the-red-hat",
+      "title": "Girl with the Red Hat",
+      "date": "c. 1669",
+      "from": 1669,
+      "to": 1669,
+      "technique": "Oil on panel",
+      "size": "22.8 × 18 cm",
+      "where": "National Gallery of Art, Washington",
+      "genres": [
+        "portrait"
+      ],
+      "subjects": [
+        "tronie",
+        "fashion"
+      ],
+      "about": [
+        "A young woman turns to us from under a broad red hat, her lips parted. Like “Girl with a Pearl Earring” it is a tronie, a head painted for its own sake and not a portrait of a known person. It is Vermeer’s smallest surviving painting, only 23 × 18 cm, and the only accepted one on wood."
+      ],
+      "details": [
+        {
+          "label": "An invented hat",
+          "text": "No hat like it is known from the 17th century. Vermeer seems to have made it up, and used its brim to throw the face into shadow.",
+          "x": 0.6,
+          "y": 0.21
+        },
+        {
+          "label": "Green shadow",
+          "text": "Vermeer painted the shaded side of the face with a thin greenish layer, beside a bright pink cheek. He did this in some other pictures too; the National Gallery’s researchers have not seen it in other painters of his time.",
+          "x": 0.42,
+          "y": 0.42
+        },
+        {
+          "label": "Lion’s head",
+          "text": "A carved lion’s head on a chair. The museum’s researchers think that the chair faces out of the picture, as if it were ours and she were leaning on its back to speak to us.",
+          "x": 0.9,
+          "y": 0.86
+        },
+        {
+          "label": "Light from the right",
+          "text": "It falls on her cheek, her lips and her earring. This is unusual for Vermeer, whose light mostly comes from the left.",
+          "x": 0.572,
+          "y": 0.445
+        }
+      ],
+      "story": [
+        "Vermeer painted over the unfinished portrait of a man in a large black hat. He turned the panel upside down first and began without scraping the old picture off. Who painted the man is an open question. Carel Fabritius has been suggested; the museum’s researchers now say that it could be Vermeer himself, though this is not proven. It would be his only known portrait of a man."
+      ],
+      "img": {
+        "commons": "File:Vermeer - Girl with a Red Hat.JPG",
+        "small": "art/johannes-vermeer/girl-with-the-red-hat-e92f07.webp",
+        "width": 3240,
+        "height": 4096,
+        "large": {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/Vermeer_-_Girl_with_a_Red_Hat.JPG/1920px-Vermeer_-_Girl_with_a_Red_Hat.JPG",
+          "width": 1920,
+          "bytes": 1051324
+        },
+        "zoom": {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/a/a3/Vermeer_-_Girl_with_a_Red_Hat.JPG",
+          "width": 3240,
+          "bytes": 2795032
+        },
+        "license": "Public domain",
+        "author": "Johannes Vermeer",
+        "source": "https://commons.wikimedia.org/wiki/File:Vermeer_-_Girl_with_a_Red_Hat.JPG"
+      }
+    },
+    {
       "id": "the-lacemaker",
       "title": "The Lacemaker",
       "date": "c. 1669–1670",
@@ -732,6 +1253,138 @@
         "license": "Public domain",
         "author": "Johannes Vermeer",
         "source": "https://commons.wikimedia.org/wiki/File:Johannes_Vermeer_-_The_lacemaker_(c.1669-1671).jpg"
+      }
+    },
+    {
+      "id": "the-love-letter",
+      "title": "The Love Letter",
+      "original": "De liefdesbrief",
+      "date": "c. 1669–1670",
+      "from": 1669,
+      "to": 1670,
+      "technique": "Oil on canvas",
+      "size": "44 × 38.5 cm",
+      "where": "Rijksmuseum, Amsterdam",
+      "genres": [
+        "everyday"
+      ],
+      "subjects": [
+        "letter",
+        "maid",
+        "music"
+      ],
+      "about": [
+        "From a dim space we look through a doorway into a bright room. A maid has just handed her mistress a letter, and the mistress looks up at her expectantly. We feel like someone who sees a private moment by chance."
+      ],
+      "details": [
+        {
+          "label": "A ship at sea",
+          "text": "In the 17th century the sea was often compared to love, and the lover to a ship. So the picture on the wall may well hint at what the letter is about.",
+          "x": 0.42,
+          "y": 0.29
+        },
+        {
+          "label": "A traveller",
+          "text": "A man walks along a sandy road. He may stand for the absent writer of the letter.",
+          "x": 0.45,
+          "y": 0.12
+        },
+        {
+          "label": "Cittern",
+          "text": "She holds a cittern on her lap, a relative of the lute. Such instruments were a symbol of love, often of physical love.",
+          "x": 0.49,
+          "y": 0.55
+        },
+        {
+          "label": "Slippers and broom",
+          "text": "A slipper that has been taken off was another sign of sex. The broom put aside may mean that the housework is forgotten.",
+          "x": 0.37,
+          "y": 0.935
+        }
+      ],
+      "story": [
+        "In September 1971 the picture was on loan in Brussels when a young man, Mario Roymans, hid in the exhibition building until it closed. He cut the canvas out of its frame with a potato peeler. As ransom he demanded 200 million Belgian francs for refugees from Bengal. The police caught him on the thirteenth day, after he had telephoned a newspaper. The painting was badly damaged, and its restoration took almost a year."
+      ],
+      "img": {
+        "commons": "File:Johannes Vermeer - 'De liefdesbrief' - Google Art Project.jpg",
+        "small": "art/johannes-vermeer/the-love-letter-8bb0cf.webp",
+        "width": 4000,
+        "height": 4638,
+        "large": {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/Johannes_Vermeer_-_%27De_liefdesbrief%27_-_Google_Art_Project.jpg/1920px-Johannes_Vermeer_-_%27De_liefdesbrief%27_-_Google_Art_Project.jpg",
+          "width": 1920,
+          "bytes": 967345
+        },
+        "zoom": {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/Johannes_Vermeer_-_%27De_liefdesbrief%27_-_Google_Art_Project.jpg/3840px-Johannes_Vermeer_-_%27De_liefdesbrief%27_-_Google_Art_Project.jpg",
+          "width": 3840,
+          "bytes": 2704645
+        },
+        "license": "Public domain",
+        "author": "Johannes Vermeer",
+        "source": "https://commons.wikimedia.org/wiki/File:Johannes_Vermeer_-_%27De_liefdesbrief%27_-_Google_Art_Project.jpg"
+      }
+    },
+    {
+      "id": "woman-writing-a-letter-with-her-maid",
+      "title": "Woman Writing a Letter, with her Maid",
+      "date": "c. 1670",
+      "from": 1670,
+      "to": 1670,
+      "technique": "Oil on canvas",
+      "size": "71.1 × 60.5 cm",
+      "where": "National Gallery of Ireland, Dublin",
+      "genres": [
+        "everyday"
+      ],
+      "subjects": [
+        "letter",
+        "maid"
+      ],
+      "about": [
+        "A woman bends over her letter and writes with great energy. Behind her the maid stands still with folded arms, looks out of the window and waits. She will probably carry the letter to her mistress’s lover. The calm of the one makes the haste of the other stand out."
+      ],
+      "details": [
+        {
+          "label": "Thrown on the floor",
+          "text": "A red seal, a stick of sealing wax and a crumpled letter or a handbook for writing letters. The museum thinks that the lady threw them down in agitation.",
+          "x": 0.78,
+          "y": 0.955
+        },
+        {
+          "label": "Moses found",
+          "text": "The painting on the wall shows the finding of the baby Moses. At the time the story stood for God’s power to reconcile enemies, perhaps a hint for the letter writer.",
+          "x": 0.8,
+          "y": 0.24
+        },
+        {
+          "label": "Where the lines meet",
+          "text": "The lines of the window run across the maid and meet in the eye of the writing woman. So we look first at the maid and then at her.",
+          "x": 0.825,
+          "y": 0.455
+        }
+      ],
+      "story": [
+        "Vermeer never sold this picture. After his death his widow gave it to a baker to pay for bread. It was stolen twice from Russborough House in Ireland: in 1974 by armed members of the IRA, when it was found after eight days, and in 1986 by the gang of the Dublin criminal Martin Cahill. The police recovered it in Antwerp in 1993. By then its owners had already given it to the National Gallery in Dublin."
+      ],
+      "img": {
+        "commons": "File:Woman writing a letter, with her maid, by Johannes Vermeer.jpg",
+        "small": "art/johannes-vermeer/woman-writing-a-letter-with-her-maid-fe825f.webp",
+        "width": 2469,
+        "height": 3000,
+        "large": {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Woman_writing_a_letter%2C_with_her_maid%2C_by_Johannes_Vermeer.jpg/1920px-Woman_writing_a_letter%2C_with_her_maid%2C_by_Johannes_Vermeer.jpg",
+          "width": 1920,
+          "bytes": 978331
+        },
+        "zoom": {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/4/44/Woman_writing_a_letter%2C_with_her_maid%2C_by_Johannes_Vermeer.jpg",
+          "width": 2469,
+          "bytes": 778580
+        },
+        "license": "Public domain",
+        "author": "Johannes Vermeer",
+        "source": "https://commons.wikimedia.org/wiki/File:Woman_writing_a_letter,_with_her_maid,_by_Johannes_Vermeer.jpg"
       }
     }
   ]

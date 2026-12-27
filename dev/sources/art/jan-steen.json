@@ -1,138 +1,3282 @@
 [
-  {"paths": ["name"], "says": "Jan Steen", "sources": [{"name": "The Leiden Collection", "url": "https://theleidencollection.com/artists/jan-steen/", "quote": "Jan Steen was born in Leiden in 1626.", "checked": "2026-12-27", "seen": "2026-12-27"}]},
-  {"paths": ["ru"], "says": "the Russian form of the name", "sources": [{"name": "Wikipedia (Russian): Стен, Ян", "url": "https://ru.wikipedia.org/wiki/Стен,_Ян", "quote": "Ян Стен", "checked": "2026-12-27", "seen": "2026-12-27"}]},
-  {"paths": ["say.simpleEn", "say.simpleRu"], "says": "IPA jɑn steːn", "sources": [{"name": "Wikipedia: Jan Steen", "url": "https://en.wikipedia.org/wiki/Jan_Steen", "quote": "Jan Havickszoon Steen ( Dutch: [jɑn steːn]; c. 1626 – buried 3 February 1679)", "checked": "2026-12-27", "seen": "2026-12-27"}]},
-  {"paths": ["years"], "says": "born in 1626, buried on 3 February 1679", "sources": [{"name": "The Leiden Collection", "url": "https://theleidencollection.com/artists/jan-steen/", "quote": "Jan Steen was born in Leiden in 1626.", "checked": "2026-12-27", "seen": "2026-12-27"}, {"name": "The Leiden Collection", "url": "https://theleidencollection.com/artists/jan-steen/", "quote": "The painter died in 1679 and was buried in the family grave in the Pieterskerk in Leiden on 3 February.", "checked": "2026-12-27", "seen": "2026-12-27"}]},
-  {"paths": ["hook"], "covers": "The Dutch still call an untidy home “a Jan Steen household”.", "says": "a Dutch proverb for a messy scene", "sources": [{"name": "Wikipedia: Jan Steen", "url": "https://en.wikipedia.org/wiki/Jan_Steen", "quote": "\"a Jan Steen household\", meaning a messy scene, became a Dutch proverb (een huishouden van Jan Steen)", "checked": "2026-12-27", "seen": "2026-12-27"}, {"name": "wga.hu", "url": "https://www.wga.hu/bio_m/s/steen/biograph.html", "quote": "a 'Jan Steen household' has become an epithet for an untidy house", "checked": "2026-12-27", "seen": "2026-12-27"}]},
-  {"paths": ["about.2"], "covers": "People long believed that he lived the way he painted.", "says": "in the popular imagination a drunken profligate", "sources": [{"name": "wga.hu", "url": "https://www.wga.hu/bio_m/s/steen/biograph.html", "quote": "in the popular imagination Steen was a drunken profligate", "checked": "2026-12-27", "seen": "2026-12-27"}]},
-  {"paths": ["about.2"], "covers": "The records don’t bear this out: he worked hard, and the painters of Leiden chose him to head their guild.", "says": "nothing in the known facts justifies it; headman and dean of the guild", "sources": [{"name": "wga.hu", "url": "https://www.wga.hu/bio_m/s/steen/biograph.html", "quote": "there is nothing in the known facts to justify this reputation", "checked": "2026-12-27", "seen": "2026-12-27"}, {"name": "The Leiden Collection", "url": "https://theleidencollection.com/artists/jan-steen/", "quote": "he was immediately appointed headman (a position he held three times) and subsequently dean", "checked": "2026-12-27", "seen": "2026-12-27"}, {"name": "Wikipedia: Jan Steen", "url": "https://en.wikipedia.org/wiki/Jan_Steen", "quote": "Steen was prolific", "checked": "2026-12-27", "seen": "2026-12-27"}]},
-  {"paths": ["about.2"], "covers": "He was short of money all the same.", "says": "dire financial problems", "sources": [{"name": "The Leiden Collection", "url": "https://theleidencollection.com/artists/jan-steen/", "quote": "did not alleviate his dire financial problems", "checked": "2026-12-27", "seen": "2026-12-27"}]},
-  {"paths": ["places.0.name"], "says": "Leiden", "sources": [{"name": "The Leiden Collection", "url": "https://theleidencollection.com/artists/jan-steen/", "quote": "Jan Steen was born in Leiden in 1626.", "checked": "2026-12-27", "seen": "2026-12-27"}]},
-  {"paths": ["places.0.when"], "says": "born there in 1626; in The Hague by 1649; back from 1670", "sources": [{"name": "The Leiden Collection", "url": "https://theleidencollection.com/artists/jan-steen/", "quote": "In 1670 Steen returned to Leiden for the third time.", "checked": "2026-12-27", "seen": "2026-12-27"}]},
-  {"paths": ["places.1.name"], "says": "The Hague", "sources": [{"name": "The Leiden Collection", "url": "https://theleidencollection.com/artists/jan-steen/", "quote": "Steen continued working in The Hague", "checked": "2026-12-27", "seen": "2026-12-27"}]},
-  {"paths": ["places.1.when"], "says": "in The Hague from about 1649 until 1654", "sources": [{"name": "The Leiden Collection", "url": "https://theleidencollection.com/artists/jan-steen/", "quote": "he left the court city in 1654", "checked": "2026-12-27", "seen": "2026-12-27"}]},
-  {"paths": ["places.2.name"], "says": "Delft", "sources": [{"name": "The Leiden Collection", "url": "https://theleidencollection.com/artists/jan-steen/", "quote": "he left the court city in 1654 and settled in Delft", "checked": "2026-12-27", "seen": "2026-12-27"}]},
-  {"paths": ["places.2.when"], "says": "1654–1657", "sources": [{"name": "Wikipedia: Jan Steen", "url": "https://en.wikipedia.org/wiki/Jan_Steen", "quote": "leased him a brewery of his own in Delft from the years 1654 until 1657", "checked": "2026-12-27", "seen": "2026-12-27"}]},
-  {"paths": ["places.3.name"], "says": "Warmond", "sources": [{"name": "The Leiden Collection", "url": "https://theleidencollection.com/artists/jan-steen/", "quote": "His new place of residence was Warmond, just outside of Leiden", "checked": "2026-12-27", "seen": "2026-12-27"}]},
-  {"paths": ["places.3.when"], "says": "1656–1660", "sources": [{"name": "Wikipedia: Jan Steen", "url": "https://en.wikipedia.org/wiki/Jan_Steen", "quote": "Steen lived in Warmond, just north of Leiden, from 1656 until 1660", "checked": "2026-12-27", "seen": "2026-12-27"}]},
-  {"paths": ["places.4.name"], "says": "Haarlem", "sources": [{"name": "The Leiden Collection", "url": "https://theleidencollection.com/artists/jan-steen/", "quote": "In 1660 Steen and his family were suddenly back in Haarlem", "checked": "2026-12-27", "seen": "2026-12-27"}]},
-  {"paths": ["places.4.when"], "says": "1660–1670", "sources": [{"name": "Wikipedia: Jan Steen", "url": "https://en.wikipedia.org/wiki/Jan_Steen", "quote": "in Haarlem from 1660 until 1670", "checked": "2026-12-27", "seen": "2026-12-27"}]},
-  {"paths": ["people.0.name"], "says": "Jan van Goyen", "sources": [{"name": "The Leiden Collection", "url": "https://theleidencollection.com/artists/jan-steen/", "quote": "According to Arnold Houbraken, Jan van Goyen (1596–1656) was his teacher", "checked": "2026-12-27", "seen": "2026-12-27"}]},
-  {"paths": ["people.0.note"], "covers": "The landscape painter was his teacher, by an early account, and later his father-in-law.", "says": "Houbraken: his teacher; Steen married his daughter Margriet in 1649", "sources": [{"name": "The Leiden Collection", "url": "https://theleidencollection.com/artists/jan-steen/", "quote": "According to Arnold Houbraken, Jan van Goyen (1596–1656) was his teacher", "checked": "2026-12-27", "seen": "2026-12-27"}, {"name": "Wikipedia: Jan Steen", "url": "https://en.wikipedia.org/wiki/Jan_Steen", "quote": "he married van Goyen's daughter Margriet", "checked": "2026-12-27", "seen": "2026-12-27"}]},
-  {"paths": ["people.1.name"], "says": "Adriaen van Ostade", "sources": [{"name": "The Leiden Collection", "url": "https://theleidencollection.com/artists/jan-steen/", "quote": "in Haarlem with Adriaen van Ostade (1610–84)", "checked": "2026-12-27", "seen": "2026-12-27"}]},
-  {"paths": ["people.1.note"], "covers": "Said to have taught him in Haarlem.", "says": "Weyerman claims he trained with Van Ostade in Haarlem", "sources": [{"name": "The Leiden Collection", "url": "https://theleidencollection.com/artists/jan-steen/", "quote": "in Haarlem with Adriaen van Ostade (1610–84)", "checked": "2026-12-27", "seen": "2026-12-27"}]},
-  {"paths": ["people.2.name"], "says": "Frans van Mieris", "sources": [{"name": "The Leiden Collection", "url": "https://theleidencollection.com/artists/jan-steen/", "quote": "his good friend Frans van Mieris, with whom he often had a drink too many", "checked": "2026-12-27", "seen": "2026-12-27"}]},
-  {"paths": ["people.2.note"], "covers": "A close friend who often drank with him at his inn.", "says": "his good friend, with whom he often had a drink too many", "sources": [{"name": "The Leiden Collection", "url": "https://theleidencollection.com/artists/jan-steen/", "quote": "his good friend Frans van Mieris, with whom he often had a drink too many", "checked": "2026-12-27", "seen": "2026-12-27"}]},
-  {"paths": ["people.3.name"], "says": "Gabriel Metsu", "sources": [{"name": "Wikipedia: Jan Steen", "url": "https://en.wikipedia.org/wiki/Jan_Steen", "quote": "In 1648 Jan Steen and Gabriël Metsu founded the painters' Guild of Saint Luke at Leiden.", "checked": "2026-12-27", "seen": "2026-12-27"}]},
-  {"paths": ["people.3.note"], "covers": "Both joined in founding the Leiden painters’ guild in 1648.", "says": "founders of the guild in 1648", "sources": [{"name": "Wikipedia: Jan Steen", "url": "https://en.wikipedia.org/wiki/Jan_Steen", "quote": "In 1648 Jan Steen and Gabriël Metsu founded the painters' Guild of Saint Luke at Leiden.", "checked": "2026-12-27", "seen": "2026-12-27"}]},
-  {"paths": ["signs.0.text"], "covers": "Too many people, animals and things, all in motion, and the floor covered with what has fallen.", "says": "lively to the point of chaos; adults, children and animals in a hotch-potch", "sources": [{"name": "Wikipedia: Jan Steen", "url": "https://en.wikipedia.org/wiki/Jan_Steen", "quote": "are lively to the point of chaos", "checked": "2026-12-27", "seen": "2026-12-27"}, {"name": "wga.hu", "url": "https://www.wga.hu/html_m/s/steen/page2/family.html", "quote": "grown-ups, children, and animals make an ingenious hotch-potch", "checked": "2026-12-27", "seen": "2026-12-27"}]},
-  {"paths": ["signs.0.text"], "covers": "Such a “dissolute household” is a theme he painted again and again.", "says": "a motif on countless paintings", "sources": [{"name": "wga.hu", "url": "https://www.wga.hu/html_m/s/steen/page2/famil1.html", "quote": "the \"dissolute household\", a motif that Steen embroidered on countless paintings", "checked": "2026-12-27", "seen": "2026-12-27"}]},
-  {"paths": ["signs.1.text"], "covers": "Look for writing: a note on the wall, a sheet of song, a slate.", "says": "inscriptions make his meaning clear", "sources": [{"name": "wga.hu", "url": "https://www.wga.hu/html_m/s/steen/page2/family.html", "quote": "He frequently includes an inscription in his paintings to make his meaning clear.", "checked": "2026-12-27", "seen": "2026-12-27"}, {"name": "Rijksmuseum.nl", "url": "https://www.rijksmuseum.nl/en/collection/SK-C-229", "quote": "The note on the mantelpiece hints that there is a lesson to be learned from this painting", "checked": "2026-12-27", "seen": "2026-12-27"}]},
-  {"paths": ["signs.1.text"], "covers": "It often gives a well-known saying, and that is the key to the picture.", "says": "his exuberant family scenes illustrate well-known proverbs", "sources": [{"name": "wga.hu", "url": "https://www.wga.hu/html_m/s/steen/page2/family.html", "quote": "are designed to illustrate well-known proverbs", "checked": "2026-12-27", "seen": "2026-12-27"}]},
-  {"paths": ["signs.2.text"], "covers": "Steen often put himself into the picture, with a broad laughing face and no trace of vanity.", "says": "self-portraits without vanity; his laughing face is a trademark", "sources": [{"name": "Wikipedia: Jan Steen", "url": "https://en.wikipedia.org/wiki/Jan_Steen", "quote": "He often used members of his family as models, and painted quite a few self-portraits in which he showed no tendency to vanity.", "checked": "2026-12-27", "seen": "2026-12-27"}, {"name": "Wikipedia: As the Old Sing, So Pipe the Young (Jan Steen)", "url": "https://en.wikipedia.org/wiki/As_the_Old_Sing,_So_Pipe_the_Young_(Jan_Steen)", "quote": "The laughing face of Jan Steen is commonly depicted by the artist in his paintings", "checked": "2026-12-27", "seen": "2026-12-27"}]},
-  {"paths": ["signs.3.text"], "covers": "His favourite colours are violet, rose, salmon-red, pale yellow and bluish green.", "says": "his favourite hues", "sources": [{"name": "wga.hu", "url": "https://www.wga.hu/html_m/s/steen/page2/family.html", "quote": "the dominant hues are Steen's favourite ones: violet, rose, salmon-red, pale yellow, and bluish-green", "checked": "2026-12-27", "seen": "2026-12-27"}]},
-  {"paths": ["signs.3.text"], "covers": "In this picture they cover the clothes from one side to the other.", "says": "the dominant hues of this picture", "sources": [{"name": "wga.hu", "url": "https://www.wga.hu/html_m/s/steen/page2/family.html", "quote": "the dominant hues are Steen's favourite ones", "checked": "2026-12-27", "seen": "2026-12-27"}]},
-  {"paths": ["signs.4.text"], "covers": "Children play leading parts in his pictures.", "says": "his portraits of children are famous", "sources": [{"name": "Wikipedia: Jan Steen", "url": "https://en.wikipedia.org/wiki/Jan_Steen", "quote": "His portraits of children are famous.", "checked": "2026-12-27", "seen": "2026-12-27"}]},
-  {"paths": ["signs.4.text"], "covers": "The Web Gallery of Art calls him unsurpassed as a painter of children: see the girl who holds on to her presents and the boy in tears.", "says": "unsurpassed as a painter of children; the girl with a bucket of treats, the wailing boy", "sources": [{"name": "wga.hu", "url": "https://www.wga.hu/bio_m/s/steen/biograph.html", "quote": "As a painter of children he was unsurpassed.", "checked": "2026-12-27", "seen": "2026-12-27"}, {"name": "Rijksmuseum.nl", "url": "https://www.rijksmuseum.nl/en/collection/SK-A-385", "quote": "the wailing boy at the left", "checked": "2026-12-27", "seen": "2026-12-27"}]},
-  {"paths": ["paintings.0.title"], "covers": "The Burgomaster of Delft and his Daughter", "says": "known by this name", "sources": [{"name": "Rijksmuseum.nl", "url": "https://www.rijksmuseum.nl/en/collection/SK-A-4981", "quote": "Adolf and Catharina Croeser, Known as ‘The Burgomaster of Delft and his Daughter’", "checked": "2026-12-27", "seen": "2026-12-27"}]},
-  {"paths": ["paintings.0.date"], "says": "1655", "sources": [{"name": "Rijksmuseum.nl", "url": "https://www.rijksmuseum.nl/en/collection/SK-A-4981", "quote": "Jan Havicksz. Steen, 1655", "checked": "2026-12-27", "seen": "2026-12-27"}]},
-  {"paths": ["paintings.0.technique"], "says": "Oil on canvas", "sources": [{"name": "Rijksmuseum.nl", "url": "https://www.rijksmuseum.nl/en/collection/SK-A-4981", "quote": "oil on canvas", "checked": "2026-12-27", "seen": "2026-12-27"}]},
-  {"paths": ["paintings.0.size"], "says": "82.5 × 68.5 cm", "sources": [{"name": "Rijksmuseum.nl", "url": "https://www.rijksmuseum.nl/en/collection/SK-A-4981", "quote": "height 82.5 cm x width 68.5 cm", "checked": "2026-12-27", "seen": "2026-12-27"}]},
-  {"paths": ["paintings.0.where"], "says": "Rijksmuseum, Amsterdam", "sources": [{"name": "Rijksmuseum.nl", "url": "https://www.rijksmuseum.nl/en/collection/SK-A-4981", "quote": "Rijksmuseum", "checked": "2026-12-27", "seen": "2026-12-27"}]},
-  {"paths": ["paintings.0.about.0"], "covers": "In spite of the old name, this is not a mayor.", "says": "the man was not the mayor of Delft", "sources": [{"name": "Wikipedia: A Mayor of Delft and his Daughter", "url": "https://en.wikipedia.org/wiki/A_Mayor_of_Delft_and_his_Daughter", "quote": "the man in the painting was not the mayor of Delft", "checked": "2026-12-27", "seen": "2026-12-27"}]},
-  {"paths": ["paintings.0.about.0"], "covers": "It is the rich grain merchant Adolf Croeser on the steps of his house in Delft, with his thirteen-year-old daughter Catharina.", "says": "Croeser sits on the stoop of his house; his thirteen-year-old daughter", "sources": [{"name": "Rijksmuseum.nl", "url": "https://www.rijksmuseum.nl/en/collection/SK-A-4981", "quote": "Croeser sits on the stoop of his house on the Oude Delft canal in Delft. His thirteen-year-old daughter Catharina looks straight out at us.", "checked": "2026-12-27", "seen": "2026-12-27"}]},
-  {"paths": ["paintings.0.about.0"], "covers": "Steen turned the portrait into a story: a poor woman and a child ask for money.", "says": "a narrative element: a poor woman and child beg", "sources": [{"name": "Rijksmuseum.nl", "url": "https://www.rijksmuseum.nl/en/collection/SK-A-4981", "quote": "Jan Steen included a narrative element in this portrait: a poor woman and child beg for alms from the wealthy grain merchant.", "checked": "2026-12-27", "seen": "2026-12-27"}]},
-  {"paths": ["paintings.0.details.0.text"], "covers": "He sits with his legs wide apart and one arm on his hip.", "says": "legs apart, right arm akimbo", "sources": [{"name": "Rijksmuseum.nl", "url": "https://www.rijksmuseum.nl/en/collection/SK-A-4981", "quote": "Legs wide apart and his right arm akimbo", "checked": "2026-12-27", "seen": "2026-12-27"}]},
-  {"paths": ["paintings.0.details.0.text"], "covers": "Two years later he stood surety for Steen, who was deep in debt.", "says": "in 1657 he stood surety for Steen", "sources": [{"name": "Rijksmuseum.nl", "url": "https://www.rijksmuseum.nl/en/collection/SK-A-4981", "quote": "In 1657, just two years after this portrait was made, Croeser stood surety for Steen, who was seriously in debt.", "checked": "2026-12-27", "seen": "2026-12-27"}]},
-  {"paths": ["paintings.0.details.1.text"], "covers": "An old woman in worn clothes speaks to him, with a little boy at her side.", "says": "an old woman in faded clothes with a small boy", "sources": [{"name": "Rijksmuseum.nl", "url": "https://www.rijksmuseum.nl/en/collection/SK-A-4981", "quote": "Een oude vrouw in verschoten kleding met een jongetje aan haar zij spreekt de man aan.", "checked": "2026-12-27", "seen": "2026-12-27"}]},
-  {"paths": ["paintings.0.details.2.text"], "covers": "The tower of Delft’s Oude Kerk rises behind the trees.", "says": "the tower of the Oude Kerk in the background", "sources": [{"name": "Rijksmuseum.nl", "url": "https://www.rijksmuseum.nl/en/collection/SK-A-4981", "quote": "Op de achtergrond de toren van de Oude Kerk.", "checked": "2026-12-27", "seen": "2026-12-27"}]},
-  {"paths": ["paintings.0.story.0"], "covers": "For more than a century the picture hung in Penrhyn Castle in Wales.", "says": "over a century at Penrhyn Castle", "sources": [{"name": "Wikipedia: A Mayor of Delft and his Daughter", "url": "https://en.wikipedia.org/wiki/A_Mayor_of_Delft_and_his_Daughter", "quote": "After over a century at Penrhyn Castle", "checked": "2026-12-27", "seen": "2026-12-27"}]},
-  {"paths": ["paintings.0.story.0"], "covers": "In 2004 the Rijksmuseum bought it for 11.9 million euros, the most it had ever paid for a painting.", "says": "sold in July 2004 for 11.9 million euros, the most expensive painting purchase for the museum", "sources": [{"name": "Wikipedia: A Mayor of Delft and his Daughter", "url": "https://en.wikipedia.org/wiki/A_Mayor_of_Delft_and_his_Daughter", "quote": "the painting was sold to the Rijksmuseum in July 2004 for 11.9 million euros, the most expensive painting purchase for the museum", "checked": "2026-12-27", "seen": "2026-12-27"}]},
-  {"paths": ["paintings.0.story.0"], "covers": "Two years later research showed who the man and the girl are.", "says": "the title changed in 2006 after research", "sources": [{"name": "Wikipedia: A Mayor of Delft and his Daughter", "url": "https://en.wikipedia.org/wiki/A_Mayor_of_Delft_and_his_Daughter", "quote": "In 2006 research on the portrayed Delft cityscape and the people portrayed resulted in a title change.", "checked": "2026-12-27", "seen": "2026-12-27"}]},
-  {"paths": ["paintings.1.title"], "says": "The Oyster Eater", "sources": [{"name": "Wikipedia: The Oyster Eater", "url": "https://en.wikipedia.org/wiki/The_Oyster_Eater", "quote": "The Oyster Eater (Dutch: Het oestereetstertje)", "checked": "2026-12-27", "seen": "2026-12-27"}]},
-  {"paths": ["paintings.1.original"], "says": "Het oestereetstertje", "sources": [{"name": "Wikipedia: The Oyster Eater", "url": "https://en.wikipedia.org/wiki/The_Oyster_Eater", "quote": "Dutch: Het oestereetstertje", "checked": "2026-12-27", "seen": "2026-12-27"}]},
-  {"paths": ["paintings.1.date"], "says": "c. 1658–60", "sources": [{"name": "Wikipedia: The Oyster Eater", "url": "https://en.wikipedia.org/wiki/The_Oyster_Eater", "quote": "dating to c.1658–1660", "checked": "2026-12-27", "seen": "2026-12-27"}]},
-  {"paths": ["paintings.1.technique"], "says": "Oil on panel", "sources": [{"name": "Wikipedia: The Oyster Eater", "url": "https://en.wikipedia.org/wiki/The_Oyster_Eater", "quote": "a small oil-on-panel painting by Jan Steen", "checked": "2026-12-27", "seen": "2026-12-27"}]},
-  {"paths": ["paintings.1.size"], "says": "20.5 × 14.5 cm", "sources": [{"name": "Wikidata: Q653607", "url": "https://www.wikidata.org/wiki/Q653607", "quote": "20.5 centimetre", "checked": "2026-12-27", "seen": "2026-12-27"}, {"name": "Wikidata: Q653607", "url": "https://www.wikidata.org/wiki/Q653607", "quote": "14.5 centimetre", "checked": "2026-12-27", "seen": "2026-12-27"}]},
-  {"paths": ["paintings.1.where"], "says": "Mauritshuis, The Hague", "sources": [{"name": "Wikipedia: The Oyster Eater", "url": "https://en.wikipedia.org/wiki/The_Oyster_Eater", "quote": "it has been in the collection of the Mauritshuis in the Hague", "checked": "2026-12-27", "seen": "2026-12-27"}]},
-  {"paths": ["paintings.1.about.0"], "covers": "A girl sprinkles salt on an oyster and looks straight at us.", "says": "she salts oysters while making eye contact, flirtatiously", "sources": [{"name": "Wikipedia: The Oyster Eater", "url": "https://en.wikipedia.org/wiki/The_Oyster_Eater", "quote": "a young woman salting oysters while making direct eye contact with the viewer", "checked": "2026-12-27", "seen": "2026-12-27"}]},
-  {"paths": ["paintings.1.about.0"], "covers": "It is meant for us, and oysters were thought to rouse desire.", "says": "she is salting them for the viewers; oysters as an aphrodisiac", "sources": [{"name": "Wikipedia: The Oyster Eater", "url": "https://en.wikipedia.org/wiki/The_Oyster_Eater", "quote": "she is salting the oysters for them", "checked": "2026-12-27", "seen": "2026-12-27"}, {"name": "Wikipedia: The Oyster Eater", "url": "https://en.wikipedia.org/wiki/The_Oyster_Eater", "quote": "Oysters are thought to be an aphrodisiac", "checked": "2026-12-27", "seen": "2026-12-27"}]},
-  {"paths": ["paintings.1.about.0"], "covers": "Steen could be as neat as Dou and Van Mieris when he wished: the picture is hardly bigger than a hand.", "says": "small and extremely careful, close to Van Mieris and Dou", "sources": [{"name": "Wikipedia: The Oyster Eater", "url": "https://en.wikipedia.org/wiki/The_Oyster_Eater", "quote": "the arched top, small size, and extreme care of every small detail resemble the works of Gerrit Dou", "checked": "2026-12-27", "seen": "2026-12-27"}, {"name": "Wikidata: Q653607", "url": "https://www.wikidata.org/wiki/Q653607", "quote": "20.5 centimetre", "checked": "2026-12-27", "seen": "2026-12-27"}]},
-  {"paths": ["paintings.1.details.0.text"], "covers": "She salts the oyster and never takes her eyes off us.", "says": "salting oysters with direct eye contact", "sources": [{"name": "Wikipedia: The Oyster Eater", "url": "https://en.wikipedia.org/wiki/The_Oyster_Eater", "quote": "a young woman salting oysters while making direct eye contact with the viewer", "checked": "2026-12-27", "seen": "2026-12-27"}]},
-  {"paths": ["paintings.1.details.1.text"], "covers": "Two people are busy in the room behind.", "says": "figures in the back room", "sources": [{"name": "Wikipedia: The Oyster Eater", "url": "https://en.wikipedia.org/wiki/The_Oyster_Eater", "quote": "the figures in the back room", "checked": "2026-12-27", "seen": "2026-12-27"}]},
-  {"paths": ["paintings.1.details.1.text"], "covers": "Dutch painters liked such a look through a doorway and called it a doorsien.", "says": "placing background figures in a separate room is common and called doorsien", "sources": [{"name": "Wikipedia: The Oyster Eater", "url": "https://en.wikipedia.org/wiki/The_Oyster_Eater", "quote": "is referred to as doorsien (view through a doorway)", "checked": "2026-12-27", "seen": "2026-12-27"}]},
-  {"paths": ["paintings.1.details.2.text"], "covers": "Oysters beside half-eaten food may remind us that such pleasures don’t last.", "says": "they imply the temporariness of earthly pleasures", "sources": [{"name": "Wikipedia: The Oyster Eater", "url": "https://en.wikipedia.org/wiki/The_Oyster_Eater", "quote": "oysters placed alongside other partially eaten items like in The Oyster Eater imply the temporariness of earthly pleasures", "checked": "2026-12-27", "seen": "2026-12-27"}]},
-  {"paths": ["paintings.2.title"], "says": "Beware of Luxury", "sources": [{"name": "Kunsthistorisches Museum, Vienna", "url": "https://www.khm.at/en/object/1833/", "quote": "Beware of Luxury (“In Weelde Siet Toe”), Jan Steen, 1663", "checked": "2026-12-27", "seen": "2026-12-27"}]},
-  {"paths": ["paintings.2.original"], "says": "In weelde siet toe", "sources": [{"name": "Kunsthistorisches Museum, Vienna", "url": "https://www.khm.at/en/object/1833/", "quote": "“in weelde siet toe”", "checked": "2026-12-27", "seen": "2026-12-27"}]},
-  {"paths": ["paintings.2.date"], "says": "1663", "sources": [{"name": "Kunsthistorisches Museum, Vienna", "url": "https://www.khm.at/en/object/1833/", "quote": "Beware of Luxury (“In Weelde Siet Toe”), Jan Steen, 1663", "checked": "2026-12-27", "seen": "2026-12-27"}]},
-  {"paths": ["paintings.2.technique"], "says": "Oil on canvas", "sources": [{"name": "Kunsthistorisches Museum, Vienna", "url": "https://www.khm.at/en/object/1833/", "quote": "Canvas", "checked": "2026-12-27", "seen": "2026-12-27"}]},
-  {"paths": ["paintings.2.size"], "says": "105 × 145.5 cm", "sources": [{"name": "Kunsthistorisches Museum, Vienna", "url": "https://www.khm.at/en/object/1833/", "quote": "Overall: 105 cm × 145,5 cm", "checked": "2026-12-27", "seen": "2026-12-27"}]},
-  {"paths": ["paintings.2.where"], "says": "Kunsthistorisches Museum, Vienna", "sources": [{"name": "Kunsthistorisches Museum, Vienna", "url": "https://www.khm.at/en/object/1833/", "quote": "Kunsthistorisches Museum", "checked": "2026-12-27", "seen": "2026-12-27"}]},
-  {"paths": ["paintings.2.about.0"], "covers": "Nobody is in charge in this house, and everyone does as they please.", "says": "a complete lack of restraint", "sources": [{"name": "Kunsthistorisches Museum, Vienna", "url": "https://www.khm.at/en/object/1833/", "quote": "this house is ruled by a complete lack of restraint", "checked": "2026-12-27", "seen": "2026-12-27"}]},
-  {"paths": ["paintings.2.about.0"], "covers": "The slate at the lower right gives the first half of a Dutch saying: be careful when life is good, and fear the rod.", "says": "the inscription and how the saying continues", "sources": [{"name": "Kunsthistorisches Museum, Vienna", "url": "https://www.khm.at/en/object/1833/", "quote": "the inscription on the slate tablet at the lower right laments this state of affairs with the first part of a Dutch saying “in weelde siet toe” (“Be careful in living the good life”, which continues: “and fear the rod”)", "checked": "2026-12-27", "seen": "2026-12-27"}]},
-  {"paths": ["paintings.2.about.0"], "covers": "The picture is also known as The Topsy-Turvy World.", "says": "the traditional German title", "sources": [{"name": "Kunsthistorisches Museum, Vienna", "url": "https://www.khm.at/en/object/1833/", "quote": "“The Topsy-Turvy World”", "checked": "2026-12-27", "seen": "2026-12-27"}]},
-  {"paths": ["paintings.2.details.0.text"], "covers": "A sword and a crutch hang in a basket from the ceiling, ready to fall.", "says": "a sword and crutch hang threateningly in a basket", "sources": [{"name": "Kunsthistorisches Museum, Vienna", "url": "https://www.khm.at/en/object/1833/", "quote": "A sword and a crutch hang threateningly in a basket suspended from the ceiling.", "checked": "2026-12-27", "seen": "2026-12-27"}]},
-  {"paths": ["paintings.2.details.1.text"], "covers": "The man throws roses to a pig, a Dutch way of saying “pearls before swine”.", "says": "the proverb: do not spread roses before pigs", "sources": [{"name": "wga.hu", "url": "https://www.wga.hu/html_m/s/steen/page2/famil1.html", "quote": "the young man casts roses at the pig, and Steen is thus referring to the proverb", "checked": "2026-12-27", "seen": "2026-12-27"}]},
-  {"paths": ["paintings.2.details.2.text"], "covers": "The duck on his shoulder is probably a joke: a “quacker”, that is, a Quaker.", "says": "identified as a quacker, a Quaker", "sources": [{"name": "wga.hu", "url": "https://www.wga.hu/html_m/s/steen/page2/famil4.html", "quote": "He can be identified as a \"quacker\", or a Quaker", "checked": "2026-12-27", "seen": "2026-12-27"}]},
-  {"paths": ["paintings.2.details.3.text"], "covers": "The warning is written here, among fallen playing cards.", "says": "the inscription on the slate at the lower right", "sources": [{"name": "Kunsthistorisches Museum, Vienna", "url": "https://www.khm.at/en/object/1833/", "quote": "the inscription on the slate tablet at the lower right", "checked": "2026-12-27", "seen": "2026-12-27"}]},
-  {"paths": ["paintings.3.title"], "says": "The Sick Woman", "sources": [{"name": "Rijksmuseum.nl", "url": "https://www.rijksmuseum.nl/en/collection/SK-C-230", "quote": "The Sick Woman", "checked": "2026-12-27", "seen": "2026-12-27"}]},
-  {"paths": ["paintings.3.date"], "says": "c. 1663–66", "sources": [{"name": "Rijksmuseum.nl", "url": "https://www.rijksmuseum.nl/en/collection/SK-C-230", "quote": "Jan Havicksz. Steen, c. 1663 - c. 1666", "checked": "2026-12-27", "seen": "2026-12-27"}]},
-  {"paths": ["paintings.3.technique"], "says": "Oil on canvas", "sources": [{"name": "Rijksmuseum.nl", "url": "https://www.rijksmuseum.nl/en/collection/SK-C-230", "quote": "oil on canvas", "checked": "2026-12-27", "seen": "2026-12-27"}]},
-  {"paths": ["paintings.3.size"], "says": "76 × 63.5 cm", "sources": [{"name": "Rijksmuseum.nl", "url": "https://www.rijksmuseum.nl/en/collection/SK-C-230", "quote": "height 76 cm x width 63.5 cm", "checked": "2026-12-27", "seen": "2026-12-27"}]},
-  {"paths": ["paintings.3.where"], "says": "Rijksmuseum, Amsterdam", "sources": [{"name": "Rijksmuseum.nl", "url": "https://www.rijksmuseum.nl/en/collection/SK-C-230", "quote": "Rijksmuseum", "checked": "2026-12-27", "seen": "2026-12-27"}]},
-  {"paths": ["paintings.3.about.0"], "covers": "A doctor takes the pulse of a young woman who rests her head on a pillow.", "says": "a doctor takes the pulse of a young woman, her head on a pillow", "sources": [{"name": "Rijksmuseum.nl", "url": "https://www.rijksmuseum.nl/en/collection/SK-C-230", "quote": "In een interieur neemt een dokter de pols van een jonge vrouw die voorovergebogen met haar hoofd op een kussen ligt.", "checked": "2026-12-27", "seen": "2026-12-27"}]},
-  {"paths": ["paintings.3.about.0"], "covers": "Is she in love, or expecting a child?", "says": "lovesick or pregnant?", "sources": [{"name": "Rijksmuseum.nl", "url": "https://www.rijksmuseum.nl/en/collection/SK-C-230", "quote": "Is she perhaps lovesick? Is she pregnant?", "checked": "2026-12-27", "seen": "2026-12-27"}]},
-  {"paths": ["paintings.3.about.0"], "covers": "Steen’s doctor is a fraud and a figure of fun, dressed in clothes long out of fashion.", "says": "a charlatan, a comic character in old-fashioned attire", "sources": [{"name": "Rijksmuseum.nl", "url": "https://www.rijksmuseum.nl/en/collection/SK-C-230", "quote": "Jan Steen here presents such a charlatan making a diagnosis. His old-fashioned attire characterizes him as a comic character.", "checked": "2026-12-27", "seen": "2026-12-27"}]},
-  {"paths": ["paintings.3.details.0.text"], "covers": "Quacks burned a strip of the patient’s clothing in such a pot.", "says": "a strip of clothing smouldering in a brazier", "sources": [{"name": "Rijksmuseum.nl", "url": "https://www.rijksmuseum.nl/en/collection/SK-C-230", "quote": "a quack would put a strip of his patient’s clothing in a brazier to smoulder", "checked": "2026-12-27", "seen": "2026-12-27"}]},
-  {"paths": ["paintings.3.details.0.text"], "covers": "The smell was supposed to reveal her secret.", "says": "the scent would disclose her secret", "sources": [{"name": "Rijksmuseum.nl", "url": "https://www.rijksmuseum.nl/en/collection/SK-C-230", "quote": "the scent would disclose her secret", "checked": "2026-12-27", "seen": "2026-12-27"}]},
-  {"paths": ["paintings.3.details.1.text"], "covers": "Steen’s doctors dress in the fashion of about 1570, a century out of date.", "says": "the doctors wear the fashion of 1570, not 1670", "sources": [{"name": "Wikipedia: Jan Steen", "url": "https://en.wikipedia.org/wiki/Jan_Steen", "quote": "he is dressed in the fashion of 1570, not 1670", "checked": "2026-12-27", "seen": "2026-12-27"}]},
-  {"paths": ["paintings.3.details.1.text"], "covers": "The art historian Gudlaugsson concluded that they are actors in a traditional theatre costume.", "says": "not a real doctor but an actor in theatre costume", "sources": [{"name": "Wikipedia: Jan Steen", "url": "https://en.wikipedia.org/wiki/Jan_Steen", "quote": "this is not a real doctor but an actor wearing a traditional theater costume", "checked": "2026-12-27", "seen": "2026-12-27"}]},
-  {"paths": ["paintings.4.title"], "says": "The Feast of St Nicholas", "sources": [{"name": "Rijksmuseum.nl", "url": "https://www.rijksmuseum.nl/en/collection/SK-A-385", "quote": "The Feast of St Nicholas", "checked": "2026-12-27", "seen": "2026-12-27"}]},
-  {"paths": ["paintings.4.original"], "says": "Het Sint-Nicolaasfeest", "sources": [{"name": "Wikipedia: The Feast of Saint Nicholas", "url": "https://en.wikipedia.org/wiki/The_Feast_of_Saint_Nicholas", "quote": "Dutch: Het Sint-Nicolaasfeest", "checked": "2026-12-27", "seen": "2026-12-27"}]},
-  {"paths": ["paintings.4.date"], "says": "1665–68", "sources": [{"name": "Rijksmuseum.nl", "url": "https://www.rijksmuseum.nl/en/collection/SK-A-385", "quote": "Jan Havicksz. Steen, 1665 - 1668", "checked": "2026-12-27", "seen": "2026-12-27"}]},
-  {"paths": ["paintings.4.technique"], "says": "Oil on canvas", "sources": [{"name": "Rijksmuseum.nl", "url": "https://www.rijksmuseum.nl/en/collection/SK-A-385", "quote": "oil on canvas", "checked": "2026-12-27", "seen": "2026-12-27"}]},
-  {"paths": ["paintings.4.size"], "says": "82 × 70.5 cm", "sources": [{"name": "Rijksmuseum.nl", "url": "https://www.rijksmuseum.nl/en/collection/SK-A-385", "quote": "height 82 cm x width 70.5 cm", "checked": "2026-12-27", "seen": "2026-12-27"}]},
-  {"paths": ["paintings.4.where"], "says": "Rijksmuseum, Amsterdam", "sources": [{"name": "Rijksmuseum.nl", "url": "https://www.rijksmuseum.nl/en/collection/SK-A-385", "quote": "Rijksmuseum", "checked": "2026-12-27", "seen": "2026-12-27"}]},
-  {"paths": ["paintings.4.about.0"], "covers": "It is the evening of 5 December, when St Nicholas brings presents to Dutch children.", "says": "a family on December 5, the Feast of Saint Nicholas", "sources": [{"name": "Wikipedia: The Feast of Saint Nicholas", "url": "https://en.wikipedia.org/wiki/The_Feast_of_Saint_Nicholas", "quote": "depicts a family at home on December 5, the night celebrated in the Netherlands as the Feast of Saint Nicholas", "checked": "2026-12-27", "seen": "2026-12-27"}]},
-  {"paths": ["paintings.4.about.0"], "covers": "The little girl in front has been good and holds a bucket full of treats.", "says": "a bucket full of treats", "sources": [{"name": "Rijksmuseum.nl", "url": "https://www.rijksmuseum.nl/en/collection/SK-A-385", "quote": "The little girl in the foreground, for instance, has a bucket full of treats.", "checked": "2026-12-27", "seen": "2026-12-27"}]},
-  {"paths": ["paintings.4.about.0"], "covers": "Her brother on the left cries: in his shoe was only a bundle of twigs, the gift for naughty children.", "says": "the wailing boy gets only a switch in his shoe", "sources": [{"name": "Rijksmuseum.nl", "url": "https://www.rijksmuseum.nl/en/collection/SK-A-385", "quote": "Naughty children, like the wailing boy at the left, get only a switch (a bundle of twigs) in their shoe.", "checked": "2026-12-27", "seen": "2026-12-27"}]},
-  {"paths": ["paintings.4.details.0.text"], "covers": "A brother with a stick laughs at him from beside their mother.", "says": "a laughing boy with a stick stands beside the mother", "sources": [{"name": "Rijksmuseum.nl", "url": "https://www.rijksmuseum.nl/en/collection/SK-A-385", "quote": "Naast de moeder met uitgestoken armen staat een lachende jongen met een kolfstok.", "checked": "2026-12-27", "seen": "2026-12-27"}]},
-  {"paths": ["paintings.4.details.1.text"], "covers": "She beckons from the back: perhaps she has a present for him after all.", "says": "the grandmother seems to beckon to him, perhaps hiding a gift", "sources": [{"name": "Wikipedia: The Feast of Saint Nicholas", "url": "https://en.wikipedia.org/wiki/The_Feast_of_Saint_Nicholas", "quote": "his grandmother seems to beckon to him—perhaps she is hiding a gift for him too, behind the heavy curtains", "checked": "2026-12-27", "seen": "2026-12-27"}]},
-  {"paths": ["paintings.4.details.2.text"], "covers": "It is a figure of John the Baptist.", "says": "a John the Baptist doll", "sources": [{"name": "Rijksmuseum.nl", "url": "https://www.rijksmuseum.nl/en/collection/SK-A-385", "quote": "een meisje met in haar armen een Johannes de Doper-pop", "checked": "2026-12-27", "seen": "2026-12-27"}]},
-  {"paths": ["paintings.4.details.2.text"], "covers": "In another version by Steen, apparently made for a Protestant, the girl has gingerbread instead.", "says": "the second version in Utrecht has a piece of gingerbread", "sources": [{"name": "Wikipedia: The Feast of Saint Nicholas", "url": "https://en.wikipedia.org/wiki/The_Feast_of_Saint_Nicholas", "quote": "In this version, apparently made for a Protestant, the girl was given a simple round piece of gingerbread.", "checked": "2026-12-27", "seen": "2026-12-27"}]},
-  {"paths": ["paintings.4.details.3.text"], "covers": "A boy shows a small child the chimney through which the saint brought the gifts.", "says": "a boy points out the chimney", "sources": [{"name": "Wikipedia: The Feast of Saint Nicholas", "url": "https://en.wikipedia.org/wiki/The_Feast_of_Saint_Nicholas", "quote": "a boy holds a young child and points out to the youngster the chimney through which Saint Nicholas brought the gifts", "checked": "2026-12-27", "seen": "2026-12-27"}]},
-  {"paths": ["paintings.5.title"], "says": "The Merry Family", "sources": [{"name": "Rijksmuseum.nl", "url": "https://www.rijksmuseum.nl/en/collection/SK-C-229", "quote": "The Merry Family", "checked": "2026-12-27", "seen": "2026-12-27"}]},
-  {"paths": ["paintings.5.original"], "says": "Het vrolijke huisgezin", "sources": [{"name": "Rijksmuseum.nl", "url": "https://www.rijksmuseum.nl/en/collection/SK-C-229", "quote": "Het vrolijke huisgezin", "checked": "2026-12-27", "seen": "2026-12-27"}]},
-  {"paths": ["paintings.5.date"], "says": "1668", "sources": [{"name": "Rijksmuseum.nl", "url": "https://www.rijksmuseum.nl/en/collection/SK-C-229", "quote": "Jan Havicksz. Steen, 1668", "checked": "2026-12-27", "seen": "2026-12-27"}]},
-  {"paths": ["paintings.5.technique"], "says": "Oil on canvas", "sources": [{"name": "Rijksmuseum.nl", "url": "https://www.rijksmuseum.nl/en/collection/SK-C-229", "quote": "oil on canvas", "checked": "2026-12-27", "seen": "2026-12-27"}]},
-  {"paths": ["paintings.5.size"], "says": "110.5 × 141 cm", "sources": [{"name": "Rijksmuseum.nl", "url": "https://www.rijksmuseum.nl/en/collection/SK-C-229", "quote": "height 110.5 cm x width 141 cm", "checked": "2026-12-27", "seen": "2026-12-27"}]},
-  {"paths": ["paintings.5.where"], "says": "Rijksmuseum, Amsterdam", "sources": [{"name": "Rijksmuseum.nl", "url": "https://www.rijksmuseum.nl/en/collection/SK-C-229", "quote": "Rijksmuseum", "checked": "2026-12-27", "seen": "2026-12-27"}]},
-  {"paths": ["paintings.5.about.0"], "covers": "Father, mother and grandmother sing at the top of their voices.", "says": "father, mother and grandmother sing loudly", "sources": [{"name": "Rijksmuseum.nl", "url": "https://www.rijksmuseum.nl/en/collection/SK-C-229", "quote": "father, mother, and grandmother sing loudly, the children join in, and they even puff on long pipes", "checked": "2026-12-27", "seen": "2026-12-27"}]},
-  {"paths": ["paintings.5.about.0"], "covers": "The children join in, and some already smoke and drink.", "says": "children puff on pipes; a child gets a sip of wine", "sources": [{"name": "Rijksmuseum.nl", "url": "https://www.rijksmuseum.nl/en/collection/SK-C-229", "quote": "the children join in, and they even puff on long pipes", "checked": "2026-12-27", "seen": "2026-12-27"}, {"name": "Rijksmuseum.nl", "url": "https://www.rijksmuseum.nl/en/collection/SK-C-229", "quote": "Voor de tafel krijgt een kind een slok wijn uit een kan.", "checked": "2026-12-27", "seen": "2026-12-27"}]},
-  {"paths": ["paintings.5.about.0"], "covers": "The Rijksmuseum asks the question behind the fun: what will become of children whose parents set the wrong example?", "says": "the museum’s question", "sources": [{"name": "Rijksmuseum.nl", "url": "https://www.rijksmuseum.nl/en/collection/SK-C-229", "quote": "What is to become of the children if their parents set the wrong example?", "checked": "2026-12-27", "seen": "2026-12-27"}]},
-  {"paths": ["paintings.5.details.0.text"], "covers": "“As the old sing, so shall the young twitter.”", "says": "the text on the mantelpiece", "sources": [{"name": "Rijksmuseum.nl", "url": "https://www.rijksmuseum.nl/en/collection/SK-C-229", "quote": "‘As the old sing, so shall the young twitter.’", "checked": "2026-12-27", "seen": "2026-12-27"}]},
-  {"paths": ["paintings.5.details.0.text"], "covers": "In other words: children copy what they see.", "says": "children learn their behaviour from their parents", "sources": [{"name": "Wikipedia: The Happy Family (painting)", "url": "https://en.wikipedia.org/wiki/The_Happy_Family_(painting)", "quote": "children will learn their codes of behaviour from their parents", "checked": "2026-12-27", "seen": "2026-12-27"}]},
-  {"paths": ["paintings.5.details.1.text"], "covers": "A girl lets a small child drink from the jug.", "says": "a child gets a sip of wine from a jug", "sources": [{"name": "Rijksmuseum.nl", "url": "https://www.rijksmuseum.nl/en/collection/SK-C-229", "quote": "Voor de tafel krijgt een kind een slok wijn uit een kan.", "checked": "2026-12-27", "seen": "2026-12-27"}]},
-  {"paths": ["paintings.5.details.2.text"], "covers": "He raises his glass and sings.", "says": "a singing old man with a raised glass", "sources": [{"name": "Rijksmuseum.nl", "url": "https://www.rijksmuseum.nl/en/collection/SK-C-229", "quote": "aan tafel een zingende oude man met opgeheven roemer", "checked": "2026-12-27", "seen": "2026-12-27"}]},
-  {"paths": ["paintings.6.title"], "covers": "As the Old Sing, So Pipe the Young", "says": "the title", "sources": [{"name": "Wikipedia: As the Old Sing, So Pipe the Young (Jan Steen)", "url": "https://en.wikipedia.org/wiki/As_the_Old_Sing,_So_Pipe_the_Young_(Jan_Steen)", "quote": "\"As the Old Sing, So Pipe the Young\", in Dutch, Soo voer gesongen, soo na gepepen", "checked": "2026-12-27", "seen": "2026-12-27"}]},
-  {"paths": ["paintings.6.date"], "says": "c. 1668–70", "sources": [{"name": "Wikipedia: As the Old Sing, So Pipe the Young (Jan Steen)", "url": "https://en.wikipedia.org/wiki/As_the_Old_Sing,_So_Pipe_the_Young_(Jan_Steen)", "quote": "executed c. 1668–1670", "checked": "2026-12-27", "seen": "2026-12-27"}]},
-  {"paths": ["paintings.6.technique"], "says": "Oil on canvas", "sources": [{"name": "Wikipedia: As the Old Sing, So Pipe the Young (Jan Steen)", "url": "https://en.wikipedia.org/wiki/As_the_Old_Sing,_So_Pipe_the_Young_(Jan_Steen)", "quote": "is an oil-on-canvas painting", "checked": "2026-12-27", "seen": "2026-12-27"}]},
-  {"paths": ["paintings.6.size"], "says": "133.7 × 162.5 cm", "sources": [{"name": "Wikipedia: As the Old Sing, So Pipe the Young (Jan Steen)", "url": "https://en.wikipedia.org/wiki/As_the_Old_Sing,_So_Pipe_the_Young_(Jan_Steen)", "quote": "133.7 cm × 162.5 cm", "checked": "2026-12-27", "seen": "2026-12-27"}]},
-  {"paths": ["paintings.6.where"], "says": "Mauritshuis, The Hague", "sources": [{"name": "Wikipedia: As the Old Sing, So Pipe the Young (Jan Steen)", "url": "https://en.wikipedia.org/wiki/As_the_Old_Sing,_So_Pipe_the_Young_(Jan_Steen)", "quote": "It is in the collection of the Mauritshuis in The Hague.", "checked": "2026-12-27", "seen": "2026-12-27"}]},
-  {"paths": ["paintings.6.about.0"], "covers": "Three generations sit round a table, and the old lady sings from a sheet of paper.", "says": "three generations; the grandmother’s paper", "sources": [{"name": "Wikipedia: As the Old Sing, So Pipe the Young (Jan Steen)", "url": "https://en.wikipedia.org/wiki/As_the_Old_Sing,_So_Pipe_the_Young_(Jan_Steen)", "quote": "depicts three generations of a Dutch family", "checked": "2026-12-27", "seen": "2026-12-27"}, {"name": "wga.hu", "url": "https://www.wga.hu/html_m/s/steen/page2/family.html", "quote": "The old woman sings the song written on the sheet of paper she holds", "checked": "2026-12-27", "seen": "2026-12-27"}]},
-  {"paths": ["paintings.6.about.0"], "covers": "The words say it plainly: we sing, and you will chirp after us, from baby to hundred-year-old.", "says": "the song in translation", "sources": [{"name": "wga.hu", "url": "https://www.wga.hu/html_m/s/steen/page2/family.html", "quote": "As we sing you'll have to chirrup", "checked": "2026-12-27", "seen": "2026-12-27"}]},
-  {"paths": ["paintings.6.about.0"], "covers": "The youngest are learning fast.", "says": "the parents set poor examples", "sources": [{"name": "Wikipedia: As the Old Sing, So Pipe the Young (Jan Steen)", "url": "https://en.wikipedia.org/wiki/As_the_Old_Sing,_So_Pipe_the_Young_(Jan_Steen)", "quote": "the parents providing seemingly poor examples to their children by drinking alcoholic beverages and encouraging the children to smoke", "checked": "2026-12-27", "seen": "2026-12-27"}]},
-  {"paths": ["paintings.6.about.0"], "covers": "Steen painted this subject thirteen times; this version is considered the model of the series.", "says": "painted thirteen times; the Mauritshuis version is the exemplar", "sources": [{"name": "Wikipedia: As the Old Sing, So Pipe the Young (Jan Steen)", "url": "https://en.wikipedia.org/wiki/As_the_Old_Sing,_So_Pipe_the_Young_(Jan_Steen)", "quote": "the Mauritshuis version is considered to be the exemplar of the series", "checked": "2026-12-27", "seen": "2026-12-27"}, {"name": "Wikipedia: As the Old Sing, So Pipe the Young (Jan Steen)", "url": "https://en.wikipedia.org/wiki/As_the_Old_Sing,_So_Pipe_the_Young_(Jan_Steen)", "quote": "This subject was painted thirteen times by Jan Steen", "checked": "2026-12-27", "seen": "2026-12-27"}]},
-  {"paths": ["paintings.6.details.0.text"], "covers": "The laughing man in the black hat, who teaches a boy to smoke a pipe, is the painter.", "says": "Steen at the right in a black hat teaching his younger son to smoke", "sources": [{"name": "Wikipedia: As the Old Sing, So Pipe the Young (Jan Steen)", "url": "https://en.wikipedia.org/wiki/As_the_Old_Sing,_So_Pipe_the_Young_(Jan_Steen)", "quote": "The figures in the scene are Jan Steen at the right wearing a black hat and teaching his younger son to smoke", "checked": "2026-12-27", "seen": "2026-12-27"}]},
-  {"paths": ["paintings.6.details.1.text"], "covers": "A bird that repeats what it hears: just what the children do.", "says": "the parrot is a symbol of mimicry", "sources": [{"name": "Wikipedia: As the Old Sing, So Pipe the Young (Jan Steen)", "url": "https://en.wikipedia.org/wiki/As_the_Old_Sing,_So_Pipe_the_Young_(Jan_Steen)", "quote": "The parrot situated at the top left of the painting is a symbol of mimicry.", "checked": "2026-12-27", "seen": "2026-12-27"}]},
-  {"paths": ["paintings.6.details.2.text"], "covers": "The proverb can be read, in Dutch, on the paper in the old woman’s hand.", "says": "the proverb on the paper in the grandmother’s hand", "sources": [{"name": "Wikipedia: As the Old Sing, So Pipe the Young (Jan Steen)", "url": "https://en.wikipedia.org/wiki/As_the_Old_Sing,_So_Pipe_the_Young_(Jan_Steen)", "quote": "The proverb itself can be read in Dutch from the paper in the grandmother's hand", "checked": "2026-12-27", "seen": "2026-12-27"}]},
-  {"paths": ["paintings.6.details.3.text"], "covers": "“Pipe” also means to play an instrument.", "says": "the pipes of the bagpipe player", "sources": [{"name": "Wikipedia: As the Old Sing, So Pipe the Young (Jan Steen)", "url": "https://en.wikipedia.org/wiki/As_the_Old_Sing,_So_Pipe_the_Young_(Jan_Steen)", "quote": "He uses the imagery of the pipes in the bagpipe player and in the man to the right of the painting", "checked": "2026-12-27", "seen": "2026-12-27"}]},
-  {"paths": ["paintings.6.details.3.text"], "covers": "The boy plays the bagpipes, which the Dutch thought a low and noisy instrument.", "says": "the bagpipe was thought lowly and obnoxious", "sources": [{"name": "Wikipedia: As the Old Sing, So Pipe the Young (Jan Steen)", "url": "https://en.wikipedia.org/wiki/As_the_Old_Sing,_So_Pipe_the_Young_(Jan_Steen)", "quote": "the bagpipe was not an esteemed instrument as it was thought to be lowly and obnoxious", "checked": "2026-12-27", "seen": "2026-12-27"}]},
-  {"paths": ["paintings.5.details.3.text"], "covers": "At the back a boy and a girl smoke pipes.", "says": "a boy and a girl who smoke a pipe", "sources": [{"name": "Rijksmuseum.nl", "url": "https://www.rijksmuseum.nl/en/collection/SK-C-229", "quote": "een jongen en een meisje die een pijp roken", "checked": "2026-12-27", "seen": "2026-12-27"}]},
-  {"paths": ["about.1"], "covers": "He painted life as a comedy: feasts, taverns, false doctors, and families out of control.", "says": "life as a comedy of manners; many taverns and festive gatherings", "sources": [{"name": "wga.hu", "url": "https://www.wga.hu/bio_m/s/steen/biograph.html", "quote": "he treats life as a vast comedy of manners", "checked": "2026-12-27", "seen": "2026-12-27"}, {"name": "wga.hu", "url": "https://www.wga.hu/bio_m/s/steen/biograph.html", "quote": "Many of his pictures represent taverns and festive gatherings", "checked": "2026-12-27", "seen": "2026-12-27"}]},
-  {"paths": ["about.1"], "covers": "Behind the fun there is often a warning.", "says": "often moralising allusions; he seems to warn the viewer", "sources": [{"name": "wga.hu", "url": "https://www.wga.hu/bio_m/s/steen/biograph.html", "quote": "they often feature moralizing allusions", "checked": "2026-12-27", "seen": "2026-12-27"}, {"name": "Wikipedia: Jan Steen", "url": "https://en.wikipedia.org/wiki/Jan_Steen", "quote": "Subtle hints in his paintings seem to suggest that Steen meant to warn the viewer rather than invite him to copy this behaviour.", "checked": "2026-12-27", "seen": "2026-12-27"}]},
-  {"paths": ["about.1"], "covers": "He also painted portraits, Bible stories and myths, about 800 pictures in all, of which some 350 survive.", "says": "portraits, history, myth, religion; about 800 paintings, about 350 survive", "sources": [{"name": "wga.hu", "url": "https://www.wga.hu/bio_m/s/steen/biograph.html", "quote": "He painted portraits, historical, mythological, and religious subjects", "checked": "2026-12-27", "seen": "2026-12-27"}, {"name": "Wikipedia: Jan Steen", "url": "https://en.wikipedia.org/wiki/Jan_Steen", "quote": "producing about 800 paintings, of which roughly 350 survive", "checked": "2026-12-27", "seen": "2026-12-27"}]},
-  {"paths": ["about.0"], "covers": "Steen was the son of a Catholic brewer in Leiden.", "says": "a Catholic couple; the family-owned brewery", "sources": [{"name": "The Leiden Collection", "url": "https://theleidencollection.com/artists/jan-steen/", "quote": "The couple was Catholic and had at least eight children.", "checked": "2026-12-27", "seen": "2026-12-27"}, {"name": "The Leiden Collection", "url": "https://theleidencollection.com/artists/jan-steen/", "quote": "he was working in the family-owned brewery, called the “Red Halberd.”", "checked": "2026-12-27", "seen": "2026-12-27"}]},
-  {"paths": ["about.0"], "covers": "He moved often: The Hague, Delft, Warmond, Haarlem and back to Leiden.", "says": "his places of work", "sources": [{"name": "wga.hu", "url": "https://www.wga.hu/bio_m/s/steen/biograph.html", "quote": "He worked in various towns - Leiden, The Hague, Delft, Warmond, and Haarlem - and in 1672 he opened a tavern in Leiden.", "checked": "2026-12-27", "seen": "2026-12-27"}]},
-  {"paths": ["about.0"], "covers": "In Delft he rented a brewery and failed; in 1672, when hardly anyone was buying paintings, he opened an inn.", "says": "the brewery The Snake; the inn in 1672, the worst crisis of the art market", "sources": [{"name": "The Leiden Collection", "url": "https://theleidencollection.com/artists/jan-steen/", "quote": "settled in Delft, where he rented the brewery “The Snake.”", "checked": "2026-12-27", "seen": "2026-12-27"}, {"name": "The Leiden Collection", "url": "https://theleidencollection.com/artists/jan-steen/", "quote": "When the art market experienced its worst crisis in 1672, the Year of Disaster, the city council licensed Steen to operate an inn", "checked": "2026-12-27", "seen": "2026-12-27"}]}
+ {
+  "paths": [
+   "name"
+  ],
+  "says": "Jan Steen",
+  "sources": [
+   {
+    "name": "The Leiden Collection",
+    "url": "https://theleidencollection.com/artists/jan-steen/",
+    "quote": "Jan Steen was born in Leiden in 1626.",
+    "checked": "2026-12-27",
+    "seen": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "paths": [
+   "ru"
+  ],
+  "says": "the Russian form of the name",
+  "sources": [
+   {
+    "name": "Wikipedia (Russian): Стен, Ян",
+    "url": "https://ru.wikipedia.org/wiki/Стен,_Ян",
+    "quote": "Ян Стен",
+    "checked": "2026-12-27",
+    "seen": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "paths": [
+   "say.simpleEn",
+   "say.simpleRu"
+  ],
+  "says": "IPA jɑn steːn",
+  "sources": [
+   {
+    "name": "Wikipedia: Jan Steen",
+    "url": "https://en.wikipedia.org/wiki/Jan_Steen",
+    "quote": "Jan Havickszoon Steen ( Dutch: [jɑn steːn]; c. 1626 – buried 3 February 1679)",
+    "checked": "2026-12-27",
+    "seen": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "paths": [
+   "years"
+  ],
+  "says": "born in 1626, buried on 3 February 1679",
+  "sources": [
+   {
+    "name": "The Leiden Collection",
+    "url": "https://theleidencollection.com/artists/jan-steen/",
+    "quote": "Jan Steen was born in Leiden in 1626.",
+    "checked": "2026-12-27",
+    "seen": "2026-12-27"
+   },
+   {
+    "name": "The Leiden Collection",
+    "url": "https://theleidencollection.com/artists/jan-steen/",
+    "quote": "The painter died in 1679 and was buried in the family grave in the Pieterskerk in Leiden on 3 February.",
+    "checked": "2026-12-27",
+    "seen": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "paths": [
+   "hook"
+  ],
+  "covers": "The Dutch still call an untidy home “a Jan Steen household”.",
+  "says": "a Dutch proverb for a messy scene",
+  "sources": [
+   {
+    "name": "Wikipedia: Jan Steen",
+    "url": "https://en.wikipedia.org/wiki/Jan_Steen",
+    "quote": "\"a Jan Steen household\", meaning a messy scene, became a Dutch proverb (een huishouden van Jan Steen)",
+    "checked": "2026-12-27",
+    "seen": "2026-12-27"
+   },
+   {
+    "name": "wga.hu",
+    "url": "https://www.wga.hu/bio_m/s/steen/biograph.html",
+    "quote": "a 'Jan Steen household' has become an epithet for an untidy house",
+    "checked": "2026-12-27",
+    "seen": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "paths": [
+   "about.2"
+  ],
+  "covers": "People long believed that he lived the way he painted.",
+  "says": "in the popular imagination a drunken profligate",
+  "sources": [
+   {
+    "name": "wga.hu",
+    "url": "https://www.wga.hu/bio_m/s/steen/biograph.html",
+    "quote": "in the popular imagination Steen was a drunken profligate",
+    "checked": "2026-12-27",
+    "seen": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "paths": [
+   "about.2"
+  ],
+  "covers": "The records don’t bear this out: he worked hard, and the painters of Leiden chose him to head their guild.",
+  "says": "nothing in the known facts justifies it; headman and dean of the guild",
+  "sources": [
+   {
+    "name": "wga.hu",
+    "url": "https://www.wga.hu/bio_m/s/steen/biograph.html",
+    "quote": "there is nothing in the known facts to justify this reputation",
+    "checked": "2026-12-27",
+    "seen": "2026-12-27"
+   },
+   {
+    "name": "The Leiden Collection",
+    "url": "https://theleidencollection.com/artists/jan-steen/",
+    "quote": "he was immediately appointed headman (a position he held three times) and subsequently dean",
+    "checked": "2026-12-27",
+    "seen": "2026-12-27"
+   },
+   {
+    "name": "Wikipedia: Jan Steen",
+    "url": "https://en.wikipedia.org/wiki/Jan_Steen",
+    "quote": "Steen was prolific",
+    "checked": "2026-12-27",
+    "seen": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "paths": [
+   "about.2"
+  ],
+  "covers": "He was short of money all the same.",
+  "says": "dire financial problems",
+  "sources": [
+   {
+    "name": "The Leiden Collection",
+    "url": "https://theleidencollection.com/artists/jan-steen/",
+    "quote": "did not alleviate his dire financial problems",
+    "checked": "2026-12-27",
+    "seen": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "paths": [
+   "places.0.name"
+  ],
+  "says": "Leiden",
+  "sources": [
+   {
+    "name": "The Leiden Collection",
+    "url": "https://theleidencollection.com/artists/jan-steen/",
+    "quote": "Jan Steen was born in Leiden in 1626.",
+    "checked": "2026-12-27",
+    "seen": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "paths": [
+   "places.0.when"
+  ],
+  "says": "born there in 1626; in The Hague by 1649; back from 1670",
+  "sources": [
+   {
+    "name": "The Leiden Collection",
+    "url": "https://theleidencollection.com/artists/jan-steen/",
+    "quote": "In 1670 Steen returned to Leiden for the third time.",
+    "checked": "2026-12-27",
+    "seen": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "paths": [
+   "places.1.name"
+  ],
+  "says": "The Hague",
+  "sources": [
+   {
+    "name": "The Leiden Collection",
+    "url": "https://theleidencollection.com/artists/jan-steen/",
+    "quote": "Steen continued working in The Hague",
+    "checked": "2026-12-27",
+    "seen": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "paths": [
+   "places.1.when"
+  ],
+  "says": "in The Hague from about 1649 until 1654",
+  "sources": [
+   {
+    "name": "The Leiden Collection",
+    "url": "https://theleidencollection.com/artists/jan-steen/",
+    "quote": "he left the court city in 1654",
+    "checked": "2026-12-27",
+    "seen": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "paths": [
+   "places.2.name"
+  ],
+  "says": "Delft",
+  "sources": [
+   {
+    "name": "The Leiden Collection",
+    "url": "https://theleidencollection.com/artists/jan-steen/",
+    "quote": "he left the court city in 1654 and settled in Delft",
+    "checked": "2026-12-27",
+    "seen": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "paths": [
+   "places.2.when"
+  ],
+  "says": "1654–1657",
+  "sources": [
+   {
+    "name": "Wikipedia: Jan Steen",
+    "url": "https://en.wikipedia.org/wiki/Jan_Steen",
+    "quote": "leased him a brewery of his own in Delft from the years 1654 until 1657",
+    "checked": "2026-12-27",
+    "seen": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "paths": [
+   "places.3.name"
+  ],
+  "says": "Warmond",
+  "sources": [
+   {
+    "name": "The Leiden Collection",
+    "url": "https://theleidencollection.com/artists/jan-steen/",
+    "quote": "His new place of residence was Warmond, just outside of Leiden",
+    "checked": "2026-12-27",
+    "seen": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "paths": [
+   "places.3.when"
+  ],
+  "says": "1656–1660",
+  "sources": [
+   {
+    "name": "Wikipedia: Jan Steen",
+    "url": "https://en.wikipedia.org/wiki/Jan_Steen",
+    "quote": "Steen lived in Warmond, just north of Leiden, from 1656 until 1660",
+    "checked": "2026-12-27",
+    "seen": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "paths": [
+   "places.4.name"
+  ],
+  "says": "Haarlem",
+  "sources": [
+   {
+    "name": "The Leiden Collection",
+    "url": "https://theleidencollection.com/artists/jan-steen/",
+    "quote": "In 1660 Steen and his family were suddenly back in Haarlem",
+    "checked": "2026-12-27",
+    "seen": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "paths": [
+   "places.4.when"
+  ],
+  "says": "1660–1670",
+  "sources": [
+   {
+    "name": "Wikipedia: Jan Steen",
+    "url": "https://en.wikipedia.org/wiki/Jan_Steen",
+    "quote": "in Haarlem from 1660 until 1670",
+    "checked": "2026-12-27",
+    "seen": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "paths": [
+   "people.0.name"
+  ],
+  "says": "Jan van Goyen",
+  "sources": [
+   {
+    "name": "The Leiden Collection",
+    "url": "https://theleidencollection.com/artists/jan-steen/",
+    "quote": "According to Arnold Houbraken, Jan van Goyen (1596–1656) was his teacher",
+    "checked": "2026-12-27",
+    "seen": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "paths": [
+   "people.0.note"
+  ],
+  "covers": "The landscape painter was his teacher, by an early account, and later his father-in-law.",
+  "says": "Houbraken: his teacher; Steen married his daughter Margriet in 1649",
+  "sources": [
+   {
+    "name": "The Leiden Collection",
+    "url": "https://theleidencollection.com/artists/jan-steen/",
+    "quote": "According to Arnold Houbraken, Jan van Goyen (1596–1656) was his teacher",
+    "checked": "2026-12-27",
+    "seen": "2026-12-27"
+   },
+   {
+    "name": "Wikipedia: Jan Steen",
+    "url": "https://en.wikipedia.org/wiki/Jan_Steen",
+    "quote": "he married van Goyen's daughter Margriet",
+    "checked": "2026-12-27",
+    "seen": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "paths": [
+   "people.1.name"
+  ],
+  "says": "Adriaen van Ostade",
+  "sources": [
+   {
+    "name": "The Leiden Collection",
+    "url": "https://theleidencollection.com/artists/jan-steen/",
+    "quote": "in Haarlem with Adriaen van Ostade (1610–84)",
+    "checked": "2026-12-27",
+    "seen": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "paths": [
+   "people.1.note"
+  ],
+  "covers": "Said to have taught him in Haarlem.",
+  "says": "Weyerman claims he trained with Van Ostade in Haarlem",
+  "sources": [
+   {
+    "name": "The Leiden Collection",
+    "url": "https://theleidencollection.com/artists/jan-steen/",
+    "quote": "in Haarlem with Adriaen van Ostade (1610–84)",
+    "checked": "2026-12-27",
+    "seen": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "paths": [
+   "people.2.name"
+  ],
+  "says": "Frans van Mieris",
+  "sources": [
+   {
+    "name": "The Leiden Collection",
+    "url": "https://theleidencollection.com/artists/jan-steen/",
+    "quote": "his good friend Frans van Mieris, with whom he often had a drink too many",
+    "checked": "2026-12-27",
+    "seen": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "paths": [
+   "people.2.note"
+  ],
+  "covers": "A close friend who often drank with him at his inn.",
+  "says": "his good friend, with whom he often had a drink too many",
+  "sources": [
+   {
+    "name": "The Leiden Collection",
+    "url": "https://theleidencollection.com/artists/jan-steen/",
+    "quote": "his good friend Frans van Mieris, with whom he often had a drink too many",
+    "checked": "2026-12-27",
+    "seen": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "paths": [
+   "people.3.name"
+  ],
+  "says": "Gabriel Metsu",
+  "sources": [
+   {
+    "name": "Wikipedia: Jan Steen",
+    "url": "https://en.wikipedia.org/wiki/Jan_Steen",
+    "quote": "In 1648 Jan Steen and Gabriël Metsu founded the painters' Guild of Saint Luke at Leiden.",
+    "checked": "2026-12-27",
+    "seen": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "paths": [
+   "people.3.note"
+  ],
+  "covers": "Both joined in founding the Leiden painters’ guild in 1648.",
+  "says": "founders of the guild in 1648",
+  "sources": [
+   {
+    "name": "Wikipedia: Jan Steen",
+    "url": "https://en.wikipedia.org/wiki/Jan_Steen",
+    "quote": "In 1648 Jan Steen and Gabriël Metsu founded the painters' Guild of Saint Luke at Leiden.",
+    "checked": "2026-12-27",
+    "seen": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "paths": [
+   "signs.0.text"
+  ],
+  "covers": "Too many people, animals and things, all in motion, and the floor covered with what has fallen.",
+  "says": "lively to the point of chaos; adults, children and animals in a hotch-potch",
+  "sources": [
+   {
+    "name": "Wikipedia: Jan Steen",
+    "url": "https://en.wikipedia.org/wiki/Jan_Steen",
+    "quote": "are lively to the point of chaos",
+    "checked": "2026-12-27",
+    "seen": "2026-12-27"
+   },
+   {
+    "name": "wga.hu",
+    "url": "https://www.wga.hu/html_m/s/steen/page2/family.html",
+    "quote": "grown-ups, children, and animals make an ingenious hotch-potch",
+    "checked": "2026-12-27",
+    "seen": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "paths": [
+   "signs.0.text"
+  ],
+  "covers": "Such a “dissolute household” is a theme he painted again and again.",
+  "says": "a motif on countless paintings",
+  "sources": [
+   {
+    "name": "wga.hu",
+    "url": "https://www.wga.hu/html_m/s/steen/page2/famil1.html",
+    "quote": "the \"dissolute household\", a motif that Steen embroidered on countless paintings",
+    "checked": "2026-12-27",
+    "seen": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "paths": [
+   "signs.1.text"
+  ],
+  "covers": "Look for writing: a note on the wall, a sheet of song, a slate.",
+  "says": "inscriptions make his meaning clear",
+  "sources": [
+   {
+    "name": "wga.hu",
+    "url": "https://www.wga.hu/html_m/s/steen/page2/family.html",
+    "quote": "He frequently includes an inscription in his paintings to make his meaning clear.",
+    "checked": "2026-12-27",
+    "seen": "2026-12-27"
+   },
+   {
+    "name": "Rijksmuseum.nl",
+    "url": "https://www.rijksmuseum.nl/en/collection/SK-C-229",
+    "quote": "The note on the mantelpiece hints that there is a lesson to be learned from this painting",
+    "checked": "2026-12-27",
+    "seen": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "paths": [
+   "signs.1.text"
+  ],
+  "covers": "It often gives a well-known saying, and that is the key to the picture.",
+  "says": "his exuberant family scenes illustrate well-known proverbs",
+  "sources": [
+   {
+    "name": "wga.hu",
+    "url": "https://www.wga.hu/html_m/s/steen/page2/family.html",
+    "quote": "are designed to illustrate well-known proverbs",
+    "checked": "2026-12-27",
+    "seen": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "paths": [
+   "signs.2.text"
+  ],
+  "covers": "Steen often put himself into the picture, with a broad laughing face and no trace of vanity.",
+  "says": "self-portraits without vanity; his laughing face is a trademark",
+  "sources": [
+   {
+    "name": "Wikipedia: Jan Steen",
+    "url": "https://en.wikipedia.org/wiki/Jan_Steen",
+    "quote": "He often used members of his family as models, and painted quite a few self-portraits in which he showed no tendency to vanity.",
+    "checked": "2026-12-27",
+    "seen": "2026-12-27"
+   },
+   {
+    "name": "Wikipedia: As the Old Sing, So Pipe the Young (Jan Steen)",
+    "url": "https://en.wikipedia.org/wiki/As_the_Old_Sing,_So_Pipe_the_Young_(Jan_Steen)",
+    "quote": "The laughing face of Jan Steen is commonly depicted by the artist in his paintings",
+    "checked": "2026-12-27",
+    "seen": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "paths": [
+   "signs.3.text"
+  ],
+  "covers": "His favourite colours are violet, rose, salmon-red, pale yellow and bluish green.",
+  "says": "his favourite hues",
+  "sources": [
+   {
+    "name": "wga.hu",
+    "url": "https://www.wga.hu/html_m/s/steen/page2/family.html",
+    "quote": "the dominant hues are Steen's favourite ones: violet, rose, salmon-red, pale yellow, and bluish-green",
+    "checked": "2026-12-27",
+    "seen": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "paths": [
+   "signs.3.text"
+  ],
+  "covers": "In this picture they cover the clothes from one side to the other.",
+  "says": "the dominant hues of this picture",
+  "sources": [
+   {
+    "name": "wga.hu",
+    "url": "https://www.wga.hu/html_m/s/steen/page2/family.html",
+    "quote": "the dominant hues are Steen's favourite ones",
+    "checked": "2026-12-27",
+    "seen": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "paths": [
+   "signs.4.text"
+  ],
+  "covers": "Children play leading parts in his pictures.",
+  "says": "his portraits of children are famous",
+  "sources": [
+   {
+    "name": "Wikipedia: Jan Steen",
+    "url": "https://en.wikipedia.org/wiki/Jan_Steen",
+    "quote": "His portraits of children are famous.",
+    "checked": "2026-12-27",
+    "seen": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "paths": [
+   "signs.4.text"
+  ],
+  "covers": "The Web Gallery of Art calls him unsurpassed as a painter of children: see the girl who holds on to her presents and the boy in tears.",
+  "says": "unsurpassed as a painter of children; the girl with a bucket of treats, the wailing boy",
+  "sources": [
+   {
+    "name": "wga.hu",
+    "url": "https://www.wga.hu/bio_m/s/steen/biograph.html",
+    "quote": "As a painter of children he was unsurpassed.",
+    "checked": "2026-12-27",
+    "seen": "2026-12-27"
+   },
+   {
+    "name": "Rijksmuseum.nl",
+    "url": "https://www.rijksmuseum.nl/en/collection/SK-A-385",
+    "quote": "the wailing boy at the left",
+    "checked": "2026-12-27",
+    "seen": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "paths": [
+   "paintings.0.title"
+  ],
+  "covers": "The Burgomaster of Delft and his Daughter",
+  "says": "known by this name",
+  "sources": [
+   {
+    "name": "Rijksmuseum.nl",
+    "url": "https://www.rijksmuseum.nl/en/collection/SK-A-4981",
+    "quote": "Adolf and Catharina Croeser, Known as ‘The Burgomaster of Delft and his Daughter’",
+    "checked": "2026-12-27",
+    "seen": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "paths": [
+   "paintings.0.date"
+  ],
+  "says": "1655",
+  "sources": [
+   {
+    "name": "Rijksmuseum.nl",
+    "url": "https://www.rijksmuseum.nl/en/collection/SK-A-4981",
+    "quote": "Jan Havicksz. Steen, 1655",
+    "checked": "2026-12-27",
+    "seen": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "paths": [
+   "paintings.0.technique"
+  ],
+  "says": "Oil on canvas",
+  "sources": [
+   {
+    "name": "Rijksmuseum.nl",
+    "url": "https://www.rijksmuseum.nl/en/collection/SK-A-4981",
+    "quote": "oil on canvas",
+    "checked": "2026-12-27",
+    "seen": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "paths": [
+   "paintings.0.size"
+  ],
+  "says": "82.5 × 68.5 cm",
+  "sources": [
+   {
+    "name": "Rijksmuseum.nl",
+    "url": "https://www.rijksmuseum.nl/en/collection/SK-A-4981",
+    "quote": "height 82.5 cm x width 68.5 cm",
+    "checked": "2026-12-27",
+    "seen": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "paths": [
+   "paintings.0.where"
+  ],
+  "says": "Rijksmuseum, Amsterdam",
+  "sources": [
+   {
+    "name": "Rijksmuseum.nl",
+    "url": "https://www.rijksmuseum.nl/en/collection/SK-A-4981",
+    "quote": "Rijksmuseum",
+    "checked": "2026-12-27",
+    "seen": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "paths": [
+   "paintings.0.about.0"
+  ],
+  "covers": "In spite of the old name, this is not a mayor.",
+  "says": "the man was not the mayor of Delft",
+  "sources": [
+   {
+    "name": "Wikipedia: A Mayor of Delft and his Daughter",
+    "url": "https://en.wikipedia.org/wiki/A_Mayor_of_Delft_and_his_Daughter",
+    "quote": "the man in the painting was not the mayor of Delft",
+    "checked": "2026-12-27",
+    "seen": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "paths": [
+   "paintings.0.about.0"
+  ],
+  "covers": "It is the rich grain merchant Adolf Croeser on the steps of his house in Delft, with his thirteen-year-old daughter Catharina.",
+  "says": "Croeser sits on the stoop of his house; his thirteen-year-old daughter",
+  "sources": [
+   {
+    "name": "Rijksmuseum.nl",
+    "url": "https://www.rijksmuseum.nl/en/collection/SK-A-4981",
+    "quote": "Croeser sits on the stoop of his house on the Oude Delft canal in Delft. His thirteen-year-old daughter Catharina looks straight out at us.",
+    "checked": "2026-12-27",
+    "seen": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "paths": [
+   "paintings.0.about.0"
+  ],
+  "covers": "Steen turned the portrait into a story: a poor woman and a child ask for money.",
+  "says": "a narrative element: a poor woman and child beg",
+  "sources": [
+   {
+    "name": "Rijksmuseum.nl",
+    "url": "https://www.rijksmuseum.nl/en/collection/SK-A-4981",
+    "quote": "Jan Steen included a narrative element in this portrait: a poor woman and child beg for alms from the wealthy grain merchant.",
+    "checked": "2026-12-27",
+    "seen": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "paths": [
+   "paintings.0.details.0.text"
+  ],
+  "covers": "He sits with his legs wide apart and one arm on his hip.",
+  "says": "legs apart, right arm akimbo",
+  "sources": [
+   {
+    "name": "Rijksmuseum.nl",
+    "url": "https://www.rijksmuseum.nl/en/collection/SK-A-4981",
+    "quote": "Legs wide apart and his right arm akimbo",
+    "checked": "2026-12-27",
+    "seen": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "paths": [
+   "paintings.0.details.0.text"
+  ],
+  "covers": "Two years later he stood surety for Steen, who was deep in debt.",
+  "says": "in 1657 he stood surety for Steen",
+  "sources": [
+   {
+    "name": "Rijksmuseum.nl",
+    "url": "https://www.rijksmuseum.nl/en/collection/SK-A-4981",
+    "quote": "In 1657, just two years after this portrait was made, Croeser stood surety for Steen, who was seriously in debt.",
+    "checked": "2026-12-27",
+    "seen": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "paths": [
+   "paintings.0.details.1.text"
+  ],
+  "covers": "An old woman in worn clothes speaks to him, with a little boy at her side.",
+  "says": "an old woman in faded clothes with a small boy",
+  "sources": [
+   {
+    "name": "Rijksmuseum.nl",
+    "url": "https://www.rijksmuseum.nl/en/collection/SK-A-4981",
+    "quote": "Een oude vrouw in verschoten kleding met een jongetje aan haar zij spreekt de man aan.",
+    "checked": "2026-12-27",
+    "seen": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "paths": [
+   "paintings.0.details.2.text"
+  ],
+  "covers": "The tower of Delft’s Oude Kerk rises behind the trees.",
+  "says": "the tower of the Oude Kerk in the background",
+  "sources": [
+   {
+    "name": "Rijksmuseum.nl",
+    "url": "https://www.rijksmuseum.nl/en/collection/SK-A-4981",
+    "quote": "Op de achtergrond de toren van de Oude Kerk.",
+    "checked": "2026-12-27",
+    "seen": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "paths": [
+   "paintings.0.story.0"
+  ],
+  "covers": "For more than a century the picture hung in Penrhyn Castle in Wales.",
+  "says": "over a century at Penrhyn Castle",
+  "sources": [
+   {
+    "name": "Wikipedia: A Mayor of Delft and his Daughter",
+    "url": "https://en.wikipedia.org/wiki/A_Mayor_of_Delft_and_his_Daughter",
+    "quote": "After over a century at Penrhyn Castle",
+    "checked": "2026-12-27",
+    "seen": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "paths": [
+   "paintings.0.story.0"
+  ],
+  "covers": "In 2004 the Rijksmuseum bought it for 11.9 million euros, the most it had ever paid for a painting.",
+  "says": "sold in July 2004 for 11.9 million euros, the most expensive painting purchase for the museum",
+  "sources": [
+   {
+    "name": "Wikipedia: A Mayor of Delft and his Daughter",
+    "url": "https://en.wikipedia.org/wiki/A_Mayor_of_Delft_and_his_Daughter",
+    "quote": "the painting was sold to the Rijksmuseum in July 2004 for 11.9 million euros, the most expensive painting purchase for the museum",
+    "checked": "2026-12-27",
+    "seen": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "paths": [
+   "paintings.0.story.0"
+  ],
+  "covers": "Two years later research showed who the man and the girl are.",
+  "says": "the title changed in 2006 after research",
+  "sources": [
+   {
+    "name": "Wikipedia: A Mayor of Delft and his Daughter",
+    "url": "https://en.wikipedia.org/wiki/A_Mayor_of_Delft_and_his_Daughter",
+    "quote": "In 2006 research on the portrayed Delft cityscape and the people portrayed resulted in a title change.",
+    "checked": "2026-12-27",
+    "seen": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "paths": [
+   "paintings.1.title"
+  ],
+  "says": "The Oyster Eater",
+  "sources": [
+   {
+    "name": "Wikipedia: The Oyster Eater",
+    "url": "https://en.wikipedia.org/wiki/The_Oyster_Eater",
+    "quote": "The Oyster Eater (Dutch: Het oestereetstertje)",
+    "checked": "2026-12-27",
+    "seen": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "paths": [
+   "paintings.1.original"
+  ],
+  "says": "Het oestereetstertje",
+  "sources": [
+   {
+    "name": "Wikipedia: The Oyster Eater",
+    "url": "https://en.wikipedia.org/wiki/The_Oyster_Eater",
+    "quote": "Dutch: Het oestereetstertje",
+    "checked": "2026-12-27",
+    "seen": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "paths": [
+   "paintings.1.date"
+  ],
+  "says": "c. 1658–60",
+  "sources": [
+   {
+    "name": "Wikipedia: The Oyster Eater",
+    "url": "https://en.wikipedia.org/wiki/The_Oyster_Eater",
+    "quote": "dating to c.1658–1660",
+    "checked": "2026-12-27",
+    "seen": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "paths": [
+   "paintings.1.technique"
+  ],
+  "says": "Oil on panel",
+  "sources": [
+   {
+    "name": "Wikipedia: The Oyster Eater",
+    "url": "https://en.wikipedia.org/wiki/The_Oyster_Eater",
+    "quote": "a small oil-on-panel painting by Jan Steen",
+    "checked": "2026-12-27",
+    "seen": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "paths": [
+   "paintings.1.size"
+  ],
+  "says": "20.5 × 14.5 cm",
+  "sources": [
+   {
+    "name": "Wikidata: Q653607",
+    "url": "https://www.wikidata.org/wiki/Q653607",
+    "quote": "20.5 centimetre",
+    "checked": "2026-12-27",
+    "seen": "2026-12-27"
+   },
+   {
+    "name": "Wikidata: Q653607",
+    "url": "https://www.wikidata.org/wiki/Q653607",
+    "quote": "14.5 centimetre",
+    "checked": "2026-12-27",
+    "seen": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "paths": [
+   "paintings.1.where"
+  ],
+  "says": "Mauritshuis, The Hague",
+  "sources": [
+   {
+    "name": "Wikipedia: The Oyster Eater",
+    "url": "https://en.wikipedia.org/wiki/The_Oyster_Eater",
+    "quote": "it has been in the collection of the Mauritshuis in the Hague",
+    "checked": "2026-12-27",
+    "seen": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "paths": [
+   "paintings.1.about.0"
+  ],
+  "covers": "A girl sprinkles salt on an oyster and looks straight at us.",
+  "says": "she salts oysters while making eye contact, flirtatiously",
+  "sources": [
+   {
+    "name": "Wikipedia: The Oyster Eater",
+    "url": "https://en.wikipedia.org/wiki/The_Oyster_Eater",
+    "quote": "a young woman salting oysters while making direct eye contact with the viewer",
+    "checked": "2026-12-27",
+    "seen": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "paths": [
+   "paintings.1.about.0"
+  ],
+  "covers": "It is meant for us, and oysters were thought to rouse desire.",
+  "says": "she is salting them for the viewers; oysters as an aphrodisiac",
+  "sources": [
+   {
+    "name": "Wikipedia: The Oyster Eater",
+    "url": "https://en.wikipedia.org/wiki/The_Oyster_Eater",
+    "quote": "she is salting the oysters for them",
+    "checked": "2026-12-27",
+    "seen": "2026-12-27"
+   },
+   {
+    "name": "Wikipedia: The Oyster Eater",
+    "url": "https://en.wikipedia.org/wiki/The_Oyster_Eater",
+    "quote": "Oysters are thought to be an aphrodisiac",
+    "checked": "2026-12-27",
+    "seen": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "paths": [
+   "paintings.1.about.0"
+  ],
+  "covers": "Steen could be as neat as Dou and Van Mieris when he wished: the picture is hardly bigger than a hand.",
+  "says": "small and extremely careful, close to Van Mieris and Dou",
+  "sources": [
+   {
+    "name": "Wikipedia: The Oyster Eater",
+    "url": "https://en.wikipedia.org/wiki/The_Oyster_Eater",
+    "quote": "the arched top, small size, and extreme care of every small detail resemble the works of Gerrit Dou",
+    "checked": "2026-12-27",
+    "seen": "2026-12-27"
+   },
+   {
+    "name": "Wikidata: Q653607",
+    "url": "https://www.wikidata.org/wiki/Q653607",
+    "quote": "20.5 centimetre",
+    "checked": "2026-12-27",
+    "seen": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "paths": [
+   "paintings.1.details.0.text"
+  ],
+  "covers": "She salts the oyster and never takes her eyes off us.",
+  "says": "salting oysters with direct eye contact",
+  "sources": [
+   {
+    "name": "Wikipedia: The Oyster Eater",
+    "url": "https://en.wikipedia.org/wiki/The_Oyster_Eater",
+    "quote": "a young woman salting oysters while making direct eye contact with the viewer",
+    "checked": "2026-12-27",
+    "seen": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "paths": [
+   "paintings.1.details.1.text"
+  ],
+  "covers": "Two people are busy in the room behind.",
+  "says": "figures in the back room",
+  "sources": [
+   {
+    "name": "Wikipedia: The Oyster Eater",
+    "url": "https://en.wikipedia.org/wiki/The_Oyster_Eater",
+    "quote": "the figures in the back room",
+    "checked": "2026-12-27",
+    "seen": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "paths": [
+   "paintings.1.details.1.text"
+  ],
+  "covers": "Dutch painters liked such a look through a doorway and called it a doorsien.",
+  "says": "placing background figures in a separate room is common and called doorsien",
+  "sources": [
+   {
+    "name": "Wikipedia: The Oyster Eater",
+    "url": "https://en.wikipedia.org/wiki/The_Oyster_Eater",
+    "quote": "is referred to as doorsien (view through a doorway)",
+    "checked": "2026-12-27",
+    "seen": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "paths": [
+   "paintings.1.details.2.text"
+  ],
+  "covers": "Oysters beside half-eaten food may remind us that such pleasures don’t last.",
+  "says": "they imply the temporariness of earthly pleasures",
+  "sources": [
+   {
+    "name": "Wikipedia: The Oyster Eater",
+    "url": "https://en.wikipedia.org/wiki/The_Oyster_Eater",
+    "quote": "oysters placed alongside other partially eaten items like in The Oyster Eater imply the temporariness of earthly pleasures",
+    "checked": "2026-12-27",
+    "seen": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "paths": [
+   "paintings.2.title"
+  ],
+  "says": "Beware of Luxury",
+  "sources": [
+   {
+    "name": "Kunsthistorisches Museum, Vienna",
+    "url": "https://www.khm.at/en/object/1833/",
+    "quote": "Beware of Luxury (“In Weelde Siet Toe”), Jan Steen, 1663",
+    "checked": "2026-12-27",
+    "seen": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "paths": [
+   "paintings.2.original"
+  ],
+  "says": "In weelde siet toe",
+  "sources": [
+   {
+    "name": "Kunsthistorisches Museum, Vienna",
+    "url": "https://www.khm.at/en/object/1833/",
+    "quote": "“in weelde siet toe”",
+    "checked": "2026-12-27",
+    "seen": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "paths": [
+   "paintings.2.date"
+  ],
+  "says": "1663",
+  "sources": [
+   {
+    "name": "Kunsthistorisches Museum, Vienna",
+    "url": "https://www.khm.at/en/object/1833/",
+    "quote": "Beware of Luxury (“In Weelde Siet Toe”), Jan Steen, 1663",
+    "checked": "2026-12-27",
+    "seen": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "paths": [
+   "paintings.2.technique"
+  ],
+  "says": "Oil on canvas",
+  "sources": [
+   {
+    "name": "Kunsthistorisches Museum, Vienna",
+    "url": "https://www.khm.at/en/object/1833/",
+    "quote": "Canvas",
+    "checked": "2026-12-27",
+    "seen": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "paths": [
+   "paintings.2.size"
+  ],
+  "says": "105 × 145.5 cm",
+  "sources": [
+   {
+    "name": "Kunsthistorisches Museum, Vienna",
+    "url": "https://www.khm.at/en/object/1833/",
+    "quote": "Overall: 105 cm × 145,5 cm",
+    "checked": "2026-12-27",
+    "seen": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "paths": [
+   "paintings.2.where"
+  ],
+  "says": "Kunsthistorisches Museum, Vienna",
+  "sources": [
+   {
+    "name": "Kunsthistorisches Museum, Vienna",
+    "url": "https://www.khm.at/en/object/1833/",
+    "quote": "Kunsthistorisches Museum",
+    "checked": "2026-12-27",
+    "seen": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "paths": [
+   "paintings.2.about.0"
+  ],
+  "covers": "Nobody is in charge in this house, and everyone does as they please.",
+  "says": "a complete lack of restraint",
+  "sources": [
+   {
+    "name": "Kunsthistorisches Museum, Vienna",
+    "url": "https://www.khm.at/en/object/1833/",
+    "quote": "this house is ruled by a complete lack of restraint",
+    "checked": "2026-12-27",
+    "seen": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "paths": [
+   "paintings.2.about.0"
+  ],
+  "covers": "The slate at the lower right gives the first half of a Dutch saying: be careful when life is good, and fear the rod.",
+  "says": "the inscription and how the saying continues",
+  "sources": [
+   {
+    "name": "Kunsthistorisches Museum, Vienna",
+    "url": "https://www.khm.at/en/object/1833/",
+    "quote": "the inscription on the slate tablet at the lower right laments this state of affairs with the first part of a Dutch saying “in weelde siet toe” (“Be careful in living the good life”, which continues: “and fear the rod”)",
+    "checked": "2026-12-27",
+    "seen": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "paths": [
+   "paintings.2.about.0"
+  ],
+  "covers": "The picture is also known as The Topsy-Turvy World.",
+  "says": "the traditional German title",
+  "sources": [
+   {
+    "name": "Kunsthistorisches Museum, Vienna",
+    "url": "https://www.khm.at/en/object/1833/",
+    "quote": "“The Topsy-Turvy World”",
+    "checked": "2026-12-27",
+    "seen": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "paths": [
+   "paintings.2.details.0.text"
+  ],
+  "covers": "A sword and a crutch hang in a basket from the ceiling, ready to fall.",
+  "says": "a sword and crutch hang threateningly in a basket",
+  "sources": [
+   {
+    "name": "Kunsthistorisches Museum, Vienna",
+    "url": "https://www.khm.at/en/object/1833/",
+    "quote": "A sword and a crutch hang threateningly in a basket suspended from the ceiling.",
+    "checked": "2026-12-27",
+    "seen": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "paths": [
+   "paintings.2.details.1.text"
+  ],
+  "covers": "The man throws roses to a pig, a Dutch way of saying “pearls before swine”.",
+  "says": "the proverb: do not spread roses before pigs",
+  "sources": [
+   {
+    "name": "wga.hu",
+    "url": "https://www.wga.hu/html_m/s/steen/page2/famil1.html",
+    "quote": "the young man casts roses at the pig, and Steen is thus referring to the proverb",
+    "checked": "2026-12-27",
+    "seen": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "paths": [
+   "paintings.2.details.2.text"
+  ],
+  "covers": "The duck on his shoulder is probably a joke: a “quacker”, that is, a Quaker.",
+  "says": "identified as a quacker, a Quaker",
+  "sources": [
+   {
+    "name": "wga.hu",
+    "url": "https://www.wga.hu/html_m/s/steen/page2/famil4.html",
+    "quote": "He can be identified as a \"quacker\", or a Quaker",
+    "checked": "2026-12-27",
+    "seen": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "paths": [
+   "paintings.2.details.3.text"
+  ],
+  "covers": "The warning is written here, among fallen playing cards.",
+  "says": "the inscription on the slate at the lower right",
+  "sources": [
+   {
+    "name": "Kunsthistorisches Museum, Vienna",
+    "url": "https://www.khm.at/en/object/1833/",
+    "quote": "the inscription on the slate tablet at the lower right",
+    "checked": "2026-12-27",
+    "seen": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "paths": [
+   "paintings.5.title"
+  ],
+  "says": "The Sick Woman",
+  "sources": [
+   {
+    "name": "Rijksmuseum.nl",
+    "url": "https://www.rijksmuseum.nl/en/collection/SK-C-230",
+    "quote": "The Sick Woman",
+    "checked": "2026-12-27",
+    "seen": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "paths": [
+   "paintings.5.date"
+  ],
+  "says": "c. 1663–66",
+  "sources": [
+   {
+    "name": "Rijksmuseum.nl",
+    "url": "https://www.rijksmuseum.nl/en/collection/SK-C-230",
+    "quote": "Jan Havicksz. Steen, c. 1663 - c. 1666",
+    "checked": "2026-12-27",
+    "seen": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "paths": [
+   "paintings.5.technique"
+  ],
+  "says": "Oil on canvas",
+  "sources": [
+   {
+    "name": "Rijksmuseum.nl",
+    "url": "https://www.rijksmuseum.nl/en/collection/SK-C-230",
+    "quote": "oil on canvas",
+    "checked": "2026-12-27",
+    "seen": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "paths": [
+   "paintings.5.size"
+  ],
+  "says": "76 × 63.5 cm",
+  "sources": [
+   {
+    "name": "Rijksmuseum.nl",
+    "url": "https://www.rijksmuseum.nl/en/collection/SK-C-230",
+    "quote": "height 76 cm x width 63.5 cm",
+    "checked": "2026-12-27",
+    "seen": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "paths": [
+   "paintings.5.where"
+  ],
+  "says": "Rijksmuseum, Amsterdam",
+  "sources": [
+   {
+    "name": "Rijksmuseum.nl",
+    "url": "https://www.rijksmuseum.nl/en/collection/SK-C-230",
+    "quote": "Rijksmuseum",
+    "checked": "2026-12-27",
+    "seen": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "paths": [
+   "paintings.5.about.0"
+  ],
+  "covers": "A doctor takes the pulse of a young woman who rests her head on a pillow.",
+  "says": "a doctor takes the pulse of a young woman, her head on a pillow",
+  "sources": [
+   {
+    "name": "Rijksmuseum.nl",
+    "url": "https://www.rijksmuseum.nl/en/collection/SK-C-230",
+    "quote": "In een interieur neemt een dokter de pols van een jonge vrouw die voorovergebogen met haar hoofd op een kussen ligt.",
+    "checked": "2026-12-27",
+    "seen": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "paths": [
+   "paintings.5.about.0"
+  ],
+  "covers": "Is she in love, or expecting a child?",
+  "says": "lovesick or pregnant?",
+  "sources": [
+   {
+    "name": "Rijksmuseum.nl",
+    "url": "https://www.rijksmuseum.nl/en/collection/SK-C-230",
+    "quote": "Is she perhaps lovesick? Is she pregnant?",
+    "checked": "2026-12-27",
+    "seen": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "paths": [
+   "paintings.5.about.0"
+  ],
+  "covers": "Steen’s doctor is a fraud and a figure of fun, dressed in clothes long out of fashion.",
+  "says": "a charlatan, a comic character in old-fashioned attire",
+  "sources": [
+   {
+    "name": "Rijksmuseum.nl",
+    "url": "https://www.rijksmuseum.nl/en/collection/SK-C-230",
+    "quote": "Jan Steen here presents such a charlatan making a diagnosis. His old-fashioned attire characterizes him as a comic character.",
+    "checked": "2026-12-27",
+    "seen": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "paths": [
+   "paintings.5.details.0.text"
+  ],
+  "covers": "Quacks burned a strip of the patient’s clothing in such a pot.",
+  "says": "a strip of clothing smouldering in a brazier",
+  "sources": [
+   {
+    "name": "Rijksmuseum.nl",
+    "url": "https://www.rijksmuseum.nl/en/collection/SK-C-230",
+    "quote": "a quack would put a strip of his patient’s clothing in a brazier to smoulder",
+    "checked": "2026-12-27",
+    "seen": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "paths": [
+   "paintings.5.details.0.text"
+  ],
+  "covers": "The smell was supposed to reveal her secret.",
+  "says": "the scent would disclose her secret",
+  "sources": [
+   {
+    "name": "Rijksmuseum.nl",
+    "url": "https://www.rijksmuseum.nl/en/collection/SK-C-230",
+    "quote": "the scent would disclose her secret",
+    "checked": "2026-12-27",
+    "seen": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "paths": [
+   "paintings.5.details.1.text"
+  ],
+  "covers": "Steen’s doctors dress in the fashion of about 1570, a century out of date.",
+  "says": "the doctors wear the fashion of 1570, not 1670",
+  "sources": [
+   {
+    "name": "Wikipedia: Jan Steen",
+    "url": "https://en.wikipedia.org/wiki/Jan_Steen",
+    "quote": "he is dressed in the fashion of 1570, not 1670",
+    "checked": "2026-12-27",
+    "seen": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "paths": [
+   "paintings.5.details.1.text"
+  ],
+  "covers": "The art historian Gudlaugsson concluded that they are actors in a traditional theatre costume.",
+  "says": "not a real doctor but an actor in theatre costume",
+  "sources": [
+   {
+    "name": "Wikipedia: Jan Steen",
+    "url": "https://en.wikipedia.org/wiki/Jan_Steen",
+    "quote": "this is not a real doctor but an actor wearing a traditional theater costume",
+    "checked": "2026-12-27",
+    "seen": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "paths": [
+   "paintings.8.title"
+  ],
+  "says": "The Feast of St Nicholas",
+  "sources": [
+   {
+    "name": "Rijksmuseum.nl",
+    "url": "https://www.rijksmuseum.nl/en/collection/SK-A-385",
+    "quote": "The Feast of St Nicholas",
+    "checked": "2026-12-27",
+    "seen": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "paths": [
+   "paintings.8.original"
+  ],
+  "says": "Het Sint-Nicolaasfeest",
+  "sources": [
+   {
+    "name": "Wikipedia: The Feast of Saint Nicholas",
+    "url": "https://en.wikipedia.org/wiki/The_Feast_of_Saint_Nicholas",
+    "quote": "Dutch: Het Sint-Nicolaasfeest",
+    "checked": "2026-12-27",
+    "seen": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "paths": [
+   "paintings.8.date"
+  ],
+  "says": "1665–68",
+  "sources": [
+   {
+    "name": "Rijksmuseum.nl",
+    "url": "https://www.rijksmuseum.nl/en/collection/SK-A-385",
+    "quote": "Jan Havicksz. Steen, 1665 - 1668",
+    "checked": "2026-12-27",
+    "seen": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "paths": [
+   "paintings.8.technique"
+  ],
+  "says": "Oil on canvas",
+  "sources": [
+   {
+    "name": "Rijksmuseum.nl",
+    "url": "https://www.rijksmuseum.nl/en/collection/SK-A-385",
+    "quote": "oil on canvas",
+    "checked": "2026-12-27",
+    "seen": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "paths": [
+   "paintings.8.size"
+  ],
+  "says": "82 × 70.5 cm",
+  "sources": [
+   {
+    "name": "Rijksmuseum.nl",
+    "url": "https://www.rijksmuseum.nl/en/collection/SK-A-385",
+    "quote": "height 82 cm x width 70.5 cm",
+    "checked": "2026-12-27",
+    "seen": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "paths": [
+   "paintings.8.where"
+  ],
+  "says": "Rijksmuseum, Amsterdam",
+  "sources": [
+   {
+    "name": "Rijksmuseum.nl",
+    "url": "https://www.rijksmuseum.nl/en/collection/SK-A-385",
+    "quote": "Rijksmuseum",
+    "checked": "2026-12-27",
+    "seen": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "paths": [
+   "paintings.8.about.0"
+  ],
+  "covers": "It is the evening of 5 December, when St Nicholas brings presents to Dutch children.",
+  "says": "a family on December 5, the Feast of Saint Nicholas",
+  "sources": [
+   {
+    "name": "Wikipedia: The Feast of Saint Nicholas",
+    "url": "https://en.wikipedia.org/wiki/The_Feast_of_Saint_Nicholas",
+    "quote": "depicts a family at home on December 5, the night celebrated in the Netherlands as the Feast of Saint Nicholas",
+    "checked": "2026-12-27",
+    "seen": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "paths": [
+   "paintings.8.about.0"
+  ],
+  "covers": "The little girl in front has been good and holds a bucket full of treats.",
+  "says": "a bucket full of treats",
+  "sources": [
+   {
+    "name": "Rijksmuseum.nl",
+    "url": "https://www.rijksmuseum.nl/en/collection/SK-A-385",
+    "quote": "The little girl in the foreground, for instance, has a bucket full of treats.",
+    "checked": "2026-12-27",
+    "seen": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "paths": [
+   "paintings.8.about.0"
+  ],
+  "covers": "Her brother on the left cries: in his shoe was only a bundle of twigs, the gift for naughty children.",
+  "says": "the wailing boy gets only a switch in his shoe",
+  "sources": [
+   {
+    "name": "Rijksmuseum.nl",
+    "url": "https://www.rijksmuseum.nl/en/collection/SK-A-385",
+    "quote": "Naughty children, like the wailing boy at the left, get only a switch (a bundle of twigs) in their shoe.",
+    "checked": "2026-12-27",
+    "seen": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "paths": [
+   "paintings.8.details.0.text"
+  ],
+  "covers": "A brother with a stick laughs at him from beside their mother.",
+  "says": "a laughing boy with a stick stands beside the mother",
+  "sources": [
+   {
+    "name": "Rijksmuseum.nl",
+    "url": "https://www.rijksmuseum.nl/en/collection/SK-A-385",
+    "quote": "Naast de moeder met uitgestoken armen staat een lachende jongen met een kolfstok.",
+    "checked": "2026-12-27",
+    "seen": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "paths": [
+   "paintings.8.details.1.text"
+  ],
+  "covers": "She beckons from the back: perhaps she has a present for him after all.",
+  "says": "the grandmother seems to beckon to him, perhaps hiding a gift",
+  "sources": [
+   {
+    "name": "Wikipedia: The Feast of Saint Nicholas",
+    "url": "https://en.wikipedia.org/wiki/The_Feast_of_Saint_Nicholas",
+    "quote": "his grandmother seems to beckon to him—perhaps she is hiding a gift for him too, behind the heavy curtains",
+    "checked": "2026-12-27",
+    "seen": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "paths": [
+   "paintings.8.details.2.text"
+  ],
+  "covers": "It is a figure of John the Baptist.",
+  "says": "a John the Baptist doll",
+  "sources": [
+   {
+    "name": "Rijksmuseum.nl",
+    "url": "https://www.rijksmuseum.nl/en/collection/SK-A-385",
+    "quote": "een meisje met in haar armen een Johannes de Doper-pop",
+    "checked": "2026-12-27",
+    "seen": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "paths": [
+   "paintings.8.details.2.text"
+  ],
+  "covers": "In another version by Steen, apparently made for a Protestant, the girl has gingerbread instead.",
+  "says": "the second version in Utrecht has a piece of gingerbread",
+  "sources": [
+   {
+    "name": "Wikipedia: The Feast of Saint Nicholas",
+    "url": "https://en.wikipedia.org/wiki/The_Feast_of_Saint_Nicholas",
+    "quote": "In this version, apparently made for a Protestant, the girl was given a simple round piece of gingerbread.",
+    "checked": "2026-12-27",
+    "seen": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "paths": [
+   "paintings.8.details.3.text"
+  ],
+  "covers": "A boy shows a small child the chimney through which the saint brought the gifts.",
+  "says": "a boy points out the chimney",
+  "sources": [
+   {
+    "name": "Wikipedia: The Feast of Saint Nicholas",
+    "url": "https://en.wikipedia.org/wiki/The_Feast_of_Saint_Nicholas",
+    "quote": "a boy holds a young child and points out to the youngster the chimney through which Saint Nicholas brought the gifts",
+    "checked": "2026-12-27",
+    "seen": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "paths": [
+   "paintings.9.title"
+  ],
+  "says": "The Merry Family",
+  "sources": [
+   {
+    "name": "Rijksmuseum.nl",
+    "url": "https://www.rijksmuseum.nl/en/collection/SK-C-229",
+    "quote": "The Merry Family",
+    "checked": "2026-12-27",
+    "seen": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "paths": [
+   "paintings.9.original"
+  ],
+  "says": "Het vrolijke huisgezin",
+  "sources": [
+   {
+    "name": "Rijksmuseum.nl",
+    "url": "https://www.rijksmuseum.nl/en/collection/SK-C-229",
+    "quote": "Het vrolijke huisgezin",
+    "checked": "2026-12-27",
+    "seen": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "paths": [
+   "paintings.9.date"
+  ],
+  "says": "1668",
+  "sources": [
+   {
+    "name": "Rijksmuseum.nl",
+    "url": "https://www.rijksmuseum.nl/en/collection/SK-C-229",
+    "quote": "Jan Havicksz. Steen, 1668",
+    "checked": "2026-12-27",
+    "seen": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "paths": [
+   "paintings.9.technique"
+  ],
+  "says": "Oil on canvas",
+  "sources": [
+   {
+    "name": "Rijksmuseum.nl",
+    "url": "https://www.rijksmuseum.nl/en/collection/SK-C-229",
+    "quote": "oil on canvas",
+    "checked": "2026-12-27",
+    "seen": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "paths": [
+   "paintings.9.size"
+  ],
+  "says": "110.5 × 141 cm",
+  "sources": [
+   {
+    "name": "Rijksmuseum.nl",
+    "url": "https://www.rijksmuseum.nl/en/collection/SK-C-229",
+    "quote": "height 110.5 cm x width 141 cm",
+    "checked": "2026-12-27",
+    "seen": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "paths": [
+   "paintings.9.where"
+  ],
+  "says": "Rijksmuseum, Amsterdam",
+  "sources": [
+   {
+    "name": "Rijksmuseum.nl",
+    "url": "https://www.rijksmuseum.nl/en/collection/SK-C-229",
+    "quote": "Rijksmuseum",
+    "checked": "2026-12-27",
+    "seen": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "paths": [
+   "paintings.9.about.0"
+  ],
+  "covers": "Father, mother and grandmother sing at the top of their voices.",
+  "says": "father, mother and grandmother sing loudly",
+  "sources": [
+   {
+    "name": "Rijksmuseum.nl",
+    "url": "https://www.rijksmuseum.nl/en/collection/SK-C-229",
+    "quote": "father, mother, and grandmother sing loudly, the children join in, and they even puff on long pipes",
+    "checked": "2026-12-27",
+    "seen": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "paths": [
+   "paintings.9.about.0"
+  ],
+  "covers": "The children join in, and some already smoke and drink.",
+  "says": "children puff on pipes; a child gets a sip of wine",
+  "sources": [
+   {
+    "name": "Rijksmuseum.nl",
+    "url": "https://www.rijksmuseum.nl/en/collection/SK-C-229",
+    "quote": "the children join in, and they even puff on long pipes",
+    "checked": "2026-12-27",
+    "seen": "2026-12-27"
+   },
+   {
+    "name": "Rijksmuseum.nl",
+    "url": "https://www.rijksmuseum.nl/en/collection/SK-C-229",
+    "quote": "Voor de tafel krijgt een kind een slok wijn uit een kan.",
+    "checked": "2026-12-27",
+    "seen": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "paths": [
+   "paintings.9.about.0"
+  ],
+  "covers": "The Rijksmuseum asks the question behind the fun: what will become of children whose parents set the wrong example?",
+  "says": "the museum’s question",
+  "sources": [
+   {
+    "name": "Rijksmuseum.nl",
+    "url": "https://www.rijksmuseum.nl/en/collection/SK-C-229",
+    "quote": "What is to become of the children if their parents set the wrong example?",
+    "checked": "2026-12-27",
+    "seen": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "paths": [
+   "paintings.9.details.0.text"
+  ],
+  "covers": "“As the old sing, so shall the young twitter.”",
+  "says": "the text on the mantelpiece",
+  "sources": [
+   {
+    "name": "Rijksmuseum.nl",
+    "url": "https://www.rijksmuseum.nl/en/collection/SK-C-229",
+    "quote": "‘As the old sing, so shall the young twitter.’",
+    "checked": "2026-12-27",
+    "seen": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "paths": [
+   "paintings.9.details.0.text"
+  ],
+  "covers": "In other words: children copy what they see.",
+  "says": "children learn their behaviour from their parents",
+  "sources": [
+   {
+    "name": "Wikipedia: The Happy Family (painting)",
+    "url": "https://en.wikipedia.org/wiki/The_Happy_Family_(painting)",
+    "quote": "children will learn their codes of behaviour from their parents",
+    "checked": "2026-12-27",
+    "seen": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "paths": [
+   "paintings.9.details.1.text"
+  ],
+  "covers": "A girl lets a small child drink from the jug.",
+  "says": "a child gets a sip of wine from a jug",
+  "sources": [
+   {
+    "name": "Rijksmuseum.nl",
+    "url": "https://www.rijksmuseum.nl/en/collection/SK-C-229",
+    "quote": "Voor de tafel krijgt een kind een slok wijn uit een kan.",
+    "checked": "2026-12-27",
+    "seen": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "paths": [
+   "paintings.9.details.2.text"
+  ],
+  "covers": "He raises his glass and sings.",
+  "says": "a singing old man with a raised glass",
+  "sources": [
+   {
+    "name": "Rijksmuseum.nl",
+    "url": "https://www.rijksmuseum.nl/en/collection/SK-C-229",
+    "quote": "aan tafel een zingende oude man met opgeheven roemer",
+    "checked": "2026-12-27",
+    "seen": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "paths": [
+   "paintings.10.title"
+  ],
+  "covers": "As the Old Sing, So Pipe the Young",
+  "says": "the title",
+  "sources": [
+   {
+    "name": "Wikipedia: As the Old Sing, So Pipe the Young (Jan Steen)",
+    "url": "https://en.wikipedia.org/wiki/As_the_Old_Sing,_So_Pipe_the_Young_(Jan_Steen)",
+    "quote": "\"As the Old Sing, So Pipe the Young\", in Dutch, Soo voer gesongen, soo na gepepen",
+    "checked": "2026-12-27",
+    "seen": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "paths": [
+   "paintings.10.date"
+  ],
+  "says": "c. 1668–70",
+  "sources": [
+   {
+    "name": "Wikipedia: As the Old Sing, So Pipe the Young (Jan Steen)",
+    "url": "https://en.wikipedia.org/wiki/As_the_Old_Sing,_So_Pipe_the_Young_(Jan_Steen)",
+    "quote": "executed c. 1668–1670",
+    "checked": "2026-12-27",
+    "seen": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "paths": [
+   "paintings.10.technique"
+  ],
+  "says": "Oil on canvas",
+  "sources": [
+   {
+    "name": "Wikipedia: As the Old Sing, So Pipe the Young (Jan Steen)",
+    "url": "https://en.wikipedia.org/wiki/As_the_Old_Sing,_So_Pipe_the_Young_(Jan_Steen)",
+    "quote": "is an oil-on-canvas painting",
+    "checked": "2026-12-27",
+    "seen": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "paths": [
+   "paintings.10.size"
+  ],
+  "says": "133.7 × 162.5 cm",
+  "sources": [
+   {
+    "name": "Wikipedia: As the Old Sing, So Pipe the Young (Jan Steen)",
+    "url": "https://en.wikipedia.org/wiki/As_the_Old_Sing,_So_Pipe_the_Young_(Jan_Steen)",
+    "quote": "133.7 cm × 162.5 cm",
+    "checked": "2026-12-27",
+    "seen": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "paths": [
+   "paintings.10.where"
+  ],
+  "says": "Mauritshuis, The Hague",
+  "sources": [
+   {
+    "name": "Wikipedia: As the Old Sing, So Pipe the Young (Jan Steen)",
+    "url": "https://en.wikipedia.org/wiki/As_the_Old_Sing,_So_Pipe_the_Young_(Jan_Steen)",
+    "quote": "It is in the collection of the Mauritshuis in The Hague.",
+    "checked": "2026-12-27",
+    "seen": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "paths": [
+   "paintings.10.about.0"
+  ],
+  "covers": "Three generations sit round a table, and the old lady sings from a sheet of paper.",
+  "says": "three generations; the grandmother’s paper",
+  "sources": [
+   {
+    "name": "Wikipedia: As the Old Sing, So Pipe the Young (Jan Steen)",
+    "url": "https://en.wikipedia.org/wiki/As_the_Old_Sing,_So_Pipe_the_Young_(Jan_Steen)",
+    "quote": "depicts three generations of a Dutch family",
+    "checked": "2026-12-27",
+    "seen": "2026-12-27"
+   },
+   {
+    "name": "wga.hu",
+    "url": "https://www.wga.hu/html_m/s/steen/page2/family.html",
+    "quote": "The old woman sings the song written on the sheet of paper she holds",
+    "checked": "2026-12-27",
+    "seen": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "paths": [
+   "paintings.10.about.0"
+  ],
+  "covers": "The words say it plainly: we sing, and you will chirp after us, from baby to hundred-year-old.",
+  "says": "the song in translation",
+  "sources": [
+   {
+    "name": "wga.hu",
+    "url": "https://www.wga.hu/html_m/s/steen/page2/family.html",
+    "quote": "As we sing you'll have to chirrup",
+    "checked": "2026-12-27",
+    "seen": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "paths": [
+   "paintings.10.about.0"
+  ],
+  "covers": "The youngest are learning fast.",
+  "says": "the parents set poor examples",
+  "sources": [
+   {
+    "name": "Wikipedia: As the Old Sing, So Pipe the Young (Jan Steen)",
+    "url": "https://en.wikipedia.org/wiki/As_the_Old_Sing,_So_Pipe_the_Young_(Jan_Steen)",
+    "quote": "the parents providing seemingly poor examples to their children by drinking alcoholic beverages and encouraging the children to smoke",
+    "checked": "2026-12-27",
+    "seen": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "paths": [
+   "paintings.10.about.0"
+  ],
+  "covers": "Steen painted this subject thirteen times; this version is considered the model of the series.",
+  "says": "painted thirteen times; the Mauritshuis version is the exemplar",
+  "sources": [
+   {
+    "name": "Wikipedia: As the Old Sing, So Pipe the Young (Jan Steen)",
+    "url": "https://en.wikipedia.org/wiki/As_the_Old_Sing,_So_Pipe_the_Young_(Jan_Steen)",
+    "quote": "the Mauritshuis version is considered to be the exemplar of the series",
+    "checked": "2026-12-27",
+    "seen": "2026-12-27"
+   },
+   {
+    "name": "Wikipedia: As the Old Sing, So Pipe the Young (Jan Steen)",
+    "url": "https://en.wikipedia.org/wiki/As_the_Old_Sing,_So_Pipe_the_Young_(Jan_Steen)",
+    "quote": "This subject was painted thirteen times by Jan Steen",
+    "checked": "2026-12-27",
+    "seen": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "paths": [
+   "paintings.10.details.0.text"
+  ],
+  "covers": "The laughing man in the black hat, who teaches a boy to smoke a pipe, is the painter.",
+  "says": "Steen at the right in a black hat teaching his younger son to smoke",
+  "sources": [
+   {
+    "name": "Wikipedia: As the Old Sing, So Pipe the Young (Jan Steen)",
+    "url": "https://en.wikipedia.org/wiki/As_the_Old_Sing,_So_Pipe_the_Young_(Jan_Steen)",
+    "quote": "The figures in the scene are Jan Steen at the right wearing a black hat and teaching his younger son to smoke",
+    "checked": "2026-12-27",
+    "seen": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "paths": [
+   "paintings.10.details.1.text"
+  ],
+  "covers": "A bird that repeats what it hears: just what the children do.",
+  "says": "the parrot is a symbol of mimicry",
+  "sources": [
+   {
+    "name": "Wikipedia: As the Old Sing, So Pipe the Young (Jan Steen)",
+    "url": "https://en.wikipedia.org/wiki/As_the_Old_Sing,_So_Pipe_the_Young_(Jan_Steen)",
+    "quote": "The parrot situated at the top left of the painting is a symbol of mimicry.",
+    "checked": "2026-12-27",
+    "seen": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "paths": [
+   "paintings.10.details.2.text"
+  ],
+  "covers": "The proverb can be read, in Dutch, on the paper in the old woman’s hand.",
+  "says": "the proverb on the paper in the grandmother’s hand",
+  "sources": [
+   {
+    "name": "Wikipedia: As the Old Sing, So Pipe the Young (Jan Steen)",
+    "url": "https://en.wikipedia.org/wiki/As_the_Old_Sing,_So_Pipe_the_Young_(Jan_Steen)",
+    "quote": "The proverb itself can be read in Dutch from the paper in the grandmother's hand",
+    "checked": "2026-12-27",
+    "seen": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "paths": [
+   "paintings.10.details.3.text"
+  ],
+  "covers": "“Pipe” also means to play an instrument.",
+  "says": "the pipes of the bagpipe player",
+  "sources": [
+   {
+    "name": "Wikipedia: As the Old Sing, So Pipe the Young (Jan Steen)",
+    "url": "https://en.wikipedia.org/wiki/As_the_Old_Sing,_So_Pipe_the_Young_(Jan_Steen)",
+    "quote": "He uses the imagery of the pipes in the bagpipe player and in the man to the right of the painting",
+    "checked": "2026-12-27",
+    "seen": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "paths": [
+   "paintings.10.details.3.text"
+  ],
+  "covers": "The boy plays the bagpipes, which the Dutch thought a low and noisy instrument.",
+  "says": "the bagpipe was thought lowly and obnoxious",
+  "sources": [
+   {
+    "name": "Wikipedia: As the Old Sing, So Pipe the Young (Jan Steen)",
+    "url": "https://en.wikipedia.org/wiki/As_the_Old_Sing,_So_Pipe_the_Young_(Jan_Steen)",
+    "quote": "the bagpipe was not an esteemed instrument as it was thought to be lowly and obnoxious",
+    "checked": "2026-12-27",
+    "seen": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "paths": [
+   "paintings.9.details.3.text"
+  ],
+  "covers": "At the back a boy and a girl smoke pipes.",
+  "says": "a boy and a girl who smoke a pipe",
+  "sources": [
+   {
+    "name": "Rijksmuseum.nl",
+    "url": "https://www.rijksmuseum.nl/en/collection/SK-C-229",
+    "quote": "een jongen en een meisje die een pijp roken",
+    "checked": "2026-12-27",
+    "seen": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "paths": [
+   "about.1"
+  ],
+  "covers": "He painted life as a comedy: feasts, taverns, false doctors, and families out of control.",
+  "says": "life as a comedy of manners; many taverns and festive gatherings",
+  "sources": [
+   {
+    "name": "wga.hu",
+    "url": "https://www.wga.hu/bio_m/s/steen/biograph.html",
+    "quote": "he treats life as a vast comedy of manners",
+    "checked": "2026-12-27",
+    "seen": "2026-12-27"
+   },
+   {
+    "name": "wga.hu",
+    "url": "https://www.wga.hu/bio_m/s/steen/biograph.html",
+    "quote": "Many of his pictures represent taverns and festive gatherings",
+    "checked": "2026-12-27",
+    "seen": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "paths": [
+   "about.1"
+  ],
+  "covers": "Behind the fun there is often a warning.",
+  "says": "often moralising allusions; he seems to warn the viewer",
+  "sources": [
+   {
+    "name": "wga.hu",
+    "url": "https://www.wga.hu/bio_m/s/steen/biograph.html",
+    "quote": "they often feature moralizing allusions",
+    "checked": "2026-12-27",
+    "seen": "2026-12-27"
+   },
+   {
+    "name": "Wikipedia: Jan Steen",
+    "url": "https://en.wikipedia.org/wiki/Jan_Steen",
+    "quote": "Subtle hints in his paintings seem to suggest that Steen meant to warn the viewer rather than invite him to copy this behaviour.",
+    "checked": "2026-12-27",
+    "seen": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "paths": [
+   "about.1"
+  ],
+  "covers": "He also painted portraits, Bible stories and myths, about 800 pictures in all, of which some 350 survive.",
+  "says": "portraits, history, myth, religion; about 800 paintings, about 350 survive",
+  "sources": [
+   {
+    "name": "wga.hu",
+    "url": "https://www.wga.hu/bio_m/s/steen/biograph.html",
+    "quote": "He painted portraits, historical, mythological, and religious subjects",
+    "checked": "2026-12-27",
+    "seen": "2026-12-27"
+   },
+   {
+    "name": "Wikipedia: Jan Steen",
+    "url": "https://en.wikipedia.org/wiki/Jan_Steen",
+    "quote": "producing about 800 paintings, of which roughly 350 survive",
+    "checked": "2026-12-27",
+    "seen": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "paths": [
+   "about.0"
+  ],
+  "covers": "Steen was the son of a Catholic brewer in Leiden.",
+  "says": "a Catholic couple; the family-owned brewery",
+  "sources": [
+   {
+    "name": "The Leiden Collection",
+    "url": "https://theleidencollection.com/artists/jan-steen/",
+    "quote": "The couple was Catholic and had at least eight children.",
+    "checked": "2026-12-27",
+    "seen": "2026-12-27"
+   },
+   {
+    "name": "The Leiden Collection",
+    "url": "https://theleidencollection.com/artists/jan-steen/",
+    "quote": "he was working in the family-owned brewery, called the “Red Halberd.”",
+    "checked": "2026-12-27",
+    "seen": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "paths": [
+   "about.0"
+  ],
+  "covers": "He moved often: The Hague, Delft, Warmond, Haarlem and back to Leiden.",
+  "says": "his places of work",
+  "sources": [
+   {
+    "name": "wga.hu",
+    "url": "https://www.wga.hu/bio_m/s/steen/biograph.html",
+    "quote": "He worked in various towns - Leiden, The Hague, Delft, Warmond, and Haarlem - and in 1672 he opened a tavern in Leiden.",
+    "checked": "2026-12-27",
+    "seen": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "paths": [
+   "about.0"
+  ],
+  "covers": "In Delft he rented a brewery and failed; in 1672, when hardly anyone was buying paintings, he opened an inn.",
+  "says": "the brewery The Snake; the inn in 1672, the worst crisis of the art market",
+  "sources": [
+   {
+    "name": "The Leiden Collection",
+    "url": "https://theleidencollection.com/artists/jan-steen/",
+    "quote": "settled in Delft, where he rented the brewery “The Snake.”",
+    "checked": "2026-12-27",
+    "seen": "2026-12-27"
+   },
+   {
+    "name": "The Leiden Collection",
+    "url": "https://theleidencollection.com/artists/jan-steen/",
+    "quote": "When the art market experienced its worst crisis in 1672, the Year of Disaster, the city council licensed Steen to operate an inn",
+    "checked": "2026-12-27",
+    "seen": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "paths": [
+   "paintings.3.title"
+  ],
+  "says": "the title",
+  "sources": [
+   {
+    "name": "Wikipedia: Woman at her Toilet (Steen)",
+    "url": "https://en.wikipedia.org/wiki/Woman_at_her_Toilet_(Steen)",
+    "quote": "A Woman at her Toilet is an oil-on-panel painting by Jan Steen painted in 1663",
+    "checked": "2026-12-27",
+    "seen": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "paths": [
+   "paintings.3.date"
+  ],
+  "says": "1663",
+  "sources": [
+   {
+    "name": "Wikipedia: Woman at her Toilet (Steen)",
+    "url": "https://en.wikipedia.org/wiki/Woman_at_her_Toilet_(Steen)",
+    "quote": "A Woman at her Toilet is an oil-on-panel painting by Jan Steen painted in 1663",
+    "checked": "2026-12-27",
+    "seen": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "paths": [
+   "paintings.3.technique"
+  ],
+  "says": "oil on panel",
+  "sources": [
+   {
+    "name": "Wikipedia: Woman at her Toilet (Steen)",
+    "url": "https://en.wikipedia.org/wiki/Woman_at_her_Toilet_(Steen)",
+    "quote": "A Woman at her Toilet is an oil-on-panel painting by Jan Steen painted in 1663",
+    "checked": "2026-12-27",
+    "seen": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "paths": [
+   "paintings.3.size"
+  ],
+  "says": "65.8 × 53 cm",
+  "sources": [
+   {
+    "name": "Wikipedia: Woman at her Toilet (Steen)",
+    "url": "https://en.wikipedia.org/wiki/Woman_at_her_Toilet_(Steen)",
+    "quote": "65.8 cm × 53 cm",
+    "checked": "2026-12-27",
+    "seen": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "paths": [
+   "paintings.3.where"
+  ],
+  "says": "Royal Collection, Buckingham Palace",
+  "sources": [
+   {
+    "name": "Wikipedia: Woman at her Toilet (Steen)",
+    "url": "https://en.wikipedia.org/wiki/Woman_at_her_Toilet_(Steen)",
+    "quote": "Is now a part of the Royal Collection",
+    "checked": "2026-12-27",
+    "seen": "2026-12-27"
+   },
+   {
+    "name": "Wikipedia: Woman at her Toilet (Steen)",
+    "url": "https://en.wikipedia.org/wiki/Woman_at_her_Toilet_(Steen)",
+    "quote": "The painting is housed in Buckingham Palace",
+    "checked": "2026-12-27",
+    "seen": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "paths": [
+   "paintings.3.about.0"
+  ],
+  "covers": "A half-dressed woman on her bed pulls on a stocking and looks at us invitingly.",
+  "says": "partly undressed, seated on her bed, putting on a stocking, with a flirtatious gaze",
+  "sources": [
+   {
+    "name": "Wikipedia: Woman at her Toilet (Steen)",
+    "url": "https://en.wikipedia.org/wiki/Woman_at_her_Toilet_(Steen)",
+    "quote": "depicts a partly undressed woman, seated on her bed and putting on a stocking. She faces the viewer with a flirtatious gaze",
+    "checked": "2026-12-27",
+    "seen": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "paths": [
+   "paintings.3.about.0"
+  ],
+  "covers": "A grand stone arch stands between her and us, like a gate that a sensible person should not pass.",
+  "says": "the arched entrance is a threshold no sensible person should cross",
+  "sources": [
+   {
+    "name": "Wikipedia (German): Frau bei ihrer Toilette (Steen)",
+    "url": "https://de.wikipedia.org/wiki/Frau_bei_ihrer_Toilette_(Steen)",
+    "quote": "Der gewölbte Eingang ist eine Schwelle, die kein vernünftiger Mensch überschreiten sollte",
+    "checked": "2026-12-27",
+    "seen": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "paths": [
+   "paintings.3.about.0"
+  ],
+  "covers": "Dutch viewers would have caught the joke in the stocking: “kous”, the Dutch word for it, was also slang for sex outside marriage.",
+  "says": "the word for stocking was slang for fornication",
+  "sources": [
+   {
+    "name": "Wikipedia: Woman at her Toilet (Steen)",
+    "url": "https://en.wikipedia.org/wiki/Woman_at_her_Toilet_(Steen)",
+    "quote": "the Dutch word for stocking (kous) was a slang term for fornication",
+    "checked": "2026-12-27",
+    "seen": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "paths": [
+   "paintings.3.details.0.text"
+  ],
+  "covers": "The lute and the music book belong to the pleasures of love.",
+  "says": "lute and music book: the pleasures of love",
+  "sources": [
+   {
+    "name": "wga.hu",
+    "url": "https://www.wga.hu/html_m/s/steen/page1/morningt.html",
+    "quote": "The lute and the music book in the archway (as well as Cupid) associate the scene with the pleasures of love",
+    "checked": "2026-12-27",
+    "seen": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "paths": [
+   "paintings.3.details.0.text"
+  ],
+  "covers": "The skull beside them, with leaves twined round it, says that such pleasures are short.",
+  "says": "the skull in leaves: such pleasures are fleeting",
+  "sources": [
+   {
+    "name": "wga.hu",
+    "url": "https://www.wga.hu/html_m/s/steen/page1/morningt.html",
+    "quote": "while the skull wreathed in vine leaves reminds us that such pleasures are fleeting",
+    "checked": "2026-12-27",
+    "seen": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "paths": [
+   "paintings.3.details.1.text"
+  ],
+  "covers": "The decoration of the arch stands for virtue. The crying child’s head means desire that has been punished, the sunflower faithfulness.",
+  "says": "the arch represents moral probity: sunflower (constancy), weeping cherub (chastised profane love)",
+  "sources": [
+   {
+    "name": "Wikipedia: Woman at her Toilet (Steen)",
+    "url": "https://en.wikipedia.org/wiki/Woman_at_her_Toilet_(Steen)",
+    "quote": "\"represents moral probity emphasised by the symbolism of the sunflower (constancy), the grapevines (domestic virtue) and the weeping cherub (chastised profane love)\"",
+    "checked": "2026-12-27",
+    "seen": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "paths": [
+   "paintings.3.details.2.text"
+  ],
+  "covers": "Steen put his name on the left column and the year on the right one.",
+  "says": "signed on the left column, dated 1663 on the right one",
+  "sources": [
+   {
+    "name": "Wikipedia (German): Frau bei ihrer Toilette (Steen)",
+    "url": "https://de.wikipedia.org/wiki/Frau_bei_ihrer_Toilette_(Steen)",
+    "quote": "In der linken Spalte signiert: JSteen (JS im Monogramm) und in der rechten Spalte datiert: 1663",
+    "checked": "2026-12-27",
+    "seen": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "paths": [
+   "paintings.3.details.2.text"
+  ],
+  "covers": "“Steen” is Dutch for “stone”.",
+  "says": "“Steen” means “stone” in Dutch",
+  "sources": [
+   {
+    "name": "Wikipedia (German): Frau bei ihrer Toilette (Steen)",
+    "url": "https://de.wikipedia.org/wiki/Frau_bei_ihrer_Toilette_(Steen)",
+    "quote": "dass „Steen“ auf Niederländisch „Stein“ bedeutet",
+    "checked": "2026-12-27",
+    "seen": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "paths": [
+   "paintings.3.details.3.text"
+  ],
+  "covers": "A candle that has gone out and a jewel box standing wide open: two more signs that what the senses enjoy soon passes.",
+  "says": "a snuffed candle and an open jewel box symbolise the passing effects of sensual pleasure",
+  "sources": [
+   {
+    "name": "Wikipedia (German): Frau bei ihrer Toilette (Steen)",
+    "url": "https://de.wikipedia.org/wiki/Frau_bei_ihrer_Toilette_(Steen)",
+    "quote": "einer Kerze mit erloschener Flamme und einer Schmuckschatulle mit weit geöffnetem Deckel. All dies symbolisiert die vorübergehenden Auswirkungen fehlgeleiteten sinnlichen Vergnügens",
+    "checked": "2026-12-27",
+    "seen": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "paths": [
+   "paintings.4.title"
+  ],
+  "says": "the title",
+  "sources": [
+   {
+    "name": "Wikipedia: The Dancing Couple",
+    "url": "https://en.wikipedia.org/wiki/The_Dancing_Couple",
+    "quote": "The Dancing Couple is an oil-on-canvas painting that was created by Jan Steen in 1663",
+    "checked": "2026-12-27",
+    "seen": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "paths": [
+   "paintings.4.date"
+  ],
+  "says": "1663",
+  "sources": [
+   {
+    "name": "Wikipedia: The Dancing Couple",
+    "url": "https://en.wikipedia.org/wiki/The_Dancing_Couple",
+    "quote": "The Dancing Couple is an oil-on-canvas painting that was created by Jan Steen in 1663",
+    "checked": "2026-12-27",
+    "seen": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "paths": [
+   "paintings.4.technique"
+  ],
+  "says": "oil on canvas",
+  "sources": [
+   {
+    "name": "Wikipedia: The Dancing Couple",
+    "url": "https://en.wikipedia.org/wiki/The_Dancing_Couple",
+    "quote": "The Dancing Couple is an oil-on-canvas painting that was created by Jan Steen in 1663",
+    "checked": "2026-12-27",
+    "seen": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "paths": [
+   "paintings.4.size"
+  ],
+  "says": "102.5 × 142.5 cm",
+  "sources": [
+   {
+    "name": "Wikipedia: The Dancing Couple",
+    "url": "https://en.wikipedia.org/wiki/The_Dancing_Couple",
+    "quote": "102.5 cm × 142.5 cm",
+    "checked": "2026-12-27",
+    "seen": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "paths": [
+   "paintings.4.where"
+  ],
+  "says": "National Gallery of Art, Washington",
+  "sources": [
+   {
+    "name": "Wikipedia: The Dancing Couple",
+    "url": "https://en.wikipedia.org/wiki/The_Dancing_Couple",
+    "quote": "which currently resides in the National Gallery of Art in Washington, D.C.",
+    "checked": "2026-12-27",
+    "seen": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "paths": [
+   "paintings.4.about.0"
+  ],
+  "covers": "It is fair day in the village, the “kermis”, and people eat, drink and flirt under a leafy trellis.",
+  "says": "the setting is a kermis, a village fair; a meal under a trellis; wine and flirting",
+  "sources": [
+   {
+    "name": "Wikipedia: The Dancing Couple",
+    "url": "https://en.wikipedia.org/wiki/The_Dancing_Couple",
+    "quote": "The setting of the painting is a kermis, which is a local village fair",
+    "checked": "2026-12-27",
+    "seen": "2026-12-27"
+   },
+   {
+    "name": "Wikipedia (French): Le Couple dansant",
+    "url": "https://fr.wikipedia.org/wiki/Le_Couple_dansant",
+    "quote": "sous une treille, pendant une repas festif",
+    "checked": "2026-12-27",
+    "seen": "2026-12-27"
+   },
+   {
+    "name": "Wikipedia: The Dancing Couple",
+    "url": "https://en.wikipedia.org/wiki/The_Dancing_Couple",
+    "quote": "the consumption of alcohol and the flirtation that is seen on the left side of the painting",
+    "checked": "2026-12-27",
+    "seen": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "paths": [
+   "paintings.4.about.0"
+  ],
+  "covers": "In the middle a man pulls a young woman into a dance.",
+  "says": "a man leads a woman into his dance",
+  "sources": [
+   {
+    "name": "Wikipedia (French): Le Couple dansant",
+    "url": "https://fr.wikipedia.org/wiki/Le_Couple_dansant",
+    "quote": "représente un homme entraînant une femme dans sa danse",
+    "checked": "2026-12-27",
+    "seen": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "paths": [
+   "paintings.4.about.0"
+  ],
+  "covers": "Two boys play the violin and the flute.",
+  "says": "two boys, one with a violin, the other with a flute",
+  "sources": [
+   {
+    "name": "Wikipedia (Spanish): La pareja bailando",
+    "url": "https://es.wikipedia.org/wiki/La_pareja_bailando",
+    "quote": "dos chicos tocan uno de pie el violín y el otro sentado la flauta",
+    "checked": "2026-12-27",
+    "seen": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "paths": [
+   "paintings.4.about.0"
+  ],
+  "covers": "Steen, a painter of comedies, scatters small reminders among the fun that such days are soon over.",
+  "says": "flowers, eggshells, an empty barrel and bubbles symbolise the impermanence of the pleasures of the fair",
+  "sources": [
+   {
+    "name": "Wikipedia (French): Le Couple dansant",
+    "url": "https://fr.wikipedia.org/wiki/Le_Couple_dansant",
+    "quote": "elles sont le symbole de l'impermanence des plaisirs associés à la kermesse",
+    "checked": "2026-12-27",
+    "seen": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "paths": [
+   "paintings.4.details.0.text"
+  ],
+  "covers": "Cut flowers and broken eggshells lie on the ground beside an empty barrel. They stand for pleasures that don’t last.",
+  "says": "cut flowers and eggshells fallen beside an empty barrel, symbols of the impermanence of pleasure",
+  "sources": [
+   {
+    "name": "Wikipedia (French): Le Couple dansant",
+    "url": "https://fr.wikipedia.org/wiki/Le_Couple_dansant",
+    "quote": "Avec les fleurs coupées et les coquilles d'œufs tombées au sol à côté d'un tonneau vide au premier plan, preuve que le vin a coulé, elles sont le symbole de l'impermanence des plaisirs",
+    "checked": "2026-12-27",
+    "seen": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "paths": [
+   "paintings.4.details.2.text"
+  ],
+  "covers": "While she drinks her wine, a smiling man touches her chin.",
+  "says": "a woman drinks wine while a man touches her chin, smiling",
+  "sources": [
+   {
+    "name": "Wikipedia: The Dancing Couple",
+    "url": "https://en.wikipedia.org/wiki/The_Dancing_Couple",
+    "quote": "sits a woman who drinks her wine, meanwhile a man touches her chin while smiling",
+    "checked": "2026-12-27",
+    "seen": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "paths": [
+   "paintings.4.details.3.text"
+  ],
+  "covers": "He sits beside his wife and son with a glass of wine, but he has eyes only for the woman in pink.",
+  "says": "he sits beside his wife and son, drinks wine and watches the woman in pink lustfully",
+  "sources": [
+   {
+    "name": "Wikipedia: The Dancing Couple",
+    "url": "https://en.wikipedia.org/wiki/The_Dancing_Couple",
+    "quote": "sits beside his wife and son while drinking wine and watching the woman in pink lustfully",
+    "checked": "2026-12-27",
+    "seen": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "paths": [
+   "paintings.6.title"
+  ],
+  "says": "the title",
+  "sources": [
+   {
+    "name": "J. Paul Getty Museum",
+    "url": "https://www.getty.edu/art/collection/object/103RFR",
+    "quote": "The Drawing Lesson; about 1665; Jan Steen",
+    "checked": "2026-12-27",
+    "seen": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "paths": [
+   "paintings.6.date"
+  ],
+  "says": "about 1665",
+  "sources": [
+   {
+    "name": "J. Paul Getty Museum",
+    "url": "https://www.getty.edu/art/collection/object/103RFR",
+    "quote": "The Drawing Lesson; about 1665; Jan Steen",
+    "checked": "2026-12-27",
+    "seen": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "paths": [
+   "paintings.6.technique"
+  ],
+  "says": "oil on panel",
+  "sources": [
+   {
+    "name": "J. Paul Getty Museum",
+    "url": "https://www.getty.edu/art/collection/object/103RFR",
+    "quote": "The Drawing Lesson; about 1665; Jan Steen (Dutch, 1626 - 1679); Oil on panel",
+    "checked": "2026-12-27",
+    "seen": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "paths": [
+   "paintings.6.size"
+  ],
+  "says": "49.2 × 41.2 cm",
+  "sources": [
+   {
+    "name": "J. Paul Getty Museum",
+    "url": "https://www.getty.edu/art/collection/object/103RFR",
+    "quote": "Unframed: 49.2 × 41.2 cm",
+    "checked": "2026-12-27",
+    "seen": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "paths": [
+   "paintings.6.where"
+  ],
+  "says": "Getty Museum",
+  "sources": [
+   {
+    "name": "J. Paul Getty Museum",
+    "url": "https://www.getty.edu/art/collection/object/103RFR",
+    "quote": "Explore the collection of the J. Paul Getty Museum at the Getty Center and the Getty Villa",
+    "checked": "2026-12-27",
+    "seen": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "paths": [
+   "paintings.6.about.0"
+  ],
+  "covers": "A painter leans over the table and corrects a drawing.",
+  "says": "an artist corrects a pupil’s drawing",
+  "sources": [
+   {
+    "name": "J. Paul Getty Museum",
+    "url": "https://www.getty.edu/news/jan-steen-the-drawing-lesson-getty-close-looking",
+    "quote": "an artist corrects a drawing made by one of his pupils",
+    "checked": "2026-12-27",
+    "seen": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "paths": [
+   "paintings.6.about.0"
+  ],
+  "covers": "His two pupils are a young boy and a fashionably dressed young woman.",
+  "says": "he teaches a young boy and a fashionably dressed young woman",
+  "sources": [
+   {
+    "name": "J. Paul Getty Museum",
+    "url": "https://www.getty.edu/art/collection/object/103RFR",
+    "quote": "a male artist instructs two pupils: a young boy and a fashionably dressed young woman",
+    "checked": "2026-12-27",
+    "read": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "paths": [
+   "paintings.6.about.0"
+  ],
+  "covers": "Today’s task seems to be the small white figure on the table.",
+  "says": "a plaster cast of a nude man seems to be the day’s exercise",
+  "sources": [
+   {
+    "name": "J. Paul Getty Museum",
+    "url": "https://www.getty.edu/art/collection/object/103RFR",
+    "quote": "A plaster cast of a sculpture of a nude male seems to be the object of the day's exercise in how to draw",
+    "checked": "2026-12-27",
+    "read": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "paths": [
+   "paintings.6.about.0"
+  ],
+  "covers": "The picture is about more than one lesson: it shows what the profession of painter is, and how it is handed on.",
+  "says": "an allegory of the artist’s profession; about passing on the techniques",
+  "sources": [
+   {
+    "name": "J. Paul Getty Museum",
+    "url": "https://www.getty.edu/art/collection/object/103RFR",
+    "quote": "In this allegory of the status of the artist and the nature of his profession",
+    "checked": "2026-12-27",
+    "read": "2026-12-27"
+   },
+   {
+    "name": "J. Paul Getty Museum",
+    "url": "https://www.getty.edu/news/jan-steen-the-drawing-lesson-getty-close-looking",
+    "quote": "the importance of passing its techniques to the next generation",
+    "checked": "2026-12-27",
+    "seen": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "paths": [
+   "paintings.6.details.1.text"
+  ],
+  "covers": "A laurel wreath, a skull, wine, a fur muff, a book, a lute and a pipe lie in a heap. They remind us how short life and fame are.",
+  "says": "the things in the lower right corner remind viewers of the brevity of life and fame",
+  "sources": [
+   {
+    "name": "J. Paul Getty Museum",
+    "url": "https://www.getty.edu/art/collection/object/103RFR",
+    "quote": "a laurel wreath, a skull, wine, a fur muff, a book, a lute, and a pipe--remind viewers of the brevity of life and fame",
+    "checked": "2026-12-27",
+    "read": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "paths": [
+   "paintings.6.details.2.text"
+  ],
+  "covers": "She may be more than a pupil: perhaps she also stands for the art of painting itself.",
+  "says": "she may also personify the art of painting",
+  "sources": [
+   {
+    "name": "J. Paul Getty Museum",
+    "url": "https://www.getty.edu/news/jan-steen-the-drawing-lesson-getty-close-looking",
+    "quote": "the girl in the painting may also be a personification of the art of painting",
+    "checked": "2026-12-27",
+    "seen": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "paths": [
+   "paintings.7.title"
+  ],
+  "says": "the title",
+  "sources": [
+   {
+    "name": "wga.hu",
+    "url": "https://www.wga.hu/html_m/s/steen/page2/life_man.html",
+    "quote": "The Life of Man by STEEN, Jan",
+    "checked": "2026-12-27",
+    "seen": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "paths": [
+   "paintings.7.date"
+  ],
+  "says": "about 1665",
+  "sources": [
+   {
+    "name": "RKD Studies",
+    "url": "https://downtotheground.rkdstudies.nl/entries/M644/",
+    "quote": "M644: The Life of Man … (c.1665)",
+    "checked": "2026-12-27",
+    "seen": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "paths": [
+   "paintings.7.technique"
+  ],
+  "says": "oil on canvas",
+  "sources": [
+   {
+    "name": "wga.hu",
+    "url": "https://www.wga.hu/html_m/s/steen/page2/life_man.html",
+    "quote": "Oil on canvas, 68,2 x 82 cm",
+    "checked": "2026-12-27",
+    "seen": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "paths": [
+   "paintings.7.where"
+  ],
+  "says": "Mauritshuis, The Hague",
+  "sources": [
+   {
+    "name": "wga.hu",
+    "url": "https://www.wga.hu/html_m/s/steen/page2/life_man.html",
+    "quote": "Mauritshuis, The Hague",
+    "checked": "2026-12-27",
+    "seen": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "paths": [
+   "paintings.7.about.0"
+  ],
+  "covers": "A great curtain has been pulled up, as if to say: now look at this.",
+  "says": "the drawn-up curtain calls attention to the scene",
+  "sources": [
+   {
+    "name": "wga.hu",
+    "url": "https://www.wga.hu/html_m/s/steen/page2/life_man.html",
+    "quote": "This drawn-up curtain has a special function: it calls the scene to the viewer's attention: 'now look at this.'",
+    "checked": "2026-12-27",
+    "seen": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "paths": [
+   "paintings.7.about.0"
+  ],
+  "covers": "Behind it, people young and old drink, play and above all eat oysters, which were thought to rouse desire.",
+  "says": "young and old, drinking, playing and eating oysters, a conventional aphrodisiac",
+  "sources": [
+   {
+    "name": "wga.hu",
+    "url": "https://www.wga.hu/html_m/s/steen/page2/life_man.html",
+    "quote": "people, young and old, male and female, drinking and playing and, above all, eating a lot of oysters. As oysters were a conventional aphrodisiac",
+    "checked": "2026-12-27",
+    "seen": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "paths": [
+   "paintings.7.about.0"
+  ],
+  "covers": "The room looks quite ordinary, until you find the boy under the roof. He changes the meaning of the whole picture.",
+  "says": "an ordinary interior; the symbol in the attic changes the meaning",
+  "sources": [
+   {
+    "name": "wga.hu",
+    "url": "https://www.wga.hu/html_m/s/steen/page2/life_man.html",
+    "quote": "The painting shows an ordinary interior with ordinary people",
+    "checked": "2026-12-27",
+    "seen": "2026-12-27"
+   },
+   {
+    "name": "wga.hu",
+    "url": "https://www.wga.hu/html_m/s/steen/page2/life_man.html",
+    "quote": "The inclusion of this symbol of the insignificance of worldly pursuits unavoidably changes the meaning of this painting",
+    "checked": "2026-12-27",
+    "seen": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "paths": [
+   "paintings.7.details.0.text"
+  ],
+  "covers": "A boy hides up here with a skull beside him and blows bubbles.",
+  "says": "a boy in the attic blows bubbles; a skull is next to him",
+  "sources": [
+   {
+    "name": "wga.hu",
+    "url": "https://www.wga.hu/html_m/s/steen/page2/life_man.html",
+    "quote": "a young boy is hiding in the attic, blowing bubble; a skull is next to him",
+    "checked": "2026-12-27",
+    "seen": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "paths": [
+   "paintings.7.details.0.text"
+  ],
+  "covers": "He stands for an old saying: man is a bubble.",
+  "says": "he illustrates the adage “man is a bubble”",
+  "sources": [
+   {
+    "name": "wga.hu",
+    "url": "https://www.wga.hu/html_m/s/steen/page2/life_man.html",
+    "quote": "He is the illustration of a classic adage: 'homo bulla' - 'man is a bubble.'",
+    "checked": "2026-12-27",
+    "seen": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "paths": [
+   "paintings.7.details.1.text"
+  ],
+  "covers": "With the curtain Steen tells us that this is no chance look into a room but a scene that is being shown to us.",
+  "says": "not a scene casually glimpsed but the presentation of a scene, by drawing up a curtain",
+  "sources": [
+   {
+    "name": "wga.hu",
+    "url": "https://www.wga.hu/html_m/s/steen/page2/life_man.html",
+    "quote": "This is not a scene casually glimpsed but the presentation of a scene; it is presented, literally, by drawing up a curtain",
+    "checked": "2026-12-27",
+    "seen": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "paths": [
+   "paintings.7.details.2.text"
+  ],
+  "covers": "There are oysters everywhere, and people of the time knew them as a symbol of sex.",
+  "says": "their abundance; a common sexual symbol",
+  "sources": [
+   {
+    "name": "wga.hu",
+    "url": "https://www.wga.hu/html_m/s/steen/page2/life_man.html",
+    "quote": "they became a common sexual symbol - and their abundance gives this picture an unambiguous erotic meaning",
+    "checked": "2026-12-27",
+    "seen": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "paths": [
+   "paintings.11.title"
+  ],
+  "says": "the title",
+  "sources": [
+   {
+    "name": "Wikimedia Commons: A School for Boys and Girls - steen.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:A_School_for_Boys_and_Girls_-_steen.jpg",
+    "quote": "Jan Steen: A School for Boys and Girls",
+    "checked": "2026-12-27",
+    "seen": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "paths": [
+   "paintings.11.date"
+  ],
+  "says": "circa 1670",
+  "sources": [
+   {
+    "name": "Wikimedia Commons: A School for Boys and Girls - steen.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:A_School_for_Boys_and_Girls_-_steen.jpg",
+    "quote": "Date | circa 1670",
+    "checked": "2026-12-27",
+    "seen": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "paths": [
+   "paintings.11.technique"
+  ],
+  "says": "oil on canvas",
+  "sources": [
+   {
+    "name": "Wikimedia Commons: A School for Boys and Girls - steen.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:A_School_for_Boys_and_Girls_-_steen.jpg",
+    "quote": "Medium | oil on canvas",
+    "checked": "2026-12-27",
+    "seen": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "paths": [
+   "paintings.11.size"
+  ],
+  "says": "81.7 × 108.6 cm",
+  "sources": [
+   {
+    "name": "Wikimedia Commons: A School for Boys and Girls - steen.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:A_School_for_Boys_and_Girls_-_steen.jpg",
+    "quote": "Dimensions | 81.70 x 108.60 cm",
+    "checked": "2026-12-27",
+    "seen": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "paths": [
+   "paintings.11.where"
+  ],
+  "says": "National Gallery of Scotland, Edinburgh",
+  "sources": [
+   {
+    "name": "wga.hu",
+    "url": "https://www.wga.hu/html_m/s/steen/page2/v_school.html",
+    "quote": "National Gallery of Scotland, Edinburgh",
+    "checked": "2026-12-27",
+    "seen": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "paths": [
+   "paintings.11.about.0"
+  ],
+  "covers": "The schoolmaster sharpens his quill and notices nothing of the chaos around him.",
+  "says": "the teacher is so intent on his quill that he fails to notice the chaos",
+  "sources": [
+   {
+    "name": "wga.hu",
+    "url": "https://www.wga.hu/html_m/s/steen/page2/v_school.html",
+    "quote": "the short-sighted teacher who is so intent on sharpening his quill that he fails to notice the chaos around him",
+    "checked": "2026-12-27",
+    "seen": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "paths": [
+   "paintings.11.about.0"
+  ],
+  "covers": "A few keen children have gathered round the schoolmistress, who corrects their spelling. The others fight, sing, make fun of the teachers or sleep.",
+  "says": "some gather round the schoolmistress; others fight, sing, mock or sleep",
+  "sources": [
+   {
+    "name": "wga.hu",
+    "url": "https://www.wga.hu/html_m/s/steen/page2/v_school.html",
+    "quote": "Some children who are keen to learn have gathered around the schoolmistress who corrects their spelling but others fight, sing, make fun of the teachers and even sleep",
+    "checked": "2026-12-27",
+    "seen": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "paths": [
+   "paintings.11.about.0"
+  ],
+  "covers": "Steen loosely borrowed the arrangement from Raphael’s “School of Athens”, a gathering of the greatest scholars of antiquity. That is the joke.",
+  "says": "loosely based on Raphael’s School of Athens; a visual joke",
+  "sources": [
+   {
+    "name": "Wikimedia Commons: A School for Boys and Girls - steen.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:A_School_for_Boys_and_Girls_-_steen.jpg",
+    "quote": "The composition is loosely based on Raphael’s fresco of ‘The School of Athens’ in the Vatican, depicting the greatest scholars of antiquity. Basing this unruly scene on the famous gathering of greats, Steen made a visual joke",
+    "checked": "2026-12-27",
+    "seen": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "paths": [
+   "paintings.11.details.0.text"
+  ],
+  "covers": "A boy holds out a pair of spectacles to an owl. The Dutch had a saying: what use are glasses or light if the owl does not want to see?",
+  "says": "a boy offers the owl spectacles, alluding to the Dutch proverb",
+  "sources": [
+   {
+    "name": "Wikimedia Commons: A School for Boys and Girls - steen.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:A_School_for_Boys_and_Girls_-_steen.jpg",
+    "quote": "Here a boy offers it a pair of spectacles alluding to the Dutch proverb ‘What use are glasses or light if the owl does not want to see?’",
+    "checked": "2026-12-27",
+    "seen": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "paths": [
+   "paintings.11.details.1.text"
+  ],
+  "covers": "He is short-sighted and sees only the pen in front of his nose.",
+  "says": "the short-sighted teacher, intent on his quill",
+  "sources": [
+   {
+    "name": "wga.hu",
+    "url": "https://www.wga.hu/html_m/s/steen/page2/v_school.html",
+    "quote": "the short-sighted teacher who is so intent on sharpening his quill that he fails to notice the chaos around him",
+    "checked": "2026-12-27",
+    "seen": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "paths": [
+   "paintings.11.details.2.text"
+  ],
+  "covers": "One child sleeps on the floor; at the back on the left another stands on a table and sings.",
+  "says": "others sing and even sleep",
+  "sources": [
+   {
+    "name": "wga.hu",
+    "url": "https://www.wga.hu/html_m/s/steen/page2/v_school.html",
+    "quote": "others fight, sing, make fun of the teachers and even sleep",
+    "checked": "2026-12-27",
+    "seen": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "paths": [
+   "paintings.4.details.1.text"
+  ],
+  "covers": "A child blows soap bubbles, another picture of something that is gone in a moment.",
+  "says": "one of the children lets bubbles escape from a bowl; with the flowers and eggshells they stand for the impermanence of pleasure",
+  "sources": [
+   {
+    "name": "Wikipedia (French): Le Couple dansant",
+    "url": "https://fr.wikipedia.org/wiki/Le_Couple_dansant",
+    "quote": "L'un d'eux fait s'échapper des bulles d'un récipient. Avec les fleurs coupées et les coquilles d'œufs tombées au sol à côté d'un tonneau vide au premier plan, preuve que le vin a coulé, elles sont le symbole de l'impermanence des plaisirs associés à la kermesse",
+    "checked": "2026-12-27",
+    "seen": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "paths": [
+   "paintings.6.details.0.text"
+  ],
+  "covers": "The ox is the symbol of Saint Luke, the patron saint of painters.",
+  "says": "the ox is the symbol of Saint Luke, patron saint of painters",
+  "sources": [
+   {
+    "name": "J. Paul Getty Museum",
+    "url": "https://www.getty.edu/art/collection/object/103RFR",
+    "quote": "a sculpture of an ox, the symbol of Saint Luke, the patron saint of painters",
+    "checked": "2026-12-27",
+    "read": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "paths": [
+   "paintings.6.details.0.text"
+  ],
+  "covers": "Several plaster casts hang from the same shelf.",
+  "says": "several plaster casts hang from the shelf with the ox",
+  "sources": [
+   {
+    "name": "J. Paul Getty Museum",
+    "url": "https://www.getty.edu/art/collection/object/103RFR",
+    "quote": "Several plaster casts hang from a shelf that supports a sculpture of an ox",
+    "checked": "2026-12-27",
+    "read": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "paths": [
+   "paintings.7.size"
+  ],
+  "says": "68.5 × 81.6 cm, Mauritshuis",
+  "sources": [
+   {
+    "name": "RKD Studies",
+    "url": "https://downtotheground.rkdstudies.nl/entries/M644/",
+    "quote": "Artist STEEN, Jan Executed in Haarlem Support canvas Medium oil Dimensions (cm) 68.50 × 81.60 Signed YES Museum Mauritshuis",
+    "checked": "2026-12-27",
+    "seen": "2026-12-27"
+   }
+  ]
+ }
 ]

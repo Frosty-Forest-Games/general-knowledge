@@ -78,11 +78,11 @@
       "text": "Two or three people, a letter or a glass, and a feeling that something is at stake. He leaves out the clue that would explain it; in one picture he even painted over a playing card that gave too much away."
     },
     {
-      "label": "Nothing on the wall",
+      "label": "Dark, empty backgrounds",
       "painting": "helena-van-der-schalcke",
       "x": 0.8,
       "y": 0.3,
-      "text": "Behind his figures is a plain dark space. In the portraits even the line between floor and wall may vanish, so that nothing draws the eye away from the person."
+      "text": "Behind his figures there is often only a dark, shadowy space. In the portraits even the line between floor and wall may vanish, so that nothing draws the eye away from the person."
     },
     {
       "label": "The same faces and props",
@@ -285,6 +285,71 @@
       }
     },
     {
+      "id": "woman-writing-a-letter",
+      "title": "Woman Writing a Letter",
+      "date": "c. 1655",
+      "from": 1655,
+      "to": 1655,
+      "technique": "Oil on panel",
+      "size": "38.3 × 27.9 cm",
+      "where": "Mauritshuis, The Hague",
+      "genres": [
+        "everyday"
+      ],
+      "subjects": [
+        "letter",
+        "woman"
+      ],
+      "about": [
+        "A woman writes and notices nothing else. She has pushed aside the costly oriental cloth that covered the table. The model is the painter’s half-sister Gesina. What she writes, and to whom, Ter Borch does not say. It was the first of a whole series of such pictures, and other painters followed it: Vermeer’s Lady Writing shows its influence."
+      ],
+      "details": [
+        {
+          "label": "A corrected letter",
+          "x": 0.42,
+          "y": 0.73,
+          "text": "The paper is already creased, and marks under the pen suggest that she has corrected a mistake."
+        },
+        {
+          "label": "The pearl",
+          "x": 0.528,
+          "y": 0.552,
+          "text": "It hangs from a blue ribbon. Some take it as a hint that this is a love letter, but there is no proof."
+        },
+        {
+          "label": "The inkstand",
+          "x": 0.2,
+          "y": 0.68,
+          "text": "It is made of pewter, a grey metal, and has a soft shine."
+        },
+        {
+          "label": "The bed",
+          "x": 0.68,
+          "y": 0.2,
+          "text": "Its curtains hang down like a round tent. A bed in the main room was still common in the middle of the 17th century."
+        }
+      ],
+      "img": {
+        "commons": "File:Gerard ter Borch - Woman Writing a Letter - 797 - Mauritshuis.jpg",
+        "small": "art/gerard-ter-borch/woman-writing-a-letter-be65b7.webp",
+        "width": 4384,
+        "height": 6000,
+        "large": {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Gerard_ter_Borch_-_Woman_Writing_a_Letter_-_797_-_Mauritshuis.jpg/1920px-Gerard_ter_Borch_-_Woman_Writing_a_Letter_-_797_-_Mauritshuis.jpg",
+          "width": 1920,
+          "bytes": 1355796
+        },
+        "zoom": {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Gerard_ter_Borch_-_Woman_Writing_a_Letter_-_797_-_Mauritshuis.jpg/3840px-Gerard_ter_Borch_-_Woman_Writing_a_Letter_-_797_-_Mauritshuis.jpg",
+          "width": 3840,
+          "bytes": 4275830
+        },
+        "license": "Public domain",
+        "author": "Gerard ter Borch",
+        "source": "https://commons.wikimedia.org/wiki/File:Gerard_ter_Borch_-_Woman_Writing_a_Letter_-_797_-_Mauritshuis.jpg"
+      }
+    },
+    {
       "id": "a-woman-playing-the-theorbo-lute",
       "title": "A Woman Playing the Theorbo-Lute and a Cavalier",
       "date": "c. 1658",
@@ -342,6 +407,59 @@
         "license": "CC0",
         "author": "Gerard ter Borch",
         "source": "https://commons.wikimedia.org/wiki/File:A_Woman_Playing_the_Theorbo-Lute_and_a_Cavalier_MET_DP145907.jpg"
+      }
+    },
+    {
+      "id": "the-apple-peeler",
+      "title": "The Apple Peeler",
+      "date": "c. 1660",
+      "from": 1660,
+      "to": 1660,
+      "technique": "Oil on canvas, mounted on wood",
+      "size": "36.5 × 30.5 cm",
+      "where": "Kunsthistorisches Museum, Vienna",
+      "genres": [
+        "everyday"
+      ],
+      "subjects": [
+        "mother-and-child",
+        "housework"
+      ],
+      "about": [
+        "A mother peels an apple, and her little girl watches every movement. Pictures and books of the time often showed parents caring for their children. There is probably a lesson in it too: the museum links the scene to a short poem that warns against giving a child everything it wants, and even more against giving yourself everything you want."
+      ],
+      "details": [
+        {
+          "label": "The girl",
+          "x": 0.48,
+          "y": 0.565,
+          "text": "She follows her mother’s work closely."
+        },
+        {
+          "label": "The map",
+          "x": 0.7,
+          "y": 0.2,
+          "text": "The map on the wall shows Europe."
+        }
+      ],
+      "img": {
+        "commons": "File:Gerard ter Borch, Kunsthistorisches Museum Wien, Gemäldegalerie - Apfelschälerin - GG 588 - Kunsthistorisches Museum.jpg",
+        "small": "art/gerard-ter-borch/the-apple-peeler-dfe9b6.webp",
+        "width": 2510,
+        "height": 3000,
+        "large": {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Gerard_ter_Borch%2C_Kunsthistorisches_Museum_Wien%2C_Gem%C3%A4ldegalerie_-_Apfelsch%C3%A4lerin_-_GG_588_-_Kunsthistorisches_Museum.jpg/1920px-Gerard_ter_Borch%2C_Kunsthistorisches_Museum_Wien%2C_Gem%C3%A4ldegalerie_-_Apfelsch%C3%A4lerin_-_GG_588_-_Kunsthistorisches_Museum.jpg",
+          "width": 1920,
+          "bytes": 1561466
+        },
+        "zoom": {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/c/c9/Gerard_ter_Borch%2C_Kunsthistorisches_Museum_Wien%2C_Gem%C3%A4ldegalerie_-_Apfelsch%C3%A4lerin_-_GG_588_-_Kunsthistorisches_Museum.jpg",
+          "width": 2510,
+          "bytes": 3557180
+        },
+        "license": "Public domain",
+        "author": "Gerard ter Borch",
+        "source": "https://commons.wikimedia.org/wiki/File:Gerard_ter_Borch,_Kunsthistorisches_Museum_Wien,_Gem%C3%A4ldegalerie_-_Apfelsch%C3%A4lerin_-_GG_588_-_Kunsthistorisches_Museum.jpg"
       }
     },
     {
@@ -404,7 +522,7 @@
           "bytes": 3130254
         },
         "license": "Public domain",
-        "author": "Gerard ter Borch (1617 - 1681) Born in Zwolle. Died in Deventer. Details on Goog",
+        "author": "Gerard ter Borch",
         "source": "https://commons.wikimedia.org/wiki/File:Gerard_ter_Borch_-_The_Letter_-_Google_Art_Project.jpg"
       }
     },
@@ -460,6 +578,119 @@
         "license": "Public domain",
         "author": "Gerard ter Borch",
         "source": "https://commons.wikimedia.org/wiki/File:Gerard_ter_Borch_(II)_-_The_Glass_of_Lemonade_-_WGA22118.jpg"
+      }
+    },
+    {
+      "id": "self-portrait-ter-borch",
+      "title": "Self-Portrait",
+      "date": "c. 1668",
+      "from": 1668,
+      "to": 1668,
+      "technique": "Oil on canvas",
+      "size": "62.7 × 43.7 cm",
+      "where": "Mauritshuis, The Hague",
+      "genres": [
+        "self-portrait"
+      ],
+      "subjects": [
+        "artist",
+        "fashion"
+      ],
+      "about": [
+        "Ter Borch shows himself as a distinguished gentleman, not as a painter at work. He was a town councillor in Deventer and seems to want us to see how far he had come. Small portraits of a whole figure against a plain background were his own speciality; he had introduced them in the 1640s. Such portraits were unusual for people of the middle class."
+      ],
+      "details": [
+        {
+          "label": "Lace collar",
+          "x": 0.47,
+          "y": 0.23,
+          "text": "White, with rich lace. His hair is very long: it may be his own or a wig."
+        },
+        {
+          "label": "Shoes with bows",
+          "x": 0.44,
+          "y": 0.92,
+          "text": "Like the short cloak, they belong to the fashion of the day."
+        }
+      ],
+      "story": [
+        "He painted his wife Geertruyd in the same way. The two portraits were sold later, and hers is lost."
+      ],
+      "img": {
+        "commons": "File:Gerard ter Borch - Self-Portrait - 177 - Mauritshuis.jpg",
+        "small": "art/gerard-ter-borch/self-portrait-ter-borch-4b5abd.webp",
+        "width": 4113,
+        "height": 6000,
+        "large": {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/Gerard_ter_Borch_-_Self-Portrait_-_177_-_Mauritshuis.jpg/1920px-Gerard_ter_Borch_-_Self-Portrait_-_177_-_Mauritshuis.jpg",
+          "width": 1920,
+          "bytes": 1310129
+        },
+        "zoom": {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/Gerard_ter_Borch_-_Self-Portrait_-_177_-_Mauritshuis.jpg/3840px-Gerard_ter_Borch_-_Self-Portrait_-_177_-_Mauritshuis.jpg",
+          "width": 3840,
+          "bytes": 4251932
+        },
+        "license": "Public domain",
+        "author": "Gerard ter Borch",
+        "source": "https://commons.wikimedia.org/wiki/File:Gerard_ter_Borch_-_Self-Portrait_-_177_-_Mauritshuis.jpg"
+      }
+    },
+    {
+      "id": "the-concert-ter-borch",
+      "title": "The Concert",
+      "date": "1670–1680",
+      "from": 1670,
+      "to": 1680,
+      "technique": "Oil on panel",
+      "size": "57.1 × 45.7 cm",
+      "where": "Gemäldegalerie, Berlin",
+      "genres": [
+        "everyday"
+      ],
+      "subjects": [
+        "music",
+        "woman"
+      ],
+      "about": [
+        "One woman plays a viola da gamba, a string instrument held between the knees, and turns her back on us. The other accompanies her on the harpsichord. We do not learn how the two belong together. The museum in Berlin thinks that she is probably one of the most expressive of all the figures that Ter Borch painted from behind."
+      ],
+      "details": [
+        {
+          "label": "Satin",
+          "x": 0.4,
+          "y": 0.86,
+          "text": "White satin with a metallic shine, and a red bodice above it: Ter Borch was known for painting materials like these."
+        },
+        {
+          "label": "First a man",
+          "x": 0.63,
+          "y": 0.42,
+          "text": "X-rays show a young man in a wide hat at the harpsichord, looking across at the other player. The painter himself turned him into a woman."
+        },
+        {
+          "label": "The background",
+          "x": 0.75,
+          "y": 0.15,
+          "text": "The broad, loose brushwork here is not by Ter Borch. A restorer painted over it in 1893."
+        }
+      ],
+      "story": [
+        "The picture was in poor condition when a Berlin restorer worked on it in 1893. The woman at the harpsichord, as we see her today, is his. Under her are the older woman and the young man whom Ter Borch had painted."
+      ],
+      "img": {
+        "commons": "File:Gerard ter Borch (II) - The Concert - WGA22142.jpg",
+        "small": "art/gerard-ter-borch/the-concert-ter-borch-e8a502.webp",
+        "width": 1685,
+        "height": 2126,
+        "large": {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/a/aa/Gerard_ter_Borch_%28II%29_-_The_Concert_-_WGA22142.jpg",
+          "width": 1685,
+          "bytes": 1349142
+        },
+        "license": "Public domain",
+        "author": "Gerard ter Borch",
+        "source": "https://commons.wikimedia.org/wiki/File:Gerard_ter_Borch_(II)_-_The_Concert_-_WGA22142.jpg"
       }
     }
   ]

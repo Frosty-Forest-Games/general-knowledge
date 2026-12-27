@@ -3,7 +3,7 @@ import { useState } from 'react'
 import { Link } from 'react-router'
 import { useSetting } from '../../../app/settings'
 import { countryIndex } from '../../countries/data'
-import { art, movements, paintingOf, paintingsIn, schoolsOf } from '../data'
+import { art, countOf, movements, paintingOf, paintingsIn, schoolsOf } from '../data'
 import { ArtistRow, Choice, Small } from '../parts'
 import { GENRES, type GenreId, type GroupEntry, type PaintingEntry } from '../schema'
 import styles from '../Art.module.css'
@@ -106,11 +106,11 @@ function Movement({ m }: { m: GroupEntry }) {
 const century = (p: PaintingEntry) => Math.floor(p.from / 100) * 100
 
 function Places() {
-  const places = [...new Set(art.paintings.map((p) => p.country))].map((iso3) => ({ iso3, name: countryIndex.find((c) => c.iso3 === iso3)?.en ?? iso3 }))
+  const places = [...new Set(art.paintings.flatMap((p) => p.countries))].map((iso3) => ({ iso3, name: countryIndex.find((c) => c.iso3 === iso3)?.en ?? iso3 }))
   return places
     .sort((a, b) => a.name.localeCompare(b.name))
     .map(({ iso3, name }) => {
-      const mine = art.paintings.filter((p) => p.country === iso3)
+      const mine = art.paintings.filter((p) => p.countries.includes(iso3))
       return (
         <section key={iso3} className={styles.section}>
           <h2>{name}</h2>
@@ -120,7 +120,7 @@ function Places() {
               <Link key={c} to={`/art/place/${iso3}/${c}`} className={styles.card}>
                 <Preview list={list} />
                 <h3>{c}s</h3>
-                <p>{list.length} paintings</p>
+                <p>{countOf(list)}</p>
               </Link>
             )
           })}
@@ -139,7 +139,7 @@ function Genres() {
           <Link key={g} to={`/art/genre/${g}`} className={styles.card}>
             <Preview list={list} />
             <h2>{GENRES[g]}</h2>
-            <p>{list.length === 1 ? '1 painting' : `${list.length} paintings`}</p>
+            <p>{countOf(list)}</p>
           </Link>
         )
       })}

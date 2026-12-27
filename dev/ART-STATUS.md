@@ -3,7 +3,8 @@
 Branch `art-section`, worktree `~/apps/general-knowledge-art` (beside `general-knowledge`, where another session may be working: never change anything there). Spec: `docs/art-section.md`. Brief for writers and auditors: `dev/ART-BRIEF.md`. **Don't merge into `main` and don't publish** until the owner says so.
 
 - **Phase 1, step 1, done (27 December 2026):** the section itself, and the test of large pictures: load, zoom, keep offline, open without internet, remove, back online. Passed in Chromium (computer) and in WebKit, the engine of Safari (iPhone-sized window). Not yet tried on a real iPhone: that needs an https address.
-- **Step 2, done (27 December 2026):** all content of Phase 1: 30 painters, 185 paintings, 7 schools, the movement, 4 pairs of easily confused painters, 8 shared subjects. **Next:** the owner looks at it and decides on merging; then the next movement.
+- **Step 2, done (27 December 2026):** all content of Phase 1: 30 painters, 185 paintings, 7 schools, the movement, 4 pairs of easily confused painters, 8 shared subjects. 
+- **Order of the owner, 27 December 2026 (being worked on):** (1) up to 20 paintings for painters with many defining works, in both phases, starting with the Dutch: **done**, 45 added, now 230 in Phase 1; (2) better pictures for Hobbema's Singraven mills and Ruisdael's Waterfall: **done**, from the National Gallery itself; (3) Phase 2, one movement at a time, commit and push after each (table below). No merging, no change to the live app. Then remove the Safari test program (Docker image `mcr.microsoft.com/playwright:v1.66.0-noble`), once Phase 2 is tested. The owner tries the iPhone after merging: no second GitHub project.
 - **How a school is made:** writers → `npm run art:media`, `data:verify`, `validate-art` → a separate auditor → the lead applies `dev/audit/{id}.json` with `python3 dev/art_apply.py {id}` → commit and push after each school. Last: the movement's page (`dutch-17th-century`) and `compare.json`.
 - **Notes** (doubts, left out, look at again): `dev/ART-NOTES.md`.
 - **Seeing it:** `npm run build && npx vite preview --port 4180`, then http://localhost:4180/general-knowledge/#/art (not port 4190: browsers block it).
@@ -21,3 +22,15 @@ Branch `art-section`, worktree `~/apps/general-knowledge-art` (beside `general-k
 | landscape-and-sea | done, audited (27 findings, applied) |
 | movement page | done, audited (2 findings, applied) |
 | comparisons (`compare.json`) | done, audited (28 findings, applied) |
+
+## Phase 2 (movements)
+
+| Movement | State |
+|---|---|
+| impressionism | |
+| japanese-prints | |
+| neo-impressionism | |
+| post-impressionism | |
+| fauvism | |
+| expressionism (die-bruecke, der-blaue-reiter, vienna-expressionism) | |
+| comparisons for Phase 2 (`compare.json`) | |

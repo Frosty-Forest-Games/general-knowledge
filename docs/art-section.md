@@ -43,7 +43,7 @@ Where the app already has a page for a country, link the art pages to it and bac
 - Short life, dates, places worked
 - Teachers, pupils, friends and rivals, linked to their pages
 - How to recognise their hand
-- 5-10 key works
+- 5-10 key works. Painters with many defining, important paintings can have up to 20: only truly important works, never extra ones just to reach the number. This applies to Phase 1 and Phase 2.
 
 ### Painting
 - Large, zoomable picture
