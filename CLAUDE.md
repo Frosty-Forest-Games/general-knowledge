@@ -14,7 +14,7 @@ The full build spec is [dev/General-Knowledge-App-Spec.md](dev/General-Knowledge
 
 1. **No source, no claim.** Nothing is invented, guessed or filled in from memory. If no good source supports a fact, it doesn't go in the app. A shorter page is always better.
 2. **Every fact is stored with:** the source's name, the link, the date it was checked, and the short sentence or table entry from that page that supports it.
-3. **The page must have been opened and read, and must really say what we claim.** Never cite a page from memory or from a search preview.
+3. **The page must have been opened and read, and must really say what we claim.** Never cite a page from memory or from a search preview. **On every page made from 27 December 2026 on, the stored quote must prove the fact by itself** (owner's rule): someone who reads only the fact and the quote must see that it is true. A footnote, a book title, a table row without its meaning or a sentence that only mentions the subject is not enough. Older pages are not rechecked for this unless the owner asks.
 4. **Accepted sources:**
    - **Official:** statistics offices, governments, UN, World Bank, UNESCO, central banks, space agencies and similar bodies.
    - **Reference:** Wikipedia and other Wikimedia projects, Britannica, the archived CIA World Factbook (only for facts that don't change), universities, museums, national encyclopedias, scientific journals.

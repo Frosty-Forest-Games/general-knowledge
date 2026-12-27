@@ -16,7 +16,6 @@ export function ReadPage() {
   const results = useMemo(() => searchCountries(query), [query])
   const regions = regionsWithPages()
   const from = randomFrom === 'World' || regions.includes(randomFrom) ? randomFrom : 'World'
-  const ready = countryIndex.filter((e) => e.hasData).length
   const favEntries = byName.filter((e) => favourites.includes(e.iso3))
 
   const random = () => {
@@ -111,9 +110,6 @@ export function ReadPage() {
               </div>
             </>
           )}
-          <p className={styles.note}>
-            <span className={styles.ready}>●</span> Full pages so far: {ready} of {countryIndex.length}. The others show the flag, names and map for now.
-          </p>
         </>
       )}
     </>

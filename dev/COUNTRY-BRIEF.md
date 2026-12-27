@@ -55,7 +55,7 @@ Write each entry when you write the fact, not at the end. One entry per fact; a 
 ]
 ```
 
-- **`quote`: the page's own words, copied exactly**, in the page's own language: the shortest sentence, part of a sentence or table entry that proves the fact (about 5 to 40 words). Cells of a table row are joined with ` | `. Two separate places on the page are joined with ` … `. Never reworded, never translated, never put together from memory. The reader sees it in the app, and a script looks for it on the page.
+- **`quote`: the page's own words, copied exactly**, in the page's own language: the shortest sentence, part of a sentence or table entry that proves the fact (about 5 to 40 words). **It must prove the fact by itself** (owner's rule, 27 December 2026): someone who reads only the fact and the quote must see that it is true. Not a footnote, a book title or a sentence that only mentions the subject. In a table row, include the cell or heading that says what the number is. Cells of a table row are joined with ` | `. Two separate places on the page are joined with ` … `. Never reworded, never translated, never put together from memory. The reader sees it in the app, and a script looks for it on the page.
 - **`says`:** the same thing in a few plain English words. The app shows it under a quote in another language.
 - **`checked`:** the day you opened and read the page.
 - **`calc`:** only for our own calculations and comparisons: how we got the result, from which quoted figures. The text itself must say "calculated".
