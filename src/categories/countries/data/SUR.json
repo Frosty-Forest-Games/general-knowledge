@@ -39,7 +39,7 @@
       "population": 257460,
       "year": 2024,
       "location": "on the Suriname River",
-      "about": "The Dutch had a trading post here in 1613. English settlers from Barbados came in 1650 and built a town, which the Dutch took in 1667. Fires destroyed over 400 buildings in 1821 and nearly 50 in 1832; three enslaved men, Kodjo, Mentor and Present, were found guilty of arson and burnt alive. The wooden old town is on the UNESCO list. The figure is the 2024 census count for the district, which is the city. Together with Wanica, the district next to it, where Lelydorp has become a suburb, it holds just over two thirds of the country's people.",
+      "about": "The Dutch had a trading post here in 1613. English settlers from Barbados came in 1650 and built a town, which the Dutch took in 1667. Fires destroyed over 400 buildings in 1821 and nearly 50 in 1832; three enslaved men, Kodjo, Mentor and Present, were found guilty of arson and burnt alive. The wooden old town is on the UNESCO list. The figure is the 2024 census count for the district, which is the city. Together with Wanica, the district next to it, it holds just over two thirds of the country's people.",
       "founded": "1613 as a Dutch trading post; 1650 as an English town",
       "media": [
         {
@@ -57,6 +57,35 @@
     }
   ],
   "largestCities": [
+    {
+      "name": "Lelydorp",
+      "native": {
+        "text": "Lelydorp",
+        "simpleEn": "LAY-lee-dorp",
+        "simpleRu": "ле́лидорп",
+        "audio": "SUR/audio/lelydorp-951364.m4a",
+        "audioBy": "Marcel coenders (Wikimedia Commons), CC0"
+      },
+      "lat": 5.69667,
+      "lon": -55.21667,
+      "population": 27971,
+      "year": 2024,
+      "location": "about 18 km south of Paramaribo, on the road to the airport at Zanderij",
+      "about": "The capital of Wanica, the district next to Paramaribo. It was once called Kofi Djompo, “Kofi jumped”, said to be after a Maroon rebel leader who escaped by jumping over a creek. The hamlet grew when Governor Cornelis Lely had a railway built through it, and in 1905 it was renamed after him. Between 1890 and 1939 many people from Java settled in the area; streets still have Indonesian names, like Sumatraweg. It is close enough to Paramaribo that a University of Amsterdam study calls it a suburb, yet there are farms near its centre. The figure is the 2024 census count for the ressort, 149 km² with the land around the town.",
+      "media": [
+        {
+          "commons": "File:Lelydorp, Market.JPG",
+          "file": "SUR/lelydorp-market-df09ad.webp",
+          "thumb": "SUR/lelydorp-market-df09ad-thumb.webp",
+          "width": 960,
+          "height": 720,
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+          "author": "Mark Ahsmann",
+          "source": "https://commons.wikimedia.org/wiki/File:Lelydorp,_Market.JPG"
+        }
+      ]
+    },
     {
       "name": "Nieuw Nickerie",
       "native": {
@@ -114,37 +143,6 @@
           "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
           "author": "StarNieuws Suriname",
           "source": "https://commons.wikimedia.org/wiki/File:Stafdorp_Moengo_2017,_01.png"
-        }
-      ]
-    },
-    {
-      "name": "Albina",
-      "native": {
-        "text": "Albina",
-        "simpleEn": "al-bee-nah",
-        "simpleRu": "албина",
-        "stressUnknown": true,
-        "audio": "SUR/audio/albina-829c11.m4a",
-        "audioBy": "Marcel coenders (Wikimedia Commons), CC0"
-      },
-      "lat": 5.5,
-      "lon": -54.05,
-      "population": 6313,
-      "year": 2024,
-      "location": "on the Maroni River, opposite French Guiana",
-      "about": "Founded in 1846 by the German August Kappler and named after his wife. Boats cross the Maroni to Saint-Laurent in French Guiana. The Interior War began here on 22 July 1986, when the Jungle Commando opened fire on the barracks; much of the town was destroyed in the years that followed. In December 2009 local Maroons attacked Brazilian and other foreign gold diggers after a killing, with one dead and at least 24 wounded. The figure is the 2024 census count for the ressort, 397 km² with the villages around the town.",
-      "founded": "13 December 1846",
-      "media": [
-        {
-          "commons": "File:Albina, 2022, boten langs de Marowijne.jpg",
-          "file": "SUR/albina-2022-boten-langs-de-marowijne-84d344.webp",
-          "thumb": "SUR/albina-2022-boten-langs-de-marowijne-84d344-thumb.webp",
-          "width": 960,
-          "height": 720,
-          "license": "CC BY-SA 4.0",
-          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-          "author": "Ymnes",
-          "source": "https://commons.wikimedia.org/wiki/File:Albina,_2022,_boten_langs_de_Marowijne.jpg"
         }
       ]
     }

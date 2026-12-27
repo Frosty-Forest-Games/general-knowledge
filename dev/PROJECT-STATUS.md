@@ -138,6 +138,8 @@ A new chat can't wake the old helpers up: **start a fresh helper for each countr
 
 None: all countries are written.
 
+**After batch 43 (27 December 2026):** the owner answered the open questions: Jamaica keeps Spanish Town and Portmore; Suriname now lists Lelydorp first; Mighty Gabby stays without the charge until a verdict (trial due 18 January 2027, on the re-check list). Open: whether Khirdalan (AZE) should be listed for the same reason as Lelydorp.
+
 **What could come next (nothing ordered yet):** the 191 facts on territories without a source log, territories as full pages, phase 9 (polish), and the dated re-check list at the top of `CONTENT-NOTES.md`.
 
 ## How the lead works through a batch
