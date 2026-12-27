@@ -73,7 +73,7 @@ function* leaves(node: any, path: string, top: boolean, skip = SKIP_TOP): Genera
   if (Array.isArray(node)) for (let i = 0; i < node.length; i++) yield* leaves(node[i], path ? `${path}.${i}` : String(i), false, skip)
   else if (node && typeof node === 'object') {
     for (const [k, v] of Object.entries(node))
-      if (!SKIP.has(k) && !((top || skip !== SKIP_TOP) && skip.has(k))) yield* leaves(v, path && !path.endsWith(':') ? `${path}.${k}` : path + k, false, skip)
+      if (!SKIP.has(k) && !((top || skip !== SKIP_TOP) && skip.has(k)) && !(skip === SKIP_ART && /^[ab]$/.test(k) && typeof v === 'string')) yield* leaves(v, path && !path.endsWith(':') ? `${path}.${k}` : path + k, false, skip)
   } else if (node !== null && node !== undefined && node !== '' && node !== false) yield { path, value: node }
 }
 

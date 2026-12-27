@@ -17,7 +17,7 @@
   "face": "goyen-windmill-river",
   "hook": "He painted Dutch rivers and skies almost in brown and grey alone, lost money on tulips, and died deep in debt.",
   "about": [
-    "Jan van Goyen, a cobbler’s son from Leiden, learned from several masters. The most important was the landscape painter Esaias van de Velde in Haarlem, with whom he trained in 1617–18. In 1632 he settled in The Hague.",
+    "Jan van Goyen, a cobbler’s son from Leiden, learned from several masters. The last was the landscape painter Esaias van de Velde in Haarlem, with whom he trained in 1617–18. In 1632 he settled in The Hague.",
     "His first landscapes are colourful, like his teacher’s. From about 1626 he changed course and became a pioneer of the “tonal” style: whole landscapes in a few browns, greens and greys, which look more natural than anything before them. Around 1645 more natural colour came back.",
     "More than 1,200 paintings and about 1,500 drawings by him are known. They rarely fetched high prices, so he painted thinly and fast, with a few cheap pigments. He also dealt in houses and tulips, with little success, and left debts of at least 18,000 guilders."
   ],
@@ -61,10 +61,10 @@
   "signs": [
     {
       "label": "Almost one colour",
-      "painting": "goyen-windmill-river",
-      "x": 0.7,
+      "painting": "goyen-polder-landscape",
+      "x": 0.5,
       "y": 0.85,
-      "text": "The whole picture is built from a few related tones: mostly browns, white and greys, with a little green and a touch of ochre or blue. This is what “tonal” painting means."
+      "text": "The whole picture is built from a few related tones; in the early 1640s brown rules them all. This is what “tonal” painting means."
     },
     {
       "label": "A sky that fills the picture",
@@ -82,9 +82,9 @@
     },
     {
       "label": "The panel shines through",
-      "painting": "goyen-polder-landscape",
-      "x": 0.55,
-      "y": 0.1,
+      "painting": "goyen-windmill-river",
+      "x": 0.62,
+      "y": 0.71,
       "text": "He painted so thinly that the grain of the wooden panel often shows through the paint, especially in the sky."
     }
   ],
@@ -118,7 +118,7 @@
           "text": "The tall tree on the left and the people chatting in front are ideas borrowed from Esaias van de Velde."
         },
         {
-          "label": "An invented castle",
+          "label": "A castle added later",
           "x": 0.5,
           "y": 0.55,
           "text": "The castle was not part of the first plan. It also appears in an ice scene by Van Goyen dated 1624."
@@ -333,7 +333,7 @@
           "label": "The canal",
           "x": 0.2,
           "y": 0.82,
-          "text": "The canal in the foreground is the Trekvliet, along which boats travelled to The Hague."
+          "text": "The canal in the foreground is the Trekvliet."
         }
       ],
       "story": [
