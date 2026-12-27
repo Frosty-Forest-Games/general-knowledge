@@ -38,7 +38,7 @@ export type Switch = Kind | 'people'
 const ALL: Switch[] = ['event', 'discovery', 'creation', 'people']
 export function useSwitches() {
   const [value, set] = useSetting('timelineShow', ALL.join(','))
-  const on = new Set(value.split(',') as Switch[])
+  const on = new Set(ALL.filter((x) => value.split(',').includes(x)))
   const toggle = (s: Switch) => set(ALL.filter((x) => (x === s ? !on.has(x) : on.has(x))).join(','))
   return { on, toggle }
 }
