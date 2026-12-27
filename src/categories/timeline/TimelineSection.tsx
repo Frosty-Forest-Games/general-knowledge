@@ -43,8 +43,11 @@ function TimelineLayout() {
     window.scrollTo(0, to)
     // The page may still be loading its file: try again until it is long enough.
     let tries = 0
-    const timer = to ? window.setInterval(() => (Math.abs(window.scrollY - to) < 4 || ++tries > 20 ? window.clearInterval(timer) : window.scrollTo(0, to)), 50) : 0
-    const note = () => scrolled.set(pathname, window.scrollY)
+    const timer = to
+      ? window.setInterval(() => (Math.abs(window.scrollY - to) < 4 || ++tries > 20 ? window.clearInterval(timer) : window.scrollTo(0, to)), 50)
+      : 0
+    // On the way to another screen the browser may jump to the top before this one is gone: that is not a place to remember.
+    const note = () => window.location.hash.slice(1).split('?')[0] === pathname && scrolled.set(pathname, window.scrollY)
     window.addEventListener('scroll', note, { passive: true })
     return () => {
       window.clearInterval(timer)
