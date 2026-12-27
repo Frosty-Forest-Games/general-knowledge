@@ -4,9 +4,10 @@ import json, os, re, sys
 
 from timeline_build import DATA, ROOT
 
-for page in sys.argv[1:]:
+for name in sys.argv[1:]:
+    page = name.removesuffix('-caucasus')  # a second auditor of a year writes {year}-caucasus.json
     D = next(p for p in (f'{DATA}/years/{page}.json', f'{DATA}/people/{page}.json', f'{DATA}/{page}.json') if os.path.exists(p))
-    data, found = json.load(open(D, encoding='utf8')), json.load(open(f'{ROOT}/dev/audit/timeline/{page}.json', encoding='utf8'))
+    data, found = json.load(open(D, encoding='utf8')), json.load(open(f'{ROOT}/dev/audit/timeline/{name}.json', encoding='utf8'))
 
     def text(path, new):
         if path in new:

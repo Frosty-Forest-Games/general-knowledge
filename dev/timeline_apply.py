@@ -4,9 +4,10 @@ import json, os, sys
 
 from timeline_build import DATA, LOGS, ROOT
 
-page, skip = sys.argv[1], {int(n) for n in sys.argv[2:]}
+name, skip = sys.argv[1], {int(n) for n in sys.argv[2:]}
+page = name.removesuffix('-caucasus')  # a second auditor of a year writes {year}-caucasus.json
 D = next(p for p in (f'{DATA}/years/{page}.json', f'{DATA}/people/{page}.json', f'{DATA}/{page}.json') if os.path.exists(p))
-L, A = f'{LOGS}/{page}.json', f'{ROOT}/dev/audit/timeline/{page}.json'
+L, A = f'{LOGS}/{page}.json', f'{ROOT}/dev/audit/timeline/{name}.json'
 data, log, found = (json.load(open(p, encoding='utf8')) for p in (D, L, A))
 within = lambda p, c: p == c or p.startswith(c + '.')
 
@@ -54,4 +55,4 @@ with open(D, 'w', encoding='utf8') as out:
     out.write(json.dumps(data, ensure_ascii=False, indent=2) + '\n')
 with open(L, 'w', encoding='utf8') as out:
     out.write('[\n' + ',\n'.join('  ' + json.dumps(e, ensure_ascii=False) for e in log) + '\n]\n')
-print(f'{page}: {len(found) - len([n for n in skip if n < len(found)])} of {len(found)} findings applied')
+print(f'{name}: {len(found) - len([n for n in skip if n < len(found)])} of {len(found)} findings applied')
