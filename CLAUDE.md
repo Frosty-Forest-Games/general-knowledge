@@ -113,6 +113,13 @@ Finding pictures: Wikidata's main image (P18) for an item is usually a good, fre
 - Writers and auditors follow `dev/SOLAR-BRIEF.md`. Writers build a page and its log together with `dev/solar_build.py`; the lead applies an audit with `python3 dev/solar_apply.py {id}`.
 - Diameters are those of NASA's Planetary Fact Sheet (at the equator), the same on the main screen and the page. No known gaps are allowed in this category.
 
+## Timeline (spec `docs/TIMELINE_SPEC.md`, progress `docs/TIMELINE_PROGRESS.md`)
+
+- Folder `src/categories/timeline/`, loaded only when opened (`TimelineSection.tsx` has its own list of pages): `#/timeline` (slider), `?year=1884`, `/year/1884`, `/item/{id}`, `/person/{id}`, `/people` (search). `schema.ts` = format, `data.ts` = calculations (ages and overlaps are never written by hand), `state.ts` = year, switches, pins, who is on the lifelines.
+- Data: `data/years/{year}.json`, `data/ongoing.json` (lasted several years), `data/people/{id}.json` (one person, once), all keyed by id; `data/index.json` is made by `npm run timeline:index` (after every change). `decades.ts` lists the finished decades: the slider covers only these.
+- In the scripts the pages are called `timeline/1884`, `timeline/ongoing`, `timeline/leo-tolstoy`: `npm run data:verify -- timeline/1884`, `data:sheet`. Checks: `node scripts/validate-timeline.ts [1884 …]` (part of `data:check`). Pictures: `npm run timeline:media -- 1884` (its own, smaller sizes). Logs: `dev/sources/timeline/`.
+- Writers and auditors follow `dev/TIMELINE-BRIEF.md`; writers build with `dev/timeline_build.py`, the lead applies an audit with `python3 dev/timeline_apply.py 1884`. No known gaps are allowed here.
+
 ## Owner's content rules (override the spec)
 
 - Under the country name: original-language name(s) first, then Russian. Never repeat the English name (skip a native name spelled like the English one).
