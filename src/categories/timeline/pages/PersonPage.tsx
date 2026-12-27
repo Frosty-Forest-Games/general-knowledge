@@ -56,10 +56,14 @@ function Life({ e, p }: { e: IndexPerson; p: Person }) {
             <Src p="known">{p.known}</Src>
           </p>
           <p className={styles.sub}>
-            <Src p="born">{dateText(p.born, p.bornApprox)}</Src> – {p.died && <Src p="died">{dateText(p.died)}</Src>}
+            <span className={styles.date}>
+              <Src p="born">{dateText(p.born, p.bornApprox)}</Src> –
+            </span>{' '}
+            <span className={styles.date}>{p.died && <Src p="died">{dateText(p.died)}</Src>}</span>
           </p>
           <p className={styles.sub}>
-            {REGIONS[p.region]} · <CountryLinks codes={p.country} />
+            {p.region !== 'russia' && `${REGIONS[p.region]} · `}
+            <CountryLinks codes={p.country} />
           </p>
         </div>
         <PinButton p={e} />

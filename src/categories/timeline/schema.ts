@@ -101,8 +101,8 @@ export const Person = z.object({
   /** A short introduction. */
   intro: z.array(z.string()).min(1).max(3),
   portrait: Media.nullable(),
-  /** How widely known, for choosing who is shown without pins: 1 = almost everywhere, 2 = in many countries, 3 = mostly at home. */
-  fame: z.union([z.literal(1), z.literal(2), z.literal(3)]),
+  /** In how many languages Wikipedia has an article (dev/timeline_fame.py): only for choosing who is shown first, never shown. */
+  wikis: z.number().int().positive().optional(),
 })
 export type Person = z.infer<typeof Person>
 
@@ -135,7 +135,7 @@ export interface IndexPerson {
   region: Region
   country: string[]
   known: string
-  fame: 1 | 2 | 3
+  wikis: number
   thumb?: string
 }
 export interface TimelineIndex {

@@ -1,1 +1,435 @@
-{ "items": {} }
+{
+  "items": {
+    "reign-of-queen-victoria": {
+      "form": "Reign",
+      "region": "europe",
+      "country": [
+        "GBR"
+      ],
+      "title": "The reign of Queen Victoria",
+      "line": "Britain’s queen for 63 years, while its empire spread across the world.",
+      "what": [
+        "Victoria became queen in 1837, at 18, and reigned until she died in 1901. She tried in private to influence her ministers; in public she stood for strict personal morals.",
+        "When her husband, Prince Albert, died in 1861 she went into deep mourning and avoided public appearances. Her popularity later came back. In 1887 the whole empire celebrated her fifty years on the throne, the Golden Jubilee."
+      ],
+      "why": [
+        "The age is named after her: the Victorian era, a time of great change in industry, politics and science. Britain was the strongest power in the world. At home, slums, disease and hunger remained, and a famine in the 1840s caused mass death in Ireland."
+      ],
+      "span": {
+        "from": 1837,
+        "to": 1901,
+        "what": "Reign"
+      },
+      "picture": null,
+      "people": [
+        "queen-victoria"
+      ]
+    },
+    "reign-of-alexander-ii": {
+      "form": "Reign",
+      "region": "russia",
+      "country": [
+        "RUS"
+      ],
+      "title": "The reign of Alexander II of Russia",
+      "line": "The tsar who freed the serfs, and was himself assassinated.",
+      "what": [
+        "Alexander II ruled Russia from 1855. In 1861 he abolished serfdom, which had bound peasants to landowners: more than 23 million people were freed. The peasants had to pay for the land they were given, over 49 years.",
+        "He also reformed the courts, relaxed censorship and set up local self-government, but turned more conservative after an attempt on his life in 1866. In 1881 he was assassinated."
+      ],
+      "why": [
+        "He changed the lives of millions of people, but his rule also meant conquest. Russian forces expanded in Central Asia and the Far East, and the war in the Caucasus ended in the mass killing and expulsion of the Circassians, which Georgia and Ukraine recognise as a genocide. His war with Turkey led to the independence of Bulgaria, Montenegro, Romania and Serbia."
+      ],
+      "span": {
+        "from": 1855,
+        "to": 1881,
+        "what": "Reign"
+      },
+      "picture": null,
+      "people": [
+        "alexander-ii"
+      ]
+    },
+    "reign-of-alexander-iii": {
+      "form": "Reign",
+      "region": "russia",
+      "country": [
+        "RUS"
+      ],
+      "title": "The reign of Alexander III of Russia",
+      "line": "A tsar who undid his father’s reforms and fought no major war.",
+      "what": [
+        "Alexander III came to the throne in 1881, after revolutionaries had killed his father. He reversed some of his father’s reforms and tried to impose the Russian language and the Orthodox religion on the other peoples of his empire.",
+        "His reign began with a wave of anti-Jewish riots. The May Laws of 1882 banned Jews from living in the countryside and limited the work they could do. Many left for Western Europe and the United States."
+      ],
+      "why": [
+        "He was called the Peacemaker because Russia fought no major war while he ruled. His alliance with France changed the balance of power in Europe, and later drew Russia into the First World War."
+      ],
+      "span": {
+        "from": 1881,
+        "to": 1894,
+        "what": "Reign"
+      },
+      "picture": null,
+      "people": [
+        "alexander-iii"
+      ]
+    },
+    "sagrada-familia": {
+      "form": "Church",
+      "region": "europe",
+      "country": [
+        "ESP"
+      ],
+      "title": "The Sagrada Família is being built",
+      "line": "Gaudí’s church in Barcelona, begun in 1882 and still not finished in 2026.",
+      "what": [
+        "Work on this church in Barcelona began on 19 March 1882 under another architect, Francisco de Paula del Villar. Antoni Gaudí took over in 1883 and gave the rest of his life to it, mixing Gothic with the curving forms of Art Nouveau. When he died in 1926, less than a quarter was built.",
+        "Building depended on private gifts, and stopped during the Spanish Civil War. In February 2026 the central tower reached its full height of 172.5 metres. Fourteen of the eighteen planned towers stand, and at the end of 2026 work is still going on."
+      ],
+      "why": [
+        "It is now the tallest church in the world and has become the symbol of Barcelona, with about 5 million visitors in 2025. Parts of it are on UNESCO’s World Heritage list."
+      ],
+      "span": {
+        "from": 1882,
+        "to": 2026,
+        "what": "Under construction"
+      },
+      "picture": null,
+      "people": [
+        "antoni-gaudi"
+      ]
+    },
+    "impressionist-exhibitions": {
+      "form": "Art",
+      "region": "europe",
+      "country": [
+        "FRA"
+      ],
+      "title": "The Impressionist exhibitions in Paris",
+      "line": "Rejected painters hold eight shows of their own, and change art.",
+      "what": [
+        "In April 1874 a group of painters who had been turned away by the official Paris Salon opened an exhibition of their own, in the studio of the photographer Nadar. About 3,500 people came, against some 400,000 at the Salon.",
+        "A mocking review took its title from Claude Monet’s Impression, Sunrise and gave the group its name. Seven more exhibitions followed. The fifth to the eighth were in 1880, 1881, 1882 and 1886."
+      ],
+      "why": [
+        "The painters used quick, visible brush strokes and scenes from everyday life, often painted outdoors, against the rules taught in the academy. The public was hostile at first, then came round. Post-Impressionism, Fauvism and Cubism grew from what they had begun."
+      ],
+      "span": {
+        "from": 1874,
+        "to": 1886,
+        "what": "Exhibitions"
+      },
+      "picture": null,
+      "people": [
+        "claude-monet",
+        "pierre-auguste-renoir"
+      ]
+    },
+    "apache-wars": {
+      "form": "War",
+      "region": "north-america",
+      "country": [
+        "USA",
+        "MEX"
+      ],
+      "title": "The Apache Wars",
+      "line": "The Apache fight the US Army for their land for almost forty years.",
+      "what": [
+        "After a war with Mexico the United States took over land in the south-west where the Apache lived. Settlers arrived to farm, keep cattle and mine. The US Army fought Apache groups there from 1849 and forced them onto reservations, some of which lay outside their old lands.",
+        "In 1886 the army sent more than 5,000 soldiers after the leader Geronimo, who surrendered with some 30 followers. It is usually seen as the end of the wars, though smaller clashes went on until 1924."
+      ],
+      "why": [
+        "The Chiricahua Apache were exiled to Florida, and Geronimo and his men were sent after them. He died a prisoner of war in 1909. The photographs C. S. Fly took of the band in March 1886 are the only known ones of American Indians still at war with the United States."
+      ],
+      "span": {
+        "from": 1849,
+        "to": 1886,
+        "what": "War"
+      },
+      "picture": null,
+      "people": [
+        "geronimo"
+      ]
+    },
+    "canada-residential-schools": {
+      "form": "Policy",
+      "region": "north-america",
+      "country": [
+        "CAN"
+      ],
+      "title": "Canada’s residential schools",
+      "line": "Indigenous children are taken from their families to wipe out their culture.",
+      "what": [
+        "Canada’s government paid churches to run boarding schools for Indigenous children. Church schools of the kind were older, but in 1883 Parliament voted money for three large new ones, and by 1900 there were 61. From 1894 children were made to attend.",
+        "The aim was to cut children off from their languages and religions. Physical and sexual abuse is documented. At least 4,118 died, mostly of disease; the true number may be over 6,000. The last school closed in 1997."
+      ],
+      "why": [
+        "About 150,000 children passed through the schools. In 2015 Canada’s Truth and Reconciliation Commission called the system a cultural genocide. The damage to families and communities is still felt."
+      ],
+      "span": {
+        "from": 1883,
+        "to": 1997,
+        "what": "School system"
+      },
+      "picture": null
+    },
+    "war-of-the-pacific": {
+      "form": "War",
+      "region": "latin-america",
+      "country": [
+        "CHL",
+        "PER",
+        "BOL"
+      ],
+      "title": "The War of the Pacific",
+      "line": "Chile defeats Peru and Bolivia and takes Bolivia’s only coast.",
+      "what": [
+        "The war began over nitrate, a mineral dug from the Atacama Desert. Bolivia raised the tax on a Chilean mining company there; Peru was drawn in because it had a secret alliance with Bolivia. They fought at sea, in the desert and in the mountains of Peru.",
+        "Bolivia withdrew after a defeat in May 1880, and Chilean troops occupied Peru’s capital, Lima, in January 1881. Peru made peace in October 1883 and Bolivia signed a truce in 1884."
+      ],
+      "why": [
+        "Chile won the nitrate lands. Bolivia has had no coast since. The border between Chile and Peru was only settled in 1929."
+      ],
+      "span": {
+        "from": 1879,
+        "to": 1884,
+        "what": "War"
+      },
+      "picture": null
+    },
+    "french-panama-canal": {
+      "form": "Canal",
+      "region": "latin-america",
+      "country": [
+        "PAN",
+        "FRA"
+      ],
+      "title": "The French attempt to dig the Panama Canal",
+      "line": "The builder of the Suez Canal fails in Panama, at the cost of some 22,000 lives.",
+      "what": [
+        "Ferdinand de Lesseps had built the Suez Canal through flat sand. In Panama, then part of Colombia, he planned another canal at sea level, this time through mountains and jungle. Digging began in January 1881. In 1888 about 40,000 people worked there, nine out of ten of them from the Caribbean islands.",
+        "Floods, yellow fever and malaria wore them down. Nobody yet knew that mosquitoes carried the diseases. In 1889 the company went bankrupt, with about two-fifths of the canal dug."
+      ],
+      "why": [
+        "About 800,000 people lost the savings they had put into the company, and an inquiry found that 104 members of the French parliament had been involved in corruption. The United States took over the work in 1904 and opened the canal in 1914."
+      ],
+      "span": {
+        "from": 1881,
+        "to": 1889,
+        "what": "Under construction"
+      },
+      "picture": null
+    },
+    "meiji-era": {
+      "form": "Era",
+      "region": "east-asia",
+      "country": [
+        "JPN"
+      ],
+      "title": "Japan’s Meiji era",
+      "line": "Japan turns itself from a closed feudal country into an industrial power.",
+      "what": [
+        "In 1868 the last shogun’s rule ended and power was formally given back to the emperor, the young Mutsuhito, now called Emperor Meiji. The new government copied what it found useful in the West. Tokyo and Yokohama were joined by railway in 1872, and from 1873 men of every class could be called up for the army.",
+        "Many samurai, the old warrior class, lost their place and rebelled; the last rising was crushed in 1877. In 1889 Japan was given a constitution, and with it the first parliamentary government in Asia."
+      ],
+      "why": [
+        "Japan escaped being colonised and became a great power itself. The changes reached into its society, culture, politics, economy, army and foreign relations."
+      ],
+      "span": {
+        "from": 1868,
+        "to": 1912,
+        "what": "Era"
+      },
+      "picture": null,
+      "people": [
+        "emperor-meiji",
+        "ito-hirobumi",
+        "fukuzawa-yukichi"
+      ]
+    },
+    "rule-of-empress-dowager-cixi": {
+      "form": "Rule",
+      "region": "east-asia",
+      "country": [
+        "CHN"
+      ],
+      "title": "Empress Dowager Cixi rules China",
+      "line": "A former concubine holds power over the Qing Empire until her death.",
+      "what": [
+        "Cixi was a concubine of the Xianfeng Emperor and the mother of his son. When the emperor died in 1861 the boy took the throne, and she and another widow pushed aside the regents and governed for him. After her son died she put her nephew on the throne in 1875 and kept control.",
+        "She backed modern technology and a modern army but rejected Western political ideas. In 1898 she stopped the emperor’s reforms and kept him under house arrest for the rest of his life."
+      ],
+      "why": [
+        "During the Boxer uprising of 1899–1901 she at first supported the rebels and declared war on the foreign powers, whose armies then occupied Beijing. When she died in 1908 she left the dynasty weak and the country divided."
+      ],
+      "span": {
+        "from": 1861,
+        "to": 1908,
+        "what": "Rule"
+      },
+      "picture": null,
+      "people": [
+        "empress-dowager-cixi"
+      ]
+    },
+    "british-raj": {
+      "form": "Colonial rule",
+      "region": "south-asia",
+      "country": [
+        "IND",
+        "PAK",
+        "BGD",
+        "MMR"
+      ],
+      "title": "The British Raj in India",
+      "line": "The British Crown rules over some 255 million people in India.",
+      "what": [
+        "After the Indian Rebellion of 1857 Britain took India from the East India Company and ruled it directly. Part of the land was governed by British officials; the rest belonged to Indian princes who had to accept British supremacy. Upper Burma was added in 1886.",
+        "Famines struck again and again. In the one of 1876–78 between 6.1 and 10.4 million people died, by different estimates, while India went on exporting wheat to Britain."
+      ],
+      "why": [
+        "Historians still argue over whether British rule developed India’s economy or held it back. In 1885 the Indian National Congress was founded, which later led the country to independence. In 1947 the Raj was split into India and Pakistan."
+      ],
+      "span": {
+        "from": 1858,
+        "to": 1947,
+        "what": "Colonial rule"
+      },
+      "picture": null,
+      "people": [
+        "queen-victoria",
+        "dadabhai-naoroji"
+      ]
+    },
+    "second-anglo-afghan-war": {
+      "form": "War",
+      "region": "south-asia",
+      "country": [
+        "AFG",
+        "GBR",
+        "IND"
+      ],
+      "title": "The Second Anglo-Afghan War",
+      "line": "Britain invades Afghanistan to keep Russia away from India.",
+      "what": [
+        "Britain and Russia were rivals in Central Asia, and each wanted influence in Afghanistan. In November 1878 British troops marched in from India, and the next year Afghanistan gave up control of its foreign policy. When the British envoy and his staff were killed in Kabul in September 1879, the war flared up again.",
+        "In July 1880 the Afghans beat a British force at Maiwand. In September the British won outside Kandahar, and then withdrew."
+      ],
+      "why": [
+        "The new ruler, Abdur Rahman Khan, governed his country himself but left its dealings with other states to Britain. Afghanistan became the buffer Britain wanted between India and Russia."
+      ],
+      "span": {
+        "from": 1878,
+        "to": 1880,
+        "what": "War"
+      },
+      "picture": null
+    },
+    "reign-of-abdul-hamid-ii": {
+      "form": "Reign",
+      "region": "middle-east",
+      "country": [
+        "TUR"
+      ],
+      "title": "The reign of Sultan Abdul Hamid II",
+      "line": "The last sultan with real power rules the Ottoman Empire alone, through fear and reform.",
+      "what": [
+        "Abdul Hamid became sultan in 1876 and gave the empire its first constitution. In 1878 he suspended it, sent parliament home and ruled alone for thirty years. A secret police and censors watched his subjects. He also built railways and a network of schools.",
+        "The empire kept shrinking. Between 1877 and 1882 it lost Bulgaria, Serbia, Montenegro, Cyprus, Tunisia and Egypt, and its finances came under the control of foreign powers."
+      ],
+      "why": [
+        "Armenians were massacred under his rule, many by his Hamidiye regiments; estimates of the dead in the mid-1890s run from 80,000 to 300,000. The graduates of his own schools turned against him: the Young Turks made him restore the constitution in 1908 and he was deposed in 1909."
+      ],
+      "span": {
+        "from": 1876,
+        "to": 1909,
+        "what": "Reign"
+      },
+      "picture": null,
+      "people": [
+        "abdul-hamid-ii"
+      ]
+    },
+    "scramble-for-africa": {
+      "form": "Conquest",
+      "region": "africa",
+      "country": [
+        "COD",
+        "NGA",
+        "TZA",
+        "DZA",
+        "AGO",
+        "NAM",
+        "KEN",
+        "GHA"
+      ],
+      "title": "The Scramble for Africa",
+      "line": "Seven European states divide almost a whole continent among themselves.",
+      "what": [
+        "In the 1870s Europeans held about a tenth of Africa, mostly along the coasts. By 1914 only Ethiopia and Liberia were outside their control. Britain, France, Germany, Belgium, Italy, Portugal and Spain had taken the rest, most of it after 1880.",
+        "In 1884 and 1885 the powers met in Berlin to agree on rules for the race. King Leopold II of Belgium got the Congo as his private property. Up to 8 million of its people are thought to have died between 1885 and 1908, through war, hunger and disease; the first census came only in 1924, and estimates differ widely."
+      ],
+      "why": [
+        "Millions of Africans came under foreign rule, and those who resisted were fought down. The rivalry between the European powers helped bring on the First World War. Many of today’s African borders were drawn in these years."
+      ],
+      "span": {
+        "from": 1880,
+        "to": 1914,
+        "what": "Conquest"
+      },
+      "picture": null
+    },
+    "mahdist-war": {
+      "form": "War",
+      "region": "africa",
+      "country": [
+        "SDN",
+        "EGY",
+        "GBR"
+      ],
+      "title": "The Mahdist War in Sudan",
+      "line": "A religious uprising drives Egypt out of Sudan, until Britain conquers it.",
+      "what": [
+        "In 1881 the preacher Muhammad Ahmad declared himself the Mahdi, the “Guided One” of Islam, and led a revolt against Egyptian rule in Sudan. Anger at the foreign rulers and at their ban on the slave trade, a main source of income, brought him followers.",
+        "In November 1883 his army destroyed an Egyptian force under a British officer; about 500 men survived. In January 1885 it took Khartoum and killed the British general Charles Gordon. The Mahdi died that June, but his state lasted until 1898, when a British and Egyptian army won at Omdurman. The last fighting ended in 1899."
+      ],
+      "why": [
+        "The Mahdists governed Sudan themselves from 1885 to 1898. War, famine and disease killed a great many people; the often quoted claim that the population fell by more than half is disputed. Afterwards Britain controlled the country until 1956."
+      ],
+      "span": {
+        "from": 1881,
+        "to": 1899,
+        "what": "War"
+      },
+      "picture": null,
+      "people": [
+        "muhammad-ahmad"
+      ]
+    },
+    "islander-labour-queensland": {
+      "form": "Labour trade",
+      "region": "pacific",
+      "country": [
+        "AUS",
+        "VUT",
+        "SLB"
+      ],
+      "title": "Pacific islanders brought to Queensland’s sugar fields",
+      "line": "Tens of thousands are recruited, tricked or kidnapped for work in Australia.",
+      "what": [
+        "Sugar growers in Queensland wanted cheap workers. From 1863 ships brought them between 55,000 and 62,500 people, most from what are now Vanuatu, the Solomon Islands and the islands around New Guinea. Some agreed to come; others were kidnapped at gunpoint. About a quarter were under sixteen.",
+        "About 15,000 of them, some 30 in every hundred, died while working in Queensland. In 1884 the crew of the ship Hopeful killed at least 38 islanders while recruiting; a public inquiry followed."
+      ],
+      "why": [
+        "The trade is often described as a form of slavery. When Australia became one country in 1901 it passed a law, part of the White Australia policy, that banned new arrivals after March 1904 and ordered most of the islanders deported from 1906. Descendants of those who stayed still live in Queensland."
+      ],
+      "span": {
+        "from": 1863,
+        "to": 1908,
+        "what": "Labour trade"
+      },
+      "picture": null
+    }
+  }
+}

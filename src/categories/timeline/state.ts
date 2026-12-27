@@ -66,8 +66,8 @@ const SHOWN = 10
 let slots: string[] = []
 let slotsFor: number | null = null
 
-/** Well known at that time: famous far away, grown up, not yet very old. Lower is better. */
-const rank = (p: IndexPerson, year: number) => p.fame * 10 + (ageIn(p, year) < 30 ? 6 : 0) + (ageIn(p, year) > 78 ? 4 : 0)
+/** Well known at that time: known in many languages, and grown up by then. Lower is better. */
+const rank = (p: IndexPerson, year: number) => -p.wikis + (ageIn(p, year) < 30 ? 100 : 0)
 
 /**
  * About ten people alive in the year, from as many regions as possible. The list doesn't reshuffle: a person stays, in

@@ -51,6 +51,7 @@ export function checkTimeline(err: Report, warn: Report, only: string[] = []) {
       if (p.died && Number(p.died.slice(0, 4)) - Number(p.born.slice(0, 4)) > 112) err(page, 'impossible age')
       for (const c of p.country) if (!countries.has(c)) err(page, `unknown country ${c}`)
       if (words(p.known) > 9) warn(page, `known: ${words(p.known)} words, should be a few`)
+      if (!p.wikis) warn(page, 'no "wikis" number yet: python3 dev/timeline_fame.py')
       picture(page, 'portrait', p.portrait, 45_000)
     } else {
       const year = 'year' in parsed.data ? parsed.data.year : null

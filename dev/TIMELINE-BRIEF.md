@@ -26,7 +26,7 @@ Read first: `docs/TIMELINE_SPEC.md` (all of it), "The fact rules" and "Owner's s
 ## A person
 
 - `known`: a few words ("Russian novelist"). `intro`: 1 or 2 short paragraphs, 35 to 80 words: who they were and what they are known for; the hard facts too. `ru`: the Russian name in its usual short form ("Лев Толстой"), from Russian Wikipedia. Never write ages: the app calculates them.
-- `born`/`died` in the modern calendar. `region`: where they lived and worked in their best-known time. `fame`: 1 known almost everywhere, 2 in many countries, 3 mostly at home (for choosing who is shown first).
+- `born`/`died` in the modern calendar. `region`: where they lived and worked in their best-known time..
 - `portrait`: a photo of the person if one exists, else a painted portrait made in their lifetime. No title needed. Check on the Commons page that it is really this person.
 
 ## Tools (run from the project folder; reading pages is through one shared cache)

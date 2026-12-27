@@ -74,7 +74,7 @@ export function contemporaries(p: IndexPerson, max = 8) {
   const end = (x: IndexPerson) => x.died ?? 9999
   const near = people
     .filter((x) => x.id !== p.id && Math.min(end(x), end(p)) - Math.max(x.born, p.born) >= 15)
-    .sort((a, b) => Math.abs(a.born - p.born) + a.fame * 3 - (Math.abs(b.born - p.born) + b.fame * 3) || a.id.localeCompare(b.id))
+    .sort((a, b) => Math.abs(a.born - p.born) - a.wikis / 10 - (Math.abs(b.born - p.born) - b.wikis / 10) || a.id.localeCompare(b.id))
   const chosen: IndexPerson[] = []
   for (const each of [1, 2, 9]) for (const x of near) if (chosen.length < max && !chosen.includes(x) && chosen.filter((c) => c.region === x.region).length < each) chosen.push(x)
   return chosen.sort((a, b) => a.born - b.born)

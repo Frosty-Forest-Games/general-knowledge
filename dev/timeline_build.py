@@ -75,6 +75,8 @@ def _put(data_file, log_file, empty, key, value):
         new = []
         value = _flatten(value, prefix, new)
         old = (page['data'].get('items', {}).get(key) if key else page['data']) or {}
+        if 'wikis' in old:  # filled in by dev/timeline_fame.py
+            value.setdefault('wikis', old['wikis'])
         for k in ('picture', 'portrait'):
             if value.get(k) and (old.get(k) or {}).get('commons') == value[k]['commons']:
                 value[k] = {**old[k], **value[k]}

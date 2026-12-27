@@ -39,7 +39,7 @@ export function YearPage() {
     const mine = inYear(year).filter((i) => i.region === region && switches.on.has(i.kind))
     const here = alive.filter((p) => p.region === region)
     const marked = (p: IndexPerson) => p.born === year || p.died === year || pins.includes(p.id)
-    const known = here.filter((p) => ageIn(p, year) >= 20).sort((a, b) => a.fame - b.fame || a.born - b.born)
+    const known = here.filter((p) => ageIn(p, year) >= 20).sort((a, b) => Number(ageIn(a, year) < 30) - Number(ageIn(b, year) < 30) || b.wikis - a.wikis)
     const first = [...here.filter(marked), ...known.filter((p) => !marked(p)).slice(0, PEOPLE)]
     return {
       region,
