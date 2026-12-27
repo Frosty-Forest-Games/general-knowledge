@@ -35,4 +35,4 @@ Branch `art-section`, worktree `~/apps/general-knowledge-art` (beside `general-k
 | post-impressionism | done, audited (4 painters, 61 paintings; 85 findings, applied) |
 | fauvism | written (Matisse 19, Derain 8, Vlaminck without pictures, movement page), being audited |
 | expressionism (die-bruecke, der-blaue-reiter, vienna-expressionism) | Vienna (Schiele 11, Kokoschka without pictures) written, being audited; movement page written, not audited; Brücke and Blauer Reiter being written |
-| comparisons for Phase 2 (`compare.json`) | being written; sets with Fauvism and Expressionism come after those pages. Derain and Vlaminck: impossible while Vlaminck is under copyright |
+| comparisons for Phase 2 (`compare.json`) | 3 pairs and 8 sets done, audited (15 findings, applied). Still to add: one or two sets with Fauvism and Expressionism, once those pages are finished. Derain and Vlaminck: impossible while Vlaminck is under copyright |
