@@ -1,0 +1,102 @@
+{
+  "id": "rembrandt-circle",
+  "kind": "school",
+  "parent": "dutch-17th-century",
+  "name": "Rembrandt and his circle",
+  "years": "c. 1625–1669",
+  "from": 1625,
+  "to": 1669,
+  "place": "Leiden, then Amsterdam",
+  "hook": "For forty years young painters came to learn Rembrandt’s way of painting. Some learned it so well that their pictures were sold as his.",
+  "about": [
+    "This was not a club but a workshop, with one famous man at its centre. Rembrandt taught for most of his life, first in Leiden and then in Amsterdam. Teaching alone is said to have earned him more than 2,000 guilders a year.",
+    "Several came to him already trained, to pick up his manner. Bol was the first of many from the town of Dordrecht. Jan Lievens was never his pupil: he was a friend and rival of the same age, and in Leiden the two borrowed each other’s subjects and tried to outdo each other."
+  ],
+  "before": [
+    "Rembrandt and Lievens had the same teacher, Pieter Lastman in Amsterdam, a painter of scenes from the Bible and from history. Rembrandt never saw Italy, and probably learned about Caravaggio’s strong light and dark mainly through Lastman. Lievens’s early pictures are close to those of the Utrecht group."
+  ],
+  "after": [
+    "In the 1640s rich Amsterdam began to prefer bright, elegant portraits in the Flemish manner. Flinck, Bol and Maes all changed their style, and Flinck took many of the portrait orders that had once gone to Rembrandt.",
+    "Gerrit Dou founded the “fine painters” of Leiden, whose tiny, smooth pictures were made until about 1710. Carel Fabritius took his own cool light to Delft. Only Aert de Gelder went on painting like the old Rembrandt, until his death in 1727."
+  ],
+  "extra": [
+    {
+      "label": "Is it a Rembrandt?",
+      "text": [
+        "A hundred years ago experts counted well over 600 paintings by Rembrandt. Today the number is nearer 300. A Dutch team, the Rembrandt Research Project, studied his pictures from 1968 to 2014, and gave more of them to his pupils. Some decisions are still argued about.",
+        "The confusion began in the studio. Pupils learned by copying his paintings, and Rembrandt sometimes retouched the copies and sold them. Later, people cheated: on Flinck’s Landscape with an Obelisk somebody changed the signature into Rembrandt’s. The portrait of Elisabeth Bas counted as an important Rembrandt until 1911, and is now given to Bol."
+      ]
+    }
+  ],
+  "signs": [
+    {
+      "label": "Light only where it matters",
+      "text": "A face, two hands, a loaf of bread: the light falls on what the picture is about, and the rest stays dim. Maes learned it from Rembrandt.",
+      "painting": "old-woman-saying-grace",
+      "x": 0.41,
+      "y": 0.3
+    },
+    {
+      "label": "Fancy dress",
+      "text": "Turbans, jewels, velvet and old-fashioned hats. Rembrandt loved costume and so did his pupils, and stories from the Bible were a good reason to paint it.",
+      "painting": "king-david-de-gelder",
+      "x": 0.6,
+      "y": 0.2
+    },
+    {
+      "label": "The painter at the ledge",
+      "text": "Rembrandt showed himself leaning on a wall with one arm, in clothes a hundred years out of date, looking straight at us. Several of his pupils copied the pose for their own self-portraits.",
+      "painting": "self-portrait-flinck",
+      "x": 0.4,
+      "y": 0.85
+    },
+    {
+      "label": "Thick, scratched paint",
+      "text": "Look for heavy strokes and for lines scratched into the wet paint with the end of the brush. This is Rembrandt’s own habit, and De Gelder took it over.",
+      "painting": "the-jewish-bride",
+      "x": 0.28,
+      "y": 0.5
+    },
+    {
+      "label": "Then the lights go on",
+      "text": "When pupils left the style behind, you can see it at once. Bol’s later pictures are bright and smooth, after Flemish models.",
+      "painting": "trip-sisters-as-minerva",
+      "x": 0.42,
+      "y": 0.72
+    }
+  ],
+  "artists": [
+    {
+      "id": "rembrandt",
+      "note": "The master: he taught for most of his life."
+    },
+    {
+      "id": "jan-lievens",
+      "note": "The friend and rival of the Leiden years, never a pupil."
+    },
+    {
+      "id": "gerrit-dou",
+      "note": "An early pupil, from 1628; he turned to tiny, very exact pictures."
+    },
+    {
+      "id": "ferdinand-bol",
+      "note": "Pupil, then assistant; later a successful portrait painter in a brighter style."
+    },
+    {
+      "id": "govert-flinck",
+      "note": "He imitated Rembrandt so well that his work was sold as Rembrandt’s; later his rival for portraits."
+    },
+    {
+      "id": "carel-fabritius",
+      "note": "The most original pupil: dark figures against a light background."
+    },
+    {
+      "id": "nicolaes-maes",
+      "note": "Warm, dark scenes at home, then hundreds of bright portraits."
+    },
+    {
+      "id": "aert-de-gelder",
+      "note": "The last pupil, and the most faithful."
+    }
+  ]
+}

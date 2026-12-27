@@ -1,0 +1,733 @@
+{
+  "id": "rembrandt",
+  "name": "Rembrandt",
+  "ru": "Рембрандт",
+  "sort": "Rembrandt",
+  "say": {
+    "simpleEn": "REM-brahnt",
+    "simpleRu": "РЕ́М-брант"
+  },
+  "years": "1606–1669",
+  "born": 1606,
+  "died": 1669,
+  "country": "NLD",
+  "schools": [
+    "rembrandt-circle"
+  ],
+  "face": "self-portrait-at-the-age-of-63",
+  "hook": "He painted people as the light finds them: a face, a hand, a sleeve standing out of the dark.",
+  "about": [
+    "Rembrandt, a miller’s son from Leiden, learned to paint there and with Pieter Lastman in Amsterdam. He set up his own workshop in Leiden and moved to Amsterdam at the end of 1631, where his portraits were a great success.",
+    "He painted portraits, stories from the Bible and more than 40 pictures of himself. His early paintings are smooth and finely detailed; the late ones are made of thick, rough paint in warm colours.",
+    "He taught for most of his career. In 1656 he was declared insolvent and lost his house, but he worked until his death. Scholars once credited him with over 600 paintings. Today’s lists are nearer 300: many “Rembrandts” turned out to be by pupils and followers."
+  ],
+  "places": [
+    {
+      "name": "Leiden",
+      "when": "1625–1631"
+    },
+    {
+      "name": "Amsterdam",
+      "when": "1631–1669"
+    }
+  ],
+  "people": [
+    {
+      "tie": "teacher",
+      "name": "Jacob van Swanenburgh",
+      "note": "His first master, in Leiden, for about three years"
+    },
+    {
+      "tie": "teacher",
+      "name": "Pieter Lastman",
+      "note": "History painter in Amsterdam; a short but important half-year"
+    },
+    {
+      "tie": "friend",
+      "name": "Jan Lievens",
+      "id": "jan-lievens",
+      "note": "Friend from Leiden; in the late 1620s each tried to outdo the other"
+    },
+    {
+      "tie": "pupil",
+      "name": "Gerrit Dou",
+      "id": "gerrit-dou",
+      "note": "His first known pupil, in Leiden from 1628"
+    },
+    {
+      "tie": "pupil",
+      "name": "Govert Flinck",
+      "id": "govert-flinck",
+      "note": "Later took over many of his portrait clients"
+    },
+    {
+      "tie": "pupil",
+      "name": "Ferdinand Bol",
+      "id": "ferdinand-bol"
+    },
+    {
+      "tie": "pupil",
+      "name": "Carel Fabritius",
+      "id": "carel-fabritius"
+    },
+    {
+      "tie": "pupil",
+      "name": "Nicolaes Maes",
+      "id": "nicolaes-maes"
+    },
+    {
+      "tie": "pupil",
+      "name": "Aert de Gelder",
+      "id": "aert-de-gelder",
+      "note": "His last pupil, who kept to the master’s late manner"
+    }
+  ],
+  "signs": [
+    {
+      "label": "Light as a spotlight",
+      "text": "Strong light falls on a few things that matter and leaves the rest in warm darkness. Here it picks out the girl in the crowd, though she stands behind the men.",
+      "painting": "the-night-watch",
+      "x": 0.315,
+      "y": 0.6
+    },
+    {
+      "label": "A half-hidden face",
+      "text": "A Rembrandt face is often half eclipsed. Part of it lies in bright light, part sinks into shadow, and the lit nose stands where the two meet.",
+      "painting": "self-portrait-c-1628",
+      "x": 0.56,
+      "y": 0.45
+    },
+    {
+      "label": "Scratches in wet paint",
+      "text": "Look for thin pale lines in hair or cloth. He turned his brush round and scratched them into the wet paint with the wooden end.",
+      "painting": "self-portrait-c-1628",
+      "x": 0.4,
+      "y": 0.26
+    },
+    {
+      "label": "Rough, heavy paint",
+      "text": "In his late work the paint lies in thick layers that seem almost accidental from close by. Step back, and it turns into gold cloth.",
+      "painting": "the-jewish-bride",
+      "x": 0.28,
+      "y": 0.5
+    },
+    {
+      "label": "Old faces, no flattery",
+      "text": "Wrinkles, folds and blemishes are not hidden but modelled in thick paint, with the light full on them.",
+      "painting": "self-portrait-at-the-age-of-63",
+      "x": 0.42,
+      "y": 0.26
+    }
+  ],
+  "paintings": [
+    {
+      "id": "samson-and-delilah-rembrandt",
+      "title": "Samson and Delilah",
+      "date": "1628",
+      "from": 1628,
+      "to": 1628,
+      "technique": "Oil on oak panel",
+      "size": "61.3 × 50.1 cm",
+      "where": "Gemäldegalerie, Berlin",
+      "genres": [
+        "religious"
+      ],
+      "subjects": [
+        "bible",
+        "couple"
+      ],
+      "about": [
+        "Samson, the strong man of the Old Testament, has told Delilah his secret: his strength lies in his uncut hair. Now he sleeps in her lap with his back to us.",
+        "Rembrandt, about 22, shows the moment just before the hair is cut. Delilah turns to the man creeping up behind her. The panel is small, and light and movement carry the tension."
+      ],
+      "details": [
+        {
+          "label": "The hair, at the centre",
+          "text": "Delilah lifts a lock of the sleeping man’s hair. The picture is built on two crossing diagonals, and they meet exactly here, in the middle of the panel and of the story.",
+          "x": 0.43,
+          "y": 0.53
+        },
+        {
+          "label": "The man with the shears",
+          "text": "A Philistine steals up from behind with the shears in his hand.",
+          "x": 0.05,
+          "y": 0.31
+        },
+        {
+          "label": "The soldier in the dark",
+          "text": "In the dim background a soldier waits with a drawn sword: a hint of what comes next, when Samson will be overpowered.",
+          "x": 0.57,
+          "y": 0.11
+        }
+      ],
+      "img": {
+        "commons": "File:Simson und Delila - Gemäldegalerie Berlin - 5227355.jpg",
+        "small": "art/rembrandt/samson-and-delilah-rembrandt-c15e67.webp",
+        "width": 1700,
+        "height": 2088,
+        "large": {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/9/93/Simson_und_Delila_-_Gem%C3%A4ldegalerie_Berlin_-_5227355.jpg",
+          "width": 1700,
+          "bytes": 3770854
+        },
+        "license": "Public domain",
+        "author": "Rembrandt",
+        "source": "https://commons.wikimedia.org/wiki/File:Simson_und_Delila_-_Gem%C3%A4ldegalerie_Berlin_-_5227355.jpg"
+      }
+    },
+    {
+      "id": "self-portrait-c-1628",
+      "title": "Self-Portrait",
+      "date": "c. 1628",
+      "from": 1628,
+      "to": 1628,
+      "technique": "Oil on panel",
+      "size": "22.6 × 18.7 cm",
+      "where": "Rijksmuseum, Amsterdam",
+      "genres": [
+        "self-portrait"
+      ],
+      "subjects": [
+        "artist"
+      ],
+      "about": [
+        "Rembrandt, about 22 and still in Leiden, looks at himself in a picture hardly larger than a hand. It is an experiment with light: it touches one cheek and leaves most of his face in shadow. Only after a moment do we notice that he is looking straight at us."
+      ],
+      "details": [
+        {
+          "label": "Eyes in the dark",
+          "text": "The eyes lie in deep shade, so it takes time to see that they are fixed on us.",
+          "x": 0.47,
+          "y": 0.4
+        },
+        {
+          "label": "Scratched curls",
+          "text": "He turned the brush round and scratched the curls into the wet paint with the butt end.",
+          "x": 0.4,
+          "y": 0.22
+        }
+      ],
+      "img": {
+        "commons": "File:Zelfportret Rijksmuseum SK-A-4691.jpeg",
+        "small": "art/rembrandt/self-portrait-c-1628-9dc4de.webp",
+        "width": 4092,
+        "height": 5020,
+        "large": {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/Zelfportret_Rijksmuseum_SK-A-4691.jpeg/1920px-Zelfportret_Rijksmuseum_SK-A-4691.jpeg",
+          "width": 1920,
+          "bytes": 1364553
+        },
+        "zoom": {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/Zelfportret_Rijksmuseum_SK-A-4691.jpeg/3840px-Zelfportret_Rijksmuseum_SK-A-4691.jpeg",
+          "width": 3840,
+          "bytes": 3598679
+        },
+        "license": "Public domain",
+        "author": "Rembrandt",
+        "source": "https://commons.wikimedia.org/wiki/File:Zelfportret_Rijksmuseum_SK-A-4691.jpeg"
+      }
+    },
+    {
+      "id": "anatomy-lesson-of-dr-tulp",
+      "title": "The Anatomy Lesson of Dr Nicolaes Tulp",
+      "date": "1632",
+      "from": 1632,
+      "to": 1632,
+      "technique": "Oil on canvas",
+      "size": "169.5 × 216.5 cm",
+      "where": "Mauritshuis, The Hague",
+      "genres": [
+        "portrait"
+      ],
+      "subjects": [
+        "group-portrait",
+        "doctor"
+      ],
+      "about": [
+        "Doctor Nicolaes Tulp shows members of the Amsterdam surgeons’ guild how the muscles of the arm move the hand. The body is that of Aris Kindt, hanged for armed robbery that same day. The guild allowed one public dissection a year.",
+        "It was Rembrandt’s first major commission in Amsterdam, at 26. Older group portraits lined people up; here everyone is drawn into the same event."
+      ],
+      "details": [
+        {
+          "label": "Tulp’s two hands",
+          "text": "With the forceps he lifts the muscles and tendons that move the fingers; with his own left hand he shows the movement they make.",
+          "x": 0.57,
+          "y": 0.6
+        },
+        {
+          "label": "The brightest thing",
+          "text": "The pale body is the brightest part of the picture. From it the eye moves to the lit faces of the listeners and then to Tulp.",
+          "x": 0.42,
+          "y": 0.71
+        },
+        {
+          "label": "A list of names",
+          "text": "The sheet in one surgeon’s hand carries a drawing of an arm and, over it, the names of the men in the picture.",
+          "x": 0.55,
+          "y": 0.42
+        },
+        {
+          "label": "The open book",
+          "text": "A huge anatomy book lies open in the corner. It may be the famous one published by Andreas Vesalius in 1543.",
+          "x": 0.88,
+          "y": 0.86
+        }
+      ],
+      "img": {
+        "commons": "File:Rembrandt - The Anatomy Lesson of Dr Nicolaes Tulp.jpg",
+        "small": "art/rembrandt/anatomy-lesson-of-dr-tulp-8cbcdf.webp",
+        "width": 6000,
+        "height": 4520,
+        "large": {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/Rembrandt_-_The_Anatomy_Lesson_of_Dr_Nicolaes_Tulp.jpg/1920px-Rembrandt_-_The_Anatomy_Lesson_of_Dr_Nicolaes_Tulp.jpg",
+          "width": 1920,
+          "bytes": 568116
+        },
+        "zoom": {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/Rembrandt_-_The_Anatomy_Lesson_of_Dr_Nicolaes_Tulp.jpg/3840px-Rembrandt_-_The_Anatomy_Lesson_of_Dr_Nicolaes_Tulp.jpg",
+          "width": 3840,
+          "bytes": 3015310
+        },
+        "license": "Public domain",
+        "author": "Rembrandt",
+        "source": "https://commons.wikimedia.org/wiki/File:Rembrandt_-_The_Anatomy_Lesson_of_Dr_Nicolaes_Tulp.jpg"
+      }
+    },
+    {
+      "id": "storm-on-the-sea-of-galilee",
+      "title": "Christ in the Storm on the Sea of Galilee",
+      "date": "1633",
+      "from": 1633,
+      "to": 1633,
+      "technique": "Oil on canvas",
+      "size": "160 × 128 cm",
+      "where": "Stolen in 1990 from the Isabella Stewart Gardner Museum, Boston",
+      "genres": [
+        "religious",
+        "seascape"
+      ],
+      "subjects": [
+        "bible",
+        "storm",
+        "ships"
+      ],
+      "about": [
+        "A sudden storm has caught the fishing boat of Christ’s disciples. A wave breaks over the bow, the sail has torn and the men fight to regain control. In the Bible story the frightened disciples wake Christ, and he calms the sea. This is Rembrandt’s only painted seascape. Its fine detail, bright colours and fairly smooth brushwork are typical of his early years."
+      ],
+      "details": [
+        {
+          "label": "A face looking out",
+          "text": "One man looks straight at us while he holds on to a rope and his cap. He has Rembrandt’s own features.",
+          "x": 0.475,
+          "y": 0.72
+        },
+        {
+          "label": "Christ, awake and calm",
+          "text": "Among the frightened men Christ alone stays calm.",
+          "x": 0.645,
+          "y": 0.73
+        },
+        {
+          "label": "Seasick",
+          "text": "One of the disciples leans over the side of the boat and is sick.",
+          "x": 0.55,
+          "y": 0.79
+        },
+        {
+          "label": "The torn sail",
+          "text": "The wave that strikes the bow has ripped the sail.",
+          "x": 0.47,
+          "y": 0.45
+        }
+      ],
+      "img": {
+        "commons": "File:Rembrandt Christ in the Storm on the Lake of Galilee.jpg",
+        "small": "art/rembrandt/storm-on-the-sea-of-galilee-305461.webp",
+        "width": 3002,
+        "height": 3731,
+        "large": {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/Rembrandt_Christ_in_the_Storm_on_the_Lake_of_Galilee.jpg/1920px-Rembrandt_Christ_in_the_Storm_on_the_Lake_of_Galilee.jpg",
+          "width": 1920,
+          "bytes": 745979
+        },
+        "zoom": {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/f/f3/Rembrandt_Christ_in_the_Storm_on_the_Lake_of_Galilee.jpg",
+          "width": 3002,
+          "bytes": 6156633
+        },
+        "license": "Public domain",
+        "author": "Rembrandt",
+        "source": "https://commons.wikimedia.org/wiki/File:Rembrandt_Christ_in_the_Storm_on_the_Lake_of_Galilee.jpg"
+      },
+      "story": [
+        "In the early hours of 18 March 1990 two men dressed as policemen talked their way into the Isabella Stewart Gardner Museum in Boston, tied up the guards and left with 13 works of art. This painting was one of them, together with Vermeer’s Concert. Nobody has been arrested and nothing has been found. The museum offers a reward of 10 million dollars, and the empty frames still hang on its walls."
+      ]
+    },
+    {
+      "id": "the-night-watch",
+      "title": "The Night Watch",
+      "date": "1642",
+      "from": 1642,
+      "to": 1642,
+      "technique": "Oil on canvas",
+      "size": "379.5 × 453.5 cm",
+      "where": "Rijksmuseum, Amsterdam",
+      "genres": [
+        "portrait"
+      ],
+      "subjects": [
+        "group-portrait",
+        "soldier"
+      ],
+      "about": [
+        "Captain Frans Banninck Cocq, in black, tells his lieutenant, in yellow, to start the company marching. Around them the men of an Amsterdam civic guard are getting into formation.",
+        "The canvas was made for the guild hall of the arquebusiers, the guards armed with muskets. Such group portraits usually showed people posing; Rembrandt was the first to show them doing something, and he used light to pick out the figures that matter."
+      ],
+      "details": [
+        {
+          "label": "The captain’s hand",
+          "text": "The captain’s hand throws a shadow on the lieutenant’s coat. Thumb and fingers of the shadow hold the coat of arms of Amsterdam: the city is safe in the hands of its guards.",
+          "x": 0.61,
+          "y": 0.7
+        },
+        {
+          "label": "The girl with the chicken",
+          "text": "This brightly lit girl is a living emblem. The claws of the chicken on her belt stand for the guild, whose badge was a claw and a musket; she also carries its drinking horn.",
+          "x": 0.33,
+          "y": 0.68
+        },
+        {
+          "label": "Loading, firing, cleaning",
+          "text": "Three men handle their guns in turn. This one is loading, one behind the lieutenant fires, and one on the right cleans his weapon.",
+          "x": 0.2,
+          "y": 0.6
+        }
+      ],
+      "img": {
+        "commons": "File:La ronda de noche, por Rembrandt van Rijn.jpg",
+        "small": "art/rembrandt/the-night-watch-c4b442.webp",
+        "width": 14168,
+        "height": 11528,
+        "large": {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/La_ronda_de_noche%2C_por_Rembrandt_van_Rijn.jpg/1920px-La_ronda_de_noche%2C_por_Rembrandt_van_Rijn.jpg",
+          "width": 1920,
+          "bytes": 735866
+        },
+        "zoom": {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/La_ronda_de_noche%2C_por_Rembrandt_van_Rijn.jpg/3840px-La_ronda_de_noche%2C_por_Rembrandt_van_Rijn.jpg",
+          "width": 3840,
+          "bytes": 3382496
+        },
+        "license": "Public domain",
+        "author": "Rembrandt",
+        "source": "https://commons.wikimedia.org/wiki/File:La_ronda_de_noche,_por_Rembrandt_van_Rijn.jpg"
+      },
+      "original": "De Nachtwacht",
+      "story": [
+        "It is not a night scene. Layers of darkened varnish made it look like one, and the name first appears in 1797. In 1715 the canvas was cut down on all sides to fit between two doors in the Town Hall; the pieces have never been found. It was attacked with a knife in 1911 and 1975 and sprayed with acid in 1990. Since 2019 it has been studied and restored in a glass room, in front of the museum’s visitors."
+      ]
+    },
+    {
+      "id": "bathsheba-at-her-bath",
+      "title": "Bathsheba at Her Bath",
+      "date": "1654",
+      "from": 1654,
+      "to": 1654,
+      "technique": "Oil on canvas",
+      "size": "142 × 142 cm",
+      "where": "Louvre, Paris",
+      "genres": [
+        "religious"
+      ],
+      "subjects": [
+        "bible",
+        "letter",
+        "maid"
+      ],
+      "about": [
+        "King David has seen Bathsheba bathing and has sent for her, although she is married. In the Bible he later has her husband sent into battle and killed.",
+        "Earlier painters usually showed her outdoors, with maids and the king far off on his roof. Rembrandt leaves David out. We see only a life-size woman with the king’s letter in her hand, thinking, while a servant dries her foot."
+      ],
+      "details": [
+        {
+          "label": "The letter",
+          "text": "The letter is Rembrandt’s way of telling the story. It asks her to choose between her husband and her king.",
+          "x": 0.46,
+          "y": 0.63
+        },
+        {
+          "label": "A lowered head",
+          "text": "X-rays show that her head was first turned upwards, as if she were watching David. Rembrandt lowered it, and now she looks lost in thought.",
+          "x": 0.64,
+          "y": 0.2
+        },
+        {
+          "label": "Skin in thick paint",
+          "text": "The body stands out against the white shirt behind it. It is built from broad strokes and strong highlights, so that the skin seems solid enough to touch.",
+          "x": 0.65,
+          "y": 0.48
+        }
+      ],
+      "img": {
+        "commons": "File:Bethsabée au bain tenant la lettre du roi David - Rembrandt - Musée du Louvre Peintures MI 957.jpg",
+        "small": "art/rembrandt/bathsheba-at-her-bath-46ddb9.webp",
+        "width": 7775,
+        "height": 7816,
+        "large": {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/Bethsab%C3%A9e_au_bain_tenant_la_lettre_du_roi_David_-_Rembrandt_-_Mus%C3%A9e_du_Louvre_Peintures_MI_957.jpg/1920px-Bethsab%C3%A9e_au_bain_tenant_la_lettre_du_roi_David_-_Rembrandt_-_Mus%C3%A9e_du_Louvre_Peintures_MI_957.jpg",
+          "width": 1920,
+          "bytes": 826637
+        },
+        "zoom": {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/Bethsab%C3%A9e_au_bain_tenant_la_lettre_du_roi_David_-_Rembrandt_-_Mus%C3%A9e_du_Louvre_Peintures_MI_957.jpg/3840px-Bethsab%C3%A9e_au_bain_tenant_la_lettre_du_roi_David_-_Rembrandt_-_Mus%C3%A9e_du_Louvre_Peintures_MI_957.jpg",
+          "width": 3840,
+          "bytes": 3682759
+        },
+        "license": "Public domain",
+        "author": "Rembrandt",
+        "source": "https://commons.wikimedia.org/wiki/File:Bethsab%C3%A9e_au_bain_tenant_la_lettre_du_roi_David_-_Rembrandt_-_Mus%C3%A9e_du_Louvre_Peintures_MI_957.jpg"
+      }
+    },
+    {
+      "id": "the-syndics",
+      "title": "The Syndics",
+      "date": "1662",
+      "from": 1662,
+      "to": 1662,
+      "technique": "Oil on canvas",
+      "size": "191.5 × 279 cm",
+      "where": "Rijksmuseum, Amsterdam",
+      "genres": [
+        "portrait"
+      ],
+      "subjects": [
+        "group-portrait"
+      ],
+      "about": [
+        "These five men in black hats inspected the quality of the cloth sold in Amsterdam. Behind them stands their servant in a skull cap. They look up from their work as if we had just come in.",
+        "Rembrandt had lost his money and his house by then, but not his name: an important guild still chose him. The heads form a calm row, broken by the man who is getting up."
+      ],
+      "details": [
+        {
+          "label": "Half standing",
+          "text": "The second man from the left is neither sitting nor standing. He is not answering a public meeting, as people long believed: the officials met in private.",
+          "x": 0.3,
+          "y": 0.35
+        },
+        {
+          "label": "Red against black",
+          "text": "The rug on the table glows in red and gold and warms the strong blacks and whites of the clothes.",
+          "x": 0.34,
+          "y": 0.82
+        },
+        {
+          "label": "Not a bag of stamps",
+          "text": "For a long time people thought the man on the right held a bag of stamps. The restoration of 1991 showed that it is a pair of gloves.",
+          "x": 0.84,
+          "y": 0.66
+        }
+      ],
+      "img": {
+        "commons": "File:Rembrandt - De Staalmeesters- het college van staalmeesters (waardijns) van het Amsterdamse lakenbereidersgilde - Google Art Project.jpg",
+        "small": "art/rembrandt/the-syndics-aa1d73.webp",
+        "width": 5918,
+        "height": 4000,
+        "large": {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Rembrandt_-_De_Staalmeesters-_het_college_van_staalmeesters_%28waardijns%29_van_het_Amsterdamse_lakenbereidersgilde_-_Google_Art_Project.jpg/1920px-Rembrandt_-_De_Staalmeesters-_het_college_van_staalmeesters_%28waardijns%29_van_het_Amsterdamse_lakenbereidersgilde_-_Google_Art_Project.jpg",
+          "width": 1920,
+          "bytes": 583307
+        },
+        "zoom": {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Rembrandt_-_De_Staalmeesters-_het_college_van_staalmeesters_%28waardijns%29_van_het_Amsterdamse_lakenbereidersgilde_-_Google_Art_Project.jpg/3840px-Rembrandt_-_De_Staalmeesters-_het_college_van_staalmeesters_%28waardijns%29_van_het_Amsterdamse_lakenbereidersgilde_-_Google_Art_Project.jpg",
+          "width": 3840,
+          "bytes": 2885496
+        },
+        "license": "Public domain",
+        "author": "Rembrandt",
+        "source": "https://commons.wikimedia.org/wiki/File:Rembrandt_-_De_Staalmeesters-_het_college_van_staalmeesters_(waardijns)_van_het_Amsterdamse_lakenbereidersgilde_-_Google_Art_Project.jpg"
+      },
+      "original": "De Staalmeesters"
+    },
+    {
+      "id": "the-jewish-bride",
+      "title": "The Jewish Bride",
+      "date": "c. 1665 – c. 1669",
+      "from": 1665,
+      "to": 1669,
+      "technique": "Oil on canvas",
+      "size": "121.5 × 166.5 cm",
+      "where": "Rijksmuseum, Amsterdam",
+      "genres": [
+        "religious",
+        "portrait"
+      ],
+      "subjects": [
+        "couple",
+        "bible"
+      ],
+      "about": [
+        "A man lays his hand on a woman’s breast, and she lightly touches it. The Rijksmuseum sees them as Isaac and Rebecca from the Bible, who had to pretend to be brother and sister; a moment when they thought themselves alone gave them away.",
+        "It may also be a portrait of a real couple dressed as a biblical pair. The usual title is a mistake: a 19th-century collector took the man for a father giving his daughter a necklace on her wedding day."
+      ],
+      "details": [
+        {
+          "label": "Hand on hand",
+          "text": "The two hands are the heart of the picture. Her gesture comes from classical statues of a modest Venus, yet both faces are full of tenderness.",
+          "x": 0.55,
+          "y": 0.54
+        },
+        {
+          "label": "Paint like gold",
+          "text": "Rembrandt works very freely here: the paint lies thick, and he scratched into it with the end of his brush.",
+          "x": 0.28,
+          "y": 0.5
+        },
+        {
+          "label": "Fiery red",
+          "text": "Glowing scarlet and golden yellow are the colours of his last years.",
+          "x": 0.6,
+          "y": 0.85
+        }
+      ],
+      "img": {
+        "commons": "File:Rembrandt Harmensz. van Rijn - Portret van een paar als oudtestamentische figuren, genaamd 'Het Joodse bruidje' - Google Art Project.jpg",
+        "small": "art/rembrandt/the-jewish-bride-ede2ee.webp",
+        "width": 5486,
+        "height": 4000,
+        "large": {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Rembrandt_Harmensz._van_Rijn_-_Portret_van_een_paar_als_oudtestamentische_figuren%2C_genaamd_%27Het_Joodse_bruidje%27_-_Google_Art_Project.jpg/1920px-Rembrandt_Harmensz._van_Rijn_-_Portret_van_een_paar_als_oudtestamentische_figuren%2C_genaamd_%27Het_Joodse_bruidje%27_-_Google_Art_Project.jpg",
+          "width": 1920,
+          "bytes": 768177
+        },
+        "zoom": {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Rembrandt_Harmensz._van_Rijn_-_Portret_van_een_paar_als_oudtestamentische_figuren%2C_genaamd_%27Het_Joodse_bruidje%27_-_Google_Art_Project.jpg/3840px-Rembrandt_Harmensz._van_Rijn_-_Portret_van_een_paar_als_oudtestamentische_figuren%2C_genaamd_%27Het_Joodse_bruidje%27_-_Google_Art_Project.jpg",
+          "width": 3840,
+          "bytes": 3549102
+        },
+        "license": "Public domain",
+        "author": "Rembrandt",
+        "source": "https://commons.wikimedia.org/wiki/File:Rembrandt_Harmensz._van_Rijn_-_Portret_van_een_paar_als_oudtestamentische_figuren,_genaamd_%27Het_Joodse_bruidje%27_-_Google_Art_Project.jpg"
+      },
+      "original": "Het Joodse bruidje"
+    },
+    {
+      "id": "return-of-the-prodigal-son",
+      "title": "The Return of the Prodigal Son",
+      "date": "1661–1669",
+      "from": 1661,
+      "to": 1669,
+      "technique": "Oil on canvas",
+      "size": "262 × 205 cm",
+      "where": "Hermitage, St Petersburg",
+      "genres": [
+        "religious"
+      ],
+      "subjects": [
+        "bible",
+        "old-age"
+      ],
+      "about": [
+        "A story told by Jesus: a young man wasted his inheritance abroad, sank to herding pigs and came home in rags, hoping to be taken on as a servant. His old father takes him in his arms as his son.",
+        "Nothing dramatic happens. The two stand out in light against a large dark space while the others look on in silence. It is one of Rembrandt’s last pictures."
+      ],
+      "details": [
+        {
+          "label": "The father’s hands",
+          "text": "The two hands are not alike. This one, on the son’s shoulder, looks larger and more like a man’s; the other is softer, as if father and mother were embracing him at once.",
+          "x": 0.24,
+          "y": 0.59
+        },
+        {
+          "label": "The outcast",
+          "text": "The son’s bald head and ragged clothes show how low he has sunk.",
+          "x": 0.27,
+          "y": 0.49
+        },
+        {
+          "label": "The elder brother",
+          "text": "The man standing on the right is the elder son, his hands crossed in judgement. In the parable he complains that he, who always obeyed, was never given a feast.",
+          "x": 0.8,
+          "y": 0.2
+        }
+      ],
+      "img": {
+        "commons": "File:Rembrandt Harmensz van Rijn - Return of the Prodigal Son - Google Art Project.jpg",
+        "small": "art/rembrandt/return-of-the-prodigal-son-abef54.webp",
+        "width": 22991,
+        "height": 30000,
+        "large": {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/Rembrandt_Harmensz_van_Rijn_-_Return_of_the_Prodigal_Son_-_Google_Art_Project.jpg/1920px-Rembrandt_Harmensz_van_Rijn_-_Return_of_the_Prodigal_Son_-_Google_Art_Project.jpg",
+          "width": 1920,
+          "bytes": 1155871
+        },
+        "zoom": {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/Rembrandt_Harmensz_van_Rijn_-_Return_of_the_Prodigal_Son_-_Google_Art_Project.jpg/3840px-Rembrandt_Harmensz_van_Rijn_-_Return_of_the_Prodigal_Son_-_Google_Art_Project.jpg",
+          "width": 3840,
+          "bytes": 5429979
+        },
+        "license": "Public domain",
+        "author": "Rembrandt",
+        "source": "https://commons.wikimedia.org/wiki/File:Rembrandt_Harmensz_van_Rijn_-_Return_of_the_Prodigal_Son_-_Google_Art_Project.jpg"
+      }
+    },
+    {
+      "id": "self-portrait-at-the-age-of-63",
+      "title": "Self-Portrait at the Age of 63",
+      "date": "1669",
+      "from": 1669,
+      "to": 1669,
+      "technique": "Oil on canvas",
+      "size": "86 × 70.5 cm",
+      "where": "National Gallery, London",
+      "genres": [
+        "self-portrait"
+      ],
+      "subjects": [
+        "old-age"
+      ],
+      "about": [
+        "Rembrandt is 63 and in the last year of his life. Light falls on his forehead, nose and the tufts of hair round his mouth; robe, hands and background are only sketched in.",
+        "Many have read these late faces as a man facing death. The National Gallery warns that people of his century thought differently about the self: he may simply have been fascinated by the task of painting old skin."
+      ],
+      "details": [
+        {
+          "label": "Paint as skin",
+          "text": "The spots on the forehead are blobs of thick, half-dried paint, set down one over another as if he were modelling the skin.",
+          "x": 0.48,
+          "y": 0.21
+        },
+        {
+          "label": "One loaded stroke",
+          "text": "The sagging fold under this eye is a single swirl of a brush full of paint.",
+          "x": 0.43,
+          "y": 0.29
+        },
+        {
+          "label": "Hands without a brush",
+          "text": "X-rays show that he first held a brush in open hands. He painted it out, apparently so that nothing would draw us away from the face.",
+          "x": 0.79,
+          "y": 0.83
+        }
+      ],
+      "img": {
+        "commons": "File:Rembrandt, Self Portrait at the Age of 63.jpg",
+        "small": "art/rembrandt/self-portrait-at-the-age-of-63-d1da8e.webp",
+        "width": 3417,
+        "height": 4227,
+        "large": {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Rembrandt%2C_Self_Portrait_at_the_Age_of_63.jpg/1920px-Rembrandt%2C_Self_Portrait_at_the_Age_of_63.jpg",
+          "width": 1920,
+          "bytes": 755867
+        },
+        "zoom": {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/e/e7/Rembrandt%2C_Self_Portrait_at_the_Age_of_63.jpg",
+          "width": 3417,
+          "bytes": 4190729
+        },
+        "license": "Public domain",
+        "author": "Rembrandt",
+        "source": "https://commons.wikimedia.org/wiki/File:Rembrandt,_Self_Portrait_at_the_Age_of_63.jpg"
+      }
+    }
+  ]
+}
