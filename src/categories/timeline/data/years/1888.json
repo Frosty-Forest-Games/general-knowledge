@@ -448,7 +448,6 @@
         "GEO",
         "HUN"
       ],
-      "highlight": true,
       "title": "Zichy’s pictures for Georgia’s national poem",
       "original": "ვეფხისტყაოსანი",
       "by": "Mihály Zichy",
@@ -473,7 +472,8 @@
       },
       "people": [
         "ilia-chavchavadze"
-      ]
+      ],
+      "highlight": false
     },
     "aluda-ketelauri": {
       "kind": "creation",
@@ -494,7 +494,17 @@
       "why": [
         "It is counted among Vazha-Pshavela’s finest epics. At its centre stands one person against the community: Aluda rejects an outdated law and finds his way to a higher humanity. The critic Ipolite Vartagava wrote that even Tolstoy would gladly have put his name to it."
       ],
-      "picture": null,
+      "picture": {
+        "commons": "File:Barry (capitaine). F. 27. Chewsours. Mission scientifique de Mr Ernest Chantre. 1881.jpg",
+        "title": "Khevsurs, Aluda’s people, with their shields, photographed by Captain Barry in 1881",
+        "file": "timeline/1888/aluda-ketelauri-3d3ff9.webp",
+        "thumb": "timeline/1888/aluda-ketelauri-3d3ff9-thumb.webp",
+        "width": 800,
+        "height": 537,
+        "license": "Public domain",
+        "author": "Barry (18..-19.. ; capitaine)",
+        "source": "https://commons.wikimedia.org/wiki/File:Barry_(capitaine)._F._27._Chewsours._Mission_scientifique_de_Mr_Ernest_Chantre._1881.jpg"
+      },
       "people": [
         "vazha-pshavela"
       ]
@@ -518,7 +528,17 @@
       "why": [
         "Shkhara is the highest peak of the Greater Caucasus range. Many climbers think Ushba is the hardest climb in the Caucasus: its higher south summit was not reached until 1903."
       ],
-      "picture": null
+      "picture": {
+        "commons": "File:Shkhara (Bernoville, 1875).JPG",
+        "title": "Mount Shkhara, by Jules Laurens, from a travel book of 1875",
+        "file": "timeline/1888/shkhara-first-ascent-adedbb.webp",
+        "thumb": "timeline/1888/shkhara-first-ascent-adedbb-thumb.webp",
+        "width": 800,
+        "height": 583,
+        "license": "Public domain",
+        "author": "Jules Laurens",
+        "source": "https://commons.wikimedia.org/wiki/File:Shkhara_(Bernoville,_1875).JPG"
+      }
     },
     "dunlop-pneumatic-tyre": {
       "kind": "discovery",
