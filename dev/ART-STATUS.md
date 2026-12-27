@@ -32,7 +32,7 @@ Branch `art-section`, worktree `~/apps/general-knowledge-art` (beside `general-k
 | impressionism | done, audited (9 painters, 104 paintings; 110 findings, applied) |
 | japanese-prints | done, audited (3 artists, 35 works; 56 findings, applied) |
 | neo-impressionism | done, audited (2 painters, 17 paintings; Pissarro belongs to both movements; 41 findings, applied) |
-| post-impressionism | Van Gogh (20) written, auditor stopped (no findings file yet), Père Tanguy cut out of a museum photo. Cézanne (18): file exists, writer stopped, not finished. Gauguin, Toulouse-Lautrec, movement page: only reading done |
-| fauvism | just started (Matisse, Derain, Vlaminck without pictures); nothing written yet |
-| expressionism (die-bruecke, der-blaue-reiter, vienna-expressionism) | |
-| comparisons for Phase 2 (`compare.json`) | |
+| post-impressionism | done, audited (4 painters, 61 paintings; 85 findings, applied) |
+| fauvism | written (Matisse 19, Derain 8, Vlaminck without pictures, movement page), being audited |
+| expressionism (die-bruecke, der-blaue-reiter, vienna-expressionism) | Vienna (Schiele 11, Kokoschka without pictures) written, being audited; movement page written, not audited; Brücke and Blauer Reiter being written |
+| comparisons for Phase 2 (`compare.json`) | being written; sets with Fauvism and Expressionism come after those pages. Derain and Vlaminck: impossible while Vlaminck is under copyright |

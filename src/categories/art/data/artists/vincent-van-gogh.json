@@ -1,0 +1,1349 @@
+{
+  "id": "vincent-van-gogh",
+  "name": "Vincent van Gogh",
+  "ru": "Винсент ван Гог",
+  "sort": "Gogh, Vincent van",
+  "say": {
+    "simpleEn": "VIN-sent vahn KHOKH",
+    "simpleRu": "ВИ́Н-сэнт ван ХО́Х"
+  },
+  "years": "1853–1890",
+  "born": 1853,
+  "died": 1890,
+  "country": "NLD",
+  "also": [
+    "FRA"
+  ],
+  "schools": [
+    "post-impressionism"
+  ],
+  "face": "self-portrait-van-gogh",
+  "hook": "He left about 860 oil paintings from little more than ten years of work, most of them from the last two years of his life.",
+  "about": [
+    "Vincent van Gogh was born in Zundert in the Dutch province of North Brabant, a minister’s son. He worked for art dealers, as a teacher and as a missionary among miners before he decided to become an artist. His younger brother Theo supported him with money.",
+    "Many of his early pictures show Dutch peasants in dark colours. In Paris, from 1886, he met painters such as Gauguin and Seurat and collected Japanese prints, and his colours grew light. In 1888 he moved to Arles in the south, where he painted sunflowers, cafés and the countryside.",
+    "In December 1888, after a quarrel with Paul Gauguin, he had a mental breakdown and cut off his left ear. More attacks followed. In 1889 he entered an asylum at Saint-Rémy and went on painting. On 27 July 1890, at Auvers near Paris, he shot himself; he died two days later, aged 37. Later the Fauves and German Expressionists took up parts of his style."
+  ],
+  "places": [
+    {
+      "name": "Nuenen, Netherlands",
+      "when": "1883–1885"
+    },
+    {
+      "name": "Antwerp",
+      "when": "1885–1886"
+    },
+    {
+      "name": "Paris",
+      "when": "1886–1888"
+    },
+    {
+      "name": "Arles",
+      "when": "1888–1889"
+    },
+    {
+      "name": "Saint-Rémy, in the asylum",
+      "when": "1889–1890"
+    },
+    {
+      "name": "Auvers-sur-Oise",
+      "when": "1890"
+    }
+  ],
+  "people": [
+    {
+      "tie": "family",
+      "name": "Theo van Gogh",
+      "note": "His younger brother, an art dealer, who gave him money and kept all his letters."
+    },
+    {
+      "tie": "teacher",
+      "name": "Anton Mauve",
+      "note": "A successful painter in The Hague, married to his cousin; he introduced him to watercolour, and they soon fell out."
+    },
+    {
+      "tie": "friend",
+      "name": "Paul Gauguin",
+      "id": "paul-gauguin",
+      "note": "Lived and painted with him in Arles for nine weeks, until the quarrel of December 1888."
+    },
+    {
+      "tie": "friend",
+      "name": "Émile Bernard",
+      "note": "A fellow student in Paris; 22 letters from Van Gogh to him survive."
+    },
+    {
+      "tie": "friend",
+      "name": "Henri de Toulouse-Lautrec",
+      "id": "henri-de-toulouse-lautrec",
+      "note": "A fellow student in Paris, who drew his portrait in pastel."
+    },
+    {
+      "tie": "friend",
+      "name": "Paul Signac",
+      "id": "paul-signac",
+      "note": "Visited him twice in Arles in March 1889, when he was in hospital again."
+    },
+    {
+      "tie": "friend",
+      "name": "Camille Pissarro",
+      "id": "camille-pissarro",
+      "note": "Recommended Dr Gachet in Auvers, who looked after Van Gogh in his last months."
+    },
+    {
+      "tie": "influence",
+      "name": "Utagawa Hiroshige",
+      "id": "utagawa-hiroshige",
+      "note": "Van Gogh owned prints by him and copied two of them in oil."
+    },
+    {
+      "tie": "influence",
+      "name": "Jean-François Millet",
+      "note": "A French painter of peasant life; Van Gogh made about 21 paintings after his works."
+    },
+    {
+      "tie": "influenced",
+      "name": "Henri Matisse",
+      "id": "henri-matisse",
+      "note": "Changed from earth colours to bright ones after he was shown Van Gogh’s work in 1896."
+    },
+    {
+      "tie": "influenced",
+      "name": "Maurice de Vlaminck",
+      "id": "maurice-de-vlaminck",
+      "note": "Saw his pictures at an exhibition in 1901 and said that he loved Van Gogh more than his own father."
+    }
+  ],
+  "signs": [
+    {
+      "label": "Thick, visible strokes",
+      "text": "He put on thick paint and left his brushstrokes visible. Here long strokes run along the petals, leaves and stems, and small raised dabs make the rough seed heads.",
+      "painting": "sunflowers",
+      "x": 0.62,
+      "y": 0.4
+    },
+    {
+      "label": "Everything swirls",
+      "text": "In many pictures from Saint-Rémy the strokes curl and swirl. Here the same rhythmic lines run through the wheat, the trees, the clouds and even the mountains, and bind the whole landscape together.",
+      "painting": "wheatfield-with-cypresses",
+      "x": 0.5,
+      "y": 0.2
+    },
+    {
+      "label": "Colours that clash",
+      "text": "He set opposite colours side by side, such as red and green, so that each looks stronger. He chose colours for the feeling they give, not only for what he saw.",
+      "painting": "the-night-cafe",
+      "x": 0.08,
+      "y": 0.2
+    },
+    {
+      "label": "Outlines from Japan",
+      "text": "He learned from Japanese prints to draw dark outlines around things and to bring them close to us. Here the branches fill the picture.",
+      "painting": "almond-blossom",
+      "x": 0.5,
+      "y": 0.6
+    }
+  ],
+  "paintings": [
+    {
+      "id": "the-potato-eaters",
+      "title": "The Potato Eaters",
+      "original": "De aardappeleters",
+      "date": "April–May 1885",
+      "technique": "Oil on canvas",
+      "size": "82 × 114 cm",
+      "where": "Van Gogh Museum, Amsterdam",
+      "from": 1885,
+      "to": 1885,
+      "countries": [
+        "NLD"
+      ],
+      "genres": [
+        "everyday"
+      ],
+      "subjects": [
+        "meal",
+        "peasants",
+        "candlelight"
+      ],
+      "about": [
+        "Five peasants in Nuenen eat potatoes by the light of a small lamp. Van Gogh gave them coarse faces and bony hands, because he wanted to show the hard life of the country as it was. He chose a difficult group on purpose, to prove that he was becoming a good figure painter. To him the message mattered more than correct anatomy."
+      ],
+      "details": [
+        {
+          "label": "Hands that dug the earth",
+          "text": "They “have tilled the earth themselves with these hands they are putting in the dish”, he wrote to Theo, and “have thus honestly earned their food”.",
+          "x": 0.42,
+          "y": 0.66
+        },
+        {
+          "label": "The colour of a potato",
+          "text": "He painted the figures in earth colours, in his words “something like the colour of a really dusty potato, unpeeled of course”.",
+          "x": 0.17,
+          "y": 0.5
+        }
+      ],
+      "story": [
+        "The picture was criticised for its dark colours and for mistakes in the figures. Van Gogh had also sent a print of the scene to his friend Anthon van Rappard, a painter, who wrote back that “such work isn’t intended seriously”. Van Gogh returned the letter at once and called the attack insulting. Two years later, in Paris, he still thought The Potato Eaters the best thing he had done."
+      ],
+      "img": {
+        "commons": "File:Vincent van Gogh - The potato eaters - Google Art Project (5776925).jpg",
+        "small": "art/vincent-van-gogh/the-potato-eaters-0cfbd2.webp",
+        "width": 3500,
+        "height": 2481,
+        "large": {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/Vincent_van_Gogh_-_The_potato_eaters_-_Google_Art_Project_%285776925%29.jpg/1920px-Vincent_van_Gogh_-_The_potato_eaters_-_Google_Art_Project_%285776925%29.jpg",
+          "width": 1920,
+          "bytes": 659188
+        },
+        "zoom": {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/2/22/Vincent_van_Gogh_-_The_potato_eaters_-_Google_Art_Project_%285776925%29.jpg",
+          "width": 3500,
+          "bytes": 1484505
+        },
+        "license": "Public domain",
+        "author": "Vincent van Gogh",
+        "source": "https://commons.wikimedia.org/wiki/File:Vincent_van_Gogh_-_The_potato_eaters_-_Google_Art_Project_(5776925).jpg"
+      }
+    },
+    {
+      "id": "self-portrait-with-grey-felt-hat",
+      "title": "Self-Portrait with Grey Felt Hat",
+      "date": "September–October 1887",
+      "technique": "Oil on cotton",
+      "size": "44.5 × 37.2 cm",
+      "where": "Van Gogh Museum, Amsterdam",
+      "from": 1887,
+      "to": 1887,
+      "genres": [
+        "self-portrait"
+      ],
+      "subjects": [
+        "artist"
+      ],
+      "about": [
+        "Van Gogh painted himself many times because he often could not afford models. In Paris he had studied the Pointillists, who built their pictures from small dots, and he used their method in his own way: instead of dots he laid short stripes of paint in different directions. The museum counts this among his boldest experiments with colour from Paris. A red paint has faded since, and strokes that were purple are now blue."
+      ],
+      "details": [
+        {
+          "label": "A kind of halo",
+          "text": "Where the stripes follow the outline of his head they form a ring around it.",
+          "x": 0.15,
+          "y": 0.2
+        },
+        {
+          "label": "Red and green",
+          "text": "The beard and the eyes are made of red and green strokes side by side. The two colours make each other stronger.",
+          "x": 0.4,
+          "y": 0.7
+        },
+        {
+          "label": "Blue and orange",
+          "text": "The background is another pair of opposite colours: blue with orange.",
+          "x": 0.9,
+          "y": 0.5
+        }
+      ],
+      "img": {
+        "commons": "File:Zelfportret met grijze vilthoed - s0016V1962 - Van Gogh Museum.jpg",
+        "small": "art/vincent-van-gogh/self-portrait-with-grey-felt-hat-7f6c4f.webp",
+        "width": 5613,
+        "height": 6813,
+        "large": {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/Zelfportret_met_grijze_vilthoed_-_s0016V1962_-_Van_Gogh_Museum.jpg/1920px-Zelfportret_met_grijze_vilthoed_-_s0016V1962_-_Van_Gogh_Museum.jpg",
+          "width": 1920,
+          "bytes": 2225353
+        },
+        "zoom": {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/Zelfportret_met_grijze_vilthoed_-_s0016V1962_-_Van_Gogh_Museum.jpg/3840px-Zelfportret_met_grijze_vilthoed_-_s0016V1962_-_Van_Gogh_Museum.jpg",
+          "width": 3840,
+          "bytes": 9244032
+        },
+        "license": "Public domain",
+        "author": "Vincent van Gogh",
+        "source": "https://commons.wikimedia.org/wiki/File:Zelfportret_met_grijze_vilthoed_-_s0016V1962_-_Van_Gogh_Museum.jpg"
+      }
+    },
+    {
+      "id": "pere-tanguy",
+      "title": "Portrait of Père Tanguy",
+      "date": "Autumn 1887",
+      "technique": "Oil on canvas",
+      "size": "92 × 75 cm",
+      "where": "Musée Rodin, Paris",
+      "from": 1887,
+      "to": 1887,
+      "genres": [
+        "portrait"
+      ],
+      "subjects": [
+        "japanese-prints"
+      ],
+      "about": [
+        "Julien Tanguy had a small paint shop in Paris and often took pictures as payment. His painter friends called him “Père”, Father Tanguy. He was one of the first to offer Van Gogh’s paintings for sale. Van Gogh painted him three times. In this last and most colourful portrait he sits in front of a wall of Japanese prints. Tanguy never parted with it."
+      ],
+      "details": [
+        {
+          "label": "Mount Fuji",
+          "text": "The Japanese mountain rises just above his hat.",
+          "x": 0.415,
+          "y": 0.05
+        },
+        {
+          "label": "Actors and cherry blossom",
+          "text": "Other prints show actors of the Kabuki theatre and cherry trees in bloom.",
+          "x": 0.93,
+          "y": 0.12
+        },
+        {
+          "label": "Calm as a Buddha",
+          "text": "Van Gogh gave him a calm, thoughtful look. The art historian Naomi Maurer compares it to the peace of a Buddha.",
+          "x": 0.65,
+          "y": 0.26
+        }
+      ],
+      "story": [
+        "Tanguy died in 1894, four years after Van Gogh. His daughter sold the portrait to the sculptor Auguste Rodin, and it still hangs in the museum of Rodin’s work in Paris."
+      ],
+      "img": {
+        "commons": "File:Le Pere Tanguy.jpg",
+        "cut": true,
+        "small": "art/vincent-van-gogh/pere-tanguy-a77763.webp",
+        "width": 1781,
+        "height": 2247,
+        "large": {
+          "url": "art-large/pere-tanguy-a77763.webp",
+          "width": 1781,
+          "bytes": 232776
+        },
+        "license": "Public domain",
+        "author": "Vincent van Gogh",
+        "source": "https://commons.wikimedia.org/wiki/File:Le_Pere_Tanguy.jpg"
+      }
+    },
+    {
+      "id": "sunflowers",
+      "title": "Sunflowers",
+      "date": "August 1888",
+      "technique": "Oil on canvas",
+      "size": "92.1 × 73 cm",
+      "where": "National Gallery, London",
+      "from": 1888,
+      "to": 1888,
+      "genres": [
+        "still-life"
+      ],
+      "subjects": [
+        "flowers"
+      ],
+      "about": [
+        "Fifteen sunflowers in a simple pot, almost entirely in yellow. Some are in full bloom, others have lost their petals and are turning to seed. Van Gogh was waiting for his friend Paul Gauguin to come to Arles and painted sunflowers to decorate the house for him. This picture hung in the guest room. The flowers may stand for friendship, and for life that passes."
+      ],
+      "details": [
+        {
+          "label": "A bud",
+          "text": "The small flower in the lower left corner has not opened fully yet.",
+          "x": 0.1,
+          "y": 0.72
+        },
+        {
+          "label": "The thickest paint",
+          "text": "On the heavy seed heads the paint is thickest, put on in quick, repeated dabs.",
+          "x": 0.55,
+          "y": 0.1
+        },
+        {
+          "label": "“Vincent”",
+          "text": "He signed with his first name, because people found his last name hard to pronounce. The blue matches the thin line on the pot.",
+          "x": 0.3,
+          "y": 0.8
+        }
+      ],
+      "story": [
+        "In August 1888 he painted four pictures of sunflowers in one week, working fast before the flowers faded, and in January 1889 he made three copies. Of the seven, five hang in museums: this one in London, and others in Amsterdam, Munich, Philadelphia and Tokyo. One is in a private collection. The last, bought by a Japanese collector in 1921, was destroyed in the Second World War."
+      ],
+      "img": {
+        "commons": "File:Vincent van Gogh - Sunflowers (1888, National Gallery London).jpg",
+        "small": "art/vincent-van-gogh/sunflowers-ffd3fc.webp",
+        "width": 4719,
+        "height": 6000,
+        "large": {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Vincent_van_Gogh_-_Sunflowers_%281888%2C_National_Gallery_London%29.jpg/1920px-Vincent_van_Gogh_-_Sunflowers_%281888%2C_National_Gallery_London%29.jpg",
+          "width": 1920,
+          "bytes": 1987626
+        },
+        "zoom": {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Vincent_van_Gogh_-_Sunflowers_%281888%2C_National_Gallery_London%29.jpg/3840px-Vincent_van_Gogh_-_Sunflowers_%281888%2C_National_Gallery_London%29.jpg",
+          "width": 3840,
+          "bytes": 7728193
+        },
+        "license": "Public domain",
+        "author": "Vincent van Gogh",
+        "source": "https://commons.wikimedia.org/wiki/File:Vincent_van_Gogh_-_Sunflowers_(1888,_National_Gallery_London).jpg"
+      }
+    },
+    {
+      "id": "cafe-terrace-at-night",
+      "title": "Café Terrace at Night",
+      "date": "September 1888",
+      "technique": "Oil on canvas",
+      "size": "80.7 × 65.3 cm",
+      "where": "Kröller-Müller Museum, Otterlo",
+      "from": 1888,
+      "to": 1888,
+      "genres": [
+        "landscape",
+        "everyday"
+      ],
+      "subjects": [
+        "town-view",
+        "night",
+        "cafe"
+      ],
+      "about": [
+        "People sit drinking outside a café on the Place du Forum in Arles, under a sky full of stars. Van Gogh put his easel in the square and painted on the spot at night. Now, he told his sister, there was “a painting of night without black”: nothing but blue, violet and green around the lit terrace."
+      ],
+      "details": [
+        {
+          "label": "The lantern",
+          "text": "One huge yellow lantern lights the terrace, the front of the house and the pavement.",
+          "x": 0.33,
+          "y": 0.49
+        },
+        {
+          "label": "Coloured cobbles",
+          "text": "The light falls on the paving stones and turns the street violet and pink.",
+          "x": 0.55,
+          "y": 0.85
+        },
+        {
+          "label": "Blue houses",
+          "text": "Even the darkest houses at the end of the street are dark blue or violet, not black.",
+          "x": 0.68,
+          "y": 0.5
+        }
+      ],
+      "img": {
+        "commons": "File:Van Gogh - Terrace of a Café at Night (Place du Forum) 1888.jpg",
+        "small": "art/vincent-van-gogh/cafe-terrace-at-night-d850da.webp",
+        "width": 6415,
+        "height": 8000,
+        "large": {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/Van_Gogh_-_Terrace_of_a_Caf%C3%A9_at_Night_%28Place_du_Forum%29_1888.jpg/1920px-Van_Gogh_-_Terrace_of_a_Caf%C3%A9_at_Night_%28Place_du_Forum%29_1888.jpg",
+          "width": 1920,
+          "bytes": 1529028
+        },
+        "zoom": {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/Van_Gogh_-_Terrace_of_a_Caf%C3%A9_at_Night_%28Place_du_Forum%29_1888.jpg/3840px-Van_Gogh_-_Terrace_of_a_Caf%C3%A9_at_Night_%28Place_du_Forum%29_1888.jpg",
+          "width": 3840,
+          "bytes": 5433023
+        },
+        "license": "Public domain",
+        "author": "Vincent van Gogh",
+        "source": "https://commons.wikimedia.org/wiki/File:Van_Gogh_-_Terrace_of_a_Caf%C3%A9_at_Night_(Place_du_Forum)_1888.jpg"
+      }
+    },
+    {
+      "id": "the-night-cafe",
+      "title": "The Night Café",
+      "original": "Le Café de nuit",
+      "date": "September 1888",
+      "technique": "Oil on canvas",
+      "size": "72.4 × 92.1 cm",
+      "where": "Yale University Art Gallery, New Haven",
+      "from": 1888,
+      "to": 1888,
+      "genres": [
+        "everyday"
+      ],
+      "subjects": [
+        "cafe",
+        "night",
+        "drinking",
+        "tavern"
+      ],
+      "about": [
+        "The Café de la Gare in Arles stayed open all night, and people without money for a bed could shelter there. Van Gogh had a room in it. For three nights he sat up to paint, and slept during the day. He wanted red and green to express “the terrible human passions”. In a café like this, he wrote, you can ruin yourself, go mad or commit crimes."
+      ],
+      "details": [
+        {
+          "label": "Four lamps",
+          "text": "He described four lemon-yellow lamps “with an orange and green glow”.",
+          "x": 0.64,
+          "y": 0.12
+        },
+        {
+          "label": "Asleep at the tables",
+          "text": "The guests sit slumped along the walls. Van Gogh called them “sleeping ruffians”.",
+          "x": 0.03,
+          "y": 0.36
+        },
+        {
+          "label": "The landlord",
+          "text": "The man in white is said to be Joseph Ginoux, who ran the café with his wife Marie.",
+          "x": 0.75,
+          "y": 0.4
+        },
+        {
+          "label": "Pulled into the room",
+          "text": "The lines of the floor and the billiard table rush towards the door at the back.",
+          "x": 0.36,
+          "y": 0.72
+        }
+      ],
+      "story": [
+        "Van Gogh called it “one of the ugliest I’ve done”. Later it belonged to the Moscow collector Ivan Morozov, until the Soviet state took his collection and sold the picture in the 1930s. It came to Yale University through an American collector. In 2009 a man who said he was Morozov’s great-grandson claimed it. In 2016 the Supreme Court of the United States rejected his appeal."
+      ],
+      "img": {
+        "commons": "File:Van Gogh - The Night Café (1888).jpg",
+        "small": "art/vincent-van-gogh/the-night-cafe-2ea361.webp",
+        "width": 7408,
+        "height": 5848,
+        "large": {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/Van_Gogh_-_The_Night_Caf%C3%A9_%281888%29.jpg/1920px-Van_Gogh_-_The_Night_Caf%C3%A9_%281888%29.jpg",
+          "width": 1920,
+          "bytes": 1114221
+        },
+        "zoom": {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/Van_Gogh_-_The_Night_Caf%C3%A9_%281888%29.jpg/3840px-Van_Gogh_-_The_Night_Caf%C3%A9_%281888%29.jpg",
+          "width": 3840,
+          "bytes": 4071900
+        },
+        "license": "Public domain",
+        "author": "Vincent van Gogh",
+        "source": "https://commons.wikimedia.org/wiki/File:Van_Gogh_-_The_Night_Caf%C3%A9_(1888).jpg"
+      }
+    },
+    {
+      "id": "starry-night-over-the-rhone",
+      "title": "Starry Night over the Rhône",
+      "original": "La Nuit étoilée",
+      "date": "September 1888",
+      "technique": "Oil on canvas",
+      "size": "72.5 × 92 cm",
+      "where": "Musée d’Orsay, Paris",
+      "from": 1888,
+      "to": 1888,
+      "genres": [
+        "landscape"
+      ],
+      "subjects": [
+        "night",
+        "river",
+        "town-view",
+        "couple"
+      ],
+      "about": [
+        "Arles at night, seen from the bank of the Rhône, a minute or two on foot from Van Gogh’s house. He painted it out of doors in the dark, under a gas lamp. Two kinds of light meet here: the pale stars, and the harsh gold of the gaslight, still new at the time, with its long reflections in the water."
+      ],
+      "details": [
+        {
+          "label": "The Great Bear",
+          "text": "These stars form the Plough. From here he looked south-west, where it can never be seen: he moved it from the northern sky.",
+          "x": 0.64,
+          "y": 0.3
+        },
+        {
+          "label": "Gaslight in the water",
+          "text": "The reflections go from red gold to “green bronze”, he wrote.",
+          "x": 0.33,
+          "y": 0.62
+        },
+        {
+          "label": "Two lovers",
+          "text": "Van Gogh mentioned them in his letter: “two small coloured figures of lovers in the foreground”.",
+          "x": 0.88,
+          "y": 0.86
+        }
+      ],
+      "img": {
+        "commons": "File:Starry Night Over the Rhone.jpg",
+        "small": "art/vincent-van-gogh/starry-night-over-the-rhone-87a3c6.webp",
+        "width": 5407,
+        "height": 4191,
+        "large": {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/Starry_Night_Over_the_Rhone.jpg/1920px-Starry_Night_Over_the_Rhone.jpg",
+          "width": 1920,
+          "bytes": 1774074
+        },
+        "zoom": {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/Starry_Night_Over_the_Rhone.jpg/3840px-Starry_Night_Over_the_Rhone.jpg",
+          "width": 3840,
+          "bytes": 6371083
+        },
+        "license": "Public domain",
+        "author": "Vincent van Gogh",
+        "source": "https://commons.wikimedia.org/wiki/File:Starry_Night_Over_the_Rhone.jpg"
+      }
+    },
+    {
+      "id": "the-yellow-house",
+      "title": "The Yellow House (The Street)",
+      "original": "Het gele huis",
+      "date": "September 1888",
+      "technique": "Oil on canvas",
+      "size": "72 × 91.5 cm",
+      "where": "Van Gogh Museum, Amsterdam",
+      "from": 1888,
+      "to": 1888,
+      "genres": [
+        "landscape"
+      ],
+      "subjects": [
+        "town-view",
+        "artists-home"
+      ],
+      "about": [
+        "In May 1888 Van Gogh rented four rooms in the house with the green shutters, on the Place Lamartine in Arles. He hoped that it would become a house where artists live and work together. The street around it was his daily world. “It’s tremendous, these yellow houses in the sunlight and then the incomparable freshness of the blue,” he wrote to Theo."
+      ],
+      "details": [
+        {
+          "label": "Gauguin’s room",
+          "text": "The upstairs window nearest the corner, with both shutters open, is the guest room, where Paul Gauguin stayed for nine weeks.",
+          "x": 0.53,
+          "y": 0.42
+        },
+        {
+          "label": "His restaurant",
+          "text": "He ate his supper every day in the pink house behind the tree, at the left edge.",
+          "x": 0.05,
+          "y": 0.47
+        },
+        {
+          "label": "Two railway bridges",
+          "text": "A train is crossing the first one. His friend, the postman Joseph Roulin, lived just beyond the second.",
+          "x": 0.87,
+          "y": 0.48
+        }
+      ],
+      "story": [
+        "The house no longer exists. Allied bombs badly damaged it on 25 June 1944, and it was later pulled down."
+      ],
+      "img": {
+        "commons": "File:Vincent van Gogh - The yellow house (`The street') - Google Art Project.jpg",
+        "small": "art/vincent-van-gogh/the-yellow-house-4de04a.webp",
+        "width": 3166,
+        "height": 2481,
+        "large": {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Vincent_van_Gogh_-_The_yellow_house_%28%60The_street%27%29_-_Google_Art_Project.jpg/1920px-Vincent_van_Gogh_-_The_yellow_house_%28%60The_street%27%29_-_Google_Art_Project.jpg",
+          "width": 1920,
+          "bytes": 1151394
+        },
+        "zoom": {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/6/6a/Vincent_van_Gogh_-_The_yellow_house_%28%60The_street%27%29_-_Google_Art_Project.jpg",
+          "width": 3166,
+          "bytes": 3641422
+        },
+        "license": "Public domain",
+        "author": "Vincent van Gogh",
+        "source": "https://commons.wikimedia.org/wiki/File:Vincent_van_Gogh_-_The_yellow_house_(%60The_street%27)_-_Google_Art_Project.jpg"
+      }
+    },
+    {
+      "id": "the-bedroom",
+      "title": "The Bedroom",
+      "original": "De slaapkamer",
+      "date": "October 1888",
+      "technique": "Oil on canvas",
+      "size": "72.4 × 91.3 cm",
+      "where": "Van Gogh Museum, Amsterdam",
+      "from": 1888,
+      "to": 1888,
+      "genres": [
+        "everyday"
+      ],
+      "subjects": [
+        "interior",
+        "artists-home"
+      ],
+      "about": [
+        "Van Gogh’s own bedroom in the Yellow House in Arles. He had furnished it himself with simple things and hung his own pictures on the wall. The colours were meant to speak of rest and sleep, and the plain, solid furniture too. When he saw his pictures again after his illness, this one seemed to him the best."
+      ],
+      "details": [
+        {
+          "label": "Once purple",
+          "text": "The walls and doors were purple. The paint has changed, and today they look blue.",
+          "x": 0.16,
+          "y": 0.29
+        },
+        {
+          "label": "A crooked corner",
+          "text": "The odd angle of the back wall is not a mistake. The corner of the room really was skewed.",
+          "x": 0.6,
+          "y": 0.24
+        },
+        {
+          "label": "No shadows",
+          "text": "He left them out on purpose and flattened the room, so that the picture would look like a Japanese print.",
+          "x": 0.4,
+          "y": 0.85
+        },
+        {
+          "label": "Two friends",
+          "text": "The small portraits show the painter Eugène Boch and the officer Paul-Eugène Milliet.",
+          "x": 0.73,
+          "y": 0.13
+        }
+      ],
+      "story": [
+        "While Van Gogh was in hospital in Arles, a flood of the Rhône damaged this picture. He painted it again in September 1889, in the same size, and then once more, smaller, for his mother and his sister. Those two are now in Chicago and in Paris."
+      ],
+      "img": {
+        "commons": "File:De slaapkamer - s0047V1962 - Van Gogh Museum.jpg",
+        "small": "art/vincent-van-gogh/the-bedroom-9f5455.webp",
+        "width": 7187,
+        "height": 5674,
+        "large": {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/De_slaapkamer_-_s0047V1962_-_Van_Gogh_Museum.jpg/1920px-De_slaapkamer_-_s0047V1962_-_Van_Gogh_Museum.jpg",
+          "width": 1920,
+          "bytes": 1173001
+        },
+        "zoom": {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/De_slaapkamer_-_s0047V1962_-_Van_Gogh_Museum.jpg/3840px-De_slaapkamer_-_s0047V1962_-_Van_Gogh_Museum.jpg",
+          "width": 3840,
+          "bytes": 5469595
+        },
+        "license": "Public domain",
+        "author": "Vincent van Gogh",
+        "source": "https://commons.wikimedia.org/wiki/File:De_slaapkamer_-_s0047V1962_-_Van_Gogh_Museum.jpg"
+      }
+    },
+    {
+      "id": "the-red-vineyard",
+      "title": "The Red Vineyard",
+      "date": "November 1888",
+      "technique": "Oil on canvas",
+      "size": "75 × 93 cm",
+      "where": "Pushkin State Museum of Fine Arts, Moscow",
+      "from": 1888,
+      "to": 1888,
+      "genres": [
+        "landscape",
+        "everyday"
+      ],
+      "subjects": [
+        "peasants",
+        "harvest"
+      ],
+      "about": [
+        "People at work in a vineyard near Arles. Van Gogh had seen it on a Sunday after rain and described it to Theo: a vineyard “completely red like red wine”, yellow in the distance, under a green sky, with fields that sparkled violet and yellow where the setting sun was reflected. A few days later he was working on this picture."
+      ],
+      "details": [
+        {
+          "label": "Red like wine",
+          "text": "The letter to Theo says “completely red like red wine”, turning yellow in the distance.",
+          "x": 0.12,
+          "y": 0.55
+        },
+        {
+          "label": "After the rain",
+          "text": "What looks like a river is a wet road that shines in the evening sun.",
+          "x": 0.9,
+          "y": 0.4
+        }
+      ],
+      "story": [
+        "This is often called the only painting Van Gogh sold in his lifetime. It is the only known picture that he certainly sold, but there were probably a few more sales: after his death an aunt wrote that he had sold a painting “more than once”. The Belgian painter Anna Boch, a sister of his friend Eugène Boch, bought this one at an exhibition in Brussels in 1890 for 400 francs. Van Gogh was a little embarrassed that friends had paid the full price."
+      ],
+      "img": {
+        "commons": "File:Red vineyards.jpg",
+        "small": "art/vincent-van-gogh/the-red-vineyard-65d1b0.webp",
+        "width": 2001,
+        "height": 1560,
+        "large": {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Red_vineyards.jpg/1920px-Red_vineyards.jpg",
+          "width": 1920,
+          "bytes": 1539611
+        },
+        "license": "Public domain",
+        "author": "Vincent van Gogh",
+        "source": "https://commons.wikimedia.org/wiki/File:Red_vineyards.jpg"
+      }
+    },
+    {
+      "id": "self-portrait-with-bandaged-ear",
+      "title": "Self-Portrait with Bandaged Ear",
+      "date": "January 1889",
+      "technique": "Oil on canvas",
+      "size": "60.5 × 50 cm",
+      "where": "Courtauld Gallery, London",
+      "from": 1889,
+      "to": 1889,
+      "genres": [
+        "self-portrait"
+      ],
+      "subjects": [
+        "artist",
+        "japanese-prints"
+      ],
+      "about": [
+        "Van Gogh painted this a week after he came out of hospital in Arles, where he had been treated for his injured ear. Gauguin had left, and the dream of a studio shared by artists was over. The gallery reads the picture as proof that he was determined to go on painting: behind him are a canvas on an easel, just begun, and a Japanese print."
+      ],
+      "details": [
+        {
+          "label": "The bandage",
+          "text": "He had cut off his left ear. It looks like the right one because he painted himself in a mirror.",
+          "x": 0.19,
+          "y": 0.44
+        },
+        {
+          "label": "Fur cap",
+          "text": "He had just bought it, to hold the thick bandage in place and to keep out the winter cold.",
+          "x": 0.5,
+          "y": 0.2
+        },
+        {
+          "label": "Japanese print",
+          "text": "“Geishas in a Landscape” by Satō Torakiyo, from the 1870s. Van Gogh owned hundreds of Japanese prints.",
+          "x": 0.82,
+          "y": 0.25
+        }
+      ],
+      "story": [
+        "What exactly happened on the evening of 23 December 1888 is not known. Gauguin had threatened to leave, and the two men quarrelled. Gauguin’s later story that Van Gogh came after him with an open razor has no other witness. Van Gogh cut off his left ear, wrapped it in paper and took it to a woman in a brothel. For a long time it was unclear how much he had cut off. A drawing by Dr Félix Rey, who treated him, shows that it was the whole ear. Van Gogh himself remembered nothing."
+      ],
+      "img": {
+        "commons": "File:Vincent van Gogh - Self-portrait with bandaged ear (1889, Courtauld Institute).jpg",
+        "small": "art/vincent-van-gogh/self-portrait-with-bandaged-ear-982c79.webp",
+        "width": 2536,
+        "height": 3083,
+        "large": {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/Vincent_van_Gogh_-_Self-portrait_with_bandaged_ear_%281889%2C_Courtauld_Institute%29.jpg/1920px-Vincent_van_Gogh_-_Self-portrait_with_bandaged_ear_%281889%2C_Courtauld_Institute%29.jpg",
+          "width": 1920,
+          "bytes": 1805100
+        },
+        "zoom": {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/6/62/Vincent_van_Gogh_-_Self-portrait_with_bandaged_ear_%281889%2C_Courtauld_Institute%29.jpg",
+          "width": 2536,
+          "bytes": 3017436
+        },
+        "license": "Public domain",
+        "author": "Vincent van Gogh",
+        "source": "https://commons.wikimedia.org/wiki/File:Vincent_van_Gogh_-_Self-portrait_with_bandaged_ear_(1889,_Courtauld_Institute).jpg"
+      }
+    },
+    {
+      "id": "irises",
+      "title": "Irises",
+      "date": "May 1889",
+      "technique": "Oil on canvas",
+      "size": "74.3 × 94.3 cm",
+      "where": "J. Paul Getty Museum, Los Angeles",
+      "from": 1889,
+      "to": 1889,
+      "genres": [
+        "landscape"
+      ],
+      "subjects": [
+        "flowers",
+        "garden"
+      ],
+      "about": [
+        "Irises in the garden of the asylum at Saint-Rémy. Van Gogh had gone there of his own will and began to paint them the day after he arrived. The doctor let him work in the garden, to help him recover. For him it was only a study, but Theo sent it to an exhibition in Paris that same year."
+      ],
+      "details": [
+        {
+          "label": "Once violet",
+          "text": "The flowers were violet when he painted them. A red paint in the mixture has faded, and they now look blue.",
+          "x": 0.78,
+          "y": 0.3
+        },
+        {
+          "label": "Leaves like swords",
+          "text": "In 1889 the critic Félix Fénéon wrote of “violet petals on sword-like leaves”.",
+          "x": 0.3,
+          "y": 0.62
+        },
+        {
+          "label": "Cut off by the edge",
+          "text": "The flowers run over the border of the picture. The painting was most likely influenced by the Japanese prints that Van Gogh collected.",
+          "x": 0.95,
+          "y": 0.24
+        }
+      ],
+      "story": [
+        "After Van Gogh’s death the paint dealer Julien Tanguy sold the picture to the critic Octave Mirbeau for 300 francs. In 1987 it became the most expensive painting ever sold, at 53.9 million dollars, but the buyer, Alan Bond, did not have enough money to pay for it. The Getty Museum bought it in 1990."
+      ],
+      "img": {
+        "commons": "File:Vincent van Gogh - Irises (1889).jpg",
+        "small": "art/vincent-van-gogh/irises-c9a932.webp",
+        "width": 9600,
+        "height": 7413,
+        "large": {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Vincent_van_Gogh_-_Irises_%281889%29.jpg/1920px-Vincent_van_Gogh_-_Irises_%281889%29.jpg",
+          "width": 1920,
+          "bytes": 1311798
+        },
+        "zoom": {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Vincent_van_Gogh_-_Irises_%281889%29.jpg/3840px-Vincent_van_Gogh_-_Irises_%281889%29.jpg",
+          "width": 3840,
+          "bytes": 4899129
+        },
+        "license": "Public domain",
+        "author": "Vincent van Gogh",
+        "source": "https://commons.wikimedia.org/wiki/File:Vincent_van_Gogh_-_Irises_(1889).jpg"
+      }
+    },
+    {
+      "id": "the-starry-night",
+      "title": "The Starry Night",
+      "date": "June 1889",
+      "technique": "Oil on canvas",
+      "size": "73.7 × 92.1 cm",
+      "where": "Museum of Modern Art, New York",
+      "from": 1889,
+      "to": 1889,
+      "genres": [
+        "landscape"
+      ],
+      "subjects": [
+        "night",
+        "trees",
+        "town-view"
+      ],
+      "about": [
+        "The view to the east from Van Gogh’s bedroom in the asylum at Saint-Rémy, shortly before sunrise. He was not allowed to paint in the bedroom, so he made the picture by day in his studio on the ground floor. The hills are those he saw from the window. The village is not: he added it. Some see wind in the swirls of the sky, others a spiral galaxy from an astronomy book."
+      ],
+      "details": [
+        {
+          "label": "The morning star",
+          "text": "The bright star beside the cypress is the planet Venus. Researchers have worked out that it could be seen there at dawn that spring.",
+          "x": 0.43,
+          "y": 0.6
+        },
+        {
+          "label": "An invented village",
+          "text": "It is based on a sketch made from a hillside. One scholar finds its steeple more Dutch than southern French.",
+          "x": 0.5,
+          "y": 0.8
+        },
+        {
+          "label": "Cypress",
+          "text": "He made the trees larger than they were and brought them close to us. In Europe the cypress has long been linked with death; whether he meant that is debated.",
+          "x": 0.2,
+          "y": 0.6
+        },
+        {
+          "label": "Not the real moon",
+          "text": "On the days when he painted this, the moon was more than half full, not a crescent.",
+          "x": 0.78,
+          "y": 0.2
+        }
+      ],
+      "story": [
+        "Today this is one of the best-known pictures in the world. Van Gogh said very little about it in his letters, and he wavered. When Theo was doubtful, he defended pictures of this kind. But it was not among those he himself found “a little good”, and in November 1889 he wrote to the painter Émile Bernard that he had again made “stars too big”: a “new setback”."
+      ],
+      "img": {
+        "commons": "File:Van Gogh - Starry Night - Google Art Project.jpg",
+        "small": "art/vincent-van-gogh/the-starry-night-591234.webp",
+        "width": 30000,
+        "height": 23756,
+        "large": {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Van_Gogh_-_Starry_Night_-_Google_Art_Project.jpg/1920px-Van_Gogh_-_Starry_Night_-_Google_Art_Project.jpg",
+          "width": 1920,
+          "bytes": 1391462
+        },
+        "zoom": {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Van_Gogh_-_Starry_Night_-_Google_Art_Project.jpg/3840px-Van_Gogh_-_Starry_Night_-_Google_Art_Project.jpg",
+          "width": 3840,
+          "bytes": 5633557
+        },
+        "license": "Public domain",
+        "author": "Vincent van Gogh",
+        "source": "https://commons.wikimedia.org/wiki/File:Van_Gogh_-_Starry_Night_-_Google_Art_Project.jpg"
+      }
+    },
+    {
+      "id": "wheatfield-with-cypresses",
+      "title": "A Wheatfield, with Cypresses",
+      "date": "September 1889",
+      "technique": "Oil on canvas",
+      "size": "72.1 × 90.9 cm",
+      "where": "National Gallery, London",
+      "from": 1889,
+      "to": 1889,
+      "genres": [
+        "landscape"
+      ],
+      "subjects": [
+        "trees",
+        "fields"
+      ],
+      "about": [
+        "A ripe wheat field, tall cypresses, an olive bush and the blue Alpilles mountains: the country around the asylum at Saint-Rémy. Van Gogh painted a first version out of doors in June, in the strong, cold wind called the mistral. This is the final version, made in his room in September, when he was ill again. He thought it one of his best summer landscapes."
+      ],
+      "details": [
+        {
+          "label": "Cypress",
+          "text": "“Like an Egyptian obelisk”, he wrote, and “the dark patch in a sun-drenched landscape”. He was surprised that nobody had yet painted cypresses as he saw them.",
+          "x": 0.88,
+          "y": 0.35
+        },
+        {
+          "label": "Wheat",
+          "text": "For Van Gogh its cycle, from sowing to harvest, stood for life and death. “Are we not ourselves wheat?” he asked his sister.",
+          "x": 0.5,
+          "y": 0.83
+        }
+      ],
+      "img": {
+        "commons": "File:Vincent van Gogh - Wheat Field with Cypresses (National Gallery version).jpg",
+        "small": "art/vincent-van-gogh/wheatfield-with-cypresses-c5d8e1.webp",
+        "width": 10882,
+        "height": 8653,
+        "large": {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/Vincent_van_Gogh_-_Wheat_Field_with_Cypresses_%28National_Gallery_version%29.jpg/1920px-Vincent_van_Gogh_-_Wheat_Field_with_Cypresses_%28National_Gallery_version%29.jpg",
+          "width": 1920,
+          "bytes": 1099196
+        },
+        "zoom": {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/Vincent_van_Gogh_-_Wheat_Field_with_Cypresses_%28National_Gallery_version%29.jpg/3840px-Vincent_van_Gogh_-_Wheat_Field_with_Cypresses_%28National_Gallery_version%29.jpg",
+          "width": 3840,
+          "bytes": 4679770
+        },
+        "license": "Public domain",
+        "author": "Vincent van Gogh",
+        "source": "https://commons.wikimedia.org/wiki/File:Vincent_van_Gogh_-_Wheat_Field_with_Cypresses_(National_Gallery_version).jpg"
+      }
+    },
+    {
+      "id": "self-portrait-van-gogh",
+      "title": "Self-Portrait",
+      "date": "September 1889",
+      "technique": "Oil on canvas",
+      "size": "65 × 54.5 cm",
+      "where": "Musée d’Orsay, Paris",
+      "from": 1889,
+      "to": 1889,
+      "genres": [
+        "self-portrait"
+      ],
+      "subjects": [
+        "artist"
+      ],
+      "about": [
+        "Van Gogh painted himself in the asylum at Saint-Rémy. He sent the picture to Theo and asked him to look at it for some time: his face, he wrote, had “grown much calmer, although the gaze may be vaguer than before”. It may be his last self-portrait; art historians disagree."
+      ],
+      "details": [
+        {
+          "label": "The whirling background",
+          "text": "He keeps quite still, but his hair and beard are wavy, and the lines behind him repeat and enlarge the movement.",
+          "x": 0.2,
+          "y": 0.3
+        },
+        {
+          "label": "The eyes",
+          "text": "In another letter he called the gaze “vague and veiled”.",
+          "x": 0.31,
+          "y": 0.37
+        }
+      ],
+      "story": [
+        "Van Gogh took the picture with him when he moved to Auvers. His doctor there, Paul Gachet, was “absolutely fanatical” about it, he wrote to Theo, and wanted a portrait of himself exactly like it."
+      ],
+      "img": {
+        "commons": "File:Vincent van Gogh - Self-Portrait - Google Art Project.jpg",
+        "small": "art/vincent-van-gogh/self-portrait-van-gogh-e329dd.webp",
+        "width": 3142,
+        "height": 3820,
+        "large": {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/Vincent_van_Gogh_-_Self-Portrait_-_Google_Art_Project.jpg/1920px-Vincent_van_Gogh_-_Self-Portrait_-_Google_Art_Project.jpg",
+          "width": 1920,
+          "bytes": 1616057
+        },
+        "zoom": {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/b/b2/Vincent_van_Gogh_-_Self-Portrait_-_Google_Art_Project.jpg",
+          "width": 3142,
+          "bytes": 3858077
+        },
+        "license": "Public domain",
+        "author": "Vincent van Gogh",
+        "source": "https://commons.wikimedia.org/wiki/File:Vincent_van_Gogh_-_Self-Portrait_-_Google_Art_Project.jpg"
+      }
+    },
+    {
+      "id": "almond-blossom",
+      "title": "Almond Blossom",
+      "original": "Amandelbloesem",
+      "date": "February 1890",
+      "technique": "Oil on canvas",
+      "size": "73.3 × 92.4 cm",
+      "where": "Van Gogh Museum, Amsterdam",
+      "from": 1890,
+      "to": 1890,
+      "genres": [
+        "landscape",
+        "still-life"
+      ],
+      "subjects": [
+        "flowers",
+        "trees"
+      ],
+      "about": [
+        "Branches of an almond tree against a blue sky. Van Gogh painted them as a present for Theo and his wife Jo, who had just had a son and named him Vincent after his uncle. The picture was to hang in their bedroom. Almond trees flower early in spring, and so they stand for new life."
+      ],
+      "details": [
+        {
+          "label": "Dark outlines",
+          "text": "Dark lines run around the branches, as in the Japanese prints he admired.",
+          "x": 0.5,
+          "y": 0.8
+        },
+        {
+          "label": "Floating branches",
+          "text": "The branches seem to float in front of the sky and to reach beyond the frame.",
+          "x": 0.8,
+          "y": 0.3
+        }
+      ],
+      "story": [
+        "Of all Vincent’s pictures the family loved this one most. The baby it was painted for, Vincent Willem van Gogh, later founded the Van Gogh Museum in Amsterdam, where it hangs today."
+      ],
+      "img": {
+        "commons": "File:Amandelbloesem - s0176V1962 - Van Gogh Museum.jpg",
+        "small": "art/vincent-van-gogh/almond-blossom-378ce8.webp",
+        "width": 7149,
+        "height": 5649,
+        "large": {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/Amandelbloesem_-_s0176V1962_-_Van_Gogh_Museum.jpg/1920px-Amandelbloesem_-_s0176V1962_-_Van_Gogh_Museum.jpg",
+          "width": 1920,
+          "bytes": 1103745
+        },
+        "zoom": {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/Amandelbloesem_-_s0176V1962_-_Van_Gogh_Museum.jpg/3840px-Amandelbloesem_-_s0176V1962_-_Van_Gogh_Museum.jpg",
+          "width": 3840,
+          "bytes": 4831282
+        },
+        "license": "Public domain",
+        "author": "Vincent van Gogh",
+        "source": "https://commons.wikimedia.org/wiki/File:Amandelbloesem_-_s0176V1962_-_Van_Gogh_Museum.jpg"
+      }
+    },
+    {
+      "id": "the-church-at-auvers",
+      "title": "The Church at Auvers",
+      "original": "L’Église d’Auvers-sur-Oise",
+      "date": "June 1890",
+      "technique": "Oil on canvas",
+      "size": "94 × 74 cm",
+      "where": "Musée d’Orsay, Paris",
+      "from": 1890,
+      "to": 1890,
+      "genres": [
+        "landscape"
+      ],
+      "subjects": [
+        "church",
+        "town-view"
+      ],
+      "about": [
+        "The church of Auvers, the village north-west of Paris where Van Gogh spent his last months. The sun falls on the grass and the paths, but the church stands in its own shadow. It reminded him of the old church tower that he had painted at Nuenen in the Netherlands. Only now, he wrote to his sister, “the colour is probably more expressive, more sumptuous”."
+      ],
+      "details": [
+        {
+          "label": "Pure cobalt",
+          "text": "In his letter the sky is “a deep and simple blue of pure cobalt”. The church looks purplish against it.",
+          "x": 0.2,
+          "y": 0.2
+        },
+        {
+          "label": "Blue windows",
+          "text": "He described the stained glass as patches of ultramarine blue.",
+          "x": 0.48,
+          "y": 0.47
+        },
+        {
+          "label": "Violet and orange",
+          "text": "The roof is violet, and partly orange.",
+          "x": 0.7,
+          "y": 0.39
+        },
+        {
+          "label": "Sunny ground",
+          "text": "Flowering plants and, in his words, “some sunny pink sand”.",
+          "x": 0.5,
+          "y": 0.8
+        }
+      ],
+      "img": {
+        "commons": "File:Vincent van Gogh - The Church in Auvers-sur-Oise, View from the Chevet - Google Art Project.jpg",
+        "small": "art/vincent-van-gogh/the-church-at-auvers-bcefae.webp",
+        "width": 3434,
+        "height": 4433,
+        "large": {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Vincent_van_Gogh_-_The_Church_in_Auvers-sur-Oise%2C_View_from_the_Chevet_-_Google_Art_Project.jpg/1920px-Vincent_van_Gogh_-_The_Church_in_Auvers-sur-Oise%2C_View_from_the_Chevet_-_Google_Art_Project.jpg",
+          "width": 1920,
+          "bytes": 1851900
+        },
+        "zoom": {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/a/ad/Vincent_van_Gogh_-_The_Church_in_Auvers-sur-Oise%2C_View_from_the_Chevet_-_Google_Art_Project.jpg",
+          "width": 3434,
+          "bytes": 6441079
+        },
+        "license": "Public domain",
+        "author": "Vincent van Gogh",
+        "source": "https://commons.wikimedia.org/wiki/File:Vincent_van_Gogh_-_The_Church_in_Auvers-sur-Oise,_View_from_the_Chevet_-_Google_Art_Project.jpg"
+      }
+    },
+    {
+      "id": "portrait-of-dr-gachet",
+      "title": "Portrait of Dr Gachet (second version)",
+      "date": "June 1890",
+      "technique": "Oil on canvas",
+      "size": "68 × 57 cm",
+      "where": "Musée d’Orsay, Paris",
+      "from": 1890,
+      "to": 1890,
+      "genres": [
+        "portrait"
+      ],
+      "subjects": [
+        "doctor"
+      ],
+      "about": [
+        "Paul Gachet, a doctor and amateur painter, looked after Van Gogh in his last months at Auvers. Van Gogh found in him “a ready-made friend”, as nervous and strange as himself. He leans his head on his hand, tired and sad. It was the kind of portrait Van Gogh cared about most: a modern one, in which strong colour brings out a person’s character and feelings."
+      ],
+      "details": [
+        {
+          "label": "Foxglove",
+          "text": "A medicine for the heart is made from this plant. It may be here as the sign of a doctor.",
+          "x": 0.33,
+          "y": 0.86
+        },
+        {
+          "label": "Head in hand",
+          "text": "He took this pose from his portrait of Madame Ginoux, the landlady of a café in Arles.",
+          "x": 0.3,
+          "y": 0.4
+        }
+      ],
+      "story": [
+        "There are two versions. The first, with two yellow books on the table, was sold in New York in 1990 for 82.5 million dollars, then a record for any painting. Since then it has vanished from public view. This second one belonged to Gachet, and some have doubted that Van Gogh painted it. Before an exhibition in 1999 the museum had paintings by Van Gogh compared with copies made by the Gachet family: the pigments had faded differently, and the Gachets had drawn outlines first and filled them in. The museum lists it as a Van Gogh."
+      ],
+      "img": {
+        "commons": "File:Vincent van Gogh - Dr Paul Gachet - Google Art Project.jpg",
+        "small": "art/vincent-van-gogh/portrait-of-dr-gachet-7873bd.webp",
+        "width": 5611,
+        "height": 6748,
+        "large": {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Vincent_van_Gogh_-_Dr_Paul_Gachet_-_Google_Art_Project.jpg/1920px-Vincent_van_Gogh_-_Dr_Paul_Gachet_-_Google_Art_Project.jpg",
+          "width": 1920,
+          "bytes": 1947699
+        },
+        "zoom": {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Vincent_van_Gogh_-_Dr_Paul_Gachet_-_Google_Art_Project.jpg/3840px-Vincent_van_Gogh_-_Dr_Paul_Gachet_-_Google_Art_Project.jpg",
+          "width": 3840,
+          "bytes": 7807440
+        },
+        "license": "Public domain",
+        "author": "Vincent van Gogh",
+        "source": "https://commons.wikimedia.org/wiki/File:Vincent_van_Gogh_-_Dr_Paul_Gachet_-_Google_Art_Project.jpg"
+      }
+    },
+    {
+      "id": "wheatfield-with-crows",
+      "title": "Wheatfield with Crows",
+      "original": "Korenveld met kraaien",
+      "date": "July 1890",
+      "technique": "Oil on canvas",
+      "size": "50.5 × 103 cm",
+      "where": "Van Gogh Museum, Amsterdam",
+      "from": 1890,
+      "to": 1890,
+      "genres": [
+        "landscape"
+      ],
+      "subjects": [
+        "fields",
+        "birds",
+        "storm"
+      ],
+      "about": [
+        "Crows fly over a field of ripe wheat under a dark, stormy sky. About three weeks before his death Van Gogh wrote to Theo about large canvases of wheat fields, probably this one among them. Under “turbulent skies” he had tried to express “sadness, extreme loneliness”. In the same letter he called the countryside “healthy and fortifying”. The long format, twice as wide as it is high, he used only in the last weeks of his life."
+      ],
+      "details": [
+        {
+          "label": "A path to nowhere",
+          "text": "The path in the middle ends in the wheat. Its red looks stronger beside the green bands of grass.",
+          "x": 0.52,
+          "y": 0.7
+        },
+        {
+          "label": "Blue against yellow",
+          "text": "The blue sky and the yellow-orange wheat are a strong contrast, one of the powerful colour pairs of this picture.",
+          "x": 0.3,
+          "y": 0.45
+        },
+        {
+          "label": "Crows",
+          "text": "Nobody can say for certain whether they are coming or going.",
+          "x": 0.7,
+          "y": 0.3
+        }
+      ],
+      "story": [
+        "It is often said that this was his very last work, and that the dark sky, the crows and the dead-end path announce his death. The Van Gogh Museum calls this “a persistent myth”: he made several other works after it. A film of 1956, “Lust for Life”, helped to spread the story. It shows him painting this field just before he shoots himself.",
+        "In 2011 two biographers, Steven Naifeh and Gregory White Smith, argued that Van Gogh did not kill himself: two boys had probably shot him by accident. Many Van Gogh experts reject this. In 2013 two researchers of the Van Gogh Museum answered that he was in a troubled state and in danger of suicide."
+      ],
+      "img": {
+        "commons": "File:Korenveld met kraaien - s0149V1962 - Van Gogh Museum.jpg",
+        "small": "art/vincent-van-gogh/wheatfield-with-crows-d762d2.webp",
+        "width": 7762,
+        "height": 3718,
+        "large": {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/Korenveld_met_kraaien_-_s0149V1962_-_Van_Gogh_Museum.jpg/3840px-Korenveld_met_kraaien_-_s0149V1962_-_Van_Gogh_Museum.jpg",
+          "width": 3840,
+          "bytes": 3729354
+        },
+        "license": "Public domain",
+        "author": "Vincent van Gogh",
+        "source": "https://commons.wikimedia.org/wiki/File:Korenveld_met_kraaien_-_s0149V1962_-_Van_Gogh_Museum.jpg"
+      }
+    },
+    {
+      "id": "tree-roots",
+      "title": "Tree Roots",
+      "original": "Boomwortels",
+      "date": "July 1890",
+      "technique": "Oil on canvas",
+      "size": "50.3 × 100.1 cm",
+      "where": "Van Gogh Museum, Amsterdam",
+      "from": 1890,
+      "to": 1890,
+      "genres": [
+        "landscape"
+      ],
+      "subjects": [
+        "trees"
+      ],
+      "about": [
+        "At first it looks like a jumble of bright colours and invented shapes. Then you see trunks and roots on a slope, in a quarry where marl, a chalky earth, was dug. It is not quite finished. According to the Van Gogh Museum this is probably his very last painting. Theo’s brother-in-law wrote that on the morning before his death he had painted a forest scene “full of sun and life”."
+      ],
+      "details": [
+        {
+          "label": "Roots",
+          "text": "You think you can recognise roots and trunks, but the scene as a whole is hard to read.",
+          "x": 0.4,
+          "y": 0.5
+        }
+      ],
+      "story": [
+        "In 2020 the Van Gogh expert Wouter van der Veen found the probable place on an old postcard: a slope beside a street in Auvers, about 150 metres from the inn where Van Gogh lived and died."
+      ],
+      "img": {
+        "commons": "File:Boomwortels - s0195V1962 - Van Gogh Museum.jpg",
+        "small": "art/vincent-van-gogh/tree-roots-169952.webp",
+        "width": 7557,
+        "height": 3698,
+        "large": {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Boomwortels_-_s0195V1962_-_Van_Gogh_Museum.jpg/3840px-Boomwortels_-_s0195V1962_-_Van_Gogh_Museum.jpg",
+          "width": 3840,
+          "bytes": 3723357
+        },
+        "license": "Public domain",
+        "author": "Vincent van Gogh",
+        "source": "https://commons.wikimedia.org/wiki/File:Boomwortels_-_s0195V1962_-_Van_Gogh_Museum.jpg"
+      }
+    }
+  ]
+}
