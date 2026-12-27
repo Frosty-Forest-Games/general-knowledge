@@ -33,6 +33,10 @@ Doubts, choices and things to look at again. The countries' and planets' notes a
 - **Ruysch, Forest Floor (Kassel):** 1686 is from Wikipedia's list; Commons c. 1690, Wikidata c. 1695. The museum's page doesn't open. **Her studio portrait** is a joint work with Michiel van Musscher.
 - **"Малые голландцы":** from the glossary of the Russian Academy of Arts and Russian Wikipedia. "Little Dutch Masters" is our translation. The sorting years 1628–1685 are the working years of the six painters.
 
+### Japanese prints
+
+- **Hokusai, Fujimigahara:** the National Gallery of Victoria says Fuji is 240 km away; it is about 167 (Japanese Wikipedia). Both say that it can't be seen from there. **Ghost of Oiwa:** 1831–32 (Japanese Wikipedia), c. 1831 (NGV), 1826/1837 (Commons). **Sumo page:** the Paris copy is undated; 1815 is the first printing. **His name:** stressed on the first syllable as in the Japan page (Dictionary.com); Russians usually stress the end.
+
 ### Impressionism
 
 - **Manet, Asparagus (Orsay):** 16.9 × 21.9 cm (Wikipedia, both languages); the Joconde database gives 16.5 × 21.5. **Execution of Maximilian (Mannheim):** 252 × 302 (National Gallery), not Wikipedia's 305. **The Fifer:** the uniform is that of the Imperial Guard (French Wikipedia; the English page contradicts itself).
@@ -43,7 +47,7 @@ Doubts, choices and things to look at again. The countries' and planets' notes a
 
 ## Pictures that could be better
 
-- **Cut out of a photo with its frame** (dev/cut_frame.mjs; the colours are untouched, the large version is in the app): Caillebotte, Floor Scrapers; Monet, Camille on Her Deathbed (the frameless file is purple instead of blue-grey). Of the Floor Scrapers, the frameless files on Commons have grey-pink walls instead of blue (Google), are only 800 px wide or are cropped.
+- **Cut out of a photo with its frame** (dev/cut_frame.mjs; the colours are untouched, the large version is in the app): Caillebotte, Floor Scrapers; Monet, Camille on Her Deathbed (the frameless file is purple instead of blue-grey); Van Gogh, Père Tanguy (the frameless one is violet and cropped; in ours a window is reflected at the left). Of the Floor Scrapers, the frameless files on Commons have grey-pink walls instead of blue (Google), are only 800 px wide or are cropped.
 - Impressionism: Degas, The Star, bluer than the museum's own photo; Place de la Concorde, dark. Manet, Spanish Singer and Boating: a thin edge of canvas shows. Renoir, The Swing: a narrow strip at the sides is missing. Pissarro, Red Roofs: muted colours. Caillebotte, Man at His Bath: narrower than the published size. Under 1920 px: Monet, Women in the Garden (1023); Sisley, Chemin de la Machine (1114) and Flood (1300); Pissarro, Pont Boieldieu (1277); Manet, Zola (1200).
 
 - **The museum's own photograph** (dev/museum_picture.mjs; free for non-commercial use, CC BY-NC-ND 4.0; the large version, 1600 px, is in the app because the museum's server doesn't let other pages save it): Hobbema, Watermills at Singraven; Ruisdael, Waterfall in a Rocky Landscape and Ruined Castle (National Gallery, London). If the app ever becomes commercial, these three must go.
@@ -55,6 +59,7 @@ Doubts, choices and things to look at again. The countries' and planets' notes a
 
 ## Left out
 
+- Hokusai: Dragon of Smoke, Tiger in the Snow, Kohada Koheiji (no good pictures); The Dream of the Fisherman's Wife (erotic). Seurat's Eiffel Tower; Signac's Dining Room, Red Buoy, Pine at Saint-Tropez, Golfe Juan (no readable source); Women at the Well (black margins); Papal Palace (date disputed). Van Gogh (limit of 20): Shoes, Skull, The Sower, Van Gogh's Chair, L'Arlésienne, Roulin.
 - Impressionism, no good picture: Degas, Women Ironing; Caillebotte, Pont de l'Europe; Manet, A Bundle of Asparagus (Cologne); Cassatt, Lydia Crocheting and Young Mother Sewing; Renoir, Bathers (1918–19) and the two dance pictures of the Orsay; Sisley, Regatta at Molesey; Pissarro, Shepherdess and Two Young Peasant Women. No readable museum text: Sisley, Snow at Louveciennes; Pissarro, Jalais Hill and Two Women Chatting by the Sea; Renoir, Bathers (Barnes).
 - No usable picture: De Hooch, Woman Peeling Apples (Wallace; green cast) and Boy Bringing Bread; Ruisdael, Ray of Light (Louvre; false colours; the Louvre's own photos are not free for an app); Steen, Twelfth Night (Boston); Ter Borch, Grinder's Family; Dou, Dropsical Woman; Van Mieris, self-portrait; Metsu, Man and Woman at a Virginal; Fabritius, Raising of Lazarus; Bol, Pyrrhus and Astronomer; Flinck, Curius Dentatus and Captain Bas; Maes, Van Alphen; Ruysch, Fruit and Insects (Uffizi) and Flowers in a Vase (London); Heda, Vanitas (Bredius) and his crab and lobster pictures in London.
 - Limit of 20: Vermeer's Allegory of Faith, Martha and Mary, the pictures with virginals; Rembrandt's Woman Bathing in a Stream, Moses, Artist in his Studio, Europa, Flora, Lucretia. Doubtful authorship: Hals's Descartes and Family Group (Madrid); Cuyp's VOC Senior Merchant (now "circle of").
