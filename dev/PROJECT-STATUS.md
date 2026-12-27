@@ -1,4 +1,4 @@
-# General Knowledge app: where development stands (25 December 2026)
+# General Knowledge app: where development stands (27 December 2026)
 
 The handover file: a new chat reads this first, then `CLAUDE.md`. The owner is not a programmer: explain things in plain words. Keep this file up to date after every batch.
 
@@ -11,9 +11,15 @@ A calm, mobile-first app for learning general knowledge, starting with one categ
 - Personal, non-commercial use. Interface in English. Every foreign word also gets Russian sound-spelling, and Russian names are shown, because the owner reads Russian.
 - Built with Vite, React and TypeScript. Country data is in JSON files checked against a schema.
 
-## START HERE: where the work stands (26 December 2026)
+## START HERE: where the work stands (27 December 2026)
 
-**The owner's newest order (25 December 2026):** work through these in order, without waiting for approval, publish each batch and update this file after it:
+**Nothing is half-done, and no work is ordered.** All 197 countries have a full page with every fact traced and are live; jobs A, B and the 35 pages of the Americas are finished and reported. The owner's orders to work without waiting for approval (23 and 25 December) are carried out: **wait for a new order.**
+
+**Open question, asked twice and not answered yet:** shall the lead start on the 191 facts on territories (`src/maps/territories.ts`) that have no recorded source: find an accepted source for each, or remove it? Suggested as the next step, because they break the fact rules.
+
+**After that could come:** territories as full pages, phase 9 (polish), and the dated re-check list at the top of `CONTENT-NOTES.md` (the first dates are in January 2027).
+
+**The finished order of 25 December 2026, for reference:** work through these in order, without waiting for approval, publish each batch and update this file after it:
 
 1. **Job A:** find a new accepted source for each listed fact, or remove the fact. **Done** (25 December 2026).
 2. (**Done, 26 December, and the owner has been told the numbers.**) **Job B** (now approved): for each listed fact, find the supporting words on its page; if the page doesn't fully support the fact, correct it, find another accepted source, or remove it.
@@ -83,6 +89,10 @@ A random test: in about 5 of 6 open facts whose page is accepted, the page does 
 
 - A site that refuses programs is not read through an archive copy or a mirror (26 December: El Salvador's census site; its figures now come from Spanish Wikipedia). An archive copy is fine for a page that is gone or a server that does not answer.
 
+- When the script can't find a quote because the page only shows it after a query (a census tool), run the query, read the figure, and put `"read": "date"` on the **source** inside the log entry, not on the entry itself.
+- `scripts/source-sites.json` also accepts "host/folder" as a site (for files on a shared host such as `storage.googleapis.com`).
+- `dev/batch-notes/` (the helpers' raw notes; the important points are already in `CONTENT-NOTES.md`) is left uncommitted on purpose and exists only on the owner's computer.
+
 - In a new chat the helpers cannot be resumed: start new ones, and have them use what is there (country file, `dev/sources/ISO3.json`, `dev/batch-notes/ISO3.md`, and the working files copied to `dev/lead-tools/scratch33/`, git-ignored). An audit without `dev/audit/ISO3.json` starts again.
 - **After a computer restart** the scratchpad folder in `/tmp` is empty (it is kept in memory). Copy the working files back first: `rsync -a dev/lead-tools/scratch33/ <scratchpad>/`; helpers being resumed must be told if the scratchpad path has changed.
 - Writer: `dev/lead-tools/writer.txt`; auditor: `dev/lead-tools/newaudit.txt`. While countries are being written, name them to `gaps.mjs --write ISO …` so that their old gap numbers stay.
@@ -140,7 +150,7 @@ None: all countries are written.
 
 **After batch 43 (27 December 2026):** the owner answered the open questions: Jamaica keeps Spanish Town and Portmore; Suriname now lists Lelydorp first; Mighty Gabby stays without the charge until a verdict (trial due 18 January 2027, on the re-check list). Azerbaijan keeps Mingachevir, without Khirdalan; the city rule in `CLAUDE.md` now says which regions count.
 
-**What could come next (nothing ordered yet):** the 191 facts on territories without a source log, territories as full pages, phase 9 (polish), and the dated re-check list at the top of `CONTENT-NOTES.md`.
+What could come next: see "START HERE".
 
 ## How the lead works through a batch
 
@@ -191,7 +201,7 @@ None: all countries are written.
 - Decisions about single countries are in `CONTENT-NOTES.md` under "Decisions made without the owner", waiting for the owner's review.
 - The message of batch 18's commit gives a wrong total: it was 336 findings, 156 of them errors. The history was left as it is, and the owner knows.
 
-## Owner's standing order (23 December 2026)
+## Owner's standing order (23 December 2026): finished, kept for reference
 
 Work through this without asking for approval. Decide by the rules in `CLAUDE.md`, write every decision that would normally be a question into `CONTENT-NOTES.md` under "Decisions made without the owner", and publish each batch as soon as it passes the checks:
 
@@ -239,7 +249,7 @@ The **short page** for a country without a full page is still in the app, but no
   - People & religion
   - Nature (highest peak, longest river, largest lake)
   - Culture: 3 each of artists, writers, composers, film directors and historical figures, with portraits and paintings
-  - 10 wonders (with a map)
+  - Up to 10 wonders (with a map; the heading gives the real number)
   - 3 national dishes
   - Extras
   - Sources
