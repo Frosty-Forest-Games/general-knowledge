@@ -1,0 +1,88 @@
+{
+  "id": "japanese-prints",
+  "kind": "movement",
+  "name": "Japanese prints (ukiyo-e)",
+  "ru": "Укиё-э",
+  "years": "17th–19th century",
+  "from": 1661,
+  "to": 1890,
+  "place": "Japan, above all Edo (now Tokyo)",
+  "hook": "Today they hang in museums. In 19th-century Japan the cheapest of them cost about as much as a bowl of noodles.",
+  "about": [
+    "Ukiyo-e means “pictures of the floating world”: a life of pleasure among kabuki theatres, geisha and courtesans. Courtesans were the high-ranking prostitutes of the licensed brothel districts. In Edo’s, the Yoshiwara, most of the prostitutes came from poor families, and many were bound to their brothel by contract. The merchants and craftsmen of Edo, now Tokyo, had grown rich enough to enjoy this life, and to decorate their homes with prints. Beautiful women and actors were typical subjects, and wrestlers were popular too.",
+    "The first prints were black only; sometimes colour was added by hand. Printing in full colour, with ten or more blocks, began in the 1760s. The late 18th century, the time of Utamaro, was a high point. Landscape came late: in the 19th century Hokusai and Hiroshige made it a subject of its own."
+  ],
+  "before": [
+    "Painters in Japan had long worked for the nobility, the military rulers and the temples. The life of ordinary people was not a main subject for them until the 16th century. Woodblock printing was old too, but until the 17th century it was kept for Buddhist images.",
+    "Then illustrated printed books became popular in the fast-growing city of Edo. Hishikawa Moronobu, who drew for such books, made the first ukiyo-e prints. In the later 17th century he began to publish pictures as single sheets, which could be enjoyed without a text."
+  ],
+  "after": [
+    "After Hokusai and Hiroshige had died and Japan began to modernise in 1868, the number and quality of the prints fell sharply. Photography was a new rival, and by the 1890s the tradition was dying. In the 20th century new movements brought the Japanese print back.",
+    "By then the prints had conquered Europe. Japan opened up to foreign trade in 1854, and its art made its breakthrough at the world’s fairs in London in 1862 and Paris in 1867. The fashion was called Japonisme. Degas traded his own paintings for prints. Van Gogh collected them by the hundred, copied some in oils and wrote: “All my work is based to some extent on Japanese art.” They also left their mark on Manet, Monet, Cassatt and Toulouse-Lautrec."
+  ],
+  "extra": [
+    {
+      "label": "Four trades, one print",
+      "text": [
+        "The publisher ordered a print, advertised it and sold it. The artist only supplied a drawing in ink on thin paper. It was pasted to a block of cherry wood, and the carver cut away everything except the lines; the drawing was destroyed. Each colour needed a block of its own. The printer inked the blocks and pressed the paper on them by hand, without a machine. Marks in a corner and along one side kept the colours in line. As a rule the finished print names only the artist and the publisher."
+      ]
+    },
+    {
+      "label": "Thousands of the same",
+      "text": [
+        "A print is not a single original. By the middle of the 19th century a design could be sold in thousands of copies. The blocks belonged to the publisher, who could print again without paying the artist or the carver. With use the blocks wore down and fine lines were lost, and later editions were sometimes changed. So copies in different museums may not look alike. The colours also fade, even in weak light."
+      ]
+    }
+  ],
+  "signs": [
+    {
+      "label": "Dark outlines, flat colour",
+      "painting": "cleaning-combs",
+      "x": 0.72,
+      "y": 0.55,
+      "text": "A clear, bold line runs around the forms. The colours between the lines are even and have sharp edges, instead of passing gently from light to dark as in Western painting of the time."
+    },
+    {
+      "label": "Near, middle, far",
+      "painting": "great-wave-off-kanagawa",
+      "x": 0.63,
+      "y": 0.6,
+      "text": "Depth can be built in steps, from large to small. Here a big boat lies in front, a smaller one behind it, and tiny Mount Fuji is farthest away."
+    },
+    {
+      "label": "Cut off by the edge",
+      "painting": "naniwa-okita-in-a-mirror",
+      "x": 0.93,
+      "y": 0.72,
+      "text": "People and things often run out of the picture, as if we caught them by chance. Of this woman, seen from behind, part is missing on the right."
+    },
+    {
+      "label": "Colour that fades away",
+      "painting": "sudden-shower-over-shin-ohashi",
+      "x": 0.5,
+      "y": 0.07,
+      "text": "In many landscapes the colour of the sky or the sea slowly grows paler. The printer brought the ink onto the damp block by hand, again for every sheet."
+    },
+    {
+      "label": "Names and seals",
+      "painting": "three-beauties-of-the-present-day",
+      "x": 0.095,
+      "y": 0.375,
+      "text": "Look for the artist’s signature and the publisher’s seal. From 1790 a censor’s seal was required too. Here the round one is the censor’s and the one below it the publisher’s."
+    }
+  ],
+  "artists": [
+    {
+      "id": "kitagawa-utamaro",
+      "note": "Beautiful women seen close up, each with a character of her own."
+    },
+    {
+      "id": "katsushika-hokusai",
+      "note": "Made landscape popular with his views of Mount Fuji, among them “The Great Wave”."
+    },
+    {
+      "id": "utagawa-hiroshige",
+      "note": "Quiet landscapes and travel scenes, full of rain, snow and mist."
+    }
+  ]
+}

@@ -94,7 +94,7 @@ export function PaintingPage() {
               <a href={p.img.source} target="_blank" rel="noreferrer">
                 {p.img.museum ? `© ${p.img.museum}` : 'Wikimedia Commons'}, {p.img.license}
               </a>
-              {p.img.cut && ' (the frame was cut off)'}
+              {p.img.cut && ' (cut to the picture)'}
             </p>
           </Section>
           <GroupLinks list={e.schools} />

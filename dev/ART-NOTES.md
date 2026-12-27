@@ -4,6 +4,7 @@ Doubts, choices and things to look at again. The countries' and planets' notes a
 
 ## Look at again
 
+- **After merging:** the Japan page writes Hiroshige "oo-tah-GAH-wah hee-ROH-shee-geh / у-та-ГА́-ва хи-РО́-ши-гэ", the art page "oo-tah-gah-wah … / у-та-га-ва хи-РО́-си-гэ" (after the published IPA): change the Japan page.
 - **Until 2028:** Ter Borch's "Treaty of Münster" is on loan to the Rijksmuseum (2026–2028); check `where` when it goes home to London.
 - **Pissarro, Rue Saint-Honoré, Effect of Rain (Madrid):** the court case of the Cassirer family was still open: on 19 October 2026 the judge said he would decide from the written papers (The Art Newspaper, 28 October 2026). Look for a ruling.
 - **From 1 January 2027:** Nolde's works are free (he died in 1956).
@@ -35,6 +36,7 @@ Doubts, choices and things to look at again. The countries' and planets' notes a
 
 ### Japanese prints
 
+- **Hiroshige's journey on the Tōkaidō in 1832** is a tradition that researchers doubt. The "first fireworks of 1733" are a legend of about 1890–1930 (left out). **Shōno:** the Met dates its sheet 1834–35; the whole series has c. 1833–34 in the app. **Eagle:** mica or aluminium powder, both named. **Kisokaidō:** 47 of 71 prints (English Wikipedia's article on Hiroshige: 46 of 70).
 - **Hokusai, Fujimigahara:** the National Gallery of Victoria says Fuji is 240 km away; it is about 167 (Japanese Wikipedia). Both say that it can't be seen from there. **Ghost of Oiwa:** 1831–32 (Japanese Wikipedia), c. 1831 (NGV), 1826/1837 (Commons). **Sumo page:** the Paris copy is undated; 1815 is the first printing. **His name:** stressed on the first syllable as in the Japan page (Dictionary.com); Russians usually stress the end.
 
 ### Post-Impressionism
