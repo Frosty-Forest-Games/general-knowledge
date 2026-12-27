@@ -4,6 +4,7 @@ Branch `art-section`, worktree `~/apps/general-knowledge-art` (beside `general-k
 
 - **Phase 1, step 1, done (27 December 2026):** the section itself, and the test of large pictures: load, zoom, keep offline, open without internet, remove, back online. Passed in Chromium (computer) and in WebKit, the engine of Safari (iPhone-sized window). Not yet tried on a real iPhone: that needs an https address.
 - **Then:** content school by school: writers → `npm run art:media`, `data:verify`, `validate-art` → a separate auditor → the lead applies `dev/audit/{id}.json` with `python3 dev/art_apply.py {id}` → commit and push after each school. Last: the movement's page (`dutch-17th-century`) and `compare.json`.
+- **Notes** (doubts, left out, look at again): `dev/ART-NOTES.md`.
 - **Seeing it:** `npm run build && npx vite preview --port 4180`, then http://localhost:4180/general-knowledge/#/art (not port 4190: browsers block it).
 
 ## Schools
@@ -12,10 +13,10 @@ Branch `art-section`, worktree `~/apps/general-knowledge-art` (beside `general-k
 |---|---|
 | delft | written; audit running |
 | haarlem | written; audit running |
-| rembrandt-circle | audited; corrections being applied |
+| rembrandt-circle | done, audited (17 findings, applied) |
 | little-dutch-masters | done, audited (27 findings, applied) |
 | utrecht-caravaggisti | written; audit running |
 | still-life | written; audit running |
 | landscape-and-sea | done, audited (27 findings, applied) |
 | movement page | written, not audited |
-| comparisons (`compare.json`) | not started; notes in `dev/lead-tools/art-compare-notes.md` |
+| comparisons (`compare.json`) | written, audit running |
