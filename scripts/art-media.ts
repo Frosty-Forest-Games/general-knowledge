@@ -56,7 +56,7 @@ for (const id of asked.length ? asked : ids('artists')) {
   const dir = new URL(`art/${id}/`, MEDIA)
   mkdirSync(dir, { recursive: true })
   for (const p of artist.paintings) {
-    if (p.img.museum) continue // a museum's own photograph, fetched by hand (dev/ART-NOTES.md)
+    if (p.img.museum || p.img.cut) continue // a museum's own photograph or one we cut, made by hand (dev/ART-NOTES.md)
     const title = p.img.commons!
     const name = `${p.id}-${createHash('sha1').update(title).digest('hex').slice(0, 6)}.webp`
     if (p.img.small === `art/${id}/${name}` && existsSync(new URL(name, dir)) && p.img.large) continue

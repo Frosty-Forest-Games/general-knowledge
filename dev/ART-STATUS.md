@@ -27,7 +27,7 @@ Branch `art-section`, worktree `~/apps/general-knowledge-art` (beside `general-k
 
 | Movement | State |
 |---|---|
-| impressionism | |
+| impressionism | done, audited (9 painters, 104 paintings; 110 findings, applied) |
 | japanese-prints | |
 | neo-impressionism | |
 | post-impressionism | |

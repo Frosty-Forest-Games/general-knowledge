@@ -76,14 +76,17 @@ export function PaintingPage() {
                 ['Technique', <Src p={`${path}.technique`}>{p.technique}</Src>],
                 ['Size', <Src p={`${path}.size`}>{p.size}</Src>],
                 ['Where', <Src p={`${path}.where`}>{p.where}</Src>],
-                ['Genre', p.genres.map((g, i) => (
-                  <span key={g}>
-                    {i > 0 && ', '}
-                    <Link to={`/art/genre/${g}`} className={page.link}>
-                      {GENRES[g]}
-                    </Link>
-                  </span>
-                ))],
+                [
+                  'Genre',
+                  p.genres.map((g, i) => (
+                    <span key={g}>
+                      {i > 0 && ', '}
+                      <Link to={`/art/genre/${g}`} className={page.link}>
+                        {GENRES[g]}
+                      </Link>
+                    </span>
+                  )),
+                ],
               ]}
             />
             <p className={page.credit}>
@@ -91,6 +94,7 @@ export function PaintingPage() {
               <a href={p.img.source} target="_blank" rel="noreferrer">
                 {p.img.museum ? `© ${p.img.museum}` : 'Wikimedia Commons'}, {p.img.license}
               </a>
+              {p.img.cut && ' (the frame was cut off)'}
             </p>
           </Section>
           <GroupLinks list={e.schools} />

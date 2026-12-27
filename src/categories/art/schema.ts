@@ -25,7 +25,7 @@ const Id = z.string().regex(/^[a-z0-9]+(-[a-z0-9]+)*$/)
 /** A place on a picture: 0 = left or top edge, 1 = right or bottom edge. */
 const Spot = { x: z.number().min(0).max(1), y: z.number().min(0).max(1) }
 
-/** A larger version: on Wikimedia's servers, or (museum photographs) in the app: "art-large/…". */
+/** A larger version: on Wikimedia's servers, or (museum photographs, photos cut to the painting) in the app: "art-large/…". */
 const Remote = z.object({ url: z.union([z.url(), z.string().startsWith('art-large/')]), width: z.number().int(), bytes: z.number().int() })
 export type Remote = z.infer<typeof Remote>
 
@@ -35,6 +35,8 @@ export const Img = z.object({
   /** Instead of `commons`: the museum's own photograph, offered by it for non-commercial use. Its large version is kept
       in the app (public/media/art-large/), because the museum's server doesn't let other pages save it. */
   museum: z.string().optional(),
+  /** The Commons photo shows the frame too: ours is cut to the painting (dev/cut_frame.mjs) and kept in the app, like a museum's. */
+  cut: z.literal(true).optional(),
   /** The small version in the app (about 50 KB), under public/media/. */
   small: z.string(),
   width: z.number().int(),
@@ -126,7 +128,9 @@ export const Artist = z.object({
   signs: z.array(z.union([Sign, PlainSign])).min(1),
   paintings: z.array(Painting).max(20),
   /** Works still under copyright can't be shown: why, and links to the museums' own pages. */
-  elsewhere: z.object({ why: z.string(), works: z.array(z.object({ title: z.string(), date: z.string(), where: z.string(), url: z.url() })).min(1) }).optional(),
+  elsewhere: z
+    .object({ why: z.string(), works: z.array(z.object({ title: z.string(), date: z.string(), where: z.string(), url: z.url() })).min(1) })
+    .optional(),
 })
 export type Artist = z.infer<typeof Artist>
 

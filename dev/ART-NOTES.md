@@ -5,6 +5,8 @@ Doubts, choices and things to look at again. The countries' and planets' notes a
 ## Look at again
 
 - **Until 2028:** Ter Borch's "Treaty of Münster" is on loan to the Rijksmuseum (2026–2028); check `where` when it goes home to London.
+- **Pissarro, Rue Saint-Honoré, Effect of Rain (Madrid):** the court case of the Cassirer family was still open: on 19 October 2026 the judge said he would decide from the written papers (The Art Newspaper, 28 October 2026). Look for a ruling.
+- **From 1 January 2027:** Nolde's works are free (he died in 1956).
 
 ## Doubts
 
@@ -31,7 +33,18 @@ Doubts, choices and things to look at again. The countries' and planets' notes a
 - **Ruysch, Forest Floor (Kassel):** 1686 is from Wikipedia's list; Commons c. 1690, Wikidata c. 1695. The museum's page doesn't open. **Her studio portrait** is a joint work with Michiel van Musscher.
 - **"Малые голландцы":** from the glossary of the Russian Academy of Arts and Russian Wikipedia. "Little Dutch Masters" is our translation. The sorting years 1628–1685 are the working years of the six painters.
 
+### Impressionism
+
+- **Manet, Asparagus (Orsay):** 16.9 × 21.9 cm (Wikipedia, both languages); the Joconde database gives 16.5 × 21.5. **Execution of Maximilian (Mannheim):** 252 × 302 (National Gallery), not Wikipedia's 305. **The Fifer:** the uniform is that of the Imperial Guard (French Wikipedia; the English page contradicts itself).
+- **Renoir, Irène Cahen d'Anvers:** who disliked the picture is told in three ways (father, mother, family): "the family". The colours of the files differ too; ours is the Bührle collection's. **The Great Bathers:** 118 × 171 cm (from the museum's file), Wikipedia 115 × 170. **Brush tied to his hand:** Wikipedia calls it an error, the Getty says it was so.
+- **Monet:** Houses of Parliament 81.3 × 92.1 cm (Brooklyn Museum), Japanese Footbridge 89.5 × 116.3 (MoMA's caption; Wikidata and Commons 115.3). The story of the haystacks and the wheelbarrow is doubted; the text says so.
+- **First exhibition, 1874:** Morisot was the only woman of the group, but a Countess of Luchaire also showed there (Musée d'Orsay's curator, Ministry of Culture); many books say "the only woman". The scandal of 1874 is mostly legend: 6 or 7 hostile articles out of about 60.
+- **Pissarro, Hoarfrost:** 65.5 × 93.2 (Wikipedia, Commons); Joconde 65 × 93. **Sisley:** 13 to 15 pictures of the church at Moret, 4 to 7 of the flood, depending on the source.
+
 ## Pictures that could be better
+
+- **Cut out of a photo with its frame** (dev/cut_frame.mjs; the colours are untouched, the large version is in the app): Caillebotte, Floor Scrapers; Monet, Camille on Her Deathbed (the frameless file is purple instead of blue-grey). Of the Floor Scrapers, the frameless files on Commons have grey-pink walls instead of blue (Google), are only 800 px wide or are cropped.
+- Impressionism: Degas, The Star, bluer than the museum's own photo; Place de la Concorde, dark. Manet, Spanish Singer and Boating: a thin edge of canvas shows. Renoir, The Swing: a narrow strip at the sides is missing. Pissarro, Red Roofs: muted colours. Caillebotte, Man at His Bath: narrower than the published size. Under 1920 px: Monet, Women in the Garden (1023); Sisley, Chemin de la Machine (1114) and Flood (1300); Pissarro, Pont Boieldieu (1277); Manet, Zola (1200).
 
 - **The museum's own photograph** (dev/museum_picture.mjs; free for non-commercial use, CC BY-NC-ND 4.0; the large version, 1600 px, is in the app because the museum's server doesn't let other pages save it): Hobbema, Watermills at Singraven; Ruisdael, Waterfall in a Rocky Landscape and Ruined Castle (National Gallery, London). If the app ever becomes commercial, these three must go.
 - Hals, Van den Broecke: about 4 cm of the width is missing at the sides; all whole pictures on Commons show the frame. Hals, Isaac Massa, and Ruisdael, Rough Sea: a thin strip of canvas edge shows. Rembrandt, Danaë: a slightly cool cast; Vermeer, Astronomer: dark, like the Louvre's own photo.
@@ -42,6 +55,7 @@ Doubts, choices and things to look at again. The countries' and planets' notes a
 
 ## Left out
 
+- Impressionism, no good picture: Degas, Women Ironing; Caillebotte, Pont de l'Europe; Manet, A Bundle of Asparagus (Cologne); Cassatt, Lydia Crocheting and Young Mother Sewing; Renoir, Bathers (1918–19) and the two dance pictures of the Orsay; Sisley, Regatta at Molesey; Pissarro, Shepherdess and Two Young Peasant Women. No readable museum text: Sisley, Snow at Louveciennes; Pissarro, Jalais Hill and Two Women Chatting by the Sea; Renoir, Bathers (Barnes).
 - No usable picture: De Hooch, Woman Peeling Apples (Wallace; green cast) and Boy Bringing Bread; Ruisdael, Ray of Light (Louvre; false colours; the Louvre's own photos are not free for an app); Steen, Twelfth Night (Boston); Ter Borch, Grinder's Family; Dou, Dropsical Woman; Van Mieris, self-portrait; Metsu, Man and Woman at a Virginal; Fabritius, Raising of Lazarus; Bol, Pyrrhus and Astronomer; Flinck, Curius Dentatus and Captain Bas; Maes, Van Alphen; Ruysch, Fruit and Insects (Uffizi) and Flowers in a Vase (London); Heda, Vanitas (Bredius) and his crab and lobster pictures in London.
 - Limit of 20: Vermeer's Allegory of Faith, Martha and Mary, the pictures with virginals; Rembrandt's Woman Bathing in a Stream, Moses, Artist in his Studio, Europa, Flora, Lucretia. Doubtful authorship: Hals's Descartes and Family Group (Madrid); Cuyp's VOC Senior Merchant (now "circle of").
 - No published pronunciation found: Lievens, Bol, Flinck, Van Mieris, Van Ostade, Leyster, Avercamp, Hobbema, Van de Velde, Ter Brugghen, Honthorst, Baburen, Claesz, Heda, Kalf, Ruysch.

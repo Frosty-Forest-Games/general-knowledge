@@ -67,6 +67,7 @@ export function checkArt(err: Report, warn: Report, only: string[] = []) {
       }
       if (statSync(file).size > 56_000) warn(a.id, `${p.id}: small version is over 56 KB`)
       if (p.img.museum ? !/^CC BY-NC/.test(p.img.license) || !existsSync(new URL(p.img.large.url, MEDIA)) : !FREE_LICENSES.test(p.img.license)) err(a.id, `${p.id}: "${p.img.license}" is not a free licence (or the museum's large picture is missing)`)
+      if (p.img.cut && !existsSync(new URL(p.img.large.url, MEDIA))) err(a.id, `${p.id}: the large picture is missing`)
       // The picture must have the painting's proportions: otherwise it shows a frame, a detail, or another version.
       if (cm) {
         const off = p.img.width / p.img.height / (Number(cm[2]) / Number(cm[1]))
