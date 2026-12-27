@@ -10,11 +10,12 @@ Branch `art-section`, worktree `~/apps/general-knowledge-art` (beside `general-k
 
 | School | State |
 |---|---|
-| delft | being written |
-| haarlem | being written |
-| rembrandt-circle | being written |
-| little-dutch-masters | being written |
+| delft | written; audit running |
+| haarlem | written; audit running |
+| rembrandt-circle | written; audit running |
+| little-dutch-masters | written; audit running |
 | utrecht-caravaggisti | being written |
 | still-life | being written |
-| landscape-and-sea | being written |
-| movement page, comparisons | not started |
+| landscape-and-sea | written; audit running |
+| movement page | written, not audited |
+| comparisons (`compare.json`) | not started; notes in `dev/lead-tools/art-compare-notes.md` |

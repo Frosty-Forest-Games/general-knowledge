@@ -1,0 +1,94 @@
+{
+  "id": "dutch-17th-century",
+  "kind": "movement",
+  "name": "Dutch painting of the 17th century",
+  "ru": "Золотой век голландской живописи",
+  "years": "c. 1600–1700",
+  "from": 1600,
+  "to": 1700,
+  "place": "Dutch Republic",
+  "hook": "In 1640 an English traveller wrote that even blacksmiths and cobblers here hung pictures beside the forge and in the stall.",
+  "about": [
+    "The new Dutch Republic was the richest country in Europe, and its citizens bought paintings in enormous numbers. By a rough estimate more than 1.3 million were painted in the twenty years after 1640. Far more than elsewhere were made without an order, then sold at fairs and by dealers.",
+    "Buyers wanted pictures for their homes, not altarpieces: Calvinism allowed no paintings in its churches. So painters specialised. One made only portraits, another ships, another breakfast tables, often for a whole career."
+  ],
+  "before": [
+    "Before the revolt against Spain the great centres of art were in Flanders, in the south. The war moved many people north and cut off the old customers, the court and the Church, so that Dutch art had to begin almost afresh.",
+    "It kept the exact, detailed realism of older Netherlandish painting. What it mostly left out was the splendour and the ideal beauty of the Baroque in the rest of Europe."
+  ],
+  "after": [
+    "In 1672, the “year of disaster”, France invaded. The art market collapsed and never quite recovered. Some painters left; the sea painters Van de Velde, father and son, moved to London.",
+    "Women at home or at work, a subject the Dutch invented, were taken up by painters of other countries, above all in France, over the next two hundred years."
+  ],
+  "signs": [
+    {
+      "label": "Ordinary life as a subject",
+      "painting": "the-milkmaid",
+      "x": 0.6,
+      "y": 0.42,
+      "text": "No saint, no hero, nobody we know by name: a maid at work. Scenes like this and landscapes are the most distinctive part of Dutch painting of the time."
+    },
+    {
+      "label": "Surfaces you can almost touch",
+      "painting": "claesz-turkey-pie",
+      "x": 0.15,
+      "y": 0.43,
+      "text": "Look at the metal, glass, cloth and fruit. Dutch still-life painters showed off their skill with textures, surfaces and the play of light on them."
+    },
+    {
+      "label": "A low horizon and a big sky",
+      "painting": "ruisdael-view-haarlem",
+      "x": 0.6,
+      "y": 0.22,
+      "text": "The land is seen from the ground, not from above as in older pictures. The horizon sinks, and the clouds take over most of the painting."
+    },
+    {
+      "label": "Plain black, plain poses",
+      "painting": "the-syndics",
+      "x": 0.42,
+      "y": 0.62,
+      "text": "Dark clothes, calm poses, little display: these portraits avoid the swagger of court portraits elsewhere. Portraits of a whole board or militia company are largely a Dutch invention."
+    },
+    {
+      "label": "A saying behind the scene",
+      "painting": "as-the-old-sing-so-pipe-the-young",
+      "x": 0.6,
+      "y": 0.45,
+      "text": "Many pictures that seem to show just daily life act out a proverb or carry a moral. Here the proverb of the title is written on the sheet of paper."
+    }
+  ],
+  "extra": [
+    {
+      "label": "Famous now, poor then",
+      "text": [
+        "With so many pictures for sale, prices were fairly low, and many artists needed a second job. Jan Steen kept an inn; Jan van Goyen, Willem Kalf and Vermeer dealt in art. Vermeer, Frans Hals and the old Rembrandt all struggled to earn a living and died poor."
+      ]
+    }
+  ],
+  "artists": [
+    {
+      "id": "rembrandt",
+      "note": "Began with scenes from the Bible and history, grew rich on portraits, and never gave up the first."
+    },
+    {
+      "id": "frans-hals",
+      "note": "The great portrait painter of Haarlem: lively brushwork and sitters who look relaxed and cheerful."
+    },
+    {
+      "id": "johannes-vermeer",
+      "note": "Long almost unknown, now the most admired painter of everyday scenes of them all."
+    },
+    {
+      "id": "jan-steen",
+      "note": "An innkeeper by his other trade, who enjoyed painting disorderly homes and slipped a moral in."
+    },
+    {
+      "id": "jacob-van-ruisdael",
+      "note": "The leading landscape painter from the 1650s on: a great many pictures, and nearly every Dutch subject."
+    },
+    {
+      "id": "pieter-claesz",
+      "note": "Simple breakfast tables, and still lifes about how short life is."
+    }
+  ]
+}

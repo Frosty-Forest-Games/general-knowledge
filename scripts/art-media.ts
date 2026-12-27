@@ -37,10 +37,10 @@ const plain = (s = '') =>
     .trim()
 
 async function small(src: Buffer) {
-  for (const px of [SMALL.px, 800, 700])
+  for (const px of [SMALL.px, 800, 700, 620])
     for (const quality of [66, 58, 50, 42]) {
       const out = await sharp(src, { failOn: 'none' }).rotate().resize(px, px, { fit: 'inside', withoutEnlargement: true }).webp({ quality, effort: 6 }).toBuffer()
-      if (out.length <= SMALL.maxBytes || (px === 700 && quality === 42)) return out
+      if (out.length <= SMALL.maxBytes || (px === 620 && quality === 42)) return out
     }
   throw new Error('unreachable')
 }
