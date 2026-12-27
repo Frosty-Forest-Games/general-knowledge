@@ -1,9 +1,9 @@
 // The main screen: the year, the slider, the four switches, and what belongs to the year.
-import { useEffect } from 'react'
+import { useEffect, useState } from 'react'
 import { Link, useSearchParams } from 'react-router'
 import { usePageSources } from '../../../sources/Sources'
-import { earlier, FIRST, goingOn, inYear, kinds, LAST } from '../data'
-import { KINDS, type Kind } from '../schema'
+import { earlier, FIRST, goingOn, inYear, kinds, LAST, regions } from '../data'
+import { KINDS, type IndexItem, type Kind } from '../schema'
 import { currentYear, setYear, useSwitches, useYear } from '../state'
 import { useYearSteps } from '../swipe'
 import { Lifelines } from './Lifelines'
@@ -50,16 +50,7 @@ export function SliderPage() {
       {switches.on.size === 0 && <p className={styles.nothing}>Everything is switched off. Tap a switch above to see something.</p>}
       {kinds.map((k) => switches.on.has(k) && <Highlights key={k} kind={k} year={year} />)}
 
-      {switches.on.has('event') && lasting.length > 0 && (
-        <section>
-          <h2>Going on at the time</h2>
-          <ul>
-            {lasting.map((i) => (
-              <OngoingRow key={i.id} i={i} />
-            ))}
-          </ul>
-        </section>
-      )}
+      {switches.on.has('event') && lasting.length > 0 && <GoingOn list={lasting} />}
       {switches.on.has('people') && <Lifelines year={year} />}
     </div>
   )
@@ -80,6 +71,30 @@ function Highlights({ kind, year }: { kind: Kind; year: number }) {
         ))}
         {last && <ItemRow i={last.item} late={`${last.years} ${last.years === 1 ? 'year' : 'years'} earlier`} />}
       </ul>
+    </section>
+  )
+}
+
+/** What lasts several years: first one from each region (the shortest, so the one that belongs to this time most), the others on a tap. */
+function GoingOn({ list }: { list: IndexItem[] }) {
+  const [all, setAll] = useState(false)
+  const length = (i: IndexItem) => i.span!.to - i.span!.from
+  const sorted = [...list].sort((a, b) => regions.indexOf(a.region) - regions.indexOf(b.region) || length(a) - length(b))
+  const first = sorted.filter((i, n) => i.region !== sorted[n - 1]?.region)
+  const more = list.length - first.length
+  return (
+    <section>
+      <h2>Going on at the time</h2>
+      <ul>
+        {(all ? sorted : first).map((i) => (
+          <OngoingRow key={i.id} i={i} />
+        ))}
+      </ul>
+      {more > 0 && (
+        <button type="button" className={styles.more} aria-expanded={all} onClick={() => setAll(!all)}>
+          {all ? 'Show fewer' : `${more} more`}
+        </button>
+      )}
     </section>
   )
 }

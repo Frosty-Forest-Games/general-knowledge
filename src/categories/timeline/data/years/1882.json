@@ -34,6 +34,80 @@
       "people": [
         "edouard-manet"
       ]
+    },
+    "tuberculosis-bacterium": {
+      "kind": "discovery",
+      "form": "Medicine",
+      "region": "europe",
+      "country": [
+        "DEU"
+      ],
+      "highlight": true,
+      "title": "Robert Koch finds the tuberculosis bacterium",
+      "by": "Robert Koch",
+      "date": "1882-03-24",
+      "line": "A disease that killed one in seven people turns out to be infectious.",
+      "what": [
+        "In 1882 tuberculosis killed one in seven people in Europe and the United States. On 24 March the German doctor Robert Koch told the Berlin Physiological Society that he had found its cause: a germ, today called Mycobacterium tuberculosis. He had also found a way to grow it in pure culture."
+      ],
+      "why": [
+        "The discovery proved that people catch tuberculosis from a germ and don’t inherit it. Koch won the Nobel Prize in 1905, and 24 March is now World TB Day. The disease has not gone away: it killed 1.13 million people in 2025, more than any other single infection."
+      ],
+      "picture": null,
+      "people": [
+        "robert-koch"
+      ]
+    },
+    "britain-occupies-egypt": {
+      "kind": "event",
+      "form": "War",
+      "region": "africa",
+      "country": [
+        "EGY",
+        "GBR"
+      ],
+      "highlight": true,
+      "major": true,
+      "title": "Britain bombards Alexandria and occupies Egypt",
+      "date": "1882-07-11",
+      "line": "An Egyptian uprising against foreign control ends in British rule.",
+      "what": [
+        "Colonel Ahmed Urabi led an uprising against Egypt’s ruler, the khedive, and against the hold Britain and France had over the country. In July British warships shelled Alexandria. Much of the city was destroyed, and the number of civilians killed is unknown.",
+        "A British army then landed at the Suez Canal. On 13 September it beat Urabi’s men at Tell el-Kebir in less than an hour: about 2,000 Egyptians and 57 British soldiers died. Urabi was exiled to Ceylon, now Sri Lanka."
+      ],
+      "why": [
+        "Britain now controlled Egypt, although on paper the country stayed part of the Ottoman Empire. Egypt was declared independent in 1922, but the last British troops left only in June 1956."
+      ],
+      "picture": {
+        "commons": "File:La rue Chérif Pacha (ruines).png",
+        "title": "Sherif Pasha Street in Alexandria after the bombardment, photographed in 1882"
+      },
+      "people": [
+        "ahmed-urabi"
+      ]
+    },
+    "chinese-exclusion-act": {
+      "kind": "event",
+      "form": "Law",
+      "region": "north-america",
+      "country": [
+        "USA",
+        "CHN"
+      ],
+      "highlight": true,
+      "title": "The United States shuts out Chinese workers",
+      "date": "1882-05-06",
+      "line": "The Chinese Exclusion Act stays in force until 1943.",
+      "what": [
+        "Large numbers of Chinese had come to America since the California gold rush and helped to build its railways. As competition for gold grew, hostility towards them grew too, above all in California. The Chinese Exclusion Act, signed by President Chester Arthur on 6 May, banned Chinese workers from entering the country for ten years. Chinese people already living there could no longer become citizens."
+      ],
+      "why": [
+        "It was the first major American law to keep out the people of one particular nation, and it shaped the immigration policy of the next century. It was repealed in 1943, when China was an ally in the Second World War, but even then only 105 Chinese a year were let in."
+      ],
+      "picture": {
+        "commons": "File:A sop to Cerberus - Gillam - Chester A. Arthur.jpg",
+        "title": "Cartoon in the magazine Puck, May 1882: to win votes in the West, President Arthur throws the exclusion law to a three-headed dog"
+      }
     }
   }
 }

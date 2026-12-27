@@ -363,6 +363,17 @@
   object-position: center 20%;
 }
 
+.more {
+  min-height: 44px;
+  padding: 0;
+  border: 0;
+  background: none;
+  color: var(--accent);
+  font-size: 0.92rem;
+  font-weight: 500;
+  cursor: pointer;
+}
+
 /* ---------- Pins ---------- */
 
 .pinPlace {
