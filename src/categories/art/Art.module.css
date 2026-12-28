@@ -515,6 +515,8 @@
 .markedBox {
   background: #0c0c0b;
   margin: 0 calc(-1 * var(--page-pad));
+  /* a mark at the picture's right edge must not make the page wider than the screen */
+  overflow-x: clip;
 }
 
 @media (min-width: 640px) {
