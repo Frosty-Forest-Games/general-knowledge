@@ -4,7 +4,7 @@ The handover file: a new chat reads this first, then `CLAUDE.md`. The owner is n
 
 ## What the app is
 
-A calm, mobile-first app for learning general knowledge, with three categories: **Countries** (all 197: 193 UN members, 2 observers, Kosovo and Taiwan) and **Solar System** (started on 27 December 2026) and **Art** (28 December 2026). It is a PWA: it installs on an iPhone home screen and works offline.
+A calm, mobile-first app for learning general knowledge, with four categories: **Countries** (all 197: 193 UN members, 2 observers, Kosovo and Taiwan), **Solar System** (started on 27 December 2026), **Art** and **Timeline** (both 28 December 2026). It is a PWA: it installs on an iPhone home screen and works offline.
 
 - Live app: https://frosty-forest-games.github.io/general-knowledge/
 - Hosting: GitHub Pages (public repository). Each push to `main` publishes automatically.
@@ -19,7 +19,7 @@ A calm, mobile-first app for learning general knowledge, with three categories: 
 - **Questions the owner hasn't answered yet:** put Nolde in from 1 January? Keep Munch's "Puberty" and Gauguin's "Spirit of the Dead Watching"? Stay without pictures that are free only in the USA? Check the country pages for photographers' licences that `scripts/fetch-media.ts` may have missed (the Art script had that fault)?
 - **Small thing to do:** the Japan page and the Art section spell Hiroshige's pronunciation differently (`dev/ART-NOTES.md`, "After merging").
 
-**Timeline (branch `timeline`, folder `~/apps/general-knowledge-timeline`; 28 December 2026): the first step, the 1880s, is finished and waits for the owner's feedback.** Not merged and not published: merge only when the owner says so, and start the next decade (1890s) only after approval. State, gaps and doubtful points: `docs/TIMELINE_PROGRESS.md`; how it works: "Timeline" in `CLAUDE.md`; brief for helpers: `dev/TIMELINE-BRIEF.md`. After changing sources run `node scripts/build-sources.ts` and restart the test server.
+**Fourth category, Timeline (spec: `docs/TIMELINE_SPEC.md`, state, gaps and doubts: `docs/TIMELINE_PROGRESS.md`): the first step, the 1880s, was corrected as the owner asked and merged into `main` on 28 December 2026 on the owner's order.** The owner now tries it on the iPhone. **Start the next decade (1890s) only after approval.** How it works: "Timeline" in `CLAUDE.md`; brief for helpers: `dev/TIMELINE-BRIEF.md`. Its worktree is `~/apps/general-knowledge-timeline` (branch `timeline`): bring in `main` before working there again. After changing sources run `node scripts/build-sources.ts` and restart the test server.
 
 **Second category, Solar System (spec: `docs/Solar-System-Spec.md`, build order at its end): step 1 is done and published. Wait for the owner's approval before step 2.** Nothing is half-done.
 

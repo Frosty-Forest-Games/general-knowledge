@@ -35,6 +35,8 @@ function Article({ entry, i }: { entry: IndexItem; i: Item | Ongoing }) {
   const p = `items.${entry.id}`
   const work = 'kind' in i ? i : null
   const people = (i.people ?? []).flatMap((id) => personOf(id) ?? [])
+  // One maker, whose name is also in the list of names: said right under the name, not written twice.
+  const maker = work?.by ? (i.names ?? []).findIndex((x) => x.label === work.by) : -1
   // Something that lasted: the year the reader came from, if it lies inside.
   const year = entry.year ?? clampYear(Math.min(i.span!.to, Math.max(i.span!.from, currentYear())))
   return (
@@ -63,14 +65,18 @@ function Article({ entry, i }: { entry: IndexItem; i: Item | Ongoing }) {
           <Src p={`${p}.by`}>{work.by}</Src>
         </p>
       )}
-      {i.names && (
+      {maker >= 0 && <NativeLine n={i.names![maker].native} en={i.names![maker].label} p={`${p}.names.${maker}.native`} />}
+      {i.names && i.names.length > (maker >= 0 ? 1 : 0) && (
         <ul className={styles.names} aria-label="How the names are said">
-          {i.names.map((x, n) => (
-            <li key={x.label}>
-              <b>{x.label}</b>
-              <NativeLine n={x.native} en={x.label} p={`${p}.names.${n}.native`} />
-            </li>
-          ))}
+          {i.names.map(
+            (x, n) =>
+              n !== maker && (
+                <li key={x.label}>
+                  <b>{x.label}</b>
+                  <NativeLine n={x.native} en={x.label} p={`${p}.names.${n}.native`} />
+                </li>
+              ),
+          )}
         </ul>
       )}
       <p className={page.hook}>
