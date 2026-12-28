@@ -88,7 +88,7 @@ export const Painting = z.object({
   story: z.array(z.string()).optional(),
   /** Missing only with `textOnly`. */
   img: Img.optional(),
-  /** A page without a picture (owner's rule: nobody naked or half-naked who was, or may have been, under 18). */
+  /** A page without a picture (owner's rule: no nudes for which someone under 18 posed or may have posed). */
   textOnly: z.literal(true).optional(),
 })
 export type Painting = z.infer<typeof Painting>

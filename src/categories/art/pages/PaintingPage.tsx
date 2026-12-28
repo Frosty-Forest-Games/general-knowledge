@@ -100,7 +100,7 @@ export function PaintingPage() {
             />
             <p className={page.credit}>
               {!p.img ? (
-                'Without a picture: this app shows nobody naked or half-naked who was, or may have been, under 18.'
+                'Without a picture: this app shows no nudes for which someone under 18 posed or may have posed.'
               ) : (
                 <>
                   Picture: {p.img.author ? `${p.img.author} · ` : ''}

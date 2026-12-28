@@ -123,7 +123,7 @@ Books, plays, poetry, paintings, prints, sculpture, buildings and other architec
 - The picture must show the actual thing. If there is none, use no picture.
 - A portrait that may not be a true likeness says so in its caption.
 - No crime scene or mortuary photographs.
-- **Nobody under 18 naked or half-naked** (owner's rule for the whole app, 28 December 2026)**:** no pictures of naked or half-naked people who were, or may have been, under 18: photographs and paintings alike, bathing children and bare-chested boys included. If the work itself matters, keep its text and leave the picture out.
+- **Pictures and people under 18 (owner's rule for the whole app, 28 December 2026):** "No pictures that show anyone who was, or may have been, under 18 in a sexual or erotic way, and no nudes for which a real person under 18 posed or may have posed. Non-sexual pictures are fine: mothers with babies, religious and mythological figures, cherubs, statues, and ordinary scenes such as swimming. Nudes of adults are fine. If you're unsure, leave the picture out and ask me." If the work itself matters, keep its text and leave the picture out.
 - Keep files small, since the app is already heavy (countries alone are about 700 MB). The slider uses thumbnails, and the larger picture loads on the item page.
 
 ## 8. Order of work

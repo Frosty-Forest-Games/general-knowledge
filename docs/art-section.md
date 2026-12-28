@@ -18,7 +18,7 @@ Personal use only. Used on an iPhone and in a computer browser. For reading and 
 - Label attributions honestly: "attributed to", "workshop of", "circle of", "disputed", as the holding museum gives them.
 - Visual signs used for recognition must also come from sources, not from the writer's own impression.
 - Never substitute a similar picture. If no reliable image of a work can be found, choose another key work by that artist.
-- **Nobody under 18 naked or half-naked** (owner's rule for the whole app, 28 December 2026)**:** no pictures of naked or half-naked people who were, or may have been, under 18: photographs and paintings alike, bathing children and bare-chested boys included. Choose another key work by the artist. Where the work is too important to leave out, its page stays as text only, without a picture ("Where Do We Come From? What Are We? Where Are We Going?").
+- **Pictures and people under 18 (owner's rule for the whole app, 28 December 2026):** "No pictures that show anyone who was, or may have been, under 18 in a sexual or erotic way, and no nudes for which a real person under 18 posed or may have posed. Non-sexual pictures are fine: mothers with babies, religious and mythological figures, cherubs, statues, and ordinary scenes such as swimming. Nudes of adults are fine. If you're unsure, leave the picture out and ask me." Instead of a picture that breaks this rule, choose another key work by the artist. Where the work is too important to leave out, its page stays as text only, without a picture ("Where Do We Come From? What Are We? Where Are We Going?").
 
 ## 3. Structure: one collection, four ways in
 
