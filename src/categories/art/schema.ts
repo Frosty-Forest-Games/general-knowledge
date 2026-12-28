@@ -86,7 +86,10 @@ export const Painting = z.object({
   about: z.array(z.string()).min(1), // what is happening in it
   details: z.array(z.object({ label: z.string(), text: z.string(), ...Spot })),
   story: z.array(z.string()).optional(),
-  img: Img,
+  /** Missing only with `textOnly`. */
+  img: Img.optional(),
+  /** A page without a picture (owner's rule: nobody naked or half-naked who was, or may have been, under 18). */
+  textOnly: z.literal(true).optional(),
 })
 export type Painting = z.infer<typeof Painting>
 
@@ -195,6 +198,8 @@ export interface PaintingEntry {
   large: Remote
   zoom?: Remote
 }
+/** A painting with a page but no picture: not on walls, in comparisons or in genres. */
+export type TextEntry = Pick<PaintingEntry, 'id' | 'title' | 'artist' | 'attribution' | 'date' | 'schools'>
 export interface ArtistEntry {
   id: string
   name: string
@@ -213,4 +218,5 @@ export interface ArtIndex {
   groups: GroupEntry[]
   artists: ArtistEntry[]
   paintings: PaintingEntry[]
+  textOnly: TextEntry[]
 }

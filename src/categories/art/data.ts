@@ -5,12 +5,14 @@ import indexJson from './data/index.json'
 
 export const art = indexJson as unknown as ArtIndex
 // The few large versions that are kept in the app itself (photographs from museums).
-for (const p of art.paintings) if (p.large.url.startsWith('art-large/')) p.large.url = new URL(`${import.meta.env.BASE_URL}media/${p.large.url}`, location.href).href
+for (const p of art.paintings)
+  if (p.large.url.startsWith('art-large/')) p.large.url = new URL(`${import.meta.env.BASE_URL}media/${p.large.url}`, location.href).href
 
 const paintings = new Map(art.paintings.map((p) => [p.id, p]))
 const artists = new Map(art.artists.map((a) => [a.id, a]))
 const groups = new Map(art.groups.map((g) => [g.id, g]))
 export const paintingOf = (id: string) => paintings.get(id)
+export const textOnlyOf = (id: string) => art.textOnly.find((p) => p.id === id)
 export const artistOf = (id: string) => artists.get(id)
 export const groupOf = (id: string) => groups.get(id)
 

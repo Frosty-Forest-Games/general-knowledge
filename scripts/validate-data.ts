@@ -187,7 +187,8 @@ for (const [iso, c] of countries) {
 
   const check = (m: any, where: string, mustBePD = false) => checkMedia(iso, m, where, mustBePD)
   check(c.coatOfArms.image, 'coat of arms')
-  check(c.anthem.audio, 'anthem audio', true)
+  // Anthems are public domain; San Marino's only recording is CC BY 3.0, allowed by the owner (28 Dec 2026) with its source named.
+  check(c.anthem.audio, 'anthem audio', iso !== 'SMR')
   c.currency.media.forEach((m, i) => check(m, `currency media ${i + 1}`))
   for (const city of [...c.capitals, ...c.largestCities]) city.media.forEach((m) => check(m, `city ${city.name}`))
   for (const [group, list] of Object.entries(c.people))

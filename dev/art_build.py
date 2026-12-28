@@ -54,7 +54,7 @@ def add(artist_id, paintings, remove=()):
     old = {p['id']: (i, p) for i, p in enumerate(data['paintings'])}
     for p in paintings:
         made = walk(p, f"paintings.new-{p['id']}")
-        if (had := old.get(p['id'])) and had[1]['img'].get('commons') == made['img']['commons']:
+        if (had := old.get(p['id'])) and had[1].get('img') and made.get('img') and had[1]['img'].get('commons') == made['img']['commons']:
             made['img'] = {**had[1]['img'], **made['img']}
         new.append((f"new-{p['id']}", made))
     gone = {p['id'] for p in paintings} | set(remove)

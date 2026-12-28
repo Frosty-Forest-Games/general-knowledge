@@ -3,16 +3,17 @@ import { Link, useParams } from 'react-router'
 import { Src, usePageSources } from '../../../sources/Sources'
 import { Facts } from '../../countries/pages/parts'
 import page from '../../countries/pages/CountryPage.module.css'
-import { artistOf, paintingOf, paintingsBy } from '../data'
+import { artistOf, paintingOf, paintingsBy, textOnlyOf } from '../data'
 import { useFullScreen } from '../FullScreen'
-import { GroupLinks, Marked, Notes, Section, Small, Texts } from '../parts'
+import { GroupLinks, Marked, Notes, PlainNotes, Section, Small, Texts } from '../parts'
 import { GENRES } from '../schema'
 import { useArtist } from './ArtistPage'
 import styles from '../Art.module.css'
 
 export function PaintingPage() {
   const { id = '' } = useParams()
-  const e = paintingOf(id)
+  const shown = paintingOf(id)
+  const e = shown ?? textOnlyOf(id)
   const a = useArtist(e?.artist)
   const [on, setOn] = useState<number | null>(null)
   const open = useFullScreen()
@@ -24,13 +25,17 @@ export function PaintingPage() {
   const others = paintingsBy(e.artist).filter((x) => x.id !== id)
   return (
     <article>
-      <Marked p={e} notes={p?.details ?? []} on={on} set={setOn} tall />
-      <div className={styles.under}>
-        <button type="button" onClick={() => open({ id, notes: p?.details ?? [], at: null })}>
-          Zoom in
-        </button>
-        <Link to={`/art/compare/two?a=${id}`}>Compare</Link>
-      </div>
+      {shown && (
+        <>
+          <Marked p={shown} notes={p?.details ?? []} on={on} set={setOn} tall />
+          <div className={styles.under}>
+            <button type="button" onClick={() => open({ id, notes: p?.details ?? [], at: null })}>
+              Zoom in
+            </button>
+            <Link to={`/art/compare/two?a=${id}`}>Compare</Link>
+          </div>
+        </>
+      )}
 
       <h1 className={styles.paintingTitle}>
         <Src p={`${path}.title`}>{e.title}</Src>
@@ -61,7 +66,11 @@ export function PaintingPage() {
           </div>
           {p.details.length > 0 && (
             <Section title="Details to notice">
-              <Notes notes={p.details} on={on} set={setOn} path={(i) => `${path}.details.${i}`} />
+              {shown ? (
+                <Notes notes={p.details} on={on} set={setOn} path={(i) => `${path}.details.${i}`} />
+              ) : (
+                <PlainNotes notes={p.details} path={(i) => `${path}.details.${i}`} />
+              )}
             </Section>
           )}
           {!!p.story?.length && (
@@ -90,11 +99,17 @@ export function PaintingPage() {
               ]}
             />
             <p className={page.credit}>
-              Picture: {p.img.author ? `${p.img.author} · ` : ''}
-              <a href={p.img.source} target="_blank" rel="noreferrer">
-                {p.img.museum ? `© ${p.img.museum}` : 'Wikimedia Commons'}, {p.img.license}
-              </a>
-              {p.img.cut && ' (cut to the picture)'}
+              {!p.img ? (
+                'Without a picture: this app shows nobody naked or half-naked who was, or may have been, under 18.'
+              ) : (
+                <>
+                  Picture: {p.img.author ? `${p.img.author} · ` : ''}
+                  <a href={p.img.source} target="_blank" rel="noreferrer">
+                    {p.img.museum ? `© ${p.img.museum}` : 'Wikimedia Commons'}, {p.img.license}
+                  </a>
+                  {p.img.cut && ' (cut to the picture)'}
+                </>
+              )}
             </p>
           </Section>
           <GroupLinks list={e.schools} />

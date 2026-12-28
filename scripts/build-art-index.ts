@@ -26,7 +26,7 @@ const index: ArtIndex = {
   paintings: artists
     .flatMap((a) =>
       a.paintings
-        .filter((p) => p.img.small)
+        .flatMap((p) => (p.img?.small ? [{ ...p, img: p.img }] : []))
         .map((p) => ({
           id: p.id,
           title: p.title,
@@ -48,11 +48,19 @@ const index: ArtIndex = {
         })),
     )
     .sort((a, b) => a.from - b.from || a.to - b.to || a.id.localeCompare(b.id)),
+  textOnly: artists.flatMap((a) =>
+    a.paintings
+      .filter((p) => p.textOnly)
+      .map((p) => ({ id: p.id, title: p.title, artist: a.id, attribution: p.attribution, date: p.date, schools: p.schools ?? a.schools })),
+  ),
 }
 // One line per item: small, and easy to compare in git.
 const lines = (l: unknown[]) => `[\n${l.map((x) => JSON.stringify(x)).join(',\n')}\n]`
-writeFileSync(new URL('index.json', ART), `{"groups":${lines(index.groups)},\n"artists":${lines(index.artists)},\n"paintings":${lines(index.paintings)}}\n`)
+writeFileSync(
+  new URL('index.json', ART),
+  `{"groups":${lines(index.groups)},\n"artists":${lines(index.artists)},\n"paintings":${lines(index.paintings)},\n"textOnly":${lines(index.textOnly)}}\n`,
+)
 const mb = index.paintings.reduce((s, p) => s + p.large.bytes, 0) / 1e6
 console.log(
-  `Art index: ${index.groups.length} movements and schools, ${index.artists.length} artists, ${index.paintings.length} paintings (large versions: ${mb.toFixed(0)} MB)`,
+  `Art index: ${index.groups.length} movements and schools, ${index.artists.length} artists, ${index.paintings.length} paintings and ${index.textOnly.length} without a picture (large versions: ${mb.toFixed(0)} MB)`,
 )

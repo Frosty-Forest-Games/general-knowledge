@@ -34,12 +34,14 @@ export function checkArt(err: Report, warn: Report, only: string[] = []) {
   for (const a of artists)
     for (const p of a.paintings) {
       if (paintings.has(p.id)) err(a.id, `painting id ${p.id} is used twice`)
+      if (!p.img === !p.textOnly) err(a.id, `${p.id}: needs a picture, or textOnly: true and no picture`)
+      paintings.set(p.id, p)
+      if (!p.img) continue
       if (!p.img.commons === !p.img.museum) err(a.id, `${p.id}: needs either commons or museum`)
       if (p.img.commons && commons.has(p.img.commons)) err(a.id, `${p.img.commons} is used twice`)
-      paintings.set(p.id, p)
       if (p.img.commons) commons.add(p.img.commons)
     }
-  const painting = (id: string, from: string) => paintings.has(id) || err(from, `there is no painting "${id}"`)
+  const painting = (id: string, from: string) => !!paintings.get(id)?.img || err(from, `there is no painting "${id}" with a picture`)
   const school = (id: string, from: string) => known.group.has(id) || warn(from, `school "${id}" has no page yet`)
 
   for (const a of artists) {
@@ -61,6 +63,8 @@ export function checkArt(err: Report, warn: Report, only: string[] = []) {
       p.schools?.forEach((s) => school(s, a.id))
       const cm = p.size.match(/([\d.]+) × ([\d.]+) cm/)
       if (!cm) err(a.id, `${p.id}: size must be "44.5 × 39 cm" (height × width)`)
+      for (const t of p.about) if (words(t) > 110) warn(a.id, `${p.id}: a paragraph of ${words(t)} words`)
+      if (!p.img) continue
       const file = p.img.small && new URL(p.img.small, MEDIA)
       if (!file || !existsSync(file)) {
         err(a.id, `${p.id}: picture not fetched (npm run art:media -- ${a.id})`)
@@ -74,7 +78,6 @@ export function checkArt(err: Report, warn: Report, only: string[] = []) {
         const off = p.img.width / p.img.height / (Number(cm[2]) / Number(cm[1]))
         if (off > 1.07 || off < 0.93) warn(a.id, `${p.id}: the picture's proportions differ by ${Math.round(Math.abs(off - 1) * 100)}% from the size (frame, detail or height and width swapped?)`)
       }
-      for (const t of p.about) if (words(t) > 110) warn(a.id, `${p.id}: a paragraph of ${words(t)} words`)
     }
   }
   for (const g of groups) {
@@ -92,7 +95,7 @@ export function checkArt(err: Report, warn: Report, only: string[] = []) {
   const mine = [...new Set(artists.flatMap((a) => (a.paintings.length ? a.paintings.flatMap((p) => p.countries ?? [a.country, ...(a.also ?? [])]) : [])))]
   if (mine.length !== linked.split(',').length || !mine.every((c) => linked.includes(c))) err('countries.ts', `ART_COUNTRIES must be ${mine.join(', ')}`)
   const index = read<ArtIndex>('index.json')
-  if (index.paintings.length !== paintings.size || index.artists.length !== artists.length || index.groups.length !== groups.length || index.paintings.some((p) => paintings.get(p.id)?.img.small !== p.small || paintings.get(p.id)?.title !== p.title)) err('index.json', 'out of date: npm run art:index')
+  if (index.paintings.length + index.textOnly.length !== paintings.size || index.artists.length !== artists.length || index.groups.length !== groups.length || index.paintings.some((p) => paintings.get(p.id)?.img?.small !== p.small || paintings.get(p.id)?.title !== p.title)) err('index.json', 'out of date: npm run art:index')
 
   const all = [...ids('groups'), ...ids('artists'), ...(compare ? ['compare'] : [])]
   for (const id of all.filter((x) => !only.length || only.includes(x))) {

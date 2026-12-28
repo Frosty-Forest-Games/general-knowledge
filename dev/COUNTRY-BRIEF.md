@@ -93,6 +93,7 @@ In the file, write a picture only as `{ "commons": "File:…" }` (plus `title`/`
 - Find pictures with `npm run -s data:lookup -- "Tivoli Gardens" Q1748 "File:X.jpg" "Category:Paintings by Y"`. Wikidata's main image (P18) is usually a good choice. **Check every file's licence before using it.**
 - Paintings, music and portraits of people who died long ago: public domain only. Exception: for an artist who died more than 70 years ago (their work is free), a CC photo of a sculpture or building by them is fine, and the validator allows it. Photos (places, cities, nature, dishes, modern people): CC0, CC BY or CC BY-SA. No portrait with a free licence → `portrait: null` (the app shows initials).
 - Coats of arms and some photos come with long licence text as the "author": write the real author (or "Government of X") by hand in `author`.
+- **Nobody under 18 naked or half-naked (owner's rule, 28 December 2026):** no picture in which a naked or half-naked person can be seen who was, or may have been, under 18: children bathing or bare-chested on a beach, by a river or in a street, as well as paintings. Enlarge beach, river, market and festival pictures and look.
 - Avoid pictures with watermarks or text over them, and maps or diagrams where a photo is wanted. Choose clear, attractive, typical views.
 - Wikimedia limits automated requests; the tools wait between calls. Don't run several lookups or downloads in parallel.
 

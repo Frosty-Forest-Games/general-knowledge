@@ -52,7 +52,7 @@ for (const id of asked.length ? asked : ids('artists')) {
   const dir = new URL(`art/${id}/`, MEDIA)
   mkdirSync(dir, { recursive: true })
   for (const p of artist.paintings) {
-    if (p.img.museum || p.img.cut) continue // a museum's own photograph or one we cut, made by hand (dev/ART-NOTES.md)
+    if (!p.img || p.img.museum || p.img.cut) continue // a museum's own photograph or one we cut, made by hand (dev/ART-NOTES.md)
     const title = p.img.commons!
     const name = `${p.id}-${createHash('sha1').update(title).digest('hex').slice(0, 6)}.webp`
     if (p.img.small === `art/${id}/${name}` && existsSync(new URL(name, dir)) && p.img.large) continue
@@ -107,7 +107,7 @@ for (const id of asked.length ? asked : ids('artists')) {
       console.error(`✗ ${p.id} (${title}): ${(e as Error).message}`)
     }
   }
-  const used = new Set(artist.paintings.map((p) => p.img.small?.split('/').at(-1)))
+  const used = new Set(artist.paintings.map((p) => p.img?.small?.split('/').at(-1)))
   for (const f of readdirSync(dir)) if (!used.has(f)) rmSync(new URL(f, dir))
 }
 console.log(`${done} fetched, ${failed} failed`)

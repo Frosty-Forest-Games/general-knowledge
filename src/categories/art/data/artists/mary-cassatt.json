@@ -17,7 +17,7 @@
   "schools": [
     "impressionism"
   ],
-  "face": "the-childs-bath",
+  "face": "the-boating-party",
   "hook": "The only American officially among the Impressionists, she became known above all for her pictures of mothers with small children.",
   "about": [
     "Cassatt was born in 1844 in Allegheny, now part of Pittsburgh, into a well-to-do family. Her family did not want her to become a professional artist, but she studied in Philadelphia and then in Paris, and settled in France in 1874. She lived there for most of her adult life.",
@@ -72,10 +72,10 @@
   "signs": [
     {
       "label": "Children without sweetness",
-      "text": "Mothers and small children are her best-known subject. She tried not to tell a story or be sentimental, and gave the figures a firm structure.",
-      "painting": "the-childs-bath",
-      "x": 0.5,
-      "y": 0.07
+      "text": "Mothers and small children are her best-known subject. She tried not to tell a story or be sentimental, and gave the figures a firm structure. Here a girl on her own lounges in an armchair, bored.",
+      "painting": "little-girl-in-a-blue-armchair",
+      "x": 0.63,
+      "y": 0.22
     },
     {
       "label": "Women who do something",
@@ -100,10 +100,10 @@
     },
     {
       "label": "Learned from Japan",
-      "text": "After 1890 she took from Japanese prints cut-off figures, flat space and decorative patterns. This picture has been called the high point of that work.",
-      "painting": "the-childs-bath",
-      "x": 0.84,
-      "y": 0.6
+      "text": "After 1890 she made a series of prints inspired by Japanese ones, with cut-off figures, flat space and decorative patterns. Here, too, the edge of the picture cuts off the boat.",
+      "painting": "the-boating-party",
+      "x": 0.62,
+      "y": 0.95
     }
   ],
   "paintings": [
@@ -517,25 +517,7 @@
           "y": 0.62
         }
       ],
-      "img": {
-        "commons": "File:Mary Cassatt - The Child's Bath - 1910.2 - Art Institute of Chicago.jpg",
-        "small": "art/mary-cassatt/the-childs-bath-c0029b.webp",
-        "width": 1976,
-        "height": 3000,
-        "large": {
-          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Mary_Cassatt_-_The_Child%27s_Bath_-_1910.2_-_Art_Institute_of_Chicago.jpg/1280px-Mary_Cassatt_-_The_Child%27s_Bath_-_1910.2_-_Art_Institute_of_Chicago.jpg",
-          "width": 1280,
-          "bytes": 755959
-        },
-        "zoom": {
-          "url": "https://upload.wikimedia.org/wikipedia/commons/4/4f/Mary_Cassatt_-_The_Child%27s_Bath_-_1910.2_-_Art_Institute_of_Chicago.jpg",
-          "width": 1976,
-          "bytes": 1882106
-        },
-        "license": "Public domain",
-        "author": "Mary Cassatt",
-        "source": "https://commons.wikimedia.org/wiki/File:Mary_Cassatt_-_The_Child%27s_Bath_-_1910.2_-_Art_Institute_of_Chicago.jpg"
-      }
+      "textOnly": true
     },
     {
       "id": "the-boating-party",
@@ -643,25 +625,7 @@
       "story": [
         "The dealer told the buyers, the Havemeyers, that Degas had called this the finest work Cassatt ever did. Later Louisine Havemeyer learned what he had really said to Cassatt: “It has all your qualities and all your faults—it’s the baby Jesus and his English nurse.”"
       ],
-      "img": {
-        "commons": "File:Mother and Child (The Oval Mirror) MET DT2025.jpg",
-        "small": "art/mary-cassatt/the-oval-mirror-0102e1.webp",
-        "width": 3025,
-        "height": 3718,
-        "large": {
-          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Mother_and_Child_%28The_Oval_Mirror%29_MET_DT2025.jpg/1920px-Mother_and_Child_%28The_Oval_Mirror%29_MET_DT2025.jpg",
-          "width": 1920,
-          "bytes": 1461492
-        },
-        "zoom": {
-          "url": "https://upload.wikimedia.org/wikipedia/commons/0/0c/Mother_and_Child_%28The_Oval_Mirror%29_MET_DT2025.jpg",
-          "width": 3025,
-          "bytes": 3179099
-        },
-        "license": "CC0",
-        "author": "Mary Cassatt",
-        "source": "https://commons.wikimedia.org/wiki/File:Mother_and_Child_(The_Oval_Mirror)_MET_DT2025.jpg"
-      }
+      "textOnly": true
     }
   ]
 }

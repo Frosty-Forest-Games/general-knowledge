@@ -37,7 +37,7 @@ Files: `src/categories/countries/data/{ISO3}.json`, `data/gov/{ISO3}.json`, `dat
 2. **Every foreign word and pronunciation**: the native spelling, IPA, simple English syllables (stressed syllable in CAPS) and simple Russian syllables (accent on the stressed vowel), and the Russian names. Check the stress and sounds against a dictionary, Wiktionary, Wikipedia's IPA or the language's regular rules. The simple forms are approximations on purpose: report only what would make the reader say it wrongly (wrong stress, wrong sound, missing syllable).
 3. **Changing facts**: office holders, populations, records, sport, the `recent` block. Always from a web search, never from memory. Today's date is in your instructions.
 4. **The current rules in `CLAUDE.md`** ("Owner's content rules" and "Owner's standing rules"): city choice and suburbs, highest point, largest natural lake, longest river, areas, several capitals, people lists, attribution of disputed facts, plain wording, recent news only in `recent`. Sea neighbours are generated from `scripts/sea-neighbours.json` (owner's rule): report one only if the zone map itself is wrong.
-5. **Pictures**: look at the contact sheet. Does each one show what it is said to show?
+5. **Pictures**: look at the contact sheet. Does each one show what it is said to show? Report every picture with a naked or half-naked person who was, or may have been, under 18 (owner's rule: such pictures are not shown).
 
 **New countries come with a source log.** Do your own check first, then open the cited page for every entry. A page that does not say what the log claims, or a fact with no entry, is a finding. Finished countries from before 23 Dec 2026 have no log yet: you write it.
 

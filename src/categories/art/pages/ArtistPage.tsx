@@ -2,7 +2,7 @@ import { useEffect, useState } from 'react'
 import { Link, useParams } from 'react-router'
 import { Src, usePageSources } from '../../../sources/Sources'
 import page from '../../countries/pages/CountryPage.module.css'
-import { artistOf, loadArtist, paintingOf, paintingsBy } from '../data'
+import { art, artistOf, loadArtist, paintingOf, paintingsBy } from '../data'
 import { GroupLinks, Section, Signs, Small, Texts, Wall } from '../parts'
 import { TIES, type Artist } from '../schema'
 import styles from '../Art.module.css'
@@ -26,6 +26,7 @@ export function ArtistPage() {
   if (!a) return <p className={page.muted}>There is no such page.</p>
   const face = paintingOf(a.face ?? '')
   const works = paintingsBy(a.id)
+  const textOnly = art.textOnly.filter((p) => p.artist === a.id)
   return (
     <article>
       <header className={styles.who}>
@@ -110,6 +111,23 @@ export function ArtistPage() {
       {works.length > 0 && (
         <Section title="Key works">
           <Wall list={works} by={false} />
+          {textOnly.length > 0 && (
+            <ul className={styles.list}>
+              {textOnly.map((p) => (
+                <li key={p.id}>
+                  <Link to={`/art/painting/${p.id}`} className={styles.row}>
+                    <span className={styles.rowText}>
+                      <b>{p.title}</b> <span className={styles.years}>{p.date}</span>
+                      <small>without a picture</small>
+                    </span>
+                    <span className={styles.chevron} aria-hidden>
+                      ›
+                    </span>
+                  </Link>
+                </li>
+              ))}
+            </ul>
+          )}
         </Section>
       )}
       {a.elsewhere && (
