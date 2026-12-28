@@ -24,7 +24,7 @@ For **every claim**, three questions: does it have a source, is it an accepted o
 - **Flags, coats of arms, paintings and other images:** the source must describe that exact item. General knowledge about such emblems, or what the picture seems to show, doesn't count.
 - **Pronunciations:** a dictionary or other published source for that word; otherwise a published description of the language's rule, opened and named in `rule`.
 - Log the text **as it should read after your findings**: for something you propose to change, `covers` quotes the proposed words.
-- `quote` is **the page's own words**; `says` is the same in plain English, never the reason for your finding. Every source in a finding is written as "https://… (what the page says)".
+- `quote` is **the page's own words** and must prove the fact by itself (pages made from 27 December 2026 on): if it doesn't, replace it with one that does; `says` is the same in plain English, never the reason for your finding. Every source in a finding is written as "https://… (what the page says)".
 - The checker passes a sentence once any part of it is covered. **You** check every word: a supported sentence with one unsupported detail still gets a finding.
 - Casualty figures: open the page on that event and give its range with who says it, not a round word like "thousands".
 - At the end run `node scripts/source-check.ts {ISO3}`. What it still lists must be exactly what your findings change or remove.

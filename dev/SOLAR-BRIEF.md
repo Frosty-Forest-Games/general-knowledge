@@ -28,13 +28,13 @@ Leave out what makes no sense or has no source. Order missions by date.
 ## Working
 
 - `dev/solar_build.py` writes the page and the log together, each fact beside its source: use it (its first lines explain how).
-- Reading pages: your prompt names a small tool that opens a page through the project's page cache and prints the passages you search for. Quotes must be copied from what it prints: the check looks for exactly those words.
+- Reading pages: your prompt names a small tool that opens a page through the project's page cache and prints the passages you search for. Quotes must be copied from what it prints: the check looks for exactly those words. **It must prove the fact by itself** (owner's rule, 27 December 2026): someone who reads only the fact and the quote must see that it is true. Not a footnote, a book title or a sentence that only mentions the subject.
 - Every request outside Wikimedia uses `curl/8` or your tool's default; the app's own User-Agent goes to Wikimedia only. Never send the owner's name, email or the project's name anywhere else.
 - Notes for the lead go to `dev/batch-notes/{id}.md`: doubts, choices, re-check dates.
 
 ## The audit
 
-The auditor never wrote the page and doesn't trust the log. For **every** value and sentence: open the page the log names (or a better one) and check that it really says that; for figures and dates look at the original source. Check every picture against its Commons page (what it shows, craft, date, colour) and by looking at it. Read the page as a reader would: unclear or misleading sentences, contradictions between sections, a big fact that is missing, news that is out of date.
+The auditor never wrote the page and doesn't trust the log. For **every** value and sentence: open the page the log names (or a better one) and check that it really says that, and that the stored quote proves it by itself (if not, propose a better quote); for figures and dates look at the original source. Check every picture against its Commons page (what it shows, craft, date, colour) and by looking at it. Read the page as a reader would: unclear or misleading sentences, contradictions between sections, a big fact that is missing, news that is out of date.
 
 The auditor changes nothing: it writes `dev/audit/{id}.json`, saved after every 25 facts or so:
 
