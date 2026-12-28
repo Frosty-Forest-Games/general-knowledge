@@ -120,6 +120,15 @@ Finding pictures: Wikidata's main image (P18) for an item is usually a good, fre
 - Work on a page: `npm run art:media`, `npm run data:verify -- {id}`, `npm run art:index`, `node scripts/validate-art.ts` (also part of `data:check`), `node scripts/art-sheet.ts` to look at pictures and marks. Writers and auditors follow `dev/ART-BRIEF.md`; the lead applies an audit with `python3 dev/art_apply.py {id}`. State: `dev/ART-STATUS.md`.
 - Painters: 5-10 works, up to 20 for those with many defining ones. Painters under copyright (dead less than 70 years) get a page of text without pictures; works made after 1930 are not shown.
 
+## Timeline (spec `docs/TIMELINE_SPEC.md`, progress `docs/TIMELINE_PROGRESS.md`)
+
+- Folder `src/categories/timeline/`, loaded only when opened (`TimelineSection.tsx` has its own list of pages): `#/timeline` (slider), `?year=1884`, `/year/1884`, `/item/{id}`, `/person/{id}`, `/people` (search). `schema.ts` = format, `data.ts` = calculations (ages and overlaps are never written by hand), `state.ts` = year, switches, pins, who is on the lifelines.
+- Data: `data/years/{year}.json`, `data/ongoing.json` (lasted several years), `data/people/{id}.json` (one person, once), all keyed by id; `data/index.json` is made by `npm run timeline:index` (after every change). `decades.ts` lists the finished decades: the slider covers only these.
+- In the scripts the pages are called `timeline/1884`, `timeline/ongoing`, `timeline/leo-tolstoy`: `npm run data:verify -- timeline/1884`, `data:sheet`. Checks: `node scripts/validate-timeline.ts [1884 …]` (part of `data:check`). Pictures: `npm run timeline:media -- 1884` (its own, smaller sizes). Logs: `dev/sources/timeline/`.
+- **Owner's rules (28 Dec 2026, spec sections 3, 5.2, 6 and 7):** about 10 highlights a year is normal, with no upper limit; don't shy away from catastrophes, crimes and tragedies (never crime scene or mortuary photographs); look in every decade for the milestones of cinema and of pens and writing instruments and make them highlights; every decade gets its own separate fact check.
+- Foreign names have English and Russian simplified pronunciation as in Countries (`Word` = `Native` + `lang`: `Person.native`, `Article.original`, `Article.names`; same stress in both, checked by `scripts/stress-check.ts`). Sound files: `npm run data:audio -- timeline/1884 timeline/leo-tolstoy` (it rewrites the page's file, so not while a helper is working on it).
+- Writers and auditors follow `dev/TIMELINE-BRIEF.md`; writers build with `dev/timeline_build.py`, the lead applies an audit with `python3 dev/timeline_apply.py 1884`. No known gaps are allowed here.
+
 ## Owner's content rules (override the spec)
 
 - Under the country name: original-language name(s) first, then Russian. Never repeat the English name (skip a native name spelled like the English one).

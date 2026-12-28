@@ -47,6 +47,8 @@ const router = createHashRouter([
   },
   // The Art section brings its own list of pages (src/categories/art/ArtSection.tsx).
   { path: '/art/*', lazy: async () => ({ Component: (await import('../categories/art/ArtSection')).ArtSection }) },
+  // The Timeline brings its own list of pages (src/categories/timeline/TimelineSection.tsx).
+  { path: '/timeline/*', lazy: async () => ({ Component: (await import('../categories/timeline/TimelineSection')).TimelineSection }) },
   ...(import.meta.env.DEV ? [{ path: '/dev/maps', lazy: async () => ({ Component: (await import('../dev/MapTest')).MapTest }) }] : []),
   { path: '*', element: <Navigate to="/" replace /> },
 ])

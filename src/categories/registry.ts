@@ -31,6 +31,13 @@ export const categories: CategoryInfo[] = [
     emoji: '🎨',
     status: 'ready',
   },
+  {
+    id: 'timeline',
+    title: 'Timeline',
+    blurb: 'Slide through the years and see what was happening around the world at the same time.',
+    emoji: '⏳',
+    status: 'ready',
+  },
   { id: 'records', title: 'World records', blurb: '', emoji: '🏔️', status: 'soon' },
   { id: 'empires', title: 'Historical empires', blurb: '', emoji: '🏛️', status: 'soon' },
   { id: 'inventions', title: 'Inventions', blurb: '', emoji: '💡', status: 'soon' },

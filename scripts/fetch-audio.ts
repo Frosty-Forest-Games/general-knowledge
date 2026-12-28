@@ -2,6 +2,7 @@
 // wonders, dishes, nature, anthem, currency, current leaders), so every device says them the same
 // way, offline too. Run after `data:media`:
 //   npm run data:audio -- NOR SWE      (or no codes: every country with a country or government file)
+//   npm run data:audio -- timeline/1888 timeline/leo-tolstoy   (pages of the Timeline)
 //   add --redo to make them again, or --upgrade to swap computer voices for real recordings found since.
 // For each word: a real person's recording from Wikimedia Commons when one exists (Lingua Libre's
 // "LL-Q… (lang)-Speaker-Word.wav" files, or the older "Lang-Word.ogg" ones), named for exactly that
@@ -15,6 +16,7 @@ import { soundMark } from './sound-mark.ts'
 import { tmpdir } from 'node:os'
 import { join } from 'node:path'
 import { SOUND } from './media-rules.ts'
+import { MEDIA as ALL_MEDIA, timelineFile } from './timeline-files.ts'
 import { userAgent } from './user-agent.ts'
 
 const DATA_DIR = new URL('../src/categories/countries/data/', import.meta.url)
@@ -27,7 +29,9 @@ const COMPUTER = 'Computer voice (Microsoft)'
 const args = process.argv.slice(2)
 const redo = args.includes('--redo')
 const upgrade = args.includes('--upgrade') // only words with a computer voice, where a real recording exists
-const codes = args.filter((a) => /^[A-Z]{3}$/.test(a))
+const codes = args.filter((a) => /^[A-Z]{3}$|^timeline\/[a-z0-9-]+$/.test(a))
+/** A Timeline page's files are named with their whole path under public/media/. */
+const place = (file: string) => new URL(file, file.startsWith('timeline/') ? ALL_MEDIA : MEDIA_DIR)
 const index: { iso3: string; hasData: boolean; natives: { lang: string }[] }[] = JSON.parse(readFileSync(new URL('index.json', DATA_DIR), 'utf8'))
 const isoList = codes.length ? codes : index.filter((e) => e.hasData || existsSync(new URL(`gov/${e.iso3}.json`, DATA_DIR))).map((e) => e.iso3)
 
@@ -209,7 +213,7 @@ async function lookUp(pairs: { word: string; lang: string }[]) {
   const titles = [...new Set([...candidates.values()].flat())]
   const info = new Map<string, any>()
   for (let i = 0; i < titles.length; i += 50) {
-    const r = await api({ action: 'query', prop: 'imageinfo', iiprop: 'url|extmetadata', titles: titles.slice(i, i + 50).join('|') })
+    const r = await api({ action: 'query', prop: 'imageinfo', iiprop: 'url|size|extmetadata', titles: titles.slice(i, i + 50).join('|') })
     const norm = new Map<string, string>((r.query?.normalized ?? []).map((n: any) => [n.to, n.from]))
     for (const page of Object.values(r.query?.pages ?? {}) as any[]) if (page.imageinfo) info.set(norm.get(page.title) ?? page.title, page.imageinfo[0])
   }
@@ -220,6 +224,7 @@ async function lookUp(pairs: { word: string; lang: string }[]) {
       if (!ii) continue
       const licence = stripHtml(ii.extmetadata?.LicenseShortName?.value)
       if (!FREE.test(licence)) continue
+      if (ii.duration > 12) continue // a whole article read aloud (Marie Curie) or a song (O Canada), not a word
       // Lingua Libre writes "Speaker: X Recorder: Y"; the speaker is the one to credit.
       const artist = stripHtml(ii.extmetadata?.Artist?.value).replace(/^Speaker:\s*(.+?)\s*Recorder:.*$/, '$1') || 'Unknown'
       const project = title.startsWith('File:LL-') ? 'Lingua Libre' : 'Wikimedia Commons'
@@ -233,6 +238,7 @@ async function lookUp(pairs: { word: string; lang: string }[]) {
 
 let blockedUntil = 0
 let deferred = 0
+const silent = new Set<string>() // voices that did not answer
 
 /** A recording's bytes, or null when Wikimedia's file server asks for a pause (10 minutes; retrying
  * restarts it), so the word gets the computer voice now and the recording on an `--upgrade` run. */
@@ -280,7 +286,11 @@ async function makeAudio(iso3: string, text: string, langs: string[], say?: stri
           execFileSync('edge-tts', ['--voice', voice, '--rate=-10%', '--text', spoken[i] ?? parts[i], '--write-media', mp3], { stdio: 'pipe' })
           break
         } catch (e) {
-          if (attempt >= 3) throw new Error('the computer voice did not answer')
+          // A voice that has already let us down in this run gets one try per word, not four.
+          if (attempt >= 3 || silent.has(voice)) {
+            silent.add(voice)
+            throw new Error('the computer voice did not answer')
+          }
           await sleep(5000 * (attempt + 1))
         }
       toWav(mp3, wav)
@@ -294,9 +304,9 @@ async function makeAudio(iso3: string, text: string, langs: string[], say?: stri
     return null
   }
   const name = `${iso3}/audio/${slug(text)}-${soundMark(text, langs, say)}.m4a`
-  mkdirSync(new URL(`${iso3}/audio/`, MEDIA_DIR), { recursive: true })
+  mkdirSync(place(`${iso3}/audio/`), { recursive: true })
   const inputs = wavs.flatMap((w) => ['-i', w])
-  const out = new URL(name, MEDIA_DIR).pathname
+  const out = place(name).pathname
   if (wavs.length === 1) execFileSync('ffmpeg', ['-v', 'error', '-y', ...inputs, '-c:a', 'aac', '-b:a', SOUND.speech, out])
   else {
     // a half-second pause between the two languages
@@ -332,7 +342,7 @@ function* words(o: any, path: string[] = []): Generator<{ w: any; path: string[]
 /** Whether a word needs (another) sound file in this run: none yet, or one made for an earlier spelling, language or `say`. */
 function needed(w: any, own: boolean, main: string) {
   const file = w[own ? 'audioFile' : 'audio']
-  const has = file && existsSync(new URL(file, MEDIA_DIR))
+  const has = file && existsSync(place(file))
   if (upgrade) return has && w.audioBy?.includes(COMPUTER)
   return redo || !has || !file.endsWith(`-${soundMark(own ? w.script : w.text, (w.lang ?? main).split('/'), w.say)}.m4a`)
 }
@@ -341,7 +351,11 @@ let made = 0
 let recorded = 0
 let skipped = 0
 for (const iso3 of isoList) {
-  const docs = [new URL(`${iso3}.json`, DATA_DIR), new URL(`${iso3}.json`, GOV_DIR), new URL(`${iso3}.json`, OFFICIAL_DIR)]
+  const docs = (
+    iso3.startsWith('timeline/')
+      ? [timelineFile(iso3.slice(9))!]
+      : [new URL(`${iso3}.json`, DATA_DIR), new URL(`${iso3}.json`, GOV_DIR), new URL(`${iso3}.json`, OFFICIAL_DIR)]
+  )
     .filter((url) => existsSync(url))
     .map((url) => ({ url, data: JSON.parse(readFileSync(url, 'utf8')) }))
   // The country file's speechLang wins (New Zealand: English, though its first own-language name is Māori).
@@ -392,7 +406,7 @@ for (const iso3 of isoList) {
   // Sound files no longer used are deleted, so they aren't published.
   const used = new Set<string>()
   for (const { data } of docs) for (const { w } of words(data)) for (const k of ['audio', 'audioFile']) if (typeof w[k] === 'string') used.add(w[k])
-  const dir = new URL(`${iso3}/audio/`, MEDIA_DIR)
+  const dir = place(`${iso3}/audio/`)
   if (existsSync(dir))
     for (const name of readdirSync(dir))
       if (!used.has(`${iso3}/audio/${name}`)) {

@@ -1,6 +1,7 @@
 import { Link } from 'react-router'
 import { categories } from '../categories/registry'
 import paintingUrl from '../assets/art-tile.webp'
+import tower from '../assets/timeline-tile.webp'
 import styles from './Home.module.css'
 
 export function Home() {
@@ -17,7 +18,15 @@ export function Home() {
       <section className={styles.ready}>
         {ready.map((c) => (
           <Link key={c.id} to={`/${c.id}`} className={styles.featured}>
-            {c.id === 'art' ? <PaintingArt className={styles.art} /> : c.id === 'solar-system' ? <PlanetArt className={styles.art} /> : <GlobeArt className={styles.art} />}
+            {c.id === 'art' ? (
+              <PaintingArt className={styles.art} />
+            ) : c.id === 'timeline' ? (
+              <TowerArt className={styles.art} />
+            ) : c.id === 'solar-system' ? (
+              <PlanetArt className={styles.art} />
+            ) : (
+              <GlobeArt className={styles.art} />
+            )}
             <div className={styles.featuredText}>
               <h2 className={styles.featuredTitle}>{c.title}</h2>
               <p className={styles.featuredBlurb}>{c.blurb}</p>
@@ -82,4 +91,9 @@ function PlanetArt({ className }: { className?: string }) {
       <circle cx="22" cy="26" r="2.5" fill="var(--accent)" />
     </svg>
   )
+}
+
+/** The Eiffel Tower in 1889, the year it was finished (Neurdein Frères, no known restrictions): a real picture of the Timeline. */
+function TowerArt({ className }: { className?: string }) {
+  return <img className={className} src={tower} alt="" style={{ padding: 8, borderRadius: '50%', clipPath: 'circle(30px)' }} />
 }

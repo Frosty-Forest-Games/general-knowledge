@@ -5,6 +5,7 @@
 // category the whole path, "solar-system/mars/x.webp" (under public/media/). The app does the same in mediaUrl().
 import { existsSync, readdirSync } from 'node:fs'
 import { artFile } from './art-files.ts'
+import { timelineFile } from './timeline-files.ts'
 
 const COUNTRIES = new URL('../src/categories/countries/data/', import.meta.url)
 export const SOLAR = new URL('../src/categories/solar-system/data/', import.meta.url)
@@ -13,7 +14,7 @@ const LOGS = new URL('../dev/sources/', import.meta.url)
 
 export interface Page {
   id: string
-  category: 'countries' | 'solar-system' | 'art'
+  category: 'countries' | 'solar-system' | 'art' | 'timeline'
   /** The page's data files, with the prefix their facts have in the source log. */
   data: { prefix: string; url: URL }[]
   log: URL
@@ -26,6 +27,11 @@ export interface Page {
 export const solarIds = () => readdirSync(SOLAR).flatMap((f) => f.match(/^([a-z-]+)\.json$/)?.[1] ?? [])
 
 export function pageOf(name: string): Page {
+  // Timeline: "timeline/1884", "timeline/ongoing", "timeline/leo-tolstoy".
+  if (name.startsWith('timeline/')) {
+    const url = timelineFile(name.slice(9))
+    return { id: name, category: 'timeline', data: url ? [{ prefix: '', url }] : [], log: new URL(`${name}.json`, LOGS), mediaBase: MEDIA, folder: name }
+  }
   const id = name.toLowerCase()
   if (existsSync(new URL(`${id}.json`, SOLAR)))
     return {
