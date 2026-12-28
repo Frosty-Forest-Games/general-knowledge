@@ -4,7 +4,7 @@ Branch `art-section`, worktree `~/apps/general-knowledge-art` (beside `general-k
 
 - **Phase 1, step 1, done (27 December 2026):** the section itself, and the test of large pictures: load, zoom, keep offline, open without internet, remove, back online. Passed in Chromium (computer) and in WebKit, the engine of Safari (iPhone-sized window). Not yet tried on a real iPhone: that needs an https address.
 - **Step 2, done (27 December 2026):** all content of Phase 1: 30 painters, 185 paintings, 7 schools, the movement, 4 pairs of easily confused painters, 8 shared subjects. 
-- **Order of the owner, 27 December 2026 (being worked on):** (1) up to 20 paintings for painters with many defining works, in both phases, starting with the Dutch: **done**, 45 added, now 230 in Phase 1; (2) better pictures for Hobbema's Singraven mills and Ruisdael's Waterfall: **done**, from the National Gallery itself; (3) Phase 2, one movement at a time, commit and push after each (table below). No merging, no change to the live app. Then remove the Safari test program (Docker image `mcr.microsoft.com/playwright:v1.66.0-noble`), once Phase 2 is tested. The owner tries the iPhone after merging: no second GitHub project.
+- **Order of the owner, 27 December 2026: finished 28 December 2026, waiting for the owner's feedback.** Parts: (1) up to 20 paintings for painters with many defining works, in both phases, starting with the Dutch: **done**, 45 added, now 230 in Phase 1; (2) better pictures for Hobbema's Singraven mills and Ruisdael's Waterfall: **done**, from the National Gallery itself; (3) Phase 2, one movement at a time, commit and push after each (table below). No merging, no change to the live app. The Safari test program (Docker image `mcr.microsoft.com/playwright:v1.66.0-noble`) was removed after the tests of Phase 2. The owner tries the iPhone after merging: no second GitHub project.
 - **How a school is made:** writers → `npm run art:media`, `data:verify`, `validate-art` → a separate auditor → the lead applies `dev/audit/{id}.json` with `python3 dev/art_apply.py {id}` → commit and push after each school. Last: the movement's page (`dutch-17th-century`) and `compare.json`.
 - **Notes** (doubts, left out, look at again): `dev/ART-NOTES.md`.
 - **Seeing it:** `npm run build && npx vite preview --port 4180`, then http://localhost:4180/general-knowledge/#/art (not port 4190: browsers block it).
@@ -25,7 +25,7 @@ Branch `art-section`, worktree `~/apps/general-knowledge-art` (beside `general-k
 
 ## Phase 2 (movements)
 
-**Going on since 28 December 2026.** Pages of the movements in work are on disk but not committed before their audit. Order: Japanese prints → Neo-Impressionism → Post-Impressionism → Fauvism → Expressionism → comparisons → tests in Chromium and WebKit → remove the Docker image → report to the owner (question: free-in-the-USA-only pictures of Vlaminck, Heckel, Schmidt-Rottluff, Münter, Kokoschka?).
+**Finished 28 December 2026:** 31 painters, 310 paintings, with the Dutch 540. Tested in Chromium and in Safari's engine (large pictures, zoom, keep offline, without internet, remove; 68 pictures of Expressionism); all 657 pages opened without an error. Next: the owner's answers, Nolde from 1 January 2027, then merging when the owner says so.
 
 | Movement | State |
 |---|---|
