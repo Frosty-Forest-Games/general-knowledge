@@ -1,0 +1,624 @@
+{
+  "id": "franz-marc",
+  "name": "Franz Marc",
+  "ru": "Франц Марк",
+  "sort": "Marc, Franz",
+  "say": {
+    "simpleEn": "frants MARK",
+    "simpleRu": "франц МА́РК"
+  },
+  "years": "1880–1916",
+  "born": 1880,
+  "died": 1916,
+  "country": "DEU",
+  "schools": [
+    "der-blaue-reiter"
+  ],
+  "face": "blue-horse-i",
+  "hook": "He painted animals in colours that carry a meaning: blue for the spirit, yellow for joy, red for heavy matter.",
+  "about": [
+    "Marc was born in Munich, the son of a landscape painter. At the Munich Academy he learned to paint in the tradition of the 19th century. In Paris in 1907 Van Gogh and Gauguin impressed him above all.",
+    "In April 1910 he moved to the village of Sindelsdorf and in the following years painted almost nothing but animals. He asked how a horse or an eagle sees the world. In 1911 he and Kandinsky founded Der Blaue Reiter. From 1912 Cubism and the pictures of Robert Delaunay broke his animals into crystals of colour. In 1914 he painted four abstract pictures.",
+    "He was called up when the First World War began. In March 1916 a shell splinter killed him near Verdun, at 36. By one account he was to be withdrawn from combat, but the order came too late; by another, his release was refused. The Nazis later had about 130 of his works removed from German museums as “degenerate”."
+  ],
+  "places": [
+    {
+      "name": "Munich",
+      "when": "1880–1910"
+    },
+    {
+      "name": "Sindelsdorf, Bavaria",
+      "when": "1910–1914"
+    },
+    {
+      "name": "Ried, near Kochel",
+      "when": "1914"
+    }
+  ],
+  "people": [
+    {
+      "tie": "teacher",
+      "name": "Wilhelm von Diez",
+      "note": "Taught him painting at the Munich Academy, in the tradition of the 19th century."
+    },
+    {
+      "tie": "influence",
+      "name": "Vincent van Gogh",
+      "id": "vincent-van-gogh",
+      "note": "In Paris Marc discovered a strong affinity for his work."
+    },
+    {
+      "tie": "friend",
+      "name": "August Macke",
+      "id": "august-macke",
+      "note": "They met at the beginning of 1910, when Macke came to his studio. They wrote each other letters about the theory of art and painted a mural together, “Paradise”, in Macke’s studio in Bonn."
+    },
+    {
+      "tie": "colleague",
+      "name": "Wassily Kandinsky",
+      "id": "wassily-kandinsky",
+      "note": "Together they founded Der Blaue Reiter and organised its exhibitions."
+    },
+    {
+      "tie": "influence",
+      "name": "Robert Delaunay",
+      "note": "Marc and Macke got to know him in Paris in 1912. His pictures, ruled by colour, impressed and shaped them both."
+    },
+    {
+      "tie": "friend",
+      "name": "Paul Klee",
+      "note": "Gave “Fate of the Animals” its name, and in 1919 repaired the part of it that had burned."
+    },
+    {
+      "tie": "family",
+      "name": "Maria Franck",
+      "note": "A painter, his second wife. In 1911 they were refused permission to marry, but from then on called themselves a married couple. The official wedding was in 1913."
+    }
+  ],
+  "signs": [
+    {
+      "label": "The animal is the hero",
+      "text": "Marc often gives animals the poses of people in older paintings: standing alone, head bowed, lost in thought. The animal looks like a being that feels.",
+      "painting": "blue-horse-i",
+      "x": 0.58,
+      "y": 0.3
+    },
+    {
+      "label": "Colours with a meaning",
+      "text": "No cow is this yellow. His colours do not copy nature but stand for something: blue for the spiritual and male, yellow for the gentle and female, red for matter.",
+      "painting": "yellow-cow",
+      "x": 0.45,
+      "y": 0.4
+    },
+    {
+      "label": "Animal and land in one rhythm",
+      "text": "Curves repeat. The rounded backs of the horses return in the hills behind them, so that animals and landscape become one whole.",
+      "painting": "the-large-blue-horses",
+      "x": 0.55,
+      "y": 0.38
+    },
+    {
+      "label": "Splinters of colour",
+      "text": "From 1912 Cubism and the pictures of Delaunay left their mark. Animals and surroundings are cut into facets and planes, and only at a second look do you find the animal.",
+      "painting": "the-foxes",
+      "x": 0.49,
+      "y": 0.3
+    }
+  ],
+  "paintings": [
+    {
+      "id": "dog-lying-in-the-snow",
+      "title": "Dog Lying in the Snow",
+      "original": "Liegender Hund im Schnee",
+      "date": "about 1911",
+      "from": 1911,
+      "to": 1911,
+      "technique": "Oil on canvas",
+      "size": "62.5 × 105 cm",
+      "where": "Städel Museum, Frankfurt",
+      "genres": [
+        "animals"
+      ],
+      "subjects": [
+        "dog",
+        "snow",
+        "winter"
+      ],
+      "about": [
+        "This is Marc’s own dog Russi, a white shepherd mix, asleep in the snow. What interested him was the white: how the fur changes beside the white of the snow, and how the colours affect each other. For Marc animals still lived in an original harmony with creation. He often showed them lying on the ground, asleep, to express their pure and peaceful nature."
+      ],
+      "story": [
+        "The museum has bought this picture twice. In 1919 it came from Marc’s widow. In 1937 the Nazis removed it as “degenerate art”, together with 76 other works. In 1961 it was offered for sale from a private American collection. The price was 175,000 marks, almost three times as much as the Städel had ever paid for modern art, and the museum’s society of friends bought it back."
+      ],
+      "details": [
+        {
+          "label": "White fur",
+          "text": "The dog was white. Against the snow Marc paints its fur in yellows and greens.",
+          "x": 0.7,
+          "y": 0.6
+        },
+        {
+          "label": "Angular body",
+          "text": "The simplified, angular shape goes back to the Cubists, whose pictures he had seen in exhibitions.",
+          "x": 0.43,
+          "y": 0.68
+        }
+      ],
+      "img": {
+        "commons": "File:Franz Marc - Dog Lying in the Snow - Google Art Project.jpg",
+        "small": "art/franz-marc/dog-lying-in-the-snow-0d8550.webp",
+        "width": 2501,
+        "height": 1470,
+        "large": {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/Franz_Marc_-_Dog_Lying_in_the_Snow_-_Google_Art_Project.jpg/1920px-Franz_Marc_-_Dog_Lying_in_the_Snow_-_Google_Art_Project.jpg",
+          "width": 1920,
+          "bytes": 988777
+        },
+        "zoom": {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/f/f3/Franz_Marc_-_Dog_Lying_in_the_Snow_-_Google_Art_Project.jpg",
+          "width": 2501,
+          "bytes": 1877092
+        },
+        "license": "Public domain",
+        "author": "Franz Marc",
+        "source": "https://commons.wikimedia.org/wiki/File:Franz_Marc_-_Dog_Lying_in_the_Snow_-_Google_Art_Project.jpg"
+      }
+    },
+    {
+      "id": "blue-horse-i",
+      "title": "Blue Horse I",
+      "original": "Blaues Pferd I",
+      "date": "1911",
+      "technique": "Oil on canvas",
+      "size": "112 × 84.5 cm",
+      "where": "Lenbachhaus, Munich",
+      "from": 1911,
+      "to": 1911,
+      "genres": [
+        "animals"
+      ],
+      "subjects": [
+        "horses",
+        "mountains"
+      ],
+      "about": [
+        "A blue foal stands upright before us, young, strong and a little awkward, its head bent to one side as if in thought. Blue was for Marc the colour of the spirit, which had to overcome heavy, material red. In a letter to August Macke of December 1910 he had explained this theory at length. Around the foal bright opposites meet: red and green below, yellow, violet, blue and orange above."
+      ],
+      "story": [
+        "At first people did not understand the picture. They laughed at it, and some even spat at it. It belonged to the collector Bernhard Koehler, who supported Marc with money and received pictures in return. Only when it came to the Lenbachhaus as a gift in 1965 did it become widely known. Today it is one of the most often reproduced paintings of recent art history."
+      ],
+      "details": [
+        {
+          "label": "Mane",
+          "text": "The blue is not one blue. It deepens to dark navy in the mane and the hooves.",
+          "x": 0.5,
+          "y": 0.09
+        },
+        {
+          "label": "White in the blue",
+          "text": "White shines through the slightly broken forms of the body.",
+          "x": 0.5,
+          "y": 0.42
+        },
+        {
+          "label": "Plants",
+          "text": "A few strong strokes of dark green are enough to suggest plants.",
+          "x": 0.76,
+          "y": 0.68
+        }
+      ],
+      "img": {
+        "commons": "File:Marc, Franz - Blue Horse I - Google Art Project.jpg",
+        "small": "art/franz-marc/blue-horse-i-b62f97.webp",
+        "width": 3881,
+        "height": 5180,
+        "large": {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Marc%2C_Franz_-_Blue_Horse_I_-_Google_Art_Project.jpg/1920px-Marc%2C_Franz_-_Blue_Horse_I_-_Google_Art_Project.jpg",
+          "width": 1920,
+          "bytes": 2072450
+        },
+        "zoom": {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Marc%2C_Franz_-_Blue_Horse_I_-_Google_Art_Project.jpg/3840px-Marc%2C_Franz_-_Blue_Horse_I_-_Google_Art_Project.jpg",
+          "width": 3840,
+          "bytes": 5857338
+        },
+        "license": "Public domain",
+        "author": "Franz Marc",
+        "source": "https://commons.wikimedia.org/wiki/File:Marc,_Franz_-_Blue_Horse_I_-_Google_Art_Project.jpg"
+      }
+    },
+    {
+      "id": "the-large-blue-horses",
+      "title": "The Large Blue Horses",
+      "original": "Die großen blauen Pferde",
+      "date": "1911",
+      "from": 1911,
+      "to": 1911,
+      "technique": "Oil on canvas",
+      "size": "105.7 × 181.2 cm",
+      "where": "Walker Art Center, Minneapolis",
+      "genres": [
+        "animals"
+      ],
+      "subjects": [
+        "horses",
+        "mountains"
+      ],
+      "about": [
+        "Three blue horses lower their heads before rolling red hills. Everything is round: necks, backs and hills follow the same curves, which stand for harmony, peace and balance. Marc thought it less important that a horse is anatomically correct than what feeling it gives. The museum in Minneapolis bought the picture in 1942, its first major modern work."
+      ],
+      "details": [
+        {
+          "label": "Blue",
+          "text": "Marc used blue throughout his career for the spiritual.",
+          "x": 0.65,
+          "y": 0.5
+        },
+        {
+          "label": "Red hills",
+          "text": "The hills repeat the rounded backs of the horses. Red was his colour for matter and for violence.",
+          "x": 0.88,
+          "y": 0.12
+        }
+      ],
+      "img": {
+        "commons": "File:Large Blue Horses.jpg",
+        "small": "art/franz-marc/the-large-blue-horses-337436.webp",
+        "width": 1470,
+        "height": 843,
+        "large": {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/c/c0/Large_Blue_Horses.jpg",
+          "width": 1470,
+          "bytes": 513919
+        },
+        "license": "Public domain",
+        "author": "Franz Marc",
+        "source": "https://commons.wikimedia.org/wiki/File:Large_Blue_Horses.jpg"
+      }
+    },
+    {
+      "id": "yellow-cow",
+      "title": "Yellow Cow",
+      "original": "Die gelbe Kuh",
+      "date": "1911",
+      "from": 1911,
+      "to": 1911,
+      "technique": "Oil on canvas",
+      "size": "140.5 × 189.2 cm",
+      "where": "Guggenheim Museum, New York",
+      "genres": [
+        "animals"
+      ],
+      "subjects": [
+        "cows",
+        "mountains",
+        "trees"
+      ],
+      "about": [
+        "A massive cow leaps through the picture and lifts its head with pleasure. Its front legs already carry the weight while the hind legs still fly. Around it the land is calm, and other animals graze. Yellow was for Marc the gentle, cheerful, female colour. Some later writers connect the picture with the painter Maria Franck, whom he married in 1913."
+      ],
+      "details": [
+        {
+          "label": "Blue-black patch",
+          "text": "The coat is painted in many shades of yellow. On the belly a blue-black patch shines out.",
+          "x": 0.37,
+          "y": 0.49
+        },
+        {
+          "label": "Slanting trunks",
+          "text": "Black tree trunks, one at the left and three at the right, lean across the line of the leap. They seem to steady the cow in the picture.",
+          "x": 0.8,
+          "y": 0.2
+        },
+        {
+          "label": "Tail",
+          "text": "The tail swings right into the upper corner, as if the cow came leaping out of it.",
+          "x": 0.15,
+          "y": 0.05
+        }
+      ],
+      "img": {
+        "commons": "File:Franz Marc. Yellow Cow (Gelbe Kuh), 1911 (48784088867).jpg",
+        "small": "art/franz-marc/yellow-cow-c558b8.webp",
+        "width": 3362,
+        "height": 2470,
+        "large": {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Franz_Marc._Yellow_Cow_%28Gelbe_Kuh%29%2C_1911_%2848784088867%29.jpg/1920px-Franz_Marc._Yellow_Cow_%28Gelbe_Kuh%29%2C_1911_%2848784088867%29.jpg",
+          "width": 1920,
+          "bytes": 664112
+        },
+        "zoom": {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/2/2f/Franz_Marc._Yellow_Cow_%28Gelbe_Kuh%29%2C_1911_%2848784088867%29.jpg",
+          "width": 3362,
+          "bytes": 1892138
+        },
+        "license": "CC BY-SA 2.0",
+        "author": "Dr. Alexey Yakovlev",
+        "source": "https://commons.wikimedia.org/wiki/File:Franz_Marc._Yellow_Cow_(Gelbe_Kuh),_1911_(48784088867).jpg"
+      }
+    },
+    {
+      "id": "tiger-franz-marc",
+      "title": "Tiger",
+      "original": "Tiger",
+      "date": "1912",
+      "technique": "Oil on canvas",
+      "size": "111.7 × 101.8 cm",
+      "where": "Lenbachhaus, Munich",
+      "from": 1912,
+      "to": 1912,
+      "genres": [
+        "animals"
+      ],
+      "subjects": [
+        "animals"
+      ],
+      "about": [
+        "The tiger crouches and turns its head back in one bold sweep. Its outlines are so angular that it might be carved from rock. The yellow planes of its body fit into the clear, block-like shapes around it, and animal and stone can no longer be told apart. The energy is tamed for the moment but could explode at any time."
+      ],
+      "details": [
+        {
+          "label": "Head",
+          "text": "Marc had studied animals for years to catch their typical poses. This one goes back to a small bronze panther he had modelled in 1908.",
+          "x": 0.25,
+          "y": 0.27
+        },
+        {
+          "label": "Cubist blocks",
+          "text": "The language of forms is that of Cubism. Marc had seen works by Picasso and Braque at an exhibition in Munich. In 1912 the Tiger itself hung in the big Sonderbund exhibition in Cologne.",
+          "x": 0.8,
+          "y": 0.2
+        }
+      ],
+      "img": {
+        "commons": "File:Franz Marc - Tiger - G 13320 - Lenbachhaus.jpg",
+        "small": "art/franz-marc/tiger-franz-marc-433122.webp",
+        "width": 1829,
+        "height": 2000,
+        "large": {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/1/17/Franz_Marc_-_Tiger_-_G_13320_-_Lenbachhaus.jpg",
+          "width": 1829,
+          "bytes": 3486190
+        },
+        "license": "CC BY-SA 4.0",
+        "author": "Franz Marc; photo: Lenbachhaus, Munich",
+        "source": "https://commons.wikimedia.org/wiki/File:Franz_Marc_-_Tiger_-_G_13320_-_Lenbachhaus.jpg"
+      }
+    },
+    {
+      "id": "the-tower-of-blue-horses",
+      "title": "The Tower of Blue Horses",
+      "original": "Der Turm der blauen Pferde",
+      "date": "1913",
+      "from": 1913,
+      "to": 1913,
+      "technique": "Oil on canvas",
+      "size": "200 × 130 cm",
+      "where": "Missing since 1945",
+      "genres": [
+        "animals"
+      ],
+      "subjects": [
+        "horses"
+      ],
+      "about": [
+        "Four horses stand one behind the other and rise like a tower, all with their heads turned to the left. The one in front was almost life size. Moon, stars and rainbow join in: one writer reads the painting as an attempt to show the unity of living creatures and the cosmos. The first sketch in colour was a New Year’s postcard to the poet Else Lasker-Schüler; blue was her favourite colour."
+      ],
+      "story": [
+        "Nobody knows where this painting is; only colour prints are left, and they differ from one another. It hung in Berlin’s National Gallery until the Nazis put it in the “Degenerate Art” exhibition of 1937. Veterans protested, because Marc had died fighting for his country, and it was taken out. Hermann Göring took it for himself. Two people said they had seen it in Berlin after that, in 1945 and in the winter of 1948/49, the second time with slits cut in it. Whether it was destroyed or carried off is unknown."
+      ],
+      "details": [
+        {
+          "label": "Crescent moon",
+          "text": "A crescent moon lies on the chest of the first horse. Moon and stars were personal symbols of Else Lasker-Schüler.",
+          "x": 0.8,
+          "y": 0.75
+        },
+        {
+          "label": "Stars",
+          "text": "Small crosses on its body suggest stars.",
+          "x": 0.47,
+          "y": 0.66
+        },
+        {
+          "label": "Rainbow",
+          "text": "An orange rainbow stands on a yellow ground, above an abstract landscape.",
+          "x": 0.12,
+          "y": 0.08
+        }
+      ],
+      "img": {
+        "commons": "File:Franz Marc 029a.jpg",
+        "small": "art/franz-marc/the-tower-of-blue-horses-49549f.webp",
+        "width": 1000,
+        "height": 1568,
+        "large": {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/7/7f/Franz_Marc_029a.jpg",
+          "width": 1000,
+          "bytes": 919247
+        },
+        "license": "Public domain",
+        "author": "Franz Marc",
+        "source": "https://commons.wikimedia.org/wiki/File:Franz_Marc_029a.jpg"
+      }
+    },
+    {
+      "id": "the-foxes",
+      "title": "The Foxes",
+      "original": "Die Füchse",
+      "date": "1913",
+      "from": 1913,
+      "to": 1913,
+      "technique": "Oil on canvas",
+      "size": "88 × 66 cm",
+      "where": "Private collection",
+      "genres": [
+        "animals"
+      ],
+      "subjects": [
+        "animals"
+      ],
+      "about": [
+        "There are two red foxes here, but you see them only at a second look. One rises in front with its head bent, the other is half hidden behind it. Upright, level and slanting lines cut through both. The year before, Marc had visited Robert Delaunay in Paris, whose Cubism was full of colour. The result has been compared to the stained glass of medieval churches."
+      ],
+      "story": [
+        "From 1928 the picture belonged to Kurt Grawi, a Jewish banker in Berlin. The Nazis held him in the Sachsenhausen concentration camp for several weeks in 1938. He fled to Chile and sold the picture in 1940. His heirs said he did so only to pay for the family’s escape. It later hung in Düsseldorf’s city museum. In 2022, after a long dispute, the city returned it to the heirs, who sold it at auction for £42.6 million, a record for Marc."
+      ],
+      "details": [
+        {
+          "label": "A fox’s face",
+          "text": "Few traces of real animals are left, and even these are turning into abstract shapes.",
+          "x": 0.49,
+          "y": 0.3
+        },
+        {
+          "label": "Crossing lines",
+          "text": "As in Cubist pictures, level, slanting and upright lines cut into each other. Marc had also been struck by the splintered rhythms of the Italian Futurists.",
+          "x": 0.25,
+          "y": 0.75
+        }
+      ],
+      "img": {
+        "commons": "File:Franz Marc - The Foxes - Google Art Project.jpg",
+        "small": "art/franz-marc/the-foxes-224ba3.webp",
+        "width": 2497,
+        "height": 3358,
+        "large": {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Franz_Marc_-_The_Foxes_-_Google_Art_Project.jpg/1920px-Franz_Marc_-_The_Foxes_-_Google_Art_Project.jpg",
+          "width": 1920,
+          "bytes": 1565920
+        },
+        "zoom": {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/0/0c/Franz_Marc_-_The_Foxes_-_Google_Art_Project.jpg",
+          "width": 2497,
+          "bytes": 3582864
+        },
+        "license": "Public domain",
+        "author": "Franz Marc",
+        "source": "https://commons.wikimedia.org/wiki/File:Franz_Marc_-_The_Foxes_-_Google_Art_Project.jpg"
+      }
+    },
+    {
+      "id": "fate-of-the-animals",
+      "title": "Fate of the Animals",
+      "original": "Tierschicksale",
+      "date": "1913",
+      "from": 1913,
+      "to": 1913,
+      "technique": "Oil on canvas",
+      "size": "195 × 263.5 cm",
+      "where": "Kunstmuseum Basel",
+      "genres": [
+        "animals"
+      ],
+      "subjects": [
+        "horses",
+        "trees"
+      ],
+      "about": [
+        "A forest is being destroyed. A burning trunk falls, fire rains down, and nearly every line is a slant. Horses flee, wild boar huddle together, and a blue deer in the middle throws up its head as if in lament. Marc’s own title was “The trees showed their rings, the animals their veins”. In 1915, a soldier by then, he saw a postcard of the picture and wrote to his wife: “It is like a premonition of this war, horrible and shattering.”"
+      ],
+      "story": [
+        "The brown right-hand side is the trace of a fire. After an exhibition in Berlin in November 1916, a few months after Marc’s death, the picture was put in a store, and a third of it burned there. His friend Paul Klee repaired it in 1919 with the help of a watercolour study and photographs. He used transparent browns, so that the damage can still be seen."
+      ],
+      "details": [
+        {
+          "label": "Blue deer",
+          "text": "The falling tree seems about to strike the deer. Some scholars see it as a sacrifice.",
+          "x": 0.47,
+          "y": 0.73
+        },
+        {
+          "label": "Veins",
+          "text": "In the white triangle on this horse’s belly you can see its veins, as in the first title.",
+          "x": 0.31,
+          "y": 0.39
+        },
+        {
+          "label": "Wild boar",
+          "text": "A pair of wild boar, in a corner of the forest that still seems untouched.",
+          "x": 0.12,
+          "y": 0.75
+        },
+        {
+          "label": "Deer, foxes or wolves?",
+          "text": "Writers do not agree on what these animals are. Most take them for deer.",
+          "x": 0.8,
+          "y": 0.68
+        }
+      ],
+      "img": {
+        "commons": "File:Marc - Tierschicksale (Die Bäume zeigten ihre Ringe, die Tiere ihre Adern), 1913, Inv. 1739.jpg",
+        "small": "art/franz-marc/fate-of-the-animals-4ea365.webp",
+        "width": 6944,
+        "height": 5098,
+        "large": {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/Marc_-_Tierschicksale_%28Die_B%C3%A4ume_zeigten_ihre_Ringe%2C_die_Tiere_ihre_Adern%29%2C_1913%2C_Inv._1739.jpg/1920px-Marc_-_Tierschicksale_%28Die_B%C3%A4ume_zeigten_ihre_Ringe%2C_die_Tiere_ihre_Adern%29%2C_1913%2C_Inv._1739.jpg",
+          "width": 1920,
+          "bytes": 606002
+        },
+        "zoom": {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/Marc_-_Tierschicksale_%28Die_B%C3%A4ume_zeigten_ihre_Ringe%2C_die_Tiere_ihre_Adern%29%2C_1913%2C_Inv._1739.jpg/3840px-Marc_-_Tierschicksale_%28Die_B%C3%A4ume_zeigten_ihre_Ringe%2C_die_Tiere_ihre_Adern%29%2C_1913%2C_Inv._1739.jpg",
+          "width": 3840,
+          "bytes": 3609473
+        },
+        "license": "Public domain",
+        "author": "Franz Marc",
+        "source": "https://commons.wikimedia.org/wiki/File:Marc_-_Tierschicksale_(Die_B%C3%A4ume_zeigten_ihre_Ringe,_die_Tiere_ihre_Adern),_1913,_Inv._1739.jpg"
+      }
+    },
+    {
+      "id": "fighting-forms",
+      "title": "Fighting Forms",
+      "original": "Kämpfende Formen",
+      "date": "1914",
+      "from": 1914,
+      "to": 1914,
+      "technique": "Oil on canvas",
+      "size": "91 × 131.5 cm",
+      "where": "Pinakothek der Moderne, Munich",
+      "genres": [
+        "abstract"
+      ],
+      "subjects": [
+        "abstract"
+      ],
+      "about": [
+        "Two whirls meet. The light red one, with many branches, seems to attack; the dark blue one, compact and almost round, draws back. They also seem to turn in opposite directions. Marc painted this in the spring of 1914 in his new house in Ried. It is one of four abstract pictures, two of them peaceful and two about battle and ruin. A few months later the war began."
+      ],
+      "details": [
+        {
+          "label": "Red form",
+          "text": "It can be read as a bird of prey. Some people even believed they saw the German imperial eagle in it.",
+          "x": 0.3,
+          "y": 0.4
+        },
+        {
+          "label": "Blue form",
+          "text": "For Marc blue was the spirit and red heavy matter. Yet here blue gives way, which has puzzled those who write about the picture.",
+          "x": 0.78,
+          "y": 0.45
+        }
+      ],
+      "img": {
+        "commons": "File:Franz Marc - Kämpfende Formen 1914.jpg",
+        "small": "art/franz-marc/fighting-forms-b0495e.webp",
+        "width": 3000,
+        "height": 2087,
+        "large": {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/Franz_Marc_-_K%C3%A4mpfende_Formen_1914.jpg/1920px-Franz_Marc_-_K%C3%A4mpfende_Formen_1914.jpg",
+          "width": 1920,
+          "bytes": 920794
+        },
+        "zoom": {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/1/1c/Franz_Marc_-_K%C3%A4mpfende_Formen_1914.jpg",
+          "width": 3000,
+          "bytes": 1055548
+        },
+        "license": "Public domain",
+        "author": "Franz Marc",
+        "source": "https://commons.wikimedia.org/wiki/File:Franz_Marc_-_K%C3%A4mpfende_Formen_1914.jpg"
+      }
+    }
+  ]
+}

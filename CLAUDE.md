@@ -113,6 +113,13 @@ Finding pictures: Wikidata's main image (P18) for an item is usually a good, fre
 - Writers and auditors follow `dev/SOLAR-BRIEF.md`. Writers build a page and its log together with `dev/solar_build.py`; the lead applies an audit with `python3 dev/solar_apply.py {id}`.
 - Diameters are those of NASA's Planetary Fact Sheet (at the equator), the same on the main screen and the page. No known gaps are allowed in this category.
 
+## Art (third category, spec `docs/art-section.md`)
+
+- Folder `src/categories/art/`: `schema.ts` (format), `data/artists/{id}.json` (an artist with the paintings), `data/groups/{id}.json` (movements and schools), `data/compare.json`, `data/index.json` (made by `npm run art:index`). Logs: `dev/sources/art/{id}.json`. Routes: `#/art/…`.
+- Small pictures (about 50 KB) are in `public/media/art/`; the large ones come from Wikimedia's servers (a few from `public/media/art-large/`) and are stored on the device only by "Keep offline".
+- Work on a page: `npm run art:media`, `npm run data:verify -- {id}`, `npm run art:index`, `node scripts/validate-art.ts` (also part of `data:check`), `node scripts/art-sheet.ts` to look at pictures and marks. Writers and auditors follow `dev/ART-BRIEF.md`; the lead applies an audit with `python3 dev/art_apply.py {id}`. State: `dev/ART-STATUS.md`.
+- Painters: 5-10 works, up to 20 for those with many defining ones. Painters under copyright (dead less than 70 years) get a page of text without pictures; works made after 1930 are not shown.
+
 ## Timeline (spec `docs/TIMELINE_SPEC.md`, progress `docs/TIMELINE_PROGRESS.md`)
 
 - Folder `src/categories/timeline/`, loaded only when opened (`TimelineSection.tsx` has its own list of pages): `#/timeline` (slider), `?year=1884`, `/year/1884`, `/item/{id}`, `/person/{id}`, `/people` (search). `schema.ts` = format, `data.ts` = calculations (ages and overlaps are never written by hand), `state.ts` = year, switches, pins, who is on the lifelines.

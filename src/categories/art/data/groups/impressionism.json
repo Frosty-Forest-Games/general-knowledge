@@ -1,0 +1,112 @@
+{
+  "id": "impressionism",
+  "kind": "movement",
+  "name": "Impressionism",
+  "ru": "Импрессионизм",
+  "years": "c. 1865–1886",
+  "from": 1865,
+  "to": 1886,
+  "place": "France",
+  "hook": "The name was a joke at the painters’ expense: in 1874 a mocking review found Monet’s “Impression, Sunrise” less finished than half-made wallpaper.",
+  "about": [
+    "In the 1860s a few young painters in Paris began to carry their canvases outdoors. They usually worked fast, in front of the subject, to catch the light of a moment. They painted the life around them: the river and the countryside, cafés, theatres, stations and the new avenues of the city.",
+    "Between 1874 and 1886 they held eight exhibitions of their own. Fifty-eight artists showed there at one time or another; only Pissarro was there every time. They did not all paint alike. Degas made fun of painting outdoors and always worked indoors. Landscapes by him are few; he painted people above all: dancers, women at work, guests in cafés."
+  ],
+  "before": [
+    "The Academy of Fine Arts set the rules for French painting. It valued scenes from history and religion, and portraits, above landscape and still life, and it wanted a careful finish with no brushwork to be seen. Its yearly exhibition, the Salon, could make an artist’s name. In the 1860s the jury regularly turned down about half of what Monet and his friends sent in.",
+    "Others had shown the way. Gustave Courbet painted real life without making it prettier, Eugène Boudin set Monet the example of working outdoors, and Édouard Manet, whom the young painters admired, had a picture refused by the Salon’s jury because it showed a naked woman in a modern scene. Ready-mixed paint in tubes and portable easels made it practical to paint in the open air."
+  ],
+  "after": [
+    "After 1886 there were no more group exhibitions, but the painters worked on. Monet’s famous series, such as the cathedrals of Rouen, date from the 1890s. The public, hostile at first, slowly came round.",
+    "In the 1880s slightly younger painters started from Impressionism and moved away from it, each in his own direction. Seurat worked systematically, with tiny dots of colour. Van Gogh painted to convey his feelings, and Gauguin chose subjects full of symbols. Cézanne, who was older, wanted to give painting back its order and structure. They are called Post-Impressionists."
+  ],
+  "extra": [
+    {
+      "label": "A joke that stuck",
+      "text": [
+        "On 25 April 1874 the satirical paper Le Charivari printed “The Exhibition of the Impressionists” by the critic Louis Leroy. In it an invented academic painter walks through the rooms, more and more horrified, until he loses his mind. Leroy took the word from the title of Monet’s “Impression, Sunrise”. It did not catch on at once. Renoir wanted the group to adopt it; Degas refused and preferred “independent”. Only the third exhibition, in 1877, was named after the Impressionists."
+      ]
+    },
+    {
+      "label": "The first exhibition",
+      "text": [
+        "It opened on 15 April 1874 in the former studio of the photographer Nadar, on the Boulevard des Capucines in Paris, and lasted a month. About 3,500 people came; the Salon had about 400,000 visitors that year. Some 60 articles were written about the exhibition. Many critics said that the paintings looked unfinished, but only six or seven articles were really hostile. The group lost money."
+      ]
+    }
+  ],
+  "signs": [
+    {
+      "label": "Quick, separate strokes",
+      "text": "From far away the picture is clear. Close up it falls apart into loose dabs that look hurried and are not blended. Zoom in: women, water and leaves are one mesh of strokes.",
+      "painting": "summers-day",
+      "x": 0.36,
+      "y": 0.4
+    },
+    {
+      "label": "Shadows full of colour",
+      "text": "The rule was to paint shadows black. The Impressionists painted the colours they saw. On sunlit snow a shadow looks blue-violet.",
+      "painting": "the-magpie",
+      "x": 0.6,
+      "y": 0.74
+    },
+    {
+      "label": "One passing moment",
+      "text": "They were after the fleeting look of light, so they worked quickly and left out fine detail. Monet painted this harbour at dawn in just a few hours, from his window.",
+      "painting": "impression-sunrise",
+      "x": 0.6,
+      "y": 0.5
+    },
+    {
+      "label": "The life of their own day",
+      "text": "No gods and no heroes, but ordinary people of the time, dancing, working or bored in a café. Here it is a Sunday afternoon at a dance hall in Montmartre.",
+      "painting": "bal-du-moulin-de-la-galette",
+      "x": 0.3,
+      "y": 0.45
+    },
+    {
+      "label": "Cut off like a snapshot",
+      "text": "The scene seems to be caught by chance: the edge slices through people, and the middle may stay empty. Japanese prints encouraged such views, and many art historians believe that photographs did too.",
+      "painting": "place-de-la-concorde",
+      "x": 0.045,
+      "y": 0.42
+    }
+  ],
+  "artists": [
+    {
+      "id": "edouard-manet",
+      "note": "Their forerunner and friend: he influenced them, but never took part in their exhibitions."
+    },
+    {
+      "id": "claude-monet",
+      "note": "Painted one subject again and again as the light changed. One of his titles gave the group its name."
+    },
+    {
+      "id": "pierre-auguste-renoir",
+      "note": "Parisians at leisure, in gardens, cafés, at dances and in boats, in flickering light."
+    },
+    {
+      "id": "edgar-degas",
+      "note": "Helped to run the exhibitions but painted no landscapes in the open air: he is the painter of dancers."
+    },
+    {
+      "id": "camille-pissarro",
+      "note": "The oldest of the group, who held it together, and the only one who showed at all eight exhibitions."
+    },
+    {
+      "id": "alfred-sisley",
+      "note": "Kept to landscape more steadily than any other of them."
+    },
+    {
+      "id": "berthe-morisot",
+      "note": "Showed at seven of the eight exhibitions; painted mainly women and children, at home and in gardens."
+    },
+    {
+      "id": "mary-cassatt",
+      "note": "An American in France, invited to join by Degas; known above all for mothers with small children."
+    },
+    {
+      "id": "gustave-caillebotte",
+      "note": "Helped to pay for the exhibitions and to organise them, painted the new Paris in sharp detail, and left his friends’ pictures to France."
+    }
+  ]
+}

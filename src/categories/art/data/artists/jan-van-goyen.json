@@ -1,0 +1,407 @@
+{
+  "id": "jan-van-goyen",
+  "name": "Jan van Goyen",
+  "ru": "Ян ван Гойен",
+  "sort": "Goyen, Jan van",
+  "say": {
+    "simpleEn": "yahn vahn KHOY-uh",
+    "simpleRu": "ян ван хо́йе"
+  },
+  "years": "1596–1656",
+  "born": 1596,
+  "died": 1656,
+  "country": "NLD",
+  "schools": [
+    "landscape-and-sea"
+  ],
+  "face": "goyen-windmill-river",
+  "hook": "He painted Dutch rivers and skies almost in brown and grey alone, lost money on tulips, and died deep in debt.",
+  "about": [
+    "Jan van Goyen, a cobbler’s son from Leiden, learned from several masters. The last was the landscape painter Esaias van de Velde in Haarlem, with whom he trained in 1617–18. In 1632 he settled in The Hague.",
+    "His first landscapes are colourful, like his teacher’s. From about 1626 he changed course and became a pioneer of the “tonal” style: whole landscapes in a few browns, greens and greys, which look more natural than anything before them. Around 1645 more natural colour came back.",
+    "More than 1,200 paintings and about 1,500 drawings by him are known. They rarely fetched high prices, so he painted thinly and fast, with a few cheap pigments. He also dealt in houses and tulips, with little success, and left debts of at least 18,000 guilders."
+  ],
+  "places": [
+    {
+      "name": "Leiden",
+      "when": "1596–1631"
+    },
+    {
+      "name": "Haarlem",
+      "when": "1617–18 and 1634"
+    },
+    {
+      "name": "The Hague",
+      "when": "1632–56"
+    }
+  ],
+  "people": [
+    {
+      "tie": "teacher",
+      "name": "Esaias van de Velde",
+      "note": "A landscape painter in Haarlem. Van Goyen’s early pictures are close to his in subject, style and colour."
+    },
+    {
+      "tie": "pupil",
+      "name": "Jan Steen",
+      "id": "jan-steen",
+      "note": "His pupil and later his son-in-law: Steen married his daughter Margriet in 1649."
+    },
+    {
+      "tie": "colleague",
+      "name": "Salomon van Ruysdael",
+      "note": "Another pioneer of the tonal style in Haarlem, and the uncle of Jacob van Ruisdael."
+    },
+    {
+      "tie": "colleague",
+      "name": "Isaack van Ruisdael",
+      "note": "Van Goyen worked for a time in his Haarlem workshop in 1634. He was the father of Jacob van Ruisdael."
+    }
+  ],
+  "signs": [
+    {
+      "label": "Almost one colour",
+      "painting": "goyen-polder-landscape",
+      "x": 0.5,
+      "y": 0.85,
+      "text": "The whole picture is built from a few related tones; in the early 1640s brown rules them all. This is what “tonal” painting means."
+    },
+    {
+      "label": "A sky that fills the picture",
+      "painting": "goyen-polder-landscape",
+      "x": 0.65,
+      "y": 0.4,
+      "text": "The horizon is very low, and clouds and weather take up most of the picture, sometimes as much as four-fifths of its height."
+    },
+    {
+      "label": "Trees drawn with the brush",
+      "painting": "goyen-two-oaks",
+      "x": 0.8,
+      "y": 0.27,
+      "text": "Leaves and branches are sketched in thin, nearly transparent paint; the furrowed trunks stand out in thick, grainy paint. Crooked, gnarled oaks appear again and again in his work."
+    },
+    {
+      "label": "The panel shines through",
+      "painting": "goyen-windmill-river",
+      "x": 0.62,
+      "y": 0.71,
+      "text": "He painted so thinly that the grain of the wooden panel often shows through the paint, especially in the sky."
+    }
+  ],
+  "paintings": [
+    {
+      "id": "goyen-winter-1625",
+      "title": "Winter",
+      "date": "1625",
+      "from": 1625,
+      "to": 1625,
+      "technique": "Oil on panel",
+      "size": "33.4 × 33.4 cm (round)",
+      "where": "Rijksmuseum, Amsterdam",
+      "genres": [
+        "landscape",
+        "everyday"
+      ],
+      "subjects": [
+        "winter",
+        "skating"
+      ],
+      "about": [
+        "A crowd skates and plays kolf on the frozen moat of a castle. The picture has a partner, “Summer”, of the same year.",
+        "This is Van Goyen before his “brown” period: small, busy and colourful, close to his teacher Esaias van de Velde. The castle recalls older Flemish painters, and the whole is often compared with Avercamp’s round winter scene in London."
+      ],
+      "details": [
+        {
+          "label": "Borrowed from his teacher",
+          "x": 0.15,
+          "y": 0.45,
+          "text": "The tall tree on the left and the people chatting in front are ideas borrowed from Esaias van de Velde."
+        },
+        {
+          "label": "A castle added later",
+          "x": 0.5,
+          "y": 0.55,
+          "text": "The castle was not part of the first plan. It also appears in an ice scene by Van Goyen dated 1624."
+        }
+      ],
+      "img": {
+        "commons": "File:Goyen 1625 winter.jpg",
+        "small": "art/jan-van-goyen/goyen-winter-1625-6555f3.webp",
+        "width": 1944,
+        "height": 1931,
+        "large": {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/Goyen_1625_winter.jpg/1920px-Goyen_1625_winter.jpg",
+          "width": 1920,
+          "bytes": 901582
+        },
+        "license": "Public domain",
+        "author": "Jan van Goyen",
+        "source": "https://commons.wikimedia.org/wiki/File:Goyen_1625_winter.jpg"
+      }
+    },
+    {
+      "id": "goyen-two-oaks",
+      "title": "Landscape with Two Oaks",
+      "date": "1641",
+      "from": 1641,
+      "to": 1641,
+      "technique": "Oil on canvas",
+      "size": "88.5 × 110.5 cm",
+      "where": "Rijksmuseum, Amsterdam",
+      "genres": [
+        "landscape"
+      ],
+      "subjects": [
+        "trees"
+      ],
+      "about": [
+        "Two battered old oaks stand on a hill, lit by a few rays of sun against a threatening sky. Two men rest beneath them. Behind lies a wide plain. It is one of Van Goyen’s most famous works.",
+        "Van Goyen painted crooked oaks many times, and liked to put two together, each growing in its own direction."
+      ],
+      "details": [
+        {
+          "label": "Two spots of colour",
+          "x": 0.535,
+          "y": 0.71,
+          "text": "In a landscape of almost one colour, the blue and red jackets of the two resting men stand out."
+        },
+        {
+          "label": "A town in the distance",
+          "x": 0.03,
+          "y": 0.74,
+          "text": "The town on the left has been recognised as Wageningen on the Rhine, though Van Goyen took some liberties with it."
+        }
+      ],
+      "story": [
+        "Vincent van Gogh admired this painting. He praised it in a letter to his brother Theo in 1885; it led him to say that Van Goyen did not “imitate” nature but “recreated” it."
+      ],
+      "img": {
+        "commons": "File:Landschap met twee eiken Rijksmuseum SK-A-123.jpeg",
+        "small": "art/jan-van-goyen/goyen-two-oaks-6914e2.webp",
+        "width": 5762,
+        "height": 4602,
+        "large": {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/Landschap_met_twee_eiken_Rijksmuseum_SK-A-123.jpeg/1920px-Landschap_met_twee_eiken_Rijksmuseum_SK-A-123.jpeg",
+          "width": 1920,
+          "bytes": 941805
+        },
+        "zoom": {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/Landschap_met_twee_eiken_Rijksmuseum_SK-A-123.jpeg/3840px-Landschap_met_twee_eiken_Rijksmuseum_SK-A-123.jpeg",
+          "width": 3840,
+          "bytes": 4065452
+        },
+        "license": "Public domain",
+        "author": "Jan van Goyen",
+        "source": "https://commons.wikimedia.org/wiki/File:Landschap_met_twee_eiken_Rijksmuseum_SK-A-123.jpeg"
+      }
+    },
+    {
+      "id": "goyen-windmill-river",
+      "title": "A Windmill by a River",
+      "date": "1642",
+      "from": 1642,
+      "to": 1642,
+      "technique": "Oil on panel",
+      "size": "29.4 × 36.3 cm",
+      "where": "National Gallery, London",
+      "genres": [
+        "landscape"
+      ],
+      "subjects": [
+        "windmill",
+        "river"
+      ],
+      "about": [
+        "From a sandy rise we look over still water and flat land towards distant church towers. Tiny people sit, carry loads or ride by, all turned away from us; farther off others dig for bait and look after their boats.",
+        "Van Goyen drew such places outdoors and painted them later in his studio."
+      ],
+      "details": [
+        {
+          "label": "Rain in the sky",
+          "x": 0.5,
+          "y": 0.3,
+          "text": "Fine brush marks sweep downwards in the sky: small showers are crossing the land."
+        },
+        {
+          "label": "Transparent sails",
+          "x": 0.06,
+          "y": 0.8,
+          "text": "The sails of the little boats at the water’s edge look see-through, as frail as a fly’s wings."
+        },
+        {
+          "label": "A cliff in Holland?",
+          "x": 0.61,
+          "y": 0.73,
+          "text": "A steep cliff rises in the distance. It does not belong in flat Holland, but it gives the eye something to rest on."
+        }
+      ],
+      "img": {
+        "commons": "File:Goyen 1642 A Windmill by a River.jpg",
+        "small": "art/jan-van-goyen/goyen-windmill-river-269c76.webp",
+        "width": 5262,
+        "height": 4226,
+        "large": {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/Goyen_1642_A_Windmill_by_a_River.jpg/1920px-Goyen_1642_A_Windmill_by_a_River.jpg",
+          "width": 1920,
+          "bytes": 988052
+        },
+        "zoom": {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/Goyen_1642_A_Windmill_by_a_River.jpg/3840px-Goyen_1642_A_Windmill_by_a_River.jpg",
+          "width": 3840,
+          "bytes": 3899958
+        },
+        "license": "Public domain",
+        "author": "Jan van Goyen",
+        "source": "https://commons.wikimedia.org/wiki/File:Goyen_1642_A_Windmill_by_a_River.jpg"
+      }
+    },
+    {
+      "id": "goyen-polder-landscape",
+      "title": "Polder Landscape",
+      "date": "1644",
+      "from": 1644,
+      "to": 1644,
+      "technique": "Oil on panel",
+      "size": "22 × 33.2 cm",
+      "where": "Rijksmuseum, Amsterdam",
+      "genres": [
+        "landscape"
+      ],
+      "subjects": [
+        "river",
+        "windmill"
+      ],
+      "about": [
+        "Low, wet land under an enormous sky, with a waterway, mills, church towers and meadows with haystacks. Mills pumped such land, called polders, dry.",
+        "Older landscapes had a dune or a tree in front to lead the eye in. Van Goyen gradually left it out. We seem to look from a tower, but the high viewpoint, and perhaps the place, is imagined."
+      ],
+      "details": [
+        {
+          "label": "The empty foreground",
+          "x": 0.5,
+          "y": 0.94,
+          "text": "Nothing stands in front to frame the view; the land simply begins at the lower edge."
+        },
+        {
+          "label": "Where is this?",
+          "x": 0.087,
+          "y": 0.675,
+          "text": "If the scene is real, the tower on the left may be the church of Spaarnwoude, near Haarlem."
+        }
+      ],
+      "img": {
+        "commons": "File:Polderlandschap Rijksmuseum SK-A-3249.jpeg",
+        "small": "art/jan-van-goyen/goyen-polder-landscape-831d86.webp",
+        "width": 5944,
+        "height": 3884,
+        "large": {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Polderlandschap_Rijksmuseum_SK-A-3249.jpeg/1920px-Polderlandschap_Rijksmuseum_SK-A-3249.jpeg",
+          "width": 1920,
+          "bytes": 716473
+        },
+        "zoom": {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Polderlandschap_Rijksmuseum_SK-A-3249.jpeg/3840px-Polderlandschap_Rijksmuseum_SK-A-3249.jpeg",
+          "width": 3840,
+          "bytes": 2690265
+        },
+        "license": "Public domain",
+        "author": "Jan van Goyen",
+        "source": "https://commons.wikimedia.org/wiki/File:Polderlandschap_Rijksmuseum_SK-A-3249.jpeg"
+      }
+    },
+    {
+      "id": "goyen-view-the-hague",
+      "title": "View of The Hague from the Southeast",
+      "date": "1651",
+      "from": 1651,
+      "to": 1651,
+      "technique": "Oil on canvas",
+      "size": "174 × 460 cm",
+      "where": "Haags Historisch Museum, The Hague",
+      "genres": [
+        "landscape"
+      ],
+      "subjects": [
+        "town-view",
+        "cows"
+      ],
+      "about": [
+        "A huge portrait of a town, almost five metres wide, ordered for the mayor’s room in The Hague’s town hall. Van Goyen was paid 650 guilders for it. The Hague lies as a thin strip on the horizon; in front are a canal and windmills."
+      ],
+      "details": [
+        {
+          "label": "The canal",
+          "x": 0.2,
+          "y": 0.82,
+          "text": "The canal in the foreground is the Trekvliet."
+        }
+      ],
+      "story": [
+        "In January 2009 the canvas hung for a few minutes above the Hofvijver, the pond in the middle of The Hague. It was on its way to an exhibition in Washington, and it was so wide that it could only leave the museum through a window."
+      ],
+      "img": {
+        "commons": "File:Jan van Goyen, Gezicht op 's-Gravenhage vanuit het Zuid Oosten, 1650. Den Haag.jpg",
+        "small": "art/jan-van-goyen/goyen-view-the-hague-a16f42.webp",
+        "width": 2409,
+        "height": 884,
+        "large": {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/b/bc/Jan_van_Goyen%2C_Gezicht_op_%27s-Gravenhage_vanuit_het_Zuid_Oosten%2C_1650._Den_Haag.jpg",
+          "width": 2409,
+          "bytes": 2230065
+        },
+        "license": "Public domain",
+        "author": "Jan van Goyen",
+        "source": "https://commons.wikimedia.org/wiki/File:Jan_van_Goyen,_Gezicht_op_%27s-Gravenhage_vanuit_het_Zuid_Oosten,_1650._Den_Haag.jpg"
+      }
+    },
+    {
+      "id": "goyen-haarlem-sea",
+      "title": "Haarlem Sea",
+      "date": "1656",
+      "from": 1656,
+      "to": 1656,
+      "technique": "Oil on panel",
+      "size": "40.5 × 55.5 cm",
+      "where": "Städel Museum, Frankfurt",
+      "genres": [
+        "landscape",
+        "seascape"
+      ],
+      "subjects": [
+        "ships",
+        "river"
+      ],
+      "about": [
+        "Boats lie on the Haarlemmermeer, a large lake that no longer exists. It was drained in the 19th century; today Schiphol Airport stands on the spot.",
+        "Van Goyen painted this in 1656, the year he died. Dutch citizens and merchants wanted pictures of their own country that owed nothing to Italian painting, and his were affordable."
+      ],
+      "details": [
+        {
+          "label": "Initials on a boat",
+          "x": 0.3,
+          "y": 0.875,
+          "text": "Van Goyen put his initials and the year, IVG 1656, on the edge of the fishing boat on the left."
+        }
+      ],
+      "img": {
+        "commons": "File:Jan van Goyen - Das Haarlemer Meer, 1656.jpg",
+        "small": "art/jan-van-goyen/goyen-haarlem-sea-f083fe.webp",
+        "width": 5121,
+        "height": 3667,
+        "large": {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Jan_van_Goyen_-_Das_Haarlemer_Meer%2C_1656.jpg/1920px-Jan_van_Goyen_-_Das_Haarlemer_Meer%2C_1656.jpg",
+          "width": 1920,
+          "bytes": 840160
+        },
+        "zoom": {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Jan_van_Goyen_-_Das_Haarlemer_Meer%2C_1656.jpg/3840px-Jan_van_Goyen_-_Das_Haarlemer_Meer%2C_1656.jpg",
+          "width": 3840,
+          "bytes": 3739133
+        },
+        "license": "Public domain",
+        "author": "Jan van Goyen",
+        "source": "https://commons.wikimedia.org/wiki/File:Jan_van_Goyen_-_Das_Haarlemer_Meer,_1656.jpg"
+      }
+    }
+  ]
+}

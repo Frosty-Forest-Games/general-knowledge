@@ -1,5 +1,6 @@
 import { Link } from 'react-router'
 import { categories } from '../categories/registry'
+import paintingUrl from '../assets/art-tile.webp'
 import tower from '../assets/timeline-tile.webp'
 import styles from './Home.module.css'
 
@@ -17,7 +18,9 @@ export function Home() {
       <section className={styles.ready}>
         {ready.map((c) => (
           <Link key={c.id} to={`/${c.id}`} className={styles.featured}>
-            {c.id === 'timeline' ? (
+            {c.id === 'art' ? (
+              <PaintingArt className={styles.art} />
+            ) : c.id === 'timeline' ? (
               <TowerArt className={styles.art} />
             ) : c.id === 'solar-system' ? (
               <PlanetArt className={styles.art} />
@@ -64,6 +67,15 @@ function GlobeArt({ className }: { className?: string }) {
         <path d="M16 60h88M22 38h76M22 82h76" />
       </g>
     </svg>
+  )
+}
+
+/** A real painting instead of a drawing: a round cut-out of the Girl with a Pearl Earring. */
+function PaintingArt({ className }: { className?: string }) {
+  return (
+    <span className={`${className} ${styles.painting}`} aria-hidden>
+      <img src={paintingUrl} alt="" />
+    </span>
   )
 }
 

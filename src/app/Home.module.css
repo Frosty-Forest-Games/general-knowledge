@@ -45,6 +45,17 @@
   height: 76px;
 }
 
+.painting {
+  padding: 8px;
+}
+
+.painting img {
+  display: block;
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+}
+
 .featuredText {
   flex: 1;
   min-width: 0;

@@ -1,0 +1,95 @@
+{
+  "id": "expressionism",
+  "kind": "movement",
+  "name": "Expressionism",
+  "ru": "Экспрессионизм",
+  "years": "c. 1905–1920",
+  "from": 1905,
+  "to": 1920,
+  "place": "Germany and Austria",
+  "hook": "A face can be green and a horse blue: what counts is not how things look, but how they feel.",
+  "about": [
+    "The Impressionists painted what the eye sees. The Expressionists wanted to paint what a person feels. For that they used powerful colours, twisted shapes and rough brushwork. The picture did not have to be beautiful.",
+    "There was no single style. In Germany there were two main groups: Die Brücke (“The Bridge”), founded in Dresden in 1905, and Der Blaue Reiter (“The Blue Rider”), formed in Munich in 1911. In Vienna, Schiele and Kokoschka went their own way. The spirit also spread to poetry, theatre, music and film."
+  ],
+  "before": [
+    "The great example was the Norwegian Edvard Munch, who had been painting fear, love and death since the 1890s. The Expressionists also learned from Vincent van Gogh, from African art and from the wild colours of the Fauves in Paris. But the Fauves’ colours are there for the eye; for the Expressionists colours were symbols that work on the soul. Beside the troubled pictures of the Brücke, the Fauves seem tame.",
+    "Germany was changing fast. Cities and factories grew, and many people felt cut off from nature. Expressionism was also an answer to that, and a revolt against what the art academies taught."
+  ],
+  "after": [
+    "Der Blaue Reiter broke up when the First World War began in 1914; Franz Marc and August Macke were killed in it. Soon after the war newer styles took over, such as the New Objectivity.",
+    "The Nazis hated this art. In the summer of 1937 they mocked about 650 works from German museums in the exhibition “Degenerate Art” in Munich. More than two million people came. In all they seized some 21,000 modern works, or about 16,000 by their own list. Many artists went into exile.",
+    "In America after the Second World War painters such as Jackson Pollock joined this strength of feeling with pure abstraction. Their movement took over the name: Abstract Expressionism."
+  ],
+  "extra": [
+    {
+      "label": "A name they did not choose",
+      "text": [
+        "Where the word comes from is disputed. Some trace it to a French painter, Julien-Auguste Hervé, who showed pictures called “Expressionismes” in Paris in 1901. Others say that the Czech art historian Antonín Matějček coined it in 1910 as the opposite of Impressionism. In Germany it was first used in 1911, for young French artists, in the catalogue of an exhibition in Berlin. Only in 1913 was it firmly established. The painters of the Brücke did not use the word themselves, and Kirchner strongly objected to being called an Expressionist."
+      ]
+    }
+  ],
+  "signs": [
+    {
+      "label": "Feeling bends the world",
+      "text": "The world is twisted until it matches a mood. Munch felt a scream passing through nature while he was out walking at sunset, and painted it.",
+      "painting": "the-scream",
+      "x": 0.8,
+      "y": 0.42
+    },
+    {
+      "label": "Colours from inside",
+      "text": "Horses are blue here and hills are red. Colour no longer copies nature. For Franz Marc each colour had a meaning; blue stood for the spiritual.",
+      "painting": "the-large-blue-horses",
+      "x": 0.5,
+      "y": 0.55
+    },
+    {
+      "label": "Simplified and sharp",
+      "text": "Shapes are radically simplified. Kirchner stretches these women on a Berlin street until they are extremely thin, with angular faces.",
+      "painting": "five-women-on-the-street",
+      "x": 0.42,
+      "y": 0.5
+    },
+    {
+      "label": "Not meant to please",
+      "text": "Expressionists in Germany and Austria challenged the usual idea of beauty. Schiele painted himself naked, all gesture and expression.",
+      "painting": "seated-male-nude-schiele",
+      "x": 0.82,
+      "y": 0.12
+    },
+    {
+      "label": "On the way to abstract art",
+      "text": "Kandinsky believed that simple colours and shapes alone can make us feel a mood. This idea led him further and further towards abstract pictures.",
+      "painting": "improvisation-26-rowing",
+      "x": 0.6,
+      "y": 0.7
+    }
+  ],
+  "artists": [
+    {
+      "id": "edvard-munch",
+      "note": "The Norwegian forerunner. His work, The Scream included, helped to shape the whole movement."
+    },
+    {
+      "id": "ernst-ludwig-kirchner",
+      "note": "Leader of the four students who founded Die Brücke in Dresden. Later he painted the streets of Berlin."
+    },
+    {
+      "id": "wassily-kandinsky",
+      "note": "The main artist of Der Blaue Reiter and one of the pioneers of abstract art."
+    },
+    {
+      "id": "franz-marc",
+      "note": "Founded Der Blaue Reiter with Kandinsky and painted mostly animals, in bright colours."
+    },
+    {
+      "id": "egon-schiele",
+      "note": "Drew and painted thin, twisted bodies in Vienna, very often his own."
+    },
+    {
+      "id": "oskar-kokoschka",
+      "note": "Painter of nervous, scratched portraits in Vienna; he also wrote what is often called the first Expressionist play."
+    }
+  ]
+}

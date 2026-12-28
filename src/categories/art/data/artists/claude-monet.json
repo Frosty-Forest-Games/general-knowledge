@@ -1,0 +1,1335 @@
+{
+  "id": "claude-monet",
+  "name": "Claude Monet",
+  "ru": "Клод Моне",
+  "sort": "Monet, Claude",
+  "say": {
+    "simpleEn": "klohd moh-NAY",
+    "simpleRu": "кло́д мо-НЭ́"
+  },
+  "years": "1840–1926",
+  "born": 1840,
+  "died": 1926,
+  "country": "FRA",
+  "schools": [
+    "impressionism"
+  ],
+  "face": "impression-sunrise",
+  "hook": "He painted the same scene many times over, to catch the changing light and the passing of the seasons.",
+  "about": [
+    "Monet was born in Paris and grew up in Le Havre, on the coast of Normandy. At 15 he was drawing caricatures for money. The painter Eugène Boudin took him on trips to paint in the open air. In Paris he entered the studio of Charles Gleyre, where he met Renoir, Sisley and Bazille.",
+    "In 1874 he and his friends held an exhibition of their own, without a jury. A critic made fun of Monet’s “Impression, Sunrise” and called the painters Impressionists. In those years he and his wife Camille were often short of money. She died in 1879.",
+    "From 1883 he lived in Giverny. From 1890 on he painted whole series of one subject in different light: grainstacks, poplars, Rouen Cathedral. In his garden he made a pond with water lilies, which was his main subject for the rest of his life, even when cataracts dimmed his sight."
+  ],
+  "places": [
+    {
+      "name": "Le Havre",
+      "when": "childhood"
+    },
+    {
+      "name": "Paris",
+      "when": "from 1859"
+    },
+    {
+      "name": "London",
+      "when": "1870–71 and 1899–1901"
+    },
+    {
+      "name": "Argenteuil",
+      "when": "1871–1878"
+    },
+    {
+      "name": "Vétheuil",
+      "when": "1878–1881"
+    },
+    {
+      "name": "Giverny",
+      "when": "from 1883"
+    }
+  ],
+  "people": [
+    {
+      "tie": "teacher",
+      "name": "Eugène Boudin",
+      "note": "Painted outdoors with him in Normandy. “If I have become a painter, I owe it to Boudin,” Monet said."
+    },
+    {
+      "tie": "influence",
+      "name": "Johan Barthold Jongkind",
+      "note": "A Dutch landscape painter. Monet said that he completed “the education of my eye”."
+    },
+    {
+      "tie": "friend",
+      "name": "Pierre-Auguste Renoir",
+      "id": "pierre-auguste-renoir",
+      "note": "They met as students, and in 1869 painted together at La Grenouillère on the Seine."
+    },
+    {
+      "tie": "friend",
+      "name": "Alfred Sisley",
+      "id": "alfred-sisley",
+      "note": "Another fellow student; the two often painted together."
+    },
+    {
+      "tie": "friend",
+      "name": "Édouard Manet",
+      "id": "edouard-manet",
+      "note": "An influence on Monet’s figure pictures of the 1860s, and later a friend."
+    },
+    {
+      "tie": "friend",
+      "name": "Camille Pissarro",
+      "id": "camille-pissarro",
+      "note": "They met in about 1860 at the Académie Suisse, an informal art school in Paris. In 1892 Monet lent him the money to buy his house."
+    },
+    {
+      "tie": "friend",
+      "name": "Gustave Caillebotte",
+      "id": "gustave-caillebotte",
+      "note": "A painter with money, who bought Monet’s pictures and paid the rent for his studio."
+    },
+    {
+      "tie": "influence",
+      "name": "Katsushika Hokusai",
+      "id": "katsushika-hokusai",
+      "note": "Monet collected Japanese prints. One by Hokusai may have inspired “Garden at Sainte-Adresse”."
+    },
+    {
+      "tie": "influence",
+      "name": "Utagawa Hiroshige",
+      "id": "utagawa-hiroshige",
+      "note": "Monet owned his print of a curved bridge with wisteria, and built such a bridge over his own pond."
+    },
+    {
+      "tie": "influenced",
+      "name": "Wassily Kandinsky",
+      "id": "wassily-kandinsky",
+      "note": "The “Haystacks” showed him “the unsuspected power of the palette”."
+    }
+  ],
+  "signs": [
+    {
+      "label": "Coloured shadows",
+      "text": "His shadows are not grey or black. On this snow they are blue and violet: next to yellow sunlight, a shadow looks bluish.",
+      "painting": "the-magpie",
+      "x": 0.42,
+      "y": 0.78
+    },
+    {
+      "label": "Patches of paint",
+      "text": "Look for broad, flat strokes set side by side. Here they make the ripples, light against dark; the bathers further back are just dabs.",
+      "painting": "bathers-at-la-grenouillere",
+      "x": 0.85,
+      "y": 0.8
+    },
+    {
+      "label": "Everything in a haze",
+      "text": "Snow and mist fascinated him, because they change the colours of familiar places. Here sky and water can hardly be told apart, and things have no clear edges.",
+      "painting": "impression-sunrise",
+      "x": 0.3,
+      "y": 0.45
+    },
+    {
+      "label": "One subject, many times",
+      "text": "He painted whole series of one subject, at different hours, in different seasons and weather. These stacks of grain near his house fill 25 canvases.",
+      "painting": "haystacks-end-of-summer",
+      "x": 0.64,
+      "y": 0.5
+    },
+    {
+      "label": "Water without a shore",
+      "text": "In the later pictures of his pond there is no bank and no horizon, only the surface of the water, with lilies and the reflections of leaves and clouds.",
+      "painting": "water-lilies-1906",
+      "x": 0.35,
+      "y": 0.5
+    }
+  ],
+  "paintings": [
+    {
+      "id": "women-in-the-garden",
+      "title": "Women in the Garden",
+      "original": "Femmes au jardin",
+      "date": "c. 1866–67",
+      "from": 1866,
+      "to": 1867,
+      "technique": "Oil on canvas",
+      "size": "255 × 205 cm",
+      "where": "Musée d’Orsay, Paris",
+      "genres": [
+        "everyday"
+      ],
+      "subjects": [
+        "garden"
+      ],
+      "about": [
+        "Women in fashionable clothes in the garden of a house that Monet rented. His companion Camille Doncieux, later his wife, posed for the figures; for the dresses he used pictures in magazines. His theme was the play of light and air. He worked outdoors on this very large canvas and finished it indoors."
+      ],
+      "details": [
+        {
+          "label": "White dresses",
+          "text": "The museum praises how well he painted the white of the dresses and tied them into the composition.",
+          "x": 0.3,
+          "y": 0.8
+        },
+        {
+          "label": "On wheels?",
+          "text": "Later viewers, says one of Monet’s biographers, have felt that the figures don’t quite belong in the garden. This woman seems to glide along “as if she had a trolley concealed beneath her dress”.",
+          "x": 0.72,
+          "y": 0.55
+        }
+      ],
+      "story": [
+        "To paint the upper half outdoors without changing his point of view, Monet lowered the canvas into a trench that he had dug. In 1867 the jury of the Salon, the official exhibition in Paris, refused the picture; its heavy brushstrokes were one of the reasons. “Too many young people think of nothing but continuing in this abominable direction,” one judge said. The painter Frédéric Bazille bought it to help Monet, who had no money."
+      ],
+      "img": {
+        "commons": "File:Claude Monet - Femmes au jardin.jpg",
+        "small": "art/claude-monet/women-in-the-garden-62743d.webp",
+        "width": 1023,
+        "height": 1262,
+        "large": {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/9/9a/Claude_Monet_-_Femmes_au_jardin.jpg",
+          "width": 1023,
+          "bytes": 424231
+        },
+        "license": "Public domain",
+        "author": "Claude Monet",
+        "source": "https://commons.wikimedia.org/wiki/File:Claude_Monet_-_Femmes_au_jardin.jpg"
+      }
+    },
+    {
+      "id": "garden-at-sainte-adresse",
+      "title": "Garden at Sainte-Adresse",
+      "original": "Jardin à Sainte-Adresse",
+      "date": "1867",
+      "from": 1867,
+      "to": 1867,
+      "technique": "Oil on canvas",
+      "size": "98.1 × 129.9 cm",
+      "where": "Metropolitan Museum of Art, New York",
+      "genres": [
+        "everyday",
+        "seascape"
+      ],
+      "subjects": [
+        "garden",
+        "ships"
+      ],
+      "about": [
+        "A garden by the sea in Sainte-Adresse, a resort near Le Havre where Monet spent the summer of 1867. The man in the chair in front is probably his father, and relatives probably posed for the others. It looks like a well-to-do family at ease, but relations between Monet and his father were tense that summer. The family disapproved of his relationship with Camille, who later became his wife."
+      ],
+      "details": [
+        {
+          "label": "Three flat bands",
+          "text": "Garden, sea and sky seem to stand one above the other instead of leading into the distance. This would have reminded Monet’s circle of Japanese prints, which they collected.",
+          "x": 0.5,
+          "y": 0.36
+        },
+        {
+          "label": "The flags",
+          "text": "In his letters Monet called this “the Chinese painting in which there are flags”. Renoir called it “the Japanese painting”.",
+          "x": 0.73,
+          "y": 0.14
+        },
+        {
+          "label": "Spots of pure colour",
+          "text": "Smooth, traditional passages stand beside quick separate strokes and spots of pure colour.",
+          "x": 0.22,
+          "y": 0.87
+        }
+      ],
+      "img": {
+        "commons": "File:Claude Monet - Jardin à Sainte-Adresse.jpg",
+        "small": "art/claude-monet/garden-at-sainte-adresse-f7ec2e.webp",
+        "width": 5940,
+        "height": 4453,
+        "large": {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/Claude_Monet_-_Jardin_%C3%A0_Sainte-Adresse.jpg/1920px-Claude_Monet_-_Jardin_%C3%A0_Sainte-Adresse.jpg",
+          "width": 1920,
+          "bytes": 797443
+        },
+        "zoom": {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/Claude_Monet_-_Jardin_%C3%A0_Sainte-Adresse.jpg/3840px-Claude_Monet_-_Jardin_%C3%A0_Sainte-Adresse.jpg",
+          "width": 3840,
+          "bytes": 2735329
+        },
+        "license": "Public domain",
+        "author": "Claude Monet",
+        "source": "https://commons.wikimedia.org/wiki/File:Claude_Monet_-_Jardin_%C3%A0_Sainte-Adresse.jpg"
+      }
+    },
+    {
+      "id": "the-magpie",
+      "title": "The Magpie",
+      "original": "La Pie",
+      "date": "1868–69",
+      "from": 1868,
+      "to": 1869,
+      "technique": "Oil on canvas",
+      "size": "89 × 130 cm",
+      "where": "Musée d’Orsay, Paris",
+      "genres": [
+        "landscape"
+      ],
+      "subjects": [
+        "winter",
+        "snow"
+      ],
+      "about": [
+        "A single black magpie sits on a gate, and the sun shines on fresh snow. There are no people, so the bird draws all the attention. Monet painted it in the winter of 1868–69 near Étretat in Normandy. A patron had helped him to rent a house there for Camille and their small son. It is his largest winter picture."
+      ],
+      "details": [
+        {
+          "label": "The magpie",
+          "text": "One small black bird draws the eye in a picture that is nearly all white.",
+          "x": 0.16,
+          "y": 0.41
+        },
+        {
+          "label": "Blue shadows",
+          "text": "One of the first examples of the coloured shadows that later became typical of the Impressionists.",
+          "x": 0.6,
+          "y": 0.75
+        }
+      ],
+      "story": [
+        "The jury of the Salon, the official exhibition in Paris, refused the picture in 1869. According to one critic they found it “too common and too coarse”. “This rejection has taken the bread from my mouth,” Monet told a writer. The Musée d’Orsay acquired it in 1984, and it became one of the most popular paintings there."
+      ],
+      "img": {
+        "commons": "File:Claude Monet - The Magpie - Google Art Project.jpg",
+        "small": "art/claude-monet/the-magpie-d0cc94.webp",
+        "width": 4289,
+        "height": 2909,
+        "large": {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Claude_Monet_-_The_Magpie_-_Google_Art_Project.jpg/1920px-Claude_Monet_-_The_Magpie_-_Google_Art_Project.jpg",
+          "width": 1920,
+          "bytes": 706147
+        },
+        "zoom": {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Claude_Monet_-_The_Magpie_-_Google_Art_Project.jpg/3840px-Claude_Monet_-_The_Magpie_-_Google_Art_Project.jpg",
+          "width": 3840,
+          "bytes": 1686710
+        },
+        "license": "Public domain",
+        "author": "Claude Monet",
+        "source": "https://commons.wikimedia.org/wiki/File:Claude_Monet_-_The_Magpie_-_Google_Art_Project.jpg"
+      }
+    },
+    {
+      "id": "bathers-at-la-grenouillere",
+      "title": "Bathers at La Grenouillère",
+      "date": "1869",
+      "from": 1869,
+      "to": 1869,
+      "technique": "Oil on canvas",
+      "size": "73 × 92 cm",
+      "where": "National Gallery, London",
+      "genres": [
+        "everyday",
+        "landscape"
+      ],
+      "subjects": [
+        "river",
+        "boats",
+        "bathing"
+      ],
+      "about": [
+        "La Grenouillère, “the Frog Pond”, was a place on the Seine west of Paris where city people came by train to swim, row, eat and dance. Rowing boats wait in front of us; people chat on a narrow footbridge. In the summer of 1869 Monet and Renoir painted here together. Monet called his quick pictures “bad sketches” for a large painting. They were an important step towards Impressionism."
+      ],
+      "details": [
+        {
+          "label": "A few swift strokes",
+          "text": "Two women in bathing costumes and a man, drawn almost like a caricature.",
+          "x": 0.83,
+          "y": 0.4
+        },
+        {
+          "label": "The footbridge",
+          "text": "It cuts the picture in two and stops the eye from gliding smoothly into the distance.",
+          "x": 0.5,
+          "y": 0.52
+        },
+        {
+          "label": "Boats",
+          "text": "Their shapes are set down with thick lines of paint, without small detail.",
+          "x": 0.4,
+          "y": 0.8
+        }
+      ],
+      "img": {
+        "commons": "File:Monet - Bathers at La Grenouillère.jpg",
+        "small": "art/claude-monet/bathers-at-la-grenouillere-c3544e.webp",
+        "width": 5319,
+        "height": 4226,
+        "large": {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Monet_-_Bathers_at_La_Grenouill%C3%A8re.jpg/1920px-Monet_-_Bathers_at_La_Grenouill%C3%A8re.jpg",
+          "width": 1920,
+          "bytes": 967682
+        },
+        "zoom": {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Monet_-_Bathers_at_La_Grenouill%C3%A8re.jpg/3840px-Monet_-_Bathers_at_La_Grenouill%C3%A8re.jpg",
+          "width": 3840,
+          "bytes": 3485948
+        },
+        "license": "Public domain",
+        "author": "Claude Monet",
+        "source": "https://commons.wikimedia.org/wiki/File:Monet_-_Bathers_at_La_Grenouill%C3%A8re.jpg"
+      }
+    },
+    {
+      "id": "impression-sunrise",
+      "title": "Impression, Sunrise",
+      "original": "Impression, soleil levant",
+      "date": "1872",
+      "from": 1872,
+      "to": 1872,
+      "technique": "Oil on canvas",
+      "size": "50 × 65 cm",
+      "where": "Musée Marmottan Monet, Paris",
+      "genres": [
+        "seascape"
+      ],
+      "subjects": [
+        "ships",
+        "sunrise",
+        "fog"
+      ],
+      "about": [
+        "Sunrise over the harbour of Le Havre, where Monet grew up, seen from the window of his hotel room. Cranes, chimneys and masts stand in the mist. He painted the picture in just a few hours, with a freedom that surprised those who saw it."
+      ],
+      "details": [
+        {
+          "label": "The sun",
+          "text": "It looks like the brightest spot, but it is exactly as bright as the sky around it. In a black-and-white copy it almost disappears.",
+          "x": 0.68,
+          "y": 0.31
+        },
+        {
+          "label": "The boats",
+          "text": "Ferrymen in rowing boats. Monet added them at the very end, together with the sun and its reflection.",
+          "x": 0.385,
+          "y": 0.715
+        },
+        {
+          "label": "A modern port",
+          "text": "Behind the tall masts are not trees but the smoking chimneys of steamships.",
+          "x": 0.2,
+          "y": 0.4
+        }
+      ],
+      "story": [
+        "The picture was in the exhibition that Monet and his friends held in 1874. For the catalogue he was asked for a title. It couldn’t really be taken for a view of Le Havre, he said, so: “Put ‘Impression’.” The critic Louis Leroy made fun of it in a review called “The Exhibition of the Impressionists”, and the group had its name.",
+        "Thieves stole the painting from the museum in 1985. It was found again in 1990."
+      ],
+      "img": {
+        "commons": "File:Monet - Impression, Sunrise.jpg",
+        "small": "art/claude-monet/impression-sunrise-65a96c.webp",
+        "width": 5773,
+        "height": 4478,
+        "large": {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Monet_-_Impression%2C_Sunrise.jpg/1920px-Monet_-_Impression%2C_Sunrise.jpg",
+          "width": 1920,
+          "bytes": 804833
+        },
+        "zoom": {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Monet_-_Impression%2C_Sunrise.jpg/3840px-Monet_-_Impression%2C_Sunrise.jpg",
+          "width": 3840,
+          "bytes": 3385462
+        },
+        "license": "Public domain",
+        "author": "Claude Monet",
+        "source": "https://commons.wikimedia.org/wiki/File:Monet_-_Impression,_Sunrise.jpg"
+      }
+    },
+    {
+      "id": "the-poppy-field-near-argenteuil",
+      "title": "The Poppy Field near Argenteuil",
+      "original": "Coquelicots",
+      "date": "1873",
+      "from": 1873,
+      "to": 1873,
+      "technique": "Oil on canvas",
+      "size": "50 × 65 cm",
+      "where": "Musée d’Orsay, Paris",
+      "genres": [
+        "landscape"
+      ],
+      "subjects": [
+        "flowers",
+        "mother-and-child",
+        "fields"
+      ],
+      "about": [
+        "A woman with a parasol and a child walk through a field of poppies; a second pair, much like the first, stands further back. The woman in front is probably Monet’s wife Camille, with their son Jean, who was six. Monet lived in Argenteuil near Paris at the time. The field was probably close by. He showed the picture in 1874 in the first exhibition of the Impressionists."
+      ],
+      "details": [
+        {
+          "label": "Two pairs",
+          "text": "The two pairs of mother and child mark a slanting line through the field, on which the picture is built.",
+          "x": 0.265,
+          "y": 0.45
+        },
+        {
+          "label": "Red and blue-green",
+          "text": "Red rules the left half of the field, a blue-green the right.",
+          "x": 0.4,
+          "y": 0.72
+        }
+      ],
+      "img": {
+        "commons": "File:Claude Monet - Poppy Field - Google Art Project.jpg",
+        "small": "art/claude-monet/the-poppy-field-near-argenteuil-220f49.webp",
+        "width": 5586,
+        "height": 4258,
+        "large": {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Claude_Monet_-_Poppy_Field_-_Google_Art_Project.jpg/1920px-Claude_Monet_-_Poppy_Field_-_Google_Art_Project.jpg",
+          "width": 1920,
+          "bytes": 880155
+        },
+        "zoom": {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Claude_Monet_-_Poppy_Field_-_Google_Art_Project.jpg/3840px-Claude_Monet_-_Poppy_Field_-_Google_Art_Project.jpg",
+          "width": 3840,
+          "bytes": 3178160
+        },
+        "license": "Public domain",
+        "author": "Claude Monet",
+        "source": "https://commons.wikimedia.org/wiki/File:Claude_Monet_-_Poppy_Field_-_Google_Art_Project.jpg"
+      }
+    },
+    {
+      "id": "boulevard-des-capucines",
+      "title": "Boulevard des Capucines",
+      "date": "1873–74",
+      "from": 1873,
+      "to": 1874,
+      "technique": "Oil on canvas",
+      "size": "80.3 × 60.3 cm",
+      "where": "Nelson-Atkins Museum of Art, Kansas City",
+      "genres": [
+        "landscape",
+        "everyday"
+      ],
+      "subjects": [
+        "town-view",
+        "winter"
+      ],
+      "about": [
+        "A snowy winter day in the newly rebuilt part of Paris around the Opera. The street is crowded with walkers and carriages. Monet looked down on it from the studio of the photographer Nadar. The first exhibition of the Impressionists opened in the same rooms in 1874. He painted the street twice. The other picture, on a sunny day, is now in Moscow; it is believed to be the one that hung in that exhibition."
+      ],
+      "details": [
+        {
+          "label": "Strokes for people",
+          "text": "The walkers are short dark strokes without clear outlines; the black suggests the coats that people of means wore. A critic called such figures in the other version “black-tongue lickings”.",
+          "x": 0.62,
+          "y": 0.84
+        },
+        {
+          "label": "Pink balloons",
+          "text": "A large bunch of reddish-pink balloons in the crowd.",
+          "x": 0.935,
+          "y": 0.73
+        },
+        {
+          "label": "Men in top hats",
+          "text": "They look down on the street from the balcony next door.",
+          "x": 0.92,
+          "y": 0.53
+        },
+        {
+          "label": "A column for posters",
+          "text": "The yellow and brown shape by the trees is a Morris column, which carried advertisements.",
+          "x": 0.515,
+          "y": 0.73
+        }
+      ],
+      "img": {
+        "commons": "File:Claude Monet - Boulevard des Capucines (The Nelson-Atkins Museum of Art).jpg",
+        "small": "art/claude-monet/boulevard-des-capucines-5aefd3.webp",
+        "width": 2958,
+        "height": 3991,
+        "large": {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/Claude_Monet_-_Boulevard_des_Capucines_%28The_Nelson-Atkins_Museum_of_Art%29.jpg/1920px-Claude_Monet_-_Boulevard_des_Capucines_%28The_Nelson-Atkins_Museum_of_Art%29.jpg",
+          "width": 1920,
+          "bytes": 1846448
+        },
+        "zoom": {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/b/b9/Claude_Monet_-_Boulevard_des_Capucines_%28The_Nelson-Atkins_Museum_of_Art%29.jpg",
+          "width": 2958,
+          "bytes": 3422735
+        },
+        "license": "Public domain",
+        "author": "Claude Monet",
+        "source": "https://commons.wikimedia.org/wiki/File:Claude_Monet_-_Boulevard_des_Capucines_(The_Nelson-Atkins_Museum_of_Art).jpg"
+      }
+    },
+    {
+      "id": "woman-with-a-parasol",
+      "title": "Woman with a Parasol",
+      "original": "La Promenade",
+      "date": "1875",
+      "from": 1875,
+      "to": 1875,
+      "technique": "Oil on canvas",
+      "size": "100 × 81 cm",
+      "where": "National Gallery of Art, Washington",
+      "genres": [
+        "everyday"
+      ],
+      "subjects": [
+        "mother-and-child",
+        "wind"
+      ],
+      "about": [
+        "Monet’s wife Camille and their son Jean on a walk on a windy summer’s day. We look up at her from below, against white clouds and a blue sky. Monet painted the picture outdoors and quickly, probably within a few hours. It is a moment from family life, not a formal portrait."
+      ],
+      "details": [
+        {
+          "label": "Wind",
+          "text": "It blows her veil and makes her white dress billow.",
+          "x": 0.75,
+          "y": 0.2
+        },
+        {
+          "label": "Green above and below",
+          "text": "The green underside of the parasol echoes the waving grass.",
+          "x": 0.42,
+          "y": 0.13
+        },
+        {
+          "label": "Jean, half hidden",
+          "text": "The boy stands behind a rise in the ground and is seen only from the waist up. This gives the picture depth.",
+          "x": 0.27,
+          "y": 0.6
+        }
+      ],
+      "img": {
+        "commons": "File:Claude Monet - Woman with a Parasol - Madame Monet and Her Son - Google Art Project.jpg",
+        "small": "art/claude-monet/woman-with-a-parasol-86bf24.webp",
+        "width": 6001,
+        "height": 7455,
+        "large": {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Claude_Monet_-_Woman_with_a_Parasol_-_Madame_Monet_and_Her_Son_-_Google_Art_Project.jpg/1920px-Claude_Monet_-_Woman_with_a_Parasol_-_Madame_Monet_and_Her_Son_-_Google_Art_Project.jpg",
+          "width": 1920,
+          "bytes": 1760658
+        },
+        "zoom": {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Claude_Monet_-_Woman_with_a_Parasol_-_Madame_Monet_and_Her_Son_-_Google_Art_Project.jpg/3840px-Claude_Monet_-_Woman_with_a_Parasol_-_Madame_Monet_and_Her_Son_-_Google_Art_Project.jpg",
+          "width": 3840,
+          "bytes": 6924395
+        },
+        "license": "Public domain",
+        "author": "Claude Monet",
+        "source": "https://commons.wikimedia.org/wiki/File:Claude_Monet_-_Woman_with_a_Parasol_-_Madame_Monet_and_Her_Son_-_Google_Art_Project.jpg"
+      }
+    },
+    {
+      "id": "la-japonaise",
+      "title": "La Japonaise",
+      "date": "1876",
+      "from": 1876,
+      "to": 1876,
+      "technique": "Oil on canvas",
+      "size": "231.8 × 142.3 cm",
+      "where": "Museum of Fine Arts, Boston",
+      "genres": [
+        "everyday"
+      ],
+      "subjects": [
+        "japan",
+        "costume"
+      ],
+      "about": [
+        "Camille, Monet’s wife, poses in a padded red kimono in front of a wall of Japanese fans. She had dark hair; the blonde wig stresses that a European woman is acting a part. Japanese things were in fashion in Paris, and Monet needed money badly. He hoped to sell the picture at a high price."
+      ],
+      "details": [
+        {
+          "label": "The samurai",
+          "text": "Embroidered on the robe, with dark hair and a stern face, he grips the sword in his belt: the opposite of the smiling blonde woman. Some writers found his place on her body suggestive.",
+          "x": 0.74,
+          "y": 0.57
+        },
+        {
+          "label": "The French flag",
+          "text": "Her folding fan has the colours of the French flag.",
+          "x": 0.59,
+          "y": 0.13
+        },
+        {
+          "label": "An astonished look",
+          "text": "The Japanese woman on this fan seems almost astonished at her European counterpart.",
+          "x": 0.92,
+          "y": 0.32
+        }
+      ],
+      "story": [
+        "In 1918 two art dealers told Monet that the picture had been sold for a good price. He was ashamed of it, he is said to have answered: he had painted it only to please the market. He called it “a piece of filth”. Some scholars doubt that he always thought so. While he was working on it, he wrote to a critic that the richly embroidered kimono was “superb” to paint. Others think that this letter was a kind of advertisement."
+      ],
+      "img": {
+        "commons": "File:Claude Monet - La Japonaise (Museum of Fine Arts, Boston).jpg",
+        "small": "art/claude-monet/la-japonaise-1c481c.webp",
+        "width": 4178,
+        "height": 6900,
+        "large": {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/Claude_Monet_-_La_Japonaise_%28Museum_of_Fine_Arts%2C_Boston%29.jpg/1280px-Claude_Monet_-_La_Japonaise_%28Museum_of_Fine_Arts%2C_Boston%29.jpg",
+          "width": 1280,
+          "bytes": 1120217
+        },
+        "zoom": {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/Claude_Monet_-_La_Japonaise_%28Museum_of_Fine_Arts%2C_Boston%29.jpg/3840px-Claude_Monet_-_La_Japonaise_%28Museum_of_Fine_Arts%2C_Boston%29.jpg",
+          "width": 3840,
+          "bytes": 9054790
+        },
+        "license": "Public domain",
+        "author": "Claude Monet",
+        "source": "https://commons.wikimedia.org/wiki/File:Claude_Monet_-_La_Japonaise_(Museum_of_Fine_Arts,_Boston).jpg"
+      }
+    },
+    {
+      "id": "gare-saint-lazare",
+      "title": "The Gare Saint-Lazare",
+      "original": "La Gare Saint-Lazare",
+      "date": "1877",
+      "from": 1877,
+      "to": 1877,
+      "technique": "Oil on canvas",
+      "size": "75 × 105 cm",
+      "where": "Musée d’Orsay, Paris",
+      "genres": [
+        "everyday",
+        "landscape"
+      ],
+      "subjects": [
+        "train",
+        "town-view"
+      ],
+      "about": [
+        "Steam and smoke under the roof of the Gare Saint-Lazare, the Paris station for trains to Normandy. In January 1877 Monet got permission to paint there, and by March he had made twelve pictures of the station. Some show it from inside, like this one, others from outside. Trains were a sign of the modern age. Seven of the pictures were listed for the Impressionist exhibition of the same year, but perhaps only six were hung."
+      ],
+      "details": [
+        {
+          "label": "Steam and smoke",
+          "text": "They hide what is further away and dissolve its shapes. Monet studied how they change light and colour, being now transparent, now not.",
+          "x": 0.39,
+          "y": 0.33
+        },
+        {
+          "label": "Iron and glass",
+          "text": "The station’s roof is made of glass and iron. It had been enlarged in the 1850s and 1860s and was one of the city’s new buildings.",
+          "x": 0.5,
+          "y": 0.06
+        },
+        {
+          "label": "New houses",
+          "text": "The buildings behind belong to the great rebuilding of Paris under the prefect Haussmann.",
+          "x": 0.85,
+          "y": 0.56
+        }
+      ],
+      "img": {
+        "commons": "File:Claude Monet - The Saint-Lazare Station - Google Art Project.jpg",
+        "small": "art/claude-monet/gare-saint-lazare-b0fc51.webp",
+        "width": 3708,
+        "height": 2757,
+        "large": {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/Claude_Monet_-_The_Saint-Lazare_Station_-_Google_Art_Project.jpg/1920px-Claude_Monet_-_The_Saint-Lazare_Station_-_Google_Art_Project.jpg",
+          "width": 1920,
+          "bytes": 1222112
+        },
+        "zoom": {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/6/61/Claude_Monet_-_The_Saint-Lazare_Station_-_Google_Art_Project.jpg",
+          "width": 3708,
+          "bytes": 4968524
+        },
+        "license": "Public domain",
+        "author": "Claude Monet",
+        "source": "https://commons.wikimedia.org/wiki/File:Claude_Monet_-_The_Saint-Lazare_Station_-_Google_Art_Project.jpg"
+      }
+    },
+    {
+      "id": "camille-monet-on-her-deathbed",
+      "title": "Camille Monet on Her Deathbed",
+      "original": "Camille sur son lit de mort",
+      "date": "1879",
+      "from": 1879,
+      "to": 1879,
+      "technique": "Oil on canvas",
+      "size": "90 × 68 cm",
+      "where": "Musée d’Orsay, Paris",
+      "genres": [
+        "portrait"
+      ],
+      "subjects": [
+        "death"
+      ],
+      "about": [
+        "Camille, Monet’s first wife and the model for many of his pictures, died on 5 September 1879. She was 32. He painted her on her deathbed, in white, grey and purple. The critic John Berger called it “a terrible blizzard of loss” that will wipe out her features for ever."
+      ],
+      "details": [
+        {
+          "label": "The colours of death",
+          "text": "Monet later described the blue, yellow and grey tones that he had seen in her face.",
+          "x": 0.54,
+          "y": 0.24
+        },
+        {
+          "label": "Stamped, not signed",
+          "text": "The name at the lower right is a stamp, not a signature by hand.",
+          "x": 0.78,
+          "y": 0.955
+        }
+      ],
+      "story": [
+        "Many years later Monet told his friend Georges Clemenceau, the politician, that his need to analyse colours was both a joy and a torment. “I one day found myself looking at my beloved wife’s dead face and just systematically noting the colours according to an automatic reflex.”"
+      ],
+      "img": {
+        "commons": "File:Musée d'Orsay (05.02.2025) 74.jpg",
+        "cut": true,
+        "small": "art/claude-monet/camille-monet-on-her-deathbed-ec66ed.webp",
+        "width": 1776,
+        "height": 2347,
+        "large": {
+          "url": "art-large/camille-monet-on-her-deathbed-ec66ed.webp",
+          "width": 1776,
+          "bytes": 476122
+        },
+        "license": "CC BY-SA 4.0",
+        "author": "Gargarapalvin",
+        "source": "https://commons.wikimedia.org/wiki/File:Mus%C3%A9e_d'Orsay_(05.02.2025)_74.jpg"
+      }
+    },
+    {
+      "id": "stormy-sea-at-etretat",
+      "title": "Stormy Sea at Étretat",
+      "original": "Étretat, mer agitée",
+      "date": "1883",
+      "from": 1883,
+      "to": 1883,
+      "technique": "Oil on canvas",
+      "size": "81 × 100 cm",
+      "where": "Musée des Beaux-Arts, Lyon",
+      "genres": [
+        "seascape"
+      ],
+      "subjects": [
+        "storm",
+        "cliffs",
+        "boats"
+      ],
+      "about": [
+        "Waves break against the cliffs of Étretat, a town in Normandy famous for its white rocks and natural arches. Two men stand by a boat on the beach and watch the sea. Between 1883 and 1886 Monet came here again and again. He often took a hotel room from which he could study the coast through the window. His pictures of these cliffs, about fifty in all, prepared the way for his later series."
+      ],
+      "details": [
+        {
+          "label": "Two men",
+          "text": "Small dark figures by a boat that has been pulled onto the beach, watching the waves.",
+          "x": 0.545,
+          "y": 0.87
+        },
+        {
+          "label": "Rock and water",
+          "text": "In his pictures of Étretat, thick strokes build the mass of the cliffs. For the light on the sea he used short, broken ones.",
+          "x": 0.35,
+          "y": 0.27
+        }
+      ],
+      "img": {
+        "commons": "File:Monet - Mer agitée à Etretat.jpg",
+        "small": "art/claude-monet/stormy-sea-at-etretat-5c44c1.webp",
+        "width": 4261,
+        "height": 3400,
+        "large": {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Monet_-_Mer_agit%C3%A9e_%C3%A0_Etretat.jpg/1920px-Monet_-_Mer_agit%C3%A9e_%C3%A0_Etretat.jpg",
+          "width": 1920,
+          "bytes": 1335587
+        },
+        "zoom": {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Monet_-_Mer_agit%C3%A9e_%C3%A0_Etretat.jpg/3840px-Monet_-_Mer_agit%C3%A9e_%C3%A0_Etretat.jpg",
+          "width": 3840,
+          "bytes": 3544727
+        },
+        "license": "Public domain",
+        "author": "Claude Monet",
+        "source": "https://commons.wikimedia.org/wiki/File:Monet_-_Mer_agit%C3%A9e_%C3%A0_Etretat.jpg"
+      }
+    },
+    {
+      "id": "haystacks-end-of-summer",
+      "title": "Haystacks, End of Summer",
+      "original": "Meules, fin de l’été",
+      "date": "1891",
+      "from": 1891,
+      "to": 1891,
+      "technique": "Oil on canvas",
+      "size": "60.5 × 100.5 cm",
+      "where": "Musée d’Orsay, Paris",
+      "genres": [
+        "landscape"
+      ],
+      "subjects": [
+        "harvest",
+        "fields",
+        "series"
+      ],
+      "about": [
+        "Two stacks in a field near Monet’s house in Giverny. They are usually called haystacks, but they held sheaves of grain, kept dry until the threshing. Monet later told how he had asked his stepdaughter for two canvases, one for sunny weather and one for grey. Soon she was bringing more and more, because the light kept changing. The truth of this story has been doubted. The series, begun in 1890, grew to 25 pictures."
+      ],
+      "details": [
+        {
+          "label": "A roof of straw",
+          "text": "Straw, or sometimes hay, was laid on top like a thatched roof, to protect the grain from the weather.",
+          "x": 0.65,
+          "y": 0.35
+        },
+        {
+          "label": "Colour from the light",
+          "text": "A stack takes on other colours at every hour and season. Monet painted the direct light and the light thrown back from things around.",
+          "x": 0.13,
+          "y": 0.66
+        }
+      ],
+      "story": [
+        "Fifteen pictures of the series were shown in Paris in May 1891, and most were sold within a month. The Russian painter Kandinsky wrote about them in his memoirs: “What suddenly became clear to me was the unsuspected power of the palette.”"
+      ],
+      "img": {
+        "commons": "File:Claude Monet - Haystacks, end of Summer - Google Art Project.jpg",
+        "small": "art/claude-monet/haystacks-end-of-summer-5907e5.webp",
+        "width": 7424,
+        "height": 4365,
+        "large": {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Claude_Monet_-_Haystacks%2C_end_of_Summer_-_Google_Art_Project.jpg/1920px-Claude_Monet_-_Haystacks%2C_end_of_Summer_-_Google_Art_Project.jpg",
+          "width": 1920,
+          "bytes": 852909
+        },
+        "zoom": {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Claude_Monet_-_Haystacks%2C_end_of_Summer_-_Google_Art_Project.jpg/3840px-Claude_Monet_-_Haystacks%2C_end_of_Summer_-_Google_Art_Project.jpg",
+          "width": 3840,
+          "bytes": 3261909
+        },
+        "license": "Public domain",
+        "author": "Claude Monet",
+        "source": "https://commons.wikimedia.org/wiki/File:Claude_Monet_-_Haystacks,_end_of_Summer_-_Google_Art_Project.jpg"
+      }
+    },
+    {
+      "id": "the-four-trees",
+      "title": "The Four Trees",
+      "original": "Les Quatre Arbres",
+      "date": "1891",
+      "from": 1891,
+      "to": 1891,
+      "technique": "Oil on canvas",
+      "size": "81.9 × 81.6 cm",
+      "where": "Metropolitan Museum of Art, New York",
+      "genres": [
+        "landscape"
+      ],
+      "subjects": [
+        "trees",
+        "river",
+        "series"
+      ],
+      "about": [
+        "Four poplars on the bank of the Epte, a small river about two kilometres from Monet’s house. Their tops are cut off by the edge of the picture, and the water reflects their trunks. Monet painted a row of these trees 23 times from the summer to the autumn of 1891. He came by boat and worked on the river."
+      ],
+      "details": [
+        {
+          "label": "Four upright lines",
+          "text": "The trunks are less trees than lines that hold the picture together, nearly a pattern on a flat square.",
+          "x": 0.36,
+          "y": 0.3
+        },
+        {
+          "label": "The bank",
+          "text": "The dark bank draws one horizontal line across them.",
+          "x": 0.7,
+          "y": 0.7
+        },
+        {
+          "label": "A bend in the river",
+          "text": "Behind the four trunks the row of poplars follows the winding river into the distance.",
+          "x": 0.3,
+          "y": 0.45
+        }
+      ],
+      "story": [
+        "Early in the summer Monet found that the trunks had been marked with an axe. The village was going to sell the trees at auction to be felled. He made a deal with the timber merchant who wanted to buy them: Monet would pay part of the price if it went too high, and the trees would stay up until he had finished."
+      ],
+      "img": {
+        "commons": "File:The Four Trees MET DT832.jpg",
+        "small": "art/claude-monet/the-four-trees-6acd52.webp",
+        "width": 3689,
+        "height": 3658,
+        "large": {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/The_Four_Trees_MET_DT832.jpg/1920px-The_Four_Trees_MET_DT832.jpg",
+          "width": 1920,
+          "bytes": 1360915
+        },
+        "zoom": {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/8/87/The_Four_Trees_MET_DT832.jpg",
+          "width": 3689,
+          "bytes": 4178536
+        },
+        "license": "CC0",
+        "author": "Claude Monet",
+        "source": "https://commons.wikimedia.org/wiki/File:The_Four_Trees_MET_DT832.jpg"
+      }
+    },
+    {
+      "id": "rouen-cathedral-morning-light",
+      "title": "The Portal of Rouen Cathedral in Morning Light",
+      "date": "1894",
+      "from": 1894,
+      "to": 1894,
+      "technique": "Oil on canvas",
+      "size": "100.3 × 65.1 cm",
+      "where": "J. Paul Getty Museum, Los Angeles",
+      "genres": [
+        "landscape"
+      ],
+      "subjects": [
+        "church",
+        "series"
+      ],
+      "about": [
+        "The great west front of Rouen Cathedral as it comes out of the morning mist. Light runs down the stone from above; the lower part still lies in shadow. The building was not the real subject. Its rough grey surface gave Monet something fixed on which to watch light and air. In 1892 and 1893 he painted more than thirty views of this front from rooms across the street and finished them in his studio in 1894."
+      ],
+      "details": [
+        {
+          "label": "First sunlight",
+          "text": "Direct, warm sun catches only the edges of the towers.",
+          "x": 0.15,
+          "y": 0.27
+        },
+        {
+          "label": "No cross",
+          "text": "Monet left out the cross on the central pinnacle. He was not interested in the cathedral as a religious symbol.",
+          "x": 0.7,
+          "y": 0.04
+        },
+        {
+          "label": "Two people",
+          "text": "Two dark figures, almost invisible, in front of the left-hand door.",
+          "x": 0.29,
+          "y": 0.89
+        },
+        {
+          "label": "Paint like stone",
+          "text": "Monet built up the paint layer upon layer, “like the masonry of the façade itself”, as the art historian Paul Tucker puts it.",
+          "x": 0.5,
+          "y": 0.5
+        }
+      ],
+      "story": [
+        "The series drove Monet to despair. He had nightmares in which the cathedral, in pink, blue or yellow, fell on top of him. “In the end, I am trying to do the impossible,” he wrote. In 1895 he showed twenty of the pictures in Paris, and eight were sold before the exhibition was over."
+      ],
+      "img": {
+        "commons": "File:Claude Monet - The Portal of Rouen Cathedral in Morning Light (1894) - Getty Center 2001.33.jpg",
+        "small": "art/claude-monet/rouen-cathedral-morning-light-b3e748.webp",
+        "width": 6159,
+        "height": 9521,
+        "large": {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/Claude_Monet_-_The_Portal_of_Rouen_Cathedral_in_Morning_Light_%281894%29_-_Getty_Center_2001.33.jpg/1280px-Claude_Monet_-_The_Portal_of_Rouen_Cathedral_in_Morning_Light_%281894%29_-_Getty_Center_2001.33.jpg",
+          "width": 1280,
+          "bytes": 1232103
+        },
+        "zoom": {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/Claude_Monet_-_The_Portal_of_Rouen_Cathedral_in_Morning_Light_%281894%29_-_Getty_Center_2001.33.jpg/3840px-Claude_Monet_-_The_Portal_of_Rouen_Cathedral_in_Morning_Light_%281894%29_-_Getty_Center_2001.33.jpg",
+          "width": 3840,
+          "bytes": 11895388
+        },
+        "license": "Public domain",
+        "author": "Claude Monet",
+        "source": "https://commons.wikimedia.org/wiki/File:Claude_Monet_-_The_Portal_of_Rouen_Cathedral_in_Morning_Light_(1894)_-_Getty_Center_2001.33.jpg"
+      }
+    },
+    {
+      "id": "the-water-lily-pond",
+      "title": "The Water-Lily Pond",
+      "date": "1899",
+      "from": 1899,
+      "to": 1899,
+      "technique": "Oil on canvas",
+      "size": "88.3 × 93.1 cm",
+      "where": "National Gallery, London",
+      "genres": [
+        "landscape"
+      ],
+      "subjects": [
+        "garden",
+        "bridge",
+        "water-lilies"
+      ],
+      "about": [
+        "The pond in Monet’s garden at Giverny, with the footbridge he had built after the bridges in Japanese prints. He made the water garden for the pleasure of the eye, he said, and in order to have subjects to paint. The plants close in on all sides; to judge from photographs, the pond was never as shut in as this. He showed twelve such views of the bridge in Paris in 1900."
+      ],
+      "details": [
+        {
+          "label": "A floating bridge",
+          "text": "Its ends are cut off by the edges of the picture, so that it seems to float in the air.",
+          "x": 0.54,
+          "y": 0.25
+        },
+        {
+          "label": "Up and down at once",
+          "text": "We seem to look up at the bridge but down on the water lilies.",
+          "x": 0.6,
+          "y": 0.62
+        },
+        {
+          "label": "Upright and level",
+          "text": "The reflections of the trees run up and down, the patches of lily pads across.",
+          "x": 0.3,
+          "y": 0.75
+        },
+        {
+          "label": "The bridge in the water",
+          "text": "At the bottom of the picture its shape is reflected as a dark arc.",
+          "x": 0.5,
+          "y": 0.93
+        }
+      ],
+      "img": {
+        "commons": "File:Claude Monet, The Water-Lily Pond (National Gallery, London).jpg",
+        "small": "art/claude-monet/the-water-lily-pond-af590f.webp",
+        "width": 6000,
+        "height": 5821,
+        "large": {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/Claude_Monet%2C_The_Water-Lily_Pond_%28National_Gallery%2C_London%29.jpg/1920px-Claude_Monet%2C_The_Water-Lily_Pond_%28National_Gallery%2C_London%29.jpg",
+          "width": 1920,
+          "bytes": 1763706
+        },
+        "zoom": {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/Claude_Monet%2C_The_Water-Lily_Pond_%28National_Gallery%2C_London%29.jpg/3840px-Claude_Monet%2C_The_Water-Lily_Pond_%28National_Gallery%2C_London%29.jpg",
+          "width": 3840,
+          "bytes": 6613663
+        },
+        "license": "Public domain",
+        "author": "Claude Monet",
+        "source": "https://commons.wikimedia.org/wiki/File:Claude_Monet,_The_Water-Lily_Pond_(National_Gallery,_London).jpg"
+      }
+    },
+    {
+      "id": "houses-of-parliament-sunlight-effect",
+      "title": "Houses of Parliament, Sunlight Effect",
+      "original": "Le Parlement, effet de soleil",
+      "date": "1903",
+      "from": 1903,
+      "to": 1903,
+      "technique": "Oil on canvas",
+      "size": "81.3 × 92.1 cm",
+      "where": "Brooklyn Museum, New York",
+      "genres": [
+        "landscape"
+      ],
+      "subjects": [
+        "river",
+        "town-view",
+        "fog",
+        "series"
+      ],
+      "about": [
+        "The British Parliament in the fog, seen across the Thames from St Thomas’ Hospital. The 19 known pictures of the series share this viewpoint but not the time of day or the weather. “It’s the fog that gives it its magnificent breadth,” Monet said about London. He began the first of them in February 1900 and went on with the series for years at home in Giverny, with the help of photographs."
+      ],
+      "details": [
+        {
+          "label": "The Victoria Tower",
+          "text": "The focal point of the whole series. The pictures show only the left half of the building.",
+          "x": 0.41,
+          "y": 0.3
+        },
+        {
+          "label": "Hazy outlines",
+          "text": "Soft edges and pale colours: a study of 2023 links them to the polluted air of the industrial age. Monet may have painted the smog that he really saw.",
+          "x": 0.7,
+          "y": 0.45
+        }
+      ],
+      "img": {
+        "commons": "File:Claude Monet - Houses of Parliament, Sunlight Effect (Le Parlement, effet de soleil) - Google Art Project.jpg",
+        "small": "art/claude-monet/houses-of-parliament-sunlight-effect-521cfc.webp",
+        "width": 5501,
+        "height": 4855,
+        "large": {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/Claude_Monet_-_Houses_of_Parliament%2C_Sunlight_Effect_%28Le_Parlement%2C_effet_de_soleil%29_-_Google_Art_Project.jpg/1920px-Claude_Monet_-_Houses_of_Parliament%2C_Sunlight_Effect_%28Le_Parlement%2C_effet_de_soleil%29_-_Google_Art_Project.jpg",
+          "width": 1920,
+          "bytes": 1036426
+        },
+        "zoom": {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/Claude_Monet_-_Houses_of_Parliament%2C_Sunlight_Effect_%28Le_Parlement%2C_effet_de_soleil%29_-_Google_Art_Project.jpg/3840px-Claude_Monet_-_Houses_of_Parliament%2C_Sunlight_Effect_%28Le_Parlement%2C_effet_de_soleil%29_-_Google_Art_Project.jpg",
+          "width": 3840,
+          "bytes": 5121857
+        },
+        "license": "Public domain",
+        "author": "Claude Monet",
+        "source": "https://commons.wikimedia.org/wiki/File:Claude_Monet_-_Houses_of_Parliament,_Sunlight_Effect_(Le_Parlement,_effet_de_soleil)_-_Google_Art_Project.jpg"
+      }
+    },
+    {
+      "id": "water-lilies-1906",
+      "title": "Water Lilies",
+      "original": "Nymphéas",
+      "date": "1906",
+      "from": 1906,
+      "to": 1906,
+      "technique": "Oil on canvas",
+      "size": "89.9 × 94.1 cm",
+      "where": "Art Institute of Chicago",
+      "genres": [
+        "landscape"
+      ],
+      "subjects": [
+        "garden",
+        "water-lilies",
+        "series"
+      ],
+      "about": [
+        "The surface of the pond in Monet’s garden at Giverny, painted in 1906. From 1902 to 1908 he worked on a long series of such views. Bit by bit he left out the banks, the horizon, the bridge and the trees. What remains is the light on the water, with leaves and sky reflected in it. He painted about 250 pictures of his water garden in all."
+      ],
+      "details": [
+        {
+          "label": "Sky in the water",
+          "text": "“The essence of the motif is the mirror of water,” Monet said. Its look changes at every moment, thanks to the patches of sky reflected in it.",
+          "x": 0.33,
+          "y": 0.42
+        },
+        {
+          "label": "Only the accompaniment",
+          "text": "That is what he called the flowers: they are “far from being the whole scene”.",
+          "x": 0.59,
+          "y": 0.77
+        }
+      ],
+      "story": [
+        "In May 1909 Monet showed 48 of these pictures in Paris under the title “Water Lilies: Series of Water Landscapes”. He had destroyed some others that he was not satisfied with. The critics were delighted, and by the end of the year 19 had been sold."
+      ],
+      "img": {
+        "commons": "File:Claude Monet - Water Lilies - 1933.1157 - Art Institute of Chicago.jpg",
+        "small": "art/claude-monet/water-lilies-1906-1965e3.webp",
+        "width": 3000,
+        "height": 2887,
+        "large": {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/Claude_Monet_-_Water_Lilies_-_1933.1157_-_Art_Institute_of_Chicago.jpg/1920px-Claude_Monet_-_Water_Lilies_-_1933.1157_-_Art_Institute_of_Chicago.jpg",
+          "width": 1920,
+          "bytes": 1512227
+        },
+        "zoom": {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/6/65/Claude_Monet_-_Water_Lilies_-_1933.1157_-_Art_Institute_of_Chicago.jpg",
+          "width": 3000,
+          "bytes": 3929524
+        },
+        "license": "Public domain",
+        "author": "Claude Monet",
+        "source": "https://commons.wikimedia.org/wiki/File:Claude_Monet_-_Water_Lilies_-_1933.1157_-_Art_Institute_of_Chicago.jpg"
+      }
+    },
+    {
+      "id": "water-lilies-setting-sun",
+      "title": "Water Lilies: Setting Sun",
+      "original": "Soleil couchant",
+      "date": "c. 1915–1926",
+      "from": 1915,
+      "to": 1926,
+      "technique": "Oil on canvas",
+      "size": "200 × 600 cm",
+      "where": "Musée de l’Orangerie, Paris",
+      "genres": [
+        "landscape"
+      ],
+      "subjects": [
+        "garden",
+        "water-lilies",
+        "series",
+        "sunset"
+      ],
+      "about": [
+        "One of the eight huge pictures of the water-lily pond in the Musée de l’Orangerie. They hang on the curved walls of two oval rooms and surround the visitor. The light of the setting sun lies on the water. We see no sky, only its reflection: above and below have become one. The panel hangs at the western end, where the sun goes down."
+      ],
+      "details": [
+        {
+          "label": "The last rays",
+          "text": "The warm tones are not a blazing sun but its weak light at the end of the day.",
+          "x": 0.34,
+          "y": 0.57
+        },
+        {
+          "label": "Tall grass",
+          "text": "Curved green and brown strokes give the feeling of a light breeze.",
+          "x": 0.42,
+          "y": 0.85
+        }
+      ],
+      "story": [
+        "On 12 November 1918, the day after the end of the First World War, Monet offered two panels to France as a sign of peace. His friend Georges Clemenceau, the prime minister, encouraged him, and the gift grew to 22 panels. Monet was never satisfied with them and kept them until he died. The rooms opened in 1927. For decades hardly anyone came; the museum even put up walls in front of the pictures for other exhibitions. Interest came back only in the 1950s."
+      ],
+      "img": {
+        "commons": "File:Claude Monet - The Water Lilies - Setting Sun - Google Art Project.jpg",
+        "small": "art/claude-monet/water-lilies-setting-sun-c4f172.webp",
+        "width": 8714,
+        "height": 2892,
+        "large": {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Claude_Monet_-_The_Water_Lilies_-_Setting_Sun_-_Google_Art_Project.jpg/3840px-Claude_Monet_-_The_Water_Lilies_-_Setting_Sun_-_Google_Art_Project.jpg",
+          "width": 3840,
+          "bytes": 1416219
+        },
+        "license": "Public domain",
+        "author": "Claude Monet",
+        "source": "https://commons.wikimedia.org/wiki/File:Claude_Monet_-_The_Water_Lilies_-_Setting_Sun_-_Google_Art_Project.jpg"
+      }
+    },
+    {
+      "id": "the-japanese-footbridge",
+      "title": "The Japanese Footbridge",
+      "date": "c. 1920–22",
+      "from": 1920,
+      "to": 1922,
+      "technique": "Oil on canvas",
+      "size": "89.5 × 116.3 cm",
+      "where": "Museum of Modern Art, New York",
+      "genres": [
+        "landscape"
+      ],
+      "subjects": [
+        "garden",
+        "bridge"
+      ],
+      "about": [
+        "The footbridge over Monet’s lily pond in Giverny, which he had painted since 1895. In his last pictures of it the bridge begins to vanish behind the rhythm of the strokes and the strong colours. Monet had cataracts in these years, and he painted more broadly than before. This was probably an effect of the illness, not a choice."
+      ],
+      "details": [
+        {
+          "label": "The bridge",
+          "text": "In 1895 he had painted it realistically. In the late pictures it nearly disappears.",
+          "x": 0.45,
+          "y": 0.5
+        },
+        {
+          "label": "Red and yellow",
+          "text": "Colours that Monet used more and more. His sense of colour had suffered, so he labelled his tubes of paint and kept them in strict order on his palette.",
+          "x": 0.85,
+          "y": 0.3
+        }
+      ],
+      "story": [
+        "In 1923 Monet had an operation for his cataracts. Now that he could “see the real colours”, he began to destroy pictures that he had painted before it. In 1925 his sight was better, and he started to retouch some of the older ones."
+      ],
+      "img": {
+        "commons": "File:Claude Monet - The Japanese Footbridge.jpg",
+        "small": "art/claude-monet/the-japanese-footbridge-470276.webp",
+        "width": 4500,
+        "height": 3408,
+        "large": {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Claude_Monet_-_The_Japanese_Footbridge.jpg/1920px-Claude_Monet_-_The_Japanese_Footbridge.jpg",
+          "width": 1920,
+          "bytes": 1268548
+        },
+        "zoom": {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Claude_Monet_-_The_Japanese_Footbridge.jpg/3840px-Claude_Monet_-_The_Japanese_Footbridge.jpg",
+          "width": 3840,
+          "bytes": 3742200
+        },
+        "license": "Public domain",
+        "author": "Claude Monet",
+        "source": "https://commons.wikimedia.org/wiki/File:Claude_Monet_-_The_Japanese_Footbridge.jpg"
+      }
+    }
+  ]
+}

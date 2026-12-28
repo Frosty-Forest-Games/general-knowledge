@@ -1,0 +1,84 @@
+{
+  "id": "utrecht-caravaggisti",
+  "kind": "school",
+  "parent": "dutch-17th-century",
+  "name": "Utrecht followers of Caravaggio",
+  "ru": "Утрехтские караваджисты",
+  "years": "c. 1620–1630",
+  "from": 1620,
+  "to": 1630,
+  "place": "Utrecht",
+  "hook": "Young painters from Utrecht went to Rome, saw Caravaggio’s dark, lifelike pictures, and brought the new style home.",
+  "about": [
+    "Three painters led the group: Hendrick ter Brugghen, Gerard van Honthorst and Dirck van Baburen. All had spent time in Rome. From about 1620 they showed Utrecht something new: ordinary-looking people, very close, in strong light and deep shadow.",
+    "They painted stories from the Bible and from myths, and also musicians, gamblers and drinkers, usually shown to the waist. Utrecht was the most Catholic city in the country: in the middle of the century about four in ten people there were Catholic."
+  ],
+  "before": [
+    "Before them Utrecht was a main centre of Mannerism, the older and less natural style. One of its leading painters, Abraham Bloemaert, taught Ter Brugghen and Honthorst, and later learned the new style from his own pupils."
+  ],
+  "after": [
+    "It was over by about 1630. Baburen and Ter Brugghen had died, and Honthorst had moved on to portraits.",
+    "Other painters learned from them. Rembrandt’s light and shadow, Frans Hals’s scenes of everyday life and Gerrit Dou’s figures in windows all owe something to Utrecht. They also prepared the way for Georges de La Tour in Lorraine."
+  ],
+  "extra": [
+    {
+      "label": "What they took from Caravaggio",
+      "text": [
+        "Caravaggio (1571–1610) was an Italian painter. Honthorst and Baburen came to Rome after his death, but his pictures hung in churches and private palaces there.",
+        "From him they took lifelike people without any flattery, sharp light against the dark, and sunburnt hands and faces. They also borrowed whole poses and scenes: Baburen’s fallen Prometheus is Caravaggio’s Saint Paul turned into a Greek myth.",
+        "They did not simply copy him. Their colours are brighter."
+      ]
+    }
+  ],
+  "signs": [
+    {
+      "label": "A light in the dark",
+      "painting": "honthorst-christ-before-high-priest",
+      "x": 0.47,
+      "y": 0.575,
+      "text": "Strong light picks out faces and hands and leaves the rest in shadow. Honthorst shows the candle itself. The others usually leave the source of the light outside the picture."
+    },
+    {
+      "label": "Big, close and cut off",
+      "painting": "baburen-procuress",
+      "x": 0.6,
+      "y": 0.05,
+      "text": "A few large figures fill the canvas, seen from very near and cut off by the edges. There is no room around them, only an empty wall."
+    },
+    {
+      "label": "Somebody makes music",
+      "painting": "baburen-violin-player",
+      "x": 0.25,
+      "y": 0.8,
+      "text": "A single musician or drinker, shown to the waist, here in a feathered hat and loose, colourful clothes. The Utrecht painters made this popular from 1621."
+    },
+    {
+      "label": "Saints like neighbours",
+      "painting": "ter-brugghen-incredulity-of-thomas",
+      "x": 0.62,
+      "y": 0.22,
+      "text": "People from the Bible look like ordinary men and women you might meet in the street."
+    },
+    {
+      "label": "The old procuress",
+      "painting": "honthorst-procuress",
+      "x": 0.2,
+      "y": 0.35,
+      "text": "An old woman who sells the company of a young one is a subject typical of the group. Baburen and Honthorst both painted her."
+    }
+  ],
+  "artists": [
+    {
+      "id": "hendrick-ter-brugghen",
+      "note": "The quietest and most poetic of the three."
+    },
+    {
+      "id": "gerard-van-honthorst",
+      "note": "Famous for candlelight; later a painter of kings and princes."
+    },
+    {
+      "id": "dirck-van-baburen",
+      "note": "The roughest of the three; he was one of the first to paint single musicians in the north."
+    }
+  ]
+}

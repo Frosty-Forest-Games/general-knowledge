@@ -1,17 +1,23 @@
-# General Knowledge app: where development stands (27 December 2026)
+# General Knowledge app: where development stands (28 December 2026)
 
 The handover file: a new chat reads this first, then `CLAUDE.md`. The owner is not a programmer: explain things in plain words. Keep this file up to date after every batch.
 
 ## What the app is
 
-A calm, mobile-first app for learning general knowledge, with two categories: **Countries** (all 197: 193 UN members, 2 observers, Kosovo and Taiwan) and **Solar System** (started on 27 December 2026). It is a PWA: it installs on an iPhone home screen and works offline.
+A calm, mobile-first app for learning general knowledge, with three categories: **Countries** (all 197: 193 UN members, 2 observers, Kosovo and Taiwan) and **Solar System** (started on 27 December 2026) and **Art** (28 December 2026). It is a PWA: it installs on an iPhone home screen and works offline.
 
 - Live app: https://frosty-forest-games.github.io/general-knowledge/
 - Hosting: GitHub Pages (public repository). Each push to `main` publishes automatically.
 - Personal, non-commercial use. Interface in English. Every foreign word also gets Russian sound-spelling, and Russian names are shown, because the owner reads Russian.
 - Built with Vite, React and TypeScript. Country data is in JSON files checked against a schema.
 
-## START HERE: where the work stands (27 December 2026)
+## START HERE: where the work stands (28 December 2026)
+
+**Third category, Art (spec: `docs/art-section.md`, state: `dev/ART-STATUS.md`, doubts: `dev/ART-NOTES.md`): phases 1 and 2 are done and were merged into `main` on 28 December 2026 on the owner's order.** 61 artists, 540 paintings: the Dutch 17th century, and Impressionism to Expressionism with the Japanese prints. The owner now tests it on the iPhone. The whole site is about 640 MB of GitHub Pages' 1 GB.
+
+- **Emil Nolde: don't push his page or pictures before 1 January 2027** (copyright in the EU). The finished page lies only in `~/apps/general-knowledge-art/dev/held-back/`, so don't delete that worktree. See `dev/nolde.py`.
+- **Questions the owner hasn't answered yet:** put Nolde in from 1 January? Keep Munch's "Puberty" and Gauguin's "Spirit of the Dead Watching"? Stay without pictures that are free only in the USA? Check the country pages for photographers' licences that `scripts/fetch-media.ts` may have missed (the Art script had that fault)?
+- **Small thing to do:** the Japan page and the Art section spell Hiroshige's pronunciation differently (`dev/ART-NOTES.md`, "After merging").
 
 **Timeline (branch `timeline`, folder `~/apps/general-knowledge-timeline`; 28 December 2026): the first step, the 1880s, is finished and waits for the owner's feedback.** Not merged and not published: merge only when the owner says so, and start the next decade (1890s) only after approval. State, gaps and doubtful points: `docs/TIMELINE_PROGRESS.md`; how it works: "Timeline" in `CLAUDE.md`; brief for helpers: `dev/TIMELINE-BRIEF.md`. After changing sources run `node scripts/build-sources.ts` and restart the test server.
 

@@ -25,6 +25,13 @@ export const categories: CategoryInfo[] = [
     status: 'ready',
   },
   {
+    id: 'art',
+    title: 'Art',
+    blurb: 'Movements, schools and painters: learn to recognise them by eye and compare paintings.',
+    emoji: '🎨',
+    status: 'ready',
+  },
+  {
     id: 'timeline',
     title: 'Timeline',
     blurb: 'Slide through the years and see what was happening around the world at the same time.',
@@ -33,7 +40,6 @@ export const categories: CategoryInfo[] = [
   },
   { id: 'records', title: 'World records', blurb: '', emoji: '🏔️', status: 'soon' },
   { id: 'empires', title: 'Historical empires', blurb: '', emoji: '🏛️', status: 'soon' },
-  { id: 'art', title: 'Art movements', blurb: '', emoji: '🎨', status: 'soon' },
   { id: 'inventions', title: 'Inventions', blurb: '', emoji: '💡', status: 'soon' },
   { id: 'body', title: 'The human body', blurb: '', emoji: '🫀', status: 'soon' },
   { id: 'elements', title: 'Chemical elements', blurb: '', emoji: '⚗️', status: 'soon' },

@@ -11,6 +11,12 @@ DATA = os.path.join(sp.ROOT, 'src/categories/countries/data')
 SOLAR = os.path.join(sp.ROOT, 'src/categories/solar-system/data')
 is_solar = lambda page: os.path.exists(os.path.join(SOLAR, page + '.json'))  # a page of the Solar System: mars
 
+ART = os.path.join(sp.ROOT, 'src/categories/art/data')
+# The Art section's file with this name (an artist, a school, "compare"), or None.
+art_file = lambda page: next((p for d in ('artists', 'groups', '') if os.path.exists(p := os.path.join(ART, d, page + '.json')) and page != 'index'), None)
+# The folder of a page's source log inside dev/sources.
+log_folder = lambda page: 'solar-system' if is_solar(page) else 'art' if art_file(page) else ''
+
 
 def leaf(files, path):
     pre, _, rest = path.rpartition(':')
@@ -26,6 +32,8 @@ def load(iso):
         return {'': json.load(open(next(p for p in (f'{d}/years/{i}.json', f'{d}/people/{i}.json', f'{d}/{i}.json') if os.path.exists(p)), encoding='utf8'))}
     if is_solar(iso):
         return {'': json.load(open(os.path.join(SOLAR, iso + '.json'), encoding='utf8'))}
+    if art_file(iso):
+        return {'': json.load(open(art_file(iso), encoding='utf8'))}
     r = lambda p: json.load(open(os.path.join(DATA, p), encoding='utf8')) if os.path.exists(os.path.join(DATA, p)) else {}
     return {'': r(f'{iso}.json'), 'gov': r(f'gov/{iso}.json'), 'official': r(f'official/{iso}.json')}
 

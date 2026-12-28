@@ -1,0 +1,93 @@
+{
+  "id": "neo-impressionism",
+  "kind": "movement",
+  "name": "Neo-Impressionism",
+  "ru": "Неоимпрессионизм",
+  "years": "1886–c. 1900",
+  "from": 1886,
+  "to": 1900,
+  "place": "France",
+  "hook": "Painting by the rules of science: small dots of colour side by side, meant to mix not on the canvas but in your eye.",
+  "about": [
+    "In May 1886 visitors to the last Impressionist exhibition saw a huge picture made of dots: “A Sunday on La Grande Jatte” by Georges Seurat. Friends such as Paul Signac and Camille Pissarro worked in the same way, and Henri-Edmond Cross, Maximilien Luce and others soon joined them. In the same year the critic Félix Fénéon found a name for them: Neo-Impressionists, the new Impressionists.",
+    "They had the light and the subjects of the Impressionists: city life, landscapes, the coast. But they wanted order in place of quick, loose brushwork. Signac did not accept the word “Pointillism” as a name for their method. He spoke of Divisionism: what counts is that the colours are kept apart. Many of them sympathised with anarchism, which wanted to free people from the power of the state."
+  ],
+  "before": [
+    "The Impressionists had already painted with short, separate strokes, but by feeling and at speed, to catch a passing moment. Meanwhile scientists wrote books about how we see colour. Seurat studied them, together with the pictures of Delacroix. In 1884 the Salon turned down his first large painting, so he showed it with a new group, the Independent Artists. Through this group he met Signac, and together with others they founded a society that had no jury."
+  ],
+  "after": [
+    "Seurat died in 1891, only 31 years old. Signac carried on, with larger strokes and stronger colours, and in 1899 published the book that became the manifesto of the group. The method had spread to Belgium early on, and later to Italy.",
+    "Henri Matisse worked beside Signac in 1904 and painted in dabs of colour, shortly before he became known for the wild colours of Fauvism. Futurists in Italy and Mondrian in the Netherlands tried the method as well."
+  ],
+  "extra": [
+    {
+      "label": "The chemist of the tapestries",
+      "text": [
+        "In 1824 the chemist Michel-Eugène Chevreul became head of dyeing at the Gobelins, the tapestry workshops in Paris. Some colours looked dull. He found that the dyes were not to blame: threads of opposite colours, such as blue and orange, lay so close together that the eye mixed them to grey. He also described how two neighbouring colours change each other: red beside blue looks more orange. Seurat copied out several paragraphs of his book."
+      ]
+    },
+    {
+      "label": "Did the science work?",
+      "text": [
+        "The painters hoped that dots would make their pictures brighter than any others. But two paints side by side are only as bright as the average of the two. And in Seurat’s pictures the dots do not really melt together. They make the colours seem to vibrate instead. Nor did he use only pure paints: for “Le Chahut” he mixed eighteen colours on his palette."
+      ]
+    },
+    {
+      "label": "Pissarro’s dotted years",
+      "text": [
+        "Camille Pissarro was in his mid-fifties, the oldest of the Impressionists, when he joined the young men in 1885. He asked for Seurat and Signac to be let into the last Impressionist exhibition. Monet and Renoir refused to show with Seurat. By about 1890 Pissarro had given up the dots: they were too slow for him."
+      ]
+    }
+  ],
+  "signs": [
+    {
+      "label": "Dots of separate colour",
+      "text": "Step back and you see a sunny quay. Zoom in and it falls apart into dots. They are not blended, and their colours were chosen by rules of colour harmony.",
+      "painting": "the-channel-of-gravelines",
+      "x": 0.72,
+      "y": 0.72
+    },
+    {
+      "label": "Opposite colours as neighbours",
+      "text": "Orange next to blue, or red next to green: each makes the other look stronger. This whole bay is built from orange and blue.",
+      "painting": "cassis-cap-lombard",
+      "x": 0.52,
+      "y": 0.62
+    },
+    {
+      "label": "Shadows without grey",
+      "text": "A shadow is not simply darker. Pissarro built this one from red, blue, green, pink, lavender and orange dots, which he kept from mixing much.",
+      "painting": "apple-harvest",
+      "x": 0.5,
+      "y": 0.9
+    },
+    {
+      "label": "Clear shapes, firm order",
+      "text": "People become simple, almost geometric shapes. Nothing looks like chance: Seurat made about 60 studies for this one picture.",
+      "painting": "a-sunday-on-la-grande-jatte",
+      "x": 0.76,
+      "y": 0.5
+    },
+    {
+      "label": "Modern life, but still",
+      "text": "Streets, shows and the seaside, as with the Impressionists. But here the musicians of a circus stand as solemn as in a church, and nobody moves.",
+      "painting": "circus-sideshow",
+      "x": 0.2,
+      "y": 0.42
+    }
+  ],
+  "artists": [
+    {
+      "id": "georges-seurat",
+      "note": "The founder. He worked out the method and died at 31."
+    },
+    {
+      "id": "paul-signac",
+      "note": "Seurat’s closest friend, who led the group after him, wrote its book and painted harbours."
+    },
+    {
+      "id": "camille-pissarro",
+      "note": "The Impressionist who joined the young men in 1885 and painted in dots for about five years."
+    }
+  ]
+}

@@ -1,0 +1,90 @@
+{
+  "id": "die-bruecke",
+  "kind": "school",
+  "parent": "expressionism",
+  "name": "Die Brücke",
+  "ru": "Мост",
+  "years": "1905–1913",
+  "from": 1905,
+  "to": 1913,
+  "place": "Dresden and Berlin",
+  "hook": "Four architecture students who had taught themselves to paint wanted a revolution in art, with pure colours, rough shapes and lively strokes.",
+  "about": [
+    "On 7 June 1905 Ernst Ludwig Kirchner, Fritz Bleyl, Erich Heckel and Karl Schmidt-Rottluff founded their group in Dresden. They worked in a former shoemaker’s shop. Heckel also rented an empty butcher’s shop as a store; later Kirchner lived there. They made and painted the furniture themselves.",
+    "The name was Schmidt-Rottluff’s idea. It is not certain what he meant: the many bridges of Dresden, or the way to a new art. Heckel remembered him saying that the word would lead “from one bank to the other”.",
+    "In 1906 they called on all young people to join them. Max Pechstein and Emil Nolde came that year, Otto Mueller in 1910. Nolde and Bleyl left in 1907. At the end of 1911 the group moved to Berlin."
+  ],
+  "before": [
+    "The founders wanted to leave the painting of the academies behind. Their great model was Vincent van Gogh, whose pictures were shown in Dresden in November 1905. They asked Edvard Munch and Henri Matisse to join them, but in vain.",
+    "They also brought back the woodcut. It was rarely used at the time, but it had a long history in Germany."
+  ],
+  "after": [
+    "In Berlin each painter slowly found his own style. In 1912 Pechstein was thrown out because he had exhibited without the others’ permission. Then Kirchner wrote a chronicle of the group. The others found it one-sided and rejected it, and in May 1913 they dissolved the group.",
+    "In 1967 the Brücke-Museum opened in Berlin. Schmidt-Rottluff had started it with a gift of 75 of his own works."
+  ],
+  "extra": [
+    {
+      "label": "“Degenerate art”, 1937",
+      "text": [
+        "In 1937 the Nazis began to clear modern art out of the German museums. The painters of the Brücke were hit especially hard. According to recent research, 1,082 of the seized works were by Nolde, 762 by Schmidt-Rottluff, 760 by Heckel and 706 by Kirchner.",
+        "Some of them were shown in Munich in the exhibition “Degenerate Art”. Many pictures there hung without frames, partly covered by insulting slogans. Nolde had joined the Nazi party, and he and Heckel had signed a public pledge of loyalty to Hitler in 1934. That did not save their pictures."
+      ]
+    },
+    {
+      "label": "The poster the police banned",
+      "text": [
+        "The group’s first exhibition in Dresden opened in September 1906 in the showroom of a lamp factory. Bleyl’s poster for it showed a naked woman, and the police had banned it. The public stayed away."
+      ]
+    },
+    {
+      "label": "The child models",
+      "text": [
+        "Children posed for the painters too, also naked. The best known is Fränzi Fehrmann from Dresden. She was eight when she met them in 1909, and Kirchner, Heckel and Pechstein drew and painted her until 1911. In recent years people have looked more and more critically at this, above all at Kirchner’s relationship with the child."
+      ]
+    }
+  ],
+  "signs": [
+    {
+      "label": "Pure, strong colour",
+      "text": "Colours are pure and intense and full of contrast. The girl’s face here is bright green.",
+      "painting": "franzi-in-front-of-a-carved-chair",
+      "x": 0.46,
+      "y": 0.52
+    },
+    {
+      "label": "Rough, angular shapes",
+      "text": "Bodies and things are made coarse on purpose and details are left out. Edges are sharp, as if the picture had been cut in wood.",
+      "painting": "five-women-on-the-street",
+      "x": 0.68,
+      "y": 0.76
+    },
+    {
+      "label": "Naked in nature",
+      "text": "In summer the friends went out to the lakes to show people and landscape in harmony. Bathers were a favourite subject.",
+      "painting": "bathers-at-moritzburg",
+      "x": 0.52,
+      "y": 0.55
+    },
+    {
+      "label": "Fast, lively strokes",
+      "text": "The brushstrokes are quick and stay visible. To learn to catch a movement, the painters drew models in just a quarter of an hour.",
+      "painting": "berlin-street-scene",
+      "x": 0.75,
+      "y": 0.75
+    }
+  ],
+  "artists": [
+    {
+      "id": "ernst-ludwig-kirchner",
+      "note": "A founder; he wrote the group’s programme. Known for his street scenes of Berlin."
+    },
+    {
+      "id": "erich-heckel",
+      "note": "A founder and the group’s business manager, who found rooms and organised exhibitions."
+    },
+    {
+      "id": "karl-schmidt-rottluff",
+      "note": "A founder, who gave the group its name. Later he started the Brücke-Museum in Berlin."
+    }
+  ]
+}

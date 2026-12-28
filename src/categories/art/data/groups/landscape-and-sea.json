@@ -1,0 +1,107 @@
+{
+  "id": "landscape-and-sea",
+  "kind": "school",
+  "parent": "dutch-17th-century",
+  "name": "Landscape and sea",
+  "years": "1608–1689",
+  "from": 1608,
+  "to": 1689,
+  "place": "Dutch Republic",
+  "hook": "Flat land, big clouds, ice, cows and ships: Dutch painters made their own ordinary country a subject worth a whole picture.",
+  "about": [
+    "This is not one group of friends but a subject that a great many painters shared. Landscapes were the easiest pictures to sell without an order, and many artists painted nothing else.",
+    "In eighty years the way of painting a landscape changed twice. You can see it with your own eyes: look first where the horizon is, then at the colours, then ask whether one thing stands out."
+  ],
+  "before": [
+    "The model was the Flemish landscape of the sixteenth century, by Pieter Bruegel the Elder and others: seen from above, partly invented, painted in the studio and full of small stories. Painters who had come from Flanders brought it to Amsterdam."
+  ],
+  "after": [
+    "In 1672 the French invaded, and the market for pictures collapsed and never fully recovered. The Van de Veldes left for England, and Hobbema had already turned to another job.",
+    "The pictures lived on abroad. The Van de Veldes are seen as the founders of sea painting in England. Constable and Turner copied Ruisdael, and later painters in France and America learned from him too."
+  ],
+  "extra": [
+    {
+      "label": "Three steps you can see",
+      "text": [
+        "First, crowded and seen from above (from about 1608). The horizon is high, so there is a lot of ground, full of people and little stories. Trees or houses at the sides frame the view like a stage. Avercamp’s first ice scenes look like this.",
+        "Second, the tonal phase (from the late 1620s). We stand on the ground. The horizon sinks, the sky takes over, people shrink. Everything is in shades of a few browns, greys and greens, with soft edges, so that you feel the weather. Van Goyen led the way, and young Cuyp followed him.",
+        "Third, the classical phase (from the 1650s). The sky stays big, but colour and strong light and shadow come back. One thing now rules the picture: a great tree, a mill, a tower or a ship, solid against the clouds. Ruisdael is its leading painter, and Hobbema was his pupil."
+      ]
+    },
+    {
+      "label": "A side road to Italy",
+      "text": [
+        "Some painters came home from Italy with warm, golden light. Cuyp learned from them, took that light and laid it over Dutch rivers and cows."
+      ]
+    },
+    {
+      "label": "The sea went the same way",
+      "text": [
+        "Early sea pictures were almost maps with ships on them, seen as a bird would see them. Jan Porcellis and Simon de Vlieger lowered the horizon and painted the weather. Van de Velde, De Vlieger’s pupil, made the ship itself the subject again."
+      ]
+    }
+  ],
+  "signs": [
+    {
+      "label": "Early: a high horizon and a crowd",
+      "painting": "avercamp-winter-landscape-skaters",
+      "x": 0.7,
+      "y": 0.42,
+      "text": "Look for the line where land and sky meet. Here it is high up, and below it dozens of small people are busy."
+    },
+    {
+      "label": "Tonal: a low horizon and few colours",
+      "painting": "goyen-windmill-river",
+      "x": 0.3,
+      "y": 0.72,
+      "text": "Now the line lies low and the sky is vast. Browns, greys and a little green do nearly all the work, and people are tiny."
+    },
+    {
+      "label": "Classical: one thing towers over all",
+      "painting": "ruisdael-windmill-wijk",
+      "x": 0.7,
+      "y": 0.44,
+      "text": "The horizon is still low, but one solid shape stands dark or bright against the clouds: here the mill."
+    },
+    {
+      "label": "Golden: the light of Italy",
+      "painting": "cuyp-river-landscape-riders",
+      "x": 0.12,
+      "y": 0.6,
+      "text": "Everything glows yellow and shadows are long, though the river is in the north."
+    },
+    {
+      "label": "Sea: ships you could recognise",
+      "painting": "vandevelde-yacht-saluting",
+      "x": 0.52,
+      "y": 0.78,
+      "text": "We look from low down at tall sails and a wide sky. The ships are painted so exactly that you can make out the coats of arms."
+    }
+  ],
+  "artists": [
+    {
+      "id": "hendrick-avercamp",
+      "note": "The first Dutch painter of winter fun: crowds on the ice under a high horizon."
+    },
+    {
+      "id": "jan-van-goyen",
+      "note": "Low horizons, huge skies, a few browns and greys: the master of the tonal phase."
+    },
+    {
+      "id": "jacob-van-ruisdael",
+      "note": "Dark clouds, great trees, waterfalls, one mighty mill: the leading painter of the classical phase."
+    },
+    {
+      "id": "meindert-hobbema",
+      "note": "Ruisdael’s pupil, but sunnier: woods, winding roads and watermills."
+    },
+    {
+      "id": "aelbert-cuyp",
+      "note": "Cows, riders and rivers in golden evening light."
+    },
+    {
+      "id": "willem-van-de-velde",
+      "note": "Ships, exact to the last rope, in calm, storm and battle."
+    }
+  ]
+}

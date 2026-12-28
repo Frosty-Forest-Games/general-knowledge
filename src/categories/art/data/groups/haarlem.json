@@ -1,0 +1,71 @@
+{
+  "id": "haarlem",
+  "kind": "school",
+  "parent": "dutch-17th-century",
+  "name": "Haarlem: portraits and merry scenes",
+  "years": "c. 1610–1666",
+  "from": 1610,
+  "to": 1666,
+  "place": "Haarlem",
+  "hook": "Frans Hals and the painters around him made people look alive: laughing, drinking, making music, painted fast and loosely.",
+  "about": [
+    "Haarlem was a rich linen city. Its citizens could not hang paintings in their churches, but they liked to have them at home. They ordered portraits of themselves, their families and their civic guards. Frans Hals was the man to go to if you wanted to look lively.",
+    "Besides portraits there was a market for merry scenes: a drinker with his jug, a singer with a lute, laughing children. Nobody ordered these; they were painted for sale. Hals, his brother Dirck, Judith Leyster and her husband Jan Miense Molenaer all made them."
+  ],
+  "before": [
+    "At the start of the century painters in Haarlem worked in a more artificial manner. Karel van Mander, thought to be Hals’s teacher, was one of them. Group portraits of the civic guard were old in Haarlem too, but they were stiff rows of faces. In the 1580s many families fled here from the war in the south, and Hals’s parents were among them.",
+    "From about 1621 painters in Utrecht made single musicians and drinkers popular. Hals and Leyster took up the idea."
+  ],
+  "after": [
+    "After 1650 buyers preferred a more elegant style, and Hals had fewer orders. For two centuries he was held in low esteem, and Leyster was largely forgotten.",
+    "In the 19th century that same brushwork made him a hero. Manet, Van Gogh, Monet and Whistler admired him, and painters travelled to Haarlem to see his group portraits."
+  ],
+  "extra": [
+    {
+      "label": "A Hals that was a Leyster",
+      "text": [
+        "In the 19th century a London dealer sold a picture of a merry couple as one of the finest works of Frans Hals, for £4,500. Then Judith Leyster’s monogram was found under a false Hals signature. The buyers went to court. In 1893 they agreed to keep it for £3,500 and their costs. Nobody in the court was pleased to have discovered a painter who could equal Hals. The painting is now in the Louvre."
+      ]
+    }
+  ],
+  "signs": [
+    {
+      "label": "People laugh",
+      "text": "Open mouths, red cheeks, teeth. In most portraits of the time nobody laughed.",
+      "painting": "the-jolly-drinker",
+      "x": 0.46,
+      "y": 0.36
+    },
+    {
+      "label": "Strokes left visible",
+      "text": "Quick, loose brushstrokes, not smoothed over. They give the picture speed.",
+      "painting": "the-merry-drinker",
+      "x": 0.46,
+      "y": 0.63
+    },
+    {
+      "label": "Close up, plain wall",
+      "text": "One person, seen to the waist and very near, with an empty wall behind. Often he plays or drinks.",
+      "painting": "the-serenade",
+      "x": 0.85,
+      "y": 0.12
+    },
+    {
+      "label": "Groups that talk",
+      "text": "Men in a group portrait turn, point and talk to each other, as if we had walked in on their dinner.",
+      "painting": "banquet-of-the-st-george-officers-1616",
+      "x": 0.36,
+      "y": 0.6
+    }
+  ],
+  "artists": [
+    {
+      "id": "frans-hals",
+      "note": "The great portrait painter of the city: rich citizens, officers and tavern characters, all full of life."
+    },
+    {
+      "id": "judith-leyster",
+      "note": "One of the few women with her own workshop: cheerful musicians and drinkers, and quiet scenes by lamplight."
+    }
+  ]
+}

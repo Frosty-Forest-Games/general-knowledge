@@ -58,7 +58,7 @@ AI = re.compile(r'toincorporatetextfromalargelanguagemodel|producedby\w{0,30}aut
 
 
 def verify(iso, fill=False, seconds=50):
-    p = os.path.join(sp.ROOT, 'dev/sources', 'solar-system' if fq.is_solar(iso) else '', iso + '.json')
+    p = os.path.join(sp.ROOT, 'dev/sources', fq.log_folder(iso), iso + '.json')
     log = json.load(open(p, encoding='utf8'))
     files = fq.load(iso)
     urls = [s if isinstance(s, str) else s['url'] for e in log for s in e['sources']]

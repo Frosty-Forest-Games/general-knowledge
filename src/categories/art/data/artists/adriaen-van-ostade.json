@@ -1,0 +1,385 @@
+{
+  "id": "adriaen-van-ostade",
+  "name": "Adriaen van Ostade",
+  "ru": "Адриан ван Остаде",
+  "sort": "Ostade, Adriaen van",
+  "years": "1610–1685",
+  "born": 1610,
+  "died": 1685,
+  "country": "NLD",
+  "schools": [
+    "little-dutch-masters"
+  ],
+  "face": "travellers-at-rest",
+  "hook": "With the years his peasants calmed down: at first they brawl, in the end they sit outside an inn with a jug and a pipe.",
+  "about": [
+    "Ostade was the son of a weaver and spent most of his life in Haarlem. The surname is the name of his father’s village. An early writer says that he learned from Frans Hals, but another young painter taught him more: Adriaen Brouwer, who painted peasants drinking and fighting.",
+    "Country people stayed his subject all his life, though he also painted portraits and Bible stories. More than 800 pictures by him are known, most of them small and on wood.",
+    "They sold well, and he became rich and led the Haarlem painters’ guild. His younger brother Isack was a painter too."
+  ],
+  "places": [
+    {
+      "name": "Haarlem",
+      "when": "1610–1685"
+    }
+  ],
+  "people": [
+    {
+      "tie": "teacher",
+      "name": "Frans Hals",
+      "id": "frans-hals",
+      "note": "Named as his teacher, though his style left little trace."
+    },
+    {
+      "tie": "influence",
+      "name": "Adriaen Brouwer",
+      "note": "The Flemish painter from whom he took his rough peasants."
+    },
+    {
+      "tie": "influence",
+      "name": "Rembrandt",
+      "id": "rembrandt",
+      "note": "From about 1640 Ostade’s light and shade become like his."
+    },
+    {
+      "tie": "family",
+      "name": "Isack van Ostade",
+      "note": "His younger brother, who painted landscapes and village life."
+    },
+    {
+      "tie": "pupil",
+      "name": "Jan Steen",
+      "id": "jan-steen",
+      "note": "Probably his pupil for a time."
+    }
+  ],
+  "signs": [
+    {
+      "label": "One patch of light",
+      "painting": "the-alchemist",
+      "x": 0.62,
+      "y": 0.55,
+      "text": "The room is dark, and a single source of light picks out the main group. Around it lies a wide stretch of gloom."
+    },
+    {
+      "label": "Rafters, straw and broken pots",
+      "painting": "the-painters-studio",
+      "x": 0.4,
+      "y": 0.12,
+      "text": "Bare beams, ladders for stairs and a tumble-down chimney: nothing hides the poverty of his rooms. The floor is often covered with things."
+    },
+    {
+      "label": "Short, plain, worn people",
+      "painting": "dancing-couple",
+      "x": 0.37,
+      "y": 0.65,
+      "text": "His peasants are short and far from handsome, and their clothes and faces show a hard life. In the early pictures they come close to caricature."
+    },
+    {
+      "label": "From grey-brown to colour",
+      "painting": "travellers-at-rest",
+      "x": 0.8,
+      "y": 0.6,
+      "text": "The pictures of the 1630s are almost one colour, grey and brown. From the 1640s they grow brighter, and later he often paints outdoors, by a cottage door or an inn."
+    }
+  ],
+  "paintings": [
+    {
+      "id": "dancing-couple",
+      "title": "Dancing Couple",
+      "date": "c. 1635",
+      "from": 1635,
+      "to": 1635,
+      "technique": "Oil on panel",
+      "size": "38.3 × 52.2 cm",
+      "where": "Rijksmuseum, Amsterdam",
+      "genres": [
+        "everyday"
+      ],
+      "subjects": [
+        "tavern",
+        "music",
+        "dance",
+        "drinking"
+      ],
+      "about": [
+        "In a dark inn a peasant couple dance to a fiddle. This is Ostade at about twenty-five: rough figures close to caricature, and hardly any colour. He had this kind of subject from Adriaen Brouwer. A drinker and a smoker keep the dancers company."
+      ],
+      "details": [
+        {
+          "label": "The fiddler",
+          "x": 0.52,
+          "y": 0.45,
+          "text": "He stands on a barrel to play."
+        },
+        {
+          "label": "The drinker",
+          "x": 0.76,
+          "y": 0.565,
+          "text": "He drinks from a tall glass, a “pasglas”."
+        },
+        {
+          "label": "The dancers",
+          "x": 0.29,
+          "y": 0.6,
+          "text": "A peasant and a peasant woman, hand in hand."
+        }
+      ],
+      "img": {
+        "commons": "File:Adriaen van Ostade - Het dansende paar - SK-A-2568 - Rijksmuseum.jpg",
+        "small": "art/adriaen-van-ostade/dancing-couple-11e1f6.webp",
+        "width": 2880,
+        "height": 2085,
+        "large": {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/Adriaen_van_Ostade_-_Het_dansende_paar_-_SK-A-2568_-_Rijksmuseum.jpg/1920px-Adriaen_van_Ostade_-_Het_dansende_paar_-_SK-A-2568_-_Rijksmuseum.jpg",
+          "width": 1920,
+          "bytes": 577129
+        },
+        "zoom": {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/0/09/Adriaen_van_Ostade_-_Het_dansende_paar_-_SK-A-2568_-_Rijksmuseum.jpg",
+          "width": 2880,
+          "bytes": 3934707
+        },
+        "license": "Public domain",
+        "author": "Adriaen van Ostade",
+        "source": "https://commons.wikimedia.org/wiki/File:Adriaen_van_Ostade_-_Het_dansende_paar_-_SK-A-2568_-_Rijksmuseum.jpg"
+      }
+    },
+    {
+      "id": "the-painters-studio",
+      "title": "The Painter’s Studio",
+      "date": "c. 1647–50",
+      "from": 1647,
+      "to": 1650,
+      "technique": "Oil on panel",
+      "size": "36.5 × 34.5 cm",
+      "where": "Rijksmuseum, Amsterdam",
+      "genres": [
+        "everyday"
+      ],
+      "subjects": [
+        "artist-at-work"
+      ],
+      "about": [
+        "This painter isn’t rich: his workshop is in an old, dark building. He isn’t very ambitious either, for the picture on his easel is a modest landscape. It is not Ostade’s own studio. He made up the room of an ordinary painter of peasant scenes and gently laughed at his own trade."
+      ],
+      "details": [
+        {
+          "label": "The painter",
+          "x": 0.36,
+          "y": 0.7,
+          "text": "He steadies his right hand on a painter’s stick."
+        },
+        {
+          "label": "One assistant",
+          "x": 0.57,
+          "y": 0.62,
+          "text": "He puts the paints on a palette."
+        },
+        {
+          "label": "The apprentice",
+          "x": 0.7,
+          "y": 0.67,
+          "text": "He grinds paint on a stone."
+        }
+      ],
+      "img": {
+        "commons": "File:Schildersatelier Rijksmuseum SK-A-298.jpeg",
+        "small": "art/adriaen-van-ostade/the-painters-studio-fe0824.webp",
+        "width": 4526,
+        "height": 4848,
+        "large": {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Schildersatelier_Rijksmuseum_SK-A-298.jpeg/1920px-Schildersatelier_Rijksmuseum_SK-A-298.jpeg",
+          "width": 1920,
+          "bytes": 1577354
+        },
+        "zoom": {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Schildersatelier_Rijksmuseum_SK-A-298.jpeg/3840px-Schildersatelier_Rijksmuseum_SK-A-298.jpeg",
+          "width": 3840,
+          "bytes": 5407793
+        },
+        "license": "Public domain",
+        "author": "Adriaen van Ostade",
+        "source": "https://commons.wikimedia.org/wiki/File:Schildersatelier_Rijksmuseum_SK-A-298.jpeg"
+      }
+    },
+    {
+      "id": "the-alchemist",
+      "title": "An Alchemist",
+      "date": "1661",
+      "from": 1661,
+      "to": 1661,
+      "technique": "Oil on wood",
+      "size": "34 × 45.2 cm",
+      "where": "National Gallery, London",
+      "genres": [
+        "everyday"
+      ],
+      "subjects": [
+        "scholar",
+        "child"
+      ],
+      "about": [
+        "He wants to turn cheap metal into silver or gold. He blows on the fire and sees nothing else, while his money goes and his family sits in the dark behind him. Ostade shows what he thinks of it: a paper on the floor says in Latin that the work is wasted."
+      ],
+      "details": [
+        {
+          "label": "The Latin note",
+          "x": 0.46,
+          "y": 0.885,
+          "text": "“Oil and work is wasted”: the words come from a book on metals printed in 1556."
+        },
+        {
+          "label": "Glasses on the stool",
+          "x": 0.455,
+          "y": 0.73,
+          "text": "He seems to have studied the book before he lit the fire."
+        },
+        {
+          "label": "The family",
+          "x": 0.16,
+          "y": 0.55,
+          "text": "The mother wipes the baby, and two small children amuse themselves."
+        },
+        {
+          "label": "The shovel",
+          "x": 0.865,
+          "y": 0.46,
+          "text": "Ostade put his name and the date on it."
+        }
+      ],
+      "img": {
+        "commons": "File:Adriaen van Ostade - Alchemist - WGA16738.jpg",
+        "small": "art/adriaen-van-ostade/the-alchemist-3779c5.webp",
+        "width": 5673,
+        "height": 4226,
+        "large": {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/Adriaen_van_Ostade_-_Alchemist_-_WGA16738.jpg/1920px-Adriaen_van_Ostade_-_Alchemist_-_WGA16738.jpg",
+          "width": 1920,
+          "bytes": 905033
+        },
+        "zoom": {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/Adriaen_van_Ostade_-_Alchemist_-_WGA16738.jpg/3840px-Adriaen_van_Ostade_-_Alchemist_-_WGA16738.jpg",
+          "width": 3840,
+          "bytes": 3703359
+        },
+        "license": "Public domain",
+        "author": "Adriaen van Ostade",
+        "source": "https://commons.wikimedia.org/wiki/File:Adriaen_van_Ostade_-_Alchemist_-_WGA16738.jpg"
+      }
+    },
+    {
+      "id": "peasants-in-an-interior",
+      "title": "Peasants in an Interior",
+      "date": "1661",
+      "from": 1661,
+      "to": 1661,
+      "technique": "Oil on copper",
+      "size": "36.5 × 46.5 cm",
+      "where": "Rijksmuseum, Amsterdam",
+      "genres": [
+        "everyday"
+      ],
+      "subjects": [
+        "tavern",
+        "child",
+        "drinking"
+      ],
+      "about": [
+        "Three men and a woman talk by the fireplace, and a child eats its soup. Nobody shouts and nobody fights. Compare it with the Dancing Couple, painted some twenty-five years earlier: these country people have a life that “does not seem at all bad”, as the Rijksmuseum puts it."
+      ],
+      "details": [
+        {
+          "label": "Child and dog",
+          "x": 0.16,
+          "y": 0.74,
+          "text": "The dog watches every spoonful."
+        },
+        {
+          "label": "Jug and pipes",
+          "x": 0.34,
+          "y": 0.565,
+          "text": "They drink and smoke, but calmly."
+        }
+      ],
+      "img": {
+        "commons": "File:Boerengezelschap binnenshuis Rijksmuseum SK-C-200.jpeg",
+        "small": "art/adriaen-van-ostade/peasants-in-an-interior-7846bf.webp",
+        "width": 2832,
+        "height": 2220,
+        "large": {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/Boerengezelschap_binnenshuis_Rijksmuseum_SK-C-200.jpeg/1920px-Boerengezelschap_binnenshuis_Rijksmuseum_SK-C-200.jpeg",
+          "width": 1920,
+          "bytes": 630808
+        },
+        "zoom": {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/3/3a/Boerengezelschap_binnenshuis_Rijksmuseum_SK-C-200.jpeg",
+          "width": 2832,
+          "bytes": 3929386
+        },
+        "license": "Public domain",
+        "author": "Adriaen van Ostade",
+        "source": "https://commons.wikimedia.org/wiki/File:Boerengezelschap_binnenshuis_Rijksmuseum_SK-C-200.jpeg"
+      }
+    },
+    {
+      "id": "travellers-at-rest",
+      "title": "Travellers at Rest",
+      "date": "1671",
+      "from": 1671,
+      "to": 1671,
+      "technique": "Oil on panel",
+      "size": "36.9 × 30.3 cm",
+      "where": "Rijksmuseum, Amsterdam",
+      "genres": [
+        "everyday"
+      ],
+      "subjects": [
+        "tavern",
+        "drinking"
+      ],
+      "about": [
+        "Two men chat on a bench outside an inn, and the landlady stands between them. After 1670 Ostade mostly painted such outdoor scenes, in praise of a simple life without hurry. The best tobacco that the Dutch smoked and sold was grown in America by enslaved people."
+      ],
+      "details": [
+        {
+          "label": "The traveller",
+          "x": 0.27,
+          "y": 0.5,
+          "text": "He has put his case and hat on the table and drinks from a jug."
+        },
+        {
+          "label": "The hunter",
+          "x": 0.7,
+          "y": 0.55,
+          "text": "He smokes; his gun and bag are beside him."
+        },
+        {
+          "label": "Name and year",
+          "x": 0.16,
+          "y": 0.97,
+          "text": "Ostade signed the picture on the ground: “Av. Ostade . 1671”."
+        }
+      ],
+      "img": {
+        "commons": "File:Adriaen van Ostade 011.jpg",
+        "small": "art/adriaen-van-ostade/travellers-at-rest-c92026.webp",
+        "width": 4266,
+        "height": 5180,
+        "large": {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/Adriaen_van_Ostade_011.jpg/1920px-Adriaen_van_Ostade_011.jpg",
+          "width": 1920,
+          "bytes": 1711758
+        },
+        "zoom": {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/Adriaen_van_Ostade_011.jpg/3840px-Adriaen_van_Ostade_011.jpg",
+          "width": 3840,
+          "bytes": 4788635
+        },
+        "license": "Public domain",
+        "author": "Adriaen van Ostade",
+        "source": "https://commons.wikimedia.org/wiki/File:Adriaen_van_Ostade_011.jpg"
+      }
+    }
+  ]
+}

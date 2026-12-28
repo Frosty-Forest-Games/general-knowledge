@@ -1,0 +1,75 @@
+{
+  "id": "delft",
+  "kind": "school",
+  "parent": "dutch-17th-century",
+  "name": "Delft",
+  "years": "c. 1650–1670",
+  "from": 1650,
+  "to": 1670,
+  "place": "Delft",
+  "hook": "Quiet rooms, brick courtyards and church interiors, painted with exact perspective and clear daylight.",
+  "about": [
+    "For about twenty years in the middle of the century, painters in this small city shared a taste for calm scenes, careful perspective and natural light. They painted women at home, sunny backyards, the inside of the great churches, and the streets of Delft itself.",
+    "Fabritius came to Delft in 1650, De Hooch by 1652, and Vermeer was born there. All three were in the painters’ guild. Fabritius influenced the other two, and Vermeer also took ideas from De Hooch."
+  ],
+  "before": [
+    "Delft painters did not only paint quiet daily life. They also made princely portraits, history pictures and refined flower paintings. The court was in nearby The Hague.",
+    "In 1650 Gerard Houckgeest painted the inside of the New Church in Delft, his first known picture of a real church interior, and he looked at it from an angle. Emanuel de Witte and Hendrick van Vliet painted the Delft churches too. The tricks with space of Houckgeest, De Witte and Fabritius most probably inspired De Hooch."
+  ],
+  "after": [
+    "The group soon came apart. De Witte left for Amsterdam, Fabritius was killed in the gunpowder explosion of 1654, and De Hooch moved to Amsterdam around 1660. Vermeer stayed, and died poor in 1675.",
+    "For two centuries art historians mostly overlooked Vermeer, and nobody knew where Fabritius’s Goldfinch was. One French critic, Théophile Thoré-Bürger, helped to bring both back: he found The Goldfinch in 1859 and published a catalogue of Vermeer’s work in 1866."
+  ],
+  "extra": [
+    {
+      "label": "The day Delft blew up",
+      "text": [
+        "About 30 tonnes of gunpowder were stored in an old convent in the middle of the city, a secret most people did not know. On the morning of 12 October 1654 it exploded, perhaps because of a spark from the keeper’s lantern. The blast was heard about 110 kilometres away. Most accounts speak of more than 100 dead. The painter Egbert van der Poel painted several pictures of the ruins."
+      ]
+    }
+  ],
+  "signs": [
+    {
+      "label": "Depth you can walk into",
+      "text": "Floors, beams and doorways lead the eye back step by step, often into a second room. Exact perspective makes the space feel real.",
+      "painting": "a-maid-with-a-child-in-a-pantry",
+      "x": 0.8,
+      "y": 0.35
+    },
+    {
+      "label": "Dark against a pale wall",
+      "text": "Cool, clear daylight falls on a light wall, and the figure stands out against it. The wall itself is worn and stained.",
+      "painting": "the-milkmaid",
+      "x": 0.82,
+      "y": 0.3
+    },
+    {
+      "label": "Quiet moments",
+      "text": "One or two people in a room, busy with something small: a letter, a jug of milk, a child.",
+      "painting": "woman-in-blue-reading-a-letter",
+      "x": 0.34,
+      "y": 0.33
+    },
+    {
+      "label": "Brick by brick",
+      "text": "The city is part of the picture: its brick houses, paved yards, gates and streets were subjects in their own right.",
+      "painting": "the-little-street",
+      "x": 0.72,
+      "y": 0.4
+    }
+  ],
+  "artists": [
+    {
+      "id": "johannes-vermeer",
+      "note": "The most famous of them: one or two people, still, in light from the left."
+    },
+    {
+      "id": "pieter-de-hooch",
+      "note": "Courtyards and rooms with a view through an open door."
+    },
+    {
+      "id": "carel-fabritius",
+      "note": "A pupil of Rembrandt who brought experiments with light and perspective to Delft."
+    }
+  ]
+}

@@ -1,0 +1,341 @@
+.start {
+  display: block;
+  padding: 20px;
+  border-radius: var(--radius);
+  background: var(--accent-soft);
+}
+
+.start b {
+  display: block;
+  font-family: var(--font-serif);
+  font-size: 1.25rem;
+  font-weight: 500;
+}
+
+.start small {
+  color: var(--text-muted);
+  font-size: 0.9rem;
+}
+
+.pairs {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  gap: 18px 14px;
+}
+
+.pairs a {
+  display: block;
+  line-height: 1.35;
+}
+
+.pairs small {
+  display: block;
+  font-size: 0.82rem;
+  color: var(--text-muted);
+}
+
+.two {
+  display: flex;
+  gap: 2px;
+  height: 116px;
+  margin-bottom: 8px;
+  border-radius: var(--radius-sm);
+  overflow: hidden;
+  background: var(--surface-2);
+}
+
+.two img {
+  flex: 1 1 0;
+  min-width: 0;
+  height: 100%;
+  object-fit: cover;
+  object-position: 50% 25%;
+}
+
+/* ---------- Same subject ---------- */
+
+.subject {
+  margin: 28px 0 0;
+}
+
+.subject img {
+  display: block;
+  width: 100%;
+  height: auto;
+  max-height: 76dvh;
+  object-fit: contain;
+  object-position: 0 50%;
+}
+
+.subject figcaption {
+  margin-top: 8px;
+  line-height: 1.5;
+}
+
+.subject p {
+  margin-top: 4px;
+}
+
+.with {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  color: var(--accent);
+  font-weight: 500;
+  font-size: 0.92rem;
+}
+
+/* ---------- Easily confused ---------- */
+
+.round {
+  margin-top: 26px;
+}
+
+.panes {
+  display: grid;
+  gap: 10px;
+  margin: 0 calc(-1 * var(--page-pad));
+}
+
+.panes figure {
+  margin: 0;
+}
+
+.pane {
+  height: 44dvh;
+  min-height: 260px;
+  background: #0c0c0b;
+}
+
+.panes figcaption {
+  padding: 6px var(--page-pad) 0;
+  font-size: 0.86rem;
+  line-height: 1.4;
+  color: var(--text-muted);
+}
+
+.panes figcaption b {
+  margin-right: 8px;
+  font-weight: 600;
+  color: var(--text);
+}
+
+.points {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 16px;
+}
+
+.points button {
+  min-height: 40px;
+  padding: 0 14px;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  background: var(--surface);
+  font-size: 0.88rem;
+  cursor: pointer;
+}
+
+.points button.pointOn {
+  border-color: var(--accent);
+  background: var(--accent);
+  color: var(--on-accent);
+}
+
+.difference {
+  display: grid;
+  gap: 14px;
+  margin: 16px 0 0;
+}
+
+.difference dt {
+  font-weight: 600;
+  font-size: 0.92rem;
+}
+
+.difference dd {
+  margin: 2px 0 0;
+  line-height: 1.55;
+}
+
+/* Side by side as soon as there is room, using more than the page's column. */
+@media (min-width: 640px), (orientation: landscape) {
+  .panes {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .pane {
+    height: 62dvh;
+  }
+
+  .difference {
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+  }
+}
+
+@media (min-width: 1000px) {
+  .panes {
+    width: min(1100px, calc(100vw - 60px));
+    margin-left: 50%;
+    transform: translateX(-50%);
+  }
+}
+
+/* ---------- Any two ---------- */
+
+/* Fills the screen between the top bar and the tabs. */
+.full {
+  position: fixed;
+  top: calc(var(--safe-top) + 52px);
+  bottom: calc(var(--tabbar-h) + var(--safe-bottom) + 1px);
+  left: 0;
+  right: 0;
+  display: grid;
+  grid-template-rows: 1fr 1fr;
+  gap: 2px;
+}
+
+@media (orientation: landscape) {
+  .full {
+    grid-template-rows: none;
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+.half {
+  position: relative;
+  min-width: 0;
+  min-height: 0;
+  display: flex;
+  flex-direction: column;
+  background: #0c0c0b;
+  color: #f2efe9;
+}
+
+.fill {
+  flex: 1;
+  min-height: 0;
+}
+
+.bar {
+  flex: none;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 0 calc(var(--safe-right) + 6px) 0 calc(var(--safe-left) + 14px);
+  font-size: 0.84rem;
+}
+
+.bar a {
+  flex: 1;
+  min-width: 0;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.bar b {
+  font-weight: 600;
+}
+
+.bar button {
+  flex: none;
+  min-height: 40px;
+  padding: 0 10px;
+  border: 0;
+  background: none;
+  color: #9fd0ca;
+  font-size: 0.86rem;
+  cursor: pointer;
+}
+
+.choose {
+  flex: 1;
+  border: 0;
+  background: var(--surface-2);
+  color: var(--accent);
+  font-weight: 500;
+  cursor: pointer;
+}
+
+.picker {
+  position: fixed;
+  inset: 0;
+  z-index: 100;
+  display: flex;
+  flex-direction: column;
+  background: var(--bg);
+}
+
+.picker header {
+  display: flex;
+  gap: 8px;
+  padding: calc(var(--safe-top) + 10px) calc(var(--safe-right) + 10px) 10px calc(var(--safe-left) + 16px);
+}
+
+.picker input {
+  flex: 1;
+  min-width: 0;
+  min-height: 46px;
+  padding: 0 14px;
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  background: var(--surface);
+  color: var(--text);
+  /* 16px or more stops iPhone from zooming in when the box is tapped. */
+  font: inherit;
+  font-size: 1rem;
+  -webkit-appearance: none;
+  appearance: none;
+}
+
+.picker header button {
+  min-height: 46px;
+  padding: 0 10px;
+  border: 0;
+  background: none;
+  color: var(--accent);
+  font-weight: 500;
+  cursor: pointer;
+}
+
+.found {
+  flex: 1;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  width: 100%;
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 0 16px calc(var(--safe-bottom) + 24px);
+}
+
+.found h2 {
+  font-size: 1.1rem;
+  margin: 18px 0 8px;
+}
+
+.found section > div {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.found section button {
+  padding: 0;
+  border: 0;
+  background: none;
+  cursor: pointer;
+}
+
+.found img {
+  display: block;
+  width: auto;
+  height: 104px;
+  border-radius: 4px;
+  background: var(--surface-2);
+}

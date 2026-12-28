@@ -1,0 +1,452 @@
+{
+  "id": "carel-fabritius",
+  "name": "Carel Fabritius",
+  "ru": "Карел Фабрициус",
+  "sort": "Fabritius, Carel",
+  "say": {
+    "simpleEn": "KAH-ruhl fah-BREET-see-yuhs",
+    "simpleRu": "КА́-рэл фа-БРИ́-ци-юс"
+  },
+  "years": "1622–1654",
+  "born": 1622,
+  "died": 1654,
+  "country": "NLD",
+  "schools": [
+    "rembrandt-circle",
+    "delft"
+  ],
+  "face": "the-goldfinch",
+  "hook": "Rembrandt’s most original pupil. He set dark figures against light walls, and died at 32 when a gunpowder store blew up.",
+  "about": [
+    "Fabritius came from the village of Middenbeemster, where his father was sexton, schoolteacher and spare-time painter. He first worked as a carpenter. In the early 1640s he spent less than two years with Rembrandt in Amsterdam, and went home in 1643 after his wife died.",
+    "His first pictures are close to Rembrandt’s. Then he found a way of his own, with cool daylight instead of darkness. In 1650 he moved to Delft, where he was often short of money. He painted large perspective views on the walls of houses there. New owners often replaced such paintings, which is one reason why so few of his works are left.",
+    "On 12 October 1654 a gunpowder store exploded and flattened a large part of Delft, with his studio. He was pulled out alive but died of his injuries. Only about a dozen of his paintings survive."
+  ],
+  "places": [
+    {
+      "name": "Middenbeemster",
+      "when": "until 1641, and again from 1643"
+    },
+    {
+      "name": "Amsterdam",
+      "when": "1641–1643"
+    },
+    {
+      "name": "Delft",
+      "when": "1650–1654"
+    }
+  ],
+  "people": [
+    {
+      "tie": "teacher",
+      "name": "Rembrandt",
+      "id": "rembrandt",
+      "note": "Fabritius trained with him in Amsterdam from 1641 to 1643."
+    },
+    {
+      "tie": "influenced",
+      "name": "Johannes Vermeer",
+      "id": "johannes-vermeer",
+      "note": "Owned three paintings by Fabritius, and also painted pale, worn walls in bright sunlight. There is no proof that he was his pupil."
+    },
+    {
+      "tie": "influenced",
+      "name": "Pieter de Hooch",
+      "id": "pieter-de-hooch",
+      "note": "His Delft pictures may owe something to the perspective studies of Fabritius."
+    },
+    {
+      "tie": "family",
+      "name": "Barent Fabritius",
+      "note": "His younger brother, a painter of portraits and religious scenes."
+    },
+    {
+      "tie": "colleague",
+      "name": "Samuel van Hoogstraten",
+      "note": "A fellow pupil at Rembrandt’s who also played with perspective. His book praises the views Fabritius painted on walls."
+    }
+  ],
+  "signs": [
+    {
+      "label": "Dark against light",
+      "text": "Rembrandt’s figures come out of the dark. Fabritius did the reverse: he put a darker figure in front of a pale wall or a bright sky.",
+      "painting": "the-goldfinch",
+      "x": 0.68,
+      "y": 0.33
+    },
+    {
+      "label": "Worn plaster",
+      "text": "Behind his portraits is a light, rough wall instead of plain darkness. Here peeling plaster fills much of the picture and lets him study texture and shadow.",
+      "painting": "self-portrait-rotterdam",
+      "x": 0.75,
+      "y": 0.2
+    },
+    {
+      "label": "Tricks for the eye",
+      "text": "He liked to make painted things look real enough to touch: a bird on its perch, or a nail that seems to stick out of the wall.",
+      "painting": "portrait-of-abraham-de-potter",
+      "x": 0.8,
+      "y": 0.055
+    },
+    {
+      "label": "Bent space",
+      "text": "Near things are enormous and far things suddenly small, as if seen through a lens. He was known for such experiments with perspective.",
+      "painting": "a-view-of-delft",
+      "x": 0.31,
+      "y": 0.91
+    }
+  ],
+  "paintings": [
+    {
+      "id": "self-portrait-rotterdam",
+      "title": "Self-Portrait",
+      "date": "c. 1645",
+      "from": 1645,
+      "to": 1645,
+      "technique": "Oil on panel",
+      "size": "65 × 49 cm",
+      "where": "Museum Boijmans Van Beuningen, Rotterdam",
+      "schools": [
+        "rembrandt-circle"
+      ],
+      "genres": [
+        "self-portrait"
+      ],
+      "subjects": [
+        "artist-at-work"
+      ],
+      "about": [
+        "Fabritius shows himself with long, untidy hair, an open shirt and a working smock, in front of crumbling plaster. The clothes may be a play on his name: the Latin word faber means workman. He probably painted it soon after leaving Rembrandt’s studio."
+      ],
+      "details": [
+        {
+          "label": "A low head",
+          "text": "Portrait painters put the head near the middle. His is daringly low, and the bare wall takes up much of the picture.",
+          "x": 0.5,
+          "y": 0.3
+        },
+        {
+          "label": "Peeling wall",
+          "text": "The bare wall let him study rough textures and shadow.",
+          "x": 0.75,
+          "y": 0.2
+        }
+      ],
+      "img": {
+        "commons": "File:Carel Fabritius - Self-Portrait - Google Art Project.jpg",
+        "small": "art/carel-fabritius/self-portrait-rotterdam-5e0440.webp",
+        "width": 3694,
+        "height": 4989,
+        "large": {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/Carel_Fabritius_-_Self-Portrait_-_Google_Art_Project.jpg/1920px-Carel_Fabritius_-_Self-Portrait_-_Google_Art_Project.jpg",
+          "width": 1920,
+          "bytes": 1273031
+        },
+        "zoom": {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/0/07/Carel_Fabritius_-_Self-Portrait_-_Google_Art_Project.jpg",
+          "width": 3694,
+          "bytes": 3500637
+        },
+        "license": "Public domain",
+        "author": "Carel Fabritius",
+        "source": "https://commons.wikimedia.org/wiki/File:Carel_Fabritius_-_Self-Portrait_-_Google_Art_Project.jpg"
+      }
+    },
+    {
+      "id": "portrait-of-abraham-de-potter",
+      "title": "Portrait of Abraham de Potter",
+      "date": "1649",
+      "from": 1649,
+      "to": 1649,
+      "technique": "Oil on canvas",
+      "size": "68.5 × 57 cm",
+      "where": "Rijksmuseum, Amsterdam",
+      "schools": [
+        "rembrandt-circle"
+      ],
+      "genres": [
+        "portrait"
+      ],
+      "subjects": [
+        "merchant"
+      ],
+      "about": [
+        "Abraham de Potter was an Amsterdam silk merchant and a friend of the painter’s parents. He wears sober black and a stiff pleated ruff that was already out of fashion in 1649. The free brushwork is still Rembrandt’s, but the clear, natural light is new."
+      ],
+      "details": [
+        {
+          "label": "The nail",
+          "text": "A small painted nail, with its shadow, that seems to stick out of the canvas. It is his earliest known trick of this kind.",
+          "x": 0.8,
+          "y": 0.055
+        },
+        {
+          "label": "Weathered wall",
+          "text": "The museum calls this background unusual: the merchant stands before old, stained plaster.",
+          "x": 0.3,
+          "y": 0.13
+        }
+      ],
+      "img": {
+        "commons": "File:Portret van Abraham de Potter, zijdelakenkoopman in Amsterdam Rijksmuseum SK-A-1591.jpeg",
+        "small": "art/carel-fabritius/portrait-of-abraham-de-potter-898468.webp",
+        "width": 2109,
+        "height": 2500,
+        "large": {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/Portret_van_Abraham_de_Potter%2C_zijdelakenkoopman_in_Amsterdam_Rijksmuseum_SK-A-1591.jpeg/1920px-Portret_van_Abraham_de_Potter%2C_zijdelakenkoopman_in_Amsterdam_Rijksmuseum_SK-A-1591.jpeg",
+          "width": 1920,
+          "bytes": 905213
+        },
+        "license": "Public domain",
+        "author": "Carel Fabritius",
+        "source": "https://commons.wikimedia.org/wiki/File:Portret_van_Abraham_de_Potter,_zijdelakenkoopman_in_Amsterdam_Rijksmuseum_SK-A-1591.jpeg"
+      }
+    },
+    {
+      "id": "a-view-of-delft",
+      "title": "A View of Delft",
+      "date": "1652",
+      "from": 1652,
+      "to": 1652,
+      "technique": "Oil on canvas",
+      "size": "15.5 × 31.7 cm",
+      "where": "National Gallery, London",
+      "schools": [
+        "delft"
+      ],
+      "genres": [
+        "landscape"
+      ],
+      "subjects": [
+        "town-view",
+        "music",
+        "church"
+      ],
+      "about": [
+        "A man sits in the shade beside a table with musical instruments, which he probably makes or sells. Behind him a street curves away to the New Church of Delft. Everything looks bent, as through a wide-angle lens. The tiny picture was probably made for a viewing box: seen through a peephole, it would have looked three-dimensional."
+      ],
+      "details": [
+        {
+          "label": "The big instrument",
+          "text": "A violin or viola da gamba, painted along its strings so that it seems to reach right up to your eye.",
+          "x": 0.31,
+          "y": 0.91
+        },
+        {
+          "label": "Signature",
+          "text": "Fabritius put his name on the wall beside the lute, as if somebody had scratched it there.",
+          "x": 0.11,
+          "y": 0.5
+        },
+        {
+          "label": "New Church",
+          "text": "It still stands and looks much the same. The canal in front of it has been filled in.",
+          "x": 0.54,
+          "y": 0.35
+        }
+      ],
+      "img": {
+        "commons": "File:FabritiusViewOfDelft.jpg",
+        "small": "art/carel-fabritius/a-view-of-delft-6141a9.webp",
+        "width": 7689,
+        "height": 3866,
+        "large": {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/FabritiusViewOfDelft.jpg/3840px-FabritiusViewOfDelft.jpg",
+          "width": 3840,
+          "bytes": 1879440
+        },
+        "license": "Public domain",
+        "author": "Carel Fabritius",
+        "source": "https://commons.wikimedia.org/wiki/File:FabritiusViewOfDelft.jpg"
+      }
+    },
+    {
+      "id": "the-goldfinch",
+      "title": "The Goldfinch",
+      "original": "Het puttertje",
+      "date": "1654",
+      "from": 1654,
+      "to": 1654,
+      "technique": "Oil on panel",
+      "size": "33.5 × 22.8 cm",
+      "where": "Mauritshuis, The Hague",
+      "schools": [
+        "delft"
+      ],
+      "genres": [
+        "still-life"
+      ],
+      "subjects": [
+        "bird"
+      ],
+      "about": [
+        "A life-size pet goldfinch sits on its feeding box, held by a thin chain. Goldfinches were taught to pull up their own water with a tiny bucket, and the Dutch name puttertje comes from that trick. Hung high on a wall, the picture could be taken for a real bird. It may once have been part of a window frame or a protective cover."
+      ],
+      "details": [
+        {
+          "label": "Yellow wing",
+          "text": "Painted in a few broad strokes. He scratched lines into the thick yellow with the handle of his brush, a trick learned from Rembrandt.",
+          "x": 0.6,
+          "y": 0.38
+        },
+        {
+          "label": "The chain",
+          "text": "Thin and exact, unlike the loosely painted bird.",
+          "x": 0.53,
+          "y": 0.79
+        },
+        {
+          "label": "Shadow on the wall",
+          "text": "The strong shadow makes the box and the bird seem to stand out from the plaster.",
+          "x": 0.88,
+          "y": 0.5
+        }
+      ],
+      "story": [
+        "The panel was painted in the year Fabritius died, and small dents in it may come from the explosion that killed him. For more than two hundred years nobody knew where it was. In 1859 the critic Théophile Thoré-Bürger found it in a private collection in Brussels, and in 1896 the Mauritshuis bought it for 6,200 francs. In Donna Tartt’s novel The Goldfinch (2013), a best-seller, a boy takes the painting from a bombed museum."
+      ],
+      "img": {
+        "commons": "File:Carel Fabritius - The Goldfinch - 605 - Mauritshuis.jpg",
+        "small": "art/carel-fabritius/the-goldfinch-1cfcad.webp",
+        "width": 3930,
+        "height": 6000,
+        "large": {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/Carel_Fabritius_-_The_Goldfinch_-_605_-_Mauritshuis.jpg/1280px-Carel_Fabritius_-_The_Goldfinch_-_605_-_Mauritshuis.jpg",
+          "width": 1280,
+          "bytes": 769604
+        },
+        "zoom": {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/Carel_Fabritius_-_The_Goldfinch_-_605_-_Mauritshuis.jpg/3840px-Carel_Fabritius_-_The_Goldfinch_-_605_-_Mauritshuis.jpg",
+          "width": 3840,
+          "bytes": 5725301
+        },
+        "license": "Public domain",
+        "author": "Carel Fabritius",
+        "source": "https://commons.wikimedia.org/wiki/File:Carel_Fabritius_-_The_Goldfinch_-_605_-_Mauritshuis.jpg"
+      }
+    },
+    {
+      "id": "the-sentry",
+      "title": "The Sentry",
+      "date": "1654",
+      "from": 1654,
+      "to": 1654,
+      "technique": "Oil on canvas",
+      "size": "68 × 58 cm",
+      "where": "Staatliches Museum, Schwerin",
+      "schools": [
+        "delft"
+      ],
+      "genres": [
+        "everyday"
+      ],
+      "subjects": [
+        "soldier",
+        "dog"
+      ],
+      "about": [
+        "A soldier sits by a city gate with his gun across his lap. He seems to have dozed off while loading it; only his dog is awake. Perhaps the picture mocks laziness, or guards grown careless after the peace of 1648. Another reading is that he is not asleep at all, but too busy with his gun to notice anything."
+      ],
+      "details": [
+        {
+          "label": "Legs under the arch",
+          "text": "A second man walks behind the gate. Somebody painted him out centuries ago, and he only came back when the picture was cleaned in 2004.",
+          "x": 0.16,
+          "y": 0.51
+        },
+        {
+          "label": "A useless column",
+          "text": "It holds up nothing, and the stairs lead nowhere. The shadows do not agree either, which makes the place feel like a dream.",
+          "x": 0.47,
+          "y": 0.25
+        },
+        {
+          "label": "Half a saint",
+          "text": "The relief above the gate shows Saint Anthony with his pig, cut off at the top.",
+          "x": 0.25,
+          "y": 0.12
+        }
+      ],
+      "story": [
+        "In 1807 Napoleon’s men took the painting from Schwerin to Paris as loot and hung it in the Louvre. When it was cleaned there, the signature of Fabritius appeared. That was the start of his rediscovery. After Waterloo the picture went home."
+      ],
+      "img": {
+        "commons": "File:Carel Fabritius - De poort bewaker (1654).jpg",
+        "small": "art/carel-fabritius/the-sentry-071f74.webp",
+        "width": 4087,
+        "height": 4809,
+        "large": {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/Carel_Fabritius_-_De_poort_bewaker_%281654%29.jpg/1920px-Carel_Fabritius_-_De_poort_bewaker_%281654%29.jpg",
+          "width": 1920,
+          "bytes": 1286772
+        },
+        "zoom": {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/Carel_Fabritius_-_De_poort_bewaker_%281654%29.jpg/3840px-Carel_Fabritius_-_De_poort_bewaker_%281654%29.jpg",
+          "width": 3840,
+          "bytes": 3328335
+        },
+        "license": "Public domain",
+        "author": "Carel Fabritius",
+        "source": "https://commons.wikimedia.org/wiki/File:Carel_Fabritius_-_De_poort_bewaker_(1654).jpg"
+      }
+    },
+    {
+      "id": "young-man-in-a-fur-cap",
+      "title": "Young Man in a Fur Cap",
+      "date": "1654",
+      "from": 1654,
+      "to": 1654,
+      "technique": "Oil on canvas",
+      "size": "70.5 × 61.5 cm",
+      "where": "National Gallery, London",
+      "genres": [
+        "self-portrait"
+      ],
+      "subjects": [
+        "soldier"
+      ],
+      "about": [
+        "This is almost certainly Fabritius himself, painted in the last year of his life. The steel breastplate is a costume: Rembrandt had also painted himself as a soldier. But Rembrandt would have put him in the dark. Here a man stands against an open, cloudy sky, which was very unusual."
+      ],
+      "details": [
+        {
+          "label": "The cap",
+          "text": "The title says fur, but the curls look more like wool. Sailors, and perhaps soldiers, wore such hats.",
+          "x": 0.45,
+          "y": 0.29
+        },
+        {
+          "label": "Seen from below",
+          "text": "We look slightly up at him, which adds to the drama.",
+          "x": 0.5,
+          "y": 0.62
+        },
+        {
+          "label": "Cloudy sky",
+          "text": "A bright sky instead of a dark room. The lighter colours may show what he learned from other painters in Delft.",
+          "x": 0.85,
+          "y": 0.58
+        }
+      ],
+      "img": {
+        "commons": "File:Carel Fabritius - Self-portrait - National Gallery, London - 1654.jpg",
+        "small": "art/carel-fabritius/young-man-in-a-fur-cap-a6d94b.webp",
+        "width": 5194,
+        "height": 6000,
+        "large": {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Carel_Fabritius_-_Self-portrait_-_National_Gallery%2C_London_-_1654.jpg/1920px-Carel_Fabritius_-_Self-portrait_-_National_Gallery%2C_London_-_1654.jpg",
+          "width": 1920,
+          "bytes": 882720
+        },
+        "zoom": {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Carel_Fabritius_-_Self-portrait_-_National_Gallery%2C_London_-_1654.jpg/3840px-Carel_Fabritius_-_Self-portrait_-_National_Gallery%2C_London_-_1654.jpg",
+          "width": 3840,
+          "bytes": 3551155
+        },
+        "license": "Public domain",
+        "author": "Carel Fabritius",
+        "source": "https://commons.wikimedia.org/wiki/File:Carel_Fabritius_-_Self-portrait_-_National_Gallery,_London_-_1654.jpg"
+      }
+    }
+  ]
+}
