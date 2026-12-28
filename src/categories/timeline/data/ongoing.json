@@ -138,6 +138,17 @@
       },
       "people": [
         "antoni-gaudi"
+      ],
+      "names": [
+        {
+          "label": "Sagrada Família",
+          "native": {
+            "text": "Sagrada Família",
+            "lang": "ca",
+            "simpleEn": "sah-GRAH-dah fah-MEE-lee-ah",
+            "simpleRu": "са-ГРА́-да фа-МИ́-лиа"
+          }
+        }
       ]
     },
     "impressionist-exhibitions": {
@@ -347,6 +358,19 @@
         "emperor-meiji",
         "ito-hirobumi",
         "fukuzawa-yukichi"
+      ],
+      "names": [
+        {
+          "label": "Meiji",
+          "native": {
+            "text": "明治",
+            "latin": "Meiji",
+            "say": "めいじ",
+            "lang": "ja",
+            "simpleEn": "MAY-jee",
+            "simpleRu": "МЭ́Й-дзи"
+          }
+        }
       ]
     },
     "rule-of-empress-dowager-cixi": {
@@ -382,6 +406,18 @@
       },
       "people": [
         "empress-dowager-cixi"
+      ],
+      "names": [
+        {
+          "label": "Qing",
+          "native": {
+            "text": "清",
+            "latin": "Qīng",
+            "lang": "zh",
+            "simpleEn": "CHING",
+            "simpleRu": "ЦИ́Н"
+          }
+        }
       ]
     },
     "british-raj": {
@@ -421,6 +457,18 @@
       "people": [
         "queen-victoria",
         "dadabhai-naoroji"
+      ],
+      "names": [
+        {
+          "label": "Raj",
+          "native": {
+            "text": "राज",
+            "latin": "rāj",
+            "lang": "hi",
+            "simpleEn": "RAHJ",
+            "simpleRu": "РА́ДЖ"
+          }
+        }
       ]
     },
     "second-anglo-afghan-war": {
@@ -648,7 +696,12 @@
       ],
       "title": "Muslim Georgians leave Adjara",
       "original": {
-        "text": "მუჰაჯირობა"
+        "text": "მუჰაჯირობა",
+        "latin": "Muhajiroba",
+        "lang": "ka",
+        "simpleEn": "moo-hah-jee-roh-bah",
+        "simpleRu": "му-ха-джи-ро-ба",
+        "stressUnknown": true
       },
       "line": "Russia takes the land around Batumi, and thousands of families move to the Ottoman Empire.",
       "what": [
@@ -672,7 +725,29 @@
         "license": "Public domain",
         "author": "Dmitri Yermakov",
         "source": "https://commons.wikimedia.org/wiki/File:Yermakov._Kobuletian_men_at_Tsikhisdziri_(1877-78).JPG"
-      }
+      },
+      "names": [
+        {
+          "label": "Adjara",
+          "native": {
+            "text": "აჭარა",
+            "latin": "Achara",
+            "lang": "ka",
+            "simpleEn": "ah-CHAH-rah",
+            "simpleRu": "а-ЧА́-ра"
+          }
+        },
+        {
+          "label": "Batumi",
+          "native": {
+            "text": "ბათუმი",
+            "latin": "Batumi",
+            "lang": "ka",
+            "simpleEn": "bah-TOO-mee",
+            "simpleRu": "ба-ТУ́-ми"
+          }
+        }
+      ]
     },
     "batumi-free-port": {
       "form": "Trade",
@@ -703,7 +778,19 @@
         "license": "Public domain",
         "author": "Unknown author",
         "source": "https://commons.wikimedia.org/wiki/File:Port_of_Batum_(Roskoschny,_1884).JPG"
-      }
+      },
+      "names": [
+        {
+          "label": "Batumi",
+          "native": {
+            "text": "ბათუმი",
+            "latin": "Batumi",
+            "lang": "ka",
+            "simpleEn": "bah-TOO-mee",
+            "simpleRu": "ба-ТУ́-ми"
+          }
+        }
+      ]
     },
     "sino-french-war": {
       "form": "War",
@@ -774,7 +861,19 @@
         "source": "https://commons.wikimedia.org/wiki/File:Hindenburg,_Kaiser,_Ludendorff_HD-SN-99-02150.JPG"
       },
       "people": [
-        "otto-von-bismarck"
+        "otto-von-bismarck",
+        "wilhelm-ii"
+      ],
+      "names": [
+        {
+          "label": "Wilhelm",
+          "native": {
+            "text": "Wilhelm",
+            "lang": "de",
+            "simpleEn": "VIL-helm",
+            "simpleRu": "ВИ́ЛЬ-хельм"
+          }
+        }
       ]
     },
     "triple-alliance": {

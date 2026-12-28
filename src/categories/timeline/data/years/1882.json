@@ -11,7 +11,12 @@
       "highlight": true,
       "title": "A Bar at the Folies-Bergère",
       "original": {
-        "text": "Un bar aux Folies Bergère"
+        "text": "Un bar aux Folies Bergère",
+        "lang": "fr",
+        "simpleEn": "uhn BAR oh foh-LEE behr-ZHEHR",
+        "simpleRu": "эн БА́Р о фо-ЛИ́ бер-ЖЕ́Р",
+        "audio": "timeline/1882/audio/un-bar-aux-folies-bergere-5c04fd.m4a",
+        "audioBy": "Computer voice (Microsoft)"
       },
       "by": "Édouard Manet",
       "date": "1882",
@@ -178,7 +183,13 @@
       "highlight": true,
       "title": "1812 Overture",
       "original": {
-        "text": "1812 год"
+        "text": "1812 год",
+        "latin": "1812 god",
+        "lang": "ru",
+        "simpleEn": "TIH-syah-chah vah-seem-SOT dvyeh-NAHT-sah-tee GOT",
+        "simpleRu": "ты́сяча восемьсо́т двена́дцатый го́д",
+        "audio": "timeline/1882/audio/1812-dddf8a.m4a",
+        "audioBy": "Computer voice (Microsoft)"
       },
       "by": "Pyotr Tchaikovsky",
       "date": "1882-08-20",
@@ -214,7 +225,13 @@
       "highlight": true,
       "title": "Anandamath",
       "original": {
-        "text": "আনন্দমঠ"
+        "text": "আনন্দমঠ",
+        "latin": "Anandamath",
+        "lang": "bn",
+        "simpleEn": "AH-non-doh-mawt",
+        "simpleRu": "А́-нон-до-мотх",
+        "audio": "timeline/1882/audio/word-6a557a.m4a",
+        "audioBy": "Titodutta (Lingua Libre), CC0"
       },
       "by": "Bankim Chandra Chatterjee",
       "date": "1882",
@@ -269,7 +286,33 @@
         "license": "Public domain",
         "author": "See the description",
         "source": "https://commons.wikimedia.org/wiki/File:Rishon_LeZion1_(before_1899).jpg"
-      }
+      },
+      "names": [
+        {
+          "label": "Rishon LeZion",
+          "native": {
+            "text": "ראשון לציון",
+            "latin": "Rishon LeZion",
+            "lang": "he",
+            "simpleEn": "ree-SHOHN leh-tsee-YOHN",
+            "simpleRu": "ри-ШО́Н ле-ци-О́Н",
+            "audio": "timeline/1882/audio/word-165d07.m4a",
+            "audioBy": "Computer voice (Microsoft)"
+          }
+        },
+        {
+          "label": "Aliyah",
+          "native": {
+            "text": "עלייה",
+            "latin": "aliyah",
+            "lang": "he",
+            "simpleEn": "ah-lee-YAH",
+            "simpleRu": "а-ли-Я́",
+            "audio": "timeline/1882/audio/word-409451.m4a",
+            "audioBy": "Computer voice (Microsoft)"
+          }
+        }
+      ]
     },
     "judo": {
       "kind": "event",
@@ -299,7 +342,22 @@
         "license": "Public domain",
         "author": "Unknown author",
         "source": "https://commons.wikimedia.org/wiki/File:Kano_Jigoro_age_28.jpg"
-      }
+      },
+      "names": [
+        {
+          "label": "Kano Jigoro",
+          "native": {
+            "text": "嘉納治五郎",
+            "latin": "Kanō Jigorō",
+            "say": "かのう じごろう",
+            "lang": "ja",
+            "simpleEn": "kah-NOH jee-goh-ROH",
+            "simpleRu": "ка-НО́ дзи-го-РО́",
+            "audio": "timeline/1882/audio/word-f040e3.m4a",
+            "audioBy": "Computer voice (Microsoft)"
+          }
+        }
+      ]
     },
     "the-patricide": {
       "kind": "creation",
@@ -311,7 +369,13 @@
       "highlight": true,
       "title": "The Patricide",
       "original": {
-        "text": "მამის მკვლელი"
+        "text": "მამის მკვლელი",
+        "latin": "Mamis Mkvleli",
+        "lang": "ka",
+        "simpleEn": "MAH-mees MKVLEH-lee",
+        "simpleRu": "МА́-мис МКВЛЕ́-ли",
+        "audio": "timeline/1882/audio/word-c9638c.m4a",
+        "audioBy": "Computer voice (Microsoft)"
       },
       "by": "Alexander Kazbegi",
       "date": "1882",
@@ -335,6 +399,30 @@
       },
       "people": [
         "alexander-kazbegi"
+      ],
+      "names": [
+        {
+          "label": "Koba",
+          "native": {
+            "text": "კობა",
+            "latin": "Koba",
+            "lang": "ka",
+            "simpleEn": "KOH-bah",
+            "simpleRu": "КО́-ба",
+            "audio": "timeline/1882/audio/word-f4defc.m4a",
+            "audioBy": "Computer voice (Microsoft)"
+          }
+        },
+        {
+          "label": "Stalin",
+          "native": {
+            "text": "Сталин",
+            "latin": "Stalin",
+            "lang": "ru",
+            "simpleEn": "STAH-leen",
+            "simpleRu": "ста́лин"
+          }
+        }
       ]
     },
     "caucasus-loses-its-self-rule": {
@@ -379,7 +467,14 @@
       "highlight": false,
       "title": "Georgia’s Paradise",
       "original": {
-        "text": "საქართველოს სამოთხე"
+        "text": "საქართველოს სამოთხე",
+        "latin": "Sakartvelos samotkhe",
+        "lang": "ka",
+        "simpleEn": "sah-kahrt-veh-los sah-mot-kheh",
+        "simpleRu": "са-карт-ве-лос са-мот-хе",
+        "stressUnknown": true,
+        "audio": "timeline/1882/audio/word-66bb14.m4a",
+        "audioBy": "Computer voice (Microsoft)"
       },
       "by": "Mikhail Sabinin",
       "date": "1882",
@@ -400,7 +495,21 @@
         "license": "Public domain",
         "author": "Mikhail Sabinin",
         "source": "https://commons.wikimedia.org/wiki/File:Sabinin._St._Nino._1882.jpg"
-      }
+      },
+      "names": [
+        {
+          "label": "Mikhail Sabinin",
+          "native": {
+            "text": "Михаил Сабинин",
+            "latin": "Mikhail Sabinin",
+            "lang": "ru",
+            "simpleEn": "mee-khah-EEL sah-BEE-neen",
+            "simpleRu": "михаи́л саби́нин",
+            "audio": "timeline/1882/audio/word-204fe4.m4a",
+            "audioBy": "Computer voice (Microsoft)"
+          }
+        }
+      ]
     },
     "parsifal": {
       "kind": "creation",
@@ -433,6 +542,30 @@
       },
       "people": [
         "richard-wagner"
+      ],
+      "names": [
+        {
+          "label": "Parsifal",
+          "native": {
+            "text": "Parsifal",
+            "lang": "de",
+            "simpleEn": "PAR-zee-fahl",
+            "simpleRu": "ПА́Р-зи-фаль",
+            "audio": "timeline/1882/audio/parsifal-526b34.m4a",
+            "audioBy": "Jeuwre (Wikimedia Commons), CC BY-SA 4.0"
+          }
+        },
+        {
+          "label": "Bayreuth",
+          "native": {
+            "text": "Bayreuth",
+            "lang": "de",
+            "simpleEn": "by-ROYT",
+            "simpleRu": "бай-РО́ЙТ",
+            "audio": "timeline/1882/audio/bayreuth-a63512.m4a",
+            "audioBy": "Ionenlaser (Lingua Libre), CC0"
+          }
+        }
       ]
     },
     "frozen-meat-from-new-zealand": {
@@ -463,7 +596,20 @@
         "license": "Public domain",
         "author": "Not identified",
         "source": "https://commons.wikimedia.org/wiki/File:SS_Dunedin_loading_1882.JPG"
-      }
+      },
+      "names": [
+        {
+          "label": "Dunedin",
+          "native": {
+            "text": "Dunedin",
+            "lang": "en",
+            "simpleEn": "dun-EE-din",
+            "simpleRu": "да-НИ́-дин",
+            "audio": "timeline/1882/audio/dunedin-ea0939.m4a",
+            "audioBy": "Computer voice (Microsoft)"
+          }
+        }
+      ]
     },
     "iolani-palace": {
       "kind": "creation",
@@ -496,6 +642,17 @@
       "people": [
         "kalakaua",
         "liliuokalani"
+      ],
+      "names": [
+        {
+          "label": "ʻIolani",
+          "native": {
+            "text": "ʻIolani",
+            "lang": "haw",
+            "simpleEn": "ee-oh-LAH-nee",
+            "simpleRu": "и-о-ЛА́-ни"
+          }
+        }
       ]
     },
     "cecilia-valdes": {
@@ -508,7 +665,12 @@
       "highlight": false,
       "title": "Cecilia Valdés",
       "original": {
-        "text": "Cecilia Valdés o La Loma del Ángel"
+        "text": "Cecilia Valdés o La Loma del Ángel",
+        "lang": "es",
+        "simpleEn": "seh-SEE-lyah vahl-DESS oh lah LOH-mah del AHN-hel",
+        "simpleRu": "се-СИ́-лья валь-ДЕ́С о ла ЛО́-ма дель А́Н-хель",
+        "audio": "timeline/1882/audio/cecilia-valdes-o-la-loma-del-angel-668b70.m4a",
+        "audioBy": "Computer voice (Microsoft)"
       },
       "by": "Cirilo Villaverde",
       "date": "1882",
@@ -520,7 +682,20 @@
       "why": [
         "It is widely seen as the best Cuban novel of the 19th century and has never been out of print in Spanish. It also became the best-known Cuban zarzuela, a kind of Spanish musical play."
       ],
-      "picture": null
+      "picture": null,
+      "names": [
+        {
+          "label": "Cirilo Villaverde",
+          "native": {
+            "text": "Cirilo Villaverde",
+            "lang": "es",
+            "simpleEn": "see-REE-loh vee-yah-VEHR-deh",
+            "simpleRu": "си-РИ́-ло ви-йя-ВЕ́Р-де",
+            "audio": "timeline/1882/audio/cirilo-villaverde-e2e7c6.m4a",
+            "audioBy": "Computer voice (Microsoft)"
+          }
+        }
+      ]
     },
     "imo-incident": {
       "kind": "event",
@@ -551,7 +726,20 @@
         "license": "Public domain",
         "author": "Utagawa Kunimatsu",
         "source": "https://commons.wikimedia.org/wiki/File:Imo_Incident_Flight_of_Japanese_Legation_from_Korea_by_Utagawa_Kunimatsu_1882.png"
-      }
+      },
+      "names": [
+        {
+          "label": "Imo",
+          "native": {
+            "text": "임오",
+            "latin": "Imo",
+            "lang": "ko",
+            "simpleEn": "ee-moh",
+            "simpleRu": "и-мо",
+            "stressUnknown": true
+          }
+        }
+      ]
     }
   }
 }

@@ -33,6 +33,28 @@
       },
       "people": [
         "muhammad-ahmad"
+      ],
+      "names": [
+        {
+          "label": "Khartoum",
+          "native": {
+            "text": "الخرطوم",
+            "latin": "al-Khurṭūm",
+            "lang": "ar",
+            "simpleEn": "al-khoor-TOOM",
+            "simpleRu": "аль-хурту́м"
+          }
+        },
+        {
+          "label": "Mahdi",
+          "native": {
+            "text": "المهدي",
+            "latin": "al-Mahdī",
+            "lang": "ar",
+            "simpleEn": "al-MAH-dee",
+            "simpleRu": "аль-МА́Х-ди"
+          }
+        }
       ]
     },
     "congo-free-state": {
@@ -132,6 +154,17 @@
       },
       "people": [
         "louis-riel"
+      ],
+      "names": [
+        {
+          "label": "Métis",
+          "native": {
+            "text": "Métis",
+            "lang": "fr",
+            "simpleEn": "may-TEESS",
+            "simpleRu": "мэ-ТИ́С"
+          }
+        }
       ]
     },
     "rabies-vaccine": {
@@ -166,6 +199,17 @@
       },
       "people": [
         "louis-pasteur"
+      ],
+      "names": [
+        {
+          "label": "Émile Roux",
+          "native": {
+            "text": "Émile Roux",
+            "lang": "fr",
+            "simpleEn": "ay-MEEL ROO",
+            "simpleRu": "э-МИ́ЛЬ РУ́"
+          }
+        }
       ]
     },
     "rover-safety-bicycle": {
@@ -210,7 +254,10 @@
       "highlight": true,
       "title": "The Potato Eaters",
       "original": {
-        "text": "De Aardappeleters"
+        "text": "De Aardappeleters",
+        "lang": "nl",
+        "simpleEn": "duh AR-dah-pul-ay-ters",
+        "simpleRu": "де А́Р-да-пел-э-терс"
       },
       "by": "Vincent van Gogh",
       "date": "1885-05",
@@ -247,7 +294,11 @@
       "highlight": true,
       "title": "Ivan the Terrible and His Son Ivan",
       "original": {
-        "text": "Иван Грозный и сын его Иван 16 ноября 1581 года"
+        "text": "Иван Грозный и сын его Иван 16 ноября 1581 года",
+        "latin": "Ivan Grozny i syn yego Ivan 16 noyabrya 1581 goda",
+        "lang": "ru",
+        "simpleEn": "ee-VAHN GROHZ-nee ee SIHN yeh-VOH ee-VAHN shest-NAHT-sah-tah-vah nah-yah-BRYAH TIH-syah-chah pyaht-SOT VOH-seem-dyeh-syaht PYEHR-vah-vah GOH-dah",
+        "simpleRu": "ива́н гро́зный и сы́н его́ ива́н шестна́дцатого ноября́ ты́сяча пятьсо́т во́семьдесят пе́рвого го́да"
       },
       "by": "Ilya Repin",
       "date": "1885",
@@ -285,7 +336,13 @@
       "highlight": true,
       "title": "The Essence of the Novel",
       "original": {
-        "text": "小説神髄"
+        "text": "小説神髄",
+        "latin": "Shōsetsu Shinzui",
+        "say": "しょうせつ しんずい",
+        "lang": "ja",
+        "simpleEn": "shoh-seh-tsoo sheen-zoo-ee",
+        "simpleRu": "сё-сэ-цу шин-дзу-и",
+        "stressUnknown": true
       },
       "by": "Tsubouchi Shōyō",
       "date": "1885-09",
@@ -307,7 +364,20 @@
         "license": "Public domain",
         "author": "Tsubouchi Shōyō",
         "source": "https://commons.wikimedia.org/wiki/File:NDL871694_%E5%B0%8F%E8%AA%AC%E7%A5%9E%E9%AB%84.pdf"
-      }
+      },
+      "names": [
+        {
+          "label": "Tsubouchi Shōyō",
+          "native": {
+            "text": "坪内逍遥",
+            "latin": "Tsubouchi Shōyō",
+            "say": "つぼうち しょうよう",
+            "lang": "ja",
+            "simpleEn": "tsoo-BOH-oo-chee SHOH-yoh",
+            "simpleRu": "цу-БО́-у-чи СЁ́-ё"
+          }
+        }
+      ]
     },
     "fall-of-mandalay": {
       "kind": "event",
@@ -337,7 +407,31 @@
         "license": "Public domain",
         "author": "Willoughby Wallace Hooper",
         "source": "https://commons.wikimedia.org/wiki/File:British_forces_arrival_mandalay1885.jpg"
-      }
+      },
+      "names": [
+        {
+          "label": "Mandalay",
+          "native": {
+            "text": "မန္တလေး",
+            "latin": "Mandalay",
+            "lang": "my",
+            "simpleEn": "mahn-duh-lay",
+            "simpleRu": "ман-да-лэй",
+            "stressUnknown": true
+          }
+        },
+        {
+          "label": "Thibaw",
+          "native": {
+            "text": "သီပေါ",
+            "latin": "Thibaw",
+            "lang": "my",
+            "simpleEn": "thee-baw",
+            "simpleRu": "ти-бо",
+            "stressUnknown": true
+          }
+        }
+      ]
     },
     "equality-of-the-human-races": {
       "kind": "creation",
@@ -350,7 +444,10 @@
       "highlight": false,
       "title": "The Equality of the Human Races",
       "original": {
-        "text": "De l’égalité des races humaines"
+        "text": "De l’égalité des races humaines",
+        "lang": "fr",
+        "simpleEn": "duh lay-gah-lee-TAY day RAHSS ew-MEN",
+        "simpleRu": "дё ле-га-ли-ТЕ́ де РА́С ю-МЕ́Н"
       },
       "by": "Anténor Firmin",
       "date": "1885",
@@ -372,7 +469,18 @@
         "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
         "author": "Daehan",
         "source": "https://commons.wikimedia.org/wiki/File:Ant%C3%A9nor_Firmin,_De_l%27%C3%A9galit%C3%A9_des_races_humaines-anthropologie_positive_(frontispice_et_page_de_titre).jpg"
-      }
+      },
+      "names": [
+        {
+          "label": "Anténor Firmin",
+          "native": {
+            "text": "Anténor Firmin",
+            "lang": "fr",
+            "simpleEn": "ahn-tay-NOR feer-MAN",
+            "simpleRu": "ан-те-НО́Р фир-МЕ́Н"
+          }
+        }
+      ]
     },
     "japanese-workers-in-hawaii": {
       "kind": "event",
@@ -473,6 +581,17 @@
       },
       "people": [
         "emile-zola"
+      ],
+      "names": [
+        {
+          "label": "Germinal",
+          "native": {
+            "text": "Germinal",
+            "lang": "fr",
+            "simpleEn": "zhehr-mee-NAHL",
+            "simpleRu": "жер-ми-НА́ЛЬ"
+          }
+        }
       ]
     },
     "georgian-schools-ban": {
@@ -518,7 +637,11 @@
       "highlight": false,
       "title": "Georgia’s only daily newspaper is shut down",
       "original": {
-        "text": "დროება"
+        "text": "დროება",
+        "latin": "Droeba",
+        "lang": "ka",
+        "simpleEn": "droh-EH-bah",
+        "simpleRu": "дро-Э́-ба"
       },
       "date": "1885-09-28",
       "line": "Russian officials close Droeba, the paper of Georgia’s great writers.",
@@ -574,7 +697,20 @@
         "license": "Public domain",
         "author": "Not identified",
         "source": "https://commons.wikimedia.org/wiki/File:Mikado_02_-_Weir_Collection.jpg"
-      }
+      },
+      "names": [
+        {
+          "label": "Mikado",
+          "native": {
+            "text": "帝",
+            "latin": "mikado",
+            "say": "みかど",
+            "lang": "ja",
+            "simpleEn": "mee-KAH-doh",
+            "simpleRu": "ми-КА́-до"
+          }
+        }
+      ]
     }
   },
   "pair": {

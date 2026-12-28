@@ -11,7 +11,11 @@
       "highlight": true,
       "title": "The Brothers Karamazov",
       "original": {
-        "text": "Братья Карамазовы"
+        "text": "Братья Карамазовы",
+        "latin": "Bratya Karamazovy",
+        "lang": "ru",
+        "simpleEn": "BRAH-tyah kah-rah-MAH-zah-vih",
+        "simpleRu": "бра́тья карама́зовы"
       },
       "by": "Fyodor Dostoevsky",
       "date": "1880-11",
@@ -48,7 +52,12 @@
       "highlight": true,
       "title": "Cologne Cathedral is finished",
       "original": {
-        "text": "Kölner Dom"
+        "text": "Kölner Dom",
+        "lang": "de",
+        "simpleEn": "KURL-ner DOHM",
+        "simpleRu": "КЁ́ЛЬ-нер ДО́М",
+        "audio": "timeline/1880/audio/kolner-dom-16298e.m4a",
+        "audioBy": "Jeuwre (Wikimedia Commons), CC BY-SA 4.0"
       },
       "date": "1880-10-15",
       "line": "Begun in 1248, abandoned around 1560, and finished at last in 1880.",
@@ -86,7 +95,15 @@
       "highlight": true,
       "title": "Kimigayo, Japan’s national anthem",
       "original": {
-        "text": "君が代"
+        "text": "君が代",
+        "latin": "Kimigayo",
+        "say": "きみがよ",
+        "lang": "ja",
+        "simpleEn": "kee-mee-gah-yoh",
+        "simpleRu": "ки-ми-га-ё",
+        "stressUnknown": true,
+        "audio": "timeline/1880/audio/word-69a148.m4a",
+        "audioBy": "Computer voice (Microsoft)"
       },
       "by": "Hiromori Hayashi, Yoshiisa Oku, Akimori Hayashi and Franz Eckert",
       "date": "1880-11-03",
@@ -107,7 +124,48 @@
         "license": "Public domain",
         "author": "Curt Netto",
         "source": "https://commons.wikimedia.org/wiki/File:Curt-Netto-Japanese-National-Hymn-Coverdesign-1880.jpg"
-      }
+      },
+      "names": [
+        {
+          "label": "Hiromori Hayashi",
+          "native": {
+            "text": "林廣守",
+            "latin": "Hayashi Hiromori",
+            "say": "はやし ひろもり",
+            "lang": "ja",
+            "simpleEn": "hah-yah-shee hee-roh-moh-ree",
+            "simpleRu": "ха-я-ши хи-ро-мо-ри",
+            "stressUnknown": true,
+            "audio": "timeline/1880/audio/word-89bee5.m4a",
+            "audioBy": "Computer voice (Microsoft)"
+          }
+        },
+        {
+          "label": "Yoshiisa Oku",
+          "native": {
+            "text": "奥好義",
+            "latin": "Oku Yoshiisa",
+            "say": "おく よしいさ",
+            "lang": "ja",
+            "simpleEn": "oh-koo yoh-shee-ee-sah",
+            "simpleRu": "о-ку ё-ши-и-са",
+            "stressUnknown": true,
+            "audio": "timeline/1880/audio/word-c3379c.m4a",
+            "audioBy": "Computer voice (Microsoft)"
+          }
+        },
+        {
+          "label": "Franz Eckert",
+          "native": {
+            "text": "Franz Eckert",
+            "lang": "de",
+            "simpleEn": "FRAHNTS EK-ert",
+            "simpleRu": "ФРА́НЦ Э́К-керт",
+            "audio": "timeline/1880/audio/franz-eckert-09ac41.m4a",
+            "audioBy": "Computer voice (Microsoft)"
+          }
+        }
+      ]
     },
     "o-canada": {
       "kind": "creation",
@@ -119,7 +177,12 @@
       "highlight": false,
       "title": "O Canada",
       "original": {
-        "text": "Ô Canada"
+        "text": "Ô Canada",
+        "lang": "fr",
+        "simpleEn": "oh kah-nah-DAH",
+        "simpleRu": "о ка-на-ДА́",
+        "audio": "timeline/1880/audio/o-canada-44ccd3.m4a",
+        "audioBy": "Unknown (Wikimedia Commons), Public domain"
       },
       "by": "Calixa Lavallée and Adolphe-Basile Routhier",
       "date": "1880-06-24",
@@ -131,7 +194,31 @@
       "why": [
         "It slowly won over the whole country: it served as Canada’s anthem in practice from 1939 and by law since 1 July 1980. The French words have never been changed."
       ],
-      "picture": null
+      "picture": null,
+      "names": [
+        {
+          "label": "Calixa Lavallée",
+          "native": {
+            "text": "Calixa Lavallée",
+            "lang": "fr",
+            "simpleEn": "kah-leek-SAH lah-vah-LAY",
+            "simpleRu": "ка-лик-СА́ ла-ва-ЛЕ́",
+            "audio": "timeline/1880/audio/calixa-lavallee-0d2857.m4a",
+            "audioBy": "Computer voice (Microsoft)"
+          }
+        },
+        {
+          "label": "Adolphe-Basile Routhier",
+          "native": {
+            "text": "Adolphe-Basile Routhier",
+            "lang": "fr",
+            "simpleEn": "ah-DOLF bah-ZEEL roo-TYAY",
+            "simpleRu": "а-ДО́ЛЬФ ба-ЗИ́ЛЬ ру-ТЬЕ́",
+            "audio": "timeline/1880/audio/adolphe-basile-routhier-8b63be.m4a",
+            "audioBy": "Computer voice (Microsoft)"
+          }
+        }
+      ]
     },
     "sangeet-shakuntal": {
       "kind": "creation",
@@ -143,7 +230,14 @@
       "highlight": true,
       "title": "Sangeet Shakuntal",
       "original": {
-        "text": "संगीत शाकुंतल"
+        "text": "संगीत शाकुंतल",
+        "latin": "Sangeet Shakuntal",
+        "lang": "mr",
+        "simpleEn": "sun-gheet shah-koon-tul",
+        "simpleRu": "сан-гит ша-кун-тал",
+        "stressUnknown": true,
+        "audio": "timeline/1880/audio/word-fe84a5.m4a",
+        "audioBy": "Computer voice (Microsoft)"
       },
       "by": "Annasaheb Kirloskar",
       "date": "1880-10-31",
@@ -154,7 +248,22 @@
       "why": [
         "Another Marathi musical had been shown in 1879, but this one set the fashion: with it, the musical theatre called sangeet natak really began. Kirloskar’s company was the leading one in Marathi theatre until 1913, and the songs of such plays are still one of the two popular forms of singing in Maharashtra."
       ],
-      "picture": null
+      "picture": null,
+      "names": [
+        {
+          "label": "Annasaheb Kirloskar",
+          "native": {
+            "text": "अण्णासाहेब किर्लोस्कर",
+            "latin": "Annasaheb Kirloskar",
+            "lang": "mr",
+            "simpleEn": "un-nah-sah-hayb kir-lohs-kur",
+            "simpleRu": "ан-на-са-хеб кир-лос-кар",
+            "stressUnknown": true,
+            "audio": "timeline/1880/audio/word-7e9abd.m4a",
+            "audioBy": "Computer voice (Microsoft)"
+          }
+        }
+      ]
     },
     "malaria-parasite": {
       "kind": "discovery",
@@ -184,7 +293,20 @@
         "license": "Public domain",
         "author": "Charles Louis Alphonse Laveran",
         "source": "https://commons.wikimedia.org/wiki/File:Laveran_Malaria_drawings.jpg"
-      }
+      },
+      "names": [
+        {
+          "label": "Alphonse Laveran",
+          "native": {
+            "text": "Alphonse Laveran",
+            "lang": "fr",
+            "simpleEn": "ahl-FOHNSS lah-vuh-RAHN",
+            "simpleRu": "аль-ФО́НС ла-ве-РА́Н",
+            "audio": "timeline/1880/audio/alphonse-laveran-45f706.m4a",
+            "audioBy": "Computer voice (Microsoft)"
+          }
+        }
+      ]
     },
     "edison-light-bulb-patent": {
       "kind": "discovery",
@@ -284,7 +406,21 @@
         "license": "Public domain",
         "author": "Richard Caton Woodville Jr.",
         "source": "https://commons.wikimedia.org/wiki/File:Royal_Horse_Artillery_fleeing_from_Afghan_attack_at_the_Battle_of_Maiwand.jpg"
-      }
+      },
+      "names": [
+        {
+          "label": "Maiwand",
+          "native": {
+            "text": "میوند",
+            "latin": "Maiwand",
+            "lang": "ps",
+            "simpleEn": "my-WUND",
+            "simpleRu": "май-ВА́НД",
+            "audio": "timeline/1880/audio/word-e6017c.m4a",
+            "audioBy": "Computer voice (Microsoft)"
+          }
+        }
+      ]
     },
     "piezoelectricity": {
       "kind": "discovery",
@@ -315,7 +451,20 @@
         "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
         "author": "Stephencdickson",
         "source": "https://commons.wikimedia.org/wiki/File:Piezoelectric_balance_presented_by_Pierre_Curie_to_Lord_Kelvin,_Hunterian_Museum,_Glasgow.jpg"
-      }
+      },
+      "names": [
+        {
+          "label": "Jacques Curie",
+          "native": {
+            "text": "Jacques Curie",
+            "lang": "fr",
+            "simpleEn": "ZHAHK kew-REE",
+            "simpleRu": "ЖА́К кю-РИ́",
+            "audio": "timeline/1880/audio/jacques-curie-1f1c3b.m4a",
+            "audioBy": "Computer voice (Microsoft)"
+          }
+        }
+      ]
     },
     "moonlit-night-on-the-dnieper": {
       "kind": "creation",
@@ -328,7 +477,11 @@
       "highlight": false,
       "title": "Moonlit Night on the Dnieper",
       "original": {
-        "text": "Лунная ночь на Днепре"
+        "text": "Лунная ночь на Днепре",
+        "latin": "Lunnaya noch na Dnepre",
+        "lang": "ru",
+        "simpleEn": "LOON-nah-yah NOCH nah dnyeh-PRYEH",
+        "simpleRu": "лу́нная но́чь на днепре́"
       },
       "by": "Arkhip Kuindzhi",
       "date": "1880-09",
@@ -349,7 +502,19 @@
         "license": "Public domain",
         "author": "Arkhip Kuindzhi",
         "source": "https://commons.wikimedia.org/wiki/File:Kuindzhi_Moonlit_night_on_the_Dnieper_1880_grm_x2.jpg"
-      }
+      },
+      "names": [
+        {
+          "label": "Arkhip Kuindzhi",
+          "native": {
+            "text": "Архип Куинджи",
+            "latin": "Arkhip Kuindzhi",
+            "lang": "ru",
+            "simpleEn": "ahr-KHEEP koo-EEN-jee",
+            "simpleRu": "архи́п куи́нджи"
+          }
+        }
+      ]
     },
     "first-seismological-society": {
       "kind": "discovery",
@@ -381,7 +546,22 @@
         "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
         "author": "Momotarou2012",
         "source": "https://commons.wikimedia.org/wiki/File:Milne_Horizontal_Pendulum_Seismograph.jpg"
-      }
+      },
+      "names": [
+        {
+          "label": "Yokohama",
+          "native": {
+            "text": "横浜",
+            "latin": "Yokohama",
+            "say": "よこはま",
+            "lang": "ja",
+            "simpleEn": "yoh-koh-HAH-mah",
+            "simpleRu": "ё-ко-ХА́-ма",
+            "audio": "timeline/1880/audio/word-c6652f.m4a",
+            "audioBy": "Computer voice (Microsoft)"
+          }
+        }
+      ]
     },
     "siloam-inscription": {
       "kind": "discovery",
@@ -413,7 +593,20 @@
         "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
         "author": "ywpark2003 (Prof. Yong Woo Park)",
         "source": "https://commons.wikimedia.org/wiki/File:Siloam_Inscription_from_Hezekiahs_Tunnel_Istanbul_Archaeology_Museums.jpg"
-      }
+      },
+      "names": [
+        {
+          "label": "Siloam",
+          "native": {
+            "text": "Siloam",
+            "lang": "en",
+            "simpleEn": "sigh-LOH-um",
+            "simpleRu": "сай-ЛО́-эм",
+            "audio": "timeline/1880/audio/siloam-a931be.m4a",
+            "audioBy": "Computer voice (Microsoft)"
+          }
+        }
+      ]
     },
     "buenos-aires-becomes-capital": {
       "kind": "event",
@@ -442,7 +635,20 @@
         "license": "Public domain",
         "author": "Clérice",
         "source": "https://commons.wikimedia.org/wiki/File:Bataille_du_21_juin._%E2%80%94_Attaque,_par_les_troupes_nationales,_des_hauteurs_des_Corrales_(abattoirs),_d%C3%A9fendues_par_la_garde_nationale_de_Bu%C3%A9nos-Ayres.jpg"
-      }
+      },
+      "names": [
+        {
+          "label": "Buenos Aires",
+          "native": {
+            "text": "Buenos Aires",
+            "lang": "es",
+            "simpleEn": "BWEH-nohs EYE-rehs",
+            "simpleRu": "буэ́нос а́йрес",
+            "audio": "timeline/1880/audio/buenos-aires-270755.m4a",
+            "audioBy": "Rodrigo5260 (Lingua Libre), CC0"
+          }
+        }
+      ]
     },
     "the-fool-raffi": {
       "kind": "creation",
@@ -455,7 +661,11 @@
       "highlight": true,
       "title": "The Fool",
       "original": {
-        "text": "Խենթը"
+        "text": "Խենթը",
+        "latin": "Khentë",
+        "lang": "hy",
+        "simpleEn": "KHEN-tuh",
+        "simpleRu": "ХЕ́Н-тэ"
       },
       "by": "Raffi",
       "date": "1880",
@@ -479,6 +689,18 @@
       },
       "people": [
         "raffi"
+      ],
+      "names": [
+        {
+          "label": "Tiflis",
+          "native": {
+            "text": "Тифлис",
+            "latin": "Tiflis",
+            "lang": "ru",
+            "simpleEn": "teef-LEES",
+            "simpleRu": "тифли́с"
+          }
+        }
       ]
     },
     "baku-oil-railway": {
@@ -498,7 +720,20 @@
       "why": [
         "It was the first railway in what is now Azerbaijan. Three years later a main line joined Baku to Tiflis, and both became part of one Transcaucasian railway."
       ],
-      "picture": null
+      "picture": null,
+      "names": [
+        {
+          "label": "Baku",
+          "native": {
+            "text": "Bakı",
+            "lang": "az",
+            "simpleEn": "bah-KUH",
+            "simpleRu": "ба-КЫ́",
+            "audio": "timeline/1880/audio/bak-f7204f.m4a",
+            "audioBy": "Zardabi Bakuvi (Lingua Libre), CC BY-SA 4.0"
+          }
+        }
+      ]
     }
   },
   "pair": {

@@ -1,13 +1,16 @@
 """Applies an audit's findings to a Timeline page: python3 dev/timeline_apply.py 1884 [numbers of findings to skip …]
 Format: "The audit" in dev/TIMELINE-BRIEF.md. A path set to null is removed; in a list the later paths move up."""
-import json, os, re, sys
+import fcntl, json, os, re, sys
 
 from timeline_build import DATA, LOGS, ROOT
 
 name, skip = sys.argv[1], {int(n) for n in sys.argv[2:]}
-page = re.sub(r'^(\d{4}|ongoing)-.*', r'\1', name)  # a second list for the same page: 1888-caucasus, 1888-changes, 1888-names
+page = re.sub(r'-(caucasus|names|changes|owner|new)$', '', name)  # a second list for the same page: 1888-caucasus, 1888-changes, 1888-names
 D = next(p for p in (f'{DATA}/years/{page}.json', f'{DATA}/people/{page}.json', f'{DATA}/{page}.json') if os.path.exists(p))
 L, A = f'{LOGS}/{page}.json', f'{ROOT}/dev/audit/timeline/{name}.json'
+os.makedirs(f'{ROOT}/dev/page-cache', exist_ok=True)
+lock = open(f'{ROOT}/dev/page-cache/timeline.lock', 'w')
+fcntl.flock(lock, fcntl.LOCK_EX)  # until the end: others may be writing on the same page
 data, log, found = (json.load(open(p, encoding='utf8')) for p in (D, L, A))
 within = lambda p, c: p == c or p.startswith(c + '.')
 

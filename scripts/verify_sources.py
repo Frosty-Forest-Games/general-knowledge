@@ -101,8 +101,7 @@ def verify(iso, fill=False, seconds=50):
         nums = missing_numbers(e, files)
         if nums and not e.get('read') and not e.get('calc'):
             open_.append((n, e, e['sources'][0], 'not in the quotes: ' + ', '.join(nums), None))
-    with open(p, 'w', encoding='utf8') as f:
-        f.write(dumps(log))
+    save(p, log, iso.startswith('timeline/'))
     os.makedirs(os.path.join(sp.ROOT, 'dev/source-check'), exist_ok=True)
     os.makedirs(os.path.dirname(os.path.join(sp.ROOT, 'dev/source-check', iso)), exist_ok=True)
     with open(os.path.join(sp.ROOT, 'dev/source-check', iso + '.md'), 'w', encoding='utf8') as f:
@@ -111,6 +110,33 @@ def verify(iso, fill=False, seconds=50):
             f.write(f"\n- entry {n}, `{e['paths'][0]}`: {why}\n  claim: {e.get('covers') or e['says']}\n  quote: {s.get('quote', '-')}{f' (closest passage: {close})' if close else ''}\n  {s['url']}\n")
     print(f'{iso}: {done} sources confirmed, {len(open_)} to be read by hand (dev/source-check/{iso}.md)' + (f', {left} pages not opened yet: run again' if left else ''))
     return len(open_)
+
+
+def save(p, log, shared):
+    """Writes the log back. A Timeline log may have been changed by somebody else in the meantime: only what was found out here is added to it."""
+    if not shared:
+        with open(p, 'w', encoding='utf8') as f:
+            f.write(dumps(log))
+        return
+    import fcntl
+    os.makedirs(os.path.join(sp.ROOT, 'dev/page-cache'), exist_ok=True)
+    with open(os.path.join(sp.ROOT, 'dev/page-cache/timeline.lock'), 'w') as lock:
+        fcntl.flock(lock, fcntl.LOCK_EX)
+        result = {(s['url'], s.get('quote')): s for e in log for s in e['sources']}
+        now = json.load(open(p, encoding='utf8'))
+        for e in now:
+            for s in e['sources']:
+                r = result.get((s['url'], s.get('quote')))
+                if r:
+                    for k in ('name', 'seen', 'ai'):
+                        s.pop(k, None)
+                        if k in r:
+                            s[k] = r[k]
+                    if 'read' not in r:
+                        s.pop('read', None)
+        with open(p + '.new', 'w', encoding='utf8') as f:
+            f.write(dumps(now))
+        os.replace(p + '.new', p)
 
 
 def missing_numbers(e, files):

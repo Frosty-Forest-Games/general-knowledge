@@ -33,7 +33,18 @@
         "license": "Public domain",
         "author": "José Rizal",
         "source": "https://commons.wikimedia.org/wiki/File:Noli_Me_Tangere.jpg"
-      }
+      },
+      "names": [
+        {
+          "label": "Noli Me Tángere",
+          "native": {
+            "text": "Noli Me Tángere",
+            "lang": "es",
+            "simpleEn": "NOH-lee meh TAHN-heh-reh",
+            "simpleRu": "НО́-ли ме ТА́Н-хе-ре"
+          }
+        }
+      ]
     },
     "yellow-river-flood": {
       "kind": "event",
@@ -95,7 +106,18 @@
         "license": "Public domain",
         "author": "Case Western Reserve University",
         "source": "https://commons.wikimedia.org/wiki/File:Michelson_morley_experiment_1887.jpg"
-      }
+      },
+      "names": [
+        {
+          "label": "Michelson",
+          "native": {
+            "text": "Michelson",
+            "lang": "en",
+            "simpleEn": "MY-kul-sun",
+            "simpleRu": "МА́Й-кел-сон"
+          }
+        }
+      ]
     },
     "verdi-otello": {
       "kind": "creation",
@@ -129,7 +151,18 @@
         "license": "Public domain",
         "author": "Not identified (costume by Alfred Edel)",
         "source": "https://commons.wikimedia.org/wiki/File:Francesco_Tamagno_as_Otello_1887_-_Sadie_1992_4p639.jpg"
-      }
+      },
+      "names": [
+        {
+          "label": "Otello",
+          "native": {
+            "text": "Otello",
+            "lang": "it",
+            "simpleEn": "oh-TEL-loh",
+            "simpleRu": "о-ТЕ́Л-ло"
+          }
+        }
+      ]
     },
     "sherlock-holmes-appears": {
       "kind": "creation",
@@ -178,7 +211,11 @@
       ],
       "title": "Boyarynya Morozova",
       "original": {
-        "text": "Боярыня Морозова"
+        "text": "Боярыня Морозова",
+        "latin": "Boyarynya Morozova",
+        "lang": "ru",
+        "simpleEn": "bah-YAH-rih-nyah mah-ROH-zah-vah",
+        "simpleRu": "боя́рыня моро́зова"
       },
       "by": "Vasily Surikov",
       "date": "1887",
@@ -236,7 +273,19 @@
         "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
         "author": "Bjelica",
         "source": "https://commons.wikimedia.org/wiki/File:Alexander_Sarcophagus,_Istanbul_Archaeological_Museums_2024_(1).jpg"
-      }
+      },
+      "names": [
+        {
+          "label": "Sidon",
+          "native": {
+            "text": "صيدا",
+            "latin": "Ṣaydā",
+            "lang": "ar",
+            "simpleEn": "SAY-dah",
+            "simpleRu": "СА́Й-да"
+          }
+        }
+      ]
     },
     "monument-to-cuauhtemoc": {
       "kind": "creation",
@@ -251,7 +300,10 @@
       ],
       "title": "The Monument to Cuauhtémoc",
       "original": {
-        "text": "Monumento a Cuauhtémoc"
+        "text": "Monumento a Cuauhtémoc",
+        "lang": "es",
+        "simpleEn": "moh-noo-MEN-toh ah kwow-TEH-mok",
+        "simpleRu": "мо-ну-МЕ́Н-то а куау-ТЕ́-мок"
       },
       "by": "Francisco Jiménez, Miguel Noreña",
       "date": "1887-08-21",
@@ -274,7 +326,27 @@
         "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
         "author": "EneasMx",
         "source": "https://commons.wikimedia.org/wiki/File:Monumento_a_Cuauht%C3%A9moc_en_Paseo_de_la_Reforma.jpg"
-      }
+      },
+      "names": [
+        {
+          "label": "Francisco Jiménez",
+          "native": {
+            "text": "Francisco Jiménez",
+            "lang": "es",
+            "simpleEn": "frahn-SEES-koh hee-MEH-nehs",
+            "simpleRu": "фран-СИ́С-ко хи-МЕ́-нес"
+          }
+        },
+        {
+          "label": "Miguel Noreña",
+          "native": {
+            "text": "Miguel Noreña",
+            "lang": "es",
+            "simpleEn": "mee-GHEL noh-REH-nyah",
+            "simpleRu": "ми-ГЕ́ЛЬ но-РЕ́-нья"
+          }
+        }
+      ]
     },
     "battle-of-dogali": {
       "kind": "event",
@@ -309,7 +381,18 @@
         "license": "Public domain",
         "author": "Michele Cammarano",
         "source": "https://commons.wikimedia.org/wiki/File:Bataille_de_Dogali.jpg"
-      }
+      },
+      "names": [
+        {
+          "label": "Dogali",
+          "native": {
+            "text": "Dogali",
+            "lang": "it",
+            "simpleEn": "DOH-gah-lee",
+            "simpleRu": "ДО́-га-ли"
+          }
+        }
+      ]
     },
     "ukigumo-first-modern-novel": {
       "kind": "creation",
@@ -321,7 +404,13 @@
       "highlight": false,
       "title": "The Drifting Cloud",
       "original": {
-        "text": "浮雲"
+        "text": "浮雲",
+        "latin": "Ukigumo",
+        "say": "うきぐも",
+        "lang": "ja",
+        "simpleEn": "oo-kee-goo-moh",
+        "simpleRu": "у-ки-гу-мо",
+        "stressUnknown": true
       },
       "by": "Futabatei Shimei",
       "date": "1887-06-20",
@@ -343,7 +432,20 @@
         "license": "Public domain",
         "author": "Futabatei Shimei",
         "source": "https://commons.wikimedia.org/wiki/File:NDL885481_%E6%96%B0%E7%B7%A8%E6%B5%AE%E9%9B%B2_%E7%AC%AC%EF%BC%91%E7%B7%A8_part1.pdf"
-      }
+      },
+      "names": [
+        {
+          "label": "Futabatei Shimei",
+          "native": {
+            "text": "二葉亭四迷",
+            "latin": "Futabatei Shimei",
+            "say": "ふたばてい しめい",
+            "lang": "ja",
+            "simpleEn": "foo-TAH-bah-TAY shee-may",
+            "simpleRu": "фу-ТА́-ба-ТЭ́Й ши-мэй"
+          }
+        }
+      ]
     },
     "berliner-gramophone": {
       "kind": "discovery",
@@ -375,7 +477,18 @@
         "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
         "author": "Dr. Nipper",
         "source": "https://commons.wikimedia.org/wiki/File:Toy_Gramophone_Kaemmer_und_Reinhardt.jpg"
-      }
+      },
+      "names": [
+        {
+          "label": "Emile Berliner",
+          "native": {
+            "text": "Emil Berliner",
+            "lang": "de",
+            "simpleEn": "AY-meel ber-LEE-ner",
+            "simpleRu": "Э́-миль бер-ЛИ́-нер"
+          }
+        }
+      ]
     },
     "esperanto": {
       "kind": "creation",
@@ -391,7 +504,11 @@
       ],
       "title": "Esperanto is published",
       "original": {
-        "text": "Международный язык"
+        "text": "Международный язык",
+        "latin": "Mezhdunarodny yazyk",
+        "lang": "ru",
+        "simpleEn": "myezh-doo-nah-ROHD-nee yah-ZIHK",
+        "simpleRu": "междунаро́дный язы́к"
       },
       "by": "L. L. Zamenhof",
       "date": "1887-07-26",
@@ -478,7 +595,20 @@
         "license": "Public domain",
         "author": "U. V. Swaminatha Iyer",
         "source": "https://commons.wikimedia.org/wiki/File:Civakacintamani_1887_title_page.png"
-      }
+      },
+      "names": [
+        {
+          "label": "U. V. Swaminatha Iyer",
+          "native": {
+            "text": "உ. வே. சாமிநாதையர்",
+            "latin": "U. V. Swaminatha Iyer",
+            "lang": "ta",
+            "simpleEn": "oo vay sah-mee-nah-dhah-yur",
+            "simpleRu": "у вэ са-ми-на-да-яр",
+            "stressUnknown": true
+          }
+        }
+      ]
     },
     "dimitri-kipiani-murdered": {
       "kind": "event",
@@ -523,7 +653,12 @@
       "highlight": true,
       "title": "Otaraant Widow",
       "original": {
-        "text": "ოთარაანთ ქვრივი"
+        "text": "ოთარაანთ ქვრივი",
+        "latin": "Otaraant kvrivi",
+        "lang": "ka",
+        "simpleEn": "oh-tah-rah-ahnt kvree-vee",
+        "simpleRu": "о-та-ра-ант кври-ви",
+        "stressUnknown": true
       },
       "by": "Ilia Chavchavadze",
       "date": "1887-12-18",
@@ -561,7 +696,11 @@
       "highlight": false,
       "title": "Armenian students found the Hunchakian party",
       "original": {
-        "text": "Հնչակյան"
+        "text": "Հնչակյան",
+        "latin": "Hnchakyan",
+        "lang": "hy",
+        "simpleEn": "huhn-chahk-YAHN",
+        "simpleRu": "хын-чак-Я́Н"
       },
       "date": "1887-08",
       "line": "In Geneva, seven young people plan a free Armenia, independent of the Ottoman Empire.",
@@ -612,7 +751,19 @@
         "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
         "author": "The Metropolitan Museum of Art",
         "source": "https://commons.wikimedia.org/wiki/File:Amarna_letter-_Royal_Letter_from_Abi-milku_of_Tyre_to_the_king_of_Egypt_MET_24.2.12_EGDP021809.jpg"
-      }
+      },
+      "names": [
+        {
+          "label": "Amarna",
+          "native": {
+            "text": "العمارنة",
+            "latin": "al-ʿAmārna",
+            "lang": "ar",
+            "simpleEn": "al-ah-MAR-nah",
+            "simpleRu": "аль-а-МА́Р-на"
+          }
+        }
+      ]
     },
     "dawes-act": {
       "kind": "event",

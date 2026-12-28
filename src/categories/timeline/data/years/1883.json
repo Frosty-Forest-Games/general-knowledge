@@ -30,7 +30,28 @@
         "license": "Public domain",
         "author": "Dimitri Ermakov",
         "source": "https://commons.wikimedia.org/wiki/File:Batumi_oil_reservoirs_and_oil_train.jpg"
-      }
+      },
+      "names": [
+        {
+          "label": "Baku",
+          "native": {
+            "text": "Bakı",
+            "lang": "az",
+            "simpleEn": "bah-KUH",
+            "simpleRu": "ба-КЫ́"
+          }
+        },
+        {
+          "label": "Batumi",
+          "native": {
+            "text": "ბათუმი",
+            "latin": "Batumi",
+            "lang": "ka",
+            "simpleEn": "bah-TOO-mee",
+            "simpleRu": "ба-ТУ́-ми"
+          }
+        }
+      ]
     },
     "the-hermit": {
       "kind": "creation",
@@ -42,7 +63,12 @@
       "highlight": true,
       "title": "The Hermit",
       "original": {
-        "text": "განდეგილი"
+        "text": "განდეგილი",
+        "latin": "Gandegili",
+        "lang": "ka",
+        "simpleEn": "gahn-deh-ghee-lee",
+        "simpleRu": "ган-де-ги-ли",
+        "stressUnknown": true
       },
       "by": "Ilia Chavchavadze",
       "date": "1883-02-18",
@@ -96,7 +122,18 @@
         "license": "Public domain",
         "author": "Parker & Coward",
         "source": "https://commons.wikimedia.org/wiki/File:Krakatoa_eruption_lithograph.jpg"
-      }
+      },
+      "names": [
+        {
+          "label": "Krakatoa",
+          "native": {
+            "text": "Krakatau",
+            "lang": "id",
+            "simpleEn": "krah-kah-TOW",
+            "simpleRu": "кра-ка-ТА́У"
+          }
+        }
+      ]
     },
     "battle-of-shaykan": {
       "kind": "event",
@@ -128,6 +165,28 @@
       },
       "people": [
         "muhammad-ahmad"
+      ],
+      "names": [
+        {
+          "label": "Shaykan",
+          "native": {
+            "text": "شيكان",
+            "latin": "Shaykān",
+            "lang": "ar",
+            "simpleEn": "shay-KAHN",
+            "simpleRu": "шай-КА́Н"
+          }
+        },
+        {
+          "label": "Mahdi",
+          "native": {
+            "text": "المهدي",
+            "latin": "al-Mahdī",
+            "lang": "ar",
+            "simpleEn": "al-MAH-dee",
+            "simpleRu": "аль-МА́Х-ди"
+          }
+        }
       ]
     },
     "german-health-insurance": {
@@ -191,7 +250,19 @@
         "license": "Public domain",
         "author": "Agence Rol / Adam Cuerden",
         "source": "https://commons.wikimedia.org/wiki/File:Professeur_Metchnikoff,_portrait_du_scientifique_dans_un_laboratoire_de_recherche.jpg"
-      }
+      },
+      "names": [
+        {
+          "label": "Ilya Mechnikov",
+          "native": {
+            "text": "Илья Мечников",
+            "latin": "Ilya Mechnikov",
+            "lang": "ru",
+            "simpleEn": "eel-YAH MECH-nee-kuf",
+            "simpleRu": "илья́ ме́чников"
+          }
+        }
+      ]
     },
     "broken-hill": {
       "kind": "discovery",
@@ -258,7 +329,18 @@
         "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
         "author": "A. Major",
         "source": "https://commons.wikimedia.org/wiki/File:Bird%27s-Eye_View_of_the_Great_New_York_and_Brooklyn_Bridge,_and_Grand_Display_of_Fireworks_on_Opening_Night...May_24,_1883_MET_DT212585.jpg"
-      }
+      },
+      "names": [
+        {
+          "label": "Roebling",
+          "native": {
+            "text": "Roebling",
+            "lang": "en",
+            "simpleEn": "ROH-bling",
+            "simpleRu": "РО́-блинг"
+          }
+        }
+      ]
     },
     "treasure-island": {
       "kind": "creation",
@@ -267,7 +349,7 @@
       "country": [
         "GBR"
       ],
-      "highlight": false,
+      "highlight": true,
       "title": "Treasure Island",
       "by": "Robert Louis Stevenson",
       "date": "1883",
@@ -303,7 +385,11 @@
       "highlight": true,
       "title": "Religious Procession in Kursk Province",
       "original": {
-        "text": "Крестный ход в Курской губернии"
+        "text": "Крестный ход в Курской губернии",
+        "latin": "Krestny khod v Kurskoy gubernii",
+        "lang": "ru",
+        "simpleEn": "KRYES-nee KHOT f KOOR-skoy goo-BYEHR-nee-ee",
+        "simpleRu": "кре́стный хо́д ф ку́рской губе́рнии"
       },
       "by": "Ilya Repin",
       "date": "1883",
@@ -339,7 +425,12 @@
       "highlight": false,
       "title": "Fujiwara no Yasumasa Playing the Flute by Moonlight",
       "original": {
-        "text": "Fujiwara no Yasumasa Gekka Roteki zu"
+        "text": "藤原保昌月下弄笛図",
+        "latin": "Fujiwara no Yasumasa Gekka Roteki zu",
+        "say": "ふじわら の やすまさ げっか ろうてき ず",
+        "lang": "ja",
+        "simpleEn": "foo-jee-WAH-rah noh yah-soo-mah-sah GHEK-kah roh-teh-kee zoo",
+        "simpleRu": "фу-дзи-ВА́-ра но я-су-ма-са ГЭ́К-ка ро-тэ-ки дзу"
       },
       "by": "Tsukioka Yoshitoshi",
       "date": "1883",
@@ -375,7 +466,10 @@
       "highlight": true,
       "title": "The Adventures of Pinocchio",
       "original": {
-        "text": "Le avventure di Pinocchio"
+        "text": "Le avventure di Pinocchio",
+        "lang": "it",
+        "simpleEn": "leh ahv-ven-TOO-reh dee pee-NOK-kyoh",
+        "simpleRu": "ле ав-вен-ТУ́-ре ди пи-НО́К-кьо"
       },
       "by": "Carlo Collodi",
       "date": "1883-02",
@@ -396,7 +490,18 @@
         "license": "Public domain",
         "author": "Enrico Mazzanti",
         "source": "https://commons.wikimedia.org/wiki/File:Enrico_Mazzanti_-_the_hanged_Pinocchio_(1883).jpg"
-      }
+      },
+      "names": [
+        {
+          "label": "Carlo Collodi",
+          "native": {
+            "text": "Carlo Collodi",
+            "lang": "it",
+            "simpleEn": "KAR-loh koh-LOH-dee",
+            "simpleRu": "КА́Р-ло кол-ЛО́-ди"
+          }
+        }
+      ]
     },
     "thus-spoke-zarathustra": {
       "kind": "creation",
@@ -408,7 +513,10 @@
       "highlight": false,
       "title": "Thus Spoke Zarathustra",
       "original": {
-        "text": "Also sprach Zarathustra"
+        "text": "Also sprach Zarathustra",
+        "lang": "de",
+        "simpleEn": "AHL-zoh SHPRAHKH tsah-rah-TOOS-trah",
+        "simpleRu": "А́ЛЬ-зо ШПРА́Х ца-ра-ТУ́С-тра"
       },
       "by": "Friedrich Nietzsche",
       "date": "1883",
@@ -497,7 +605,10 @@
       "highlight": false,
       "title": "Abolitionism, a Brazilian case against slavery",
       "original": {
-        "text": "O Abolicionismo"
+        "text": "O Abolicionismo",
+        "lang": "pt",
+        "simpleEn": "oo ah-boh-lee-syoh-NEEZ-moo",
+        "simpleRu": "у а-бо-ли-сьо-НИ́З-му"
       },
       "by": "Joaquim Nabuco",
       "date": "1883",
@@ -508,7 +619,18 @@
       "why": [
         "It is called probably the most important work against slavery in the Portuguese language. Nabuco also founded the Brazilian Anti-Slavery Society and spoke against slavery in parliament. Brazil abolished it in 1888."
       ],
-      "picture": null
+      "picture": null,
+      "names": [
+        {
+          "label": "Joaquim Nabuco",
+          "native": {
+            "text": "Joaquim Nabuco",
+            "lang": "pt",
+            "simpleEn": "zhoo-ah-KEEN nah-BOO-koo",
+            "simpleRu": "жу-а-КИ́Н на-БУ́-ку"
+          }
+        }
+      ]
     }
   },
   "pair": {

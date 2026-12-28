@@ -96,7 +96,27 @@
       "why": [
         "The experiment is regarded as the discovery that the pancreas plays a part in diabetes. It led to more research and in the end to insulin, the medicine that treats the disease."
       ],
-      "picture": null
+      "picture": null,
+      "names": [
+        {
+          "label": "Oskar Minkowski",
+          "native": {
+            "text": "Oskar Minkowski",
+            "lang": "de",
+            "simpleEn": "OSS-kar min-KOF-skee",
+            "simpleRu": "О́С-кар мин-КО́Ф-ски"
+          }
+        },
+        {
+          "label": "Josef von Mering",
+          "native": {
+            "text": "Josef von Mering",
+            "lang": "de",
+            "simpleEn": "YOH-zef fon MAY-ring",
+            "simpleRu": "ЙО́-зеф фон МЕ́-ринг"
+          }
+        }
+      ]
     },
     "hollerith-tabulating-machine": {
       "kind": "discovery",
@@ -127,7 +147,18 @@
         "license": "Public domain",
         "author": "Not identified",
         "source": "https://commons.wikimedia.org/wiki/File:1890_Census_Hollerith_Electrical_Counting_Machines_Sci_Amer.jpg"
-      }
+      },
+      "names": [
+        {
+          "label": "Hollerith",
+          "native": {
+            "text": "Hollerith",
+            "lang": "en",
+            "simpleEn": "HAW-ler-ith",
+            "simpleRu": "ХО́-ле-рит"
+          }
+        }
+      ]
     },
     "meiji-constitution": {
       "kind": "event",
@@ -309,7 +340,10 @@
       "highlight": false,
       "title": "Birds without a Nest",
       "original": {
-        "text": "Aves sin nido"
+        "text": "Aves sin nido",
+        "lang": "es",
+        "simpleEn": "AH-vehs seen NEE-doh",
+        "simpleRu": "А́-вес син НИ́-до"
       },
       "by": "Clorinda Matto de Turner",
       "date": "1889",
@@ -321,7 +355,18 @@
       "why": [
         "The novel is regarded as the forerunner of indigenismo, the movement in Latin American literature that wrote about the life of the native peoples and the injustice they suffered. Its great names, such as José María Arguedas and Ciro Alegría, came later."
       ],
-      "picture": null
+      "picture": null,
+      "names": [
+        {
+          "label": "Clorinda Matto de Turner",
+          "native": {
+            "text": "Clorinda Matto de Turner",
+            "lang": "es",
+            "simpleEn": "kloh-REEN-dah MAH-toh deh TUR-ner",
+            "simpleRu": "кло-РИ́Н-да МА́-то де ТЁ́Р-нер"
+          }
+        }
+      ]
     },
     "indulekha": {
       "kind": "creation",
@@ -333,7 +378,11 @@
       "highlight": false,
       "title": "Indulekha",
       "original": {
-        "text": "ഇന്ദുലെഖാ"
+        "text": "ഇന്ദുലെഖാ",
+        "latin": "Indulekha",
+        "lang": "ml",
+        "simpleEn": "IN-doo-lay-khah",
+        "simpleRu": "И́Н-ду-ле-кха"
       },
       "by": "O. Chandu Menon",
       "date": "1889-12",
@@ -355,7 +404,29 @@
         "license": "Public domain",
         "author": "O. Chandu Menon.",
         "source": "https://commons.wikimedia.org/wiki/File:Indulekha_1889.jpg"
-      }
+      },
+      "names": [
+        {
+          "label": "O. Chandu Menon",
+          "native": {
+            "text": "ഒ. ചന്തുമേനോൻ",
+            "latin": "O. Chandu Menon",
+            "lang": "ml",
+            "simpleEn": "oh CHUN-doo MAY-nohn",
+            "simpleRu": "о ЧА́Н-ду МЕ́-нон"
+          }
+        },
+        {
+          "label": "Kerala",
+          "native": {
+            "text": "കേരളം",
+            "latin": "Kēraḷam",
+            "lang": "ml",
+            "simpleEn": "KAY-ruh-lum",
+            "simpleRu": "КЭ́-ра-лам"
+          }
+        }
+      ]
     },
     "the-kreutzer-sonata": {
       "kind": "creation",
@@ -367,7 +438,11 @@
       "highlight": false,
       "title": "The Kreutzer Sonata",
       "original": {
-        "text": "Крейцерова соната"
+        "text": "Крейцерова соната",
+        "latin": "Kreytserova sonata",
+        "lang": "ru",
+        "simpleEn": "KRAY-tseh-rah-vah sah-NAH-tah",
+        "simpleRu": "кре́йцерова сона́та"
       },
       "by": "Leo Tolstoy",
       "date": "1889",
@@ -417,7 +492,10 @@
       "highlight": false,
       "title": "The Burghers of Calais",
       "original": {
-        "text": "Les Bourgeois de Calais"
+        "text": "Les Bourgeois de Calais",
+        "lang": "fr",
+        "simpleEn": "lay boor-ZHWAH duh kah-LAY",
+        "simpleRu": "ле бур-ЖУА́ дё ка-ЛЕ́"
       },
       "by": "Auguste Rodin",
       "date": "1889",
@@ -455,7 +533,11 @@
       "highlight": true,
       "title": "The first classical Georgian romances",
       "original": {
-        "text": "შენ გეტრფი მარად"
+        "text": "შენ გეტრფი მარად",
+        "latin": "Shen getrpi marad",
+        "lang": "ka",
+        "simpleEn": "shen GEH-trpee MAH-rahd",
+        "simpleRu": "шен ГЕ́-трпи МА́-рад"
       },
       "by": "Meliton Balanchivadze",
       "date": "1889",
