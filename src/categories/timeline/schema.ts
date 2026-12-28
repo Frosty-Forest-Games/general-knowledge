@@ -6,7 +6,7 @@
 // Items are kept by id, not in a list, so that a source log's paths never move.
 // The validator (scripts/validate-timeline.ts) checks every file against this.
 import { z } from 'zod'
-import { Media } from '../countries/schema.ts'
+import { Media, Native } from '../countries/schema.ts'
 
 /** In display order (section 4 of the spec). */
 export const REGIONS = {
@@ -35,6 +35,10 @@ const DateText = z.string().regex(/^\d{4}(-(0[1-9]|1[0-2])(-(0[1-9]|[12]\d|3[01]
 const Countries = z.array(z.string().regex(/^[A-Z]{3}$/)).min(1)
 const Id = z.string().regex(/^[a-z0-9]+(-[a-z0-9]+)*$/)
 
+/** A foreign word with its simple English and Russian pronunciation, as in Countries. The language is always given here: a year has no main one. */
+const Word = Native.extend({ lang: z.string() })
+export type Word = z.infer<typeof Word>
+
 const Article = z.object({
   title: z.string(),
   /** One short line for the lists. */
@@ -48,6 +52,10 @@ const Article = z.object({
   picture: Media.nullable(),
   /** Ids of people with a page in the Timeline who made it or took part. */
   people: z.array(Id).optional(),
+  /** The title in its own language where it isn't English («Братья Карамазовы»), with its pronunciation. */
+  original: Word.optional(),
+  /** Other foreign names in the title, the line or the maker: `label` is the name as we spell it. People with a page have theirs there. */
+  names: z.array(z.object({ label: z.string(), native: Word })).max(6).optional(),
 })
 /** Shown under "Going on at the time" in every year it covers. */
 const Span = z.object({ from: z.number().int(), to: z.number().int(), what: z.string() })
@@ -62,8 +70,6 @@ export const Item = Article.extend({
   form: z.string(),
   /** Who made it, as shown: "Vincent van Gogh". */
   by: z.string().optional(),
-  /** The work's own title where it isn't English: «Братья Карамазовы». */
-  original: z.string().optional(),
   highlight: z.boolean(),
   /** An event that people everywhere, or in a whole region, lived through: listed on the pages of people alive then. */
   major: z.boolean().optional(),
@@ -88,6 +94,8 @@ export type OngoingFile = z.infer<typeof OngoingFile>
 export const Person = z.object({
   id: Id,
   name: z.string(),
+  /** The name in its own language, with its pronunciation (English names too, as in Countries). */
+  native: Word,
   ru: z.string(),
   /** "around 1840": the birth date is not certain. */
   bornApprox: z.boolean().optional(),
@@ -135,6 +143,8 @@ export interface IndexPerson {
   region: Region
   country: string[]
   known: string
+  /** Pronunciation: English and Russian. */
+  say: [string, string]
   wikis: number
   thumb?: string
 }

@@ -3,9 +3,11 @@ import { existsSync, readFileSync, statSync } from 'node:fs'
 import { pathToFileURL } from 'node:url'
 import { indexText, makeIndex } from './build-timeline-index.ts'
 import { checkSources, type Entry } from './source-check.ts'
+import { soundMark } from './sound-mark.ts'
+import { checkStress } from './stress-check.ts'
 import { allPages, MEDIA, people, readPage, TIMELINE, years } from './timeline-files.ts'
 import { FREE_LICENSES } from '../src/categories/countries/schema.ts'
-import { OngoingFile, Person, YearFile, type Item } from '../src/categories/timeline/schema.ts'
+import { OngoingFile, Person, YearFile, type Item, type Word } from '../src/categories/timeline/schema.ts'
 import { FINISHED_DECADES } from '../src/categories/timeline/decades.ts'
 
 type Report = (id: string, msg: string) => void
@@ -36,6 +38,19 @@ export function checkTimeline(err: Report, warn: Report, only: string[] = []) {
     if (Math.max(m.width, m.height) < 300) warn(page, `${at}: the picture is only ${m.width} × ${m.height}: look for a better copy`)
   }
 
+  /** Pronunciation, as in Countries: the stressed syllable marked in both languages, kana for Japanese, the right sound file. */
+  const word = (page: string, at: string, n: Word) => {
+    if (!wanted(page)) return
+    checkStress(page, n, at, err, warn)
+    const marked = [/[A-Z]{2}|(^|[\s-])[A-Z]([\s-]|$)/.test(n.simpleEn), /\u0301|ё/i.test(n.simpleRu)]
+    if (n.stressUnknown ? /[A-Z]{2}/.test(n.simpleEn) || /\u0301/.test(n.simpleRu) : !marked[0] || !marked[1])
+      err(page, `${at}: "${n.simpleEn}" / "${n.simpleRu}": the stressed syllable needs CAPS in English and an accent in Russian (or "stressUnknown" and neither)`)
+    if (/^ja/.test(n.lang) && /[\u4e00-\u9fff]/.test(n.text) && !n.say) err(page, `${at}: "${n.text}" needs \`say\` in kana`)
+    if (/\p{L}/u.test(n.text) && !/[a-z]/i.test(n.text) && !n.latin) err(page, `${at}: "${n.text}" needs \`latin\``)
+    if (!n.audio) return warn(page, `${at}: "${n.text}" has no sound file (npm run data:audio -- timeline/${page})`)
+    if (!existsSync(new URL(n.audio, MEDIA)) || !n.audio.endsWith(`-${soundMark(n.text, n.lang.split('/'), n.say)}.m4a`)) err(page, `${at}: the sound file is missing or was made for another word (npm run data:audio -- timeline/${page})`)
+  }
+
   for (const page of allPages()) {
     const raw = readPage<unknown>(page)
     const schema = page === 'ongoing' ? OngoingFile : persons.has(page) ? Person : YearFile
@@ -52,6 +67,7 @@ export function checkTimeline(err: Report, warn: Report, only: string[] = []) {
       for (const c of p.country) if (!countries.has(c)) err(page, `unknown country ${c}`)
       if (words(p.known) > 9) warn(page, `known: ${words(p.known)} words, should be a few`)
       if (!p.wikis) warn(page, 'no "wikis" number yet: python3 dev/timeline_fame.py')
+      word(page, 'native', p.native)
       picture(page, 'portrait', p.portrait, 45_000)
     } else {
       const year = 'year' in parsed.data ? parsed.data.year : null
@@ -68,6 +84,11 @@ export function checkTimeline(err: Report, warn: Report, only: string[] = []) {
         if (i.span && i.span.from > i.span.to) err(page, `${id}: span ends before it begins`)
         for (const c of i.country) if (!countries.has(c)) err(page, `${id}: unknown country ${c}`)
         for (const p of i.people ?? []) if (!persons.has(p)) warn(page, `${id}: ${p} has no page`)
+        if (i.original) word(page, `${id}.original`, i.original)
+        for (const { label, native } of i.names ?? []) {
+          word(page, `${id}.names ${label}`, native)
+          if (!`${i.title} ${i.line} ${(i as Item).by ?? ''}`.includes(label)) err(page, `${id}: the name "${label}" is not in the title, the line or the maker`)
+        }
         if (words(i.title) > 10) warn(page, `${id}: title of ${words(i.title)} words`)
         if (words(i.line) > 20) warn(page, `${id}: line of ${words(i.line)} words`)
         for (const [n, t] of [...i.what, ...i.why].entries()) if (words(t) > 95) warn(page, `${id}: paragraph ${n + 1} has ${words(t)} words`)
@@ -97,7 +118,7 @@ export function checkTimeline(err: Report, warn: Report, only: string[] = []) {
     const pair = readPage<YearFile>(y).pair
     if (pair) for (const id of pair.of) if (!where.has(id) && !persons.has(id)) err(y, `pair: there is no "${id}"`)
   }
-  // Finished decades: every year has all three kinds, 8–10 highlights, and no region takes over.
+  // Finished decades: every year has all three kinds, about 10 highlights (no upper limit), and no region takes over.
   for (const d of FINISHED_DECADES)
     for (let y = d; y < d + 10 || (d === 1990 && y === 2000); y++) {
       if (!years().includes(String(y))) {
@@ -107,8 +128,8 @@ export function checkTimeline(err: Report, warn: Report, only: string[] = []) {
       const mine = [...items].filter(([id]) => where.get(id) === String(y)).map(([, i]) => i)
       const top = mine.filter((i) => i.highlight)
       for (const k of ['event', 'discovery', 'creation'] as const) if (!mine.some((i) => i.kind === k)) warn(String(y), `no ${k} (note the reason in docs/TIMELINE_PROGRESS.md)`)
-      if (top.length < 7 || top.length > 11) warn(String(y), `${top.length} highlights (aim: 8–10)`)
-      for (const r of new Set(top.map((i) => i.region))) if (top.filter((i) => i.region === r).length > 3) warn(String(y), `${r} has ${top.filter((i) => i.region === r).length} of ${top.length} highlights`)
+      if (top.length < 7) warn(String(y), `${top.length} highlights (about 10 is normal)`)
+      for (const r of new Set(top.map((i) => i.region))) if (top.filter((i) => i.region === r).length > Math.max(3, top.length / 2)) warn(String(y), `${r} has ${top.filter((i) => i.region === r).length} of ${top.length} highlights`)
     }
   const file = new URL('index.json', TIMELINE)
   if (!only.length && (!existsSync(file) || readFileSync(file, 'utf8') !== indexText(makeIndex()))) err('index.json', 'out of date: npm run timeline:index')

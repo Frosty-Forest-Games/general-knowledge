@@ -101,7 +101,7 @@ for (const page of asked.length ? asked : allPages()) {
     }
   }
   const used = new Set(pictures(read()).flatMap(({ m }) => [m.file, m.thumb]))
-  if (existsSync(dir)) for (const f of readdirSync(dir)) if (!used.has(`${folder}/${f}`)) rmSync(new URL(f, dir))
+  if (existsSync(dir)) for (const f of readdirSync(dir)) if (f !== 'audio' && !used.has(`${folder}/${f}`)) rmSync(new URL(f, dir))
 }
 console.log(`${done} fetched, ${failed} failed`)
 if (failed) process.exit(1)

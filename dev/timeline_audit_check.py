@@ -5,7 +5,7 @@ import json, os, re, sys
 from timeline_build import DATA, ROOT
 
 for name in sys.argv[1:]:
-    page = name.removesuffix('-caucasus')  # a second auditor of a year writes {year}-caucasus.json
+    page = re.sub(r'^(\d{4}|ongoing)-.*', r'\1', name)  # a second list for the same page: 1888-caucasus, 1888-changes
     D = next(p for p in (f'{DATA}/years/{page}.json', f'{DATA}/people/{page}.json', f'{DATA}/{page}.json') if os.path.exists(p))
     data, found = json.load(open(D, encoding='utf8')), json.load(open(f'{ROOT}/dev/audit/timeline/{name}.json', encoding='utf8'))
 

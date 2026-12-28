@@ -45,6 +45,7 @@ export function makeIndex(): TimelineIndex {
       region: p.region,
       country: p.country,
       known: p.known,
+      say: [p.native?.simpleEn ?? '', p.native?.simpleRu ?? ''],
       wikis: p.wikis ?? 1,
       ...(p.portrait?.thumb && { thumb: p.portrait.thumb }),
     }

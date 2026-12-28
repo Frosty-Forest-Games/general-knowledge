@@ -4,7 +4,7 @@ import { Link, useParams } from 'react-router'
 import { useViewer } from '../../../components/Viewer'
 import { Src, usePageSources } from '../../../sources/Sources'
 import { mediaUrl } from '../../countries/data'
-import { CountryLinks, Credit, toViewer } from '../../countries/pages/parts'
+import { CountryLinks, Credit, NativeLine, toViewer } from '../../countries/pages/parts'
 import page from '../../countries/pages/CountryPage.module.css'
 import { ageIn, clampYear, dateText, isAlive, itemOf, loadItem, pageOf, personOf, spanText } from '../data'
 import type { IndexItem, IndexPerson, Item, Ongoing } from '../schema'
@@ -57,15 +57,21 @@ function Article({ entry, i }: { entry: IndexItem; i: Item | Ongoing }) {
       <h1 className={styles.title}>
         <Src p={`${p}.title`}>{i.title}</Src>
       </h1>
-      {work?.original && (
-        <p className={page.alt}>
-          <Src p={`${p}.original`}>{work.original}</Src>
-        </p>
-      )}
+      {i.original && <NativeLine n={i.original} en={i.title} p={`${p}.original`} />}
       {work?.by && (
         <p className={styles.by}>
           <Src p={`${p}.by`}>{work.by}</Src>
         </p>
+      )}
+      {i.names && (
+        <ul className={styles.names} aria-label="How the names are said">
+          {i.names.map((x, n) => (
+            <li key={x.label}>
+              <b>{x.label}</b>
+              <NativeLine n={x.native} en={x.label} p={`${p}.names.${n}.native`} />
+            </li>
+          ))}
+        </ul>
       )}
       <p className={page.hook}>
         <Src p={`${p}.line`}>{i.line}</Src>
@@ -85,7 +91,7 @@ function Article({ entry, i }: { entry: IndexItem; i: Item | Ongoing }) {
           <h2 className={styles.part}>People</h2>
           <ul>
             {people.map((x) => (
-              <PersonRow key={x.id} p={x}>
+              <PersonRow key={x.id} p={x} say>
                 {ageThen(x, year)}
               </PersonRow>
             ))}

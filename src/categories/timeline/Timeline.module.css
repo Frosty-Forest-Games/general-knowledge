@@ -729,6 +729,29 @@
   letter-spacing: -0.02em;
 }
 
+.names {
+  margin: 6px 0 2px;
+}
+
+.names li {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0 8px;
+}
+
+.names b {
+  font-size: 0.92rem;
+  font-weight: 500;
+}
+
+.caption {
+  margin-top: 8px;
+  font-size: 0.8rem;
+  line-height: 1.4;
+  color: var(--text-muted);
+}
+
 .by {
   margin-top: 6px;
   font-weight: 500;

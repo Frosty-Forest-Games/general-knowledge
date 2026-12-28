@@ -54,7 +54,7 @@ Tapping an event, discovery, invention or creation opens a short article: pictur
 - People can be pinned from the slider view, the year view, or a search by name.
 
 **Person page**
-- Tapping a person shows a short introduction, the major events they lived through with their age at each, their own works or discoveries in the timeline, and their contemporaries.
+- Tapping a person shows the name with its pronunciation, a short introduction, the major events they lived through with their age at each, their own works or discoveries in the timeline, and their contemporaries.
 
 ## 4. Regions, in display order
 
@@ -85,8 +85,10 @@ Nothing obscure is added just to fill a gap.
 ### 5.2 Several highlights per year
 
 - A year can have several highlights of the same type, from different places. There is no single "winner".
-- Aim for about 8–10 highlights per year in total, and never let one region crowd out the others. Everything else worth keeping goes under "Show everything".
+- About 10 highlights is normal for a year, but there is no upper limit. Exceptional years get as many as they deserve. Never let one region crowd out the others. Everything else worth keeping goes under "Show everything".
+- **Don't shy away from catastrophes, crimes and tragedies.** They are part of history and can be highlights.
 - **Georgia gets priority.** Actively look for Georgia's most important events, works, buildings and people in every decade, and make them highlights when they were important for Georgia.
+- **Special interests: the history of cinema, and the history of pens and writing instruments.** Look for their milestones in every decade and make them highlights.
 
 ### 5.3 What counts as a creation
 
@@ -112,11 +114,15 @@ Books, plays, poetry, paintings, prints, sculpture, buildings and other architec
 - Any example named in this document must be checked like everything else.
 - Sources open with a tap and stay out of sight otherwise, the same way as in the rest of the app.
 - State facts plainly, without softening them.
+- **Foreign names have English and Russian simplified pronunciation**, the same way as in Countries: every person, the original title of every work, and foreign names in an item's title, line or maker. Each pronunciation has its source, and a speaker button where a voice exists.
+- **Every decade gets the same separate fact check as the 1880s:** somebody who did not write it opens every source again and checks every fact, date, picture and pronunciation, before the decade is published.
 
 ## 7. Pictures
 
 - Every highlight and every person has a picture where a real one exists: the work itself, a photo of the building or object, a portrait or photo of the person.
 - The picture must show the actual thing. If there is none, use no picture.
+- A portrait that may not be a true likeness says so in its caption.
+- No crime scene or mortuary photographs.
 - Keep files small, since the app is already heavy (countries alone are about 700 MB). The slider uses thumbnails, and the larger picture loads on the item page.
 
 ## 8. Order of work

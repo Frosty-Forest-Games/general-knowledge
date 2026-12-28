@@ -5,6 +5,7 @@ import sharp from 'sharp'
 import { RULES, SOUND, ruleFor } from './media-rules.ts'
 import { soundMark } from './sound-mark.ts'
 import { checkSources } from './source-check.ts'
+import { checkStress } from './stress-check.ts'
 import { checkArt } from './validate-art.ts'
 import { checkSolar } from './validate-solar.ts'
 import { checkTimeline } from './validate-timeline.ts'
@@ -45,42 +46,6 @@ function checkWorkingNotes(iso: string, node: any, path = '') {
     if (WORKING_NOTE.test(node)) err(iso, `${path}: working note in the text: "${node.match(WORKING_NOTE)![0]}"`)
   } else if (node && typeof node === 'object')
     for (const [k, v] of Object.entries(node)) if (k !== 'sources') checkWorkingNotes(iso, v, path ? `${path}.${k}` : k)
-}
-
-/** English and Russian phonetics must stress the same syllable, and Russian must have no Latin look-alike letters or stress marks on consonants. */
-function checkStress(iso: string, n: any, where: string) {
-  const ru = (n.simpleRu ?? '')
-    .normalize('NFD')
-    .replace(/и\u0306/g, 'й')
-    .replace(/И\u0306/g, 'Й')
-    .replace(/([её])\u0308?/gi, 'е')
-  if (ru.split(/[\s-]+/).some((w: string) => /[a-z]/i.test(w) && /[а-я]/i.test(w))) err(iso, `${where}: "${n.simpleRu}" mixes Latin and Russian letters`)
-  // A stressed р between consonants is a syllable of its own (др́жавна, ср́бия).
-  if (/[бвгджзйклмнпстфхцчшщь]\u0301/i.test(ru) || /[аеиоуыэюя]р\u0301/i.test(ru)) err(iso, `${where}: "${n.simpleRu}" has the stress mark on a consonant`)
-  // English readers say "gee" as "jee": a hard g is written "ghee".
-  if (/(^|[\s-])gee/i.test(n.simpleEn ?? '')) warn(iso, `${where}: "${n.simpleEn}": write a hard g as "ghee", a soft one as "jee"`)
-  const en = (n.simpleEn ?? '').split(/\s+/)
-  const words = ru.split(/\s+/)
-  if (en.length !== words.length) return
-  en.forEach((w: string, i: number) => {
-    const syllables = w.split('-').filter((x) => /[aeiouyü]/i.test(x))
-    const caps = syllables.flatMap((x, k) => (x === x.toUpperCase() ? [k] : []))
-    let k = -1
-    const marks: number[] = []
-    // A long vowel written double (Балду́угийн, -ла́а) is one syllable when the English form has fewer.
-    const count = (words[i].match(/[аеиоуыэюяүө]/gi) ?? []).length
-    const word =
-      count > syllables.length
-        ? words[i].replace(/([аеиоуыэюяүө])(\u0301?)\1(\u0301?)/gi, (_m: string, v: string, s1: string, s2: string) => v + (s1 || s2))
-        : words[i]
-    for (const ch of word) {
-      if (/[аеиоуыэюяүө]/i.test(ch)) k++
-      else if (ch === '\u0301') marks.push(k)
-    }
-    if (/р\u0301/i.test(words[i])) return
-    if (syllables.length === k + 1 && caps.length === 1 && marks.length === 1 && caps[0] !== marks[0])
-      err(iso, `${where}: "${w}" and "${n.simpleRu.split(/\s+/)[i]}" stress different syllables`)
-  })
 }
 
 function checkMedia(iso: string, m: any, where: string, mustBePD = false) {
@@ -167,10 +132,10 @@ for (const [iso, c] of countries) {
       if (!n.simpleRu.includes('\u0301')) err(iso, `${where}: "${n.simpleRu}" has no stress mark (́)`)
     }
     checkSound(iso, n, where, c.speechLang ?? c.names.native[0].lang)
-    checkStress(iso, n, where)
+    checkStress(iso, n, where, err, warn)
   }
   for (const n of c.names.native) checkSound(iso, { text: n.script, say: n.say, audio: n.audioFile ?? undefined }, `names.native ${n.lang}`, n.lang)
-  for (const n of c.names.native) checkStress(iso, n, `names.native ${n.lang}`)
+  for (const n of c.names.native) checkStress(iso, n, `names.native ${n.lang}`, err, warn)
   for (const n of c.names.native) {
     if (n.stressUnknown) {
       if (/[A-Z]{2}/.test(n.simpleEn) || /[\u0301]/.test(n.simpleRu)) err(iso, `names.native ${n.lang}: "stressUnknown" but a stressed syllable is marked`)
@@ -278,7 +243,7 @@ for (const f of existsSync(GOV_DIR) ? readdirSync(GOV_DIR).filter((f) => /^[A-Z]
     checkMedia(iso, l.portrait, `gov: ${l.name} portrait`)
     if (l.native && !l.native.stressUnknown && !/\u0301/.test(l.native.simpleRu)) err(iso, `gov: ${l.name}: Russian phonetics need a stress mark`)
     if (l.native) checkSound(iso, l.native, `gov: ${l.name}`, countries.get(iso)?.speechLang ?? index.find((e) => e.iso3 === iso)?.natives[0]?.lang ?? 'en')
-    if (l.native) checkStress(iso, l.native, `gov: ${l.name}`)
+    if (l.native) checkStress(iso, l.native, `gov: ${l.name}`, err, warn)
   }
 }
 
@@ -300,7 +265,7 @@ for (const f of existsSync(OFFICIAL_DIR) ? readdirSync(OFFICIAL_DIR).filter((f) 
     if (!n.stressUnknown && !/[A-Z]{2}/.test(n.simpleEn)) err(iso, `official: ${n.text}: English phonetics need the stressed syllable in CAPS`)
     if (/[^\p{Script=Latin}\p{M}\p{Lm}\p{P}\p{Z}\d]/u.test(n.text) && !n.latin) err(iso, `official: ${n.text}: needs a Latin spelling`)
     checkSound(iso, n, `official: ${n.text}`, n.lang)
-    checkStress(iso, n, `official: ${n.text}`)
+    checkStress(iso, n, `official: ${n.text}`, err, warn)
   }
 }
 if (officials < index.length) warn('ALL', `official names: ${officials} of ${index.length} countries have a file`)

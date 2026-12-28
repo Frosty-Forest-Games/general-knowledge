@@ -47,7 +47,9 @@
         "georges-seurat"
       ],
       "title": "A Sunday Afternoon on the Island of La Grande Jatte",
-      "original": "Un dimanche après-midi à l'Île de la Grande Jatte",
+      "original": {
+        "text": "Un dimanche après-midi à l'Île de la Grande Jatte"
+      },
       "by": "Georges Seurat",
       "date": "1886-05",
       "line": "Parisians by the river, built from tiny dots of colour that the eye blends.",
@@ -117,7 +119,9 @@
         "gustave-eiffel"
       ],
       "title": "The Statue of Liberty is unveiled",
-      "original": "La Liberté éclairant le monde",
+      "original": {
+        "text": "La Liberté éclairant le monde"
+      },
       "by": "Frédéric Auguste Bartholdi, Gustave Eiffel",
       "date": "1886-10-28",
       "line": "A gift from the people of France rises over New York harbour.",
@@ -184,7 +188,9 @@
         "leo-tolstoy"
       ],
       "title": "The Death of Ivan Ilyich",
-      "original": "Смерть Ивана Ильича",
+      "original": {
+        "text": "Смерть Ивана Ильича"
+      },
       "by": "Leo Tolstoy",
       "date": "1886",
       "line": "A judge falls ill and asks whether he has ever really lived well.",
@@ -504,7 +510,9 @@
       ],
       "highlight": true,
       "title": "The Georgian Choir gives its first concert",
-      "original": "ქართული ხორო",
+      "original": {
+        "text": "ქართული ხორო"
+      },
       "date": "1886-11-27",
       "line": "Folk songs from the villages fill a theatre, sung by the first professional Georgian ensemble.",
       "what": [

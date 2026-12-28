@@ -35,7 +35,7 @@ const SKIP_SOLAR = new Set(['label', 'kind', 'of'])
 /** Art: links between pages, places on a picture, and the sorting copy of a date (compared with the date by scripts/validate-art.ts). */
 const SKIP_ART = new Set('label id kind parent from to born died sort country schools genres subjects face painting artist tie x y img museum cut url also countries'.split(' '))
 /** Timeline: our own sorting and choices, and links between pages. */
-const SKIP_TIMELINE = new Set('year kind region country highlight major form people of wikis fame approx bornApprox'.split(' '))
+const SKIP_TIMELINE = new Set('year kind region country highlight major form people of wikis fame approx bornApprox label'.split(' '))
 const PHONETIC = new Set(['simpleEn', 'simpleRu', 'ipa', 'say'])
 const PIN = /^https:\/\/([a-z-]+\.)?(wikipedia|openstreetmap|wikidata)\.org\//
 const WEB = /^https?:\/\/[^\s/]+\.[^\s]+/

@@ -4,7 +4,7 @@ import { Link, useParams } from 'react-router'
 import { useViewer } from '../../../components/Viewer'
 import { Src, usePageSources } from '../../../sources/Sources'
 import { mediaUrl } from '../../countries/data'
-import { CountryLinks, Credit, toViewer } from '../../countries/pages/parts'
+import { CountryLinks, Credit, NativeLine, toViewer } from '../../countries/pages/parts'
 import page from '../../countries/pages/CountryPage.module.css'
 import { ageIn, contemporaries, COVERED, dateText, FIRST, items, LAST, loadPerson, personOf } from '../data'
 import { REGIONS, type IndexItem, type IndexPerson, type Person } from '../schema'
@@ -49,6 +49,7 @@ function Life({ e, p }: { e: IndexPerson; p: Person }) {
           <h1 className={styles.title}>
             <Src p="name">{p.name}</Src>
           </h1>
+          <NativeLine n={p.native} en={p.name} p="native" />
           <p className={page.alt}>
             <Src p="ru">{p.ru}</Src>
           </p>
@@ -68,6 +69,11 @@ function Life({ e, p }: { e: IndexPerson; p: Person }) {
         </div>
         <PinButton p={e} />
       </header>
+      {p.portrait?.title && (
+        <p className={styles.caption}>
+          <Src p="portrait.title">{p.portrait.title}</Src>
+        </p>
+      )}
       <Credit m={p.portrait} />
       <div className={styles.intro}>
         <Texts list={p.intro} p="intro" />

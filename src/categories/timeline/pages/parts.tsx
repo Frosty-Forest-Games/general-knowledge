@@ -117,13 +117,18 @@ export function ageText(p: IndexPerson, year: number) {
   return `aged ${ageIn(p, year)}`
 }
 
-/** A person in a list: face, name, what they are known for, a line of our own, and the pin. */
-export function PersonRow({ p, children }: { p: IndexPerson; children?: ReactNode }) {
+/** A person in a list: face, name (`say`: with its pronunciation), what they are known for, a line of our own, and the pin. */
+export function PersonRow({ p, say, children }: { p: IndexPerson; say?: boolean; children?: ReactNode }) {
   return (
     <li className={styles.person}>
       <Face p={p} />
       <div className={styles.itemText}>
         <h3>{p.name}</h3>
+        {say && (
+          <p className={styles.sub}>
+            {p.say[0]} · {p.say[1]}
+          </p>
+        )}
         <p className={styles.sub}>{p.known}</p>
         {children && <p className={styles.sub}>{children}</p>}
       </div>

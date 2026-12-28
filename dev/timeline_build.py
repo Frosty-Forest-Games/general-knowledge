@@ -120,6 +120,37 @@ def person(id, value):
     print(f'person: {id}')
 
 
+def native(text, lang, en, ru, says, *sources, written, latin=None, say=None, rule=None, unknown=False, doubtful=None):
+    """A foreign word with its pronunciation, as in Countries. en: 'dah-stah-YEFF-skee', ru: 'да-ста-Е́Ф-ский' (accent = U+0301 on the same syllable).
+    says + sources: the page with the pronunciation (IPA, printed stress), or with the language's rule: then give rule='how it applies'.
+    written=(says, src(…)): the page that spells the word in its own script. say: kana, for Japanese kanji. unknown=True: no source gives the stress."""
+    more = {'rule': rule, 'doubtful': doubtful}
+    return {
+        'text': f(text, *written), **({'latin': f(latin, *written)} if latin else {}), **({'say': f(say, says, *sources, **more)} if say else {}),
+        'lang': lang, 'simpleEn': f(en, says, *sources, **more), 'simpleRu': f(ru, says, *sources, **more), **({'stressUnknown': True} if unknown else {}),
+    }
+
+
+def sounds(page, id=None, **fields):
+    """Sets only these fields of a page that exists and leaves the rest alone:
+    sounds('leo-tolstoy', native=native(…)); sounds(1888, 'azul', original=native(…), names=[{'label': 'Rubén Darío', 'native': native(…)}])"""
+    page = str(page)
+    file = next(p for p in (f'{DATA}/years/{page}.json', f'{DATA}/people/{page}.json', f'{DATA}/{page}.json') if os.path.exists(p))
+    with _open(file, f'{LOGS}/{page}.json', None) as x:
+        node = x['data']['items'][id] if id else x['data']
+        for k, v in fields.items():
+            path, new = f'items.{id}.{k}' if id else k, []
+            node[k] = _flatten(v, path, new)
+            merged = {}
+            for e in new:
+                key = json.dumps({a: b for a, b in e.items() if a != 'paths'}, sort_keys=True)
+                merged.setdefault(key, {**e, 'paths': []})['paths'] += e['paths']
+            for e in x['log']:
+                e['paths'] = [p for p in e['paths'] if p != path and not p.startswith(path + '.')]
+            x['log'] = [e for e in x['log'] if e['paths']] + list(merged.values())
+    print(f'{page} {id or ""}: {", ".join(fields)}')
+
+
 def remove(year, id):
     """Takes an item ("ongoing" instead of a year for a long-lasting thing) and its log entries out."""
     with _open(f'{DATA}/{"ongoing" if year == "ongoing" else f"years/{year}"}.json', f'{LOGS}/{year}.json', {}) as page:
