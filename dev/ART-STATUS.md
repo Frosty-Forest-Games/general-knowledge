@@ -25,7 +25,7 @@ Branch `art-section`, worktree `~/apps/general-knowledge-art` (beside `general-k
 
 ## Phase 2 (movements)
 
-**Finished 28 December 2026:** 31 painters, 310 paintings, with the Dutch 540. Tested in Chromium and in Safari's engine (large pictures, zoom, keep offline, without internet, remove; 68 pictures of Expressionism); all 657 pages opened without an error. Next: the owner's answers, Nolde from 1 January 2027, the owner's test on the iPhone.
+**Finished 28 December 2026:** 31 painters, 310 paintings, with the Dutch 540. Tested in Chromium and in Safari's engine (large pictures, zoom, keep offline, without internet, remove; 68 pictures of Expressionism); all 657 pages opened without an error. **The owner's answers (28 December 2026):** Nolde only when the owner says so, not before 1 January 2027; "Puberty" and "Spirit of the Dead Watching" removed and replaced (still 540 paintings); the five painters stay as text pages without pictures. Next: the owner's test on the iPhone.
 
 | Movement | State |
 |---|---|

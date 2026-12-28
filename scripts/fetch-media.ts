@@ -19,6 +19,7 @@ import sharp from 'sharp'
 import { RULES, SOUND, SVG_MAX_BYTES, ruleFor } from './media-rules.ts'
 import { shrink } from './shrink-media.ts'
 import { userAgent } from './user-agent.ts'
+import { commonsPage, CREDIT_QUERY, creditOf } from './commons-credit.ts'
 import { pageOf, solarIds, type Page } from './pages.ts'
 
 const DATA_DIR = new URL('../src/categories/countries/data/', import.meta.url)
@@ -57,17 +58,6 @@ async function getBytes(url: string) {
   }
 }
 
-const stripHtml = (s = '') =>
-  s
-    .replace(/<[^>]*>/g, '')
-    .replace(/&amp;/g, '&')
-    .replace(/&quot;/g, '"')
-    .replace(/&#0?39;/g, "'")
-    .replace(/&nbsp;/g, ' ')
-    .replace(/\s+/g, ' ')
-    .trim()
-    .replace(/^(.+?)\s*\1$/, '$1') // Commons sometimes repeats it: "Unknown authorUnknown author"
-
 function slug(commons: string) {
   const base = commons
     .replace(/^File:/, '')
@@ -100,16 +90,10 @@ const rasterUrl = (info: any) => (info.thumburl && info.width > THUMB_W ? info.t
 async function fetchOne({ mediaBase: MEDIA_DIR, folder: iso3 }: Page, m: any, path: string[]) {
   const title = m.commons.startsWith('File:') ? m.commons : `File:${m.commons}`
   const rule = ruleFor(path)
-  const api =
-    'https://commons.wikimedia.org/w/api.php?action=query&format=json&prop=imageinfo' +
-    '&iiprop=url|size|mime|extmetadata&iiurlwidth=' +
-    THUMB_W +
-    '&titles=' +
-    encodeURIComponent(title)
+  const api = `https://commons.wikimedia.org/w/api.php?action=query&format=json&${CREDIT_QUERY}&iiurlwidth=` + THUMB_W + '&titles=' + encodeURIComponent(title)
   const page: any = Object.values((await getJson(api)).query.pages)[0]
   if (!page.imageinfo) throw new Error(`Not found on Commons: ${title}`)
   const info = page.imageinfo[0]
-  const meta = info.extmetadata ?? {}
 
   const dir = new URL(`${iso3}/`, MEDIA_DIR)
   mkdirSync(dir, { recursive: true })
@@ -180,11 +164,8 @@ async function fetchOne({ mediaBase: MEDIA_DIR, folder: iso3 }: Page, m: any, pa
   }
 
   m.commons = title
-  m.license = stripHtml(meta.LicenseShortName?.value) || 'Unknown'
-  m.licenseUrl = meta.LicenseUrl?.value ?? undefined
-  // A hand-written author wins (Commons sometimes only has a URL here).
-  const found = stripHtml(meta.Artist?.value) || stripHtml(meta.Credit?.value)
-  m.author ||= found && !/^https?:\/\//.test(found) ? found : 'Unknown (see source)'
+  // A hand-written author stays; the name the licence asks for is added if it is another (commons-credit.ts).
+  Object.assign(m, creditOf(commonsPage(page), m.author))
   m.source = info.descriptionurl
 }
 

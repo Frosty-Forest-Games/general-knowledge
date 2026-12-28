@@ -4,10 +4,9 @@ Doubts, choices and things to look at again. The countries' and planets' notes a
 
 ## Look at again
 
-- **After merging:** the Japan page writes Hiroshige "oo-tah-GAH-wah hee-ROH-shee-geh / у-та-ГА́-ва хи-РО́-ши-гэ", the art page "oo-tah-gah-wah … / у-та-га-ва хи-РО́-си-гэ" (after the published IPA): change the Japan page.
 - **Until 2028:** Ter Borch's "Treaty of Münster" is on loan to the Rijksmuseum (2026–2028); check `where` when it goes home to London.
 - **Pissarro, Rue Saint-Honoré, Effect of Rain (Madrid):** the court case of the Cassirer family was still open: on 19 October 2026 the judge said he would decide from the written papers (The Art Newspaper, 28 October 2026). Look for a ruling.
-- **From 1 January 2027:** Nolde's works are free (he died in 1956).
+- **Nolde: only when the owner says so, and not before 1 January 2027** (owner's answer, 28 December 2026). His works are free from that day (he died in 1956).
 
 ## Doubts
 
@@ -44,7 +43,7 @@ Doubts, choices and things to look at again. The countries' and planets' notes a
 - **Works seized by the Nazis:** the counts differ. In all about 21,000 (Kunstmuseum Basel), 20,000 (Tate) or 16,000 (the Nazis' own list, V&A). Kirchner 639 / 706 / 770, all three given on his page. The school's page uses the latest count of the Freie Universität Berlin (Nolde 1,082, Schmidt-Rottluff 762, Heckel 760, Kirchner 706); the Nolde Foundation counts 1,052.
 - **Nolde:** joined the Nazi party of the Danish border region in 1934 (a short table of the museum says 1933). Life of Christ: size only from French Wikipedia, it fits the picture. Red Clouds: the torn edge of the paper and a strip of the mount are left on purpose.
 - **Fränzi:** born in October 1900, so nine or ten in Kirchner's portrait (calculated); the museum says about twelve. Children who posed naked are mentioned plainly; no such picture by the Brücke is shown.
-- **Munch:** the 1893 Vampire (English Wikipedia says 1895); own house in Åsgårdstrand from 1898 (Wikipedia: 1897). **Puberty** (Munch) and **Spirit of the Dead Watching** (Gauguin) show naked girls under age; both are famous museum works, told critically: the owner is asked whether they should stay.
+- **Munch:** the 1893 Vampire (English Wikipedia says 1895); own house in Åsgårdstrand from 1898 (Wikipedia: 1897). The owner had **Munch's "Puberty" and Gauguin's "Spirit of the Dead Watching" removed** on 28 December 2026 (naked girls under age): don't bring them back. In their place: "Moonlight" (1893, Oslo) and "Riders on the Beach" (1902, Essen; 65.6 × 75.9 cm by the Museum Folkwang's own entry, Wikipedia rounds it).
 - **Schiele:** the girl of 1912 was 13 (one passage of Wikipedia: 12). The Belvedere's pages can't be read by a program; three works rest on Wikipedia and Commons. Seated Woman: Edith or Adele, unclear. The Embrace looks greener than in other files; it is the museum's own photograph.
 - **The Blue Four:** March 1924 (German Wikipedia) or 1923 (English).
 - **Kandinsky:** German citizen 1927 (Centre Pompidou), 1928 (German Wikipedia) or 1929 (Guggenheim): no year given. Guggenheim's visit to Dessau: 1930 (Guggenheim Bilbao, German Wikipedia), 1929 in an older teachers' guide. "First abstract watercolour": 1910 by his own hand, 1913 for the Centre Pompidou today. Murnau with Church II: returned to the Stern heirs in 2022, though the Lenbachhaus page still says Eindhoven. Four works of the Lenbachhaus were perhaps first published after 1930; they are kept because they were made before 1931 and are marked as free. Not shown: Colourful Life, Composition IV and VI, On White II.

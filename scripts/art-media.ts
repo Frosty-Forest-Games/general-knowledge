@@ -10,6 +10,7 @@ import sharp from 'sharp'
 import type { Artist, Remote } from '../src/categories/art/schema.ts'
 import { ART, ids, MEDIA, read } from './art-files.ts'
 import { userAgent } from './user-agent.ts'
+import { commonsPage, CREDIT_QUERY, licensor, ownLicence, plain } from './commons-credit.ts'
 
 const SMALL = { px: 900, maxBytes: 52_000 }
 const WIDTHS = [960, 1280, 1920, 3840]
@@ -28,20 +29,15 @@ async function get(url: string, method = 'GET') {
     await sleep(Math.max(Number(res.headers.get('retry-after') ?? 0) * 1000, 4000 * 2 ** n))
   }
 }
-const plain = (s = '') =>
-  s
-    .replace(/<[^>]*>/g, '')
-    .replace(/&amp;/g, '&')
-    .replace(/&quot;/g, '"')
-    .replace(/&#0?39;/g, "'")
-    .replace(/&nbsp;/g, ' ')
-    .replace(/\s+/g, ' ')
-    .trim()
 
 async function small(src: Buffer) {
   for (const px of [SMALL.px, 800, 700, 620])
     for (const quality of [66, 58, 50, 42]) {
-      const out = await sharp(src, { failOn: 'none' }).rotate().resize(px, px, { fit: 'inside', withoutEnlargement: true }).webp({ quality, effort: 6 }).toBuffer()
+      const out = await sharp(src, { failOn: 'none' })
+        .rotate()
+        .resize(px, px, { fit: 'inside', withoutEnlargement: true })
+        .webp({ quality, effort: 6 })
+        .toBuffer()
       if (out.length <= SMALL.maxBytes || (px === 620 && quality === 42)) return out
     }
   throw new Error('unreachable')
@@ -61,7 +57,7 @@ for (const id of asked.length ? asked : ids('artists')) {
     const name = `${p.id}-${createHash('sha1').update(title).digest('hex').slice(0, 6)}.webp`
     if (p.img.small === `art/${id}/${name}` && existsSync(new URL(name, dir)) && p.img.large) continue
     try {
-      const api = `https://commons.wikimedia.org/w/api.php?action=query&format=json&redirects=1&prop=imageinfo|categories|revisions&rvprop=content&rvslots=main&cllimit=500&iiprop=url|size|mime|extmetadata&iiurlwidth=${WIDTHS[0]}&titles=${encodeURIComponent(title)}`
+      const api = `https://commons.wikimedia.org/w/api.php?action=query&format=json&redirects=1&${CREDIT_QUERY}&iiurlwidth=${WIDTHS[0]}&titles=${encodeURIComponent(title)}`
       const page: any = Object.values(((await (await get(api)).json()) as any).query.pages)[0]
       const info = page.imageinfo?.[0]
       if (!info) throw new Error('not found on Commons')
@@ -83,15 +79,11 @@ for (const id of asked.length ? asked : ids('artists')) {
       const out = await small(src)
       writeFileSync(new URL(name, dir), out)
       const meta = info.extmetadata ?? {}
-      // An old painting is free, but a photograph of it can have a licence of its own; Commons then still says "Public domain" first.
-      // Its licence is found in the page's categories or in its text: {{Licensed-PD-Art|…|cc-by-4.0}}.
-      const wiki: string = page.revisions?.[0].slots.main['*'] ?? ''
-      const own =
-        (page.categories ?? []).map((c: any) => /^Category:CC-(BY(?:-SA)?)-(\d\.\d)/.exec(c.title)).find(Boolean) ??
-        /\{\{\s*Licensed[- ]PD[- ]Art[^}]*?\|\s*cc-(by(?:-sa)?)-(\d\.\d)/i.exec(wiki)
+      // An old painting is free, but a photograph of it can have a licence of its own (commons-credit.ts).
+      const credit = commonsPage(page)
+      const own = ownLicence(credit)
       const painter = plain(meta.Artist?.value).length > 60 ? artist.name : plain(meta.Artist?.value) || undefined
-      const uploader = /\{\{own\}\}\s*\[\[User:([^|\]]+)/i.exec(wiki)?.[1]
-      const photo = own && painter === artist.name ? `; photo: ${uploader ?? p.where.replace(/ \(.*/, '')}` : ''
+      const photo = own && painter === artist.name ? `; photo: ${licensor(credit) ?? p.where.replace(/ \(.*/, '')}` : ''
       p.img = {
         commons: page.title,
         small: `art/${id}/${name}`,
@@ -99,14 +91,16 @@ for (const id of asked.length ? asked : ids('artists')) {
         height: info.height,
         large,
         ...(zoom && zoom.bytes < 12_000_000 && { zoom }),
-        license: own ? `CC ${own[1].toUpperCase()} ${own[2]}` : plain(meta.LicenseShortName?.value).replace(/^PDM.*/, 'Public domain') || 'Unknown',
+        license: own?.license ?? (plain(meta.LicenseShortName?.value).replace(/^PDM.*/, 'Public domain') || 'Unknown'),
         // Long author lines (life dates, album names) add nothing: then simply the painter.
         author: painter && painter + photo,
         source: info.descriptionurl,
       }
       writeFileSync(file, JSON.stringify(artist, null, 2) + '\n')
       done++
-      console.log(`✓ ${p.id}: ${Math.round(out.length / 1000)} KB; large ${large.width}px ${(large.bytes / 1e6).toFixed(1)} MB${p.img.zoom ? `, zoom ${p.img.zoom.width}px` : ''}; ${p.img.license}`)
+      console.log(
+        `✓ ${p.id}: ${Math.round(out.length / 1000)} KB; large ${large.width}px ${(large.bytes / 1e6).toFixed(1)} MB${p.img.zoom ? `, zoom ${p.img.zoom.width}px` : ''}; ${p.img.license}`,
+      )
       await sleep(500)
     } catch (e) {
       failed++

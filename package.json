@@ -17,6 +17,7 @@
     "data:prefill": "node scripts/prefill.ts",
     "data:gov-prefill": "node scripts/gov-prefill.ts",
     "data:audio": "node scripts/fetch-audio.ts",
+    "data:credits": "node scripts/check-credits.ts",
     "data:shrink": "node scripts/shrink-media.ts",
     "art:media": "node scripts/art-media.ts",
     "art:index": "node scripts/build-art-index.ts",
