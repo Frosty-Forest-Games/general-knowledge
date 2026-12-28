@@ -4,8 +4,8 @@ The plan is `docs/TIMELINE_SPEC.md`. How it is built and checked: "Timeline" in 
 
 ## Finished decades
 
-| Decade | State | Items | Highlights | Date |
-| --- | --- | --- | --- | --- |
+| Decade            | State                                                                                                                                                                  | Items            | Highlights                                    | Date             |
+| ----------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ---------------- | --------------------------------------------- | ---------------- |
 | 1880s (1880–1889) | written, audited, corrected; the owner's changes of 28 December 2026 are in; merged into `main` and published the same day; **being tried by the owner on the iPhone** | 206 in the years | 139: 10 a year (1883: 11, 1886: 29, 1888: 29) | 28 December 2026 |
 
 Also there: 23 long-lasting events ("Going on at the time") and 107 people.
@@ -45,11 +45,13 @@ None in the 1880s: every year has at least one event, one discovery and one crea
 - **Not readable for our programs:** the National Parliamentary Library of Georgia and Encyclopaedia Iranica refuse them, so the standard Georgian histories were not used.
 - **The Mahdi's portrait:** no page that can be opened calls it an engraving (it looks like a lithograph), so the caption says "Printed portrait of 1884 by an unknown artist; it may not be a true likeness".
 - **Pronunciation, stress not known:** marked so in the app where no source gives the stress (most Georgian, Bengali, Marathi and Amharic names). No pronunciation at all for Akimori Hayashi (1880, Kimigayo): no source. No speaker button for Hawaiian, Armenian, Western Apache, Tigrinya, Lakota, Māori, Turkmen, Latin and Luganda words: there is no computer voice for them.
+- **Sound files still to make (14 Russian ones):** the Russian computer voice failed most of the time on 28 December 2026; until then the device's own Russian voice reads them. Run `npm run data:audio -- timeline/PAGE` again for: 1880: Архип Куинджи; 1882: Сталин; 1883: Крестный ход в Курской губернии; 1885: Иван Грозный и сын его Иван 16 ноября 1581 года; 1886: Ромео и Джульетта; 1888: Шехеразада; 1888: Борки; alexander-ii: Александр II; alexander-iii: Александр III; dmitri-mendeleev: Дмитрий Менделеев; ilya-repin: Илья Репин; ivan-turgenev: Иван Тургенев; nikolai-rimsky-korsakov: Николай Римский-Корсаков; sofia-kovalevskaya: Софья Ковалевская.
 - **The Parker Pen Company:** 1888 is the usual founding year; the formal company with W. F. Palmer is dated 1891 by the Wisconsin Historical Society (its page refuses our programs).
 - **Colombia's constitution (1886):** signed by the delegates on 4 August and approved by the government on 5 August; the app uses the 5th and gives both.
 - **Edison's film plan and Le Prince's film (1888):** Le Prince filmed on 14 October; Edison's paper is dated 8 October and was filed on 17 October.
 
 ## Checks
 
-@@CHECKS@@
+- Every fact has its source, its quote and the date it was read in `dev/sources/timeline/`. A second helper, never the writer, checked everything: 232 findings in the first round (47 real errors) and 78 in the second (the new items of 1886 and 1888 and all pronunciations). All corrected before publishing, except that the Borki train disaster stays a highlight (the lead's decision).
+- `npm run data:check`: 0 errors.
 - Tested in Chromium at 320, 390 (iPhone) and 1280 pixels. **Not tested in Safari itself:** its engine does not start on this computer. Try it on the iPhone after publishing.

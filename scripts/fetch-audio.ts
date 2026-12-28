@@ -213,7 +213,7 @@ async function lookUp(pairs: { word: string; lang: string }[]) {
   const titles = [...new Set([...candidates.values()].flat())]
   const info = new Map<string, any>()
   for (let i = 0; i < titles.length; i += 50) {
-    const r = await api({ action: 'query', prop: 'imageinfo', iiprop: 'url|extmetadata', titles: titles.slice(i, i + 50).join('|') })
+    const r = await api({ action: 'query', prop: 'imageinfo', iiprop: 'url|size|extmetadata', titles: titles.slice(i, i + 50).join('|') })
     const norm = new Map<string, string>((r.query?.normalized ?? []).map((n: any) => [n.to, n.from]))
     for (const page of Object.values(r.query?.pages ?? {}) as any[]) if (page.imageinfo) info.set(norm.get(page.title) ?? page.title, page.imageinfo[0])
   }
@@ -224,6 +224,7 @@ async function lookUp(pairs: { word: string; lang: string }[]) {
       if (!ii) continue
       const licence = stripHtml(ii.extmetadata?.LicenseShortName?.value)
       if (!FREE.test(licence)) continue
+      if (ii.duration > 12) continue // a whole article read aloud (Marie Curie) or a song (O Canada), not a word
       // Lingua Libre writes "Speaker: X Recorder: Y"; the speaker is the one to credit.
       const artist = stripHtml(ii.extmetadata?.Artist?.value).replace(/^Speaker:\s*(.+?)\s*Recorder:.*$/, '$1') || 'Unknown'
       const project = title.startsWith('File:LL-') ? 'Lingua Libre' : 'Wikimedia Commons'
@@ -237,6 +238,7 @@ async function lookUp(pairs: { word: string; lang: string }[]) {
 
 let blockedUntil = 0
 let deferred = 0
+const silent = new Set<string>() // voices that did not answer
 
 /** A recording's bytes, or null when Wikimedia's file server asks for a pause (10 minutes; retrying
  * restarts it), so the word gets the computer voice now and the recording on an `--upgrade` run. */
@@ -284,7 +286,11 @@ async function makeAudio(iso3: string, text: string, langs: string[], say?: stri
           execFileSync('edge-tts', ['--voice', voice, '--rate=-10%', '--text', spoken[i] ?? parts[i], '--write-media', mp3], { stdio: 'pipe' })
           break
         } catch (e) {
-          if (attempt >= 3) throw new Error('the computer voice did not answer')
+          // A voice that has already let us down in this run gets one try per word, not four.
+          if (attempt >= 3 || silent.has(voice)) {
+            silent.add(voice)
+            throw new Error('the computer voice did not answer')
+          }
           await sleep(5000 * (attempt + 1))
         }
       toWav(mp3, wav)
@@ -345,7 +351,11 @@ let made = 0
 let recorded = 0
 let skipped = 0
 for (const iso3 of isoList) {
-  const docs = (iso3.startsWith('timeline/') ? [timelineFile(iso3.slice(9))!] : [new URL(`${iso3}.json`, DATA_DIR), new URL(`${iso3}.json`, GOV_DIR), new URL(`${iso3}.json`, OFFICIAL_DIR)])
+  const docs = (
+    iso3.startsWith('timeline/')
+      ? [timelineFile(iso3.slice(9))!]
+      : [new URL(`${iso3}.json`, DATA_DIR), new URL(`${iso3}.json`, GOV_DIR), new URL(`${iso3}.json`, OFFICIAL_DIR)]
+  )
     .filter((url) => existsSync(url))
     .map((url) => ({ url, data: JSON.parse(readFileSync(url, 'utf8')) }))
   // The country file's speechLang wins (New Zealand: English, though its first own-language name is Māori).

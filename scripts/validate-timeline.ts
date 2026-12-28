@@ -20,7 +20,9 @@ function* texts(node: any, path = ''): Generator<{ text: string; path: string }>
 }
 
 export function checkTimeline(err: Report, warn: Report, only: string[] = []) {
-  const countries = new Set((JSON.parse(readFileSync(new URL('../src/categories/countries/data/index.json', import.meta.url), 'utf8')) as { iso3: string }[]).map((c) => c.iso3))
+  const countries = new Set(
+    (JSON.parse(readFileSync(new URL('../src/categories/countries/data/index.json', import.meta.url), 'utf8')) as { iso3: string }[]).map((c) => c.iso3),
+  )
   const persons = new Set(people())
   const where = new Map<string, string>() // item id → its page
   const usedPictures = new Map<string, string>()
@@ -31,7 +33,8 @@ export function checkTimeline(err: Report, warn: Report, only: string[] = []) {
     if (!m) return
     if (usedPictures.has(m.commons)) err(page, `${at}: ${m.commons} is also used by ${usedPictures.get(m.commons)}`)
     usedPictures.set(m.commons, `${page} ${at}`)
-    if (!m.file || !existsSync(new URL(m.file, MEDIA)) || !m.thumb || !existsSync(new URL(m.thumb, MEDIA))) return err(page, `${at}: picture not downloaded (npm run timeline:media -- ${page})`)
+    if (!m.file || !existsSync(new URL(m.file, MEDIA)) || !m.thumb || !existsSync(new URL(m.thumb, MEDIA)))
+      return err(page, `${at}: picture not downloaded (npm run timeline:media -- ${page})`)
     if (!m.license || !m.source) err(page, `${at}: no licence or source`)
     else if (!FREE_LICENSES.test(m.license)) err(page, `${at}: licence "${m.license}" is not a free licence`)
     if (statSync(new URL(m.file, MEDIA)).size > max) warn(page, `${at}: the picture is over ${max / 1000} KB`)
@@ -44,11 +47,16 @@ export function checkTimeline(err: Report, warn: Report, only: string[] = []) {
     checkStress(page, n, at, err, warn)
     const marked = [/[A-Z]{2}|(^|[\s-])[A-Z]([\s-]|$)/.test(n.simpleEn), /\u0301|ё/i.test(n.simpleRu)]
     if (n.stressUnknown ? /[A-Z]{2}/.test(n.simpleEn) || /\u0301/.test(n.simpleRu) : !marked[0] || !marked[1])
-      err(page, `${at}: "${n.simpleEn}" / "${n.simpleRu}": the stressed syllable needs CAPS in English and an accent in Russian (or "stressUnknown" and neither)`)
+      err(
+        page,
+        `${at}: "${n.simpleEn}" / "${n.simpleRu}": the stressed syllable needs CAPS in English and an accent in Russian (or "stressUnknown" and neither)`,
+      )
     if (/^ja/.test(n.lang) && /[\u4e00-\u9fff]/.test(n.text) && !n.say) err(page, `${at}: "${n.text}" needs \`say\` in kana`)
     if (/\p{L}/u.test(n.text) && !/[a-z]/i.test(n.text) && !n.latin) err(page, `${at}: "${n.text}" needs \`latin\``)
     if (!n.audio) return warn(page, `${at}: "${n.text}" has no sound file (npm run data:audio -- timeline/${page})`)
-    if (!existsSync(new URL(n.audio, MEDIA)) || !n.audio.endsWith(`-${soundMark(n.text, n.lang.split('/'), n.say)}.m4a`)) err(page, `${at}: the sound file is missing or was made for another word (npm run data:audio -- timeline/${page})`)
+    if (!existsSync(new URL(n.audio, MEDIA)) || !n.audio.endsWith(`-${soundMark(n.text, n.lang.split('/'), n.say)}.m4a`))
+      err(page, `${at}: the sound file is missing or was made for another word (npm run data:audio -- timeline/${page})`)
+    else if (statSync(new URL(n.audio, MEDIA)).size > 60_000) err(page, `${at}: the sound file is far too long for a name: listen to it`)
   }
 
   for (const page of allPages()) {
@@ -79,7 +87,12 @@ export function checkTimeline(err: Report, warn: Report, only: string[] = []) {
         if ('date' in i) {
           items.set(id, i as Item)
           if (Number((i as Item).date.slice(0, 4)) !== year) err(page, `${id}: the date ${(i as Item).date} is not in ${year}`)
-          if ((i as Item).kind === 'creation' && !(i as Item).by && !/building|bridge|tower|railway|cathedral|station|museum|monument|hall|theatre|canal|palace/i.test(i.form)) warn(page, `${id}: a work without "by"`)
+          if (
+            (i as Item).kind === 'creation' &&
+            !(i as Item).by &&
+            !/building|bridge|tower|railway|cathedral|station|museum|monument|hall|theatre|canal|palace/i.test(i.form)
+          )
+            warn(page, `${id}: a work without "by"`)
         }
         if (i.span && i.span.from > i.span.to) err(page, `${id}: span ends before it begins`)
         for (const c of i.country) if (!countries.has(c)) err(page, `${id}: unknown country ${c}`)
@@ -87,7 +100,8 @@ export function checkTimeline(err: Report, warn: Report, only: string[] = []) {
         if (i.original) word(page, `${id}.original`, i.original)
         for (const { label, native } of i.names ?? []) {
           word(page, `${id}.names ${label}`, native)
-          if (!`${i.title} ${i.line} ${(i as Item).by ?? ''}`.includes(label)) err(page, `${id}: the name "${label}" is not in the title, the line or the maker`)
+          if (!`${i.title} ${i.line} ${(i as Item).by ?? ''}`.includes(label))
+            err(page, `${id}: the name "${label}" is not in the title, the line or the maker`)
         }
         if (words(i.title) > 10) warn(page, `${id}: title of ${words(i.title)} words`)
         if (words(i.line) > 20) warn(page, `${id}: line of ${words(i.line)} words`)
@@ -104,11 +118,16 @@ export function checkTimeline(err: Report, warn: Report, only: string[] = []) {
     for (const m of r.missing) err(page, `no complete source: ${m}`)
     for (const f of r.faults) err(page, f)
     // A date must be proved by its source: its year (and day) must stand in the quotes or their translation.
-    const log = existsSync(new URL(`../dev/sources/timeline/${page}.json`, import.meta.url)) ? (JSON.parse(readFileSync(new URL(`../dev/sources/timeline/${page}.json`, import.meta.url), 'utf8')) as Entry[]) : []
+    const log = existsSync(new URL(`../dev/sources/timeline/${page}.json`, import.meta.url))
+      ? (JSON.parse(readFileSync(new URL(`../dev/sources/timeline/${page}.json`, import.meta.url), 'utf8')) as Entry[])
+      : []
     for (const { text, path } of texts(raw)) {
       if (!/(^|\.)(date|born|died)$/.test(path) || !/^\d{4}(-|$)/.test(text)) continue
       const [y, , d] = text.split('-')
-      const said = log.filter((e) => e.paths?.includes(path)).map((e) => e.says + JSON.stringify(e.sources)).join(' ')
+      const said = log
+        .filter((e) => e.paths?.includes(path))
+        .map((e) => e.says + JSON.stringify(e.sources))
+        .join(' ')
       if (!said.includes(y)) err(page, `${path}: the year ${y} is not in its source's words`)
       if (d && !new RegExp(`(^|\\D)0?${Number(d)}(\\D|$)`).test(said)) err(page, `${path}: the day ${Number(d)} is not in its source's words`)
     }
@@ -127,9 +146,12 @@ export function checkTimeline(err: Report, warn: Report, only: string[] = []) {
       }
       const mine = [...items].filter(([id]) => where.get(id) === String(y)).map(([, i]) => i)
       const top = mine.filter((i) => i.highlight)
-      for (const k of ['event', 'discovery', 'creation'] as const) if (!mine.some((i) => i.kind === k)) warn(String(y), `no ${k} (note the reason in docs/TIMELINE_PROGRESS.md)`)
+      for (const k of ['event', 'discovery', 'creation'] as const)
+        if (!mine.some((i) => i.kind === k)) warn(String(y), `no ${k} (note the reason in docs/TIMELINE_PROGRESS.md)`)
       if (top.length < 7) warn(String(y), `${top.length} highlights (about 10 is normal)`)
-      for (const r of new Set(top.map((i) => i.region))) if (top.filter((i) => i.region === r).length > Math.max(3, top.length / 2)) warn(String(y), `${r} has ${top.filter((i) => i.region === r).length} of ${top.length} highlights`)
+      for (const r of new Set(top.map((i) => i.region)))
+        if (top.filter((i) => i.region === r).length > Math.max(3, top.length / 2))
+          warn(String(y), `${r} has ${top.filter((i) => i.region === r).length} of ${top.length} highlights`)
     }
   const file = new URL('index.json', TIMELINE)
   if (!only.length && (!existsSync(file) || readFileSync(file, 'utf8') !== indexText(makeIndex()))) err('index.json', 'out of date: npm run timeline:index')
