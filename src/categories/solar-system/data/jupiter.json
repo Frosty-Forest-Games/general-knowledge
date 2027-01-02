@@ -1,0 +1,1181 @@
+{
+  "id": "jupiter",
+  "kind": "planet",
+  "names": {
+    "en": "Jupiter",
+    "ru": "Юпитер"
+  },
+  "symbol": "♃",
+  "hook": "Jupiter has more than twice the mass of all the other planets put together.",
+  "photo": {
+    "commons": "File:Jupiter and its shrunken Great Red Spot.jpg",
+    "title": "Jupiter on 21 April 2014, photographed by the Hubble Space Telescope. The orange oval is the Great Red Spot",
+    "file": "solar-system/jupiter/jupiter-and-its-shrunken-great-red-spot-ed1774.webp",
+    "thumb": "solar-system/jupiter/jupiter-and-its-shrunken-great-red-spot-ed1774-thumb.webp",
+    "width": 940,
+    "height": 940,
+    "license": "Public domain",
+    "author": "NASA, ESA, and A. Simon (Goddard Space Flight Center)",
+    "source": "https://commons.wikimedia.org/wiki/File:Jupiter_and_its_shrunken_Great_Red_Spot.jpg"
+  },
+  "keys": [
+    {
+      "label": "Type",
+      "value": "Gas giant, fifth from the Sun"
+    },
+    {
+      "label": "Diameter",
+      "value": "142,984 km",
+      "note": "at the equator"
+    },
+    {
+      "label": "Distance from the Sun",
+      "value": "778 million km",
+      "note": "average"
+    },
+    {
+      "label": "Day",
+      "value": "9 hours 56 minutes",
+      "note": "from noon to noon"
+    },
+    {
+      "label": "Year",
+      "value": "11.9 Earth years"
+    },
+    {
+      "label": "Temperature",
+      "value": "−108 °C",
+      "note": "at the height where the pressure is 1 bar"
+    },
+    {
+      "label": "Moons",
+      "value": "115"
+    }
+  ],
+  "numbers": {
+    "diameterKm": 142984,
+    "massEarths": 317.83,
+    "sunAu": 5.204,
+    "dayHours": 9.9259,
+    "yearDays": 4332.59,
+    "moons": 115
+  },
+  "size": {
+    "rows": [
+      {
+        "label": "Width compared with Earth",
+        "value": "11.2 times as wide"
+      },
+      {
+        "label": "Circumference",
+        "value": "about 449,200 km",
+        "note": "calculated"
+      },
+      {
+        "label": "Would fit inside Jupiter",
+        "value": "1,321 planets the size of Earth",
+        "note": "by volume"
+      },
+      {
+        "label": "Mass",
+        "value": "318 times Earth’s"
+      },
+      {
+        "label": "Gravity",
+        "value": "2.6 times Earth’s"
+      }
+    ],
+    "text": [
+      "NASA’s comparison: if Earth were the size of a grape, Jupiter would be about as big as a basketball. Because it spins so fast, it bulges: it is about 7% wider across the equator than from pole to pole.",
+      "Jupiter has no solid surface to measure from. Its “surface” is the level in its air where the pressure is 1 bar, slightly less than at sea level on Earth."
+    ]
+  },
+  "distance": {
+    "rows": [
+      {
+        "label": "From the Sun",
+        "value": "5.2 times as far as Earth"
+      },
+      {
+        "label": "Closest to the Sun",
+        "value": "740.6 million km"
+      },
+      {
+        "label": "Farthest from the Sun",
+        "value": "816.4 million km"
+      },
+      {
+        "label": "Nearest to Earth",
+        "value": "588.5 million km",
+        "note": "the least possible"
+      },
+      {
+        "label": "Farthest from Earth",
+        "value": "968.5 million km"
+      },
+      {
+        "label": "Sunlight arrives after",
+        "value": "43 minutes"
+      }
+    ],
+    "text": [
+      "NASA’s Juno needed five years to get there, from 2011 to 2016, on a path of 2.8 billion km. New Horizons, which only flew past, left Earth in January 2006 and reached Jupiter in February 2007."
+    ]
+  },
+  "dayYear": {
+    "rows": [
+      {
+        "label": "One turn on its axis",
+        "value": "9.9 hours"
+      },
+      {
+        "label": "Days in a Jovian year",
+        "value": "about 10,477 Jovian days"
+      },
+      {
+        "label": "Tilt of the axis",
+        "value": "3.1°",
+        "note": "Earth: 23.4°"
+      }
+    ],
+    "text": [
+      "Jupiter is not solid, so it doesn’t turn everywhere at the same speed: one turn takes the air at the poles about five minutes longer than the air at the equator. The planet stands almost upright, so its seasons are much weaker than those of other planets."
+    ]
+  },
+  "inside": {
+    "layers": [
+      {
+        "name": "Fuzzy core",
+        "outerKm": 28600,
+        "about": "Heavier elements mixed with hydrogen and helium, without a clear edge; it reaches 30 to 50% of the way out"
+      },
+      {
+        "name": "Metallic hydrogen",
+        "outerKm": 57200,
+        "about": "Hydrogen squeezed so hard that it conducts electricity like a metal; its currents are thought to make the magnetic field"
+      },
+      {
+        "name": "Liquid hydrogen",
+        "outerKm": 68500,
+        "about": "NASA calls it the largest ocean in the Solar System, made of hydrogen instead of water"
+      },
+      {
+        "name": "Air",
+        "outerKm": 71492,
+        "about": "Mostly hydrogen and helium, about 3,000 km deep, with the clouds at the top"
+      }
+    ],
+    "text": [
+      "There are no sharp borders between these layers, and the drawing is only a rough guide. Estimates differ: NASA puts the start of the metallic hydrogen perhaps halfway to the centre, others much higher up.",
+      "Scientists long expected a small solid core. NASA’s Juno measured the planet’s gravity and magnetic field and found signs of a much larger one that is partly dissolved.",
+      "Jupiter gives off more heat than it gets from the Sun. The heat comes from the planet itself, which is still shrinking by about 1 mm a year."
+    ]
+  },
+  "surface": {
+    "rows": [
+      {
+        "label": "Air",
+        "value": "about 90% hydrogen, 10% helium",
+        "note": "by volume"
+      },
+      {
+        "label": "Wind",
+        "value": "up to 539 km/h",
+        "note": "at the equator"
+      },
+      {
+        "label": "Clouds",
+        "value": "three layers, together about 71 km deep",
+        "note": "likely"
+      },
+      {
+        "label": "Magnetic field",
+        "value": "16 to 54 times as powerful as Earth’s"
+      }
+    ],
+    "text": [
+      "There is no ground to land on. A spacecraft sinking into Jupiter would be crushed, melted and turned to vapour.",
+      "The stripes are cold, windy clouds of ammonia and water. The dark ones are called belts and the light ones zones, and they blow in opposite directions.",
+      "The Great Red Spot is a storm wider than Earth, watched without a break since 1878. It is shrinking: in the late 1800s it was about 41,000 km long, in 2015 about 16,500 km.",
+      "The magnetic field traps charged particles and drives them to very high energies. This radiation batters the inner moons and can damage spacecraft.",
+      "In July 1994 the pieces of the comet Shoemaker-Levy 9 hit Jupiter one after another for six days. It was the first time people had directly seen two bodies of the Solar System collide, away from Earth. Jupiter’s gravity had torn the comet apart two years earlier. The largest piece left a dark mark almost as wide as Earth."
+    ],
+    "media": [
+      {
+        "commons": "File:PIA21775.jpg",
+        "title": "The Great Red Spot from close by, photographed by NASA’s Juno as it flew past on 11 July 2017, in about the colours the eye would see",
+        "file": "solar-system/jupiter/pia21775-a56c0c.webp",
+        "thumb": "solar-system/jupiter/pia21775-a56c0c-thumb.webp",
+        "width": 960,
+        "height": 854,
+        "license": "Public domain",
+        "author": "NASA/JPL-Caltech/SwRI/MSSS/Bjorn Jonsson",
+        "source": "https://commons.wikimedia.org/wiki/File:PIA21775.jpg"
+      },
+      {
+        "commons": "File:NASA14135-Jupiter-GreatRedSpot-Shrinks-20140515.jpg",
+        "title": "The Great Red Spot getting smaller, seen by the Hubble Space Telescope in 1995, 2009 and 2014 (right, from top to bottom)",
+        "file": "solar-system/jupiter/nasa14135-jupiter-greatredspot-shrinks-20140515-0d54d4.webp",
+        "thumb": "solar-system/jupiter/nasa14135-jupiter-greatredspot-shrinks-20140515-0d54d4-thumb.webp",
+        "width": 960,
+        "height": 600,
+        "license": "Public domain",
+        "author": "NASA, ESA, and A. Simon (Goddard Space Flight Center)",
+        "source": "https://commons.wikimedia.org/wiki/File:NASA14135-Jupiter-GreatRedSpot-Shrinks-20140515.jpg"
+      },
+      {
+        "commons": "File:Jupiter showing SL9 impact sites.jpg",
+        "title": "Dark marks left by the pieces of Shoemaker-Levy 9 in July 1994, photographed by the Hubble Space Telescope. One of the three colours is infrared, so they are not quite natural",
+        "file": "solar-system/jupiter/jupiter-showing-sl9-impact-sites-77ad19.webp",
+        "thumb": "solar-system/jupiter/jupiter-showing-sl9-impact-sites-77ad19-thumb.webp",
+        "width": 684,
+        "height": 540,
+        "license": "Public domain",
+        "author": "Hubble Space Telescope Comet Team and NASA",
+        "source": "https://commons.wikimedia.org/wiki/File:Jupiter_showing_SL9_impact_sites.jpg"
+      }
+    ]
+  },
+  "moons": {
+    "text": [
+      "The four large moons were the first ever found around another planet. Galileo Galilei saw them through his telescope in January 1610, and they became a strong argument that the planets circle the Sun. Their names came from another astronomer, Simon Marius, who had them from Johannes Kepler: all four were loved by Zeus, the Greek Jupiter.",
+      "While Ganymede goes round once, Europa goes round twice and Io four times. So they pull on each other at the same points again and again, and Jupiter keeps kneading them. The friction heats them from inside: it drives the volcanoes of Io and may keep the water below Europa’s ice liquid."
+    ],
+    "cards": [
+      {
+        "id": "io",
+        "name": {
+          "en": "Io",
+          "ru": "Ио"
+        },
+        "discovered": "8 January 1610, by Galileo Galilei",
+        "diameter": "3,643 km (average, calculated)",
+        "distance": "421,800 km from the centre of Jupiter",
+        "orbit": "1.77 days",
+        "fact": "Io is the most volcanically active body in the Solar System. It has hundreds of volcanoes, some throwing lava dozens of kilometres high, and lakes of molten rock. New deposits cover its surface faster than craters can mark it.",
+        "photo": {
+          "commons": "File:Io highest resolution true color.jpg",
+          "title": "Io on 3 July 1999, seen by NASA’s Galileo in nearly natural colours. The dark spots and the red and orange patches lie around active volcanoes",
+          "file": "solar-system/jupiter/io-highest-resolution-true-color-ad88b2.webp",
+          "thumb": "solar-system/jupiter/io-highest-resolution-true-color-ad88b2-thumb.webp",
+          "width": 960,
+          "height": 960,
+          "license": "Public domain",
+          "author": "NASA / JPL / University of Arizona",
+          "source": "https://commons.wikimedia.org/wiki/File:Io_highest_resolution_true_color.jpg"
+        }
+      },
+      {
+        "id": "europa",
+        "name": {
+          "en": "Europa",
+          "ru": "Европа"
+        },
+        "discovered": "8 January 1610, by Galileo Galilei",
+        "diameter": "3,122 km (average, calculated)",
+        "distance": "671,100 km from the centre of Jupiter",
+        "orbit": "3.55 days",
+        "fact": "There is strong evidence that a salty ocean lies under Europa’s ice, perhaps with twice as much water as Earth’s. Life as we know it needs liquid water, certain chemical elements and energy, and scientists think Europa may have all three. So it is one of the best places to look for life beyond Earth. In 2026 NASA reported that, where Juno had measured it, the cold outer ice is on average about 29 km thick; if there is softer, warmer ice below, the whole shell is thicker still.",
+        "photo": {
+          "commons": "File:Europa - Perijove 45 (cropped).png",
+          "title": "Europa in true colour, photographed by NASA’s Juno as it flew past on 29 September 2022",
+          "file": "solar-system/jupiter/europa-perijove-45-cropped-51f8d4.webp",
+          "thumb": "solar-system/jupiter/europa-perijove-45-cropped-51f8d4-thumb.webp",
+          "width": 960,
+          "height": 960,
+          "license": "CC BY 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+          "author": "NASA/JPL-Caltech/SwRI/MSSS/Kevin M. Gill",
+          "source": "https://commons.wikimedia.org/wiki/File:Europa_-_Perijove_45_(cropped).png"
+        }
+      },
+      {
+        "id": "ganymede",
+        "name": {
+          "en": "Ganymede",
+          "ru": "Ганимед"
+        },
+        "discovered": "7 January 1610, by Galileo Galilei",
+        "diameter": "5,262 km (average, calculated)",
+        "distance": "1,070,400 km from the centre of Jupiter",
+        "orbit": "7.15 days",
+        "fact": "Ganymede is the largest moon in the Solar System, bigger even than the planet Mercury. It is the only moon known to have its own magnetic field. Here too there is strong evidence of a salty ocean under the surface.",
+        "photo": {
+          "commons": "File:Ganymede - Perijove 34 Composite.png",
+          "title": "Ganymede, photographed by NASA’s Juno as it flew past in June 2021",
+          "file": "solar-system/jupiter/ganymede-perijove-34-composite-714d34.webp",
+          "thumb": "solar-system/jupiter/ganymede-perijove-34-composite-714d34-thumb.webp",
+          "width": 960,
+          "height": 960,
+          "license": "CC BY 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+          "author": "NASA/JPL-Caltech/SwRI/MSSS/Kevin M. Gill",
+          "source": "https://commons.wikimedia.org/wiki/File:Ganymede_-_Perijove_34_Composite.png"
+        }
+      },
+      {
+        "id": "callisto",
+        "name": {
+          "en": "Callisto",
+          "ru": "Каллисто"
+        },
+        "discovered": "7 January 1610, by Galileo Galilei",
+        "diameter": "4,821 km (average, calculated)",
+        "distance": "1,882,700 km from the centre of Jupiter",
+        "orbit": "16.7 days",
+        "fact": "Callisto has the oldest and most heavily cratered surface in the Solar System. It circles just outside Jupiter’s main radiation belt, so it has long been considered the best place for a future base of people exploring Jupiter’s moons. It may hide an ocean as well.",
+        "photo": {
+          "commons": "File:Callisto.jpg",
+          "title": "Callisto in May 2001, seen by NASA’s Galileo: the only complete colour picture it took of this moon. The bright spots are scars of impacts",
+          "file": "solar-system/jupiter/callisto-acb0ce.webp",
+          "thumb": "solar-system/jupiter/callisto-acb0ce-thumb.webp",
+          "width": 740,
+          "height": 753,
+          "license": "Public domain",
+          "author": "NASA/JPL/DLR(German Aerospace Center)",
+          "source": "https://commons.wikimedia.org/wiki/File:Callisto.jpg"
+        }
+      }
+    ],
+    "others": {
+      "asOf": "2027-01-02",
+      "list": [
+        {
+          "name": "Amalthea",
+          "km": 167,
+          "year": 1892
+        },
+        {
+          "name": "Himalia",
+          "km": 170,
+          "year": 1904
+        },
+        {
+          "name": "Elara",
+          "km": 80,
+          "year": 1905
+        },
+        {
+          "name": "Pasiphae",
+          "km": 58,
+          "year": 1908
+        },
+        {
+          "name": "Sinope",
+          "km": 38,
+          "year": 1914
+        },
+        {
+          "name": "Lysithea",
+          "km": 24,
+          "year": 1938
+        },
+        {
+          "name": "Carme",
+          "km": 46,
+          "year": 1938
+        },
+        {
+          "name": "Ananke",
+          "km": 28,
+          "year": 1951
+        },
+        {
+          "name": "Leda",
+          "km": 18,
+          "year": 1974
+        },
+        {
+          "name": "Thebe",
+          "km": 99,
+          "year": 1979
+        },
+        {
+          "name": "Adrastea",
+          "km": 16,
+          "year": 1979
+        },
+        {
+          "name": "Metis",
+          "km": 43,
+          "year": 1979
+        },
+        {
+          "name": "Callirrhoe",
+          "km": 7,
+          "year": 1999
+        },
+        {
+          "name": "Themisto",
+          "km": 9,
+          "year": 1975
+        },
+        {
+          "name": "Megaclite",
+          "km": 5.4,
+          "year": 2000
+        },
+        {
+          "name": "Taygete",
+          "km": 5,
+          "year": 2000
+        },
+        {
+          "name": "Chaldene",
+          "km": 3.8,
+          "year": 2000
+        },
+        {
+          "name": "Harpalyke",
+          "km": 4.4,
+          "year": 2000
+        },
+        {
+          "name": "Kalyke",
+          "km": 5.2,
+          "year": 2000
+        },
+        {
+          "name": "Iocaste",
+          "km": 5.2,
+          "year": 2000
+        },
+        {
+          "name": "Erinome",
+          "km": 3.2,
+          "year": 2000
+        },
+        {
+          "name": "Isonoe",
+          "km": 3.8,
+          "year": 2000
+        },
+        {
+          "name": "Praxidike",
+          "km": 6.8,
+          "year": 2000
+        },
+        {
+          "name": "Autonoe",
+          "km": 4,
+          "year": 2001
+        },
+        {
+          "name": "Thyone",
+          "km": 4,
+          "year": 2001
+        },
+        {
+          "name": "Hermippe",
+          "km": 4,
+          "year": 2001
+        },
+        {
+          "name": "Aitne",
+          "km": 3,
+          "year": 2001
+        },
+        {
+          "name": "Eurydome",
+          "km": 3,
+          "year": 2001
+        },
+        {
+          "name": "Euanthe",
+          "km": 3,
+          "year": 2001
+        },
+        {
+          "name": "Euporie",
+          "km": 2,
+          "year": 2001
+        },
+        {
+          "name": "Orthosie",
+          "km": 2,
+          "year": 2001
+        },
+        {
+          "name": "Sponde",
+          "km": 2,
+          "year": 2001
+        },
+        {
+          "name": "Kale",
+          "km": 2,
+          "year": 2001
+        },
+        {
+          "name": "Pasithee",
+          "km": 2,
+          "year": 2001
+        },
+        {
+          "name": "Hegemone",
+          "km": 6,
+          "year": 2003
+        },
+        {
+          "name": "Mneme",
+          "km": 4,
+          "year": 2003
+        },
+        {
+          "name": "Aoede",
+          "km": 8,
+          "year": 2003
+        },
+        {
+          "name": "Thelxinoe",
+          "km": 4,
+          "year": 2003
+        },
+        {
+          "name": "Arche",
+          "km": 3,
+          "year": 2002
+        },
+        {
+          "name": "Kallichore",
+          "km": 4,
+          "year": 2003
+        },
+        {
+          "name": "Helike",
+          "km": 8,
+          "year": 2003
+        },
+        {
+          "name": "Carpo",
+          "km": 3,
+          "year": 2003
+        },
+        {
+          "name": "Eukelade",
+          "km": 4,
+          "year": 2003
+        },
+        {
+          "name": "Cyllene",
+          "km": 4,
+          "year": 2003
+        },
+        {
+          "name": "Kore",
+          "km": 4,
+          "year": 2003
+        },
+        {
+          "name": "Herse",
+          "km": 4,
+          "year": 2003
+        },
+        {
+          "name": "S/2010 J1",
+          "km": 2,
+          "year": 2010
+        },
+        {
+          "name": "S/2010 J2",
+          "km": 4,
+          "year": 2010
+        },
+        {
+          "name": "Dia",
+          "km": 4,
+          "year": 2000
+        },
+        {
+          "name": "S/2016 J1",
+          "km": 1,
+          "year": 2016
+        },
+        {
+          "name": "S/2003 J18",
+          "km": 4,
+          "year": 2003
+        },
+        {
+          "name": "S/2011 J2",
+          "km": 1,
+          "year": 2011
+        },
+        {
+          "name": "Eirene",
+          "km": 4,
+          "year": 2003
+        },
+        {
+          "name": "Philophrosyne",
+          "km": 2,
+          "year": 2003
+        },
+        {
+          "name": "S/2017 J1",
+          "km": 2,
+          "year": 2017
+        },
+        {
+          "name": "Eupheme",
+          "km": 4,
+          "year": 2003
+        },
+        {
+          "name": "S/2003 J19",
+          "km": 4,
+          "year": 2003
+        },
+        {
+          "name": "Valetudo",
+          "km": 1,
+          "year": 2016
+        },
+        {
+          "name": "S/2017 J2",
+          "km": 2,
+          "year": 2017
+        },
+        {
+          "name": "S/2017 J3",
+          "km": 2,
+          "year": 2017
+        },
+        {
+          "name": "Pandia",
+          "km": 3,
+          "year": 2017
+        },
+        {
+          "name": "S/2017 J5",
+          "km": 2,
+          "year": 2017
+        },
+        {
+          "name": "S/2017 J6",
+          "km": 2,
+          "year": 2017
+        },
+        {
+          "name": "S/2017 J7",
+          "km": 2,
+          "year": 2017
+        },
+        {
+          "name": "S/2017 J8",
+          "km": 1,
+          "year": 2017
+        },
+        {
+          "name": "S/2017 J9",
+          "km": 3,
+          "year": 2017
+        },
+        {
+          "name": "Ersa",
+          "km": 3,
+          "year": 2018
+        },
+        {
+          "name": "S/2011 J1",
+          "km": 2,
+          "year": 2011
+        },
+        {
+          "name": "S/2003 J2",
+          "km": 4,
+          "year": 2003
+        },
+        {
+          "name": "S/2003 J4",
+          "km": 4,
+          "year": 2003
+        },
+        {
+          "name": "S/2003 J9",
+          "km": 2,
+          "year": 2003
+        },
+        {
+          "name": "S/2003 J10",
+          "km": 4,
+          "year": 2003
+        },
+        {
+          "name": "S/2003 J12",
+          "km": 2,
+          "year": 2003
+        },
+        {
+          "name": "S/2003 J16",
+          "km": 4,
+          "year": 2003
+        },
+        {
+          "name": "S/2003 J23",
+          "km": 4,
+          "year": 2003
+        },
+        {
+          "name": "S/2003 J24",
+          "km": 2,
+          "year": 2003
+        },
+        {
+          "name": "S/2010 J3",
+          "km": null,
+          "year": 2010
+        },
+        {
+          "name": "S/2010 J4",
+          "km": null,
+          "year": 2010
+        },
+        {
+          "name": "S/2010 J5",
+          "km": null,
+          "year": 2010
+        },
+        {
+          "name": "S/2010 J6",
+          "km": null,
+          "year": 2010
+        },
+        {
+          "name": "S/2011 J3",
+          "km": 3,
+          "year": 2011
+        },
+        {
+          "name": "S/2011 J4",
+          "km": null,
+          "year": 2011
+        },
+        {
+          "name": "S/2011 J5",
+          "km": null,
+          "year": 2011
+        },
+        {
+          "name": "S/2011 J6",
+          "km": null,
+          "year": 2011
+        },
+        {
+          "name": "S/2016 J3",
+          "km": 2,
+          "year": 2016
+        },
+        {
+          "name": "S/2016 J4",
+          "km": 1,
+          "year": 2016
+        },
+        {
+          "name": "S/2017 J10",
+          "km": null,
+          "year": 2017
+        },
+        {
+          "name": "S/2017 J11",
+          "km": null,
+          "year": 2017
+        },
+        {
+          "name": "S/2017 J12",
+          "km": null,
+          "year": 2017
+        },
+        {
+          "name": "S/2017 J13",
+          "km": null,
+          "year": 2017
+        },
+        {
+          "name": "S/2017 J14",
+          "km": null,
+          "year": 2017
+        },
+        {
+          "name": "S/2017 J15",
+          "km": null,
+          "year": 2017
+        },
+        {
+          "name": "S/2017 J16",
+          "km": null,
+          "year": 2017
+        },
+        {
+          "name": "S/2017 J17",
+          "km": null,
+          "year": 2017
+        },
+        {
+          "name": "S/2017 J18",
+          "km": null,
+          "year": 2017
+        },
+        {
+          "name": "S/2018 J2",
+          "km": 3,
+          "year": 2018
+        },
+        {
+          "name": "S/2018 J3",
+          "km": 1,
+          "year": 2018
+        },
+        {
+          "name": "S/2018 J4",
+          "km": 2,
+          "year": 2018
+        },
+        {
+          "name": "S/2018 J5",
+          "km": null,
+          "year": 2018
+        },
+        {
+          "name": "S/2021 J1",
+          "km": 1,
+          "year": 2021
+        },
+        {
+          "name": "S/2021 J2",
+          "km": 1,
+          "year": 2021
+        },
+        {
+          "name": "S/2021 J3",
+          "km": 2,
+          "year": 2021
+        },
+        {
+          "name": "S/2021 J4",
+          "km": 1,
+          "year": 2021
+        },
+        {
+          "name": "S/2021 J5",
+          "km": 2,
+          "year": 2021
+        },
+        {
+          "name": "S/2021 J6",
+          "km": 1,
+          "year": 2021
+        },
+        {
+          "name": "S/2021 J7",
+          "km": null,
+          "year": 2021
+        },
+        {
+          "name": "S/2021 J8",
+          "km": null,
+          "year": 2021
+        },
+        {
+          "name": "S/2022 J1",
+          "km": 2,
+          "year": 2022
+        },
+        {
+          "name": "S/2022 J2",
+          "km": 2,
+          "year": 2022
+        },
+        {
+          "name": "S/2022 J3",
+          "km": 2,
+          "year": 2022
+        },
+        {
+          "name": "S/2024 J1",
+          "km": null,
+          "year": 2024
+        }
+      ]
+    }
+  },
+  "rings": {
+    "rows": [
+      {
+        "label": "Inner halo",
+        "value": "89,400 to 123,000 km",
+        "note": "from the centre of Jupiter"
+      },
+      {
+        "label": "Main ring",
+        "value": "123,000 to 128,940 km"
+      },
+      {
+        "label": "Outer (gossamer) rings",
+        "value": "128,940 to 221,900 km",
+        "note": "a thin extension reaches 280,000 km"
+      }
+    ],
+    "text": [
+      "Jupiter’s rings are so thin and dark that nobody knew of them until Voyager 1 found them in 1979. They are hard to see except with the Sun behind them. While Saturn’s rings are made of ice, these seem to be dust. NASA’s explanation: meteoroids hit the small inner moons and knock it off."
+    ],
+    "media": [
+      {
+        "commons": "File:Jupiter Showcases Auroras, Hazes (NIRCam Widefield View) (jupiter-auroras2).jpeg",
+        "author": "NASA, ESA, Jupiter ERS Team; Ricardo Hueso and Judy Schmidt",
+        "title": "Jupiter with its faint rings, seen in infrared light by the James Webb Space Telescope in July 2022. The colours are not natural. The glow at the poles is the northern and southern lights",
+        "file": "solar-system/jupiter/jupiter-showcases-auroras-hazes-nircam-widefield-v-f687d6.webp",
+        "thumb": "solar-system/jupiter/jupiter-showcases-auroras-hazes-nircam-widefield-v-f687d6-thumb.webp",
+        "width": 960,
+        "height": 827,
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Jupiter_Showcases_Auroras,_Hazes_(NIRCam_Widefield_View)_(jupiter-auroras2).jpeg"
+      },
+      {
+        "commons": "File:Jovian main ring New Horizons 050107 10.jpg",
+        "author": "NASA/JHU APL/SwRI",
+        "title": "The main ring in February 2007, seen twice by NASA’s New Horizons: lit from the front (top) and from behind (bottom)",
+        "file": "solar-system/jupiter/jovian-main-ring-new-horizons-050107-10-f547ba.webp",
+        "thumb": "solar-system/jupiter/jovian-main-ring-new-horizons-050107-10-f547ba-thumb.webp",
+        "width": 960,
+        "height": 532,
+        "license": "Public domain",
+        "source": "https://commons.wikimedia.org/wiki/File:Jovian_main_ring_New_Horizons_050107_10.jpg"
+      }
+    ]
+  },
+  "missions": {
+    "text": [
+      "Nine spacecraft have visited Jupiter: seven flew past, and two went into orbit round it. Dates are in UTC."
+    ],
+    "list": [
+      {
+        "date": "4 December 1973",
+        "name": "Pioneer 10",
+        "who": "NASA (United States)",
+        "result": "First spacecraft to fly past Jupiter; about 500 pictures",
+        "more": {
+          "text": [
+            "On the way Pioneer 10 became the first spacecraft to cross the asteroid belt. Near Jupiter it met about ten times as much radiation as the planners had expected. It took in about 200,000 rads from electrons alone; 500 rads kill a person."
+          ],
+          "media": []
+        }
+      },
+      {
+        "date": "3 December 1974",
+        "name": "Pioneer 11",
+        "who": "NASA (United States)",
+        "result": "Came three times closer than Pioneer 10; first pictures of the polar regions"
+      },
+      {
+        "date": "5 March 1979",
+        "name": "Voyager 1",
+        "who": "NASA (United States)",
+        "result": "Found the rings, two new moons, and active volcanoes on Io",
+        "more": {
+          "text": [
+            "Three days after the flyby Voyager 1 took pictures of the moons to check its own position. The navigation engineer Linda Morabito was looking in them for faint stars behind Io, and found a cloud 300 km high at the edge of the moon. It came from a volcano: the first active one ever seen anywhere but on Earth."
+          ],
+          "media": [
+            {
+              "commons": "File:Io Volcanism Discovery image.jpg",
+              "title": "The picture in which the volcano was discovered: Io on 8 March 1979, seen by Voyager 1. A cloud of ash rises at the edge",
+              "file": "solar-system/jupiter/io-volcanism-discovery-image-4fa959.webp",
+              "thumb": "solar-system/jupiter/io-volcanism-discovery-image-4fa959-thumb.webp",
+              "width": 420,
+              "height": 420,
+              "license": "Public domain",
+              "author": "NASA / Jet Propulsion Lab",
+              "source": "https://commons.wikimedia.org/wiki/File:Io_Volcanism_Discovery_image.jpg"
+            }
+          ]
+        }
+      },
+      {
+        "date": "9 July 1979",
+        "name": "Voyager 2",
+        "who": "NASA (United States)",
+        "result": "17,000 new pictures; showed that the Great Red Spot had moved and changed its shape and colour"
+      },
+      {
+        "date": "8 February 1992",
+        "name": "Ulysses",
+        "who": "ESA (Europe) and NASA (United States)",
+        "result": "Used Jupiter’s gravity to swing onto a path over the poles of the Sun"
+      },
+      {
+        "date": "7 December 1995",
+        "name": "Galileo",
+        "who": "NASA (United States)",
+        "result": "First spacecraft to orbit Jupiter; dropped a probe into its air",
+        "more": {
+          "text": [
+            "While still on its way, Galileo saw the comet hits of 1994 as they happened, on the side of Jupiter turned away from Earth. Its probe later came down by parachute and sent data for 57.6 minutes before it was destroyed.",
+            "Galileo’s large antenna never opened fully, so the spacecraft had to send its data slowly through a small one. Even so, it found signs of salty water under the surfaces of Europa, Ganymede and Callisto. It worked until 21 September 2003. Then it was steered into Jupiter on purpose, so that it could never fall on Europa and bring germs from Earth there."
+          ],
+          "media": [
+            {
+              "commons": "File:SL9ImpactGalileo.jpg",
+              "title": "A piece of Shoemaker-Levy 9 hits the night side of Jupiter: four pictures taken by Galileo within seven seconds on 22 July 1994. Black and white",
+              "file": "solar-system/jupiter/sl9impactgalileo-f01d00.webp",
+              "thumb": "solar-system/jupiter/sl9impactgalileo-f01d00-thumb.webp",
+              "width": 960,
+              "height": 750,
+              "license": "Public domain",
+              "author": "NASA/JPL",
+              "source": "https://commons.wikimedia.org/wiki/File:SL9ImpactGalileo.jpg"
+            }
+          ]
+        }
+      },
+      {
+        "date": "30 December 2000",
+        "name": "Cassini",
+        "who": "NASA (United States), ESA (Europe) and ASI (Italy)",
+        "result": "Flew past on the way to Saturn; about 26,000 pictures"
+      },
+      {
+        "date": "28 February 2007",
+        "name": "New Horizons",
+        "who": "NASA (United States)",
+        "result": "Flew past on the way to Pluto; Jupiter’s pull shortened the trip by three years"
+      },
+      {
+        "date": "5 July 2016",
+        "name": "Juno",
+        "who": "NASA (United States)",
+        "result": "Second spacecraft to orbit Jupiter, on a path over the poles; still at work",
+        "more": {
+          "text": [
+            "In Roman myth Jupiter hid his misdeeds behind a veil of clouds, and his wife Juno looked through it. Her namesake does the same. Besides the fuzzy core it found huge storms standing round both poles: eight round the one in the north, five in the south."
+          ],
+          "media": []
+        }
+      }
+    ]
+  },
+  "seeing": {
+    "rows": [
+      {
+        "label": "Best time",
+        "value": "Around opposition, about every 13 months"
+      },
+      {
+        "label": "Next opposition",
+        "value": "11 February 2027"
+      }
+    ],
+    "text": [
+      "You can see Jupiter without a telescope. It is usually the fourth-brightest object in the sky, after the Sun, the Moon and Venus. At opposition Earth passes between Jupiter and the Sun. Ordinary binoculars show the four large moons, and a small telescope the bands of cloud too."
+    ],
+    "media": [
+      {
+        "commons": "File:Jupiter-and-its-moons-amateur.jpg",
+        "title": "Jupiter and three of its large moons through an amateur’s telescope on 9 August 2019. Io cannot be seen because it stood in line with the planet",
+        "file": "solar-system/jupiter/jupiter-and-its-moons-amateur-f9e0e3.webp",
+        "thumb": "solar-system/jupiter/jupiter-and-its-moons-amateur-f9e0e3-thumb.webp",
+        "width": 959,
+        "height": 960,
+        "license": "Public domain",
+        "author": "salamander724",
+        "source": "https://commons.wikimedia.org/wiki/File:Jupiter-and-its-moons-amateur.jpg"
+      }
+    ]
+  },
+  "records": [
+    "Jupiter is the largest planet in the Solar System.",
+    "It has the shortest day of all the planets.",
+    "Its magnetic field is the strongest of any planet in the Solar System."
+  ],
+  "name": {
+    "text": [
+      "The planet is named after Jupiter, the king of the gods in Roman mythology. Most of its moons have names from the stories about him or about Zeus, his Greek counterpart.",
+      "The symbol ♃ is said to show an eagle, the god’s bird, or the first letter of the name Zeus with a line through it."
+    ]
+  },
+  "actually": [
+    {
+      "belief": "Jupiter is a failed star.",
+      "truth": "It is made of the same stuff as the Sun, hydrogen and helium, but it would need about 75 times its mass to become a star. It was also born differently: stars form straight from a collapsing cloud of gas, while Jupiter grew in the disk of matter left around the young Sun. That is why nearly all scientists who study the birth of planets find the name misleading, says the astrophysicist Alan Boss."
+    },
+    {
+      "belief": "Jupiter shields Earth from comets.",
+      "truth": "It does catch many: asteroids and comets hit Jupiter about 200 times as often as Earth. But its gravity also pulls others inwards. Computer simulations of 2008 suggest that it sends about as many comets our way as it takes away. Scientists still argue about it."
+    },
+    {
+      "belief": "All the planets circle the centre of the Sun.",
+      "truth": "A planet and the Sun circle the centre of their shared mass. For Earth that point lies very close to the centre of the Sun. Jupiter is so heavy that the point it shares with the Sun lies just outside the Sun’s surface."
+    }
+  ],
+  "open": [
+    "Will the Great Red Spot disappear? It is not known why it is shrinking or how long it will last. Some astronomers think it could break up within decades. Others say that only its clouds are shrinking, not the storm below them.",
+    "How did the core become fuzzy? It may have formed that way while Jupiter was gathering solids and gas. Or a planet of about ten Earth masses may have crashed into the young Jupiter and stirred up its core.",
+    "What colours the clouds? Substances that rise from below change colour in the Sun’s ultraviolet light. They are thought to contain phosphorus, sulphur or perhaps hydrocarbons, but nobody is certain."
+  ],
+  "photos": [
+    {
+      "commons": "File:Portrait of Jupiter from Cassini.jpg",
+      "title": "Jupiter in true colour, put together from 27 pictures taken by Cassini in December 2000. Everything visible is cloud",
+      "file": "solar-system/jupiter/portrait-of-jupiter-from-cassini-047797.webp",
+      "thumb": "solar-system/jupiter/portrait-of-jupiter-from-cassini-047797-thumb.webp",
+      "width": 768,
+      "height": 960,
+      "license": "Public domain",
+      "author": "NASA/JPL/Space Science Institute",
+      "source": "https://commons.wikimedia.org/wiki/File:Portrait_of_Jupiter_from_Cassini.jpg"
+    },
+    {
+      "commons": "File:PIA21641-Jupiter-SouthernStorms-JunoCam-cropped.jpg",
+      "title": "Jupiter’s south pole, put together from Juno pictures of three orbits, so that all of it is in daylight. Here there are no stripes, only turning storms; the ovals are up to 1,000 km across. The colours are strengthened",
+      "file": "solar-system/jupiter/pia21641-jupiter-southernstorms-junocam-cropped-dc0305.webp",
+      "thumb": "solar-system/jupiter/pia21641-jupiter-southernstorms-junocam-cropped-dc0305-thumb.webp",
+      "width": 768,
+      "height": 960,
+      "license": "Public domain",
+      "author": "NASA/JPL-Caltech/SwRI/MSSS/Betsy Asher Hall/Gervasio Robles",
+      "source": "https://commons.wikimedia.org/wiki/File:PIA21641-Jupiter-SouthernStorms-JunoCam-cropped.jpg"
+    },
+    {
+      "commons": "File:Chaotic Clouds of Jupiter.jpg",
+      "title": "Clouds in the north, seen by Juno on 24 May 2018 from 15,500 km above them. The colours are enhanced",
+      "file": "solar-system/jupiter/chaotic-clouds-of-jupiter-0694c5.webp",
+      "thumb": "solar-system/jupiter/chaotic-clouds-of-jupiter-0694c5-thumb.webp",
+      "width": 960,
+      "height": 960,
+      "license": "Public domain",
+      "author": "NASA/JPL-Caltech/SwRI/MSSS/Gerald Eichstädt/Seán Doran",
+      "source": "https://commons.wikimedia.org/wiki/File:Chaotic_Clouds_of_Jupiter.jpg"
+    },
+    {
+      "commons": "File:Europa chaotic terrain.jpg",
+      "title": "Broken ice on Europa: in the region Conamara Chaos plates of the crust have drifted apart and turned. Seen by Galileo",
+      "file": "solar-system/jupiter/europa-chaotic-terrain-61bab8.webp",
+      "thumb": "solar-system/jupiter/europa-chaotic-terrain-61bab8-thumb.webp",
+      "width": 796,
+      "height": 397,
+      "license": "Public domain",
+      "author": "NASA / JPL",
+      "source": "https://commons.wikimedia.org/wiki/File:Europa_chaotic_terrain.jpg"
+    },
+    {
+      "commons": "File:Shoemaker-Levy 9 on 1994-05-17.png",
+      "title": "The comet Shoemaker-Levy 9 on 17 May 1994, two months before it hit Jupiter: 21 pieces in a row 1.1 million km long. Taken by the Hubble Space Telescope in red light",
+      "file": "solar-system/jupiter/shoemaker-levy-9-on-1994-05-17-9e1423.webp",
+      "thumb": "solar-system/jupiter/shoemaker-levy-9-on-1994-05-17-9e1423-thumb.webp",
+      "width": 960,
+      "height": 290,
+      "license": "Public domain",
+      "author": "NASA, ESA, and H. Weaver and E. Smith (STScI)",
+      "source": "https://commons.wikimedia.org/wiki/File:Shoemaker-Levy_9_on_1994-05-17.png"
+    }
+  ],
+  "now": {
+    "asOf": "2027-01-02",
+    "items": [
+      "NASA’s Juno is still at work; the last report of contact found is of 16 December 2026. Its second extension began in October 2025 and is planned for three years. It is exploring the rings, the small inner moons and the radiation belts, and is to go on until contact is lost. Its long-term funding is uncertain.",
+      "NASA’s Europa Clipper flew past Earth on 3 December 2026 to pick up speed and is now heading straight for Jupiter. It should arrive in April 2030 and then fly close past Europa 49 times, to find out whether its ocean could support life.",
+      "Europe’s Juice flew past Earth on 28 September 2026. It will come back once more in January 2029 and should reach Jupiter in July 2031. In December 2034 it is to go into orbit round Ganymede, as the first spacecraft ever to orbit a moon other than ours.",
+      "In December 2026 the European Space Agency said it was considering cancelling Juice’s flights past Europa, because some of its electronics might fail in the strong radiation there. A decision is expected in early 2027."
+    ]
+  }
+}

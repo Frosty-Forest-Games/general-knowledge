@@ -44,7 +44,7 @@ export function BodyPage() {
   return (
     <article>
       <Top b={b} />
-      <Sections key={b.id} b={b} first={params.get('open')} />
+      <Sections key={b.id} b={b} first={params.get('open')} card={params.get('card')} />
     </article>
   )
 }
@@ -94,16 +94,16 @@ function Top({ b }: { b: Body }) {
   )
 }
 
-function Sections({ b, first }: { b: Body; first: string | null }) {
+function Sections({ b, first, card }: { b: Body; first: string | null; card: string | null }) {
   const list = sectionsOf(b)
   const [open, setOpen] = useState(() => remembered.get(b.id) ?? new Set(first ? [first] : []))
   useEffect(() => void remembered.set(b.id, open), [b.id, open])
-  // Opened from a moon's row in the list: go straight to the moons.
+  // Opened from a moon's row in the list: go straight to that moon's card.
   useEffect(() => {
     if (!first) return
     setOpen((o) => new Set(o).add(first))
-    requestAnimationFrame(() => document.getElementById(`s-${first}`)?.scrollIntoView({ block: 'start' }))
-  }, [first])
+    requestAnimationFrame(() => ((card && document.getElementById(`c-${card}`)) || document.getElementById(`s-${first}`))?.scrollIntoView({ block: 'start' }))
+  }, [first, card])
   const all = open.size >= list.length
   const toggle = (id: string) =>
     setOpen((o) => {
@@ -325,7 +325,7 @@ function Moons({ moons, of }: { moons: NonNullable<Body['moons']>; of: string })
       {moons.cards.map((m, i) => {
         const p = `moons.cards.${i}`
         return (
-          <div key={m.id} className={styles.moonCard}>
+          <div key={m.id} id={`c-${m.id}`} className={styles.moonCard}>
             {m.photo && (
               <button type="button" onClick={() => view(toViewer([m.photo!], m.name.en))} aria-label={`View the photo of ${m.name.en} full-screen`}>
                 <img src={mediaUrl(m.photo)} alt="" loading="lazy" />

@@ -1,0 +1,561 @@
+{
+  "id": "sun",
+  "kind": "star",
+  "names": {
+    "en": "Sun",
+    "ru": "Солнце"
+  },
+  "symbol": "☉",
+  "hook": "Every second the Sun turns four million tonnes of itself into energy.",
+  "photo": {
+    "commons": "File:The Sun in white light.jpg",
+    "title": "The Sun in its true colour, photographed on 8 May 2019. The dark dots are sunspots",
+    "file": "solar-system/sun/the-sun-in-white-light-ceac46.webp",
+    "thumb": "solar-system/sun/the-sun-in-white-light-ceac46-thumb.webp",
+    "width": 960,
+    "height": 960,
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "author": "Matúš Motlo",
+    "source": "https://commons.wikimedia.org/wiki/File:The_Sun_in_white_light.jpg"
+  },
+  "keys": [
+    {
+      "label": "Type",
+      "value": "Star, a “yellow dwarf”"
+    },
+    {
+      "label": "Diameter",
+      "value": "1,391,400 km"
+    },
+    {
+      "label": "Mass",
+      "value": "about 333,000 Earths"
+    },
+    {
+      "label": "Distance from Earth",
+      "value": "149.6 million km",
+      "note": "average"
+    },
+    {
+      "label": "Its light reaches us after",
+      "value": "about 8 minutes 20 seconds"
+    },
+    {
+      "label": "Temperature of the surface",
+      "value": "about 5,500 °C"
+    },
+    {
+      "label": "Temperature of the core",
+      "value": "about 15 million °C"
+    },
+    {
+      "label": "One turn on its axis",
+      "value": "25 to 36 days"
+    },
+    {
+      "label": "Age",
+      "value": "about 4.6 billion years"
+    }
+  ],
+  "numbers": {
+    "diameterKm": 1391400,
+    "massEarths": 332900,
+    "dayHours": 609.12
+  },
+  "size": {
+    "rows": [
+      {
+        "label": "Earths side by side across it",
+        "value": "about 109"
+      },
+      {
+        "label": "Earths needed to fill it",
+        "value": "about 1.3 million"
+      },
+      {
+        "label": "Share of the Solar System’s mass",
+        "value": "99.8%"
+      },
+      {
+        "label": "Gravity at the surface",
+        "value": "28 times Earth’s"
+      }
+    ],
+    "text": [
+      "The Sun is a huge ball of hydrogen and helium, held together by its own gravity. The same gravity keeps the planets on their paths.",
+      "There are far larger stars: some are 1,000 times as wide as the Sun."
+    ]
+  },
+  "distance": {
+    "rows": [
+      {
+        "label": "Closest to Earth",
+        "value": "147.1 million km",
+        "note": "around 3 January"
+      },
+      {
+        "label": "Farthest from Earth",
+        "value": "152.1 million km",
+        "note": "around 4 July"
+      },
+      {
+        "label": "The next star, Proxima Centauri",
+        "value": "4.24 light-years away"
+      },
+      {
+        "label": "Once round the Milky Way",
+        "value": "about 230 million years"
+      }
+    ],
+    "text": [
+      "The light needs only minutes to get here, but its energy is much older. It was released in the core and took an estimated 10,000 to 170,000 years to work its way up to the surface.",
+      "The Sun does not stand still either. It circles the centre of the Milky Way at about 720,000 km/h and takes all the planets with it."
+    ]
+  },
+  "dayYear": {
+    "rows": [
+      {
+        "label": "One turn at the equator",
+        "value": "about 25 days"
+      },
+      {
+        "label": "One turn at the poles",
+        "value": "about 36 days"
+      },
+      {
+        "label": "Tilt of the axis",
+        "value": "7.25°",
+        "note": "against the plane of the planets’ paths"
+      }
+    ],
+    "text": [
+      "The Sun is not solid, so its parts can turn at different speeds. This uneven turning twists its magnetic field. When the field is stretched too far it snaps, and a solar storm begins."
+    ]
+  },
+  "inside": {
+    "layers": [
+      {
+        "name": "Core",
+        "outerKm": 139000,
+        "about": "The power station: hydrogen turns into helium at about 15 million °C"
+      },
+      {
+        "name": "Radiative zone",
+        "outerKm": 487000,
+        "about": "The thickest layer; the energy creeps outwards as light, scattered again and again"
+      },
+      {
+        "name": "Convection zone",
+        "outerKm": 695200,
+        "about": "Large bubbles of hot gas carry the energy up towards the surface"
+      },
+      {
+        "name": "Photosphere",
+        "outerKm": 695700,
+        "about": "The visible surface: only about 500 km thick and about 5,500 °C hot"
+      }
+    ],
+    "text": [
+      "In the core, hydrogen is fused into helium. This sets energy free and makes the Sun shine. About 600 million tonnes of hydrogen are used up in this way every second.",
+      "Yet a cubic metre of the core gives off only about as much heat as a cubic metre of compost. The Sun is so much hotter because it is so enormous, and because heat escapes from it so slowly.",
+      "The Sun was born from a giant cloud of gas and dust that collapsed under its own gravity. According to today’s models it will shine for another 5 billion years or so. Then it will swell into a red giant and swallow Mercury and Venus, and possibly Earth. In the end a small, dense star remains, a white dwarf, which slowly cools."
+    ]
+  },
+  "surface": {
+    "rows": [
+      {
+        "label": "Sunspots",
+        "value": "about 2,700 to 4,200 °C",
+        "note": "in the dark middle"
+      },
+      {
+        "label": "Largest sunspots",
+        "value": "about 160,000 km across"
+      },
+      {
+        "label": "Corona (outer atmosphere)",
+        "value": "up to 2 million °C"
+      },
+      {
+        "label": "Solar wind",
+        "value": "250 to 750 km a second"
+      }
+    ],
+    "text": [
+      "The Sun has no solid ground. What we call its surface is the layer that sends out the light we see. It is covered with about 4 million “granules”, the tops of bubbles of hot gas. Each is some 1,500 km wide and is gone after 8 to 20 minutes.",
+      "Sunspots look dark only because their surroundings are hotter. They appear where strong magnetic fields keep heat from rising to the surface. They last from days to months.",
+      "The number of spots rises and falls in a cycle of about 11 years, and each time the magnetic north and south poles change places. The present cycle began in December 2019 and was at its height in October 2024. It should end around 2030.",
+      "Near sunspots the Sun can erupt. Flares are the most powerful explosions in the Solar System. Often the Sun also throws out a huge cloud of charged particles. Some move at less than 250 km a second, the fastest at about 3,000. If such a cloud hits Earth it can light up the sky with northern and southern lights, and damage satellites and power grids.",
+      "The strongest magnetic storm on record came in 1859. On 1 September the English astronomer Richard Carrington saw a flash of light on the Sun. Then telegraph offices reported sparks, electric shocks and burning paper, and the northern lights were seen as far south as Cuba and Hawaii. A weaker storm in March 1989 left 6 million people in Canada without electricity for 9 hours.",
+      "High above the surface lies the corona, a thin and extremely hot outer atmosphere. Gas streams out of it in all directions: the solar wind. It blows far beyond the planets, so in a way Earth lies inside the Sun’s atmosphere."
+    ],
+    "media": [
+      {
+        "commons": "File:172197main NASA Flare Gband lg-withouttext.jpg",
+        "title": "Sunspots seen by the space telescope Hinode in visible light on 13 December 2006. The grains around them are the tops of gas bubbles",
+        "file": "solar-system/sun/172197main-nasa-flare-gband-lg-withouttext-6e5138.webp",
+        "thumb": "solar-system/sun/172197main-nasa-flare-gband-lg-withouttext-6e5138-thumb.webp",
+        "width": 960,
+        "height": 636,
+        "license": "Public domain",
+        "author": "NASA / JAXA",
+        "source": "https://commons.wikimedia.org/wiki/File:172197main_NASA_Flare_Gband_lg-withouttext.jpg"
+      },
+      {
+        "commons": "File:Magnificent CME Erupts on the Sun with Earth to Scale.jpg",
+        "title": "An eruption on 31 August 2012, seen by the Solar Dynamics Observatory in ultraviolet light; the colours are not natural. A picture of Earth was added to show the scale",
+        "file": "solar-system/sun/magnificent-cme-erupts-on-the-sun-with-earth-to-sc-9bb4a6.webp",
+        "thumb": "solar-system/sun/magnificent-cme-erupts-on-the-sun-with-earth-to-sc-9bb4a6-thumb.webp",
+        "width": 960,
+        "height": 600,
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+        "author": "NASA Goddard Space Flight Center",
+        "source": "https://commons.wikimedia.org/wiki/File:Magnificent_CME_Erupts_on_the_Sun_with_Earth_to_Scale.jpg"
+      }
+    ]
+  },
+  "missions": {
+    "text": [
+      "The Sun is watched around the clock: from Earth, from orbits round Earth, and from a place 1.5 million km away where nothing ever blocks the view. The largest solar telescope on Earth, the Inouye Solar Telescope in Hawaii, has a mirror 4 m across and can make out details of 20 km."
+    ],
+    "list": [
+      {
+        "date": "1960",
+        "name": "Pioneer 5",
+        "who": "NASA (United States)",
+        "result": "First map of the magnetic field between the planets"
+      },
+      {
+        "date": "1973–1974",
+        "name": "Skylab",
+        "who": "NASA (United States)",
+        "result": "The first American space station carried a solar observatory; the astronauts changed its film on spacewalks"
+      },
+      {
+        "date": "1974 and 1976",
+        "name": "Helios 1 and Helios 2",
+        "who": "West Germany and NASA",
+        "result": "Helios 2 came within 42.7 million km of the Sun’s surface, a record that stood until 2018"
+      },
+      {
+        "date": "1990–2009",
+        "name": "Ulysses",
+        "who": "ESA and NASA",
+        "result": "First to fly over the Sun’s poles; it found that the solar wind from there is much faster",
+        "more": {
+          "text": [
+            "No rocket was strong enough to put it straight on this path. It first flew to Jupiter, whose gravity threw it out of the plane of the planets and over the Sun’s poles."
+          ],
+          "media": []
+        }
+      },
+      {
+        "date": "since 1995",
+        "name": "SOHO",
+        "who": "ESA and NASA",
+        "result": "Planned for about two years and still at work after 31; it has also found more than 5,000 comets",
+        "more": {
+          "text": [
+            "One of its instruments covers the bright disc of the Sun, so that the corona becomes visible. Comets that come close to the Sun show up in the same pictures. More than half of all known comets have been found in this way.",
+            "In June 1998 SOHO turned away from the Sun, began to spin and could no longer be reached. Three months later engineers had it working again."
+          ],
+          "media": [
+            {
+              "author": "SOHO (ESA & NASA)",
+              "commons": "File:30 years of SOHO imaging the Sun ESA515111 - unannotated.png",
+              "title": "Thirty pictures from SOHO’s 30 years with the Sun, in ultraviolet light; the colour is not natural. The Sun is brightest when it is most active, about every 11 years",
+              "file": "solar-system/sun/30-years-of-soho-imaging-the-sun-esa515111-unannot-4cb7b3.webp",
+              "thumb": "solar-system/sun/30-years-of-soho-imaging-the-sun-esa515111-unannot-4cb7b3-thumb.webp",
+              "width": 960,
+              "height": 540,
+              "license": "CC BY-SA 3.0 igo",
+              "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/igo/deed.en",
+              "source": "https://commons.wikimedia.org/wiki/File:30_years_of_SOHO_imaging_the_Sun_ESA515111_-_unannotated.png"
+            }
+          ]
+        }
+      },
+      {
+        "date": "2001–2004",
+        "name": "Genesis",
+        "who": "NASA (United States)",
+        "result": "Brought pieces of the solar wind to Earth; the parachute failed, but the samples could still be used",
+        "more": {
+          "text": [
+            "For more than two years Genesis held out plates to catch particles of the solar wind. On 8 September 2004 its capsule hit the desert in Utah at about 311 km/h. From the broken pieces researchers could still find out which kinds of argon and neon atoms the solar wind contains."
+          ],
+          "media": [
+            {
+              "author": "USAF 388th Range Squadron, Genesis Mission, NASA",
+              "commons": "File:Flying Saucer Crash Lands in Utah Desert (apod-2026-july-19-flying-saucer-crash-lands-in-utah-desert).jpg",
+              "title": "The capsule of Genesis in the desert of Utah after its crash on 8 September 2004",
+              "file": "solar-system/sun/flying-saucer-crash-lands-in-utah-desert-apod-2026-e0005d.webp",
+              "thumb": "solar-system/sun/flying-saucer-crash-lands-in-utah-desert-apod-2026-e0005d-thumb.webp",
+              "width": 960,
+              "height": 659,
+              "license": "Public domain",
+              "source": "https://commons.wikimedia.org/wiki/File:Flying_Saucer_Crash_Lands_in_Utah_Desert_(apod-2026-july-19-flying-saucer-crash-lands-in-utah-desert).jpg"
+            }
+          ]
+        }
+      },
+      {
+        "date": "since 2006",
+        "name": "Hinode",
+        "who": "Japan, with the United States, the United Kingdom and ESA",
+        "result": "Measures the strength and direction of the magnetic field on the surface, as the first telescope in space to do so",
+        "say": {
+          "word": "Hinode",
+          "simpleEn": "HEE-noh-day",
+          "simpleRu": "ХИ́-но-дэ"
+        }
+      },
+      {
+        "date": "since 2006",
+        "name": "STEREO",
+        "who": "NASA (United States)",
+        "result": "Two spacecraft that showed the whole Sun at once for the first time; one still works, the other fell silent in 2014"
+      },
+      {
+        "date": "since 2010",
+        "name": "Solar Dynamics Observatory (SDO)",
+        "who": "NASA (United States)",
+        "result": "Keeps a constant eye on the Sun; many of the famous close-ups come from it",
+        "more": {
+          "text": [
+            "Its famous close-ups show ultraviolet light, which our eyes cannot see. The colours are chosen by people: one kind of this light, for example, is usually shown in yellow. When several kinds are combined, each colour stands for gas of a different temperature.",
+            "SDO also saw tornadoes of hot gas, spun by magnetic fields, that turn at up to 300,000 km/h."
+          ],
+          "media": [
+            {
+              "author": "NASA/Goddard/SDO",
+              "commons": "File:Towering Magnetic Arches Seen by NASA’s SDO (26353410152).jpg",
+              "title": "Arches of glowing gas above the edge of the Sun, seen by SDO in April 2016. They follow the lines of the magnetic field. Ultraviolet light, coloured gold",
+              "file": "solar-system/sun/towering-magnetic-arches-seen-by-nasa-s-sdo-263534-0bbb8a.webp",
+              "thumb": "solar-system/sun/towering-magnetic-arches-seen-by-nasa-s-sdo-263534-0bbb8a-thumb.webp",
+              "width": 960,
+              "height": 960,
+              "license": "CC BY 2.0",
+              "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+              "source": "https://commons.wikimedia.org/wiki/File:Towering_Magnetic_Arches_Seen_by_NASA%E2%80%99s_SDO_(26353410152).jpg"
+            }
+          ]
+        }
+      },
+      {
+        "date": "since 2013",
+        "name": "IRIS",
+        "who": "NASA (United States)",
+        "result": "Studies the thin layers between the surface and the corona, where the gas is heated"
+      },
+      {
+        "date": "since 2018",
+        "name": "Parker Solar Probe",
+        "who": "NASA (United States)",
+        "result": "The first spacecraft to fly through the corona, and the closest to the Sun: 6.2 million km from the surface",
+        "more": {
+          "text": [
+            "Parker first dipped into the corona in April 2021. On 24 December 2024 it came closer than ever before, at about 690,000 km/h: the fastest object ever built by people. It has repeated that distance on every flyby since.",
+            "A carbon shield 11.4 cm thick keeps the instruments in its shadow. It can stand almost 1,400 °C. Without it the probe would be ruined within tens of seconds.",
+            "It was the first NASA spacecraft named after a living person: Eugene Parker, who watched the launch in 2018."
+          ],
+          "media": [
+            {
+              "author": "NASA/Johns Hopkins APL/Naval Research Laboratory",
+              "commons": "File:The Closest Images Ever Taken of the Sun’s Atmosphere (SVS14865 WISPR 12252025 00001 print).jpg",
+              "title": "The solar wind streaming out of the corona, photographed by Parker Solar Probe on 25 December 2024 during its record flyby",
+              "file": "solar-system/sun/the-closest-images-ever-taken-of-the-sun-s-atmosph-14412b.webp",
+              "thumb": "solar-system/sun/the-closest-images-ever-taken-of-the-sun-s-atmosph-14412b-thumb.webp",
+              "width": 900,
+              "height": 960,
+              "license": "Public domain",
+              "source": "https://commons.wikimedia.org/wiki/File:The_Closest_Images_Ever_Taken_of_the_Sun%E2%80%99s_Atmosphere_(SVS14865_WISPR_12252025_00001_print).jpg"
+            }
+          ]
+        }
+      },
+      {
+        "date": "since 2020",
+        "name": "Solar Orbiter",
+        "who": "ESA and NASA",
+        "result": "Took the first pictures of the Sun’s south pole, in March 2025",
+        "more": {
+          "text": [
+            "All other spacecraft that watch the Sun see it more or less from the side, as we do. Solar Orbiter uses the gravity of Venus to tilt its path, flyby after flyby, so that it can look at the poles from below and above.",
+            "At the south pole it found a magnetic muddle: north and south lay side by side. This happens for a short time in each cycle, when the field turns over.",
+            "It also discovered “campfires”: tiny flares, a million to a billion times smaller than the ones seen from Earth, all over the Sun."
+          ],
+          "media": [
+            {
+              "author": "ESA & NASA/Solar Orbiter/EUI Team, D. Berghmans (ROB)",
+              "commons": "File:Solar Orbiter's view of the Sun's south pole ESA509661.png",
+              "title": "The south pole of the Sun (at the bottom), seen by Solar Orbiter on 23 March 2025 in ultraviolet light; the colour is not natural. A small square marks the region round the pole",
+              "file": "solar-system/sun/solar-orbiter-s-view-of-the-sun-s-south-pole-esa50-27f516.webp",
+              "thumb": "solar-system/sun/solar-orbiter-s-view-of-the-sun-s-south-pole-esa50-27f516-thumb.webp",
+              "width": 960,
+              "height": 692,
+              "license": "CC BY-SA 3.0 igo",
+              "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/igo/deed.en",
+              "source": "https://commons.wikimedia.org/wiki/File:Solar_Orbiter%27s_view_of_the_Sun%27s_south_pole_ESA509661.png"
+            }
+          ]
+        }
+      },
+      {
+        "date": "since 2023",
+        "name": "Aditya-L1",
+        "who": "ISRO (India)",
+        "result": "India’s first solar observatory; it found small flashes in the hours before large flares"
+      },
+      {
+        "date": "since 2024",
+        "name": "Proba-3",
+        "who": "ESA",
+        "result": "Two spacecraft that make artificial eclipses: one hides the Sun, the other photographs the corona",
+        "more": {
+          "text": [
+            "The two fly 150 m apart. A natural total eclipse lasts a few minutes; theirs can last up to 6 hours.",
+            "In February 2026 contact with one of them was lost for a month. Since June both have been working again. Their first results suggest that parts of the solar wind near the Sun move three to four times faster than expected."
+          ],
+          "media": [
+            {
+              "author": "ESA/Proba-3/ASPIICS/WOW algorithm",
+              "commons": "File:Solar corona viewed by Proba-3’s ASPIICS ESA509929.png",
+              "title": "The corona on 23 May 2025, during an artificial eclipse made by Proba-3. Visible light, in green as if seen through a green filter; the fine threads were brought out by image processing",
+              "file": "solar-system/sun/solar-corona-viewed-by-proba-3-s-aspiics-esa509929-2b6d30.webp",
+              "thumb": "solar-system/sun/solar-corona-viewed-by-proba-3-s-aspiics-esa509929-2b6d30-thumb.webp",
+              "width": 960,
+              "height": 960,
+              "license": "CC BY-SA 3.0 igo",
+              "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/igo/deed.en",
+              "source": "https://commons.wikimedia.org/wiki/File:Solar_corona_viewed_by_Proba-3%E2%80%99s_ASPIICS_ESA509929.png"
+            }
+          ]
+        }
+      },
+      {
+        "date": "since 2025",
+        "name": "PUNCH",
+        "who": "NASA (United States)",
+        "result": "Four suitcase-sized satellites that together film how the corona turns into the solar wind"
+      },
+      {
+        "date": "since 2025",
+        "name": "IMAP",
+        "who": "NASA (United States)",
+        "result": "Maps the edge of the huge bubble that the solar wind blows around the Solar System"
+      }
+    ]
+  },
+  "seeing": {
+    "text": [
+      "Never look straight at the Sun without protection made for it. Ordinary sunglasses are not enough, however dark they are. You need eclipse glasses or a hand-held solar viewer that meet the standard ISO 12312-2. If they are scratched, torn or otherwise damaged, throw them away.",
+      "With binoculars, a telescope or a camera it is even more dangerous: the eye is injured at once. Eclipse glasses do not help here. A special solar filter must be fixed to the front of the instrument.",
+      "A safe way without any glasses: make a small hole in a card, turn your back to the Sun and let its light fall through the hole onto a flat surface. You will see a small picture of the Sun there. Don’t look at the Sun through the hole.",
+      "The corona can be seen without instruments only during a total solar eclipse, when the Moon covers the whole Sun. Only in those minutes, and only where the eclipse is total, may you look without protection. Before and after, and everywhere that even a small part of the Sun still shows, you need eclipse glasses.",
+      "On 6 February 2027 the Sun will shrink to a bright ring over parts of South America and West Africa. Such a ring eclipse is never safe to look at without eclipse glasses. A total eclipse follows on 2 August 2027. It is total only along a band across southern Spain, northern Africa and the Arabian Peninsula, and lasts up to 6 minutes 23 seconds. No other until 2114 will be as long on land. In the rest of Europe, a large part of Africa, the Middle East and southern Asia the Sun is only partly covered, so there you need eclipse glasses the whole time."
+    ]
+  },
+  "records": [
+    "The Sun is the largest and heaviest object in the Solar System.",
+    "It is by far the brightest object in our sky: almost 13 billion times as bright as Sirius, the next brightest star."
+  ],
+  "name": {
+    "text": [
+      "“Sun” is an old Germanic word, in Old English sunne. The Latin word, sol, gave us “solar”. The Greek one, helios, lives on in helium: the gas was first noticed in the light of the Sun, in 1868, before anyone had found it on Earth.",
+      "Many peoples saw a god in the Sun. The Greek Helios drove across the sky in a chariot drawn by horses. In Egypt the Sun was Ra, one of the most important gods of all; he crossed the sky in a boat. Sunday was the day of the sun god in ancient Rome.",
+      "The symbol, a circle with a dot, has been used since the Renaissance. It possibly shows the golden shield of the god Apollo."
+    ]
+  },
+  "actually": [
+    {
+      "belief": "The Sun is yellow.",
+      "truth": "It is white. Seen from space, its light contains all colours in nearly equal parts, and together they make white. Our air scatters part of the blue light, which makes the sky blue and gives the Sun a yellow tinge. When it is low, even more blue is lost and it looks orange or red."
+    },
+    {
+      "belief": "The Sun is a ball of fire.",
+      "truth": "Nothing burns there, and no oxygen is needed. The Sun glows because deep inside it the cores of hydrogen atoms are pressed together into helium. That is nuclear fusion, something quite different from a fire."
+    },
+    {
+      "belief": "The Sun is just an average star.",
+      "truth": "NASA calls it average in size, and far larger stars exist. But most stars in the Milky Way are red dwarfs, which are small and dim. The Sun is estimated to be brighter than about 85% of all the stars there."
+    }
+  ],
+  "open": [
+    "Why is the corona so hot? It should get cooler with distance from the surface, but it is hundreds of times hotter. Countless tiny flares and magnetic waves are the main suspects; how much each of them adds is not known.",
+    "How strong will the next cycle be? No model can yet say exactly when the Sun will be most active, or how active. Most researchers expected the present cycle to be weak, and it turned out much stronger.",
+    "What speeds up the solar wind? Heat alone is not enough to explain how fast it blows. Magnetic fields probably give it a push, but how they do it is still being studied."
+  ],
+  "photos": [
+    {
+      "commons": "File:The Sun by the Atmospheric Imaging Assembly of NASA's Solar Dynamics Observatory - 20100819.jpg",
+      "title": "The whole Sun in ultraviolet light, seen by the Solar Dynamics Observatory on 19 August 2010. Our eyes can’t see this light; the colours are false",
+      "file": "solar-system/sun/the-sun-by-the-atmospheric-imaging-assembly-of-nas-88eb38.webp",
+      "thumb": "solar-system/sun/the-sun-by-the-atmospheric-imaging-assembly-of-nas-88eb38-thumb.webp",
+      "width": 960,
+      "height": 917,
+      "license": "Public domain",
+      "author": "NASA/SDO (AIA)",
+      "source": "https://commons.wikimedia.org/wiki/File:The_Sun_by_the_Atmospheric_Imaging_Assembly_of_NASA%27s_Solar_Dynamics_Observatory_-_20100819.jpg"
+    },
+    {
+      "commons": "File:DKIST-First-Sunspot.jpg",
+      "title": "A sunspot photographed by the Inouye Solar Telescope in Hawaii on 28 January 2020. Taken in greenish-yellow light and coloured orange afterwards",
+      "file": "solar-system/sun/dkist-first-sunspot-d5cac7.webp",
+      "thumb": "solar-system/sun/dkist-first-sunspot-d5cac7-thumb.webp",
+      "width": 960,
+      "height": 960,
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "author": "NSO/NSF/AURA",
+      "source": "https://commons.wikimedia.org/wiki/File:DKIST-First-Sunspot.jpg"
+    },
+    {
+      "commons": "File:Carrington Richard sunspots 1859.jpg",
+      "title": "Richard Carrington’s drawing of the sunspots of 1 September 1859. The flash began at A and B and ended at C and D five minutes later",
+      "file": "solar-system/sun/carrington-richard-sunspots-1859-d522dd.webp",
+      "thumb": "solar-system/sun/carrington-richard-sunspots-1859-d522dd-thumb.webp",
+      "width": 960,
+      "height": 623,
+      "license": "Public domain",
+      "author": "Richard Christopher Carrington",
+      "source": "https://commons.wikimedia.org/wiki/File:Carrington_Richard_drawing_of_1859_sunspots.jpeg"
+    },
+    {
+      "author": "ESA/Bo Bi & Bernard Foing, KOSMICA/LUNEX EuroMoonMars",
+      "commons": "File:Total solar eclipse 8 April 2024 ESA172.jpg",
+      "title": "The corona round the dark Moon during the total eclipse of 8 April 2024, photographed in Mexico",
+      "file": "solar-system/sun/total-solar-eclipse-8-april-2024-esa172-f76d79.webp",
+      "thumb": "solar-system/sun/total-solar-eclipse-8-april-2024-esa172-f76d79-thumb.webp",
+      "width": 960,
+      "height": 749,
+      "license": "CC BY-SA 3.0 igo",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/igo/deed.en",
+      "source": "https://commons.wikimedia.org/wiki/File:Total_solar_eclipse_8_April_2024_ESA172.jpg"
+    },
+    {
+      "author": "NASA/Mara Johnson-Groh",
+      "commons": "File:What Happened During the Biggest Geomagnetic Storm in Over 20 Years (SVS14835 - MaraJohnson-Groh May2024AuroraPhoto3).jpg",
+      "title": "Northern lights over British Columbia in Canada on 10 May 2024, during the biggest magnetic storm in over 20 years",
+      "file": "solar-system/sun/what-happened-during-the-biggest-geomagnetic-storm-669f78.webp",
+      "thumb": "solar-system/sun/what-happened-during-the-biggest-geomagnetic-storm-669f78-thumb.webp",
+      "width": 960,
+      "height": 640,
+      "license": "Public domain",
+      "source": "https://commons.wikimedia.org/wiki/File:What_Happened_During_the_Biggest_Geomagnetic_Storm_in_Over_20_Years_(SVS14835_-_MaraJohnson-Groh_May2024AuroraPhoto3).jpg"
+    }
+  ],
+  "now": {
+    "asOf": "2027-01-02",
+    "items": [
+      "The Sun is past the height of its cycle, but strong flares still happen. The one of 2 February 2026 was among the three strongest of this cycle.",
+      "Parker Solar Probe flew past the Sun for the 30th time on 1 December 2026 and is in good health. Its mission has been extended through 2029.",
+      "Solar Orbiter passed Venus on 24 December 2026. Its path is now tilted by 24° instead of 17°, which gives it an even better view of the poles. Later flybys should bring it to about 33°.",
+      "In June 2026 ESA’s science committee agreed to extend SOHO, Solar Orbiter, Proba-3, Hinode and IRIS, which were all due to finish by the end of the year.",
+      "A new American satellite, SOLAR-1, has been on guard against solar storms since June 2026. Its pictures of eruptions reach the forecasters within 30 minutes.",
+      "NASA plans to launch MUSE, a telescope built to find out how the corona is heated, in late 2027 at the earliest."
+    ]
+  }
+}

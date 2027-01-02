@@ -1,0 +1,555 @@
+{
+  "id": "earth",
+  "kind": "planet",
+  "names": {
+    "en": "Earth",
+    "ru": "Земля"
+  },
+  "symbol": "⊕",
+  "hook": "As you read this, Earth is carrying you round the Sun at about 30 kilometres a second.",
+  "photo": {
+    "commons": "File:The Earth seen from Apollo 17.jpg",
+    "title": "“The Blue Marble”: Earth seen by the crew of Apollo 17 on 7 December 1972 from about 29,400 km away. Africa, Arabia and Antarctica are in view",
+    "file": "solar-system/earth/the-earth-seen-from-apollo-17-432223.webp",
+    "thumb": "solar-system/earth/the-earth-seen-from-apollo-17-432223-thumb.webp",
+    "width": 959,
+    "height": 960,
+    "license": "Public domain",
+    "author": "NASA/Apollo 17 crew; taken by either Harrison Schmitt or Ron Evans",
+    "source": "https://commons.wikimedia.org/wiki/File:The_Earth_seen_from_Apollo_17.jpg"
+  },
+  "keys": [
+    {
+      "label": "Type",
+      "value": "Rocky planet, third from the Sun"
+    },
+    {
+      "label": "Diameter",
+      "value": "12,756 km",
+      "note": "at the equator"
+    },
+    {
+      "label": "Distance from the Sun",
+      "value": "149.6 million km",
+      "note": "average"
+    },
+    {
+      "label": "Day",
+      "value": "24 hours",
+      "note": "from noon to noon, on average"
+    },
+    {
+      "label": "Year",
+      "value": "365.24 days"
+    },
+    {
+      "label": "Temperature",
+      "value": "−89 to 57 °C",
+      "note": "coldest and hottest measured; average 15 °C"
+    },
+    {
+      "label": "Moons",
+      "value": "1"
+    }
+  ],
+  "numbers": {
+    "diameterKm": 12756,
+    "massEarths": 1,
+    "sunAu": 1,
+    "dayHours": 24,
+    "yearDays": 365.256,
+    "moons": 1
+  },
+  "size": {
+    "rows": [
+      {
+        "label": "From pole to pole",
+        "value": "12,714 km",
+        "note": "calculated"
+      },
+      {
+        "label": "Round the equator",
+        "value": "40,075 km"
+      },
+      {
+        "label": "Surface",
+        "value": "510 million km²"
+      },
+      {
+        "label": "Mass",
+        "value": "about 6 billion trillion tonnes",
+        "note": "calculated"
+      },
+      {
+        "label": "Gravity",
+        "value": "9.8 m/s²",
+        "note": "something falling gets 35 km/h faster every second (calculated)"
+      }
+    ],
+    "text": [
+      "Earth is not a perfect ball. Its rotation makes it bulge at the equator, so the point farthest from its centre is not the top of Everest but Chimborazo in Ecuador, which lies almost on the equator. Chimborazo is only 6,263 metres high, yet its summit is more than 2 km farther out.",
+      "Earth is the largest of the four rocky planets. Only the four giant planets are bigger."
+    ]
+  },
+  "distance": {
+    "rows": [
+      {
+        "label": "Closest to the Sun",
+        "value": "147.1 million km",
+        "note": "at the beginning of January"
+      },
+      {
+        "label": "Farthest from the Sun",
+        "value": "152.1 million km",
+        "note": "at the beginning of July"
+      },
+      {
+        "label": "Sunlight arrives after",
+        "value": "about 8 minutes"
+      },
+      {
+        "label": "Speed round the Sun",
+        "value": "about 107,000 km/h",
+        "note": "calculated"
+      }
+    ],
+    "text": [
+      "Earth’s distance is the yardstick of the Solar System. Astronomers call it one astronomical unit, and measure how far away the other planets are in these units."
+    ]
+  },
+  "dayYear": {
+    "rows": [
+      {
+        "label": "From noon to noon",
+        "value": "24 hours",
+        "note": "on average"
+      },
+      {
+        "label": "One turn on its axis",
+        "value": "23 hours 56 minutes"
+      },
+      {
+        "label": "Speed of the ground at the equator",
+        "value": "about 1,670 km/h"
+      },
+      {
+        "label": "Tilt of the axis",
+        "value": "23.4°"
+      }
+    ],
+    "text": [
+      "Why two lengths? While Earth turns once, it also moves a little way along its path round the Sun. It then has to turn for almost 4 minutes more before the Sun stands at noon again. The 24 hours on our clocks count from noon to noon.",
+      "The seasons come from the tilt, not from the distance. In June the northern half leans towards the Sun and has summer; in December it is the turn of the south. Earth is in fact closest to the Sun in January, in the middle of the northern winter.",
+      "A year is almost a quarter of a day longer than 365 days. That is why every fourth year, with a few exceptions, has a 29 February.",
+      "The Moon’s tides slow Earth down very slowly. Layers in old rocks show that a day lasted about 22 hours some 620 million years ago."
+    ]
+  },
+  "inside": {
+    "layers": [
+      {
+        "name": "Solid inner core",
+        "outerKm": 1221,
+        "about": "Iron and nickel, up to 5,400 °C; solid all the same, because of the enormous pressure"
+      },
+      {
+        "name": "Liquid outer core",
+        "outerKm": 3485,
+        "about": "Molten iron and nickel, about 2,300 km thick; its movement makes the magnetic field"
+      },
+      {
+        "name": "Mantle",
+        "outerKm": 6341,
+        "about": "Hot rock, about 2,900 km thick; almost all of it is solid, yet it creeps slowly"
+      },
+      {
+        "name": "Crust",
+        "outerKm": 6371,
+        "about": "About 30 km thick under the land, 5 km under the oceans"
+      }
+    ],
+    "text": [
+      "Nobody has ever been near the core. The deepest hole ever drilled, at Kola in the far north-west of Russia, reached 12.3 km, about a third of the way through the crust there. Much of what we know comes from earthquakes: some of their waves pass only through solid rock or metal, others through liquid as well.",
+      "In 1936 the Danish scientist Inge Lehmann found the solid inner core in this way, in records of earthquakes in New Zealand."
+    ]
+  },
+  "surface": {
+    "rows": [
+      {
+        "label": "Age",
+        "value": "about 4.54 billion years"
+      },
+      {
+        "label": "Air",
+        "value": "78% nitrogen, 21% oxygen, 1% other gases"
+      },
+      {
+        "label": "Covered by sea",
+        "value": "about 71%"
+      },
+      {
+        "label": "Highest mountain",
+        "value": "Everest, 8,849 m",
+        "note": "above sea level"
+      },
+      {
+        "label": "Deepest place",
+        "value": "Challenger Deep in the Pacific, about 10,935 m"
+      }
+    ],
+    "text": [
+      "Earth is the only place we know of with life. The oldest undisputed traces of it are at least 3.5 billion years old. Life has changed the planet in turn: the oxygen we breathe was made by living things, first of all by microbes.",
+      "It is also the only planet of the Solar System with liquid water on its surface. About 97% of all the water is in the oceans, which are 3.7 km deep on average.",
+      "The crust and the top of the mantle are broken into seven or eight large plates and many small ones. They move by a few centimetres a year, about as fast as fingernails or hair grow. Where they meet, earthquakes happen, and volcanoes and mountains rise. About 200 million years ago they carried all the continents together in one, called Pangaea.",
+      "The magnetic field reaches far out into space and turns aside most of the stream of particles that comes from the Sun. NASA says that it also keeps this stream from wearing away our air; some researchers doubt that. Where some of the particles get in, near the poles, they make the air glow: the northern and southern lights. About every 300,000 years on average, but very irregularly, the magnetic poles change places."
+    ],
+    "media": [
+      {
+        "commons": "File:Everest and Himalayas from ISS.jpg",
+        "title": "The Himalayas with Mount Everest (centre), photographed from the International Space Station on 13 April 2023",
+        "file": "solar-system/earth/everest-and-himalayas-from-iss-adf3e1.webp",
+        "thumb": "solar-system/earth/everest-and-himalayas-from-iss-adf3e1-thumb.webp",
+        "width": 960,
+        "height": 539,
+        "license": "Public domain",
+        "author": "NASA",
+        "source": "https://commons.wikimedia.org/wiki/File:Everest_and_Himalayas_from_ISS.jpg"
+      },
+      {
+        "author": "NASA; John (Flickr); retouched by The High Fin Sperm Whale",
+        "commons": "File:Sarychev Peak.jpg",
+        "title": "The volcano Sarychev Peak in the Kuril Islands erupting on 12 June 2009, seen from the International Space Station",
+        "file": "solar-system/earth/sarychev-peak-f429fe.webp",
+        "thumb": "solar-system/earth/sarychev-peak-f429fe-thumb.webp",
+        "width": 960,
+        "height": 636,
+        "license": "CC BY-SA 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Sarychev_Peak.jpg"
+      }
+    ]
+  },
+  "moons": {
+    "text": [
+      "Earth is the only planet with exactly one moon. On average the Moon is 384,400 km away, far enough to fit 30 Earths in between.",
+      "You may read about other moons. “Quasi-moons” are asteroids that go round the Sun but stay near Earth for a long time, so that from here they seem to circle us. Eight were known in 2025. One of them is Kamoʻoalewa. In July 2026 the Chinese probe Tianwen-2 reached it, and on 5 December it collected a sample there. Its pictures suggest that this “moon” is only about 20 metres long.",
+      "“Mini-moons” are different: Earth really does catch them, but only for a while. The latest, 2026 QQ8, is about a metre and a half across. Astronomers think that Earth caught it in April 2026; on 7 December it went its own way again."
+    ],
+    "cards": []
+  },
+  "missions": {
+    "text": [
+      "Hundreds of satellites watch Earth. These are a few that changed the way we see it. Dates are in UTC."
+    ],
+    "list": [
+      {
+        "date": "24 October 1946",
+        "name": "V-2 No. 13",
+        "who": "US Army",
+        "result": "First photos of Earth from space",
+        "more": {
+          "text": [
+            "The rocket was a captured German weapon, rebuilt for research. It rose to 105 km, and a film camera on board took a picture every second and a half."
+          ],
+          "media": [
+            {
+              "commons": "File:First photo from space.jpg",
+              "title": "One of the first photos taken from space, from a V-2 rocket on 24 October 1946",
+              "file": "solar-system/earth/first-photo-from-space-ab3ba5.webp",
+              "thumb": "solar-system/earth/first-photo-from-space-ab3ba5-thumb.webp",
+              "width": 960,
+              "height": 759,
+              "license": "Public domain",
+              "author": "U.S. Army",
+              "source": "https://commons.wikimedia.org/wiki/File:First_photo_from_space.jpg"
+            }
+          ]
+        }
+      },
+      {
+        "date": "1 February 1958",
+        "name": "Explorer 1",
+        "who": "United States",
+        "result": "First American satellite; it found the belts of radiation round Earth, now called the Van Allen belts"
+      },
+      {
+        "date": "14 August 1959",
+        "name": "Explorer 6",
+        "who": "NASA (United States)",
+        "result": "First picture of Earth taken by a satellite",
+        "more": {
+          "text": [
+            "The picture shows clouds over the Pacific, seen from about 27,000 km up. It took 40 minutes to send it to Hawaii."
+          ],
+          "media": [
+            {
+              "commons": "File:First satellite photo - Explorer VI.jpg",
+              "title": "The first picture of Earth from a satellite: sunlit sea and clouds over the Pacific, by Explorer 6",
+              "file": "solar-system/earth/first-satellite-photo-explorer-vi-d08703.webp",
+              "thumb": "solar-system/earth/first-satellite-photo-explorer-vi-d08703-thumb.webp",
+              "width": 704,
+              "height": 960,
+              "license": "Public domain",
+              "author": "NASA, Explorer VI satellite",
+              "source": "https://commons.wikimedia.org/wiki/File:First_satellite_photo_-_Explorer_VI.jpg"
+            }
+          ]
+        }
+      },
+      {
+        "date": "1 April 1960",
+        "name": "TIROS-1",
+        "who": "NASA (United States)",
+        "result": "First successful weather satellite; 23,000 pictures in two and a half months"
+      },
+      {
+        "date": "12 April 1961",
+        "name": "Vostok 1",
+        "who": "Soviet Union",
+        "crew": "Yuri Gagarin",
+        "result": "First person to see Earth from space; one orbit, in a flight of 108 minutes"
+      },
+      {
+        "date": "24 December 1968",
+        "name": "Apollo 8",
+        "who": "NASA (United States)",
+        "crew": "Frank Borman, Jim Lovell, William Anders",
+        "result": "First people to see Earth rise over the Moon: the photo “Earthrise”",
+        "more": {
+          "text": [
+            "The crew had been photographing the Moon when Earth came into view. “You got a color film, Jim? Hand me that roll of color quick,” said William Anders. The nature photographer Galen Rowell later called his picture “the most influential environmental photograph ever taken”."
+          ],
+          "media": [
+            {
+              "commons": "File:NASA-Apollo8-Dec24-Earthrise.jpg",
+              "title": "“Earthrise”, photographed by William Anders from orbit round the Moon on 24 December 1968",
+              "file": "solar-system/earth/nasa-apollo8-dec24-earthrise-75bf35.webp",
+              "thumb": "solar-system/earth/nasa-apollo8-dec24-earthrise-75bf35-thumb.webp",
+              "width": 960,
+              "height": 960,
+              "license": "Public domain",
+              "author": "NASA/Bill Anders",
+              "source": "https://commons.wikimedia.org/wiki/File:NASA-Apollo8-Dec24-Earthrise.jpg"
+            }
+          ]
+        }
+      },
+      {
+        "date": "23 July 1972",
+        "name": "Landsat 1",
+        "who": "NASA (United States)",
+        "result": "First satellite sent up only to study Earth; its successors have photographed the land ever since",
+        "more": {
+          "text": [
+            "No other series of pictures of the land on Earth from space goes back so far without a gap. It shows how cities have grown, coasts have shifted and forests have changed. Anyone can use the pictures free of charge.",
+            "The Aral Sea is a clear example. It was once the fourth-largest lake in the world. From the 1960s the Soviet Union led its rivers away to water cotton fields; after fifty years only about a tenth of its water was left."
+          ],
+          "media": [
+            {
+              "commons": "File:AralSea1989 2014.jpg",
+              "title": "The Aral Sea from space in 1989 (left) and 2014 (right)",
+              "file": "solar-system/earth/aralsea1989-2014-e34a48.webp",
+              "thumb": "solar-system/earth/aralsea1989-2014-e34a48-thumb.webp",
+              "width": 960,
+              "height": 816,
+              "license": "Public domain",
+              "author": "NASA. Collage by Producercunningham.",
+              "source": "https://commons.wikimedia.org/wiki/File:AralSea1989_2014.jpg"
+            }
+          ]
+        }
+      },
+      {
+        "date": "7 December 1972",
+        "name": "Apollo 17",
+        "who": "NASA (United States)",
+        "crew": "Gene Cernan, Ronald Evans, Harrison Schmitt",
+        "result": "Took “The Blue Marble”, the photo at the top of this page",
+        "more": {
+          "text": [
+            "It is one of the most widely printed pictures in history. Usually it is turned round: in the original, the South Pole is at the top. Each of the three men claimed to have taken it; later research points to Harrison Schmitt."
+          ],
+          "media": []
+        }
+      },
+      {
+        "date": "14 February 1990",
+        "name": "Voyager 1",
+        "who": "NASA (United States)",
+        "result": "Photographed Earth from 6 billion km away: the “Pale Blue Dot”",
+        "more": {
+          "text": [
+            "The astronomer Carl Sagan asked for this picture. He admitted that it would have little scientific value, but thought it would show our place in the universe. Earth is smaller than one dot of the camera’s picture."
+          ],
+          "media": [
+            {
+              "commons": "File:Pale Blue Dot.png",
+              "title": "Earth is the tiny dot in the bright band on the right: a ray of sunlight scattered in the camera of Voyager 1. Taken through violet, blue and green filters and enlarged",
+              "file": "solar-system/earth/pale-blue-dot-0ac957.webp",
+              "thumb": "solar-system/earth/pale-blue-dot-0ac957-thumb.webp",
+              "width": 453,
+              "height": 614,
+              "license": "Public domain",
+              "author": "Voyager 1",
+              "source": "https://commons.wikimedia.org/wiki/File:Pale_Blue_Dot.png"
+            }
+          ]
+        }
+      },
+      {
+        "date": "2002–2017",
+        "name": "GRACE",
+        "who": "NASA and Germany",
+        "result": "Two satellites that weighed the ice of Greenland and Antarctica by measuring gravity, and showed that it is shrinking",
+        "more": {
+          "text": [
+            "The two flew one behind the other, about 220 km apart. Where there is more mass below, gravity pulls a little harder and the distance between them changes. They could measure a change of a tenth of the width of a hair. A second pair, launched in 2018, carries on the work."
+          ],
+          "media": []
+        }
+      },
+      {
+        "date": "2015",
+        "name": "DSCOVR",
+        "who": "NASA, NOAA and the US Air Force",
+        "result": "Watches the sunlit side of Earth from 1.5 million km away; sending pictures again after a fault in July 2025",
+        "more": {
+          "text": [
+            "Its camera takes a picture of the whole lit Earth about every two hours. About twice a year the Moon passes through the view, with its far side facing the camera."
+          ],
+          "media": [
+            {
+              "commons": "File:Dark side of the Moon.png",
+              "title": "The far side of the Moon passing in front of Earth on 16 July 2015, seen by DSCOVR",
+              "file": "solar-system/earth/dark-side-of-the-moon-750b11.webp",
+              "thumb": "solar-system/earth/dark-side-of-the-moon-750b11-thumb.webp",
+              "width": 960,
+              "height": 960,
+              "license": "Public domain",
+              "author": "NASA/EPIC",
+              "source": "https://commons.wikimedia.org/wiki/File:Dark_side_of_the_Moon.png"
+            }
+          ]
+        }
+      },
+      {
+        "date": "16 December 2022",
+        "name": "SWOT",
+        "who": "NASA and France",
+        "result": "First global survey of the water on Earth’s surface: rivers, lakes and seas"
+      },
+      {
+        "date": "1–11 April 2026",
+        "name": "Artemis II",
+        "who": "NASA (United States)",
+        "crew": "Reid Wiseman, Victor Glover, Christina Koch, Jeremy Hansen",
+        "result": "Flew round the Moon, farther from Earth than anyone before; photographed the whole Earth by moonlight",
+        "more": {
+          "text": [
+            "The picture, called “Hello, World”, shows Earth in front of the Sun. What looks like daylight is the light of the full Moon. The lights of cities shine in Spain, Portugal, Africa and Brazil, and green auroras glow near both poles."
+          ],
+          "media": [
+            {
+              "commons": "File:Earth From the Perspective of Artemis II.jpg",
+              "title": "Earth by moonlight, photographed by Reid Wiseman of Artemis II on 3 April 2026. North is not at the top: one aurora is at the top right, the other at the bottom left",
+              "file": "solar-system/earth/earth-from-the-perspective-of-artemis-ii-5ae6a8.webp",
+              "thumb": "solar-system/earth/earth-from-the-perspective-of-artemis-ii-5ae6a8-thumb.webp",
+              "width": 960,
+              "height": 640,
+              "license": "Public domain",
+              "author": "Reid Wiseman/NASA",
+              "source": "https://commons.wikimedia.org/wiki/File:Earth_From_the_Perspective_of_Artemis_II.jpg"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "seeing": {
+    "text": []
+  },
+  "records": [
+    "Earth is the densest planet in the Solar System.",
+    "It is the only planet known to have moving plates today.",
+    "Mauna Kea in Hawaii is the tallest mountain on Earth from base to top: more than 10,210 metres, most of it under water."
+  ],
+  "name": {
+    "text": [
+      "Earth is the only planet whose English name does not come from a Greek or Roman god. The word is about 1,000 years old, comes from Old English and simply means “the ground”.",
+      "The symbol shows a globe divided into four quarters, thought to stand for north, south, east and west. A second symbol, ♁, is a globe with a cross on top."
+    ]
+  },
+  "actually": [
+    {
+      "belief": "Earth has a second moon, called Cruithne.",
+      "truth": "Even the quiz show QI once said so. Cruithne is real: an asteroid about 5 km wide, found in 1986. But it goes round the Sun, not round Earth. It takes almost exactly as long as we do, so the two seem to follow each other, and seen from Earth its path looks like a bean."
+    },
+    {
+      "belief": "The Great Wall of China can be seen from the Moon.",
+      "truth": "From there it would look as thin as a hair seen from 3 km away. NASA says that it is hard or impossible to see without a strong lens even from orbit round Earth. The claim is far older than space travel: an English scholar made it in 1754."
+    },
+    {
+      "belief": "In the Middle Ages people thought that Earth was flat, until Columbus proved them wrong.",
+      "truth": "Educated Europeans knew that it was round; the ancient Greeks had even measured it, around 240 BC. The scholars who doubted Columbus did so because he thought the way to Asia was much shorter than it is, and they were right. The story of the flat Earth became popular in the 19th century, through a novel-like life of Columbus by the American writer Washington Irving and through books that set science against religion."
+    }
+  ],
+  "open": [
+    "How did life begin? Researchers know how simple building blocks can form by themselves, but how the first living cell came out of them is still far from understood.",
+    "Where did the water come from? It was long thought that asteroids and comets brought it. Newer studies suggest that hydrogen inside the young Earth played a part. Both may be true.",
+    "When did the plates start to move? Researchers disagree strongly: their estimates are spread over 85% of Earth’s history."
+  ],
+  "photos": [
+    {
+      "commons": "File:Earthset (art002e009288).jpg",
+      "title": "Earth setting behind the Moon, photographed by the crew of Artemis II on 6 April 2026. It is night on the dark part of Earth",
+      "file": "solar-system/earth/earthset-art002e009288-e6f66c.webp",
+      "thumb": "solar-system/earth/earthset-art002e009288-e6f66c-thumb.webp",
+      "width": 960,
+      "height": 640,
+      "license": "Public domain",
+      "author": "NASA",
+      "source": "https://commons.wikimedia.org/wiki/File:Earthset_(art002e009288).jpg"
+    },
+    {
+      "commons": "File:Aurora Australis From ISS.JPG",
+      "title": "The southern lights, seen from the International Space Station over the Indian Ocean during a magnetic storm in May 2010",
+      "file": "solar-system/earth/aurora-australis-from-iss-266eb5.webp",
+      "thumb": "solar-system/earth/aurora-australis-from-iss-266eb5-thumb.webp",
+      "width": 960,
+      "height": 639,
+      "license": "Public domain",
+      "author": "ISS Expedition 23 crew",
+      "source": "https://commons.wikimedia.org/wiki/File:Aurora_Australis_From_ISS.JPG"
+    },
+    {
+      "commons": "File:Nile River Delta at Night.JPG",
+      "title": "Egypt at night from the International Space Station, 28 October 2010: the lights follow the Nile, and its delta looks like a flower on a stem",
+      "file": "solar-system/earth/nile-river-delta-at-night-a0f6a5.webp",
+      "thumb": "solar-system/earth/nile-river-delta-at-night-a0f6a5-thumb.webp",
+      "width": 960,
+      "height": 639,
+      "license": "Public domain",
+      "author": "ISS Expedition 25 crew",
+      "source": "https://commons.wikimedia.org/wiki/File:Nile_River_Delta_at_Night.JPG"
+    },
+    {
+      "author": "Ed Lu, NASA",
+      "commons": "File:Hurricane Isabel from ISS.jpg",
+      "title": "Hurricane Isabel on 15 September 2003, photographed by the astronaut Ed Lu from the International Space Station",
+      "file": "solar-system/earth/hurricane-isabel-from-iss-6170c4.webp",
+      "thumb": "solar-system/earth/hurricane-isabel-from-iss-6170c4-thumb.webp",
+      "width": 960,
+      "height": 635,
+      "license": "Public domain",
+      "source": "https://commons.wikimedia.org/wiki/File:Hurricane_Isabel_from_ISS.jpg"
+    }
+  ],
+  "now": {
+    "asOf": "2027-01-02",
+    "items": [
+      "Landsat 8 and 9 keep photographing all the land on Earth. Landsat 10 is expected in 2031.",
+      "NISAR, a radar satellite of NASA and India launched in July 2025, maps nearly all land and ice twice every 12 days. It can see the ground move by as little as a centimetre.",
+      "Tianwen-2 is still at the quasi-moon Kamoʻoalewa and is to take a second sample. It should bring its samples to Earth by the end of 2027.",
+      "From 20 May 2027 no more leap seconds will be added to world time. They had kept the clocks in step with Earth’s uneven rotation: 27 since 1972."
+    ]
+  }
+}

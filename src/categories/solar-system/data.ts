@@ -29,7 +29,7 @@ export const linkOf = (e: SolarEntry) =>
   hasPage(e.id)
     ? `/solar-system/${e.id}`
     : e.of && hasPage(e.of)
-      ? `/solar-system/${e.of}?open=moons`
+      ? `/solar-system/${e.of}?open=moons&card=${e.id}`
       : e.kind === 'dwarf' && hasDwarfs
         ? `/solar-system/dwarfs?open=${e.id}`
         : null
@@ -47,7 +47,16 @@ export const COLOURS: Record<string, string> = {
   jupiter: '#cfa983',
   saturn: '#d8c190',
   uranus: '#98c8c9',
-  neptune: '#5c80bf',
+  neptune: '#83b3cf', // only slightly bluer than Uranus (Irwin 2024)
+  mimas: '#b4b1ac',
+  rhea: '#c2bfb9',
+  hyperion: '#a58f78',
+  iapetus: '#8d7a66',
+  titania: '#b3a79d',
+  oberon: '#a3958c',
+  umbriel: '#7c7875',
+  ariel: '#c0bab2',
+  miranda: '#b0aeab',
   io: '#d9c36a',
   europa: '#c9b79f',
   ganymede: '#9c9184',

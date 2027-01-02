@@ -1,0 +1,459 @@
+{
+  "id": "mercury",
+  "kind": "planet",
+  "names": {
+    "en": "Mercury",
+    "ru": "Меркурий"
+  },
+  "symbol": "☿",
+  "hook": "On Mercury one day, from noon to noon, lasts two of its years.",
+  "photo": {
+    "commons": "File:Mercury in true color.jpg",
+    "author": "NASA/Johns Hopkins APL/Arizona State University/Carnegie Institution",
+    "title": "Mercury photographed by NASA’s MESSENGER on 6 October 2008. Three pictures through blue, green and orange-red filters were combined to come close to what the eye would see",
+    "file": "solar-system/mercury/mercury-in-true-color-a16663.webp",
+    "thumb": "solar-system/mercury/mercury-in-true-color-a16663-thumb.webp",
+    "width": 960,
+    "height": 960,
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Mercury_in_true_color.jpg"
+  },
+  "keys": [
+    {
+      "label": "Type",
+      "value": "Rocky planet, first from the Sun"
+    },
+    {
+      "label": "Diameter",
+      "value": "4,879 km",
+      "note": "average"
+    },
+    {
+      "label": "Distance from the Sun",
+      "value": "58 million km",
+      "note": "average"
+    },
+    {
+      "label": "Day",
+      "value": "176 Earth days",
+      "note": "from noon to noon"
+    },
+    {
+      "label": "Year",
+      "value": "88 Earth days"
+    },
+    {
+      "label": "Temperature",
+      "value": "−180 to 430 °C"
+    },
+    {
+      "label": "Moons",
+      "value": "None"
+    }
+  ],
+  "numbers": {
+    "diameterKm": 4879,
+    "massEarths": 0.0553,
+    "sunAu": 0.387,
+    "dayHours": 4222.6,
+    "yearDays": 87.969,
+    "moons": 0
+  },
+  "size": {
+    "rows": [
+      {
+        "label": "Width compared with Earth",
+        "value": "38%"
+      },
+      {
+        "label": "Circumference",
+        "value": "about 15,330 km",
+        "note": "calculated"
+      },
+      {
+        "label": "Would fit inside Earth",
+        "value": "17.8 planets the size of Mercury",
+        "note": "calculated"
+      },
+      {
+        "label": "Mass",
+        "value": "5.5% of Earth’s"
+      },
+      {
+        "label": "Gravity",
+        "value": "38% of Earth’s"
+      }
+    ],
+    "text": [
+      "NASA’s comparison: if Earth were the size of a nickel, the American five-cent coin, Mercury would be about as big as a blueberry. It is only slightly larger than our Moon. Two moons in the Solar System, Ganymede and Titan, are bigger than Mercury, but Mercury is heavier than either."
+    ]
+  },
+  "distance": {
+    "rows": [
+      {
+        "label": "From the Sun",
+        "value": "39% of Earth’s distance"
+      },
+      {
+        "label": "Closest to the Sun",
+        "value": "46.0 million km"
+      },
+      {
+        "label": "Farthest from the Sun",
+        "value": "69.8 million km"
+      },
+      {
+        "label": "Nearest to Earth",
+        "value": "about 82 million km",
+        "note": "as near as it comes in our age"
+      },
+      {
+        "label": "Farthest from Earth",
+        "value": "221.9 million km"
+      },
+      {
+        "label": "Sunlight arrives after",
+        "value": "3.2 minutes"
+      }
+    ],
+    "text": [
+      "Mercury is hard to reach. Going into a stable orbit around it takes more energy than sending a mission to Pluto, because of the pull of the Sun. MESSENGER flew for more than six and a half years and 7.9 billion km, passing Earth once, Venus twice and Mercury three times to lose speed."
+    ]
+  },
+  "dayYear": {
+    "rows": [
+      {
+        "label": "One turn on its axis",
+        "value": "59 Earth days"
+      },
+      {
+        "label": "Once round the Sun",
+        "value": "88 Earth days"
+      },
+      {
+        "label": "From noon to noon",
+        "value": "176 Earth days"
+      },
+      {
+        "label": "Tilt of the axis",
+        "value": "0.03°",
+        "note": "Earth: 23.4°"
+      }
+    ],
+    "text": [
+      "Mercury turns exactly three times while it goes round the Sun twice. While it turns it also moves on along its orbit, so the Sun crosses its sky extremely slowly. One side has daylight for a whole Mercury year, 88 Earth days, and then darkness for the next one.",
+      "From some places you would see the morning Sun rise a little, set again, and then rise a second time. This happens when Mercury is nearest the Sun and moving fastest.",
+      "Mercury’s path once puzzled astronomers, because it shifts slightly more than Newton’s laws predict. In 1859 the French astronomer Urbain Le Verrier blamed an unseen planet, which he called Vulcan. Nobody ever confirmed one. In 1915 Einstein’s general theory of relativity explained the shift: the Sun’s mass curves space and time around it."
+    ]
+  },
+  "inside": {
+    "layers": [
+      {
+        "name": "Solid inner core",
+        "outerKm": 1000,
+        "about": "Iron; evidence for it was published in 2019"
+      },
+      {
+        "name": "Liquid outer core",
+        "outerKm": 2020,
+        "about": "Molten metal, the source of the weak magnetic field"
+      },
+      {
+        "name": "Mantle",
+        "outerKm": 2405,
+        "about": "Rock; mantle and crust together are only about 420 km thick"
+      },
+      {
+        "name": "Crust",
+        "outerKm": 2440,
+        "about": "About 35 km thick; another estimate says 26 km"
+      }
+    ],
+    "text": [
+      "Mercury is mostly core. The core takes up about 57% of its volume; in Earth it is 17%. About 70% of the planet is metal and only 30% is rock.",
+      "Radar from Earth showed tiny wobbles in Mercury’s turning, which proved in 2007 that part of the core is liquid. The solid centre was worked out in 2019 from the way the planet spins and the way its gravity pulled on MESSENGER. Estimates differ a little: NASA’s page on Mercury gives the whole core a radius of 2,074 km."
+    ]
+  },
+  "surface": {
+    "rows": [
+      {
+        "label": "Air",
+        "value": "Almost none"
+      },
+      {
+        "label": "Sunlight",
+        "value": "About 7 times as strong as on Earth",
+        "note": "average; from 4.6 to 10.6 times along its orbit"
+      },
+      {
+        "label": "Size of the Sun in the sky",
+        "value": "2.1 to 3.3 times as wide as from Earth (calculated)"
+      },
+      {
+        "label": "Largest known crater",
+        "value": "Caloris, 1,550 km wide"
+      },
+      {
+        "label": "Magnetic field",
+        "value": "About 1% as strong as Earth’s"
+      }
+    ],
+    "text": [
+      "Mercury looks much like our Moon: greyish brown and covered with craters. With almost no air to hold the heat, the ground bakes by day and freezes at night.",
+      "The planet is shrinking. As the inside cools it contracts, and the crust has cracked and been pushed up into cliffs hundreds of kilometres long, some more than one and a half kilometres high. In 2016 scientists reported small cliffs that must be young, so the shrinking is probably still going on. How much Mercury has shrunk is disputed: studies put the loss at between about 1 and 7 km of its radius.",
+      "There is probably ice on the planet nearest the Sun. Mercury stands almost upright, so sunlight never reaches the floors of some deep craters near the poles. Radar echoes hinted at ice there in the early 1990s, and in 2012 and 2013 MESSENGER found more evidence. NASA says the mission verified that the deposits there are mostly ice; one of its scientists estimated 100 billion to 1 trillion tonnes. ESA’s scientist Johannes Benkhoff was more careful in 2020: the ice had not been detected directly, and BepiColombo is to look for it.",
+      "Craters here are named after dead artists, writers and musicians. Among them are Debussy, the dancer Alvin Ailey and the children’s author Dr. Seuss."
+    ],
+    "media": [
+      {
+        "commons": "File:Carnegie Rupes Duccio crater PIA19279.jpg",
+        "author": "NASA/Johns Hopkins APL/Carnegie Institution of Washington",
+        "title": "Carnegie Rupes, a cliff nearly 2 km high, cuts right through the crater Duccio. The crater is about 133 km wide. Mosaic of MESSENGER pictures",
+        "file": "solar-system/mercury/carnegie-rupes-duccio-crater-pia19279-ff01a7.webp",
+        "thumb": "solar-system/mercury/carnegie-rupes-duccio-crater-pia19279-ff01a7-thumb.webp",
+        "width": 960,
+        "height": 907,
+        "license": "Public domain",
+        "source": "https://commons.wikimedia.org/wiki/File:Carnegie_Rupes_Duccio_crater_PIA19279.jpg"
+      },
+      {
+        "commons": "File:Mercury's shadowy north pole revealed by M-CAM 1 (with labels) ESA505325 - Mercury s shadowy north pole revealed by M-CAM 1.jpg",
+        "title": "Mercury’s north pole, photographed by BepiColombo on 8 January 2025 from about 787 km. The floors of craters along the edge of the shadow never see the Sun. On the right, part of the spacecraft. The camera takes only black-and-white pictures",
+        "file": "solar-system/mercury/mercury-s-shadowy-north-pole-revealed-by-m-cam-1-w-22786f.webp",
+        "thumb": "solar-system/mercury/mercury-s-shadowy-north-pole-revealed-by-m-cam-1-w-22786f-thumb.webp",
+        "width": 960,
+        "height": 960,
+        "license": "CC BY-SA 3.0 igo",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/igo/deed.en",
+        "author": "European Space Agency; ESA/BepiColombo/MTM, CC BY-SA 3.0 IGO",
+        "source": "https://commons.wikimedia.org/wiki/File:Mercury%27s_shadowy_north_pole_revealed_by_M-CAM_1_(with_labels)_ESA505325_-_Mercury_s_shadowy_north_pole_revealed_by_M-CAM_1.jpg"
+      }
+    ]
+  },
+  "missions": {
+    "text": [
+      "Only three missions have visited Mercury. Dates are in UTC."
+    ],
+    "list": [
+      {
+        "date": "29 March 1974",
+        "name": "Mariner 10",
+        "who": "NASA (United States)",
+        "result": "First spacecraft at Mercury; flew past three times and photographed nearly half of it",
+        "more": {
+          "text": [
+            "Mariner 10 was the first spacecraft to use the pull of one planet, Venus, to reach another. The Italian scientist Giuseppe Colombo had worked out a path that brought it back to Mercury again and again. It returned in September 1974 and March 1975, the last time only 327 km above the ground.",
+            "It found a landscape like the Moon’s and, to general surprise, a weak magnetic field."
+          ],
+          "media": [
+            {
+              "commons": "File:Planet Mercury - GPN-2000-000465.jpg",
+              "title": "Mariner 10’s first picture of Mercury, taken on 24 March 1974 from 5.38 million km away",
+              "file": "solar-system/mercury/planet-mercury-gpn-2000-000465-6c97e8.webp",
+              "thumb": "solar-system/mercury/planet-mercury-gpn-2000-000465-6c97e8-thumb.webp",
+              "width": 512,
+              "height": 960,
+              "license": "Public domain",
+              "author": "NASA/JPL/USGS",
+              "source": "https://commons.wikimedia.org/wiki/File:Planet_Mercury_-_GPN-2000-000465.jpg"
+            }
+          ]
+        }
+      },
+      {
+        "date": "18 March 2011",
+        "name": "MESSENGER",
+        "who": "NASA (United States)",
+        "result": "First spacecraft to orbit Mercury; photographed the whole planet",
+        "more": {
+          "text": [
+            "MESSENGER circled Mercury for more than four years and took over 250,000 pictures; at least 1,000 had been expected. It showed what the surface is made of, found traces of old volcanoes, and strengthened the case for ice at the poles.",
+            "When its fuel ran out it crashed into the planet on 30 April 2015, at about 14,080 km an hour, and made a new crater."
+          ],
+          "media": [
+            {
+              "commons": "File:Degas Crater View messenger full.jpg",
+              "title": "The crater Degas, 52 km wide, in a colour picture by MESSENGER. The eye would see much slighter differences in colour. The small grey picture shows how Mariner 10 had seen it in the 1970s",
+              "file": "solar-system/mercury/degas-crater-view-messenger-full-f90160.webp",
+              "thumb": "solar-system/mercury/degas-crater-view-messenger-full-f90160-thumb.webp",
+              "width": 928,
+              "height": 720,
+              "license": "Public domain",
+              "author": "NASA MESSENGER spacecraft",
+              "source": "https://commons.wikimedia.org/wiki/File:Degas_Crater_View_messenger_full.jpg"
+            }
+          ]
+        }
+      },
+      {
+        "date": "21 November 2026",
+        "name": "BepiColombo",
+        "who": "ESA (Europe) and JAXA (Japan)",
+        "result": "First mission with two spacecraft in orbit around Mercury",
+        "more": {
+          "text": [
+            "BepiColombo is named after Giuseppe “Bepi” Colombo, who planned Mariner 10’s path. It was launched on 20 October 2018 and flew past Earth once, Venus twice and Mercury six times. Weak thrust from its electric engines delayed the arrival by 11 months.",
+            "A software fault cut the braking burn short, and the spacecraft went into a longer orbit than planned, one of 75 hours instead of 58. ESA said that MPO can still reach its planned orbit. On 9 December the two orbiters parted. Europe’s MPO and Japan’s Mio are to study the surface, the inside and the magnetic field together."
+          ],
+          "media": [
+            {
+              "commons": "File:BepiColombo SIMBIO-SYS full-disc image of Mercury.png",
+              "title": "Mercury as a crescent, seen by BepiColombo’s main camera on 18 October 2026, a month before it went into orbit",
+              "file": "solar-system/mercury/bepicolombo-simbio-sys-full-disc-image-of-mercury-d3214a.webp",
+              "thumb": "solar-system/mercury/bepicolombo-simbio-sys-full-disc-image-of-mercury-d3214a-thumb.webp",
+              "width": 683,
+              "height": 384,
+              "license": "CC BY-SA 3.0 igo",
+              "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/igo/deed.en",
+              "author": "ESA & JAXA/BepiColombo/SIMBIO-SYS; Image processing by E. Simioni and A. Tullo",
+              "source": "https://commons.wikimedia.org/wiki/File:BepiColombo_SIMBIO-SYS_full-disc_image_of_Mercury.png"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "now": {
+    "asOf": "2027-01-02",
+    "items": [
+      "BepiColombo has been in orbit since 21 November 2026. Its two orbiters separated on 9 December, and Japan’s Mio is already in the orbit from which it will work.",
+      "Europe’s MPO was to throw off its empty sunshield on 16 December. At first the signals said it had worked, but on 18 December ESA reported that the shield is still attached. The spacecraft is safe. ESA is to decide what to do next once the Sun no longer stands between Earth and Mercury, and promised news by mid-January.",
+      "Before that, the plan was for MPO to reach its final orbit in March 2027 and for the research to begin in April 2027."
+    ]
+  },
+  "seeing": {
+    "rows": [
+      {
+        "label": "When to look",
+        "value": "Soon after sunset or just before sunrise"
+      },
+      {
+        "label": "Distance from the Sun in the sky",
+        "value": "28° at most"
+      },
+      {
+        "label": "Next transit",
+        "value": "13 November 2032"
+      }
+    ],
+    "text": [
+      "You can see Mercury without a telescope; the Romans could easily see it. But it never strays far from the Sun, so it only shows low in the twilight. In the northern half of the world, the best chances are evenings in late winter and early spring, and mornings in autumn and early winter.",
+      "About 13 times a century Mercury passes straight in front of the Sun. In this “transit” it is a tiny black dot, too small to see without a telescope. Looking at the Sun through a telescope without a special filter injures the eyes at once."
+    ],
+    "media": [
+      {
+        "commons": "File:Transit of Mercury on November 11, 2019.jpg",
+        "title": "Mercury crossing the Sun on 11 November 2019. The black dots show where it was every 21 minutes. Put together from images by NASA’s Solar Dynamics Observatory, whose camera records one narrow band of light; the orange is not the Sun’s natural colour",
+        "file": "solar-system/mercury/transit-of-mercury-on-november-11-2019-2fb201.webp",
+        "thumb": "solar-system/mercury/transit-of-mercury-on-november-11-2019-2fb201-thumb.webp",
+        "width": 960,
+        "height": 960,
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "author": "Mbobra",
+        "source": "https://commons.wikimedia.org/wiki/File:Transit_of_Mercury_on_November_11,_2019.jpg"
+      }
+    ]
+  },
+  "records": [
+    "Mercury is the smallest planet in the Solar System.",
+    "It is the fastest planet: it travels at about 47 km per second.",
+    "No other planet has an orbit as far from a circle."
+  ],
+  "name": {
+    "text": [
+      "The Romans named the planet after Mercury, the swift messenger of the gods, because it moves across the sky faster than any other. In most languages that come from Latin, Wednesday is still “Mercury’s day”.",
+      "The symbol ☿ is a simplified picture of the god’s staff with two snakes. The small cross was added in the 16th century."
+    ]
+  },
+  "actually": [
+    {
+      "belief": "The planet closest to the Sun must be the hottest.",
+      "truth": "Venus is hotter, although it is nearly twice as far from the Sun. Its thick air holds the heat like a blanket. Mercury has almost no air, so its heat escapes into space as soon as the Sun sets."
+    },
+    {
+      "belief": "Mercury always keeps the same side towards the Sun.",
+      "truth": "Astronomers long believed this, because whenever Mercury was easiest to observe it happened to show the same face. In 1965 radar from the Arecibo telescope in Puerto Rico showed that it turns once in about 59 days, so every side gets its turn in the Sun."
+    },
+    {
+      "belief": "Venus is the planet closest to Earth.",
+      "truth": "Venus comes closest when it passes us, but just as often it is at its farthest, on the other side of the Sun. Averaged over time, Mercury is nearer: about 1.04 times the distance from Earth to the Sun, against 1.14 for Venus. In 2019 three researchers showed that Mercury is even, on average, the nearest neighbour of every other planet."
+    }
+  ],
+  "open": [
+    "Why is the core so large? One theory says that a huge collision long ago tore away most of the outer rock. But MESSENGER found more potassium and sulphur than the heat of such a collision should have left behind. Another theory is that Mercury formed from material that was already rich in metal.",
+    "Where did the ice come from? It probably isn’t Mercury’s own. A study of 2022 calculated that space dust, asteroids and comets together could have brought enough water in about a billion years, most of it in the dust. ESA’s scientist Johannes Benkhoff thinks of asteroids, because comets there usually end up in the Sun.",
+    "What makes the hollows? These bright, shallow pits are known from no other planet and look fairly young. Something in the rock seems to be turning to gas and escaping, but what drives it is unknown."
+  ],
+  "photos": [
+    {
+      "commons": "File:Crater Hokusai, Mercury, MESSENGER.jpg",
+      "author": "NASA/Johns Hopkins APL/Carnegie Institution of Washington",
+      "title": "The crater Hokusai in the foreground, photographed by MESSENGER with the Sun low, so that every ridge casts a long shadow",
+      "file": "solar-system/mercury/crater-hokusai-mercury-messenger-73d570.webp",
+      "thumb": "solar-system/mercury/crater-hokusai-mercury-messenger-73d570-thumb.webp",
+      "width": 960,
+      "height": 956,
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Crater_Hokusai,_Mercury,_MESSENGER.jpg"
+    },
+    {
+      "commons": "File:Debussy crater MESSENGER mosaic.jpg",
+      "author": "NASA/Johns Hopkins APL/Carnegie Institution of Washington",
+      "title": "Bright rays of crushed rock around the crater Debussy, which is 85 km wide. They reach hundreds of kilometres across the planet. MESSENGER mosaic",
+      "file": "solar-system/mercury/debussy-crater-messenger-mosaic-13cdb8.webp",
+      "thumb": "solar-system/mercury/debussy-crater-messenger-mosaic-13cdb8-thumb.webp",
+      "width": 953,
+      "height": 960,
+      "license": "Public domain",
+      "source": "https://commons.wikimedia.org/wiki/File:Debussy_crater_MESSENGER_mosaic.jpg"
+    },
+    {
+      "commons": "File:Mickey Mouse Spotted on Mercury! (7189560845).jpg",
+      "title": "Three overlapping craters that happen to look like Mickey Mouse, photographed by MESSENGER on 3 June 2012",
+      "file": "solar-system/mercury/mickey-mouse-spotted-on-mercury-7189560845-ba3393.webp",
+      "thumb": "solar-system/mercury/mickey-mouse-spotted-on-mercury-7189560845-ba3393-thumb.webp",
+      "width": 956,
+      "height": 960,
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "author": "NASA Goddard Space Flight Center from Greenbelt, MD, USA",
+      "source": "https://commons.wikimedia.org/wiki/File:Mickey_Mouse_Spotted_on_Mercury!_(7189560845).jpg"
+    },
+    {
+      "commons": "File:Ahmad Baba crater hollows EN1042186174M.nomap.jpg",
+      "author": "NASA/Johns Hopkins APL/Carnegie Institution of Washington",
+      "title": "A hollow in the crater Ahmad Baba, seen from only 184 km up. The picture covers about 7 km and was taken by MESSENGER on 12 May 2014",
+      "file": "solar-system/mercury/ahmad-baba-crater-hollows-en1042186174m-nomap-ad5b71.webp",
+      "thumb": "solar-system/mercury/ahmad-baba-crater-hollows-en1042186174m-nomap-ad5b71-thumb.webp",
+      "width": 956,
+      "height": 960,
+      "license": "Public domain",
+      "source": "https://commons.wikimedia.org/wiki/File:Ahmad_Baba_crater_hollows_EN1042186174M.nomap.jpg"
+    },
+    {
+      "commons": "File:A Color View of the Solar System's Innermost Planet.jpg",
+      "author": "NASA/Johns Hopkins APL/Carnegie Institution of Washington",
+      "title": "Mercury as MESSENGER approached for its third flyby in September 2009. One of the three colours used is infrared, which the eye can’t see, so the colours aren’t natural",
+      "file": "solar-system/mercury/a-color-view-of-the-solar-system-s-innermost-plane-d2737e.webp",
+      "thumb": "solar-system/mercury/a-color-view-of-the-solar-system-s-innermost-plane-d2737e-thumb.webp",
+      "width": 960,
+      "height": 960,
+      "license": "Public domain",
+      "source": "https://commons.wikimedia.org/wiki/File:A_Color_View_of_the_Solar_System%27s_Innermost_Planet.jpg"
+    },
+    {
+      "commons": "File:Mercury- Lord of the (peak) Rings ESA501142 - Mercury Lord of the peak Rings.jpg",
+      "title": "Mercury photographed by BepiColombo on 4 September 2024, with two craters that have a ring of peaks inside: Vivaldi, 210 km wide, and Stoddart, 155 km. Parts of the spacecraft are in the picture",
+      "file": "solar-system/mercury/mercury-lord-of-the-peak-rings-esa501142-mercury-l-e7ff51.webp",
+      "thumb": "solar-system/mercury/mercury-lord-of-the-peak-rings-esa501142-mercury-l-e7ff51-thumb.webp",
+      "width": 960,
+      "height": 960,
+      "license": "CC BY-SA 3.0 igo",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/igo/deed.en",
+      "author": "European Space Agency; ESA/BepiColombo/MTM, CC BY-SA 3.0 IGO",
+      "source": "https://commons.wikimedia.org/wiki/File:Mercury-_Lord_of_the_(peak)_Rings_ESA501142_-_Mercury_Lord_of_the_peak_Rings.jpg"
+    }
+  ]
+}

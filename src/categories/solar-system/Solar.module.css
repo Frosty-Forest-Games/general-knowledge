@@ -574,6 +574,7 @@
 }
 
 .moonCard {
+  scroll-margin-top: calc(var(--safe-top) + 60px);
   margin-top: 16px;
   border-radius: var(--radius);
   overflow: hidden;
@@ -605,10 +606,6 @@
   margin-top: 8px;
   padding: 0;
   box-shadow: none;
-}
-
-.dwarf {
-  scroll-margin-top: calc(var(--safe-top) + 60px);
 }
 
 .dwarf h2 {

@@ -77,7 +77,7 @@ export function Cutaway({ body }: { body: Body }) {
             )
           })}
         </svg>
-        <figcaption>Cut open, with the layers to scale.</figcaption>
+        <figcaption>Cut open, with the layers to scale. Some of the borders are calculated.</figcaption>
       </figure>
       <ol className={styles.layers}>
         {layers

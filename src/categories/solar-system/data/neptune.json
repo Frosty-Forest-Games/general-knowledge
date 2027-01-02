@@ -1,0 +1,540 @@
+{
+  "id": "neptune",
+  "kind": "planet",
+  "names": {
+    "en": "Neptune",
+    "ru": "Нептун"
+  },
+  "symbol": "♆",
+  "hook": "A mathematician discovered Neptune “with the point of his pen”: he worked out where an unseen planet had to be, and an astronomer found it on the first night he looked.",
+  "photo": {
+    "commons": "File:Neptune Voyager2 color calibrated.png",
+    "title": "Neptune on 17 August 1989, seen by Voyager 2. The colours have been adjusted to show the planet as it really looks",
+    "file": "solar-system/neptune/neptune-voyager2-color-calibrated-37674a.webp",
+    "thumb": "solar-system/neptune/neptune-voyager2-color-calibrated-37674a-thumb.webp",
+    "width": 960,
+    "height": 960,
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "author": "NASA / Voyager 2 / PDS / OPUS / Ardenau4",
+    "source": "https://commons.wikimedia.org/wiki/File:Neptune_Voyager2_color_calibrated.png"
+  },
+  "keys": [
+    {
+      "label": "Type",
+      "value": "Ice giant, eighth planet from the Sun"
+    },
+    {
+      "label": "Diameter",
+      "value": "49,528 km",
+      "note": "at the equator"
+    },
+    {
+      "label": "Distance from the Sun",
+      "value": "4,515 million km",
+      "note": "average"
+    },
+    {
+      "label": "Day",
+      "value": "16 hours 7 minutes",
+      "note": "one full turn"
+    },
+    {
+      "label": "Year",
+      "value": "165 Earth years"
+    },
+    {
+      "label": "Temperature",
+      "value": "−218 to −201 °C",
+      "note": "at the tops of the clouds, and where the pressure is about the same as on Earth"
+    },
+    {
+      "label": "Moons",
+      "value": "16"
+    }
+  ],
+  "numbers": {
+    "diameterKm": 49528,
+    "massEarths": 17.15,
+    "sunAu": 30.178,
+    "dayHours": 16.11,
+    "yearDays": 60189,
+    "moons": 16
+  },
+  "size": {
+    "rows": [
+      {
+        "label": "Width compared with Earth",
+        "value": "almost 4 times"
+      },
+      {
+        "label": "Circumference",
+        "value": "about 155,600 km",
+        "note": "calculated"
+      },
+      {
+        "label": "Earths that would fit inside",
+        "value": "58"
+      },
+      {
+        "label": "Mass",
+        "value": "17 times Earth’s"
+      },
+      {
+        "label": "Gravity",
+        "value": "15% stronger than Earth’s"
+      }
+    ],
+    "text": [
+      "Neptune is the smallest of the four giant planets, but also the densest. Of all the planets, only Jupiter and Saturn are heavier."
+    ]
+  },
+  "distance": {
+    "rows": [
+      {
+        "label": "From the Sun",
+        "value": "30 times as far as Earth"
+      },
+      {
+        "label": "Closest to the Sun",
+        "value": "4,471 million km"
+      },
+      {
+        "label": "Farthest from the Sun",
+        "value": "4,559 million km"
+      },
+      {
+        "label": "Nearest to Earth",
+        "value": "4,319 million km",
+        "note": "the least possible"
+      },
+      {
+        "label": "Farthest from Earth",
+        "value": "4,711 million km"
+      },
+      {
+        "label": "Sunlight arrives after",
+        "value": "4 hours"
+      }
+    ],
+    "text": [
+      "Sunlight on Neptune is about 900 times weaker than on Earth: even noon there would look like dim twilight to us. Voyager 2 needed 12 years for the journey. Without the pull of the other giant planets to speed it up, it would have taken 30."
+    ]
+  },
+  "dayYear": {
+    "rows": [
+      {
+        "label": "One turn on its axis",
+        "value": "16 hours 7 minutes"
+      },
+      {
+        "label": "Once round the Sun",
+        "value": "60,189 Earth days"
+      },
+      {
+        "label": "Tilt of the axis",
+        "value": "28.3°",
+        "note": "Earth: 23.4°"
+      }
+    ],
+    "text": [
+      "Since people first saw it as a planet, in 1846, Neptune has gone round the Sun only once. It completed that first lap in July 2011. It has seasons like Earth, but each lasts more than 40 years.",
+      "Neptune does not turn in one piece. The clouds need about 18 hours for one turn at the equator, but only 12 near the poles. The official day is that of the magnetic field, which comes from deep inside."
+    ],
+    "media": [
+      {
+        "commons": "File:Neptune and its moons (ann1115b).jpg",
+        "title": "An anniversary picture: Hubble took these views in June 2011, just before Neptune completed its first trip round the Sun since its discovery. The dots are five of its moons, each shown several times as it moved along. The colours are not quite natural: the clouds look pink because infrared light was used too",
+        "file": "solar-system/neptune/neptune-and-its-moons-ann1115b-62c69c.webp",
+        "thumb": "solar-system/neptune/neptune-and-its-moons-ann1115b-62c69c-thumb.webp",
+        "width": 768,
+        "height": 960,
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+        "author": "NASA, ESA and the Hubble Heritage Team (STScI/AURA)",
+        "source": "https://commons.wikimedia.org/wiki/File:Neptune_and_its_moons_(ann1115b).jpg"
+      }
+    ]
+  },
+  "inside": {
+    "layers": [
+      {
+        "name": "Rocky core",
+        "outerKm": 4900,
+        "about": "Rock and metal, about as heavy as the whole Earth"
+      },
+      {
+        "name": "Hot “icy” fluid",
+        "outerKm": 19700,
+        "about": "Water, methane and ammonia: at least 80% of the planet’s mass"
+      },
+      {
+        "name": "Gas",
+        "outerKm": 24622,
+        "about": "Mostly hydrogen and helium"
+      }
+    ],
+    "text": [
+      "“Ice giant” sounds like a frozen ball, but hardly any of Neptune’s water is frozen. When the planet formed, its water arrived as ice; today it is part of a hot, dense fluid. At the centre it may be about 5,100 °C.",
+      "Even the ice is in doubt. Researchers in Zurich showed in 2025 that what we can measure from outside would also fit a “rock giant”.",
+      "Diamonds may be falling through Neptune. The idea dates from 1981: about 7,000 km down, the pressure could turn the carbon in methane into diamonds, which would sink like hailstones. It is still a hypothesis; some researchers think there is too little carbon."
+    ]
+  },
+  "surface": {
+    "rows": [
+      {
+        "label": "Solid surface",
+        "value": "None"
+      },
+      {
+        "label": "Air",
+        "value": "80% hydrogen, 19% helium, 1.5% methane"
+      },
+      {
+        "label": "Strongest winds",
+        "value": "more than 2,000 km/h"
+      }
+    ],
+    "text": [
+      "Neptune has the strongest winds of any planet. They blow clouds of frozen methane along, mostly against the direction in which the planet turns. Earth’s strongest winds reach only about 400 km/h.",
+      "In 1989 Voyager 2 photographed a storm about the size of Earth, the Great Dark Spot. When the Hubble telescope looked for it in 1994, it was gone. Other dark spots have come and gone since; each lasts only a few years. Jupiter’s Great Red Spot, by contrast, has raged for hundreds of years.",
+      "The magnetic field is tilted by 47 degrees, so Neptune’s polar lights appear not at the poles but about halfway to the equator. Our eyes would not see them: the Webb telescope caught them in infrared light in 2023, for the first time."
+    ],
+    "media": [
+      {
+        "commons": "File:Neptune's Great Dark Spot.jpg",
+        "title": "The Great Dark Spot with its white clouds, photographed by Voyager 2 in August 1989, 45 hours before it was closest to the planet. The picture was made with only two colour filters, so the colours are not natural",
+        "file": "solar-system/neptune/neptune-s-great-dark-spot-4b0932.webp",
+        "thumb": "solar-system/neptune/neptune-s-great-dark-spot-4b0932-thumb.webp",
+        "width": 700,
+        "height": 852,
+        "license": "Public domain",
+        "author": "NASA / Jet Propulsion Lab",
+        "source": "https://commons.wikimedia.org/wiki/File:Neptune%27s_Great_Dark_Spot.jpg"
+      }
+    ]
+  },
+  "moons": {
+    "text": [
+      "Triton is the giant of the family: it holds more than 99.5% of everything that circles Neptune, rings included. The moons with names are called after gods and creatures of the water in Greek myths; two still have only a number.",
+      "When Triton arrived, it probably threw the older moons into chaos. They crashed into each other, and the seven small inner moons seem to have formed from the rubble. Nereid, far outside, follows a very stretched path: at one end it is seven times as far from Neptune as at the other."
+    ],
+    "cards": [
+      {
+        "id": "triton",
+        "name": {
+          "en": "Triton",
+          "ru": "Тритон"
+        },
+        "discovered": "10 October 1846, by William Lassell",
+        "diameter": "2,705 km (average, calculated)",
+        "distance": "about 355,000 km from Neptune",
+        "orbit": "5.9 days",
+        "fact": "Triton is the only large moon that goes round its planet backwards. So it was probably not born there, but was a small world like Pluto that Neptune captured. At −235 °C it is one of the coldest places known, yet geysers throw gas and dark dust up to 8 km high.",
+        "photo": {
+          "commons": "File:Global Color Mosaic of Triton - GPN-2000-000471.jpg",
+          "title": "Triton, put together from pictures Voyager 2 took in 1989. The pinkish area at the bottom is the southern polar cap. The colours come from orange, violet and ultraviolet filters, so they are not exactly what our eyes would see",
+          "file": "solar-system/neptune/global-color-mosaic-of-triton-gpn-2000-000471-85d1cb.webp",
+          "thumb": "solar-system/neptune/global-color-mosaic-of-triton-gpn-2000-000471-85d1cb-thumb.webp",
+          "width": 960,
+          "height": 747,
+          "license": "Public domain",
+          "author": "NASA",
+          "source": "https://commons.wikimedia.org/wiki/File:Global_Color_Mosaic_of_Triton_-_GPN-2000-000471.jpg"
+        }
+      }
+    ],
+    "others": {
+      "asOf": "2027-01-02",
+      "list": [
+        {
+          "name": "Nereid",
+          "km": 340,
+          "year": 1949
+        },
+        {
+          "name": "Naiad",
+          "km": 58,
+          "year": 1989
+        },
+        {
+          "name": "Thalassa",
+          "km": 80,
+          "year": 1989
+        },
+        {
+          "name": "Despina",
+          "km": 148,
+          "year": 1989
+        },
+        {
+          "name": "Galatea",
+          "km": 158,
+          "year": 1989
+        },
+        {
+          "name": "Larissa",
+          "km": 192,
+          "year": 1989
+        },
+        {
+          "name": "Proteus",
+          "km": 416,
+          "year": 1989
+        },
+        {
+          "name": "Halimede",
+          "km": 60,
+          "year": 2002
+        },
+        {
+          "name": "Psamathe",
+          "km": 40,
+          "year": 2003
+        },
+        {
+          "name": "Sao",
+          "km": 40,
+          "year": 2002
+        },
+        {
+          "name": "Laomedeia",
+          "km": 40,
+          "year": 2002
+        },
+        {
+          "name": "Neso",
+          "km": 60,
+          "year": 2002
+        },
+        {
+          "name": "Hippocamp",
+          "km": 34,
+          "year": 2013
+        },
+        {
+          "name": "S/2002 N5",
+          "km": 24,
+          "year": 2002
+        },
+        {
+          "name": "S/2021 N1",
+          "km": 14,
+          "year": 2021
+        }
+      ]
+    }
+  },
+  "rings": {
+    "rows": [
+      {
+        "label": "Main rings",
+        "value": "5"
+      },
+      {
+        "label": "First pieces found",
+        "value": "22 July 1984"
+      },
+      {
+        "label": "Seen whole",
+        "value": "August 1989, by Voyager 2"
+      }
+    ],
+    "text": [
+      "The rings are faint, dusty and very dark. From Earth only pieces of them could be detected, so astronomers wondered whether Neptune had just bits of rings. Voyager 2 showed that they go all the way round.",
+      "In the outermost ring the dust is bunched into bright arcs. Three of them carry the motto of the French Revolution: Liberty, Equality and Fraternity; another is called Courage. The rings themselves are named after people who helped to discover the planet or studied it, among them Le Verrier, Adams and Galle."
+    ],
+    "media": [
+      {
+        "commons": "File:Neptune ring arcs.jpg",
+        "title": "Two of the rings, seen by Voyager 2 in August 1989 in black and white. In the outer one the arcs stand out: from right to left Liberty, Equality and Fraternity",
+        "file": "solar-system/neptune/neptune-ring-arcs-81bc74.webp",
+        "thumb": "solar-system/neptune/neptune-ring-arcs-81bc74-thumb.webp",
+        "width": 960,
+        "height": 759,
+        "license": "Public domain",
+        "author": "NASA/Voyager 2 Team",
+        "source": "https://commons.wikimedia.org/wiki/File:Neptune_ring_arcs.jpg"
+      },
+      {
+        "commons": "File:Neptune Close-Up (NIRCam Image) (weic2214a).jpeg",
+        "title": "Neptune and its rings seen by the Webb telescope on 12 July 2022, the clearest view of the rings in more than 30 years. In infrared light the planet is not blue, and the bright patches on it are clouds of methane ice. The brilliant “star” with spikes is the moon Triton",
+        "file": "solar-system/neptune/neptune-close-up-nircam-image-weic2214a-2ed264.webp",
+        "thumb": "solar-system/neptune/neptune-close-up-nircam-image-weic2214a-2ed264-thumb.webp",
+        "width": 960,
+        "height": 960,
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+        "author": "NASA, ESA, CSA, and STScI",
+        "source": "https://commons.wikimedia.org/wiki/File:Neptune_Close-Up_(NIRCam_Image)_(weic2214a).jpeg"
+      }
+    ]
+  },
+  "missions": {
+    "text": [
+      "Only one spacecraft has ever been to Neptune, and it just flew past."
+    ],
+    "list": [
+      {
+        "date": "25 August 1989",
+        "name": "Voyager 2",
+        "who": "NASA (United States)",
+        "result": "Flew past less than 5,000 km above the clouds; found 6 moons, the Great Dark Spot, complete rings and geysers on Triton",
+        "more": {
+          "text": [
+            "Voyager 2 was meant to go even closer, at about 1,300 km. Because pieces of ring might have hit it, the planners chose a safer path. It was still the closest the spacecraft had come to anything since it left Earth in 1977.",
+            "Its radio signals needed more than four hours to reach Earth, so it had to follow commands planned in advance. Later the same day it passed Triton, the last world it saw from close by. Then it left the realm of the planets for good."
+          ],
+          "media": [
+            {
+              "commons": "File:Neptune Full.jpg",
+              "title": "The famous deep-blue Neptune, seen by Voyager 2 in August 1989, almost five days before it arrived. NASA strengthened the colours to bring out the clouds; the real planet is much paler",
+              "file": "solar-system/neptune/neptune-full-f73af4.webp",
+              "thumb": "solar-system/neptune/neptune-full-f73af4-thumb.webp",
+              "width": 960,
+              "height": 960,
+              "license": "Public domain",
+              "author": "NASA",
+              "source": "https://commons.wikimedia.org/wiki/File:Neptune_Full.jpg"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "seeing": {
+    "rows": [
+      {
+        "label": "Best time",
+        "value": "Around opposition, once a year"
+      },
+      {
+        "label": "Next opposition",
+        "value": "28 September 2027"
+      }
+    ],
+    "text": [
+      "Neptune is the only planet we can never see with the naked eye. Strong binoculars or a telescope show it as a small blue disc. At opposition Earth stands exactly between Neptune and the Sun, and the planet is at its closest and brightest."
+    ]
+  },
+  "records": [
+    "The strongest winds measured on any planet blow on Neptune.",
+    "It is the planet farthest from the Sun.",
+    "It was the first planet found by calculation."
+  ],
+  "name": {
+    "text": [
+      "In the 1840s Uranus was not moving as it should. Was an unknown planet pulling at it? Urbain Le Verrier in Paris calculated where that planet must be and wrote to Johann Galle at the Berlin Observatory. Galle received the letter on 23 September 1846. That same night he and the student Heinrich d’Arrest compared the sky with a new star chart. In less than an hour they had found Neptune, less than one degree from the spot Le Verrier had named.",
+      "Who deserves the credit? In England John Couch Adams had done similar calculations, and James Challis in Cambridge was already searching; he had even recorded the planet twice in August without recognising it. The British claimed a share of the fame, and for a long time both men were named as discoverers. After Adams’s lost letters turned up in the late 1990s, the historian Nicholas Kollerstrom called his claim far weaker: his estimates of the place had varied by up to 20 degrees. Adams himself had said in 1846 that Le Verrier’s work led to the discovery.",
+      "Galileo had drawn Neptune more than 200 years earlier, in 1612 and 1613, but took it for a star.",
+      "Le Verrier first proposed the name Neptune, after the Roman god of the sea, and then wanted the planet to be called Le Verrier. Outside France that met strong resistance, and Neptune it became. Its symbol, ♆, is the god’s trident."
+    ],
+    "media": [
+      {
+        "commons": "File:Bremiker Hora XXI.jpg",
+        "title": "The star chart with which Neptune was found, printed in 1845. The faint pencil marks at the lower left were added after the discovery: the square shows where the planet was expected, the circle where it was seen",
+        "file": "solar-system/neptune/bremiker-hora-xxi-8655f0.webp",
+        "thumb": "solar-system/neptune/bremiker-hora-xxi-8655f0-thumb.webp",
+        "width": 960,
+        "height": 446,
+        "license": "Public domain",
+        "author": "Dr. Carl Bremiker, printed by Prêtre, AIP archive",
+        "source": "https://commons.wikimedia.org/wiki/File:Bremiker_Hora_XXI.jpg"
+      }
+    ]
+  },
+  "actually": [
+    {
+      "belief": "Neptune is a deep, dark blue, Uranus a pale green.",
+      "truth": "In fact they look much alike: both are a light greenish blue, Neptune only slightly bluer. The pictures of 1989 had been processed to make the clouds and the dark spot stand out. The scientists said so at the time, but that was forgotten as the pictures were copied again and again. In 2024 a team led by Patrick Irwin of Oxford corrected the colours with the help of newer telescopes."
+    },
+    {
+      "belief": "Pluto’s path crosses Neptune’s, so one day the two could collide.",
+      "truth": "Pluto’s path is so stretched that for 20 years of its 248-year orbit it is nearer to the Sun than Neptune. The last time was from 1979 to 1999. But it is also tilted by 17 degrees, so the two paths do not really cross. And while Neptune goes round three times, Pluto goes round exactly twice: that rhythm keeps them apart."
+    }
+  ],
+  "open": [
+    "Where does Neptune’s heat come from? It sends out about 2.6 times as much energy as it gets from the Sun, and this heat seems to drive the fierce winds. It may be left over from the planet’s birth. But then why does its near-twin Uranus have so little?",
+    "What holds the ring arcs together? They should have spread out into an even ring within a few years. The little moon Galatea, just inside the ring, probably has something to do with it, but measurements did not fit the best-known explanation.",
+    "Is there an ocean inside Triton? Its surface is young, with very few craters, so something must have renewed it. Scientists think that water could still be liquid under the ice. Nobody has been back to look."
+  ],
+  "photos": [
+    {
+      "commons": "File:Neptune clouds.jpg",
+      "title": "Streaks of cloud high above Neptune throw their shadows on the clouds below. Voyager 2 took this picture on 25 August 1989, two hours before it was closest to the planet",
+      "file": "solar-system/neptune/neptune-clouds-9ac61d.webp",
+      "thumb": "solar-system/neptune/neptune-clouds-9ac61d-thumb.webp",
+      "width": 682,
+      "height": 596,
+      "license": "Public domain",
+      "author": "NASA / Jet Propulsion Lab",
+      "source": "https://commons.wikimedia.org/wiki/File:Neptune_clouds.jpg"
+    },
+    {
+      "commons": "File:Voyager 2 Neptune and Triton.jpg",
+      "title": "A look back: the crescents of Neptune and, smaller and nearer to us, Triton. Voyager 2 took the picture on 28 August 1989, three days after the visit, from 4.86 million km away",
+      "file": "solar-system/neptune/voyager-2-neptune-and-triton-f719f0.webp",
+      "thumb": "solar-system/neptune/voyager-2-neptune-and-triton-f719f0-thumb.webp",
+      "width": 800,
+      "height": 600,
+      "license": "Public domain",
+      "author": "NASA / Jet Propulsion Lab",
+      "source": "https://commons.wikimedia.org/wiki/File:Voyager_2_Neptune_and_Triton.jpg"
+    },
+    {
+      "commons": "File:PIA00061.jpg",
+      "title": "Triton’s “cantaloupe terrain”, named after the melon whose skin it resembles. Nothing like it is known anywhere else. Voyager 2 saw it on 25 August 1989 from 40,000 km; the picture, in black and white, is about 220 km wide",
+      "file": "solar-system/neptune/pia00061-47ebd1.webp",
+      "thumb": "solar-system/neptune/pia00061-47ebd1-thumb.webp",
+      "width": 960,
+      "height": 960,
+      "license": "Public domain",
+      "author": "NASA/JPL",
+      "source": "https://commons.wikimedia.org/wiki/File:PIA00061.jpg"
+    },
+    {
+      "commons": "File:Neptune’s shrinking vortex.jpg",
+      "title": "A dark spot dies: this storm was discovered in 2015 and shrank in only two years, as these pictures by Hubble show",
+      "file": "solar-system/neptune/neptune-s-shrinking-vortex-0c4548.webp",
+      "thumb": "solar-system/neptune/neptune-s-shrinking-vortex-0c4548-thumb.webp",
+      "width": 960,
+      "height": 458,
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "author": "NASA, ESA, and M.H. Wong and A.I. Hsu (UC Berkeley)",
+      "source": "https://commons.wikimedia.org/wiki/File:Neptune%E2%80%99s_shrinking_vortex.jpg"
+    },
+    {
+      "commons": "File:Neptune Cloud Cover Over Three Decades (2023-019).png",
+      "title": "White clouds come and go: Neptune through the Hubble telescope over almost 30 years. The number of clouds seems to follow the rhythm of the Sun’s activity, about 11 years long. In 2020 Neptune was darker than ever seen before. The pictures were black and white; the blue was added",
+      "file": "solar-system/neptune/neptune-cloud-cover-over-three-decades-2023-019-185df9.webp",
+      "thumb": "solar-system/neptune/neptune-cloud-cover-over-three-decades-2023-019-185df9-thumb.webp",
+      "width": 960,
+      "height": 519,
+      "license": "Public domain",
+      "author": "NASA, ESA, Erandi Chavez (UC Berkeley), Imke de Pater (UC Berkeley)",
+      "source": "https://commons.wikimedia.org/wiki/File:Neptune_Cloud_Cover_Over_Three_Decades_(2023-019).png"
+    },
+    {
+      "commons": "File:Neptune Auroras (Hubble and Webb Image) (weic2507a).jpg",
+      "title": "Left: Neptune photographed by Hubble, with strengthened colours. Right: the same picture with what Webb saw in infrared light: polar lights, shown in cyan, and white clouds",
+      "file": "solar-system/neptune/neptune-auroras-hubble-and-webb-image-weic2507a-ead39b.webp",
+      "thumb": "solar-system/neptune/neptune-auroras-hubble-and-webb-image-weic2507a-ead39b-thumb.webp",
+      "width": 840,
+      "height": 420,
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "author": "NASA, ESA, CSA, STScI, H. Hammel, H. Melin, L. Fletcher, S. Milam",
+      "source": "https://commons.wikimedia.org/wiki/File:Neptune_Auroras_(Hubble_and_Webb_Image)_(weic2507a).jpg"
+    }
+  ],
+  "now": {
+    "asOf": "2027-01-02",
+    "items": [
+      "No spacecraft is on its way to Neptune, and none has been approved. An American plan called Trident, for a flight past Triton in 2038, lost to two missions to Venus in 2021.",
+      "Chinese scientists would like to be the first to put a spacecraft into orbit around an ice giant. In 2025 Yang Mengfei, chief designer of the Moon mission Chang’e 5, suggested sending one to Neptune around 2033; the mission would last 15 years. It is a proposal, not a decision.",
+      "In May 2026 astronomers using the Webb telescope reported that the moon Nereid has too much ice to have come from the region where Triton was born. It may be the only one of Neptune’s first moons that survived.",
+      "In July 2026 the same programme found clay in the rings and on the small moons Larissa and Galatea. Clay forms only where there is liquid water, so it must come from deep inside larger worlds that were smashed long ago: probably the older moons, perhaps a dwarf planet that came too close."
+    ]
+  }
+}

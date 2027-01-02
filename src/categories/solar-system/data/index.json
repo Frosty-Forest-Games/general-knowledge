@@ -64,11 +64,81 @@
     "diameterKm": 142984
   },
   {
+    "id": "io",
+    "kind": "moon",
+    "en": "Io",
+    "ru": "Ио",
+    "of": "jupiter"
+  },
+  {
+    "id": "europa",
+    "kind": "moon",
+    "en": "Europa",
+    "ru": "Европа",
+    "of": "jupiter"
+  },
+  {
+    "id": "ganymede",
+    "kind": "moon",
+    "en": "Ganymede",
+    "ru": "Ганимед",
+    "of": "jupiter"
+  },
+  {
+    "id": "callisto",
+    "kind": "moon",
+    "en": "Callisto",
+    "ru": "Каллисто",
+    "of": "jupiter"
+  },
+  {
     "id": "saturn",
     "kind": "planet",
     "en": "Saturn",
     "ru": "Сатурн",
     "diameterKm": 120536
+  },
+  {
+    "id": "mimas",
+    "kind": "moon",
+    "en": "Mimas",
+    "ru": "Мимас",
+    "of": "saturn"
+  },
+  {
+    "id": "enceladus",
+    "kind": "moon",
+    "en": "Enceladus",
+    "ru": "Энцелад",
+    "of": "saturn"
+  },
+  {
+    "id": "rhea",
+    "kind": "moon",
+    "en": "Rhea",
+    "ru": "Рея",
+    "of": "saturn"
+  },
+  {
+    "id": "titan",
+    "kind": "moon",
+    "en": "Titan",
+    "ru": "Титан",
+    "of": "saturn"
+  },
+  {
+    "id": "hyperion",
+    "kind": "moon",
+    "en": "Hyperion",
+    "ru": "Гиперион",
+    "of": "saturn"
+  },
+  {
+    "id": "iapetus",
+    "kind": "moon",
+    "en": "Iapetus",
+    "ru": "Япет",
+    "of": "saturn"
   },
   {
     "id": "uranus",
@@ -78,11 +148,53 @@
     "diameterKm": 51118
   },
   {
+    "id": "titania",
+    "kind": "moon",
+    "en": "Titania",
+    "ru": "Титания",
+    "of": "uranus"
+  },
+  {
+    "id": "oberon",
+    "kind": "moon",
+    "en": "Oberon",
+    "ru": "Оберон",
+    "of": "uranus"
+  },
+  {
+    "id": "umbriel",
+    "kind": "moon",
+    "en": "Umbriel",
+    "ru": "Умбриэль",
+    "of": "uranus"
+  },
+  {
+    "id": "ariel",
+    "kind": "moon",
+    "en": "Ariel",
+    "ru": "Ариэль",
+    "of": "uranus"
+  },
+  {
+    "id": "miranda",
+    "kind": "moon",
+    "en": "Miranda",
+    "ru": "Миранда",
+    "of": "uranus"
+  },
+  {
     "id": "neptune",
     "kind": "planet",
     "en": "Neptune",
     "ru": "Нептун",
     "diameterKm": 49528
+  },
+  {
+    "id": "triton",
+    "kind": "moon",
+    "en": "Triton",
+    "ru": "Тритон",
+    "of": "neptune"
   },
   {
     "id": "pluto",

@@ -1,0 +1,527 @@
+{
+  "id": "venus",
+  "kind": "planet",
+  "names": {
+    "en": "Venus",
+    "ru": "Венера"
+  },
+  "symbol": "♀",
+  "hook": "Venus is almost as big as Earth, but its air presses like the sea at a depth of 930 metres, and its ground is hot enough to melt lead.",
+  "photo": {
+    "commons": "File:Venus from Mariner 10.jpg",
+    "title": "Venus photographed by NASA’s Mariner 10 in February 1974. You see the tops of the clouds, which hide the ground completely. The colours are false: one of the two filters let through ultraviolet light, which the eye can’t see",
+    "file": "solar-system/venus/venus-from-mariner-10-37844b.webp",
+    "thumb": "solar-system/venus/venus-from-mariner-10-37844b-thumb.webp",
+    "width": 960,
+    "height": 960,
+    "license": "Public domain",
+    "author": "NASA/JPL-Caltech",
+    "source": "https://commons.wikimedia.org/wiki/File:Venus_from_Mariner_10.jpg"
+  },
+  "keys": [
+    {
+      "label": "Type",
+      "value": "Rocky planet, second from the Sun"
+    },
+    {
+      "label": "Diameter",
+      "value": "12,104 km",
+      "note": "at the equator"
+    },
+    {
+      "label": "Distance from the Sun",
+      "value": "108 million km",
+      "note": "average"
+    },
+    {
+      "label": "Day",
+      "value": "117 Earth days",
+      "note": "from noon to noon"
+    },
+    {
+      "label": "Year",
+      "value": "225 Earth days"
+    },
+    {
+      "label": "Temperature",
+      "value": "464 °C",
+      "note": "by day and by night"
+    },
+    {
+      "label": "Moons",
+      "value": "None"
+    }
+  ],
+  "numbers": {
+    "diameterKm": 12104,
+    "massEarths": 0.815,
+    "sunAu": 0.723,
+    "dayHours": 2802,
+    "yearDays": 224.701,
+    "moons": 0
+  },
+  "size": {
+    "rows": [
+      {
+        "label": "Width compared with Earth",
+        "value": "95%"
+      },
+      {
+        "label": "Circumference",
+        "value": "about 38,000 km",
+        "note": "calculated"
+      },
+      {
+        "label": "Would fit inside Earth",
+        "value": "1.2 planets the size of Venus",
+        "note": "calculated"
+      },
+      {
+        "label": "Mass",
+        "value": "82% of Earth’s"
+      },
+      {
+        "label": "Gravity",
+        "value": "90% of Earth’s"
+      }
+    ],
+    "text": [
+      "No other planet is so like Earth in size. At the equator Earth is 12,756 km across, not much more than Venus, which is often called its twin. The likeness ends at the ground."
+    ]
+  },
+  "distance": {
+    "rows": [
+      {
+        "label": "From the Sun",
+        "value": "72% of Earth’s distance"
+      },
+      {
+        "label": "Closest to the Sun",
+        "value": "107.5 million km"
+      },
+      {
+        "label": "Farthest from the Sun",
+        "value": "108.9 million km"
+      },
+      {
+        "label": "Nearest to Earth",
+        "value": "about 38 million km"
+      },
+      {
+        "label": "Farthest from Earth",
+        "value": "261 million km"
+      },
+      {
+        "label": "Sunlight arrives after",
+        "value": "about 6 minutes"
+      },
+      {
+        "label": "A real flight",
+        "value": "153 days",
+        "note": "Venus Express, 2005–2006"
+      }
+    ],
+    "text": [
+      "Venus passes closer to us than any other planet, once every 584 days on average. Spacecraft on the way to other places use its gravity to change course. Mariner 10 was the first, in 1974, on its way to Mercury."
+    ]
+  },
+  "dayYear": {
+    "rows": [
+      {
+        "label": "One turn on its axis",
+        "value": "243 Earth days",
+        "note": "backwards"
+      },
+      {
+        "label": "Once round the Sun",
+        "value": "225 Earth days"
+      },
+      {
+        "label": "From noon to noon",
+        "value": "117 Earth days"
+      },
+      {
+        "label": "Tilt of the axis",
+        "value": "3°",
+        "note": "Earth: 23°"
+      }
+    ],
+    "text": [
+      "Venus has two kinds of day. Measured against the stars, one turn takes 243 Earth days, which is longer than its year. But what you would notice on the ground is the Sun. Because Venus turns backwards, the Sun comes round again after only 116.75 Earth days, so a year holds almost two such days.",
+      "There the Sun rises in the west and sets in the east, though the clouds would hide it from you. At the equator the ground moves at only about 6.5 km an hour (calculated). There are no seasons worth the name."
+    ]
+  },
+  "inside": {
+    "layers": [
+      {
+        "name": "Core",
+        "outerKm": 3500,
+        "about": "Iron, probably at least partly liquid; a completely solid core can’t be ruled out"
+      },
+      {
+        "name": "Mantle",
+        "outerKm": 6012,
+        "about": "Hot rock"
+      },
+      {
+        "name": "Crust",
+        "outerKm": 6052,
+        "about": "Rock, about 40 km thick on average"
+      }
+    ],
+    "text": [
+      "Cut in half, Venus and Earth would look much alike. But there are no good records of quakes on Venus, so the sizes of its layers are estimates. Models give the core a radius between 2,900 and 3,500 km.",
+      "Venus makes no magnetic field of its own; the Sun’s magnetic field only creates a weak one around the planet’s upper air. There are also no signs of moving plates like those that carry Earth’s continents."
+    ]
+  },
+  "surface": {
+    "rows": [
+      {
+        "label": "Air",
+        "value": "96.5% carbon dioxide, 3.5% nitrogen"
+      },
+      {
+        "label": "Air pressure",
+        "value": "About 93 times Earth’s"
+      },
+      {
+        "label": "Clouds",
+        "value": "45 to 70 km up",
+        "note": "mainly sulphuric acid"
+      },
+      {
+        "label": "Wind at the cloud tops",
+        "value": "Up to 360 km/h"
+      },
+      {
+        "label": "Wind on the ground",
+        "value": "A few km/h"
+      },
+      {
+        "label": "Highest mountains",
+        "value": "Maxwell Montes, 11 km"
+      },
+      {
+        "label": "Volcanoes mapped",
+        "value": "More than 85,000"
+      }
+    ],
+    "text": [
+      "Venus is so hot because its thick air traps the heat. This is the greenhouse effect, and nowhere in the Solar System is it stronger. Only about 3% of the sunlight reaches the ground. Yet the heat is the same by day and by night, and even on the highest mountains it is still about 380 °C.",
+      "The clouds cover the whole planet and never open. Acid rain falls from them, but the heat dries it up before it reaches the ground. About 50 km up, the air is 30 to 70 °C and the pressure is much like ours.",
+      "Cameras above can’t photograph the ground through the clouds by day, so most pictures of it come from radar. A spacecraft sends down radio pulses and records how brightly the ground throws them back. Such a picture is not a photograph, and any orange in it was added later.",
+      "Most of the ground is lava. Craters are few, so the surface must be young: estimates run from 150 to 600 million years. And the volcanoes are not dead. In 2023 scientists compared radar pictures from 1991 and saw that an opening on the volcano Maat Mons had doubled in size within eight months. In 2024 others found new lava flows in two more places.",
+      "Almost everything on Venus is named after women, real or mythical. One of the exceptions is its highest mountain range, named after the physicist James Clerk Maxwell."
+    ],
+    "media": [
+      {
+        "commons": "File:Surface of Venus from Venera 13.jpg",
+        "title": "The ground of Venus, photographed by the Soviet lander Venera 13 on 1 March 1982: flat slabs of rock and soil. At the bottom are parts of the lander; the bright half-moon is a thrown-off lens cover. The camera also took this scene in colour, but this copy is in black and white",
+        "author": "Venera 13 (Soviet Union); Lunar and Planetary Institute, prepared for NASA by Stephen Paul Meszaros",
+        "file": "solar-system/venus/surface-of-venus-from-venera-13-264f98.webp",
+        "thumb": "solar-system/venus/surface-of-venus-from-venera-13-264f98-thumb.webp",
+        "width": 960,
+        "height": 260,
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Surface_of_Venus_from_Venera_13.jpg"
+      },
+      {
+        "commons": "File:Maxwell Montes of planet Venus.jpg",
+        "title": "Where the lava plain Lakshmi Planum (dark) meets the Maxwell Montes, the highest mountains on Venus (bright, on the right). Radar picture by Magellan",
+        "file": "solar-system/venus/maxwell-montes-of-planet-venus-abcafa.webp",
+        "thumb": "solar-system/venus/maxwell-montes-of-planet-venus-abcafa-thumb.webp",
+        "width": 764,
+        "height": 960,
+        "license": "Public domain",
+        "author": "NASA/JPL",
+        "source": "https://commons.wikimedia.org/wiki/File:Maxwell_Montes_of_planet_Venus.jpg"
+      }
+    ]
+  },
+  "missions": {
+    "text": [
+      "More than 40 missions have been launched to Venus. These are the most important; dates are in UTC."
+    ],
+    "list": [
+      {
+        "date": "14 December 1962",
+        "name": "Mariner 2",
+        "who": "NASA (United States)",
+        "result": "First successful mission to another planet; found Venus far hotter than expected"
+      },
+      {
+        "date": "18 October 1967",
+        "name": "Venera 4",
+        "who": "Soviet Union",
+        "result": "First to measure the air of another planet; it is mostly carbon dioxide"
+      },
+      {
+        "date": "15 December 1970",
+        "name": "Venera 7",
+        "who": "Soviet Union",
+        "result": "First soft landing on another planet, and first signals from the ground there",
+        "more": {
+          "text": [
+            "Venera 7 was built far stronger than seemed necessary, because nobody knew exactly how hard the air would press. Shortly before landing its parachute failed. The probe hit the ground at 17 metres per second and fell over, but its weak signal came through for 23 more minutes."
+          ],
+          "media": []
+        }
+      },
+      {
+        "date": "22 October 1975",
+        "name": "Venera 9",
+        "who": "Soviet Union",
+        "result": "First pictures from the ground of another planet",
+        "more": {
+          "text": [
+            "The lander sent data for 53 minutes, until the orbiter that passed them on was out of range. One camera took its picture; the other saw nothing, because its lens cap had not come off. Its twin, Venera 10, had the same trouble with a lens cap. Meanwhile the other half of Venera 9 became the first spacecraft to orbit Venus."
+          ],
+          "media": []
+        }
+      },
+      {
+        "date": "1 and 5 March 1982",
+        "name": "Venera 13 and 14",
+        "who": "Soviet Union",
+        "result": "First colour pictures from the ground",
+        "more": {
+          "text": [
+            "Both landers were built to last 32 minutes. Venera 13 held out for 127 minutes at 457 °C, longer than any other lander on Venus. Microphones recorded the wind, the first sound ever recorded on another planet.",
+            "Venera 14 had bad luck. An arm was to test how firm the soil is, but a thrown-off lens cap lay exactly under it, so it tested the lens cap."
+          ],
+          "media": []
+        }
+      },
+      {
+        "date": "11 and 15 June 1985",
+        "name": "Vega 1 and 2",
+        "who": "Soviet Union and partners",
+        "result": "Two balloons flew in the clouds for more than 46 hours; the spacecraft went on to Halley’s Comet"
+      },
+      {
+        "date": "10 August 1990",
+        "name": "Magellan",
+        "who": "NASA (United States)",
+        "result": "Mapped 98% of the planet by radar",
+        "more": {
+          "text": [
+            "Magellan was put together partly from spare parts of earlier spacecraft. It sent back more data than all NASA’s earlier planetary missions together. Its pictures are still the most detailed we have of the whole planet, and scientists keep finding new things in them.",
+            "On 13 October 1994 it was steered into the air of Venus on purpose, to measure that too, and burned up."
+          ],
+          "media": [
+            {
+              "commons": "File:Venus Dickinson Crater.jpg",
+              "title": "The crater Dickinson, 69 km wide, in a radar picture by Magellan. In such a picture, bright usually means rough ground that throws the radio waves back, not light colour",
+              "file": "solar-system/venus/venus-dickinson-crater-5463f6.webp",
+              "thumb": "solar-system/venus/venus-dickinson-crater-5463f6-thumb.webp",
+              "width": 813,
+              "height": 960,
+              "license": "Public domain",
+              "author": "Magellan Team (NASA - Jet Propulsion Laboratory)",
+              "source": "https://commons.wikimedia.org/wiki/File:Venus_Dickinson_Crater.jpg"
+            }
+          ]
+        }
+      },
+      {
+        "date": "11 April 2006",
+        "name": "Venus Express",
+        "who": "ESA (Europe)",
+        "result": "Watched the air from 2006 to 2014 and found a huge double whirlwind at the south pole"
+      },
+      {
+        "date": "7 December 2015",
+        "name": "Akatsuki",
+        "who": "JAXA (Japan)",
+        "say": {
+          "word": "Akatsuki",
+          "simpleEn": "ah-KAHTS-kee",
+          "simpleRu": "а-КА́Ц-ки"
+        },
+        "result": "Studied the weather for more than eight years, after missing Venus at the first try",
+        "more": {
+          "text": [
+            "The name means “dawn”. In December 2010 the spacecraft failed to go into orbit and flew past. Its engineers let it circle the Sun for five years and tried again with the small steering engines, and this time it worked.",
+            "Akatsuki showed a huge standing wave in the clouds, made by air flowing over mountains, and helped to explain why the air races round the planet in about four days while the ground hardly turns."
+          ],
+          "media": [
+            {
+              "commons": "File:Venus - December 23 2016.png",
+              "title": "The clouds on 23 December 2016, from ultraviolet pictures by Akatsuki. The colours are false. The dark streaks soak up ultraviolet light; nobody is sure what they are made of",
+              "file": "solar-system/venus/venus-december-23-2016-cb30ee.webp",
+              "thumb": "solar-system/venus/venus-december-23-2016-cb30ee-thumb.webp",
+              "width": 960,
+              "height": 960,
+              "license": "CC BY 2.0",
+              "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+              "author": "Kevin M. Gill",
+              "source": "https://commons.wikimedia.org/wiki/File:Venus_-_December_23_2016.png"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "now": {
+    "asOf": "2027-01-02",
+    "items": [
+      "No spacecraft is working at Venus. The last one, Akatsuki, fell silent in April 2024, and Japan ended the mission on 18 September 2025. ESA’s Solar Orbiter flew past on 24 December 2026 to tilt its path round the Sun.",
+      "India plans to send an orbiter on 29 March 2028. It should arrive in July 2028.",
+      "NASA’s DAVINCI is now planned for December 2030. It is to drop a probe through the clouds that measures the air and takes photographs on the way down.",
+      "Two orbiters with radar are to follow in 2032: ESA’s EnVision and NASA’s VERITAS. NASA was to build EnVision’s radar but has pulled out, as it confirmed in October 2026. Europe is working on its own radar, and the launch moved back a year.",
+      "A small private probe by the company Rocket Lab and the university MIT is to look for organic molecules in the clouds. It has no launch date, because its new rocket, Neutron, has never flown.",
+      "In February 2026 Italian researchers reported what looks like a lava tunnel about 1 km wide under the volcano Nyx Mons. They found it in Magellan’s old radar data. It would be the first one known on Venus.",
+      "In the first half of 2027 Venus is a morning star, seen before sunrise. In August it passes behind the Sun. By late November it is an evening star again, seen after sunset, and stands very close to Mars."
+    ]
+  },
+  "seeing": {
+    "rows": [
+      {
+        "label": "When to look",
+        "value": "After sunset or before sunrise"
+      },
+      {
+        "label": "Brightness",
+        "value": "Up to magnitude −4.9",
+        "note": "only the Sun and the Moon are brighter"
+      },
+      {
+        "label": "Distance from the Sun in the sky",
+        "value": "about 47° at most"
+      },
+      {
+        "label": "Next transit",
+        "value": "December 2117"
+      }
+    ],
+    "text": [
+      "Venus is the famous morning star and evening star. It is a white light that no star can match, for some months in the evening, then for some months in the morning. The ancient Greeks at first took it for two stars and called them Phosphorus and Hesperus. When it is bright enough and the sky is clear, you can even find it by day.",
+      "A small telescope shows that Venus has phases like the Moon. It looks largest as a thin crescent, when it is close to us. Galileo saw the phases in 1610, and they were strong evidence that the planets go round the Sun and not round Earth.",
+      "Very rarely Venus passes straight in front of the Sun. Such transits come in pairs eight years apart, and then not again for more than a century. The last pair was in 2004 and 2012. In 1768 Captain Cook set out for Tahiti to watch one, because transits helped to measure the distance to the Sun."
+    ],
+    "media": [
+      {
+        "commons": "File:SDO 2012 Venus Transit - Path Sequence - Full Sun.jpg",
+        "title": "Venus crossing the Sun on 5 and 6 June 2012, put together from pictures by NASA’s Solar Dynamics Observatory. They were taken in ultraviolet light, so the gold is not the Sun’s natural colour",
+        "file": "solar-system/venus/sdo-2012-venus-transit-path-sequence-full-sun-2d7d56.webp",
+        "thumb": "solar-system/venus/sdo-2012-venus-transit-path-sequence-full-sun-2d7d56-thumb.webp",
+        "width": 960,
+        "height": 960,
+        "license": "Public domain",
+        "author": "NASA/Goddard Space Flight Center/SDO",
+        "source": "https://commons.wikimedia.org/wiki/File:SDO_2012_Venus_Transit_-_Path_Sequence_-_Full_Sun.jpg"
+      },
+      {
+        "commons": "File:Moon Jupiter Venus.JPG",
+        "title": "Venus as the evening star over Madrid on 20 June 2015: the bright point on the right. To the left are the Moon and, above it, Jupiter",
+        "file": "solar-system/venus/moon-jupiter-venus-37d13c.webp",
+        "thumb": "solar-system/venus/moon-jupiter-venus-37d13c-thumb.webp",
+        "width": 720,
+        "height": 960,
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "author": "Jorge Simonet",
+        "source": "https://commons.wikimedia.org/wiki/File:Moon_Jupiter_Venus.JPG"
+      }
+    ]
+  },
+  "records": [
+    "Venus is the hottest planet in the Solar System.",
+    "No planet turns more slowly: one turn takes 243 Earth days.",
+    "Its orbit is closer to a perfect circle than that of any other planet."
+  ],
+  "name": {
+    "text": [
+      "The Romans named the planet after Venus, their goddess of love and beauty. It is the only planet with the name of a goddess.",
+      "The symbol ♀ also stands for “female”. It is often said to be a simple picture of the goddess’s hand mirror, but this origin is now thought unlikely."
+    ]
+  },
+  "actually": [
+    {
+      "belief": "Under its clouds, Venus is a warm, wet world of swamps and jungles.",
+      "truth": "For decades this was a favourite of science fiction, and the Nobel Prize winner Svante Arrhenius helped to spread it. Then the first spacecraft measured the heat. The ground is bone dry, and the clouds are acid, not water."
+    },
+    {
+      "belief": "On Venus a day is longer than a year.",
+      "truth": "Only one turn against the stars is. Nobody on the ground would count days that way. From one sunrise to the next it is only about half a Venus year."
+    },
+    {
+      "belief": "That strange bright light in the sky must be a UFO.",
+      "truth": "It is often Venus. No other point of light in the sky is as bright, and when it stands low after sunset or before sunrise it is hard to miss."
+    }
+  ],
+  "open": [
+    "Is there phosphine in the clouds, and does it mean life? In September 2020 a team led by Jane Greaves reported this gas, which on Earth comes from microbes and from industry. Other teams looked at the same data and found nothing, or explained the signal by sulphur dioxide. The first team itself soon spoke of a much weaker, tentative signal. Searches since then have disagreed too, and nobody has shown that anything lives there.",
+    "Did Venus ever have seas? Some models gave it liquid water for up to four billion years. A study published in December 2026 says 300 million years at most, if at all: wet, thick air would have made the planet spin faster, the shading clouds would have thinned, and the seas would have boiled away. This too is a computer model, not an observation.",
+    "Why does Venus turn backwards? One theory is that the Sun’s pull and the heated, heavy air slowly changed its spin over billions of years. Another is a great collision long ago."
+  ],
+  "photos": [
+    {
+      "commons": "File:Venus 2 Approach Image.jpg",
+      "title": "Venus in June 2007, seen by NASA’s MESSENGER on its way to Mercury: an even layer of clouds with hardly any pattern. It is one frame of a colour series, so it is shown in black and white",
+      "file": "solar-system/venus/venus-2-approach-image-88a76f.webp",
+      "thumb": "solar-system/venus/venus-2-approach-image-88a76f-thumb.webp",
+      "width": 938,
+      "height": 960,
+      "license": "Public domain",
+      "author": "NASA/Johns Hopkins University Applied Physics Laboratory/Carnegie Institution of Washington",
+      "source": "https://commons.wikimedia.org/wiki/File:Venus_2_Approach_Image.jpg"
+    },
+    {
+      "commons": "File:Wispr venus image.png",
+      "author": "NASA/Johns Hopkins APL/Naval Research Laboratory",
+      "title": "The night side, seen by NASA’s Parker Solar Probe in July 2020. The large dark patch is the highland Aphrodite Terra: it is cooler than the glowing plains around it. The streaks are space dust and particles, and the black spot below is a fault of the camera",
+      "file": "solar-system/venus/wispr-venus-image-3fc57e.webp",
+      "thumb": "solar-system/venus/wispr-venus-image-3fc57e-thumb.webp",
+      "width": 832,
+      "height": 960,
+      "license": "Public domain",
+      "source": "https://commons.wikimedia.org/wiki/File:Wispr_venus_image.png"
+    },
+    {
+      "commons": "File:PIA00084 Eistla region pancake volcanoes.jpg",
+      "title": "Two “pancake” volcanoes, each 65 km wide and less than 1 km high, made of thick, sticky lava. Radar picture by Magellan",
+      "file": "solar-system/venus/pia00084-eistla-region-pancake-volcanoes-6201ff.webp",
+      "thumb": "solar-system/venus/pia00084-eistla-region-pancake-volcanoes-6201ff-thumb.webp",
+      "width": 960,
+      "height": 614,
+      "license": "Public domain",
+      "author": "NASA/Jet Propulsion Laboratory",
+      "source": "https://commons.wikimedia.org/wiki/File:PIA00084_Eistla_region_pancake_volcanoes.jpg"
+    },
+    {
+      "commons": "File:Akna montes PIA00250.jpg",
+      "title": "The mountain range Akna Montes, long ridges pushed up side by side. The round crater is 22 km wide and is called Wanda. Radar picture by Magellan",
+      "file": "solar-system/venus/akna-montes-pia00250-0e6bb3.webp",
+      "thumb": "solar-system/venus/akna-montes-pia00250-0e6bb3-thumb.webp",
+      "width": 577,
+      "height": 960,
+      "license": "Public domain",
+      "author": "NASA - Jet Propulsion Laboratory",
+      "source": "https://commons.wikimedia.org/wiki/File:Akna_montes_PIA00250.jpg"
+    },
+    {
+      "commons": "File:Vénus par Hubble.jpg",
+      "title": "Venus half lit, seen by the Hubble Space Telescope in ultraviolet light on 24 January 1995 from 113.6 million km away. The colour is false",
+      "file": "solar-system/venus/venus-par-hubble-53edfe.webp",
+      "thumb": "solar-system/venus/venus-par-hubble-53edfe-thumb.webp",
+      "width": 489,
+      "height": 711,
+      "license": "Public domain",
+      "author": "L. Esposito (University of Colorado, Boulder), and NASA",
+      "source": "https://commons.wikimedia.org/wiki/File:V%C3%A9nus_par_Hubble.jpg"
+    },
+    {
+      "commons": "File:Venus Danilova Aglaonice Saskia.png",
+      "title": "The “crater farm”: the craters Danilova, Aglaonice and Saskia. Aglaonice, at the top right, is 65 km wide. Radar picture by Magellan",
+      "file": "solar-system/venus/venus-danilova-aglaonice-saskia-fd6054.webp",
+      "thumb": "solar-system/venus/venus-danilova-aglaonice-saskia-fd6054-thumb.webp",
+      "width": 504,
+      "height": 493,
+      "license": "Public domain",
+      "author": "Credit: Magellan Team, JPL, NASA.",
+      "source": "https://commons.wikimedia.org/wiki/File:Venus_Danilova_Aglaonice_Saskia.png"
+    }
+  ]
+}

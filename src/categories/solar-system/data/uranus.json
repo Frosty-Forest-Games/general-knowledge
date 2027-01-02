@@ -1,0 +1,662 @@
+{
+  "id": "uranus",
+  "kind": "planet",
+  "names": {
+    "en": "Uranus",
+    "ru": "Уран"
+  },
+  "symbol": "♅",
+  "hook": "Uranus lies on its side: each of its poles has 42 years of sunlight, then 42 years of darkness.",
+  "photo": {
+    "commons": "File:Uranus Voyager2 color calibrated.png",
+    "title": "Uranus on 23 January 1986, seen by Voyager 2. The colours have been adjusted to show the planet as it really looks",
+    "file": "solar-system/uranus/uranus-voyager2-color-calibrated-44ca7b.webp",
+    "thumb": "solar-system/uranus/uranus-voyager2-color-calibrated-44ca7b-thumb.webp",
+    "width": 830,
+    "height": 830,
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "author": "Ardenau4",
+    "source": "https://commons.wikimedia.org/wiki/File:Uranus_Voyager2_color_calibrated.png"
+  },
+  "keys": [
+    {
+      "label": "Type",
+      "value": "Ice giant, seventh planet from the Sun"
+    },
+    {
+      "label": "Diameter",
+      "value": "51,118 km",
+      "note": "at the equator"
+    },
+    {
+      "label": "Distance from the Sun",
+      "value": "2,867 million km",
+      "note": "average"
+    },
+    {
+      "label": "Day",
+      "value": "17 hours 15 minutes",
+      "note": "one full turn"
+    },
+    {
+      "label": "Year",
+      "value": "84 Earth years"
+    },
+    {
+      "label": "Temperature",
+      "value": "−224 to −197 °C",
+      "note": "the coldest air, and the air where the pressure is about the same as on Earth"
+    },
+    {
+      "label": "Moons",
+      "value": "29"
+    }
+  ],
+  "numbers": {
+    "diameterKm": 51118,
+    "massEarths": 14.54,
+    "sunAu": 19.165,
+    "dayHours": 17.248,
+    "yearDays": 30685.4,
+    "moons": 29
+  },
+  "size": {
+    "rows": [
+      {
+        "label": "Width compared with Earth",
+        "value": "4 times"
+      },
+      {
+        "label": "Circumference",
+        "value": "about 160,600 km",
+        "note": "calculated"
+      },
+      {
+        "label": "Earths that would fit inside",
+        "value": "63"
+      },
+      {
+        "label": "Mass",
+        "value": "14.5 times Earth’s"
+      },
+      {
+        "label": "Gravity",
+        "value": "92% of Earth’s"
+      }
+    ],
+    "text": [
+      "Uranus is slightly wider than its neighbour Neptune, but Neptune is heavier. Only Saturn is less dense."
+    ]
+  },
+  "distance": {
+    "rows": [
+      {
+        "label": "From the Sun",
+        "value": "19 times as far as Earth"
+      },
+      {
+        "label": "Closest to the Sun",
+        "value": "2,733 million km"
+      },
+      {
+        "label": "Farthest from the Sun",
+        "value": "3,001 million km"
+      },
+      {
+        "label": "Nearest to Earth",
+        "value": "2,581 million km",
+        "note": "the least possible"
+      },
+      {
+        "label": "Farthest from Earth",
+        "value": "3,154 million km"
+      },
+      {
+        "label": "Sunlight arrives after",
+        "value": "2 hours 40 minutes"
+      }
+    ],
+    "text": [
+      "Voyager 2 left Earth on 20 August 1977 and flew past Uranus on 24 January 1986, almost eight and a half years later (calculated). It had visited Jupiter and Saturn on the way."
+    ]
+  },
+  "dayYear": {
+    "rows": [
+      {
+        "label": "One turn on its axis",
+        "value": "17 hours 14 minutes 52 seconds"
+      },
+      {
+        "label": "Once round the Sun",
+        "value": "30,685 Earth days"
+      },
+      {
+        "label": "Tilt of the axis",
+        "value": "97.8°",
+        "note": "Earth: 23.4°"
+      }
+    ],
+    "text": [
+      "Earth spins more or less upright; Uranus rolls round the Sun like a ball. That gives it the most extreme seasons in the Solar System. Around midsummer one pole points at the Sun, and the other half of the planet lies in a long, dark winter.",
+      "Spring began in the northern half in 2007, and midsummer there comes in 2030. In the meantime the north has been growing brighter.",
+      "Uranus also turns backwards: only Venus does the same. Its day is hard to measure, because there is no solid ground to watch. In 2025 astronomers followed its polar lights in more than ten years of Hubble pictures and found that one turn takes 28 seconds longer than Voyager 2 had measured."
+    ],
+    "media": [
+      {
+        "commons": "File:Going, Going, Gone- Hubble Captures Uranus' Rings on Edge (opo0732a).jpg",
+        "title": "Uranus as Hubble saw it in 2003, 2005 and 2007. As the years pass we see the rings from different angles, and on 14 August 2007 exactly from the side. The colours are not natural: infrared and ultraviolet light were used too",
+        "file": "solar-system/uranus/going-going-gone-hubble-captures-uranus-rings-on-e-df042d.webp",
+        "thumb": "solar-system/uranus/going-going-gone-hubble-captures-uranus-rings-on-e-df042d-thumb.webp",
+        "width": 960,
+        "height": 768,
+        "license": "Public domain",
+        "author": "NASA, ESA, and M. Showalter (SETI Institute)",
+        "source": "https://commons.wikimedia.org/wiki/File:Going,_Going,_Gone-_Hubble_Captures_Uranus%27_Rings_on_Edge_(opo0732a).jpg"
+      }
+    ]
+  },
+  "inside": {
+    "layers": [
+      {
+        "name": "Rocky core",
+        "outerKm": 5000,
+        "about": "Small: less than a fifth of the way out"
+      },
+      {
+        "name": "Hot “icy” fluid",
+        "outerKm": 20300,
+        "about": "Water, methane and ammonia: at least 80% of the planet’s mass"
+      },
+      {
+        "name": "Gas",
+        "outerKm": 25362,
+        "about": "Mostly hydrogen and helium"
+      }
+    ],
+    "text": [
+      "The name “ice giant” can mislead. Astronomers use “ice” for water, methane and ammonia, whether they are frozen or not. Inside Uranus they form a hot, thick fluid, at almost 5,000 °C near the core.",
+      "This is the usual picture, but not a certain one. A study by the University of Zurich in 2025 found that Uranus could just as well be made mostly of rock. Its authors say that only new spacecraft could settle the question.",
+      "It may rain diamonds down there. The idea is that great pressure breaks up methane and squeezes its carbon into crystals, which sink. Tiny diamonds have formed in laboratory experiments, but nobody has seen this happen in a planet."
+    ]
+  },
+  "surface": {
+    "rows": [
+      {
+        "label": "Solid surface",
+        "value": "None"
+      },
+      {
+        "label": "Air",
+        "value": "82.5% hydrogen, 15.2% helium, 2.3% methane"
+      },
+      {
+        "label": "Strongest winds",
+        "value": "about 900 km/h"
+      }
+    ],
+    "text": [
+      "Methane gives Uranus its pale blue-green colour: it swallows the red part of the sunlight and sends the rest back. The clouds also contain hydrogen sulphide, the gas that makes rotten eggs smell.",
+      "When Voyager 2 flew past in 1986, Uranus looked almost blank: it counted only ten clouds on the whole planet. Since then telescopes have seen storms, bright clouds and a dark spot.",
+      "The planet’s magnetic field is lopsided: it is tilted by nearly 60 degrees and its centre is a third of the way out. So the polar lights do not glow near the poles, as they do on Earth."
+    ],
+    "media": [
+      {
+        "commons": "File:Uranus close-up view (NIRCam) - weic2332a.jpg",
+        "title": "Uranus seen by the Webb telescope on 4 September 2023, in infrared light shown as blue and white. The white patch is the cap over the north pole; the blue dots are moons",
+        "file": "solar-system/uranus/uranus-close-up-view-nircam-weic2332a-035c0e.webp",
+        "thumb": "solar-system/uranus/uranus-close-up-view-nircam-weic2332a-035c0e-thumb.webp",
+        "width": 960,
+        "height": 694,
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+        "author": "NASA, ESA, CSA, STScI",
+        "source": "https://commons.wikimedia.org/wiki/File:Uranus_close-up_view_(NIRCam)_-_weic2332a.jpg"
+      }
+    ]
+  },
+  "moons": {
+    "text": [
+      "Most moons in the Solar System have names from Greek or Roman myths. Those of Uranus are named after characters of William Shakespeare and the poet Alexander Pope. John Herschel, whose father had discovered the planet, proposed the first four names in 1852.",
+      "No other planet has so many small inner moons: fourteen of them circle inside the orbits of the five large ones. They disturb each other, and calculations show that some may collide one day: Cupid and Belinda probably within ten million years."
+    ],
+    "cards": [
+      {
+        "id": "titania",
+        "name": {
+          "en": "Titania",
+          "ru": "Титания"
+        },
+        "discovered": "11 January 1787, by William Herschel",
+        "diameter": "1,578 km (average, calculated)",
+        "distance": "about 436,000 km from Uranus",
+        "orbit": "8.7 days",
+        "fact": "The largest moon of Uranus, named after the queen of the fairies in “A Midsummer Night’s Dream”. One of its canyons, Messina Chasma, runs for about 1,500 km, from the equator almost to the south pole.",
+        "photo": {
+          "commons": "File:PIA00039 Titania.jpg",
+          "title": "Titania on 24 January 1986: the sharpest picture Voyager 2 took of it, in black and white",
+          "file": "solar-system/uranus/pia00039-titania-d5c245.webp",
+          "thumb": "solar-system/uranus/pia00039-titania-d5c245-thumb.webp",
+          "width": 960,
+          "height": 960,
+          "license": "Public domain",
+          "author": "NASA/JPL",
+          "source": "https://commons.wikimedia.org/wiki/File:PIA00039_Titania.jpg"
+        }
+      },
+      {
+        "id": "oberon",
+        "name": {
+          "en": "Oberon",
+          "ru": "Оберон"
+        },
+        "discovered": "11 January 1787, by William Herschel",
+        "diameter": "1,523 km (average, calculated)",
+        "distance": "about 584,000 km from Uranus",
+        "orbit": "13.5 days",
+        "fact": "Oberon, king of the fairies in the same play, has more craters than any other moon of Uranus. That tells us that its surface is the oldest. The largest known crater, Hamlet, is 206 km wide.",
+        "photo": {
+          "commons": "File:Oberon - PIA00034.jpg",
+          "title": "Oberon on 24 January 1986, the best picture Voyager 2 took of it. The colour was put together from three filters. At the lower left edge a mountain stands out",
+          "file": "solar-system/uranus/oberon-pia00034-9e6a94.webp",
+          "thumb": "solar-system/uranus/oberon-pia00034-9e6a94-thumb.webp",
+          "width": 500,
+          "height": 500,
+          "license": "Public domain",
+          "author": "NASA/JPL",
+          "source": "https://commons.wikimedia.org/wiki/File:Oberon_-_PIA00034.jpg"
+        }
+      },
+      {
+        "id": "umbriel",
+        "name": {
+          "en": "Umbriel",
+          "ru": "Умбриэль"
+        },
+        "discovered": "24 October 1851, by William Lassell",
+        "diameter": "1,169 km (average, calculated)",
+        "distance": "about 266,000 km from Uranus",
+        "orbit": "4.1 days",
+        "fact": "The darkest of the large moons: it reflects only 16% of the light that falls on it, and nobody knows why. Its name fits: in Pope’s poem “The Rape of the Lock” Umbriel is a gloomy spirit, and the Latin word “umbra” means shadow.",
+        "photo": {
+          "commons": "File:PIA00040 Umbrielx2.47.jpg",
+          "title": "Umbriel on 24 January 1986, seen by Voyager 2 in black and white. The bright ring at the top lies on the floor of the crater Wunda",
+          "file": "solar-system/uranus/pia00040-umbrielx2-47-3c30b6.webp",
+          "thumb": "solar-system/uranus/pia00040-umbrielx2-47-3c30b6-thumb.webp",
+          "width": 620,
+          "height": 620,
+          "license": "Public domain",
+          "author": "NASA / Jet Propulsion Lab",
+          "source": "https://commons.wikimedia.org/wiki/File:PIA00040_Umbrielx2.47.jpg"
+        }
+      },
+      {
+        "id": "ariel",
+        "name": {
+          "en": "Ariel",
+          "ru": "Ариэль"
+        },
+        "discovered": "24 October 1851, by William Lassell",
+        "diameter": "1,158 km (average, calculated)",
+        "distance": "about 191,000 km from Uranus",
+        "orbit": "2.5 days",
+        "fact": "The brightest of the five, with what seems to be the youngest surface. Deep cracks cross it. In one study their pattern could only be explained by an ocean that once lay below, perhaps 170 km deep.",
+        "photo": {
+          "commons": "File:PIA01534.jpg",
+          "title": "Ariel on 24 January 1986, put together from the four sharpest pictures of Voyager 2, in black and white",
+          "file": "solar-system/uranus/pia01534-99bc4e.webp",
+          "thumb": "solar-system/uranus/pia01534-99bc4e-thumb.webp",
+          "width": 847,
+          "height": 960,
+          "license": "Public domain",
+          "author": "NASA/JPL",
+          "source": "https://commons.wikimedia.org/wiki/File:PIA01534.jpg"
+        }
+      },
+      {
+        "id": "miranda",
+        "name": {
+          "en": "Miranda",
+          "ru": "Миранда"
+        },
+        "discovered": "16 February 1948, by Gerard Kuiper",
+        "diameter": "472 km (average, calculated)",
+        "distance": "about 130,000 km from Uranus",
+        "orbit": "34 hours",
+        "fact": "NASA compares Miranda to Frankenstein’s monster: it looks pieced together from parts that do not fit. Its cliff Verona Rupes may be the highest in the Solar System. Estimates run from 5 to 20 km, and because gravity is so weak, a fall from the top would take 6 to 13 minutes.",
+        "photo": {
+          "commons": "File:Miranda as seen by Voyager 2 - GPN-2003-000005.jpg",
+          "title": "Miranda, put together from pictures Voyager 2 took as it flew past in January 1986",
+          "file": "solar-system/uranus/miranda-as-seen-by-voyager-2-gpn-2003-000005-e475cf.webp",
+          "thumb": "solar-system/uranus/miranda-as-seen-by-voyager-2-gpn-2003-000005-e475cf-thumb.webp",
+          "width": 949,
+          "height": 960,
+          "license": "Public domain",
+          "author": "NASA",
+          "source": "https://commons.wikimedia.org/wiki/File:Miranda_as_seen_by_Voyager_2_-_GPN-2003-000005.jpg"
+        }
+      }
+    ],
+    "others": {
+      "asOf": "2027-01-02",
+      "list": [
+        {
+          "name": "Cordelia",
+          "km": 40,
+          "year": 1986
+        },
+        {
+          "name": "Ophelia",
+          "km": 42,
+          "year": 1986
+        },
+        {
+          "name": "Bianca",
+          "km": 54,
+          "year": 1986
+        },
+        {
+          "name": "Cressida",
+          "km": 82,
+          "year": 1986
+        },
+        {
+          "name": "Desdemona",
+          "km": 70,
+          "year": 1986
+        },
+        {
+          "name": "Juliet",
+          "km": 106,
+          "year": 1986
+        },
+        {
+          "name": "Portia",
+          "km": 140,
+          "year": 1986
+        },
+        {
+          "name": "Rosalind",
+          "km": 72,
+          "year": 1986
+        },
+        {
+          "name": "Belinda",
+          "km": 90,
+          "year": 1986
+        },
+        {
+          "name": "Puck",
+          "km": 162,
+          "year": 1985
+        },
+        {
+          "name": "Caliban",
+          "km": 72,
+          "year": 1997
+        },
+        {
+          "name": "Sycorax",
+          "km": 150,
+          "year": 1997
+        },
+        {
+          "name": "Prospero",
+          "km": 50,
+          "year": 1999
+        },
+        {
+          "name": "Setebos",
+          "km": 48,
+          "year": 1999
+        },
+        {
+          "name": "Stephano",
+          "km": 32,
+          "year": 1999
+        },
+        {
+          "name": "Trinculo",
+          "km": 18,
+          "year": 2001
+        },
+        {
+          "name": "Francisco",
+          "km": 22,
+          "year": 2001
+        },
+        {
+          "name": "Margaret",
+          "km": 20,
+          "year": 2003
+        },
+        {
+          "name": "Ferdinand",
+          "km": 20,
+          "year": 2001
+        },
+        {
+          "name": "Perdita",
+          "km": 26,
+          "year": 1986
+        },
+        {
+          "name": "Mab",
+          "km": 24,
+          "year": 2003
+        },
+        {
+          "name": "Cupid",
+          "km": 18,
+          "year": 2003
+        },
+        {
+          "name": "S/2025 U1",
+          "km": null,
+          "year": 2025
+        },
+        {
+          "name": "S/2023 U1",
+          "km": 8,
+          "year": 2023
+        }
+      ]
+    }
+  },
+  "rings": {
+    "rows": [
+      {
+        "label": "Known rings",
+        "value": "13"
+      },
+      {
+        "label": "Discovered",
+        "value": "10 March 1977"
+      },
+      {
+        "label": "Width of most rings",
+        "value": "a few kilometres"
+      }
+    ],
+    "text": [
+      "The rings were found by accident. Astronomers on board a flying telescope wanted to study the planet’s air as Uranus passed in front of a star. The star blinked five times before it disappeared behind the planet, and five times after it came out again.",
+      "They are hard to see, because they are extremely dark: they reflect only about 2% of the light. They are probably much younger than the planet, and may be what is left of one or more shattered moons. The two outermost rings are different: one is reddish and dusty, the other blue and made of specks of ice from the little moon Mab."
+    ],
+    "media": [
+      {
+        "commons": "File:Uranian rings PIA01977.jpg",
+        "title": "Nine rings, seen by Voyager 2 on 22 January 1986. The brightest, at the top, is called Epsilon. The bright dots are faults of the camera",
+        "file": "solar-system/uranus/uranian-rings-pia01977-f64359.webp",
+        "thumb": "solar-system/uranus/uranian-rings-pia01977-f64359-thumb.webp",
+        "width": 754,
+        "height": 735,
+        "license": "Public domain",
+        "author": "NASA",
+        "source": "https://commons.wikimedia.org/wiki/File:Uranian_rings_PIA01977.jpg"
+      },
+      {
+        "commons": "File:FDS 26852.19 Rings of Uranus.png",
+        "title": "The rings lit from behind, photographed by Voyager 2 from the shadow of Uranus in January 1986. Lanes of fine dust show up that are invisible from the front. The short streaks are stars",
+        "file": "solar-system/uranus/fds-26852-19-rings-of-uranus-cbf8af.webp",
+        "thumb": "solar-system/uranus/fds-26852-19-rings-of-uranus-cbf8af-thumb.webp",
+        "width": 720,
+        "height": 638,
+        "license": "Public domain",
+        "author": "NASA/Jet Propulsion Lab-Caltech/University of Arizona/Texas A&M University",
+        "source": "https://commons.wikimedia.org/wiki/File:FDS_26852.19_Rings_of_Uranus.png"
+      }
+    ]
+  },
+  "missions": {
+    "text": [
+      "Only one spacecraft has ever visited Uranus."
+    ],
+    "list": [
+      {
+        "date": "24 January 1986",
+        "name": "Voyager 2",
+        "who": "NASA (United States)",
+        "result": "Flew past at a distance of 81,500 km; discovered 10 moons, 2 rings and a magnetic field",
+        "more": {
+          "text": [
+            "After a journey of more than eight years, Voyager 2 gathered much of what we know about the planet, its rings and its moons in just six hours.",
+            "The timing was unlucky. A study of 2024 found that a burst of particles from the Sun had squashed the planet’s magnetic field just before the visit, something that happens only about 4% of the time. So for nearly 40 years Uranus seemed stranger than it is."
+          ],
+          "media": [
+            {
+              "commons": "File:PIA00032 Uranus in True and False Color.jpg",
+              "title": "Uranus on 17 January 1986, seen by Voyager 2. Left: as the human eye would see it. Right: false colours and strong contrast bring out details around the pole",
+              "file": "solar-system/uranus/pia00032-uranus-in-true-and-false-color-3534a4.webp",
+              "thumb": "solar-system/uranus/pia00032-uranus-in-true-and-false-color-3534a4-thumb.webp",
+              "width": 960,
+              "height": 480,
+              "license": "Public domain",
+              "author": "NASA/JPL",
+              "source": "https://commons.wikimedia.org/wiki/File:PIA00032_Uranus_in_True_and_False_Color.jpg"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "seeing": {
+    "rows": [
+      {
+        "label": "Best time",
+        "value": "Around opposition, once a year"
+      },
+      {
+        "label": "Next opposition",
+        "value": "30 November 2027"
+      }
+    ],
+    "text": [
+      "On a very dark night, people with good eyes can just see Uranus without help, as a faint star. Binoculars find it easily, and a small telescope shows a tiny greenish disc. At opposition Earth stands between Uranus and the Sun."
+    ]
+  },
+  "records": [
+    "Uranus has the coldest atmosphere of all the planets: down to −224 °C.",
+    "It was the first planet found with a telescope."
+  ],
+  "name": {
+    "text": [
+      "William Herschel discovered Uranus on 13 March 1781 from the garden of his house in Bath, England, with a telescope he had made himself. At first he took it for a comet. Others had seen it before him and thought it was a star: John Flamsteed listed it in 1690 as 34 Tauri.",
+      "Herschel wanted to call it George’s Star, after King George III. Few people outside Britain liked that. The German astronomer Johann Bode proposed Uranus, the Greek god of the sky and father of Saturn; Britain’s almanac only gave in in 1850. It is the only planet whose English name comes from Greek mythology.",
+      "There are two symbols. In ♅ a globe carries an H for Herschel. Astronomers more often use ⛢, which combines the signs for iron and gold: it stood for platinum, a metal described only a few decades before."
+    ]
+  },
+  "actually": [
+    {
+      "belief": "Neptune is the farthest planet from the Sun, so it must be the coldest.",
+      "truth": "The lowest temperature measured on any planet belongs to Uranus, −224 °C, although it is much nearer to the Sun. Distance is not everything: Neptune gives off more than twice as much energy as it gets from the Sun, Uranus hardly more than it gets."
+    },
+    {
+      "belief": "Uranus has gone completely cold inside.",
+      "truth": "That idea rested on a single measurement by Voyager 2. In 2025 researchers from Oxford and NASA put together decades of observations and found that Uranus gives off about 15% more energy than it receives from the Sun. Another study came to a similar figure. So Uranus still has some heat of its own."
+    }
+  ],
+  "open": [
+    "What tipped Uranus over? The usual guess is a collision with a body at least as large as Earth, long ago. Others think that a large moon, or a much larger set of rings, slowly pulled the planet over.",
+    "Do the large moons hide oceans? NASA scientists calculated in 2023 that Ariel, Umbriel, Titania and Oberon probably have a layer of salt water under the ice. But these are calculations; no ocean has been found yet.",
+    "Why is the thin air high above the clouds so hot? It reaches more than 500 °C, and neither sunlight nor the polar lights can supply that much heat."
+  ],
+  "photos": [
+    {
+      "commons": "File:Uranus Final Image.jpg",
+      "title": "A farewell: the thin crescent of Uranus on 25 January 1986, when Voyager 2 had left the planet behind and set out for Neptune",
+      "file": "solar-system/uranus/uranus-final-image-9e1c4e.webp",
+      "thumb": "solar-system/uranus/uranus-final-image-9e1c4e-thumb.webp",
+      "width": 794,
+      "height": 960,
+      "license": "Public domain",
+      "author": "NASA",
+      "source": "https://commons.wikimedia.org/wiki/File:Uranus_Final_Image.jpg"
+    },
+    {
+      "commons": "File:Uranus aurorae (October 2022) (heic2503a).jpg",
+      "title": "Polar lights on Uranus: three pictures taken by Hubble in October 2022. They combine visible light with ultraviolet light, which the eye cannot see",
+      "file": "solar-system/uranus/uranus-aurorae-october-2022-heic2503a-739c35.webp",
+      "thumb": "solar-system/uranus/uranus-aurorae-october-2022-heic2503a-739c35-thumb.webp",
+      "width": 960,
+      "height": 312,
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "author": "ESA/Hubble, NASA, L. Lamy, L. Sromovsky",
+      "source": "https://commons.wikimedia.org/wiki/File:Uranus_aurorae_(October_2022)_(heic2503a).jpg"
+    },
+    {
+      "commons": "File:Uranus and Ariel (opo0642a).jpg",
+      "title": "The moon Ariel (the white dot) and its shadow cross Uranus on 26 July 2006. Hubble took the picture in infrared light, so the colours are not natural",
+      "file": "solar-system/uranus/uranus-and-ariel-opo0642a-60b5f3.webp",
+      "thumb": "solar-system/uranus/uranus-and-ariel-opo0642a-60b5f3-thumb.webp",
+      "width": 960,
+      "height": 768,
+      "license": "Public domain",
+      "author": "NASA, ESA, L. Sromovsky, H. Hammel, K. Rages",
+      "source": "https://commons.wikimedia.org/wiki/File:Uranus_and_Ariel_(opo0642a).jpg"
+    },
+    {
+      "commons": "File:New moon of Uranus.jpg",
+      "title": "The newest moon, S/2025 U1, found in this infrared picture by the Webb telescope, and 13 others. Planet, rings and moons differ so much in brightness that three versions of the picture were combined",
+      "author": "NASA, ESA, CSA, STScI, M. El Moutamid, M. Hedman",
+      "file": "solar-system/uranus/new-moon-of-uranus-d10cfa.webp",
+      "thumb": "solar-system/uranus/new-moon-of-uranus-d10cfa-thumb.webp",
+      "width": 960,
+      "height": 960,
+      "license": "Public domain",
+      "source": "https://commons.wikimedia.org/wiki/File:New_moon_of_Uranus.jpg"
+    },
+    {
+      "commons": "File:Miranda scarp.jpg",
+      "title": "Ridges, valleys and cliffs on Miranda, photographed by Voyager 2 on 24 January 1986 from 36,250 km away. The largest cliff, below and to the right of the centre, may be 5 km high, higher than the walls of the Grand Canyon",
+      "file": "solar-system/uranus/miranda-scarp-801e12.webp",
+      "thumb": "solar-system/uranus/miranda-scarp-801e12-thumb.webp",
+      "width": 960,
+      "height": 947,
+      "license": "Public domain",
+      "author": "NASA/JPL",
+      "source": "https://commons.wikimedia.org/wiki/File:Miranda_scarp.jpg"
+    },
+    {
+      "commons": "File:Uranus seen from Saturn by Cassini.jpg",
+      "title": "Uranus as a small blue dot beyond the rings of Saturn, photographed by the Cassini spacecraft on 11 April 2014. The dot was brightened and marked afterwards",
+      "file": "solar-system/uranus/uranus-seen-from-saturn-by-cassini-ad646f.webp",
+      "thumb": "solar-system/uranus/uranus-seen-from-saturn-by-cassini-ad646f-thumb.webp",
+      "width": 955,
+      "height": 960,
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "author": "NASA/JPL-Caltech/SSI/CICLOPS/Kevin M. Gill",
+      "source": "https://commons.wikimedia.org/wiki/File:Uranus_seen_from_Saturn_by_Cassini.jpg"
+    }
+  ],
+  "now": {
+    "asOf": "2027-01-02",
+    "items": [
+      "No spacecraft is on its way. American scientists have put a Uranus Orbiter and Probe at the top of their list: it would circle the planet and drop a probe into its air.",
+      "The mission is still only a plan. The US government wanted to postpone it indefinitely and asked for no money for 2027. Congress gave a first 10 million dollars for 2026, and in November 2026 a bill in the Senate called for work to start. A launch before the middle of the 2030s is unlikely, because plutonium for its power supply is short.",
+      "Chinese scientists spoke in 2022 of a small craft that would fly past Uranus as part of the Jupiter mission Tianwen-4. A Chinese notice of 2026 about that mission no longer mentions it.",
+      "In 2026 astronomers using the Webb, Hubble and Keck telescopes reported that the dusty outer ring probably comes from small moons nobody has seen yet."
+    ]
+  }
+}
