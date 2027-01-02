@@ -1,4 +1,4 @@
-# General Knowledge app: where development stands (28 December 2026)
+# General Knowledge app: where development stands (2 January 2027)
 
 The handover file: a new chat reads this first, then `CLAUDE.md`. The owner is not a programmer: explain things in plain words. Keep this file up to date after every batch.
 
@@ -11,13 +11,21 @@ A calm, mobile-first app for learning general knowledge, with four categories: *
 - Personal, non-commercial use. Interface in English. Every foreign word also gets Russian sound-spelling, and Russian names are shown, because the owner reads Russian.
 - Built with Vite, React and TypeScript. Country data is in JSON files checked against a schema.
 
-## START HERE: where the work stands (28 December 2026)
+## START HERE: where the work stands (2 January 2027)
+
+**The owner's order of 2 January 2027 (all four chosen from a list, one after another, smallest first; the 1880s and the Solar System's step 1 are approved with it):**
+
+1. Art: publish Emil Nolde's page. **Done** (2 January 2027).
+   The folder `~/apps/general-knowledge-art` is no longer needed; ask the owner before deleting it.
+2. Countries: the items of the dated re-check list in `CONTENT-NOTES.md` that are due now. **In progress.**
+3. Solar System: step 2 of `docs/Solar-System-Spec.md`. Stop after it and report.
+4. Timeline: the 1890s. Stop after it and report.
 
 **Third category, Art (spec: `docs/art-section.md`, state: `dev/ART-STATUS.md`, doubts: `dev/ART-NOTES.md`): phases 1 and 2 are done and were merged into `main` on 28 December 2026 on the owner's order.** 61 artists, 540 paintings (7 of them as text without a picture): the Dutch 17th century, and Impressionism to Expressionism with the Japanese prints. The owner now tests it on the iPhone. The whole site is about 640 MB of GitHub Pages' 1 GB.
 
-- **Emil Nolde: don't push his page or pictures before 1 January 2027** (copyright in the EU). The finished page lies only in `~/apps/general-knowledge-art/dev/held-back/`, so don't delete that folder. (The branch `art-section` was deleted on 28 December 2026 on the owner's order; the folder stays as a worktree without a branch.) See `dev/nolde.py`.
-- **Answered by the owner (28 December 2026), done:** Nolde goes in only when the owner says so, and not before 1 January 2027. Munch's "Puberty" and Gauguin's "Spirit of the Dead Watching" are removed and replaced by "Moonlight" and "Riders on the Beach". The five painters without free pictures stay as text pages. Hiroshige is pronounced the same on the Japan page as in Art.
-- **Pictures and people under 18 (owner's rule for the whole app, 28 December 2026, reworded the same day; text in `CLAUDE.md`).** Every picture with people or places was looked through. In the end 14 pictures on country pages were replaced and 7 left out, 2 Gauguins replaced and 4 paintings made text only (`textOnly`); 16 pictures taken out under the first, stricter wording are back (lists: `CONTENT-NOTES.md`, `dev/ART-NOTES.md`). **Waiting for the owner:** the country pictures left out as unsure.
+- **Emil Nolde's page** was held back until 1 January 2027 (copyright in the EU) and published on 2 January 2027.
+- **Answered by the owner (28 December 2026), done:** Munch's "Puberty" and Gauguin's "Spirit of the Dead Watching" are removed and replaced by "Moonlight" and "Riders on the Beach". The five painters without free pictures stay as text pages. Hiroshige is pronounced the same on the Japan page as in Art.
+- **Pictures and people under 18 (owner's rule for the whole app, 28 December 2026, reworded the same day; text in `CLAUDE.md`).** Every picture with people or places was looked through. In the end 14 pictures on country pages were replaced and 7 left out, 2 Gauguins replaced and 4 paintings made text only (`textOnly`); 16 pictures taken out under the first, stricter wording are back (lists: `CONTENT-NOTES.md`, `dev/ART-NOTES.md`). The four country pictures left out as unsure stay out (owner, 28 December 2026).
 - **San Marino's anthem is back** (CC BY 3.0, source named; allowed by the owner for this one).
 - **Photo credits checked in all sections (28 December 2026):** `npm run data:credits` compares all 7,669 pictures and sounds with their Commons pages; 467 credits were corrected. The rules are in `scripts/commons-credit.ts` and used by every script that fetches pictures; answers found by reading a page are in `scripts/credits-checked.json`. Run it with every batch.
 

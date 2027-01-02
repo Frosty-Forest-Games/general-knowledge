@@ -6,7 +6,7 @@ Doubts, choices and things to look at again. The countries' and planets' notes a
 
 - **Until 2028:** Ter Borch's "Treaty of Münster" is on loan to the Rijksmuseum (2026–2028); check `where` when it goes home to London.
 - **Pissarro, Rue Saint-Honoré, Effect of Rain (Madrid):** the court case of the Cassirer family was still open: on 19 October 2026 the judge said he would decide from the written papers (The Art Newspaper, 28 October 2026). Look for a ruling.
-- **Nolde: only when the owner says so, and not before 1 January 2027** (owner's answer, 28 December 2026). His works are free from that day (he died in 1956).
+- **Nolde:** published on 2 January 2027 on the owner's word. His works have been free in the EU since 1 January 2027 (he died in 1956).
 
 - **Pictures and people under 18 (owner's rule, 28 December 2026, text in `CLAUDE.md`).** All 540 paintings were looked at. Text only, confirmed by the owner: Gauguin, "Where Do We Come From?", "Ia Orana Maria" and "Arearea" (the flute player's upper body is bare, her age unknown); Kirchner, "Bathers at Moritzburg" (the Brücke also had children as models there; nobody says who these bathers are). Gauguin's "Nevermore" and "Two Tahitian Women" were replaced: don't bring them back.
 - **Allowed (owner, 28 December 2026):** Christ Child, cherubs and cupids, statues, figures from legends, mothers with babies, swimming scenes.
