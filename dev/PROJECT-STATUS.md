@@ -17,7 +17,7 @@ A calm, mobile-first app for learning general knowledge, with four categories: *
 
 1. Art: publish Emil Nolde's page. **Done** (2 January 2027).
    The folder `~/apps/general-knowledge-art` is no longer needed; ask the owner before deleting it.
-2. Countries: the items of the dated re-check list that were due. **Done** (2 January 2027): 52 countries looked at, 37 pages changed (brief: `dev/lead-tools/january.txt`). Big events of these days: the US strike on Havana (28 December) and the new US and Israeli attack on Iran (2 January): see the first line of the re-check list, to be looked at daily.
+2. Countries: the items of the dated re-check list that were due. **Done** (2 January 2027): 52 countries looked at, 37 pages changed (brief: `dev/lead-tools/january.txt`). Big events of these days: the US strike on Havana (28 December) and the new US and Israeli attack on Iran (2 January): look at them again on 9 January, not before (the owner's rule on breaking news, `CLAUDE.md`).
 3. Solar System: step 2 of `docs/Solar-System-Spec.md`. **In progress:** the code for Compare, the dwarf planets' page and the long moon lists (`dev/solar_moons.py`) is written; five helpers write mercury + venus, earth + sun, jupiter + dwarfs, saturn, uranus + neptune (brief: `dev/SOLAR-BRIEF.md`, `dev/lead-tools/solar-writer.txt`). Then: the new moons into `data/index.json` with their log, a separate audit of every page, test, publish. Stop after it and report.
 4. Timeline: the 1890s. Stop after it and report.
 
