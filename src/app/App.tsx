@@ -12,6 +12,8 @@ import { DetailSheet } from '../categories/countries/pages/DetailSheet'
 import { SolarLayout } from '../categories/solar-system/SolarLayout'
 import { SolarPage } from '../categories/solar-system/pages/SolarPage'
 import { BodyPage } from '../categories/solar-system/pages/BodyPage'
+import { ComparePage } from '../categories/solar-system/pages/ComparePage'
+import { DwarfsPage } from '../categories/solar-system/pages/DwarfsPage'
 
 // Hash-based addresses (…/#/countries/read) so reloading any screen works on GitHub Pages.
 const router = createHashRouter([
@@ -42,6 +44,8 @@ const router = createHashRouter([
     children: [
       { index: true, element: <SolarPage /> },
       // …/solar-system/mars, …/solar-system/mars?open=moons
+      { path: 'compare', element: <ComparePage /> },
+      { path: 'dwarfs', element: <DwarfsPage /> },
       { path: ':id', element: <BodyPage /> },
     ],
   },

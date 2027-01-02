@@ -1,14 +1,14 @@
 // One page of the Solar System (a planet, the Moon, the Sun): a short first screen,
 // then sections that open when tapped. A section with nothing to show is left out.
 import { useEffect, useState, type ReactNode } from 'react'
-import { useParams, useSearchParams } from 'react-router'
+import { Link, useParams, useSearchParams } from 'react-router'
 import { useViewer } from '../../../components/Viewer'
 import { Src, usePageSources } from '../../../sources/Sources'
 import { mediaUrl } from '../../countries/data'
 import type { Media } from '../../countries/schema'
 import { Credit, Facts, initials, Pictures, toViewer } from '../../countries/pages/parts'
 import page from '../../countries/pages/CountryPage.module.css'
-import { entryOf, loadBody } from '../data'
+import { entryOf, hasPage, loadBody, solarIndex } from '../data'
 import type { Block, Body, Mission, Row } from '../schema'
 import { Cutaway, Eclipses, LandingMap, Phases, SizeCompare } from './diagrams'
 import styles from '../Solar.module.css'
@@ -53,7 +53,12 @@ function Top({ b }: { b: Body }) {
   const view = useViewer()
   return (
     <header>
-      <button type="button" className={styles.hero} onClick={() => view(toViewer([b.photo], b.names.en))} aria-label={`View the photo of ${b.names.en} full-screen`}>
+      <button
+        type="button"
+        className={styles.hero}
+        onClick={() => view(toViewer([b.photo], b.names.en))}
+        aria-label={`View the photo of ${b.names.en} full-screen`}
+      >
         <img src={mediaUrl(b.photo)} alt="" />
       </button>
       <p className={styles.heroCaption}>
@@ -138,6 +143,7 @@ function sectionsOf(b: Body): Section[] {
   const block = (id: 'distance' | 'dayYear' | 'surface' | 'rings' | 'seeing' | 'name' | 'formed', title: string) =>
     s(has(b[id]), id, title, () => <Blocks b={b[id]!} p={id} />)
   const moon = b.kind === 'moon'
+  const sun = b.kind === 'star'
   return [
     ...s(b.now, 'now', 'Now and next', () => (
       <>
@@ -147,12 +153,12 @@ function sectionsOf(b: Body): Section[] {
     )),
     ...s(has(b.size), 'size', 'Size', () => (
       <>
-        {b.id !== 'earth' && <SizeCompare id={b.id} diameterKm={b.numbers.diameterKm} />}
+        {b.id !== 'earth' && <SizeCompare id={b.id} />}
         <Blocks b={b.size} p="size" />
       </>
     )),
     ...block('distance', 'Distance'),
-    ...block('dayYear', moon ? 'Day and month' : 'Day and year'),
+    ...block('dayYear', moon ? 'Day and month' : sun ? 'How it turns' : 'Day and year'),
     ...s(b.how, 'how', 'How it works', () => <How how={b.how!} />),
     ...s(true, 'inside', 'Inside', () => (
       <>
@@ -160,10 +166,10 @@ function sectionsOf(b: Body): Section[] {
         <Texts list={b.inside.text} p="inside.text" />
       </>
     )),
-    ...block('surface', moon ? 'Surface' : 'Surface, air and weather'),
+    ...block('surface', moon ? 'Surface' : sun ? 'Surface and atmosphere' : 'Surface, air and weather'),
     ...s(b.seas, 'seas', 'The “seas”', () => <Seas seas={b.seas!} />),
     ...block('formed', 'How it formed'),
-    ...s(b.moons, 'moons', 'Moons', () => <Moons moons={b.moons!} />),
+    ...s(b.moons, 'moons', 'Moons', () => <Moons moons={b.moons!} of={b.id} />),
     ...block('rings', 'Rings'),
     ...s(b.missions.list.length, 'missions', 'Missions', () => <Missions m={b.missions} />),
     ...s(b.people?.length, 'people', 'People on the Moon', () => <Walkers people={b.people!} />),
@@ -207,7 +213,7 @@ function Value({ r, p }: { r: Row; p: string }) {
   )
 }
 
-function Texts({ list, p }: { list: string[]; p: string }) {
+export function Texts({ list, p }: { list: string[]; p: string }) {
   return list.map((t, i) => (
     <p key={i} className={styles.text}>
       <Src p={`${p}.${i}`}>{t}</Src>
@@ -264,7 +270,7 @@ function How({ how }: { how: NonNullable<Body['how']> }) {
   )
 }
 
-function Say({ say, p }: { say?: { word: string; simpleEn: string; simpleRu: string }; p: string }) {
+export function Say({ say, p }: { say?: { word: string; simpleEn: string; simpleRu: string }; p: string }) {
   if (!say) return null
   return (
     <p className={page.native}>
@@ -304,11 +310,18 @@ function Seas({ seas }: { seas: NonNullable<Body['seas']> }) {
   )
 }
 
-function Moons({ moons }: { moons: NonNullable<Body['moons']> }) {
+function Moons({ moons, of }: { moons: NonNullable<Body['moons']>; of: string }) {
   const view = useViewer()
+  // A moon with a page of its own (ours).
+  const pages = solarIndex.filter((e) => e.of === of && hasPage(e.id))
   return (
     <>
       <Texts list={moons.text} p="moons.text" />
+      {pages.map((e) => (
+        <Link key={e.id} to={`/solar-system/${e.id}`} className={styles.compareLink}>
+          The page about {e.en.replace(/^The/, 'the')} <span aria-hidden>›</span>
+        </Link>
+      ))}
       {moons.cards.map((m, i) => {
         const p = `moons.cards.${i}`
         return (
@@ -351,12 +364,19 @@ function Moons({ moons }: { moons: NonNullable<Body['moons']> }) {
           <summary>
             All other known moons: {moons.others.list.length} (as of {day(moons.others.asOf)})
           </summary>
+          <p className={page.muted}>Diameter (calculated from NASA’s radii; left out where NASA gives none) and year of discovery.</p>
           <ul>
             {moons.others.list.map((m, i) => (
               <li key={m.name}>
                 <Src p={`moons.others.list.${i}.name`}>{m.name}</Src>
                 <span className={styles.km}>
-                  {[m.km && `${m.km.toLocaleString('en-GB')} km`, m.year].filter(Boolean).join(' · ')}
+                  {m.km !== null && (
+                    <>
+                      <Src p={`moons.others.list.${i}.km`}>{`${m.km.toLocaleString('en-GB')} km`}</Src>
+                      {m.year !== null && ' · '}
+                    </>
+                  )}
+                  {m.year !== null && <Src p={`moons.others.list.${i}.year`}>{String(m.year)}</Src>}
                 </span>
               </li>
             ))}
@@ -384,7 +404,7 @@ function Missions({ m }: { m: Body['missions'] }) {
         </div>
       )}
       <ol className={`${page.timeline} ${styles.missions}`}>
-        {m.list.map((x, i) => ((all || !main || x.more) ? <MissionItem key={`${x.date}${x.name}`} x={x} p={`missions.list.${i}`} /> : null))}
+        {m.list.map((x, i) => (all || !main || x.more ? <MissionItem key={`${x.date}${x.name}`} x={x} p={`missions.list.${i}`} /> : null))}
       </ol>
     </>
   )

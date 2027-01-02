@@ -6,24 +6,24 @@ import { colourOf, entryOf } from '../data'
 import type { Body, Sea, Site } from '../schema'
 import styles from '../Solar.module.css'
 
-/** The page's planet next to Earth, at one scale. */
-export function SizeCompare({ id, diameterKm }: { id: string; diameterKm: number }) {
+/** Two bodies side by side at one scale: a page's planet and Earth, or the two being compared. */
+export function SizeCompare({ id, other = 'earth' }: { id: string; other?: string }) {
   const me = entryOf(id)!
-  const earth = entryOf('earth')!
+  const two = entryOf(other)!
+  const [d, d2] = [me.diameterKm!, two.diameterKm!]
   const W = 340
-  const big = Math.max(diameterKm, earth.diameterKm!)
-  const k = Math.min(200 / big, (W - 50) / (diameterKm + earth.diameterKm!))
-  const [a, b] = [(diameterKm * k) / 2, (earth.diameterKm! * k) / 2]
+  const k = Math.min(200 / Math.max(d, d2), (W - 50) / (d + d2))
+  const [a, b] = [(d * k) / 2, (d2 * k) / 2]
   const h = 2 * Math.max(a, b)
   const gap = 34
   const x0 = (W - 2 * a - 2 * b - gap) / 2
   const bodies = [
     { e: me, r: a, x: x0 + a },
-    { e: earth, r: b, x: x0 + 2 * a + gap + b },
+    { e: two, r: b, x: x0 + 2 * a + gap + b },
   ]
   return (
     <figure className={styles.drawing}>
-      <svg viewBox={`0 0 ${W} ${h + 40}`} role="img" aria-label={`${me.en} and Earth at the same scale`}>
+      <svg viewBox={`0 0 ${W} ${h + 40}`} role="img" aria-label={`${me.en} and ${two.en} at the same scale`}>
         {bodies.map(({ e, r, x }) => (
           <g key={e.id}>
             <circle cx={x} cy={8 + h / 2} r={r} fill={colourOf(e.id)} />
@@ -194,17 +194,29 @@ export function LandingMap({ sites, seas }: { sites: Site[]; seas: Sea[] }) {
       <div className={styles.views} role="radiogroup" aria-label="Side of the Moon">
         {[false, true].map((f) => (
           <button key={String(f)} role="radio" aria-checked={far === f} className={far === f ? styles.viewOn : ''} onClick={() => (setFar(f), setAt(null))}>
-            {f ? 'Far side' : 'Near side'} · {sites.filter((s) => (Math.cos((s.lon * Math.PI) / 180) > 0) !== f).length}
+            {f ? 'Far side' : 'Near side'} · {sites.filter((s) => Math.cos((s.lon * Math.PI) / 180) > 0 !== f).length}
           </button>
         ))}
       </div>
       <figure className={styles.drawing}>
         <svg viewBox="0 0 340 340" onClick={tap} role="group" aria-label={`Landing places on the ${far ? 'far' : 'near'} side of the Moon`}>
           <circle cx={C} cy={C} r={R} className={styles.moonDisc} />
-          {seas.filter((s) => s.diameterKm > 0).map((s) => (
-            // A circle of the sea's size: its radius as an angle at the Moon's centre (1° ≈ 30.3 km).
-            <path key={s.latin} d={path(geoCircle().center([s.lon, s.lat]).radius(s.diameterKm / 2 / 30.32)()) ?? ''} className={styles.sea} />
-          ))}
+          {seas
+            .filter((s) => s.diameterKm > 0)
+            .map((s) => (
+              // A circle of the sea's size: its radius as an angle at the Moon's centre (1° ≈ 30.3 km).
+              <path
+                key={s.latin}
+                d={
+                  path(
+                    geoCircle()
+                      .center([s.lon, s.lat])
+                      .radius(s.diameterKm / 2 / 30.32)(),
+                  ) ?? ''
+                }
+                className={styles.sea}
+              />
+            ))}
           {pins.map(({ s, p }) => (
             <circle
               key={s.name}

@@ -29,8 +29,15 @@ const Context = createContext<Value | null>(null)
 const useSources = () => useContext(Context)
 
 const loaded = new Map<string, Promise<FactSource[]>>()
+/** Two pages shown together ("solar-system/earth+mars"): the facts of both, their places written "earth:keys.1.value". */
+function load(key: string): Promise<FactSource[]> {
+  const [dir, ids] = [key.slice(0, key.lastIndexOf('/') + 1), key.slice(key.lastIndexOf('/') + 1).split('+')]
+  if (ids.length === 1) return loadOne(key)
+  return Promise.all(ids.map(async (id) => (await loadOne(dir + id)).map((f) => ({ ...f, paths: f.paths.map((p) => `${id}:${p}`) })))).then((x) => x.flat())
+}
+
 /** The source file of a page; an empty list when there is none (or no connection the first time). */
-function load(key: string) {
+function loadOne(key: string) {
   let p = loaded.get(key)
   if (!p) {
     p = fetch(`${import.meta.env.BASE_URL}sources/${key}.json`)
@@ -83,7 +90,7 @@ export function SourcesProvider({ children }: { children: ReactNode }) {
   )
 }
 
-/** Tells the app whose facts the page shows, e.g. usePageSources('countries', 'KEN'). */
+/** Tells the app whose facts the page shows, e.g. usePageSources('countries', 'KEN'), or of two pages: usePageSources('solar-system', 'earth+mars'). */
 export function usePageSources(category: string, id: string | undefined) {
   const setPage = useSources()?.setPage
   useEffect(() => {

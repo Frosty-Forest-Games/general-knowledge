@@ -68,8 +68,7 @@ function sizeView() {
   const list = row.map((e, i): Drawn => {
     const r = (e.diameterKm! * k) / 2
     // Mercury's name starts at its line, clear of the Sun; Neptune's stands above, clear of Uranus's.
-    const label =
-      i < small.length ? { x: x + r, y: y + small[i], line: true, start: i === 0 } : { x: x + r, y: e.id === 'neptune' ? y - r - 7 : y + r + 15 }
+    const label = i < small.length ? { x: x + r, y: y + small[i], line: true, start: i === 0 } : { x: x + r, y: e.id === 'neptune' ? y - r - 7 : y + r + 15 }
     const d = { e, x: x + r, y, r, label }
     x += 2 * r + gap
     return d
@@ -185,9 +184,7 @@ export function SolarPicture({ view, onPick }: { view: PictureView; onPick: (id:
             const ly = labelY(b, k)
             return (
               <Tappable key={b.e.id} id={b.e.id} name={b.e.en} onPick={onPick}>
-                {b.label.line && (
-                  <line x1={b.x} x2={b.x} y1={b.y} y2={ly + (b.label.y > b.y ? -9 : 3) / k} className={styles.leader} strokeWidth={0.8 / k} />
-                )}
+                {b.label.line && <line x1={b.x} x2={b.x} y1={b.y} y2={ly + (b.label.y > b.y ? -9 : 3) / k} className={styles.leader} strokeWidth={0.8 / k} />}
                 {b.e.id === 'saturn' && view === 'order' && (
                   <ellipse cx={b.x} cy={b.y} rx={b.r * 1.75} ry={b.r * 0.5} transform={`rotate(-16 ${b.x} ${b.y})`} className={styles.ring} />
                 )}
@@ -222,7 +219,13 @@ export function SolarPicture({ view, onPick }: { view: PictureView; onPick: (id:
 /** For the keyboard and screen readers; fingers and mouse go through the nearest-planet search above. */
 function Tappable({ id, name, onPick, children }: { id: string; name: string; onPick: (id: string) => void; children: React.ReactNode }) {
   return (
-    <g role="button" tabIndex={0} aria-label={name} className={styles.tappable} onKeyDown={(e) => (e.key === 'Enter' || e.key === ' ') && (e.preventDefault(), onPick(id))}>
+    <g
+      role="button"
+      tabIndex={0}
+      aria-label={name}
+      className={styles.tappable}
+      onKeyDown={(e) => (e.key === 'Enter' || e.key === ' ') && (e.preventDefault(), onPick(id))}
+    >
       {children}
     </g>
   )

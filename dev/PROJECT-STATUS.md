@@ -17,8 +17,8 @@ A calm, mobile-first app for learning general knowledge, with four categories: *
 
 1. Art: publish Emil Nolde's page. **Done** (2 January 2027).
    The folder `~/apps/general-knowledge-art` is no longer needed; ask the owner before deleting it.
-2. Countries: the items of the dated re-check list in `CONTENT-NOTES.md` that are due now. **In progress.**
-3. Solar System: step 2 of `docs/Solar-System-Spec.md`. Stop after it and report.
+2. Countries: the items of the dated re-check list that were due. **Done** (2 January 2027): 52 countries looked at, 37 pages changed (brief: `dev/lead-tools/january.txt`). Big events of these days: the US strike on Havana (28 December) and the new US and Israeli attack on Iran (2 January): see the first line of the re-check list, to be looked at daily.
+3. Solar System: step 2 of `docs/Solar-System-Spec.md`. **In progress:** the code for Compare, the dwarf planets' page and the long moon lists (`dev/solar_moons.py`) is written; five helpers write mercury + venus, earth + sun, jupiter + dwarfs, saturn, uranus + neptune (brief: `dev/SOLAR-BRIEF.md`, `dev/lead-tools/solar-writer.txt`). Then: the new moons into `data/index.json` with their log, a separate audit of every page, test, publish. Stop after it and report.
 4. Timeline: the 1890s. Stop after it and report.
 
 **Third category, Art (spec: `docs/art-section.md`, state: `dev/ART-STATUS.md`, doubts: `dev/ART-NOTES.md`): phases 1 and 2 are done and were merged into `main` on 28 December 2026 on the owner's order.** 61 artists, 540 paintings (7 of them as text without a picture): the Dutch 17th century, and Impressionism to Expressionism with the Japanese prints. The owner now tests it on the iPhone. The whole site is about 640 MB of GitHub Pages' 1 GB.

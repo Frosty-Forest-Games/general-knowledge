@@ -4,32 +4,7 @@
   "summary": "Switzerland has no single head of state or government. Seven members of the Federal Council share power equally and decide together. One of them is President of the Confederation for a year, a first among equals who chairs meetings.",
   "leaders": [
     {
-      "role": "President of the Confederation 2026",
-      "name": "Guy Parmelin",
-      "ru": "Ги Пармелен",
-      "native": {
-        "text": "Guy Parmelin",
-        "simpleEn": "GHEE par-meh-LAN",
-        "simpleRu": "ги пармеле́н",
-        "lang": "fr",
-        "audio": "CHE/audio/guy-parmelin-1a7c1c.m4a",
-        "audioBy": "Computer voice (Microsoft)"
-      },
-      "since": "January 2026",
-      "power": "Chairs the Federal Council for one year and represents Switzerland. Has equal rights with the other six members, but in a tie the president's vote counts double. Also heads the economics department.",
-      "portrait": {
-        "commons": "File:Guy Parmelin (2025) (cropped).jpg",
-        "thumb": "CHE/guy-parmelin-2025-cropped-fbf2b2-leader.webp",
-        "file": "CHE/guy-parmelin-2025-cropped-fbf2b2-leader.webp",
-        "width": 240,
-        "height": 300,
-        "license": "Attribution",
-        "author": "Béatrice Devènes / Bundeskanzlei",
-        "source": "https://commons.wikimedia.org/wiki/File:Guy_Parmelin_(2025)_(cropped).jpg"
-      }
-    },
-    {
-      "role": "Vice President 2026",
+      "role": "President of the Confederation 2027",
       "name": "Ignazio Cassis",
       "ru": "Иньяцио Кассис",
       "native": {
@@ -40,8 +15,8 @@
         "audio": "CHE/audio/ignazio-cassis-be7253.m4a",
         "audioBy": "Computer voice (Microsoft)"
       },
-      "since": "January 2026",
-      "power": "Deputises for the President in 2026. Also heads the foreign affairs department.",
+      "since": "January 2027",
+      "power": "Chairs the Federal Council for one year and represents Switzerland. Has equal rights with the other six members, but in a tie the president's vote counts double. Also heads the foreign affairs department.",
       "portrait": {
         "commons": "File:Ignazio Cassis (2026) (cropped).jpg",
         "thumb": "CHE/ignazio-cassis-2026-cropped-6cac8a-leader.webp",
@@ -52,11 +27,36 @@
         "author": "Schweizerische Bundeskanzlei",
         "source": "https://commons.wikimedia.org/wiki/File:Ignazio_Cassis_(2026)_(cropped).jpg"
       }
+    },
+    {
+      "role": "Vice President 2027",
+      "name": "Albert Rösti",
+      "ru": "Альберт Рёшти",
+      "native": {
+        "text": "Albert Rösti",
+        "simpleEn": "AL-bert RURSH-tee",
+        "simpleRu": "а́льберт рё́шти",
+        "audio": "CHE/audio/albert-rosti-1af116.m4a",
+        "audioBy": "Computer voice (Microsoft)"
+      },
+      "since": "January 2027",
+      "power": "Deputises for the President in 2027. Also heads the department for the environment, transport, energy and communications.",
+      "portrait": {
+        "commons": "File:Albert Rösti (2027) (cropped).jpg",
+        "thumb": "CHE/albert-rosti-2027-cropped-d70c1e-leader.webp",
+        "file": "CHE/albert-rosti-2027-cropped-d70c1e-leader.webp",
+        "width": 240,
+        "height": 300,
+        "license": "Attribution",
+        "author": "Federal Chancellery of Switzerland",
+        "source": "https://commons.wikimedia.org/wiki/File:Albert_R%C3%B6sti_(2027)_(cropped).jpg"
+      }
     }
   ],
-  "checked": "December 2026",
+  "checked": "January 2027",
   "sources": [
     "https://www.admin.ch/en/federal-presidency",
-    "https://www.wbf.admin.ch/en/guy-parmelin-president-of-the-swiss-confederation-2026"
+    "https://www.admin.ch/en/presidential-year",
+    "https://www.eda.admin.ch/en/presidency-2027"
   ]
 }

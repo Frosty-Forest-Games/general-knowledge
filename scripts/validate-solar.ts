@@ -3,13 +3,16 @@
 import { existsSync, readFileSync } from 'node:fs'
 import { pathToFileURL } from 'node:url'
 import sharp from 'sharp'
-import { Body, SolarIndex } from '../src/categories/solar-system/schema.ts'
+import { Body, Dwarfs, SolarIndex } from '../src/categories/solar-system/schema.ts'
 import { FREE_LICENSES } from '../src/categories/countries/schema.ts'
 import { ruleFor } from './media-rules.ts'
 import { pageOf, solarIds } from './pages.ts'
 import { checkSources } from './source-check.ts'
 
 type Report = (id: string, msg: string) => void
+/** Compare puts these rows of two planets side by side, so every planet's page has them under these names. */
+const KEYS = ['Type', 'Diameter', 'Distance from the Sun', 'Day', 'Year', 'Temperature', 'Moons']
+const SIZES = ['Mass', 'Gravity']
 const words = (s: string) => s.split(/\s+/).filter(Boolean).length
 const WORKING_NOTE = /not checked|could not be checked|\bfree[- ]licen[cs]|\b(we|I) (found|could|did not|have not|couldn)\b|\b(TODO|FIXME)\b/
 
@@ -28,7 +31,18 @@ export async function checkSolar(err: Report, warn: Report) {
   for (const id of pages) {
     const page = pageOf(id)
     const raw = JSON.parse(readFileSync(page.data[0].url, 'utf8'))
-    if (id !== 'index') {
+    if (id === 'dwarfs') {
+      const parsed = Dwarfs.safeParse(raw)
+      if (!parsed.success) {
+        for (const i of parsed.error.issues) err(id, `${i.path.join('.') || '(file)'} — ${i.message}`)
+        continue
+      }
+      const listed = index.filter((e) => e.kind === 'dwarf')
+      for (const e of listed)
+        if (!parsed.data.cards.some((c) => c.id === e.id && c.name.en === e.en && c.name.ru === e.ru))
+          err(id, `${e.id} of index.json has no card, or another name there`)
+      if (parsed.data.cards.length !== listed.length) err(id, 'the cards and the dwarf planets in index.json differ')
+    } else if (id !== 'index') {
       const parsed = Body.safeParse(raw)
       if (!parsed.success) {
         for (const i of parsed.error.issues) err(id, `${i.path.join('.') || '(file)'} — ${i.message}`)
@@ -42,11 +56,27 @@ export async function checkSolar(err: Report, warn: Report) {
         if (entry.en !== b.names.en || entry.ru !== b.names.ru || entry.kind !== b.kind) err(id, 'name or kind differs from index.json')
         if (entry.diameterKm !== b.numbers.diameterKm) err(id, `diameter ${b.numbers.diameterKm} differs from index.json (${entry.diameterKm})`)
       }
-      for (const m of b.moons?.cards ?? []) if (!index.some((e) => e.id === m.id && e.of === id && e.ru === m.name.ru)) err(id, `moon ${m.id} is not in index.json under ${id}, or has another name there`)
-      b.inside.layers.forEach((l, i) => i && l.outerKm <= b.inside.layers[i - 1].outerKm && err(id, `inside: layer "${l.name}" must reach further out than the one before`))
+      if (b.kind === 'planet') {
+        for (const k of KEYS) if (!b.keys.some((r) => r.label === k)) err(id, `keys: no row "${k}" (Compare needs it)`)
+        for (const k of SIZES) if (!b.size.rows?.some((r) => r.label === k)) err(id, `size: no row "${k}" (Compare needs it)`)
+      }
+      const other = b.moons?.others?.list ?? []
+      if (new Set(other.map((m) => m.name)).size !== other.length) err(id, 'a moon is twice in the list of other moons')
+      for (const m of b.moons?.cards ?? []) if (other.some((o) => o.name === m.name.en)) err(id, `moon ${m.name.en} has a card and is in the list as well`)
+      const pagesOfMoons = index.filter((e) => e.of === id && !b.moons?.cards.some((m) => m.id === e.id) && pages.includes(e.id)).length
+      if (b.numbers.moons && b.moons?.others && b.moons.cards.length + other.length + pagesOfMoons !== b.numbers.moons)
+        err(id, `${b.numbers.moons} moons, but the cards and the list have ${b.moons.cards.length + other.length}`)
+      for (const m of b.moons?.cards ?? [])
+        if (!index.some((e) => e.id === m.id && e.of === id && e.ru === m.name.ru))
+          err(id, `moon ${m.id} is not in index.json under ${id}, or has another name there`)
+      b.inside.layers.forEach(
+        (l, i) => i && l.outerKm <= b.inside.layers[i - 1].outerKm && err(id, `inside: layer "${l.name}" must reach further out than the one before`),
+      )
       const top = b.inside.layers.at(-1)!.outerKm
-      if (Math.abs(top - b.numbers.diameterKm / 2) > 0.02 * top) err(id, `inside: the outermost layer ends at ${top} km, but the radius is ${b.numbers.diameterKm / 2} km`)
-      for (const p of [...(b.landings?.sites ?? []), ...(b.seas?.list ?? [])]) if (Math.abs(p.lat) > 90 || Math.abs(p.lon) > 180) err(id, `impossible position ${p.lat}, ${p.lon}`)
+      if (Math.abs(top - b.numbers.diameterKm / 2) > 0.02 * top)
+        err(id, `inside: the outermost layer ends at ${top} km, but the radius is ${b.numbers.diameterKm / 2} km`)
+      for (const p of [...(b.landings?.sites ?? []), ...(b.seas?.list ?? [])])
+        if (Math.abs(p.lat) > 90 || Math.abs(p.lon) > 180) err(id, `impossible position ${p.lat}, ${p.lon}`)
       // The missions stand in date order ("19 October 2016", "July 1969", "1976–1982": the first date counts).
       let before = -Infinity
       for (const m of b.missions.list) {

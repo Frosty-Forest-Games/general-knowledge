@@ -99,7 +99,9 @@ export const Body = z.object({
       text: z.array(z.string()),
       cards: z.array(MoonCard),
       /** All other known moons, filled by a script from an official list. */
-      others: z.object({ asOf: z.iso.date(), list: z.array(z.object({ name: z.string(), km: z.number().nullable(), year: z.number().nullable() })) }).optional(),
+      others: z
+        .object({ asOf: z.iso.date(), list: z.array(z.object({ name: z.string(), km: z.number().nullable(), year: z.number().nullable() })) })
+        .optional(),
     })
     .optional(),
   rings: Block.optional(),
@@ -122,6 +124,27 @@ export const Body = z.object({
   discovered: z.array(z.string()).optional(),
 })
 export type Body = z.infer<typeof Body>
+
+/** data/dwarfs.json: Pluto and the other dwarf planets, a small card each. */
+export const Dwarfs = z.object({
+  id: z.literal('dwarfs'),
+  text: z.array(z.string()).min(1), // what a dwarf planet is, and why Pluto is one
+  cards: z.array(
+    z.object({
+      id: z.string(),
+      name: z.object({ en: z.string(), ru: z.string() }),
+      say: Say.optional(),
+      discovered: z.string(),
+      diameter: z.string(),
+      distance: z.string(), // from the Sun, average
+      year: z.string(), // once round the Sun
+      moons: z.string(), // "5; the largest is Charon"
+      fact: z.string(), // one interesting fact, 1–3 sentences
+      photo: Media.nullable(),
+    }),
+  ),
+})
+export type Dwarfs = z.infer<typeof Dwarfs>
 
 /** data/index.json: everything on the main screen. Sizes and names have their own source log. */
 export const SolarIndex = z.array(

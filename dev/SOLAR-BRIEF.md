@@ -25,6 +25,14 @@ One page = `src/categories/solar-system/data/{id}.json` (format: `src/categories
 
 Leave out what makes no sense or has no source. Order missions by date.
 
+**Compare** puts two planets' rows side by side. So every planet's `keys` has exactly these labels: Type, Diameter, Distance from the Sun, Day, Year, Temperature, Moons; and its `size.rows` has Mass and Gravity. Write the values in the same way as `data/mars.json` ("Day": from noon to noon where that is the sensible day, and say so in `note`).
+
+**Moons:** a card only for a moon that is large or really interesting (your prompt names them). All others come from the script, never by hand: in the build file `from solar_moons import others` and `'others': others('jupiter', ['Io', …names of the cards])` (see the top of `dev/solar_moons.py`). `numbers.moons` and the key row "Moons" are the total of the same NASA/JPL table. Each card's id and names must also be in `data/index.json`, which only the lead writes: the page's check complains about that until the lead has added them, so name them in your report (id, English, Russian).
+
+**The Sun** has the same layout with only the sections that fit (`kind: "star"`; `dayYear` is headed "How it turns", `surface` "Surface and atmosphere"). **Earth:** no comparisons with Earth; its `moons` section is a short text, the link to the Moon's page is added by the app.
+
+**Dwarf planets** share one page, `data/dwarfs.json` (format `Dwarfs` in the schema): a short text and one small card each. `build()` works for it too (`'id': 'dwarfs'`).
+
 ## Working
 
 - `dev/solar_build.py` writes the page and the log together, each fact beside its source: use it (its first lines explain how).

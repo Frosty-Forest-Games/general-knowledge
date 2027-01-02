@@ -121,6 +121,21 @@
   color: var(--text-muted);
 }
 
+.compareLink {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  min-height: 48px;
+  margin-top: 12px;
+  padding: 0 16px;
+  border-radius: 12px;
+  background: var(--surface);
+  box-shadow: var(--shadow);
+  color: var(--accent);
+  font-weight: 500;
+  text-decoration: none;
+}
+
 .list {
   list-style: none;
   margin: 22px 0 0;
@@ -590,6 +605,74 @@
   margin-top: 8px;
   padding: 0;
   box-shadow: none;
+}
+
+.dwarf {
+  scroll-margin-top: calc(var(--safe-top) + 60px);
+}
+
+.dwarf h2 {
+  font-size: 1.25rem;
+  margin: 0 0 4px;
+}
+
+/* ---------- Compare ---------- */
+
+.pickers {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+  margin-bottom: 14px;
+}
+
+.picker {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  min-height: 48px;
+  padding: 0 10px;
+  border-radius: 12px;
+  background: var(--surface);
+  box-shadow: var(--shadow);
+}
+
+.picker .disc {
+  width: 20px;
+  height: 20px;
+}
+
+.picker select {
+  flex: 1;
+  min-width: 0;
+  min-height: 48px;
+  border: 0;
+  background: transparent;
+  color: var(--text);
+  font: inherit;
+  font-size: 1rem; /* smaller, and the iPhone zooms in */
+}
+
+.versus {
+  margin: 14px 0 0;
+}
+
+.versus > div {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 2px 14px;
+  padding: 12px 0;
+  border-top: 1px solid var(--line);
+}
+
+.versus dt {
+  grid-column: 1 / -1;
+  font-size: 0.82rem;
+  color: var(--text-muted);
+}
+
+.versus dd {
+  margin: 0;
+  overflow-wrap: anywhere;
 }
 
 .others {

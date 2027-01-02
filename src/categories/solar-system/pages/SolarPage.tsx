@@ -3,7 +3,7 @@ import { useState } from 'react'
 import { Link, useNavigate } from 'react-router'
 import { useSetting } from '../../../app/settings'
 import { Src, usePageSources } from '../../../sources/Sources'
-import { colourOf, entryOf, hasPage, solarIndex } from '../data'
+import { colourOf, comparable, entryOf, linkOf, solarIndex } from '../data'
 import type { SolarEntry } from '../schema'
 import { SolarPicture, type PictureView } from './SolarPicture'
 import styles from '../Solar.module.css'
@@ -16,9 +16,6 @@ const VIEWS: Record<PictureView, { label: string; note: string }> = {
   },
 }
 const KINDS = { star: 'Star', planet: 'Planet', moon: 'Moon', dwarf: 'Dwarf planet' } as const
-
-/** A moon without a page of its own is a card on its planet's page. */
-const linkOf = (e: SolarEntry) => (hasPage(e.id) ? `/solar-system/${e.id}` : e.of && hasPage(e.of) ? `/solar-system/${e.of}?open=moons` : null)
 
 export function SolarPage() {
   const [view, setView] = useSetting<PictureView>('solarView', 'order')
@@ -48,6 +45,11 @@ export function SolarPage() {
       <p className={styles.note} role="status">
         {picked ? `The page about ${picked.kind === 'star' ? 'the ' : ''}${picked.en} hasn’t been written yet.` : VIEWS[view].note}
       </p>
+      {comparable.length > 1 && (
+        <Link to="/solar-system/compare" className={styles.compareLink}>
+          Compare two planets <span aria-hidden>›</span>
+        </Link>
+      )}
 
       <ul className={styles.list}>
         {top.map((e) => (
